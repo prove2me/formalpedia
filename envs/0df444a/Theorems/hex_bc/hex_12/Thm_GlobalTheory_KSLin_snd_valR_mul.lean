@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_12.Thm_GlobalTheory_KSLin_snd_valR_mul
 -- name    : GlobalTheory.KSLin.snd_valR_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T17:01:52.754052+00:00
 -- url     : https://prove2.me/theorems/bc1269c6-1edd-5d4b-982d-940989e9ee51

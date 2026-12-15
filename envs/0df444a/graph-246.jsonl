@@ -19026,9 +19026,9 @@
 {"parent": "PositivityTheory.Rg.Sw.Glob.wittLBeq", "child": "Development_WeilBound_RepresentationTheoryGL_SiegelWeilProof_HolomorphicContinuation_GlobalGaussLaws_WittEq", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.Rg.Sw.Glob.wittLBeq", "child": "Formalism_LocalToGlobal_ProjectiveLattices_HalfOneAddSqrtNegIsIntegral", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.Rg.Sw.Glob.wittLBeq", "child": "Development_WeilBound_RepresentationTheoryGL_SiegelWeilProof_HolomorphicContinuation_GlobalGaussLaws_WittEqA", "via": ["solution", "statement"]}
-{"parent": "UpperTheory.ConvolutionTheory.R.logAsym", "child": "Development_AutomorphicArithmetic_Foundations_Convolution_NormCharacterPowers_LogAsym", "via": ["statement"]}
-{"parent": "UpperTheory.ConvolutionTheory.R.logAsym", "child": "Development_AutomorphicArithmetic_Foundations_Convolution_ConvolutionKernels_AnalyticSeries_NeZeroOne", "via": ["statement"]}
-{"parent": "UpperTheory.ConvolutionTheory.R.logAsym", "child": "Development_AutomorphicArithmetic_Foundations_Convolution_NormCharacterPowers_OrderAsym", "via": ["statement"]}
+{"parent": "UpperTheory.ConvolutionTheory.R.logAsym", "child": "Development_AutomorphicArithmetic_Foundations_Convolution_NormCharacterPowers_LogAsym", "via": ["solution", "statement"]}
+{"parent": "UpperTheory.ConvolutionTheory.R.logAsym", "child": "Development_AutomorphicArithmetic_Foundations_Convolution_ConvolutionKernels_AnalyticSeries_NeZeroOne", "via": ["solution", "statement"]}
+{"parent": "UpperTheory.ConvolutionTheory.R.logAsym", "child": "Development_AutomorphicArithmetic_Foundations_Convolution_NormCharacterPowers_OrderAsym", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CharKer.map_map_apply", "child": "P2M_GlobalTheory_exists_etale_lift_of_isSeparable__dcb8f7dde308", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CharKer.map_map_apply", "child": "P2M_GlobalTheory_flat_spanBaseChange_inf_subspace__a8d93c9fa254", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CharKer.map_map_apply", "child": "P2M_GlobalTheory_invertible_sheaves_and_modules__69adcfd085e9", "via": ["solution", "statement"]}

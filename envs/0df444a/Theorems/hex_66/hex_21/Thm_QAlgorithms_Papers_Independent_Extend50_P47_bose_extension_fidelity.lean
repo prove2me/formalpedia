@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_21.Thm_QAlgorithms_Papers_Independent_Extend50_P47_bose_extension_fidelity
 -- name    : QAlgorithms.Papers.Independent.Extend50.P47.bose_extension_fidelity
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-10-29T21:13:35.542211+00:00
 -- url     : https://prove2.me/theorems/6621fc1a-dacf-49be-9f04-d9106ebad07b

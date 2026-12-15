@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_be.Thm_GlobalTheory_T_generator_extends_power
 -- name    : GlobalTheory.T.generator_extends_power
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T13:48:01.921761+00:00
 -- url     : https://prove2.me/theorems/b6be6c9e-eb0c-51f5-8d41-dbbf645d3b03

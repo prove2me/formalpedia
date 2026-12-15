@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_24.Thm_AbelianCayleyHDX_maximal_minors_linearIndependent_of_oneGeneric
 -- name    : AbelianCayleyHDX.maximal_minors_linearIndependent_of_oneGeneric
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-27T00:33:52.651167+00:00
 -- url     : https://prove2.me/theorems/ee2494a1-a15b-49df-a396-77aeb4f15c92

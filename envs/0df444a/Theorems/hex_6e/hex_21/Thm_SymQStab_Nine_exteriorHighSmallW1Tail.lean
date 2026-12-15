@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_21.Thm_SymQStab_Nine_exteriorHighSmallW1Tail
 -- name    : SymQStab.Nine.exteriorHighSmallW1Tail
--- status  : Open
+-- status  : Proved
 -- author  : @pageman
 -- created : 2026-12-14T08:14:58.046313+00:00
 -- url     : https://prove2.me/theorems/6e21bf52-6975-5a5f-b104-4a0290e03ab5

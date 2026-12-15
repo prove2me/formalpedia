@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_06.Thm_GlobalTheory_HolUnifHom_exists_polAV_retract_dim
 -- name    : GlobalTheory.HolUnifHom.exists_polAV_retract_dim
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:01:45.095703+00:00
 -- url     : https://prove2.me/theorems/fe0640c2-eec6-547e-981d-e0e86854e8f8

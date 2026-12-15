@@ -81281,8 +81281,8 @@
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp20_k0554", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp25_k0589", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp16_k0987", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "SymQStab.Nine.exteriorHighSmallW1Tail", "child": "SymQStabSpec", "via": ["statement"]}
-{"parent": "SymQStab.Nine.exteriorHighSmallW1Tail", "child": "SymQStabStructure", "via": ["statement"]}
+{"parent": "SymQStab.Nine.exteriorHighSmallW1Tail", "child": "SymQStabSpec", "via": ["solution", "statement"]}
+{"parent": "SymQStab.Nine.exteriorHighSmallW1Tail", "child": "SymQStabStructure", "via": ["solution", "statement"]}
 {"parent": "SymQStab.Nine.slab06LargeW1", "child": "SymQStabSpec", "via": ["statement"]}
 {"parent": "SymQStab.Nine.slab06LargeW1", "child": "SymQStabStructure", "via": ["statement"]}
 {"parent": "DSubmissionMultiscaleSignature2", "child": "DSubmissionMultiscaleLabels2", "via": ["statement"]}
@@ -81395,8 +81395,8 @@
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp20_k0902", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp20_k1128", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp20_k0843", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "SymQStab.Nine.exteriorHighSmallW1Band", "child": "SymQStabSpec", "via": ["statement"]}
-{"parent": "SymQStab.Nine.exteriorHighSmallW1Band", "child": "SymQStabStructure", "via": ["statement"]}
+{"parent": "SymQStab.Nine.exteriorHighSmallW1Band", "child": "SymQStabSpec", "via": ["solution", "statement"]}
+{"parent": "SymQStab.Nine.exteriorHighSmallW1Band", "child": "SymQStabStructure", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp20_k1525", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp20_k1631", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp25_k1518", "child": "GoldbachSieve", "via": ["solution", "statement"]}

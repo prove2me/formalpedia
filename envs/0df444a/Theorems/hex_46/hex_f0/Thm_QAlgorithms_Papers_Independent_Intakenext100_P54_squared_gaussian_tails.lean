@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_f0.Thm_QAlgorithms_Papers_Independent_Intakenext100_P54_squared_gaussian_tails
 -- name    : QAlgorithms.Papers.Independent.Intakenext100.P54.squared_gaussian_tails
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-10-31T06:45:03.858001+00:00
 -- url     : https://prove2.me/theorems/46f06c3f-d70c-452d-800c-b93eb04b2693

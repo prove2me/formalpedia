@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_51.Thm_GlobalTheory_KeyAtFam_exists_keyAt
 -- name    : GlobalTheory.KeyAtFam.exists_keyAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:34:01.144239+00:00
 -- url     : https://prove2.me/theorems/d6518cd4-6260-54c1-bf4c-03d7ab025c12

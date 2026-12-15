@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_f9.Thm_Formalism_L2_G_admissible_family_no_kernel
 -- name    : Formalism.L2.G.admissible_family_no_kernel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:19:24.391868+00:00
 -- url     : https://prove2.me/theorems/96f98653-0be3-55bb-9ea0-c9f00c0ee0f7

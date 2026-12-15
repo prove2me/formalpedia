@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_af.Thm_GlobalTheory_HeckePullLevel_weilIs_powPull
 -- name    : GlobalTheory.HeckePullLevel.weilIs_powPull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-11T06:38:06.397066+00:00
 -- url     : https://prove2.me/theorems/25afd656-79cd-50ef-9c28-4c263e5fce63

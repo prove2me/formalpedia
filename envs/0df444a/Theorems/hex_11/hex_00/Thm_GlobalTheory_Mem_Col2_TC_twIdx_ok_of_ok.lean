@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_00.Thm_GlobalTheory_Mem_Col2_TC_twIdx_ok_of_ok
 -- name    : GlobalTheory.Mem.Col2.TC.twIdx_ok_of_ok
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T08:47:53.689405+00:00
 -- url     : https://prove2.me/theorems/11002bc1-5918-5063-bdd5-d83cc7057eb5

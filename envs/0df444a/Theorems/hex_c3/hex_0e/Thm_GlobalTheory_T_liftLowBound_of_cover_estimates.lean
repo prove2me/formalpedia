@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_0e.Thm_GlobalTheory_T_liftLowBound_of_cover_estimates
 -- name    : GlobalTheory.T.liftLowBound_of_cover_estimates
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T16:20:39.448519+00:00
 -- url     : https://prove2.me/theorems/c30e09dc-4853-5e25-bf00-b49f0ab5aaa6

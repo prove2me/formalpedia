@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_94.Thm_GlobalTheory_LoopRowsByName_loopRows_of_rowsFinDim_alt
 -- name    : GlobalTheory.LoopRowsByName.loopRows_of_rowsFinDim_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T15:56:07.699755+00:00
 -- url     : https://prove2.me/theorems/ff942ae6-8547-5607-9bdd-58e4cbc0333d

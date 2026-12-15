@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_05.Thm_GlobalTheory_HolUnifSec_isOpen_pre
 -- name    : GlobalTheory.HolUnifSec.isOpen_pre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:04:55.131906+00:00
 -- url     : https://prove2.me/theorems/ff05748e-311d-5167-9fee-2801ee908495

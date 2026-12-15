@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_44.Thm_Formalism_L2_SG_Pf_CarrierXAll_carrierP_of_dense4
 -- name    : Formalism.L2.SG.Pf.CarrierXAll.carrierP_of_dense4
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T14:08:00.419709+00:00
 -- url     : https://prove2.me/theorems/6644400f-4ff2-5192-987c-a5a9a62ceb99

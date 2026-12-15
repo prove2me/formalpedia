@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_0c.Thm_GlobalTheory_InvForm_fst_semiDerHom
 -- name    : GlobalTheory.InvForm.fst_semiDerHom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:01:33.126784+00:00
 -- url     : https://prove2.me/theorems/870cc954-bcc7-5667-9ade-a20c62d057bb

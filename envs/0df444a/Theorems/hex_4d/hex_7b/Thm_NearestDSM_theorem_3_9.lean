@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_7b.Thm_NearestDSM_theorem_3_9
 -- name    : NearestDSM.theorem_3_9
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-11-03T05:20:46.669857+00:00
 -- url     : https://prove2.me/theorems/4d7b8133-f4f1-4217-8bdd-f550eb7e7c05

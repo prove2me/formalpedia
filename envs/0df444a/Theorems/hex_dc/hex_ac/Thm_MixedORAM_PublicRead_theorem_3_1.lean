@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_ac.Thm_MixedORAM_PublicRead_theorem_3_1
 -- name    : MixedORAM.PublicRead.theorem_3_1
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-11T00:50:09.775896+00:00
 -- url     : https://prove2.me/theorems/dcac1865-2dd4-49a7-af68-acc60b09a1ab

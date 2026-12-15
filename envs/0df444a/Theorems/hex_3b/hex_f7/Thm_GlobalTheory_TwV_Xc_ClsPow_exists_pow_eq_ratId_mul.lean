@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_f7.Thm_GlobalTheory_TwV_Xc_ClsPow_exists_pow_eq_ratId_mul
 -- name    : GlobalTheory.TwV.Xc.ClsPow.exists_pow_eq_ratId_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T14:47:48.474637+00:00
 -- url     : https://prove2.me/theorems/3bf703ca-afd2-5203-9ed8-7ce13296b8d2

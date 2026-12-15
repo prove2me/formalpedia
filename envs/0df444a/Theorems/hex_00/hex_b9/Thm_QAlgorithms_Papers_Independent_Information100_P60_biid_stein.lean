@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_b9.Thm_QAlgorithms_Papers_Independent_Information100_P60_biid_stein
 -- name    : QAlgorithms.Papers.Independent.Information100.P60.biid_stein
--- status  : Open
+-- status  : Proved
 -- author  : @Goku
 -- created : 2026-10-19T12:31:39.288928+00:00
 -- url     : https://prove2.me/theorems/00b9b182-06be-4f1b-8439-280c1d7cd644

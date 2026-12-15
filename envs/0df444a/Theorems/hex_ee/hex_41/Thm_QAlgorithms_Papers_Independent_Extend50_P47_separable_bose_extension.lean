@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_41.Thm_QAlgorithms_Papers_Independent_Extend50_P47_separable_bose_extension
 -- name    : QAlgorithms.Papers.Independent.Extend50.P47.separable_bose_extension
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-10-29T21:20:55.443019+00:00
 -- url     : https://prove2.me/theorems/ee411f60-af1e-474d-85a9-e46d9425eadc

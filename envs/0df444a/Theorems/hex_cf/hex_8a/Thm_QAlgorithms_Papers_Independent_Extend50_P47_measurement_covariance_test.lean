@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_8a.Thm_QAlgorithms_Papers_Independent_Extend50_P47_measurement_covariance_test
 -- name    : QAlgorithms.Papers.Independent.Extend50.P47.measurement_covariance_test
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-10-29T21:24:42.786119+00:00
 -- url     : https://prove2.me/theorems/cf8aa93b-39c6-4680-84cd-5257fd41728d

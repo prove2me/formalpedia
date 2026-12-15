@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_59.Thm_ITPIRPreproc_MatchVec_Supplement_claim_7_4_2
 -- name    : ITPIRPreproc.MatchVec.Supplement.claim_7_4_2
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-15T19:52:24.674189+00:00
 -- url     : https://prove2.me/theorems/b859fd58-c8fe-4b57-bf78-41539283478f

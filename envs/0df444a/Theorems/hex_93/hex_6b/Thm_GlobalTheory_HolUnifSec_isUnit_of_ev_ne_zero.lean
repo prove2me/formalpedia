@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_6b.Thm_GlobalTheory_HolUnifSec_isUnit_of_ev_ne_zero
 -- name    : GlobalTheory.HolUnifSec.isUnit_of_ev_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:01:51.629137+00:00
 -- url     : https://prove2.me/theorems/936bad4a-de28-538b-a179-cffc8382de1a

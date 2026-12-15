@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_76.Thm_GlobalTheory_T_jet_evaluation_power_series
 -- name    : GlobalTheory.T.jet_evaluation_power_series
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T14:49:07.815753+00:00
 -- url     : https://prove2.me/theorems/9b764a86-15c7-540b-8872-b72b45d35f5a

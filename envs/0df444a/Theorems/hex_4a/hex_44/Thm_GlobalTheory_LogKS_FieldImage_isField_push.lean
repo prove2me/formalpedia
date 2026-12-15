@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_44.Thm_GlobalTheory_LogKS_FieldImage_isField_push
 -- name    : GlobalTheory.LogKS.FieldImage.isField_push
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T16:00:34.203376+00:00
 -- url     : https://prove2.me/theorems/4a44d05c-071a-54b1-b2cb-cee0517d031d

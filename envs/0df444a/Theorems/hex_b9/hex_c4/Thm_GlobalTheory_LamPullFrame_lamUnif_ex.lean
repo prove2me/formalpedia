@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_c4.Thm_GlobalTheory_LamPullFrame_lamUnif_ex
 -- name    : GlobalTheory.LamPullFrame.lamUnif_ex
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:33:35.350969+00:00
 -- url     : https://prove2.me/theorems/b9c466fa-ab0f-5fae-97c1-3dba7e143e31

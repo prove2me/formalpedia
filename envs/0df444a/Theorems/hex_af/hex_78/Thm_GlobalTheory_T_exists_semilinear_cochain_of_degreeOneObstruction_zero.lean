@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_78.Thm_GlobalTheory_T_exists_semilinear_cochain_of_degreeOneObstruction_zero
 -- name    : GlobalTheory.T.exists_semilinear_cochain_of_degreeOneObstruction_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T11:57:49.935678+00:00
 -- url     : https://prove2.me/theorems/af784c58-5e54-5182-82f0-46d85c57b79a

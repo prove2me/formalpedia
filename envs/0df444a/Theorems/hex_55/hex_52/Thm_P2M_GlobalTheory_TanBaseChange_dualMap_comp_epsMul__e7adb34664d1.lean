@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_52.Thm_P2M_GlobalTheory_TanBaseChange_dualMap_comp_epsMul__e7adb34664d1
 -- name    : P2M_GlobalTheory_TanBaseChange_dualMap_comp_epsMul__e7adb34664d1
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T17:24:06.658644+00:00
 -- url     : https://prove2.me/theorems/55528faf-6ff0-54dd-89b6-7633fc483939

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_12.Thm_QAlgorithms_Papers_Independent_Extend50_P47_su2_singlet
 -- name    : QAlgorithms.Papers.Independent.Extend50.P47.su2_singlet
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-10-29T21:31:24.460982+00:00
 -- url     : https://prove2.me/theorems/63128375-c650-48ab-b368-49e8ed6a567f

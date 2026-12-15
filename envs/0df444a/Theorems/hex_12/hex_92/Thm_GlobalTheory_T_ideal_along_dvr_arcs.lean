@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_92.Thm_GlobalTheory_T_ideal_along_dvr_arcs
 -- name    : GlobalTheory.T.ideal_along_dvr_arcs
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T13:05:30.107964+00:00
 -- url     : https://prove2.me/theorems/1292de0d-6a49-5d47-b23d-c1ac9f32b995

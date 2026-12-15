@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_48.Thm_ITPIRPreproc_MatchVec_Supplement_claim_7_4_3
 -- name    : ITPIRPreproc.MatchVec.Supplement.claim_7_4_3
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-15T19:53:04.093615+00:00
 -- url     : https://prove2.me/theorems/304869a2-10fe-4215-99f0-a25a75decac6

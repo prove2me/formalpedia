@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_31.Thm_GlobalTheory_Mem_Col2_AdT_liftsInv_one
 -- name    : GlobalTheory.Mem.Col2.AdT.liftsInv_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T15:57:47.507869+00:00
 -- url     : https://prove2.me/theorems/42313434-ebde-54bb-bcff-3bc46bf9d7ea

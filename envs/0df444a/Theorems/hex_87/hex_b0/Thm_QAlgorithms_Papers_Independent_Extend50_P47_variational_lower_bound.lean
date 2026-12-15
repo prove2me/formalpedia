@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_b0.Thm_QAlgorithms_Papers_Independent_Extend50_P47_variational_lower_bound
 -- name    : QAlgorithms.Papers.Independent.Extend50.P47.variational_lower_bound
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-10-29T21:29:53.400265+00:00
 -- url     : https://prove2.me/theorems/87b082c3-26fc-4bc1-957e-10899af6af10

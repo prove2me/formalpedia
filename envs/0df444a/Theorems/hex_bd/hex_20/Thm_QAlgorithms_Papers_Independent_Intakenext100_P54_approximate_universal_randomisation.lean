@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_20.Thm_QAlgorithms_Papers_Independent_Intakenext100_P54_approximate_universal_randomisation
 -- name    : QAlgorithms.Papers.Independent.Intakenext100.P54.approximate_universal_randomisation
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-10-31T06:33:37.803574+00:00
 -- url     : https://prove2.me/theorems/bd204e8f-892f-4d0b-989f-747ad837a4cd

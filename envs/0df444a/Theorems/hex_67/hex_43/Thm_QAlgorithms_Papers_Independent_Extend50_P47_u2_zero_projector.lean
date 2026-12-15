@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_43.Thm_QAlgorithms_Papers_Independent_Extend50_P47_u2_zero_projector
 -- name    : QAlgorithms.Papers.Independent.Extend50.P47.u2_zero_projector
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-10-29T21:32:46.06885+00:00
 -- url     : https://prove2.me/theorems/6743942b-9577-44d5-9a0f-156b86b08d95

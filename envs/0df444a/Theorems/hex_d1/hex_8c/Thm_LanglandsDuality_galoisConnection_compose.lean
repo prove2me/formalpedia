@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_8c.Thm_LanglandsDuality_galoisConnection_compose
 -- name    : LanglandsDuality.galoisConnection_compose
--- status  : Open
+-- status  : Proved
 -- author  : @LG
 -- created : 2026-12-15T19:32:13.647655+00:00
 -- url     : https://prove2.me/theorems/d18c3aae-eac0-50f0-8347-dc8f7621cb3f

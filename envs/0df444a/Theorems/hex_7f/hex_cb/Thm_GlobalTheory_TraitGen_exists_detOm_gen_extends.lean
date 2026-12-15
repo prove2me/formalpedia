@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_cb.Thm_GlobalTheory_TraitGen_exists_detOm_gen_extends
 -- name    : GlobalTheory.TraitGen.exists_detOm_gen_extends
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T11:11:04.254886+00:00
 -- url     : https://prove2.me/theorems/7fcba138-cfae-5f5b-9b6a-e3610fb17e0b

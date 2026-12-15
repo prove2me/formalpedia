@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_85.Thm_GlobalTheory_T_exists_standardSmooth_retract_of_smooth
 -- name    : GlobalTheory.T.exists_standardSmooth_retract_of_smooth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T11:58:49.20842+00:00
 -- url     : https://prove2.me/theorems/bf852294-c5c5-5508-aba3-81f230e96178

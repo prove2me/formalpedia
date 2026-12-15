@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_80.Thm_GlobalTheory_T_group_idempotent_coefficients
 -- name    : GlobalTheory.T.group_idempotent_coefficients
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T13:04:56.829756+00:00
 -- url     : https://prove2.me/theorems/4d805908-3852-534c-b241-7e8ce02e5611

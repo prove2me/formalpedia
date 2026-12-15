@@ -55289,18 +55289,18 @@
 {"parent": "DualFramesAlt.Val.valuation_eq_of_emult", "child": "DualFramesAlt.Val.emult_eq_valuation", "via": ["solution"]}
 {"parent": "DualFramesAlt.Val.valuation_eq_of_emult", "child": "Formalism_SharpRestriction_LevelLetterCocycles_DvrLatticeRank_SumIocPadicValNatAddFactorial", "via": ["solution", "statement"]}
 {"parent": "DualIsogenyExistence", "child": "DualIsogenyAPI", "via": ["statement"]}
-{"parent": "DualMirrorAlloc.eq_10", "child": "DualMirrorAlloc_Bregman", "via": ["statement"]}
-{"parent": "DualMirrorAlloc.eq_10", "child": "DualMirrorAlloc_Model", "via": ["statement"]}
+{"parent": "DualMirrorAlloc.eq_10", "child": "DualMirrorAlloc_Bregman", "via": ["solution", "statement"]}
+{"parent": "DualMirrorAlloc.eq_10", "child": "DualMirrorAlloc_Model", "via": ["solution", "statement"]}
 {"parent": "DualMirrorAlloc.eq_11", "child": "DualMirrorAlloc_Bregman", "via": ["solution", "statement"]}
 {"parent": "DualMirrorAlloc.eq_11", "child": "DualMirrorAlloc_Model", "via": ["solution", "statement"]}
-{"parent": "DualMirrorAlloc.eq_12", "child": "DualMirrorAlloc_Model", "via": ["statement"]}
+{"parent": "DualMirrorAlloc.eq_12", "child": "DualMirrorAlloc_Model", "via": ["solution", "statement"]}
 {"parent": "DualMirrorAlloc.pivot_bound", "child": "DualMirrorAlloc_Model", "via": ["solution", "statement"]}
 {"parent": "DualMirrorAlloc.proposition_1", "child": "DualMirrorAlloc_Model", "via": ["solution", "statement"]}
 {"parent": "DualMirrorAlloc.proposition_5", "child": "DualMirrorAlloc_Bregman", "via": ["solution", "statement"]}
 {"parent": "DualMirrorAlloc.step1_no_violation", "child": "DualMirrorAlloc_Bregman", "via": ["solution", "statement"]}
 {"parent": "DualMirrorAlloc.step1_no_violation", "child": "DualMirrorAlloc_Model", "via": ["solution", "statement"]}
-{"parent": "DualMirrorAlloc.theorem_1", "child": "DualMirrorAlloc_Bregman", "via": ["statement"]}
-{"parent": "DualMirrorAlloc.theorem_1", "child": "DualMirrorAlloc_Model", "via": ["statement"]}
+{"parent": "DualMirrorAlloc.theorem_1", "child": "DualMirrorAlloc_Bregman", "via": ["solution", "statement"]}
+{"parent": "DualMirrorAlloc.theorem_1", "child": "DualMirrorAlloc_Model", "via": ["solution", "statement"]}
 {"parent": "DualMirrorAlloc_Model", "child": "DualMirrorAlloc_Bregman", "via": ["statement"]}
 {"parent": "DualMoments.RiskPremium.eq_3_2", "child": "DualMoments_RiskPremium_Model", "via": ["solution", "statement"]}
 {"parent": "DualMoments.RiskPremium.eq_3_3", "child": "DualMoments_RiskPremium_Model", "via": ["solution", "statement"]}

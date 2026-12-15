@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_63.Thm_QAlgorithms_Papers_Independent_Extend50_P47_k_bose_test
 -- name    : QAlgorithms.Papers.Independent.Extend50.P47.k_bose_test
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-10-29T21:21:51.543025+00:00
 -- url     : https://prove2.me/theorems/3a63e089-256c-4890-8b93-f033ea22697d

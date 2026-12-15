@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_d2.Thm_QAlgorithms_Papers_Independent_Extend50_P47_su2_finite_average
 -- name    : QAlgorithms.Papers.Independent.Extend50.P47.su2_finite_average
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-10-29T21:31:59.453692+00:00
 -- url     : https://prove2.me/theorems/ead2a25e-6b56-49e8-a25e-d0ca18c40be3

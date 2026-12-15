@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_03.Thm_QAlgorithms_Papers_Independent_Extend50_P47_invariant_purification
 -- name    : QAlgorithms.Papers.Independent.Extend50.P47.invariant_purification
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-10-29T21:10:49.189996+00:00
 -- url     : https://prove2.me/theorems/64032d58-35a0-4c16-841d-8fb23d49fbbe

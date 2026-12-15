@@ -1636,8 +1636,6 @@
 {"parent": "MacWilliamsChi2Coding.Q.pow_antitone", "child": "MacWilliamsChi2Coding.Q.le_refl", "via": ["solution"]}
 {"parent": "MacWilliamsChi2Coding.Q.pow_antitone", "child": "MacWilliamsChi2Coding.Q.pow_nonneg", "via": ["solution"]}
 {"parent": "OV99.ring_eq_of_norm", "child": "OV99.evalPoly_norm", "via": ["solution"]}
-{"parent": "FiniteEnergyPlane.isExpC1Close_of_close_puncturedDisk", "child": "FiniteEnergyPlane.isExpC1Close_compactPart_of_close_puncturedDisk", "via": ["solution"]}
-{"parent": "FiniteEnergyPlane.isExpC1Close_of_close_puncturedDisk", "child": "FiniteEnergyPlane.isExpC1Close_ends_of_close_puncturedDisk", "via": ["solution"]}
 {"parent": "TrifferentV2.binary_box_exact_incidence_identities", "child": "TrifferentV2.sumNat_congr", "via": ["solution"]}
 {"parent": "TrifferentV2.binary_box_exact_incidence_identities", "child": "TrifferentV2.sumNat_swap", "via": ["solution"]}
 {"parent": "TrifferentV2.binary_box_exact_incidence_identities", "child": "TrifferentV2.partition_le_two", "via": ["solution"]}

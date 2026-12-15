@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_d9.Thm_GlobalTheory_T_chi_mul_psi_inv_mem_range_algebraMap
 -- name    : GlobalTheory.T.chi_mul_psi_inv_mem_range_algebraMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T14:56:26.113266+00:00
 -- url     : https://prove2.me/theorems/b9d9b34e-fb52-5c12-be97-f8f23d0e4389

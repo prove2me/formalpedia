@@ -2056,13 +2056,13 @@
 {"parent": "GlobalTheory.FirstRowEndLaw.stepType_laws", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ValuationLeOneOfMem", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.FirstRowEndLaw.stepType_laws", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_StepType", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.FirstRowEndLaw.stepType_laws", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_SplitThetaGridIsAdmissibleFlipTensor", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.HolUnifHom.exists_polAV_retract_dim", "child": "Development_AbelianVarietyTheory_Proofs_DegenerationProofs_ExistsPolAVHypSRetract", "via": ["statement"]}
-{"parent": "GlobalTheory.HolUnifHom.exists_polAV_retract_dim", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_Divisors__CrysToDRBijective_ca93d872d6a16924", "via": ["statement"]}
-{"parent": "GlobalTheory.HolUnifHom.exists_polAV_retract_dim", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsPowEqOneOfSurjective", "via": ["statement"]}
-{"parent": "GlobalTheory.HolUnifHom.exists_polAV_retract_dim", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_JetAnalytic", "via": ["statement"]}
-{"parent": "GlobalTheory.HolUnifHom.exists_polAV_retract_dim", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_Divisors__ExistsCrystalPairing_2ad229ba9dec169c", "via": ["statement"]}
-{"parent": "GlobalTheory.HolUnifHom.exists_polAV_retract_dim", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_Divisors__PeriodComparison_70ce16d2ffafd38f", "via": ["statement"]}
-{"parent": "GlobalTheory.HolUnifHom.exists_polAV_retract_dim", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_LatticeMapGivesHomomorphism", "via": ["statement"]}
+{"parent": "GlobalTheory.HolUnifHom.exists_polAV_retract_dim", "child": "Development_AbelianVarietyTheory_Proofs_DegenerationProofs_ExistsPolAVHypSRetract", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.HolUnifHom.exists_polAV_retract_dim", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_Divisors__CrysToDRBijective_ca93d872d6a16924", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.HolUnifHom.exists_polAV_retract_dim", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsPowEqOneOfSurjective", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.HolUnifHom.exists_polAV_retract_dim", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_JetAnalytic", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.HolUnifHom.exists_polAV_retract_dim", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_Divisors__ExistsCrystalPairing_2ad229ba9dec169c", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.HolUnifHom.exists_polAV_retract_dim", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_Divisors__PeriodComparison_70ce16d2ffafd38f", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.HolUnifHom.exists_polAV_retract_dim", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_LatticeMapGivesHomomorphism", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Core.Mi.LatGlue.glue", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_ExistsCompactOpenLatticeStabilizerAtPlaces", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Core.Mi.LatGlue.glue", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_ExistsCentralGlueLocalHomotheties", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Core.Mi.LatGlue.glue", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_NormOneAtOne", "via": ["solution", "statement"]}
@@ -2810,14 +2810,14 @@
 {"parent": "GlobalTheory.FamPull.secScal_down", "child": "ReciprocityTheory.L2DbarEstimates.Y.b", "via": ["statement"]}
 {"parent": "GlobalTheory.FamPull.secScal_down", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_LabExt", "via": ["statement"]}
 {"parent": "GlobalTheory.FamPull.secScal_down", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_GlobalFnsHolds", "via": ["statement"]}
-{"parent": "GlobalTheory.HolUnifSec.isOpen_pre", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ThetaNonvanishingBundleGenerated", "via": ["statement"]}
-{"parent": "GlobalTheory.HolUnifSec.isOpen_pre", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_EqZeroOfFderivEqZero", "via": ["statement"]}
-{"parent": "GlobalTheory.HolUnifSec.isOpen_pre", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_IsAHOfIsFactorAH", "via": ["statement"]}
-{"parent": "GlobalTheory.HolUnifSec.isOpen_pre", "child": "Development_AbelianVarietyTheory_Proofs_UniformizationProofs_ConnectedSpaceSpecOfIsLocalRing", "via": ["statement"]}
-{"parent": "GlobalTheory.HolUnifSec.isOpen_pre", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_JetAnalytic", "via": ["statement"]}
-{"parent": "GlobalTheory.HolUnifSec.isOpen_pre", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_SerreHolomorphicSectionsHolds", "via": ["statement"]}
-{"parent": "GlobalTheory.HolUnifSec.isOpen_pre", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_AbelianSchemeGerms", "via": ["statement"]}
-{"parent": "GlobalTheory.HolUnifSec.isOpen_pre", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_DiscreteValuationRings_LBPull", "via": ["statement"]}
+{"parent": "GlobalTheory.HolUnifSec.isOpen_pre", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ThetaNonvanishingBundleGenerated", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.HolUnifSec.isOpen_pre", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_EqZeroOfFderivEqZero", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.HolUnifSec.isOpen_pre", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_IsAHOfIsFactorAH", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.HolUnifSec.isOpen_pre", "child": "Development_AbelianVarietyTheory_Proofs_UniformizationProofs_ConnectedSpaceSpecOfIsLocalRing", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.HolUnifSec.isOpen_pre", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_JetAnalytic", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.HolUnifSec.isOpen_pre", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_SerreHolomorphicSectionsHolds", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.HolUnifSec.isOpen_pre", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_AbelianSchemeGerms", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.HolUnifSec.isOpen_pre", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_DiscreteValuationRings_LBPull", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.DepthFix.depFixed", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_EigenOfLocalComponentsFiniteAdelicPair", "via": ["statement"]}
 {"parent": "GlobalTheory.DepthFix.depFixed", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_OmSplitHalves", "via": ["statement"]}
 {"parent": "GlobalTheory.DepthFix.depFixed", "child": "Formalism.FourierDecayAlt.P.LEx2.L2", "via": ["statement"]}

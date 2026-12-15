@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_de.Thm_QAlgorithms_Papers_Independent_Intakenext100_P54_pi_approximately_oblivious
 -- name    : QAlgorithms.Papers.Independent.Intakenext100.P54.pi_approximately_oblivious
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-10-31T06:42:07.502868+00:00
 -- url     : https://prove2.me/theorems/0ade7290-ff62-4446-b66e-5ad2c7a70b5b

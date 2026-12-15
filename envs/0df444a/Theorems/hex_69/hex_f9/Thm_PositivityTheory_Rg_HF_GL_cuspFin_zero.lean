@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_f9.Thm_PositivityTheory_Rg_HF_GL_cuspFin_zero
 -- name    : PositivityTheory.Rg.HF.GL.cuspFin_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T17:07:31.036408+00:00
 -- url     : https://prove2.me/theorems/69f9ec59-b887-5ced-b679-22224d99221d

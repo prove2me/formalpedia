@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_2a.Thm_GeneralizedRamanujan_gl1_satake
 -- name    : GeneralizedRamanujan.gl1_satake
--- status  : Open
+-- status  : Proved
 -- author  : @LG
 -- created : 2026-12-15T17:45:38.295526+00:00
 -- url     : https://prove2.me/theorems/0f2a06d2-5fdf-5fe9-84d5-4e20321d3aa8

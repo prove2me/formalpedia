@@ -56685,11 +56685,11 @@
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp19_k1973", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "WSubmissionThreeSumApspLangLibEmod", "child": "WSubmissionThreeSumApspLangLibSeg", "via": ["statement"]}
 {"parent": "WSubmissionThreeSumApspLangLibEmod", "child": "WSubmissionThreeSumApspLangTactics", "via": ["statement"]}
-{"parent": "GlobalTheory.T.poincareClass_additive_in_dual_variable", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_PoincareClassAdditiveInDualVariableStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.T.poincareClass_additive_in_dual_variable", "child": "Formalism.BaseCaseIdentities.OrdGE.X", "via": ["statement"]}
-{"parent": "GlobalTheory.T.poincareClass_additive_in_dual_variable", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_ExistsDimEqOne", "via": ["statement"]}
-{"parent": "GlobalTheory.T.poincareClass_additive_in_dual_variable", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_PoincareClassAdditiveInDualVariable", "via": ["statement"]}
-{"parent": "GlobalTheory.T.poincareClass_additive_in_dual_variable", "child": "ReciprocityTheory.L2DbarEstimates.Y.b", "via": ["statement"]}
+{"parent": "GlobalTheory.T.poincareClass_additive_in_dual_variable", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_PoincareClassAdditiveInDualVariableStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.poincareClass_additive_in_dual_variable", "child": "Formalism.BaseCaseIdentities.OrdGE.X", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.poincareClass_additive_in_dual_variable", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_ExistsDimEqOne", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.poincareClass_additive_in_dual_variable", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_PoincareClassAdditiveInDualVariable", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.poincareClass_additive_in_dual_variable", "child": "ReciprocityTheory.L2DbarEstimates.Y.b", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp19_k2935", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp19_k2153", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_ExistsCentralElementHomotheticGluedCoresStatement", "child": "Formalism.FourierDecayAlt.P.LEx2.L2", "via": ["statement"]}
@@ -77529,34 +77529,34 @@
 {"parent": "TernaryGoldbach.MinorArcs.typeII_b_v8", "child": "ABCleanBridgeV8", "via": ["statement"]}
 {"parent": "TernaryGoldbach.MinorArcs.typeII_b_v8", "child": "TernaryGoldbach.MinorArcs.typeII_641_book_probe_clean", "via": ["statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp19_k2500", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.UPel.HT.ES.PIsogExt.isSquare_square_compatible_homs", "child": "P2M_UpperTheory_Reformulated_B_JumpSetsAlt_complex_normed_instance_compat__9bf716f68154", "via": ["statement"]}
-{"parent": "GlobalTheory.UPel.HT.ES.PIsogExt.isSquare_square_compatible_homs", "child": "Development_AbelianVarietyTheory_Proofs_HomogeneousIdeals_IsSchemeTheoreticallyDominantSpecOfInjective", "via": ["statement"]}
-{"parent": "GlobalTheory.UPel.HT.ES.PIsogExt.isSquare_square_compatible_homs", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_SiegelPrincipalObjectDescendsLargeSubfield", "via": ["statement"]}
-{"parent": "GlobalTheory.UPel.HT.ES.PIsogExt.isSquare_square_compatible_homs", "child": "P2M_GlobalTheory_exists_pow_smul_mem_range_of_surjective_baseChange__8fa7102229f8", "via": ["statement"]}
-{"parent": "GlobalTheory.UPel.HT.ES.PIsogExt.isSquare_square_compatible_homs", "child": "P2M_GlobalTheory_exists_etale_lift_of_etale__a24e3223580a", "via": ["statement"]}
-{"parent": "GlobalTheory.UPel.HT.ES.PIsogExt.isSquare_square_compatible_homs", "child": "P2M_GlobalTheory_pic_groupAlgebra_of_isIntegrallyClosed__4f9bdb8fe068", "via": ["statement"]}
-{"parent": "GlobalTheory.UPel.HT.ES.PIsogExt.isSquare_square_compatible_homs", "child": "P2M_GlobalTheory_exists_baseChange_injective_of_dense__4624a04d1828", "via": ["statement"]}
-{"parent": "GlobalTheory.UPel.HT.ES.PIsogExt.isSquare_square_compatible_homs", "child": "P2M_GlobalTheory_normal_domain_height_one__5612c3bf64ed", "via": ["statement"]}
-{"parent": "GlobalTheory.UPel.HT.ES.PIsogExt.isSquare_square_compatible_homs", "child": "P2M_ReciprocityTheory_L2DbarEstimates_Y_grow__0127ce8a0150", "via": ["statement"]}
-{"parent": "GlobalTheory.UPel.HT.ES.PIsogExt.isSquare_square_compatible_homs", "child": "P2M_GlobalTheory_invertible_sheaves_and_modules__69adcfd085e9", "via": ["statement"]}
-{"parent": "GlobalTheory.UPel.HT.ES.PIsogExt.isSquare_square_compatible_homs", "child": "P2M_GlobalTheory_exists_free_tensor_of_isUnit__5f2cbf569555", "via": ["statement"]}
-{"parent": "GlobalTheory.UPel.HT.ES.PIsogExt.isSquare_square_compatible_homs", "child": "P2M_GlobalTheory_flat_spanBaseChange_inf_subspace__a8d93c9fa254", "via": ["statement"]}
-{"parent": "GlobalTheory.UPel.HT.ES.PIsogExt.isSquare_square_compatible_homs", "child": "Development_AbelianVarietyTheory_Proofs_CubicalLineBundles_IsAbelianSchemeAndExtendOfGenericHoms", "via": ["statement"]}
-{"parent": "GlobalTheory.UPel.HT.ES.PIsogExt.isSquare_square_compatible_homs", "child": "P2M_GlobalTheory_augCot_properties__915c04dc6773", "via": ["statement"]}
-{"parent": "GlobalTheory.UPel.HT.ES.PIsogExt.isSquare_square_compatible_homs", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_FlagPotentialBlockDecomposition", "via": ["statement"]}
-{"parent": "GlobalTheory.UPel.HT.ES.PIsogExt.isSquare_square_compatible_homs", "child": "P2M_UpperTheory_Reformulated_B_JumpSetsAlt_algebra_smulCommClass_complex__5a4bc5fe7431", "via": ["statement"]}
-{"parent": "GlobalTheory.UPel.HT.ES.PIsogExt.isSquare_square_compatible_homs", "child": "Development_AbelianVarietyTheory_Proofs_FoundationProofs_GeometricallyIntegralIffGeometricallyConnectedOf", "via": ["statement"]}
-{"parent": "GlobalTheory.UPel.HT.ES.PIsogExt.isSquare_square_compatible_homs", "child": "P2M_GlobalTheory_exists_baseChange_surjective_of_dense__a932f7bbd364", "via": ["statement"]}
-{"parent": "GlobalTheory.UPel.HT.ES.PIsogExt.isSquare_square_compatible_homs", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsExtension", "via": ["statement"]}
-{"parent": "GlobalTheory.UPel.HT.ES.PIsogExt.isSquare_square_compatible_homs", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_ClsLinCombSingle", "via": ["statement"]}
-{"parent": "GlobalTheory.UPel.HT.ES.PIsogExt.isSquare_square_compatible_homs", "child": "P2M_GlobalTheory_exists_etale_lift_of_isSeparable__dcb8f7dde308", "via": ["statement"]}
-{"parent": "GlobalTheory.UPel.HT.ES.PIsogExt.isSquare_square_compatible_homs", "child": "P2M_GlobalTheory_generic_freeness__a4725f454720", "via": ["statement"]}
-{"parent": "GlobalTheory.UPel.HT.ES.PIsogExt.isSquare_square_compatible_homs", "child": "P2M_UpperTheory_Reformulated_B_JumpSetsAlt_sign_action_map_comm__d7dbb2638972", "via": ["statement"]}
-{"parent": "GlobalTheory.UPel.HT.ES.PIsogExt.isSquare_square_compatible_homs", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_EqZeroOfPullDensePartOfPullSection", "via": ["statement"]}
-{"parent": "GlobalTheory.UPel.HT.ES.PIsogExt.isSquare_square_compatible_homs", "child": "P2M_UpperTheory_Reformulated_B_Qk17_isPrecomplete_finite_module__f12f74bf6019", "via": ["statement"]}
-{"parent": "GlobalTheory.UPel.HT.ES.PIsogExt.isSquare_square_compatible_homs", "child": "P2M_GlobalTheory_exists_algEquiv_pi_henselianLocalRing__cbd881570b99", "via": ["statement"]}
-{"parent": "GlobalTheory.UPel.HT.ES.PIsogExt.isSquare_square_compatible_homs", "child": "P2M_UpperTheory_Reformulated_B_CommonMajorizingLattice_majLattice_common__06b6d465f20d", "via": ["statement"]}
-{"parent": "GlobalTheory.UPel.HT.ES.PIsogExt.isSquare_square_compatible_homs", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_ExistsTjCorrDiagModel", "via": ["statement"]}
+{"parent": "GlobalTheory.UPel.HT.ES.PIsogExt.isSquare_square_compatible_homs", "child": "P2M_UpperTheory_Reformulated_B_JumpSetsAlt_complex_normed_instance_compat__9bf716f68154", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.UPel.HT.ES.PIsogExt.isSquare_square_compatible_homs", "child": "Development_AbelianVarietyTheory_Proofs_HomogeneousIdeals_IsSchemeTheoreticallyDominantSpecOfInjective", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.UPel.HT.ES.PIsogExt.isSquare_square_compatible_homs", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_SiegelPrincipalObjectDescendsLargeSubfield", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.UPel.HT.ES.PIsogExt.isSquare_square_compatible_homs", "child": "P2M_GlobalTheory_exists_pow_smul_mem_range_of_surjective_baseChange__8fa7102229f8", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.UPel.HT.ES.PIsogExt.isSquare_square_compatible_homs", "child": "P2M_GlobalTheory_exists_etale_lift_of_etale__a24e3223580a", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.UPel.HT.ES.PIsogExt.isSquare_square_compatible_homs", "child": "P2M_GlobalTheory_pic_groupAlgebra_of_isIntegrallyClosed__4f9bdb8fe068", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.UPel.HT.ES.PIsogExt.isSquare_square_compatible_homs", "child": "P2M_GlobalTheory_exists_baseChange_injective_of_dense__4624a04d1828", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.UPel.HT.ES.PIsogExt.isSquare_square_compatible_homs", "child": "P2M_GlobalTheory_normal_domain_height_one__5612c3bf64ed", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.UPel.HT.ES.PIsogExt.isSquare_square_compatible_homs", "child": "P2M_ReciprocityTheory_L2DbarEstimates_Y_grow__0127ce8a0150", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.UPel.HT.ES.PIsogExt.isSquare_square_compatible_homs", "child": "P2M_GlobalTheory_invertible_sheaves_and_modules__69adcfd085e9", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.UPel.HT.ES.PIsogExt.isSquare_square_compatible_homs", "child": "P2M_GlobalTheory_exists_free_tensor_of_isUnit__5f2cbf569555", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.UPel.HT.ES.PIsogExt.isSquare_square_compatible_homs", "child": "P2M_GlobalTheory_flat_spanBaseChange_inf_subspace__a8d93c9fa254", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.UPel.HT.ES.PIsogExt.isSquare_square_compatible_homs", "child": "Development_AbelianVarietyTheory_Proofs_CubicalLineBundles_IsAbelianSchemeAndExtendOfGenericHoms", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.UPel.HT.ES.PIsogExt.isSquare_square_compatible_homs", "child": "P2M_GlobalTheory_augCot_properties__915c04dc6773", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.UPel.HT.ES.PIsogExt.isSquare_square_compatible_homs", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_FlagPotentialBlockDecomposition", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.UPel.HT.ES.PIsogExt.isSquare_square_compatible_homs", "child": "P2M_UpperTheory_Reformulated_B_JumpSetsAlt_algebra_smulCommClass_complex__5a4bc5fe7431", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.UPel.HT.ES.PIsogExt.isSquare_square_compatible_homs", "child": "Development_AbelianVarietyTheory_Proofs_FoundationProofs_GeometricallyIntegralIffGeometricallyConnectedOf", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.UPel.HT.ES.PIsogExt.isSquare_square_compatible_homs", "child": "P2M_GlobalTheory_exists_baseChange_surjective_of_dense__a932f7bbd364", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.UPel.HT.ES.PIsogExt.isSquare_square_compatible_homs", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsExtension", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.UPel.HT.ES.PIsogExt.isSquare_square_compatible_homs", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_ClsLinCombSingle", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.UPel.HT.ES.PIsogExt.isSquare_square_compatible_homs", "child": "P2M_GlobalTheory_exists_etale_lift_of_isSeparable__dcb8f7dde308", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.UPel.HT.ES.PIsogExt.isSquare_square_compatible_homs", "child": "P2M_GlobalTheory_generic_freeness__a4725f454720", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.UPel.HT.ES.PIsogExt.isSquare_square_compatible_homs", "child": "P2M_UpperTheory_Reformulated_B_JumpSetsAlt_sign_action_map_comm__d7dbb2638972", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.UPel.HT.ES.PIsogExt.isSquare_square_compatible_homs", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_EqZeroOfPullDensePartOfPullSection", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.UPel.HT.ES.PIsogExt.isSquare_square_compatible_homs", "child": "P2M_UpperTheory_Reformulated_B_Qk17_isPrecomplete_finite_module__f12f74bf6019", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.UPel.HT.ES.PIsogExt.isSquare_square_compatible_homs", "child": "P2M_GlobalTheory_exists_algEquiv_pi_henselianLocalRing__cbd881570b99", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.UPel.HT.ES.PIsogExt.isSquare_square_compatible_homs", "child": "P2M_UpperTheory_Reformulated_B_CommonMajorizingLattice_majLattice_common__06b6d465f20d", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.UPel.HT.ES.PIsogExt.isSquare_square_compatible_homs", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_ExistsTjCorrDiagModel", "via": ["solution", "statement"]}
 {"parent": "FourCubes.Minimum.minimum_table_requires_eleven_coordinates", "child": "FourCubesMinimum_FourCubes_MinimumCotangent", "via": ["solution", "statement"]}
 {"parent": "FourCubes.Minimum.minimum_table_requires_eleven_coordinates", "child": "FourCubesMinimum_FourCubes_MinimumGradedSquare", "via": ["solution", "statement"]}
 {"parent": "FourCubes.Minimum.minimum_table_requires_eleven_coordinates", "child": "FourCubes.Minimum.minimum_eleven_classes_independent", "via": ["solution", "statement"]}

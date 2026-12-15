@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_b1.Thm_GlobalTheory_SiegelTor_isRelParam_X
 -- name    : GlobalTheory.SiegelTor.isRelParam_X
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T17:24:50.423014+00:00
 -- url     : https://prove2.me/theorems/c4b1e396-f953-515e-bc0f-c76624caad25

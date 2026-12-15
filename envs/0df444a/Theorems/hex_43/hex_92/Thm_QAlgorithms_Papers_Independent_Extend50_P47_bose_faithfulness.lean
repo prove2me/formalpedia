@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_92.Thm_QAlgorithms_Papers_Independent_Extend50_P47_bose_faithfulness
 -- name    : QAlgorithms.Papers.Independent.Extend50.P47.bose_faithfulness
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-10-29T21:15:13.735712+00:00
 -- url     : https://prove2.me/theorems/43923372-7331-4a1f-a637-fa23665df1df

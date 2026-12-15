@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_e2.Thm_UpperTheory_ConvolutionTheory_R_logAsym
 -- name    : UpperTheory.ConvolutionTheory.R.logAsym
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T05:45:24.199717+00:00
 -- url     : https://prove2.me/theorems/d2e242c6-4980-575f-b793-478c8959e5a7

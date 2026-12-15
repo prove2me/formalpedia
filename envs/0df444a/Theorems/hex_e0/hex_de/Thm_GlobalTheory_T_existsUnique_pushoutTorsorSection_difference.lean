@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_de.Thm_GlobalTheory_T_existsUnique_pushoutTorsorSection_difference
 -- name    : GlobalTheory.T.existsUnique_pushoutTorsorSection_difference
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T17:42:03.373983+00:00
 -- url     : https://prove2.me/theorems/e0de66d6-0a6d-5ed7-a1b8-b44e2d368593

@@ -22262,11 +22262,11 @@
 {"parent": "IRLSM.RIP.shelling_bound", "child": "IRLSM_Convergence_Basic", "via": ["statement"]}
 {"parent": "IRLSM_Convergence_Algorithm", "child": "IRLSM_Convergence_Basic", "via": ["statement"]}
 {"parent": "IRLSM_Convergence_Basic", "child": "HighDimStat_MatrixRank_Core", "via": ["statement"]}
-{"parent": "ITPIRPreproc.MatchVec.Supplement.claim_7_4_1", "child": "ITPIRPreproc_MatchVec_Supplement_Majority", "via": ["statement"]}
-{"parent": "ITPIRPreproc.MatchVec.Supplement.claim_7_4_2", "child": "ITPIRPreproc_MatchVec_Supplement_Majority", "via": ["statement"]}
-{"parent": "ITPIRPreproc.MatchVec.Supplement.claim_7_4_3", "child": "ITPIRPreproc_MatchVec_Supplement_Majority", "via": ["statement"]}
-{"parent": "ITPIRPreproc.MatchVec.Supplement.lemma_7_2", "child": "ITPIRPreproc_MatchVec_Supplement_Majority", "via": ["statement"]}
-{"parent": "ITPIRPreproc.MatchVec.Supplement.lemma_7_3", "child": "ITPIRPreproc_MatchVec_Supplement_Majority", "via": ["statement"]}
+{"parent": "ITPIRPreproc.MatchVec.Supplement.claim_7_4_1", "child": "ITPIRPreproc_MatchVec_Supplement_Majority", "via": ["solution", "statement"]}
+{"parent": "ITPIRPreproc.MatchVec.Supplement.claim_7_4_2", "child": "ITPIRPreproc_MatchVec_Supplement_Majority", "via": ["solution", "statement"]}
+{"parent": "ITPIRPreproc.MatchVec.Supplement.claim_7_4_3", "child": "ITPIRPreproc_MatchVec_Supplement_Majority", "via": ["solution", "statement"]}
+{"parent": "ITPIRPreproc.MatchVec.Supplement.lemma_7_2", "child": "ITPIRPreproc_MatchVec_Supplement_Majority", "via": ["solution", "statement"]}
+{"parent": "ITPIRPreproc.MatchVec.Supplement.lemma_7_3", "child": "ITPIRPreproc_MatchVec_Supplement_Majority", "via": ["solution", "statement"]}
 {"parent": "ITPIRPreproc.MatchVec.Supplement.theorem_7_1", "child": "ITPIRPreproc_MatchVec_Model", "via": ["statement"]}
 {"parent": "ITPIRPreproc.MatchVec.WordRAM.code_relocation_correct", "child": "ITPIRPreproc_MatchVec_RAMRelocation", "via": ["solution", "statement"]}
 {"parent": "ITPIRPreproc.MatchVec.WordRAM.indexed_table_of_vector_program", "child": "ITPIRPreproc_MatchVec_IndexedVectorComputation", "via": ["statement"]}

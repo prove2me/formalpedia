@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_02.Thm_QAlgorithms_Papers_Independent_Information100_P60_diamond_lower_bound
 -- name    : QAlgorithms.Papers.Independent.Information100.P60.diamond_lower_bound
--- status  : Open
+-- status  : Proved
 -- author  : @Goku
 -- created : 2026-10-19T12:45:17.23598+00:00
 -- url     : https://prove2.me/theorems/da029209-666d-432a-a9cf-7cad91d3c59a

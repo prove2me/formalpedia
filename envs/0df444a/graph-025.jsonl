@@ -8957,8 +8957,8 @@
 {"parent": "NoisyMC.Convex.lemma_8", "child": "NoisyMC_Convex_Setup", "via": ["statement"]}
 {"parent": "NoisyMC.Convex.theorem_2", "child": "NoisyMC_Convex_Setup", "via": ["statement"]}
 {"parent": "NoisyMC_Convex_Setup", "child": "matrix_completion_tangent", "via": ["statement"]}
-{"parent": "NoisyOWMPC.Supplement.theorem_6_2", "child": "NoisyOWMPC_NoisePreserving", "via": ["statement"]}
-{"parent": "NoisyOWMPC.Supplement.theorem_6_2", "child": "NoisyOWMPC_SecErr", "via": ["statement"]}
+{"parent": "NoisyOWMPC.Supplement.theorem_6_2", "child": "NoisyOWMPC_NoisePreserving", "via": ["solution", "statement"]}
+{"parent": "NoisyOWMPC.Supplement.theorem_6_2", "child": "NoisyOWMPC_SecErr", "via": ["solution", "statement"]}
 {"parent": "NoisyOWMPC.Supplement.theorem_C_2", "child": "NoisyOWMPC_IOScheme", "via": ["statement"]}
 {"parent": "NoisyOWMPC.Supplement.theorem_C_2", "child": "NoisyOWMPC_OWFExists", "via": ["statement"]}
 {"parent": "NoisyOWMPC.Supplement.theorem_C_2", "child": "NoisyOWMPC_Supplement_WiretapScheme", "via": ["statement"]}
@@ -8985,20 +8985,20 @@
 {"parent": "NoisyOWMPC.lemma_5_10", "child": "NoisyOWMPC_NoisePreserving", "via": ["statement"]}
 {"parent": "NoisyOWMPC.lemma_5_10", "child": "NoisyOWMPC_concreteHalves", "via": ["statement"]}
 {"parent": "NoisyOWMPC.lemma_5_10", "child": "NoisyOWMPC_releaseTest", "via": ["statement"]}
-{"parent": "NoisyOWMPC.lemma_5_12", "child": "NoisyOWMPC_NoisePreserving", "via": ["statement"]}
-{"parent": "NoisyOWMPC.lemma_5_12", "child": "NoisyOWMPC_accessHalf", "via": ["statement"]}
-{"parent": "NoisyOWMPC.lemma_5_12", "child": "NoisyOWMPC_concreteHalves", "via": ["statement"]}
-{"parent": "NoisyOWMPC.lemma_5_12", "child": "NoisyOWMPC_releaseHalf", "via": ["statement"]}
-{"parent": "NoisyOWMPC.lemma_5_15", "child": "NoisyOWMPC_IsA8Family", "via": ["statement"]}
-{"parent": "NoisyOWMPC.lemma_5_15", "child": "NoisyOWMPC_NoisePreserving", "via": ["statement"]}
-{"parent": "NoisyOWMPC.lemma_5_15", "child": "NoisyOWMPC_concreteHalves", "via": ["statement"]}
-{"parent": "NoisyOWMPC.lemma_5_15", "child": "NoisyOWMPC_releaseTest", "via": ["statement"]}
+{"parent": "NoisyOWMPC.lemma_5_12", "child": "NoisyOWMPC_NoisePreserving", "via": ["solution", "statement"]}
+{"parent": "NoisyOWMPC.lemma_5_12", "child": "NoisyOWMPC_accessHalf", "via": ["solution", "statement"]}
+{"parent": "NoisyOWMPC.lemma_5_12", "child": "NoisyOWMPC_concreteHalves", "via": ["solution", "statement"]}
+{"parent": "NoisyOWMPC.lemma_5_12", "child": "NoisyOWMPC_releaseHalf", "via": ["solution", "statement"]}
+{"parent": "NoisyOWMPC.lemma_5_15", "child": "NoisyOWMPC_IsA8Family", "via": ["solution", "statement"]}
+{"parent": "NoisyOWMPC.lemma_5_15", "child": "NoisyOWMPC_NoisePreserving", "via": ["solution", "statement"]}
+{"parent": "NoisyOWMPC.lemma_5_15", "child": "NoisyOWMPC_concreteHalves", "via": ["solution", "statement"]}
+{"parent": "NoisyOWMPC.lemma_5_15", "child": "NoisyOWMPC_releaseTest", "via": ["solution", "statement"]}
 {"parent": "NoisyOWMPC.lemma_5_16", "child": "NoisyOWMPC_IsA8Family", "via": ["statement"]}
 {"parent": "NoisyOWMPC.lemma_5_16", "child": "NoisyOWMPC_concreteHalves", "via": ["statement"]}
 {"parent": "NoisyOWMPC.lemma_5_16", "child": "NoisyOWMPC_selectorTest", "via": ["statement"]}
-{"parent": "NoisyOWMPC.lemma_5_21", "child": "NoisyOWMPC_IsA8Family", "via": ["statement"]}
-{"parent": "NoisyOWMPC.lemma_5_21", "child": "NoisyOWMPC_concreteHalves", "via": ["statement"]}
-{"parent": "NoisyOWMPC.lemma_5_21", "child": "NoisyOWMPC_selectorTest", "via": ["statement"]}
+{"parent": "NoisyOWMPC.lemma_5_21", "child": "NoisyOWMPC_IsA8Family", "via": ["solution", "statement"]}
+{"parent": "NoisyOWMPC.lemma_5_21", "child": "NoisyOWMPC_concreteHalves", "via": ["solution", "statement"]}
+{"parent": "NoisyOWMPC.lemma_5_21", "child": "NoisyOWMPC_selectorTest", "via": ["solution", "statement"]}
 {"parent": "NoisyOWMPC.lemma_5_26", "child": "NoisyOWMPC_SecErr", "via": ["statement"]}
 {"parent": "NoisyOWMPC.lemma_5_26", "child": "NoisyOWMPC_construction", "via": ["statement"]}
 {"parent": "NoisyOWMPC.lemma_5_27", "child": "NoisyOWMPC_CoinAlg", "via": ["statement"]}
@@ -9010,9 +9010,9 @@
 {"parent": "NoisyOWMPC.lemma_5_5", "child": "NoisyOWMPC_IsA8Family", "via": ["statement"]}
 {"parent": "NoisyOWMPC.lemma_5_5", "child": "NoisyOWMPC_accessTest", "via": ["statement"]}
 {"parent": "NoisyOWMPC.lemma_5_5", "child": "NoisyOWMPC_concreteHalves", "via": ["statement"]}
-{"parent": "NoisyOWMPC.lemma_5_9", "child": "NoisyOWMPC_IsA8Family", "via": ["statement"]}
-{"parent": "NoisyOWMPC.lemma_5_9", "child": "NoisyOWMPC_accessTest", "via": ["statement"]}
-{"parent": "NoisyOWMPC.lemma_5_9", "child": "NoisyOWMPC_concreteHalves", "via": ["statement"]}
+{"parent": "NoisyOWMPC.lemma_5_9", "child": "NoisyOWMPC_IsA8Family", "via": ["solution", "statement"]}
+{"parent": "NoisyOWMPC.lemma_5_9", "child": "NoisyOWMPC_accessTest", "via": ["solution", "statement"]}
+{"parent": "NoisyOWMPC.lemma_5_9", "child": "NoisyOWMPC_concreteHalves", "via": ["solution", "statement"]}
 {"parent": "NoisyOWMPC.theorem_3_4", "child": "NoisyOWMPC_IOScheme", "via": ["statement"]}
 {"parent": "NoisyOWMPC.theorem_3_4", "child": "NoisyOWMPC_KeyedFamily", "via": ["statement"]}
 {"parent": "NoisyOWMPC.theorem_3_4", "child": "NoisyOWMPC_OWFExists", "via": ["statement"]}

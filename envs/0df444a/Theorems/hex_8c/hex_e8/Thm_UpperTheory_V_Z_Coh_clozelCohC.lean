@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_e8.Thm_UpperTheory_V_Z_Coh_clozelCohC
 -- name    : UpperTheory.V.Z.Coh.clozelCohC
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T09:26:05.992399+00:00
 -- url     : https://prove2.me/theorems/8ce842bb-464d-56cf-ba14-9e9088b359af

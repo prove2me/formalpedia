@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_7d.Thm_PositivityTheory_Rg_Rs_PrSt_isSqInt_act
 -- name    : PositivityTheory.Rg.Rs.PrSt.isSqInt_act
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T09:16:52.004728+00:00
 -- url     : https://prove2.me/theorems/327d0c65-e3ab-5b53-aa14-bb220aba6e16

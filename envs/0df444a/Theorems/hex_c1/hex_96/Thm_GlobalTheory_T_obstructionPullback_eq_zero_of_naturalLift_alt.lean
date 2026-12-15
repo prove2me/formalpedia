@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_96.Thm_GlobalTheory_T_obstructionPullback_eq_zero_of_naturalLift_alt
 -- name    : GlobalTheory.T.obstructionPullback_eq_zero_of_naturalLift_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T12:18:36.700244+00:00
 -- url     : https://prove2.me/theorems/c196273b-8ad4-58a5-a9d3-0f7cd575cb23

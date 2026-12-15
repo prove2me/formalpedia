@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_5b.Thm_QAlgorithms_Papers_Independent_Extend50_P47_sdp_se
 -- name    : QAlgorithms.Papers.Independent.Extend50.P47.sdp_se
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-10-29T21:28:32.141979+00:00
 -- url     : https://prove2.me/theorems/8e5b2796-593b-495f-ada6-449ce8193797

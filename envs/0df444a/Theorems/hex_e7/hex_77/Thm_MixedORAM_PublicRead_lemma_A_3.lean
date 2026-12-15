@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_77.Thm_MixedORAM_PublicRead_lemma_A_3
 -- name    : MixedORAM.PublicRead.lemma_A_3
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-11T00:49:53.478011+00:00
 -- url     : https://prove2.me/theorems/e777386f-dbcd-44da-8329-0d37e8c45711

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_8f.Thm_GlobalTheory_T_exists_smoothLift_of_retract_squareZero
 -- name    : GlobalTheory.T.exists_smoothLift_of_retract_squareZero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T13:47:29.818486+00:00
 -- url     : https://prove2.me/theorems/2f8f4263-0889-5c8f-b52e-3b5d9f2dbfef

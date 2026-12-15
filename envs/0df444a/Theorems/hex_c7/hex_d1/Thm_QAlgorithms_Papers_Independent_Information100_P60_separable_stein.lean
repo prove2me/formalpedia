@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_d1.Thm_QAlgorithms_Papers_Independent_Information100_P60_separable_stein
 -- name    : QAlgorithms.Papers.Independent.Information100.P60.separable_stein
--- status  : Open
+-- status  : Proved
 -- author  : @Goku
 -- created : 2026-10-19T12:34:36.449567+00:00
 -- url     : https://prove2.me/theorems/c7d1de34-766f-4a66-9347-62e53d4a9753

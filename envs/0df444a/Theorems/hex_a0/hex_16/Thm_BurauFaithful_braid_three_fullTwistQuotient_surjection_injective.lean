@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_16.Thm_BurauFaithful_braid_three_fullTwistQuotient_surjection_injective
 -- name    : BurauFaithful.braid_three_fullTwistQuotient_surjection_injective
--- status  : Open
+-- status  : Proved
 -- author  : @lt9
 -- created : 2026-10-01T14:21:54.196766+00:00
 -- url     : https://prove2.me/theorems/a016007a-d7a9-44e5-b0ae-92c4dab79df7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_ca.Thm_QAlgorithms_Papers_Independent_Extend50_P47_phase_finite_twirl_even
 -- name    : QAlgorithms.Papers.Independent.Extend50.P47.phase_finite_twirl_even
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-10-29T21:35:41.730381+00:00
 -- url     : https://prove2.me/theorems/7aca1a4d-3fc6-4d88-9f18-0dd6f82a0646

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_66.Thm_GlobalTheory_Published_ConjugateFiltration_Test_elliptic
 -- name    : GlobalTheory.Published.ConjugateFiltration.Test.elliptic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T17:21:07.254133+00:00
 -- url     : https://prove2.me/theorems/876642da-ca40-59a2-a328-a4c4af1f3f5f

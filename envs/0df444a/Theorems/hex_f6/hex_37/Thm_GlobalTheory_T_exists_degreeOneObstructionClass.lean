@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_37.Thm_GlobalTheory_T_exists_degreeOneObstructionClass
 -- name    : GlobalTheory.T.exists_degreeOneObstructionClass
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T12:00:25.739084+00:00
 -- url     : https://prove2.me/theorems/f637721c-88c8-5e47-8fa9-5c489da62cda

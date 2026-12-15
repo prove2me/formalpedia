@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_cf.Thm_GlobalTheory_RayEv_Transport_FrRel_pull
 -- name    : GlobalTheory.RayEv.Transport.FrRel.pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T17:11:33.474484+00:00
 -- url     : https://prove2.me/theorems/0ccf0967-123b-5b70-96e6-61b8623d393e

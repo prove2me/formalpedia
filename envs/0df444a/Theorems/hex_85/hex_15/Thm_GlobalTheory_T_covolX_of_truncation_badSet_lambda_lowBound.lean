@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_15.Thm_GlobalTheory_T_covolX_of_truncation_badSet_lambda_lowBound
 -- name    : GlobalTheory.T.covolX_of_truncation_badSet_lambda_lowBound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T16:04:04.702774+00:00
 -- url     : https://prove2.me/theorems/851596f7-35b7-5e22-9186-9a63b1e89c4e

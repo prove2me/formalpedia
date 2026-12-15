@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_a1.Thm_QAlgorithms_Papers_Independent_Intakenext100_P54_haar_overlap_concentration
 -- name    : QAlgorithms.Papers.Independent.Intakenext100.P54.haar_overlap_concentration
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-10-31T06:34:39.372507+00:00
 -- url     : https://prove2.me/theorems/cba1085d-9658-4e1f-9c11-8a53e5359152

@@ -71788,7 +71788,7 @@
 {"parent": "BurauFaithful.b5_parity_obstruction", "child": "BurauFaithful_StandardInclusion", "via": ["statement"]}
 {"parent": "BurauFaithful.b5_parity_obstruction", "child": "BurauFaithful_UnreducedBurau", "via": ["solution", "statement"]}
 {"parent": "BurauFaithful.braid_three_amalgam_dictionary", "child": "BurauFaithful_UnreducedBurau", "via": ["solution", "statement"]}
-{"parent": "BurauFaithful.braid_three_fullTwistQuotient_surjection_injective", "child": "BurauFaithful_UnreducedBurau", "via": ["statement"]}
+{"parent": "BurauFaithful.braid_three_fullTwistQuotient_surjection_injective", "child": "BurauFaithful_UnreducedBurau", "via": ["solution", "statement"]}
 {"parent": "BurauFaithful.braid_three_fullTwist_central", "child": "BraidsLinksMCG_ArtinBraidGroup", "via": ["solution", "statement"]}
 {"parent": "BurauFaithful.braid_three_garside_pow", "child": "BraidsLinksMCG_ArtinBraidGroup", "via": ["solution", "statement"]}
 {"parent": "BurauFaithful.braid_three_garside_sixth_central", "child": "BraidsLinksMCG_ArtinBraidGroup", "via": ["solution", "statement"]}
@@ -71800,7 +71800,7 @@
 {"parent": "BurauFaithful.burauRep3_y", "child": "BraidsLinksMCG_ArtinBraidGroup", "via": ["solution", "statement"]}
 {"parent": "BurauFaithful.burauRep3_y", "child": "BurauFaithful_UnreducedBurau", "via": ["solution", "statement"]}
 {"parent": "BurauFaithful.burau_faithful_four", "child": "BurauFaithful_UnreducedBurau", "via": ["statement"]}
-{"parent": "BurauFaithful.burau_faithful_of_faithful_on_normal", "child": "BurauFaithful_UnreducedBurau", "via": ["statement"]}
+{"parent": "BurauFaithful.burau_faithful_of_faithful_on_normal", "child": "BurauFaithful_UnreducedBurau", "via": ["solution", "statement"]}
 {"parent": "BurauFaithful.burau_faithful_on_brun4", "child": "BurauFaithful_UnreducedBurau", "via": ["statement"]}
 {"parent": "BurauFaithful.burau_faithful_three", "child": "BurauFaithful.burau_three_fullTwist_sq_infinite_order", "via": ["solution"]}
 {"parent": "BurauFaithful.burau_faithful_three", "child": "BurauFaithful.burau_three_kernel_word_criterion", "via": ["solution"]}
@@ -71808,7 +71808,7 @@
 {"parent": "BurauFaithful.burau_faithful_three", "child": "BurauFaithful.burau_three_spec_kernel_hard", "via": ["solution"]}
 {"parent": "BurauFaithful.burau_faithful_three", "child": "BurauFaithful.spec_reduced_kernel_last_mile", "via": ["solution"]}
 {"parent": "BurauFaithful.burau_faithful_three", "child": "BurauFaithful_UnreducedBurau", "via": ["solution", "statement"]}
-{"parent": "BurauFaithful.burau_injective_on_center", "child": "BurauFaithful_UnreducedBurau", "via": ["statement"]}
+{"parent": "BurauFaithful.burau_injective_on_center", "child": "BurauFaithful_UnreducedBurau", "via": ["solution", "statement"]}
 {"parent": "BurauFaithful.burau_ker_le_ker_succ", "child": "BurauFaithful_StandardInclusion", "via": ["solution", "statement"]}
 {"parent": "BurauFaithful.burau_ker_le_ker_succ", "child": "BurauFaithful_UnreducedBurau", "via": ["solution", "statement"]}
 {"parent": "BurauFaithful.burau_three_fullTwist_sq_infinite_order", "child": "BurauFaithful_UnreducedBurau", "via": ["solution", "statement"]}

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_6c.Thm_GlobalTheory_Mem_Col2_TC_canon_ok
 -- name    : GlobalTheory.Mem.Col2.TC.canon_ok
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T08:18:28.838848+00:00
 -- url     : https://prove2.me/theorems/0f6c5dbf-0795-58a0-a70e-5d1341074f2e

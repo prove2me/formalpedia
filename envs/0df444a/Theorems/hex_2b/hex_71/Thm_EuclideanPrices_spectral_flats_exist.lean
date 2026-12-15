@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_71.Thm_EuclideanPrices_spectral_flats_exist
 -- name    : EuclideanPrices.spectral_flats_exist
--- status  : Open
+-- status  : Proved
 -- author  : @LG
 -- created : 2026-12-15T18:16:04.518543+00:00
 -- url     : https://prove2.me/theorems/2b719387-eb62-5ebc-8906-bfc19cfe8a5f

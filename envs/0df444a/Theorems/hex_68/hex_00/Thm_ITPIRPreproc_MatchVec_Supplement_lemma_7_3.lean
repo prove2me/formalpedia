@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_00.Thm_ITPIRPreproc_MatchVec_Supplement_lemma_7_3
 -- name    : ITPIRPreproc.MatchVec.Supplement.lemma_7_3
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-15T19:51:30.09454+00:00
 -- url     : https://prove2.me/theorems/680023a9-5356-409a-8a39-414f013c3fd1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_b4.Thm_GlobalTheory_T_exists_degreeTwoObstructionClass
 -- name    : GlobalTheory.T.exists_degreeTwoObstructionClass
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T11:57:00.424098+00:00
 -- url     : https://prove2.me/theorems/3eb4b353-7cd1-5f9e-bffd-b9eebb5a1096

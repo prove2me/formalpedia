@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_ac.Thm_QAlgorithms_Papers_Independent_Intakenext100_P54_optimal_cbit_entangled_preparation
 -- name    : QAlgorithms.Papers.Independent.Intakenext100.P54.optimal_cbit_entangled_preparation
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-10-31T06:39:19.670986+00:00
 -- url     : https://prove2.me/theorems/5dacbd8c-7401-4574-b719-92bf391f94c8

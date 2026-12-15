@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_8a.Thm_GlobalTheory_T_exists_abelianScheme_lift_of_splitRing
 -- name    : GlobalTheory.T.exists_abelianScheme_lift_of_splitRing
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T11:03:25.772377+00:00
 -- url     : https://prove2.me/theorems/2f8ae4f8-1af3-5da9-a83f-bedb73e9d3ac

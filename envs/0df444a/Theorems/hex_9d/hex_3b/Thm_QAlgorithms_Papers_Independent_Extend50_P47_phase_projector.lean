@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_3b.Thm_QAlgorithms_Papers_Independent_Extend50_P47_phase_projector
 -- name    : QAlgorithms.Papers.Independent.Extend50.P47.phase_projector
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-10-29T21:33:27.528533+00:00
 -- url     : https://prove2.me/theorems/9d3b8548-8c5a-4547-a856-168e48547704

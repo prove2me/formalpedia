@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_0d.Thm_QAlgorithms_Papers_Independent_Extend50_P47_phase_finite_projector
 -- name    : QAlgorithms.Papers.Independent.Extend50.P47.phase_finite_projector
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-10-29T21:34:22.194338+00:00
 -- url     : https://prove2.me/theorems/6d0d58ee-32cb-40ca-a7d7-1bf7419ebb80

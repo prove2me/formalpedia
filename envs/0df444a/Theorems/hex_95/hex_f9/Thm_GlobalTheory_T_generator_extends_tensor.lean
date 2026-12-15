@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_f9.Thm_GlobalTheory_T_generator_extends_tensor
 -- name    : GlobalTheory.T.generator_extends_tensor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T13:39:36.945098+00:00
 -- url     : https://prove2.me/theorems/95f9bb66-fdab-5e51-a5d0-1f8cecb33816

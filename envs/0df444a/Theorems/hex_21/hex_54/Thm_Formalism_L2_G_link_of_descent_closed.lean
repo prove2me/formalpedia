@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_54.Thm_Formalism_L2_G_link_of_descent_closed
 -- name    : Formalism.L2.G.link_of_descent_closed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:22:15.496695+00:00
 -- url     : https://prove2.me/theorems/2154ddf6-d933-5cf6-a3a4-242c6d4f6eea

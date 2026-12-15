@@ -55652,9 +55652,9 @@
 {"parent": "FRouting.eq_4", "child": "PeresTerno_kraus_basics", "via": ["statement"]}
 {"parent": "FRouting.eq_4", "child": "WildeQIT_fidelity", "via": ["statement"]}
 {"parent": "FRouting.eq_4", "child": "WildeQIT_partialTrace", "via": ["statement"]}
-{"parent": "FRouting.fact_3_3", "child": "PeresTerno_kraus_basics", "via": ["statement"]}
-{"parent": "FRouting.fact_3_3", "child": "WildeQIT_QChannel", "via": ["statement"]}
-{"parent": "FRouting.fact_3_3", "child": "WildeQIT_fidelity", "via": ["statement"]}
+{"parent": "FRouting.fact_3_3", "child": "PeresTerno_kraus_basics", "via": ["solution", "statement"]}
+{"parent": "FRouting.fact_3_3", "child": "WildeQIT_QChannel", "via": ["solution", "statement"]}
+{"parent": "FRouting.fact_3_3", "child": "WildeQIT_fidelity", "via": ["solution", "statement"]}
 {"parent": "FRouting.fact_3_4", "child": "FRouting_Phi", "via": ["solution", "statement"]}
 {"parent": "FRouting.lemma_4_2", "child": "FRouting_RoutingStrategy", "via": ["statement"]}
 {"parent": "FRouting.lemma_4_3", "child": "FRouting_RoutingStrategy", "via": ["statement"]}

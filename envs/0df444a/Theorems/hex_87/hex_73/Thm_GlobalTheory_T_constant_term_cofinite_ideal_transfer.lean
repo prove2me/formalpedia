@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_73.Thm_GlobalTheory_T_constant_term_cofinite_ideal_transfer
 -- name    : GlobalTheory.T.constant_term_cofinite_ideal_transfer
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T12:55:13.089064+00:00
 -- url     : https://prove2.me/theorems/87735cb4-6036-5089-988d-21094fc868f2

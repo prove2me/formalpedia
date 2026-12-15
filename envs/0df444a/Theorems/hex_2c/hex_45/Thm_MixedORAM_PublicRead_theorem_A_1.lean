@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_45.Thm_MixedORAM_PublicRead_theorem_A_1
 -- name    : MixedORAM.PublicRead.theorem_A_1
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-11T00:50:14.421514+00:00
 -- url     : https://prove2.me/theorems/2c45705e-522b-4529-8ab2-dda59450ad11

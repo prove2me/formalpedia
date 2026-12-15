@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_2f.Thm_GlobalTheory_KSLin_valR_const_snd
 -- name    : GlobalTheory.KSLin.valR_const_snd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T17:02:15.208947+00:00
 -- url     : https://prove2.me/theorems/752f04e8-5ea3-59be-bccb-bf894f5a758d

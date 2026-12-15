@@ -77506,8 +77506,8 @@
 {"parent": "Common_Corollaries_IsModelAt", "child": "Common_Corollaries_IntegralAt", "via": ["statement"]}
 {"parent": "QReadingCap_Bosonic", "child": "QReadingCap_Operators", "via": ["statement"]}
 {"parent": "QReadingCap_Bosonic", "child": "QReadingCap_Protocols", "via": ["statement"]}
-{"parent": "SpecBeyondKW.proposition_6_5", "child": "SpecBeyondKW_Bures", "via": ["statement"]}
-{"parent": "SpecBeyondKW.proposition_6_5", "child": "SpecBeyondKW_Tomography", "via": ["statement"]}
+{"parent": "SpecBeyondKW.proposition_6_5", "child": "SpecBeyondKW_Bures", "via": ["solution", "statement"]}
+{"parent": "SpecBeyondKW.proposition_6_5", "child": "SpecBeyondKW_Tomography", "via": ["solution", "statement"]}
 {"parent": "EffectiveRoth.statement_v2", "child": "EffectiveRoth_Statement_v2", "via": ["statement"]}
 {"parent": "LoeffenRenaud2010.Bridges.actual_large_jump_forces_discounted_deficit", "child": "LoeffenRenaud2010_Model", "via": ["solution", "statement"]}
 {"parent": "TrotterError_ProductFormula", "child": "TrotterError_Basic", "via": ["statement"]}
@@ -77848,8 +77848,8 @@
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp18_k4178", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp18_k3874", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp18_k3847", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "PhotonicLXEB.proposition_10", "child": "PhotonicLXEB_outProb", "via": ["statement"]}
-{"parent": "PhotonicLXEB.proposition_10", "child": "PhotonicLXEB_youngProj", "via": ["statement"]}
+{"parent": "PhotonicLXEB.proposition_10", "child": "PhotonicLXEB_outProb", "via": ["solution", "statement"]}
+{"parent": "PhotonicLXEB.proposition_10", "child": "PhotonicLXEB_youngProj", "via": ["solution", "statement"]}
 {"parent": "QDriftConc.theorem_2", "child": "QDriftCompiler_Channels", "via": ["statement"]}
 {"parent": "QDriftConc.theorem_2", "child": "QDriftConc_Basic", "via": ["statement"]}
 {"parent": "QDriftConc.theorem_2", "child": "QDriftConc_QDrift", "via": ["statement"]}
@@ -81866,9 +81866,9 @@
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp18_k4389", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "HeightConjecture_Arithmetic_AbelianHeights_Semiabelian_HasSemiabelianReduction", "child": "HeightConjecture_Arithmetic_AbelianHeights_Semiabelian_HasSemiabelianComponent", "via": ["statement"]}
 {"parent": "HeightConjecture_Arithmetic_AbelianHeights_Semiabelian_HasSemiabelianReduction", "child": "HeightConjecture_Arithmetic_AbelianHeights_Semiabelian_IsLaw", "via": ["statement"]}
-{"parent": "PhotonicLXEB.lemma_1", "child": "ArgmaxDeFinetti_Supplement_marginal", "via": ["statement"]}
-{"parent": "PhotonicLXEB.lemma_1", "child": "PhotonicLXEB_youngProj", "via": ["statement"]}
-{"parent": "PhotonicLXEB.lemma_1", "child": "PhotonicLXEB_swapCoeff", "via": ["statement"]}
+{"parent": "PhotonicLXEB.lemma_1", "child": "ArgmaxDeFinetti_Supplement_marginal", "via": ["solution", "statement"]}
+{"parent": "PhotonicLXEB.lemma_1", "child": "PhotonicLXEB_youngProj", "via": ["solution", "statement"]}
+{"parent": "PhotonicLXEB.lemma_1", "child": "PhotonicLXEB_swapCoeff", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp18_k4122", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "RainsStrongConverse.lemma_3", "child": "RainsStrongConverse_Entropies", "via": ["statement"]}
 {"parent": "RainsStrongConverse.lemma_3", "child": "RainsStrongConverse_Codes", "via": ["statement"]}
@@ -83594,9 +83594,9 @@
 {"parent": "ProductStateApprox.theorem_6", "child": "ProductStateApprox_Hamiltonian", "via": ["statement"]}
 {"parent": "ShafarevichVarieties_ProjectiveVarieties_GeneralTypeCase_IsMinimalSurface", "child": "ShafarevichVarieties_ProjectiveVarieties_GeneralTypeCase_Generate", "via": ["statement"]}
 {"parent": "ShafarevichVarieties_ProjectiveVarieties_GeneralTypeCase_IsMinimalSurface", "child": "ShafarevichVarieties_ProjectiveVarieties_FieldCase_IsGeneral", "via": ["statement"]}
-{"parent": "PhotonicLXEB.lemma_2", "child": "PhotonicLXEB_youngProj", "via": ["statement"]}
-{"parent": "PhotonicLXEB.lemma_2", "child": "PhotonicLXEB_Dmn", "via": ["statement"]}
-{"parent": "PhotonicLXEB.lemma_2", "child": "PhotonicLXEB_poch", "via": ["statement"]}
+{"parent": "PhotonicLXEB.lemma_2", "child": "PhotonicLXEB_youngProj", "via": ["solution", "statement"]}
+{"parent": "PhotonicLXEB.lemma_2", "child": "PhotonicLXEB_Dmn", "via": ["solution", "statement"]}
+{"parent": "PhotonicLXEB.lemma_2", "child": "PhotonicLXEB_poch", "via": ["solution", "statement"]}
 {"parent": "GenEntropies.proposition_3_6", "child": "GenEntropies_Entropies", "via": ["statement"]}
 {"parent": "FermiLeeYang.attractive_hubbard", "child": "FermiLeeYang_Models", "via": ["statement"]}
 {"parent": "RenyiNonaddAllP_FreeProb", "child": "RenyiNonaddAllP_Basic", "via": ["statement"]}
@@ -84190,8 +84190,8 @@
 {"parent": "SzpiroConjecture_Corollaries_ConductorCount_conductor", "child": "SzpiroConjecture_Corollaries_ConductorCount_conductorExponent", "via": ["statement"]}
 {"parent": "GenEntropies.monotone_eps", "child": "GenEntropies_Entropies", "via": ["statement"]}
 {"parent": "SkolemProblem_Arithmetic_Roth_Subspace_SkolemBound", "child": "SkolemProblem_Arithmetic_Roth_Subspace_recSeq_v2", "via": ["statement"]}
-{"parent": "SpecBeyondKW.proposition_6_2", "child": "SpecBeyondKW_Basic", "via": ["statement"]}
-{"parent": "SpecBeyondKW.proposition_6_2", "child": "SpecBeyondKW_Tomography", "via": ["statement"]}
+{"parent": "SpecBeyondKW.proposition_6_2", "child": "SpecBeyondKW_Basic", "via": ["solution", "statement"]}
+{"parent": "SpecBeyondKW.proposition_6_2", "child": "SpecBeyondKW_Tomography", "via": ["solution", "statement"]}
 {"parent": "OracleDistill.lemma_7", "child": "OracleDistill_Entropy", "via": ["statement"]}
 {"parent": "SkolemPositivity_Arithmetic_Roth_Positivity_SignThresholdEffective", "child": "SkolemPositivity_Arithmetic_Roth_Positivity_SignThresholdWith", "via": ["statement"]}
 {"parent": "BipartiteQS.SchurWeyl.lemma_1_5", "child": "BipartiteQS_SchurWeyl_GroupAlgebra", "via": ["solution", "statement"]}

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_a1.Thm_GlobalTheory_isOpenImmersion_of_mono_of_smoothOfRelativeDimension
 -- name    : GlobalTheory.isOpenImmersion_of_mono_of_smoothOfRelativeDimension
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T10:24:49.896052+00:00
 -- url     : https://prove2.me/theorems/b6a1be09-db22-55c7-a461-43af23649d7b

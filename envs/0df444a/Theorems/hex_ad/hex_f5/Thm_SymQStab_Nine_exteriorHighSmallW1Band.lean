@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_f5.Thm_SymQStab_Nine_exteriorHighSmallW1Band
 -- name    : SymQStab.Nine.exteriorHighSmallW1Band
--- status  : Open
+-- status  : Proved
 -- author  : @pageman
 -- created : 2026-12-14T08:14:59.606148+00:00
 -- url     : https://prove2.me/theorems/adf5f4dc-95ce-556c-9c0b-08de77d474f0

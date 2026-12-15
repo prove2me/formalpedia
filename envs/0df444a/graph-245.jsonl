@@ -68798,31 +68798,31 @@
 {"parent": "Development_AutomorphicArithmetic_ThetaCorrespondence_RealBands_FibreIntegralEqZero", "child": "Formalism.FourierDecayAlt.P.LEx2.L2", "via": ["statement"]}
 {"parent": "Development_AutomorphicArithmetic_ThetaCorrespondence_RealBands_FibreIntegralEqZero", "child": "Formalism.FourierDecayAlt.P.LEx1.L2", "via": ["statement"]}
 {"parent": "Development_AutomorphicArithmetic_ThetaCorrespondence_RealBands_FibreIntegralEqZero", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_ExistsClosedParabolicSubgroups", "via": ["statement"]}
-{"parent": "GlobalTheory.SWAbsGrowth.tsum_lagTerm_le", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_DoublingMapThetaIdentityAnyWeilData", "via": ["statement"]}
-{"parent": "GlobalTheory.SWAbsGrowth.tsum_lagTerm_le", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_SiegelHeightFinitePlaceDoublingEmbeddingLeOne", "via": ["statement"]}
-{"parent": "GlobalTheory.SWAbsGrowth.tsum_lagTerm_le", "child": "Development_AbelianVarietyTheory_Definitions_TwistedInnerProducts_SqNormIntegralFundamentalDomainEqL2NormSq", "via": ["statement"]}
-{"parent": "GlobalTheory.SWAbsGrowth.tsum_lagTerm_le", "child": "Development_AbelianVarietyTheory_Definitions_NonGaloisDescent_IsWeilDatumOOneOfRankZero", "via": ["statement"]}
-{"parent": "GlobalTheory.SWAbsGrowth.tsum_lagTerm_le", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_SiegelWeilLagrangianTermsAbsTsumLeHeightPoly", "via": ["statement"]}
-{"parent": "GlobalTheory.SWAbsGrowth.tsum_lagTerm_le", "child": "Development_AbelianVarietyTheory_PublishedTheorems_TwistedTraceFormula_WeilSiegelFormulaUnitary", "via": ["statement"]}
-{"parent": "GlobalTheory.SWAbsGrowth.tsum_lagTerm_le", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_RationalSourceActsOnOrientedThetaBySubstitution", "via": ["statement"]}
-{"parent": "GlobalTheory.SWAbsGrowth.tsum_lagTerm_le", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_AdelicIwasawaDoubledGroupSelfDualLattice", "via": ["statement"]}
-{"parent": "GlobalTheory.SWAbsGrowth.tsum_lagTerm_le", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_DblApply", "via": ["statement"]}
-{"parent": "GlobalTheory.SWAbsGrowth.tsum_lagTerm_le", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_SiegelWeilSectionDegeneratePrincipalSeriesLaw", "via": ["statement"]}
-{"parent": "GlobalTheory.SWAbsGrowth.tsum_lagTerm_le", "child": "Development_AbelianVarietyTheory_Definitions_LatticeFrames_DblVacAtInhabited", "via": ["statement"]}
-{"parent": "GlobalTheory.SWAbsGrowth.tsum_lagTerm_le", "child": "Formalism.L2.DIV.DivClauses.height", "via": ["statement"]}
-{"parent": "GlobalTheory.SWAbsGrowth.tsum_lagTerm_le", "child": "Development_AbelianVarietyTheory_PublishedTheorems_TwistedTraceFormula_UnifModGrowthOfIsUnifModerate", "via": ["statement"]}
-{"parent": "GlobalTheory.SWAbsGrowth.tsum_lagTerm_le", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_SiegelWeilSectionIntegrableAndContinuous", "via": ["statement"]}
-{"parent": "GlobalTheory.SWAbsGrowth.tsum_lagTerm_le", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_HeightIoLe", "via": ["statement"]}
-{"parent": "GlobalTheory.SWAbsGrowth.tsum_lagTerm_le", "child": "Development_AbelianVarietyTheory_Proofs_FoundationProofs_DetGramSmul", "via": ["statement"]}
-{"parent": "GlobalTheory.SWAbsGrowth.tsum_lagTerm_le", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_ConjWeilDatumViaAdjointExchangedPair", "via": ["statement"]}
-{"parent": "GlobalTheory.SWAbsGrowth.tsum_lagTerm_le", "child": "Formalism.L2.Indef.IndefCols.height", "via": ["statement"]}
-{"parent": "GlobalTheory.SWAbsGrowth.tsum_lagTerm_le", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_SiegelEisensteinDoubledThetaTermsEqLagrangianIntStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.SWAbsGrowth.tsum_lagTerm_le", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_ImportsBis", "via": ["statement"]}
-{"parent": "GlobalTheory.SWAbsGrowth.tsum_lagTerm_le", "child": "ReciprocityTheory.L2DbarEstimates.CkR.ofReal", "via": ["statement"]}
-{"parent": "GlobalTheory.SWAbsGrowth.tsum_lagTerm_le", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_DoubledLagrangianTermFrameIndependent", "via": ["statement"]}
-{"parent": "GlobalTheory.SWAbsGrowth.tsum_lagTerm_le", "child": "Development_AbelianVarietyTheory_Definitions_NonGaloisDescent_LengthPosOfPosDef", "via": ["statement"]}
-{"parent": "GlobalTheory.SWAbsGrowth.tsum_lagTerm_le", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_AutomorphicForms__ExistsNormLeHeightPow_a73f111d375ada63", "via": ["statement"]}
-{"parent": "GlobalTheory.SWAbsGrowth.tsum_lagTerm_le", "child": "Formalism.BasicNotions.D7.NuFull.rank", "via": ["statement"]}
+{"parent": "GlobalTheory.SWAbsGrowth.tsum_lagTerm_le", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_DoublingMapThetaIdentityAnyWeilData", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.SWAbsGrowth.tsum_lagTerm_le", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_SiegelHeightFinitePlaceDoublingEmbeddingLeOne", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.SWAbsGrowth.tsum_lagTerm_le", "child": "Development_AbelianVarietyTheory_Definitions_TwistedInnerProducts_SqNormIntegralFundamentalDomainEqL2NormSq", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.SWAbsGrowth.tsum_lagTerm_le", "child": "Development_AbelianVarietyTheory_Definitions_NonGaloisDescent_IsWeilDatumOOneOfRankZero", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.SWAbsGrowth.tsum_lagTerm_le", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_SiegelWeilLagrangianTermsAbsTsumLeHeightPoly", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.SWAbsGrowth.tsum_lagTerm_le", "child": "Development_AbelianVarietyTheory_PublishedTheorems_TwistedTraceFormula_WeilSiegelFormulaUnitary", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.SWAbsGrowth.tsum_lagTerm_le", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_RationalSourceActsOnOrientedThetaBySubstitution", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.SWAbsGrowth.tsum_lagTerm_le", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_AdelicIwasawaDoubledGroupSelfDualLattice", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.SWAbsGrowth.tsum_lagTerm_le", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_DblApply", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.SWAbsGrowth.tsum_lagTerm_le", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_SiegelWeilSectionDegeneratePrincipalSeriesLaw", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.SWAbsGrowth.tsum_lagTerm_le", "child": "Development_AbelianVarietyTheory_Definitions_LatticeFrames_DblVacAtInhabited", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.SWAbsGrowth.tsum_lagTerm_le", "child": "Formalism.L2.DIV.DivClauses.height", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.SWAbsGrowth.tsum_lagTerm_le", "child": "Development_AbelianVarietyTheory_PublishedTheorems_TwistedTraceFormula_UnifModGrowthOfIsUnifModerate", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.SWAbsGrowth.tsum_lagTerm_le", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_SiegelWeilSectionIntegrableAndContinuous", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.SWAbsGrowth.tsum_lagTerm_le", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_HeightIoLe", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.SWAbsGrowth.tsum_lagTerm_le", "child": "Development_AbelianVarietyTheory_Proofs_FoundationProofs_DetGramSmul", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.SWAbsGrowth.tsum_lagTerm_le", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_ConjWeilDatumViaAdjointExchangedPair", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.SWAbsGrowth.tsum_lagTerm_le", "child": "Formalism.L2.Indef.IndefCols.height", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.SWAbsGrowth.tsum_lagTerm_le", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_SiegelEisensteinDoubledThetaTermsEqLagrangianIntStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.SWAbsGrowth.tsum_lagTerm_le", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_ImportsBis", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.SWAbsGrowth.tsum_lagTerm_le", "child": "ReciprocityTheory.L2DbarEstimates.CkR.ofReal", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.SWAbsGrowth.tsum_lagTerm_le", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_DoubledLagrangianTermFrameIndependent", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.SWAbsGrowth.tsum_lagTerm_le", "child": "Development_AbelianVarietyTheory_Definitions_NonGaloisDescent_LengthPosOfPosDef", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.SWAbsGrowth.tsum_lagTerm_le", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_AutomorphicForms__ExistsNormLeHeightPow_a73f111d375ada63", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.SWAbsGrowth.tsum_lagTerm_le", "child": "Formalism.BasicNotions.D7.NuFull.rank", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.SecJet.Orders.vh_sec_ne_zero", "child": "P2M_UpperTheory_Reformulated_B_Qk17_isPrecomplete_finite_module__f12f74bf6019", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.SecJet.Orders.vh_sec_ne_zero", "child": "P2M_GlobalTheory_exists_baseChange_injective_of_dense__4624a04d1828", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.SecJet.Orders.vh_sec_ne_zero", "child": "P2M_UpperTheory_Reformulated_B_JumpSetsAlt_algebra_smulCommClass_complex__5a4bc5fe7431", "via": ["solution", "statement"]}
@@ -77335,16 +77335,16 @@
 {"parent": "Formalism.MainNotions.PairMembershipBlocks.Tr.pl_euler", "child": "Formalism_SharpRestriction_GrowthBounds_PlaneCoefficients_DoubleMonomialApply", "via": ["solution", "statement"]}
 {"parent": "Formalism.MainNotions.PairMembershipBlocks.Tr.pl_euler", "child": "Formalism_SharpRestriction_GrowthBounds_PlaneCoefficients_NoOpStep", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp03_k3234", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "PositivityTheory.Rg.Rs.PrSt.isStable_square_integrable_forms", "child": "Development_WeilBound_RepresentationTheoryGL_ResidualSpectrum_SliceTensors_IsStableSquareIntegrableForms", "via": ["statement"]}
-{"parent": "PositivityTheory.Rg.Rs.PrSt.isStable_square_integrable_forms", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_GrowthOfTame", "via": ["statement"]}
-{"parent": "PositivityTheory.Rg.Rs.PrSt.isStable_square_integrable_forms", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_IsFiniteMeasureQuotMeasure", "via": ["statement"]}
-{"parent": "PositivityTheory.Rg.Rs.PrSt.isStable_square_integrable_forms", "child": "Development_WeilBound_RepresentationTheoryGL_ResidualSpectrum_SliceTensors_PPrAut", "via": ["statement"]}
-{"parent": "PositivityTheory.Rg.Rs.PrSt.isStable_square_integrable_forms", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_AutomorphicFormEqOwnRealLieSmoothing", "via": ["statement"]}
-{"parent": "PositivityTheory.Rg.Rs.PrSt.isStable_square_integrable_forms", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_DiscreteLeOfClosureClasses", "via": ["statement"]}
-{"parent": "PositivityTheory.Rg.Rs.PrSt.isStable_square_integrable_forms", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_LieSkewAdjointMatrix", "via": ["statement"]}
-{"parent": "PositivityTheory.Rg.Rs.PrSt.isStable_square_integrable_forms", "child": "Development_WeilBound_RepresentationTheoryGL_ResidualSpectrum_SliceTensors_LintegralMulRight", "via": ["statement"]}
-{"parent": "PositivityTheory.Rg.Rs.PrSt.isStable_square_integrable_forms", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_CasimirEigenOrthogonal", "via": ["statement"]}
-{"parent": "PositivityTheory.Rg.Rs.PrSt.isStable_square_integrable_forms", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ContinuousOfIsOpenStab", "via": ["statement"]}
+{"parent": "PositivityTheory.Rg.Rs.PrSt.isStable_square_integrable_forms", "child": "Development_WeilBound_RepresentationTheoryGL_ResidualSpectrum_SliceTensors_IsStableSquareIntegrableForms", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.Rg.Rs.PrSt.isStable_square_integrable_forms", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_GrowthOfTame", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.Rg.Rs.PrSt.isStable_square_integrable_forms", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_IsFiniteMeasureQuotMeasure", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.Rg.Rs.PrSt.isStable_square_integrable_forms", "child": "Development_WeilBound_RepresentationTheoryGL_ResidualSpectrum_SliceTensors_PPrAut", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.Rg.Rs.PrSt.isStable_square_integrable_forms", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_AutomorphicFormEqOwnRealLieSmoothing", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.Rg.Rs.PrSt.isStable_square_integrable_forms", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_DiscreteLeOfClosureClasses", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.Rg.Rs.PrSt.isStable_square_integrable_forms", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_LieSkewAdjointMatrix", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.Rg.Rs.PrSt.isStable_square_integrable_forms", "child": "Development_WeilBound_RepresentationTheoryGL_ResidualSpectrum_SliceTensors_LintegralMulRight", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.Rg.Rs.PrSt.isStable_square_integrable_forms", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_CasimirEigenOrthogonal", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.Rg.Rs.PrSt.isStable_square_integrable_forms", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ContinuousOfIsOpenStab", "via": ["solution", "statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_RationalFixatorOfColumnsIsSemidirectLatticeStatement", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_IsLv", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_RationalFixatorOfColumnsIsSemidirectLatticeStatement", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_RationalFixatorOfColumnsIsSemidirectLattice", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_RationalFixatorOfColumnsIsSemidirectLatticeStatement", "child": "Formalism.L2.Pj.OverLa.bc", "via": ["statement"]}

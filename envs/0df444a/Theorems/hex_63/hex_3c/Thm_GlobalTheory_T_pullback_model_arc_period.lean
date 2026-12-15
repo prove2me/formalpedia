@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_3c.Thm_GlobalTheory_T_pullback_model_arc_period
 -- name    : GlobalTheory.T.pullback_model_arc_period
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T13:04:00.474602+00:00
 -- url     : https://prove2.me/theorems/633cb553-a39f-552c-8096-5eb6faa1598b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_11.Thm_GlobalTheory_LamPullFrame_sumL_one
 -- name    : GlobalTheory.LamPullFrame.sumL_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:40:22.02117+00:00
 -- url     : https://prove2.me/theorems/2d115792-25ca-5b10-8bc4-c6907e1b6c43

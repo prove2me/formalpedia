@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_3a.Thm_GlobalTheory_etale_of_comp_etale_of_smoothOfRelativeDimension
 -- name    : GlobalTheory.etale_of_comp_etale_of_smoothOfRelativeDimension
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T12:03:13.975892+00:00
 -- url     : https://prove2.me/theorems/c13a85b0-e69b-5823-adf3-f2459c9b8037

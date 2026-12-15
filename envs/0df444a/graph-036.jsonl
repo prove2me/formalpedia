@@ -1955,23 +1955,23 @@
 {"parent": "QAlgorithms.Papers.Independent.Intakenext100.P53.symmetric_fidelity_constraint", "child": "QAlgorithms_Papers_Independent_Intakenext100_P53", "via": ["statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Intakenext100.P53.teleportation_coding_identity", "child": "QAlgorithms_Papers_Independent_Intakenext100_P53", "via": ["statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Intakenext100.P53.total_spin_decomposition", "child": "QAlgorithms_Papers_Independent_Intakenext100_P53", "via": ["statement"]}
-{"parent": "QAlgorithms.Papers.Independent.Intakenext100.P54.approximate_universal_randomisation", "child": "QAlgorithms_Papers_Independent_Intakenext100_P54", "via": ["statement"]}
-{"parent": "QAlgorithms.Papers.Independent.Intakenext100.P54.cq_reverse_shannon_application", "child": "QAlgorithms_Papers_Independent_Intakenext100_P54", "via": ["statement"]}
+{"parent": "QAlgorithms.Papers.Independent.Intakenext100.P54.approximate_universal_randomisation", "child": "QAlgorithms_Papers_Independent_Intakenext100_P54", "via": ["solution", "statement"]}
+{"parent": "QAlgorithms.Papers.Independent.Intakenext100.P54.cq_reverse_shannon_application", "child": "QAlgorithms_Papers_Independent_Intakenext100_P54", "via": ["solution", "statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Intakenext100.P54.elementary_rate_estimate", "child": "QAlgorithms_Papers_Independent_Intakenext100_P54", "via": ["solution", "statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Intakenext100.P54.entangled_ensemble_tradeoff", "child": "QAlgorithms_Papers_Independent_Intakenext100_P54", "via": ["statement"]}
-{"parent": "QAlgorithms.Papers.Independent.Intakenext100.P54.finite_probabilistic_exact_pi", "child": "QAlgorithms_Papers_Independent_Intakenext100_P54", "via": ["statement"]}
-{"parent": "QAlgorithms.Papers.Independent.Intakenext100.P54.finite_universal_compression", "child": "QAlgorithms_Papers_Independent_Intakenext100_P54", "via": ["statement"]}
+{"parent": "QAlgorithms.Papers.Independent.Intakenext100.P54.finite_probabilistic_exact_pi", "child": "QAlgorithms_Papers_Independent_Intakenext100_P54", "via": ["solution", "statement"]}
+{"parent": "QAlgorithms.Papers.Independent.Intakenext100.P54.finite_universal_compression", "child": "QAlgorithms_Papers_Independent_Intakenext100_P54", "via": ["solution", "statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Intakenext100.P54.gentle_measurement", "child": "QAlgorithms_Papers_Independent_Intakenext100_P54", "via": ["solution", "statement"]}
-{"parent": "QAlgorithms.Papers.Independent.Intakenext100.P54.haar_overlap_concentration", "child": "QAlgorithms_Papers_Independent_Intakenext100_P54", "via": ["statement"]}
-{"parent": "QAlgorithms.Papers.Independent.Intakenext100.P54.no_entanglement_upper_bound", "child": "QAlgorithms_Papers_Independent_Intakenext100_P54", "via": ["statement"]}
-{"parent": "QAlgorithms.Papers.Independent.Intakenext100.P54.optimal_cbit_entangled_preparation", "child": "QAlgorithms_Papers_Independent_Intakenext100_P54", "via": ["statement"]}
-{"parent": "QAlgorithms.Papers.Independent.Intakenext100.P54.pi_approximately_oblivious", "child": "QAlgorithms_Papers_Independent_Intakenext100_P54", "via": ["statement"]}
-{"parent": "QAlgorithms.Papers.Independent.Intakenext100.P54.pure_ensemble_tradeoff", "child": "QAlgorithms_Papers_Independent_Intakenext100_P54", "via": ["statement"]}
-{"parent": "QAlgorithms.Papers.Independent.Intakenext100.P54.pure_state_epsilon_net", "child": "QAlgorithms_Papers_Independent_Intakenext100_P54", "via": ["statement"]}
-{"parent": "QAlgorithms.Papers.Independent.Intakenext100.P54.squared_gaussian_cramer_transform", "child": "QAlgorithms_Papers_Independent_Intakenext100_P54", "via": ["statement"]}
-{"parent": "QAlgorithms.Papers.Independent.Intakenext100.P54.squared_gaussian_tails", "child": "QAlgorithms_Papers_Independent_Intakenext100_P54", "via": ["statement"]}
-{"parent": "QAlgorithms.Papers.Independent.Intakenext100.P54.symmetric_gaussian_invariance", "child": "QAlgorithms_Papers_Independent_Intakenext100_P54", "via": ["statement"]}
-{"parent": "QAlgorithms.Papers.Independent.Intakenext100.P54.universal_achievable_corner", "child": "QAlgorithms_Papers_Independent_Intakenext100_P54", "via": ["statement"]}
+{"parent": "QAlgorithms.Papers.Independent.Intakenext100.P54.haar_overlap_concentration", "child": "QAlgorithms_Papers_Independent_Intakenext100_P54", "via": ["solution", "statement"]}
+{"parent": "QAlgorithms.Papers.Independent.Intakenext100.P54.no_entanglement_upper_bound", "child": "QAlgorithms_Papers_Independent_Intakenext100_P54", "via": ["solution", "statement"]}
+{"parent": "QAlgorithms.Papers.Independent.Intakenext100.P54.optimal_cbit_entangled_preparation", "child": "QAlgorithms_Papers_Independent_Intakenext100_P54", "via": ["solution", "statement"]}
+{"parent": "QAlgorithms.Papers.Independent.Intakenext100.P54.pi_approximately_oblivious", "child": "QAlgorithms_Papers_Independent_Intakenext100_P54", "via": ["solution", "statement"]}
+{"parent": "QAlgorithms.Papers.Independent.Intakenext100.P54.pure_ensemble_tradeoff", "child": "QAlgorithms_Papers_Independent_Intakenext100_P54", "via": ["solution", "statement"]}
+{"parent": "QAlgorithms.Papers.Independent.Intakenext100.P54.pure_state_epsilon_net", "child": "QAlgorithms_Papers_Independent_Intakenext100_P54", "via": ["solution", "statement"]}
+{"parent": "QAlgorithms.Papers.Independent.Intakenext100.P54.squared_gaussian_cramer_transform", "child": "QAlgorithms_Papers_Independent_Intakenext100_P54", "via": ["solution", "statement"]}
+{"parent": "QAlgorithms.Papers.Independent.Intakenext100.P54.squared_gaussian_tails", "child": "QAlgorithms_Papers_Independent_Intakenext100_P54", "via": ["solution", "statement"]}
+{"parent": "QAlgorithms.Papers.Independent.Intakenext100.P54.symmetric_gaussian_invariance", "child": "QAlgorithms_Papers_Independent_Intakenext100_P54", "via": ["solution", "statement"]}
+{"parent": "QAlgorithms.Papers.Independent.Intakenext100.P54.universal_achievable_corner", "child": "QAlgorithms_Papers_Independent_Intakenext100_P54", "via": ["solution", "statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Intakenext100.P56.cmi_classical_conditioning", "child": "QAlgorithms_Papers_Independent_Intakenext100_P56", "via": ["statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Intakenext100.P56.cmi_product_ancillas", "child": "QAlgorithms_Papers_Independent_Intakenext100_P56", "via": ["statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Intakenext100.P56.difference_cmi_specialization", "child": "QAlgorithms_Papers_Independent_Intakenext100_P56", "via": ["statement"]}

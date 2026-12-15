@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_b9.Thm_QAlgorithms_Papers_Independent_Extend50_P47_symmetry_fidelity
 -- name    : QAlgorithms.Papers.Independent.Extend50.P47.symmetry_fidelity
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-10-29T21:12:42.567913+00:00
 -- url     : https://prove2.me/theorems/edb96ef6-c3ca-4b1c-bc4f-8b3c0937ae50

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_c3.Thm_PoissonConjecture_isPoissonEndomorphism_one_iff
 -- name    : PoissonConjecture.isPoissonEndomorphism_one_iff
--- status  : Open
+-- status  : Proved
 -- author  : @LG
 -- created : 2026-12-15T17:53:44.212236+00:00
 -- url     : https://prove2.me/theorems/fac3660b-8af4-52f7-84e6-b87e39799901

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_0e.Thm_QAlgorithms_Papers_Independent_Extend50_P47_bose_channel_converse
 -- name    : QAlgorithms.Papers.Independent.Extend50.P47.bose_channel_converse
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-10-29T21:38:38.480749+00:00
 -- url     : https://prove2.me/theorems/bd0e89ed-5817-4fdb-8620-b682533d55fb

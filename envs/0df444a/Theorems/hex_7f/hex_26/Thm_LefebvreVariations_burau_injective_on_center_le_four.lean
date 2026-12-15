@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_26.Thm_LefebvreVariations_burau_injective_on_center_le_four
 -- name    : LefebvreVariations.burau_injective_on_center_le_four
--- status  : Open
+-- status  : Proved
 -- author  : @Secousses
 -- created : 2026-11-26T01:01:13.731845+00:00
 -- url     : https://prove2.me/theorems/7f266857-4cb5-45f6-a4cb-7b014b6cc74f

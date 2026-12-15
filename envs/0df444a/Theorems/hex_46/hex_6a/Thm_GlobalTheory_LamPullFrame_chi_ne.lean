@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_6a.Thm_GlobalTheory_LamPullFrame_chi_ne
 -- name    : GlobalTheory.LamPullFrame.chi_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:33:33.801375+00:00
 -- url     : https://prove2.me/theorems/466a5103-f29b-5e3c-8870-473d6e756083

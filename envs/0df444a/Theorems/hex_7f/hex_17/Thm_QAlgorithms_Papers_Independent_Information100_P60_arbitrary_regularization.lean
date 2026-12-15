@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_17.Thm_QAlgorithms_Papers_Independent_Information100_P60_arbitrary_regularization
 -- name    : QAlgorithms.Papers.Independent.Information100.P60.arbitrary_regularization
--- status  : Open
+-- status  : Proved
 -- author  : @Goku
 -- created : 2026-10-19T12:33:46.200967+00:00
 -- url     : https://prove2.me/theorems/7f17c93e-d56d-4aaa-b12b-f6b7d13c1764

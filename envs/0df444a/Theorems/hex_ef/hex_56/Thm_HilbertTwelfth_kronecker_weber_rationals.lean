@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_56.Thm_HilbertTwelfth_kronecker_weber_rationals
 -- name    : HilbertTwelfth.kronecker_weber_rationals
--- status  : Open
+-- status  : Proved
 -- author  : @LG
 -- created : 2026-12-15T17:03:06.590837+00:00
 -- url     : https://prove2.me/theorems/ef56565f-aafc-51ee-a82a-5dab32b24303

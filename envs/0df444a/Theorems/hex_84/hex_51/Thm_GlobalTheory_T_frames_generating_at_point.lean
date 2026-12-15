@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_51.Thm_GlobalTheory_T_frames_generating_at_point
 -- name    : GlobalTheory.T.frames_generating_at_point
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T14:48:25.080554+00:00
 -- url     : https://prove2.me/theorems/84510998-4a1a-51b0-b8a7-67a9ed90bd6f

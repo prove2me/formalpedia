@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_6c.Thm_LanglandsDuality_image_preimage_duality
 -- name    : LanglandsDuality.image_preimage_duality
--- status  : Open
+-- status  : Proved
 -- author  : @LG
 -- created : 2026-12-15T19:31:52.367188+00:00
 -- url     : https://prove2.me/theorems/996c3338-c35f-5864-9fdb-144bc6535ff4

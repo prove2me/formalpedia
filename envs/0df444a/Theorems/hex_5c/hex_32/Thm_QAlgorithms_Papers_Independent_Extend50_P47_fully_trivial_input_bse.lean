@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_32.Thm_QAlgorithms_Papers_Independent_Extend50_P47_fully_trivial_input_bse
 -- name    : QAlgorithms.Papers.Independent.Extend50.P47.fully_trivial_input_bse
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-10-29T21:42:10.698695+00:00
 -- url     : https://prove2.me/theorems/5c327968-a61b-486b-8f0c-8396dcf8e1a6

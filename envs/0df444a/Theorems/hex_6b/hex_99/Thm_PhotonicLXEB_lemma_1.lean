@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_99.Thm_PhotonicLXEB_lemma_1
 -- name    : PhotonicLXEB.lemma_1
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T09:14:51.736676+00:00
 -- url     : https://prove2.me/theorems/6b99c0e2-34d9-548e-b4f6-59a9dc5279a2

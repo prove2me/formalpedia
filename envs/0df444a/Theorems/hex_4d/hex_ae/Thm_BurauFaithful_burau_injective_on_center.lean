@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_ae.Thm_BurauFaithful_burau_injective_on_center
 -- name    : BurauFaithful.burau_injective_on_center
--- status  : Open
+-- status  : Proved
 -- author  : @junyihjy
 -- created : 2026-09-24T13:56:58.856985+00:00
 -- url     : https://prove2.me/theorems/4dae4b82-58b2-4b74-98e1-f0620625680c

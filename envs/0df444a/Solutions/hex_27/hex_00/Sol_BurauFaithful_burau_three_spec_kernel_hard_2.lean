@@ -1,10 +1,8 @@
 -- Prove2me | solution 2 for BurauFaithful.burau_three_spec_kernel_hard
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @lt9
 -- created : 2026-09-30T12:37:27.017992+00:00
 -- url     : https://prove2.me/submissions/6b5e121d-ef3e-46b1-b43a-999adf13814e
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 /-
 `BurauFaithful.burau_three_spec_kernel_hard`, reduced to the statement about the *reduced* Burau

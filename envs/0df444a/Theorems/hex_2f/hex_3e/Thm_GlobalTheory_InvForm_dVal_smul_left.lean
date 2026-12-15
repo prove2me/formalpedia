@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_3e.Thm_GlobalTheory_InvForm_dVal_smul_left
 -- name    : GlobalTheory.InvForm.dVal_smul_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:02:39.671318+00:00
 -- url     : https://prove2.me/theorems/2f3e48ac-8925-516c-8878-e5d7a4c7b54a

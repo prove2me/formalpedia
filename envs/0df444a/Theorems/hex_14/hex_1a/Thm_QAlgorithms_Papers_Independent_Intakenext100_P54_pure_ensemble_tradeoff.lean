@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_1a.Thm_QAlgorithms_Papers_Independent_Intakenext100_P54_pure_ensemble_tradeoff
 -- name    : QAlgorithms.Papers.Independent.Intakenext100.P54.pure_ensemble_tradeoff
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-10-31T06:38:36.784913+00:00
 -- url     : https://prove2.me/theorems/141aff6d-3a23-4b85-9e83-7b5988b70c1f

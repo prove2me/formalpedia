@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_59.Thm_QAlgorithms_Papers_Independent_Intakenext100_P54_symmetric_gaussian_invariance
 -- name    : QAlgorithms.Papers.Independent.Intakenext100.P54.symmetric_gaussian_invariance
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-10-31T06:43:47.054879+00:00
 -- url     : https://prove2.me/theorems/235986eb-f8e9-4bf6-a2f5-48a4ae426348

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_fc.Thm_QAlgorithms_Papers_Independent_Intakenext100_P54_finite_probabilistic_exact_pi
 -- name    : QAlgorithms.Papers.Independent.Intakenext100.P54.finite_probabilistic_exact_pi
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-10-31T06:36:48.131247+00:00
 -- url     : https://prove2.me/theorems/49fcc66b-736d-45e7-8e0e-0b90955e5c28

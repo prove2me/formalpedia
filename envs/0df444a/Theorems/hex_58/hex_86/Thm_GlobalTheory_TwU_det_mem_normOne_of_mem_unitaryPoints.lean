@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_86.Thm_GlobalTheory_TwU_det_mem_normOne_of_mem_unitaryPoints
 -- name    : GlobalTheory.TwU.det_mem_normOne_of_mem_unitaryPoints
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T17:10:52.364424+00:00
 -- url     : https://prove2.me/theorems/588613ed-4ec7-5bee-9ae0-b5416ed94401

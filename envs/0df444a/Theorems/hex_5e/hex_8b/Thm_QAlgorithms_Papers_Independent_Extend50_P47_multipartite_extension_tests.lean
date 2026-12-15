@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_8b.Thm_QAlgorithms_Papers_Independent_Extend50_P47_multipartite_extension_tests
 -- name    : QAlgorithms.Papers.Independent.Extend50.P47.multipartite_extension_tests
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-10-29T21:23:23.734904+00:00
 -- url     : https://prove2.me/theorems/5e8b9e51-581c-49fc-998a-b4d8fc54a1b1

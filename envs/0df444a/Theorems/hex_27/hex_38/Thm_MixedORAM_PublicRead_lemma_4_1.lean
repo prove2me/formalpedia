@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_38.Thm_MixedORAM_PublicRead_lemma_4_1
 -- name    : MixedORAM.PublicRead.lemma_4_1
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-11T00:49:48.865799+00:00
 -- url     : https://prove2.me/theorems/273819f4-fe1e-419f-9b06-7780826d34b7

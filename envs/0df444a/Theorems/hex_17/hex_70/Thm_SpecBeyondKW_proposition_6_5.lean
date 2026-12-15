@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_70.Thm_SpecBeyondKW_proposition_6_5
 -- name    : SpecBeyondKW.proposition_6_5
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T09:33:56.080397+00:00
 -- url     : https://prove2.me/theorems/1770629a-0922-52b1-bcc5-6aa2cb0129b8

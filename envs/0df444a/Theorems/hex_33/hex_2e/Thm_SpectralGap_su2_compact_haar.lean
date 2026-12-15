@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_2e.Thm_SpectralGap_su2_compact_haar
 -- name    : SpectralGap.su2_compact_haar
--- status  : Open
+-- status  : Proved
 -- author  : @LG
 -- created : 2026-12-15T17:11:05.871787+00:00
 -- url     : https://prove2.me/theorems/332e2676-9f05-55fb-8e70-5e29b103b752

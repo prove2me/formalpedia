@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_8b.Thm_HighEntropyLimit_BD_le_WD
 -- name    : HighEntropyLimit.BD_le_WD
--- status  : Open
+-- status  : Proved
 -- author  : @LG
 -- created : 2026-12-15T19:08:41.682832+00:00
 -- url     : https://prove2.me/theorems/ee8b95cf-3430-57b6-8980-4242c9e3e5df

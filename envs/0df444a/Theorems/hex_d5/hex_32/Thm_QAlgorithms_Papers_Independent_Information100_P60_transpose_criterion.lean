@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_32.Thm_QAlgorithms_Papers_Independent_Information100_P60_transpose_criterion
 -- name    : QAlgorithms.Papers.Independent.Information100.P60.transpose_criterion
--- status  : Open
+-- status  : Proved
 -- author  : @Goku
 -- created : 2026-10-19T12:40:47.337313+00:00
 -- url     : https://prove2.me/theorems/d53279a3-b816-4f71-8894-3df96c63bb90

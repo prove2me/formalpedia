@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_4e.Thm_GlobalTheory_LadicPair_cT_cLoc_conjSrc_mul
 -- name    : GlobalTheory.LadicPair.cT_cLoc_conjSrc_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:42:11.515461+00:00
 -- url     : https://prove2.me/theorems/b84e330b-0c4c-5e4b-99ed-2f7256143636

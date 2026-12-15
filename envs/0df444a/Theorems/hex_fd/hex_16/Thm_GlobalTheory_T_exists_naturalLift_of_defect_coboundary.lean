@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_16.Thm_GlobalTheory_T_exists_naturalLift_of_defect_coboundary
 -- name    : GlobalTheory.T.exists_naturalLift_of_defect_coboundary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T12:05:21.800005+00:00
 -- url     : https://prove2.me/theorems/fd163ef5-64b8-5082-9e9f-b40c680c5660

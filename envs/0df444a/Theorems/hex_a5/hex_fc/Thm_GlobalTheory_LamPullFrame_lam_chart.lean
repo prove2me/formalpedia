@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_fc.Thm_GlobalTheory_LamPullFrame_lam_chart
 -- name    : GlobalTheory.LamPullFrame.lam_chart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:39:14.589661+00:00
 -- url     : https://prove2.me/theorems/a5fc2b40-0bae-566f-bfc8-a60836bf317a

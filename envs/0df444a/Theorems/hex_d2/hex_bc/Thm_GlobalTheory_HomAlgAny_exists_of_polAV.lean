@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_bc.Thm_GlobalTheory_HomAlgAny_exists_of_polAV
 -- name    : GlobalTheory.HomAlgAny.exists_of_polAV
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:02:59.482486+00:00
 -- url     : https://prove2.me/theorems/d2bc8d75-e479-539e-8550-8b06dc39d7dc

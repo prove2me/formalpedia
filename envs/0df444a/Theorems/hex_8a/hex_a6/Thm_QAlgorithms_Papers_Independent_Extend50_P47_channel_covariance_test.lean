@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_a6.Thm_QAlgorithms_Papers_Independent_Extend50_P47_channel_covariance_test
 -- name    : QAlgorithms.Papers.Independent.Extend50.P47.channel_covariance_test
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-10-29T21:23:56.500055+00:00
 -- url     : https://prove2.me/theorems/8aa665b9-d2f9-48ef-8ce4-2f4bc1d5b1b4

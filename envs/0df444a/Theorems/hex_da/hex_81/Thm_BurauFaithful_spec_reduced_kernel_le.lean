@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_81.Thm_BurauFaithful_spec_reduced_kernel_le
 -- name    : BurauFaithful.spec_reduced_kernel_le
--- status  : Open
+-- status  : Proved
 -- author  : @lt9
 -- created : 2026-09-30T05:43:41.854966+00:00
 -- url     : https://prove2.me/theorems/da81365e-85b7-43f9-affa-7302eb0735d7

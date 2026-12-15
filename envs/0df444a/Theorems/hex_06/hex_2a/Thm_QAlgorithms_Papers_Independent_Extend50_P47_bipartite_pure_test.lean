@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_2a.Thm_QAlgorithms_Papers_Independent_Extend50_P47_bipartite_pure_test
 -- name    : QAlgorithms.Papers.Independent.Extend50.P47.bipartite_pure_test
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-10-29T21:19:24.704003+00:00
 -- url     : https://prove2.me/theorems/062a2758-389c-463f-aba0-cafe5ad55568

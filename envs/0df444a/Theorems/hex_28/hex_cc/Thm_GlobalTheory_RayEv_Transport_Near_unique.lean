@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_cc.Thm_GlobalTheory_RayEv_Transport_Near_unique
 -- name    : GlobalTheory.RayEv.Transport.Near.unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T17:07:53.587934+00:00
 -- url     : https://prove2.me/theorems/28cc0f7a-274f-5d63-9d71-2463881b4e9d

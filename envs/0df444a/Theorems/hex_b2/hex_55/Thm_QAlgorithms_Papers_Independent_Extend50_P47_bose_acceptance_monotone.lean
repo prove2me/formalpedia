@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_55.Thm_QAlgorithms_Papers_Independent_Extend50_P47_bose_acceptance_monotone
 -- name    : QAlgorithms.Papers.Independent.Extend50.P47.bose_acceptance_monotone
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-10-29T21:38:02.264848+00:00
 -- url     : https://prove2.me/theorems/b2556d1c-1732-423a-8180-ebd6154744e8

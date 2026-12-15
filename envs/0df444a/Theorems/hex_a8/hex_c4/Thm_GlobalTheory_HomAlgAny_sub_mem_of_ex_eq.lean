@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_c4.Thm_GlobalTheory_HomAlgAny_sub_mem_of_ex_eq
 -- name    : GlobalTheory.HomAlgAny.sub_mem_of_ex_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:10:44.849485+00:00
 -- url     : https://prove2.me/theorems/a8c451a5-b20f-562b-b2ff-7db0115e62f6

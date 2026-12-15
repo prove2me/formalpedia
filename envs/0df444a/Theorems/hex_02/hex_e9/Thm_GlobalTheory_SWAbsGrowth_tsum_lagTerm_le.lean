@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_e9.Thm_GlobalTheory_SWAbsGrowth_tsum_lagTerm_le
 -- name    : GlobalTheory.SWAbsGrowth.tsum_lagTerm_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T05:17:18.636147+00:00
 -- url     : https://prove2.me/theorems/02e930ee-7cfe-52f8-8479-426062bbe86f

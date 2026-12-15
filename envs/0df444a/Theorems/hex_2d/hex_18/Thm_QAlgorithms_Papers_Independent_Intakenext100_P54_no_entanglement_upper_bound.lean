@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_18.Thm_QAlgorithms_Papers_Independent_Intakenext100_P54_no_entanglement_upper_bound
 -- name    : QAlgorithms.Papers.Independent.Intakenext100.P54.no_entanglement_upper_bound
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-10-31T06:38:03.13999+00:00
 -- url     : https://prove2.me/theorems/2d18de70-934a-4dc6-adcc-13a7c33a5775

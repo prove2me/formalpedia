@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_10.Thm_QAlgorithms_Papers_Independent_Extend50_P47_se_fidelity_monotone
 -- name    : QAlgorithms.Papers.Independent.Extend50.P47.se_fidelity_monotone
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-10-29T21:41:28.417856+00:00
 -- url     : https://prove2.me/theorems/38109cf7-9498-407c-8e56-b44ac0951c5b

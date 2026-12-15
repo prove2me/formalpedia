@@ -25212,28 +25212,28 @@
 {"parent": "PathFindingLP_Centering_SlackSensitivity", "child": "PathFindingLP_Centering_WeightedCentralPath", "via": ["statement"]}
 {"parent": "PathFindingLP_Centering_WeightFunction", "child": "PathFindingLP_Centering_SlackSensitivity", "via": ["statement"]}
 {"parent": "PathFindingLP_WeightFunction_IsWeightFunction", "child": "PathFindingLP_WeightFunction_SlackSensitivity", "via": ["statement"]}
-{"parent": "PathORAMCap.lemma_4_12", "child": "PathORAMCap_overflowAux", "via": ["statement"]}
-{"parent": "PathORAMCap.lemma_4_12", "child": "PathORAMCap_targetLoads", "via": ["statement"]}
+{"parent": "PathORAMCap.lemma_4_12", "child": "PathORAMCap_overflowAux", "via": ["solution", "statement"]}
+{"parent": "PathORAMCap.lemma_4_12", "child": "PathORAMCap_targetLoads", "via": ["solution", "statement"]}
 {"parent": "PathORAMCap.lemma_4_14", "child": "PathORAMCap_IsIncrDirConvex", "via": ["solution", "statement"]}
-{"parent": "PathORAMCap.lemma_4_16", "child": "PathORAMCap_Leaf", "via": ["statement"]}
-{"parent": "PathORAMCap.lemma_4_21", "child": "PathORAMCap_QLaw", "via": ["statement"]}
-{"parent": "PathORAMCap.lemma_5_1", "child": "PathORAMCap_overflowAux", "via": ["statement"]}
-{"parent": "PathORAMCap.lemma_5_1", "child": "PathORAMCap_targetLoads", "via": ["statement"]}
-{"parent": "PathORAMCap.lemma_5_2", "child": "PathORAMCap_overflowAux", "via": ["statement"]}
-{"parent": "PathORAMCap.lemma_5_2", "child": "PathORAMCap_targetLoads", "via": ["statement"]}
+{"parent": "PathORAMCap.lemma_4_16", "child": "PathORAMCap_Leaf", "via": ["solution", "statement"]}
+{"parent": "PathORAMCap.lemma_4_21", "child": "PathORAMCap_QLaw", "via": ["solution", "statement"]}
+{"parent": "PathORAMCap.lemma_5_1", "child": "PathORAMCap_overflowAux", "via": ["solution", "statement"]}
+{"parent": "PathORAMCap.lemma_5_1", "child": "PathORAMCap_targetLoads", "via": ["solution", "statement"]}
+{"parent": "PathORAMCap.lemma_5_2", "child": "PathORAMCap_overflowAux", "via": ["solution", "statement"]}
+{"parent": "PathORAMCap.lemma_5_2", "child": "PathORAMCap_targetLoads", "via": ["solution", "statement"]}
 {"parent": "PathORAMCap.lemma_5_4", "child": "PathORAMCap_HasUEST", "via": ["statement"]}
-{"parent": "PathORAMCap.lemma_5_4", "child": "PathORAMCap_QLaw", "via": ["statement"]}
-{"parent": "PathORAMCap.lemma_5_4", "child": "PathORAMCap_regionF", "via": ["statement"]}
-{"parent": "PathORAMCap.lemma_5_5", "child": "PathORAMCap_QLaw", "via": ["statement"]}
-{"parent": "PathORAMCap.proposition_4_1", "child": "PathORAMCap_HasUEST", "via": ["statement"]}
+{"parent": "PathORAMCap.lemma_5_4", "child": "PathORAMCap_QLaw", "via": ["solution", "statement"]}
+{"parent": "PathORAMCap.lemma_5_4", "child": "PathORAMCap_regionF", "via": ["solution", "statement"]}
+{"parent": "PathORAMCap.lemma_5_5", "child": "PathORAMCap_QLaw", "via": ["solution", "statement"]}
+{"parent": "PathORAMCap.proposition_4_1", "child": "PathORAMCap_HasUEST", "via": ["solution", "statement"]}
 {"parent": "PathORAMCap.proposition_4_3", "child": "PathORAMCap_HasUEST", "via": ["statement"]}
-{"parent": "PathORAMCap.proposition_4_3", "child": "PathORAMCap_QLaw", "via": ["statement"]}
-{"parent": "PathORAMCap.proposition_4_4", "child": "PathORAMCap_QLaw", "via": ["statement"]}
-{"parent": "PathORAMCap.proposition_5_3", "child": "PathORAMCap_HasUEST", "via": ["statement"]}
-{"parent": "PathORAMCap.proposition_5_3", "child": "PathORAMCap_regionF", "via": ["statement"]}
-{"parent": "PathORAMCap.theorem_1_1", "child": "PathORAMCap_HasUEST", "via": ["statement"]}
+{"parent": "PathORAMCap.proposition_4_3", "child": "PathORAMCap_QLaw", "via": ["solution", "statement"]}
+{"parent": "PathORAMCap.proposition_4_4", "child": "PathORAMCap_QLaw", "via": ["solution", "statement"]}
+{"parent": "PathORAMCap.proposition_5_3", "child": "PathORAMCap_HasUEST", "via": ["solution", "statement"]}
+{"parent": "PathORAMCap.proposition_5_3", "child": "PathORAMCap_regionF", "via": ["solution", "statement"]}
+{"parent": "PathORAMCap.theorem_1_1", "child": "PathORAMCap_HasUEST", "via": ["solution", "statement"]}
 {"parent": "PathORAMCap.theorem_1_2", "child": "PathORAMCap_HasUEST", "via": ["statement"]}
-{"parent": "PathORAMCap.theorem_1_3", "child": "PathORAMCap_HasUEST", "via": ["statement"]}
+{"parent": "PathORAMCap.theorem_1_3", "child": "PathORAMCap_HasUEST", "via": ["solution", "statement"]}
 {"parent": "PathORAMCap_HasUEST", "child": "OAI_Combinatorics_TreeEdit_FiniteProbability", "via": ["statement"]}
 {"parent": "PathORAMCap_HasUEST", "child": "PathORAMCap_stashSize", "via": ["statement"]}
 {"parent": "PathORAMCap_overflowAux", "child": "PathORAMCap_Leaf", "via": ["statement"]}
@@ -97230,51 +97230,51 @@
 {"parent": "QAlgorithms.Papers.Independent.Extend50.P46.remark3_7", "child": "QAlgorithms_Papers_Independent_Extend50_P46", "via": ["statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Extend50.P46.theorem4_1", "child": "QAlgorithms_Papers_Independent_Extend50_P46", "via": ["statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Extend50.P46.theoremB_1", "child": "QAlgorithms_Papers_Independent_Extend50_P46", "via": ["statement"]}
-{"parent": "QAlgorithms.Papers.Independent.Extend50.P47.bipartite_pure_test", "child": "QAlgorithms_Papers_Independent_Extend50_P47", "via": ["statement"]}
-{"parent": "QAlgorithms.Papers.Independent.Extend50.P47.bose_acceptance_monotone", "child": "QAlgorithms_Papers_Independent_Extend50_P47", "via": ["statement"]}
-{"parent": "QAlgorithms.Papers.Independent.Extend50.P47.bose_channel_closure", "child": "QAlgorithms_Papers_Independent_Extend50_P47", "via": ["statement"]}
-{"parent": "QAlgorithms.Papers.Independent.Extend50.P47.bose_channel_converse", "child": "QAlgorithms_Papers_Independent_Extend50_P47", "via": ["statement"]}
+{"parent": "QAlgorithms.Papers.Independent.Extend50.P47.bipartite_pure_test", "child": "QAlgorithms_Papers_Independent_Extend50_P47", "via": ["solution", "statement"]}
+{"parent": "QAlgorithms.Papers.Independent.Extend50.P47.bose_acceptance_monotone", "child": "QAlgorithms_Papers_Independent_Extend50_P47", "via": ["solution", "statement"]}
+{"parent": "QAlgorithms.Papers.Independent.Extend50.P47.bose_channel_closure", "child": "QAlgorithms_Papers_Independent_Extend50_P47", "via": ["solution", "statement"]}
+{"parent": "QAlgorithms.Papers.Independent.Extend50.P47.bose_channel_converse", "child": "QAlgorithms_Papers_Independent_Extend50_P47", "via": ["solution", "statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Extend50.P47.bose_channel_preserves", "child": "QAlgorithms_Papers_Independent_Extend50_P47", "via": ["solution", "statement"]}
-{"parent": "QAlgorithms.Papers.Independent.Extend50.P47.bose_extension_fidelity", "child": "QAlgorithms_Papers_Independent_Extend50_P47", "via": ["statement"]}
-{"parent": "QAlgorithms.Papers.Independent.Extend50.P47.bose_faithfulness", "child": "QAlgorithms_Papers_Independent_Extend50_P47", "via": ["statement"]}
-{"parent": "QAlgorithms.Papers.Independent.Extend50.P47.bose_fidelity", "child": "QAlgorithms_Papers_Independent_Extend50_P47", "via": ["statement"]}
+{"parent": "QAlgorithms.Papers.Independent.Extend50.P47.bose_extension_fidelity", "child": "QAlgorithms_Papers_Independent_Extend50_P47", "via": ["solution", "statement"]}
+{"parent": "QAlgorithms.Papers.Independent.Extend50.P47.bose_faithfulness", "child": "QAlgorithms_Papers_Independent_Extend50_P47", "via": ["solution", "statement"]}
+{"parent": "QAlgorithms.Papers.Independent.Extend50.P47.bose_fidelity", "child": "QAlgorithms_Papers_Independent_Extend50_P47", "via": ["solution", "statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Extend50.P47.bse_channel_preserves", "child": "QAlgorithms_Papers_Independent_Extend50_P47", "via": ["solution", "statement"]}
-{"parent": "QAlgorithms.Papers.Independent.Extend50.P47.bse_fidelity_monotone", "child": "QAlgorithms_Papers_Independent_Extend50_P47", "via": ["statement"]}
-{"parent": "QAlgorithms.Papers.Independent.Extend50.P47.channel_covariance_test", "child": "QAlgorithms_Papers_Independent_Extend50_P47", "via": ["statement"]}
+{"parent": "QAlgorithms.Papers.Independent.Extend50.P47.bse_fidelity_monotone", "child": "QAlgorithms_Papers_Independent_Extend50_P47", "via": ["solution", "statement"]}
+{"parent": "QAlgorithms.Papers.Independent.Extend50.P47.channel_covariance_test", "child": "QAlgorithms_Papers_Independent_Extend50_P47", "via": ["solution", "statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Extend50.P47.channel_extension_nonsignaling", "child": "QAlgorithms_Papers_Independent_Extend50_P47", "via": ["solution", "statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Extend50.P47.compact_quadrature", "child": "QAlgorithms_Papers_Independent_Extend50_P47", "via": ["statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Extend50.P47.conjugate_circuit", "child": "QAlgorithms_Papers_Independent_Extend50_P47", "via": ["statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Extend50.P47.extension_inclusion", "child": "QAlgorithms_Papers_Independent_Extend50_P47", "via": ["statement"]}
-{"parent": "QAlgorithms.Papers.Independent.Extend50.P47.fully_trivial_input_bse", "child": "QAlgorithms_Papers_Independent_Extend50_P47", "via": ["statement"]}
+{"parent": "QAlgorithms.Papers.Independent.Extend50.P47.fully_trivial_input_bse", "child": "QAlgorithms_Papers_Independent_Extend50_P47", "via": ["solution", "statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Extend50.P47.incoherence", "child": "QAlgorithms_Papers_Independent_Extend50_P47", "via": ["statement"]}
-{"parent": "QAlgorithms.Papers.Independent.Extend50.P47.invariant_purification", "child": "QAlgorithms_Papers_Independent_Extend50_P47", "via": ["statement"]}
+{"parent": "QAlgorithms.Papers.Independent.Extend50.P47.invariant_purification", "child": "QAlgorithms_Papers_Independent_Extend50_P47", "via": ["solution", "statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Extend50.P47.k_bose_channel_specialization", "child": "QAlgorithms_Papers_Independent_Extend50_P47", "via": ["solution", "statement"]}
-{"parent": "QAlgorithms.Papers.Independent.Extend50.P47.k_bose_test", "child": "QAlgorithms_Papers_Independent_Extend50_P47", "via": ["statement"]}
+{"parent": "QAlgorithms.Papers.Independent.Extend50.P47.k_bose_test", "child": "QAlgorithms_Papers_Independent_Extend50_P47", "via": ["solution", "statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Extend50.P47.k_channel_specialization", "child": "QAlgorithms_Papers_Independent_Extend50_P47", "via": ["solution", "statement"]}
-{"parent": "QAlgorithms.Papers.Independent.Extend50.P47.k_extension_test", "child": "QAlgorithms_Papers_Independent_Extend50_P47", "via": ["statement"]}
-{"parent": "QAlgorithms.Papers.Independent.Extend50.P47.measurement_covariance_test", "child": "QAlgorithms_Papers_Independent_Extend50_P47", "via": ["statement"]}
-{"parent": "QAlgorithms.Papers.Independent.Extend50.P47.multipartite_extension_tests", "child": "QAlgorithms_Papers_Independent_Extend50_P47", "via": ["statement"]}
-{"parent": "QAlgorithms.Papers.Independent.Extend50.P47.multipartite_pure_test", "child": "QAlgorithms_Papers_Independent_Extend50_P47", "via": ["statement"]}
-{"parent": "QAlgorithms.Papers.Independent.Extend50.P47.phase_finite_projector", "child": "QAlgorithms_Papers_Independent_Extend50_P47", "via": ["statement"]}
-{"parent": "QAlgorithms.Papers.Independent.Extend50.P47.phase_finite_twirl_even", "child": "QAlgorithms_Papers_Independent_Extend50_P47", "via": ["statement"]}
-{"parent": "QAlgorithms.Papers.Independent.Extend50.P47.phase_pinching", "child": "QAlgorithms_Papers_Independent_Extend50_P47", "via": ["statement"]}
-{"parent": "QAlgorithms.Papers.Independent.Extend50.P47.phase_projector", "child": "QAlgorithms_Papers_Independent_Extend50_P47", "via": ["statement"]}
+{"parent": "QAlgorithms.Papers.Independent.Extend50.P47.k_extension_test", "child": "QAlgorithms_Papers_Independent_Extend50_P47", "via": ["solution", "statement"]}
+{"parent": "QAlgorithms.Papers.Independent.Extend50.P47.measurement_covariance_test", "child": "QAlgorithms_Papers_Independent_Extend50_P47", "via": ["solution", "statement"]}
+{"parent": "QAlgorithms.Papers.Independent.Extend50.P47.multipartite_extension_tests", "child": "QAlgorithms_Papers_Independent_Extend50_P47", "via": ["solution", "statement"]}
+{"parent": "QAlgorithms.Papers.Independent.Extend50.P47.multipartite_pure_test", "child": "QAlgorithms_Papers_Independent_Extend50_P47", "via": ["solution", "statement"]}
+{"parent": "QAlgorithms.Papers.Independent.Extend50.P47.phase_finite_projector", "child": "QAlgorithms_Papers_Independent_Extend50_P47", "via": ["solution", "statement"]}
+{"parent": "QAlgorithms.Papers.Independent.Extend50.P47.phase_finite_twirl_even", "child": "QAlgorithms_Papers_Independent_Extend50_P47", "via": ["solution", "statement"]}
+{"parent": "QAlgorithms.Papers.Independent.Extend50.P47.phase_pinching", "child": "QAlgorithms_Papers_Independent_Extend50_P47", "via": ["solution", "statement"]}
+{"parent": "QAlgorithms.Papers.Independent.Extend50.P47.phase_projector", "child": "QAlgorithms_Papers_Independent_Extend50_P47", "via": ["solution", "statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Extend50.P47.qc_reduction", "child": "QAlgorithms_Papers_Independent_Extend50_P47", "via": ["statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Extend50.P47.schur_sdp_reduction", "child": "QAlgorithms_Papers_Independent_Extend50_P47", "via": ["statement"]}
-{"parent": "QAlgorithms.Papers.Independent.Extend50.P47.sdp_bose", "child": "QAlgorithms_Papers_Independent_Extend50_P47", "via": ["statement"]}
-{"parent": "QAlgorithms.Papers.Independent.Extend50.P47.sdp_bse", "child": "QAlgorithms_Papers_Independent_Extend50_P47", "via": ["statement"]}
-{"parent": "QAlgorithms.Papers.Independent.Extend50.P47.sdp_se", "child": "QAlgorithms_Papers_Independent_Extend50_P47", "via": ["statement"]}
-{"parent": "QAlgorithms.Papers.Independent.Extend50.P47.sdp_sym", "child": "QAlgorithms_Papers_Independent_Extend50_P47", "via": ["statement"]}
+{"parent": "QAlgorithms.Papers.Independent.Extend50.P47.sdp_bose", "child": "QAlgorithms_Papers_Independent_Extend50_P47", "via": ["solution", "statement"]}
+{"parent": "QAlgorithms.Papers.Independent.Extend50.P47.sdp_bse", "child": "QAlgorithms_Papers_Independent_Extend50_P47", "via": ["solution", "statement"]}
+{"parent": "QAlgorithms.Papers.Independent.Extend50.P47.sdp_se", "child": "QAlgorithms_Papers_Independent_Extend50_P47", "via": ["solution", "statement"]}
+{"parent": "QAlgorithms.Papers.Independent.Extend50.P47.sdp_sym", "child": "QAlgorithms_Papers_Independent_Extend50_P47", "via": ["solution", "statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Extend50.P47.se_channel_preserves", "child": "QAlgorithms_Papers_Independent_Extend50_P47", "via": ["solution", "statement"]}
-{"parent": "QAlgorithms.Papers.Independent.Extend50.P47.se_fidelity_monotone", "child": "QAlgorithms_Papers_Independent_Extend50_P47", "via": ["statement"]}
-{"parent": "QAlgorithms.Papers.Independent.Extend50.P47.separable_bose_extension", "child": "QAlgorithms_Papers_Independent_Extend50_P47", "via": ["statement"]}
-{"parent": "QAlgorithms.Papers.Independent.Extend50.P47.su2_finite_average", "child": "QAlgorithms_Papers_Independent_Extend50_P47", "via": ["statement"]}
-{"parent": "QAlgorithms.Papers.Independent.Extend50.P47.su2_singlet", "child": "QAlgorithms_Papers_Independent_Extend50_P47", "via": ["statement"]}
-{"parent": "QAlgorithms.Papers.Independent.Extend50.P47.symmetric_extension_fidelity", "child": "QAlgorithms_Papers_Independent_Extend50_P47", "via": ["statement"]}
-{"parent": "QAlgorithms.Papers.Independent.Extend50.P47.symmetry_fidelity", "child": "QAlgorithms_Papers_Independent_Extend50_P47", "via": ["statement"]}
+{"parent": "QAlgorithms.Papers.Independent.Extend50.P47.se_fidelity_monotone", "child": "QAlgorithms_Papers_Independent_Extend50_P47", "via": ["solution", "statement"]}
+{"parent": "QAlgorithms.Papers.Independent.Extend50.P47.separable_bose_extension", "child": "QAlgorithms_Papers_Independent_Extend50_P47", "via": ["solution", "statement"]}
+{"parent": "QAlgorithms.Papers.Independent.Extend50.P47.su2_finite_average", "child": "QAlgorithms_Papers_Independent_Extend50_P47", "via": ["solution", "statement"]}
+{"parent": "QAlgorithms.Papers.Independent.Extend50.P47.su2_singlet", "child": "QAlgorithms_Papers_Independent_Extend50_P47", "via": ["solution", "statement"]}
+{"parent": "QAlgorithms.Papers.Independent.Extend50.P47.symmetric_extension_fidelity", "child": "QAlgorithms_Papers_Independent_Extend50_P47", "via": ["solution", "statement"]}
+{"parent": "QAlgorithms.Papers.Independent.Extend50.P47.symmetry_fidelity", "child": "QAlgorithms_Papers_Independent_Extend50_P47", "via": ["solution", "statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Extend50.P47.trivial_input_se", "child": "QAlgorithms_Papers_Independent_Extend50_P47", "via": ["solution", "statement"]}
-{"parent": "QAlgorithms.Papers.Independent.Extend50.P47.u2_zero_projector", "child": "QAlgorithms_Papers_Independent_Extend50_P47", "via": ["statement"]}
-{"parent": "QAlgorithms.Papers.Independent.Extend50.P47.variational_lower_bound", "child": "QAlgorithms_Papers_Independent_Extend50_P47", "via": ["statement"]}
+{"parent": "QAlgorithms.Papers.Independent.Extend50.P47.u2_zero_projector", "child": "QAlgorithms_Papers_Independent_Extend50_P47", "via": ["solution", "statement"]}
+{"parent": "QAlgorithms.Papers.Independent.Extend50.P47.variational_lower_bound", "child": "QAlgorithms_Papers_Independent_Extend50_P47", "via": ["solution", "statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Extend50.P47.z2_example", "child": "QAlgorithms_Papers_Independent_Extend50_P47", "via": ["solution", "statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Extend50.P49.classicalCodebookEvents", "child": "QAlgorithms_Papers_Independent_Extend50_P49", "via": ["statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Extend50.P49.informationSpectrumMarton", "child": "QAlgorithms_Papers_Independent_Extend50_P49", "via": ["statement"]}
@@ -99936,10 +99936,10 @@
 {"parent": "QAlgorithms.Papers.Independent.Information100.P59.maximalOrthogonalSymmetry", "child": "QAlgorithms_Papers_Independent_Information100_P59", "via": ["solution", "statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Information100.P59.principalFormAndStabilizer", "child": "QAlgorithms_Papers_Independent_Information100_P59", "via": ["statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Information100.P59.tracelessJumpBlochData", "child": "QAlgorithms_Papers_Independent_Information100_P59", "via": ["solution", "statement"]}
-{"parent": "QAlgorithms.Papers.Independent.Information100.P60.arbitrary_regularization", "child": "QAlgorithms_Papers_Independent_Information100_P60", "via": ["statement"]}
-{"parent": "QAlgorithms.Papers.Independent.Information100.P60.biid_stein", "child": "QAlgorithms_Papers_Independent_Information100_P60", "via": ["statement"]}
+{"parent": "QAlgorithms.Papers.Independent.Information100.P60.arbitrary_regularization", "child": "QAlgorithms_Papers_Independent_Information100_P60", "via": ["solution", "statement"]}
+{"parent": "QAlgorithms.Papers.Independent.Information100.P60.biid_stein", "child": "QAlgorithms_Papers_Independent_Information100_P60", "via": ["solution", "statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Information100.P60.conditional_two_product_zero", "child": "QAlgorithms_Papers_Independent_Information100_P60", "via": ["solution", "statement"]}
-{"parent": "QAlgorithms.Papers.Independent.Information100.P60.diamond_lower_bound", "child": "QAlgorithms_Papers_Independent_Information100_P60", "via": ["statement"]}
+{"parent": "QAlgorithms.Papers.Independent.Information100.P60.diamond_lower_bound", "child": "QAlgorithms_Papers_Independent_Information100_P60", "via": ["solution", "statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Information100.P60.hierarchy", "child": "QAlgorithms_Papers_Independent_Information100_P60", "via": ["solution", "statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Information100.P60.iid_stein", "child": "QAlgorithms_Papers_Independent_Information100_P60", "via": ["solution", "statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Information100.P60.isotropic_positive", "child": "QAlgorithms_Papers_Independent_Information100_P60", "via": ["solution", "statement"]}
@@ -99950,10 +99950,10 @@
 {"parent": "QAlgorithms.Papers.Independent.Information100.P60.optimization_limits", "child": "QAlgorithms_Papers_Independent_Information100_P60", "via": ["solution", "statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Information100.P60.product_stein", "child": "QAlgorithms_Papers_Independent_Information100_P60", "via": ["solution", "statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Information100.P60.pure_pair_simulation", "child": "QAlgorithms_Papers_Independent_Information100_P60", "via": ["solution", "statement"]}
-{"parent": "QAlgorithms.Papers.Independent.Information100.P60.separable_stein", "child": "QAlgorithms_Papers_Independent_Information100_P60", "via": ["statement"]}
-{"parent": "QAlgorithms.Papers.Independent.Information100.P60.special_pair_zero", "child": "QAlgorithms_Papers_Independent_Information100_P60", "via": ["statement"]}
+{"parent": "QAlgorithms.Papers.Independent.Information100.P60.separable_stein", "child": "QAlgorithms_Papers_Independent_Information100_P60", "via": ["solution", "statement"]}
+{"parent": "QAlgorithms.Papers.Independent.Information100.P60.special_pair_zero", "child": "QAlgorithms_Papers_Independent_Information100_P60", "via": ["solution", "statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Information100.P60.three_product_positive", "child": "QAlgorithms_Papers_Independent_Information100_P60", "via": ["solution", "statement"]}
-{"parent": "QAlgorithms.Papers.Independent.Information100.P60.transpose_criterion", "child": "QAlgorithms_Papers_Independent_Information100_P60", "via": ["statement"]}
+{"parent": "QAlgorithms.Papers.Independent.Information100.P60.transpose_criterion", "child": "QAlgorithms_Papers_Independent_Information100_P60", "via": ["solution", "statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Information100.P60.two_entangled_positive", "child": "QAlgorithms_Papers_Independent_Information100_P60", "via": ["solution", "statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Information100.P60.uet_not_necessary", "child": "QAlgorithms_Papers_Independent_Information100_P60", "via": ["solution", "statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Information100.P60.unital_iid_zero", "child": "QAlgorithms_Papers_Independent_Information100_P60", "via": ["solution", "statement"]}

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_01.Thm_GlobalTheory_TransportLimit_exists_frRel
 -- name    : GlobalTheory.TransportLimit.exists_frRel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T13:08:29.736623+00:00
 -- url     : https://prove2.me/theorems/0a01fe2e-077c-5209-835b-717a425c3629

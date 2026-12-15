@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_56.Thm_QAlgorithms_Papers_Independent_Information100_P60_special_pair_zero
 -- name    : QAlgorithms.Papers.Independent.Information100.P60.special_pair_zero
--- status  : Open
+-- status  : Proved
 -- author  : @Goku
 -- created : 2026-10-19T12:41:23.302254+00:00
 -- url     : https://prove2.me/theorems/975677e7-cbb2-4df9-a691-04e355d78f81

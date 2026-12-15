@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_5d.Thm_GlobalTheory_UPel_HT_ES_PIsogExt_isSquare_square_compatible_homs
 -- name    : GlobalTheory.UPel.HT.ES.PIsogExt.isSquare_square_compatible_homs
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-14T06:04:29.9334+00:00
 -- url     : https://prove2.me/theorems/a45df601-f7c3-5415-aa0d-0ea273408618

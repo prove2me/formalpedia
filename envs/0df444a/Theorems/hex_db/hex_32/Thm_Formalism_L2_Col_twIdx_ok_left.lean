@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_32.Thm_Formalism_L2_Col_twIdx_ok_left
 -- name    : Formalism.L2.Col.twIdx_ok_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T09:15:13.229322+00:00
 -- url     : https://prove2.me/theorems/db32b5be-9255-55df-a8e5-45413f751dd1

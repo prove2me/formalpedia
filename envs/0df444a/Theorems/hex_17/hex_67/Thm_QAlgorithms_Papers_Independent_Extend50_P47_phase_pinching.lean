@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_67.Thm_QAlgorithms_Papers_Independent_Extend50_P47_phase_pinching
 -- name    : QAlgorithms.Papers.Independent.Extend50.P47.phase_pinching
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-10-29T21:35:01.023466+00:00
 -- url     : https://prove2.me/theorems/176756ef-1aa8-40e6-9b77-14e254a04092

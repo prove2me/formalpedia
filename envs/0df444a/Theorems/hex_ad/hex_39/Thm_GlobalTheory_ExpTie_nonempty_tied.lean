@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_39.Thm_GlobalTheory_ExpTie_nonempty_tied
 -- name    : GlobalTheory.ExpTie.nonempty_tied
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T09:20:35.586494+00:00
 -- url     : https://prove2.me/theorems/ad39ac0d-7d3f-5af4-a72b-2f1361ecc1b7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_d9.Thm_LanglandsDuality_langlands_duality_hypothesis
 -- name    : LanglandsDuality.langlands_duality_hypothesis
--- status  : Open
+-- status  : Proved
 -- author  : @LG
 -- created : 2026-12-15T19:32:36.747158+00:00
 -- url     : https://prove2.me/theorems/f0d9ef8a-904c-5cf0-9962-84c90f6a845b

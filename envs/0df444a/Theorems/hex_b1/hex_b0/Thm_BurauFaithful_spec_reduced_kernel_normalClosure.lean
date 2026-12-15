@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_b0.Thm_BurauFaithful_spec_reduced_kernel_normalClosure
 -- name    : BurauFaithful.spec_reduced_kernel_normalClosure
--- status  : Open
+-- status  : Proved
 -- author  : @lt9
 -- created : 2026-09-30T11:53:22.981955+00:00
 -- url     : https://prove2.me/theorems/b1b0d55d-c9a9-4433-9901-94df0a755c01

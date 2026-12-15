@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_78.Thm_GlobalTheory_LamPull_lbIso_pull_lift
 -- name    : GlobalTheory.LamPull.lbIso_pull_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:39:53.523219+00:00
 -- url     : https://prove2.me/theorems/f9787365-ecc5-58ef-9d6c-d108803c6ac3

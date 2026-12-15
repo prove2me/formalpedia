@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_e8.Thm_QAlgorithms_Papers_Independent_Extend50_P47_bose_channel_closure
 -- name    : QAlgorithms.Papers.Independent.Extend50.P47.bose_channel_closure
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-10-29T21:36:21.565501+00:00
 -- url     : https://prove2.me/theorems/44e84bbc-7a66-4185-82de-ebaef804be9d

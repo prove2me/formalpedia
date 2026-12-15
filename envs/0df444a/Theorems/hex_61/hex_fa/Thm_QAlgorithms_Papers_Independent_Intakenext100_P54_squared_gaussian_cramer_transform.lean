@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_fa.Thm_QAlgorithms_Papers_Independent_Intakenext100_P54_squared_gaussian_cramer_transform
 -- name    : QAlgorithms.Papers.Independent.Intakenext100.P54.squared_gaussian_cramer_transform
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-10-31T06:44:24.360453+00:00
 -- url     : https://prove2.me/theorems/61fa442f-a7fc-47bf-ac91-4a7a5aebb9b4
