@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_b0.Thm_SampMinEnt_lemma_B_1
 -- name    : SampMinEnt.lemma_B_1
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T11:09:21.154256+00:00
 -- url     : https://prove2.me/theorems/8bb00c71-220f-5f7d-a663-ac36760de9ab

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_8e.Thm_QCloneFan_no_signaling
 -- name    : QCloneFan.no_signaling
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T11:02:30.145062+00:00
 -- url     : https://prove2.me/theorems/ee8e8bd3-16f1-540f-aabc-203cdf721760

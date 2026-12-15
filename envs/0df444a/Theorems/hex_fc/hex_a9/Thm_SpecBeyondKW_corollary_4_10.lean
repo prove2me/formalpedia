@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_a9.Thm_SpecBeyondKW_corollary_4_10
 -- name    : SpecBeyondKW.corollary_4_10
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T09:30:44.510233+00:00
 -- url     : https://prove2.me/theorems/fca9d5d8-e53e-561a-9c02-52fe2efdfccb

@@ -82212,8 +82212,8 @@
 {"parent": "LawLocalComp.Supplement.theorem_9_3", "child": "LawLocalComp_clauseE", "via": ["statement"]}
 {"parent": "LawLocalComp.lemma_2_1", "child": "LawLocalComp_IsMonotoneNorm", "via": ["statement"]}
 {"parent": "LawLocalComp.lemma_2_1", "child": "LawLocalComp_dirRank", "via": ["statement"]}
-{"parent": "LawLocalComp.lemma_2_2", "child": "LawLocalComp_capTail", "via": ["statement"]}
-{"parent": "LawLocalComp.lemma_2_2", "child": "LawLocalComp_expMax", "via": ["statement"]}
+{"parent": "LawLocalComp.lemma_2_2", "child": "LawLocalComp_capTail", "via": ["solution", "statement"]}
+{"parent": "LawLocalComp.lemma_2_2", "child": "LawLocalComp_expMax", "via": ["solution", "statement"]}
 {"parent": "LawLocalComp.lemma_2_3", "child": "LawLocalComp_IsCondMean", "via": ["statement"]}
 {"parent": "LawLocalComp.lemma_2_3", "child": "LawLocalComp_IsMonotoneNorm", "via": ["statement"]}
 {"parent": "LawLocalComp.lemma_2_3", "child": "LawLocalComp_call", "via": ["statement"]}

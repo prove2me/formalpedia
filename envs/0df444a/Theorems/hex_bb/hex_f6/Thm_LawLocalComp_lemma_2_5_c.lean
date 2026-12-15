@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_f6.Thm_LawLocalComp_lemma_2_5_c
 -- name    : LawLocalComp.lemma_2_5_c
--- status  : Open
+-- status  : Proved
 -- author  : @もち
 -- created : 2026-12-12T18:03:29.914871+00:00
 -- url     : https://prove2.me/theorems/bbf6d26e-194a-5901-97cf-70b99866fc5e

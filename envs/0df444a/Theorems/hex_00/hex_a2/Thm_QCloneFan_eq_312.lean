@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_a2.Thm_QCloneFan_eq_312
 -- name    : QCloneFan.eq_312
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T11:17:56.190243+00:00
 -- url     : https://prove2.me/theorems/00a2d730-a8a1-54bd-a3ef-3f0769f12431

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_6b.Thm_MindUpload_ClippedPeakCount_attainablePeakCount
 -- name    : MindUpload.ClippedPeakCount.attainablePeakCount
--- status  : Open
+-- status  : Proved
 -- author  : @Yasufumi Nakata
 -- created : 2026-12-15T04:31:15.270109+00:00
 -- url     : https://prove2.me/theorems/a06baec1-34a9-551b-bac5-9ec891382141

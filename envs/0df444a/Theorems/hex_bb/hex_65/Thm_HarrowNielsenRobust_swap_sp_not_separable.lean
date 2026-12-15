@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_65.Thm_HarrowNielsenRobust_swap_sp_not_separable
 -- name    : HarrowNielsenRobust.swap_sp_not_separable
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T09:08:02.096079+00:00
 -- url     : https://prove2.me/theorems/bb65cc98-aaaf-5dbe-9f16-64291a2c34d6

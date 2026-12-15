@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for ApproxIdentity.eLpNorm_haarConv_sub_lt
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @emmgaml
 -- created : 2026-11-22T20:12:03.881808+00:00
 -- url     : https://prove2.me/submissions/7ff9c820-0632-4d76-aa82-94be03607aca
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Mathlib
 import Theorems.hex_17.hex_c1.Thm_HaarConvolution_haarConv_ae_eq_integral_smul_compMeasurePreserving

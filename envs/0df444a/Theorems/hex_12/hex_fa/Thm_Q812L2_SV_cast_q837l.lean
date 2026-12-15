@@ -1,0 +1,54 @@
+-- Prove2me | Theorems.hex_12.hex_fa.Thm_Q812L2_SV_cast_q837l
+-- name    : Q812L2.SV.cast_q837l
+-- status  : Proved
+-- author  : @dbenbenn
+-- created : 2026-12-15T13:33:53.248787+00:00
+-- url     : https://prove2.me/theorems/12fa58f9-f6a7-5aa0-b7c0-95795890a620
+-- title:
+--   Q812L2.SV.cast_q837l (intermediate lemma)
+-- statement:
+--   An intermediate lemma of the split of the formal proof of `ChachaPolyCt.ml2_allocMetaOk_v4` and `ChachaPolyCt.ml2_nontrivialFreeOk_v2`, carved for this platform from the Lean development *Machine-code proofs of musl mallocng's __malloc_alloc_meta and nontrivial_free contracts (level 2 of the heap milestone of the BoringSSL ChaCha20-Poly1305 constant-time mission, AArch64, arm64-semantics v0.80.0), carved* by the submitter, written with Claude (symbolic execution of musl 1.2.5 mallocng's AArch64 code on the arm64-semantics v0.80.0 model). The statement and its proof are that development's. It formalizes the statements ChachaPolyCt.ml2_allocMetaOk_v4 and ChachaPolyCt.ml2_nontrivialFreeOk_v2 of the prove2.me mission on BoringSSL ChaCha20-Poly1305 API constant time on AArch64. It compiles with Lean 4.33.1 and Mathlib 0df444a.
+--
+--   **The statement**, as published (namespace `Q812L2`, with `open Arm64 ChachaPolyCt`, `open Q812C (TR upd)`):
+--
+--   ```lean
+--   theorem SV.cast_q837l {E u : State} {X SP X' SP' : BitVec 64} {m m' : Memory}
+--       {v v' : BitVec 5 → BitVec 64} {ps : Option PState} {O : LinuxOsState}
+--       (h : SV E u X SP m v ps O) (hX : X = X') (hSP : SP = SP') (hm : m = m')
+--       (hv : ∀ j, v j = v' j) : SV E u X' SP' m' v' ps O
+--   ```
+--
+--   **Definitions.** The statement is written with `Q812L2.SV` (definitions bundle `Q837L000` of this split).
+--
+--   **Used by.** The proofs of `ChachaPolyCt.ml2_allocMetaOk_v4`, `ChachaPolyCt.ml2_nontrivialFreeOk_v2`, `Q812AM3.b1OkX_q837l`, `Q812AM3.b1Ok_q837l`, `Q812AM3.b2OkX_q837l`, `Q812AM3.mRun_q837l`, `Q812AM3.pRun_q837l`, `Q812AM3.slowK_of_q837l`, `Q812AM3.slowTail_q837l` and `Q812NF.nf_of_obl_q837l` of this split import it.
+-- source:
+--   the submitter, written with Claude (symbolic execution of musl 1.2.5 mallocng's AArch64 code on the arm64-semantics v0.80.0 model), Machine-code proofs of musl mallocng's __malloc_alloc_meta and nontrivial_free contracts (level 2 of the heap milestone of the BoringSSL ChaCha20-Poly1305 constant-time mission, AArch64, arm64-semantics v0.80.0), carved; after the statements ChachaPolyCt.ml2_allocMetaOk_v4 and ChachaPolyCt.ml2_nontrivialFreeOk_v2 of the prove2.me mission on BoringSSL ChaCha20-Poly1305 API constant time on AArch64
+
+import Std.Tactic.BVDecide
+import Definitions.hex_7a.hex_5c.Def_Arm64v080Ct_Lib
+import Definitions.hex_84.hex_87.Def_ChachaPolyCt_Leaf
+import Definitions.hex_65.hex_eb.Def_ChachaPolyCt_MInvZ_v2
+import Definitions.hex_c0.hex_5b.Def_ChachaPolyCt_MInv_v2
+import Definitions.hex_6f.hex_48.Def_ChachaPolyCt_MInv_v3
+import Definitions.hex_80.hex_40.Def_Q837L000
+
+section
+
+open Arm64 ChachaPolyCt
+
+set_option maxRecDepth 100000
+set_option linter.unusedVariables false
+set_option linter.unusedSimpArgs false
+
+namespace Q812L2
+
+open Q812C (TR upd)
+
+theorem SV.cast_q837l {E u : State} {X SP X' SP' : BitVec 64} {m m' : Memory}
+    {v v' : BitVec 5 → BitVec 64} {ps : Option PState} {O : LinuxOsState}
+    (h : SV E u X SP m v ps O) (hX : X = X') (hSP : SP = SP') (hm : m = m')
+    (hv : ∀ j, v j = v' j) : SV E u X' SP' m' v' ps O := by
+  sorry
+
+end Q812L2
+end

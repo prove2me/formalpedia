@@ -1,0 +1,46 @@
+-- Prove2me | Theorems.hex_47.hex_91.Thm_Q812L2_allPerm_congr_q837l
+-- name    : Q812L2.allPerm_congr_q837l
+-- status  : Proved
+-- author  : @dbenbenn
+-- created : 2026-12-15T13:29:57.711308+00:00
+-- url     : https://prove2.me/theorems/47910948-c97e-5e35-b853-3c1634728868
+-- title:
+--   Q812L2.allPerm_congr_q837l (intermediate lemma)
+-- statement:
+--   An intermediate lemma of the split of the formal proof of `ChachaPolyCt.ml2_allocMetaOk_v4` and `ChachaPolyCt.ml2_nontrivialFreeOk_v2`, carved for this platform from the Lean development *Machine-code proofs of musl mallocng's __malloc_alloc_meta and nontrivial_free contracts (level 2 of the heap milestone of the BoringSSL ChaCha20-Poly1305 constant-time mission, AArch64, arm64-semantics v0.80.0), carved* by the submitter, written with Claude (symbolic execution of musl 1.2.5 mallocng's AArch64 code on the arm64-semantics v0.80.0 model). The statement and its proof are that development's. It formalizes the statements ChachaPolyCt.ml2_allocMetaOk_v4 and ChachaPolyCt.ml2_nontrivialFreeOk_v2 of the prove2.me mission on BoringSSL ChaCha20-Poly1305 API constant time on AArch64. It compiles with Lean 4.33.1 and Mathlib 0df444a.
+--
+--   **The statement**, as published (namespace `Q812L2`, with `open Arm64 ChachaPolyCt`):
+--
+--   ```lean
+--   theorem allPerm_congr_q837l {m₁ m₂ : Memory} (hp : ∀ a, m₁.perm a = m₂.perm a) (p : Option Perm → Bool) :
+--       ∀ (n : Nat) (a : BitVec 64), m₁.allPerm p a n = m₂.allPerm p a n
+--   ```
+--
+--   **Used by.** The proofs of `ChachaPolyCt.ml2_allocMetaOk_v4`, `Q812AM3.b1OkX_q837l`, `Q812AM3.b1Ok_q837l`, `Q812AM3.b2OkX_q837l`, `Q812AM3.slowK_of_q837l` and `Q812L2.valid_congr_q837l` of this split import it.
+-- source:
+--   the submitter, written with Claude (symbolic execution of musl 1.2.5 mallocng's AArch64 code on the arm64-semantics v0.80.0 model), Machine-code proofs of musl mallocng's __malloc_alloc_meta and nontrivial_free contracts (level 2 of the heap milestone of the BoringSSL ChaCha20-Poly1305 constant-time mission, AArch64, arm64-semantics v0.80.0), carved; after the statements ChachaPolyCt.ml2_allocMetaOk_v4 and ChachaPolyCt.ml2_nontrivialFreeOk_v2 of the prove2.me mission on BoringSSL ChaCha20-Poly1305 API constant time on AArch64
+
+import Std.Tactic.BVDecide
+import Definitions.hex_7a.hex_5c.Def_Arm64v080Ct_Lib
+import Definitions.hex_84.hex_87.Def_ChachaPolyCt_Leaf
+import Definitions.hex_65.hex_eb.Def_ChachaPolyCt_MInvZ_v2
+import Definitions.hex_c0.hex_5b.Def_ChachaPolyCt_MInv_v2
+import Definitions.hex_6f.hex_48.Def_ChachaPolyCt_MInv_v3
+
+section
+
+open Arm64 ChachaPolyCt
+
+set_option maxRecDepth 100000
+set_option linter.unusedVariables false
+set_option linter.unusedSimpArgs false
+
+namespace Q812L2
+
+theorem allPerm_congr_q837l {m₁ m₂ : Memory} (hp : ∀ a, m₁.perm a = m₂.perm a) (p : Option Perm → Bool) :
+    ∀ (n : Nat) (a : BitVec 64), m₁.allPerm p a n = m₂.allPerm p a n
+  := by
+  sorry
+
+end Q812L2
+end

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_da.Thm_QCloneFan_eq_196
 -- name    : QCloneFan.eq_196
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T11:06:49.784679+00:00
 -- url     : https://prove2.me/theorems/23dad627-0827-58e4-ba54-bb40787fb52a

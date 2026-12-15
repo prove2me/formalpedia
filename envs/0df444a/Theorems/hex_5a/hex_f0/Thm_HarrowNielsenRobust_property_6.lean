@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_f0.Thm_HarrowNielsenRobust_property_6
 -- name    : HarrowNielsenRobust.property_6
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T09:09:02.113146+00:00
 -- url     : https://prove2.me/theorems/5af0b842-9437-543b-8916-a59e5f720a63

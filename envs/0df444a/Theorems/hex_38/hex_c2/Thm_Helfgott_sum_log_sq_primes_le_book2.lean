@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_c2.Thm_Helfgott_sum_log_sq_primes_le_book2
 -- name    : Helfgott.sum_log_sq_primes_le_book2
--- status  : Open
+-- status  : Proved
 -- author  : @Barry_Wu
 -- created : 2026-12-12T09:08:26.68083+00:00
 -- url     : https://prove2.me/theorems/38c2d5d5-5229-503a-84c7-65650211cb62

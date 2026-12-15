@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_36.Thm_OfflineStochMatch_Attenuation_side_lc_two_lowR
 -- name    : OfflineStochMatch.Attenuation.side_lc_two_lowR
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-12-08T13:50:38.364499+00:00
 -- url     : https://prove2.me/theorems/f736bfa3-37db-50a5-b1ee-d1eed973f4e8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_23.Thm_FermiTrotter_lemma_2
 -- name    : FermiTrotter.lemma_2
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T11:39:05.562198+00:00
 -- url     : https://prove2.me/theorems/7a230b3a-91d0-5f09-90c1-00d73814cd5a

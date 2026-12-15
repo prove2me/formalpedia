@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_06.Thm_FermiTrotter_proposition_5
 -- name    : FermiTrotter.proposition_5
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T11:38:51.722532+00:00
 -- url     : https://prove2.me/theorems/df06d814-eb15-5787-9567-ba5544c1801a

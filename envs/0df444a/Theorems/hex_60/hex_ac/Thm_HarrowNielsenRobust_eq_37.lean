@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_ac.Thm_HarrowNielsenRobust_eq_37
 -- name    : HarrowNielsenRobust.eq_37
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T09:07:51.001031+00:00
 -- url     : https://prove2.me/theorems/60ac777e-76fc-5c80-b565-003bcb2b507f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_c5.Thm_QLSSimOpt_proposition_4_6
 -- name    : QLSSimOpt.proposition_4_6
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T06:31:11.430273+00:00
 -- url     : https://prove2.me/theorems/83c57502-6d0c-575d-b7e9-e520b0ce68e2

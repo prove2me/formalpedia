@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_00.Thm_RegChannelRenyi_lemma_3_15
 -- name    : RegChannelRenyi.lemma_3_15
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T06:15:48.350187+00:00
 -- url     : https://prove2.me/theorems/6400fb79-ca57-5afc-abb2-4780f199f14b

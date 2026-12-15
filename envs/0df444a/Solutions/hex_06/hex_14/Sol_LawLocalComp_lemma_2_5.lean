@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for LawLocalComp.lemma_2_5
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @もち
 -- created : 2026-12-12T18:04:57.443216+00:00
 -- url     : https://prove2.me/submissions/aad904e9-f211-4dcd-9a81-1be15b796514
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Theorems.hex_98.hex_da.Thm_LawLocalComp_lemma_2_5_a
 import Theorems.hex_bb.hex_f6.Thm_LawLocalComp_lemma_2_5_c

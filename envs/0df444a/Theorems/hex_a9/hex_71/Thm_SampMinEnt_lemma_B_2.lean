@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_71.Thm_SampMinEnt_lemma_B_2
 -- name    : SampMinEnt.lemma_B_2
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T11:08:14.369593+00:00
 -- url     : https://prove2.me/theorems/a97118f8-fa70-531f-83f7-e2f1ee6cdf4d

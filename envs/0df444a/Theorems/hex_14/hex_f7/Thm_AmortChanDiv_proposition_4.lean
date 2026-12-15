@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_f7.Thm_AmortChanDiv_proposition_4
 -- name    : AmortChanDiv.proposition_4
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T09:38:27.14023+00:00
 -- url     : https://prove2.me/theorems/14f7bff2-2870-5858-a6bf-a26d2881ea52

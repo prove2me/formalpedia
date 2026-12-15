@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_af.Thm_HarrowNielsenRobust_proposition_5
 -- name    : HarrowNielsenRobust.proposition_5
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T09:08:51.107862+00:00
 -- url     : https://prove2.me/theorems/64afe117-6f5b-5d16-be62-dd4c004099e8

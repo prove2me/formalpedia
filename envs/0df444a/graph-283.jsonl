@@ -26234,7 +26234,7 @@
 {"parent": "LangtonsAnt.Line.soundQ", "child": "LangtonsAnt_FastLines", "via": ["solution", "statement"]}
 {"parent": "LangtonsAnt.HighwayCert.agree", "child": "LangtonsAnt_Stretch", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp25_k3297", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "OpenProblems.QEDE221.qede221_singular", "child": "QED_E221", "via": ["statement"]}
+{"parent": "OpenProblems.QEDE221.qede221_singular", "child": "QED_E221", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp25_k3225", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "LangtonsAnt.insertionL_highway", "child": "LangtonsAnt_StretchMany", "via": ["solution", "statement"]}
 {"parent": "LangtonsAnt.wfill_spec", "child": "LangtonsAnt_Fast", "via": ["solution", "statement"]}
@@ -26404,7 +26404,7 @@
 {"parent": "LangtonsAnt.HighwayCert.pos_eq", "child": "LangtonsAnt_Stretch", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp25_k3211", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "YuHalf_M504", "child": "YuHalf_M413", "via": ["statement"]}
-{"parent": "Erdos195.three_letter_two_step_closure", "child": "Erdos195_tree", "via": ["statement"]}
+{"parent": "Erdos195.three_letter_two_step_closure", "child": "Erdos195_tree", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp25_k3933", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp25_k3973", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp25_k3258", "child": "GoldbachSieve", "via": ["solution", "statement"]}
@@ -27948,3 +27948,951 @@
 {"parent": "YangMills.WilsonTransfer.block_diagonal_bound", "child": "YangMills.RGRedTeam.diagonal_le_of_amplitude_and_rate", "via": ["solution"]}
 {"parent": "YangMills.WilsonTransfer.block_diagonal_bound", "child": "YangMills.WilsonTransfer.block_rate_bound", "via": ["solution"]}
 {"parent": "BrownOzawa.IsNuclearMap.comp_right", "child": "BrownOzawa_Choi", "via": ["solution"]}
+{"parent": "EbookBridgeC3PubS", "child": "HelfEbookOnly", "via": ["statement"]}
+{"parent": "EbookBridgeC3PubS", "child": "TG2_Circle", "via": ["statement"]}
+{"parent": "Q812AM3.AC.mb_q837l", "child": "Arm64v080Ct_Lib", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.AC.mb_q837l", "child": "ChachaPolyCt_MInv_v3", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.AC.mb_q837l", "child": "ChachaPolyCt_MInv_v2", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.AC.mb_q837l", "child": "ChachaPolyCt_MInvZ_v2", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.AC.mb_q837l", "child": "ChachaPolyCt_ML2", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.AC.mb_q837l", "child": "Q837L000", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.AC.mb_q837l", "child": "ChachaPolyCt_MInv_v4", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.AC.mb_q837l", "child": "ChachaPolyCt_Leaf", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.pRun_q837l", "child": "Arm64v080Ct_Lib", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.pRun_q837l", "child": "ChachaPolyCt_MInv_v3", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.pRun_q837l", "child": "ChachaPolyCt_MInv_v2", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.pRun_q837l", "child": "ChachaPolyCt_MInvZ_v2", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.pRun_q837l", "child": "ChachaPolyCt_ML2", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.pRun_q837l", "child": "Q837L000", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.pRun_q837l", "child": "ChachaPolyCt_MInv_v4", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.pRun_q837l", "child": "ChachaPolyCt_Leaf", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.inR_sub_q837l", "child": "Arm64v080Ct_Lib", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.inR_sub_q837l", "child": "ChachaPolyCt_MInv_v3", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.inR_sub_q837l", "child": "ChachaPolyCt_MInv_v2", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.inR_sub_q837l", "child": "ChachaPolyCt_MInvZ_v2", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.inR_sub_q837l", "child": "ChachaPolyCt_ML2", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.inR_sub_q837l", "child": "ChachaPolyCt_MInv_v4", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.inR_sub_q837l", "child": "ChachaPolyCt_Leaf", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.AC.sp80_q837l", "child": "Arm64v080Ct_Lib", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.AC.sp80_q837l", "child": "ChachaPolyCt_MInv_v3", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.AC.sp80_q837l", "child": "ChachaPolyCt_MInv_v2", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.AC.sp80_q837l", "child": "ChachaPolyCt_MInvZ_v2", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.AC.sp80_q837l", "child": "ChachaPolyCt_ML2", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.AC.sp80_q837l", "child": "Q837L000", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.AC.sp80_q837l", "child": "ChachaPolyCt_MInv_v4", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.AC.sp80_q837l", "child": "ChachaPolyCt_Leaf", "via": ["solution", "statement"]}
+{"parent": "R36Paper.Prove2Me.matched_card_three", "child": "R36Paper_Prove2Me_Good", "via": ["solution", "statement"]}
+{"parent": "Q812L2.SV.cast_q837l", "child": "Arm64v080Ct_Lib", "via": ["solution", "statement"]}
+{"parent": "Q812L2.SV.cast_q837l", "child": "ChachaPolyCt_MInv_v3", "via": ["solution", "statement"]}
+{"parent": "Q812L2.SV.cast_q837l", "child": "ChachaPolyCt_MInv_v2", "via": ["solution", "statement"]}
+{"parent": "Q812L2.SV.cast_q837l", "child": "ChachaPolyCt_MInvZ_v2", "via": ["solution", "statement"]}
+{"parent": "Q812L2.SV.cast_q837l", "child": "Q837L000", "via": ["solution", "statement"]}
+{"parent": "Q812L2.SV.cast_q837l", "child": "ChachaPolyCt_Leaf", "via": ["solution", "statement"]}
+{"parent": "R36Paper.Prove2Me.joint_capacity", "child": "R36Paper_Prove2Me_singletonCount", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.b2OkX_q837l", "child": "Arm64v080Ct_Lib", "via": ["statement"]}
+{"parent": "Q812AM3.b2OkX_q837l", "child": "ChachaPolyCt_MInv_v3", "via": ["statement"]}
+{"parent": "Q812AM3.b2OkX_q837l", "child": "ChachaPolyCt_MInv_v2", "via": ["statement"]}
+{"parent": "Q812AM3.b2OkX_q837l", "child": "ChachaPolyCt_MInvZ_v2", "via": ["statement"]}
+{"parent": "Q812AM3.b2OkX_q837l", "child": "ChachaPolyCt_ML2", "via": ["statement"]}
+{"parent": "Q812AM3.b2OkX_q837l", "child": "Q837L000", "via": ["statement"]}
+{"parent": "Q812AM3.b2OkX_q837l", "child": "ChachaPolyCt_MInv_v4", "via": ["statement"]}
+{"parent": "Q812AM3.b2OkX_q837l", "child": "ChachaPolyCt_Leaf", "via": ["statement"]}
+{"parent": "Q812AM3.inRange_add_q837l", "child": "Arm64v080Ct_Lib", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.inRange_add_q837l", "child": "ChachaPolyCt_MInv_v3", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.inRange_add_q837l", "child": "ChachaPolyCt_MInv_v2", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.inRange_add_q837l", "child": "ChachaPolyCt_MInvZ_v2", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.inRange_add_q837l", "child": "ChachaPolyCt_ML2", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.inRange_add_q837l", "child": "ChachaPolyCt_MInv_v4", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.inRange_add_q837l", "child": "ChachaPolyCt_Leaf", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.r28_toNat_q837l", "child": "Arm64v080Ct_Lib", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.r28_toNat_q837l", "child": "ChachaPolyCt_MInv_v3", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.r28_toNat_q837l", "child": "ChachaPolyCt_MInv_v2", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.r28_toNat_q837l", "child": "ChachaPolyCt_MInvZ_v2", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.r28_toNat_q837l", "child": "ChachaPolyCt_ML2", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.r28_toNat_q837l", "child": "Q837L000", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.r28_toNat_q837l", "child": "ChachaPolyCt_MInv_v4", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.r28_toNat_q837l", "child": "ChachaPolyCt_Leaf", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.lazy_dflt_q837l", "child": "Arm64v080Ct_Lib", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.lazy_dflt_q837l", "child": "ChachaPolyCt_MInv_v3", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.lazy_dflt_q837l", "child": "ChachaPolyCt_MInv_v2", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.lazy_dflt_q837l", "child": "ChachaPolyCt_MInvZ_v2", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.lazy_dflt_q837l", "child": "ChachaPolyCt_ML2", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.lazy_dflt_q837l", "child": "ChachaPolyCt_MInv_v4", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.lazy_dflt_q837l", "child": "ChachaPolyCt_Leaf", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.u64_same_q837l", "child": "Arm64v080Ct_Lib", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.u64_same_q837l", "child": "ChachaPolyCt_MInv_v3", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.u64_same_q837l", "child": "ChachaPolyCt_MInv_v2", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.u64_same_q837l", "child": "ChachaPolyCt_MInvZ_v2", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.u64_same_q837l", "child": "ChachaPolyCt_ML2", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.u64_same_q837l", "child": "ChachaPolyCt_MInv_v4", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.u64_same_q837l", "child": "ChachaPolyCt_Leaf", "via": ["solution", "statement"]}
+{"parent": "Q772.read64_congr_q837l", "child": "ChachaPolyCt_Leaf", "via": ["solution", "statement"]}
+{"parent": "Q812Fr2.toNat_add_ofNat_q837l", "child": "ChachaPolyCt_MInv_v2", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.AC.hal_q837l", "child": "Arm64v080Ct_Lib", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.AC.hal_q837l", "child": "ChachaPolyCt_MInv_v3", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.AC.hal_q837l", "child": "ChachaPolyCt_MInv_v2", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.AC.hal_q837l", "child": "ChachaPolyCt_MInvZ_v2", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.AC.hal_q837l", "child": "ChachaPolyCt_ML2", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.AC.hal_q837l", "child": "Q837L000", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.AC.hal_q837l", "child": "ChachaPolyCt_MInv_v4", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.AC.hal_q837l", "child": "ChachaPolyCt_Leaf", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.sub_inR_q837l", "child": "Arm64v080Ct_Lib", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.sub_inR_q837l", "child": "ChachaPolyCt_MInv_v3", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.sub_inR_q837l", "child": "ChachaPolyCt_MInv_v2", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.sub_inR_q837l", "child": "ChachaPolyCt_MInvZ_v2", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.sub_inR_q837l", "child": "ChachaPolyCt_ML2", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.sub_inR_q837l", "child": "ChachaPolyCt_MInv_v4", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.sub_inR_q837l", "child": "ChachaPolyCt_Leaf", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.ctxW_toNat2_q837l", "child": "Arm64v080Ct_Lib", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.ctxW_toNat2_q837l", "child": "ChachaPolyCt_MInv_v3", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.ctxW_toNat2_q837l", "child": "ChachaPolyCt_MInv_v2", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.ctxW_toNat2_q837l", "child": "ChachaPolyCt_MInvZ_v2", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.ctxW_toNat2_q837l", "child": "ChachaPolyCt_ML2", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.ctxW_toNat2_q837l", "child": "Q837L000", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.ctxW_toNat2_q837l", "child": "ChachaPolyCt_MInv_v4", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.ctxW_toNat2_q837l", "child": "ChachaPolyCt_Leaf", "via": ["solution", "statement"]}
+{"parent": "Helfgott.typeII_pkgcheck_book", "child": "Helfgott_MinorArcTypeSums", "via": ["statement"]}
+{"parent": "Q812AM3.mz_perm_in_q837l", "child": "Arm64v080Ct_Lib", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.mz_perm_in_q837l", "child": "ChachaPolyCt_MInv_v3", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.mz_perm_in_q837l", "child": "ChachaPolyCt_MInv_v2", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.mz_perm_in_q837l", "child": "ChachaPolyCt_MInvZ_v2", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.mz_perm_in_q837l", "child": "ChachaPolyCt_ML2", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.mz_perm_in_q837l", "child": "Q837L000", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.mz_perm_in_q837l", "child": "ChachaPolyCt_MInv_v4", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.mz_perm_in_q837l", "child": "ChachaPolyCt_Leaf", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.canMap_none_q837l", "child": "Arm64v080Ct_Lib", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.canMap_none_q837l", "child": "ChachaPolyCt_MInv_v3", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.canMap_none_q837l", "child": "ChachaPolyCt_MInv_v2", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.canMap_none_q837l", "child": "ChachaPolyCt_MInvZ_v2", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.canMap_none_q837l", "child": "ChachaPolyCt_ML2", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.canMap_none_q837l", "child": "ChachaPolyCt_MInv_v4", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.canMap_none_q837l", "child": "ChachaPolyCt_Leaf", "via": ["solution", "statement"]}
+{"parent": "Q812L2.allPerm_congr_q837l", "child": "Arm64v080Ct_Lib", "via": ["solution", "statement"]}
+{"parent": "Q812L2.allPerm_congr_q837l", "child": "ChachaPolyCt_MInv_v3", "via": ["solution", "statement"]}
+{"parent": "Q812L2.allPerm_congr_q837l", "child": "ChachaPolyCt_MInv_v2", "via": ["solution", "statement"]}
+{"parent": "Q812L2.allPerm_congr_q837l", "child": "ChachaPolyCt_Leaf", "via": ["solution", "statement"]}
+{"parent": "Q812L2.allPerm_congr_q837l", "child": "ChachaPolyCt_MInvZ_v2", "via": ["solution", "statement"]}
+{"parent": "Q772.Wrote.trans_q837l", "child": "Q837L000", "via": ["solution", "statement"]}
+{"parent": "Q772.Wrote.trans_q837l", "child": "ChachaPolyCt_Leaf", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.AC.win336_q837l", "child": "Arm64v080Ct_Lib", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.AC.win336_q837l", "child": "ChachaPolyCt_MInv_v3", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.AC.win336_q837l", "child": "ChachaPolyCt_MInv_v2", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.AC.win336_q837l", "child": "ChachaPolyCt_MInvZ_v2", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.AC.win336_q837l", "child": "ChachaPolyCt_ML2", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.AC.win336_q837l", "child": "Q837L000", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.AC.win336_q837l", "child": "ChachaPolyCt_MInv_v4", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.AC.win336_q837l", "child": "ChachaPolyCt_Leaf", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.fM_rd_q837l", "child": "Arm64v080Ct_Lib", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.fM_rd_q837l", "child": "ChachaPolyCt_MInv_v3", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.fM_rd_q837l", "child": "ChachaPolyCt_MInv_v2", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.fM_rd_q837l", "child": "ChachaPolyCt_MInvZ_v2", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.fM_rd_q837l", "child": "ChachaPolyCt_ML2", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.fM_rd_q837l", "child": "Q837L000", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.fM_rd_q837l", "child": "ChachaPolyCt_MInv_v4", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.fM_rd_q837l", "child": "ChachaPolyCt_Leaf", "via": ["solution", "statement"]}
+{"parent": "Q812Fr2.len_leBytes64_q837l", "child": "ChachaPolyCt_MInv_v2", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.slowTail_q837l", "child": "Arm64v080Ct_Lib", "via": ["statement"]}
+{"parent": "Q812AM3.slowTail_q837l", "child": "ChachaPolyCt_MInv_v3", "via": ["statement"]}
+{"parent": "Q812AM3.slowTail_q837l", "child": "ChachaPolyCt_MInv_v2", "via": ["statement"]}
+{"parent": "Q812AM3.slowTail_q837l", "child": "ChachaPolyCt_MInvZ_v2", "via": ["statement"]}
+{"parent": "Q812AM3.slowTail_q837l", "child": "ChachaPolyCt_ML2", "via": ["statement"]}
+{"parent": "Q812AM3.slowTail_q837l", "child": "Q837L000", "via": ["statement"]}
+{"parent": "Q812AM3.slowTail_q837l", "child": "ChachaPolyCt_MInv_v4", "via": ["statement"]}
+{"parent": "Q812AM3.slowTail_q837l", "child": "ChachaPolyCt_Leaf", "via": ["statement"]}
+{"parent": "Q812AM3.alB_nat_q837l", "child": "Arm64v080Ct_Lib", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.alB_nat_q837l", "child": "ChachaPolyCt_MInv_v3", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.alB_nat_q837l", "child": "ChachaPolyCt_MInv_v2", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.alB_nat_q837l", "child": "ChachaPolyCt_MInvZ_v2", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.alB_nat_q837l", "child": "ChachaPolyCt_ML2", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.alB_nat_q837l", "child": "Q837L000", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.alB_nat_q837l", "child": "ChachaPolyCt_MInv_v4", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.alB_nat_q837l", "child": "ChachaPolyCt_Leaf", "via": ["solution", "statement"]}
+{"parent": "Q812L2.x_b_q837l", "child": "Arm64v080Ct_Lib", "via": ["solution", "statement"]}
+{"parent": "Q812L2.x_b_q837l", "child": "ChachaPolyCt_MInv_v3", "via": ["solution", "statement"]}
+{"parent": "Q812L2.x_b_q837l", "child": "ChachaPolyCt_MInv_v2", "via": ["solution", "statement"]}
+{"parent": "Q812L2.x_b_q837l", "child": "ChachaPolyCt_Leaf", "via": ["solution", "statement"]}
+{"parent": "Q812L2.x_b_q837l", "child": "ChachaPolyCt_MInvZ_v2", "via": ["solution", "statement"]}
+{"parent": "V2T37b_G637Integral_free", "child": "TGRZ_TG17b_Zeta3", "via": ["statement"]}
+{"parent": "V2T37b_G637Integral_free", "child": "V2T33_TIIDefs2_free", "via": ["statement"]}
+{"parent": "V2T37b_G637Integral_free", "child": "V2T35h_TIIIntegral", "via": ["statement"]}
+{"parent": "V2T37b_G637Integral_free", "child": "V2T30_TIIDefs", "via": ["statement"]}
+{"parent": "V2T37b_G637Integral_free", "child": "V2T36d_H2Bound", "via": ["statement"]}
+{"parent": "BrownOzawa_NuclearConstructions", "child": "BrownOzawa_Nuclear", "via": ["statement"]}
+{"parent": "BrownOzawa_NuclearConstructions", "child": "BrownOzawa_IntoMatrices", "via": ["statement"]}
+{"parent": "R36Paper.Prove2Me.matching_finish", "child": "R36Paper_Prove2Me_Good", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.r398_img_q837l", "child": "Arm64v080Ct_Lib", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.r398_img_q837l", "child": "ChachaPolyCt_MInv_v3", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.r398_img_q837l", "child": "ChachaPolyCt_MInv_v2", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.r398_img_q837l", "child": "ChachaPolyCt_MInvZ_v2", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.r398_img_q837l", "child": "ChachaPolyCt_ML2", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.r398_img_q837l", "child": "Q837L000", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.r398_img_q837l", "child": "ChachaPolyCt_MInv_v4", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.r398_img_q837l", "child": "ChachaPolyCt_Leaf", "via": ["solution", "statement"]}
+{"parent": "BrownOzawa.IsNuclear.prod", "child": "BrownOzawa_NuclearConstructions", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.nimg_page_q837l", "child": "Arm64v080Ct_Lib", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.nimg_page_q837l", "child": "ChachaPolyCt_MInv_v3", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.nimg_page_q837l", "child": "ChachaPolyCt_MInv_v2", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.nimg_page_q837l", "child": "ChachaPolyCt_MInvZ_v2", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.nimg_page_q837l", "child": "ChachaPolyCt_ML2", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.nimg_page_q837l", "child": "ChachaPolyCt_MInv_v4", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.nimg_page_q837l", "child": "ChachaPolyCt_Leaf", "via": ["solution", "statement"]}
+{"parent": "YuQ9_E804", "child": "YuQ9_E798", "via": ["statement"]}
+{"parent": "YuQ9_E804", "child": "YuQ9_E712", "via": ["statement"]}
+{"parent": "YuQ9_E804", "child": "YuHalf_C2002", "via": ["statement"]}
+{"parent": "YuQ9_E804", "child": "YuHalf_C2001", "via": ["statement"]}
+{"parent": "YuQ9_E804", "child": "YuQ9_E702", "via": ["statement"]}
+{"parent": "R36Paper.Prove2Me.matching_transversal", "child": "R36Paper_Prove2Me_Good", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.AC.si_q837l", "child": "Arm64v080Ct_Lib", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.AC.si_q837l", "child": "ChachaPolyCt_MInv_v3", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.AC.si_q837l", "child": "ChachaPolyCt_MInv_v2", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.AC.si_q837l", "child": "ChachaPolyCt_MInvZ_v2", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.AC.si_q837l", "child": "ChachaPolyCt_ML2", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.AC.si_q837l", "child": "Q837L000", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.AC.si_q837l", "child": "ChachaPolyCt_MInv_v4", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.AC.si_q837l", "child": "ChachaPolyCt_Leaf", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.slowK_of_q837l", "child": "Arm64v080Ct_Lib", "via": ["statement"]}
+{"parent": "Q812AM3.slowK_of_q837l", "child": "ChachaPolyCt_MInv_v3", "via": ["statement"]}
+{"parent": "Q812AM3.slowK_of_q837l", "child": "ChachaPolyCt_MInv_v2", "via": ["statement"]}
+{"parent": "Q812AM3.slowK_of_q837l", "child": "ChachaPolyCt_MInvZ_v2", "via": ["statement"]}
+{"parent": "Q812AM3.slowK_of_q837l", "child": "ChachaPolyCt_ML2", "via": ["statement"]}
+{"parent": "Q812AM3.slowK_of_q837l", "child": "Q837L000", "via": ["statement"]}
+{"parent": "Q812AM3.slowK_of_q837l", "child": "ChachaPolyCt_MInv_v4", "via": ["statement"]}
+{"parent": "Q812AM3.slowK_of_q837l", "child": "ChachaPolyCt_Leaf", "via": ["statement"]}
+{"parent": "Q812AM3.x_lsr12_0_q837l", "child": "Arm64v080Ct_Lib", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.x_lsr12_0_q837l", "child": "ChachaPolyCt_MInv_v3", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.x_lsr12_0_q837l", "child": "ChachaPolyCt_MInv_v2", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.x_lsr12_0_q837l", "child": "ChachaPolyCt_MInvZ_v2", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.x_lsr12_0_q837l", "child": "ChachaPolyCt_ML2", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.x_lsr12_0_q837l", "child": "ChachaPolyCt_MInv_v4", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.x_lsr12_0_q837l", "child": "ChachaPolyCt_Leaf", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.spnf_perm_q837l", "child": "Arm64v080Ct_Lib", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.spnf_perm_q837l", "child": "ChachaPolyCt_MInv_v3", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.spnf_perm_q837l", "child": "ChachaPolyCt_MInv_v2", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.spnf_perm_q837l", "child": "ChachaPolyCt_MInvZ_v2", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.spnf_perm_q837l", "child": "ChachaPolyCt_ML2", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.spnf_perm_q837l", "child": "ChachaPolyCt_MInv_v4", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.spnf_perm_q837l", "child": "ChachaPolyCt_Leaf", "via": ["solution", "statement"]}
+{"parent": "Q812L2.valid_congr_q837l", "child": "Arm64v080Ct_Lib", "via": ["solution", "statement"]}
+{"parent": "Q812L2.valid_congr_q837l", "child": "ChachaPolyCt_MInv_v3", "via": ["solution", "statement"]}
+{"parent": "Q812L2.valid_congr_q837l", "child": "ChachaPolyCt_MInv_v2", "via": ["solution", "statement"]}
+{"parent": "Q812L2.valid_congr_q837l", "child": "ChachaPolyCt_Leaf", "via": ["solution", "statement"]}
+{"parent": "Q812L2.valid_congr_q837l", "child": "ChachaPolyCt_MInvZ_v2", "via": ["solution", "statement"]}
+{"parent": "Q812L2.stR_q837l", "child": "Arm64v080Ct_Lib", "via": ["solution", "statement"]}
+{"parent": "Q812L2.stR_q837l", "child": "ChachaPolyCt_MInv_v3", "via": ["solution", "statement"]}
+{"parent": "Q812L2.stR_q837l", "child": "ChachaPolyCt_MInv_v2", "via": ["solution", "statement"]}
+{"parent": "Q812L2.stR_q837l", "child": "ChachaPolyCt_MInvZ_v2", "via": ["solution", "statement"]}
+{"parent": "Q812L2.stR_q837l", "child": "Q837L000", "via": ["solution", "statement"]}
+{"parent": "Q812L2.stR_q837l", "child": "ChachaPolyCt_Leaf", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.AC.os_q837l", "child": "Arm64v080Ct_Lib", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.AC.os_q837l", "child": "ChachaPolyCt_MInv_v3", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.AC.os_q837l", "child": "ChachaPolyCt_MInv_v2", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.AC.os_q837l", "child": "ChachaPolyCt_MInvZ_v2", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.AC.os_q837l", "child": "ChachaPolyCt_ML2", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.AC.os_q837l", "child": "Q837L000", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.AC.os_q837l", "child": "ChachaPolyCt_MInv_v4", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.AC.os_q837l", "child": "ChachaPolyCt_Leaf", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.fM_rwN_q837l", "child": "Arm64v080Ct_Lib", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.fM_rwN_q837l", "child": "ChachaPolyCt_MInv_v3", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.fM_rwN_q837l", "child": "ChachaPolyCt_MInv_v2", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.fM_rwN_q837l", "child": "ChachaPolyCt_MInvZ_v2", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.fM_rwN_q837l", "child": "ChachaPolyCt_ML2", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.fM_rwN_q837l", "child": "Q837L000", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.fM_rwN_q837l", "child": "ChachaPolyCt_MInv_v4", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.fM_rwN_q837l", "child": "ChachaPolyCt_Leaf", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.b1Ok_q837l", "child": "Arm64v080Ct_Lib", "via": ["statement"]}
+{"parent": "Q812AM3.b1Ok_q837l", "child": "ChachaPolyCt_MInv_v3", "via": ["statement"]}
+{"parent": "Q812AM3.b1Ok_q837l", "child": "ChachaPolyCt_MInv_v2", "via": ["statement"]}
+{"parent": "Q812AM3.b1Ok_q837l", "child": "ChachaPolyCt_MInvZ_v2", "via": ["statement"]}
+{"parent": "Q812AM3.b1Ok_q837l", "child": "ChachaPolyCt_ML2", "via": ["statement"]}
+{"parent": "Q812AM3.b1Ok_q837l", "child": "Q837L000", "via": ["statement"]}
+{"parent": "Q812AM3.b1Ok_q837l", "child": "ChachaPolyCt_MInv_v4", "via": ["statement"]}
+{"parent": "Q812AM3.b1Ok_q837l", "child": "ChachaPolyCt_Leaf", "via": ["statement"]}
+{"parent": "Q812AM3.np_inMetaArea_q837l", "child": "Arm64v080Ct_Lib", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.np_inMetaArea_q837l", "child": "ChachaPolyCt_MInv_v3", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.np_inMetaArea_q837l", "child": "ChachaPolyCt_MInv_v2", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.np_inMetaArea_q837l", "child": "ChachaPolyCt_MInvZ_v2", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.np_inMetaArea_q837l", "child": "ChachaPolyCt_ML2", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.np_inMetaArea_q837l", "child": "Q837L000", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.np_inMetaArea_q837l", "child": "ChachaPolyCt_MInv_v4", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.np_inMetaArea_q837l", "child": "ChachaPolyCt_Leaf", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.countPerm_all_q837l", "child": "Arm64v080Ct_Lib", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.countPerm_all_q837l", "child": "ChachaPolyCt_MInv_v3", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.countPerm_all_q837l", "child": "ChachaPolyCt_MInv_v2", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.countPerm_all_q837l", "child": "ChachaPolyCt_MInvZ_v2", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.countPerm_all_q837l", "child": "ChachaPolyCt_ML2", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.countPerm_all_q837l", "child": "ChachaPolyCt_MInv_v4", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.countPerm_all_q837l", "child": "ChachaPolyCt_Leaf", "via": ["solution", "statement"]}
+{"parent": "V2T33_TIIDefs2_free", "child": "TGRZ_TG17b_Zeta3", "via": ["statement"]}
+{"parent": "V2T33_TIIDefs2_free", "child": "V2T30_TIIDefs", "via": ["statement"]}
+{"parent": "V2T33_TIIDefs2_free", "child": "V2T9_T2Defs", "via": ["statement"]}
+{"parent": "V2T33_TIIDefs2_free", "child": "TGRZ_TypeIDefs2_free", "via": ["statement"]}
+{"parent": "Q837L000", "child": "Arm64v080Ct_Lib", "via": ["statement"]}
+{"parent": "Q837L000", "child": "ChachaPolyCt_MInv_v3", "via": ["statement"]}
+{"parent": "Q837L000", "child": "ChachaPolyCt_MInv_v2", "via": ["statement"]}
+{"parent": "Q837L000", "child": "ChachaPolyCt_MInvZ_v2", "via": ["statement"]}
+{"parent": "Q837L000", "child": "ChachaPolyCt_ML2", "via": ["statement"]}
+{"parent": "Q837L000", "child": "ChachaPolyCt_MInv_v4", "via": ["statement"]}
+{"parent": "Q837L000", "child": "ChachaPolyCt_Leaf", "via": ["statement"]}
+{"parent": "Q812AM3.r28_set_q837l", "child": "Arm64v080Ct_Lib", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.r28_set_q837l", "child": "ChachaPolyCt_MInv_v3", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.r28_set_q837l", "child": "ChachaPolyCt_MInv_v2", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.r28_set_q837l", "child": "ChachaPolyCt_MInvZ_v2", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.r28_set_q837l", "child": "ChachaPolyCt_ML2", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.r28_set_q837l", "child": "Q837L000", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.r28_set_q837l", "child": "ChachaPolyCt_MInv_v4", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.r28_set_q837l", "child": "ChachaPolyCt_Leaf", "via": ["solution", "statement"]}
+{"parent": "Q812CF4.sSt_q837l", "child": "Arm64v080Ct_Lib", "via": ["solution", "statement"]}
+{"parent": "Q812CF4.sSt_q837l", "child": "ChachaPolyCt_MInv_v3", "via": ["solution", "statement"]}
+{"parent": "Q812CF4.sSt_q837l", "child": "ChachaPolyCt_MInv_v2", "via": ["solution", "statement"]}
+{"parent": "Q812CF4.sSt_q837l", "child": "ChachaPolyCt_MInvZ_v2", "via": ["solution", "statement"]}
+{"parent": "Q812CF4.sSt_q837l", "child": "ChachaPolyCt_ML2", "via": ["solution", "statement"]}
+{"parent": "Q812CF4.sSt_q837l", "child": "Q837L000", "via": ["solution", "statement"]}
+{"parent": "Q812CF4.sSt_q837l", "child": "ChachaPolyCt_MInv_v4", "via": ["solution", "statement"]}
+{"parent": "Q812CF4.sSt_q837l", "child": "ChachaPolyCt_Leaf", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.top_rw_q837l", "child": "Arm64v080Ct_Lib", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.top_rw_q837l", "child": "ChachaPolyCt_MInv_v3", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.top_rw_q837l", "child": "ChachaPolyCt_MInv_v2", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.top_rw_q837l", "child": "ChachaPolyCt_MInvZ_v2", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.top_rw_q837l", "child": "ChachaPolyCt_ML2", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.top_rw_q837l", "child": "ChachaPolyCt_MInv_v4", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.top_rw_q837l", "child": "ChachaPolyCt_Leaf", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.fR_hi_q837l", "child": "Arm64v080Ct_Lib", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.fR_hi_q837l", "child": "ChachaPolyCt_MInv_v3", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.fR_hi_q837l", "child": "ChachaPolyCt_MInv_v2", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.fR_hi_q837l", "child": "ChachaPolyCt_MInvZ_v2", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.fR_hi_q837l", "child": "ChachaPolyCt_ML2", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.fR_hi_q837l", "child": "Q837L000", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.fR_hi_q837l", "child": "ChachaPolyCt_MInv_v4", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.fR_hi_q837l", "child": "ChachaPolyCt_Leaf", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.fRX_hi_q837l", "child": "Arm64v080Ct_Lib", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.fRX_hi_q837l", "child": "ChachaPolyCt_MInv_v3", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.fRX_hi_q837l", "child": "ChachaPolyCt_MInv_v2", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.fRX_hi_q837l", "child": "ChachaPolyCt_MInvZ_v2", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.fRX_hi_q837l", "child": "ChachaPolyCt_ML2", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.fRX_hi_q837l", "child": "Q837L000", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.fRX_hi_q837l", "child": "ChachaPolyCt_MInv_v4", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.fRX_hi_q837l", "child": "ChachaPolyCt_Leaf", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.r398_set_q837l", "child": "Arm64v080Ct_Lib", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.r398_set_q837l", "child": "ChachaPolyCt_MInv_v3", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.r398_set_q837l", "child": "ChachaPolyCt_MInv_v2", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.r398_set_q837l", "child": "ChachaPolyCt_MInvZ_v2", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.r398_set_q837l", "child": "ChachaPolyCt_ML2", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.r398_set_q837l", "child": "Q837L000", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.r398_set_q837l", "child": "ChachaPolyCt_MInv_v4", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.r398_set_q837l", "child": "ChachaPolyCt_Leaf", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.fB_nat_q837l", "child": "Arm64v080Ct_Lib", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.fB_nat_q837l", "child": "ChachaPolyCt_MInv_v3", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.fB_nat_q837l", "child": "ChachaPolyCt_MInv_v2", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.fB_nat_q837l", "child": "ChachaPolyCt_MInvZ_v2", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.fB_nat_q837l", "child": "ChachaPolyCt_ML2", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.fB_nat_q837l", "child": "Q837L000", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.fB_nat_q837l", "child": "ChachaPolyCt_MInv_v4", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.fB_nat_q837l", "child": "ChachaPolyCt_Leaf", "via": ["solution", "statement"]}
+{"parent": "Q772.rwN_write64_q837l", "child": "Q837L000", "via": ["solution", "statement"]}
+{"parent": "Q772.rwN_write64_q837l", "child": "ChachaPolyCt_Leaf", "via": ["solution", "statement"]}
+{"parent": "Q812Fr2.add_ofNat_add_q837l", "child": "ChachaPolyCt_MInv_v2", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.rM1_rd_q837l", "child": "Arm64v080Ct_Lib", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.rM1_rd_q837l", "child": "ChachaPolyCt_MInv_v3", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.rM1_rd_q837l", "child": "ChachaPolyCt_MInv_v2", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.rM1_rd_q837l", "child": "ChachaPolyCt_MInvZ_v2", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.rM1_rd_q837l", "child": "ChachaPolyCt_ML2", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.rM1_rd_q837l", "child": "Q837L000", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.rM1_rd_q837l", "child": "ChachaPolyCt_MInv_v4", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.rM1_rd_q837l", "child": "ChachaPolyCt_Leaf", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.mTailX_q837l", "child": "Arm64v080Ct_Lib", "via": ["statement"]}
+{"parent": "Q812AM3.mTailX_q837l", "child": "ChachaPolyCt_MInv_v3", "via": ["statement"]}
+{"parent": "Q812AM3.mTailX_q837l", "child": "ChachaPolyCt_MInv_v2", "via": ["statement"]}
+{"parent": "Q812AM3.mTailX_q837l", "child": "ChachaPolyCt_MInvZ_v2", "via": ["statement"]}
+{"parent": "Q812AM3.mTailX_q837l", "child": "ChachaPolyCt_ML2", "via": ["statement"]}
+{"parent": "Q812AM3.mTailX_q837l", "child": "Q837L000", "via": ["statement"]}
+{"parent": "Q812AM3.mTailX_q837l", "child": "ChachaPolyCt_MInv_v4", "via": ["statement"]}
+{"parent": "Q812AM3.mTailX_q837l", "child": "ChachaPolyCt_Leaf", "via": ["statement"]}
+{"parent": "V2T38h_TIIReduction_free", "child": "V2T33_TIIDefs2_free", "via": ["statement"]}
+{"parent": "V2T38h_TIIReduction_free", "child": "V2T11_SumMuSqPhi", "via": ["statement"]}
+{"parent": "V2T38h_TIIReduction_free", "child": "V2T1_Montgomery", "via": ["statement"]}
+{"parent": "V2T38h_TIIReduction_free", "child": "V2T8_S1Lemma", "via": ["statement"]}
+{"parent": "V2T38h_TIIReduction_free", "child": "V2T3_Decomposition", "via": ["statement"]}
+{"parent": "Q812AM3.ctxB_q837l", "child": "Arm64v080Ct_Lib", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.ctxB_q837l", "child": "ChachaPolyCt_MInv_v3", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.ctxB_q837l", "child": "ChachaPolyCt_MInv_v2", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.ctxB_q837l", "child": "ChachaPolyCt_MInvZ_v2", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.ctxB_q837l", "child": "ChachaPolyCt_ML2", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.ctxB_q837l", "child": "ChachaPolyCt_MInv_v4", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.ctxB_q837l", "child": "ChachaPolyCt_Leaf", "via": ["solution", "statement"]}
+{"parent": "BrownOzawa_Arveson", "child": "BrownOzawa_Nuclear", "via": ["statement"]}
+{"parent": "BrownOzawa_Arveson", "child": "BrownOzawa_OperatorSystem", "via": ["statement"]}
+{"parent": "BrownOzawa_Arveson", "child": "BrownOzawa_BlockOperator", "via": ["statement"]}
+{"parent": "BrownOzawa_Arveson", "child": "BrownOzawa_Stinespring", "via": ["statement"]}
+{"parent": "PrelimSieveBookPubS", "child": "TG2_Circle", "via": ["statement"]}
+{"parent": "PrelimSieveBookPubS", "child": "Helfgott.sum_log_sq_primes_le_book2", "via": ["statement"]}
+{"parent": "PrelimSieveBookPubS", "child": "Helfgott.large_sieve_weighted_core", "via": ["statement"]}
+{"parent": "PrelimSieveBookPubS", "child": "Helfgott.large_sieve_opt_core", "via": ["statement"]}
+{"parent": "Q812AM3.ctxW_img_q837l", "child": "Arm64v080Ct_Lib", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.ctxW_img_q837l", "child": "ChachaPolyCt_MInv_v3", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.ctxW_img_q837l", "child": "ChachaPolyCt_MInv_v2", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.ctxW_img_q837l", "child": "ChachaPolyCt_MInvZ_v2", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.ctxW_img_q837l", "child": "ChachaPolyCt_ML2", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.ctxW_img_q837l", "child": "Q837L000", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.ctxW_img_q837l", "child": "ChachaPolyCt_MInv_v4", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.ctxW_img_q837l", "child": "ChachaPolyCt_Leaf", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.uhi_q837l", "child": "Arm64v080Ct_Lib", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.uhi_q837l", "child": "ChachaPolyCt_MInv_v3", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.uhi_q837l", "child": "ChachaPolyCt_MInv_v2", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.uhi_q837l", "child": "ChachaPolyCt_MInvZ_v2", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.uhi_q837l", "child": "ChachaPolyCt_ML2", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.uhi_q837l", "child": "Q837L000", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.uhi_q837l", "child": "ChachaPolyCt_MInv_v4", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.uhi_q837l", "child": "ChachaPolyCt_Leaf", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.inR_cases_q837l", "child": "Arm64v080Ct_Lib", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.inR_cases_q837l", "child": "ChachaPolyCt_MInv_v3", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.inR_cases_q837l", "child": "ChachaPolyCt_MInv_v2", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.inR_cases_q837l", "child": "ChachaPolyCt_MInvZ_v2", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.inR_cases_q837l", "child": "ChachaPolyCt_ML2", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.inR_cases_q837l", "child": "ChachaPolyCt_MInv_v4", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.inR_cases_q837l", "child": "ChachaPolyCt_Leaf", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.mz_out_q837l", "child": "Arm64v080Ct_Lib", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.mz_out_q837l", "child": "ChachaPolyCt_MInv_v3", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.mz_out_q837l", "child": "ChachaPolyCt_MInv_v2", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.mz_out_q837l", "child": "ChachaPolyCt_MInvZ_v2", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.mz_out_q837l", "child": "ChachaPolyCt_ML2", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.mz_out_q837l", "child": "Q837L000", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.mz_out_q837l", "child": "ChachaPolyCt_MInv_v4", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.mz_out_q837l", "child": "ChachaPolyCt_Leaf", "via": ["solution", "statement"]}
+{"parent": "BrownOzawa.isNuclear_of_comm", "child": "BrownOzawa_NuclearConstructions", "via": ["solution", "statement"]}
+{"parent": "Q812L2.x_addi_q837l", "child": "Arm64v080Ct_Lib", "via": ["solution", "statement"]}
+{"parent": "Q812L2.x_addi_q837l", "child": "ChachaPolyCt_MInv_v3", "via": ["solution", "statement"]}
+{"parent": "Q812L2.x_addi_q837l", "child": "ChachaPolyCt_MInv_v2", "via": ["solution", "statement"]}
+{"parent": "Q812L2.x_addi_q837l", "child": "ChachaPolyCt_Leaf", "via": ["solution", "statement"]}
+{"parent": "Q812L2.x_addi_q837l", "child": "ChachaPolyCt_MInvZ_v2", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.isRw_of_lazy_q837l", "child": "Arm64v080Ct_Lib", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.isRw_of_lazy_q837l", "child": "ChachaPolyCt_MInv_v3", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.isRw_of_lazy_q837l", "child": "ChachaPolyCt_MInv_v2", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.isRw_of_lazy_q837l", "child": "ChachaPolyCt_MInvZ_v2", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.isRw_of_lazy_q837l", "child": "ChachaPolyCt_ML2", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.isRw_of_lazy_q837l", "child": "ChachaPolyCt_MInv_v4", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.isRw_of_lazy_q837l", "child": "ChachaPolyCt_Leaf", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.mDirect_q837l", "child": "Arm64v080Ct_Lib", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.mDirect_q837l", "child": "ChachaPolyCt_MInv_v3", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.mDirect_q837l", "child": "ChachaPolyCt_MInv_v2", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.mDirect_q837l", "child": "ChachaPolyCt_MInvZ_v2", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.mDirect_q837l", "child": "ChachaPolyCt_ML2", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.mDirect_q837l", "child": "Q837L000", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.mDirect_q837l", "child": "ChachaPolyCt_MInv_v4", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.mDirect_q837l", "child": "ChachaPolyCt_Leaf", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.AC.hlt_q837l", "child": "Arm64v080Ct_Lib", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.AC.hlt_q837l", "child": "ChachaPolyCt_MInv_v3", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.AC.hlt_q837l", "child": "ChachaPolyCt_MInv_v2", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.AC.hlt_q837l", "child": "ChachaPolyCt_MInvZ_v2", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.AC.hlt_q837l", "child": "ChachaPolyCt_ML2", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.AC.hlt_q837l", "child": "Q837L000", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.AC.hlt_q837l", "child": "ChachaPolyCt_MInv_v4", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.AC.hlt_q837l", "child": "ChachaPolyCt_Leaf", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.r398_toNat_q837l", "child": "Arm64v080Ct_Lib", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.r398_toNat_q837l", "child": "ChachaPolyCt_MInv_v3", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.r398_toNat_q837l", "child": "ChachaPolyCt_MInv_v2", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.r398_toNat_q837l", "child": "ChachaPolyCt_MInvZ_v2", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.r398_toNat_q837l", "child": "ChachaPolyCt_ML2", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.r398_toNat_q837l", "child": "Q837L000", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.r398_toNat_q837l", "child": "ChachaPolyCt_MInv_v4", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.r398_toNat_q837l", "child": "ChachaPolyCt_Leaf", "via": ["solution", "statement"]}
+{"parent": "Q772.Wrote.isRw_q837l", "child": "Q837L000", "via": ["solution", "statement"]}
+{"parent": "Q772.Wrote.isRw_q837l", "child": "ChachaPolyCt_Leaf", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.AC.stk_q837l", "child": "Arm64v080Ct_Lib", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.AC.stk_q837l", "child": "ChachaPolyCt_MInv_v3", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.AC.stk_q837l", "child": "ChachaPolyCt_MInv_v2", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.AC.stk_q837l", "child": "ChachaPolyCt_MInvZ_v2", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.AC.stk_q837l", "child": "ChachaPolyCt_ML2", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.AC.stk_q837l", "child": "Q837L000", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.AC.stk_q837l", "child": "ChachaPolyCt_MInv_v4", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.AC.stk_q837l", "child": "ChachaPolyCt_Leaf", "via": ["solution", "statement"]}
+{"parent": "BrownOzawa.IsNuclear.of_starAlgEquiv", "child": "BrownOzawa_NuclearConstructions", "via": ["solution", "statement"]}
+{"parent": "R36Paper.Prove2Me.remainder_edges_le_six", "child": "R36Paper_Prove2Me_singletonCount", "via": ["solution", "statement"]}
+{"parent": "Helfgott.norm_typeII_le_637_book_free", "child": "TGRZ_TypeIDefs2_free", "via": ["solution", "statement"]}
+{"parent": "Helfgott.norm_typeII_le_637_book_free", "child": "V2T33_TIIDefs2_free", "via": ["statement"]}
+{"parent": "Q812AM3.unf_perm_in_q837l", "child": "Arm64v080Ct_Lib", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.unf_perm_in_q837l", "child": "ChachaPolyCt_MInv_v3", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.unf_perm_in_q837l", "child": "ChachaPolyCt_MInv_v2", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.unf_perm_in_q837l", "child": "ChachaPolyCt_MInvZ_v2", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.unf_perm_in_q837l", "child": "ChachaPolyCt_ML2", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.unf_perm_in_q837l", "child": "ChachaPolyCt_MInv_v4", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.unf_perm_in_q837l", "child": "ChachaPolyCt_Leaf", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.r28_mut_q837l", "child": "Arm64v080Ct_Lib", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.r28_mut_q837l", "child": "ChachaPolyCt_MInv_v3", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.r28_mut_q837l", "child": "ChachaPolyCt_MInv_v2", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.r28_mut_q837l", "child": "ChachaPolyCt_MInvZ_v2", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.r28_mut_q837l", "child": "ChachaPolyCt_ML2", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.r28_mut_q837l", "child": "Q837L000", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.r28_mut_q837l", "child": "ChachaPolyCt_MInv_v4", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.r28_mut_q837l", "child": "ChachaPolyCt_Leaf", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.pg_bytes_q837l", "child": "Arm64v080Ct_Lib", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.pg_bytes_q837l", "child": "ChachaPolyCt_MInv_v3", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.pg_bytes_q837l", "child": "ChachaPolyCt_MInv_v2", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.pg_bytes_q837l", "child": "ChachaPolyCt_MInvZ_v2", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.pg_bytes_q837l", "child": "ChachaPolyCt_ML2", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.pg_bytes_q837l", "child": "ChachaPolyCt_MInv_v4", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.pg_bytes_q837l", "child": "ChachaPolyCt_Leaf", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.ctxF_q837l", "child": "Arm64v080Ct_Lib", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.ctxF_q837l", "child": "ChachaPolyCt_MInv_v3", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.ctxF_q837l", "child": "ChachaPolyCt_MInv_v2", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.ctxF_q837l", "child": "ChachaPolyCt_MInvZ_v2", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.ctxF_q837l", "child": "ChachaPolyCt_ML2", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.ctxF_q837l", "child": "Q837L000", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.ctxF_q837l", "child": "ChachaPolyCt_MInv_v4", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.ctxF_q837l", "child": "ChachaPolyCt_Leaf", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.valid_none_q837l", "child": "Arm64v080Ct_Lib", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.valid_none_q837l", "child": "ChachaPolyCt_MInv_v3", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.valid_none_q837l", "child": "ChachaPolyCt_MInv_v2", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.valid_none_q837l", "child": "ChachaPolyCt_MInvZ_v2", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.valid_none_q837l", "child": "ChachaPolyCt_ML2", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.valid_none_q837l", "child": "ChachaPolyCt_MInv_v4", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.valid_none_q837l", "child": "ChachaPolyCt_Leaf", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.AC.w336Rw_q837l", "child": "Arm64v080Ct_Lib", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.AC.w336Rw_q837l", "child": "ChachaPolyCt_MInv_v3", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.AC.w336Rw_q837l", "child": "ChachaPolyCt_MInv_v2", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.AC.w336Rw_q837l", "child": "ChachaPolyCt_MInvZ_v2", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.AC.w336Rw_q837l", "child": "ChachaPolyCt_ML2", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.AC.w336Rw_q837l", "child": "Q837L000", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.AC.w336Rw_q837l", "child": "ChachaPolyCt_MInv_v4", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.AC.w336Rw_q837l", "child": "ChachaPolyCt_Leaf", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.rM1_wrote_q837l", "child": "Arm64v080Ct_Lib", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.rM1_wrote_q837l", "child": "ChachaPolyCt_MInv_v3", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.rM1_wrote_q837l", "child": "ChachaPolyCt_MInv_v2", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.rM1_wrote_q837l", "child": "ChachaPolyCt_MInvZ_v2", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.rM1_wrote_q837l", "child": "ChachaPolyCt_ML2", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.rM1_wrote_q837l", "child": "Q837L000", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.rM1_wrote_q837l", "child": "ChachaPolyCt_MInv_v4", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.rM1_wrote_q837l", "child": "ChachaPolyCt_Leaf", "via": ["solution", "statement"]}
+{"parent": "Q772.Wrote.mono_q837l", "child": "Q837L000", "via": ["solution", "statement"]}
+{"parent": "Q772.Wrote.mono_q837l", "child": "ChachaPolyCt_Leaf", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.ctx_word_q837l", "child": "Arm64v080Ct_Lib", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.ctx_word_q837l", "child": "ChachaPolyCt_MInv_v3", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.ctx_word_q837l", "child": "ChachaPolyCt_MInv_v2", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.ctx_word_q837l", "child": "ChachaPolyCt_MInvZ_v2", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.ctx_word_q837l", "child": "ChachaPolyCt_ML2", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.ctx_word_q837l", "child": "ChachaPolyCt_MInv_v4", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.ctx_word_q837l", "child": "ChachaPolyCt_Leaf", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.ctx_rw_q837l", "child": "Arm64v080Ct_Lib", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.ctx_rw_q837l", "child": "ChachaPolyCt_MInv_v3", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.ctx_rw_q837l", "child": "ChachaPolyCt_MInv_v2", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.ctx_rw_q837l", "child": "ChachaPolyCt_MInvZ_v2", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.ctx_rw_q837l", "child": "ChachaPolyCt_ML2", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.ctx_rw_q837l", "child": "ChachaPolyCt_MInv_v4", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.ctx_rw_q837l", "child": "ChachaPolyCt_Leaf", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.spnf_vm_q837l", "child": "Arm64v080Ct_Lib", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.spnf_vm_q837l", "child": "ChachaPolyCt_MInv_v3", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.spnf_vm_q837l", "child": "ChachaPolyCt_MInv_v2", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.spnf_vm_q837l", "child": "ChachaPolyCt_MInvZ_v2", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.spnf_vm_q837l", "child": "ChachaPolyCt_ML2", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.spnf_vm_q837l", "child": "ChachaPolyCt_MInv_v4", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.spnf_vm_q837l", "child": "ChachaPolyCt_Leaf", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.rM1_u64_q837l", "child": "Arm64v080Ct_Lib", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.rM1_u64_q837l", "child": "ChachaPolyCt_MInv_v3", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.rM1_u64_q837l", "child": "ChachaPolyCt_MInv_v2", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.rM1_u64_q837l", "child": "ChachaPolyCt_MInvZ_v2", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.rM1_u64_q837l", "child": "ChachaPolyCt_ML2", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.rM1_u64_q837l", "child": "Q837L000", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.rM1_u64_q837l", "child": "ChachaPolyCt_MInv_v4", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.rM1_u64_q837l", "child": "ChachaPolyCt_Leaf", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.mz_cells_out_q837l", "child": "Arm64v080Ct_Lib", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.mz_cells_out_q837l", "child": "ChachaPolyCt_MInv_v3", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.mz_cells_out_q837l", "child": "ChachaPolyCt_MInv_v2", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.mz_cells_out_q837l", "child": "ChachaPolyCt_MInvZ_v2", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.mz_cells_out_q837l", "child": "ChachaPolyCt_ML2", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.mz_cells_out_q837l", "child": "ChachaPolyCt_MInv_v4", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.mz_cells_out_q837l", "child": "ChachaPolyCt_Leaf", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.win50_set_q837l", "child": "Arm64v080Ct_Lib", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.win50_set_q837l", "child": "ChachaPolyCt_MInv_v3", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.win50_set_q837l", "child": "ChachaPolyCt_MInv_v2", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.win50_set_q837l", "child": "ChachaPolyCt_MInvZ_v2", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.win50_set_q837l", "child": "ChachaPolyCt_ML2", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.win50_set_q837l", "child": "Q837L000", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.win50_set_q837l", "child": "ChachaPolyCt_MInv_v4", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.win50_set_q837l", "child": "ChachaPolyCt_Leaf", "via": ["solution", "statement"]}
+{"parent": "BrownOzawa.cstarMatrix_clm_nonneg_iff", "child": "BrownOzawa_BlockOperator", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.u64_rwN_q837l", "child": "Arm64v080Ct_Lib", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.u64_rwN_q837l", "child": "ChachaPolyCt_MInv_v3", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.u64_rwN_q837l", "child": "ChachaPolyCt_MInv_v2", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.u64_rwN_q837l", "child": "ChachaPolyCt_MInvZ_v2", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.u64_rwN_q837l", "child": "ChachaPolyCt_ML2", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.u64_rwN_q837l", "child": "Q837L000", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.u64_rwN_q837l", "child": "ChachaPolyCt_MInv_v4", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.u64_rwN_q837l", "child": "ChachaPolyCt_Leaf", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.ctx_image_q837l", "child": "Arm64v080Ct_Lib", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.ctx_image_q837l", "child": "ChachaPolyCt_MInv_v3", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.ctx_image_q837l", "child": "ChachaPolyCt_MInv_v2", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.ctx_image_q837l", "child": "ChachaPolyCt_MInvZ_v2", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.ctx_image_q837l", "child": "ChachaPolyCt_ML2", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.ctx_image_q837l", "child": "ChachaPolyCt_MInv_v4", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.ctx_image_q837l", "child": "ChachaPolyCt_Leaf", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.mRun_q837l", "child": "Arm64v080Ct_Lib", "via": ["statement"]}
+{"parent": "Q812AM3.mRun_q837l", "child": "ChachaPolyCt_MInv_v3", "via": ["statement"]}
+{"parent": "Q812AM3.mRun_q837l", "child": "ChachaPolyCt_MInv_v2", "via": ["statement"]}
+{"parent": "Q812AM3.mRun_q837l", "child": "ChachaPolyCt_MInvZ_v2", "via": ["statement"]}
+{"parent": "Q812AM3.mRun_q837l", "child": "ChachaPolyCt_ML2", "via": ["statement"]}
+{"parent": "Q812AM3.mRun_q837l", "child": "Q837L000", "via": ["statement"]}
+{"parent": "Q812AM3.mRun_q837l", "child": "ChachaPolyCt_MInv_v4", "via": ["statement"]}
+{"parent": "Q812AM3.mRun_q837l", "child": "ChachaPolyCt_Leaf", "via": ["statement"]}
+{"parent": "Q812AM3.ctxB_img_q837l", "child": "Arm64v080Ct_Lib", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.ctxB_img_q837l", "child": "ChachaPolyCt_MInv_v3", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.ctxB_img_q837l", "child": "ChachaPolyCt_MInv_v2", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.ctxB_img_q837l", "child": "ChachaPolyCt_MInvZ_v2", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.ctxB_img_q837l", "child": "ChachaPolyCt_ML2", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.ctxB_img_q837l", "child": "ChachaPolyCt_MInv_v4", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.ctxB_img_q837l", "child": "ChachaPolyCt_Leaf", "via": ["solution", "statement"]}
+{"parent": "Q772.code_write64_q837l", "child": "Q837L000", "via": ["solution", "statement"]}
+{"parent": "Q772.code_write64_q837l", "child": "ChachaPolyCt_Leaf", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.mz_rd_in_q837l", "child": "Arm64v080Ct_Lib", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.mz_rd_in_q837l", "child": "ChachaPolyCt_MInv_v3", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.mz_rd_in_q837l", "child": "ChachaPolyCt_MInv_v2", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.mz_rd_in_q837l", "child": "ChachaPolyCt_MInvZ_v2", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.mz_rd_in_q837l", "child": "ChachaPolyCt_ML2", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.mz_rd_in_q837l", "child": "Q837L000", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.mz_rd_in_q837l", "child": "ChachaPolyCt_MInv_v4", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.mz_rd_in_q837l", "child": "ChachaPolyCt_Leaf", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.ctxW_cases_q837l", "child": "Arm64v080Ct_Lib", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.ctxW_cases_q837l", "child": "ChachaPolyCt_MInv_v3", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.ctxW_cases_q837l", "child": "ChachaPolyCt_MInv_v2", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.ctxW_cases_q837l", "child": "ChachaPolyCt_MInvZ_v2", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.ctxW_cases_q837l", "child": "ChachaPolyCt_ML2", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.ctxW_cases_q837l", "child": "Q837L000", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.ctxW_cases_q837l", "child": "ChachaPolyCt_MInv_v4", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.ctxW_cases_q837l", "child": "ChachaPolyCt_Leaf", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.thr64_q837l", "child": "Arm64v080Ct_Lib", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.thr64_q837l", "child": "ChachaPolyCt_MInv_v3", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.thr64_q837l", "child": "ChachaPolyCt_MInv_v2", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.thr64_q837l", "child": "ChachaPolyCt_MInvZ_v2", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.thr64_q837l", "child": "ChachaPolyCt_ML2", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.thr64_q837l", "child": "Q837L000", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.thr64_q837l", "child": "ChachaPolyCt_MInv_v4", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.thr64_q837l", "child": "ChachaPolyCt_Leaf", "via": ["solution", "statement"]}
+{"parent": "R36Paper.Prove2Me.x_sparse_structure_of_degree_sum", "child": "R36Paper_Prove2Me_Good", "via": ["solution", "statement"]}
+{"parent": "R36Paper.Prove2Me.x_sparse_structure_of_degree_sum", "child": "R36Paper_Prove2Me_XSparse", "via": ["solution", "statement"]}
+{"parent": "R36Paper.Prove2Me.x_sparse_structure_of_degree_sum", "child": "R36Paper_Prove2Me_blockLabel", "via": ["solution", "statement"]}
+{"parent": "R36Paper.Prove2Me.x_nine_lift", "child": "R36Paper_Prove2Me_Good", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.mTail_q837l", "child": "Arm64v080Ct_Lib", "via": ["statement"]}
+{"parent": "Q812AM3.mTail_q837l", "child": "ChachaPolyCt_MInv_v3", "via": ["statement"]}
+{"parent": "Q812AM3.mTail_q837l", "child": "ChachaPolyCt_MInv_v2", "via": ["statement"]}
+{"parent": "Q812AM3.mTail_q837l", "child": "ChachaPolyCt_MInvZ_v2", "via": ["statement"]}
+{"parent": "Q812AM3.mTail_q837l", "child": "ChachaPolyCt_ML2", "via": ["statement"]}
+{"parent": "Q812AM3.mTail_q837l", "child": "Q837L000", "via": ["statement"]}
+{"parent": "Q812AM3.mTail_q837l", "child": "ChachaPolyCt_MInv_v4", "via": ["statement"]}
+{"parent": "Q812AM3.mTail_q837l", "child": "ChachaPolyCt_Leaf", "via": ["statement"]}
+{"parent": "Q812AM3.mzM_out_q837l", "child": "Arm64v080Ct_Lib", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.mzM_out_q837l", "child": "ChachaPolyCt_MInv_v3", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.mzM_out_q837l", "child": "ChachaPolyCt_MInv_v2", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.mzM_out_q837l", "child": "ChachaPolyCt_MInvZ_v2", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.mzM_out_q837l", "child": "ChachaPolyCt_ML2", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.mzM_out_q837l", "child": "Q837L000", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.mzM_out_q837l", "child": "ChachaPolyCt_MInv_v4", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.mzM_out_q837l", "child": "ChachaPolyCt_Leaf", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.u64_w64_q837l", "child": "Arm64v080Ct_Lib", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.u64_w64_q837l", "child": "ChachaPolyCt_MInv_v3", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.u64_w64_q837l", "child": "ChachaPolyCt_MInv_v2", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.u64_w64_q837l", "child": "ChachaPolyCt_MInvZ_v2", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.u64_w64_q837l", "child": "ChachaPolyCt_ML2", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.u64_w64_q837l", "child": "Q837L000", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.u64_w64_q837l", "child": "ChachaPolyCt_MInv_v4", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.u64_w64_q837l", "child": "ChachaPolyCt_Leaf", "via": ["solution", "statement"]}
+{"parent": "Q812NF.nz6_all_q837l", "child": "Arm64v080Ct_Lib", "via": ["solution", "statement"]}
+{"parent": "Q812NF.nz6_all_q837l", "child": "ChachaPolyCt_MInv_v3", "via": ["solution", "statement"]}
+{"parent": "Q812NF.nz6_all_q837l", "child": "ChachaPolyCt_MInv_v2", "via": ["solution", "statement"]}
+{"parent": "Q812NF.nz6_all_q837l", "child": "ChachaPolyCt_MInvZ_v2", "via": ["solution", "statement"]}
+{"parent": "Q812NF.nz6_all_q837l", "child": "ChachaPolyCt_ML2", "via": ["solution", "statement"]}
+{"parent": "Q812NF.nz6_all_q837l", "child": "Q837L000", "via": ["solution", "statement"]}
+{"parent": "Q812NF.nz6_all_q837l", "child": "ChachaPolyCt_MInv_v4", "via": ["solution", "statement"]}
+{"parent": "Q812NF.nz6_all_q837l", "child": "ChachaPolyCt_Leaf", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.keepF64i_q837l", "child": "Arm64v080Ct_Lib", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.keepF64i_q837l", "child": "ChachaPolyCt_MInv_v3", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.keepF64i_q837l", "child": "ChachaPolyCt_MInv_v2", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.keepF64i_q837l", "child": "ChachaPolyCt_MInvZ_v2", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.keepF64i_q837l", "child": "ChachaPolyCt_ML2", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.keepF64i_q837l", "child": "Q837L000", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.keepF64i_q837l", "child": "ChachaPolyCt_MInv_v4", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.keepF64i_q837l", "child": "ChachaPolyCt_Leaf", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.mz_vm_in_q837l", "child": "Arm64v080Ct_Lib", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.mz_vm_in_q837l", "child": "ChachaPolyCt_MInv_v3", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.mz_vm_in_q837l", "child": "ChachaPolyCt_MInv_v2", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.mz_vm_in_q837l", "child": "ChachaPolyCt_MInvZ_v2", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.mz_vm_in_q837l", "child": "ChachaPolyCt_ML2", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.mz_vm_in_q837l", "child": "Q837L000", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.mz_vm_in_q837l", "child": "ChachaPolyCt_MInv_v4", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.mz_vm_in_q837l", "child": "ChachaPolyCt_Leaf", "via": ["solution", "statement"]}
+{"parent": "R36Paper.Prove2Me.block_singleton_capacity", "child": "R36Paper_Prove2Me_Good", "via": ["solution", "statement"]}
+{"parent": "R36Paper.Prove2Me.block_singleton_capacity", "child": "R36Paper_Prove2Me_blockLabel", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.spnf_rd_q837l", "child": "Arm64v080Ct_Lib", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.spnf_rd_q837l", "child": "ChachaPolyCt_MInv_v3", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.spnf_rd_q837l", "child": "ChachaPolyCt_MInv_v2", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.spnf_rd_q837l", "child": "ChachaPolyCt_MInvZ_v2", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.spnf_rd_q837l", "child": "ChachaPolyCt_ML2", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.spnf_rd_q837l", "child": "ChachaPolyCt_MInv_v4", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.spnf_rd_q837l", "child": "ChachaPolyCt_Leaf", "via": ["solution", "statement"]}
+{"parent": "Q772.isRw_congr_q837l", "child": "ChachaPolyCt_Leaf", "via": ["solution", "statement"]}
+{"parent": "R36Paper_Prove2Me_XSparse", "child": "R36Paper_Prove2Me_blockLabel", "via": ["statement"]}
+{"parent": "V2T41c_S1Bound_free", "child": "V2T33_TIIDefs2_free", "via": ["statement"]}
+{"parent": "V2T41c_S1Bound_free", "child": "V2T11_SumMuSqPhi", "via": ["statement"]}
+{"parent": "V2T41c_S1Bound_free", "child": "V2T9_T2Defs", "via": ["statement"]}
+{"parent": "V2T41c_S1Bound_free", "child": "V2T1_Montgomery", "via": ["statement"]}
+{"parent": "V2T41c_S1Bound_free", "child": "V2T8_S1Lemma", "via": ["statement"]}
+{"parent": "V2T41c_S1Bound_free", "child": "V2T3_Decomposition", "via": ["statement"]}
+{"parent": "V2T41c_S1Bound_free", "child": "V2T7_SqfreeCount", "via": ["statement"]}
+{"parent": "V2T41c_S1Bound_free", "child": "V2T36d_H2Bound", "via": ["statement"]}
+{"parent": "ChachaPolyCt.ml2_allocMetaOk_v4", "child": "ChachaPolyCt_ML2", "via": ["statement"]}
+{"parent": "ChachaPolyCt.ml2_allocMetaOk_v4", "child": "ChachaPolyCt_MInv_v4", "via": ["statement"]}
+{"parent": "Q812AM3.r28_img_q837l", "child": "Arm64v080Ct_Lib", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.r28_img_q837l", "child": "ChachaPolyCt_MInv_v3", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.r28_img_q837l", "child": "ChachaPolyCt_MInv_v2", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.r28_img_q837l", "child": "ChachaPolyCt_MInvZ_v2", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.r28_img_q837l", "child": "ChachaPolyCt_ML2", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.r28_img_q837l", "child": "Q837L000", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.r28_img_q837l", "child": "ChachaPolyCt_MInv_v4", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.r28_img_q837l", "child": "ChachaPolyCt_Leaf", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.slowM_q837l", "child": "Arm64v080Ct_Lib", "via": ["statement"]}
+{"parent": "Q812AM3.slowM_q837l", "child": "ChachaPolyCt_MInv_v3", "via": ["statement"]}
+{"parent": "Q812AM3.slowM_q837l", "child": "ChachaPolyCt_MInv_v2", "via": ["statement"]}
+{"parent": "Q812AM3.slowM_q837l", "child": "ChachaPolyCt_MInvZ_v2", "via": ["statement"]}
+{"parent": "Q812AM3.slowM_q837l", "child": "ChachaPolyCt_ML2", "via": ["statement"]}
+{"parent": "Q812AM3.slowM_q837l", "child": "Q837L000", "via": ["statement"]}
+{"parent": "Q812AM3.slowM_q837l", "child": "ChachaPolyCt_MInv_v4", "via": ["statement"]}
+{"parent": "Q812AM3.slowM_q837l", "child": "ChachaPolyCt_Leaf", "via": ["statement"]}
+{"parent": "Q812AM3.fM_wrote_q837l", "child": "Arm64v080Ct_Lib", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.fM_wrote_q837l", "child": "ChachaPolyCt_MInv_v3", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.fM_wrote_q837l", "child": "ChachaPolyCt_MInv_v2", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.fM_wrote_q837l", "child": "ChachaPolyCt_MInvZ_v2", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.fM_wrote_q837l", "child": "ChachaPolyCt_ML2", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.fM_wrote_q837l", "child": "Q837L000", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.fM_wrote_q837l", "child": "ChachaPolyCt_MInv_v4", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.fM_wrote_q837l", "child": "ChachaPolyCt_Leaf", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.mz_cells_in_q837l", "child": "Arm64v080Ct_Lib", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.mz_cells_in_q837l", "child": "ChachaPolyCt_MInv_v3", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.mz_cells_in_q837l", "child": "ChachaPolyCt_MInv_v2", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.mz_cells_in_q837l", "child": "ChachaPolyCt_MInvZ_v2", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.mz_cells_in_q837l", "child": "ChachaPolyCt_ML2", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.mz_cells_in_q837l", "child": "ChachaPolyCt_MInv_v4", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.mz_cells_in_q837l", "child": "ChachaPolyCt_Leaf", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.b1OkX_q837l", "child": "Arm64v080Ct_Lib", "via": ["statement"]}
+{"parent": "Q812AM3.b1OkX_q837l", "child": "ChachaPolyCt_MInv_v3", "via": ["statement"]}
+{"parent": "Q812AM3.b1OkX_q837l", "child": "ChachaPolyCt_MInv_v2", "via": ["statement"]}
+{"parent": "Q812AM3.b1OkX_q837l", "child": "ChachaPolyCt_MInvZ_v2", "via": ["statement"]}
+{"parent": "Q812AM3.b1OkX_q837l", "child": "ChachaPolyCt_ML2", "via": ["statement"]}
+{"parent": "Q812AM3.b1OkX_q837l", "child": "Q837L000", "via": ["statement"]}
+{"parent": "Q812AM3.b1OkX_q837l", "child": "ChachaPolyCt_MInv_v4", "via": ["statement"]}
+{"parent": "Q812AM3.b1OkX_q837l", "child": "ChachaPolyCt_Leaf", "via": ["statement"]}
+{"parent": "Q812NF.nf_of_obl_q837l", "child": "Arm64v080Ct_Lib", "via": ["statement"]}
+{"parent": "Q812NF.nf_of_obl_q837l", "child": "ChachaPolyCt_MInv_v3", "via": ["statement"]}
+{"parent": "Q812NF.nf_of_obl_q837l", "child": "ChachaPolyCt_MInv_v2", "via": ["statement"]}
+{"parent": "Q812NF.nf_of_obl_q837l", "child": "ChachaPolyCt_MInvZ_v2", "via": ["statement"]}
+{"parent": "Q812NF.nf_of_obl_q837l", "child": "ChachaPolyCt_ML2", "via": ["statement"]}
+{"parent": "Q812NF.nf_of_obl_q837l", "child": "Q837L000", "via": ["statement"]}
+{"parent": "Q812NF.nf_of_obl_q837l", "child": "ChachaPolyCt_MInv_v4", "via": ["statement"]}
+{"parent": "Q812NF.nf_of_obl_q837l", "child": "ChachaPolyCt_Leaf", "via": ["statement"]}
+{"parent": "Q812AM3.slowMX_q837l", "child": "Arm64v080Ct_Lib", "via": ["statement"]}
+{"parent": "Q812AM3.slowMX_q837l", "child": "ChachaPolyCt_MInv_v3", "via": ["statement"]}
+{"parent": "Q812AM3.slowMX_q837l", "child": "ChachaPolyCt_MInv_v2", "via": ["statement"]}
+{"parent": "Q812AM3.slowMX_q837l", "child": "ChachaPolyCt_MInvZ_v2", "via": ["statement"]}
+{"parent": "Q812AM3.slowMX_q837l", "child": "ChachaPolyCt_ML2", "via": ["statement"]}
+{"parent": "Q812AM3.slowMX_q837l", "child": "Q837L000", "via": ["statement"]}
+{"parent": "Q812AM3.slowMX_q837l", "child": "ChachaPolyCt_MInv_v4", "via": ["statement"]}
+{"parent": "Q812AM3.slowMX_q837l", "child": "ChachaPolyCt_Leaf", "via": ["statement"]}
+{"parent": "V2T33_TIIDefs2R", "child": "TGRZ_TG17b_Zeta3", "via": ["statement"]}
+{"parent": "V2T33_TIIDefs2R", "child": "V2T30_TIIDefs", "via": ["statement"]}
+{"parent": "V2T33_TIIDefs2R", "child": "V2T9_T2Defs", "via": ["statement"]}
+{"parent": "V2T33_TIIDefs2R", "child": "TGRZ_TypeIDefs2R", "via": ["statement"]}
+{"parent": "BrownOzawa.arveson_extension", "child": "BrownOzawa_Arveson", "via": ["solution", "statement"]}
+{"parent": "Q812Fr2.len_leBytes32_q837l", "child": "ChachaPolyCt_MInv_v2", "via": ["solution", "statement"]}
+{"parent": "Helfgott.integral_G637_le_book_free", "child": "TGRZ_TypeIDefs2_free", "via": ["statement"]}
+{"parent": "Helfgott.integral_G637_le_book_free", "child": "V2T33_TIIDefs2_free", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.ctxW_mut_q837l", "child": "Arm64v080Ct_Lib", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.ctxW_mut_q837l", "child": "ChachaPolyCt_MInv_v3", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.ctxW_mut_q837l", "child": "ChachaPolyCt_MInv_v2", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.ctxW_mut_q837l", "child": "ChachaPolyCt_MInvZ_v2", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.ctxW_mut_q837l", "child": "ChachaPolyCt_ML2", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.ctxW_mut_q837l", "child": "Q837L000", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.ctxW_mut_q837l", "child": "ChachaPolyCt_MInv_v4", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.ctxW_mut_q837l", "child": "ChachaPolyCt_Leaf", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.AC.short_q837l", "child": "Arm64v080Ct_Lib", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.AC.short_q837l", "child": "ChachaPolyCt_MInv_v3", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.AC.short_q837l", "child": "ChachaPolyCt_MInv_v2", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.AC.short_q837l", "child": "ChachaPolyCt_MInvZ_v2", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.AC.short_q837l", "child": "ChachaPolyCt_ML2", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.AC.short_q837l", "child": "Q837L000", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.AC.short_q837l", "child": "ChachaPolyCt_MInv_v4", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.AC.short_q837l", "child": "ChachaPolyCt_Leaf", "via": ["solution", "statement"]}
+{"parent": "OpenProblems.QEDE221.core_singular", "child": "QED_E221", "via": ["statement"]}
+{"parent": "Q812L2.stJ_q837l", "child": "Arm64v080Ct_Lib", "via": ["solution", "statement"]}
+{"parent": "Q812L2.stJ_q837l", "child": "ChachaPolyCt_MInv_v3", "via": ["solution", "statement"]}
+{"parent": "Q812L2.stJ_q837l", "child": "ChachaPolyCt_MInv_v2", "via": ["solution", "statement"]}
+{"parent": "Q812L2.stJ_q837l", "child": "ChachaPolyCt_MInvZ_v2", "via": ["solution", "statement"]}
+{"parent": "Q812L2.stJ_q837l", "child": "Q837L000", "via": ["solution", "statement"]}
+{"parent": "Q812L2.stJ_q837l", "child": "ChachaPolyCt_Leaf", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.unf_cells_out_q837l", "child": "Arm64v080Ct_Lib", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.unf_cells_out_q837l", "child": "ChachaPolyCt_MInv_v3", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.unf_cells_out_q837l", "child": "ChachaPolyCt_MInv_v2", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.unf_cells_out_q837l", "child": "ChachaPolyCt_MInvZ_v2", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.unf_cells_out_q837l", "child": "ChachaPolyCt_ML2", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.unf_cells_out_q837l", "child": "ChachaPolyCt_MInv_v4", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.unf_cells_out_q837l", "child": "ChachaPolyCt_Leaf", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.getElem_snoc_q837l", "child": "Arm64v080Ct_Lib", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.getElem_snoc_q837l", "child": "ChachaPolyCt_MInv_v3", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.getElem_snoc_q837l", "child": "ChachaPolyCt_MInv_v2", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.getElem_snoc_q837l", "child": "ChachaPolyCt_MInvZ_v2", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.getElem_snoc_q837l", "child": "ChachaPolyCt_ML2", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.getElem_snoc_q837l", "child": "ChachaPolyCt_MInv_v4", "via": ["solution", "statement"]}
+{"parent": "Q812AM3.getElem_snoc_q837l", "child": "ChachaPolyCt_Leaf", "via": ["solution", "statement"]}
+{"parent": "Q772.Wrote.w64_q837l", "child": "Q837L000", "via": ["solution", "statement"]}
+{"parent": "Q772.Wrote.w64_q837l", "child": "ChachaPolyCt_Leaf", "via": ["solution", "statement"]}
+{"parent": "Helfgott.S1_bound_book_free2", "child": "V2T33_TIIDefs2_free", "via": ["solution", "statement"]}
+{"parent": "Helfgott.S1_bound_book_free2", "child": "V2T36d_H2Bound", "via": ["statement"]}
+{"parent": "QDriftCompiler.fig_3i", "child": "QDriftCompiler.fig_3ii", "via": ["solution"]}
+{"parent": "QDriftCompiler.eq_B12", "child": "QDriftCompiler.eq_B10", "via": ["solution"]}
+{"parent": "SpecBeyondKW.proposition_1_2", "child": "SpecBeyondKW.proposition_4_7", "via": ["solution"]}
+{"parent": "SpecBeyondKW.corollary_4_10", "child": "SpecBeyondKW.theorem_4_8", "via": ["solution"]}
+{"parent": "Helfgott.sum_log_sq_primes_le_book2", "child": "Helfgott.psi_cert_gap", "via": ["solution"]}
+{"parent": "Helfgott.sum_log_sq_primes_le_book2", "child": "TaoFivePrimes.schoenfeld_psi_error_large", "via": ["solution"]}
+{"parent": "ChachaPolyCt.ml2_allocMetaOk_v3", "child": "ChachaPolyCt.ml2_allocMetaOk_v4", "via": ["solution"]}
+{"parent": "OpenProblems.QEDE221.qede221_singular", "child": "OpenProblems.QEDE221.core_singular", "via": ["solution"]}
+{"parent": "Q812AM3.pRun_q837l", "child": "Q812AM3.ctx_image_q837l", "via": ["solution"]}
+{"parent": "Q812AM3.pRun_q837l", "child": "Q772.rwN_write64_q837l", "via": ["solution"]}
+{"parent": "Q812AM3.pRun_q837l", "child": "Arm64Ct.treach_step", "via": ["solution"]}
+{"parent": "Q812AM3.pRun_q837l", "child": "Q772.code_write64_q837l", "via": ["solution"]}
+{"parent": "Q812AM3.pRun_q837l", "child": "Q812L2.stR_q837l", "via": ["solution"]}
+{"parent": "Q812AM3.pRun_q837l", "child": "Q812L2.SV.cast_q837l", "via": ["solution"]}
+{"parent": "Q812AM3.pRun_q837l", "child": "Q812AM3.ctx_word_q837l", "via": ["solution"]}
+{"parent": "Q812AM3.pRun_q837l", "child": "Q812L2.stJ_q837l", "via": ["solution"]}
+{"parent": "Q812AM3.pRun_q837l", "child": "Q812AM3.rM1_u64_q837l", "via": ["solution"]}
+{"parent": "Q812AM3.pRun_q837l", "child": "Q812Fr2.toNat_add_ofNat_q837l", "via": ["solution"]}
+{"parent": "Q812AM3.AC.sp80_q837l", "child": "Q812AM3.AC.stk_q837l", "via": ["solution"]}
+{"parent": "Q812AM3.inRange_add_q837l", "child": "Q812Fr2.toNat_add_ofNat_q837l", "via": ["solution"]}
+{"parent": "Q812AM3.u64_same_q837l", "child": "Q812Fr2.len_leBytes64_q837l", "via": ["solution"]}
+{"parent": "Q812AM3.AC.hal_q837l", "child": "Q812AM3.AC.sp80_q837l", "via": ["solution"]}
+{"parent": "Q812AM3.AC.hal_q837l", "child": "Q812AM3.fB_nat_q837l", "via": ["solution"]}
+{"parent": "Q812AM3.mz_perm_in_q837l", "child": "Q812AM3.mz_cells_in_q837l", "via": ["solution"]}
+{"parent": "Q812AM3.mz_perm_in_q837l", "child": "Q812AM3.spnf_perm_q837l", "via": ["solution"]}
+{"parent": "Q812AM3.AC.win336_q837l", "child": "Q812AM3.AC.stk_q837l", "via": ["solution"]}
+{"parent": "Q812AM3.fM_rd_q837l", "child": "Q772.read64_congr_q837l", "via": ["solution"]}
+{"parent": "Q812AM3.r398_img_q837l", "child": "Q812AM3.inR_cases_q837l", "via": ["solution"]}
+{"parent": "Q812AM3.r398_img_q837l", "child": "Q812AM3.ctxB_img_q837l", "via": ["solution"]}
+{"parent": "BrownOzawa.IsNuclear.prod", "child": "BrownOzawa_Nuclear", "via": ["solution"]}
+{"parent": "BrownOzawa.IsNuclear.prod", "child": "BrownOzawa_IntoMatrices", "via": ["solution"]}
+{"parent": "BrownOzawa.IsNuclear.prod", "child": "BrownOzawa.cstarMatrix_nonneg_iff", "via": ["solution"]}
+{"parent": "Q812AM3.nimg_page_q837l", "child": "Q837L000", "via": ["solution"]}
+{"parent": "Q812AM3.nimg_page_q837l", "child": "Q812Fr2.toNat_add_ofNat_q837l", "via": ["solution"]}
+{"parent": "Q812L2.valid_congr_q837l", "child": "Q812L2.allPerm_congr_q837l", "via": ["solution"]}
+{"parent": "Q812L2.stR_q837l", "child": "Arm64Ct.treach_step", "via": ["solution"]}
+{"parent": "Q812AM3.fM_rwN_q837l", "child": "Q812AM3.AC.sp80_q837l", "via": ["solution"]}
+{"parent": "Q812AM3.fM_rwN_q837l", "child": "Q812AM3.fM_wrote_q837l", "via": ["solution"]}
+{"parent": "Q812AM3.fM_rwN_q837l", "child": "Q772.Wrote.isRw_q837l", "via": ["solution"]}
+{"parent": "Q812AM3.fM_rwN_q837l", "child": "Q812AM3.AC.stk_q837l", "via": ["solution"]}
+{"parent": "Q812AM3.fM_rwN_q837l", "child": "Q812AM3.fB_nat_q837l", "via": ["solution"]}
+{"parent": "Q812AM3.r28_set_q837l", "child": "Q812AM3.ctxB_q837l", "via": ["solution"]}
+{"parent": "Q812CF4.sSt_q837l", "child": "Arm64Ct.treach_step", "via": ["solution"]}
+{"parent": "Q812AM3.fR_hi_q837l", "child": "Q812AM3.uhi_q837l", "via": ["solution"]}
+{"parent": "Q812AM3.fRX_hi_q837l", "child": "Q812AM3.fR_hi_q837l", "via": ["solution"]}
+{"parent": "Q812AM3.r398_set_q837l", "child": "Q812AM3.ctxB_q837l", "via": ["solution"]}
+{"parent": "Q812AM3.rM1_rd_q837l", "child": "Q772.read64_congr_q837l", "via": ["solution"]}
+{"parent": "Q812AM3.ctxB_q837l", "child": "Q812Fr2.add_ofNat_add_q837l", "via": ["solution"]}
+{"parent": "Q812AM3.ctxB_q837l", "child": "Q812Fr2.toNat_add_ofNat_q837l", "via": ["solution"]}
+{"parent": "Q812AM3.ctxW_img_q837l", "child": "Q812AM3.ctxB_img_q837l", "via": ["solution"]}
+{"parent": "Q812AM3.ctxW_img_q837l", "child": "Q812AM3.ctxW_cases_q837l", "via": ["solution"]}
+{"parent": "Q812AM3.inR_cases_q837l", "child": "Q812Fr2.toNat_add_ofNat_q837l", "via": ["solution"]}
+{"parent": "Q812AM3.mz_out_q837l", "child": "Q812AM3.spnf_rd_q837l", "via": ["solution"]}
+{"parent": "Q812AM3.mz_out_q837l", "child": "Q812AM3.mz_cells_out_q837l", "via": ["solution"]}
+{"parent": "Q812AM3.mz_out_q837l", "child": "Q812AM3.spnf_vm_q837l", "via": ["solution"]}
+{"parent": "Q812AM3.mz_out_q837l", "child": "Q812AM3.spnf_perm_q837l", "via": ["solution"]}
+{"parent": "BrownOzawa.isNuclear_of_comm", "child": "BrownOzawa_IntoMatrices", "via": ["solution"]}
+{"parent": "BrownOzawa.isNuclear_of_comm", "child": "BrownOzawa.isNuclear_continuousMap", "via": ["solution"]}
+{"parent": "BrownOzawa.isNuclear_of_comm", "child": "BrownOzawa_Nuclear", "via": ["solution"]}
+{"parent": "BrownOzawa.isNuclear_of_comm", "child": "BrownOzawa.IsNuclear.of_starAlgEquiv", "via": ["solution"]}
+{"parent": "Q812AM3.mDirect_q837l", "child": "Q812L2.stJ_q837l", "via": ["solution"]}
+{"parent": "Q812AM3.mDirect_q837l", "child": "Arm64Ct.treach_step", "via": ["solution"]}
+{"parent": "Q812AM3.AC.hlt_q837l", "child": "Q812AM3.AC.sp80_q837l", "via": ["solution"]}
+{"parent": "Q812AM3.AC.hlt_q837l", "child": "Q812AM3.fB_nat_q837l", "via": ["solution"]}
+{"parent": "Q772.Wrote.isRw_q837l", "child": "Q772.isRw_congr_q837l", "via": ["solution"]}
+{"parent": "BrownOzawa.IsNuclear.of_starAlgEquiv", "child": "BrownOzawa.IsNuclearMap.comp_right", "via": ["solution"]}
+{"parent": "BrownOzawa.IsNuclear.of_starAlgEquiv", "child": "BrownOzawa_IntoMatrices", "via": ["solution"]}
+{"parent": "BrownOzawa.IsNuclear.of_starAlgEquiv", "child": "BrownOzawa_Nuclear", "via": ["solution"]}
+{"parent": "BrownOzawa.IsNuclear.of_starAlgEquiv", "child": "BrownOzawa.IsNuclearMap.comp_left", "via": ["solution"]}
+{"parent": "Helfgott.norm_typeII_le_637_book_free", "child": "WeakGoldbach.platt_grh_verification", "via": ["solution"]}
+{"parent": "Helfgott.norm_typeII_le_637_book_free", "child": "V2T38h_TIIReduction_free", "via": ["solution"]}
+{"parent": "Helfgott.norm_typeII_le_637_book_free", "child": "Helfgott.sum_vonMangoldt_nonprime_lt_book", "via": ["solution"]}
+{"parent": "Q812AM3.r28_mut_q837l", "child": "Q812AM3.r28_toNat_q837l", "via": ["solution"]}
+{"parent": "Q812AM3.ctxF_q837l", "child": "Q812AM3.ctx_image_q837l", "via": ["solution"]}
+{"parent": "Q812AM3.ctxF_q837l", "child": "Q812AM3.keepF64i_q837l", "via": ["solution"]}
+{"parent": "Q812AM3.ctxF_q837l", "child": "Q812AM3.ctx_word_q837l", "via": ["solution"]}
+{"parent": "Q812AM3.AC.w336Rw_q837l", "child": "Q812AM3.AC.win336_q837l", "via": ["solution"]}
+{"parent": "Q812AM3.AC.w336Rw_q837l", "child": "Q812AM3.AC.stk_q837l", "via": ["solution"]}
+{"parent": "Q812AM3.rM1_wrote_q837l", "child": "Q772.Wrote.trans_q837l", "via": ["solution"]}
+{"parent": "Q812AM3.rM1_wrote_q837l", "child": "Q772.rwN_write64_q837l", "via": ["solution"]}
+{"parent": "Q812AM3.rM1_wrote_q837l", "child": "Q812Fr2.add_ofNat_add_q837l", "via": ["solution"]}
+{"parent": "Q812AM3.rM1_wrote_q837l", "child": "Q812Fr2.toNat_add_ofNat_q837l", "via": ["solution"]}
+{"parent": "Q812AM3.rM1_wrote_q837l", "child": "Q772.Wrote.w64_q837l", "via": ["solution"]}
+{"parent": "Q812AM3.ctx_word_q837l", "child": "Q812Fr2.add_ofNat_add_q837l", "via": ["solution"]}
+{"parent": "Q812AM3.ctx_word_q837l", "child": "Q812Fr2.toNat_add_ofNat_q837l", "via": ["solution"]}
+{"parent": "Q812AM3.ctx_rw_q837l", "child": "Q812Fr2.add_ofNat_add_q837l", "via": ["solution"]}
+{"parent": "Q812AM3.ctx_rw_q837l", "child": "Q812Fr2.toNat_add_ofNat_q837l", "via": ["solution"]}
+{"parent": "Q812AM3.rM1_u64_q837l", "child": "Q772.rwN_write64_q837l", "via": ["solution"]}
+{"parent": "Q812AM3.rM1_u64_q837l", "child": "Q772.Wrote.isRw_q837l", "via": ["solution"]}
+{"parent": "Q812AM3.rM1_u64_q837l", "child": "Q812AM3.inRange_add_q837l", "via": ["solution"]}
+{"parent": "Q812AM3.rM1_u64_q837l", "child": "Q812Fr2.len_leBytes64_q837l", "via": ["solution"]}
+{"parent": "Q812AM3.rM1_u64_q837l", "child": "Q812Fr2.toNat_add_ofNat_q837l", "via": ["solution"]}
+{"parent": "Q812AM3.rM1_u64_q837l", "child": "Q772.Wrote.w64_q837l", "via": ["solution"]}
+{"parent": "Q812AM3.win50_set_q837l", "child": "Q812AM3.fB_nat_q837l", "via": ["solution"]}
+{"parent": "Q812AM3.u64_rwN_q837l", "child": "Q812Fr2.len_leBytes64_q837l", "via": ["solution"]}
+{"parent": "Q812AM3.ctxB_img_q837l", "child": "Q812AM3.ctx_image_q837l", "via": ["solution"]}
+{"parent": "Q812AM3.ctxB_img_q837l", "child": "Q812AM3.ctx_word_q837l", "via": ["solution"]}
+{"parent": "Q812AM3.mz_rd_in_q837l", "child": "Q812AM3.spnf_rd_q837l", "via": ["solution"]}
+{"parent": "Q812AM3.mz_rd_in_q837l", "child": "Q812AM3.mz_cells_in_q837l", "via": ["solution"]}
+{"parent": "Q812AM3.ctxW_cases_q837l", "child": "Q812Fr2.toNat_add_ofNat_q837l", "via": ["solution"]}
+{"parent": "Q812AM3.thr64_q837l", "child": "Q772.Wrote.isRw_q837l", "via": ["solution"]}
+{"parent": "Q812AM3.thr64_q837l", "child": "Q812Fr2.len_leBytes64_q837l", "via": ["solution"]}
+{"parent": "Q812AM3.mzM_out_q837l", "child": "Q812AM3.mz_cells_out_q837l", "via": ["solution"]}
+{"parent": "Q812AM3.u64_w64_q837l", "child": "Q772.Wrote.isRw_q837l", "via": ["solution"]}
+{"parent": "Q812AM3.u64_w64_q837l", "child": "Q812Fr2.len_leBytes64_q837l", "via": ["solution"]}
+{"parent": "Q812AM3.u64_w64_q837l", "child": "Q772.Wrote.w64_q837l", "via": ["solution"]}
+{"parent": "Q812NF.nz6_all_q837l", "child": "Q772.Wrote.trans_q837l", "via": ["solution"]}
+{"parent": "Q812NF.nz6_all_q837l", "child": "Q772.rwN_write64_q837l", "via": ["solution"]}
+{"parent": "Q812NF.nz6_all_q837l", "child": "Q812Fr2.len_leBytes64_q837l", "via": ["solution"]}
+{"parent": "Q812NF.nz6_all_q837l", "child": "Arm64Ct.treach_step", "via": ["solution"]}
+{"parent": "Q812NF.nz6_all_q837l", "child": "Q772.isRw_congr_q837l", "via": ["solution"]}
+{"parent": "Q812NF.nz6_all_q837l", "child": "Q772.code_write64_q837l", "via": ["solution"]}
+{"parent": "Q812NF.nz6_all_q837l", "child": "Q812L2.stR_q837l", "via": ["solution"]}
+{"parent": "Q812NF.nz6_all_q837l", "child": "Arm64Ct.treach_done", "via": ["solution"]}
+{"parent": "Q812NF.nz6_all_q837l", "child": "Q772.Wrote.w64_q837l", "via": ["solution"]}
+{"parent": "Q812NF.nz6_all_q837l", "child": "Q812CF4.sSt_q837l", "via": ["solution"]}
+{"parent": "Q812NF.nz6_all_q837l", "child": "Q772.read64_congr_q837l", "via": ["solution"]}
+{"parent": "Q812NF.nz6_all_q837l", "child": "Q772.Wrote.mono_q837l", "via": ["solution"]}
+{"parent": "Q812NF.nz6_all_q837l", "child": "Q812Fr2.len_leBytes32_q837l", "via": ["solution"]}
+{"parent": "Q812NF.nz6_all_q837l", "child": "Q812L2.stJ_q837l", "via": ["solution"]}
+{"parent": "Q812NF.nz6_all_q837l", "child": "Arm64Ct.treach_call", "via": ["solution"]}
+{"parent": "Q812NF.nz6_all_q837l", "child": "Q812L2.x_addi_q837l", "via": ["solution"]}
+{"parent": "Q812NF.nz6_all_q837l", "child": "Q772.Wrote.isRw_q837l", "via": ["solution"]}
+{"parent": "Q812NF.nz6_all_q837l", "child": "Q812Fr2.add_ofNat_add_q837l", "via": ["solution"]}
+{"parent": "Q812NF.nz6_all_q837l", "child": "Q812Fr2.toNat_add_ofNat_q837l", "via": ["solution"]}
+{"parent": "Q812AM3.keepF64i_q837l", "child": "Q812AM3.fM_wrote_q837l", "via": ["solution"]}
+{"parent": "Q812AM3.keepF64i_q837l", "child": "Q772.Wrote.isRw_q837l", "via": ["solution"]}
+{"parent": "Q812AM3.keepF64i_q837l", "child": "Q812AM3.AC.stk_q837l", "via": ["solution"]}
+{"parent": "Q812AM3.keepF64i_q837l", "child": "Q812Fr2.len_leBytes64_q837l", "via": ["solution"]}
+{"parent": "Q812AM3.mz_vm_in_q837l", "child": "Q812AM3.spnf_vm_q837l", "via": ["solution"]}
+{"parent": "Q812AM3.mz_vm_in_q837l", "child": "Q812AM3.mz_cells_in_q837l", "via": ["solution"]}
+{"parent": "Q812AM3.r28_img_q837l", "child": "Q812AM3.inR_cases_q837l", "via": ["solution"]}
+{"parent": "Q812AM3.r28_img_q837l", "child": "Q812AM3.ctxB_img_q837l", "via": ["solution"]}
+{"parent": "Q812AM3.fM_wrote_q837l", "child": "Q812AM3.AC.sp80_q837l", "via": ["solution"]}
+{"parent": "Q812AM3.fM_wrote_q837l", "child": "Q772.Wrote.trans_q837l", "via": ["solution"]}
+{"parent": "Q812AM3.fM_wrote_q837l", "child": "Q812AM3.win50_set_q837l", "via": ["solution"]}
+{"parent": "Q812AM3.fM_wrote_q837l", "child": "Q772.Wrote.isRw_q837l", "via": ["solution"]}
+{"parent": "Q812AM3.fM_wrote_q837l", "child": "Q812AM3.AC.stk_q837l", "via": ["solution"]}
+{"parent": "Q812AM3.fM_wrote_q837l", "child": "Q812AM3.fB_nat_q837l", "via": ["solution"]}
+{"parent": "Q812AM3.fM_wrote_q837l", "child": "Q772.Wrote.w64_q837l", "via": ["solution"]}
+{"parent": "BrownOzawa.arveson_extension", "child": "BrownOzawa_Stinespring", "via": ["solution"]}
+{"parent": "BrownOzawa.arveson_extension", "child": "BrownOzawa.IsOperatorSystem.exists_cp_extension", "via": ["solution"]}
+{"parent": "BrownOzawa.arveson_extension", "child": "BrownOzawa_OperatorSystem", "via": ["solution"]}
+{"parent": "BrownOzawa.arveson_extension", "child": "BrownOzawa_BlockOperator", "via": ["solution"]}
+{"parent": "BrownOzawa.arveson_extension", "child": "BrownOzawa.cstarMatrix_clm_nonneg_iff", "via": ["solution"]}
+{"parent": "BrownOzawa.arveson_extension", "child": "BrownOzawa_Nuclear", "via": ["solution"]}
+{"parent": "BrownOzawa.arveson_extension", "child": "BrownOzawa.cstarMatrix_nonneg_iff", "via": ["solution"]}
+{"parent": "Helfgott.integral_G637_le_book_free", "child": "V2T37b_G637Integral_free", "via": ["solution"]}
+{"parent": "Q812L2.stJ_q837l", "child": "Arm64Ct.treach_step", "via": ["solution"]}
+{"parent": "Q772.Wrote.w64_q837l", "child": "Q772.Wrote.trans_q837l", "via": ["solution"]}
+{"parent": "Q772.Wrote.w64_q837l", "child": "Q772.Wrote.isRw_q837l", "via": ["solution"]}
+{"parent": "Helfgott.S1_bound_book_free2", "child": "V2T41c_S1Bound_free", "via": ["solution"]}
+{"parent": "Helfgott.S1_bound_book_free2", "child": "Helfgott.ramare_moebius_book", "via": ["solution"]}
+{"parent": "Helfgott.S1_bound_book_free2", "child": "Helfgott.T2_le_book", "via": ["solution"]}

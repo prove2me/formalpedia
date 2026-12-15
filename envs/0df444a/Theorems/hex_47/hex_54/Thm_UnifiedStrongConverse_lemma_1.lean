@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_54.Thm_UnifiedStrongConverse_lemma_1
 -- name    : UnifiedStrongConverse.lemma_1
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T09:31:05.993675+00:00
 -- url     : https://prove2.me/theorems/47548782-5774-5bda-abda-98e34270108f

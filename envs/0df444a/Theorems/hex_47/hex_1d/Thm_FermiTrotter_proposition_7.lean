@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_1d.Thm_FermiTrotter_proposition_7
 -- name    : FermiTrotter.proposition_7
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T11:39:00.337132+00:00
 -- url     : https://prove2.me/theorems/471d3afb-f64a-5f24-bbe5-4238e8f5a58e

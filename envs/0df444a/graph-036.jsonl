@@ -1728,7 +1728,7 @@
 {"parent": "QAlgorithms.Papers.Independent.Intakenext100.P37.pptKey_nonzeroVolume_larger", "child": "QAlgorithms_Papers_Independent_Intakenext100_P37", "via": ["statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Intakenext100.P37.twirledEntropy_key_lower_bound", "child": "QAlgorithms_Papers_Independent_Intakenext100_P37", "via": ["statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Intakenext100.P37.unitaryConstruction_ppt_positiveKey", "child": "QAlgorithms_Papers_Independent_Intakenext100_P37", "via": ["statement"]}
-{"parent": "QAlgorithms.Papers.Independent.Intakenext100.P37.verificationObservable_identities", "child": "QAlgorithms_Papers_Independent_Intakenext100_P37", "via": ["statement"]}
+{"parent": "QAlgorithms.Papers.Independent.Intakenext100.P37.verificationObservable_identities", "child": "QAlgorithms_Papers_Independent_Intakenext100_P37", "via": ["solution", "statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Intakenext100.P38.center_pauli_span", "child": "QAlgorithms_Papers_Independent_Intakenext100_P38", "via": ["statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Intakenext100.P38.centerless_coefficients", "child": "QAlgorithms_Papers_Independent_Intakenext100_P38", "via": ["statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Intakenext100.P38.central_prefix_spans", "child": "QAlgorithms_Papers_Independent_Intakenext100_P38", "via": ["statement"]}

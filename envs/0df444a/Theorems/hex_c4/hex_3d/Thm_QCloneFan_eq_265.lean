@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_3d.Thm_QCloneFan_eq_265
 -- name    : QCloneFan.eq_265
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T11:17:58.856238+00:00
 -- url     : https://prove2.me/theorems/c43d7225-b2a0-5bc8-af12-4784d4979829

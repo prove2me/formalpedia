@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for OfflineStochMatch.Attenuation.side_lc_two_lowR
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @Shuze Chen
 -- created : 2026-12-08T14:56:37.362308+00:00
 -- url     : https://prove2.me/submissions/2a63273d-0f0a-4eb2-a299-cfe75af63448
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Mathlib
 import Theorems.hex_fc.hex_7d.Thm_OfflineStochMatch_Attenuation_side_lc_two_core

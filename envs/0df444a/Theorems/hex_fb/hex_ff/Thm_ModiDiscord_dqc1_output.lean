@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_ff.Thm_ModiDiscord_dqc1_output
 -- name    : ModiDiscord.dqc1_output
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T11:46:42.926836+00:00
 -- url     : https://prove2.me/theorems/fbff91d3-3bfd-5dbe-97e9-2856914a5de5

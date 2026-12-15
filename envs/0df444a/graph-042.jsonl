@@ -7292,10 +7292,10 @@
 {"parent": "QKPSDP.lemma_4_10_i", "child": "QKPSDP_Assumption1", "via": ["statement"]}
 {"parent": "QKPSDP.lemma_4_10_i", "child": "QKPSDP_IsRegularFOSP", "via": ["statement"]}
 {"parent": "QKPSDP.lemma_4_10_i", "child": "QKPSDP_symOf", "via": ["statement"]}
-{"parent": "QKPSDP.lemma_4_10_ii", "child": "QKPSDP_Assumption1", "via": ["statement"]}
-{"parent": "QKPSDP.lemma_4_10_ii", "child": "QKPSDP_IsRegularFOSP", "via": ["statement"]}
-{"parent": "QKPSDP.lemma_4_10_ii", "child": "QKPSDP_QG", "via": ["statement"]}
-{"parent": "QKPSDP.lemma_4_10_ii", "child": "QKPSDP_mr", "via": ["statement"]}
+{"parent": "QKPSDP.lemma_4_10_ii", "child": "QKPSDP_Assumption1", "via": ["solution", "statement"]}
+{"parent": "QKPSDP.lemma_4_10_ii", "child": "QKPSDP_IsRegularFOSP", "via": ["solution", "statement"]}
+{"parent": "QKPSDP.lemma_4_10_ii", "child": "QKPSDP_QG", "via": ["solution", "statement"]}
+{"parent": "QKPSDP.lemma_4_10_ii", "child": "QKPSDP_mr", "via": ["solution", "statement"]}
 {"parent": "QKPSDP.lemma_4_10_null_set", "child": "QKPSDP_Assumption1", "via": ["statement"]}
 {"parent": "QKPSDP.lemma_4_10_null_set", "child": "QKPSDP_symOf", "via": ["statement"]}
 {"parent": "QKPSDP.lemma_4_8", "child": "QKPSDP_Assumption1", "via": ["statement"]}
@@ -7312,14 +7312,14 @@
 {"parent": "QKPSDP.lemma_4_8_eq35", "child": "QKPSDP_K", "via": ["solution", "statement"]}
 {"parent": "QKPSDP.lemma_4_8_eq35", "child": "QKPSDP_KKT1", "via": ["solution", "statement"]}
 {"parent": "QKPSDP.lemma_4_8_eq35", "child": "QKPSDP_KKT2", "via": ["solution", "statement"]}
-{"parent": "QKPSDP.lemma_4_8_kkt_certificate", "child": "QKPSDP_Assumption1", "via": ["statement"]}
-{"parent": "QKPSDP.lemma_4_8_kkt_certificate", "child": "QKPSDP_IsGlobalOptSQKE", "via": ["statement"]}
-{"parent": "QKPSDP.lemma_4_8_kkt_certificate", "child": "QKPSDP_K", "via": ["statement"]}
-{"parent": "QKPSDP.lemma_4_8_kkt_certificate", "child": "QKPSDP_KKT1", "via": ["statement"]}
-{"parent": "QKPSDP.lemma_A_2", "child": "QKPSDP_Assumption1", "via": ["statement"]}
-{"parent": "QKPSDP.lemma_A_2", "child": "QKPSDP_N", "via": ["statement"]}
-{"parent": "QKPSDP.lemma_A_2", "child": "QKPSDP_con29", "via": ["statement"]}
-{"parent": "QKPSDP.lemma_A_2", "child": "QKPSDP_obj29", "via": ["statement"]}
+{"parent": "QKPSDP.lemma_4_8_kkt_certificate", "child": "QKPSDP_Assumption1", "via": ["solution", "statement"]}
+{"parent": "QKPSDP.lemma_4_8_kkt_certificate", "child": "QKPSDP_IsGlobalOptSQKE", "via": ["solution", "statement"]}
+{"parent": "QKPSDP.lemma_4_8_kkt_certificate", "child": "QKPSDP_K", "via": ["solution", "statement"]}
+{"parent": "QKPSDP.lemma_4_8_kkt_certificate", "child": "QKPSDP_KKT1", "via": ["solution", "statement"]}
+{"parent": "QKPSDP.lemma_A_2", "child": "QKPSDP_Assumption1", "via": ["solution", "statement"]}
+{"parent": "QKPSDP.lemma_A_2", "child": "QKPSDP_N", "via": ["solution", "statement"]}
+{"parent": "QKPSDP.lemma_A_2", "child": "QKPSDP_con29", "via": ["solution", "statement"]}
+{"parent": "QKPSDP.lemma_A_2", "child": "QKPSDP_obj29", "via": ["solution", "statement"]}
 {"parent": "QKPSDP.nonregular_rank_le_one", "child": "QKPSDP_Assumption1", "via": ["solution", "statement"]}
 {"parent": "QKPSDP.nonregular_rank_le_one", "child": "QKPSDP_IsRegular", "via": ["solution", "statement"]}
 {"parent": "QKPSDP.nonregular_rank_le_one", "child": "QKPSDP_K", "via": ["solution", "statement"]}

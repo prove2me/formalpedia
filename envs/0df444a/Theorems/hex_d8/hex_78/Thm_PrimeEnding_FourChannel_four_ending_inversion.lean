@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_78.Thm_PrimeEnding_FourChannel_four_ending_inversion
 -- name    : PrimeEnding.FourChannel.four_ending_inversion
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-14T12:38:38.57405+00:00
 -- url     : https://prove2.me/theorems/d878372b-11cc-503e-b6c9-30b4e445e94e

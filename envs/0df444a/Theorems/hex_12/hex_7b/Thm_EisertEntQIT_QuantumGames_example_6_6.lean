@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_7b.Thm_EisertEntQIT_QuantumGames_example_6_6
 -- name    : EisertEntQIT.QuantumGames.example_6_6
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T13:09:38.805761+00:00
 -- url     : https://prove2.me/theorems/127b55d3-b3e1-5789-b577-fbe855b6e2ec

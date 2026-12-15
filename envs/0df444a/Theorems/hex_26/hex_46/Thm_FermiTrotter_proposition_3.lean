@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_46.Thm_FermiTrotter_proposition_3
 -- name    : FermiTrotter.proposition_3
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T11:37:49.889168+00:00
 -- url     : https://prove2.me/theorems/264643b9-3d90-5dd6-9601-cb24fba10bba

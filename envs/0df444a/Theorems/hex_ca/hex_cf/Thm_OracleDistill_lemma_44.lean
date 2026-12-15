@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_cf.Thm_OracleDistill_lemma_44
 -- name    : OracleDistill.lemma_44
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T11:55:53.078477+00:00
 -- url     : https://prove2.me/theorems/cacf7eb3-3a2b-581c-bd27-a19921b575d6

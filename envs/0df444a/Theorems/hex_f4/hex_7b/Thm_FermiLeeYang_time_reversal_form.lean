@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_7b.Thm_FermiLeeYang_time_reversal_form
 -- name    : FermiLeeYang.time_reversal_form
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T09:34:39.042063+00:00
 -- url     : https://prove2.me/theorems/f47b2523-ac52-59b9-975e-1ed50ec32684

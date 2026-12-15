@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_e2.Thm_AntiSymCheap_corollary_2
 -- name    : AntiSymCheap.corollary_2
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T06:18:09.806471+00:00
 -- url     : https://prove2.me/theorems/34e2c5aa-b816-51c5-9ed5-3d2cb8e42d19

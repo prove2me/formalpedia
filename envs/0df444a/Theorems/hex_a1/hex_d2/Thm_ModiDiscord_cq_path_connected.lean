@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_d2.Thm_ModiDiscord_cq_path_connected
 -- name    : ModiDiscord.cq_path_connected
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T11:32:22.815983+00:00
 -- url     : https://prove2.me/theorems/a1d2a6bb-4987-51a3-a30e-1260d235e231

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_b9.Thm_HarrowNielsenRobust_property_2
 -- name    : HarrowNielsenRobust.property_2
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T09:08:30.19255+00:00
 -- url     : https://prove2.me/theorems/acb98e4f-ea07-55b5-9e76-2e4c28263451

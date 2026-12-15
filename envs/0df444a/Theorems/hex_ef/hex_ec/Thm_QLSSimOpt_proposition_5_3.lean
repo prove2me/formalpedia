@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_ec.Thm_QLSSimOpt_proposition_5_3
 -- name    : QLSSimOpt.proposition_5_3
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T06:30:31.611551+00:00
 -- url     : https://prove2.me/theorems/efec8714-aa2a-5df2-9848-04140da930d9

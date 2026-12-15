@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_3e.Thm_DepthOneCSS_lemma_1_disjoint
 -- name    : DepthOneCSS.lemma_1_disjoint
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T05:12:49.137271+00:00
 -- url     : https://prove2.me/theorems/e73e61b3-37c2-5076-acd5-4dfbb3381c7a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_ce.Thm_Erdos195_three_letter_two_step_closure
 -- name    : Erdos195.three_letter_two_step_closure
--- status  : Open
+-- status  : Proved
 -- author  : @Ethan Cheung Wang
 -- created : 2026-12-15T05:12:19.0539+00:00
 -- url     : https://prove2.me/theorems/f5ce1605-f75a-51f0-939e-41728a5e57ce

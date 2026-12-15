@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_29.Thm_PrimeEnding_FourChannel_coefficients_eq_zero_of_four_endings_eq_zero
 -- name    : PrimeEnding.FourChannel.coefficients_eq_zero_of_four_endings_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-14T12:38:38.853426+00:00
 -- url     : https://prove2.me/theorems/c7292517-0d1b-59a7-b60c-1091a165aef8

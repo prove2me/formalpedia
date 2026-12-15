@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_c1.Thm_HaarConvolution_haarConv_ae_eq_integral_smul_compMeasurePreserving
 -- name    : HaarConvolution.haarConv_ae_eq_integral_smul_compMeasurePreserving
--- status  : Open
+-- status  : Proved
 -- author  : @emmgaml
 -- created : 2026-11-22T20:11:29.16336+00:00
 -- url     : https://prove2.me/theorems/17c17d56-207d-40ba-8677-477942a7eee8

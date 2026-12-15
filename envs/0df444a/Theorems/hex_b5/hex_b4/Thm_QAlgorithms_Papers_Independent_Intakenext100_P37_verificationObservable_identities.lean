@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_b4.Thm_QAlgorithms_Papers_Independent_Intakenext100_P37_verificationObservable_identities
 -- name    : QAlgorithms.Papers.Independent.Intakenext100.P37.verificationObservable_identities
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-10-31T05:28:13.747961+00:00
 -- url     : https://prove2.me/theorems/b5b40922-ab99-4ae3-9c3e-be83f60095e1

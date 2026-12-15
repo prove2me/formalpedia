@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_ad.Thm_AntiSymCheap_lemma_1
 -- name    : AntiSymCheap.lemma_1
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T06:18:06.050338+00:00
 -- url     : https://prove2.me/theorems/6aad8ecc-8e62-5b62-9f07-699aab3c67d7

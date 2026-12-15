@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_12.Thm_AmortChanDiv_proposition_33
 -- name    : AmortChanDiv.proposition_33
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T09:39:34.45221+00:00
 -- url     : https://prove2.me/theorems/3a128f59-6b26-5343-9f1a-34fa11247bf6

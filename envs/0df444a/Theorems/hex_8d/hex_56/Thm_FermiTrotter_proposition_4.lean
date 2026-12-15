@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_56.Thm_FermiTrotter_proposition_4
 -- name    : FermiTrotter.proposition_4
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T11:38:20.263799+00:00
 -- url     : https://prove2.me/theorems/8d56bf4d-cfe0-5322-9324-b823c4121326

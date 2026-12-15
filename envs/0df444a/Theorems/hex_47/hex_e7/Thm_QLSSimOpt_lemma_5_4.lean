@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_e7.Thm_QLSSimOpt_lemma_5_4
 -- name    : QLSSimOpt.lemma_5_4
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T06:32:20.605409+00:00
 -- url     : https://prove2.me/theorems/47e79f1c-d63b-5e6d-8928-1b4aa6433d3e

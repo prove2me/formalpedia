@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_bb.Thm_QDriftCompiler_eq_B12
 -- name    : QDriftCompiler.eq_B12
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T06:26:52.659689+00:00
 -- url     : https://prove2.me/theorems/c4bbd8e1-b098-56f4-887d-57f16843cfcf

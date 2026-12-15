@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_ed.Thm_QCloneFan_eq_174
 -- name    : QCloneFan.eq_174
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T11:06:50.278487+00:00
 -- url     : https://prove2.me/theorems/b7ed52bb-f3f2-53ff-a4de-03b31ff75f12
