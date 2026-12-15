@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_02.Thm_OddPerfectNumber_k_one_four_support_q2_ge_eleven_absurd_v3
 -- name    : OddPerfectNumber.k_one_four_support_q2_ge_eleven_absurd_v3
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-09-15T23:59:33.929708+00:00
 -- url     : https://prove2.me/theorems/08028423-fe22-44d0-acb6-d01db0d982c7

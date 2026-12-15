@@ -31127,7 +31127,7 @@
 {"parent": "PositivityTheory.SiegelWeilFormula.KSing.UnitaryGroupBasics.incM_b_k", "child": "Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_ThetaParseval_HalfIndexLattices_IsLatRepL", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp16_k1071", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp20_k4857", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "AffBraidLang.affbraid_rotation", "child": "AffBraidLang_core", "via": ["statement"]}
+{"parent": "AffBraidLang.affbraid_rotation", "child": "AffBraidLang_core", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.SiegelWeilFormula.Place.cw_ext_k", "child": "Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_ThetaParseval_ThetaKernels_SiegelWeilKrdPlace", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.SiegelWeilFormula.Place.cw_ext_k", "child": "Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_ThetaParseval_HalfIndexLattices_SplitStab", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.SiegelWeilFormula.Place.cw_ext_k", "child": "Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_ThetaParseval_ThetaKernels_SiegelWeilDatumProperties", "via": ["solution", "statement"]}
@@ -62099,7 +62099,7 @@
 {"parent": "Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_ThetaParseval_ThetaKernels_SiegelWeilLdexbMain", "child": "Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_ThetaParseval_ThetaKernels_ExistsStandardHermitianSpace", "via": ["statement"]}
 {"parent": "Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_ThetaParseval_ThetaKernels_SiegelWeilLdexbMain", "child": "Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_ThetaParseval_ThetaKernels_SiegelWeilAldCut", "via": ["statement"]}
 {"parent": "Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_ThetaParseval_ThetaKernels_SiegelWeilLdexbMain", "child": "Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_ThetaParseval_ThetaKernels_SiegelWeilLdexbVal", "via": ["statement"]}
-{"parent": "AffBraidLang.affbraid_epi_affweyl", "child": "AffBraidLang_core", "via": ["statement"]}
+{"parent": "AffBraidLang.affbraid_epi_affweyl", "child": "AffBraidLang_core", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.LamPrimeTransport.ipM_smul_meas", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_FinRepApply", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.LamPrimeTransport.ipM_smul_meas", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_TranslateLiftLinearIsometry", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.LamPrimeTransport.ipM_smul_meas", "child": "Formalism_LocalToGlobal_IndefiniteReal_IsMultMapUnivZero", "via": ["solution", "statement"]}

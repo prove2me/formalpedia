@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_be.Thm_SpecBeyondKW_lemma_4_2
 -- name    : SpecBeyondKW.lemma_4_2
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T09:26:48.35527+00:00
 -- url     : https://prove2.me/theorems/0ebe6abb-562f-5340-8500-c8adfb120dc9

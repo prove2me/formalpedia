@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_cd.Thm_Q812NF_nf_of_obl_q837l
 -- name    : Q812NF.nf_of_obl_q837l
--- status  : Open
+-- status  : Proved
 -- author  : @dbenbenn
 -- created : 2026-12-15T13:34:33.783013+00:00
 -- url     : https://prove2.me/theorems/c9cde67a-7de4-5524-9862-7cb2d6149276

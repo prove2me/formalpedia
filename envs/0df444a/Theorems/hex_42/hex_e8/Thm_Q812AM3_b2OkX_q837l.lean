@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_e8.Thm_Q812AM3_b2OkX_q837l
 -- name    : Q812AM3.b2OkX_q837l
--- status  : Open
+-- status  : Proved
 -- author  : @dbenbenn
 -- created : 2026-12-15T13:31:48.238523+00:00
 -- url     : https://prove2.me/theorems/42e8996a-bf76-5db3-81f6-c3dc06611bf0

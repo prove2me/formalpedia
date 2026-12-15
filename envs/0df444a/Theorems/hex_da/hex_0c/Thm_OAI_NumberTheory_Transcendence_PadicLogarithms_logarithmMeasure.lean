@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_0c.Thm_OAI_NumberTheory_Transcendence_PadicLogarithms_logarithmMeasure
 -- name    : OAI.NumberTheory.Transcendence.PadicLogarithms.logarithmMeasure
--- status  : Open
+-- status  : Proved
 -- author  : @dbenbenn
 -- created : 2026-12-14T17:39:06.906545+00:00
 -- url     : https://prove2.me/theorems/da0c1567-c848-515f-8a63-b8c8bd8dd988

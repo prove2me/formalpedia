@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_38.Thm_Q812AM3_mRun_q837l
 -- name    : Q812AM3.mRun_q837l
--- status  : Open
+-- status  : Proved
 -- author  : @dbenbenn
 -- created : 2026-12-15T13:32:42.877937+00:00
 -- url     : https://prove2.me/theorems/8d3867d7-abe0-59ff-8493-4a888a86c70d

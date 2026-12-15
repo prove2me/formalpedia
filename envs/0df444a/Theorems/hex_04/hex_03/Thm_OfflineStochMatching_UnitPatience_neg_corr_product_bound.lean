@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_03.Thm_OfflineStochMatching_UnitPatience_neg_corr_product_bound
 -- name    : OfflineStochMatching.UnitPatience.neg_corr_product_bound
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-30T00:39:03.662531+00:00
 -- url     : https://prove2.me/theorems/04030eb9-9490-473f-9070-8749f7565f00

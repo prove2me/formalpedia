@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_6e.Thm_OfflineStochMatching_UnitPatience_lemma_7
 -- name    : OfflineStochMatching.UnitPatience.lemma_7
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-30T00:39:52.983281+00:00
 -- url     : https://prove2.me/theorems/236ea6c3-7dba-4622-8945-38d922a78053

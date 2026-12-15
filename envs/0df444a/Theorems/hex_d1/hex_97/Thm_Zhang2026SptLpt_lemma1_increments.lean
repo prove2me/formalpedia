@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_97.Thm_Zhang2026SptLpt_lemma1_increments
 -- name    : Zhang2026SptLpt.lemma1_increments
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-13T14:59:47.656938+00:00
 -- url     : https://prove2.me/theorems/d197763b-15b5-5470-9a38-cbe841685344

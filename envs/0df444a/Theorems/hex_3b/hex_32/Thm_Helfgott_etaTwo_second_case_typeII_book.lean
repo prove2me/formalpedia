@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_32.Thm_Helfgott_etaTwo_second_case_typeII_book
 -- name    : Helfgott.etaTwo_second_case_typeII_book
--- status  : Open
+-- status  : Proved
 -- author  : @Barry_Wu
 -- created : 2026-12-09T04:50:31.283217+00:00
 -- url     : https://prove2.me/theorems/3b32ee1b-f6a7-5962-b7fa-48141a9c2134

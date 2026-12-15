@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_a0.Thm_Q812AM3_slowK_of_q837l
 -- name    : Q812AM3.slowK_of_q837l
--- status  : Open
+-- status  : Proved
 -- author  : @dbenbenn
 -- created : 2026-12-15T13:33:18.844843+00:00
 -- url     : https://prove2.me/theorems/2ca08dd1-6bb8-508c-b083-bddf049fc611

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_5b.Thm_Q812AM3_slowMX_q837l
 -- name    : Q812AM3.slowMX_q837l
--- status  : Open
+-- status  : Proved
 -- author  : @dbenbenn
 -- created : 2026-12-15T13:33:52.582157+00:00
 -- url     : https://prove2.me/theorems/ea5bc3dd-0566-5c2b-a31a-92a37899a8f5

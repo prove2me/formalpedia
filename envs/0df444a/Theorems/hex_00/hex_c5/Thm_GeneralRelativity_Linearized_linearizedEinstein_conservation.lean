@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_c5.Thm_GeneralRelativity_Linearized_linearizedEinstein_conservation
 -- name    : GeneralRelativity.Linearized.linearizedEinstein_conservation
--- status  : Open
+-- status  : Proved
 -- author  : @BishopWolf
 -- created : 2026-12-10T17:30:52.198726+00:00
 -- url     : https://prove2.me/theorems/00c51df8-0abc-5b5e-bde6-e2944eae1dfc

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_9c.Thm_OddPerfectNumber_k_one_q2_five_q3_seventeen_absurd_canonical_coordinates_v1
 -- name    : OddPerfectNumber.k_one_q2_five_q3_seventeen_absurd_canonical_coordinates_v1
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-09-18T11:34:03.556537+00:00
 -- url     : https://prove2.me/theorems/2d9cb9ea-cf98-45c1-918b-abeff554c6e2

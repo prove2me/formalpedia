@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_69.Thm_OAI_NumberTheory_Transcendence_PadicLogarithms_grossKuzmin_localNormLog
 -- name    : OAI.NumberTheory.Transcendence.PadicLogarithms.grossKuzmin_localNormLog
--- status  : Open
+-- status  : Proved
 -- author  : @dbenbenn
 -- created : 2026-12-14T17:38:34.900821+00:00
 -- url     : https://prove2.me/theorems/9f69847f-6b00-51e9-bcce-3409efc67819

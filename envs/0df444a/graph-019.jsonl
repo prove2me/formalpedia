@@ -82210,17 +82210,17 @@
 {"parent": "LawLocalComp.Supplement.theorem_9_3", "child": "LawLocalComp_Supplement_IsSubWeibull", "via": ["statement"]}
 {"parent": "LawLocalComp.Supplement.theorem_9_3", "child": "LawLocalComp_Supplement_envOrder", "via": ["statement"]}
 {"parent": "LawLocalComp.Supplement.theorem_9_3", "child": "LawLocalComp_clauseE", "via": ["statement"]}
-{"parent": "LawLocalComp.lemma_2_1", "child": "LawLocalComp_IsMonotoneNorm", "via": ["statement"]}
-{"parent": "LawLocalComp.lemma_2_1", "child": "LawLocalComp_dirRank", "via": ["statement"]}
+{"parent": "LawLocalComp.lemma_2_1", "child": "LawLocalComp_IsMonotoneNorm", "via": ["solution", "statement"]}
+{"parent": "LawLocalComp.lemma_2_1", "child": "LawLocalComp_dirRank", "via": ["solution", "statement"]}
 {"parent": "LawLocalComp.lemma_2_2", "child": "LawLocalComp_capTail", "via": ["solution", "statement"]}
 {"parent": "LawLocalComp.lemma_2_2", "child": "LawLocalComp_expMax", "via": ["solution", "statement"]}
-{"parent": "LawLocalComp.lemma_2_3", "child": "LawLocalComp_IsCondMean", "via": ["statement"]}
-{"parent": "LawLocalComp.lemma_2_3", "child": "LawLocalComp_IsMonotoneNorm", "via": ["statement"]}
-{"parent": "LawLocalComp.lemma_2_3", "child": "LawLocalComp_call", "via": ["statement"]}
-{"parent": "LawLocalComp.lemma_2_3", "child": "LawLocalComp_dirRank", "via": ["statement"]}
-{"parent": "LawLocalComp.lemma_2_3", "child": "LawLocalComp_expNorm", "via": ["statement"]}
-{"parent": "LawLocalComp.lemma_2_3", "child": "LawLocalComp_mean", "via": ["statement"]}
-{"parent": "LawLocalComp.lemma_2_3", "child": "LawLocalComp_upperMoment", "via": ["statement"]}
+{"parent": "LawLocalComp.lemma_2_3", "child": "LawLocalComp_IsCondMean", "via": ["solution", "statement"]}
+{"parent": "LawLocalComp.lemma_2_3", "child": "LawLocalComp_IsMonotoneNorm", "via": ["solution", "statement"]}
+{"parent": "LawLocalComp.lemma_2_3", "child": "LawLocalComp_call", "via": ["solution", "statement"]}
+{"parent": "LawLocalComp.lemma_2_3", "child": "LawLocalComp_dirRank", "via": ["solution", "statement"]}
+{"parent": "LawLocalComp.lemma_2_3", "child": "LawLocalComp_expNorm", "via": ["solution", "statement"]}
+{"parent": "LawLocalComp.lemma_2_3", "child": "LawLocalComp_mean", "via": ["solution", "statement"]}
+{"parent": "LawLocalComp.lemma_2_3", "child": "LawLocalComp_upperMoment", "via": ["solution", "statement"]}
 {"parent": "LawLocalComp.lemma_4_1", "child": "LawLocalComp_IsCondMean", "via": ["statement"]}
 {"parent": "LawLocalComp.lemma_4_1", "child": "LawLocalComp_IsRatLaw", "via": ["statement"]}
 {"parent": "LawLocalComp.lemma_4_1", "child": "LawLocalComp_PolyLawMap", "via": ["statement"]}
@@ -82239,21 +82239,21 @@
 {"parent": "LawLocalComp.lemma_4_3", "child": "LawLocalComp_call", "via": ["statement"]}
 {"parent": "LawLocalComp.lemma_4_3", "child": "LawLocalComp_mean", "via": ["statement"]}
 {"parent": "LawLocalComp.lemma_4_3", "child": "LawLocalComp_upperMoment", "via": ["statement"]}
-{"parent": "LawLocalComp.lemma_5_1", "child": "LawLocalComp_Resource_M", "via": ["statement"]}
-{"parent": "LawLocalComp.lemma_5_1", "child": "LawLocalComp_RobustContract", "via": ["statement"]}
-{"parent": "LawLocalComp.lemma_5_1", "child": "LawLocalComp_dirac", "via": ["statement"]}
-{"parent": "LawLocalComp.lemma_7_1", "child": "LawLocalComp_IsLCSeq", "via": ["statement"]}
-{"parent": "LawLocalComp.lemma_7_1", "child": "LawLocalComp_IsLatticeRep", "via": ["statement"]}
-{"parent": "LawLocalComp.lemma_7_1", "child": "LawLocalComp_activeMean", "via": ["statement"]}
-{"parent": "LawLocalComp.lemma_7_2", "child": "LawLocalComp_IsLatticeLC", "via": ["statement"]}
-{"parent": "LawLocalComp.lemma_7_2", "child": "LawLocalComp_IsMonotoneNorm", "via": ["statement"]}
-{"parent": "LawLocalComp.lemma_7_2", "child": "LawLocalComp_dirRank", "via": ["statement"]}
-{"parent": "LawLocalComp.lemma_7_2", "child": "LawLocalComp_expNorm", "via": ["statement"]}
-{"parent": "LawLocalComp.lemma_7_2", "child": "LawLocalComp_tailMap", "via": ["statement"]}
-{"parent": "LawLocalComp.lemma_8_1", "child": "LawLocalComp_IsIFRSeq", "via": ["statement"]}
-{"parent": "LawLocalComp.lemma_8_1", "child": "LawLocalComp_IsLatticeRep", "via": ["statement"]}
-{"parent": "LawLocalComp.lemma_8_1", "child": "LawLocalComp_activeMean", "via": ["statement"]}
-{"parent": "LawLocalComp.lemma_8_1", "child": "LawLocalComp_condSurvival", "via": ["statement"]}
+{"parent": "LawLocalComp.lemma_5_1", "child": "LawLocalComp_Resource_M", "via": ["solution", "statement"]}
+{"parent": "LawLocalComp.lemma_5_1", "child": "LawLocalComp_RobustContract", "via": ["solution", "statement"]}
+{"parent": "LawLocalComp.lemma_5_1", "child": "LawLocalComp_dirac", "via": ["solution", "statement"]}
+{"parent": "LawLocalComp.lemma_7_1", "child": "LawLocalComp_IsLCSeq", "via": ["solution", "statement"]}
+{"parent": "LawLocalComp.lemma_7_1", "child": "LawLocalComp_IsLatticeRep", "via": ["solution", "statement"]}
+{"parent": "LawLocalComp.lemma_7_1", "child": "LawLocalComp_activeMean", "via": ["solution", "statement"]}
+{"parent": "LawLocalComp.lemma_7_2", "child": "LawLocalComp_IsLatticeLC", "via": ["solution", "statement"]}
+{"parent": "LawLocalComp.lemma_7_2", "child": "LawLocalComp_IsMonotoneNorm", "via": ["solution", "statement"]}
+{"parent": "LawLocalComp.lemma_7_2", "child": "LawLocalComp_dirRank", "via": ["solution", "statement"]}
+{"parent": "LawLocalComp.lemma_7_2", "child": "LawLocalComp_expNorm", "via": ["solution", "statement"]}
+{"parent": "LawLocalComp.lemma_7_2", "child": "LawLocalComp_tailMap", "via": ["solution", "statement"]}
+{"parent": "LawLocalComp.lemma_8_1", "child": "LawLocalComp_IsIFRSeq", "via": ["solution", "statement"]}
+{"parent": "LawLocalComp.lemma_8_1", "child": "LawLocalComp_IsLatticeRep", "via": ["solution", "statement"]}
+{"parent": "LawLocalComp.lemma_8_1", "child": "LawLocalComp_activeMean", "via": ["solution", "statement"]}
+{"parent": "LawLocalComp.lemma_8_1", "child": "LawLocalComp_condSurvival", "via": ["solution", "statement"]}
 {"parent": "LawLocalComp.proposition_7_3", "child": "LawLocalComp_Contract", "via": ["statement"]}
 {"parent": "LawLocalComp.proposition_7_3", "child": "LawLocalComp_IsGoodOutput", "via": ["statement"]}
 {"parent": "LawLocalComp.proposition_7_3", "child": "LawLocalComp_IsLatticeLC", "via": ["statement"]}

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_99.Thm_AffBraidLang_affbraid_rotation
 -- name    : AffBraidLang.affbraid_rotation
--- status  : Open
+-- status  : Proved
 -- author  : @LG
 -- created : 2026-12-07T10:36:17.21907+00:00
 -- url     : https://prove2.me/theorems/9c9928d0-03c5-5d7e-b2dd-77815981d2e6

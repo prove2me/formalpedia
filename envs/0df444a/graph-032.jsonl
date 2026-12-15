@@ -75169,8 +75169,8 @@
 {"parent": "OfflineStochMatch.InfinitePatience.lemma_3", "child": "OfflineStochMatch_InfinitePatience_Setting", "via": ["solution", "statement"]}
 {"parent": "OfflineStochMatch.InfinitePatience.min_at_zero", "child": "OfflineStochMatch_InfinitePatience_Setting", "via": ["solution", "statement"]}
 {"parent": "OfflineStochMatch.UnitPatience.eq_29", "child": "OfflineStochMatch_UnitPatience_Setting", "via": ["solution", "statement"]}
-{"parent": "OfflineStochMatch.UnitPatience.lemma_7_expected_W", "child": "OfflineStochMatch_UnitPatience_Setting", "via": ["statement"]}
-{"parent": "OfflineStochMatch.UnitPatience.lemma_7_neg_corr_step", "child": "OfflineStochMatch_UnitPatience_Setting", "via": ["statement"]}
+{"parent": "OfflineStochMatch.UnitPatience.lemma_7_expected_W", "child": "OfflineStochMatch_UnitPatience_Setting", "via": ["solution", "statement"]}
+{"parent": "OfflineStochMatch.UnitPatience.lemma_7_neg_corr_step", "child": "OfflineStochMatch_UnitPatience_Setting", "via": ["solution", "statement"]}
 {"parent": "OfflineStochMatch.UnitPatience.lemma_8", "child": "OfflineStochMatch_UnitPatience_Setting", "via": ["solution", "statement"]}
 {"parent": "OfflineStochMatchFull.InfinitePatience.corollary_5_full", "child": "OfflineStochMatch.InfinitePatience.corollary_5", "via": ["statement"]}
 {"parent": "OfflineStochMatchFull.InfinitePatience.corollary_5_full", "child": "OfflineStochMatch.InfinitePatience.effective_exp_lin", "via": ["statement"]}
@@ -75188,18 +75188,18 @@
 {"parent": "OfflineStochMatch_UnitPatience_Setting", "child": "OfflineStochMatch_InfinitePatience_Setting", "via": ["statement"]}
 {"parent": "OfflineStochMatching.UnitPatience.degree_le_one_unit_side", "child": "OfflineStochMatching_UnitPatience_IsDependentRounding", "via": ["solution", "statement"]}
 {"parent": "OfflineStochMatching.UnitPatience.degree_le_one_unit_side", "child": "OfflineStochMatching_UnitPatience_IsLPFeasible", "via": ["solution", "statement"]}
-{"parent": "OfflineStochMatching.UnitPatience.lemma_1_lp_upper_bound", "child": "OfflineStochMatching_UnitPatience_IsLPOptimal", "via": ["statement"]}
-{"parent": "OfflineStochMatching.UnitPatience.lemma_1_lp_upper_bound", "child": "OfflineStochMatching_UnitPatience_IsValidPolicy", "via": ["statement"]}
-{"parent": "OfflineStochMatching.UnitPatience.lemma_1_lp_upper_bound", "child": "OfflineStochMatching_UnitPatience_policyValue", "via": ["statement"]}
-{"parent": "OfflineStochMatching.UnitPatience.lemma_7", "child": "OfflineStochMatching_UnitPatience_IsDependentRounding", "via": ["statement"]}
-{"parent": "OfflineStochMatching.UnitPatience.lemma_7", "child": "OfflineStochMatching_UnitPatience_IsWeightOrder", "via": ["statement"]}
-{"parent": "OfflineStochMatching.UnitPatience.lemma_7", "child": "OfflineStochMatching_UnitPatience_expectStar", "via": ["statement"]}
-{"parent": "OfflineStochMatching.UnitPatience.lemma_9", "child": "OfflineStochMatching_UnitPatience_IsDependentRounding", "via": ["statement"]}
-{"parent": "OfflineStochMatching.UnitPatience.lemma_9", "child": "OfflineStochMatching_UnitPatience_IsLPFeasible", "via": ["statement"]}
-{"parent": "OfflineStochMatching.UnitPatience.lemma_9", "child": "OfflineStochMatching_UnitPatience_IsWeightOrder", "via": ["statement"]}
-{"parent": "OfflineStochMatching.UnitPatience.lemma_9", "child": "OfflineStochMatching_UnitPatience_expectStar", "via": ["statement"]}
-{"parent": "OfflineStochMatching.UnitPatience.neg_corr_product_bound", "child": "OfflineStochMatching_UnitPatience_IsDependentRounding", "via": ["statement"]}
-{"parent": "OfflineStochMatching.UnitPatience.neg_corr_product_bound", "child": "OfflineStochMatching_UnitPatience_activeProb", "via": ["statement"]}
+{"parent": "OfflineStochMatching.UnitPatience.lemma_1_lp_upper_bound", "child": "OfflineStochMatching_UnitPatience_IsLPOptimal", "via": ["solution", "statement"]}
+{"parent": "OfflineStochMatching.UnitPatience.lemma_1_lp_upper_bound", "child": "OfflineStochMatching_UnitPatience_IsValidPolicy", "via": ["solution", "statement"]}
+{"parent": "OfflineStochMatching.UnitPatience.lemma_1_lp_upper_bound", "child": "OfflineStochMatching_UnitPatience_policyValue", "via": ["solution", "statement"]}
+{"parent": "OfflineStochMatching.UnitPatience.lemma_7", "child": "OfflineStochMatching_UnitPatience_IsDependentRounding", "via": ["solution", "statement"]}
+{"parent": "OfflineStochMatching.UnitPatience.lemma_7", "child": "OfflineStochMatching_UnitPatience_IsWeightOrder", "via": ["solution", "statement"]}
+{"parent": "OfflineStochMatching.UnitPatience.lemma_7", "child": "OfflineStochMatching_UnitPatience_expectStar", "via": ["solution", "statement"]}
+{"parent": "OfflineStochMatching.UnitPatience.lemma_9", "child": "OfflineStochMatching_UnitPatience_IsDependentRounding", "via": ["solution", "statement"]}
+{"parent": "OfflineStochMatching.UnitPatience.lemma_9", "child": "OfflineStochMatching_UnitPatience_IsLPFeasible", "via": ["solution", "statement"]}
+{"parent": "OfflineStochMatching.UnitPatience.lemma_9", "child": "OfflineStochMatching_UnitPatience_IsWeightOrder", "via": ["solution", "statement"]}
+{"parent": "OfflineStochMatching.UnitPatience.lemma_9", "child": "OfflineStochMatching_UnitPatience_expectStar", "via": ["solution", "statement"]}
+{"parent": "OfflineStochMatching.UnitPatience.neg_corr_product_bound", "child": "OfflineStochMatching_UnitPatience_IsDependentRounding", "via": ["solution", "statement"]}
+{"parent": "OfflineStochMatching.UnitPatience.neg_corr_product_bound", "child": "OfflineStochMatching_UnitPatience_activeProb", "via": ["solution", "statement"]}
 {"parent": "OfflineStochMatching.UnitPatience.theorem_2_unit_patience_approximation", "child": "OfflineStochMatching_UnitPatience_IsDependentRounding", "via": ["solution", "statement"]}
 {"parent": "OfflineStochMatching.UnitPatience.theorem_2_unit_patience_approximation", "child": "OfflineStochMatching_UnitPatience_IsLPOptimal", "via": ["solution", "statement"]}
 {"parent": "OfflineStochMatching.UnitPatience.theorem_2_unit_patience_approximation", "child": "OfflineStochMatching_UnitPatience_IsValidPolicy", "via": ["solution", "statement"]}

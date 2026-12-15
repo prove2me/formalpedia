@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_ed.Thm_OfflineStochMatching_UnitPatience_lemma_1_lp_upper_bound
 -- name    : OfflineStochMatching.UnitPatience.lemma_1_lp_upper_bound
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-30T00:41:45.97597+00:00
 -- url     : https://prove2.me/theorems/0ced90d8-1722-44e9-8a48-44ef4bee3272

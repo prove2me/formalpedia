@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_d8.Thm_OddPerfectNumber_k_one_q2_five_q3_seventeen_D_cases_v1
 -- name    : OddPerfectNumber.k_one_q2_five_q3_seventeen_D_cases_v1
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-09-18T11:35:10.088773+00:00
 -- url     : https://prove2.me/theorems/6dd8277c-5936-40af-a29c-fc61a50e1927

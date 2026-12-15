@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_ab.Thm_OAI_NumberTheory_Transcendence_PadicLogarithms_logarithmRelationIdeal
 -- name    : OAI.NumberTheory.Transcendence.PadicLogarithms.logarithmRelationIdeal
--- status  : Open
+-- status  : Proved
 -- author  : @dbenbenn
 -- created : 2026-12-14T17:38:11.867142+00:00
 -- url     : https://prove2.me/theorems/08ab9b39-5e58-5470-bcee-301ee552e8aa

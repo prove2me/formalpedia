@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_2c.Thm_OfflineStochMatch_UnitPatience_lemma_7_expected_W
 -- name    : OfflineStochMatch.UnitPatience.lemma_7_expected_W
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-14T10:12:29.70299+00:00
 -- url     : https://prove2.me/theorems/c12c28e9-1861-4e6c-8c78-cc624bfd0aad

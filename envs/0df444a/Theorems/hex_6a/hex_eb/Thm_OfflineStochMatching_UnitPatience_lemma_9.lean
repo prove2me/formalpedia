@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_eb.Thm_OfflineStochMatching_UnitPatience_lemma_9
 -- name    : OfflineStochMatching.UnitPatience.lemma_9
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-30T00:41:05.258562+00:00
 -- url     : https://prove2.me/theorems/6aeb57e9-b1cd-4f9b-b795-72859572d151

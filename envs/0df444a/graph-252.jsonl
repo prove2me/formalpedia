@@ -72199,7 +72199,7 @@
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ValLeOneOfIsIntegral", "child": "GlobalTheory.PadicComplexHost.isAdicComplete", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_FiniteDimensionalFunctionFieldOfEtaleOnOpen", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_NadelVanishingCanonicalAddBoundary", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_FiniteDimensionalFunctionFieldOfEtaleOnOpen", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_FunctionFieldMapCompConstFn", "via": ["statement"]}
-{"parent": "GeneralRelativity.Linearized.linearizedRicci_conservation", "child": "LinearizedPerturbation", "via": ["statement"]}
+{"parent": "GeneralRelativity.Linearized.linearizedRicci_conservation", "child": "LinearizedPerturbation", "via": ["solution", "statement"]}
 {"parent": "Formalism_LocalToGlobal_Columns_CoordLatticeSelfDualAuxiliary", "child": "Formalism.BasicNotions.D7.NuFull.rank", "via": ["statement"]}
 {"parent": "Formalism_LocalToGlobal_Columns_CoordLatticeSelfDualAuxiliary", "child": "Formalism_LocalToGlobal_Columns_LevPackPSameCar", "via": ["statement"]}
 {"parent": "Formalism_LocalToGlobal_Columns_CoordLatticeSelfDualAuxiliary", "child": "Formalism.L2.Col.SameAt.refl", "via": ["statement"]}

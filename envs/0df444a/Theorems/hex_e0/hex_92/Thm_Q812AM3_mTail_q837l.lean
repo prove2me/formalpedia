@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_92.Thm_Q812AM3_mTail_q837l
 -- name    : Q812AM3.mTail_q837l
--- status  : Open
+-- status  : Proved
 -- author  : @dbenbenn
 -- created : 2026-12-15T13:32:43.017241+00:00
 -- url     : https://prove2.me/theorems/e0922be5-0697-51e3-8bab-14c26fc1914c

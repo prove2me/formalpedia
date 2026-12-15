@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_93.Thm_OAI_NumberTheory_Transcendence_PadicLogarithms_fourExponentials
 -- name    : OAI.NumberTheory.Transcendence.PadicLogarithms.fourExponentials
--- status  : Open
+-- status  : Proved
 -- author  : @dbenbenn
 -- created : 2026-12-14T17:38:50.800898+00:00
 -- url     : https://prove2.me/theorems/ef9399cb-ed85-51c8-a283-73115f97b445

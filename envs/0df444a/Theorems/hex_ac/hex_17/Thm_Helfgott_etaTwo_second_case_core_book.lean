@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_17.Thm_Helfgott_etaTwo_second_case_core_book
 -- name    : Helfgott.etaTwo_second_case_core_book
--- status  : Open
+-- status  : Proved
 -- author  : @Barry_Wu
 -- created : 2026-12-09T03:16:38.032533+00:00
 -- url     : https://prove2.me/theorems/ac17c2c1-f6ae-5e65-8279-b952ef3e4901

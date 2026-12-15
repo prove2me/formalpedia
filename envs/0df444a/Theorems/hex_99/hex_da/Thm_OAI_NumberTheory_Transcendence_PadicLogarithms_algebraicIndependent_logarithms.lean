@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_da.Thm_OAI_NumberTheory_Transcendence_PadicLogarithms_algebraicIndependent_logarithms
 -- name    : OAI.NumberTheory.Transcendence.PadicLogarithms.algebraicIndependent_logarithms
--- status  : Open
+-- status  : Proved
 -- author  : @dbenbenn
 -- created : 2026-12-14T17:39:16.87494+00:00
 -- url     : https://prove2.me/theorems/99da0723-9cc3-5e9e-a29a-893c258d1415

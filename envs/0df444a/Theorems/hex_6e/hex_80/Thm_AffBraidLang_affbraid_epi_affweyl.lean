@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_80.Thm_AffBraidLang_affbraid_epi_affweyl
 -- name    : AffBraidLang.affbraid_epi_affweyl
--- status  : Open
+-- status  : Proved
 -- author  : @LG
 -- created : 2026-12-07T10:34:47.064332+00:00
 -- url     : https://prove2.me/theorems/6e807749-6a8a-56d6-826f-bb75ecd02d58

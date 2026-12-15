@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_27.Thm_OfflineStochMatch_UnitPatience_lemma_7_neg_corr_step
 -- name    : OfflineStochMatch.UnitPatience.lemma_7_neg_corr_step
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-14T10:12:39.103923+00:00
 -- url     : https://prove2.me/theorems/44271655-a4d9-4727-aaff-799d79c83194

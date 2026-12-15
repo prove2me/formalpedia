@@ -58390,7 +58390,7 @@
 {"parent": "GlobalTheory.CmpEx.wtS", "child": "Formalism_LocalToGlobal_KernelLattices_TopPin", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CmpEx.wtS", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ExistsPolynomialModelValueRationalStep", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CmpEx.wtS", "child": "Development_AbelianVarietyTheory_Proofs_SatakeParameters_FormsSharpAtOfValTied", "via": ["solution", "statement"]}
-{"parent": "GeneralRelativity.Linearized.linearizedEinstein_conservation", "child": "LinearizedPerturbation", "via": ["statement"]}
+{"parent": "GeneralRelativity.Linearized.linearizedEinstein_conservation", "child": "LinearizedPerturbation", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.topFormOrder_rationalPullback_of_essentiallyEtale", "child": "P2M_GlobalTheory_exists_etale_lift_of_isSeparable__dcb8f7dde308", "via": ["statement"]}
 {"parent": "GlobalTheory.T.topFormOrder_rationalPullback_of_essentiallyEtale", "child": "P2M_ReciprocityTheory_L2DbarEstimates_Y_grow__0127ce8a0150", "via": ["statement"]}
 {"parent": "GlobalTheory.T.topFormOrder_rationalPullback_of_essentiallyEtale", "child": "P2M_GlobalTheory_flat_spanBaseChange_inf_subspace__a8d93c9fa254", "via": ["statement"]}

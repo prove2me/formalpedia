@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_e9.Thm_GeneralRelativity_Linearized_linearizedRicci_conservation
 -- name    : GeneralRelativity.Linearized.linearizedRicci_conservation
--- status  : Open
+-- status  : Proved
 -- author  : @BishopWolf
 -- created : 2026-12-10T13:45:10.155536+00:00
 -- url     : https://prove2.me/theorems/7be93387-380f-5dab-a5cd-6ea8eb3352ca

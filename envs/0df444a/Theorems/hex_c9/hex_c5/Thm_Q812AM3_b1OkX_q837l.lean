@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_c5.Thm_Q812AM3_b1OkX_q837l
 -- name    : Q812AM3.b1OkX_q837l
--- status  : Open
+-- status  : Proved
 -- author  : @dbenbenn
 -- created : 2026-12-15T13:31:48.669516+00:00
 -- url     : https://prove2.me/theorems/c9c568c5-e17c-56ce-8b07-55a99750a118

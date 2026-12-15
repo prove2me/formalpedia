@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_16.Thm_Q812AM3_slowTail_q837l
 -- name    : Q812AM3.slowTail_q837l
--- status  : Open
+-- status  : Proved
 -- author  : @dbenbenn
 -- created : 2026-12-15T13:33:52.852177+00:00
 -- url     : https://prove2.me/theorems/4a165141-9384-5ec3-a9f4-712394fa7912

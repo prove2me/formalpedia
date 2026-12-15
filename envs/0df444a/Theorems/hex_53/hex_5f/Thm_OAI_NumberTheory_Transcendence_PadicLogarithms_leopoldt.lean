@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_5f.Thm_OAI_NumberTheory_Transcendence_PadicLogarithms_leopoldt
 -- name    : OAI.NumberTheory.Transcendence.PadicLogarithms.leopoldt
--- status  : Open
+-- status  : Proved
 -- author  : @dbenbenn
 -- created : 2026-12-14T17:38:25.078266+00:00
 -- url     : https://prove2.me/theorems/535f88ae-05e1-5c33-9654-d5cb6b6f8973
