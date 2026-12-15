@@ -27790,3 +27790,161 @@
 {"parent": "LangtonsAnt.finishL_sound", "child": "LangtonsAnt.aboveChkS_sound", "via": ["solution"]}
 {"parent": "LangtonsAnt.stackedChk_sound", "child": "LangtonsAnt.transpChk_sound", "via": ["solution"]}
 {"parent": "RamanujanLostNotebook.PartI.entry_6_5_1_sphere", "child": "RNotes_P2M_PartI_entry_6_5_1_sphere_aux", "via": ["solution"]}
+{"parent": "YuHalf_M515", "child": "YuHalf_M413", "via": ["statement"]}
+{"parent": "YangMills.SpectralAudit.PVM.diagonalLaplace_le_of_no_low_mass", "child": "SpectralPVM_Defs", "via": ["solution", "statement"]}
+{"parent": "NormalizedBlockGate_Defs", "child": "NormalizedFiniteTransfer_Defs", "via": ["statement"]}
+{"parent": "BrownOzawa.IsOperatorSystem.norm_eq_extension_nonneg", "child": "BrownOzawa_OperatorSystem", "via": ["solution", "statement"]}
+{"parent": "YangMills.WilsonTransfer.finiteTransfer_positive_contractive", "child": "NormalizedFiniteTransfer_Defs", "via": ["solution", "statement"]}
+{"parent": "ProbeCulprit08", "child": "Helfgott.sum_vonMangoldt_mul_lt_a17", "via": ["statement"]}
+{"parent": "YuQ9_E797", "child": "YuHalf_C2009", "via": ["statement"]}
+{"parent": "YuQ9_E797", "child": "YuHalf_C2003", "via": ["statement"]}
+{"parent": "YuQ9_E797", "child": "YuHalf_C2006", "via": ["statement"]}
+{"parent": "KissingNumber.NegativeGraph.common_negative_neighbors_le_eight", "child": "KissingNumber", "via": ["solution", "statement"]}
+{"parent": "YuHalf_M519", "child": "YuHalf_M413", "via": ["statement"]}
+{"parent": "NormalizedFiniteTransfer_Defs", "child": "RGTransferCore_Defs", "via": ["statement"]}
+{"parent": "YangMills.RGRedTeam.diagonal_decimate_bound", "child": "RGTransferCore_Defs", "via": ["solution", "statement"]}
+{"parent": "BrownOzawa.IsNuclearMap.comp_left", "child": "BrownOzawa_Nuclear", "via": ["solution", "statement"]}
+{"parent": "YuHalf_M524", "child": "YuHalf_M413", "via": ["statement"]}
+{"parent": "YangMills.WilsonTransfer.quadraticForm_nonneg", "child": "NormalizedFiniteTransfer_Defs", "via": ["solution", "statement"]}
+{"parent": "BrownOzawa_OperatorSystem", "child": "BrownOzawa_IntoMatrices", "via": ["statement"]}
+{"parent": "YuQ9_E796", "child": "YuQ9_E794c", "via": ["statement"]}
+{"parent": "YuQ9_E796", "child": "YuQ9_E795", "via": ["statement"]}
+{"parent": "BrownOzawa.isNuclear_matrix", "child": "BrownOzawa_Nuclear", "via": ["solution", "statement"]}
+{"parent": "ProbeCulprit06", "child": "Helfgott.div_totient_lt_book", "via": ["statement"]}
+{"parent": "YuHalf_M521", "child": "YuHalf_M413", "via": ["statement"]}
+{"parent": "YuHalf_M512", "child": "YuHalf_M413", "via": ["statement"]}
+{"parent": "ProbeArcTG22Mix", "child": "Helfgott_ArcCounting", "via": ["statement"]}
+{"parent": "ProbeArcTG22Mix", "child": "TG22C3Pub", "via": ["statement"]}
+{"parent": "BrownOzawa_Nuclear", "child": "BrownOzawa_Choi", "via": ["statement"]}
+{"parent": "YangMills.SpectralAudit.noLowMass_of_seq_bound", "child": "SpectralLaplaceCore_Defs", "via": ["solution", "statement"]}
+{"parent": "ProbeCulprit04", "child": "Helfgott.sum_vonMangoldt_div_le_log", "via": ["statement"]}
+{"parent": "YuHalf_M520", "child": "YuHalf_M413", "via": ["statement"]}
+{"parent": "BrownOzawa.IsOperatorSystem.exists_positive_extension", "child": "BrownOzawa_OperatorSystem", "via": ["solution", "statement"]}
+{"parent": "TCS500.Atlas.TCS6562.Undecidable", "child": "TCS500_A_Automata", "via": ["statement"]}
+{"parent": "YuQ9_E801", "child": "YuHalf_C2009", "via": ["statement"]}
+{"parent": "YuQ9_E801", "child": "YuQ9_E702", "via": ["statement"]}
+{"parent": "YuQ9_E801", "child": "YuQ9_E798", "via": ["statement"]}
+{"parent": "YuQ9_E801", "child": "YuQ9_E711", "via": ["statement"]}
+{"parent": "YuQ9_E801", "child": "YuQ9_E800", "via": ["statement"]}
+{"parent": "YuQ9_E800", "child": "YuHalf_C2009", "via": ["statement"]}
+{"parent": "YuQ9_E800", "child": "YuQ9_E798", "via": ["statement"]}
+{"parent": "YuQ9_E800", "child": "YuHalf_C2003", "via": ["statement"]}
+{"parent": "YuQ9_E800", "child": "YuQ9_E799", "via": ["statement"]}
+{"parent": "YuQ9_E800", "child": "YuQ9_E797", "via": ["statement"]}
+{"parent": "BrownOzawa.IsOperatorSystem.norm_eq_map_one", "child": "BrownOzawa_OperatorSystem", "via": ["solution", "statement"]}
+{"parent": "YangMills.WilsonTransfer.tanh_nonneg_lt_one", "child": "NormalizedFiniteTransfer_Defs", "via": ["solution", "statement"]}
+{"parent": "YuQ9_E798", "child": "YuQ9_E797", "via": ["statement"]}
+{"parent": "TGRZ_TypeIDefs2R", "child": "Helfgott_MinorTotalNumerics", "via": ["statement"]}
+{"parent": "TGRZ_TypeIDefs2R", "child": "Helfgott_Smoothings", "via": ["statement"]}
+{"parent": "TGRZ_TypeIDefs2R", "child": "Helfgott_ArcCounting", "via": ["statement"]}
+{"parent": "Def_MinorArcTypeIIOnlyProbe2", "child": "Helfgott_ArcCounting", "via": ["statement"]}
+{"parent": "Def_MinorArcTypeIIOnlyProbe2", "child": "TG22C3Pub", "via": ["statement"]}
+{"parent": "Def_MinorArcTypeIIOnlyProbe2", "child": "Helfgott_WeightedCounting", "via": ["statement"]}
+{"parent": "YuQ9_E803", "child": "YuQ9_E711", "via": ["statement"]}
+{"parent": "YuQ9_E803", "child": "YuQ9_E801", "via": ["statement"]}
+{"parent": "YuQ9_E803", "child": "YuQ9_E798", "via": ["statement"]}
+{"parent": "ProbeCoreClean1", "child": "Helfgott.large_sieve_opt_core", "via": ["statement"]}
+{"parent": "YangMills.RGRedTeam.physicalRate_decimate", "child": "RGTransferCore_Defs", "via": ["solution", "statement"]}
+{"parent": "Def_MinorArcI2IITG22Probe", "child": "Helfgott_ArcCounting", "via": ["statement"]}
+{"parent": "Def_MinorArcI2IITG22Probe", "child": "TG22C3Pub", "via": ["statement"]}
+{"parent": "Def_MinorArcI2IITG22Probe", "child": "Helfgott_WeightedCounting", "via": ["statement"]}
+{"parent": "YangMills.WilsonTransfer.block_joint_gate", "child": "NormalizedBlockGate_Defs", "via": ["solution", "statement"]}
+{"parent": "YuHalf_M526a", "child": "YuHalf_M413", "via": ["statement"]}
+{"parent": "YuHalf_M526a", "child": "YuHalf_M419", "via": ["statement"]}
+{"parent": "YuHalf_M526a", "child": "YuHalf_M417", "via": ["statement"]}
+{"parent": "YuHalf_M526a", "child": "YuHalf_M414", "via": ["statement"]}
+{"parent": "YuHalf_M526a", "child": "YuHalf_M418", "via": ["statement"]}
+{"parent": "YuHalf_M526a", "child": "YuHalf_M420", "via": ["statement"]}
+{"parent": "YuHalf_M526a", "child": "YuHalf_M422", "via": ["statement"]}
+{"parent": "YuHalf_M526a", "child": "YuHalf_M525", "via": ["statement"]}
+{"parent": "YuHalf_M526a", "child": "YuHalf_M415", "via": ["statement"]}
+{"parent": "YuHalf_M526a", "child": "YuHalf_M416", "via": ["statement"]}
+{"parent": "YuHalf_M526a", "child": "YuHalf_M421", "via": ["statement"]}
+{"parent": "BrownOzawa.IsNuclearMap.of_approx", "child": "BrownOzawa_Nuclear", "via": ["solution", "statement"]}
+{"parent": "YuHalf_M523", "child": "YuHalf_M413", "via": ["statement"]}
+{"parent": "YuQ9_E799", "child": "YuQ9_E700", "via": ["statement"]}
+{"parent": "YuQ9_E799", "child": "YuHalf_C2009", "via": ["statement"]}
+{"parent": "YuQ9_E799", "child": "YuQ9_E798", "via": ["statement"]}
+{"parent": "YuQ9_E799", "child": "YuHalf_C2003", "via": ["statement"]}
+{"parent": "YuQ9_E799", "child": "YuQ9_E797", "via": ["statement"]}
+{"parent": "BrownOzawa.isNuclear_continuousMap", "child": "BrownOzawa_Nuclear", "via": ["solution", "statement"]}
+{"parent": "YuHalf_M525", "child": "YuHalf_M413", "via": ["statement"]}
+{"parent": "YuHalf_M518", "child": "YuHalf_M413", "via": ["statement"]}
+{"parent": "YangMills.SpectralAudit.PVM.Data.gap_of_dense_sequential_bounds", "child": "SpectralPVM_Defs", "via": ["solution", "statement"]}
+{"parent": "YangMills.SpectralAudit.PVM.Data.gap_of_low_projection_null", "child": "SpectralPVM_Defs", "via": ["solution", "statement"]}
+{"parent": "EbookBridgeC3PubR", "child": "TGRZ_TypeIDefs2R", "via": ["statement"]}
+{"parent": "EbookBridgeC3PubR", "child": "TG2_Circle", "via": ["statement"]}
+{"parent": "ProbeCoreClean2", "child": "Helfgott.large_sieve_weighted_core", "via": ["statement"]}
+{"parent": "YangMills.WilsonTransfer.block_rate_bound", "child": "NormalizedBlockGate_Defs", "via": ["solution", "statement"]}
+{"parent": "YangMills.SpectralAudit.PVM.dense_diagonal_gap_iff", "child": "SpectralPVM_Defs", "via": ["solution", "statement"]}
+{"parent": "ProbeCulprit07", "child": "Helfgott.sum_vonMangoldt_le_a14", "via": ["statement"]}
+{"parent": "ProbeCulprit10", "child": "Helfgott.sum_weighted_mu_sq_div_totient_book", "via": ["statement"]}
+{"parent": "HelfNumericBase5", "child": "Helfgott_Smoothings", "via": ["statement"]}
+{"parent": "HelfNumericBase5", "child": "Helfgott_WeightedCounting", "via": ["statement"]}
+{"parent": "YuHalf_M511", "child": "YuHalf_M413", "via": ["statement"]}
+{"parent": "YuHalf_M514", "child": "YuHalf_M413", "via": ["statement"]}
+{"parent": "BrownOzawa.IsOperatorSystem.exists_cp_extension", "child": "BrownOzawa_OperatorSystem", "via": ["solution", "statement"]}
+{"parent": "SpectralPVM_Defs", "child": "SpectralLaplaceCore_Defs", "via": ["statement"]}
+{"parent": "YuHalf_M516", "child": "YuHalf_M413", "via": ["statement"]}
+{"parent": "ProbeSmoothTG22Mix", "child": "Helfgott_Smoothings", "via": ["statement"]}
+{"parent": "ProbeSmoothTG22Mix", "child": "TG22C3Pub", "via": ["statement"]}
+{"parent": "YangMills.SpectralAudit.PVM.Data.forward_cor_bounds", "child": "SpectralPVM_Defs", "via": ["solution", "statement"]}
+{"parent": "ProbeTG22", "child": "TG22C3Pub", "via": ["statement"]}
+{"parent": "YangMills.WilsonTransfer.block_prefactor_bound", "child": "NormalizedBlockGate_Defs", "via": ["solution", "statement"]}
+{"parent": "ProbeEbookRImport", "child": "EbookBridgeC3PubR", "via": ["statement"]}
+{"parent": "YangMills.WilsonTransfer.block_diagonal_bound", "child": "NormalizedBlockGate_Defs", "via": ["solution", "statement"]}
+{"parent": "YuHalf_M513", "child": "YuHalf_M413", "via": ["statement"]}
+{"parent": "ProbeCulprit09", "child": "Helfgott.sum_vonMangoldt_nonprime_lt_book", "via": ["statement"]}
+{"parent": "YuHalf_M522", "child": "YuHalf_M413", "via": ["statement"]}
+{"parent": "YuHalf_M510", "child": "YuHalf_M413", "via": ["statement"]}
+{"parent": "YuHalf_M517", "child": "YuHalf_M413", "via": ["statement"]}
+{"parent": "YangMills.WilsonTransfer.quadraticForm_le_half_normSq", "child": "NormalizedFiniteTransfer_Defs", "via": ["solution", "statement"]}
+{"parent": "ProbeCulprit05", "child": "Helfgott.sum_vonMangoldt_lt_book", "via": ["statement"]}
+{"parent": "BrownOzawa.stinespring_unique", "child": "BrownOzawa_StinespringUnique", "via": ["solution", "statement"]}
+{"parent": "ProbeWeightedTG22Mix", "child": "TG22C3Pub", "via": ["statement"]}
+{"parent": "ProbeWeightedTG22Mix", "child": "Helfgott_WeightedCounting", "via": ["statement"]}
+{"parent": "YuHalf_M526b", "child": "YuHalf_M417", "via": ["statement"]}
+{"parent": "YuHalf_M526b", "child": "YuHalf_M414", "via": ["statement"]}
+{"parent": "YuHalf_M526b", "child": "YuHalf_M526a", "via": ["statement"]}
+{"parent": "YuHalf_M526b", "child": "YuHalf_M415", "via": ["statement"]}
+{"parent": "YuHalf_M526b", "child": "YuHalf_M416", "via": ["statement"]}
+{"parent": "BrownOzawa.IsNuclearMap.comp_right", "child": "BrownOzawa_Nuclear", "via": ["solution", "statement"]}
+{"parent": "ProbeTG26Exact", "child": "TG25C3Pub", "via": ["statement"]}
+{"parent": "ProbeTG26Exact", "child": "PrelimSieveBookPub", "via": ["statement"]}
+{"parent": "ProbeTG26Exact", "child": "EbookBridgeC3Pub", "via": ["statement"]}
+{"parent": "YuQ9_E802", "child": "YuQ9_E801", "via": ["statement"]}
+{"parent": "YuQ9_E795", "child": "YuHalf_C2009", "via": ["statement"]}
+{"parent": "YuQ9_E795", "child": "YuHalf_C2003", "via": ["statement"]}
+{"parent": "YuQ9_E795", "child": "YuQ9_E702", "via": ["statement"]}
+{"parent": "YuQ9_E795", "child": "YuHalf_C2006", "via": ["statement"]}
+{"parent": "YangMills.RGRedTeam.diagonal_le_of_amplitude_and_rate", "child": "RGTransferCore_Defs", "via": ["solution", "statement"]}
+{"parent": "OAI.NumberTheory.Transcendence.MixedTate.RiemannZetaValues.irrational_odd", "child": "OAI.NumberTheory.Transcendence.MixedTate.Hoffman.algebraicIndependent_pi_oddZeta", "via": ["solution"]}
+{"parent": "OAI.NumberTheory.Transcendence.MixedTate.RiemannZetaValues.irrational_nine", "child": "OAI.NumberTheory.Transcendence.MixedTate.RiemannZetaValues.irrational_odd", "via": ["solution"]}
+{"parent": "OAI.NumberTheory.Transcendence.MixedTate.RiemannZetaValues.transcendental_three", "child": "OAI.NumberTheory.Transcendence.MixedTate.Hoffman.algebraicIndependent_pi_oddZeta", "via": ["solution"]}
+{"parent": "OAI.NumberTheory.Transcendence.MixedTate.RiemannZetaValues.irrational_seven", "child": "OAI.NumberTheory.Transcendence.MixedTate.RiemannZetaValues.irrational_odd", "via": ["solution"]}
+{"parent": "OAI.NumberTheory.Transcendence.MixedTate.RiemannZetaValues.irrational_eleven", "child": "OAI.NumberTheory.Transcendence.MixedTate.RiemannZetaValues.irrational_odd", "via": ["solution"]}
+{"parent": "BrownOzawa.IsOperatorSystem.norm_eq_extension_nonneg", "child": "BrownOzawa_IntoMatrices", "via": ["solution"]}
+{"parent": "BrownOzawa.IsOperatorSystem.norm_eq_extension_nonneg", "child": "BrownOzawa.IsOperatorSystem.norm_eq_map_one", "via": ["solution"]}
+{"parent": "YangMills.WilsonTransfer.finiteTransfer_positive_contractive", "child": "YangMills.WilsonTransfer.quadraticForm_nonneg", "via": ["solution"]}
+{"parent": "YangMills.WilsonTransfer.finiteTransfer_positive_contractive", "child": "YangMills.WilsonTransfer.tanh_nonneg_lt_one", "via": ["solution"]}
+{"parent": "YangMills.WilsonTransfer.finiteTransfer_positive_contractive", "child": "YangMills.WilsonTransfer.quadraticForm_le_half_normSq", "via": ["solution"]}
+{"parent": "KissingNumber.NegativeGraph.common_negative_neighbors_le_eight", "child": "KissingNumber.NegativeGraph.common_negative_neighbors_project", "via": ["solution"]}
+{"parent": "BrownOzawa.IsNuclearMap.comp_left", "child": "BrownOzawa_Choi", "via": ["solution"]}
+{"parent": "BrownOzawa.isNuclear_matrix", "child": "BrownOzawa_Choi", "via": ["solution"]}
+{"parent": "BrownOzawa.IsOperatorSystem.exists_positive_extension", "child": "BrownOzawa_IntoMatrices", "via": ["solution"]}
+{"parent": "BrownOzawa.IsOperatorSystem.exists_positive_extension", "child": "BrownOzawa.IsOperatorSystem.norm_eq_extension_nonneg", "via": ["solution"]}
+{"parent": "BrownOzawa.IsOperatorSystem.norm_eq_map_one", "child": "BrownOzawa_IntoMatrices", "via": ["solution"]}
+{"parent": "BrownOzawa.IsNuclearMap.of_approx", "child": "BrownOzawa_Choi", "via": ["solution"]}
+{"parent": "BrownOzawa.isNuclear_continuousMap", "child": "BrownOzawa_Choi", "via": ["solution"]}
+{"parent": "BrownOzawa.isNuclear_continuousMap", "child": "BrownOzawa.exists_cp_iff_choi_nonneg", "via": ["solution"]}
+{"parent": "YangMills.SpectralAudit.PVM.Data.gap_of_dense_sequential_bounds", "child": "YangMills.SpectralAudit.PVM.Data.gap_of_low_projection_null", "via": ["solution"]}
+{"parent": "YangMills.SpectralAudit.PVM.dense_diagonal_gap_iff", "child": "YangMills.SpectralAudit.PVM.Data.gap_of_dense_sequential_bounds", "via": ["solution"]}
+{"parent": "YangMills.SpectralAudit.PVM.dense_diagonal_gap_iff", "child": "YangMills.SpectralAudit.PVM.Data.forward_cor_bounds", "via": ["solution"]}
+{"parent": "BrownOzawa.IsOperatorSystem.exists_cp_extension", "child": "BrownOzawa_IntoMatrices", "via": ["solution"]}
+{"parent": "BrownOzawa.IsOperatorSystem.exists_cp_extension", "child": "BrownOzawa.exists_cp_iff_hat_nonneg", "via": ["solution"]}
+{"parent": "BrownOzawa.IsOperatorSystem.exists_cp_extension", "child": "BrownOzawa.IsOperatorSystem.exists_positive_extension", "via": ["solution"]}
+{"parent": "BrownOzawa.IsOperatorSystem.exists_cp_extension", "child": "BrownOzawa.cstarMatrix_nonneg_iff", "via": ["solution"]}
+{"parent": "YangMills.SpectralAudit.PVM.Data.forward_cor_bounds", "child": "YangMills.SpectralAudit.PVM.diagonalLaplace_le_of_no_low_mass", "via": ["solution"]}
+{"parent": "YangMills.WilsonTransfer.block_diagonal_bound", "child": "YangMills.RGRedTeam.diagonal_le_of_amplitude_and_rate", "via": ["solution"]}
+{"parent": "YangMills.WilsonTransfer.block_diagonal_bound", "child": "YangMills.WilsonTransfer.block_rate_bound", "via": ["solution"]}
+{"parent": "BrownOzawa.IsNuclearMap.comp_right", "child": "BrownOzawa_Choi", "via": ["solution"]}
