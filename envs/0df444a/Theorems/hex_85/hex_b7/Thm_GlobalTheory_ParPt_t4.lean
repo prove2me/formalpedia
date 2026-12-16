@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_b7.Thm_GlobalTheory_ParPt_t4
 -- name    : GlobalTheory.ParPt.t4
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-14T06:07:20.462926+00:00
 -- url     : https://prove2.me/theorems/85b71f86-8763-5034-9747-59dad9fae788

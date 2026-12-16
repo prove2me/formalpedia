@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_4e.Thm_GlobalTheory_T_exists_squareZeroLiftSystem_hom_of_filtration_eq
 -- name    : GlobalTheory.T.exists_squareZeroLiftSystem_hom_of_filtration_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:37:02.67748+00:00
 -- url     : https://prove2.me/theorems/5b4eeadf-eb40-5f84-a2e4-2953fc4fb705

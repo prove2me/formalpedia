@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_00.Thm_GlobalTheory_T_true_geometry_compact_level_property_alt
 -- name    : GlobalTheory.T.true_geometry_compact_level_property_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:59:54.518491+00:00
 -- url     : https://prove2.me/theorems/e80018e0-8797-5ce5-9a3c-612f23c692ca

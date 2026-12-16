@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_3d.Thm_GlobalTheory_T_integral_action_unit_character_eigen
 -- name    : GlobalTheory.T.integral_action_unit_character_eigen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:10:28.756752+00:00
 -- url     : https://prove2.me/theorems/f33dae5c-e0cd-5cd8-9d97-bbf94b7c0699

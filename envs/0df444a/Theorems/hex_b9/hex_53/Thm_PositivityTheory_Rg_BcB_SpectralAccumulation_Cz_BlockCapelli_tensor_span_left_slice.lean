@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_53.Thm_PositivityTheory_Rg_BcB_SpectralAccumulation_Cz_BlockCapelli_tensor_span_left_slice
 -- name    : PositivityTheory.Rg.BcB.SpectralAccumulation.Cz.BlockCapelli.tensor_span_left_slice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T17:13:04.086754+00:00
 -- url     : https://prove2.me/theorems/b9536453-b5fe-5a50-ad49-bde537b7abe7

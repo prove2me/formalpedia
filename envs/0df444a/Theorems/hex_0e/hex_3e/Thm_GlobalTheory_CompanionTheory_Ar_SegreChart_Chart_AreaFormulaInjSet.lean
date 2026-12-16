@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_3e.Thm_GlobalTheory_CompanionTheory_Ar_SegreChart_Chart_AreaFormulaInjSet
 -- name    : GlobalTheory.CompanionTheory.Ar.SegreChart.Chart.AreaFormulaInjSet
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:22:14.35001+00:00
 -- url     : https://prove2.me/theorems/0e3e548e-1792-5125-9d04-4e8b51859c6e

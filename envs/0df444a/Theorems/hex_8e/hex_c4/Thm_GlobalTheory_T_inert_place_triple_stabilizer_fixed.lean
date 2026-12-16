@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_c4.Thm_GlobalTheory_T_inert_place_triple_stabilizer_fixed
 -- name    : GlobalTheory.T.inert_place_triple_stabilizer_fixed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T13:40:03.032548+00:00
 -- url     : https://prove2.me/theorems/8ec498a6-5af0-5a98-b1f5-35c447a036c1

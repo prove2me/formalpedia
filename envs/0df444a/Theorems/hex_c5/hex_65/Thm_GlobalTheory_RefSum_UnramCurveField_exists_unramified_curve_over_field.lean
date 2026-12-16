@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_65.Thm_GlobalTheory_RefSum_UnramCurveField_exists_unramified_curve_over_field
 -- name    : GlobalTheory.RefSum.UnramCurveField.exists_unramified_curve_over_field
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:48:49.935993+00:00
 -- url     : https://prove2.me/theorems/c5657e4c-d40e-5ccb-8464-2e233b4c8bf9

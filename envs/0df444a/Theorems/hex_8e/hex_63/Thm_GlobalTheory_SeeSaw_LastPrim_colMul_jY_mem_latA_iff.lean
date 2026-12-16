@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_63.Thm_GlobalTheory_SeeSaw_LastPrim_colMul_jY_mem_latA_iff
 -- name    : GlobalTheory.SeeSaw.LastPrim.colMul_jY_mem_latA_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-14T05:46:37.979364+00:00
 -- url     : https://prove2.me/theorems/8e63d59f-be14-5a5a-b0ac-ae343c050b11

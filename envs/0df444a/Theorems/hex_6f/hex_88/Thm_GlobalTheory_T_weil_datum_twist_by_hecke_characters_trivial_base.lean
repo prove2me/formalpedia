@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_88.Thm_GlobalTheory_T_weil_datum_twist_by_hecke_characters_trivial_base
 -- name    : GlobalTheory.T.weil_datum_twist_by_hecke_characters_trivial_base
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:04:09.904489+00:00
 -- url     : https://prove2.me/theorems/6f8830f1-24fc-5426-9b47-7b95a038cd1c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_3e.Thm_GlobalTheory_ThK_DiffCont_polData_of_sum
 -- name    : GlobalTheory.ThK.DiffCont.polData_of_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:41:16.872077+00:00
 -- url     : https://prove2.me/theorems/663e7182-0a43-59e3-8153-d5824954831f

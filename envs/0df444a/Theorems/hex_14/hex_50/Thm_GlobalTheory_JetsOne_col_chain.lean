@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_50.Thm_GlobalTheory_JetsOne_col_chain
 -- name    : GlobalTheory.JetsOne.col_chain
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T05:20:45.535524+00:00
 -- url     : https://prove2.me/theorems/14501c61-6342-5b6b-83a1-a5176e44def0

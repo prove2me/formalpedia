@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_0d.Thm_GlobalTheory_MassLink_data_link
 -- name    : GlobalTheory.MassLink.data_link
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-11T06:45:22.034658+00:00
 -- url     : https://prove2.me/theorems/910de9dd-04d2-504b-bc8e-a0949511b9d5

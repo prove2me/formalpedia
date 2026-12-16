@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_9f.Thm_GlobalTheory_T_weilPairing_mumfordLambda_square
 -- name    : GlobalTheory.T.weilPairing_mumfordLambda_square
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:06:23.008406+00:00
 -- url     : https://prove2.me/theorems/279f91fc-3313-5490-923d-354e15ecfa89

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_8d.Thm_GlobalTheory_KappaLat_kappa_line_lat_iff
 -- name    : GlobalTheory.KappaLat.kappa_line_lat_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T03:40:04.099574+00:00
 -- url     : https://prove2.me/theorems/eb8dd295-4808-5e46-a63b-ac16fbe9858e

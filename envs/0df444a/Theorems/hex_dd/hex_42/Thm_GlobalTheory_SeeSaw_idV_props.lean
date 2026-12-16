@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_42.Thm_GlobalTheory_SeeSaw_idV_props
 -- name    : GlobalTheory.SeeSaw.idV_props
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T11:34:41.823733+00:00
 -- url     : https://prove2.me/theorems/dd421288-b4bc-53ab-b2e4-d12da6d57364

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_03.Thm_GlobalTheory_T_true_geometry_row_pair_value
 -- name    : GlobalTheory.T.true_geometry_row_pair_value
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:58:36.438555+00:00
 -- url     : https://prove2.me/theorems/c6031c21-1157-54ea-ab62-c5cc2256b501

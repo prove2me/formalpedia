@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_5d.Thm_GlobalTheory_RefSum_InertOsc_oscLe_inert_large
 -- name    : GlobalTheory.RefSum.InertOsc.oscLe_inert_large
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:58:20.066104+00:00
 -- url     : https://prove2.me/theorems/3f5deba7-aaa1-57ff-83da-5eb3b86c4052

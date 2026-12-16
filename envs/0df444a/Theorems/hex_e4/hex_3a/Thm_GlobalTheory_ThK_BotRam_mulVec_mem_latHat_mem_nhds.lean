@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_3a.Thm_GlobalTheory_ThK_BotRam_mulVec_mem_latHat_mem_nhds
 -- name    : GlobalTheory.ThK.BotRam.mulVec_mem_latHat_mem_nhds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:33:42.616979+00:00
 -- url     : https://prove2.me/theorems/e43aaac4-299c-5a64-b6e5-9a3d133bf3a9

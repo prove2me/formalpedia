@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_17.Thm_GlobalTheory_FrameRead_DelStd_mem_localization_standardWeylLattice
 -- name    : GlobalTheory.FrameRead.DelStd.mem_localization_standardWeylLattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T22:46:49.815061+00:00
 -- url     : https://prove2.me/theorems/cc17361c-da77-5afd-9478-e3cc06b79e15

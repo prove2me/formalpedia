@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_78.Thm_GlobalTheory_FlatCore_Model_archEx_of_definite
 -- name    : GlobalTheory.FlatCore.Model.archEx_of_definite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T01:32:17.363801+00:00
 -- url     : https://prove2.me/theorems/9f7866af-5b8d-5ca0-8fd9-0fa2fb112462

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_0b.Thm_GlobalTheory_StdReadFrame_stdFst_frame
 -- name    : GlobalTheory.StdReadFrame.stdFst_frame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:10:21.336588+00:00
 -- url     : https://prove2.me/theorems/830b9fc1-58e9-5c61-865f-9a367604d50e

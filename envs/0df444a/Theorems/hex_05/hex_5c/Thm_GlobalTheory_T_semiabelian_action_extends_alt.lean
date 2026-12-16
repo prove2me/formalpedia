@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_5c.Thm_GlobalTheory_T_semiabelian_action_extends_alt
 -- name    : GlobalTheory.T.semiabelian_action_extends_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:29:30.940666+00:00
 -- url     : https://prove2.me/theorems/055cc0e0-f8dc-5282-bf98-34fa276a457e

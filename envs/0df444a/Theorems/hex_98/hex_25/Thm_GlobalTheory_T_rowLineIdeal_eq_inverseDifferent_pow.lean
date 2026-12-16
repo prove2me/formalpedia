@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_25.Thm_GlobalTheory_T_rowLineIdeal_eq_inverseDifferent_pow
 -- name    : GlobalTheory.T.rowLineIdeal_eq_inverseDifferent_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:20:59.045885+00:00
 -- url     : https://prove2.me/theorems/98251c44-08bd-54b5-90c4-660ff3d21cd9

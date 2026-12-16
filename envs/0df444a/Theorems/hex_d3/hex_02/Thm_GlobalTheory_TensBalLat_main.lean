@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_02.Thm_GlobalTheory_TensBalLat_main
 -- name    : GlobalTheory.TensBalLat.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T09:53:57.380725+00:00
 -- url     : https://prove2.me/theorems/d3026e0c-e468-5f3c-b7b1-54caeaf720d2

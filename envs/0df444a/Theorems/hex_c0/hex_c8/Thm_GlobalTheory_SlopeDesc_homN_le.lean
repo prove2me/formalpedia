@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_c8.Thm_GlobalTheory_SlopeDesc_homN_le
 -- name    : GlobalTheory.SlopeDesc.homN_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:13:06.854076+00:00
 -- url     : https://prove2.me/theorems/c0c81c9b-421d-55fb-8f51-8403df093474

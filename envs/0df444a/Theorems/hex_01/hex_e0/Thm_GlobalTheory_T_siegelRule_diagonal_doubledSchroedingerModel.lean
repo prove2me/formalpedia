@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_e0.Thm_GlobalTheory_T_siegelRule_diagonal_doubledSchroedingerModel
 -- name    : GlobalTheory.T.siegelRule_diagonal_doubledSchroedingerModel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:29:56.982569+00:00
 -- url     : https://prove2.me/theorems/01e08452-5268-5ca7-a4d1-b18f86130e13

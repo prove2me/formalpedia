@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_b7.Thm_GlobalTheory_JetsOne_row_chain
 -- name    : GlobalTheory.JetsOne.row_chain
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T05:23:45.312734+00:00
 -- url     : https://prove2.me/theorems/5cb7ade3-7c1d-5e36-8a6e-3b664653c4d3

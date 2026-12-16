@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_96.Thm_GlobalTheory_T_uniformisedTrait_moves_to_finite_extension
 -- name    : GlobalTheory.T.uniformisedTrait_moves_to_finite_extension
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:08:54.407578+00:00
 -- url     : https://prove2.me/theorems/ab96eb2c-b453-5e15-a5b5-4407ed636eb5

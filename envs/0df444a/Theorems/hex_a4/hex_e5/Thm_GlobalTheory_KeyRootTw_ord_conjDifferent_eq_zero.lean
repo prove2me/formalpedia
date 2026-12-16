@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_e5.Thm_GlobalTheory_KeyRootTw_ord_conjDifferent_eq_zero
 -- name    : GlobalTheory.KeyRootTw.ord_conjDifferent_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:41:19.256596+00:00
 -- url     : https://prove2.me/theorems/a4e54120-81b7-522d-987a-082171c00ff7

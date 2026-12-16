@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_75.Thm_GlobalTheory_T_exists_cuspForm_nonzero_at_one_lift
 -- name    : GlobalTheory.T.exists_cuspForm_nonzero_at_one_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:05:29.618323+00:00
 -- url     : https://prove2.me/theorems/f3750a67-090a-5233-a0b1-3bb5d7dd3d71

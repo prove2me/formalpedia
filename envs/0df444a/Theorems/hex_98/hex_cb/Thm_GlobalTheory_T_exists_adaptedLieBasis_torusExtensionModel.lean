@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_cb.Thm_GlobalTheory_T_exists_adaptedLieBasis_torusExtensionModel
 -- name    : GlobalTheory.T.exists_adaptedLieBasis_torusExtensionModel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T12:23:04.403213+00:00
 -- url     : https://prove2.me/theorems/98cb092d-9b39-52ee-b9d7-6bb250f9c90f

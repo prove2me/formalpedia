@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_4d.Thm_GlobalTheory_T_isStronglyTrivialFormalSumTensor_add
 -- name    : GlobalTheory.T.isStronglyTrivialFormalSumTensor_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:23:25.358424+00:00
 -- url     : https://prove2.me/theorems/584d8092-faa7-56c0-86a9-162f95591968

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_36.Thm_GlobalTheory_T_integral_of_integral_at_fibre_generic_point
 -- name    : GlobalTheory.T.integral_of_integral_at_fibre_generic_point
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:10:23.830469+00:00
 -- url     : https://prove2.me/theorems/8936eafb-8b6a-5509-8692-05b64a37ce8f

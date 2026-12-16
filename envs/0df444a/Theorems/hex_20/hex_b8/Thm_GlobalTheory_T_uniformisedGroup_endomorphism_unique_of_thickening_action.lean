@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_b8.Thm_GlobalTheory_T_uniformisedGroup_endomorphism_unique_of_thickening_action
 -- name    : GlobalTheory.T.uniformisedGroup_endomorphism_unique_of_thickening_action
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:11:52.296549+00:00
 -- url     : https://prove2.me/theorems/20b835e5-7e9a-5cfc-ad4f-d36745bfede5

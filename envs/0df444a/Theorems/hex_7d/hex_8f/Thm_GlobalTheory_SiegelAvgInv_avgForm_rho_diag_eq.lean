@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_8f.Thm_GlobalTheory_SiegelAvgInv_avgForm_rho_diag_eq
 -- name    : GlobalTheory.SiegelAvgInv.avgForm_rho_diag_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T11:42:46.545698+00:00
 -- url     : https://prove2.me/theorems/7d8f2199-108e-5968-a61a-7b94e4483c78

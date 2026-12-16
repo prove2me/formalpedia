@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_45.Thm_GlobalTheory_T_modulipoint_lift_to_finerLevel_completeDVR
 -- name    : GlobalTheory.T.modulipoint_lift_to_finerLevel_completeDVR
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:45:08.706299+00:00
 -- url     : https://prove2.me/theorems/8945b2bb-0984-509a-914d-3967845501a3

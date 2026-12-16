@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_1c.Thm_GlobalTheory_BergRank_sum_spread_modelWt_le
 -- name    : GlobalTheory.BergRank.sum_spread_modelWt_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:10:58.46902+00:00
 -- url     : https://prove2.me/theorems/3f1cb1ba-7884-5aeb-b69f-4557dc6718b8

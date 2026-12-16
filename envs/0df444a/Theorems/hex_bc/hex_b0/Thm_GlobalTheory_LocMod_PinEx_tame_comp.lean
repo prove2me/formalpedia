@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_b0.Thm_GlobalTheory_LocMod_PinEx_tame_comp
 -- name    : GlobalTheory.LocMod.PinEx.tame_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T15:07:08.90849+00:00
 -- url     : https://prove2.me/theorems/bcb0962c-7845-5d61-b015-a4be1924f6c1

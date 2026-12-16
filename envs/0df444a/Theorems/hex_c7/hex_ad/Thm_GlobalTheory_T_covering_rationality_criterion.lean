@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_ad.Thm_GlobalTheory_T_covering_rationality_criterion
 -- name    : GlobalTheory.T.covering_rationality_criterion
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:45:54.733619+00:00
 -- url     : https://prove2.me/theorems/c7add801-d24e-5a5c-be99-9ac6e36afbf9

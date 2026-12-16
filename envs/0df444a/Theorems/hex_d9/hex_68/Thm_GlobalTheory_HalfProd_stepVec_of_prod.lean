@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_68.Thm_GlobalTheory_HalfProd_stepVec_of_prod
 -- name    : GlobalTheory.HalfProd.stepVec_of_prod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T12:56:50.140943+00:00
 -- url     : https://prove2.me/theorems/d968af57-b427-5f56-bddf-ec01a63df7b6

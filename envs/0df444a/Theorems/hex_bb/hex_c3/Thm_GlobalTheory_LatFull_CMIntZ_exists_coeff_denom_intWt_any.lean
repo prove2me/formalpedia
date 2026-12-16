@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_c3.Thm_GlobalTheory_LatFull_CMIntZ_exists_coeff_denom_intWt_any
 -- name    : GlobalTheory.LatFull.CMIntZ.exists_coeff_denom_intWt_any
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:52:33.300021+00:00
 -- url     : https://prove2.me/theorems/bbc31e6a-29d4-5451-a231-bdd1930dc55a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_53.Thm_GlobalTheory_SquareNear_exists_open_unit_mul_sq
 -- name    : GlobalTheory.SquareNear.exists_open_unit_mul_sq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T11:09:22.843472+00:00
 -- url     : https://prove2.me/theorems/b753ec33-2f76-55c1-90f6-5565763d7351

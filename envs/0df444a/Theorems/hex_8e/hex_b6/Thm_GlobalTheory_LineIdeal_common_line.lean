@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_b6.Thm_GlobalTheory_LineIdeal_common_line
 -- name    : GlobalTheory.LineIdeal.common_line
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:14:29.246951+00:00
 -- url     : https://prove2.me/theorems/8eb68189-4af3-5de5-9021-10e83ad2282a

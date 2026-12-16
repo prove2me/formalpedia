@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_cc.Thm_GlobalTheory_T_levelCover_complexModels_components_isometries_degree
 -- name    : GlobalTheory.T.levelCover_complexModels_components_isometries_degree
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T06:13:23.900477+00:00
 -- url     : https://prove2.me/theorems/6acc4ebe-fb22-5025-be5b-0694eb98f027

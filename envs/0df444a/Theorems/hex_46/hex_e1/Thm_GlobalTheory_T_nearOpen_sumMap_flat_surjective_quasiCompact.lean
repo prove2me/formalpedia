@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_e1.Thm_GlobalTheory_T_nearOpen_sumMap_flat_surjective_quasiCompact
 -- name    : GlobalTheory.T.nearOpen_sumMap_flat_surjective_quasiCompact
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:57:00.404882+00:00
 -- url     : https://prove2.me/theorems/46e1263f-cca0-58ba-89b4-e69455d54d88

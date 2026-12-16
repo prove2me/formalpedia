@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_0c.Thm_GlobalTheory_T_isThetaAt_enlarge_placeIdempotent_latticeIndicator
 -- name    : GlobalTheory.T.isThetaAt_enlarge_placeIdempotent_latticeIndicator
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T05:21:37.252179+00:00
 -- url     : https://prove2.me/theorems/630c6b71-40a6-5d5c-b4a3-e514b3fa7c9a

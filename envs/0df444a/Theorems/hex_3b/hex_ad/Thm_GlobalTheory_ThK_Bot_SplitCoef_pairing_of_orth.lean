@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_ad.Thm_GlobalTheory_ThK_Bot_SplitCoef_pairing_of_orth
 -- name    : GlobalTheory.ThK.Bot.SplitCoef.pairing_of_orth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:37:44.912489+00:00
 -- url     : https://prove2.me/theorems/3baddab4-916d-5cf1-8a6c-8b7fe0bc29b1

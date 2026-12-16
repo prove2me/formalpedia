@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_ee.Thm_GlobalTheory_T_genericRowCoef_mem_coefAlgebra_of_domain
 -- name    : GlobalTheory.T.genericRowCoef_mem_coefAlgebra_of_domain
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:05:40.327106+00:00
 -- url     : https://prove2.me/theorems/50ee24a8-6a17-5ef3-8053-c3f740949db2

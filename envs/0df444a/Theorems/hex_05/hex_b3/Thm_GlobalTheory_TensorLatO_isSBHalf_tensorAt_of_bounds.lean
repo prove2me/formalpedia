@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_b3.Thm_GlobalTheory_TensorLatO_isSBHalf_tensorAt_of_bounds
 -- name    : GlobalTheory.TensorLatO.isSBHalf_tensorAt_of_bounds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:34:48.485348+00:00
 -- url     : https://prove2.me/theorems/05b3c7e3-8723-5b8d-b002-a0ceddfdbf99

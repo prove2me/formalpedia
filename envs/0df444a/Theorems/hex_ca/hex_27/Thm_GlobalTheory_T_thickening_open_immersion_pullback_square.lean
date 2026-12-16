@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_27.Thm_GlobalTheory_T_thickening_open_immersion_pullback_square
 -- name    : GlobalTheory.T.thickening_open_immersion_pullback_square
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:49:32.158766+00:00
 -- url     : https://prove2.me/theorems/ca274628-c077-50ce-ada5-51b7b416f96b

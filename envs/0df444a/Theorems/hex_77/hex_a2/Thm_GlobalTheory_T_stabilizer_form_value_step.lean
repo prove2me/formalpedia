@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_a2.Thm_GlobalTheory_T_stabilizer_form_value_step
 -- name    : GlobalTheory.T.stabilizer_form_value_step
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:41:38.183589+00:00
 -- url     : https://prove2.me/theorems/77a2bbbd-6690-5aff-8b28-bf1640e146fb

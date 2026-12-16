@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_61.Thm_GlobalTheory_Poinc_Sep_E8Fibration_fibre_exists
 -- name    : GlobalTheory.Poinc.Sep.E8Fibration.fibre_exists
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T09:58:40.262558+00:00
 -- url     : https://prove2.me/theorems/a5613d6c-7f32-5a0b-a0e9-1a5b4bb60edc

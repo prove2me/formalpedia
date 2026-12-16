@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_2f.Thm_GlobalTheory_T_norm_descent_idealSheaf_finite_open_closed_image
 -- name    : GlobalTheory.T.norm_descent_idealSheaf_finite_open_closed_image
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-14T06:05:38.552845+00:00
 -- url     : https://prove2.me/theorems/122f24e7-9d40-5d49-a62f-d01185afe1d0

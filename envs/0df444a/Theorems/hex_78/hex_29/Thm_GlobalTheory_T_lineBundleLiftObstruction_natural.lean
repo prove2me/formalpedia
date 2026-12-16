@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_29.Thm_GlobalTheory_T_lineBundleLiftObstruction_natural
 -- name    : GlobalTheory.T.lineBundleLiftObstruction_natural
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:33:30.899486+00:00
 -- url     : https://prove2.me/theorems/7829f69e-22ac-5816-9735-90b2fcc40a39

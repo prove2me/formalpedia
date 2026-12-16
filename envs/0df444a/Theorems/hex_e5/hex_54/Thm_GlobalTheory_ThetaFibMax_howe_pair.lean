@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_54.Thm_GlobalTheory_ThetaFibMax_howe_pair
 -- name    : GlobalTheory.ThetaFibMax.howe_pair
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:57:47.703464+00:00
 -- url     : https://prove2.me/theorems/e554b8d5-9636-56a8-9ee5-c0e40825d3c3

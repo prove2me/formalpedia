@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_d9.Thm_GlobalTheory_RowRep_rep_at
 -- name    : GlobalTheory.RowRep.rep_at
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T11:13:28.476303+00:00
 -- url     : https://prove2.me/theorems/64d95fdb-6316-5c0d-8ddb-a416b0a25318

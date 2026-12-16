@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_7b.Thm_GlobalTheory_T_stepZeroClasses_servedPlace_eq_localOrbitPairs
 -- name    : GlobalTheory.T.stepZeroClasses_servedPlace_eq_localOrbitPairs
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:41:26.787615+00:00
 -- url     : https://prove2.me/theorems/db7b1026-6054-5b64-a2dc-122dbe1ac607

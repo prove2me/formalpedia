@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_98.Thm_GlobalTheory_ThetaBaseMove_isThetaAt_move
 -- name    : GlobalTheory.ThetaBaseMove.isThetaAt_move
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-11T05:43:45.09848+00:00
 -- url     : https://prove2.me/theorems/c49890e5-22d5-5dba-8303-b3d79af387a9

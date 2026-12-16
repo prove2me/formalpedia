@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_37.Thm_GlobalTheory_T_modelValue_at_point_of_open_via_spec_subalgebra
 -- name    : GlobalTheory.T.modelValue_at_point_of_open_via_spec_subalgebra
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:54:35.42941+00:00
 -- url     : https://prove2.me/theorems/d737c20a-cccd-556c-b7bd-24b4d6cab7de

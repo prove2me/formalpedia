@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_ff.Thm_GlobalTheory_ThK_BotRam_integral_eq_zero_of_eigen
 -- name    : GlobalTheory.ThK.BotRam.integral_eq_zero_of_eigen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:37:08.994774+00:00
 -- url     : https://prove2.me/theorems/37ff2162-3ddc-5510-9ac0-0122b68ba2d0

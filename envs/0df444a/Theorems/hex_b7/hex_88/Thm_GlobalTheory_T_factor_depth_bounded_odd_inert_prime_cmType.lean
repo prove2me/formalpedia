@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_88.Thm_GlobalTheory_T_factor_depth_bounded_odd_inert_prime_cmType
 -- name    : GlobalTheory.T.factor_depth_bounded_odd_inert_prime_cmType
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:46:21.606636+00:00
 -- url     : https://prove2.me/theorems/b788fe32-057d-5c1b-8dec-dfd2107cc2c4

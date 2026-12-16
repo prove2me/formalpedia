@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_f6.Thm_GlobalTheory_Mum_isolated_in_coordinate_fibre
 -- name    : GlobalTheory.Mum.isolated_in_coordinate_fibre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T08:17:37.45049+00:00
 -- url     : https://prove2.me/theorems/03f6fcfa-a37e-586e-8f58-1d94bae3e20a

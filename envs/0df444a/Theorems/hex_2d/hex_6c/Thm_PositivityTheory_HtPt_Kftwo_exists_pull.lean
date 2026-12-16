@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_6c.Thm_PositivityTheory_HtPt_Kftwo_exists_pull
 -- name    : PositivityTheory.HtPt.Kftwo.exists_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:36:48.392525+00:00
 -- url     : https://prove2.me/theorems/2d6c27f3-e816-5323-945f-eef70bbd0fe2

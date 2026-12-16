@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_e5.Thm_GlobalTheory_T_proj_model_baseChange_standard_open_app_injective
 -- name    : GlobalTheory.T.proj_model_baseChange_standard_open_app_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:10:25.579308+00:00
 -- url     : https://prove2.me/theorems/31e5076a-7900-51d3-bfc0-ca4841e4c25f

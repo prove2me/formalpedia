@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_fb.Thm_GlobalTheory_RefAway_isUnit_nat
 -- name    : GlobalTheory.RefAway.isUnit_nat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:43:44.327924+00:00
 -- url     : https://prove2.me/theorems/d2fb97a4-e202-52a0-ad28-47b4a141a417

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_ea.Thm_GlobalTheory_T_torsionLabelings_eq_of_thetaPoint_pairings_order_n
 -- name    : GlobalTheory.T.torsionLabelings_eq_of_thetaPoint_pairings_order_n
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:58:11.226476+00:00
 -- url     : https://prove2.me/theorems/ecea7a59-ad48-5812-b417-2b992dc89241

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_5a.Thm_GlobalTheory_GenRealFock_gen
 -- name    : GlobalTheory.GenRealFock.gen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T17:03:52.409542+00:00
 -- url     : https://prove2.me/theorems/3e5ae005-ec7e-5dd8-8a37-339458a0ca97

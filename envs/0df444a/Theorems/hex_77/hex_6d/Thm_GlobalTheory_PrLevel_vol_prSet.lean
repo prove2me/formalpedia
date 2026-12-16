@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_6d.Thm_GlobalTheory_PrLevel_vol_prSet
 -- name    : GlobalTheory.PrLevel.vol_prSet
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:18:30.320481+00:00
 -- url     : https://prove2.me/theorems/776dec16-d0ea-5889-a40c-4e72622c5776

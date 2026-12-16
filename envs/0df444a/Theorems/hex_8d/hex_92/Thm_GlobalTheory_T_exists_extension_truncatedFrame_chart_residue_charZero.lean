@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_92.Thm_GlobalTheory_T_exists_extension_truncatedFrame_chart_residue_charZero
 -- name    : GlobalTheory.T.exists_extension_truncatedFrame_chart_residue_charZero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:13:25.35846+00:00
 -- url     : https://prove2.me/theorems/8d92282d-e732-53eb-8e93-5f8ede6db03e

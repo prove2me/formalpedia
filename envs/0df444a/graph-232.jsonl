@@ -80107,32 +80107,32 @@
 {"parent": "GlobalTheory.LastBiTheta.resS_symm_map", "child": "Formalism.MainNotions.BridgeLemma.GeoDec.symm", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.LastBiTheta.resS_symm_map", "child": "Formalism.FourierDecayAlt.P.LeftDerivativeCurves.Comm.symm", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.LastBiTheta.resS_symm_map", "child": "Formalism.FourierDecayAlt.P.LEx1.L2", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.ShFam.SrcFam.upar_spec", "child": "Development_AbelianVarietyTheory_Definitions_AutomorphicMembership_FnAlgClosedOfFixedPoints", "via": ["statement"]}
-{"parent": "GlobalTheory.ShFam.SrcFam.upar_spec", "child": "Development_AbelianVarietyTheory_Definitions_ThetaMetrics_IsAmpleLBOfRelAmpleOfIsAffine", "via": ["statement"]}
-{"parent": "GlobalTheory.ShFam.SrcFam.upar_spec", "child": "Formalism_LocalToGlobal_ProjectiveLattices_DatProofs", "via": ["statement"]}
-{"parent": "GlobalTheory.ShFam.SrcFam.upar_spec", "child": "Formalism_LocalToGlobal_ProjectiveLattices_NormsFree", "via": ["statement"]}
-{"parent": "GlobalTheory.ShFam.SrcFam.upar_spec", "child": "Formalism.L2.Geo.datW_N", "via": ["statement"]}
-{"parent": "GlobalTheory.ShFam.SrcFam.upar_spec", "child": "Development_AbelianVarietyTheory_Definitions_ExistenceOfLattices_PermutesRefl", "via": ["statement"]}
-{"parent": "GlobalTheory.ShFam.SrcFam.upar_spec", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_UniformisationConclusion", "via": ["statement"]}
-{"parent": "GlobalTheory.ShFam.SrcFam.upar_spec", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_CompactifiedModuliPartOne", "via": ["statement"]}
-{"parent": "GlobalTheory.ShFam.SrcFam.upar_spec", "child": "Development_AbelianVarietyTheory_Proofs_GenericRegularity_GenFrExAndGenFromTest", "via": ["statement"]}
-{"parent": "GlobalTheory.ShFam.SrcFam.upar_spec", "child": "Development_AbelianVarietyTheory_Proofs_UnitaryExistence_ExistsSplitLatticeDatumEverySignature", "via": ["statement"]}
-{"parent": "GlobalTheory.ShFam.SrcFam.upar_spec", "child": "Formalism_LocalToGlobal_ProjectiveLattices_MapRingEquivTransApply", "via": ["statement"]}
-{"parent": "GlobalTheory.ShFam.SrcFam.upar_spec", "child": "Development_AbelianVarietyTheory_Proofs_UnitaryExistence_ExistsDatumRankOne", "via": ["statement"]}
-{"parent": "GlobalTheory.ShFam.SrcFam.upar_spec", "child": "Development_AbelianVarietyTheory_Proofs_GenericRegularity_NumericalConsequencesOfPins", "via": ["statement"]}
-{"parent": "GlobalTheory.ShFam.SrcFam.upar_spec", "child": "Formalism_LocalToGlobal_ProjectiveLattices_UnFree", "via": ["statement"]}
-{"parent": "GlobalTheory.ShFam.SrcFam.upar_spec", "child": "Formalism.L2.Geo.datW_j", "via": ["statement"]}
-{"parent": "GlobalTheory.ShFam.SrcFam.upar_spec", "child": "Formalism_LocalToGlobal_ProjectiveLattices_ExistsParameterConditions", "via": ["statement"]}
-{"parent": "GlobalTheory.ShFam.SrcFam.upar_spec", "child": "Formalism_LocalToGlobal_ProjectiveLattices_CuspidalL2Subspace", "via": ["statement"]}
-{"parent": "GlobalTheory.ShFam.SrcFam.upar_spec", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_ExistsChartOfIsLocalRing", "via": ["statement"]}
-{"parent": "GlobalTheory.ShFam.SrcFam.upar_spec", "child": "Formalism_LocalToGlobal_ProjectiveLattices_CompHt", "via": ["statement"]}
-{"parent": "GlobalTheory.ShFam.SrcFam.upar_spec", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_IsProperToroidalModelStructureMap", "via": ["statement"]}
-{"parent": "GlobalTheory.ShFam.SrcFam.upar_spec", "child": "Development_AbelianVarietyTheory_Proofs_UnitaryExistence_ExistsUnfFamily", "via": ["statement"]}
-{"parent": "GlobalTheory.ShFam.SrcFam.upar_spec", "child": "Development_AbelianVarietyTheory_Definitions_ExistenceOfLattices_ExistsCtxOkOfPins", "via": ["statement"]}
-{"parent": "GlobalTheory.ShFam.SrcFam.upar_spec", "child": "Development_AbelianVarietyTheory_Definitions_AutomorphicMembership_CmHostRootComplexEqPmSqrt", "via": ["statement"]}
-{"parent": "GlobalTheory.ShFam.SrcFam.upar_spec", "child": "Formalism_LocalToGlobal_ProjectiveLattices_LevelPb", "via": ["statement"]}
-{"parent": "GlobalTheory.ShFam.SrcFam.upar_spec", "child": "Formalism_LocalToGlobal_LatticeGeometry_LevPrPrime", "via": ["statement"]}
-{"parent": "GlobalTheory.ShFam.SrcFam.upar_spec", "child": "Formalism_LocalToGlobal_ProjectiveLattices_PartitionExtendByZeroAntitone", "via": ["statement"]}
+{"parent": "GlobalTheory.ShFam.SrcFam.upar_spec", "child": "Development_AbelianVarietyTheory_Definitions_AutomorphicMembership_FnAlgClosedOfFixedPoints", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ShFam.SrcFam.upar_spec", "child": "Development_AbelianVarietyTheory_Definitions_ThetaMetrics_IsAmpleLBOfRelAmpleOfIsAffine", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ShFam.SrcFam.upar_spec", "child": "Formalism_LocalToGlobal_ProjectiveLattices_DatProofs", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ShFam.SrcFam.upar_spec", "child": "Formalism_LocalToGlobal_ProjectiveLattices_NormsFree", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ShFam.SrcFam.upar_spec", "child": "Formalism.L2.Geo.datW_N", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ShFam.SrcFam.upar_spec", "child": "Development_AbelianVarietyTheory_Definitions_ExistenceOfLattices_PermutesRefl", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ShFam.SrcFam.upar_spec", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_UniformisationConclusion", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ShFam.SrcFam.upar_spec", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_CompactifiedModuliPartOne", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ShFam.SrcFam.upar_spec", "child": "Development_AbelianVarietyTheory_Proofs_GenericRegularity_GenFrExAndGenFromTest", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ShFam.SrcFam.upar_spec", "child": "Development_AbelianVarietyTheory_Proofs_UnitaryExistence_ExistsSplitLatticeDatumEverySignature", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ShFam.SrcFam.upar_spec", "child": "Formalism_LocalToGlobal_ProjectiveLattices_MapRingEquivTransApply", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ShFam.SrcFam.upar_spec", "child": "Development_AbelianVarietyTheory_Proofs_UnitaryExistence_ExistsDatumRankOne", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ShFam.SrcFam.upar_spec", "child": "Development_AbelianVarietyTheory_Proofs_GenericRegularity_NumericalConsequencesOfPins", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ShFam.SrcFam.upar_spec", "child": "Formalism_LocalToGlobal_ProjectiveLattices_UnFree", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ShFam.SrcFam.upar_spec", "child": "Formalism.L2.Geo.datW_j", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ShFam.SrcFam.upar_spec", "child": "Formalism_LocalToGlobal_ProjectiveLattices_ExistsParameterConditions", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ShFam.SrcFam.upar_spec", "child": "Formalism_LocalToGlobal_ProjectiveLattices_CuspidalL2Subspace", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ShFam.SrcFam.upar_spec", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_ExistsChartOfIsLocalRing", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ShFam.SrcFam.upar_spec", "child": "Formalism_LocalToGlobal_ProjectiveLattices_CompHt", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ShFam.SrcFam.upar_spec", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_IsProperToroidalModelStructureMap", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ShFam.SrcFam.upar_spec", "child": "Development_AbelianVarietyTheory_Proofs_UnitaryExistence_ExistsUnfFamily", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ShFam.SrcFam.upar_spec", "child": "Development_AbelianVarietyTheory_Definitions_ExistenceOfLattices_ExistsCtxOkOfPins", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ShFam.SrcFam.upar_spec", "child": "Development_AbelianVarietyTheory_Definitions_AutomorphicMembership_CmHostRootComplexEqPmSqrt", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ShFam.SrcFam.upar_spec", "child": "Formalism_LocalToGlobal_ProjectiveLattices_LevelPb", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ShFam.SrcFam.upar_spec", "child": "Formalism_LocalToGlobal_LatticeGeometry_LevPrPrime", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ShFam.SrcFam.upar_spec", "child": "Formalism_LocalToGlobal_ProjectiveLattices_PartitionExtendByZeroAntitone", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Core.Rk.OntoDer.exists_summable_bound", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_HasDerivAtHeisenbergThetaSeries", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Core.Rk.OntoDer.exists_summable_bound", "child": "Development_AbelianVarietyTheory_Proofs_AdelicLatticeProofs_HasDerivAtZeroAndIsTheta", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Core.Rk.OntoDer.exists_summable_bound", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_SchwartzBruhatAdelicMatrixContinuousLeMajorantStatement", "via": ["solution", "statement"]}
@@ -82736,30 +82736,30 @@
 {"parent": "GlobalTheory.T.coreChain_lifts_surjective_of_evenRank", "child": "Development_AbelianVarietyTheory_PublishedTheorems_TwistedTraceFormula_UnifModGrowthOfIsUnifModerate", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.coreChain_lifts_surjective_of_evenRank", "child": "Development_AbelianVarietyTheory_Definitions_LatticeFrames_IntegrandSZero", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.coreChain_lifts_surjective_of_evenRank", "child": "Development_AbelianVarietyTheory_PublishedTheorems_TwistedTraceFormula_WeilSiegelFormulaUnitary", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.ShFam.nonempty_sys", "child": "Development_AbelianVarietyTheory_Definitions_AutomorphicMembership_FnAlgClosedOfFixedPoints", "via": ["statement"]}
-{"parent": "GlobalTheory.ShFam.nonempty_sys", "child": "Development_AbelianVarietyTheory_Definitions_ThetaMetrics_IsAmpleLBOfRelAmpleOfIsAffine", "via": ["statement"]}
-{"parent": "GlobalTheory.ShFam.nonempty_sys", "child": "Formalism_LocalToGlobal_ProjectiveLattices_DatProofs", "via": ["statement"]}
-{"parent": "GlobalTheory.ShFam.nonempty_sys", "child": "Formalism_LocalToGlobal_ProjectiveLattices_NormsFree", "via": ["statement"]}
-{"parent": "GlobalTheory.ShFam.nonempty_sys", "child": "Development_AbelianVarietyTheory_Definitions_ExistenceOfLattices_PermutesRefl", "via": ["statement"]}
-{"parent": "GlobalTheory.ShFam.nonempty_sys", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_UniformisationConclusion", "via": ["statement"]}
-{"parent": "GlobalTheory.ShFam.nonempty_sys", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_CompactifiedModuliPartOne", "via": ["statement"]}
-{"parent": "GlobalTheory.ShFam.nonempty_sys", "child": "Development_AbelianVarietyTheory_Proofs_GenericRegularity_GenFrExAndGenFromTest", "via": ["statement"]}
-{"parent": "GlobalTheory.ShFam.nonempty_sys", "child": "Development_AbelianVarietyTheory_Proofs_UnitaryExistence_ExistsSplitLatticeDatumEverySignature", "via": ["statement"]}
-{"parent": "GlobalTheory.ShFam.nonempty_sys", "child": "Formalism_LocalToGlobal_ProjectiveLattices_MapRingEquivTransApply", "via": ["statement"]}
-{"parent": "GlobalTheory.ShFam.nonempty_sys", "child": "Development_AbelianVarietyTheory_Proofs_UnitaryExistence_ExistsDatumRankOne", "via": ["statement"]}
-{"parent": "GlobalTheory.ShFam.nonempty_sys", "child": "Development_AbelianVarietyTheory_Proofs_GenericRegularity_NumericalConsequencesOfPins", "via": ["statement"]}
-{"parent": "GlobalTheory.ShFam.nonempty_sys", "child": "Formalism_LocalToGlobal_ProjectiveLattices_UnFree", "via": ["statement"]}
-{"parent": "GlobalTheory.ShFam.nonempty_sys", "child": "Formalism_LocalToGlobal_ProjectiveLattices_CuspidalL2Subspace", "via": ["statement"]}
-{"parent": "GlobalTheory.ShFam.nonempty_sys", "child": "Formalism_LocalToGlobal_ProjectiveLattices_ExistsParameterConditions", "via": ["statement"]}
-{"parent": "GlobalTheory.ShFam.nonempty_sys", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_ExistsChartOfIsLocalRing", "via": ["statement"]}
-{"parent": "GlobalTheory.ShFam.nonempty_sys", "child": "Formalism_LocalToGlobal_ProjectiveLattices_CompHt", "via": ["statement"]}
-{"parent": "GlobalTheory.ShFam.nonempty_sys", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_IsProperToroidalModelStructureMap", "via": ["statement"]}
-{"parent": "GlobalTheory.ShFam.nonempty_sys", "child": "Development_AbelianVarietyTheory_Proofs_UnitaryExistence_ExistsUnfFamily", "via": ["statement"]}
-{"parent": "GlobalTheory.ShFam.nonempty_sys", "child": "Development_AbelianVarietyTheory_Definitions_ExistenceOfLattices_ExistsCtxOkOfPins", "via": ["statement"]}
-{"parent": "GlobalTheory.ShFam.nonempty_sys", "child": "Development_AbelianVarietyTheory_Definitions_AutomorphicMembership_CmHostRootComplexEqPmSqrt", "via": ["statement"]}
-{"parent": "GlobalTheory.ShFam.nonempty_sys", "child": "Formalism_LocalToGlobal_ProjectiveLattices_LevelPb", "via": ["statement"]}
-{"parent": "GlobalTheory.ShFam.nonempty_sys", "child": "Formalism_LocalToGlobal_LatticeGeometry_LevPrPrime", "via": ["statement"]}
-{"parent": "GlobalTheory.ShFam.nonempty_sys", "child": "Formalism_LocalToGlobal_ProjectiveLattices_PartitionExtendByZeroAntitone", "via": ["statement"]}
+{"parent": "GlobalTheory.ShFam.nonempty_sys", "child": "Development_AbelianVarietyTheory_Definitions_AutomorphicMembership_FnAlgClosedOfFixedPoints", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ShFam.nonempty_sys", "child": "Development_AbelianVarietyTheory_Definitions_ThetaMetrics_IsAmpleLBOfRelAmpleOfIsAffine", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ShFam.nonempty_sys", "child": "Formalism_LocalToGlobal_ProjectiveLattices_DatProofs", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ShFam.nonempty_sys", "child": "Formalism_LocalToGlobal_ProjectiveLattices_NormsFree", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ShFam.nonempty_sys", "child": "Development_AbelianVarietyTheory_Definitions_ExistenceOfLattices_PermutesRefl", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ShFam.nonempty_sys", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_UniformisationConclusion", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ShFam.nonempty_sys", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_CompactifiedModuliPartOne", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ShFam.nonempty_sys", "child": "Development_AbelianVarietyTheory_Proofs_GenericRegularity_GenFrExAndGenFromTest", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ShFam.nonempty_sys", "child": "Development_AbelianVarietyTheory_Proofs_UnitaryExistence_ExistsSplitLatticeDatumEverySignature", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ShFam.nonempty_sys", "child": "Formalism_LocalToGlobal_ProjectiveLattices_MapRingEquivTransApply", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ShFam.nonempty_sys", "child": "Development_AbelianVarietyTheory_Proofs_UnitaryExistence_ExistsDatumRankOne", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ShFam.nonempty_sys", "child": "Development_AbelianVarietyTheory_Proofs_GenericRegularity_NumericalConsequencesOfPins", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ShFam.nonempty_sys", "child": "Formalism_LocalToGlobal_ProjectiveLattices_UnFree", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ShFam.nonempty_sys", "child": "Formalism_LocalToGlobal_ProjectiveLattices_CuspidalL2Subspace", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ShFam.nonempty_sys", "child": "Formalism_LocalToGlobal_ProjectiveLattices_ExistsParameterConditions", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ShFam.nonempty_sys", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_ExistsChartOfIsLocalRing", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ShFam.nonempty_sys", "child": "Formalism_LocalToGlobal_ProjectiveLattices_CompHt", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ShFam.nonempty_sys", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_IsProperToroidalModelStructureMap", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ShFam.nonempty_sys", "child": "Development_AbelianVarietyTheory_Proofs_UnitaryExistence_ExistsUnfFamily", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ShFam.nonempty_sys", "child": "Development_AbelianVarietyTheory_Definitions_ExistenceOfLattices_ExistsCtxOkOfPins", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ShFam.nonempty_sys", "child": "Development_AbelianVarietyTheory_Definitions_AutomorphicMembership_CmHostRootComplexEqPmSqrt", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ShFam.nonempty_sys", "child": "Formalism_LocalToGlobal_ProjectiveLattices_LevelPb", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ShFam.nonempty_sys", "child": "Formalism_LocalToGlobal_LatticeGeometry_LevPrPrime", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ShFam.nonempty_sys", "child": "Formalism_LocalToGlobal_ProjectiveLattices_PartitionExtendByZeroAntitone", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.DStepOff.vac_off", "child": "Formalism.NormUnitaryCountingLemmas.NMul.comb", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.DStepOff.vac_off", "child": "Formalism.MainNotions.Lnk.Mod.hf", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.DStepOff.vac_off", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_DoubleStepIntegrandRightInvariantFirstOffLevel", "via": ["solution", "statement"]}

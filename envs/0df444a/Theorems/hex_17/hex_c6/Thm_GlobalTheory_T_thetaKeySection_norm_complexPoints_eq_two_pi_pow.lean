@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_c6.Thm_GlobalTheory_T_thetaKeySection_norm_complexPoints_eq_two_pi_pow
 -- name    : GlobalTheory.T.thetaKeySection_norm_complexPoints_eq_two_pi_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:44:46.708152+00:00
 -- url     : https://prove2.me/theorems/17c6b3bc-32d0-5220-a48f-5c7c3cd09af1

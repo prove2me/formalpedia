@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_ea.Thm_GlobalTheory_T_nonempty_level_structure_complex
 -- name    : GlobalTheory.T.nonempty_level_structure_complex
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:57:55.582561+00:00
 -- url     : https://prove2.me/theorems/64ea8121-9d04-505b-a8e3-0e93be4c919c

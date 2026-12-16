@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_59.Thm_GlobalTheory_LatFull_CMInt_exists_frame_denom_dominant
 -- name    : GlobalTheory.LatFull.CMInt.exists_frame_denom_dominant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:50:13.692778+00:00
 -- url     : https://prove2.me/theorems/fb5913ad-a406-5ed7-9ec1-fb66364c8408

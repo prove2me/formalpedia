@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_6a.Thm_GlobalTheory_DefFibre_dim_eq_one_of_zero
 -- name    : GlobalTheory.DefFibre.dim_eq_one_of_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:19:00.580392+00:00
 -- url     : https://prove2.me/theorems/d16a466e-37c3-58c3-a4d1-9e82a4dc32fd

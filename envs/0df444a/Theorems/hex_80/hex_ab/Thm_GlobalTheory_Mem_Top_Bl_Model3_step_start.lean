@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_ab.Thm_GlobalTheory_Mem_Top_Bl_Model3_step_start
 -- name    : GlobalTheory.Mem.Top.Bl.Model3.step_start
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T15:04:22.107983+00:00
 -- url     : https://prove2.me/theorems/80ab4a4e-f378-56f1-9e27-213e21d0b5c8

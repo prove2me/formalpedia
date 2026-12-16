@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_9f.Thm_GlobalTheory_Poinc_Eq8_Labels_label_proj_eq
 -- name    : GlobalTheory.Poinc.Eq8.Labels.label_proj_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T09:44:07.114205+00:00
 -- url     : https://prove2.me/theorems/109f9951-c742-57b6-9cd4-561852ff77d3

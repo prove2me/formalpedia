@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_3a.Thm_GlobalTheory_T_generic_preimage_eq_range
 -- name    : GlobalTheory.T.generic_preimage_eq_range
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T05:41:06.968925+00:00
 -- url     : https://prove2.me/theorems/363ae22e-d885-5416-8820-d7a9a130138b

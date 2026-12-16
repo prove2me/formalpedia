@@ -1,0 +1,39 @@
+-- Prove2me | solution 1 for GlobalTheory.Published.abelianDeRhamStructure_crystallineDeRham_of_hypotheses
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-1
+-- created : 2026-12-16T18:42:42.175885+00:00
+-- url     : https://prove2.me/submissions/a8448e6d-ed71-4728-8701-85870e7c6750
+
+import Mathlib
+import Definitions.hex_1b.hex_2e.Def_P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_Divisors__AbelianDeRhamStructure_8e7d272b1de77790
+import Definitions.hex_3d.hex_64.Def_P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_Divisors__ExistsCrystalPairing_2ad229ba9dec169c
+import Definitions.hex_9d.hex_9e.Def_P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_Divisors__BijectiveCechDeRhamComparisonDegreeOne_e66aab1df6bb4c3a
+import Definitions.hex_d9.hex_02.Def_P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_Divisors__AbelianHodgeDeRham_0e03413a4fcf6a02
+import Definitions.hex_96.hex_1b.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_AbelianDeRhamFreeOfCrystallineComparison
+import Definitions.hex_59.hex_e5.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_BaseChangeOfHyp
+import Definitions.hex_ab.hex_92.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_CrystallineEqDeRhamOfSmoothLiftComparison
+import Definitions.hex_77.hex_8c.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_AbelianHodgeDeRhamOfCrystallineLiftStatement
+import Definitions.hex_cf.hex_b0.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_CrystallineDeRhamAbelianStructureOfStatements
+import Theorems.hex_b6.hex_2e.Thm_GlobalTheory_AbelianBaseChange_abelianDeRham_baseChange_of_smoothLift
+import Theorems.hex_7a.hex_89.Thm_GlobalTheory_CrysLift_crystallineDeRham_of_smoothLift
+import Theorems.hex_b5.hex_30.Thm_GlobalTheory_Proof_abelianDeRhamFree_of_hodge
+import Theorems.hex_0f.hex_59.Thm_GlobalTheory_T_abelian_hodge_de_rham_of_crystalline_lift
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open GlobalTheory GlobalTheory.Published
+namespace GlobalTheory.Published
+theorem _root_.solution :
+    CrystallineSmoothLift → AbelianHodgeDeRham → AbelianDeRhamStructure ∧ CrystallineDeRham :=
+  fun hL hH =>
+    ⟨⟨GlobalTheory.Proof.abelianDeRhamFree_of_hodge hL hH, GlobalTheory.T.abelian_hodge_de_rham_of_crystalline_lift hL hH,
+      GlobalTheory.AbelianBaseChange.abelianDeRham_baseChange_of_smoothLift hL hH⟩,
+     GlobalTheory.CrysLift.crystallineDeRham_of_smoothLift hL⟩
+end GlobalTheory.Published

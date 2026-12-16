@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_05.Thm_GlobalTheory_CompanionTheory_LimV_NodeApply_nodeFn_apply
 -- name    : GlobalTheory.CompanionTheory.LimV.NodeApply.nodeFn_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T11:33:30.107069+00:00
 -- url     : https://prove2.me/theorems/d305b8c4-29f1-5af1-9afe-6da15d82461c

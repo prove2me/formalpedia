@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_8c.Thm_GlobalTheory_T_isolated_in_fibre_coordinateMap_affineSpace
 -- name    : GlobalTheory.T.isolated_in_fibre_coordinateMap_affineSpace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:21:45.041819+00:00
 -- url     : https://prove2.me/theorems/768ca275-8ef0-5091-a3db-4341b8a98603

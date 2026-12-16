@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_32.Thm_GlobalTheory_T_splitPlaceScalars_mul_eq_oppositePath_edgeFactors
 -- name    : GlobalTheory.T.splitPlaceScalars_mul_eq_oppositePath_edgeFactors
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:31:30.426487+00:00
 -- url     : https://prove2.me/theorems/ed32e8e0-88b9-552f-8b79-4bad7b4fdc8b

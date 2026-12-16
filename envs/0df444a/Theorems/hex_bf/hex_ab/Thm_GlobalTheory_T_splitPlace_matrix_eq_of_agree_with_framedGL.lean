@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_ab.Thm_GlobalTheory_T_splitPlace_matrix_eq_of_agree_with_framedGL
 -- name    : GlobalTheory.T.splitPlace_matrix_eq_of_agree_with_framedGL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:34:56.424419+00:00
 -- url     : https://prove2.me/theorems/bfab431b-e829-56fc-b282-dedb49c3f955

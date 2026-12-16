@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_24.Thm_GlobalTheory_LevModel_levCover_model
 -- name    : GlobalTheory.LevModel.levCover_model
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T05:16:53.786694+00:00
 -- url     : https://prove2.me/theorems/0824b39d-e193-5146-9a4d-bf3297132877

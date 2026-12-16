@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_37.Thm_GlobalTheory_T_isSec_reading_decreasing_integer_exponents
 -- name    : GlobalTheory.T.isSec_reading_decreasing_integer_exponents
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:10:11.896928+00:00
 -- url     : https://prove2.me/theorems/2037a376-02d4-54e4-90c4-16e554be255d

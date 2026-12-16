@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_9e.Thm_GlobalTheory_T_cubical_even_character_leading_terms_mem_maximalIdeal
 -- name    : GlobalTheory.T.cubical_even_character_leading_terms_mem_maximalIdeal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:51:20.015712+00:00
 -- url     : https://prove2.me/theorems/7a9e8da8-11ec-5455-8881-6a9376daacdd

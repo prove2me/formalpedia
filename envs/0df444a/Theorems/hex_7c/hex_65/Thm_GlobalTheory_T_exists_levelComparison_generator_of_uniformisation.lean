@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_65.Thm_GlobalTheory_T_exists_levelComparison_generator_of_uniformisation
 -- name    : GlobalTheory.T.exists_levelComparison_generator_of_uniformisation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:28:08.489671+00:00
 -- url     : https://prove2.me/theorems/7c65a035-c3fd-559e-a3c4-28cf0c7a166c

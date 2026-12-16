@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_8c.Thm_GlobalTheory_T_thetaFunctions_spanned_heckeTwisted_standardFrame
 -- name    : GlobalTheory.T.thetaFunctions_spanned_heckeTwisted_standardFrame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T11:36:41.208719+00:00
 -- url     : https://prove2.me/theorems/638c37d3-e2ae-5213-95e4-059adeff357f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_28.Thm_GlobalTheory_T_ringHomCoeffSpanSet_sections_flat_baseChange_normal
 -- name    : GlobalTheory.T.ringHomCoeffSpanSet_sections_flat_baseChange_normal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:22:49.423235+00:00
 -- url     : https://prove2.me/theorems/72288eea-db5b-5507-99b2-e3b13cadff2b

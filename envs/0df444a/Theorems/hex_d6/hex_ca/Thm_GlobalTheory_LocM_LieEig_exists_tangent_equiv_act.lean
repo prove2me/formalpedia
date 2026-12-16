@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_ca.Thm_GlobalTheory_LocM_LieEig_exists_tangent_equiv_act
 -- name    : GlobalTheory.LocM.LieEig.exists_tangent_equiv_act
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:19:42.580491+00:00
 -- url     : https://prove2.me/theorems/d6cac596-c285-581d-92e2-10c0ff6c5a57

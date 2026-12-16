@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_f3.Thm_GlobalTheory_T_true_geometry_lattice_level
 -- name    : GlobalTheory.T.true_geometry_lattice_level
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:02:02.921237+00:00
 -- url     : https://prove2.me/theorems/bbf37f95-9218-57c0-a163-e3998cf9979a

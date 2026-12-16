@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_1a.Thm_GlobalTheory_T_true_geometry_lattice_kernel_alt
 -- name    : GlobalTheory.T.true_geometry_lattice_kernel_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:57:16.210495+00:00
 -- url     : https://prove2.me/theorems/701ad9e3-0cb8-5952-97bc-15067112b7e8

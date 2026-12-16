@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_69.Thm_GlobalTheory_T_local_component_measure_scalar
 -- name    : GlobalTheory.T.local_component_measure_scalar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:37:50.697868+00:00
 -- url     : https://prove2.me/theorems/b169ac8c-1bbf-51ba-8cf1-f15509f80aed

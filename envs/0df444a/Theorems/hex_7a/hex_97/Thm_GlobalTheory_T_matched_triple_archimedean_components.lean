@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_97.Thm_GlobalTheory_T_matched_triple_archimedean_components
 -- name    : GlobalTheory.T.matched_triple_archimedean_components
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T11:12:43.470239+00:00
 -- url     : https://prove2.me/theorems/7a972e09-c836-5813-99d8-4f43cfdcd350

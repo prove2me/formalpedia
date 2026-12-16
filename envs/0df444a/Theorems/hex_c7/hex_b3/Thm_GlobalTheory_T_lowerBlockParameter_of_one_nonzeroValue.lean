@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_b3.Thm_GlobalTheory_T_lowerBlockParameter_of_one_nonzeroValue
 -- name    : GlobalTheory.T.lowerBlockParameter_of_one_nonzeroValue
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:47:22.043974+00:00
 -- url     : https://prove2.me/theorems/c7b3fbf4-9d77-5878-a270-bf35a98aa2ed

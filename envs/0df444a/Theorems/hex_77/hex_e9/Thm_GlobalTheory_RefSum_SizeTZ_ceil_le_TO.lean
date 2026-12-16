@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_e9.Thm_GlobalTheory_RefSum_SizeTZ_ceil_le_TO
 -- name    : GlobalTheory.RefSum.SizeTZ.ceil_le_TO
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:52:14.357551+00:00
 -- url     : https://prove2.me/theorems/77e96de9-1693-54c9-8b8a-91d387fe29f2

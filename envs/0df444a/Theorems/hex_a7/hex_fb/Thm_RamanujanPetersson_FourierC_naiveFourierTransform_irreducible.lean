@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_fb.Thm_RamanujanPetersson_FourierC_naiveFourierTransform_irreducible
 -- name    : RamanujanPetersson.FourierC.naiveFourierTransform_irreducible
--- status  : Open
+-- status  : Proved
 -- author  : @Nickrobbins95
 -- created : 2026-12-16T16:05:38.875478+00:00
 -- url     : https://prove2.me/theorems/a7fb3bf6-064c-5706-a2c8-846ab093df66

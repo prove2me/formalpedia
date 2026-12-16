@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_90.Thm_GlobalTheory_T_rank_at_places_from_comparison
 -- name    : GlobalTheory.T.rank_at_places_from_comparison
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:26:46.210613+00:00
 -- url     : https://prove2.me/theorems/ba908a9e-8ea3-5bef-a91f-714a7dfc1db7

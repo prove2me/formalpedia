@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_10.Thm_GlobalTheory_CompanionTheory_PfSWUS_fockKStable
 -- name    : GlobalTheory.CompanionTheory.PfSWUS.fockKStable
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:58:12.244623+00:00
 -- url     : https://prove2.me/theorems/1710cd4f-1e3f-5106-8eea-1621604952eb

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_af.Thm_GlobalTheory_HolDict_lUnif_topR_of_geoAct
 -- name    : GlobalTheory.HolDict.lUnif_topR_of_geoAct
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T11:12:15.360332+00:00
 -- url     : https://prove2.me/theorems/4daf2d82-a403-5ade-b9d6-317bbe324432

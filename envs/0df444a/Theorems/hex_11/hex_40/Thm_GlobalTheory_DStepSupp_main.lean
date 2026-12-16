@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_40.Thm_GlobalTheory_DStepSupp_main
 -- name    : GlobalTheory.DStepSupp.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T22:26:16.316187+00:00
 -- url     : https://prove2.me/theorems/11408495-957c-5bb4-91fa-64abbebfe911

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_2f.Thm_GlobalTheory_CechPer_kaehler_frame
 -- name    : GlobalTheory.CechPer.kaehler_frame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T03:20:44.696353+00:00
 -- url     : https://prove2.me/theorems/af2f8153-981c-507b-ba43-859b69fcad5a

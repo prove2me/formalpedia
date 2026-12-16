@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_be.Thm_GlobalTheory_T_isStronglyTrivialFormalSumTensor_zero
 -- name    : GlobalTheory.T.isStronglyTrivialFormalSumTensor_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:23:00.731835+00:00
 -- url     : https://prove2.me/theorems/debefc2d-9d1e-5321-bb16-8903ebd326a1

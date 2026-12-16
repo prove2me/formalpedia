@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_60.Thm_GlobalTheory_T_conjugatePlaces_liftLevelDatum_eq
 -- name    : GlobalTheory.T.conjugatePlaces_liftLevelDatum_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:46:52.691085+00:00
 -- url     : https://prove2.me/theorems/ac60bf81-26a5-5c82-a998-ad493c9c0de3

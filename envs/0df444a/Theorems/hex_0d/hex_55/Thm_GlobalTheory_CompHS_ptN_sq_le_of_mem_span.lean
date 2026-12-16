@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_55.Thm_GlobalTheory_CompHS_ptN_sq_le_of_mem_span
 -- name    : GlobalTheory.CompHS.ptN_sq_le_of_mem_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:47:03.582483+00:00
 -- url     : https://prove2.me/theorems/0d5593d3-12d4-5026-bedf-fec5795e25d6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_98.Thm_GlobalTheory_T_trait_expansionScalars_rescale
 -- name    : GlobalTheory.T.trait_expansionScalars_rescale
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:55:25.041665+00:00
 -- url     : https://prove2.me/theorems/c198f861-1307-5227-8726-900b908f7b63

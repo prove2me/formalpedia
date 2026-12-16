@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_aa.Thm_GlobalTheory_ThFamRead_psiIn_mem
 -- name    : GlobalTheory.ThFamRead.psiIn_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:39:28.419451+00:00
 -- url     : https://prove2.me/theorems/eaaa434f-9c7f-56ce-9edb-5acd06d0144b

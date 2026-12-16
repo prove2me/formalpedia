@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_08.Thm_GlobalTheory_CovTop_LocShareNum_local_share_count_le_exp_alt
 -- name    : GlobalTheory.CovTop.LocShareNum.local_share_count_le_exp_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:16:17.074972+00:00
 -- url     : https://prove2.me/theorems/650810e4-53a0-55cd-be57-36903686188e

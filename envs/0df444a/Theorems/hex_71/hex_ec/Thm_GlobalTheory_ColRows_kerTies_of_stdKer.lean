@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_ec.Thm_GlobalTheory_ColRows_kerTies_of_stdKer
 -- name    : GlobalTheory.ColRows.kerTies_of_stdKer
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-11T06:04:17.280816+00:00
 -- url     : https://prove2.me/theorems/71ec57ec-6c6d-5554-b336-e2e0c9116825

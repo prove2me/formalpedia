@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_2c.Thm_GlobalTheory_T_exists_de_rham_flag
 -- name    : GlobalTheory.T.exists_de_rham_flag
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T17:46:21.450224+00:00
 -- url     : https://prove2.me/theorems/a22c6472-ac0a-5770-8efd-cda6c41dc7ac

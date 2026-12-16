@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_cf.Thm_GlobalTheory_T_weilOperator_archimedeanSlice_schwartzSeminorm_bounded
 -- name    : GlobalTheory.T.weilOperator_archimedeanSlice_schwartzSeminorm_bounded
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T17:16:42.395793+00:00
 -- url     : https://prove2.me/theorems/4acf7a0d-3bcc-55f6-bc44-954177da79e7

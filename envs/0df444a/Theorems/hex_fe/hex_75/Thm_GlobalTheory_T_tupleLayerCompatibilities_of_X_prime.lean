@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_75.Thm_GlobalTheory_T_tupleLayerCompatibilities_of_X_prime
 -- name    : GlobalTheory.T.tupleLayerCompatibilities_of_X_prime
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:01:13.734337+00:00
 -- url     : https://prove2.me/theorems/fe750dff-c1c0-5fde-b740-e5878ff84e1b

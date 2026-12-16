@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_a1.Thm_GlobalTheory_ThK_EvTwoNeB_extend_map
 -- name    : GlobalTheory.ThK.EvTwoNeB.extend_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:41:18.244513+00:00
 -- url     : https://prove2.me/theorems/a2a1f8b1-2163-5b9e-96b6-0bbdaafcae0f

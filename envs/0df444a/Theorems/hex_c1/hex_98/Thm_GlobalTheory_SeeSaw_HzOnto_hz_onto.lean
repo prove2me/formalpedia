@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_98.Thm_GlobalTheory_SeeSaw_HzOnto_hz_onto
 -- name    : GlobalTheory.SeeSaw.HzOnto.hz_onto
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T11:30:53.523428+00:00
 -- url     : https://prove2.me/theorems/c198ca8a-8e42-5279-b37e-81901ae4a0c8

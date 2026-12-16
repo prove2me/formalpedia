@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_34.Thm_GlobalTheory_RSPole_EulerPole_eulD_hasProd_locL
 -- name    : GlobalTheory.RSPole.EulerPole.eulD_hasProd_locL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:39:42.982621+00:00
 -- url     : https://prove2.me/theorems/6f347be7-c807-5377-8775-1cc7e9d0c9d9

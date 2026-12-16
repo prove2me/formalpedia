@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for OAI.NumberTheory.ExtendedRiemannHypothesis.dedekindZeta_criticalLine_q846
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @dbenbenn
 -- created : 2026-12-16T16:36:56.664259+00:00
 -- url     : https://prove2.me/submissions/0cc59931-56df-40f1-9242-2cc3a85503a1
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Lean
 import Mathlib.Algebra.Algebra.Hom.Rat

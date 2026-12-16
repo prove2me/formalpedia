@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_d7.Thm_GlobalTheory_T_mem_completedGridArrowLattice_iff_integral_frameMatrix
 -- name    : GlobalTheory.T.mem_completedGridArrowLattice_iff_integral_frameMatrix
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:52:19.545477+00:00
 -- url     : https://prove2.me/theorems/9ed79cdd-adbd-57ee-a9d4-5c6390c93dd5

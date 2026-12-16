@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_c8.Thm_GlobalTheory_SeeSaw_LevelTest_mem_of_arith
 -- name    : GlobalTheory.SeeSaw.LevelTest.mem_of_arith
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T14:41:23.346143+00:00
 -- url     : https://prove2.me/theorems/48c8d265-4842-5a0f-8338-f1d6b8ac1c74

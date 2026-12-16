@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_f9.Thm_GlobalTheory_RankAdd_cuspOn_comap_indep
 -- name    : GlobalTheory.RankAdd.cuspOn_comap_indep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:12:53.516941+00:00
 -- url     : https://prove2.me/theorems/65f9db49-012a-5af1-8a89-6b097813ed4a

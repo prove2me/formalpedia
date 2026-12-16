@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_15.Thm_GlobalTheory_CovInt_smul_intZ_nonneg_away
 -- name    : GlobalTheory.CovInt.smul_intZ_nonneg_away
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:48:01.163642+00:00
 -- url     : https://prove2.me/theorems/6015000f-289c-52a3-be1d-cbfe5e979e5f

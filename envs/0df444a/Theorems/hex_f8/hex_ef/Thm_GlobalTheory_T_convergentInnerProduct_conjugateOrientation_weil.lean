@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_ef.Thm_GlobalTheory_T_convergentInnerProduct_conjugateOrientation_weil
 -- name    : GlobalTheory.T.convergentInnerProduct_conjugateOrientation_weil
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:51:07.495545+00:00
 -- url     : https://prove2.me/theorems/f8ef5a93-6f77-5dd6-8433-78065fbebe29

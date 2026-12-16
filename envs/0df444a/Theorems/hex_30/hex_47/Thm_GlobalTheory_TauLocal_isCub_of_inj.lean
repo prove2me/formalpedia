@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_47.Thm_GlobalTheory_TauLocal_isCub_of_inj
 -- name    : GlobalTheory.TauLocal.isCub_of_inj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:16:51.368619+00:00
 -- url     : https://prove2.me/theorems/304706e4-c901-535c-90e5-9285e9aa56d2

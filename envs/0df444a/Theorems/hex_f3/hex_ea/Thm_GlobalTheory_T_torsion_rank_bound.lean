@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_ea.Thm_GlobalTheory_T_torsion_rank_bound
 -- name    : GlobalTheory.T.torsion_rank_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:55:12.901871+00:00
 -- url     : https://prove2.me/theorems/f3ea96c5-5ea0-5c54-ae17-bccefbae946c

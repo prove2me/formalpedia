@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_fd.Thm_GlobalTheory_CovTop_PullLat_pull_mem_latW
 -- name    : GlobalTheory.CovTop.PullLat.pull_mem_latW
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:45:23.305764+00:00
 -- url     : https://prove2.me/theorems/28fd8fe8-21d4-578b-91e1-079e34a11458

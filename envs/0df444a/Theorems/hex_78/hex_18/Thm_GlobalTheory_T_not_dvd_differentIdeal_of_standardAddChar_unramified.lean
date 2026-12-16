@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_18.Thm_GlobalTheory_T_not_dvd_differentIdeal_of_standardAddChar_unramified
 -- name    : GlobalTheory.T.not_dvd_differentIdeal_of_standardAddChar_unramified
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:11:50.177384+00:00
 -- url     : https://prove2.me/theorems/7818366b-4b7a-5241-8477-352bbdd3e283

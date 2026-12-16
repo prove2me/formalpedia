@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_4b.Thm_GlobalTheory_T_exists_keySection_fourthRoot_perComponent
 -- name    : GlobalTheory.T.exists_keySection_fourthRoot_perComponent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:10:19.726819+00:00
 -- url     : https://prove2.me/theorems/ec4b3695-0d57-54ca-b7b3-6540fae19ba3

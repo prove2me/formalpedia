@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_ff.Thm_GlobalTheory_SiegelSchwartz_Model_hyps_hold
 -- name    : GlobalTheory.SiegelSchwartz.Model.hyps_hold
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T05:41:51.54489+00:00
 -- url     : https://prove2.me/theorems/72ffc44f-28ad-5ad6-a5e7-0a43bf78cf00

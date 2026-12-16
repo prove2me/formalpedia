@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for ExtendedRiemannHypothesis.statement_v2
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @dbenbenn
 -- created : 2026-12-16T11:28:17.899394+00:00
 -- url     : https://prove2.me/submissions/93c12cee-47a1-472e-98c8-1327b20ef219
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Mathlib
 import Definitions.hex_04.hex_2f.Def_ExtendedRiemannHypothesis_Statement_v2

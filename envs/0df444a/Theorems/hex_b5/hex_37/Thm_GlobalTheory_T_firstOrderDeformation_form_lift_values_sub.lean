@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_37.Thm_GlobalTheory_T_firstOrderDeformation_form_lift_values_sub
 -- name    : GlobalTheory.T.firstOrderDeformation_form_lift_values_sub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:50:55.204051+00:00
 -- url     : https://prove2.me/theorems/b537e8eb-bef1-51a2-93e3-b9113954f3bf

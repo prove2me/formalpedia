@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_ee.Thm_GlobalTheory_LevProd_Bwd_mem_lev_of_rat
 -- name    : GlobalTheory.LevProd.Bwd.mem_lev_of_rat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:29:36.431737+00:00
 -- url     : https://prove2.me/theorems/abee3ee5-9ef7-59e0-b355-eb3d5510069f

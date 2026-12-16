@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_d9.Thm_GlobalTheory_T_realization_embedding_compatible_alt
 -- name    : GlobalTheory.T.realization_embedding_compatible_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:22:36.978195+00:00
 -- url     : https://prove2.me/theorems/51d9ff16-f337-5c85-a741-fe1dcc534a51

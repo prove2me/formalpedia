@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_d0.Thm_GlobalTheory_T_starSubdivisionDepth_hostFixingAut_invariant
 -- name    : GlobalTheory.T.starSubdivisionDepth_hostFixingAut_invariant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:36:20.666144+00:00
 -- url     : https://prove2.me/theorems/12d09bfe-20d1-55fd-9ace-6e2a5ba2c342

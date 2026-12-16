@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_d4.Thm_UpperTheory_Lit_Rallis_T_doubledPair_absThetaIntegral_moderateGrowth
 -- name    : UpperTheory.Lit.Rallis.T.doubledPair_absThetaIntegral_moderateGrowth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T05:43:15.771833+00:00
 -- url     : https://prove2.me/theorems/ead4818d-e3ae-50d7-83f0-f6263125e0d6

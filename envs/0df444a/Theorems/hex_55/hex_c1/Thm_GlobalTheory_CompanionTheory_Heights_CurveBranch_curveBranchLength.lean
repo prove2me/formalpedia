@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_c1.Thm_GlobalTheory_CompanionTheory_Heights_CurveBranch_curveBranchLength
 -- name    : GlobalTheory.CompanionTheory.Heights.CurveBranch.curveBranchLength
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:46:00.856302+00:00
 -- url     : https://prove2.me/theorems/55c1e4af-f47f-553f-9f69-56e4f82c80d5

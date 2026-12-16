@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_69.Thm_GlobalTheory_T_weyl_lattice_dual_invariant_unit_iff
 -- name    : GlobalTheory.T.weyl_lattice_dual_invariant_unit_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:10:23.837884+00:00
 -- url     : https://prove2.me/theorems/1a69dfac-a741-560f-8e76-7f7ea5101e5a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_ec.Thm_GlobalTheory_ThK_Heightsridge_isUnram_mul
 -- name    : GlobalTheory.ThK.Heightsridge.isUnram_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:37:16.290807+00:00
 -- url     : https://prove2.me/theorems/3dec6bb0-f9ec-5413-af26-6b2ffea07449

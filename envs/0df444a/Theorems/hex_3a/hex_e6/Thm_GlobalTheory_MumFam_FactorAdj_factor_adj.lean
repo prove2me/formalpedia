@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_e6.Thm_GlobalTheory_MumFam_FactorAdj_factor_adj
 -- name    : GlobalTheory.MumFam.FactorAdj.factor_adj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T08:56:14.492564+00:00
 -- url     : https://prove2.me/theorems/3ae67462-ce31-5f89-b4d2-58683f90aebb

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_ad.Thm_GlobalTheory_CovTop_SpanMK_span_MK_eq_top_alt
 -- name    : GlobalTheory.CovTop.SpanMK.span_MK_eq_top_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:42:59.991564+00:00
 -- url     : https://prove2.me/theorems/2cadef12-5ca2-5d83-8b9b-4f50dc6910f2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_4a.Thm_GlobalTheory_TensEven_exists_ratioE
 -- name    : GlobalTheory.TensEven.exists_ratioE
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:20:28.730488+00:00
 -- url     : https://prove2.me/theorems/8e4af40e-787c-5712-a50b-d0d64cfec76b

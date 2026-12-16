@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_ae.Thm_GlobalTheory_T_exists_unfolding_flatMap_ne_zero_fullRank
 -- name    : GlobalTheory.T.exists_unfolding_flatMap_ne_zero_fullRank
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:49:14.691306+00:00
 -- url     : https://prove2.me/theorems/eaae3f73-5af4-5476-8c6f-49dc146554cf

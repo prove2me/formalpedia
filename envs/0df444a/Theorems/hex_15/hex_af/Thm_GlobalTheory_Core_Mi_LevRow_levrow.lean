@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_af.Thm_GlobalTheory_Core_Mi_LevRow_levrow
 -- name    : GlobalTheory.Core.Mi.LevRow.levrow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:46:43.089002+00:00
 -- url     : https://prove2.me/theorems/15af93d3-a387-573a-b2de-4e8111d54b65

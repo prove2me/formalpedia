@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_4d.Thm_GlobalTheory_T_thetaFunction_mem_span_localSchrodingerModels_split
 -- name    : GlobalTheory.T.thetaFunction_mem_span_localSchrodingerModels_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:53:40.861784+00:00
 -- url     : https://prove2.me/theorems/a14d29c1-a8e5-5482-8f54-b126cbdd5697

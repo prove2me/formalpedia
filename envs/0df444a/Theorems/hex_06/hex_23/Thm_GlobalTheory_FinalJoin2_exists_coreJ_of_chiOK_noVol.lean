@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_23.Thm_GlobalTheory_FinalJoin2_exists_coreJ_of_chiOK_noVol
 -- name    : GlobalTheory.FinalJoin2.exists_coreJ_of_chiOK_noVol
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T07:51:26.621818+00:00
 -- url     : https://prove2.me/theorems/0623d058-4c3a-5afc-9a85-177f086e2e35

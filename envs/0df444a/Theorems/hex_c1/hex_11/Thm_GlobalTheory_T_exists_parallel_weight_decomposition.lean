@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_11.Thm_GlobalTheory_T_exists_parallel_weight_decomposition
 -- name    : GlobalTheory.T.exists_parallel_weight_decomposition
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T13:04:29.290711+00:00
 -- url     : https://prove2.me/theorems/c1114bc9-ae65-5a48-bec0-89f372daf1e5

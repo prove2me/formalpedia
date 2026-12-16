@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_fb.Thm_GlobalTheory_ColLatDict_mem_latO_iff_intM
 -- name    : GlobalTheory.ColLatDict.mem_latO_iff_intM
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:42:06.997761+00:00
 -- url     : https://prove2.me/theorems/f1fb0127-e4e2-5481-b34a-857624b5ef2d

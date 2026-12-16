@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_b2.Thm_GlobalTheory_TensCub_exists_ratio
 -- name    : GlobalTheory.TensCub.exists_ratio
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:14:27.341094+00:00
 -- url     : https://prove2.me/theorems/2ab203b2-ca61-5f68-804d-12c578625b34

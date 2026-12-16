@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_16.Thm_GlobalTheory_T_seesaw_pair_plane_dimension
 -- name    : GlobalTheory.T.seesaw_pair_plane_dimension
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T21:47:11.992592+00:00
 -- url     : https://prove2.me/theorems/e0167926-6227-58bd-8097-f07b8e0c8064

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_9e.Thm_GlobalTheory_T_exists_section_translate_mem_near_closedFibre
 -- name    : GlobalTheory.T.exists_section_translate_mem_near_closedFibre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:34:30.385255+00:00
 -- url     : https://prove2.me/theorems/319e68e9-0d91-5f6a-a900-6dc78d63ebad

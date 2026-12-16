@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_49.Thm_GlobalTheory_T_schroedinger_ext_zero_product_vacuum_alt
 -- name    : GlobalTheory.T.schroedinger_ext_zero_product_vacuum_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:28:14.757435+00:00
 -- url     : https://prove2.me/theorems/b349125e-945b-5d05-9377-8a14d5bc85f8

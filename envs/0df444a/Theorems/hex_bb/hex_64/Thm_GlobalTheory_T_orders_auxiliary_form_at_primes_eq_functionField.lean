@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_64.Thm_GlobalTheory_T_orders_auxiliary_form_at_primes_eq_functionField
 -- name    : GlobalTheory.T.orders_auxiliary_form_at_primes_eq_functionField
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:20:52.606298+00:00
 -- url     : https://prove2.me/theorems/bb642adf-aca8-5833-8c46-bfca0cf6e0a1

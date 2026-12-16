@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_9c.Thm_GlobalTheory_T_unfoldedBessel_continuous_leftInvariant
 -- name    : GlobalTheory.T.unfoldedBessel_continuous_leftInvariant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T15:47:51.943521+00:00
 -- url     : https://prove2.me/theorems/cb9c873d-eacf-5ecd-8be2-94e2aede8216

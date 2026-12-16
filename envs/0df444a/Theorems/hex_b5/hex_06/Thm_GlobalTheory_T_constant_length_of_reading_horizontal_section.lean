@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_06.Thm_GlobalTheory_T_constant_length_of_reading_horizontal_section
 -- name    : GlobalTheory.T.constant_length_of_reading_horizontal_section
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T19:11:32.826641+00:00
 -- url     : https://prove2.me/theorems/b506804e-d1c7-5a02-9651-73d036bae461

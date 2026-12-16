@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_74.Thm_GlobalTheory_RefSum_UnramCurveField_exists_field_of_rayField
 -- name    : GlobalTheory.RefSum.UnramCurveField.exists_field_of_rayField
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:48:17.696765+00:00
 -- url     : https://prove2.me/theorems/eb7433ae-ccec-57ef-a386-b9d9b729bcc7

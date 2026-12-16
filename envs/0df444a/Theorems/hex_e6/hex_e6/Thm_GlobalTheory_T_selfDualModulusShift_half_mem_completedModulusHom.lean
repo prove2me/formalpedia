@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_e6.Thm_GlobalTheory_T_selfDualModulusShift_half_mem_completedModulusHom
 -- name    : GlobalTheory.T.selfDualModulusShift_half_mem_completedModulusHom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:31:20.160706+00:00
 -- url     : https://prove2.me/theorems/e6e612c2-7948-56ed-8fd5-a9069b33b133

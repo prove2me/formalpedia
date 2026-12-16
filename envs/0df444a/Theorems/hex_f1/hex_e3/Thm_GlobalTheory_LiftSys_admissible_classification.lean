@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_e3.Thm_GlobalTheory_LiftSys_admissible_classification
 -- name    : GlobalTheory.LiftSys.admissible_classification
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:16:38.727931+00:00
 -- url     : https://prove2.me/theorems/f1e38462-9faa-537a-baf0-af68a8be43fd

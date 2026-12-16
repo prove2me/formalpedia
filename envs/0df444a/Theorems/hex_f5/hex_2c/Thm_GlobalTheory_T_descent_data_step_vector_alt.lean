@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_2c.Thm_GlobalTheory_T_descent_data_step_vector_alt
 -- name    : GlobalTheory.T.descent_data_step_vector_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:59:44.782771+00:00
 -- url     : https://prove2.me/theorems/f52c5235-a10a-5985-b5e6-d208753f2a0b

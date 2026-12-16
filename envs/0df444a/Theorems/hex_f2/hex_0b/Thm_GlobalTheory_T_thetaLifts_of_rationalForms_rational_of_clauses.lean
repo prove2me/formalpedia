@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_0b.Thm_GlobalTheory_T_thetaLifts_of_rationalForms_rational_of_clauses
 -- name    : GlobalTheory.T.thetaLifts_of_rationalForms_rational_of_clauses
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:51:25.103488+00:00
 -- url     : https://prove2.me/theorems/f20be9e7-204a-5c2a-8b61-01376b2ba03f

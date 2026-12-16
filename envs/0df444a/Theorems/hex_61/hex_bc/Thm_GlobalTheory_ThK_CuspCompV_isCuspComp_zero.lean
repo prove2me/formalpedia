@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_bc.Thm_GlobalTheory_ThK_CuspCompV_isCuspComp_zero
 -- name    : GlobalTheory.ThK.CuspCompV.isCuspComp_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T05:27:39.137586+00:00
 -- url     : https://prove2.me/theorems/61bcabfb-a42c-5521-833b-d985ccdfb2ac

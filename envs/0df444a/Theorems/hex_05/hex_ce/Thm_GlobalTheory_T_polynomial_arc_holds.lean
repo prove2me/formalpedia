@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_ce.Thm_GlobalTheory_T_polynomial_arc_holds
 -- name    : GlobalTheory.T.polynomial_arc_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:08:13.493722+00:00
 -- url     : https://prove2.me/theorems/05cea8bc-2e83-53c7-a4ef-6c9c2190e9f2

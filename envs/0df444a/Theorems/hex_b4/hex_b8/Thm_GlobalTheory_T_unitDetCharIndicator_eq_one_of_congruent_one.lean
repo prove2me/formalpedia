@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_b8.Thm_GlobalTheory_T_unitDetCharIndicator_eq_one_of_congruent_one
 -- name    : GlobalTheory.T.unitDetCharIndicator_eq_one_of_congruent_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:09:17.002296+00:00
 -- url     : https://prove2.me/theorems/b4b8ce14-4336-551b-a503-0dd424928364

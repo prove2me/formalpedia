@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_b6.Thm_GlobalTheory_T_unitBlockCoset_iff_maximalLevel_congruent_conjIdeal
 -- name    : GlobalTheory.T.unitBlockCoset_iff_maximalLevel_congruent_conjIdeal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:08:13.40764+00:00
 -- url     : https://prove2.me/theorems/6cb6a2f3-2185-538a-a24e-95e2f860fe75

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_8b.Thm_GlobalTheory_T_exists_extension_generic_point_fraction_meet
 -- name    : GlobalTheory.T.exists_extension_generic_point_fraction_meet
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:09:06.90016+00:00
 -- url     : https://prove2.me/theorems/158befdc-1920-5750-8774-c9857fa73bfa

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_94.Thm_GlobalTheory_CovTop_latAll_fg_at
 -- name    : GlobalTheory.CovTop.latAll_fg_at
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:43:38.064345+00:00
 -- url     : https://prove2.me/theorems/7894af24-ddd4-5b94-a060-74b146acdf0f

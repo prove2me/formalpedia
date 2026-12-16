@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_00.Thm_GlobalTheory_T_eigen_frames_analytic
 -- name    : GlobalTheory.T.eigen_frames_analytic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:24:57.851706+00:00
 -- url     : https://prove2.me/theorems/e5007ad8-ad79-5639-a55b-93fc425c685d

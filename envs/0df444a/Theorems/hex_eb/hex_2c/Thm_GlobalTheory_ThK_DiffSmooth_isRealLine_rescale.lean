@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_2c.Thm_GlobalTheory_ThK_DiffSmooth_isRealLine_rescale
 -- name    : GlobalTheory.ThK.DiffSmooth.isRealLine_rescale
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:36:11.322237+00:00
 -- url     : https://prove2.me/theorems/eb2c7984-d20b-5058-bdb1-a4dd79459790

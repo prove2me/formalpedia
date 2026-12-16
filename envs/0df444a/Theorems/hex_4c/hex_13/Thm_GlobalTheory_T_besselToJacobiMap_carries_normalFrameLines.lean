@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_13.Thm_GlobalTheory_T_besselToJacobiMap_carries_normalFrameLines
 -- name    : GlobalTheory.T.besselToJacobiMap_carries_normalFrameLines
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T12:20:54.072284+00:00
 -- url     : https://prove2.me/theorems/4c132559-a08d-5207-939c-86d7a003ead4

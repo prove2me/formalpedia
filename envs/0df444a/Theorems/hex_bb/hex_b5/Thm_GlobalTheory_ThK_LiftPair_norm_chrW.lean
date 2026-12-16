@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_b5.Thm_GlobalTheory_ThK_LiftPair_norm_chrW
 -- name    : GlobalTheory.ThK.LiftPair.norm_chrW
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:43:04.012314+00:00
 -- url     : https://prove2.me/theorems/bbb5bf4a-90ae-5912-ab89-00575b800cf9

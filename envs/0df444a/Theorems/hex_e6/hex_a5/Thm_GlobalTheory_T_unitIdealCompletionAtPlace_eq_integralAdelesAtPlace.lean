@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_a5.Thm_GlobalTheory_T_unitIdealCompletionAtPlace_eq_integralAdelesAtPlace
 -- name    : GlobalTheory.T.unitIdealCompletionAtPlace_eq_integralAdelesAtPlace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:05:39.164142+00:00
 -- url     : https://prove2.me/theorems/e6a5961d-b642-5f72-b2cc-4d28754a451c

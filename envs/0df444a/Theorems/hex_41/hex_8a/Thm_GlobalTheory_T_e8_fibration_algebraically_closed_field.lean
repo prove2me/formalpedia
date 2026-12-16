@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_8a.Thm_GlobalTheory_T_e8_fibration_algebraically_closed_field
 -- name    : GlobalTheory.T.e8_fibration_algebraically_closed_field
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:53:28.648709+00:00
 -- url     : https://prove2.me/theorems/418a6cad-e361-5324-a54f-da9d98b95c7c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_f0.Thm_GlobalTheory_Fc_map_base_tiedSel
 -- name    : GlobalTheory.Fc.map_base_tiedSel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T15:33:17.638672+00:00
 -- url     : https://prove2.me/theorems/47f0512c-33d9-545d-9baa-ec42b80f4df1

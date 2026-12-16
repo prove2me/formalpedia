@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_7e.Thm_GlobalTheory_ArcIntegralMixed_integral_of_arcs_of_good
 -- name    : GlobalTheory.ArcIntegralMixed.integral_of_arcs_of_good
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:27:00.215738+00:00
 -- url     : https://prove2.me/theorems/e47e169a-8e11-5c94-b8c5-b4bcf1ed7112

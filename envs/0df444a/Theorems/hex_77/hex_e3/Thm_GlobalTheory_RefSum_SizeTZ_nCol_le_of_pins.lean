@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_e3.Thm_GlobalTheory_RefSum_SizeTZ_nCol_le_of_pins
 -- name    : GlobalTheory.RefSum.SizeTZ.nCol_le_of_pins
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:46:05.055668+00:00
 -- url     : https://prove2.me/theorems/77e393e6-0c93-5173-b53a-fb094c965ae6

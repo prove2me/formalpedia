@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_38.Thm_GlobalTheory_Fam_IsFam_main
 -- name    : GlobalTheory.Fam.IsFam.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T05:25:45.836422+00:00
 -- url     : https://prove2.me/theorems/fd38b6e9-7afd-5608-9e88-21dd3d78d46c

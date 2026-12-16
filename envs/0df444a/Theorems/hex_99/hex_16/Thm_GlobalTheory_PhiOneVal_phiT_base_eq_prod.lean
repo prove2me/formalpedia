@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_16.Thm_GlobalTheory_PhiOneVal_phiT_base_eq_prod
 -- name    : GlobalTheory.PhiOneVal.phiT_base_eq_prod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T09:37:53.442474+00:00
 -- url     : https://prove2.me/theorems/99164c77-0264-5831-a44a-01a2e08bca35

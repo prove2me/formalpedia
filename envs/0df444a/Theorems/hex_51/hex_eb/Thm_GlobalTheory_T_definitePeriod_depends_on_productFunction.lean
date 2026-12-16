@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_eb.Thm_GlobalTheory_T_definitePeriod_depends_on_productFunction
 -- name    : GlobalTheory.T.definitePeriod_depends_on_productFunction
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T09:08:48.143615+00:00
 -- url     : https://prove2.me/theorems/51eb783c-ab42-5594-885f-b80ba1edd937

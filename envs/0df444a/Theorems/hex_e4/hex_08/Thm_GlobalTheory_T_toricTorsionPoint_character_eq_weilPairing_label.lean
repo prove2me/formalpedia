@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_08.Thm_GlobalTheory_T_toricTorsionPoint_character_eq_weilPairing_label
 -- name    : GlobalTheory.T.toricTorsionPoint_character_eq_weilPairing_label
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:53:44.240321+00:00
 -- url     : https://prove2.me/theorems/e408f5a5-5a2a-5bb5-92ed-244a13f0e23a

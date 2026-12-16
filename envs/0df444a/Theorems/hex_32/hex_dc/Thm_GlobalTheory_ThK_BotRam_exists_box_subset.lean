@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_dc.Thm_GlobalTheory_ThK_BotRam_exists_box_subset
 -- name    : GlobalTheory.ThK.BotRam.exists_box_subset
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:43:42.776065+00:00
 -- url     : https://prove2.me/theorems/32dc0b8f-b605-5e42-9def-353fe293f7f8

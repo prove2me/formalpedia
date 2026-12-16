@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_75.Thm_GlobalTheory_MiTop_linkDown_of_ok
 -- name    : GlobalTheory.MiTop.linkDown_of_ok
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:09:26.243311+00:00
 -- url     : https://prove2.me/theorems/0d751581-50a1-5fae-a1fa-889d1757bd1c

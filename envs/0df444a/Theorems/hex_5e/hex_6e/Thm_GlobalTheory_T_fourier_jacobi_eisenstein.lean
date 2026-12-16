@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_6e.Thm_GlobalTheory_T_fourier_jacobi_eisenstein
 -- name    : GlobalTheory.T.fourier_jacobi_eisenstein
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:55:00.834196+00:00
 -- url     : https://prove2.me/theorems/5e6e77d1-910d-5ef9-94d0-22f5c69b08f6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_00.Thm_GlobalTheory_ThK_LiftAdm_exists_rests
 -- name    : GlobalTheory.ThK.LiftAdm.exists_rests
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:37:26.511058+00:00
 -- url     : https://prove2.me/theorems/7a00bd81-9fc6-5431-b4a9-cbae49a4c400

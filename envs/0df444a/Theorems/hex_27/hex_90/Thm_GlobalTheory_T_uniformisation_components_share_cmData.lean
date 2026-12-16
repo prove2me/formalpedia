@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_90.Thm_GlobalTheory_T_uniformisation_components_share_cmData
 -- name    : GlobalTheory.T.uniformisation_components_share_cmData
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:13:53.790314+00:00
 -- url     : https://prove2.me/theorems/27901327-05d6-56ed-8f8a-da7edbce8c22

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_c3.Thm_GlobalTheory_Mem_Col2_TC_chartLev_stab_vec
 -- name    : GlobalTheory.Mem.Col2.TC.chartLev_stab_vec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T05:54:02.64984+00:00
 -- url     : https://prove2.me/theorems/6ac31888-c0ec-5dfc-8e5a-8e3b3eb503ca

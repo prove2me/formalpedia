@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_21.Thm_GlobalTheory_ConeMajorant_local_bound
 -- name    : GlobalTheory.ConeMajorant.local_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:13:42.360475+00:00
 -- url     : https://prove2.me/theorems/aa218ed9-04fb-5159-98c6-5dbca2acb7df

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_2a.Thm_GlobalTheory_Poinc_VSys_tate_nontrivial
 -- name    : GlobalTheory.Poinc.VSys.tate_nontrivial
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T17:05:06.664129+00:00
 -- url     : https://prove2.me/theorems/6e2a9ab5-0285-5e8e-8ba7-c90560708a40

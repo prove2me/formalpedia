@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_7a.Thm_GlobalTheory_StepMove_gen
 -- name    : GlobalTheory.StepMove.gen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T16:55:52.241602+00:00
 -- url     : https://prove2.me/theorems/537a55dd-23b2-513a-bf89-bb157f303271

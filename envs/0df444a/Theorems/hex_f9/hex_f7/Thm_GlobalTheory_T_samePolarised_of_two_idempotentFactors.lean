@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_f7.Thm_GlobalTheory_T_samePolarised_of_two_idempotentFactors
 -- name    : GlobalTheory.T.samePolarised_of_two_idempotentFactors
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:25:02.61676+00:00
 -- url     : https://prove2.me/theorems/f9f7221a-88cb-5fe1-8b01-0b56e9990c9e

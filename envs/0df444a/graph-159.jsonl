@@ -7504,7 +7504,7 @@
 {"parent": "GlobalTheory.RunJoin.exists_genOK", "child": "Development_AbelianVarietyTheory_Proofs_CuspFormEvaluations_ScaledFamily", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.RunJoin.exists_genOK", "child": "Development_AbelianVarietyTheory_Proofs_CuspFormEvaluations_ThetaLatticeWeightScalarNeZeroAndLogBounds", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.RunJoin.exists_genOK", "child": "Development_AbelianVarietyTheory_Definitions_ThetaValues_GamAt", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.RunJoin.exists_genOK", "child": "P2M_GlobalTheory_UnipotentInvariant_BiInvariant_what__0c48a7516dd9", "via": ["statement"]}
+{"parent": "GlobalTheory.RunJoin.exists_genOK", "child": "P2M_GlobalTheory_UnipotentInvariant_BiInvariant_what__0c48a7516dd9", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.RunJoin.exists_genOK", "child": "Development_AbelianVarietyTheory_Proofs_CuspFormEvaluations_ExistsShortThetaFamilyWithBlockPolynomialRulesStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.RunJoin.exists_genOK", "child": "Development_AbelianVarietyTheory_Proofs_CuspFormEvaluations_ScaledThetaLatticeGeneratorsNoCommonZeroStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.RunJoin.exists_genOK", "child": "Development_AbelianVarietyTheory_Proofs_CuspFormEvaluations_PageRowsOfLe", "via": ["solution", "statement"]}
@@ -7521,7 +7521,7 @@
 {"parent": "GlobalTheory.RunJoin.exists_genOK", "child": "Development_AbelianVarietyTheory_Proofs_CuspFormEvaluations_SupBoundsLeGeneratorConstantMulSize", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.RunJoin.exists_genOK", "child": "Development_AbelianVarietyTheory_Proofs_CuspFormEvaluations_GamAtOfLawsCore", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.RunJoin.exists_genOK", "child": "Development_AbelianVarietyTheory_Proofs_CuspFormEvaluations_ExistsAdmissibleThetaLatticeGenerators", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.RunJoin.exists_genOK", "child": "P2M_GlobalTheory_SW_RecSum_what__64d88fdf33d4", "via": ["statement"]}
+{"parent": "GlobalTheory.RunJoin.exists_genOK", "child": "P2M_GlobalTheory_SW_RecSum_what__64d88fdf33d4", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.RunJoin.exists_genOK", "child": "Development_AbelianVarietyTheory_Proofs_CuspFormEvaluations_LeExpOfLogLe", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.RunJoin.exists_genOK", "child": "Development_AbelianVarietyTheory_Proofs_CuspFormEvaluations_SizePageRowsOfSizePageAt", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.RunJoin.exists_genOK", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_PullbackSections_SupBoundPageRows", "via": ["solution", "statement"]}

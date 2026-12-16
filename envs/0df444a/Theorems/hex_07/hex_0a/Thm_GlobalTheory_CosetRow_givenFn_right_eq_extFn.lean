@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_0a.Thm_GlobalTheory_CosetRow_givenFn_right_eq_extFn
 -- name    : GlobalTheory.CosetRow.givenFn_right_eq_extFn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T05:29:40.01996+00:00
 -- url     : https://prove2.me/theorems/070a5be2-23a3-5edb-9185-1c91682443cd

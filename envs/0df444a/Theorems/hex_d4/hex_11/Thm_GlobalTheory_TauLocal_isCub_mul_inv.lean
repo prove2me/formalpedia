@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_11.Thm_GlobalTheory_TauLocal_isCub_mul_inv
 -- name    : GlobalTheory.TauLocal.isCub_mul_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:15:48.036472+00:00
 -- url     : https://prove2.me/theorems/d4112696-0d4e-584b-ad50-84a2aad6b079

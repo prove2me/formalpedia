@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_af.Thm_GlobalTheory_SeeSaw_LiftModel_not_lineLatAt_zero
 -- name    : GlobalTheory.SeeSaw.LiftModel.not_lineLatAt_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T17:05:53.285206+00:00
 -- url     : https://prove2.me/theorems/8aaf45b2-6e75-50f4-9c69-62cafee96c88

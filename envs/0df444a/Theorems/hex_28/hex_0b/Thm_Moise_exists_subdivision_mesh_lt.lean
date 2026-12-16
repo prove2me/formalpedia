@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_0b.Thm_Moise_exists_subdivision_mesh_lt
 -- name    : Moise.exists_subdivision_mesh_lt
--- status  : Open
+-- status  : Proved
 -- author  : @wojtek_politarczyk
 -- created : 2026-11-24T20:41:39.350933+00:00
 -- url     : https://prove2.me/theorems/280b4604-c0a2-43dd-85e2-721fe750873e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_7b.Thm_GlobalTheory_T_exists_testGrid_arrows_vacua_intertwiners
 -- name    : GlobalTheory.T.exists_testGrid_arrows_vacua_intertwiners
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:41:43.371809+00:00
 -- url     : https://prove2.me/theorems/f37becd2-4d91-508b-b6b5-d57102dacd86

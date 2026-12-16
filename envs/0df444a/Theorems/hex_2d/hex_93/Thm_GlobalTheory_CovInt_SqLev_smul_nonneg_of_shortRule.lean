@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_93.Thm_GlobalTheory_CovInt_SqLev_smul_nonneg_of_shortRule
 -- name    : GlobalTheory.CovInt.SqLev.smul_nonneg_of_shortRule
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:48:34.983389+00:00
 -- url     : https://prove2.me/theorems/2d93054a-eacf-55c6-8b9b-aa5900abc758

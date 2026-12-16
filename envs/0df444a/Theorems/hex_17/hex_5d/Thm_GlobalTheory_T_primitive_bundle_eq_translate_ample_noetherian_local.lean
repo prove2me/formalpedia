@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_5d.Thm_GlobalTheory_T_primitive_bundle_eq_translate_ample_noetherian_local
 -- name    : GlobalTheory.T.primitive_bundle_eq_translate_ample_noetherian_local
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:14:41.093802+00:00
 -- url     : https://prove2.me/theorems/175d3d85-29ce-5d85-8355-18e3cdd2b988

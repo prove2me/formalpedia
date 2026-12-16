@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_07.Thm_GlobalTheory_T_true_geometry_lattice_transport
 -- name    : GlobalTheory.T.true_geometry_lattice_transport
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:58:03.212166+00:00
 -- url     : https://prove2.me/theorems/65076113-a9c1-51da-a510-ad2c466761f5

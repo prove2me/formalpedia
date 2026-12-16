@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_a3.Thm_GlobalTheory_T_unitaryAverage_translate_eq_smul_branchingMap
 -- name    : GlobalTheory.T.unitaryAverage_translate_eq_smul_branchingMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:04:11.67674+00:00
 -- url     : https://prove2.me/theorems/efa37222-7204-5146-b12e-192683c6e2bf

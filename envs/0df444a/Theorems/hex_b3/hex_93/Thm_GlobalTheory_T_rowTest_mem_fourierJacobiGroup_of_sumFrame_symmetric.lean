@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_93.Thm_GlobalTheory_T_rowTest_mem_fourierJacobiGroup_of_sumFrame_symmetric
 -- name    : GlobalTheory.T.rowTest_mem_fourierJacobiGroup_of_sumFrame_symmetric
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:25:24.523814+00:00
 -- url     : https://prove2.me/theorems/b393e09e-e852-5072-b5ae-365fd559b839

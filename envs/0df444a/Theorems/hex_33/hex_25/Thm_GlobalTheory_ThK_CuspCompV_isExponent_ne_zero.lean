@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_25.Thm_GlobalTheory_ThK_CuspCompV_isExponent_ne_zero
 -- name    : GlobalTheory.ThK.CuspCompV.isExponent_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:39:45.928485+00:00
 -- url     : https://prove2.me/theorems/3325832b-b307-58a6-84e5-f9c97039b92e

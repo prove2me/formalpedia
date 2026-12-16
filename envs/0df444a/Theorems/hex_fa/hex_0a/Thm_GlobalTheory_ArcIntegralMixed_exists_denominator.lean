@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_0a.Thm_GlobalTheory_ArcIntegralMixed_exists_denominator
 -- name    : GlobalTheory.ArcIntegralMixed.exists_denominator
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:26:46.786638+00:00
 -- url     : https://prove2.me/theorems/fa0a98ff-1288-5b96-ba10-55fddac818c0

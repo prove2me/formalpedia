@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_d7.Thm_GlobalTheory_Poinc_approx_of_fpre
 -- name    : GlobalTheory.Poinc.approx_of_fpre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T17:49:45.369841+00:00
 -- url     : https://prove2.me/theorems/9ad7d447-4003-59e8-8f5e-7a833d66f284

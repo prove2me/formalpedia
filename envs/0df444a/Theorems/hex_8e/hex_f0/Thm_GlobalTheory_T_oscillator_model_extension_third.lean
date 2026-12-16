@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_f0.Thm_GlobalTheory_T_oscillator_model_extension_third
 -- name    : GlobalTheory.T.oscillator_model_extension_third
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T19:41:57.649168+00:00
 -- url     : https://prove2.me/theorems/8ef01479-d1a3-51b3-9033-17d39ff2af42

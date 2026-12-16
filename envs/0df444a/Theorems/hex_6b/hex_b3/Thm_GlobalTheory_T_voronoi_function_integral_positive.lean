@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_b3.Thm_GlobalTheory_T_voronoi_function_integral_positive
 -- name    : GlobalTheory.T.voronoi_function_integral_positive
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:13:04.640731+00:00
 -- url     : https://prove2.me/theorems/6bb37239-0eb3-5e94-95dd-d6bed9dbfb5e

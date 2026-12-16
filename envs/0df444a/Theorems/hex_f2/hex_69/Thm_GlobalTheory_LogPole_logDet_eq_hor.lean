@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_69.Thm_GlobalTheory_LogPole_logDet_eq_hor
 -- name    : GlobalTheory.LogPole.logDet_eq_hor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:28:53.84248+00:00
 -- url     : https://prove2.me/theorems/f269598e-aad9-5c86-ac93-c53cf9c274f2

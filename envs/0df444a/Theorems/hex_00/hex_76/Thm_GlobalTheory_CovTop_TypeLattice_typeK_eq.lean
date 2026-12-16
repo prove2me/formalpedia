@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_76.Thm_GlobalTheory_CovTop_TypeLattice_typeK_eq
 -- name    : GlobalTheory.CovTop.TypeLattice.typeK_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:44:19.873432+00:00
 -- url     : https://prove2.me/theorems/007638f3-28ab-5580-9ed5-fb28631ec399

@@ -1,0 +1,51 @@
+-- Prove2me | solution 1 for GlobalTheory.RowVal.conLin_big
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-1
+-- created : 2026-12-16T17:32:12.075234+00:00
+-- url     : https://prove2.me/submissions/876d06ae-5208-4890-b1a5-78236ddc20ed
+
+import Definitions.hex_e1.hex_f9.Def_Development_AbelianVarietyTheory_Definitions_TwistedInnerProducts_IsRealFam
+import Definitions.hex_ef.hex_12.Def_Development_AbelianVarietyTheory_Definitions_LatticeFrames_IsCombAt
+import Definitions.hex_cf.hex_00.Def_Development_AbelianVarietyTheory_Definitions_Divisors_DiscreteSeriesHermitianUnique
+import Definitions.hex_ef.hex_77.Def_Development_AbelianVarietyTheory_BlockTheory_TwistedDiscreteSeries_CuspAlongSmoothRows
+import Definitions.hex_8d.hex_b0.Def_Development_AbelianVarietyTheory_Proofs_TwistedOperators_SumEqZeroOfMultilin
+import Definitions.hex_0c.hex_9f.Def_Development_AbelianVarietyTheory_Proofs_TwistedOperators_ThetaContractionLinearLeftLargeDepthStatement
+import Definitions.hex_7b.hex_83.Def_Development_AbelianVarietyTheory_Proofs_TwistedOperators_ThetaContractionLinearRightLargeDepthStatement
+import Definitions.hex_8e.hex_77.Def_Development_AbelianVarietyTheory_Proofs_TwistedOperators_LastSeesawLinearLeftLargeDepthStatement
+import Definitions.hex_c9.hex_04.Def_Development_AbelianVarietyTheory_Proofs_TwistedOperators_LastSeesawLinearRightLargeDepthStatement
+import Definitions.hex_5a.hex_70.Def_Development_AbelianVarietyTheory_Proofs_TwistedOperators_UnfoldedProductDependsOnDataProduct
+import Theorems.hex_d9.hex_44.Thm_Formalism_FourierDecayAlt_P_DeterminantVectorSums_ch
+import Theorems.hex_99.hex_d3.Thm_Formalism_FourierDecayAlt_P_LEx1_L2
+import Theorems.hex_45.hex_b3.Thm_Formalism_FourierDecayAlt_P_LEx2_L2
+import Theorems.hex_d5.hex_4a.Thm_Formalism_MainNotions_ChoiceOfModulusAndDiscriminant_big_mono
+import Theorems.hex_11.hex_35.Thm_Formalism_MainNotions_Closed_and
+import Theorems.hex_4f.hex_b3.Thm_Formalism_MainNotions_RadialRules_big_mono
+import Theorems.hex_ea.hex_6e.Thm_Formalism_MainNotions_S_LargeEv_and
+import Theorems.hex_bb.hex_24.Thm_Formalism_MainNotions_S_OwnEv_and
+import Theorems.hex_5a.hex_f8.Thm_GlobalTheory_ConnectionLinear_conLin_of_positions
+import Theorems.hex_88.hex_09.Thm_GlobalTheory_LevCover_ClopenCond_and
+import Theorems.hex_8f.hex_8f.Thm_GlobalTheory_RowClaim_Big_and
+import Theorems.hex_5e.hex_13.Thm_GlobalTheory_RowReal_big_mono
+import Theorems.hex_d2.hex_97.Thm_GlobalTheory_T_lastSeesaw_linear_left_largeDepth
+import Theorems.hex_a7.hex_b7.Thm_GlobalTheory_T_lastSeesaw_linear_right_largeDepth
+import Theorems.hex_aa.hex_27.Thm_GlobalTheory_T_thetaContraction_linear_left_largeDepth
+import Theorems.hex_a5.hex_da.Thm_GlobalTheory_T_thetaContraction_linear_right_largeDepth
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open Formalism.BasicNotions Formalism.BasicNotions.TH Formalism.MainNotions.GlobalTheoryTheory.GenusMassVolumes Formalism.MainNotions.StandardLattice Formalism.L2.Theta Formalism.IndefR Formalism.IndefR.Datum Formalism.IndefR.Links Formalism.L2.DIV
+open IsDedekindDomain NumberField MeasureTheory Matrix GlobalTheory.ChiGrid GlobalTheory.FunObj GlobalTheory.RowTest GlobalTheory.StdFrames GlobalTheory.RowClaim
+open GlobalTheory.MixModel GlobalTheory.MixPer GlobalTheory.Grow GlobalTheory.RowUnf GlobalTheory.RowChain GlobalTheory.SeeSaw GlobalTheory.RowVal GlobalTheory.RowReal
+attribute [local instance] Formalism.BasicNotions.Host.cmStar
+namespace GlobalTheory.RowVal
+theorem _root_.solution : Big fun ch => ConLin ch :=
+  GlobalTheory.RowReal.big_mono (fun ch h => GlobalTheory.ConnectionLinear.conLin_of_positions ch h.1.1.1 h.1.1.2 h.1.2 h.2)
+    (((GlobalTheory.T.thetaContraction_linear_left_largeDepth.and GlobalTheory.T.thetaContraction_linear_right_largeDepth).and GlobalTheory.T.lastSeesaw_linear_left_largeDepth).and GlobalTheory.T.lastSeesaw_linear_right_largeDepth)
+end GlobalTheory.RowVal

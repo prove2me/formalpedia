@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_4b.Thm_GlobalTheory_CosetOrth_ip_eq_zero
 -- name    : GlobalTheory.CosetOrth.ip_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:52:24.629803+00:00
 -- url     : https://prove2.me/theorems/1f4bd2b4-f6f3-5583-9e9c-75329d1d875a

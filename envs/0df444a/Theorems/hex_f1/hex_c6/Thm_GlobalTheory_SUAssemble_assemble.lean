@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_c6.Thm_GlobalTheory_SUAssemble_assemble
 -- name    : GlobalTheory.SUAssemble.assemble
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T11:22:32.815931+00:00
 -- url     : https://prove2.me/theorems/f1c60c42-cf2e-5b70-a1b9-720a832fd342

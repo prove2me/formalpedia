@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_ff.Thm_GlobalTheory_LevelIsometry_petE_transl
 -- name    : GlobalTheory.LevelIsometry.petE_transl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T15:37:55.58094+00:00
 -- url     : https://prove2.me/theorems/4cffe4fe-4ea7-5d5c-a283-4422e5700469

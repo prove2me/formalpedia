@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_d4.Thm_PositivityTheory_Rg_Sw_Glob_LieCPfH_exp_preserves
 -- name    : PositivityTheory.Rg.Sw.Glob.LieCPfH.exp_preserves
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T14:06:36.564315+00:00
 -- url     : https://prove2.me/theorems/a8d4641d-89f1-532c-a49d-ef4fc05ee9cc

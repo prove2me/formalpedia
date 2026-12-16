@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_e2.Thm_GlobalTheory_IndLine_twPart_lowPart_irreducible
 -- name    : GlobalTheory.IndLine.twPart_lowPart_irreducible
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T03:26:03.532492+00:00
 -- url     : https://prove2.me/theorems/21e2b075-e7f0-5178-b2cd-9357e51e384c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_94.Thm_GlobalTheory_T_tuple_coef_le
 -- name    : GlobalTheory.T.tuple_coef_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:06:28.396748+00:00
 -- url     : https://prove2.me/theorems/7494aa7e-52c5-574f-9d1c-a2c5b9dd0c84

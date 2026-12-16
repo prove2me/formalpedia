@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_ae.Thm_GlobalTheory_GenFan_PhiOrder_order_of_chart
 -- name    : GlobalTheory.GenFan.PhiOrder.order_of_chart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T12:56:13.091587+00:00
 -- url     : https://prove2.me/theorems/c0aef568-9753-5497-bfdf-f95502c63fa3

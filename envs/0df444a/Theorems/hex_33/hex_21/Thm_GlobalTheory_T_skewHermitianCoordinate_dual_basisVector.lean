@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_21.Thm_GlobalTheory_T_skewHermitianCoordinate_dual_basisVector
 -- name    : GlobalTheory.T.skewHermitianCoordinate_dual_basisVector
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:31:56.505937+00:00
 -- url     : https://prove2.me/theorems/33217bd3-0ef1-5c09-a3d6-7690693c319a

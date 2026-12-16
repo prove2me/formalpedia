@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_7a.Thm_GlobalTheory_OneMapTies_oneMapRow0_of_ties_core
 -- name    : GlobalTheory.OneMapTies.oneMapRow0_of_ties_core
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T01:12:21.393213+00:00
 -- url     : https://prove2.me/theorems/667acee1-c5f0-5da9-a28e-14fe102a4384

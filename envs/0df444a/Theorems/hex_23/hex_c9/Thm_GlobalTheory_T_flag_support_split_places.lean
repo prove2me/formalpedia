@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_c9.Thm_GlobalTheory_T_flag_support_split_places
 -- name    : GlobalTheory.T.flag_support_split_places
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T17:20:12.380632+00:00
 -- url     : https://prove2.me/theorems/23c93f40-a8df-5c54-a8b3-bcb8f43002d7

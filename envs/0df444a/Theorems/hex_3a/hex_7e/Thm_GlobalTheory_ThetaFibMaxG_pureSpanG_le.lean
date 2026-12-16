@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_7e.Thm_GlobalTheory_ThetaFibMaxG_pureSpanG_le
 -- name    : GlobalTheory.ThetaFibMaxG.pureSpanG_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T11:17:56.723482+00:00
 -- url     : https://prove2.me/theorems/3a7e98ee-f6a7-5e6e-9c5f-93f6594e6756

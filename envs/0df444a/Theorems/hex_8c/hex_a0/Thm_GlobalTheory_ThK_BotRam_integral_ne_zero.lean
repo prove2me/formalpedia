@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_a0.Thm_GlobalTheory_ThK_BotRam_integral_ne_zero
 -- name    : GlobalTheory.ThK.BotRam.integral_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:40:49.734382+00:00
 -- url     : https://prove2.me/theorems/8ca05151-1969-5f7f-b5a8-de403fca86ce

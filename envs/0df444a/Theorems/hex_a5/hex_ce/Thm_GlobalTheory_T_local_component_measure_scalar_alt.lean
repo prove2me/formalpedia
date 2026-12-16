@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_ce.Thm_GlobalTheory_T_local_component_measure_scalar_alt
 -- name    : GlobalTheory.T.local_component_measure_scalar_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:41:47.984227+00:00
 -- url     : https://prove2.me/theorems/a5cec3e0-285b-5a28-bbbc-41a31cfdda85

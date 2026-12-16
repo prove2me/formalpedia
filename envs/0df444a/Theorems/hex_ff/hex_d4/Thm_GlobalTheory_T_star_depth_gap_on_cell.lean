@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_d4.Thm_GlobalTheory_T_star_depth_gap_on_cell
 -- name    : GlobalTheory.T.star_depth_gap_on_cell
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:41:33.738518+00:00
 -- url     : https://prove2.me/theorems/ffd4ba5b-3695-5df3-8454-9e25e54b38cd

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_e0.Thm_GlobalTheory_BaseChain_stepX_isIo
 -- name    : GlobalTheory.BaseChain.stepX_isIo
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T03:43:45.118212+00:00
 -- url     : https://prove2.me/theorems/45e0a31f-8f3f-54d9-9d8d-db86a377197a

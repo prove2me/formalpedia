@@ -426,13 +426,13 @@
 {"parent": "GlobalTheory.Poinc.Sep.E8Fibration.FactorBasis.omegaStd_eq_sum", "child": "GlobalTheory.RigidGeneric.Agr.symm", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Poinc.Sep.E8Fibration.FactorBasis.omegaStd_eq_sum", "child": "GlobalTheory.Reg.Reframe.trans", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Poinc.Sep.E8Fibration.FactorBasis.omegaStd_eq_sum", "child": "GlobalTheory.FrameCmp.TraitCmp.symm", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.Mum.exists_finSub_of_isIntegralElem", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_FiniteGenerationIntegralFamilySectionsStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.Mum.exists_finSub_of_isIntegralElem", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_MemSubringClosureOfIsIntegralElemAffineOpenLeStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.Mum.exists_finSub_of_isIntegralElem", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsFiniteNormalizationIntegralSectionsStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.Mum.exists_finSub_of_isIntegralElem", "child": "ReciprocityTheory.L2DbarEstimates.Y.b", "via": ["statement"]}
-{"parent": "GlobalTheory.Mum.exists_finSub_of_isIntegralElem", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_IsFinSubRange", "via": ["statement"]}
-{"parent": "GlobalTheory.Mum.exists_finSub_of_isIntegralElem", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_FiniteGeneratedSubringLocalisedBasicOpenStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.Mum.exists_finSub_of_isIntegralElem", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsFiniteModificationIntegralElementsRegular", "via": ["statement"]}
+{"parent": "GlobalTheory.Mum.exists_finSub_of_isIntegralElem", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_FiniteGenerationIntegralFamilySectionsStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mum.exists_finSub_of_isIntegralElem", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_MemSubringClosureOfIsIntegralElemAffineOpenLeStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mum.exists_finSub_of_isIntegralElem", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsFiniteNormalizationIntegralSectionsStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mum.exists_finSub_of_isIntegralElem", "child": "ReciprocityTheory.L2DbarEstimates.Y.b", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mum.exists_finSub_of_isIntegralElem", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_IsFinSubRange", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mum.exists_finSub_of_isIntegralElem", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_FiniteGeneratedSubringLocalisedBasicOpenStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mum.exists_finSub_of_isIntegralElem", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsFiniteModificationIntegralElementsRegular", "via": ["solution", "statement"]}
 {"parent": "Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_SphericalCoordinates_AlgebraEquivSetup_PKNIdx", "child": "GlobalTheory.PolFan.IsCone.comp", "via": ["statement"]}
 {"parent": "Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_SphericalCoordinates_AlgebraEquivSetup_PKNIdx", "child": "GlobalTheory.AdelicU.IsModerate.comp", "via": ["statement"]}
 {"parent": "Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_SphericalCoordinates_AlgebraEquivSetup_PKNIdx", "child": "GlobalTheory.ZV.ActsBy.comp", "via": ["statement"]}
@@ -2396,14 +2396,14 @@
 {"parent": "GlobalTheory.PolFan.CarDim.Tw.isCell_pullA", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_PullLinInjective", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.PolFan.CarDim.Tw.isCell_pullA", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_NonnegSumSmulIntBilinFormToRealMemPsdCone", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.PolFan.CarDim.Tw.isCell_pullA", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_CarrierDimInvFunHostFixingAutInvariant", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.Mum.finiteModif_regular", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_FiniteGenerationIntegralFamilySectionsStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.Mum.finiteModif_regular", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_MemSubringClosureOfIsIntegralElemAffineOpenLeStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.Mum.finiteModif_regular", "child": "GlobalTheory.Mum.le_preimage_of_comp_eq", "via": ["statement"]}
-{"parent": "GlobalTheory.Mum.finiteModif_regular", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsFiniteNormalizationIntegralSectionsStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.Mum.finiteModif_regular", "child": "ReciprocityTheory.L2DbarEstimates.Y.b", "via": ["statement"]}
-{"parent": "GlobalTheory.Mum.finiteModif_regular", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_IsFinSubRange", "via": ["statement"]}
-{"parent": "GlobalTheory.Mum.finiteModif_regular", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_FiniteGeneratedSubringLocalisedBasicOpenStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.Mum.finiteModif_regular", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsFiniteModificationIntegralElementsRegular", "via": ["statement"]}
+{"parent": "GlobalTheory.Mum.finiteModif_regular", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_FiniteGenerationIntegralFamilySectionsStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mum.finiteModif_regular", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_MemSubringClosureOfIsIntegralElemAffineOpenLeStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mum.finiteModif_regular", "child": "GlobalTheory.Mum.le_preimage_of_comp_eq", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mum.finiteModif_regular", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsFiniteNormalizationIntegralSectionsStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mum.finiteModif_regular", "child": "ReciprocityTheory.L2DbarEstimates.Y.b", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mum.finiteModif_regular", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_IsFinSubRange", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mum.finiteModif_regular", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_FiniteGeneratedSubringLocalisedBasicOpenStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mum.finiteModif_regular", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsFiniteModificationIntegralElementsRegular", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_3_grp25_k1674", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.KerInert.SecondKernelHermitian.frGL_val", "child": "Formalism_LocalToGlobal_InertKernelTheory_SubBSplit", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.KerInert.SecondKernelHermitian.frGL_val", "child": "Formalism.MainNotions.G.SymmetricFormBlocks.fd", "via": ["solution", "statement"]}

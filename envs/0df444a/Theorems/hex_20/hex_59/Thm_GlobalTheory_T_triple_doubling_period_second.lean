@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_59.Thm_GlobalTheory_T_triple_doubling_period_second
 -- name    : GlobalTheory.T.triple_doubling_period_second
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:00:24.755122+00:00
 -- url     : https://prove2.me/theorems/2059d78d-cce1-5132-8ed2-f8d64e6351e1

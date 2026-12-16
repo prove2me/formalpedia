@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_29.Thm_GlobalTheory_RefAway_coprime_type
 -- name    : GlobalTheory.RefAway.coprime_type
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:23:17.773336+00:00
 -- url     : https://prove2.me/theorems/6429cf48-bb06-5314-88a9-f95ac9c63f99

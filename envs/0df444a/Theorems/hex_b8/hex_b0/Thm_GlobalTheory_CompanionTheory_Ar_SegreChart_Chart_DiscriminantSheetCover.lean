@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_b0.Thm_GlobalTheory_CompanionTheory_Ar_SegreChart_Chart_DiscriminantSheetCover
 -- name    : GlobalTheory.CompanionTheory.Ar.SegreChart.Chart.DiscriminantSheetCover
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:22:02.09633+00:00
 -- url     : https://prove2.me/theorems/b8b0ae91-ee67-510d-8e31-f1aaee323873

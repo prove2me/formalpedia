@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_be.Thm_GlobalTheory_TensBalUniq_w_trans
 -- name    : GlobalTheory.TensBalUniq.w_trans
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:17:11.18584+00:00
 -- url     : https://prove2.me/theorems/9dbee626-0417-55b8-93c6-0657ee2957db

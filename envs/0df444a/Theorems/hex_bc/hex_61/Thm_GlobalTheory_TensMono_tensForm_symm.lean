@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_61.Thm_GlobalTheory_TensMono_tensForm_symm
 -- name    : GlobalTheory.TensMono.tensForm_symm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:32:16.321847+00:00
 -- url     : https://prove2.me/theorems/bc61b674-ec2e-509a-a1ae-97e801453eb6

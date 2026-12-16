@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_b0.Thm_GlobalTheory_T_thetaSetup_stalk_noetherian_normal_fractionRing
 -- name    : GlobalTheory.T.thetaSetup_stalk_noetherian_normal_fractionRing
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:46:30.417658+00:00
 -- url     : https://prove2.me/theorems/e3b031a4-a364-51e1-a33f-849c283fcb11

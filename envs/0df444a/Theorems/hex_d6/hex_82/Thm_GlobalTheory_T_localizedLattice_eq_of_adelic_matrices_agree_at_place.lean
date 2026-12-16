@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_82.Thm_GlobalTheory_T_localizedLattice_eq_of_adelic_matrices_agree_at_place
 -- name    : GlobalTheory.T.localizedLattice_eq_of_adelic_matrices_agree_at_place
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T17:43:32.492289+00:00
 -- url     : https://prove2.me/theorems/d68268f2-e272-54c1-a40d-a6f4b39ec0dc

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_d7.Thm_GlobalTheory_CompanionTheory_Ar_Flat_A0_flat_zero_of_resolution_gaga
 -- name    : GlobalTheory.CompanionTheory.Ar.Flat.A0.flat_zero_of_resolution_gaga
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T11:38:40.582505+00:00
 -- url     : https://prove2.me/theorems/b3d76554-8a9a-58a8-8132-a289ed2b5fbd

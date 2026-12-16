@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_e4.Thm_GlobalTheory_T_flatDictionary_lastTwoSteps_at_place
 -- name    : GlobalTheory.T.flatDictionary_lastTwoSteps_at_place
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:51:00.170913+00:00
 -- url     : https://prove2.me/theorems/2ce43cce-d41c-5278-86de-33733c471dc6

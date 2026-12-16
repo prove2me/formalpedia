@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_61.Thm_GlobalTheory_DefSplit_split_of_free
 -- name    : GlobalTheory.DefSplit.split_of_free
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:51:59.936631+00:00
 -- url     : https://prove2.me/theorems/79611bde-1224-5ba9-a96b-8763b65f22c8

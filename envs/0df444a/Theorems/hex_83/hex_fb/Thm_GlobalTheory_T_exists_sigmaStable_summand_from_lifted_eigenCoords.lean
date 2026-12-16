@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_fb.Thm_GlobalTheory_T_exists_sigmaStable_summand_from_lifted_eigenCoords
 -- name    : GlobalTheory.T.exists_sigmaStable_summand_from_lifted_eigenCoords
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:34:11.887659+00:00
 -- url     : https://prove2.me/theorems/83fb7aed-3b12-58e2-b6d1-fd120f1013a5

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_07.Thm_GlobalTheory_PolSemiAbModel_exists_model
 -- name    : GlobalTheory.PolSemiAbModel.exists_model
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:49:00.964507+00:00
 -- url     : https://prove2.me/theorems/60077921-956b-516f-bda2-e5482bd23897

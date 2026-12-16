@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_37.Thm_GlobalTheory_RowVacScalar_splitScal_mul_eq_oppositePath
 -- name    : GlobalTheory.RowVacScalar.splitScal_mul_eq_oppositePath
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T11:23:03.61238+00:00
 -- url     : https://prove2.me/theorems/ab37f5df-d90b-5844-9c7b-5734b142584c

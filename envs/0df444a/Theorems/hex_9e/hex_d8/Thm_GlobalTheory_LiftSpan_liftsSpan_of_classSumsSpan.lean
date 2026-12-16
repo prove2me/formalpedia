@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_d8.Thm_GlobalTheory_LiftSpan_liftsSpan_of_classSumsSpan
 -- name    : GlobalTheory.LiftSpan.liftsSpan_of_classSumsSpan
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T18:35:27.614472+00:00
 -- url     : https://prove2.me/theorems/9ed82db9-8bcd-547a-b9c9-22f93a41407d

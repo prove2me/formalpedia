@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_96.Thm_GlobalTheory_CovGmin_petW_le_of_homN_le
 -- name    : GlobalTheory.CovGmin.petW_le_of_homN_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:43:24.091405+00:00
 -- url     : https://prove2.me/theorems/a896daa3-f77b-5d77-9642-8c358e672359

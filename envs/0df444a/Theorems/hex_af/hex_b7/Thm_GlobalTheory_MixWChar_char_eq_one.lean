@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_b7.Thm_GlobalTheory_MixWChar_char_eq_one
 -- name    : GlobalTheory.MixWChar.char_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T09:25:48.463257+00:00
 -- url     : https://prove2.me/theorems/afb76050-eb82-5078-8eed-f469b937a570

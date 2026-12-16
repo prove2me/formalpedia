@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_ed.Thm_GlobalTheory_T_uniformisedEighthPower_bundleClass_eq_sum
 -- name    : GlobalTheory.T.uniformisedEighthPower_bundleClass_eq_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:11:41.129652+00:00
 -- url     : https://prove2.me/theorems/25ed5440-721b-51b1-9547-24a828ce60e6

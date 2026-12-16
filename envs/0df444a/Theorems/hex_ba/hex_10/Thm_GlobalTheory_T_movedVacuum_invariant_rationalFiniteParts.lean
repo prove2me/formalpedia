@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_10.Thm_GlobalTheory_T_movedVacuum_invariant_rationalFiniteParts
 -- name    : GlobalTheory.T.movedVacuum_invariant_rationalFiniteParts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:53:17.362639+00:00
 -- url     : https://prove2.me/theorems/ba10f8cc-0336-5296-88c0-04621fe89710

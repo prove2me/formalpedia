@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_33.Thm_GlobalTheory_T_weilDatum_splitSupported_eq_intertwiner_mul_halfDetChar
 -- name    : GlobalTheory.T.weilDatum_splitSupported_eq_intertwiner_mul_halfDetChar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:12:40.628169+00:00
 -- url     : https://prove2.me/theorems/ea33a27b-2980-5fd8-b433-4a95f5401c4a

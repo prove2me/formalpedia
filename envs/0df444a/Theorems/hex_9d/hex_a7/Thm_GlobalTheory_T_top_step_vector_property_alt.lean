@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_a7.Thm_GlobalTheory_T_top_step_vector_property_alt
 -- name    : GlobalTheory.T.top_step_vector_property_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:56:25.715985+00:00
 -- url     : https://prove2.me/theorems/9da7d021-fa94-54ad-9082-aaafbdced9a5

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_15.Thm_GlobalTheory_TauNeg_val_tau_neg
 -- name    : GlobalTheory.TauNeg.val_tau_neg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:16:25.764492+00:00
 -- url     : https://prove2.me/theorems/0f15f481-2689-5c00-8ca7-195fe2a6b516

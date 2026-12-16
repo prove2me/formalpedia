@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_14.Thm_GlobalTheory_T_sectionValues_identity_descends_to_fibreProduct
 -- name    : GlobalTheory.T.sectionValues_identity_descends_to_fibreProduct
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:26:07.754126+00:00
 -- url     : https://prove2.me/theorems/9a142c1d-6ff6-57d9-a5c2-012bca977a2a

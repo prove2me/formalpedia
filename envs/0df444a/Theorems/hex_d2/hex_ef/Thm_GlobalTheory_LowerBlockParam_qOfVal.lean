@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_ef.Thm_GlobalTheory_LowerBlockParam_qOfVal
 -- name    : GlobalTheory.LowerBlockParam.qOfVal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T05:18:12.278234+00:00
 -- url     : https://prove2.me/theorems/d2efc2b9-6fd0-5193-8dbf-b17f49110ff6

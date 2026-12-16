@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_aa.Thm_GlobalTheory_LocM_Check_isEmpty_gIso_zero
 -- name    : GlobalTheory.LocM.Check.isEmpty_gIso_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T05:46:23.245519+00:00
 -- url     : https://prove2.me/theorems/22aad67b-0ed8-52f6-b727-a91952ca0752

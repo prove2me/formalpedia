@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_f1.Thm_GlobalTheory_TwV_Xc_mem_intU_of_oneOff_ordA
 -- name    : GlobalTheory.TwV.Xc.mem_intU_of_oneOff_ordA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T14:52:48.214787+00:00
 -- url     : https://prove2.me/theorems/31f10f46-88b6-5c04-a6fb-d760567d30e6

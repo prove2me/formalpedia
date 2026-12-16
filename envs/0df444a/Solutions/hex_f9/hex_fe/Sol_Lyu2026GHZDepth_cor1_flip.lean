@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for Lyu2026GHZDepth.cor1_flip
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @ichxorya
 -- created : 2026-12-16T16:37:36.579585+00:00
 -- url     : https://prove2.me/submissions/92713634-069d-47bd-be30-b3bef092d0f5
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Definitions.hex_76.hex_ac.Def_Lyu2026GHZDepth_Defs
 import Theorems.hex_76.hex_8c.Thm_Lyu2026GHZDepth_thm2_if

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_f7.Thm_GlobalTheory_AV_AbVar_exists_symm_ample
 -- name    : GlobalTheory.AV.AbVar.exists_symm_ample
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-14T05:47:35.805497+00:00
 -- url     : https://prove2.me/theorems/7df7239f-0430-5e16-a739-ac4f5ab91c0a

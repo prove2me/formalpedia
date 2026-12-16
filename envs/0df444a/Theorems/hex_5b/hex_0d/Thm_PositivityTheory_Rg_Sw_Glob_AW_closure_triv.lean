@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_0d.Thm_PositivityTheory_Rg_Sw_Glob_AW_closure_triv
 -- name    : PositivityTheory.Rg.Sw.Glob.AW.closure_triv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T17:19:03.45733+00:00
 -- url     : https://prove2.me/theorems/5b0dbf0c-9731-583d-be9c-65e020f1b7f8

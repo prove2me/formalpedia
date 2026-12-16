@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_05.Thm_GlobalTheory_T_finite_minimiser_systems_definite_forms_upTo_aut
 -- name    : GlobalTheory.T.finite_minimiser_systems_definite_forms_upTo_aut
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:50:20.416487+00:00
 -- url     : https://prove2.me/theorems/58056b66-49ea-526c-bf8a-d1c901b4473f

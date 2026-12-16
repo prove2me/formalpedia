@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_a1.Thm_Sublemma_NumberTheory_card_bad_le
 -- name    : Sublemma.NumberTheory.card_bad_le
--- status  : Open
+-- status  : Proved
 -- author  : @1-13rm0d
 -- created : 2026-12-16T16:15:49.869514+00:00
 -- url     : https://prove2.me/theorems/e7a1f40d-c1d5-509f-a8b6-64228114cd55

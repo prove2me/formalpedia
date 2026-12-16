@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_ce.Thm_GlobalTheory_ConeMajorant_truncU_finPart
 -- name    : GlobalTheory.ConeMajorant.truncU_finPart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:12:21.065484+00:00
 -- url     : https://prove2.me/theorems/a9ceabd6-2542-5abe-aa65-494d9cca9df3

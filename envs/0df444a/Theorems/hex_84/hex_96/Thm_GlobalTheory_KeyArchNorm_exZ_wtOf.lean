@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_96.Thm_GlobalTheory_KeyArchNorm_exZ_wtOf
 -- name    : GlobalTheory.KeyArchNorm.exZ_wtOf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:15:29.842363+00:00
 -- url     : https://prove2.me/theorems/84966451-4f0b-572c-94c5-6f1645c47235

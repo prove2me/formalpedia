@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_5b.Thm_GlobalTheory_AdForm_TupEx_topBaseOk
 -- name    : GlobalTheory.AdForm.TupEx.topBaseOk
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:36:05.626485+00:00
 -- url     : https://prove2.me/theorems/745b3a5e-76c5-5cd4-a1dc-9ce610999d80

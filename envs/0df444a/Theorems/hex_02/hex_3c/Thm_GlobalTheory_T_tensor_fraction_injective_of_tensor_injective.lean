@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_3c.Thm_GlobalTheory_T_tensor_fraction_injective_of_tensor_injective
 -- name    : GlobalTheory.T.tensor_fraction_injective_of_tensor_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:46:31.152379+00:00
 -- url     : https://prove2.me/theorems/023c5a52-f4c9-5aff-911e-da6274087260

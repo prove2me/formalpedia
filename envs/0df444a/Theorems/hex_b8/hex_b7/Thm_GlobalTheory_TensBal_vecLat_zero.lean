@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_b7.Thm_GlobalTheory_TensBal_vecLat_zero
 -- name    : GlobalTheory.TensBal.vecLat_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:14:05.877838+00:00
 -- url     : https://prove2.me/theorems/b8b7700f-340a-52f3-8888-3e5a57826503

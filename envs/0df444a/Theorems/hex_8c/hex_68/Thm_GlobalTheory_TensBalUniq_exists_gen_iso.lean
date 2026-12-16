@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_68.Thm_GlobalTheory_TensBalUniq_exists_gen_iso
 -- name    : GlobalTheory.TensBalUniq.exists_gen_iso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:18:25.043491+00:00
 -- url     : https://prove2.me/theorems/8c6800a8-5ea9-55b6-a1b9-9aa8efa941cc

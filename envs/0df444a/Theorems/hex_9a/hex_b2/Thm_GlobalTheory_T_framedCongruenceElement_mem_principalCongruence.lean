@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_b2.Thm_GlobalTheory_T_framedCongruenceElement_mem_principalCongruence
 -- name    : GlobalTheory.T.framedCongruenceElement_mem_principalCongruence
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T11:20:04.109544+00:00
 -- url     : https://prove2.me/theorems/9ab27bad-973f-5520-a2d7-82c722404dd7

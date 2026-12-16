@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_f1.Thm_GlobalTheory_locallyOfFinitePresentation_specMap_of_isPullback_nilpotent
 -- name    : GlobalTheory.locallyOfFinitePresentation_specMap_of_isPullback_nilpotent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:58:08.888616+00:00
 -- url     : https://prove2.me/theorems/9df12ddc-d1a2-551d-ae33-c697ce38d9d1

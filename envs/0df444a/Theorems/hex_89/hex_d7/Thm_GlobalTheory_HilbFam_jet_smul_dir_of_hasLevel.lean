@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_d7.Thm_GlobalTheory_HilbFam_jet_smul_dir_of_hasLevel
 -- name    : GlobalTheory.HilbFam.jet_smul_dir_of_hasLevel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T03:25:32.116773+00:00
 -- url     : https://prove2.me/theorems/89d7c6eb-22d0-5de0-ad73-416c62bed525

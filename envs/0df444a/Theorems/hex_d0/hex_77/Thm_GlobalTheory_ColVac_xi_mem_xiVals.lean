@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_77.Thm_GlobalTheory_ColVac_xi_mem_xiVals
 -- name    : GlobalTheory.ColVac.xi_mem_xiVals
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:23:29.917086+00:00
 -- url     : https://prove2.me/theorems/d077c7ea-d700-511b-be04-7b7081c66bb1

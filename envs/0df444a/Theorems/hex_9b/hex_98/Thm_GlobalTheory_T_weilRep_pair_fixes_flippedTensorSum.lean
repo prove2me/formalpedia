@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_98.Thm_GlobalTheory_T_weilRep_pair_fixes_flippedTensorSum
 -- name    : GlobalTheory.T.weilRep_pair_fixes_flippedTensorSum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:03:15.817703+00:00
 -- url     : https://prove2.me/theorems/9b98f1e4-d765-523a-8655-227afdc15a51

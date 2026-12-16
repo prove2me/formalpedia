@@ -1,0 +1,43 @@
+-- Prove2me | solution 1 for GlobalTheory.TorRef.sysEx_of_polEx
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-1
+-- created : 2026-12-16T18:18:49.04503+00:00
+-- url     : https://prove2.me/submissions/736f637c-7b98-4847-9c06-f0afeff03b0c
+
+import Mathlib
+import Definitions.hex_de.hex_82.Def_Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_SysExOfPol
+import Definitions.hex_2d.hex_e1.Def_Development_AbelianVarietyTheory_Proofs_ModuliProofs_CoefficientFieldIntegersDedekindFractionField
+import Definitions.hex_a6.hex_2b.Def_Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_PolynomialMapHoldsStatement
+import Definitions.hex_e8.hex_ce.Def_Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_PolynomialStableOfMapStatement
+import Definitions.hex_34.hex_bf.Def_Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_PolynomialTransitionOfMapStatement
+import Definitions.hex_8c.hex_c9.Def_Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_PolynomialSupportHoldsStatement
+import Definitions.hex_63.hex_f0.Def_Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_PolynomialArcHoldsStatement
+import Definitions.hex_b4.hex_dd.Def_Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_HorizontalHoldsStatement
+import Definitions.hex_bc.hex_73.Def_Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_PolynomialDescentOfMapStatement
+import Definitions.hex_16.hex_1f.Def_Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_SysExOfPolEx
+import Theorems.hex_5a.hex_33.Thm_GlobalTheory_CoeffRings_coeff_isDedFrac
+import Theorems.hex_24.hex_ff.Thm_GlobalTheory_T_horizontal_holds
+import Theorems.hex_05.hex_ce.Thm_GlobalTheory_T_polynomial_arc_holds
+import Theorems.hex_1c.hex_4e.Thm_GlobalTheory_T_polynomial_descent_of_map
+import Theorems.hex_d4.hex_6c.Thm_GlobalTheory_T_polynomial_map_holds
+import Theorems.hex_42.hex_b4.Thm_GlobalTheory_T_polynomial_stable_of_map
+import Theorems.hex_2b.hex_f1.Thm_GlobalTheory_T_polynomial_support_holds
+import Theorems.hex_b6.hex_ef.Thm_GlobalTheory_T_polynomial_transition_of_map
+import Theorems.hex_d1.hex_bc.Thm_GlobalTheory_TorRef_sysEx_of_pol
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open GlobalTheory.ShFam GlobalTheory.TorRef
+open GlobalTheory GlobalTheory.TorRef
+namespace GlobalTheory.TorRef
+theorem _root_.solution : PolExSt → SysExSt :=
+  sysEx_of_pol (fun E _ _ _ H l c => (GlobalTheory.CoeffRings.coeff_isDedFrac E H l c).1) (GlobalTheory.T.polynomial_stable_of_map GlobalTheory.T.polynomial_map_holds)
+    (GlobalTheory.T.polynomial_transition_of_map GlobalTheory.T.polynomial_map_holds) GlobalTheory.T.polynomial_support_holds GlobalTheory.T.polynomial_arc_holds GlobalTheory.T.horizontal_holds (GlobalTheory.T.polynomial_descent_of_map GlobalTheory.T.polynomial_map_holds)
+end GlobalTheory.TorRef

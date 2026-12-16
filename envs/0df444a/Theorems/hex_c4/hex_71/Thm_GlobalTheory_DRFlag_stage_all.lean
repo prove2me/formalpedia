@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_71.Thm_GlobalTheory_DRFlag_stage_all
 -- name    : GlobalTheory.DRFlag.stage_all
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-11T06:20:51.153983+00:00
 -- url     : https://prove2.me/theorems/c471242d-fb6d-54ac-b705-3ccb513fb8af

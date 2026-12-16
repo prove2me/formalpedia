@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_33.Thm_GlobalTheory_RefAway_err_le
 -- name    : GlobalTheory.RefAway.err_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:19:34.561969+00:00
 -- url     : https://prove2.me/theorems/1533b3d7-0432-5959-8c2f-083aa2625305

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_8a.Thm_GlobalTheory_T_traitFibreIso_comm_neg
 -- name    : GlobalTheory.T.traitFibreIso_comm_neg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:52:56.90315+00:00
 -- url     : https://prove2.me/theorems/788a8aa5-7283-53bb-a1b6-576d38d1b83e

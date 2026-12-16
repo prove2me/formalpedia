@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_12.Thm_GlobalTheory_T_hilbertTwistedLattice_jets_modular_family
 -- name    : GlobalTheory.T.hilbertTwistedLattice_jets_modular_family
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:11:25.513626+00:00
 -- url     : https://prove2.me/theorems/b112dcf5-b001-5929-94e6-a6f57c7d1624

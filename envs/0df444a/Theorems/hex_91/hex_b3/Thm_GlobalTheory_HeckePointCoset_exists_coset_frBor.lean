@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_b3.Thm_GlobalTheory_HeckePointCoset_exists_coset_frBor
 -- name    : GlobalTheory.HeckePointCoset.exists_coset_frBor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:23:32.599478+00:00
 -- url     : https://prove2.me/theorems/91b32310-40c0-5b28-85e8-cdcefb13b059

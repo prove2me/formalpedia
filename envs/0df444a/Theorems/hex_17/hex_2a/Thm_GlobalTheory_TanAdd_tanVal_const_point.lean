@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_2a.Thm_GlobalTheory_TanAdd_tanVal_const_point
 -- name    : GlobalTheory.TanAdd.tanVal_const_point
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:11:07.237406+00:00
 -- url     : https://prove2.me/theorems/172a6100-430a-57af-adb9-008c0ba1b2e6

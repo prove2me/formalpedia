@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_56.Thm_GlobalTheory_TensRos_vecHom_zero
 -- name    : GlobalTheory.TensRos.vecHom_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:35:54.20149+00:00
 -- url     : https://prove2.me/theorems/43564f05-164a-53f6-aa96-23d6b05dcd72

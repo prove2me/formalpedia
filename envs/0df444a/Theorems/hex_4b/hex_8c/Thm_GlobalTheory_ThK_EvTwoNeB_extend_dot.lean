@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_8c.Thm_GlobalTheory_ThK_EvTwoNeB_extend_dot
 -- name    : GlobalTheory.ThK.EvTwoNeB.extend_dot
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:38:03.269659+00:00
 -- url     : https://prove2.me/theorems/4b8c5f9b-bed7-5ae0-aa2f-82e60fd93f85

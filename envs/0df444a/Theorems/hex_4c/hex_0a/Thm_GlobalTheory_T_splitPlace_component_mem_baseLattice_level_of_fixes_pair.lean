@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_0a.Thm_GlobalTheory_T_splitPlace_component_mem_baseLattice_level_of_fixes_pair
 -- name    : GlobalTheory.T.splitPlace_component_mem_baseLattice_level_of_fixes_pair
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:35:53.425382+00:00
 -- url     : https://prove2.me/theorems/4c0a5322-a927-57f1-85d4-a8613b83b6f7

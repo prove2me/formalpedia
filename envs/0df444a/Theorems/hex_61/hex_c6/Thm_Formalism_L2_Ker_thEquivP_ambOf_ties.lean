@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_c6.Thm_Formalism_L2_Ker_thEquivP_ambOf_ties
 -- name    : Formalism.L2.Ker.thEquivP_ambOf_ties
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T05:39:48.890558+00:00
 -- url     : https://prove2.me/theorems/61c6d9b8-0053-51e6-8627-b42f867f0f8e

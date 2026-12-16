@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_7f.Thm_OAI_NumberTheory_ExtendedRiemannHypothesis_Resonance_pulse_q846
 -- name    : OAI.NumberTheory.ExtendedRiemannHypothesis.Resonance.pulse_q846
--- status  : Open
+-- status  : Proved
 -- author  : @dbenbenn
 -- created : 2026-12-16T16:44:49.466122+00:00
 -- url     : https://prove2.me/theorems/fe7fab39-cd61-5238-b1b0-f8c7fb6b191d

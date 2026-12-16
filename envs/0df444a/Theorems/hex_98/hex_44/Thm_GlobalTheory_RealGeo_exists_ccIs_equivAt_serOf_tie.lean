@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_44.Thm_GlobalTheory_RealGeo_exists_ccIs_equivAt_serOf_tie
 -- name    : GlobalTheory.RealGeo.exists_ccIs_equivAt_serOf_tie
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T18:15:59.495583+00:00
 -- url     : https://prove2.me/theorems/9844016e-5727-530a-95a0-b740d7d65a6b

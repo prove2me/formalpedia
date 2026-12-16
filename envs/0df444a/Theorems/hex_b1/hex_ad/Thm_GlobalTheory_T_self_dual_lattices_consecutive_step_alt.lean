@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_ad.Thm_GlobalTheory_T_self_dual_lattices_consecutive_step_alt
 -- name    : GlobalTheory.T.self_dual_lattices_consecutive_step_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:30:09.30367+00:00
 -- url     : https://prove2.me/theorems/b1ad9dc4-84e9-5103-9f27-4ff8ffee9d36

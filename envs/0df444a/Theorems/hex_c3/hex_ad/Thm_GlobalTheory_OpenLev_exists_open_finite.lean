@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_ad.Thm_GlobalTheory_OpenLev_exists_open_finite
 -- name    : GlobalTheory.OpenLev.exists_open_finite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T09:21:19.85652+00:00
 -- url     : https://prove2.me/theorems/c3ad3c2b-59d7-545f-9719-2e0103b256ac

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_7a.Thm_GlobalTheory_T_hasProd_localRankinSelbergFactor_self_of_eulerProduct
 -- name    : GlobalTheory.T.hasProd_localRankinSelbergFactor_self_of_eulerProduct
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:02:50.179499+00:00
 -- url     : https://prove2.me/theorems/ef7af9f0-d4fb-5531-84a7-6e3266dd6ea4

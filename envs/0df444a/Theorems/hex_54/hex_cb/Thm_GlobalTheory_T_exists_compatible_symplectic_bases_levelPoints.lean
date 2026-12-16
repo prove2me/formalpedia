@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_cb.Thm_GlobalTheory_T_exists_compatible_symplectic_bases_levelPoints
 -- name    : GlobalTheory.T.exists_compatible_symplectic_bases_levelPoints
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:04:28.176297+00:00
 -- url     : https://prove2.me/theorems/54cb1a45-8821-5034-a327-151e0c1385a0

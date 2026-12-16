@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_37.Thm_GlobalTheory_Fc_exists_part_eq
 -- name    : GlobalTheory.Fc.exists_part_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T15:39:47.474267+00:00
 -- url     : https://prove2.me/theorems/2e37d1bd-742f-5d41-8db4-5a09ad51fde3

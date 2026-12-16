@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_e4.Thm_GlobalTheory_T_unitDetCharacter_integralFrame_pow_eq_one
 -- name    : GlobalTheory.T.unitDetCharacter_integralFrame_pow_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:07:24.901029+00:00
 -- url     : https://prove2.me/theorems/38e4f7e8-0313-52a1-af88-dfd474b3e5c6

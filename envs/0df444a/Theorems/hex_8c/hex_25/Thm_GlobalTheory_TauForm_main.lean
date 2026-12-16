@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_25.Thm_GlobalTheory_TauForm_main
 -- name    : GlobalTheory.TauForm.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T11:30:14.96732+00:00
 -- url     : https://prove2.me/theorems/8c25f8d9-9f33-5566-896a-a4900ce77920

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_a4.Thm_GlobalTheory_RefAway_vLa_nat_pos
 -- name    : GlobalTheory.RefAway.vLa_nat_pos
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:15:17.349725+00:00
 -- url     : https://prove2.me/theorems/73a41abe-4ede-59da-8ce8-5223c10a5586

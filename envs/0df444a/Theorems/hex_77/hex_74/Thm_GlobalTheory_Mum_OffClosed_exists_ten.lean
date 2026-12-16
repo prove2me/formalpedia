@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_74.Thm_GlobalTheory_Mum_OffClosed_exists_ten
 -- name    : GlobalTheory.Mum.OffClosed.exists_ten
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T09:32:53.543788+00:00
 -- url     : https://prove2.me/theorems/7774410e-391b-5175-9fe8-25a006316260

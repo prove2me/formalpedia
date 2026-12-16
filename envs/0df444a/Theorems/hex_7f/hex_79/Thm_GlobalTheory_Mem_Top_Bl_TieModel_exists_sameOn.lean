@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_79.Thm_GlobalTheory_Mem_Top_Bl_TieModel_exists_sameOn
 -- name    : GlobalTheory.Mem.Top.Bl.TieModel.exists_sameOn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T14:46:03.711537+00:00
 -- url     : https://prove2.me/theorems/7f79213a-6ab3-5fef-a09d-0ffcaac56e17

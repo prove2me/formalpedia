@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_0e.Thm_GlobalTheory_RefSum_SizeTZ_one_le_zBase
 -- name    : GlobalTheory.RefSum.SizeTZ.one_le_zBase
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:43:42.917073+00:00
 -- url     : https://prove2.me/theorems/770e978a-4b9c-5e51-b3a1-ff4ba0f0c93c

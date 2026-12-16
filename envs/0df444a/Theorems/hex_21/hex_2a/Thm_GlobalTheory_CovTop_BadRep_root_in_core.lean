@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_2a.Thm_GlobalTheory_CovTop_BadRep_root_in_core
 -- name    : GlobalTheory.CovTop.BadRep.root_in_core
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:36:22.205213+00:00
 -- url     : https://prove2.me/theorems/212a2a9e-043a-54ec-b39d-12a9e76e68a4

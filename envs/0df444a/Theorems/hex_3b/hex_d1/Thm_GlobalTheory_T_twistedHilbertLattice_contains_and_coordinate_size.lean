@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_d1.Thm_GlobalTheory_T_twistedHilbertLattice_contains_and_coordinate_size
 -- name    : GlobalTheory.T.twistedHilbertLattice_contains_and_coordinate_size
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:03:15.95648+00:00
 -- url     : https://prove2.me/theorems/3bd10e68-5362-598d-9733-dcc96bcca4cb

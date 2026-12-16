@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_3d.Thm_GlobalTheory_LevelSeries_ArchAct_real_act_harm
 -- name    : GlobalTheory.LevelSeries.ArchAct.real_act_harm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-11T06:51:25.910426+00:00
 -- url     : https://prove2.me/theorems/813dce99-eaa6-5c26-89ec-33396e06aa76

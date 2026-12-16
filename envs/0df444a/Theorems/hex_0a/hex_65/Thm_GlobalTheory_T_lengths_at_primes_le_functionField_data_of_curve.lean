@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_65.Thm_GlobalTheory_T_lengths_at_primes_le_functionField_data_of_curve
 -- name    : GlobalTheory.T.lengths_at_primes_le_functionField_data_of_curve
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T04:20:27.960485+00:00
 -- url     : https://prove2.me/theorems/0a659655-59c1-5b9d-ad77-575c152c32ce

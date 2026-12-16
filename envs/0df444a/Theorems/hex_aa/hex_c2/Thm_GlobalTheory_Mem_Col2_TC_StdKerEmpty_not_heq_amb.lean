@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_c2.Thm_GlobalTheory_Mem_Col2_TC_StdKerEmpty_not_heq_amb
 -- name    : GlobalTheory.Mem.Col2.TC.StdKerEmpty.not_heq_amb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T12:23:10.808622+00:00
 -- url     : https://prove2.me/theorems/aac2a7aa-d80e-534b-86b1-ecebe96cd17a

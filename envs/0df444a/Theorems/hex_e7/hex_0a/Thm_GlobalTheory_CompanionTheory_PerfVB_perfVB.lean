@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_0a.Thm_GlobalTheory_CompanionTheory_PerfVB_perfVB
 -- name    : GlobalTheory.CompanionTheory.PerfVB.perfVB
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:57:07.144891+00:00
 -- url     : https://prove2.me/theorems/e70a1595-cb44-5109-adda-6442953db61c

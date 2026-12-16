@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_3c.Thm_GlobalTheory_ThAutSmall_resEtaPow_div
 -- name    : GlobalTheory.ThAutSmall.resEtaPow_div
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:25:44.333558+00:00
 -- url     : https://prove2.me/theorems/9e3c8628-8b9b-57d3-8636-2032bbbed92a

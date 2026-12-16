@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_5b.Thm_GlobalTheory_BotScal_xi_awayIm
 -- name    : GlobalTheory.BotScal.xi_awayIm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T22:17:43.598085+00:00
 -- url     : https://prove2.me/theorems/a85b9f3f-e1cc-5efd-b059-517f8036c5aa

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_7d.Thm_GlobalTheory_InertFrameUnimod_selfDual_scaled
 -- name    : GlobalTheory.InertFrameUnimod.selfDual_scaled
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:48:58.078102+00:00
 -- url     : https://prove2.me/theorems/257da834-9a8d-5044-847a-30d42043348a

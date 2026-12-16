@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_09.Thm_GlobalTheory_ThK_DiffSmooth_sum_mem_polData
 -- name    : GlobalTheory.ThK.DiffSmooth.sum_mem_polData
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:41:15.745478+00:00
 -- url     : https://prove2.me/theorems/0c090ded-6c47-51f7-bf49-a17b2478a693

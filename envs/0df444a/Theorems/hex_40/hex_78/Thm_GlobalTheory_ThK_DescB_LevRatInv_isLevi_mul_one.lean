@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_78.Thm_GlobalTheory_ThK_DescB_LevRatInv_isLevi_mul_one
 -- name    : GlobalTheory.ThK.DescB.LevRatInv.isLevi_mul_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:36:52.184021+00:00
 -- url     : https://prove2.me/theorems/40786a27-f57b-5bea-8355-5e713c567c50

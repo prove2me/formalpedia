@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_f1.Thm_GlobalTheory_AdForm_Keep_K_mem_Fi
 -- name    : GlobalTheory.AdForm.Keep.K_mem_Fi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T17:36:28.019845+00:00
 -- url     : https://prove2.me/theorems/f6f189c2-7ccf-52b7-af5a-dc09eb06cb7f

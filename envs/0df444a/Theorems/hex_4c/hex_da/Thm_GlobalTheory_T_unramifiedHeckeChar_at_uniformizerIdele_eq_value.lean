@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_da.Thm_GlobalTheory_T_unramifiedHeckeChar_at_uniformizerIdele_eq_value
 -- name    : GlobalTheory.T.unramifiedHeckeChar_at_uniformizerIdele_eq_value
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:07:47.696938+00:00
 -- url     : https://prove2.me/theorems/4cdad5b9-55a0-58c9-b28d-3ed1725b1ad8

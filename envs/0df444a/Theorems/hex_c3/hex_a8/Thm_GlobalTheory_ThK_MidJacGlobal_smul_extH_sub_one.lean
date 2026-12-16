@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_a8.Thm_GlobalTheory_ThK_MidJacGlobal_smul_extH_sub_one
 -- name    : GlobalTheory.ThK.MidJacGlobal.smul_extH_sub_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:43:54.242089+00:00
 -- url     : https://prove2.me/theorems/c3a8e77b-60b6-50be-bfbd-38bcf323bf07

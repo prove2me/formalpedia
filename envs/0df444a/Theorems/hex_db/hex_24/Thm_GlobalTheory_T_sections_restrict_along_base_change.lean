@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_24.Thm_GlobalTheory_T_sections_restrict_along_base_change
 -- name    : GlobalTheory.T.sections_restrict_along_base_change
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:24:04.738873+00:00
 -- url     : https://prove2.me/theorems/db24138c-1767-52d7-bbe4-5aa3d463b294

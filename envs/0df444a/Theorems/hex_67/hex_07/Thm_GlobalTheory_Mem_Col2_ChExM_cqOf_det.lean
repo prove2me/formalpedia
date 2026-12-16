@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_07.Thm_GlobalTheory_Mem_Col2_ChExM_cqOf_det
 -- name    : GlobalTheory.Mem.Col2.ChExM.cqOf_det
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T05:56:19.32079+00:00
 -- url     : https://prove2.me/theorems/6707f096-0c42-5435-8380-663e99bd8328

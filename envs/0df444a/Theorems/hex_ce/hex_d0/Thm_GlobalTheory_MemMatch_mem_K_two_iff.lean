@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_d0.Thm_GlobalTheory_MemMatch_mem_K_two_iff
 -- name    : GlobalTheory.MemMatch.mem_K_two_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T05:18:21.807691+00:00
 -- url     : https://prove2.me/theorems/ced08534-ceb6-5b0b-9b06-dd996a619387

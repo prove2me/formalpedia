@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_69.Thm_GlobalTheory_T_torusCompat_of_compat_closedPoint
 -- name    : GlobalTheory.T.torusCompat_of_compat_closedPoint
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:42:10.787683+00:00
 -- url     : https://prove2.me/theorems/0569933f-1d9e-54b2-8f13-74696df0b56f

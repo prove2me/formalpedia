@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_5a.Thm_GlobalTheory_QCells_cells_first
 -- name    : GlobalTheory.QCells.cells_first
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:29:49.82586+00:00
 -- url     : https://prove2.me/theorems/aa5a03d1-3276-5dd9-b04c-dca42fb84524

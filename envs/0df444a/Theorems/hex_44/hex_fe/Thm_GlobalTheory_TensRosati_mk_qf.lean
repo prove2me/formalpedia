@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_fe.Thm_GlobalTheory_TensRosati_mk_qf
 -- name    : GlobalTheory.TensRosati.mk_qf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:39:23.855642+00:00
 -- url     : https://prove2.me/theorems/44fe9050-5991-5252-b289-82eb70b6cdaf

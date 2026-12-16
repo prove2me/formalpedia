@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_f5.Thm_GlobalTheory_RowShape_big_last_rowN
 -- name    : GlobalTheory.RowShape.big_last_rowN
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T11:16:20.060088+00:00
 -- url     : https://prove2.me/theorems/78f508a9-b9b0-5388-8751-34a7547f2a88

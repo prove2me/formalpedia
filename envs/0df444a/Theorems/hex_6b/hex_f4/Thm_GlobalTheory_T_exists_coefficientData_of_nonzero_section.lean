@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_f4.Thm_GlobalTheory_T_exists_coefficientData_of_nonzero_section
 -- name    : GlobalTheory.T.exists_coefficientData_of_nonzero_section
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:03:31.305478+00:00
 -- url     : https://prove2.me/theorems/6bf4206b-1870-50a5-ace7-7ca030596a1d

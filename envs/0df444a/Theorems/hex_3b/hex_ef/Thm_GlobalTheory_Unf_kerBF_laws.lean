@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_ef.Thm_GlobalTheory_Unf_kerBF_laws
 -- name    : GlobalTheory.Unf.kerBF_laws
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T12:09:14.430571+00:00
 -- url     : https://prove2.me/theorems/3bef7fbf-233b-5703-a842-5cd64457932c

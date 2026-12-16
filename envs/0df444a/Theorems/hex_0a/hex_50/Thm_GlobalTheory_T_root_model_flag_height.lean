@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_50.Thm_GlobalTheory_T_root_model_flag_height
 -- name    : GlobalTheory.T.root_model_flag_height
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:29:36.361207+00:00
 -- url     : https://prove2.me/theorems/0a5012e6-3f25-5c3e-9e0d-2b8e96aca217

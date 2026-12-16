@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_c0.Thm_GlobalTheory_DblBox_left_factor
 -- name    : GlobalTheory.DblBox.left_factor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:14:23.395691+00:00
 -- url     : https://prove2.me/theorems/fdc04ae1-b05a-5953-90ae-bd5dab0b8dfa

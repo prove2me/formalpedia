@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_f4.Thm_GlobalTheory_T_levelAction_equivariant_of_heckeChoice_without_chain
 -- name    : GlobalTheory.T.levelAction_equivariant_of_heckeChoice_without_chain
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T00:44:08.776689+00:00
 -- url     : https://prove2.me/theorems/6df4be3b-4c2e-5549-90f6-a0e5af65a3b9

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_f7.Thm_GlobalTheory_HCFct_finiteDimensional_constTerm
 -- name    : GlobalTheory.HCFct.finiteDimensional_constTerm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-11T06:31:56.988314+00:00
 -- url     : https://prove2.me/theorems/d8f7aa54-b593-554f-9887-549e6fea8ea6

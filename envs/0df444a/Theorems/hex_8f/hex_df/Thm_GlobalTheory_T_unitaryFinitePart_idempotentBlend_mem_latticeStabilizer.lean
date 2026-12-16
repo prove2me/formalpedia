@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_df.Thm_GlobalTheory_T_unitaryFinitePart_idempotentBlend_mem_latticeStabilizer
 -- name    : GlobalTheory.T.unitaryFinitePart_idempotentBlend_mem_latticeStabilizer
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:10:32.369596+00:00
 -- url     : https://prove2.me/theorems/8fdf44f8-2feb-511a-a948-5072a7d68780

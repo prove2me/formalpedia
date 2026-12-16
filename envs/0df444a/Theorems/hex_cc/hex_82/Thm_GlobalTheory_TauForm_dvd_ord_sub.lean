@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_82.Thm_GlobalTheory_TauForm_dvd_ord_sub
 -- name    : GlobalTheory.TauForm.dvd_ord_sub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T11:38:58.438369+00:00
 -- url     : https://prove2.me/theorems/cc82af78-200d-5e11-84f7-dfe93e3b664a

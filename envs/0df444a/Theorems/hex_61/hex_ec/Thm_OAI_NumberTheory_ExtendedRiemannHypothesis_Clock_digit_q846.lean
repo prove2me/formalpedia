@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_ec.Thm_OAI_NumberTheory_ExtendedRiemannHypothesis_Clock_digit_q846
 -- name    : OAI.NumberTheory.ExtendedRiemannHypothesis.Clock.digit_q846
--- status  : Open
+-- status  : Proved
 -- author  : @dbenbenn
 -- created : 2026-12-16T16:35:59.680861+00:00
 -- url     : https://prove2.me/theorems/61ec4ad3-93ec-5689-9049-9850a28ce409

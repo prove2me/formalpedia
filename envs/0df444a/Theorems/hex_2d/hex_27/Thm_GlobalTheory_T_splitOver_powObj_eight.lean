@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_27.Thm_GlobalTheory_T_splitOver_powObj_eight
 -- name    : GlobalTheory.T.splitOver_powObj_eight
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:28:35.043367+00:00
 -- url     : https://prove2.me/theorems/2d273200-016e-5453-a9ff-13bcfc0a32f3

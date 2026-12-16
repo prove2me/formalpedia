@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_c2.Thm_GlobalTheory_FlatTw_Good_hasGram_transfer
 -- name    : GlobalTheory.FlatTw.Good.hasGram_transfer
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:41:39.430483+00:00
 -- url     : https://prove2.me/theorems/3ec21189-e21a-56ee-bd11-3b3bdb80aadc

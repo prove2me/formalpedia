@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_47.Thm_Formalism_L2_Ker_Cd_IntegralLatticeDensity_provision_link_of_periods
 -- name    : Formalism.L2.Ker.Cd.IntegralLatticeDensity.provision_link_of_periods
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T12:56:16.084876+00:00
 -- url     : https://prove2.me/theorems/1847c231-53b9-5b22-a1c7-b580b4c31bc7

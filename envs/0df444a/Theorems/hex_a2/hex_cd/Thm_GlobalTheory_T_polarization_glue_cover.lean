@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_cd.Thm_GlobalTheory_T_polarization_glue_cover
 -- name    : GlobalTheory.T.polarization_glue_cover
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:11:18.472573+00:00
 -- url     : https://prove2.me/theorems/a2cdca17-a501-52fb-b80a-9f141e341d7f

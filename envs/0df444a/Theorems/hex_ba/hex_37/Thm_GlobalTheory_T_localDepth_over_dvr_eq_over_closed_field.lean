@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_37.Thm_GlobalTheory_T_localDepth_over_dvr_eq_over_closed_field
 -- name    : GlobalTheory.T.localDepth_over_dvr_eq_over_closed_field
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:35:35.484266+00:00
 -- url     : https://prove2.me/theorems/ba372772-1a62-53cd-b152-6490e9e742dd

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_7e.Thm_GlobalTheory_MixVacBig_mix_vac
 -- name    : GlobalTheory.MixVacBig.mix_vac
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:13:26.570518+00:00
 -- url     : https://prove2.me/theorems/787e6e7c-3e9f-5fda-a438-d6406f5b5b5c

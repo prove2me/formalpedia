@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_fe.Thm_GlobalTheory_T_chartFrame_change_diagonal_units_integral_frame
 -- name    : GlobalTheory.T.chartFrame_change_diagonal_units_integral_frame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T17:40:40.910348+00:00
 -- url     : https://prove2.me/theorems/adfe65e4-cc82-5165-ac0b-0abae8a78309

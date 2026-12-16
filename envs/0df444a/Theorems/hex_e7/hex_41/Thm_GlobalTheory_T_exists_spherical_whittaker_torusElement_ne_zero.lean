@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_41.Thm_GlobalTheory_T_exists_spherical_whittaker_torusElement_ne_zero
 -- name    : GlobalTheory.T.exists_spherical_whittaker_torusElement_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:32:33.007478+00:00
 -- url     : https://prove2.me/theorems/e7410ac7-8bf6-5880-94fb-ee042b00a4b9

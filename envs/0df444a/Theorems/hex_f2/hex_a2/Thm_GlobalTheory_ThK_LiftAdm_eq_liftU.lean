@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_a2.Thm_GlobalTheory_ThK_LiftAdm_eq_liftU
 -- name    : GlobalTheory.ThK.LiftAdm.eq_liftU
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:42:42.989756+00:00
 -- url     : https://prove2.me/theorems/f2a209b2-758e-5229-9da6-09eccb0b254f

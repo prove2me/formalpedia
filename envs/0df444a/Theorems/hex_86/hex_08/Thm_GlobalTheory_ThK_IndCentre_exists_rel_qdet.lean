@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_08.Thm_GlobalTheory_ThK_IndCentre_exists_rel_qdet
 -- name    : GlobalTheory.ThK.IndCentre.exists_rel_qdet
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:40:51.737472+00:00
 -- url     : https://prove2.me/theorems/8608ddb2-1334-5146-9b47-45403040630c

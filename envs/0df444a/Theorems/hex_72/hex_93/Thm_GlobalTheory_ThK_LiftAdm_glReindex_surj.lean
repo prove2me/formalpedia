@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_93.Thm_GlobalTheory_ThK_LiftAdm_glReindex_surj
 -- name    : GlobalTheory.ThK.LiftAdm.glReindex_surj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:43:27.929805+00:00
 -- url     : https://prove2.me/theorems/72931646-233f-55e5-9f08-648e54846d9c

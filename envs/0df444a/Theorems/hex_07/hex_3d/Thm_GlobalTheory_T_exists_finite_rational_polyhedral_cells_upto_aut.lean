@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_3d.Thm_GlobalTheory_T_exists_finite_rational_polyhedral_cells_upto_aut
 -- name    : GlobalTheory.T.exists_finite_rational_polyhedral_cells_upto_aut
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:14:07.276482+00:00
 -- url     : https://prove2.me/theorems/073dfa69-39cc-599f-9067-830412ec669e

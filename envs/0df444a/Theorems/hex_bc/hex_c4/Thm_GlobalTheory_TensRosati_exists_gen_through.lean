@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_c4.Thm_GlobalTheory_TensRosati_exists_gen_through
 -- name    : GlobalTheory.TensRosati.exists_gen_through
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:41:18.740738+00:00
 -- url     : https://prove2.me/theorems/bcc4cdb1-aa1b-5550-b143-72b26e255f67

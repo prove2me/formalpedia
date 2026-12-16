@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_6b.Thm_GlobalTheory_T_preimage_spMap_fromSpecStalk_whole_iff_mem
 -- name    : GlobalTheory.T.preimage_spMap_fromSpecStalk_whole_iff_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:08:54.037607+00:00
 -- url     : https://prove2.me/theorems/8f6b35f8-7d04-53a6-96a7-15ab5c1171fa

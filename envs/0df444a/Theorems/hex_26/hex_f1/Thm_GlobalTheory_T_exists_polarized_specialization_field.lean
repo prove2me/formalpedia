@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_f1.Thm_GlobalTheory_T_exists_polarized_specialization_field
 -- name    : GlobalTheory.T.exists_polarized_specialization_field
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:30:34.340911+00:00
 -- url     : https://prove2.me/theorems/26f1cd7c-d7d2-5cfc-be85-86e7ec002dbc

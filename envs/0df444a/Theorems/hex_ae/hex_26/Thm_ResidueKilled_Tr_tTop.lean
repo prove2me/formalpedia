@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_26.Thm_ResidueKilled_Tr_tTop
 -- name    : ResidueKilled.Tr.tTop
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T16:08:51.521997+00:00
 -- url     : https://prove2.me/theorems/ae26b930-aeaf-5c7e-ae9c-93b06d5516bd

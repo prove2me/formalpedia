@@ -9323,20 +9323,20 @@
 {"parent": "GlobalTheory.CocycleNat.exists_pow_smul_mem", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_GaloisCohomology__BhattScholzeCrystallineLattices_f7c19956c6994ea9", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CocycleNat.exists_pow_smul_mem", "child": "GlobalTheory.NatCastNormLtOne.exists_pow_smul_mem", "via": ["statement"]}
 {"parent": "GlobalTheory.CocycleNat.exists_pow_smul_mem", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_ExistsPowMulNormLe", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.T.thetaLattice_depth_le_unscaled_add_boundary", "child": "Formalism_SharpRestriction_Divisibility_GeneratorPowers_RPfVal", "via": ["statement"]}
-{"parent": "GlobalTheory.T.thetaLattice_depth_le_unscaled_add_boundary", "child": "Development_AbelianVarietyTheory_Definitions_Jets_ExistsSecTieFOfTies", "via": ["statement"]}
-{"parent": "GlobalTheory.T.thetaLattice_depth_le_unscaled_add_boundary", "child": "Formalism_LocalToGlobal_ProjectiveLattices_RegXInst", "via": ["statement"]}
-{"parent": "GlobalTheory.T.thetaLattice_depth_le_unscaled_add_boundary", "child": "Formalism_SharpRestriction_Divisibility_GeneratorPowers_H1algDefStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.T.thetaLattice_depth_le_unscaled_add_boundary", "child": "Formalism_SharpRestriction_Divisibility_GeneratorPowers_GramSpace", "via": ["statement"]}
-{"parent": "GlobalTheory.T.thetaLattice_depth_le_unscaled_add_boundary", "child": "Formalism_LocalToGlobal_ProjectiveLattices_Adm3OfExtension", "via": ["statement"]}
-{"parent": "GlobalTheory.T.thetaLattice_depth_le_unscaled_add_boundary", "child": "Formalism_LocalToGlobal_ProjectiveLattices_DepRun", "via": ["statement"]}
-{"parent": "GlobalTheory.T.thetaLattice_depth_le_unscaled_add_boundary", "child": "Development_AbelianVarietyTheory_Proofs_JetHarmonics_ThetaLatticeDepthLeUnscaledAddBoundaryStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.T.thetaLattice_depth_le_unscaled_add_boundary", "child": "Development_AbelianVarietyTheory_Proofs_JetHarmonics_ThetaLatticeDepthLeUnscaledAddBoundary", "via": ["statement"]}
-{"parent": "GlobalTheory.T.thetaLattice_depth_le_unscaled_add_boundary", "child": "Formalism_SharpRestriction_Divisibility_GeneratorPowers_QBound", "via": ["statement"]}
-{"parent": "GlobalTheory.T.thetaLattice_depth_le_unscaled_add_boundary", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_PlaceDivisors_StChartF", "via": ["statement"]}
-{"parent": "GlobalTheory.T.thetaLattice_depth_le_unscaled_add_boundary", "child": "Formalism_SharpRestriction_Divisibility_GeneratorPowers_ConjugateMinimaInstance", "via": ["statement"]}
-{"parent": "GlobalTheory.T.thetaLattice_depth_le_unscaled_add_boundary", "child": "Formalism_SharpRestriction_Divisibility_GeneratorPowers_ThExprUniqOfChartIndep2", "via": ["statement"]}
-{"parent": "GlobalTheory.T.thetaLattice_depth_le_unscaled_add_boundary", "child": "Formalism_SharpRestriction_GenusPolyhedralBounds_RelativeIndexClassSets_TheoremZeroSplitOfLocalAndSum", "via": ["statement"]}
+{"parent": "GlobalTheory.T.thetaLattice_depth_le_unscaled_add_boundary", "child": "Formalism_SharpRestriction_Divisibility_GeneratorPowers_RPfVal", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.thetaLattice_depth_le_unscaled_add_boundary", "child": "Development_AbelianVarietyTheory_Definitions_Jets_ExistsSecTieFOfTies", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.thetaLattice_depth_le_unscaled_add_boundary", "child": "Formalism_LocalToGlobal_ProjectiveLattices_RegXInst", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.thetaLattice_depth_le_unscaled_add_boundary", "child": "Formalism_SharpRestriction_Divisibility_GeneratorPowers_H1algDefStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.thetaLattice_depth_le_unscaled_add_boundary", "child": "Formalism_SharpRestriction_Divisibility_GeneratorPowers_GramSpace", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.thetaLattice_depth_le_unscaled_add_boundary", "child": "Formalism_LocalToGlobal_ProjectiveLattices_Adm3OfExtension", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.thetaLattice_depth_le_unscaled_add_boundary", "child": "Formalism_LocalToGlobal_ProjectiveLattices_DepRun", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.thetaLattice_depth_le_unscaled_add_boundary", "child": "Development_AbelianVarietyTheory_Proofs_JetHarmonics_ThetaLatticeDepthLeUnscaledAddBoundaryStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.thetaLattice_depth_le_unscaled_add_boundary", "child": "Development_AbelianVarietyTheory_Proofs_JetHarmonics_ThetaLatticeDepthLeUnscaledAddBoundary", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.thetaLattice_depth_le_unscaled_add_boundary", "child": "Formalism_SharpRestriction_Divisibility_GeneratorPowers_QBound", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.thetaLattice_depth_le_unscaled_add_boundary", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_PlaceDivisors_StChartF", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.thetaLattice_depth_le_unscaled_add_boundary", "child": "Formalism_SharpRestriction_Divisibility_GeneratorPowers_ConjugateMinimaInstance", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.thetaLattice_depth_le_unscaled_add_boundary", "child": "Formalism_SharpRestriction_Divisibility_GeneratorPowers_ThExprUniqOfChartIndep2", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.thetaLattice_depth_le_unscaled_add_boundary", "child": "Formalism_SharpRestriction_GenusPolyhedralBounds_RelativeIndexClassSets_TheoremZeroSplitOfLocalAndSum", "via": ["solution", "statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_FiniteLambdaPowerTorsionFieldModInt", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_LiftQMk", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_FiniteLambdaPowerTorsionFieldModInt", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_AdmissibleModuleIffLatticeQuotients", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_FiniteLambdaPowerTorsionFieldModInt", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_ConstOneMem", "via": ["statement"]}

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_9e.Thm_GlobalTheory_OneMapTies_oneMapRow0_of_ties_ofFive
 -- name    : GlobalTheory.OneMapTies.oneMapRow0_of_ties_ofFive
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T01:08:12.787489+00:00
 -- url     : https://prove2.me/theorems/319ee111-d0ba-5901-86c0-79efa9c2d5e6

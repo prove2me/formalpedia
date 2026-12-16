@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_d3.Thm_GlobalTheory_T_exists_baseChange_finite_injective_complete_normal
 -- name    : GlobalTheory.T.exists_baseChange_finite_injective_complete_normal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:58:25.487349+00:00
 -- url     : https://prove2.me/theorems/0dd343d5-46bc-5f2f-9cb7-75af4c25e068

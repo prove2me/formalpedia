@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_ec.Thm_GlobalTheory_LevelAfterExt_weilIs_of_ext
 -- name    : GlobalTheory.LevelAfterExt.weilIs_of_ext
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:40:57.877484+00:00
 -- url     : https://prove2.me/theorems/b2ec57d1-5c62-54de-980f-4c26749df98a

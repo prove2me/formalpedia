@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_6f.Thm_GlobalTheory_T_cuspidal_section_bounded_nonzero_multiple
 -- name    : GlobalTheory.T.cuspidal_section_bounded_nonzero_multiple
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T21:58:38.196019+00:00
 -- url     : https://prove2.me/theorems/296f326a-e334-58a8-8eac-93caf062ba0a

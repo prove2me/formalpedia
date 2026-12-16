@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_cf.Thm_GlobalTheory_T_surjective_of_surjective_on_points
 -- name    : GlobalTheory.T.surjective_of_surjective_on_points
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:41:19.951281+00:00
 -- url     : https://prove2.me/theorems/abcfa3e2-0b43-5763-a6fb-e95e52de8f0f

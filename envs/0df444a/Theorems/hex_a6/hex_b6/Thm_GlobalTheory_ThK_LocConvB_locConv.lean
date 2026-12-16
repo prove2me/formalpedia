@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_b6.Thm_GlobalTheory_ThK_LocConvB_locConv
 -- name    : GlobalTheory.ThK.LocConvB.locConv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:43:29.821481+00:00
 -- url     : https://prove2.me/theorems/a6b677e2-9e3c-5ee2-b1c6-066669bcf2f7

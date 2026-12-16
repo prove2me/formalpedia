@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_f2.Thm_GlobalTheory_T_tangent_pullback_chain_compat
 -- name    : GlobalTheory.T.tangent_pullback_chain_compat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:41:50.948761+00:00
 -- url     : https://prove2.me/theorems/91f22b8e-816f-5b7f-9295-00ad52b6bfc9

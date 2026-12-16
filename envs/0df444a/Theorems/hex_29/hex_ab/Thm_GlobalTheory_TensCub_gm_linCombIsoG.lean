@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_ab.Thm_GlobalTheory_TensCub_gm_linCombIsoG
 -- name    : GlobalTheory.TensCub.gm_linCombIsoG
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:13:25.768616+00:00
 -- url     : https://prove2.me/theorems/29ab7199-a951-5615-b8a9-546322694141

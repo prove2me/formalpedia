@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_c8.Thm_GlobalTheory_T_indexZeroLevel_generated_by_local_unipotents
 -- name    : GlobalTheory.T.indexZeroLevel_generated_by_local_unipotents
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T12:43:04.345806+00:00
 -- url     : https://prove2.me/theorems/88c83bef-d856-5101-b65a-8106182527f8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_50.Thm_Lyu2026GHZDepth_thm2_xstate
 -- name    : Lyu2026GHZDepth.thm2_xstate
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-13T15:00:46.335802+00:00
 -- url     : https://prove2.me/theorems/03508954-e5ca-58af-b5ee-13d174c61c1c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_31.Thm_GlobalTheory_T_columnLevel_iff_rowLattice_kept_at_place
 -- name    : GlobalTheory.T.columnLevel_iff_rowLattice_kept_at_place
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T17:47:03.867261+00:00
 -- url     : https://prove2.me/theorems/5d31464f-38ca-5e98-b515-d4ed3eca6c0a

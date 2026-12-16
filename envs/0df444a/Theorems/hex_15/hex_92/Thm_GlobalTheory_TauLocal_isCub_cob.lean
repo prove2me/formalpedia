@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_92.Thm_GlobalTheory_TauLocal_isCub_cob
 -- name    : GlobalTheory.TauLocal.isCub_cob
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:15:45.187316+00:00
 -- url     : https://prove2.me/theorems/1592aebf-694f-5190-ae2f-b33757820c70

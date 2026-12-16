@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_17.Thm_GlobalTheory_CovInt_integral_smul_thLa
 -- name    : GlobalTheory.CovInt.integral_smul_thLa
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:46:26.591652+00:00
 -- url     : https://prove2.me/theorems/e117d729-4bcf-5dfe-b713-279feea2ed22

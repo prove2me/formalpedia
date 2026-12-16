@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_a4.Thm_Werner2Copy_lemma_3_2
 -- name    : Werner2Copy.lemma_3_2
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T05:14:30.803118+00:00
 -- url     : https://prove2.me/theorems/baa443c0-4bf3-51e3-a839-2e6f1055a651

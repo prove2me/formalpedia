@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_c1.Thm_GlobalTheory_T_lagrangian_span_finrank
 -- name    : GlobalTheory.T.lagrangian_span_finrank
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:24:32.541542+00:00
 -- url     : https://prove2.me/theorems/dac1a60a-e40c-5675-a43e-40433218a049

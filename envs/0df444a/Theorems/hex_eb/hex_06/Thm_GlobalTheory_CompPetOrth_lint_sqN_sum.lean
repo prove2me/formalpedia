@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_06.Thm_GlobalTheory_CompPetOrth_lint_sqN_sum
 -- name    : GlobalTheory.CompPetOrth.lint_sqN_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:11:32.104269+00:00
 -- url     : https://prove2.me/theorems/eb061e32-ede0-59de-bd7e-4166ab784a60

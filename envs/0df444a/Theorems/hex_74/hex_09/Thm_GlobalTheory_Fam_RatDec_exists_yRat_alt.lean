@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_09.Thm_GlobalTheory_Fam_RatDec_exists_yRat_alt
 -- name    : GlobalTheory.Fam.RatDec.exists_yRat_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:40:57.95026+00:00
 -- url     : https://prove2.me/theorems/7409074d-3450-5a5d-aacd-9325af4ef395

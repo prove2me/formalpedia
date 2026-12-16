@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_d8.Thm_GlobalTheory_BadLog_logSum_badPrimes_le
 -- name    : GlobalTheory.BadLog.logSum_badPrimes_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:46:48.196221+00:00
 -- url     : https://prove2.me/theorems/c2d8dbe7-91a1-5d36-86cc-4b4fe6697c59

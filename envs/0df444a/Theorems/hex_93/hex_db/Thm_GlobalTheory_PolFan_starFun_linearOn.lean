@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_db.Thm_GlobalTheory_PolFan_starFun_linearOn
 -- name    : GlobalTheory.PolFan.starFun_linearOn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:10:46.805405+00:00
 -- url     : https://prove2.me/theorems/93db269c-f414-5167-b5a7-7df4fcec65c8

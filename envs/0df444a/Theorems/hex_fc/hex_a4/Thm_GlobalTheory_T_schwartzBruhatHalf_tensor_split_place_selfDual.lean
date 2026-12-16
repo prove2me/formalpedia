@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_a4.Thm_GlobalTheory_T_schwartzBruhatHalf_tensor_split_place_selfDual
 -- name    : GlobalTheory.T.schwartzBruhatHalf_tensor_split_place_selfDual
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T05:11:41.74583+00:00
 -- url     : https://prove2.me/theorems/fca458c1-3028-5e99-97b2-3ade95345032

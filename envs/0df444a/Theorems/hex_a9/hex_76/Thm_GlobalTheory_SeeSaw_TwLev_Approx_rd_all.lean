@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_76.Thm_GlobalTheory_SeeSaw_TwLev_Approx_rd_all
 -- name    : GlobalTheory.SeeSaw.TwLev.Approx.rd_all
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T11:34:58.93922+00:00
 -- url     : https://prove2.me/theorems/a97657d5-03e4-5414-a7d0-0d530aec0ce6

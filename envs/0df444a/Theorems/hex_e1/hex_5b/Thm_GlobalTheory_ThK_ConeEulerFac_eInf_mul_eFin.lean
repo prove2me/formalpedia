@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_5b.Thm_GlobalTheory_ThK_ConeEulerFac_eInf_mul_eFin
 -- name    : GlobalTheory.ThK.ConeEulerFac.eInf_mul_eFin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:44:46.966563+00:00
 -- url     : https://prove2.me/theorems/e15bc9ba-55cc-53c6-bc8f-1e901b5af9ff

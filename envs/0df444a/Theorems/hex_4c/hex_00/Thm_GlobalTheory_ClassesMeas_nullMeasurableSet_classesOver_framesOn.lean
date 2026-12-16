@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_00.Thm_GlobalTheory_ClassesMeas_nullMeasurableSet_classesOver_framesOn
 -- name    : GlobalTheory.ClassesMeas.nullMeasurableSet_classesOver_framesOn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:41:19.394553+00:00
 -- url     : https://prove2.me/theorems/4c002682-9645-54bc-ab3a-78615079358a

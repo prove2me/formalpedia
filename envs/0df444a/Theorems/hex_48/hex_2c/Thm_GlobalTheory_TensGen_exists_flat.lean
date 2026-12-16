@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_2c.Thm_GlobalTheory_TensGen_exists_flat
 -- name    : GlobalTheory.TensGen.exists_flat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:44:03.35918+00:00
 -- url     : https://prove2.me/theorems/482c9e6c-e8df-57e3-81e2-91574fd0deb5

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_81.Thm_GlobalTheory_T_fourierTermSystem_indexZero_coefficient_approx
 -- name    : GlobalTheory.T.fourierTermSystem_indexZero_coefficient_approx
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T11:17:11.578783+00:00
 -- url     : https://prove2.me/theorems/e281ded0-2d4a-5a2a-83a4-829d6869969e

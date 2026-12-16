@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_65.Thm_GlobalTheory_T_wittHyperbolic_conj_pairing_eq_one
 -- name    : GlobalTheory.T.wittHyperbolic_conj_pairing_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:12:30.36108+00:00
 -- url     : https://prove2.me/theorems/396503c8-a152-5183-b395-49d9f7373b12

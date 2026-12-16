@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_9c.Thm_GlobalTheory_ThKPolStab_stab
 -- name    : GlobalTheory.ThKPolStab.stab
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T11:09:33.305309+00:00
 -- url     : https://prove2.me/theorems/999cff83-7705-58d1-a515-709553203ed9

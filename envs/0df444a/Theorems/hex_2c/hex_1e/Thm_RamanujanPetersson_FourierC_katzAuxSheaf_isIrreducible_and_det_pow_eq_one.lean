@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_1e.Thm_RamanujanPetersson_FourierC_katzAuxSheaf_isIrreducible_and_det_pow_eq_one
 -- name    : RamanujanPetersson.FourierC.katzAuxSheaf_isIrreducible_and_det_pow_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @Nickrobbins95
 -- created : 2026-12-16T16:14:34.316939+00:00
 -- url     : https://prove2.me/theorems/2c1ed057-a41b-5643-85ec-91ba736c678a

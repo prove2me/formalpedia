@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_78.Thm_GlobalTheory_T_logKodairaSpencer_wedge_frameChange
 -- name    : GlobalTheory.T.logKodairaSpencer_wedge_frameChange
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:40:27.176556+00:00
 -- url     : https://prove2.me/theorems/42780991-f384-5688-aef8-2b20efd86b5f

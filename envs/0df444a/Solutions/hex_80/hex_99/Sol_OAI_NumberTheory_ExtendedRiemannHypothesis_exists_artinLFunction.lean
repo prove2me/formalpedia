@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for OAI.NumberTheory.ExtendedRiemannHypothesis.exists_artinLFunction
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @dbenbenn
 -- created : 2026-12-16T15:33:05.496157+00:00
 -- url     : https://prove2.me/submissions/d7837a7e-c328-4e63-88f5-0fb699680c73
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Lean
 import Mathlib.Algebra.Algebra.Hom.Rat

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_e0.Thm_GlobalTheory_T_exists_semilinear_emb_supLattice_onto_realisation
 -- name    : GlobalTheory.T.exists_semilinear_emb_supLattice_onto_realisation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:11:48.640175+00:00
 -- url     : https://prove2.me/theorems/96e0178e-245e-5551-b8ad-f0ca14927818

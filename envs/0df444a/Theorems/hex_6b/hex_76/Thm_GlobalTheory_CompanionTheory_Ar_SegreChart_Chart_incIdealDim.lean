@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_76.Thm_GlobalTheory_CompanionTheory_Ar_SegreChart_Chart_incIdealDim
 -- name    : GlobalTheory.CompanionTheory.Ar.SegreChart.Chart.incIdealDim
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:17:56.818587+00:00
 -- url     : https://prove2.me/theorems/6b767c10-e039-524f-94f8-a8f54f524010

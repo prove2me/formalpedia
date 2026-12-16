@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_ab.Thm_GlobalTheory_CechKS_isCechKS_of_isKS
 -- name    : GlobalTheory.CechKS.isCechKS_of_isKS
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T11:15:08.61278+00:00
 -- url     : https://prove2.me/theorems/42abf1dc-f17e-5eef-bc1d-92134ca335ba

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_2a.Thm_GlobalTheory_T_fractionalIdealCompletion_properties_at_place
 -- name    : GlobalTheory.T.fractionalIdealCompletion_properties_at_place
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T12:03:15.764033+00:00
 -- url     : https://prove2.me/theorems/f62ab488-83e1-5052-9ee3-2ba938e3dd6c

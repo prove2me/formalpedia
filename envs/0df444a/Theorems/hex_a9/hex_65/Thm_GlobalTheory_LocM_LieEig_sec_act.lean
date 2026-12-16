@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_65.Thm_GlobalTheory_LocM_LieEig_sec_act
 -- name    : GlobalTheory.LocM.LieEig.sec_act
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:11:09.50526+00:00
 -- url     : https://prove2.me/theorems/a96555a4-dd64-5ffe-b0e5-72bc20c2abd1

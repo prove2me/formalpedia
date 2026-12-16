@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_e1.Thm_GlobalTheory_FamSplit_split_datum_alt
 -- name    : GlobalTheory.FamSplit.split_datum_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:48:39.79141+00:00
 -- url     : https://prove2.me/theorems/5ce104e1-a8f9-539f-a135-2cc3ee4a7434

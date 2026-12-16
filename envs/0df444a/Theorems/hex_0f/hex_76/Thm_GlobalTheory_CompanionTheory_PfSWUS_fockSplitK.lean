@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_76.Thm_GlobalTheory_CompanionTheory_PfSWUS_fockSplitK
 -- name    : GlobalTheory.CompanionTheory.PfSWUS.fockSplitK
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:50:08.827795+00:00
 -- url     : https://prove2.me/theorems/0f765bbc-a34a-53da-b2ca-0aa0cee6a77a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_53.Thm_GlobalTheory_RedTh_balanced_entries_bounded
 -- name    : GlobalTheory.RedTh.balanced_entries_bounded
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:56:03.637621+00:00
 -- url     : https://prove2.me/theorems/3b53b0ac-44f4-5fc3-988b-9c4a1b3234fc

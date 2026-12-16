@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_85.Thm_GlobalTheory_PolFan_StarFan_isPolyFan_star
 -- name    : GlobalTheory.PolFan.StarFan.isPolyFan_star
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T08:52:49.767482+00:00
 -- url     : https://prove2.me/theorems/ad858be9-04c1-598c-ba47-07a9c7834887

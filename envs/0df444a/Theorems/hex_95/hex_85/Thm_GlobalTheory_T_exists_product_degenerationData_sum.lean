@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_85.Thm_GlobalTheory_T_exists_product_degenerationData_sum
 -- name    : GlobalTheory.T.exists_product_degenerationData_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:30:55.289103+00:00
 -- url     : https://prove2.me/theorems/9585efbc-40ed-5bc4-8f49-f0533cf0c2ab

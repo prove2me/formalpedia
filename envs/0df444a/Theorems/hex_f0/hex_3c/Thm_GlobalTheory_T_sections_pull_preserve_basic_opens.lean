@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_3c.Thm_GlobalTheory_T_sections_pull_preserve_basic_opens
 -- name    : GlobalTheory.T.sections_pull_preserve_basic_opens
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:25:29.28147+00:00
 -- url     : https://prove2.me/theorems/f03c8ca4-f9d8-5195-af60-3f8c3513dd93

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_8d.Thm_GlobalTheory_T_true_geometry_tuple_free_index
 -- name    : GlobalTheory.T.true_geometry_tuple_free_index
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:01:55.685909+00:00
 -- url     : https://prove2.me/theorems/988dfd56-0c5a-59c2-8734-67ccbe606dfc

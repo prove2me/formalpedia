@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_14.Thm_GlobalTheory_TanAdd_translate_const
 -- name    : GlobalTheory.TanAdd.translate_const
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:14:07.552958+00:00
 -- url     : https://prove2.me/theorems/ad14a6c5-736a-52f8-bf1d-fc2019e5e9f7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_5e.Thm_GlobalTheory_T_evaluationForm_absolute_convergence
 -- name    : GlobalTheory.T.evaluationForm_absolute_convergence
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T10:53:19.789167+00:00
 -- url     : https://prove2.me/theorems/d55ebcca-4252-596d-9d32-3f10b66ed7a5

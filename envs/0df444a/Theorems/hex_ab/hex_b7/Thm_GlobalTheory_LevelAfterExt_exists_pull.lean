@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_b7.Thm_GlobalTheory_LevelAfterExt_exists_pull
 -- name    : GlobalTheory.LevelAfterExt.exists_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:37:51.99158+00:00
 -- url     : https://prove2.me/theorems/abb77f9e-b8d6-5db9-9ef5-80051f092a63

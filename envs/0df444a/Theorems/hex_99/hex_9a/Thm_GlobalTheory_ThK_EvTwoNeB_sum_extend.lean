@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_9a.Thm_GlobalTheory_ThK_EvTwoNeB_sum_extend
 -- name    : GlobalTheory.ThK.EvTwoNeB.sum_extend
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:34:14.857587+00:00
 -- url     : https://prove2.me/theorems/999a89d1-9a6c-5f31-ba1e-5f5b9a93b673

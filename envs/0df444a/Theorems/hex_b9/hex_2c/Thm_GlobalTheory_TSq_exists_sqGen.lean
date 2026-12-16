@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_2c.Thm_GlobalTheory_TSq_exists_sqGen
 -- name    : GlobalTheory.TSq.exists_sqGen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:17:51.259491+00:00
 -- url     : https://prove2.me/theorems/b92c6820-bbf6-5b12-ba9e-8f28435daeda

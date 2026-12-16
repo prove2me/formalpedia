@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_50.Thm_GlobalTheory_T_similitude_action_adelic_lattice
 -- name    : GlobalTheory.T.similitude_action_adelic_lattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:32:56.513937+00:00
 -- url     : https://prove2.me/theorems/5f50aabb-4057-5393-adc1-14a8ad339c17

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_1d.Thm_GlobalTheory_T_semiabelian_glues_over_cover
 -- name    : GlobalTheory.T.semiabelian_glues_over_cover
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:28:16.295791+00:00
 -- url     : https://prove2.me/theorems/9e1d8e04-39f1-5e63-946f-1c5f8f9f5a91

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_ac.Thm_GlobalTheory_T_config_a_theta_lift_vanishing
 -- name    : GlobalTheory.T.config_a_theta_lift_vanishing
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:41:59.528018+00:00
 -- url     : https://prove2.me/theorems/3dac7a35-0599-52d0-b5e0-2742f50deae8

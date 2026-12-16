@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_8e.Thm_GlobalTheory_T_hecke_form_of_doubling
 -- name    : GlobalTheory.T.hecke_form_of_doubling
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:02:37.717768+00:00
 -- url     : https://prove2.me/theorems/398e2bf6-9701-5bfc-a3dd-24e54bc5abb6

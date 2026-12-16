@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_a2.Thm_GlobalTheory_T_theta_eigen_compatibility_first
 -- name    : GlobalTheory.T.theta_eigen_compatibility_first
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:49:35.459679+00:00
 -- url     : https://prove2.me/theorems/3da2ebc5-3bf9-5240-9a68-adb1fedc6775

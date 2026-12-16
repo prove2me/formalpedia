@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_f0.Thm_Formalism_MainNotions_G_CmpJ_PFormsCl_invLeOf_of_cmp
 -- name    : Formalism.MainNotions.G.CmpJ.PFormsCl.invLeOf_of_cmp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T09:10:37.838296+00:00
 -- url     : https://prove2.me/theorems/37f0ac2d-939b-5b59-b6e2-1ba25b9a2208

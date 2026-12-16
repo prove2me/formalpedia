@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_39.Thm_GlobalTheory_Mum_Cover_exists_section_translate_mem
 -- name    : GlobalTheory.Mum.Cover.exists_section_translate_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:37:20.592717+00:00
 -- url     : https://prove2.me/theorems/c439ad62-b8fe-5c7d-8ac5-aa30a131ffc5

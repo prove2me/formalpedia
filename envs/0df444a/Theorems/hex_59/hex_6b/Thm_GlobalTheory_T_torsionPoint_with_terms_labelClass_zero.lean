@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_6b.Thm_GlobalTheory_T_torsionPoint_with_terms_labelClass_zero
 -- name    : GlobalTheory.T.torsionPoint_with_terms_labelClass_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:58:37.154561+00:00
 -- url     : https://prove2.me/theorems/596bdf69-a7ff-57f0-b16a-947207536e42

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_41.Thm_GlobalTheory_RawThetaSup_card_letters
 -- name    : GlobalTheory.RawThetaSup.card_letters
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:15:26.73759+00:00
 -- url     : https://prove2.me/theorems/4d4181b9-f4ca-5f30-8f1f-05dcc871e79c

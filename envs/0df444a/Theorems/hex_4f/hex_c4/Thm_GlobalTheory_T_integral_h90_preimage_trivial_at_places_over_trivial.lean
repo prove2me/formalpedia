@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_c4.Thm_GlobalTheory_T_integral_h90_preimage_trivial_at_places_over_trivial
 -- name    : GlobalTheory.T.integral_h90_preimage_trivial_at_places_over_trivial
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:08:34.88663+00:00
 -- url     : https://prove2.me/theorems/4fc4c289-d358-5739-bbe3-4d10515984ca

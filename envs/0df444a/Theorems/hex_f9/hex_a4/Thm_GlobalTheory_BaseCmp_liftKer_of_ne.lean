@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_a4.Thm_GlobalTheory_BaseCmp_liftKer_of_ne
 -- name    : GlobalTheory.BaseCmp.liftKer_of_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:55:07.767059+00:00
 -- url     : https://prove2.me/theorems/f9a41538-5b59-553e-baf9-da7a59798c40

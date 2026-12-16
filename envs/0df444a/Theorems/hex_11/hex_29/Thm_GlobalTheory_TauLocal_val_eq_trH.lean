@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_29.Thm_GlobalTheory_TauLocal_val_eq_trH
 -- name    : GlobalTheory.TauLocal.val_eq_trH
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:15:43.362479+00:00
 -- url     : https://prove2.me/theorems/1129ba87-b50e-5746-a7a5-9f41e495b991

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_d9.Thm_GlobalTheory_RunJoin_onto_of_page
 -- name    : GlobalTheory.RunJoin.onto_of_page
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T09:28:56.344872+00:00
 -- url     : https://prove2.me/theorems/10d9de58-f4c2-55e8-a2e9-9c170a7eaaea

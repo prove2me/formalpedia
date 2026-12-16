@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_15.Thm_GlobalTheory_T_framedTorsionPoint_torusExtension_eq_of_liesOver
 -- name    : GlobalTheory.T.framedTorsionPoint_torusExtension_eq_of_liesOver
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T11:17:03.597484+00:00
 -- url     : https://prove2.me/theorems/5c15693b-68ed-5d9e-ae9e-ebafdca8373f

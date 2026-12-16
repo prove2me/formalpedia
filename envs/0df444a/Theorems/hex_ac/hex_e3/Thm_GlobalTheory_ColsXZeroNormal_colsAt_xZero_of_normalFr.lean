@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_e3.Thm_GlobalTheory_ColsXZeroNormal_colsAt_xZero_of_normalFr
 -- name    : GlobalTheory.ColsXZeroNormal.colsAt_xZero_of_normalFr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T11:41:34.223415+00:00
 -- url     : https://prove2.me/theorems/ace35e39-4f53-567a-a7eb-0273996439cc

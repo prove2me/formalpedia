@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_ff.Thm_GlobalTheory_T_horizontal_holds
 -- name    : GlobalTheory.T.horizontal_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:13:02.078503+00:00
 -- url     : https://prove2.me/theorems/24ff9139-8372-5def-917d-3161feaa5d89

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_c1.Thm_GlobalTheory_T_cuspForm_clear_denominators_away_from_place
 -- name    : GlobalTheory.T.cuspForm_clear_denominators_away_from_place
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:44:53.365091+00:00
 -- url     : https://prove2.me/theorems/78c1e1a8-d2a7-50e1-b266-95742ecb495f

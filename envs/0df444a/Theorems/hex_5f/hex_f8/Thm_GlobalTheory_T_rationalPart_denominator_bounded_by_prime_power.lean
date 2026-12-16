@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_f8.Thm_GlobalTheory_T_rationalPart_denominator_bounded_by_prime_power
 -- name    : GlobalTheory.T.rationalPart_denominator_bounded_by_prime_power
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:22:01.107796+00:00
 -- url     : https://prove2.me/theorems/5ff8b6d0-8e89-53e5-b185-0e30921d9f65

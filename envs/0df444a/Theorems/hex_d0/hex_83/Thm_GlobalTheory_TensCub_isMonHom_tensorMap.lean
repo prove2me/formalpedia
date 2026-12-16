@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_83.Thm_GlobalTheory_TensCub_isMonHom_tensorMap
 -- name    : GlobalTheory.TensCub.isMonHom_tensorMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:17:16.554324+00:00
 -- url     : https://prove2.me/theorems/d083b823-c7b1-5076-b610-8e9c9a69c7d9

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_fd.Thm_Formalism_MainNotions_G_CmpJ_PFormsCl_valLiftOf_of_cmp
 -- name    : Formalism.MainNotions.G.CmpJ.PFormsCl.valLiftOf_of_cmp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T09:28:59.485838+00:00
 -- url     : https://prove2.me/theorems/6dfd0431-5d37-5979-81c2-8670475d7223

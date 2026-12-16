@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_c5.Thm_GlobalTheory_TangentBaseChange_exists_tangent_baseChange
 -- name    : GlobalTheory.TangentBaseChange.exists_tangent_baseChange
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:21:06.174525+00:00
 -- url     : https://prove2.me/theorems/06c5a4f7-f438-5abf-801c-326bcb141251

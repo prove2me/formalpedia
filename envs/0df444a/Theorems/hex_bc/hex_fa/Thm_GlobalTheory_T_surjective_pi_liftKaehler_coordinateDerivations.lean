@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_fa.Thm_GlobalTheory_T_surjective_pi_liftKaehler_coordinateDerivations
 -- name    : GlobalTheory.T.surjective_pi_liftKaehler_coordinateDerivations
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:41:46.902088+00:00
 -- url     : https://prove2.me/theorems/bcfa3317-e282-53d3-bcf3-dc03d688225d

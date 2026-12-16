@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_dc.Thm_GlobalTheory_T_polarisationFunction_cell_eq_min_integral_comb
 -- name    : GlobalTheory.T.polarisationFunction_cell_eq_min_integral_comb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:08:28.286346+00:00
 -- url     : https://prove2.me/theorems/85dcaff5-cf62-5474-b238-b35802455590

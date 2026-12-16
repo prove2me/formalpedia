@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_23.Thm_GlobalTheory_T_lastColumnArrow_realAverage_functional
 -- name    : GlobalTheory.T.lastColumnArrow_realAverage_functional
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:25:11.651367+00:00
 -- url     : https://prove2.me/theorems/53230477-fbca-5a34-b7b1-de330c74e7d6

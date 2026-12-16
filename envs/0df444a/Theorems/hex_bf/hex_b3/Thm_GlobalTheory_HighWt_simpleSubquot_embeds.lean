@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_b3.Thm_GlobalTheory_HighWt_simpleSubquot_embeds
 -- name    : GlobalTheory.HighWt.simpleSubquot_embeds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T03:53:51.177121+00:00
 -- url     : https://prove2.me/theorems/bfb361e0-be78-5267-b820-8fdf4047699a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_07.Thm_GlobalTheory_DefectHom_exists_evenDefect_hom
 -- name    : GlobalTheory.DefectHom.exists_evenDefect_hom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T05:23:53.322226+00:00
 -- url     : https://prove2.me/theorems/e707eb53-a5cb-5843-bb60-1852d22e6cac

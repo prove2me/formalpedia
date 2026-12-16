@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_5d.Thm_GlobalTheory_AdelicSim_formInt
 -- name    : GlobalTheory.AdelicSim.formInt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T09:14:16.261013+00:00
 -- url     : https://prove2.me/theorems/455d14d7-4a3b-51bf-94ff-0603e3dde22c

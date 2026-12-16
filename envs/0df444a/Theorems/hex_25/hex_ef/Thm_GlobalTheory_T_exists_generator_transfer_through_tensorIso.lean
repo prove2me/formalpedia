@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_ef.Thm_GlobalTheory_T_exists_generator_transfer_through_tensorIso
 -- name    : GlobalTheory.T.exists_generator_transfer_through_tensorIso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:17:48.281889+00:00
 -- url     : https://prove2.me/theorems/25ef9237-d02c-5483-94ad-e6f29efda4dd

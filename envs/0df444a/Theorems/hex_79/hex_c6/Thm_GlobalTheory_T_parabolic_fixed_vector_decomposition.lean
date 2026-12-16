@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_c6.Thm_GlobalTheory_T_parabolic_fixed_vector_decomposition
 -- name    : GlobalTheory.T.parabolic_fixed_vector_decomposition
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:04:32.326987+00:00
 -- url     : https://prove2.me/theorems/79c628c3-87f1-5a57-9833-89939f5363ea

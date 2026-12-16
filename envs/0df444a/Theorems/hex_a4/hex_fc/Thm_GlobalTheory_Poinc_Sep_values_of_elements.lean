@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_fc.Thm_GlobalTheory_Poinc_Sep_values_of_elements
 -- name    : GlobalTheory.Poinc.Sep.values_of_elements
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:25:00.927549+00:00
 -- url     : https://prove2.me/theorems/a4fca94c-1a0d-56e4-af89-34813c890ddb

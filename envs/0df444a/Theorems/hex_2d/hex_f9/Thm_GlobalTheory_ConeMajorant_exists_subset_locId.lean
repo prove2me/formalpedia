@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_f9.Thm_GlobalTheory_ConeMajorant_exists_subset_locId
 -- name    : GlobalTheory.ConeMajorant.exists_subset_locId
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:18:24.144803+00:00
 -- url     : https://prove2.me/theorems/2df95807-2835-5a37-b8ca-015346a0b836

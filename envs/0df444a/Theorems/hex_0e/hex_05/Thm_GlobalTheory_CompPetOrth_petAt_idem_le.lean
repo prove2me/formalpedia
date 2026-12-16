@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_05.Thm_GlobalTheory_CompPetOrth_petAt_idem_le
 -- name    : GlobalTheory.CompPetOrth.petAt_idem_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:13:57.882326+00:00
 -- url     : https://prove2.me/theorems/0e05a98c-4d1f-5d91-aef2-85570031264f

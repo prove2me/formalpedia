@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_f0.Thm_GlobalTheory_T_family_link_downward
 -- name    : GlobalTheory.T.family_link_downward
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:40:13.32491+00:00
 -- url     : https://prove2.me/theorems/27f0ff5f-6a3e-587d-96be-c7490cf8e1f5

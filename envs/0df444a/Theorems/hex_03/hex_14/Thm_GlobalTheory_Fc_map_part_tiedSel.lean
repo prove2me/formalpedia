@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_14.Thm_GlobalTheory_Fc_map_part_tiedSel
 -- name    : GlobalTheory.Fc.map_part_tiedSel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T15:35:15.588491+00:00
 -- url     : https://prove2.me/theorems/0314d78c-85e4-5104-a942-fd7b9340c8a4

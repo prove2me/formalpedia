@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_a1.Thm_GlobalTheory_T_vacuumReadingConstants_levelCover_relate_core
 -- name    : GlobalTheory.T.vacuumReadingConstants_levelCover_relate_core
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T05:20:06.275511+00:00
 -- url     : https://prove2.me/theorems/08a13fbb-9929-5552-a848-3815a3c2c8e2

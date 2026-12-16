@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_6f.Thm_GlobalTheory_FieldPair_exists_place_weighted_over_place
 -- name    : GlobalTheory.FieldPair.exists_place_weighted_over_place
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T03:02:06.749637+00:00
 -- url     : https://prove2.me/theorems/806f99ca-90de-5f75-a81c-00c6878ebb5b

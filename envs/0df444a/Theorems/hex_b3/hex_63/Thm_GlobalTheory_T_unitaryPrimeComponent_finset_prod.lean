@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_63.Thm_GlobalTheory_T_unitaryPrimeComponent_finset_prod
 -- name    : GlobalTheory.T.unitaryPrimeComponent_finset_prod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:12:24.389657+00:00
 -- url     : https://prove2.me/theorems/b363c420-3e03-5fa8-b85f-dfdd628643d4

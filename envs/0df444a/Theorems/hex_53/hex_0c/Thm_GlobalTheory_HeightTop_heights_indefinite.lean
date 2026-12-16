@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_0c.Thm_GlobalTheory_HeightTop_heights_indefinite
 -- name    : GlobalTheory.HeightTop.heights_indefinite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:45:25.876076+00:00
 -- url     : https://prove2.me/theorems/530c8863-e3ed-5734-bf85-481e2ff677de

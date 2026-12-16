@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_94.Thm_GlobalTheory_T_primitive_degeneration_data_iso_of_polarised_iso
 -- name    : GlobalTheory.T.primitive_degeneration_data_iso_of_polarised_iso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:08:24.309608+00:00
 -- url     : https://prove2.me/theorems/2f94c67f-5a07-51eb-9aab-4647e83469bd

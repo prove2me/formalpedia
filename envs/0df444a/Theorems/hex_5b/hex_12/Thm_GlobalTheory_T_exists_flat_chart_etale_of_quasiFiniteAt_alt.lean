@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_12.Thm_GlobalTheory_T_exists_flat_chart_etale_of_quasiFiniteAt_alt
 -- name    : GlobalTheory.T.exists_flat_chart_etale_of_quasiFiniteAt_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:14:01.320681+00:00
 -- url     : https://prove2.me/theorems/5b12093c-86aa-56e6-942a-fe62bb434dd6

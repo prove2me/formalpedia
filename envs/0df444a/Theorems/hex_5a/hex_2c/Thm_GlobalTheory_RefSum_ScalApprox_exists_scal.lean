@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_2c.Thm_GlobalTheory_RefSum_ScalApprox_exists_scal
 -- name    : GlobalTheory.RefSum.ScalApprox.exists_scal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:41:19.145972+00:00
 -- url     : https://prove2.me/theorems/5a2cdafd-38a5-5a9d-a9f7-686e9c10c487

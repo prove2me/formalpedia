@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_1d.Thm_GlobalTheory_AdTh_exists_ccIs_equivAt_serOf_oneMapRow_ofFive
 -- name    : GlobalTheory.AdTh.exists_ccIs_equivAt_serOf_oneMapRow_ofFive
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T01:11:37.98716+00:00
 -- url     : https://prove2.me/theorems/011d92ba-44be-517e-a1e7-bc08ee317c4c

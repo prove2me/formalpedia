@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_bd.Thm_GlobalTheory_RowLift_mem_jacGrp_of_hasLoc
 -- name    : GlobalTheory.RowLift.mem_jacGrp_of_hasLoc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T11:08:15.430491+00:00
 -- url     : https://prove2.me/theorems/8fbdba22-d793-5fe1-9190-090fe42eeae6

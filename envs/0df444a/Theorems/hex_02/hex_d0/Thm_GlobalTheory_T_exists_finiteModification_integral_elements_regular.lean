@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_d0.Thm_GlobalTheory_T_exists_finiteModification_integral_elements_regular
 -- name    : GlobalTheory.T.exists_finiteModification_integral_elements_regular
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:14:01.167542+00:00
 -- url     : https://prove2.me/theorems/02d0bebf-cf81-5408-84c4-526bead61ee8

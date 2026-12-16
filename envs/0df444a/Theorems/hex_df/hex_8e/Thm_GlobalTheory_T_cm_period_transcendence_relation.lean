@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_8e.Thm_GlobalTheory_T_cm_period_transcendence_relation
 -- name    : GlobalTheory.T.cm_period_transcendence_relation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:41:00.228548+00:00
 -- url     : https://prove2.me/theorems/df8e6b7a-abca-59bb-ae95-495c0b41f1b8

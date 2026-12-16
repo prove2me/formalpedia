@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_f7.Thm_GlobalTheory_CompanionTheory_BZPsiPG_Hand_ker_le_twKer
 -- name    : GlobalTheory.CompanionTheory.BZPsiPG.Hand.ker_le_twKer
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T09:23:41.058994+00:00
 -- url     : https://prove2.me/theorems/bcf72363-95be-53d6-a51c-a3d32690213c

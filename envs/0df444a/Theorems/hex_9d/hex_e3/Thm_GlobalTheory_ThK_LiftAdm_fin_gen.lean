@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_e3.Thm_GlobalTheory_ThK_LiftAdm_fin_gen
 -- name    : GlobalTheory.ThK.LiftAdm.fin_gen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:44:03.911522+00:00
 -- url     : https://prove2.me/theorems/9de3a7c7-89c7-5d8a-bfd8-fa5ea006aa8c

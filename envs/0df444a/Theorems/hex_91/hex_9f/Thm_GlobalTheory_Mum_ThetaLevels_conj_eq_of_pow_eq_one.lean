@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_9f.Thm_GlobalTheory_Mum_ThetaLevels_conj_eq_of_pow_eq_one
 -- name    : GlobalTheory.Mum.ThetaLevels.conj_eq_of_pow_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:37:27.480306+00:00
 -- url     : https://prove2.me/theorems/919fa248-a782-539f-9d1a-4a24982e0c20

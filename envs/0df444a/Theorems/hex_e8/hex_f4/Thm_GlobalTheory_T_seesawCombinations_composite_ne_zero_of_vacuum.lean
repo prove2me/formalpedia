@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_f4.Thm_GlobalTheory_T_seesawCombinations_composite_ne_zero_of_vacuum
 -- name    : GlobalTheory.T.seesawCombinations_composite_ne_zero_of_vacuum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:30:04.070029+00:00
 -- url     : https://prove2.me/theorems/e8f407af-62b9-5cd7-9438-004eeb390ab0

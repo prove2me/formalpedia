@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_28.Thm_GlobalTheory_ThFamRead_mem_intU
 -- name    : GlobalTheory.ThFamRead.mem_intU
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:03:20.519322+00:00
 -- url     : https://prove2.me/theorems/05283a9d-a510-5967-befd-20e860145375

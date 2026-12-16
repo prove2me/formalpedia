@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_63.Thm_GlobalTheory_GoodLat_Obj_mLat
 -- name    : GlobalTheory.GoodLat.Obj.mLat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T03:56:50.53289+00:00
 -- url     : https://prove2.me/theorems/5163142b-ef87-56d4-bef3-730b067bf0ab

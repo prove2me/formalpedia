@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_8e.Thm_GlobalTheory_Core_Rk_IP_innerProduct_convergent_conj
 -- name    : GlobalTheory.Core.Rk.IP.innerProduct_convergent_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-11T06:16:51.442494+00:00
 -- url     : https://prove2.me/theorems/568e7e10-aff6-5bc0-9c8d-4498a41aef39

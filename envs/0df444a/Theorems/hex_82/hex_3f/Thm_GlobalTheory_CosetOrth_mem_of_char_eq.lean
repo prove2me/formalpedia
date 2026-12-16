@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_3f.Thm_GlobalTheory_CosetOrth_mem_of_char_eq
 -- name    : GlobalTheory.CosetOrth.mem_of_char_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:53:22.302887+00:00
 -- url     : https://prove2.me/theorems/823f452d-a44f-5cab-8565-77ab40ac3203

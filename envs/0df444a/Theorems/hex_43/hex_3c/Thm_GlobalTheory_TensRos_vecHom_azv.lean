@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_3c.Thm_GlobalTheory_TensRos_vecHom_azv
 -- name    : GlobalTheory.TensRos.vecHom_azv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:41:55.674737+00:00
 -- url     : https://prove2.me/theorems/433cf6f0-7dc8-55e8-a8ee-13b07261df21

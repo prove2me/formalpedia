@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_09.Thm_GlobalTheory_ThK_ConeEulerPure_ne_zero_of_hasProd
 -- name    : GlobalTheory.ThK.ConeEulerPure.ne_zero_of_hasProd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:35:39.517711+00:00
 -- url     : https://prove2.me/theorems/61091f0d-db1b-5412-bdfa-51182877e26b

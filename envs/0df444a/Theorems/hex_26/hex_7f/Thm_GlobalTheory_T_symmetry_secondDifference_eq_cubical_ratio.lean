@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_7f.Thm_GlobalTheory_T_symmetry_secondDifference_eq_cubical_ratio
 -- name    : GlobalTheory.T.symmetry_secondDifference_eq_cubical_ratio
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:41:26.577564+00:00
 -- url     : https://prove2.me/theorems/267f07e6-9c92-5417-8356-09cfacd15809

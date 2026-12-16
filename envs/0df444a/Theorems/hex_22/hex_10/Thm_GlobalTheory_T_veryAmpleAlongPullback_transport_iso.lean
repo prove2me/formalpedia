@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_10.Thm_GlobalTheory_T_veryAmpleAlongPullback_transport_iso
 -- name    : GlobalTheory.T.veryAmpleAlongPullback_transport_iso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:10:52.655323+00:00
 -- url     : https://prove2.me/theorems/22106c11-dc48-594e-b2b9-264d6712925c

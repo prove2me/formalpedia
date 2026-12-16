@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_00.Thm_GlobalTheory_TensRos_ros_pr
 -- name    : GlobalTheory.TensRos.ros_pr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:40:35.011566+00:00
 -- url     : https://prove2.me/theorems/01009b10-82af-5c91-b8bf-5ae405db9b44

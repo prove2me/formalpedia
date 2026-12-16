@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_0c.Thm_GlobalTheory_T_balanced_entries_bounded_siegelReduced
 -- name    : GlobalTheory.T.balanced_entries_bounded_siegelReduced
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:27:14.152691+00:00
 -- url     : https://prove2.me/theorems/430c72f6-9372-5f1d-9aea-ee039fc0294c

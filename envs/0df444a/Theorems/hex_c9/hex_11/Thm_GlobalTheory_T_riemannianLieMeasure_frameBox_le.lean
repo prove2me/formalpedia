@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_11.Thm_GlobalTheory_T_riemannianLieMeasure_frameBox_le
 -- name    : GlobalTheory.T.riemannianLieMeasure_frameBox_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:21:12.186911+00:00
 -- url     : https://prove2.me/theorems/c9116704-e2b9-5009-81b1-f005244b5b69

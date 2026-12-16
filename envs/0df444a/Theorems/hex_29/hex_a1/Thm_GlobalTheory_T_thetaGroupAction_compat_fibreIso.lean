@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_a1.Thm_GlobalTheory_T_thetaGroupAction_compat_fibreIso
 -- name    : GlobalTheory.T.thetaGroupAction_compat_fibreIso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:41:22.878486+00:00
 -- url     : https://prove2.me/theorems/29a10b1c-66a5-5e49-a1c5-9a7fb3faeaac

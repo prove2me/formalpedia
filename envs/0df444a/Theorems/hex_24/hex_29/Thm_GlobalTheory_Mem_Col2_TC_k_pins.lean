@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_29.Thm_GlobalTheory_Mem_Col2_TC_k_pins
 -- name    : GlobalTheory.Mem.Col2.TC.k_pins
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T14:45:13.091408+00:00
 -- url     : https://prove2.me/theorems/2429810b-c85a-5840-8b67-20182e8d7cf8

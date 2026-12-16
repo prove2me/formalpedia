@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_dd.Thm_GlobalTheory_TensorGlue_exists_glue
 -- name    : GlobalTheory.TensorGlue.exists_glue
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:39:23.113525+00:00
 -- url     : https://prove2.me/theorems/61dd8140-5f2a-586f-8e44-3da4609904f7

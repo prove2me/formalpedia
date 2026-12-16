@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_ba.Thm_GlobalTheory_TensBal_SpanPf_B_comm
 -- name    : GlobalTheory.TensBal.SpanPf.B_comm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:38:13.790962+00:00
 -- url     : https://prove2.me/theorems/d5ba8713-5e0e-5721-81ef-f5de5726c7f1

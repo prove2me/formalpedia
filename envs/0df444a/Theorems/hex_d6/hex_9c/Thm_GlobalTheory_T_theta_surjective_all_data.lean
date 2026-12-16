@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_9c.Thm_GlobalTheory_T_theta_surjective_all_data
 -- name    : GlobalTheory.T.theta_surjective_all_data
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:53:44.544491+00:00
 -- url     : https://prove2.me/theorems/d69c6e31-f488-521c-b331-0843715a9259

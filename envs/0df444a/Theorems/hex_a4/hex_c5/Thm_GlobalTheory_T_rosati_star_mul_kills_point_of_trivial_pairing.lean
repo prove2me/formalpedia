@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_c5.Thm_GlobalTheory_T_rosati_star_mul_kills_point_of_trivial_pairing
 -- name    : GlobalTheory.T.rosati_star_mul_kills_point_of_trivial_pairing
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:25:06.642031+00:00
 -- url     : https://prove2.me/theorems/a4c54380-8f61-5743-b800-d127ac6c2ac4

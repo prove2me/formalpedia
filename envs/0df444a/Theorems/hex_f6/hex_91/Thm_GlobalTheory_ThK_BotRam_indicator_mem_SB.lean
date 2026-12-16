@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_91.Thm_GlobalTheory_ThK_BotRam_indicator_mem_SB
 -- name    : GlobalTheory.ThK.BotRam.indicator_mem_SB
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:31:36.556297+00:00
 -- url     : https://prove2.me/theorems/f691027b-1946-53b3-8ec2-927587385acf

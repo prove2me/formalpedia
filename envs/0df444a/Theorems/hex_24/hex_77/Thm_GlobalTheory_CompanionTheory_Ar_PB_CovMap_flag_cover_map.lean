@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_77.Thm_GlobalTheory_CompanionTheory_Ar_PB_CovMap_flag_cover_map
 -- name    : GlobalTheory.CompanionTheory.Ar.PB.CovMap.flag_cover_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T11:41:26.695239+00:00
 -- url     : https://prove2.me/theorems/2477df85-b23d-5675-8acd-fd05af998aca

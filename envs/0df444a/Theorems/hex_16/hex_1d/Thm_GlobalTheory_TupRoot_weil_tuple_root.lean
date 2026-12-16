@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_1d.Thm_GlobalTheory_TupRoot_weil_tuple_root
 -- name    : GlobalTheory.TupRoot.weil_tuple_root
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T16:44:05.809992+00:00
 -- url     : https://prove2.me/theorems/161d1e27-e43d-5f7c-bb83-9c0055d68c8b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_e9.Thm_GlobalTheory_ResidueEisenstein_summable_height_rpow_reps
 -- name    : GlobalTheory.ResidueEisenstein.summable_height_rpow_reps
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:59:33.951626+00:00
 -- url     : https://prove2.me/theorems/7ce9f03d-c822-511f-8358-5f0efc4c2929

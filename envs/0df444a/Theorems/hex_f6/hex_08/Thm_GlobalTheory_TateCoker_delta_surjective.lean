@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_08.Thm_GlobalTheory_TateCoker_delta_surjective
 -- name    : GlobalTheory.TateCoker.delta_surjective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:43:52.047634+00:00
 -- url     : https://prove2.me/theorems/f60874d1-f018-5d2c-a52e-6f02030f8bb6

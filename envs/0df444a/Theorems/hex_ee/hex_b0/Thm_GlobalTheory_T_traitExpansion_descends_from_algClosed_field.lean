@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_b0.Thm_GlobalTheory_T_traitExpansion_descends_from_algClosed_field
 -- name    : GlobalTheory.T.traitExpansion_descends_from_algClosed_field
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:51:49.215476+00:00
 -- url     : https://prove2.me/theorems/eeb043a9-997f-568f-9037-3f4e835ef65a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_cf.Thm_GlobalTheory_T_exists_pureTensorSum_datum_routeThroughSmallVertex
 -- name    : GlobalTheory.T.exists_pureTensorSum_datum_routeThroughSmallVertex
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:41:05.732484+00:00
 -- url     : https://prove2.me/theorems/8dcf0f75-eb1c-5f05-98c1-7cc4b8589af3

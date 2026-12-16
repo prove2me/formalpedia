@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_b8.Thm_GlobalTheory_CovIntNum_sizeK_eq
 -- name    : GlobalTheory.CovIntNum.sizeK_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:42:14.198165+00:00
 -- url     : https://prove2.me/theorems/b1b8a132-a48e-5602-bfa2-09f9d2d1ec4e

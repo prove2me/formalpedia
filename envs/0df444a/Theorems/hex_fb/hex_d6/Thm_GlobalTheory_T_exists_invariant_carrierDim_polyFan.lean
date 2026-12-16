@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_d6.Thm_GlobalTheory_T_exists_invariant_carrierDim_polyFan
 -- name    : GlobalTheory.T.exists_invariant_carrierDim_polyFan
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:21:14.495378+00:00
 -- url     : https://prove2.me/theorems/fbd67a82-7535-50c2-9814-358c7574a1bc

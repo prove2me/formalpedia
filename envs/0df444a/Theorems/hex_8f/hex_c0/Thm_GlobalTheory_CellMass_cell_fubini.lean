@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_c0.Thm_GlobalTheory_CellMass_cell_fubini
 -- name    : GlobalTheory.CellMass.cell_fubini
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T05:30:29.611103+00:00
 -- url     : https://prove2.me/theorems/8fc09fcc-5510-507a-bf0b-1fcce7fd605a

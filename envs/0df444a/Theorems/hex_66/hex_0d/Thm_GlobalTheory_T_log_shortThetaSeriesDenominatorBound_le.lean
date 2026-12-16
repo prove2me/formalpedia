@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_0d.Thm_GlobalTheory_T_log_shortThetaSeriesDenominatorBound_le
 -- name    : GlobalTheory.T.log_shortThetaSeriesDenominatorBound_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:11:17.96549+00:00
 -- url     : https://prove2.me/theorems/660dddc6-aa36-5a99-be23-7913aa18810c

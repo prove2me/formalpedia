@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_d7.Thm_GlobalTheory_Mum_Desc_sum_flat_surjective_quasiCompact
 -- name    : GlobalTheory.Mum.Desc.sum_flat_surjective_quasiCompact
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:43:52.837053+00:00
 -- url     : https://prove2.me/theorems/0ad79b05-be48-5e36-9015-844b40566433

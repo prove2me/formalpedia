@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_2b.Thm_GlobalTheory_RegParams_relSnc_of_regular_params
 -- name    : GlobalTheory.RegParams.relSnc_of_regular_params
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T11:00:15.969662+00:00
 -- url     : https://prove2.me/theorems/e52bf799-2aa7-53b6-86ac-bb42c39925b7

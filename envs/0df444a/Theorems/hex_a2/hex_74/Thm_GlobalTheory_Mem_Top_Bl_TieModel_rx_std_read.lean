@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_74.Thm_GlobalTheory_Mem_Top_Bl_TieModel_rx_std_read
 -- name    : GlobalTheory.Mem.Top.Bl.TieModel.rx_std_read
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T14:48:04.774685+00:00
 -- url     : https://prove2.me/theorems/a274c346-e7ac-5be2-89e4-5eff7a34ab87

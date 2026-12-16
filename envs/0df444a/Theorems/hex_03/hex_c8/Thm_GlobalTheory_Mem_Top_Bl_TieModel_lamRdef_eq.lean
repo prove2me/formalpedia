@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_c8.Thm_GlobalTheory_Mem_Top_Bl_TieModel_lamRdef_eq
 -- name    : GlobalTheory.Mem.Top.Bl.TieModel.lamRdef_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T14:47:17.299149+00:00
 -- url     : https://prove2.me/theorems/03c8cb1b-c50b-576e-9f3d-9ee5a4418d4e

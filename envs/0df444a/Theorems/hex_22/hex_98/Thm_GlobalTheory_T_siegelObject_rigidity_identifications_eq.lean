@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_98.Thm_GlobalTheory_T_siegelObject_rigidity_identifications_eq
 -- name    : GlobalTheory.T.siegelObject_rigidity_identifications_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:34:06.740813+00:00
 -- url     : https://prove2.me/theorems/229856e1-08cf-5721-b5d8-2699e97e6455

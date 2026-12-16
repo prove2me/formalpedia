@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_2c.Thm_GlobalTheory_RefSum_oscLe_two
 -- name    : GlobalTheory.RefSum.oscLe_two
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:56:03.073455+00:00
 -- url     : https://prove2.me/theorems/4d2c0003-ac3d-56dd-b705-1313b0f2dfd6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_42.Thm_GlobalTheory_ThK_BotRam_exists_mult
 -- name    : GlobalTheory.ThK.BotRam.exists_mult
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:39:15.728853+00:00
 -- url     : https://prove2.me/theorems/18429b05-a6f0-5256-912e-3eb7cce55c86

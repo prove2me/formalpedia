@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_64.Thm_GlobalTheory_T_levi_character_cusp_integral
 -- name    : GlobalTheory.T.levi_character_cusp_integral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:45:21.309171+00:00
 -- url     : https://prove2.me/theorems/ef64bec4-1137-559a-b676-2ce8d69aecd6

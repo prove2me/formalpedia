@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_41.Thm_GlobalTheory_Poinc_Sep_TwistTranslate_twistSum_translate
 -- name    : GlobalTheory.Poinc.Sep.TwistTranslate.twistSum_translate
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T03:41:17.415287+00:00
 -- url     : https://prove2.me/theorems/8841a8e8-1144-5682-8ce6-3662826a6143

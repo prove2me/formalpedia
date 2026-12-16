@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_76.Thm_GlobalTheory_MiTop_centralRatio_red_eq_one_alt
 -- name    : GlobalTheory.MiTop.centralRatio_red_eq_one_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:07:51.139486+00:00
 -- url     : https://prove2.me/theorems/6876ab6f-245d-5900-95da-a2f92df343dd

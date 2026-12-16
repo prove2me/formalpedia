@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_67.Thm_GlobalTheory_ThKTruncAct_mat_compl
 -- name    : GlobalTheory.ThKTruncAct.mat_compl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:07:58.980855+00:00
 -- url     : https://prove2.me/theorems/8a6731a9-2697-5347-b1d4-78534bb67a57

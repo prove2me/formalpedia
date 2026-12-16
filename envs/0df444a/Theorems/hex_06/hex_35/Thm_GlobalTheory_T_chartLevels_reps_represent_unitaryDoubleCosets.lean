@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_35.Thm_GlobalTheory_T_chartLevels_reps_represent_unitaryDoubleCosets
 -- name    : GlobalTheory.T.chartLevels_reps_represent_unitaryDoubleCosets
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-14T05:39:07.470858+00:00
 -- url     : https://prove2.me/theorems/06353cbf-4314-57cc-a4d3-38bcc0c6eff5

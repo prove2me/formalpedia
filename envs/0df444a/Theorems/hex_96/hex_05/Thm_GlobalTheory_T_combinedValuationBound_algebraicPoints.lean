@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_05.Thm_GlobalTheory_T_combinedValuationBound_algebraicPoints
 -- name    : GlobalTheory.T.combinedValuationBound_algebraicPoints
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T13:12:46.030047+00:00
 -- url     : https://prove2.me/theorems/960582e4-0391-5c33-a25b-41d16b107466

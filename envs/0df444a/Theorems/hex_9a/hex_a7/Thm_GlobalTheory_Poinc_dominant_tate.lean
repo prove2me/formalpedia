@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_a7.Thm_GlobalTheory_Poinc_dominant_tate
 -- name    : GlobalTheory.Poinc.dominant_tate
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T17:07:53.938609+00:00
 -- url     : https://prove2.me/theorems/9aa7b46d-b069-5950-a686-4a3eb7ea5395

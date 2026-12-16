@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_40.Thm_GlobalTheory_T_unfoldingJointData_twist_ratio_at_detRoots
 -- name    : GlobalTheory.T.unfoldingJointData_twist_ratio_at_detRoots
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:16:08.053988+00:00
 -- url     : https://prove2.me/theorems/2e40cc7b-f7a5-54ef-a6e1-a3051eda5334

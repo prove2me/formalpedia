@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_f6.Thm_Gambini2026_infinite_n2_a_one
 -- name    : Gambini2026.infinite_n2_a_one
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-16T02:28:40.792285+00:00
 -- url     : https://prove2.me/theorems/cdf68fbe-34dd-55ee-81f5-33eaff22e53a

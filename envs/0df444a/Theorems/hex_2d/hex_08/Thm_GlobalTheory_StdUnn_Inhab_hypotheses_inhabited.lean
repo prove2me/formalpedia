@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_08.Thm_GlobalTheory_StdUnn_Inhab_hypotheses_inhabited
 -- name    : GlobalTheory.StdUnn.Inhab.hypotheses_inhabited
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T09:13:43.503713+00:00
 -- url     : https://prove2.me/theorems/2d083d73-53a8-5b7c-9023-a574e058e4ba

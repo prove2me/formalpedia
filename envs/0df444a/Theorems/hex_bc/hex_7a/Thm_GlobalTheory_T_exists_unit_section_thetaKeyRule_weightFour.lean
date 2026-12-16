@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_7a.Thm_GlobalTheory_T_exists_unit_section_thetaKeyRule_weightFour
 -- name    : GlobalTheory.T.exists_unit_section_thetaKeyRule_weightFour
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:12:41.651198+00:00
 -- url     : https://prove2.me/theorems/bc7ade88-2d93-55cc-bd5f-340a97ec5d43

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_57.Thm_GlobalTheory_T_row_cusp_multiplicity_input_alt
 -- name    : GlobalTheory.T.row_cusp_multiplicity_input_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T16:10:48.035291+00:00
 -- url     : https://prove2.me/theorems/f0577e40-04d8-51c4-805f-53f5f8d25ce9

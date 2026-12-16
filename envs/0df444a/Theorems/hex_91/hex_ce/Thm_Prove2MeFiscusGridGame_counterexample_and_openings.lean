@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_ce.Thm_Prove2MeFiscusGridGame_counterexample_and_openings
 -- name    : Prove2MeFiscusGridGame.counterexample_and_openings
--- status  : Open
+-- status  : Proved
 -- author  : @cinna-davis
 -- created : 2026-12-08T05:38:03.969538+00:00
 -- url     : https://prove2.me/theorems/91ce9d69-214e-5a5f-9bac-01c09d49efb3

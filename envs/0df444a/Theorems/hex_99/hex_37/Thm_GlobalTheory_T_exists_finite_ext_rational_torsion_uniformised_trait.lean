@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_37.Thm_GlobalTheory_T_exists_finite_ext_rational_torsion_uniformised_trait
 -- name    : GlobalTheory.T.exists_finite_ext_rational_torsion_uniformised_trait
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:08:30.628481+00:00
 -- url     : https://prove2.me/theorems/9937e7d8-15ea-5f69-99d1-5428f4dfba27

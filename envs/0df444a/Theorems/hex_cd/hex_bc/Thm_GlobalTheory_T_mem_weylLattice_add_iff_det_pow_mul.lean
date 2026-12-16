@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_bc.Thm_GlobalTheory_T_mem_weylLattice_add_iff_det_pow_mul
 -- name    : GlobalTheory.T.mem_weylLattice_add_iff_det_pow_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T15:51:49.675852+00:00
 -- url     : https://prove2.me/theorems/cdbc2d71-45b5-5837-93a1-3e2cb286eadb

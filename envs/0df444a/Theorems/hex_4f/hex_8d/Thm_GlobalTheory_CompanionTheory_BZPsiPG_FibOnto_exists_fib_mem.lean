@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_8d.Thm_GlobalTheory_CompanionTheory_BZPsiPG_FibOnto_exists_fib_mem
 -- name    : GlobalTheory.CompanionTheory.BZPsiPG.FibOnto.exists_fib_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:44:47.387248+00:00
 -- url     : https://prove2.me/theorems/4f8d5e10-eff2-5014-93b5-09a54b9f8c49

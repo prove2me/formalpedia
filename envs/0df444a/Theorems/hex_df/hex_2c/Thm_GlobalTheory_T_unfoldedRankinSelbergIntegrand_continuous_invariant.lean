@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_2c.Thm_GlobalTheory_T_unfoldedRankinSelbergIntegrand_continuous_invariant
 -- name    : GlobalTheory.T.unfoldedRankinSelbergIntegrand_continuous_invariant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:12:24.351814+00:00
 -- url     : https://prove2.me/theorems/df2cdd8e-b088-59c7-ad4f-20009b2aa1f3

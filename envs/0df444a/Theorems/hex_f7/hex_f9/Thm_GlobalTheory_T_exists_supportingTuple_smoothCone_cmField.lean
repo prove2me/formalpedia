@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_f9.Thm_GlobalTheory_T_exists_supportingTuple_smoothCone_cmField
 -- name    : GlobalTheory.T.exists_supportingTuple_smoothCone_cmField
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-11T05:37:10.380995+00:00
 -- url     : https://prove2.me/theorems/f7f94735-a495-5984-8ed8-f3d2a0d2939f

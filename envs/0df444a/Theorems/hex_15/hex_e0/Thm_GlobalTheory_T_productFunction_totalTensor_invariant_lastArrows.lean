@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_e0.Thm_GlobalTheory_T_productFunction_totalTensor_invariant_lastArrows
 -- name    : GlobalTheory.T.productFunction_totalTensor_invariant_lastArrows
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:15:50.73778+00:00
 -- url     : https://prove2.me/theorems/15e0fe92-12ea-54e2-90ed-0541b7ebe453

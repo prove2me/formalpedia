@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_b6.Thm_GlobalTheory_T_twisted_map_sends_chart_opens
 -- name    : GlobalTheory.T.twisted_map_sends_chart_opens
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:02:54.588482+00:00
 -- url     : https://prove2.me/theorems/eab6d1f6-c1ee-589a-bdc4-dbe5e60c3d09

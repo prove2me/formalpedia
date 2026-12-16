@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_2a.Thm_CompanionTheory_PfDual_rigdesc_pf
 -- name    : CompanionTheory.PfDual.rigdesc_pf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:06:51.818477+00:00
 -- url     : https://prove2.me/theorems/3a2a0fc0-48ed-5bdb-bd1d-3f6a2cd2b197

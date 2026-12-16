@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_cf.Thm_GlobalTheory_LocM_FJ_MultiRing_algebraMap_injective
 -- name    : GlobalTheory.LocM.FJ.MultiRing.algebraMap_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:12:07.219831+00:00
 -- url     : https://prove2.me/theorems/57cfd23a-7194-5f7b-a977-81151776bd3e

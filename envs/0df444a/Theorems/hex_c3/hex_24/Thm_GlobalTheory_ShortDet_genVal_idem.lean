@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_24.Thm_GlobalTheory_ShortDet_genVal_idem
 -- name    : GlobalTheory.ShortDet.genVal_idem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:11:52.303942+00:00
 -- url     : https://prove2.me/theorems/c324cde3-10e1-53ab-bf21-3c69e26c35f7

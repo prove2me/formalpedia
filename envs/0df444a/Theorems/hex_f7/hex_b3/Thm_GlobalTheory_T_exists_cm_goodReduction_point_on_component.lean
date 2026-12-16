@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_b3.Thm_GlobalTheory_T_exists_cm_goodReduction_point_on_component
 -- name    : GlobalTheory.T.exists_cm_goodReduction_point_on_component
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T17:59:53.62595+00:00
 -- url     : https://prove2.me/theorems/f7b3942d-2ab6-5701-b026-6c2d13fb547b

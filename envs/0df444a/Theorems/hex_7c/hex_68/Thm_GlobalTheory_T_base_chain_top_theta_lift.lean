@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_68.Thm_GlobalTheory_T_base_chain_top_theta_lift
 -- name    : GlobalTheory.T.base_chain_top_theta_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:47:08.904127+00:00
 -- url     : https://prove2.me/theorems/7c685a87-d3cd-50bd-a388-f88c7fbbea32

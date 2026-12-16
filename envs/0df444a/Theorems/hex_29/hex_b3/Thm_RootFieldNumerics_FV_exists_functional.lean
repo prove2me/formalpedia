@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_b3.Thm_RootFieldNumerics_FV_exists_functional
 -- name    : RootFieldNumerics.FV.exists_functional
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T13:43:01.865586+00:00
 -- url     : https://prove2.me/theorems/29b3da32-20f9-53c3-a5d4-7467b9684a3e

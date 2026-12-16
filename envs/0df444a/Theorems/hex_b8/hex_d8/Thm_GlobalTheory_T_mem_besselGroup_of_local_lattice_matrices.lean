@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_d8.Thm_GlobalTheory_T_mem_besselGroup_of_local_lattice_matrices
 -- name    : GlobalTheory.T.mem_besselGroup_of_local_lattice_matrices
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:57:11.107624+00:00
 -- url     : https://prove2.me/theorems/b8d89e86-1846-56d0-a6e2-42371efa4e1e

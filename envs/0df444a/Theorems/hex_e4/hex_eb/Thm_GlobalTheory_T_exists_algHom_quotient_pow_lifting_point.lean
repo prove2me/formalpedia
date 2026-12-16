@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_eb.Thm_GlobalTheory_T_exists_algHom_quotient_pow_lifting_point
 -- name    : GlobalTheory.T.exists_algHom_quotient_pow_lifting_point
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:58:06.894868+00:00
 -- url     : https://prove2.me/theorems/e4ebfa24-5e99-51b6-a68b-5177ef3b546a

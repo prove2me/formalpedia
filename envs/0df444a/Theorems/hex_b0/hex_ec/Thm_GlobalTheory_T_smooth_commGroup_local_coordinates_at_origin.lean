@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_ec.Thm_GlobalTheory_T_smooth_commGroup_local_coordinates_at_origin
 -- name    : GlobalTheory.T.smooth_commGroup_local_coordinates_at_origin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:31:36.461623+00:00
 -- url     : https://prove2.me/theorems/b0eca382-b517-5f9a-a4d1-01b1b7e96678

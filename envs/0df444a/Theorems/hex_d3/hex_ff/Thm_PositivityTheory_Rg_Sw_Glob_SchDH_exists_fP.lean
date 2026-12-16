@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_ff.Thm_PositivityTheory_Rg_Sw_Glob_SchDH_exists_fP
 -- name    : PositivityTheory.Rg.Sw.Glob.SchDH.exists_fP
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T16:07:41.032484+00:00
 -- url     : https://prove2.me/theorems/d3ff1231-7b3d-57a0-ab17-30e23acf9330

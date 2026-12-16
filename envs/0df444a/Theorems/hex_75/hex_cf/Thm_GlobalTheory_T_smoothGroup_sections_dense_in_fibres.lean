@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_cf.Thm_GlobalTheory_T_smoothGroup_sections_dense_in_fibres
 -- name    : GlobalTheory.T.smoothGroup_sections_dense_in_fibres
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:19:32.179657+00:00
 -- url     : https://prove2.me/theorems/75cf3cd8-9b3e-5e16-9791-bf482d43c6d3

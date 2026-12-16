@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_fc.Thm_GlobalTheory_StdRead_CharVal_om_vac_eq
 -- name    : GlobalTheory.StdRead.CharVal.om_vac_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:09:00.489483+00:00
 -- url     : https://prove2.me/theorems/acfca891-5fe9-573d-8a4f-e240d309b7ba

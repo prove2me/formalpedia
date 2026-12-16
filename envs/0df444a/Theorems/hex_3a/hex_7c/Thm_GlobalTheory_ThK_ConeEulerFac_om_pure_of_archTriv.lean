@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_7c.Thm_GlobalTheory_ThK_ConeEulerFac_om_pure_of_archTriv
 -- name    : GlobalTheory.ThK.ConeEulerFac.om_pure_of_archTriv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:45:16.588764+00:00
 -- url     : https://prove2.me/theorems/3a7cfe34-e08b-5ef5-964f-0c6a1eca4f6e

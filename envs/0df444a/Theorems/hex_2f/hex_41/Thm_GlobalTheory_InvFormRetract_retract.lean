@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_41.Thm_GlobalTheory_InvFormRetract_retract
 -- name    : GlobalTheory.InvFormRetract.retract
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:08:25.400024+00:00
 -- url     : https://prove2.me/theorems/2f419931-b44a-5566-94fa-e5ddaf138adb

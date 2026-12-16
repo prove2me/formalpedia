@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_61.Thm_GlobalTheory_TensRosati_sum_right
 -- name    : GlobalTheory.TensRosati.sum_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:34:55.034568+00:00
 -- url     : https://prove2.me/theorems/2d614e08-603e-59f9-82b4-e521c2c91526

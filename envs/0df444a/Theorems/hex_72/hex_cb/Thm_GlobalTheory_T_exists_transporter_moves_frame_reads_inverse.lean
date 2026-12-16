@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_cb.Thm_GlobalTheory_T_exists_transporter_moves_frame_reads_inverse
 -- name    : GlobalTheory.T.exists_transporter_moves_frame_reads_inverse
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:44:56.291609+00:00
 -- url     : https://prove2.me/theorems/72cbdae8-6825-5c58-abce-00550f612512

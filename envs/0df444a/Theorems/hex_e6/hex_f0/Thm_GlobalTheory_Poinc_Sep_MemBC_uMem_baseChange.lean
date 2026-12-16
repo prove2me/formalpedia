@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_f0.Thm_GlobalTheory_Poinc_Sep_MemBC_uMem_baseChange
 -- name    : GlobalTheory.Poinc.Sep.MemBC.uMem_baseChange
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:05:24.618121+00:00
 -- url     : https://prove2.me/theorems/e6f09624-333d-52dd-83d4-11340f63414a

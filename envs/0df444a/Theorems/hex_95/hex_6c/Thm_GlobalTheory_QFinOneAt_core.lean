@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_6c.Thm_GlobalTheory_QFinOneAt_core
 -- name    : GlobalTheory.QFinOneAt.core
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:30:31.187862+00:00
 -- url     : https://prove2.me/theorems/956c29b1-2074-59ff-a79b-9ff7eee68912

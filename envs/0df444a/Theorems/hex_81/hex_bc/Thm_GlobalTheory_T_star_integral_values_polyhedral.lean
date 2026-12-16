@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_bc.Thm_GlobalTheory_T_star_integral_values_polyhedral
 -- name    : GlobalTheory.T.star_integral_values_polyhedral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:45:48.936783+00:00
 -- url     : https://prove2.me/theorems/81bcefb3-c038-529f-adc7-11a6053373e8

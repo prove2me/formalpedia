@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_3f.Thm_GlobalTheory_InvFormBC_isBaseChange_invForm
 -- name    : GlobalTheory.InvFormBC.isBaseChange_invForm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:01:51.526746+00:00
 -- url     : https://prove2.me/theorems/643f9be0-978e-5558-9bf7-d1af81466e09

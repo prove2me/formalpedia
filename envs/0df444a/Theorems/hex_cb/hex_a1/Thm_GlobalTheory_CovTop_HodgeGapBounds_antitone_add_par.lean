@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_a1.Thm_GlobalTheory_CovTop_HodgeGapBounds_antitone_add_par
 -- name    : GlobalTheory.CovTop.HodgeGapBounds.antitone_add_par
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:43:56.680482+00:00
 -- url     : https://prove2.me/theorems/cba1104a-ad09-5f79-93c0-fc31ff2f8de1

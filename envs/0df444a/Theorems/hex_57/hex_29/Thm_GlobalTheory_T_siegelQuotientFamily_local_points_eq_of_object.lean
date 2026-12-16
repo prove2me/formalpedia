@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_29.Thm_GlobalTheory_T_siegelQuotientFamily_local_points_eq_of_object
 -- name    : GlobalTheory.T.siegelQuotientFamily_local_points_eq_of_object
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:32:23.159573+00:00
 -- url     : https://prove2.me/theorems/572942e4-bb30-5002-8f5e-a00d16dd0de8

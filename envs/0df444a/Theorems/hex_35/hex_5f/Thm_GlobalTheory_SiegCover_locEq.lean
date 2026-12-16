@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_5f.Thm_GlobalTheory_SiegCover_locEq
 -- name    : GlobalTheory.SiegCover.locEq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T11:42:34.880091+00:00
 -- url     : https://prove2.me/theorems/355f2c1a-e035-5815-b024-de8827c3bd9e

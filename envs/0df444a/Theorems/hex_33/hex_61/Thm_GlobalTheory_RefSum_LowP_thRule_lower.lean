@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_61.Thm_GlobalTheory_RefSum_LowP_thRule_lower
 -- name    : GlobalTheory.RefSum.LowP.thRule_lower
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T11:04:08.298905+00:00
 -- url     : https://prove2.me/theorems/3361e502-8598-5dde-a357-4b71bcbb63d3

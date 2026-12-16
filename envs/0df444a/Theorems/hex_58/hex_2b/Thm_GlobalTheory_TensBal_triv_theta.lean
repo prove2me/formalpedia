@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_2b.Thm_GlobalTheory_TensBal_triv_theta
 -- name    : GlobalTheory.TensBal.triv_theta
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T09:55:47.639234+00:00
 -- url     : https://prove2.me/theorems/582bbd9b-751b-569a-8332-609f09e22418

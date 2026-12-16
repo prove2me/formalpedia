@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_93.Thm_GlobalTheory_TensEven_pt_one
 -- name    : GlobalTheory.TensEven.pt_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:41:40.257296+00:00
 -- url     : https://prove2.me/theorems/de9383a5-535c-5ce2-ba70-3f7b43a572a6

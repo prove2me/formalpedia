@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_28.Thm_GlobalTheory_SlopeDesc_cuspW_le
 -- name    : GlobalTheory.SlopeDesc.cuspW_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:10:52.728517+00:00
 -- url     : https://prove2.me/theorems/1728d51e-c254-5c71-a9c4-f5c95a45e4a6

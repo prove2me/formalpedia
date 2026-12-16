@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_8b.Thm_GlobalTheory_T_family_rows_columns_valid
 -- name    : GlobalTheory.T.family_rows_columns_valid
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:21:56.015512+00:00
 -- url     : https://prove2.me/theorems/df8b04c4-418c-5605-acc9-86d9de831b42

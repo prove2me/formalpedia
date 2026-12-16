@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_84.Thm_GlobalTheory_T_exists_linearEquiv_mul_twistingSection_integral
 -- name    : GlobalTheory.T.exists_linearEquiv_mul_twistingSection_integral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:18:30.007649+00:00
 -- url     : https://prove2.me/theorems/a48487af-5930-51fd-a216-e8aa5192151c

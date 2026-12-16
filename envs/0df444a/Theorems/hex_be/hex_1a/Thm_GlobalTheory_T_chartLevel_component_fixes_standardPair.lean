@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_1a.Thm_GlobalTheory_T_chartLevel_component_fixes_standardPair
 -- name    : GlobalTheory.T.chartLevel_component_fixes_standardPair
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:33:01.730482+00:00
 -- url     : https://prove2.me/theorems/be1a0718-bbd5-5f1b-99cf-892a32f34298

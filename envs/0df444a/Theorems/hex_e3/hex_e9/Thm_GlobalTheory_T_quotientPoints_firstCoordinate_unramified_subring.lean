@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_e9.Thm_GlobalTheory_T_quotientPoints_firstCoordinate_unramified_subring
 -- name    : GlobalTheory.T.quotientPoints_firstCoordinate_unramified_subring
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:15:08.586755+00:00
 -- url     : https://prove2.me/theorems/e3e9c51f-3382-5b79-b3cf-4d26f205a7de

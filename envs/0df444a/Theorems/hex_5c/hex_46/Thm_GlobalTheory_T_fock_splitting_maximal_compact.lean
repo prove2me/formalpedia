@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_46.Thm_GlobalTheory_T_fock_splitting_maximal_compact
 -- name    : GlobalTheory.T.fock_splitting_maximal_compact
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T05:47:12.540672+00:00
 -- url     : https://prove2.me/theorems/5c46d843-3a41-5632-8d5f-603a18ebff77

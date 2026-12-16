@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_fe.Thm_GlobalTheory_T_twoLevelFlagDomain_transporter_mem_domain
 -- name    : GlobalTheory.T.twoLevelFlagDomain_transporter_mem_domain
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:01:29.407638+00:00
 -- url     : https://prove2.me/theorems/6cfe7625-93d5-5baf-b0a2-9ea428beccd8

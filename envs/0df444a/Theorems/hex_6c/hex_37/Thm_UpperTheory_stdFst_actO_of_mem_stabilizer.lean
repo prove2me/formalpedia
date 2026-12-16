@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_37.Thm_UpperTheory_stdFst_actO_of_mem_stabilizer
 -- name    : UpperTheory.stdFst_actO_of_mem_stabilizer
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T16:18:50.042554+00:00
 -- url     : https://prove2.me/theorems/6c379a21-7832-55b6-a707-0977ea8eaa4a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_ba.Thm_GlobalTheory_SlopeRec_facOf_good_bad
 -- name    : GlobalTheory.SlopeRec.facOf_good_bad
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T12:00:00.970575+00:00
 -- url     : https://prove2.me/theorems/e8bab358-422a-5251-ae15-39e3c42a7a74

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_d8.Thm_GlobalTheory_TensMul_top_mulLin
 -- name    : GlobalTheory.TensMul.top_mulLin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:39:30.192241+00:00
 -- url     : https://prove2.me/theorems/a1d8f7f8-b8b1-517e-8762-9cb634d2f1bd

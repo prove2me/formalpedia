@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_87.Thm_GlobalTheory_TensBalLat_vecLat_rosVec
 -- name    : GlobalTheory.TensBalLat.vecLat_rosVec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:41:32.88482+00:00
 -- url     : https://prove2.me/theorems/b4875a8a-58bd-51ff-9dbc-0b650734dc1c

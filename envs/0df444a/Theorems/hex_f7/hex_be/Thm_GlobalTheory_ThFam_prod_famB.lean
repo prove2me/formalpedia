@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_be.Thm_GlobalTheory_ThFam_prod_famB
 -- name    : GlobalTheory.ThFam.prod_famB
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:33:52.563681+00:00
 -- url     : https://prove2.me/theorems/f7be0268-829f-5b86-9843-24bfcefe05de

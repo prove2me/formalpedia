@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_45.Thm_GlobalTheory_T_uniformisationBundle_rigidLinearisations_same_localUnits
 -- name    : GlobalTheory.T.uniformisationBundle_rigidLinearisations_same_localUnits
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:14:18.373071+00:00
 -- url     : https://prove2.me/theorems/8e451b79-ced7-587c-8619-a222e941e37f

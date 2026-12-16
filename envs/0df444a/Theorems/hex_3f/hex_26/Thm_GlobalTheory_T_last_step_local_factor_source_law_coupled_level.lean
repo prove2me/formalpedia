@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_26.Thm_GlobalTheory_T_last_step_local_factor_source_law_coupled_level
 -- name    : GlobalTheory.T.last_step_local_factor_source_law_coupled_level
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:10:32.597526+00:00
 -- url     : https://prove2.me/theorems/3f26390a-d6c2-51c5-83c0-f09531741259

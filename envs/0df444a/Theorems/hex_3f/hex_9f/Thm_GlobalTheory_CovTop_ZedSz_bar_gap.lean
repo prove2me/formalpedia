@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_9f.Thm_GlobalTheory_CovTop_ZedSz_bar_gap
 -- name    : GlobalTheory.CovTop.ZedSz.bar_gap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:45:21.816273+00:00
 -- url     : https://prove2.me/theorems/3f9fa799-81b8-5a74-9bcf-64e71348b6b4

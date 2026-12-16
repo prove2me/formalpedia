@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_90.Thm_GlobalTheory_FramedExt_isFibreOf_descend
 -- name    : GlobalTheory.FramedExt.isFibreOf_descend
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:11:39.69785+00:00
 -- url     : https://prove2.me/theorems/9c905936-04ad-5024-ac43-f994632c8bbc

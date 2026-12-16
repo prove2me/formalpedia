@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_a3.Thm_RootFieldNumerics_FV_exists_gram
 -- name    : RootFieldNumerics.FV.exists_gram
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T13:42:54.658541+00:00
 -- url     : https://prove2.me/theorems/90a3832b-4bfc-5add-a282-774c5a3e603c

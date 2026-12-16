@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for OAI.NumberTheory.ExtendedRiemannHypothesis.Clock.digit_q846
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @dbenbenn
 -- created : 2026-12-16T16:37:01.153278+00:00
 -- url     : https://prove2.me/submissions/33ce76d3-0a14-4b6d-9bd0-2d0c508b333f
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Lean
 import Mathlib.Algebra.BigOperators.Expect

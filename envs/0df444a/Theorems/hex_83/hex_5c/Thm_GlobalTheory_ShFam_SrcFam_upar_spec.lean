@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_5c.Thm_GlobalTheory_ShFam_SrcFam_upar_spec
 -- name    : GlobalTheory.ShFam.SrcFam.upar_spec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T02:09:27.626487+00:00
 -- url     : https://prove2.me/theorems/835cb527-6c54-50e2-afcd-269c69287980

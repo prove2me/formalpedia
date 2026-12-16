@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_ef.Thm_GlobalTheory_KTypeFin_exists_matched_l2_inner_product
 -- name    : GlobalTheory.KTypeFin.exists_matched_l2_inner_product
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T03:39:13.570035+00:00
 -- url     : https://prove2.me/theorems/deef8fd7-6329-5d32-af01-869173e1caa1

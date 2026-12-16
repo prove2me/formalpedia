@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_bd.Thm_GlobalTheory_T_torsionLabels_trait_compatible_levels_mul
 -- name    : GlobalTheory.T.torsionLabels_trait_compatible_levels_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:58:41.701132+00:00
 -- url     : https://prove2.me/theorems/86bd0f99-9019-5d4b-8ac1-3ae71c5ce916

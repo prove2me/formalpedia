@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_4d.Thm_GlobalTheory_T_true_geometry_twist_local_bound
 -- name    : GlobalTheory.T.true_geometry_twist_local_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:01:23.37516+00:00
 -- url     : https://prove2.me/theorems/e04df813-977d-5150-9735-dd89298ba592

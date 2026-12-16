@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_8b.Thm_GlobalTheory_T_exists_const_movedVacuum_all_tuples
 -- name    : GlobalTheory.T.exists_const_movedVacuum_all_tuples
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T11:09:15.222336+00:00
 -- url     : https://prove2.me/theorems/328bb635-f3fe-5564-a9d3-bf63e938723f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_aa.Thm_GlobalTheory_MBLow_thJet_frameChange_castDim
 -- name    : GlobalTheory.MBLow.thJet_frameChange_castDim
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T05:39:01.656928+00:00
 -- url     : https://prove2.me/theorems/e6aa764a-fd4b-593b-b5cd-2b831a2338ec

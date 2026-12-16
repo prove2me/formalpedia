@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_e3.Thm_GlobalTheory_T_small_place_prime_local
 -- name    : GlobalTheory.T.small_place_prime_local
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:40:36.065979+00:00
 -- url     : https://prove2.me/theorems/75e37ae4-2aed-5f35-92f1-69c543b2b6a3

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_de.Thm_GlobalTheory_DefPt_ThetaDeg_norm_rule_of_isMetric
 -- name    : GlobalTheory.DefPt.ThetaDeg.norm_rule_of_isMetric
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:12:38.955137+00:00
 -- url     : https://prove2.me/theorems/91de78ee-2145-5b6d-95b2-a3d09a881930

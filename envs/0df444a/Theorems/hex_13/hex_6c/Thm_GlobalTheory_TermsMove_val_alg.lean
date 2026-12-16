@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_6c.Thm_GlobalTheory_TermsMove_val_alg
 -- name    : GlobalTheory.TermsMove.val_alg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:25:42.786095+00:00
 -- url     : https://prove2.me/theorems/136c8396-c5f2-5c61-b7dd-0ce4e23d1f14

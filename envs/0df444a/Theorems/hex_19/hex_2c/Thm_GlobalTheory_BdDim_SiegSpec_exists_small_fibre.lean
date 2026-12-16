@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_2c.Thm_GlobalTheory_BdDim_SiegSpec_exists_small_fibre
 -- name    : GlobalTheory.BdDim.SiegSpec.exists_small_fibre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:50:45.915798+00:00
 -- url     : https://prove2.me/theorems/192cb1f1-d11c-590d-9955-5b187db94a0e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_99.Thm_OAI_NumberTheory_ExtendedRiemannHypothesis_exists_artinLFunction
 -- name    : OAI.NumberTheory.ExtendedRiemannHypothesis.exists_artinLFunction
--- status  : Open
+-- status  : Proved
 -- author  : @dbenbenn
 -- created : 2026-12-14T22:00:17.178225+00:00
 -- url     : https://prove2.me/theorems/8099aa91-3af9-5a90-85c0-2e323045f01f

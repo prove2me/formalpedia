@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_12.Thm_GlobalTheory_FinPl_VLast_KernPf_main
 -- name    : GlobalTheory.FinPl.VLast.KernPf.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T11:09:08.7932+00:00
 -- url     : https://prove2.me/theorems/ae12105c-9b8e-5aa6-8af8-c95c2476d8ec

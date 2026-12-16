@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_3a.Thm_GlobalTheory_T_splitPlaceDoubleStepFinitelyManyCellsUniform_proof
 -- name    : GlobalTheory.T.splitPlaceDoubleStepFinitelyManyCellsUniform_proof
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T16:39:39.609916+00:00
 -- url     : https://prove2.me/theorems/fc3a9b86-e08a-56ef-8de3-967abff6b774

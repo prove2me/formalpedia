@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_63.Thm_GlobalTheory_T_thetaFamily_terms_eq_up_to_normalising_thetaConst
 -- name    : GlobalTheory.T.thetaFamily_terms_eq_up_to_normalising_thetaConst
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:46:16.958616+00:00
 -- url     : https://prove2.me/theorems/a1637883-a0d5-5326-a079-c010c539c017

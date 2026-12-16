@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_99.Thm_GlobalTheory_TorusPart_exists_rank_drop
 -- name    : GlobalTheory.TorusPart.exists_rank_drop
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:42:43.885992+00:00
 -- url     : https://prove2.me/theorems/7699b5bf-1938-5968-8283-5c742caf6459

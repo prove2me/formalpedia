@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_7b.Thm_GlobalTheory_T_thetaConstants_firstJets_linearIndependent
 -- name    : GlobalTheory.T.thetaConstants_firstJets_linearIndependent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:48:58.965655+00:00
 -- url     : https://prove2.me/theorems/087b7c6e-897d-532a-a000-d773a15e9b23

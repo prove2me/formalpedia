@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_49.Thm_GlobalTheory_ThK_ConeEulerFac_compAt_mem_of_isStab
 -- name    : GlobalTheory.ThK.ConeEulerFac.compAt_mem_of_isStab
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:38:48.858493+00:00
 -- url     : https://prove2.me/theorems/9649cfdd-61e6-5ba8-9d7d-1926f54324f6

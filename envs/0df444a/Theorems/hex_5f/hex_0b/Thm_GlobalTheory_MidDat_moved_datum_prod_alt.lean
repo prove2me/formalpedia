@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_0b.Thm_GlobalTheory_MidDat_moved_datum_prod_alt
 -- name    : GlobalTheory.MidDat.moved_datum_prod_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:09:25.66395+00:00
 -- url     : https://prove2.me/theorems/5f0bfcbd-0ed0-582d-8a11-29784a2af42e

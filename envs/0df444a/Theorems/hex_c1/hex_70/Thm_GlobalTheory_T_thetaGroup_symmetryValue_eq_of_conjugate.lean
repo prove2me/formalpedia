@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_70.Thm_GlobalTheory_T_thetaGroup_symmetryValue_eq_of_conjugate
 -- name    : GlobalTheory.T.thetaGroup_symmetryValue_eq_of_conjugate
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:48:37.652238+00:00
 -- url     : https://prove2.me/theorems/c1707de1-7076-5ca1-893b-0c1cbf949dee

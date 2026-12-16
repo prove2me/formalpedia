@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_40.Thm_GlobalTheory_JetCalcPf_repr_prod_t_eq_ite_factorial
 -- name    : GlobalTheory.JetCalcPf.repr_prod_t_eq_ite_factorial
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:19:16.975032+00:00
 -- url     : https://prove2.me/theorems/93409c9c-d0a0-559b-a84f-37c4e9df6b05

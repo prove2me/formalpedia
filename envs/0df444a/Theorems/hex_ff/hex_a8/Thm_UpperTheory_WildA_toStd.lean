@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_a8.Thm_UpperTheory_WildA_toStd
 -- name    : UpperTheory.WildA.toStd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T05:06:25.738802+00:00
 -- url     : https://prove2.me/theorems/ffa8deb8-d925-58be-a140-1bbf2362e332

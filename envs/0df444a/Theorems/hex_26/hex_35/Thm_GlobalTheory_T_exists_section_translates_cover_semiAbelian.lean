@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_35.Thm_GlobalTheory_T_exists_section_translates_cover_semiAbelian
 -- name    : GlobalTheory.T.exists_section_translates_cover_semiAbelian
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:37:26.476703+00:00
 -- url     : https://prove2.me/theorems/263553a2-3ad2-5dcc-b166-890263f796df

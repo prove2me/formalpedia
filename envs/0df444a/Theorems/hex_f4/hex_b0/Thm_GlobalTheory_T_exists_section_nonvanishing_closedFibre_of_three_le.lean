@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_b0.Thm_GlobalTheory_T_exists_section_nonvanishing_closedFibre_of_three_le
 -- name    : GlobalTheory.T.exists_section_nonvanishing_closedFibre_of_three_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T11:35:53.319505+00:00
 -- url     : https://prove2.me/theorems/f4b00557-a69a-57de-8444-f1b5d8681fa6

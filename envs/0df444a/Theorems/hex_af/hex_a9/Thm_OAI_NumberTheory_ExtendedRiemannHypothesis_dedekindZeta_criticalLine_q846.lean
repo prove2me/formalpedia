@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_a9.Thm_OAI_NumberTheory_ExtendedRiemannHypothesis_dedekindZeta_criticalLine_q846
 -- name    : OAI.NumberTheory.ExtendedRiemannHypothesis.dedekindZeta_criticalLine_q846
--- status  : Open
+-- status  : Proved
 -- author  : @dbenbenn
 -- created : 2026-12-16T14:24:16.094696+00:00
 -- url     : https://prove2.me/theorems/afa98e2a-6c3b-53f3-aaa9-bd4fcc5c87d2

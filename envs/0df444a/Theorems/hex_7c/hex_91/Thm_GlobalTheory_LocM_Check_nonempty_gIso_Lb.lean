@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_91.Thm_GlobalTheory_LocM_Check_nonempty_gIso_Lb
 -- name    : GlobalTheory.LocM.Check.nonempty_gIso_Lb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T05:43:31.750953+00:00
 -- url     : https://prove2.me/theorems/7c91eac7-4ecb-595c-853b-46948f823ea4

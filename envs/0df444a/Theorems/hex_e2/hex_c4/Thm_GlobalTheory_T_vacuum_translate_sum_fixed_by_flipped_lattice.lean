@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_c4.Thm_GlobalTheory_T_vacuum_translate_sum_fixed_by_flipped_lattice
 -- name    : GlobalTheory.T.vacuum_translate_sum_fixed_by_flipped_lattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:13:39.787785+00:00
 -- url     : https://prove2.me/theorems/e2c4818d-2343-552b-8b00-f8ceee654d4a

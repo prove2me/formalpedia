@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_b0.Thm_GlobalTheory_TopMove_isVacO_vacT
 -- name    : GlobalTheory.TopMove.isVacO_vacT
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:11:49.362398+00:00
 -- url     : https://prove2.me/theorems/c7b07765-3421-57f8-9cb8-6309fff63cdf

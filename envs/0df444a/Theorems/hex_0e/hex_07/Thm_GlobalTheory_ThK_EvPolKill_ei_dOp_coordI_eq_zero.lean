@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_07.Thm_GlobalTheory_ThK_EvPolKill_ei_dOp_coordI_eq_zero
 -- name    : GlobalTheory.ThK.EvPolKill.ei_dOp_coordI_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T12:04:01.107097+00:00
 -- url     : https://prove2.me/theorems/0e07d7e4-f5e2-58e2-af35-3f809a5ec95b

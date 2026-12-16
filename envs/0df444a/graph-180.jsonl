@@ -92137,33 +92137,33 @@
 {"parent": "GlobalTheory.CMModel.natCast_notMem_pow_three_of_quadratic", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsPrimeNatCastMemPowOfRingHomStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CMModel.natCast_notMem_pow_three_of_quadratic", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_NatCastNotMemCubePrimeAdjoinJInvariantSqrtNeg", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CMModel.natCast_notMem_pow_three_of_quadratic", "child": "Formalism_LocalToGlobal_TorsionIntegrality_EisensteinTranslationProducts_MulStableIntegral", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.RunJoin.onto_of_page", "child": "Formalism_LocalToGlobal_ProjectiveLattices_DepthTie", "via": ["statement"]}
-{"parent": "GlobalTheory.RunJoin.onto_of_page", "child": "Formalism_LocalToGlobal_ProjectiveLattices_FullExists", "via": ["statement"]}
-{"parent": "GlobalTheory.RunJoin.onto_of_page", "child": "Development_AbelianVarietyTheory_Proofs_ThetaShiftProofs_ArithmeticCMKnownTheoremsProofStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.RunJoin.onto_of_page", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_PullbackSections_SupBoundPageRows", "via": ["statement"]}
-{"parent": "GlobalTheory.RunJoin.onto_of_page", "child": "Development_AbelianVarietyTheory_Proofs_ThetaShiftProofs_CmFamilyFunctionalsDetectLowCoefficientsStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.RunJoin.onto_of_page", "child": "Formalism_LocalToGlobal_ProjectiveLattices_CurveLocInst", "via": ["statement"]}
-{"parent": "GlobalTheory.RunJoin.onto_of_page", "child": "Formalism_LocalToGlobal_ProjectiveLattices_CurveAsm", "via": ["statement"]}
-{"parent": "GlobalTheory.RunJoin.onto_of_page", "child": "Development_AbelianVarietyTheory_Proofs_TorusHaarMeasure_CuspReadingsSpanModelFormsShiftedWeights", "via": ["statement"]}
-{"parent": "GlobalTheory.RunJoin.onto_of_page", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_PlaceDivisors_StChartF", "via": ["statement"]}
-{"parent": "GlobalTheory.RunJoin.onto_of_page", "child": "Formalism_SharpRestriction_GenusPolyhedralBounds_RelativeIndexClassSets_InnerEuclideanEmbeddingEqAverage", "via": ["statement"]}
-{"parent": "GlobalTheory.RunJoin.onto_of_page", "child": "Development_AbelianVarietyTheory_Proofs_CuspFormEvaluations_CuspFormFamiliesComplexCombinationOfReadingsStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.RunJoin.onto_of_page", "child": "Development_AbelianVarietyTheory_Definitions_ThetaValues_Generic", "via": ["statement"]}
-{"parent": "GlobalTheory.RunJoin.onto_of_page", "child": "Development_AbelianVarietyTheory_Proofs_CuspFormEvaluations_GamAtOfLawsCore", "via": ["statement"]}
-{"parent": "GlobalTheory.RunJoin.onto_of_page", "child": "Formalism_LocalToGlobal_ProjectiveLattices_TieInst", "via": ["statement"]}
-{"parent": "GlobalTheory.RunJoin.onto_of_page", "child": "Formalism_LocalToGlobal_ProjectiveLattices_RealPtPf", "via": ["statement"]}
-{"parent": "GlobalTheory.RunJoin.onto_of_page", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_PullbackSections_NoCommonZeroSt", "via": ["statement"]}
-{"parent": "GlobalTheory.RunJoin.onto_of_page", "child": "Development_AbelianVarietyTheory_Proofs_ThetaShiftProofs_VanishingLowCoefficientReadingsSpanModelsStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.RunJoin.onto_of_page", "child": "Formalism_LocalToGlobal_ProjectiveLattices_AxHLAM", "via": ["statement"]}
-{"parent": "GlobalTheory.RunJoin.onto_of_page", "child": "Development_AbelianVarietyTheory_Proofs_CuspFormEvaluations_FinrankHost", "via": ["statement"]}
-{"parent": "GlobalTheory.RunJoin.onto_of_page", "child": "Development_AbelianVarietyTheory_Proofs_CuspFormEvaluations_WeightsBelow", "via": ["statement"]}
-{"parent": "GlobalTheory.RunJoin.onto_of_page", "child": "Development_AbelianVarietyTheory_Proofs_FormalGroupCharts_HarmonicGermValueChartIndependentStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.RunJoin.onto_of_page", "child": "Formalism_LocalToGlobal_ProjectiveLattices_CombAlgOfCombBound", "via": ["statement"]}
-{"parent": "GlobalTheory.RunJoin.onto_of_page", "child": "Development_AbelianVarietyTheory_Definitions_ArchimedeanThetaValues_CarchAt", "via": ["statement"]}
-{"parent": "GlobalTheory.RunJoin.onto_of_page", "child": "Development_AbelianVarietyTheory_Definitions_HeightFunctions_GrowthConstantBoundGcR", "via": ["statement"]}
-{"parent": "GlobalTheory.RunJoin.onto_of_page", "child": "Formalism_SharpRestriction_Divisibility_GeneratorPowers_ThExprUniqOfChartIndep2", "via": ["statement"]}
-{"parent": "GlobalTheory.RunJoin.onto_of_page", "child": "Development_AbelianVarietyTheory_Definitions_ThetaValues_GamAt", "via": ["statement"]}
-{"parent": "GlobalTheory.RunJoin.onto_of_page", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_PullbackSections_HolomorphicFamilies_WeightFloorInequalities", "via": ["statement"]}
+{"parent": "GlobalTheory.RunJoin.onto_of_page", "child": "Formalism_LocalToGlobal_ProjectiveLattices_DepthTie", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.RunJoin.onto_of_page", "child": "Formalism_LocalToGlobal_ProjectiveLattices_FullExists", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.RunJoin.onto_of_page", "child": "Development_AbelianVarietyTheory_Proofs_ThetaShiftProofs_ArithmeticCMKnownTheoremsProofStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.RunJoin.onto_of_page", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_PullbackSections_SupBoundPageRows", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.RunJoin.onto_of_page", "child": "Development_AbelianVarietyTheory_Proofs_ThetaShiftProofs_CmFamilyFunctionalsDetectLowCoefficientsStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.RunJoin.onto_of_page", "child": "Formalism_LocalToGlobal_ProjectiveLattices_CurveLocInst", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.RunJoin.onto_of_page", "child": "Formalism_LocalToGlobal_ProjectiveLattices_CurveAsm", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.RunJoin.onto_of_page", "child": "Development_AbelianVarietyTheory_Proofs_TorusHaarMeasure_CuspReadingsSpanModelFormsShiftedWeights", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.RunJoin.onto_of_page", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_PlaceDivisors_StChartF", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.RunJoin.onto_of_page", "child": "Formalism_SharpRestriction_GenusPolyhedralBounds_RelativeIndexClassSets_InnerEuclideanEmbeddingEqAverage", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.RunJoin.onto_of_page", "child": "Development_AbelianVarietyTheory_Proofs_CuspFormEvaluations_CuspFormFamiliesComplexCombinationOfReadingsStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.RunJoin.onto_of_page", "child": "Development_AbelianVarietyTheory_Definitions_ThetaValues_Generic", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.RunJoin.onto_of_page", "child": "Development_AbelianVarietyTheory_Proofs_CuspFormEvaluations_GamAtOfLawsCore", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.RunJoin.onto_of_page", "child": "Formalism_LocalToGlobal_ProjectiveLattices_TieInst", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.RunJoin.onto_of_page", "child": "Formalism_LocalToGlobal_ProjectiveLattices_RealPtPf", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.RunJoin.onto_of_page", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_PullbackSections_NoCommonZeroSt", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.RunJoin.onto_of_page", "child": "Development_AbelianVarietyTheory_Proofs_ThetaShiftProofs_VanishingLowCoefficientReadingsSpanModelsStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.RunJoin.onto_of_page", "child": "Formalism_LocalToGlobal_ProjectiveLattices_AxHLAM", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.RunJoin.onto_of_page", "child": "Development_AbelianVarietyTheory_Proofs_CuspFormEvaluations_FinrankHost", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.RunJoin.onto_of_page", "child": "Development_AbelianVarietyTheory_Proofs_CuspFormEvaluations_WeightsBelow", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.RunJoin.onto_of_page", "child": "Development_AbelianVarietyTheory_Proofs_FormalGroupCharts_HarmonicGermValueChartIndependentStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.RunJoin.onto_of_page", "child": "Formalism_LocalToGlobal_ProjectiveLattices_CombAlgOfCombBound", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.RunJoin.onto_of_page", "child": "Development_AbelianVarietyTheory_Definitions_ArchimedeanThetaValues_CarchAt", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.RunJoin.onto_of_page", "child": "Development_AbelianVarietyTheory_Definitions_HeightFunctions_GrowthConstantBoundGcR", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.RunJoin.onto_of_page", "child": "Formalism_SharpRestriction_Divisibility_GeneratorPowers_ThExprUniqOfChartIndep2", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.RunJoin.onto_of_page", "child": "Development_AbelianVarietyTheory_Definitions_ThetaValues_GamAt", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.RunJoin.onto_of_page", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_PullbackSections_HolomorphicFamilies_WeightFloorInequalities", "via": ["solution", "statement"]}
 {"parent": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_CauchyIdentitySchurGL3GL2", "child": "GroundTheory.Automorphic.GodementSection.coe_localChar", "via": ["statement"]}
 {"parent": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_CauchyIdentitySchurGL3GL2", "child": "GroundTheory.LocalField.selfDual_apply", "via": ["statement"]}
 {"parent": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_CauchyIdentitySchurGL3GL2", "child": "GroundTheory.Automorphic.Cartan.dominantEquivDoubleCoset_apply", "via": ["statement"]}

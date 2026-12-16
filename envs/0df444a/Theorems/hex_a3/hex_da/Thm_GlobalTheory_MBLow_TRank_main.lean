@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_da.Thm_GlobalTheory_MBLow_TRank_main
 -- name    : GlobalTheory.MBLow.TRank.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T05:36:14.775412+00:00
 -- url     : https://prove2.me/theorems/a3da6250-4922-5f19-8755-2e3b54e088e3

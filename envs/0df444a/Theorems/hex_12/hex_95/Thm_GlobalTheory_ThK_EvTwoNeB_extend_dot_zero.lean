@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_95.Thm_GlobalTheory_ThK_EvTwoNeB_extend_dot_zero
 -- name    : GlobalTheory.ThK.EvTwoNeB.extend_dot_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:33:01.493991+00:00
 -- url     : https://prove2.me/theorems/12953c0b-09a0-5845-a36f-09801ec348a3

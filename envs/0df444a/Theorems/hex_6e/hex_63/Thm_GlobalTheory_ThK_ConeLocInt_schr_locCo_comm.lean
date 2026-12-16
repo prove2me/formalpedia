@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_63.Thm_GlobalTheory_ThK_ConeLocInt_schr_locCo_comm
 -- name    : GlobalTheory.ThK.ConeLocInt.schr_locCo_comm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:41:01.688929+00:00
 -- url     : https://prove2.me/theorems/6e639304-723a-5187-ac38-8efbf4e3be19

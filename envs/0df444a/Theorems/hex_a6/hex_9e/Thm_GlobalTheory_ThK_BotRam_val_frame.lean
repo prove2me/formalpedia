@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_9e.Thm_GlobalTheory_ThK_BotRam_val_frame
 -- name    : GlobalTheory.ThK.BotRam.val_frame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:35:35.566506+00:00
 -- url     : https://prove2.me/theorems/a69e5d4c-2dde-586f-a7bc-119cfa24d9fd

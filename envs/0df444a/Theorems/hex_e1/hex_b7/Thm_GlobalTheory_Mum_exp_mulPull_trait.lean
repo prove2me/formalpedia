@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_b7.Thm_GlobalTheory_Mum_exp_mulPull_trait
 -- name    : GlobalTheory.Mum.exp_mulPull_trait
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T08:16:54.551027+00:00
 -- url     : https://prove2.me/theorems/e1b7332c-bb15-5e08-925e-ea9b77235455

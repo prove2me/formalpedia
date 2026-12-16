@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_4b.Thm_GlobalTheory_CompanionTheory_QKAvg_qk
 -- name    : GlobalTheory.CompanionTheory.QKAvg.qk
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:43:49.164635+00:00
 -- url     : https://prove2.me/theorems/f84bff88-c01b-5168-8787-6f56bec21b18

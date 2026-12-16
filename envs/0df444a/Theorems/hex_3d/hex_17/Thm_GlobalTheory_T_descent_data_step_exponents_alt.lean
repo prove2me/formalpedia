@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_17.Thm_GlobalTheory_T_descent_data_step_exponents_alt
 -- name    : GlobalTheory.T.descent_data_step_exponents_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:49:38.585754+00:00
 -- url     : https://prove2.me/theorems/3d1739aa-7635-55f4-ba12-cf424dc7c4d4

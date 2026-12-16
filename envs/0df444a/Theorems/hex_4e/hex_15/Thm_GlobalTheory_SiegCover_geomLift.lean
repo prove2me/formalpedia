@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_15.Thm_GlobalTheory_SiegCover_geomLift
 -- name    : GlobalTheory.SiegCover.geomLift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T11:42:30.203753+00:00
 -- url     : https://prove2.me/theorems/4e15ce67-444f-5b80-8620-8574c76370f8

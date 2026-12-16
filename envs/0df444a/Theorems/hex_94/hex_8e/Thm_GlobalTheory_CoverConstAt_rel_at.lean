@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_8e.Thm_GlobalTheory_CoverConstAt_rel_at
 -- name    : GlobalTheory.CoverConstAt.rel_at
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T07:11:34.71283+00:00
 -- url     : https://prove2.me/theorems/948e82ca-b9b4-51f0-b3fd-c65870c81137

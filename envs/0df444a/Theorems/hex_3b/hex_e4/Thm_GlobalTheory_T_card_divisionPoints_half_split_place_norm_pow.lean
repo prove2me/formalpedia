@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_e4.Thm_GlobalTheory_T_card_divisionPoints_half_split_place_norm_pow
 -- name    : GlobalTheory.T.card_divisionPoints_half_split_place_norm_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:29:03.287313+00:00
 -- url     : https://prove2.me/theorems/3be4ece4-2add-596d-afe7-228f4c6c6174

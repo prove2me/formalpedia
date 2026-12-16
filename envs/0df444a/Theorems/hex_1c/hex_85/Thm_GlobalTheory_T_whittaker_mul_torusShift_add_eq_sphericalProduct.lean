@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_85.Thm_GlobalTheory_T_whittaker_mul_torusShift_add_eq_sphericalProduct
 -- name    : GlobalTheory.T.whittaker_mul_torusShift_add_eq_sphericalProduct
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:18:37.061185+00:00
 -- url     : https://prove2.me/theorems/1c85aed1-7fdd-55a0-9305-514c60ba76ec

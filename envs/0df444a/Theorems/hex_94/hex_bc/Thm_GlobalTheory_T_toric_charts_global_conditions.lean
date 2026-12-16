@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_bc.Thm_GlobalTheory_T_toric_charts_global_conditions
 -- name    : GlobalTheory.T.toric_charts_global_conditions
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:55:28.82057+00:00
 -- url     : https://prove2.me/theorems/94bcd61e-bdc6-5878-a2ec-ce104ba5ad4e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_1d.Thm_GlobalTheory_InertFrameUnimod_exists_frame_unimod
 -- name    : GlobalTheory.InertFrameUnimod.exists_frame_unimod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:46:50.876568+00:00
 -- url     : https://prove2.me/theorems/3b1d819a-7e45-5b25-8504-713829666b77

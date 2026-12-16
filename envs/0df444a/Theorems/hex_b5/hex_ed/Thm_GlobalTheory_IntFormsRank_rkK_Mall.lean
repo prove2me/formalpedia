@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_ed.Thm_GlobalTheory_IntFormsRank_rkK_Mall
 -- name    : GlobalTheory.IntFormsRank.rkK_Mall
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:16:07.318505+00:00
 -- url     : https://prove2.me/theorems/b5edb4bd-46e5-52d7-acdf-92b2a5500821

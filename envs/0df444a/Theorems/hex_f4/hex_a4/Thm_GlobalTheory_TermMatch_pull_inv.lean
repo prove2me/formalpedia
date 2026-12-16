@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_a4.Thm_GlobalTheory_TermMatch_pull_inv
 -- name    : GlobalTheory.TermMatch.pull_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:36:25.740487+00:00
 -- url     : https://prove2.me/theorems/f4a45b91-42a7-507b-b42b-c4a34ac19f59

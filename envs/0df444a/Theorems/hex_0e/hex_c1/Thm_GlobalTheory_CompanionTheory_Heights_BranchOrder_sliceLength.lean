@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_c1.Thm_GlobalTheory_CompanionTheory_Heights_BranchOrder_sliceLength
 -- name    : GlobalTheory.CompanionTheory.Heights.BranchOrder.sliceLength
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:48:23.305164+00:00
 -- url     : https://prove2.me/theorems/0ec1484e-a53e-53e5-bc3f-e2fc5430c202

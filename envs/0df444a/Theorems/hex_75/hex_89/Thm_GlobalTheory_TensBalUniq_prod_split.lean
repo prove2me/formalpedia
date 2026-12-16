@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_89.Thm_GlobalTheory_TensBalUniq_prod_split
 -- name    : GlobalTheory.TensBalUniq.prod_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:17:17.95442+00:00
 -- url     : https://prove2.me/theorems/758957ac-c825-585c-a652-4ce305de2090

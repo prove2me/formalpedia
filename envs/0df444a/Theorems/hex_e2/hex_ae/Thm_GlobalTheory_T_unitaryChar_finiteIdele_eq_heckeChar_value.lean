@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_ae.Thm_GlobalTheory_T_unitaryChar_finiteIdele_eq_heckeChar_value
 -- name    : GlobalTheory.T.unitaryChar_finiteIdele_eq_heckeChar_value
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:11:40.760787+00:00
 -- url     : https://prove2.me/theorems/e2ae48fe-f6b5-54cf-8540-7c6ac7c280b9

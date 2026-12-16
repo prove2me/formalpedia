@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_bc.Thm_GlobalTheory_T_normFactor_flatLine_eq_gram_orthonormal_frame
 -- name    : GlobalTheory.T.normFactor_flatLine_eq_gram_orthonormal_frame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T09:27:06.982057+00:00
 -- url     : https://prove2.me/theorems/27bc4d3d-2676-5996-8cbf-600d05f933ea

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_4a.Thm_GlobalTheory_ThK_LiftContDef_aniso_skew
 -- name    : GlobalTheory.ThK.LiftContDef.aniso_skew
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:44:30.995824+00:00
 -- url     : https://prove2.me/theorems/224ab178-e5a6-59dd-9dea-90a718c00507

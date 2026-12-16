@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_e8.Thm_GlobalTheory_T_isStronglyTrivial_cubicalThetaFinsupp_tensor
 -- name    : GlobalTheory.T.isStronglyTrivial_cubicalThetaFinsupp_tensor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:23:39.196646+00:00
 -- url     : https://prove2.me/theorems/3ce82cc9-4c56-50f2-8a58-0c7a70f5db04

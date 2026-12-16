@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_a6.Thm_GlobalTheory_T_true_geometry_lattice_volume_alt
 -- name    : GlobalTheory.T.true_geometry_lattice_volume_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:01:13.930728+00:00
 -- url     : https://prove2.me/theorems/fda6bfb1-5180-5dd9-84d2-278b7519c933

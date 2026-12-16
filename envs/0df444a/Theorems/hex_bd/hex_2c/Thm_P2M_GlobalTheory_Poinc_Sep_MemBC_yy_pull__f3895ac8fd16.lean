@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_2c.Thm_P2M_GlobalTheory_Poinc_Sep_MemBC_yy_pull__f3895ac8fd16
 -- name    : P2M_GlobalTheory_Poinc_Sep_MemBC_yy_pull__f3895ac8fd16
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T02:48:40.655533+00:00
 -- url     : https://prove2.me/theorems/bd2c3066-ab15-5f56-8fc5-e73fa139b02d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_db.Thm_GlobalTheory_TorRef_StepCheck_isTame_posMin
 -- name    : GlobalTheory.TorRef.StepCheck.isTame_posMin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T21:52:00.009484+00:00
 -- url     : https://prove2.me/theorems/0adb3e22-2331-5683-a810-3860ba60f071

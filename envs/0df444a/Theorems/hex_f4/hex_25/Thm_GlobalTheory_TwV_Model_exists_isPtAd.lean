@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_25.Thm_GlobalTheory_TwV_Model_exists_isPtAd
 -- name    : GlobalTheory.TwV.Model.exists_isPtAd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T17:07:56.093147+00:00
 -- url     : https://prove2.me/theorems/f425ba70-cbfc-5d61-b404-228a044df7f7

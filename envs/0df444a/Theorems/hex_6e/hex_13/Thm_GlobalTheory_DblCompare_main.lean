@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_13.Thm_GlobalTheory_DblCompare_main
 -- name    : GlobalTheory.DblCompare.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T09:03:01.003585+00:00
 -- url     : https://prove2.me/theorems/6e131022-71e5-5b84-8c46-0f26ccfa03a8

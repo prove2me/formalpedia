@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_68.Thm_GlobalTheory_T_twistPrimeLevel_iff_reductionLevel_conjugateCharacter
 -- name    : GlobalTheory.T.twistPrimeLevel_iff_reductionLevel_conjugateCharacter
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:05:40.867971+00:00
 -- url     : https://prove2.me/theorems/c668cb5e-0f68-5bfa-9cd1-f5ed41db6827

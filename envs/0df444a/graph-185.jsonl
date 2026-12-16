@@ -41505,10 +41505,10 @@
 {"parent": "Development_AutomorphicArithmetic_AutomorphicVarieties_ModularityArgument_MultiplicityOne_HeckeIntegrability_OpFormA", "child": "Reformulated.AutPerF.Bst.toBdR_algebraMap", "via": ["statement"]}
 {"parent": "GlobalTheory.CompanionTheory.GL2LocalData.RealWhittakerFirst.BndFin.measurable_nrm", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_Sec2", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.GL2LocalData.RealWhittakerFirst.BndFin.measurable_nrm", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_MeasurableDet", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Link.nineFree_of_use", "child": "Development_AutomorphicSpectrum_Proofs_GeometryProofs_NineFreeOfIntersection", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Link.nineFree_of_use", "child": "Development_WeilBound_CoreStatements_AutomorphicKernels_MoriwakiBigness_HilbertSamuelApplications_HsLinksOfUse", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Link.nineFree_of_use", "child": "Development_WeilBound_CoreStatements_AutomorphicKernels_MoriwakiBigness_HilbertSamuelApplications_NineFreeOfUse", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Link.nineFree_of_use", "child": "Development_WeilBound_CoreStatements_AutomorphicKernels_MoriwakiBigness_HilbertSamuelApplications_GrassmannianHeightBoundOfSystems", "via": ["statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Link.nineFree_of_use", "child": "Development_AutomorphicSpectrum_Proofs_GeometryProofs_NineFreeOfIntersection", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Link.nineFree_of_use", "child": "Development_WeilBound_CoreStatements_AutomorphicKernels_MoriwakiBigness_HilbertSamuelApplications_HsLinksOfUse", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Link.nineFree_of_use", "child": "Development_WeilBound_CoreStatements_AutomorphicKernels_MoriwakiBigness_HilbertSamuelApplications_NineFreeOfUse", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Link.nineFree_of_use", "child": "Development_WeilBound_CoreStatements_AutomorphicKernels_MoriwakiBigness_HilbertSamuelApplications_GrassmannianHeightBoundOfSystems", "via": ["solution", "statement"]}
 {"parent": "TTIDecodePTAS.lemma_9", "child": "TTIDecodePTAS_Dissection", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.RealLift.Main.i_frameex", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_FockToSchrodingerMapExistsOfArchHeisenbergDerivaStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.RealLift.Main.i_frameex", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_TensorIrreducibleModules", "via": ["solution", "statement"]}
@@ -48300,12 +48300,12 @@
 {"parent": "GlobalTheory.ConeSoB.coneInt_lin", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ConeIntZero", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ConeSoB.coneInt_lin", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_IsCompactIsOpenUnitsAt", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ConeSoB.coneInt_lin", "child": "ReciprocityTheory.L2DbarEstimates.Ck.d", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.LiftSpan.liftsSpan_of_guard", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_OneMapOfOfPtIdent", "via": ["statement"]}
-{"parent": "GlobalTheory.LiftSpan.liftsSpan_of_guard", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_LiftsSpanOfClassSumsSpan", "via": ["statement"]}
-{"parent": "GlobalTheory.LiftSpan.liftsSpan_of_guard", "child": "P2M_GlobalTheory_SW_RecSum_what__64d88fdf33d4", "via": ["statement"]}
-{"parent": "GlobalTheory.LiftSpan.liftsSpan_of_guard", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_OneMapOfOfExtends", "via": ["statement"]}
-{"parent": "GlobalTheory.LiftSpan.liftsSpan_of_guard", "child": "P2M_GlobalTheory_UnipotentInvariant_BiInvariant_what__0c48a7516dd9", "via": ["statement"]}
-{"parent": "GlobalTheory.LiftSpan.liftsSpan_of_guard", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ReadingsIndependentAndSpan", "via": ["statement"]}
+{"parent": "GlobalTheory.LiftSpan.liftsSpan_of_guard", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_OneMapOfOfPtIdent", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.LiftSpan.liftsSpan_of_guard", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_LiftsSpanOfClassSumsSpan", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.LiftSpan.liftsSpan_of_guard", "child": "P2M_GlobalTheory_SW_RecSum_what__64d88fdf33d4", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.LiftSpan.liftsSpan_of_guard", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_OneMapOfOfExtends", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.LiftSpan.liftsSpan_of_guard", "child": "P2M_GlobalTheory_UnipotentInvariant_BiInvariant_what__0c48a7516dd9", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.LiftSpan.liftsSpan_of_guard", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ReadingsIndependentAndSpan", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp16_k1383", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.ThetaUniq.cosetInd_mem_SB", "child": "Development_AutomorphicSpectrum_Proofs_MembershipProofs_AdelicCharacterRationalDual", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.ThetaUniq.cosetInd_mem_SB", "child": "Development_AutomorphicSpectrum_Proofs_MembershipProofs_DenseHasCompactSupport", "via": ["solution", "statement"]}

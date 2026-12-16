@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_68.Thm_GlobalTheory_Core_Cls_TrueF_selBF
 -- name    : GlobalTheory.Core.Cls.TrueF.selBF
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T17:24:04.058065+00:00
 -- url     : https://prove2.me/theorems/9968ee99-3774-52be-8ebd-d03fdfd58fb0

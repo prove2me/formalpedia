@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_42.Thm_GlobalTheory_TensRosati_exists_of_mem
 -- name    : GlobalTheory.TensRosati.exists_of_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:41:41.011483+00:00
 -- url     : https://prove2.me/theorems/89424091-28dc-59b6-9bf0-3c65289d60e2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_c4.Thm_GlobalTheory_JetCalcPf_repr_jet_eq_coeff
 -- name    : GlobalTheory.JetCalcPf.repr_jet_eq_coeff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:18:08.813368+00:00
 -- url     : https://prove2.me/theorems/31c4363a-e914-54d2-9b7a-964a084c3053

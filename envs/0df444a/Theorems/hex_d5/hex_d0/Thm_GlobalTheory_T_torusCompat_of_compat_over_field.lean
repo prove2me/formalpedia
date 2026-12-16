@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_d0.Thm_GlobalTheory_T_torusCompat_of_compat_over_field
 -- name    : GlobalTheory.T.torusCompat_of_compat_over_field
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:55:08.334102+00:00
 -- url     : https://prove2.me/theorems/d5d0d460-f36f-5876-8ea8-80e5d7ab7694

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_6c.Thm_GlobalTheory_PolFan_CarDim_exists_isCarrierDim
 -- name    : GlobalTheory.PolFan.CarDim.exists_isCarrierDim
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T05:38:48.228976+00:00
 -- url     : https://prove2.me/theorems/af6c5f6c-096c-562a-81af-2bba9d09e8ce

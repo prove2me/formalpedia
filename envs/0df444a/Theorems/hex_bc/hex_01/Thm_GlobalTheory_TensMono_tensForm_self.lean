@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_01.Thm_GlobalTheory_TensMono_tensForm_self
 -- name    : GlobalTheory.TensMono.tensForm_self
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:40:11.278865+00:00
 -- url     : https://prove2.me/theorems/bc0155a0-a53e-5380-b40b-df6cca5704fb

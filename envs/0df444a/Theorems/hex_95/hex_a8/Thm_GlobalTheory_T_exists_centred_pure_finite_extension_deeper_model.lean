@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_a8.Thm_GlobalTheory_T_exists_centred_pure_finite_extension_deeper_model
 -- name    : GlobalTheory.T.exists_centred_pure_finite_extension_deeper_model
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-14T06:08:11.606735+00:00
 -- url     : https://prove2.me/theorems/95a8cc92-84ab-50b7-a8c1-eb942b46b522

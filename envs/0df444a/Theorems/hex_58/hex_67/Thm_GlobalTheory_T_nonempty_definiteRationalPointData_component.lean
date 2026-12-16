@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_67.Thm_GlobalTheory_T_nonempty_definiteRationalPointData_component
 -- name    : GlobalTheory.T.nonempty_definiteRationalPointData_component
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T03:23:18.933543+00:00
 -- url     : https://prove2.me/theorems/58679b8a-0ca5-52a9-bfb8-f694c59c62a7

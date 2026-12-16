@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_6f.Thm_GlobalTheory_T_exists_vacuumVector_principalCongruenceSupport
 -- name    : GlobalTheory.T.exists_vacuumVector_principalCongruenceSupport
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:27:01.252096+00:00
 -- url     : https://prove2.me/theorems/746f66f7-40d5-55e2-8efb-27cbcb589dab

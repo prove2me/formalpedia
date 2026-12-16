@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_12.Thm_GlobalTheory_T_exists_rowForm_reading_levelForm_lastSpace
 -- name    : GlobalTheory.T.exists_rowForm_reading_levelForm_lastSpace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T11:11:10.916379+00:00
 -- url     : https://prove2.me/theorems/4812c195-0688-5bbe-af12-93da3be2287b

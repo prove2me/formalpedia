@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_90.Thm_GlobalTheory_BotUnitMove_mem_St
 -- name    : GlobalTheory.BotUnitMove.mem_St
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T11:05:03.533507+00:00
 -- url     : https://prove2.me/theorems/b1906874-1c85-54f4-9309-a66758d3152d

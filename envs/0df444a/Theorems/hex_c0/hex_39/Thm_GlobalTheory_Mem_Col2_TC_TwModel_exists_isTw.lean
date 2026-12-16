@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_39.Thm_GlobalTheory_Mem_Col2_TC_TwModel_exists_isTw
 -- name    : GlobalTheory.Mem.Col2.TC.TwModel.exists_isTw
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T09:36:37.910943+00:00
 -- url     : https://prove2.me/theorems/c03962e7-2217-59eb-bf3f-7f00f034bede

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_7e.Thm_GlobalTheory_T_true_geometry_level_spherical
 -- name    : GlobalTheory.T.true_geometry_level_spherical
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:59:44.636829+00:00
 -- url     : https://prove2.me/theorems/dc7e2fbe-36a6-5269-9241-5e0ba6548831

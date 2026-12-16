@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_ab.Thm_GlobalTheory_TensRosati_unflatGen_isGen
 -- name    : GlobalTheory.TensRosati.unflatGen_isGen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:34:56.366489+00:00
 -- url     : https://prove2.me/theorems/8fab9298-e641-551d-a475-205b31e2ba8c

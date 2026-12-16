@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_5b.Thm_GlobalTheory_T_frameConstants_unitModulus_oneMap_without_chain
 -- name    : GlobalTheory.T.frameConstants_unitModulus_oneMap_without_chain
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T00:41:58.537485+00:00
 -- url     : https://prove2.me/theorems/615b1f2a-600e-5a10-9fc9-29dc57e91049

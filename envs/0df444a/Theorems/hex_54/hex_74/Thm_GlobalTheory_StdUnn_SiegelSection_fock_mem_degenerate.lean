@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_74.Thm_GlobalTheory_StdUnn_SiegelSection_fock_mem_degenerate
 -- name    : GlobalTheory.StdUnn.SiegelSection.fock_mem_degenerate
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T05:13:34.741535+00:00
 -- url     : https://prove2.me/theorems/54749c23-24a5-5e10-a0ed-fe7a894ceb74

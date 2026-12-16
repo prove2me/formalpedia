@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_bf.Thm_GlobalTheory_StMoves_finE_conj_mem_St_iff
 -- name    : GlobalTheory.StMoves.finE_conj_mem_St_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T17:06:59.232312+00:00
 -- url     : https://prove2.me/theorems/15bfbd86-6077-5ae1-b56b-1192851b75c4

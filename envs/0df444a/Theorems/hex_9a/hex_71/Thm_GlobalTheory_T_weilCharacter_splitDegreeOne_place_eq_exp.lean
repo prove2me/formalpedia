@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_71.Thm_GlobalTheory_T_weilCharacter_splitDegreeOne_place_eq_exp
 -- name    : GlobalTheory.T.weilCharacter_splitDegreeOne_place_eq_exp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:12:53.438489+00:00
 -- url     : https://prove2.me/theorems/9a71e5f9-a830-56af-8226-1c96b16f0e5b

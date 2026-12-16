@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_dc.Thm_GlobalTheory_T_finite_fractionField_of_finitely_many_proportional_images
 -- name    : GlobalTheory.T.finite_fractionField_of_finitely_many_proportional_images
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:51:47.647552+00:00
 -- url     : https://prove2.me/theorems/42dcaf26-ae4f-5d4a-a27a-bb8537a6d22b

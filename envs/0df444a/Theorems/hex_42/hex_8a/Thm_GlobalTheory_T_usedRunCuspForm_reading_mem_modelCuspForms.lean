@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_8a.Thm_GlobalTheory_T_usedRunCuspForm_reading_mem_modelCuspForms
 -- name    : GlobalTheory.T.usedRunCuspForm_reading_mem_modelCuspForms
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:14:09.335415+00:00
 -- url     : https://prove2.me/theorems/428ad4cc-b656-56eb-9ce0-e01f624edaba

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_e1.Thm_GlobalTheory_TensBalLat_vecLat_add
 -- name    : GlobalTheory.TensBalLat.vecLat_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:18:00.716973+00:00
 -- url     : https://prove2.me/theorems/82e195c2-099a-5033-954e-54e67303c837

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_b8.Thm_GlobalTheory_T_deformation_case_finite_components
 -- name    : GlobalTheory.T.deformation_case_finite_components
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T21:10:16.564162+00:00
 -- url     : https://prove2.me/theorems/45b875b5-179a-5160-8bd7-2fd5b5a87df7

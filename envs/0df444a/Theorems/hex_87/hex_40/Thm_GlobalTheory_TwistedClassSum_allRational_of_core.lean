@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_40.Thm_GlobalTheory_TwistedClassSum_allRational_of_core
 -- name    : GlobalTheory.TwistedClassSum.allRational_of_core
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T18:33:52.889803+00:00
 -- url     : https://prove2.me/theorems/8740f0bc-3aa5-5edd-964f-d3b9351fae22

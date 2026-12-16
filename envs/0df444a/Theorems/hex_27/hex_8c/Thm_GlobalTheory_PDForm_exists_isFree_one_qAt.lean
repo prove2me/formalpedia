@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_8c.Thm_GlobalTheory_PDForm_exists_isFree_one_qAt
 -- name    : GlobalTheory.PDForm.exists_isFree_one_qAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T09:37:04.244458+00:00
 -- url     : https://prove2.me/theorems/278c69e2-6eca-5ce1-99be-84cbb63aee5a

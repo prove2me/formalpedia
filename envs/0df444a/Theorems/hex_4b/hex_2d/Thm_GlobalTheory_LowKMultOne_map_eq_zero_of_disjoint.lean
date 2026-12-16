@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_2d.Thm_GlobalTheory_LowKMultOne_map_eq_zero_of_disjoint
 -- name    : GlobalTheory.LowKMultOne.map_eq_zero_of_disjoint
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T05:18:54.538263+00:00
 -- url     : https://prove2.me/theorems/4b2d31e6-49d0-5bc5-8e05-2f00ea7d8ecf

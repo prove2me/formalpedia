@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_b1.Thm_GlobalTheory_DivPtLocal_natCard_DQ
 -- name    : GlobalTheory.DivPtLocal.natCard_DQ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-11T06:32:21.988413+00:00
 -- url     : https://prove2.me/theorems/89b1e644-00b2-56f8-be93-3f7bd0c142c4

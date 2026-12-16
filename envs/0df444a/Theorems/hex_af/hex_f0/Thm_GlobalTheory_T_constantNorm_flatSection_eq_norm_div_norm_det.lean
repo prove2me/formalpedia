@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_f0.Thm_GlobalTheory_T_constantNorm_flatSection_eq_norm_div_norm_det
 -- name    : GlobalTheory.T.constantNorm_flatSection_eq_norm_div_norm_det
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T14:59:29.821158+00:00
 -- url     : https://prove2.me/theorems/aff05b3f-dbd4-59c2-87eb-a5eff36aa13d

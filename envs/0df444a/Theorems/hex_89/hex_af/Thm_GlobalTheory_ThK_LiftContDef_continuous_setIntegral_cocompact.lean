@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_af.Thm_GlobalTheory_ThK_LiftContDef_continuous_setIntegral_cocompact
 -- name    : GlobalTheory.ThK.LiftContDef.continuous_setIntegral_cocompact
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:44:55.206992+00:00
 -- url     : https://prove2.me/theorems/89af720b-933b-58df-a97b-1f77e34108d8

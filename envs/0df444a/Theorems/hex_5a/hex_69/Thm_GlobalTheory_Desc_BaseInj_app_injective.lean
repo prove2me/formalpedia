@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_69.Thm_GlobalTheory_Desc_BaseInj_app_injective
 -- name    : GlobalTheory.Desc.BaseInj.app_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T12:11:30.735071+00:00
 -- url     : https://prove2.me/theorems/5a69ca64-871f-5174-960d-8e13ce939ae1

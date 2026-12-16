@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_92.Thm_PositivityTheory_UnitarySelfGeneration_RA_core
 -- name    : PositivityTheory.UnitarySelfGeneration.RA.core
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T18:52:22.349409+00:00
 -- url     : https://prove2.me/theorems/48926090-6c49-50c4-be61-798ccad5f436

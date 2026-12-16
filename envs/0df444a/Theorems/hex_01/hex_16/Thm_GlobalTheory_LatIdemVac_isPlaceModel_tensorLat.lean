@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_16.Thm_GlobalTheory_LatIdemVac_isPlaceModel_tensorLat
 -- name    : GlobalTheory.LatIdemVac.isPlaceModel_tensorLat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:42:10.037013+00:00
 -- url     : https://prove2.me/theorems/01162d97-0a73-5c21-81c0-6e9f81858f47

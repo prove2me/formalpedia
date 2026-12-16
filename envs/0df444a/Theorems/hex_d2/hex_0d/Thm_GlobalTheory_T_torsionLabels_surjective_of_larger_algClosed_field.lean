@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_0d.Thm_GlobalTheory_T_torsionLabels_surjective_of_larger_algClosed_field
 -- name    : GlobalTheory.T.torsionLabels_surjective_of_larger_algClosed_field
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:42:41.893392+00:00
 -- url     : https://prove2.me/theorems/d20ddb69-f7cb-528f-8677-ce1a93125362

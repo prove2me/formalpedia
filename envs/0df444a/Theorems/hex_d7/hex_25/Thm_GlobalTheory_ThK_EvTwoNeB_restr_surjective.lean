@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_25.Thm_GlobalTheory_ThK_EvTwoNeB_restr_surjective
 -- name    : GlobalTheory.ThK.EvTwoNeB.restr_surjective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:40:54.728511+00:00
 -- url     : https://prove2.me/theorems/d72536e9-ac1c-5be7-92b8-75825d9d96a2

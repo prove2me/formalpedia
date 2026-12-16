@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_89.Thm_GlobalTheory_GenFan_inCone_of_isMonomial_smul
 -- name    : GlobalTheory.GenFan.inCone_of_isMonomial_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T03:27:12.203509+00:00
 -- url     : https://prove2.me/theorems/7f89427e-fc31-543d-9e08-6f7e775fa519

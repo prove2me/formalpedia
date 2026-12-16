@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_07.Thm_GlobalTheory_CovGmin_span_thFam
 -- name    : GlobalTheory.CovGmin.span_thFam
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:17:34.92548+00:00
 -- url     : https://prove2.me/theorems/4c079754-cd53-59e5-96e9-5df14e943971

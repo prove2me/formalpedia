@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_e7.Thm_GlobalTheory_TangentFirstOrder_fst_eq_of_tangent
 -- name    : GlobalTheory.TangentFirstOrder.fst_eq_of_tangent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:18:36.332142+00:00
 -- url     : https://prove2.me/theorems/36e78a24-6c4b-56f1-ac9d-5afcbedbe986

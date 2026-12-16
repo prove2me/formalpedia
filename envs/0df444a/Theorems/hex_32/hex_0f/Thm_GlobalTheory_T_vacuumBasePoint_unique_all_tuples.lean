@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_0f.Thm_GlobalTheory_T_vacuumBasePoint_unique_all_tuples
 -- name    : GlobalTheory.T.vacuumBasePoint_unique_all_tuples
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:09:29.145393+00:00
 -- url     : https://prove2.me/theorems/320f37f1-aece-5e52-bccd-d225649a0f67

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_14.Thm_GlobalTheory_TwV_Model_adLawAt_of_clauses
 -- name    : GlobalTheory.TwV.Model.adLawAt_of_clauses
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T17:15:04.992976+00:00
 -- url     : https://prove2.me/theorems/8614b2ed-78c1-5bac-a451-271fe6d3074f

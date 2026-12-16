@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_bc.Thm_GlobalTheory_CovTop_HodgeGapBounds_one_le_gap_uMinus
 -- name    : GlobalTheory.CovTop.HodgeGapBounds.one_le_gap_uMinus
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:43:42.152928+00:00
 -- url     : https://prove2.me/theorems/98bcd87f-fd89-59a1-aa37-242369b80408

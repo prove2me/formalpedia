@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_cc.Thm_GlobalTheory_Core_Mi_bot_of_pinBot
 -- name    : GlobalTheory.Core.Mi.bot_of_pinBot
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T15:47:04.708463+00:00
 -- url     : https://prove2.me/theorems/99cc483c-51eb-5003-93dc-9014d6fe5e27

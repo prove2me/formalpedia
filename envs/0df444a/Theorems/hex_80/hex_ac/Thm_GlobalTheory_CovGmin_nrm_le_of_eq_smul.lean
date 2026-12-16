@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_ac.Thm_GlobalTheory_CovGmin_nrm_le_of_eq_smul
 -- name    : GlobalTheory.CovGmin.nrm_le_of_eq_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:43:27.652948+00:00
 -- url     : https://prove2.me/theorems/80acdcc7-b63d-54cd-9f74-a0cbdc499c6f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_8a.Thm_GlobalTheory_ThK_DescGenCusp_exists_continuous_levi
 -- name    : GlobalTheory.ThK.DescGenCusp.exists_continuous_levi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:43:35.374251+00:00
 -- url     : https://prove2.me/theorems/038a654a-0009-5e89-b254-42ca0ba48d99

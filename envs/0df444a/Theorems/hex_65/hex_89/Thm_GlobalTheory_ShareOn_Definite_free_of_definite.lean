@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_89.Thm_GlobalTheory_ShareOn_Definite_free_of_definite
 -- name    : GlobalTheory.ShareOn.Definite.free_of_definite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T11:34:36.144151+00:00
 -- url     : https://prove2.me/theorems/65899f3b-1b31-5955-bb30-4f717483f8af

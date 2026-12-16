@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_3e.Thm_GlobalTheory_T_exists_section_family_no_common_zero_large_weight
 -- name    : GlobalTheory.T.exists_section_family_no_common_zero_large_weight
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T17:46:20.211723+00:00
 -- url     : https://prove2.me/theorems/683e8dad-b52a-5936-978a-5f625beaa624

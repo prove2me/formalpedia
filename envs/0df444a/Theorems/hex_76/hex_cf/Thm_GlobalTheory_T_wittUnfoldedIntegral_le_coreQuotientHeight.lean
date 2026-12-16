@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_cf.Thm_GlobalTheory_T_wittUnfoldedIntegral_le_coreQuotientHeight
 -- name    : GlobalTheory.T.wittUnfoldedIntegral_le_coreQuotientHeight
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:12:05.412702+00:00
 -- url     : https://prove2.me/theorems/76cf8efe-b8a0-538e-837a-0b031efd4de6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_ad.Thm_GlobalTheory_T_seeSawLastPeriodFactorization_of_classData
 -- name    : GlobalTheory.T.seeSawLastPeriodFactorization_of_classData
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:23:36.499982+00:00
 -- url     : https://prove2.me/theorems/6baddde1-fe9b-549d-ae84-7f711d7f6d1d

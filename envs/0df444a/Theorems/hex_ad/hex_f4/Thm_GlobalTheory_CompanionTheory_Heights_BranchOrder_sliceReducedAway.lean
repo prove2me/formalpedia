@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_f4.Thm_GlobalTheory_CompanionTheory_Heights_BranchOrder_sliceReducedAway
 -- name    : GlobalTheory.CompanionTheory.Heights.BranchOrder.sliceReducedAway
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:45:20.687663+00:00
 -- url     : https://prove2.me/theorems/adf41448-fd59-5139-8db8-814445195db8

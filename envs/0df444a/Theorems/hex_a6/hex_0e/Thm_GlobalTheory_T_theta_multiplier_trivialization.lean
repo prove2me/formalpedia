@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_0e.Thm_GlobalTheory_T_theta_multiplier_trivialization
 -- name    : GlobalTheory.T.theta_multiplier_trivialization
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:49:45.743584+00:00
 -- url     : https://prove2.me/theorems/a60ee84a-77a1-5028-bffc-c8848068ca38

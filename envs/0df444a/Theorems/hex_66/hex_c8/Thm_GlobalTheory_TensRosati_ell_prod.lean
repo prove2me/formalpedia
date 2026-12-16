@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_c8.Thm_GlobalTheory_TensRosati_ell_prod
 -- name    : GlobalTheory.TensRosati.ell_prod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:26:54.540645+00:00
 -- url     : https://prove2.me/theorems/66c87ff6-fd46-570e-9f8e-6150b458e3e5

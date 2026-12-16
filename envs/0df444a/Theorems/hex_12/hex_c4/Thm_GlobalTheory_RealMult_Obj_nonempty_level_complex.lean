@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_c4.Thm_GlobalTheory_RealMult_Obj_nonempty_level_complex
 -- name    : GlobalTheory.RealMult.Obj.nonempty_level_complex
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:50:09.907899+00:00
 -- url     : https://prove2.me/theorems/12c490fd-5017-56dd-abaa-ddea71f0c739

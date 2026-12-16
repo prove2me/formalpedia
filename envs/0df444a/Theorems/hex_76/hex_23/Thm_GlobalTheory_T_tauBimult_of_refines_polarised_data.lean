@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_23.Thm_GlobalTheory_T_tauBimult_of_refines_polarised_data
 -- name    : GlobalTheory.T.tauBimult_of_refines_polarised_data
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:40:08.021312+00:00
 -- url     : https://prove2.me/theorems/762350cb-c7a3-5bd0-b319-d2376d0e12db

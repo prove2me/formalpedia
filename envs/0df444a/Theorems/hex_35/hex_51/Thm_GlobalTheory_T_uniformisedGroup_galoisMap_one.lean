@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_51.Thm_GlobalTheory_T_uniformisedGroup_galoisMap_one
 -- name    : GlobalTheory.T.uniformisedGroup_galoisMap_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:13:15.967702+00:00
 -- url     : https://prove2.me/theorems/3551c537-8d30-5f0a-87e2-affc6fc67ca9

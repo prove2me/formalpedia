@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_1a.Thm_GlobalTheory_T_automorphy_from_small_exponent
 -- name    : GlobalTheory.T.automorphy_from_small_exponent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:28:35.270127+00:00
 -- url     : https://prove2.me/theorems/291a7d03-5548-57fd-9c19-0ea744a36987

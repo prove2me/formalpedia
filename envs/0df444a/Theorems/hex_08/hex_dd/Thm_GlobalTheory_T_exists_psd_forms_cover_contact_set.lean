@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_dd.Thm_GlobalTheory_T_exists_psd_forms_cover_contact_set
 -- name    : GlobalTheory.T.exists_psd_forms_cover_contact_set
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:32:39.79713+00:00
 -- url     : https://prove2.me/theorems/08ddda5c-7710-589f-a6e1-6f4d62a88413

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_8a.Thm_GlobalTheory_TensBal_SpanPf_T3
 -- name    : GlobalTheory.TensBal.SpanPf.T3
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:42:53.839231+00:00
 -- url     : https://prove2.me/theorems/928aeaab-3944-5918-9e33-aa6a8b9bc808

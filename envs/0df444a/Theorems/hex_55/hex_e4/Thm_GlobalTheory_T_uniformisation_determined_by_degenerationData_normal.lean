@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_e4.Thm_GlobalTheory_T_uniformisation_determined_by_degenerationData_normal
 -- name    : GlobalTheory.T.uniformisation_determined_by_degenerationData_normal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:09:57.687353+00:00
 -- url     : https://prove2.me/theorems/55e40336-02f6-5a2c-8693-aa328f2bf3b2

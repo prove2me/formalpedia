@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_89.Thm_GlobalTheory_Desc_Spread_exists_grp_near
 -- name    : GlobalTheory.Desc.Spread.exists_grp_near
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T12:11:21.245506+00:00
 -- url     : https://prove2.me/theorems/c989a6c5-5b96-5087-ad1e-393059ad2803

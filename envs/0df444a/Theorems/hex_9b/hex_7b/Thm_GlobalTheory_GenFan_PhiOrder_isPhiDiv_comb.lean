@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_7b.Thm_GlobalTheory_GenFan_PhiOrder_isPhiDiv_comb
 -- name    : GlobalTheory.GenFan.PhiOrder.isPhiDiv_comb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:00:09.718512+00:00
 -- url     : https://prove2.me/theorems/9b7b10ca-f138-5d4e-9672-df158f76548d

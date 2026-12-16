@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_d3.Thm_GlobalTheory_CompanionTheory_BZPsiPG_FibKer_mem_twKer_of_fibInt_eq_zero
 -- name    : GlobalTheory.CompanionTheory.BZPsiPG.FibKer.mem_twKer_of_fibInt_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T11:26:08.033482+00:00
 -- url     : https://prove2.me/theorems/5ed3a281-69f5-5237-8013-6b095e50ca91

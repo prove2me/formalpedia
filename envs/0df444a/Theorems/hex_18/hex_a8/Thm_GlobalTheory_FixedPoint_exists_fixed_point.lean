@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_a8.Thm_GlobalTheory_FixedPoint_exists_fixed_point
 -- name    : GlobalTheory.FixedPoint.exists_fixed_point
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:48:22.791764+00:00
 -- url     : https://prove2.me/theorems/18a80ebd-4986-5cc5-a265-1150dd554091

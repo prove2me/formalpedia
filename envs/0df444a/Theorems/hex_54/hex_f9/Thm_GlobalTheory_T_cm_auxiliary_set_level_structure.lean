@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_f9.Thm_GlobalTheory_T_cm_auxiliary_set_level_structure
 -- name    : GlobalTheory.T.cm_auxiliary_set_level_structure
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:35:21.528482+00:00
 -- url     : https://prove2.me/theorems/54f9e6fb-7a29-59c0-b483-b30de4f838bd

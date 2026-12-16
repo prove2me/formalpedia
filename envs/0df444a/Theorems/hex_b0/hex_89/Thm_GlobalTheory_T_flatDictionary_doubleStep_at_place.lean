@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_89.Thm_GlobalTheory_T_flatDictionary_doubleStep_at_place
 -- name    : GlobalTheory.T.flatDictionary_doubleStep_at_place
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:47:22.528947+00:00
 -- url     : https://prove2.me/theorems/b0896207-1427-5735-a3ff-c02179f512fc

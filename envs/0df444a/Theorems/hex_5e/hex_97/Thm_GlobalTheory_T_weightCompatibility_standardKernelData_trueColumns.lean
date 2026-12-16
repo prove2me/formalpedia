@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_97.Thm_GlobalTheory_T_weightCompatibility_standardKernelData_trueColumns
 -- name    : GlobalTheory.T.weightCompatibility_standardKernelData_trueColumns
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:05:16.096658+00:00
 -- url     : https://prove2.me/theorems/5e972b70-cba7-504d-9a64-8ef8338f3e51

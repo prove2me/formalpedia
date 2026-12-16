@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_aa.Thm_GlobalTheory_ThK_LiftPair_tens_add
 -- name    : GlobalTheory.ThK.LiftPair.tens_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:43:27.915008+00:00
 -- url     : https://prove2.me/theorems/8aaae5fe-bef5-5f50-a6f0-6f725fd7b8d4

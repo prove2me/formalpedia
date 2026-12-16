@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_bc.Thm_DualTwoStageRO_inf_weighted_sum_eq_neg_inf_perspConj
 -- name    : DualTwoStageRO.inf_weighted_sum_eq_neg_inf_perspConj
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-10-31T02:48:37.207794+00:00
 -- url     : https://prove2.me/theorems/fcbc3b8b-9527-40cd-a754-bd1545a3f1e4

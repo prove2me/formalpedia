@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_fa.Thm_GlobalTheory_ThK_Bot_SplitCoef_coef_split
 -- name    : GlobalTheory.ThK.Bot.SplitCoef.coef_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:31:49.333959+00:00
 -- url     : https://prove2.me/theorems/7ffaa14a-2279-596e-9950-f2218b2d2368

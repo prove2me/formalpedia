@@ -1116,15 +1116,15 @@
 {"parent": "GlobalTheory.T.rowCounts_uniform_constants_families", "child": "Development_AbelianVarietyTheory_Definitions_Jets_SideFam", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.rowCounts_uniform_constants_families", "child": "Formalism_LocalRingCardinality_DataTies", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.rowCounts_uniform_constants_families", "child": "Formalism_SharpRestriction_CuspSpanNormBounds_PExtra", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.T.oscillator_model_extension_third", "child": "P2M_GlobalTheory_UnipotentInvariant_BiInvariant_what__0c48a7516dd9", "via": ["statement"]}
-{"parent": "GlobalTheory.T.oscillator_model_extension_third", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_OscillatorModelExtensionThird", "via": ["statement"]}
-{"parent": "GlobalTheory.T.oscillator_model_extension_third", "child": "UpperTheory.MUQ.mu", "via": ["statement"]}
-{"parent": "GlobalTheory.T.oscillator_model_extension_third", "child": "ReciprocityTheory.MultiplicativeHeights.Closed.rank", "via": ["statement"]}
-{"parent": "GlobalTheory.T.oscillator_model_extension_third", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_OscillatorModelExtensionThirdStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.T.oscillator_model_extension_third", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_GenReads", "via": ["statement"]}
-{"parent": "GlobalTheory.T.oscillator_model_extension_third", "child": "Formalism.BasicNotions.D7.NuFull.rank", "via": ["statement"]}
-{"parent": "GlobalTheory.T.oscillator_model_extension_third", "child": "Formalism.IndefR.FWT.IsChosenExtremalVector.io", "via": ["statement"]}
-{"parent": "GlobalTheory.T.oscillator_model_extension_third", "child": "Formalism_SharpRestriction_Divisibility_GeneratorPowers_ThExprUniqOfChartIndep2", "via": ["statement"]}
+{"parent": "GlobalTheory.T.oscillator_model_extension_third", "child": "P2M_GlobalTheory_UnipotentInvariant_BiInvariant_what__0c48a7516dd9", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.oscillator_model_extension_third", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_OscillatorModelExtensionThird", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.oscillator_model_extension_third", "child": "UpperTheory.MUQ.mu", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.oscillator_model_extension_third", "child": "ReciprocityTheory.MultiplicativeHeights.Closed.rank", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.oscillator_model_extension_third", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_OscillatorModelExtensionThirdStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.oscillator_model_extension_third", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_GenReads", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.oscillator_model_extension_third", "child": "Formalism.BasicNotions.D7.NuFull.rank", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.oscillator_model_extension_third", "child": "Formalism.IndefR.FWT.IsChosenExtremalVector.io", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.oscillator_model_extension_third", "child": "Formalism_SharpRestriction_Divisibility_GeneratorPowers_ThExprUniqOfChartIndep2", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.Ker.inFr_intA", "child": "Formalism_LocalToGlobal_KernelLattices_KernelLocalFactors_RatKDeg", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.Ker.inFr_intA", "child": "Formalism_LocalToGlobal_KernelLattices_KernelLocalFactors_KerHypAll", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.Ker.inFr_intA", "child": "Formalism_LocalToGlobal_Columns_ChainLawTw", "via": ["solution", "statement"]}
@@ -9754,10 +9754,10 @@
 {"parent": "GlobalTheory.CompanionTheory.Ar.QuotLoc.Lat.torusPt_chHom", "child": "Development_AbelianVarietyTheory_Proofs_UnitaryExistence_IsHolToFibPtAndCompFibre", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.Ar.QuotLoc.Lat.torusPt_chHom", "child": "Development_AutomorphicSpectrum_Definitions_GlobalGeometry_IsHolPtsOfFamExp", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.Ar.QuotLoc.Lat.torusPt_chHom", "child": "Development_AutomorphicSpectrum_Proofs_GeometryProofs_IsAbLift", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.T.exists_cm_goodReduction_point_on_component", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsCmGoodReductionPointOnComponent", "via": ["statement"]}
-{"parent": "GlobalTheory.T.exists_cm_goodReduction_point_on_component", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_HtValOnSubset", "via": ["statement"]}
-{"parent": "GlobalTheory.T.exists_cm_goodReduction_point_on_component", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsCmGoodReductionPointOnComponentStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.T.exists_cm_goodReduction_point_on_component", "child": "Formalism.GradedWeylDivisibility.CoeffHom.algebraMap", "via": ["statement"]}
+{"parent": "GlobalTheory.T.exists_cm_goodReduction_point_on_component", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsCmGoodReductionPointOnComponent", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.exists_cm_goodReduction_point_on_component", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_HtValOnSubset", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.exists_cm_goodReduction_point_on_component", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsCmGoodReductionPointOnComponentStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.exists_cm_goodReduction_point_on_component", "child": "Formalism.GradedWeylDivisibility.CoeffHom.algebraMap", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ShFam.Descent.exists_lift_open", "child": "GlobalTheory.ArcSpecialise.exists_lift_open", "via": ["statement"]}
 {"parent": "GlobalTheory.ShFam.Descent.exists_lift_open", "child": "GlobalTheory.GenSpread.exists_lift_open", "via": ["statement"]}
 {"parent": "GlobalTheory.ShFam.Descent.exists_lift_open", "child": "GlobalTheory.ZH.FibTorus.gen", "via": ["solution", "statement"]}
@@ -12209,19 +12209,19 @@
 {"parent": "GlobalTheory.KeyFourth.nonempty_keySec", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ExistsIntegerExponentSectionOfChartRegularStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.KeyFourth.nonempty_keySec", "child": "Formalism_LocalToGlobal_ProjectiveLattices_AllTest", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.KeyFourth.nonempty_keySec", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_KchMul", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.AdTh.exists_ccIs_equivAt_serOf_oneMapRow", "child": "P2M_GlobalTheory_UnipotentInvariant_BiInvariant_what__0c48a7516dd9", "via": ["statement"]}
-{"parent": "GlobalTheory.AdTh.exists_ccIs_equivAt_serOf_oneMapRow", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_OscillatorModelExtensionThird", "via": ["statement"]}
-{"parent": "GlobalTheory.AdTh.exists_ccIs_equivAt_serOf_oneMapRow", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_OscillatorModelExtensionSecondStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.AdTh.exists_ccIs_equivAt_serOf_oneMapRow", "child": "UpperTheory.MUQ.mu", "via": ["statement"]}
-{"parent": "GlobalTheory.AdTh.exists_ccIs_equivAt_serOf_oneMapRow", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_OscillatorModelValuesFirstStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.AdTh.exists_ccIs_equivAt_serOf_oneMapRow", "child": "ReciprocityTheory.MultiplicativeHeights.Closed.rank", "via": ["statement"]}
-{"parent": "GlobalTheory.AdTh.exists_ccIs_equivAt_serOf_oneMapRow", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_GenReads", "via": ["statement"]}
-{"parent": "GlobalTheory.AdTh.exists_ccIs_equivAt_serOf_oneMapRow", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_OneMapRowOfSerOf", "via": ["statement"]}
-{"parent": "GlobalTheory.AdTh.exists_ccIs_equivAt_serOf_oneMapRow", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_OscillatorModelValuesSecondStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.AdTh.exists_ccIs_equivAt_serOf_oneMapRow", "child": "Formalism.BasicNotions.D7.NuFull.rank", "via": ["statement"]}
-{"parent": "GlobalTheory.AdTh.exists_ccIs_equivAt_serOf_oneMapRow", "child": "Formalism.IndefR.FWT.IsChosenExtremalVector.io", "via": ["statement"]}
-{"parent": "GlobalTheory.AdTh.exists_ccIs_equivAt_serOf_oneMapRow", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_OscillatorModelValuesSixthStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.AdTh.exists_ccIs_equivAt_serOf_oneMapRow", "child": "Formalism_SharpRestriction_Divisibility_GeneratorPowers_ThExprUniqOfChartIndep2", "via": ["statement"]}
+{"parent": "GlobalTheory.AdTh.exists_ccIs_equivAt_serOf_oneMapRow", "child": "P2M_GlobalTheory_UnipotentInvariant_BiInvariant_what__0c48a7516dd9", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.AdTh.exists_ccIs_equivAt_serOf_oneMapRow", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_OscillatorModelExtensionThird", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.AdTh.exists_ccIs_equivAt_serOf_oneMapRow", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_OscillatorModelExtensionSecondStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.AdTh.exists_ccIs_equivAt_serOf_oneMapRow", "child": "UpperTheory.MUQ.mu", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.AdTh.exists_ccIs_equivAt_serOf_oneMapRow", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_OscillatorModelValuesFirstStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.AdTh.exists_ccIs_equivAt_serOf_oneMapRow", "child": "ReciprocityTheory.MultiplicativeHeights.Closed.rank", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.AdTh.exists_ccIs_equivAt_serOf_oneMapRow", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_GenReads", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.AdTh.exists_ccIs_equivAt_serOf_oneMapRow", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_OneMapRowOfSerOf", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.AdTh.exists_ccIs_equivAt_serOf_oneMapRow", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_OscillatorModelValuesSecondStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.AdTh.exists_ccIs_equivAt_serOf_oneMapRow", "child": "Formalism.BasicNotions.D7.NuFull.rank", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.AdTh.exists_ccIs_equivAt_serOf_oneMapRow", "child": "Formalism.IndefR.FWT.IsChosenExtremalVector.io", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.AdTh.exists_ccIs_equivAt_serOf_oneMapRow", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_OscillatorModelValuesSixthStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.AdTh.exists_ccIs_equivAt_serOf_oneMapRow", "child": "Formalism_SharpRestriction_Divisibility_GeneratorPowers_ThExprUniqOfChartIndep2", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.FlagZ.isometric_pull_grLine", "child": "GlobalTheory.TorsionLift.Tp.pull", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.FlagZ.isometric_pull_grLine", "child": "GlobalTheory.TwistTop.Refines.pull", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.FlagZ.isometric_pull_grLine", "child": "ReciprocityTheory.ChartRestriction.G.DVR.HasGen.pull", "via": ["solution", "statement"]}

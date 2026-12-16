@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_c4.Thm_GlobalTheory_CompanionTheory_KillU_orbit_mem
 -- name    : GlobalTheory.CompanionTheory.KillU.orbit_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T11:27:46.46237+00:00
 -- url     : https://prove2.me/theorems/cac42829-c3c4-5867-bbf8-e08a13a7a62b

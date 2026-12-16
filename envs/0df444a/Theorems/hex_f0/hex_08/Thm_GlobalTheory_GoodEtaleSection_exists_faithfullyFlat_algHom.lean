@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_08.Thm_GlobalTheory_GoodEtaleSection_exists_faithfullyFlat_algHom
 -- name    : GlobalTheory.GoodEtaleSection.exists_faithfullyFlat_algHom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T12:55:54.386601+00:00
 -- url     : https://prove2.me/theorems/f00819c3-f387-50a3-9398-905ef2a91649

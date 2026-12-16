@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_4e.Thm_GlobalTheory_ThetaRightTranslate_countable_ratU
 -- name    : GlobalTheory.ThetaRightTranslate.countable_ratU
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:35:24.689759+00:00
 -- url     : https://prove2.me/theorems/a24eab86-dad4-543d-96a7-4ff0180cc109

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_67.Thm_OAI_NumberTheory_ExtendedRiemannHypothesis_Resonance_depthTransfer_q846
 -- name    : OAI.NumberTheory.ExtendedRiemannHypothesis.Resonance.depthTransfer_q846
--- status  : Open
+-- status  : Proved
 -- author  : @dbenbenn
 -- created : 2026-12-16T15:26:28.796517+00:00
 -- url     : https://prove2.me/theorems/bc67ca67-024b-5104-8258-adc5b2f39d8a

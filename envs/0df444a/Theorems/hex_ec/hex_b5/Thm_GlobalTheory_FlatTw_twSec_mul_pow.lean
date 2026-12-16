@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_b5.Thm_GlobalTheory_FlatTw_twSec_mul_pow
 -- name    : GlobalTheory.FlatTw.twSec_mul_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:51:12.252485+00:00
 -- url     : https://prove2.me/theorems/ecb5c394-c2b3-5acb-92a6-7e5cbc59d8a6

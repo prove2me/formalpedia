@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_6c.Thm_GlobalTheory_T_seeSaw_unfoldedValue_commonConstants_fixedLevel
 -- name    : GlobalTheory.T.seeSaw_unfoldedValue_commonConstants_fixedLevel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:28:18.025487+00:00
 -- url     : https://prove2.me/theorems/536ca09e-e7ff-5d9c-8f7f-5face36a16b5

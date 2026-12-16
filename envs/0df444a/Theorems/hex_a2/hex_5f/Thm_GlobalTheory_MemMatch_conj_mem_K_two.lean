@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_5f.Thm_GlobalTheory_MemMatch_conj_mem_K_two
 -- name    : GlobalTheory.MemMatch.conj_mem_K_two
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T05:19:46.772146+00:00
 -- url     : https://prove2.me/theorems/a25ffd3c-1c4e-5314-ba96-170d11346dc5

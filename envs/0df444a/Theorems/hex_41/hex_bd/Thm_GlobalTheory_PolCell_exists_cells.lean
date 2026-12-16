@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_bd.Thm_GlobalTheory_PolCell_exists_cells
 -- name    : GlobalTheory.PolCell.exists_cells
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:08:57.546827+00:00
 -- url     : https://prove2.me/theorems/41bdab15-5139-5b6e-ae3a-0daf23bfed3a

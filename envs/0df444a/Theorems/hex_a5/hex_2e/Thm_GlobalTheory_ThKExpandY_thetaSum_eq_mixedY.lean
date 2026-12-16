@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_2e.Thm_GlobalTheory_ThKExpandY_thetaSum_eq_mixedY
 -- name    : GlobalTheory.ThKExpandY.thetaSum_eq_mixedY
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T17:11:24.681622+00:00
 -- url     : https://prove2.me/theorems/a52e7d7e-6147-540b-b57d-b68b8c237433

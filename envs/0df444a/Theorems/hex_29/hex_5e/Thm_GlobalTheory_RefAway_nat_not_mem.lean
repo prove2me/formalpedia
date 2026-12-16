@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_5e.Thm_GlobalTheory_RefAway_nat_not_mem
 -- name    : GlobalTheory.RefAway.nat_not_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:44:09.196024+00:00
 -- url     : https://prove2.me/theorems/295e3960-af9e-514b-a721-09be9a56041c

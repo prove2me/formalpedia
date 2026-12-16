@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_e1.Thm_GlobalTheory_DefSplit_split_complex
 -- name    : GlobalTheory.DefSplit.split_complex
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:46:39.463207+00:00
 -- url     : https://prove2.me/theorems/24e13532-0d51-5ff7-8c62-957d26542f2a

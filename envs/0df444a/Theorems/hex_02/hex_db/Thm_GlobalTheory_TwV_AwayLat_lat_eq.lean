@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_db.Thm_GlobalTheory_TwV_AwayLat_lat_eq
 -- name    : GlobalTheory.TwV.AwayLat.lat_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T17:12:41.642088+00:00
 -- url     : https://prove2.me/theorems/02db364d-c2ad-5c4e-bab1-9426f6e8de6d

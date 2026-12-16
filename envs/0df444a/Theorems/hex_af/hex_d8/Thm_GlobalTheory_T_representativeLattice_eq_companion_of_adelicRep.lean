@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_d8.Thm_GlobalTheory_T_representativeLattice_eq_companion_of_adelicRep
 -- name    : GlobalTheory.T.representativeLattice_eq_companion_of_adelicRep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:15:27.006584+00:00
 -- url     : https://prove2.me/theorems/afd8ed36-97da-5f63-be8e-df3b952c8ecb

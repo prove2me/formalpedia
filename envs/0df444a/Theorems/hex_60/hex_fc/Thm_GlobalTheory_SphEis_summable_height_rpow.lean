@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_fc.Thm_GlobalTheory_SphEis_summable_height_rpow
 -- name    : GlobalTheory.SphEis.summable_height_rpow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:56:25.395158+00:00
 -- url     : https://prove2.me/theorems/60fc2f67-73e1-5080-a2e7-a97bc12ed2f0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_b9.Thm_GlobalTheory_T_low_degree_K_equivariant
 -- name    : GlobalTheory.T.low_degree_K_equivariant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:35:45.664861+00:00
 -- url     : https://prove2.me/theorems/aab9c61b-a8a3-5376-be2b-d4a53993a732

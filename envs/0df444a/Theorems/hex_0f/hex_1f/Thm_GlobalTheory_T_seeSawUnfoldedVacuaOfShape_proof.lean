@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_1f.Thm_GlobalTheory_T_seeSawUnfoldedVacuaOfShape_proof
 -- name    : GlobalTheory.T.seeSawUnfoldedVacuaOfShape_proof
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:30:21.64588+00:00
 -- url     : https://prove2.me/theorems/0f1f5bce-e4cd-5db6-afa6-3281a787bda3

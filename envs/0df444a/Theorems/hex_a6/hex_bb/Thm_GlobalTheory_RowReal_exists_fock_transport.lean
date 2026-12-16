@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_bb.Thm_GlobalTheory_RowReal_exists_fock_transport
 -- name    : GlobalTheory.RowReal.exists_fock_transport
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T11:05:18.186486+00:00
 -- url     : https://prove2.me/theorems/a6bbccad-de5a-5d7e-ad3d-32193a1caf50

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_fc.Thm_GlobalTheory_T_rightTranslation_lift_eq_levelMove_unit_const
 -- name    : GlobalTheory.T.rightTranslation_lift_eq_levelMove_unit_const
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:12:42.272414+00:00
 -- url     : https://prove2.me/theorems/c3fc5878-d5fe-58b9-8da0-9da4fddd79a8

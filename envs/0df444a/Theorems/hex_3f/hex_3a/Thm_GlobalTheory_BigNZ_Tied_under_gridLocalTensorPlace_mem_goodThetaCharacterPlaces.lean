@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_3a.Thm_GlobalTheory_BigNZ_Tied_under_gridLocalTensorPlace_mem_goodThetaCharacterPlaces
 -- name    : GlobalTheory.BigNZ.Tied.under_gridLocalTensorPlace_mem_goodThetaCharacterPlaces
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T11:33:09.471277+00:00
 -- url     : https://prove2.me/theorems/3f3a1ece-8095-5b66-8cb7-0af803e315fb

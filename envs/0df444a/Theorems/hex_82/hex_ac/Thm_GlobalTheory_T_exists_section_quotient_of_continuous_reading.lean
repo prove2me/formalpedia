@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_ac.Thm_GlobalTheory_T_exists_section_quotient_of_continuous_reading
 -- name    : GlobalTheory.T.exists_section_quotient_of_continuous_reading
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T18:05:45.178469+00:00
 -- url     : https://prove2.me/theorems/82ac68d6-98e8-5d3d-a2ef-f23d18c13aa8

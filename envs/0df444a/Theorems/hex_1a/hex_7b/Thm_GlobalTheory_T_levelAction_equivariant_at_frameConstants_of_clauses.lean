@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_7b.Thm_GlobalTheory_T_levelAction_equivariant_at_frameConstants_of_clauses
 -- name    : GlobalTheory.T.levelAction_equivariant_at_frameConstants_of_clauses
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T18:21:43.890068+00:00
 -- url     : https://prove2.me/theorems/1a7bef67-1a95-5929-b68b-3bf65fd0d53e

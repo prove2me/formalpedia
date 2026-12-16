@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_03.Thm_GlobalTheory_ThK_MidJacGlobal_at_emb
 -- name    : GlobalTheory.ThK.MidJacGlobal.at_emb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:40:41.368582+00:00
 -- url     : https://prove2.me/theorems/660343b0-46ae-5018-873a-f8f9d2905cae

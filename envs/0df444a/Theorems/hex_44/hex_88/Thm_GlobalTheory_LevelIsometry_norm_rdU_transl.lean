@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_88.Thm_GlobalTheory_LevelIsometry_norm_rdU_transl
 -- name    : GlobalTheory.LevelIsometry.norm_rdU_transl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T15:35:51.255484+00:00
 -- url     : https://prove2.me/theorems/4488f604-d7a5-513a-9701-629fdceb5b69

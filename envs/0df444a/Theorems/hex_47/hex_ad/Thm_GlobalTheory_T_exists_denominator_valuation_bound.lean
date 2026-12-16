@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_ad.Thm_GlobalTheory_T_exists_denominator_valuation_bound
 -- name    : GlobalTheory.T.exists_denominator_valuation_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:10:02.445868+00:00
 -- url     : https://prove2.me/theorems/47ada677-51ab-5c66-abe8-6f07c3dc0f8c

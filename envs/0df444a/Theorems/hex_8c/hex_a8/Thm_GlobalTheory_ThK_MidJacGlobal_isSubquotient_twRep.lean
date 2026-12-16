@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_a8.Thm_GlobalTheory_ThK_MidJacGlobal_isSubquotient_twRep
 -- name    : GlobalTheory.ThK.MidJacGlobal.isSubquotient_twRep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:43:55.040973+00:00
 -- url     : https://prove2.me/theorems/8ca8ffa2-9014-5c22-8cea-bd9d7c70f164

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_7f.Thm_GlobalTheory_RankAdd_rankW_eq_finsum_rankOn
 -- name    : GlobalTheory.RankAdd.rankW_eq_finsum_rankOn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:12:51.083822+00:00
 -- url     : https://prove2.me/theorems/1b7ff605-a686-52a3-be33-1f410cb53663

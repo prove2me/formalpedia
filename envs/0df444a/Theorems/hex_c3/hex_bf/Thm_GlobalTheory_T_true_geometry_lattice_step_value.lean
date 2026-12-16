@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_bf.Thm_GlobalTheory_T_true_geometry_lattice_step_value
 -- name    : GlobalTheory.T.true_geometry_lattice_step_value
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:58:33.98919+00:00
 -- url     : https://prove2.me/theorems/c3bf916d-b2cf-586f-9b7c-01eee461b21d

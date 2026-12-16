@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_36.Thm_P2M_GlobalTheory_T_sum_expansion__71f692ec36f9
 -- name    : P2M_GlobalTheory_T_sum_expansion__71f692ec36f9
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T12:04:05.306487+00:00
 -- url     : https://prove2.me/theorems/c5361b39-d3da-5012-a17f-f34c73eac010

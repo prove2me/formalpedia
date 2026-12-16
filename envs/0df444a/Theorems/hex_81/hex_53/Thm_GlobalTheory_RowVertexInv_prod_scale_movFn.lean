@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_53.Thm_GlobalTheory_RowVertexInv_prod_scale_movFn
 -- name    : GlobalTheory.RowVertexInv.prod_scale_movFn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T11:22:22.652167+00:00
 -- url     : https://prove2.me/theorems/815378ae-ee2b-5859-88c2-dea275292f81

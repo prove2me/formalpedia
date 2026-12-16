@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_c5.Thm_GlobalTheory_TermsMove_valAt_iff
 -- name    : GlobalTheory.TermsMove.valAt_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:40:04.443553+00:00
 -- url     : https://prove2.me/theorems/d2c518b2-f82b-5e24-8830-234ad80ab765

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_2f.Thm_GlobalTheory_T_weilRep_keeps_spherical_of_lattice_stabilizer
 -- name    : GlobalTheory.T.weilRep_keeps_spherical_of_lattice_stabilizer
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:08:36.111611+00:00
 -- url     : https://prove2.me/theorems/252f6393-424b-5b51-ac29-6e3bd0a89e7e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_80.Thm_GlobalTheory_T_exists_integral_chart_cover_cuspForm_no_pole
 -- name    : GlobalTheory.T.exists_integral_chart_cover_cuspForm_no_pole
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T20:53:30.403292+00:00
 -- url     : https://prove2.me/theorems/8e805835-471c-56b0-8aab-74854df5b4cf

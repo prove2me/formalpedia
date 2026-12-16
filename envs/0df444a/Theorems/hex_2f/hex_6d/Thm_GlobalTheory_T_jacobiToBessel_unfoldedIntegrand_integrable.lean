@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_6d.Thm_GlobalTheory_T_jacobiToBessel_unfoldedIntegrand_integrable
 -- name    : GlobalTheory.T.jacobiToBessel_unfoldedIntegrand_integrable
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T14:09:04.614268+00:00
 -- url     : https://prove2.me/theorems/2f6d2f11-d83f-5fa6-8904-a40d8120ea58

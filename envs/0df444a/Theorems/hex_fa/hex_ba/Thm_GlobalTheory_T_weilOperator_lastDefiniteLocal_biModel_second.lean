@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_ba.Thm_GlobalTheory_T_weilOperator_lastDefiniteLocal_biModel_second
 -- name    : GlobalTheory.T.weilOperator_lastDefiniteLocal_biModel_second
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:05:54.182463+00:00
 -- url     : https://prove2.me/theorems/fabad61f-bb03-5f23-b8ee-326039f2f7bb

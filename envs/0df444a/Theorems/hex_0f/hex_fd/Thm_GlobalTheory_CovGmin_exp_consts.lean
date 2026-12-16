@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_fd.Thm_GlobalTheory_CovGmin_exp_consts
 -- name    : GlobalTheory.CovGmin.exp_consts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:43:01.495575+00:00
 -- url     : https://prove2.me/theorems/0ffd8dd3-2304-572d-99d2-4ab64bf496a2

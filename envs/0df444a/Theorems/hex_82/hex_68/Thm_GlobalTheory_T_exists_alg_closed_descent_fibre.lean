@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_68.Thm_GlobalTheory_T_exists_alg_closed_descent_fibre
 -- name    : GlobalTheory.T.exists_alg_closed_descent_fibre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:01:27.900363+00:00
 -- url     : https://prove2.me/theorems/8268053b-fd0b-5e07-9a16-f47e444b50d1

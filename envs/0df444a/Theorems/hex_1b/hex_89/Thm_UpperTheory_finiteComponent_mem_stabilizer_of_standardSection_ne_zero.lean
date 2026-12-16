@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_89.Thm_UpperTheory_finiteComponent_mem_stabilizer_of_standardSection_ne_zero
 -- name    : UpperTheory.finiteComponent_mem_stabilizer_of_standardSection_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T16:03:01.809792+00:00
 -- url     : https://prove2.me/theorems/1b89e0b1-a1a2-5e4d-9b50-660bf417aa5e

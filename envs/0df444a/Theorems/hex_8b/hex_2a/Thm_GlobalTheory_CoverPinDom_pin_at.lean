@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_2a.Thm_GlobalTheory_CoverPinDom_pin_at
 -- name    : GlobalTheory.CoverPinDom.pin_at
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T06:44:36.32861+00:00
 -- url     : https://prove2.me/theorems/8b2a937e-c80a-5819-b504-ac280c5d76e6

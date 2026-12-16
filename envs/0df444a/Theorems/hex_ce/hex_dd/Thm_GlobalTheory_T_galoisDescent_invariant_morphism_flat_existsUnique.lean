@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_dd.Thm_GlobalTheory_T_galoisDescent_invariant_morphism_flat_existsUnique
 -- name    : GlobalTheory.T.galoisDescent_invariant_morphism_flat_existsUnique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:17:43.024937+00:00
 -- url     : https://prove2.me/theorems/cedd67b8-7e93-5f50-bfeb-5be26d652a06

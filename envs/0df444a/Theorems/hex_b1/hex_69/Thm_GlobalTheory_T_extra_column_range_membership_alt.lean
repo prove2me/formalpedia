@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_69.Thm_GlobalTheory_T_extra_column_range_membership_alt
 -- name    : GlobalTheory.T.extra_column_range_membership_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T17:37:34.981924+00:00
 -- url     : https://prove2.me/theorems/b169b4ad-5b2f-5c74-86a8-660ecf8af6a3

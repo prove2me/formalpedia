@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_ec.Thm_GlobalTheory_Mem_Top_Bl_TieModel_rx_std_readL
 -- name    : GlobalTheory.Mem.Top.Bl.TieModel.rx_std_readL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T14:54:03.047995+00:00
 -- url     : https://prove2.me/theorems/59ec9f43-a7ca-501d-a01c-394fa603ccd3

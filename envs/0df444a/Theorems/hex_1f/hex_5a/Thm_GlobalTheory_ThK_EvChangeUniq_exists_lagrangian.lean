@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_5a.Thm_GlobalTheory_ThK_EvChangeUniq_exists_lagrangian
 -- name    : GlobalTheory.ThK.EvChangeUniq.exists_lagrangian
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:36:33.521849+00:00
 -- url     : https://prove2.me/theorems/1f5a21a2-22cd-5e55-981b-0b7142176dfe

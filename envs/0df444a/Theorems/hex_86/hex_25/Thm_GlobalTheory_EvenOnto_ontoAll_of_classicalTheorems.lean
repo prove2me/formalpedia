@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_25.Thm_GlobalTheory_EvenOnto_ontoAll_of_classicalTheorems
 -- name    : GlobalTheory.EvenOnto.ontoAll_of_classicalTheorems
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-11T06:18:18.169301+00:00
 -- url     : https://prove2.me/theorems/86259fa0-a5e1-52b8-ae1b-9fd23f930477

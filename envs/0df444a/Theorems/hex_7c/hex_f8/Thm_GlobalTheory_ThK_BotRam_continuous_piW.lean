@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_f8.Thm_GlobalTheory_ThK_BotRam_continuous_piW
 -- name    : GlobalTheory.ThK.BotRam.continuous_piW
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:40:27.702511+00:00
 -- url     : https://prove2.me/theorems/7cf8065b-1b9b-5295-97b2-ccdca506a273

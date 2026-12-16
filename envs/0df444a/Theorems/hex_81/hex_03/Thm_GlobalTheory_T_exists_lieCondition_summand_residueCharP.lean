@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_03.Thm_GlobalTheory_T_exists_lieCondition_summand_residueCharP
 -- name    : GlobalTheory.T.exists_lieCondition_summand_residueCharP
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:26:46.971486+00:00
 -- url     : https://prove2.me/theorems/81032461-b7e6-5b15-a457-c1ca197ed5c3

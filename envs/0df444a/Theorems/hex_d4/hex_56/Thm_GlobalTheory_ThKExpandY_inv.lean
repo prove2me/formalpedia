@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_56.Thm_GlobalTheory_ThKExpandY_inv
 -- name    : GlobalTheory.ThKExpandY.inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T16:38:19.155487+00:00
 -- url     : https://prove2.me/theorems/d4563ad4-a5f6-535b-b250-090068a0a4c4

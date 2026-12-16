@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_e1.Thm_GlobalTheory_VecProd_orth_succ
 -- name    : GlobalTheory.VecProd.orth_succ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:37:38.190691+00:00
 -- url     : https://prove2.me/theorems/38e18c8f-d077-5778-a6a8-2824dc04a448

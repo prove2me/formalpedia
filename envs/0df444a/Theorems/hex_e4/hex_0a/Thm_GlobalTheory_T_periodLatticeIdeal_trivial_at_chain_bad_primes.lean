@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_0a.Thm_GlobalTheory_T_periodLatticeIdeal_trivial_at_chain_bad_primes
 -- name    : GlobalTheory.T.periodLatticeIdeal_trivial_at_chain_bad_primes
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:59:27.302535+00:00
 -- url     : https://prove2.me/theorems/e40abbf4-3b80-5adb-9db6-ce1dea871280

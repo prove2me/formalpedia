@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_9a.Thm_GlobalTheory_CoordsOrigin_coords_at_origin
 -- name    : GlobalTheory.CoordsOrigin.coords_at_origin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T03:24:26.400602+00:00
 -- url     : https://prove2.me/theorems/de9a6012-12cf-5213-88b1-8f2b64e0e4df

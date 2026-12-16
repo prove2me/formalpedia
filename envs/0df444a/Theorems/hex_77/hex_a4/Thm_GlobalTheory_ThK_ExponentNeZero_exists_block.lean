@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_a4.Thm_GlobalTheory_ThK_ExponentNeZero_exists_block
 -- name    : GlobalTheory.ThK.ExponentNeZero.exists_block
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:42:32.834891+00:00
 -- url     : https://prove2.me/theorems/77a4e5e7-7a7f-50a4-a3b9-2ad46486598d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_46.Thm_GlobalTheory_TwU_MuUnr_exists_underSB
 -- name    : GlobalTheory.TwU.MuUnr.exists_underSB
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T17:07:09.500485+00:00
 -- url     : https://prove2.me/theorems/ef467016-26b5-550b-95f2-2a0ac868d15f

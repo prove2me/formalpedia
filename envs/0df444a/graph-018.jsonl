@@ -53366,10 +53366,10 @@
 {"parent": "KTUnitary.Synth.corollary_7_11", "child": "KTUnitary_Synth_unitaryP", "via": ["statement"]}
 {"parent": "KTUnitary.Synth.corollary_7_11", "child": "KTUnitary_Synth_unitaryPALL", "via": ["statement"]}
 {"parent": "KTUnitary.Synth.corollary_7_11", "child": "KTUnitary_Synth_unitaryPSPACE", "via": ["statement"]}
-{"parent": "KTUnitary.Synth.corollary_7_16", "child": "KTUnitary_Synth_BPP", "via": ["statement"]}
-{"parent": "KTUnitary.Synth.corollary_7_16", "child": "KTUnitary_Synth_EFIPair", "via": ["statement"]}
-{"parent": "KTUnitary.Synth.corollary_7_16", "child": "KTUnitary_Synth_NEXP", "via": ["statement"]}
-{"parent": "KTUnitary.Synth.corollary_7_16", "child": "KTUnitary_Synth_unitaryPALL", "via": ["statement"]}
+{"parent": "KTUnitary.Synth.corollary_7_16", "child": "KTUnitary_Synth_BPP", "via": ["solution", "statement"]}
+{"parent": "KTUnitary.Synth.corollary_7_16", "child": "KTUnitary_Synth_EFIPair", "via": ["solution", "statement"]}
+{"parent": "KTUnitary.Synth.corollary_7_16", "child": "KTUnitary_Synth_NEXP", "via": ["solution", "statement"]}
+{"parent": "KTUnitary.Synth.corollary_7_16", "child": "KTUnitary_Synth_unitaryPALL", "via": ["solution", "statement"]}
 {"parent": "KTUnitary.Synth.corollary_7_5", "child": "KTUnitary_Synth_emb", "via": ["statement"]}
 {"parent": "KTUnitary.Synth.corollary_7_5", "child": "KTUnitary_Synth_unitaryPALL", "via": ["statement"]}
 {"parent": "KTUnitary.Synth.corollary_7_5", "child": "KTUnitary_Synth_unitaryPFNEXPpoly", "via": ["statement"]}

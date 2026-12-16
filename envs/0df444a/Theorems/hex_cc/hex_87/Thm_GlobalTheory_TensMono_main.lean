@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_87.Thm_GlobalTheory_TensMono_main
 -- name    : GlobalTheory.TensMono.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:38:20.223515+00:00
 -- url     : https://prove2.me/theorems/cc87cbf5-2099-5681-8e22-fb734ae6b894

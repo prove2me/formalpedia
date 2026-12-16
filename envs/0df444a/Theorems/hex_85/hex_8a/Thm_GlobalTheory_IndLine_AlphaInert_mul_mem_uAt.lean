@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_8a.Thm_GlobalTheory_IndLine_AlphaInert_mul_mem_uAt
 -- name    : GlobalTheory.IndLine.AlphaInert.mul_mem_uAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:25:06.754477+00:00
 -- url     : https://prove2.me/theorems/858aa88e-4f27-5a71-abe3-e7d1d29d74d6

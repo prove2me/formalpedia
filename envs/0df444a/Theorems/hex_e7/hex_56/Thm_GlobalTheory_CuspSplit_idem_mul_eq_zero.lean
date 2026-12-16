@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_56.Thm_GlobalTheory_CuspSplit_idem_mul_eq_zero
 -- name    : GlobalTheory.CuspSplit.idem_mul_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:46:09.289003+00:00
 -- url     : https://prove2.me/theorems/e756158c-5b01-57cb-af2b-5c88aa4c8ad0

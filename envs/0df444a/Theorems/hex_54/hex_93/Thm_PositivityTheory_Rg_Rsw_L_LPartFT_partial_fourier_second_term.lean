@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_93.Thm_PositivityTheory_Rg_Rsw_L_LPartFT_partial_fourier_second_term
 -- name    : PositivityTheory.Rg.Rsw.L.LPartFT.partial_fourier_second_term
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T10:55:24.193344+00:00
 -- url     : https://prove2.me/theorems/549317e1-f6c1-525d-8e02-f724c7d9de6f

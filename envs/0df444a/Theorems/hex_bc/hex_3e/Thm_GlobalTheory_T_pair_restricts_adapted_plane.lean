@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_3e.Thm_GlobalTheory_T_pair_restricts_adapted_plane
 -- name    : GlobalTheory.T.pair_restricts_adapted_plane
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T11:14:47.667083+00:00
 -- url     : https://prove2.me/theorems/bc3e3c1e-c608-56ba-9a54-d86065e94e26

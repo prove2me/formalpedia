@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_e8.Thm_GlobalTheory_TensCub_box_unique
 -- name    : GlobalTheory.TensCub.box_unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:26:40.63453+00:00
 -- url     : https://prove2.me/theorems/18e8ddd2-ca3e-535a-a73b-1a8e83b9210c

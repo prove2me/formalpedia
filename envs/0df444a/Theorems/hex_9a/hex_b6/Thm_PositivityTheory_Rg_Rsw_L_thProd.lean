@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_b6.Thm_PositivityTheory_Rg_Rsw_L_thProd
 -- name    : PositivityTheory.Rg.Rsw.L.thProd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T09:18:24.418256+00:00
 -- url     : https://prove2.me/theorems/9ab60f77-66b0-52ff-a3e9-365c097f2ea6

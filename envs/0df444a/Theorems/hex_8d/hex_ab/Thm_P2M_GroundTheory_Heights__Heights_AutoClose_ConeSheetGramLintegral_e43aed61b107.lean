@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_ab.Thm_P2M_GroundTheory_Heights__Heights_AutoClose_ConeSheetGramLintegral_e43aed61b107
 -- name    : P2M_GroundTheory_Heights__Heights_AutoClose_ConeSheetGramLintegral_e43aed61b107
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:04:40.113345+00:00
 -- url     : https://prove2.me/theorems/8dab3782-033d-5381-bceb-70145af59771

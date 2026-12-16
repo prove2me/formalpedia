@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_b0.Thm_GlobalTheory_ColsBFSplit_line_crit
 -- name    : GlobalTheory.ColsBFSplit.line_crit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T11:11:47.28745+00:00
 -- url     : https://prove2.me/theorems/fcb08e94-3ec7-55d2-b9fd-092b52776a30

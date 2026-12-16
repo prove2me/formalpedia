@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_9c.Thm_GlobalTheory_T_theta_multiplier_integral_imaginary
 -- name    : GlobalTheory.T.theta_multiplier_integral_imaginary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:51:00.697522+00:00
 -- url     : https://prove2.me/theorems/669cdb69-d8e1-5694-860a-259ac52bac8a

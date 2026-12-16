@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_94.Thm_GlobalTheory_KeyRootTw_wtOf_zero_fst
 -- name    : GlobalTheory.KeyRootTw.wtOf_zero_fst
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:42:38.286978+00:00
 -- url     : https://prove2.me/theorems/f4947d49-92d7-57ca-bd43-f9b016806a86

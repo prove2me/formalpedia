@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_58.Thm_GlobalTheory_T_true_geometry_twist_quadratic_value
 -- name    : GlobalTheory.T.true_geometry_twist_quadratic_value
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:01:59.633635+00:00
 -- url     : https://prove2.me/theorems/2558ce10-fb42-5aff-8b62-d7a10171b78e

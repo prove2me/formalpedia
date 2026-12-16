@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_03.Thm_GlobalTheory_TensRosati_pair_add
 -- name    : GlobalTheory.TensRosati.pair_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:38:35.604366+00:00
 -- url     : https://prove2.me/theorems/ea03de1c-35c4-522b-9437-1cd3df98f5a6

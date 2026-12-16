@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_ba.Thm_GlobalTheory_T_weightedPrimeLogSum_oscillationBound_le
 -- name    : GlobalTheory.T.weightedPrimeLogSum_oscillationBound_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:09:03.202547+00:00
 -- url     : https://prove2.me/theorems/98ba9e31-0e6d-5629-866e-536ff61c444d

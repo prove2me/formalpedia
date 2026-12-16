@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_16.Thm_GlobalTheory_RefLevel_lattice_terms_le
 -- name    : GlobalTheory.RefLevel.lattice_terms_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:23:01.79536+00:00
 -- url     : https://prove2.me/theorems/4d1615d5-2ce2-58db-a66d-4d14436a3e35

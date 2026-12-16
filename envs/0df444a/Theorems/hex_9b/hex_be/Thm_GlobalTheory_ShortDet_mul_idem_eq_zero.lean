@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_be.Thm_GlobalTheory_ShortDet_mul_idem_eq_zero
 -- name    : GlobalTheory.ShortDet.mul_idem_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:12:19.990182+00:00
 -- url     : https://prove2.me/theorems/9bbe5fcb-b1fe-54bf-8072-18ee34f1c625

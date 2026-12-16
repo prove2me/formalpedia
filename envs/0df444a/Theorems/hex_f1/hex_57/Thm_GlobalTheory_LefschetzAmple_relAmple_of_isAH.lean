@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_57.Thm_GlobalTheory_LefschetzAmple_relAmple_of_isAH
 -- name    : GlobalTheory.LefschetzAmple.relAmple_of_isAH
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-14T06:08:20.934161+00:00
 -- url     : https://prove2.me/theorems/f15756f6-130f-5417-b25d-a198856ccdfd

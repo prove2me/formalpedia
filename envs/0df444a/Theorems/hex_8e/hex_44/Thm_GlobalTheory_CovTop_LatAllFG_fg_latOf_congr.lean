@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_44.Thm_GlobalTheory_CovTop_LatAllFG_fg_latOf_congr
 -- name    : GlobalTheory.CovTop.LatAllFG.fg_latOf_congr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:43:35.327643+00:00
 -- url     : https://prove2.me/theorems/8e442801-9984-5968-8b91-eba3b5e34bff

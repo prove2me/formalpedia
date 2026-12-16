@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_fc.Thm_GlobalTheory_RefAway_vV_nat_eq
 -- name    : GlobalTheory.RefAway.vV_nat_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:21:23.863106+00:00
 -- url     : https://prove2.me/theorems/2cfcf50b-e25b-53b9-a328-21ee0add0a40

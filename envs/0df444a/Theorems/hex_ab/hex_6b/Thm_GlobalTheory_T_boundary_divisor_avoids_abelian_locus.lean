@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_6b.Thm_GlobalTheory_T_boundary_divisor_avoids_abelian_locus
 -- name    : GlobalTheory.T.boundary_divisor_avoids_abelian_locus
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:34:29.498482+00:00
 -- url     : https://prove2.me/theorems/ab6b1b5a-c833-59c5-b8c7-febf260c7bda

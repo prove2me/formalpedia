@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_43.Thm_GlobalTheory_T_adelic_functional_vanishing
 -- name    : GlobalTheory.T.adelic_functional_vanishing
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:22:32.925552+00:00
 -- url     : https://prove2.me/theorems/50436cd4-55e6-5e53-ac20-9f7930f6fd31

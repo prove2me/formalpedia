@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_cd.Thm_GlobalTheory_SeeSaw_LiftModel_cols_odd_even
 -- name    : GlobalTheory.SeeSaw.LiftModel.cols_odd_even
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T17:04:17.259952+00:00
 -- url     : https://prove2.me/theorems/95cdbdc9-244e-5194-ba9c-7615cbb8f914

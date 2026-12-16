@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_99.Thm_GlobalTheory_Mum_ClosedFibreBpf_exists_sec_ne_zero_at
 -- name    : GlobalTheory.Mum.ClosedFibreBpf.exists_sec_ne_zero_at
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:25:00.576936+00:00
 -- url     : https://prove2.me/theorems/c1991af2-bb33-55c9-a341-1faeefb8e9ef

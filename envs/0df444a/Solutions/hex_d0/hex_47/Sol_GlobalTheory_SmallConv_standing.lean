@@ -1,0 +1,127 @@
+-- Prove2me | solution 1 for GlobalTheory.SmallConv.standing
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-1
+-- created : 2026-12-16T18:10:51.912241+00:00
+-- url     : https://prove2.me/submissions/88db2138-18a1-41be-bbcd-d2f1a91de5aa
+
+import Definitions.hex_e4.hex_db.Def_Development_AbelianVarietyTheory_Statements_HeckeThetaIntegrals_FormulaAt
+import Definitions.hex_cf.hex_00.Def_Development_AbelianVarietyTheory_Definitions_Divisors_DiscreteSeriesHermitianUnique
+import Definitions.hex_69.hex_84.Def_Development_AbelianVarietyTheory_Statements_HeckeThetaIntegrals_ThetaIntegralsAgree
+import Definitions.hex_05.hex_20.Def_Development_AbelianVarietyTheory_BlockTheory_DivisorBase_WeilTensorModels
+import Definitions.hex_de.hex_87.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_SquareStanding
+import Definitions.hex_b2.hex_fd.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_LiftPRouteSmall
+import Definitions.hex_4c.hex_80.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_SquareThetaTripleHypothesesOfStandingStatement
+import Definitions.hex_4a.hex_17.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_TranslatedKernelLeThetaFunctionRouteBigVertexStatement
+import Definitions.hex_86.hex_be.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_UnitaryAdelicHeightBlockDiagonalEmbeddingLeMul
+import Definitions.hex_41.hex_a4.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_SmallRouteKernelLeftInvariantRationalUnitary
+import Definitions.hex_89.hex_99.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ContinuousTranslatesKernelRouteSmallVertex
+import Definitions.hex_be.hex_71.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_TestPlacesPrimeToLevelStatement
+import Definitions.hex_8a.hex_0c.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_SmallThetaKernelTranslateIntegrable
+import Theorems.hex_fb.hex_40.Thm_GlobalTheory_SmallConv_splitBound_ge
+import Theorems.hex_3d.hex_8b.Thm_Formalism_FourierDecayAlt_P_B1_core
+import Theorems.hex_f6.hex_f7.Thm_Formalism_FourierDecayAlt_P_BetaSesquilinearity_core
+import Theorems.hex_d9.hex_44.Thm_Formalism_FourierDecayAlt_P_DeterminantVectorSums_ch
+import Theorems.hex_a9.hex_99.Thm_Formalism_FourierDecayAlt_P_Dx1_Rel_core
+import Theorems.hex_77.hex_c8.Thm_Formalism_FourierDecayAlt_P_Dx2_SL_core
+import Theorems.hex_b8.hex_1d.Thm_Formalism_FourierDecayAlt_P_EtaleIntegralityFacts_core
+import Theorems.hex_69.hex_eb.Thm_Formalism_FourierDecayAlt_P_Fr5_core
+import Theorems.hex_93.hex_71.Thm_Formalism_FourierDecayAlt_P_G9_core
+import Theorems.hex_34.hex_9c.Thm_Formalism_FourierDecayAlt_P_HenselRootsBounded_core
+import Theorems.hex_3c.hex_85.Thm_Formalism_FourierDecayAlt_P_HermitianFormNormLemmas_B_core
+import Theorems.hex_b0.hex_33.Thm_Formalism_FourierDecayAlt_P_HermitianFormNormLemmas_D3_core
+import Theorems.hex_75.hex_56.Thm_Formalism_FourierDecayAlt_P_InverseBoundedFixedPoint_Adic_core
+import Theorems.hex_99.hex_d3.Thm_Formalism_FourierDecayAlt_P_LEx1_L2
+import Theorems.hex_45.hex_b3.Thm_Formalism_FourierDecayAlt_P_LEx2_L2
+import Theorems.hex_1b.hex_00.Thm_Formalism_FourierDecayAlt_P_NthRootMeasurability_core
+import Theorems.hex_08.hex_46.Thm_Formalism_FourierDecayAlt_P_Qx2_PolyFam_at
+import Theorems.hex_ef.hex_91.Thm_Formalism_FourierDecayAlt_P_ScalarCastIdentities_core
+import Theorems.hex_1c.hex_c0.Thm_Formalism_FourierDecayAlt_P_StrictBoxOrder_core
+import Theorems.hex_67.hex_27.Thm_Formalism_FourierDecayAlt_Q_LeftMultiplicationRule_core
+import Theorems.hex_c6.hex_0f.Thm_Formalism_GM_leadingTermLemmas_core
+import Theorems.hex_4b.hex_6a.Thm_Formalism_IndefR_Cx_CxCore_h2
+import Theorems.hex_1f.hex_d7.Thm_Formalism_IndefR_LatticeTransfer_core
+import Theorems.hex_75.hex_0b.Thm_Formalism_InvariantFactorPaths_BranchingDimensions_Branch_core
+import Theorems.hex_d7.hex_18.Thm_Formalism_L2_Col_Fields_Ok_core
+import Theorems.hex_ad.hex_30.Thm_Formalism_L2_GlobalTheoryTheory_GenusMassVolumes_StabFin_core
+import Theorems.hex_fe.hex_f9.Thm_Formalism_L2_SG_Pf_LatDictZ_Z0_SGC_core
+import Theorems.hex_82.hex_41.Thm_Formalism_L2_SG_Pf_VanishNConj_core
+import Theorems.hex_5a.hex_39.Thm_Formalism_L2_Th1_F_EtaEis_core
+import Theorems.hex_e4.hex_f4.Thm_Formalism_L2_Th1_F_ThreeTermRelation_core
+import Theorems.hex_4c.hex_dc.Thm_Formalism_MainNotions_BridgeLemma_TfFacts_core
+import Theorems.hex_11.hex_35.Thm_Formalism_MainNotions_Closed_and
+import Theorems.hex_22.hex_0f.Thm_Formalism_MainNotions_DIV_Ev_and
+import Theorems.hex_3a.hex_6b.Thm_Formalism_MainNotions_FamU_and
+import Theorems.hex_84.hex_c6.Thm_Formalism_MainNotions_G_Ev_and
+import Theorems.hex_06.hex_0e.Thm_Formalism_MainNotions_G_symbolGeneratorData_core
+import Theorems.hex_a8.hex_f7.Thm_Formalism_MainNotions_Lnk_Mod_he
+import Theorems.hex_ea.hex_6e.Thm_Formalism_MainNotions_S_LargeEv_and
+import Theorems.hex_bb.hex_24.Thm_Formalism_MainNotions_S_OwnEv_and
+import Theorems.hex_34.hex_d7.Thm_Formalism_MainNotions_WeightDegreeSizes_h11
+import Theorems.hex_8e.hex_57.Thm_Formalism_NG_IdemLiftAlt_mul_mem_left
+import Theorems.hex_92.hex_8b.Thm_Formalism_NG_IdemLiftAlt_mul_mem_right
+import Theorems.hex_8e.hex_21.Thm_Formalism_NG_QuotientPowerLengths_core
+import Theorems.hex_93.hex_0e.Thm_Formalism_NormUnitaryCountingLemmas_Final_h1
+import Theorems.hex_13.hex_10.Thm_Formalism_NormUnitaryCountingLemmas_Final_h2
+import Theorems.hex_f6.hex_cd.Thm_Formalism_NormUnitaryCountingLemmas_H1OnPoints_core
+import Theorems.hex_86.hex_00.Thm_Formalism_ThetaLiftIndependence_GaussOperatorLemmas_core
+import Theorems.hex_23.hex_1a.Thm_Formalism_TruncatedSeriesCounting_TruncatedSeriesCountingIdentities_DetPolyCore_core
+import Theorems.hex_c2.hex_4f.Thm_GlobalTheory_CoefInteg_core
+import Theorems.hex_96.hex_90.Thm_GlobalTheory_Eis_Conv_core
+import Theorems.hex_18.hex_69.Thm_GlobalTheory_IndefiniteRowSideFullHecke_ClassZetaValuationBounds_ToricDenominatorLevel_exact
+import Theorems.hex_ba.hex_76.Thm_GlobalTheory_IndefiniteRowSideFullHecke_WordMatrixSeminorms_ThetaGrowth_at
+import Theorems.hex_e2.hex_a3.Thm_GlobalTheory_InertChar_core
+import Theorems.hex_13.hex_98.Thm_GlobalTheory_InertDoubleCoset_core
+import Theorems.hex_4e.hex_f1.Thm_GlobalTheory_InertSign_core
+import Theorems.hex_69.hex_ac.Thm_GlobalTheory_IsoCompl_core
+import Theorems.hex_4d.hex_13.Thm_GlobalTheory_JointHarm_MultiOp_core
+import Theorems.hex_88.hex_09.Thm_GlobalTheory_LevCover_ClopenCond_and
+import Theorems.hex_eb.hex_10.Thm_GlobalTheory_LocalData_isLocalField
+import Theorems.hex_75.hex_84.Thm_GlobalTheory_QuadSymbol_NormIndex_core
+import Theorems.hex_8f.hex_8f.Thm_GlobalTheory_RowClaim_Big_and
+import Theorems.hex_67.hex_1c.Thm_GlobalTheory_SectionRingIso_core
+import Theorems.hex_56.hex_cc.Thm_GlobalTheory_T_test_places_prime_to_level
+import Theorems.hex_56.hex_58.Thm_GlobalTheory_ThetaUnfold_unfold
+import Theorems.hex_cc.hex_36.Thm_GlobalTheory_TwFour_core
+import Theorems.hex_e8.hex_3a.Thm_GlobalTheory_UnRep_WeakApprox_core
+import Theorems.hex_5f.hex_a0.Thm_GlobalTheory_UnfoldRat_unfold
+import Theorems.hex_fa.hex_0f.Thm_P2M_Formalism_BasicNotions_Examples__LocF_isLocalField_abf02d17db6b
+import Theorems.hex_ef.hex_88.Thm_PI_ScalarPairDr_W_core
+import Theorems.hex_3f.hex_0c.Thm_PI_TwistedEisensteinNonvanishing_W_core
+import Theorems.hex_98.hex_e8.Thm_PI_UnitaryGroupMassFormula_IdCellInSW_core
+import Theorems.hex_55.hex_75.Thm_PsiCondAllPf_core
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open Formalism.BasicNotions Formalism.BasicNotions.TH Formalism.MainNotions.GlobalTheoryTheory.GenusMassVolumes Formalism.MainNotions.StandardLattice Formalism.L2.Theta Formalism.IndefR Formalism.IndefR.Datum Formalism.IndefR.Links Formalism.L2.DIV
+open IsDedekindDomain NumberField MeasureTheory GlobalTheory.ChiGrid GlobalTheory.FunObj GlobalTheory.RowTest GlobalTheory.RowClaim
+open GlobalTheory.SplitFlip GlobalTheory.SplitWeil GlobalTheory.StdFrames
+attribute [local instance] Formalism.BasicNotions.Host.cmStar GlobalTheory.LocalData.complRel GlobalTheory.LocalData.isLocalField borelKw borelSpaceKw
+noncomputable section
+open GlobalTheory GlobalTheory.SmallConv
+namespace GlobalTheory.SmallConv
+theorem _root_.solution : Big fun ch => ∀ t, SquareStanding ch.G t := by
+  obtain ⟨CF0, hH⟩ := splitBound_ge.and GlobalTheory.T.test_places_prime_to_level
+  refine ⟨CF0, fun ε CF hCF => ?_⟩
+  obtain ⟨x₀, hx⟩ := hH ε CF hCF
+  refine ⟨x₀, fun D large₂ he hx0 Γ _ _ Pl0 T A Ks _ _ _ R F hS ch hch hsc t => ?_⟩
+  obtain ⟨h11, hW⟩ := hx D large₂ he hx0 Γ Pl0 T A Ks R F hS ch hch hsc
+  refine ⟨h11, fun w hw => ?_⟩
+  classical
+  unfold locPl at hw
+  rcases Finset.mem_union.1 hw with hw | hw
+  · exact hW w hw
+  · intro hmem
+    have h1 := (hS.core.lev.Q_off t w hw).1
+    have h2 := hS.guard.2 t w hw
+    push_cast at hmem h1 h2
+    rcases w.isPrime.mem_or_mem hmem with h | h
+    · exact h1 (Ideal.mul_mem_right _ _ h)
+    · exact h2 (Ideal.mul_mem_left _ _ h)
+end GlobalTheory.SmallConv

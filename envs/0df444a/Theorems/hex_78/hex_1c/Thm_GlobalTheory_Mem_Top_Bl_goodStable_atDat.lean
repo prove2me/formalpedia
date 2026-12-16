@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_1c.Thm_GlobalTheory_Mem_Top_Bl_goodStable_atDat
 -- name    : GlobalTheory.Mem.Top.Bl.goodStable_atDat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T14:56:55.720988+00:00
 -- url     : https://prove2.me/theorems/781cd542-f7a3-51a0-b3ab-ffefceaff188

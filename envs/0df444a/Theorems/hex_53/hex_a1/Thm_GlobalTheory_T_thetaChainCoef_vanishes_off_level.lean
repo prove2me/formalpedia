@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_a1.Thm_GlobalTheory_T_thetaChainCoef_vanishes_off_level
 -- name    : GlobalTheory.T.thetaChainCoef_vanishes_off_level
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:47:42.790504+00:00
 -- url     : https://prove2.me/theorems/53a1c56a-ba5a-5c9b-925e-ae69ed9469c5

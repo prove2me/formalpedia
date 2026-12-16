@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_e4.Thm_GlobalTheory_CompanionTheory_Ar_Giv_grassmann_height_Z2_of_systems
 -- name    : GlobalTheory.CompanionTheory.Ar.Giv.grassmann_height_Z2_of_systems
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T21:20:32.753314+00:00
 -- url     : https://prove2.me/theorems/e4e420b2-79d6-515e-b2b7-d95c5a477b99

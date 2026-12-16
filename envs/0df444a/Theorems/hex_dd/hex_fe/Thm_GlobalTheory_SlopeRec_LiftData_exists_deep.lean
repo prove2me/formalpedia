@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_fe.Thm_GlobalTheory_SlopeRec_LiftData_exists_deep
 -- name    : GlobalTheory.SlopeRec.LiftData.exists_deep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T11:59:28.866336+00:00
 -- url     : https://prove2.me/theorems/ddfe157a-0df8-574c-9c7d-44df3e9d1802

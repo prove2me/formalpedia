@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_40.Thm_GlobalTheory_CompanionTheory_Ar_SegreChart_Chart_ConeSliceSheetParam
 -- name    : GlobalTheory.CompanionTheory.Ar.SegreChart.Chart.ConeSliceSheetParam
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:18:17.642316+00:00
 -- url     : https://prove2.me/theorems/5e4084f3-1946-5956-b3c2-481d30847b0c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_04.Thm_GlobalTheory_SplitVacMove_reads_opF
 -- name    : GlobalTheory.SplitVacMove.reads_opF
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:01:20.959486+00:00
 -- url     : https://prove2.me/theorems/eb04b5aa-9c89-5a63-b35e-839913221c0d

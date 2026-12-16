@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_94.Thm_Formalism_MainNotions_G_CmpJ_PCmpLiftDesc_cmpLiftOf_of_two
 -- name    : Formalism.MainNotions.G.CmpJ.PCmpLiftDesc.cmpLiftOf_of_two
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:43:40.337866+00:00
 -- url     : https://prove2.me/theorems/b0949e09-1c39-54f1-ad28-6d74b4b079db

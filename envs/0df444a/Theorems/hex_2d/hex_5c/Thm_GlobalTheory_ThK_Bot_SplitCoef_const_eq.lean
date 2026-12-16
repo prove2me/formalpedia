@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_5c.Thm_GlobalTheory_ThK_Bot_SplitCoef_const_eq
 -- name    : GlobalTheory.ThK.Bot.SplitCoef.const_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:39:37.654804+00:00
 -- url     : https://prove2.me/theorems/2d5c7c52-1acc-5ece-b4fa-bdc1aa56bebd

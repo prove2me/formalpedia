@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_ac.Thm_GlobalTheory_T_frameImage_trivial_off_levelPrime
 -- name    : GlobalTheory.T.frameImage_trivial_off_levelPrime
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:54:08.997439+00:00
 -- url     : https://prove2.me/theorems/d0acfbbd-b247-5ed1-b854-5f8aa2fa7608

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_6d.Thm_GlobalTheory_AdForm_TwTest_exists_top_base
 -- name    : GlobalTheory.AdForm.TwTest.exists_top_base
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T14:53:10.087958+00:00
 -- url     : https://prove2.me/theorems/a26d8134-7fb5-56da-b173-276044142587

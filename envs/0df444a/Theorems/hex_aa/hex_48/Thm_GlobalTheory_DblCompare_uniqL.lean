@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_48.Thm_GlobalTheory_DblCompare_uniqL
 -- name    : GlobalTheory.DblCompare.uniqL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T12:02:14.188235+00:00
 -- url     : https://prove2.me/theorems/aa48978f-3200-52d7-9722-ac48fad9959e

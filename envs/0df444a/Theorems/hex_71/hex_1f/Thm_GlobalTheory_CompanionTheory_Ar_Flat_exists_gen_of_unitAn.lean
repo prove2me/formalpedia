@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_1f.Thm_GlobalTheory_CompanionTheory_Ar_Flat_exists_gen_of_unitAn
 -- name    : GlobalTheory.CompanionTheory.Ar.Flat.exists_gen_of_unitAn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:47:05.818225+00:00
 -- url     : https://prove2.me/theorems/711f6925-262f-5f14-8e6d-a38a6a7f5af5

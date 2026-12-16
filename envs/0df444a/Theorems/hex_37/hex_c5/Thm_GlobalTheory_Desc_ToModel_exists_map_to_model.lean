@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_c5.Thm_GlobalTheory_Desc_ToModel_exists_map_to_model
 -- name    : GlobalTheory.Desc.ToModel.exists_map_to_model
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:29:58.675214+00:00
 -- url     : https://prove2.me/theorems/37c5f242-6d89-5a7e-b710-184a26c370b8

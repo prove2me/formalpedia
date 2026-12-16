@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_03.Thm_GlobalTheory_CovTop_FlatVal_isComplexData
 -- name    : GlobalTheory.CovTop.FlatVal.isComplexData
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:15:52.7799+00:00
 -- url     : https://prove2.me/theorems/c303426a-f43b-5999-a264-157afa023e92

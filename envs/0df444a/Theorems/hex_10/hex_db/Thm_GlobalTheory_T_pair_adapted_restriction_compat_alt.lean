@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_db.Thm_GlobalTheory_T_pair_adapted_restriction_compat_alt
 -- name    : GlobalTheory.T.pair_adapted_restriction_compat_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:59:55.706058+00:00
 -- url     : https://prove2.me/theorems/10db7ba2-3c5f-593e-b1fd-9f147b507feb

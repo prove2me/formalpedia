@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_1d.Thm_GlobalTheory_T_jet_morphism_admissible_connection
 -- name    : GlobalTheory.T.jet_morphism_admissible_connection
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:25:35.838002+00:00
 -- url     : https://prove2.me/theorems/5c1ddfa0-967a-5ea8-9865-9f5d92a148b8

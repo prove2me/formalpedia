@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_6b.Thm_GlobalTheory_T_lastStepsKernel_eq_sum_couplingCosets
 -- name    : GlobalTheory.T.lastStepsKernel_eq_sum_couplingCosets
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:33:59.768493+00:00
 -- url     : https://prove2.me/theorems/026b7abb-5c9a-53ed-b881-7f8d09df007f

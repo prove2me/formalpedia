@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_0c.Thm_GlobalTheory_T_small_frame_at_column
 -- name    : GlobalTheory.T.small_frame_at_column
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-11T05:38:35.151483+00:00
 -- url     : https://prove2.me/theorems/9c0cf27b-65c5-5874-9b78-ee688a02bd78

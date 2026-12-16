@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_3c.Thm_GlobalTheory_T_toric_charts_of_iso
 -- name    : GlobalTheory.T.toric_charts_of_iso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:53:29.39739+00:00
 -- url     : https://prove2.me/theorems/2e3ce491-fbdc-5dad-a77c-5b64b97860c2

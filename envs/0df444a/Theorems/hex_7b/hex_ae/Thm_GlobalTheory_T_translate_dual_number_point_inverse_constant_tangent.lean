@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_ae.Thm_GlobalTheory_T_translate_dual_number_point_inverse_constant_tangent
 -- name    : GlobalTheory.T.translate_dual_number_point_inverse_constant_tangent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:57:36.776188+00:00
 -- url     : https://prove2.me/theorems/7bae244a-c443-5545-9161-ee6ca9ba8b63

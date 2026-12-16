@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_4f.Thm_GlobalTheory_UMin_isGenSec_real_pull
 -- name    : GlobalTheory.UMin.isGenSec_real_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:38:04.372863+00:00
 -- url     : https://prove2.me/theorems/af4f5474-74b0-5c3f-af75-1ef12a42b3e6

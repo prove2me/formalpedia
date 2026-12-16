@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_5d.Thm_GlobalTheory_T_formsLattice_atClass_iff_twistedPolynomial
 -- name    : GlobalTheory.T.formsLattice_atClass_iff_twistedPolynomial
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:56:25.404107+00:00
 -- url     : https://prove2.me/theorems/c35d7f0d-e408-5d9d-8fa2-c49985641840

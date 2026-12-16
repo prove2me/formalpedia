@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_fa.Thm_GlobalTheory_T_exists_commonDenom_framePolynomials_cmPoint_generator
 -- name    : GlobalTheory.T.exists_commonDenom_framePolynomials_cmPoint_generator
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:11:20.822695+00:00
 -- url     : https://prove2.me/theorems/b5fa471e-6013-5281-b2ff-062e11486735

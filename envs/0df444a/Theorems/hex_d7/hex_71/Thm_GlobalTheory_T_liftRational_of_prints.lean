@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_71.Thm_GlobalTheory_T_liftRational_of_prints
 -- name    : GlobalTheory.T.liftRational_of_prints
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:39:38.138124+00:00
 -- url     : https://prove2.me/theorems/d77159db-79e1-505e-9a4a-f5f42434b19b

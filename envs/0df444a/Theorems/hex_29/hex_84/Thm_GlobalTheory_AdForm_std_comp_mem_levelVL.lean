@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_84.Thm_GlobalTheory_AdForm_std_comp_mem_levelVL
 -- name    : GlobalTheory.AdForm.std_comp_mem_levelVL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T12:26:58.736391+00:00
 -- url     : https://prove2.me/theorems/29840afb-ba7a-53f9-9947-e02d9031256e

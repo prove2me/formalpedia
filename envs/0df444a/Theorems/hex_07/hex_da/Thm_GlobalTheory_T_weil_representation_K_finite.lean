@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_da.Thm_GlobalTheory_T_weil_representation_K_finite
 -- name    : GlobalTheory.T.weil_representation_K_finite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:10:44.860484+00:00
 -- url     : https://prove2.me/theorems/07da79f6-a0b3-5bc5-8efa-c51ad0d1fe34

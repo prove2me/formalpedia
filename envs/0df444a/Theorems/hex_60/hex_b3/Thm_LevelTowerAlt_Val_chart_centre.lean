@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_b3.Thm_LevelTowerAlt_Val_chart_centre
 -- name    : LevelTowerAlt.Val.chart_centre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T16:07:14.605066+00:00
 -- url     : https://prove2.me/theorems/60b3a787-20d6-5eba-a696-94242df08a24

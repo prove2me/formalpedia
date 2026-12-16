@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_b0.Thm_GlobalTheory_ThK_BotRam_continuous_locMat
 -- name    : GlobalTheory.ThK.BotRam.continuous_locMat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:34:44.365767+00:00
 -- url     : https://prove2.me/theorems/fbb02b87-38d6-5159-8e0c-53dc535a2a76

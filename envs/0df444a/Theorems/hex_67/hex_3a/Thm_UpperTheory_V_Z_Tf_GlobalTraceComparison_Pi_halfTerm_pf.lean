@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_3a.Thm_UpperTheory_V_Z_Tf_GlobalTraceComparison_Pi_halfTerm_pf
 -- name    : UpperTheory.V.Z.Tf.GlobalTraceComparison.Pi.halfTerm_pf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:43:37.893521+00:00
 -- url     : https://prove2.me/theorems/673a38ea-05a3-568b-8808-9311ecfeb5f6

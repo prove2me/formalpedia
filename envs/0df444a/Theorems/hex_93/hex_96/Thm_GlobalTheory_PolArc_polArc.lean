@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_96.Thm_GlobalTheory_PolArc_polArc
 -- name    : GlobalTheory.PolArc.polArc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:04:30.569077+00:00
 -- url     : https://prove2.me/theorems/93965905-6479-5184-911b-f00e4d52042d

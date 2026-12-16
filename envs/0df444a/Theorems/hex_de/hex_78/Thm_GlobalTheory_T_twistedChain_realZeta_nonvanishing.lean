@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_78.Thm_GlobalTheory_T_twistedChain_realZeta_nonvanishing
 -- name    : GlobalTheory.T.twistedChain_realZeta_nonvanishing
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:04:36.359551+00:00
 -- url     : https://prove2.me/theorems/de78c2c3-950e-5b06-bf69-6ad7903369d6

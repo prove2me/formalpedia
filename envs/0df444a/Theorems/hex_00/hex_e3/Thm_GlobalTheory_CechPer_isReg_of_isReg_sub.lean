@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_e3.Thm_GlobalTheory_CechPer_isReg_of_isReg_sub
 -- name    : GlobalTheory.CechPer.isReg_of_isReg_sub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T03:49:30.729917+00:00
 -- url     : https://prove2.me/theorems/00e3e3c6-caa4-5040-8224-c1a9097c2018

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_91.Thm_GlobalTheory_Mum_GalUniq_level_eq
 -- name    : GlobalTheory.Mum.GalUniq.level_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:56:49.087552+00:00
 -- url     : https://prove2.me/theorems/d391d90a-6243-5bb0-846a-62cab9b92f5c

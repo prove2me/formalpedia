@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_d5.Thm_GlobalTheory_FieldPair_AdjModel_plane_threshold
 -- name    : GlobalTheory.FieldPair.AdjModel.plane_threshold
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T14:13:42.510174+00:00
 -- url     : https://prove2.me/theorems/4ad508e7-d5b8-5c70-b514-905db78781ec

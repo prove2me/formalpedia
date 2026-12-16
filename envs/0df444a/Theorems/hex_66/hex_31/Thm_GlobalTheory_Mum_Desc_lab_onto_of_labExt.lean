@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_31.Thm_GlobalTheory_Mum_Desc_lab_onto_of_labExt
 -- name    : GlobalTheory.Mum.Desc.lab_onto_of_labExt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:14:50.117875+00:00
 -- url     : https://prove2.me/theorems/66313932-ecf4-515f-bcfb-4b6160dc5d23

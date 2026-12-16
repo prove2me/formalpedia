@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_f9.Thm_GlobalTheory_ThK_ConeLocInt_integrable_integral_map_prod
 -- name    : GlobalTheory.ThK.ConeLocInt.integrable_integral_map_prod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:41:43.688545+00:00
 -- url     : https://prove2.me/theorems/1af91d5b-49ec-59f4-85eb-b50d2348988d

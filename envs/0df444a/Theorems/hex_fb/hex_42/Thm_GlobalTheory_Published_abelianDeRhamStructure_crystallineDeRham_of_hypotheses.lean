@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_42.Thm_GlobalTheory_Published_abelianDeRhamStructure_crystallineDeRham_of_hypotheses
 -- name    : GlobalTheory.Published.abelianDeRhamStructure_crystallineDeRham_of_hypotheses
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-14T06:07:23.95541+00:00
 -- url     : https://prove2.me/theorems/fb4238a1-1c61-5773-841f-14fdf9da2029

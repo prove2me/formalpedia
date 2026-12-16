@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_2d.Thm_GlobalTheory_ThK_IndCentre_isLevi_mul
 -- name    : GlobalTheory.ThK.IndCentre.isLevi_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:43:47.604783+00:00
 -- url     : https://prove2.me/theorems/902da36c-c1cc-5543-899d-12a52977681a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_2e.Thm_GlobalTheory_T_exists_indexZeroLevel_element_given_reduction_at_place
 -- name    : GlobalTheory.T.exists_indexZeroLevel_element_given_reduction_at_place
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:13:57.405064+00:00
 -- url     : https://prove2.me/theorems/202eec2d-31f8-5ba4-a56b-92af15296172

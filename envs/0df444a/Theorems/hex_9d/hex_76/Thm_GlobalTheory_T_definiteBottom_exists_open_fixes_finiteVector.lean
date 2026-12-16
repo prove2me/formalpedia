@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_76.Thm_GlobalTheory_T_definiteBottom_exists_open_fixes_finiteVector
 -- name    : GlobalTheory.T.definiteBottom_exists_open_fixes_finiteVector
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:55:08.180633+00:00
 -- url     : https://prove2.me/theorems/9d76deeb-e731-5211-a2af-77035d1d3592

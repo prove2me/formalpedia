@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_1f.Thm_P2M_GlobalTheory_QuoWt_isQuot_u__c85fc6a0ca9a
 -- name    : P2M_GlobalTheory_QuoWt_isQuot_u__c85fc6a0ca9a
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:43:33.092261+00:00
 -- url     : https://prove2.me/theorems/751fd6b4-0ff5-504f-9385-0db2e95d5962

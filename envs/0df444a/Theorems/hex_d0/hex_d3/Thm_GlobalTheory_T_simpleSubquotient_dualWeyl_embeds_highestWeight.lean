@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_d3.Thm_GlobalTheory_T_simpleSubquotient_dualWeyl_embeds_highestWeight
 -- name    : GlobalTheory.T.simpleSubquotient_dualWeyl_embeds_highestWeight
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:33:11.067479+00:00
 -- url     : https://prove2.me/theorems/d0d3bafb-b8ef-586e-98bb-2bff541e11ea

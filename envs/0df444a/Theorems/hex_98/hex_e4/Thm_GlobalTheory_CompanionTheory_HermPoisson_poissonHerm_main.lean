@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_e4.Thm_GlobalTheory_CompanionTheory_HermPoisson_poissonHerm_main
 -- name    : GlobalTheory.CompanionTheory.HermPoisson.poissonHerm_main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-11T06:22:39.364585+00:00
 -- url     : https://prove2.me/theorems/98e43195-8d9a-5479-9ad3-e2381c6686e6

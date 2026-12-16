@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_cf.Thm_GlobalTheory_T_exists_even_multiple_hermitian_positive_combination
 -- name    : GlobalTheory.T.exists_even_multiple_hermitian_positive_combination
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:14:43.182526+00:00
 -- url     : https://prove2.me/theorems/5ecf6bb8-ecd8-5afe-a523-171ec5678580

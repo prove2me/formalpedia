@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_a8.Thm_GlobalTheory_PrincSubring_isPrincipal_of_subring
 -- name    : GlobalTheory.PrincSubring.isPrincipal_of_subring
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:34:48.167137+00:00
 -- url     : https://prove2.me/theorems/a1a8c4e4-d2c2-55ac-92bb-140d6ff3aaee

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_9d.Thm_GlobalTheory_SplitLastPt_normalFr_incAdj_yZero_mem_latO_iff
 -- name    : GlobalTheory.SplitLastPt.normalFr_incAdj_yZero_mem_latO_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:10:48.640484+00:00
 -- url     : https://prove2.me/theorems/749df4ed-7441-5af5-8074-fedaf3c559b4

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_4a.Thm_GlobalTheory_ThK_BotRam_inv_cong
 -- name    : GlobalTheory.ThK.BotRam.inv_cong
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:38:16.886218+00:00
 -- url     : https://prove2.me/theorems/c84a7036-00e4-5001-8bf1-2b885e33f076

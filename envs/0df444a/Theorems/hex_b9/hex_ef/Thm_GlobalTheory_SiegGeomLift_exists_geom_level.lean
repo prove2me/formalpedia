@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_ef.Thm_GlobalTheory_SiegGeomLift_exists_geom_level
 -- name    : GlobalTheory.SiegGeomLift.exists_geom_level
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T11:39:05.596655+00:00
 -- url     : https://prove2.me/theorems/b9ef5523-0588-582c-abd8-c1c8e2a5cda3

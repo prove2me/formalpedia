@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_15.Thm_GlobalTheory_ThAutSmall_isHecke_div
 -- name    : GlobalTheory.ThAutSmall.isHecke_div
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:41:43.577104+00:00
 -- url     : https://prove2.me/theorems/25159fba-9cd1-55b0-b9ff-6a31f5469120

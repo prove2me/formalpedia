@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_3c.Thm_GlobalTheory_CoverDescSpan_cover_real
 -- name    : GlobalTheory.CoverDescSpan.cover_real
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T03:15:27.567115+00:00
 -- url     : https://prove2.me/theorems/1b3cbaba-df9e-5dec-b3e6-b125178d85fa

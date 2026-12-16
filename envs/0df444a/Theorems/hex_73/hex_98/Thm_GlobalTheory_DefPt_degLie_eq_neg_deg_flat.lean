@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_98.Thm_GlobalTheory_DefPt_degLie_eq_neg_deg_flat
 -- name    : GlobalTheory.DefPt.degLie_eq_neg_deg_flat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T22:39:51.527296+00:00
 -- url     : https://prove2.me/theorems/73987651-1e5b-53db-b6f6-18412acf7013

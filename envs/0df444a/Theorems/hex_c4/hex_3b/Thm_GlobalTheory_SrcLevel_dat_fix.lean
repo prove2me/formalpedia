@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_3b.Thm_GlobalTheory_SrcLevel_dat_fix
 -- name    : GlobalTheory.SrcLevel.dat_fix
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:08:20.353282+00:00
 -- url     : https://prove2.me/theorems/c43b98ff-d74b-54a0-9182-58abfa8425fe

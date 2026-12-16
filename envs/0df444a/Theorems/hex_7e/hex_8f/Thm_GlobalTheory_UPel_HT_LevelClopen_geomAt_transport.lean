@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_8f.Thm_GlobalTheory_UPel_HT_LevelClopen_geomAt_transport
 -- name    : GlobalTheory.UPel.HT.LevelClopen.geomAt_transport
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:58:07.801457+00:00
 -- url     : https://prove2.me/theorems/7e8f8963-38df-5325-84e0-3bef64c60ed6

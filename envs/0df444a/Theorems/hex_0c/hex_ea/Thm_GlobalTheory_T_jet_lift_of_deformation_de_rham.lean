@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_ea.Thm_GlobalTheory_T_jet_lift_of_deformation_de_rham
 -- name    : GlobalTheory.T.jet_lift_of_deformation_de_rham
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:19:59.127708+00:00
 -- url     : https://prove2.me/theorems/0ceaa2d3-a789-5b64-9065-cd5f9bcbb291

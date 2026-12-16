@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_a4.Thm_GlobalTheory_T_abs_flatDegVal_logOm_le_nine_mul_of_size
 -- name    : GlobalTheory.T.abs_flatDegVal_logOm_le_nine_mul_of_size
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:11:26.10135+00:00
 -- url     : https://prove2.me/theorems/5ba43206-8d94-53ac-b3a4-c091dc9619f1

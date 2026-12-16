@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_28.Thm_GlobalTheory_T_exists_freeCrystallineThickening_oneElement_level
 -- name    : GlobalTheory.T.exists_freeCrystallineThickening_oneElement_level
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:10:33.721712+00:00
 -- url     : https://prove2.me/theorems/b928dbb5-5950-51d5-b5f3-6e57dc051c80

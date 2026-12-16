@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_e2.Thm_GlobalTheory_PolTensBimult_cubV_prod
 -- name    : GlobalTheory.PolTensBimult.cubV_prod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:13:31.103698+00:00
 -- url     : https://prove2.me/theorems/c8e20442-5b60-508c-b0d9-f459a2f208ac

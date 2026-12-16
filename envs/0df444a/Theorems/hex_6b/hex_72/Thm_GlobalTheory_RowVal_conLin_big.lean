@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_72.Thm_GlobalTheory_RowVal_conLin_big
 -- name    : GlobalTheory.RowVal.conLin_big
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T11:17:58.908003+00:00
 -- url     : https://prove2.me/theorems/6b72748d-fa13-5bef-ab46-84e2652293cf

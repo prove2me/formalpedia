@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_dc.Thm_GlobalTheory_ShortDet_comp_unique
 -- name    : GlobalTheory.ShortDet.comp_unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:14:03.227257+00:00
 -- url     : https://prove2.me/theorems/34dc3b9c-67e7-54c3-8813-5234be09bf99

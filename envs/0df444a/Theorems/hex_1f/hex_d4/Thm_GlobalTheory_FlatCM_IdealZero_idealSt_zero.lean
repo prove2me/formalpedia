@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_d4.Thm_GlobalTheory_FlatCM_IdealZero_idealSt_zero
 -- name    : GlobalTheory.FlatCM.IdealZero.idealSt_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T03:23:42.022832+00:00
 -- url     : https://prove2.me/theorems/1fd430af-d4aa-5670-98e9-91673c575116

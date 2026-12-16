@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_f4.Thm_GlobalTheory_FlatPlace_dblP_big
 -- name    : GlobalTheory.FlatPlace.dblP_big
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T05:44:17.149215+00:00
 -- url     : https://prove2.me/theorems/34f40e1f-35b1-54ef-90ff-6c5a1ee238e8

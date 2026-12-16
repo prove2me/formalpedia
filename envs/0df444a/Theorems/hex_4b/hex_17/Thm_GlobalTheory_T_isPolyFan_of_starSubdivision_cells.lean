@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_17.Thm_GlobalTheory_T_isPolyFan_of_starSubdivision_cells
 -- name    : GlobalTheory.T.isPolyFan_of_starSubdivision_cells
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:17:06.160284+00:00
 -- url     : https://prove2.me/theorems/4b17ea90-1092-5e2e-bee8-0e79327c7984

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_be.Thm_GlobalTheory_T_cechGluing_of_kodairaSpencer_relation
 -- name    : GlobalTheory.T.cechGluing_of_kodairaSpencer_relation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:34:42.180012+00:00
 -- url     : https://prove2.me/theorems/32beba4e-8d93-57a7-9d07-5bb5458a47e5

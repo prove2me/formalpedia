@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_07.Thm_GlobalTheory_RefLevel_not_isUnit_of_vV_ne_zero
 -- name    : GlobalTheory.RefLevel.not_isUnit_of_vV_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:18:55.616635+00:00
 -- url     : https://prove2.me/theorems/640746bd-bad9-54a4-b769-52b3612dd1aa

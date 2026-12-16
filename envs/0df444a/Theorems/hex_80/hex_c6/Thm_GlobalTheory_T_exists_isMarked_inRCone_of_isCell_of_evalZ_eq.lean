@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_c6.Thm_GlobalTheory_T_exists_isMarked_inRCone_of_isCell_of_evalZ_eq
 -- name    : GlobalTheory.T.exists_isMarked_inRCone_of_isCell_of_evalZ_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:24:47.819311+00:00
 -- url     : https://prove2.me/theorems/80c63053-bb14-597f-a2aa-a303a82051c7

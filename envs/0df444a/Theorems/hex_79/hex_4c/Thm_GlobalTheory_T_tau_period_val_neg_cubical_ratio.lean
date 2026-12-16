@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_4c.Thm_GlobalTheory_T_tau_period_val_neg_cubical_ratio
 -- name    : GlobalTheory.T.tau_period_val_neg_cubical_ratio
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:42:13.92129+00:00
 -- url     : https://prove2.me/theorems/794c397a-4084-50ed-a0ff-1d4de0770a29

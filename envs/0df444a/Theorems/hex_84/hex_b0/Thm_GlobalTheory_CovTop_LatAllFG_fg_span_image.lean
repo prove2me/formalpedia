@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_b0.Thm_GlobalTheory_CovTop_LatAllFG_fg_span_image
 -- name    : GlobalTheory.CovTop.LatAllFG.fg_span_image
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:44:26.024482+00:00
 -- url     : https://prove2.me/theorems/84b09289-1531-56b4-bb13-ae2450503efd

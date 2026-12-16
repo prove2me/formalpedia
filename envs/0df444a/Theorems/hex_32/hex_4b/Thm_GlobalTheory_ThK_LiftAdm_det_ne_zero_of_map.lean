@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_4b.Thm_GlobalTheory_ThK_LiftAdm_det_ne_zero_of_map
 -- name    : GlobalTheory.ThK.LiftAdm.det_ne_zero_of_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:43:46.213542+00:00
 -- url     : https://prove2.me/theorems/324b1f7f-9706-5e9f-bea8-0f27b22789de

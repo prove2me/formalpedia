@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_5a.Thm_GlobalTheory_T_weilComparisonGenerator_additive_second_variable
 -- name    : GlobalTheory.T.weilComparisonGenerator_additive_second_variable
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:12:21.517531+00:00
 -- url     : https://prove2.me/theorems/ee5aa45e-8f6f-5a44-adc7-5bbc62237d02

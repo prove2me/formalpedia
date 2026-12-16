@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_6c.Thm_GlobalTheory_T_mul_mem_cuspForms_of_boundedSection_component
 -- name    : GlobalTheory.T.mul_mem_cuspForms_of_boundedSection_component
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:07:55.872782+00:00
 -- url     : https://prove2.me/theorems/876cc160-f178-5016-8d96-0c230d80af37

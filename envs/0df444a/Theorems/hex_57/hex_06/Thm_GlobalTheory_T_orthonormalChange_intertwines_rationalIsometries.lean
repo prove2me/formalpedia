@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_06.Thm_GlobalTheory_T_orthonormalChange_intertwines_rationalIsometries
 -- name    : GlobalTheory.T.orthonormalChange_intertwines_rationalIsometries
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:05:25.882877+00:00
 -- url     : https://prove2.me/theorems/5706432c-052a-58e6-a896-701765c78aa0

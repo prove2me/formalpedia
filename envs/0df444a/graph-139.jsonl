@@ -59535,7 +59535,7 @@
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_FiniteGroupLevelStructureActionFixedRunsStatement", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_OneMapOfOfExtends", "via": ["statement"]}
 {"parent": "GlobalTheory.PowBalanceProbe.premises_met_rank_one", "child": "Development_AbelianVarietyTheory_Proofs_ThetaFamilyOrigin_RosatiAdjOfPoints", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.PowBalanceProbe.premises_met_rank_one", "child": "Development_AbelianVarietyTheory_Proofs_UniformizationProofs_TauBalOfSubsingleton", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.PowBalanceProbe.premises_met_rank_one", "child": "GlobalTheory.IsGradedMap.id", "via": ["statement"]}
+{"parent": "GlobalTheory.PowBalanceProbe.premises_met_rank_one", "child": "GlobalTheory.IsGradedMap.id", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.PowBalanceProbe.premises_met_rank_one", "child": "Development_AbelianVarietyTheory_BlockTheory_JetGauges_DiagonalPowerBalanced", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.PowBalanceProbe.premises_met_rank_one", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_GlobalFnsHolds", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.PowBalanceProbe.premises_met_rank_one", "child": "Development_AbelianVarietyTheory_Proofs_CubicalLineBundles_LocZeroTranslDiffComp", "via": ["solution", "statement"]}

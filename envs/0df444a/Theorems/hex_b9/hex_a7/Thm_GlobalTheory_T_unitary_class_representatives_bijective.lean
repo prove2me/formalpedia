@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_a7.Thm_GlobalTheory_T_unitary_class_representatives_bijective
 -- name    : GlobalTheory.T.unitary_class_representatives_bijective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T12:59:03.429646+00:00
 -- url     : https://prove2.me/theorems/b9a7a931-979e-5085-bb7b-848c156cefb1

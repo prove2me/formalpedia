@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_b7.Thm_GlobalTheory_T_matched_pair_anisotropic_theta_real
 -- name    : GlobalTheory.T.matched_pair_anisotropic_theta_real
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T13:53:43.997356+00:00
 -- url     : https://prove2.me/theorems/17b7d901-4be0-5566-b85c-1008f575aa2f

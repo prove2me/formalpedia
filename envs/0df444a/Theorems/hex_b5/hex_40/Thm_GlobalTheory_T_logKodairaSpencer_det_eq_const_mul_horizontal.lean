@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_40.Thm_GlobalTheory_T_logKodairaSpencer_det_eq_const_mul_horizontal
 -- name    : GlobalTheory.T.logKodairaSpencer_det_eq_const_mul_horizontal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:17:59.064374+00:00
 -- url     : https://prove2.me/theorems/b54049c7-ed75-5dd6-9ed9-180c7c5f009e

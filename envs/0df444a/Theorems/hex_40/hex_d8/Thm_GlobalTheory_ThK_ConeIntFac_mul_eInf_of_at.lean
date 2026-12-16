@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_d8.Thm_GlobalTheory_ThK_ConeIntFac_mul_eInf_of_at
 -- name    : GlobalTheory.ThK.ConeIntFac.mul_eInf_of_at
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:34:23.681164+00:00
 -- url     : https://prove2.me/theorems/40d81b42-fd99-5ef1-903b-b32c143712f2

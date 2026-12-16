@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_15.Thm_GlobalTheory_TamFourier_fourier_inversion_tamagawa
 -- name    : GlobalTheory.TamFourier.fourier_inversion_tamagawa
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:12:06.703467+00:00
 -- url     : https://prove2.me/theorems/60153cf6-4c8b-5fa7-bd0b-51b930f8dadb

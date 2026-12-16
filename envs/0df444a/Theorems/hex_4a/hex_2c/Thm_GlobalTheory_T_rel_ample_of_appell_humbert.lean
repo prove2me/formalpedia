@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_2c.Thm_GlobalTheory_T_rel_ample_of_appell_humbert
 -- name    : GlobalTheory.T.rel_ample_of_appell_humbert
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:22:53.988073+00:00
 -- url     : https://prove2.me/theorems/4a2c3e9a-8320-59e6-9f09-e04b57de97c8

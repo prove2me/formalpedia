@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_9c.Thm_Formalism_MainNotions_G_CmpJ_PFormsCl_formsOnClassOf_holds
 -- name    : Formalism.MainNotions.G.CmpJ.PFormsCl.formsOnClassOf_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T09:05:47.724494+00:00
 -- url     : https://prove2.me/theorems/e79c92dd-56c2-59af-97b5-f9d3d3d90a8a

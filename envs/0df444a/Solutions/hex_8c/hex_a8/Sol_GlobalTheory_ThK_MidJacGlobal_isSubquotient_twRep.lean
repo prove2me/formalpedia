@@ -1,0 +1,66 @@
+-- Prove2me | solution 1 for GlobalTheory.ThK.MidJacGlobal.isSubquotient_twRep
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-1
+-- created : 2026-12-16T16:59:35.935032+00:00
+-- url     : https://prove2.me/submissions/086f92df-6fc9-48c0-9be7-5ab8f061bc30
+
+import Mathlib
+import Definitions.hex_1e.hex_d9.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_IsMidJacAt
+import Definitions.hex_8f.hex_f0.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_IsDetProdConstAt
+import Definitions.hex_7e.hex_4a.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_WittRankLeSignatureSum
+import Definitions.hex_a6.hex_96.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_LeviBlockSizesSum
+import Definitions.hex_77.hex_d3.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_TripSizesSum
+import Definitions.hex_b3.hex_a0.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_IsHermNDSmulSkewForm
+import Definitions.hex_c4.hex_09.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_CuspRepUnitaryTwistExists
+import Definitions.hex_3b.hex_2d.Def_Development_AbelianVarietyTheory_Proofs_FoundationProofs_IsSplitChartSplitChart
+import Definitions.hex_84.hex_84.Def_Development_AbelianVarietyTheory_Proofs_FoundationProofs_ExistsIsSplitChartOne
+import Definitions.hex_ce.hex_0f.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_IndicatorIntMMemSB
+import Definitions.hex_bd.hex_d3.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_WittFrameLocalLanglandsUnitaryStatement
+import Definitions.hex_0c.hex_cf.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_LinearWittModelUnitaryActionStatement
+import Definitions.hex_25.hex_a7.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsLinearWittModelLocalStatement
+import Definitions.hex_05.hex_d6.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_SplitPlaceCharacterComponentSmoothUnitaryConduct
+import Definitions.hex_1a.hex_3b.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_CharacterAtUniformizerNotRootOfUnityStatement
+import Definitions.hex_fd.hex_1f.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_WeilRepresentationLocalityUnitaryGroupWPairVWStatement
+import Definitions.hex_3d.hex_78.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_WeilRepresentationLocalityUnitaryGroupVPairVWStatement
+import Definitions.hex_51.hex_f0.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_LocalUnitaryGroupSurjectsGeneralLinear
+import Definitions.hex_11.hex_4f.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_FullRankSB
+import Definitions.hex_02.hex_00.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_InducedCharIntertwiningUnifStatement
+import Definitions.hex_89.hex_0d.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_JacquetSubquotientRestrictionStatement
+import Definitions.hex_87.hex_1f.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_JacquetDetInducedTwistStatement
+import Definitions.hex_b1.hex_23.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_JacquetFieldIsoTransportStatement
+import Definitions.hex_bc.hex_31.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_KpImpliesCuspidalSpectrumGLStatement
+import Definitions.hex_19.hex_ed.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_PolynomialDataLocalExpansionStatement
+import Definitions.hex_47.hex_1b.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_PolDataWittFrameDecomp
+import Theorems.hex_b6.hex_5b.Thm_Formalism_HN_twist
+import Theorems.hex_b3.hex_f3.Thm_Formalism_MainNotions_LeviCoordinates_BData_subst
+import Theorems.hex_e7.hex_44.Thm_GlobalTheory_AllClasses_IsIsometryTower_twist
+import Theorems.hex_a6.hex_f6.Thm_GlobalTheory_AllClasses_Occurs_twist
+import Theorems.hex_f4.hex_67.Thm_GlobalTheory_CuspRep_CG_IsCsd_twist
+import Theorems.hex_0f.hex_a4.Thm_GlobalTheory_GlEmbed_hQ
+import Theorems.hex_eb.hex_10.Thm_GlobalTheory_LocalData_isLocalField
+import Theorems.hex_27.hex_05.Thm_GlobalTheory_Phase_GaussSum_twist
+import Theorems.hex_a8.hex_08.Thm_GlobalTheory_RealWeil_IsHeis_twist
+import Theorems.hex_fa.hex_0f.Thm_P2M_Formalism_BasicNotions_Examples__LocF_isLocalField_abf02d17db6b
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+noncomputable section
+open NumberField IsDedekindDomain MeasureTheory Formalism.MainNotions.GlobalTheoryTheory.GenusMassVolumes GlobalTheory.IndefiniteRowSideFullHecke.WeilTensorModels GlobalTheory.AdelicU GlobalTheory.SiegelSet GlobalTheory.UAut
+  GlobalTheory.ThK.SquareIntegrability GlobalTheory.ThK.DetProd
+open scoped TensorProduct
+open GlobalTheory GlobalTheory.ThK GlobalTheory.ThK.MidJacGlobal
+attribute [local instance] GlobalTheory.LocalData.complRel GlobalTheory.LocalData.isLocalField
+namespace GlobalTheory.ThK.MidJacGlobal
+theorem _root_.solution {H V W : Type} [Group H] [AddCommGroup V] [Module ℂ V] [AddCommGroup W] [Module ℂ W]
+    {Q : Representation ℂ H V} {R : Representation ℂ H W} {χ χ' : H →* ℂˣ} (h : χ = χ')
+    (hQ : GlobalTheory.SmGL.IsSubquotient (GlobalTheory.SmGL.twist Q χ') R) : GlobalTheory.SmGL.IsSubquotient (GlobalTheory.CuspRep.twRep Q χ) R := by
+  subst h
+  exact hQ
+end GlobalTheory.ThK.MidJacGlobal

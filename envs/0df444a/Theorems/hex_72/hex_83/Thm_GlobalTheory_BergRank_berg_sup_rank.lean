@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_83.Thm_GlobalTheory_BergRank_berg_sup_rank
 -- name    : GlobalTheory.BergRank.berg_sup_rank
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:14:36.362823+00:00
 -- url     : https://prove2.me/theorems/72835332-59cd-5761-aaca-6b118249b38e

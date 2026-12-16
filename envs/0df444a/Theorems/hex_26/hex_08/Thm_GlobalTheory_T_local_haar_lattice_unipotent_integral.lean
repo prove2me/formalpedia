@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_08.Thm_GlobalTheory_T_local_haar_lattice_unipotent_integral
 -- name    : GlobalTheory.T.local_haar_lattice_unipotent_integral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:40:43.938744+00:00
 -- url     : https://prove2.me/theorems/260801c4-41c7-5ad8-8c2a-3a206ffd1d2c

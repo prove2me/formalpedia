@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_d7.Thm_GlobalTheory_T_idempotentFactor_projection_adjointPair
 -- name    : GlobalTheory.T.idempotentFactor_projection_adjointPair
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:11:32.210175+00:00
 -- url     : https://prove2.me/theorems/aed7c97e-137b-54c9-b56a-014c092148de

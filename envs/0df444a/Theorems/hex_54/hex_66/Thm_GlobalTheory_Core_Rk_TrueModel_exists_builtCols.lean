@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_66.Thm_GlobalTheory_Core_Rk_TrueModel_exists_builtCols
 -- name    : GlobalTheory.Core.Rk.TrueModel.exists_builtCols
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T12:58:41.925623+00:00
 -- url     : https://prove2.me/theorems/5466318e-ab9f-5df1-b2fe-5592c2893fb8

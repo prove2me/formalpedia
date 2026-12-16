@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_04.Thm_GlobalTheory_Desc_lift_app_surjective
 -- name    : GlobalTheory.Desc.lift_app_surjective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T12:14:58.10218+00:00
 -- url     : https://prove2.me/theorems/2804e3b0-5332-5953-a4e9-68c3a6d253a8

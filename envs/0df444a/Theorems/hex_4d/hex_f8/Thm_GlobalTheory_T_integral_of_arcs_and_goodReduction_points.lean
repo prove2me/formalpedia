@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_f8.Thm_GlobalTheory_T_integral_of_arcs_and_goodReduction_points
 -- name    : GlobalTheory.T.integral_of_arcs_and_goodReduction_points
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:11:23.875955+00:00
 -- url     : https://prove2.me/theorems/4df870a0-80e7-59a6-b193-b099a3ca451c

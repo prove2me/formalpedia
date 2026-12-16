@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_4a.Thm_GlobalTheory_CuspBound_exists_bddAll_cusp
 -- name    : GlobalTheory.CuspBound.exists_bddAll_cusp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T21:26:52.387218+00:00
 -- url     : https://prove2.me/theorems/464acffb-3798-532c-94fe-f0109747fbd9

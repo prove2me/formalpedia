@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_7a.Thm_GlobalTheory_BCT_trOn_hop_eq_dimW_mul_finprod_twTr
 -- name    : GlobalTheory.BCT.trOn_hop_eq_dimW_mul_finprod_twTr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-11T06:00:29.311487+00:00
 -- url     : https://prove2.me/theorems/fe7aa093-fe62-55a3-8d4e-9e769384a9fe

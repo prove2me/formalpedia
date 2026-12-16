@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_f4.Thm_GlobalTheory_Mum_intAt_of_intAt_fibreGeneric
 -- name    : GlobalTheory.Mum.intAt_of_intAt_fibreGeneric
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T08:19:18.11134+00:00
 -- url     : https://prove2.me/theorems/88f46ece-3f67-553b-a9bd-0a1bbb87d720

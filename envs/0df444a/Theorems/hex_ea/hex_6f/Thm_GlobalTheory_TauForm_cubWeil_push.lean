@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_6f.Thm_GlobalTheory_TauForm_cubWeil_push
 -- name    : GlobalTheory.TauForm.cubWeil_push
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:16:51.226395+00:00
 -- url     : https://prove2.me/theorems/ea6fe845-3748-54f9-8c30-2acfa145415a

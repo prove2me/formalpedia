@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_8a.Thm_GlobalTheory_Member_CoreExist_exists_core_pb
 -- name    : GlobalTheory.Member.CoreExist.exists_core_pb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T07:48:35.557263+00:00
 -- url     : https://prove2.me/theorems/7f8a0a2d-f8fd-5850-92e8-f63d6c2d89c8

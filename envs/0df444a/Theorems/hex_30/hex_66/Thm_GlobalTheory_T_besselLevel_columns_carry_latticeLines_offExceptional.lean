@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_66.Thm_GlobalTheory_T_besselLevel_columns_carry_latticeLines_offExceptional
 -- name    : GlobalTheory.T.besselLevel_columns_carry_latticeLines_offExceptional
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:27:31.237525+00:00
 -- url     : https://prove2.me/theorems/30665957-7eea-5262-a458-4f6211d0f43c

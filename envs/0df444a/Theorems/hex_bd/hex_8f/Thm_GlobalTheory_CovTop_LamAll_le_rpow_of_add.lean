@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_8f.Thm_GlobalTheory_CovTop_LamAll_le_rpow_of_add
 -- name    : GlobalTheory.CovTop.LamAll.le_rpow_of_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:43:53.872718+00:00
 -- url     : https://prove2.me/theorems/bd8ffa5f-4c03-571a-a728-28cf5e81da65

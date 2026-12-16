@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_6c.Thm_GlobalTheory_T_flat_line_c1_log_bound
 -- name    : GlobalTheory.T.flat_line_c1_log_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:42:23.321585+00:00
 -- url     : https://prove2.me/theorems/586c30ae-2284-505e-99d9-74d6dbbd2521

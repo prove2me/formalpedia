@@ -2960,13 +2960,13 @@
 {"parent": "GlobalTheory.ShFam.FlagCheck.comp_eq", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_UnitaryWeightExponentVectorSignatureWeightMuZero", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ShFam.FlagCheck.comp_eq", "child": "GlobalTheory.SmallExtLift.Rel.gen", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp16_k2654", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.T.exists_section_family_no_common_zero_large_weight", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_ExistsSectionFamilyNoCommonZeroLargeWeightStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.T.exists_section_family_no_common_zero_large_weight", "child": "Development_AbelianVarietyTheory_Definitions_ExistenceOfLattices_CoeSelfDualLatticeInFrameCoordinatesEq", "via": ["statement"]}
-{"parent": "GlobalTheory.T.exists_section_family_no_common_zero_large_weight", "child": "ReciprocityTheory.L2DbarEstimates.Y.b", "via": ["statement"]}
-{"parent": "GlobalTheory.T.exists_section_family_no_common_zero_large_weight", "child": "Formalism.L2.Host.Frame.range", "via": ["statement"]}
-{"parent": "GlobalTheory.T.exists_section_family_no_common_zero_large_weight", "child": "Development_AbelianVarietyTheory_Definitions_NonGaloisDescent_IntFormsSubset", "via": ["statement"]}
-{"parent": "GlobalTheory.T.exists_section_family_no_common_zero_large_weight", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_ExistsSectionFamilyNoCommonZeroLargeWeight", "via": ["statement"]}
-{"parent": "GlobalTheory.T.exists_section_family_no_common_zero_large_weight", "child": "Development_AbelianVarietyTheory_Definitions_HeightFunctions_XiValIffXiAt", "via": ["statement"]}
+{"parent": "GlobalTheory.T.exists_section_family_no_common_zero_large_weight", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_ExistsSectionFamilyNoCommonZeroLargeWeightStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.exists_section_family_no_common_zero_large_weight", "child": "Development_AbelianVarietyTheory_Definitions_ExistenceOfLattices_CoeSelfDualLatticeInFrameCoordinatesEq", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.exists_section_family_no_common_zero_large_weight", "child": "ReciprocityTheory.L2DbarEstimates.Y.b", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.exists_section_family_no_common_zero_large_weight", "child": "Formalism.L2.Host.Frame.range", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.exists_section_family_no_common_zero_large_weight", "child": "Development_AbelianVarietyTheory_Definitions_NonGaloisDescent_IntFormsSubset", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.exists_section_family_no_common_zero_large_weight", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_ExistsSectionFamilyNoCommonZeroLargeWeight", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.exists_section_family_no_common_zero_large_weight", "child": "Development_AbelianVarietyTheory_Definitions_HeightFunctions_XiValIffXiAt", "via": ["solution", "statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_EigenframeGenericAffineOpen", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_MonoSpMapRingOfIntegersAlt", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_EigenframeGenericAffineOpen", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ExistsBaseChange", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_EigenframeGenericAffineOpen", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ExistsFrPtOfEigFrame", "via": ["statement"]}
@@ -97243,12 +97243,12 @@
 {"parent": "BOLDSelect.Balance.bold_poisson_incorrect_selection_from_inconsistency", "child": "BOLDSelect.Balance.pics_on_consistency_event_tendsto_zero", "via": ["solution"]}
 {"parent": "MFIrrev.Equilibrium.Xbar_value_iteration", "child": "MFIrrev.Equilibrium.Xbar_markov_set", "via": ["solution"]}
 {"parent": "MFIrrev.Equilibrium.Xbar_value_iteration", "child": "MFIrrev.Equilibrium.ito_exponential_le_one", "via": ["solution"]}
-{"parent": "GlobalTheory.T.oscillator_model_values_second", "child": "P2M_GlobalTheory_UnipotentInvariant_BiInvariant_what__0c48a7516dd9", "via": ["statement"]}
-{"parent": "GlobalTheory.T.oscillator_model_values_second", "child": "Formalism_SharpRestriction_Divisibility_GeneratorPowers_ThExprUniqOfChartIndep2", "via": ["statement"]}
-{"parent": "GlobalTheory.T.oscillator_model_values_second", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_GenReads", "via": ["statement"]}
-{"parent": "GlobalTheory.T.oscillator_model_values_second", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_OscillatorModelValuesSecondStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.T.oscillator_model_values_second", "child": "UpperTheory.MUQ.mu", "via": ["statement"]}
-{"parent": "GlobalTheory.T.oscillator_model_values_second", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_OscillatorModelValuesSecond", "via": ["statement"]}
+{"parent": "GlobalTheory.T.oscillator_model_values_second", "child": "P2M_GlobalTheory_UnipotentInvariant_BiInvariant_what__0c48a7516dd9", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.oscillator_model_values_second", "child": "Formalism_SharpRestriction_Divisibility_GeneratorPowers_ThExprUniqOfChartIndep2", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.oscillator_model_values_second", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_GenReads", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.oscillator_model_values_second", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_OscillatorModelValuesSecondStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.oscillator_model_values_second", "child": "UpperTheory.MUQ.mu", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.oscillator_model_values_second", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_OscillatorModelValuesSecond", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp16_k4361", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ExistsUnitaryStabilizerScalingIsotropicStatement", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ExistsUnitaryStabilizerScalingIsotropic", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ExistsUnitaryStabilizerScalingIsotropicStatement", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_OneAddSmulVecMulVecMulVec", "via": ["statement"]}

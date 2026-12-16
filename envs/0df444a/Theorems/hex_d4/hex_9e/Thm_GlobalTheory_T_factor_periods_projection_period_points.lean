@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_9e.Thm_GlobalTheory_T_factor_periods_projection_period_points
 -- name    : GlobalTheory.T.factor_periods_projection_period_points
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:43:22.909253+00:00
 -- url     : https://prove2.me/theorems/d49e5b62-1acf-5a8d-8c23-7effdba56211

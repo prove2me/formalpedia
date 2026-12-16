@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_a4.Thm_GlobalTheory_AvgCol_avg_col
 -- name    : GlobalTheory.AvgCol.avg_col
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:34:59.357246+00:00
 -- url     : https://prove2.me/theorems/35a486a2-6ca2-5e4e-9864-617fcf2dcbc3

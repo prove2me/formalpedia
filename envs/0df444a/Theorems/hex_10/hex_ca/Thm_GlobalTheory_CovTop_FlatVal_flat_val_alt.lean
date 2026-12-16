@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_ca.Thm_GlobalTheory_CovTop_FlatVal_flat_val_alt
 -- name    : GlobalTheory.CovTop.FlatVal.flat_val_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:43:55.949497+00:00
 -- url     : https://prove2.me/theorems/10ca7412-e415-541b-a2b7-d43c85c21f82

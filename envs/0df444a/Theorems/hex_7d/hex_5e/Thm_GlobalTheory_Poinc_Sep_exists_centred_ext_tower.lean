@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_5e.Thm_GlobalTheory_Poinc_Sep_exists_centred_ext_tower
 -- name    : GlobalTheory.Poinc.Sep.exists_centred_ext_tower
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T09:56:08.490756+00:00
 -- url     : https://prove2.me/theorems/7d5e751e-6222-5b0d-9fe1-b4b91c0face6

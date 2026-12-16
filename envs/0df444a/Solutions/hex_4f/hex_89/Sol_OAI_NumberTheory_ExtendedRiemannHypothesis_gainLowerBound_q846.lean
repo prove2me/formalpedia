@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for OAI.NumberTheory.ExtendedRiemannHypothesis.gainLowerBound_q846
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @dbenbenn
 -- created : 2026-12-16T16:45:20.037481+00:00
 -- url     : https://prove2.me/submissions/7bbd1b03-4f41-4415-a489-ca70b96c0dd9
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Lean
 import Mathlib.Algebra.Algebra.Pi

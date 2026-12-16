@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_4f.Thm_GlobalTheory_TorRef_ChartHFun_trait_num_den
 -- name    : GlobalTheory.TorRef.ChartHFun.trait_num_den
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T17:47:36.549392+00:00
 -- url     : https://prove2.me/theorems/7c4fb031-94f2-5dfa-ba65-9ce05c499008

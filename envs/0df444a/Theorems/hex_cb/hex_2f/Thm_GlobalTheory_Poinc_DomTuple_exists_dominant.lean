@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_2f.Thm_GlobalTheory_Poinc_DomTuple_exists_dominant
 -- name    : GlobalTheory.Poinc.DomTuple.exists_dominant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T09:47:18.667772+00:00
 -- url     : https://prove2.me/theorems/cb2f6294-8920-597b-9ab9-75eac697010f

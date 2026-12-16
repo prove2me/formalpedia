@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_be.Thm_GlobalTheory_T_torus_element_levi_embedding
 -- name    : GlobalTheory.T.torus_element_levi_embedding
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:59:44.642711+00:00
 -- url     : https://prove2.me/theorems/6dbe14e1-6d1b-589d-90cd-02eb121c51d3

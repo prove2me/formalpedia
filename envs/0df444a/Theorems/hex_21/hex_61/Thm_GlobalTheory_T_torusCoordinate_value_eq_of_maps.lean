@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_61.Thm_GlobalTheory_T_torusCoordinate_value_eq_of_maps
 -- name    : GlobalTheory.T.torusCoordinate_value_eq_of_maps
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:58:14.14141+00:00
 -- url     : https://prove2.me/theorems/21616c2f-407f-5b76-aed8-6c1c563ee370

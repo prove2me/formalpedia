@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_fe.Thm_GlobalTheory_LocTypeStep_hasLocType_alphaSpan
 -- name    : GlobalTheory.LocTypeStep.hasLocType_alphaSpan
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:44:38.54094+00:00
 -- url     : https://prove2.me/theorems/9efeb601-5465-5fe7-9b79-474f919d4e8e

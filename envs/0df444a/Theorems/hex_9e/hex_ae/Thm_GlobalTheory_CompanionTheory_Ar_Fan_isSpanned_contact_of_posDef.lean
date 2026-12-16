@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_ae.Thm_GlobalTheory_CompanionTheory_Ar_Fan_isSpanned_contact_of_posDef
 -- name    : GlobalTheory.CompanionTheory.Ar.Fan.isSpanned_contact_of_posDef
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:28:17.991957+00:00
 -- url     : https://prove2.me/theorems/9eaeeeec-73ef-5b3b-8dbe-f71ea7093356

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_7e.Thm_GlobalTheory_QVec_lat_of_movedTo
 -- name    : GlobalTheory.QVec.lat_of_movedTo
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T05:15:46.59478+00:00
 -- url     : https://prove2.me/theorems/1b7efac2-22d8-584e-bf3e-1372b7d153ab

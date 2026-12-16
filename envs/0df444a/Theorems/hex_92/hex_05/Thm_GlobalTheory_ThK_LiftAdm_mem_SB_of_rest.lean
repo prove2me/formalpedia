@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_05.Thm_GlobalTheory_ThK_LiftAdm_mem_SB_of_rest
 -- name    : GlobalTheory.ThK.LiftAdm.mem_SB_of_rest
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:43:53.396067+00:00
 -- url     : https://prove2.me/theorems/9205c2b7-116f-58ce-a73e-ce5bc5cf98d3

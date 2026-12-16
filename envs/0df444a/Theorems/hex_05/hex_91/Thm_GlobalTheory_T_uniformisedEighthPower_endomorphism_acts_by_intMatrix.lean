@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_91.Thm_GlobalTheory_T_uniformisedEighthPower_endomorphism_acts_by_intMatrix
 -- name    : GlobalTheory.T.uniformisedEighthPower_endomorphism_acts_by_intMatrix
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:11:35.313936+00:00
 -- url     : https://prove2.me/theorems/05919d28-72e8-5adf-b323-e3fe7d29b043

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_4d.Thm_GlobalTheory_T_standardDatum_splitPlaces_over_levelPrime
 -- name    : GlobalTheory.T.standardDatum_splitPlaces_over_levelPrime
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:43:58.359236+00:00
 -- url     : https://prove2.me/theorems/f94d48c0-3407-5bee-81a8-7478440d99cb

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_cb.Thm_GlobalTheory_T_petersson_norm_mul_twistingSection_eq_const_mul
 -- name    : GlobalTheory.T.petersson_norm_mul_twistingSection_eq_const_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:13:14.809334+00:00
 -- url     : https://prove2.me/theorems/46cbbb49-3548-5701-be18-191d8914b6b1

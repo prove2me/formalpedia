@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_9b.Thm_GlobalTheory_T_true_geometry_lattice_measure
 -- name    : GlobalTheory.T.true_geometry_lattice_measure
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:03:35.27515+00:00
 -- url     : https://prove2.me/theorems/aa9b4901-b193-58a9-9902-12723f7a0b9d

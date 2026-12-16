@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_c6.Thm_GlobalTheory_T_tauCoordinate_eq_unit_mul_psi_quotient
 -- name    : GlobalTheory.T.tauCoordinate_eq_unit_mul_psi_quotient
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T12:06:22.221275+00:00
 -- url     : https://prove2.me/theorems/2ec67ee4-d4ae-58b6-8f8b-190f189cd5be

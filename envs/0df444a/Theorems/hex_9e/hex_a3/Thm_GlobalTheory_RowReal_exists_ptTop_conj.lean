@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_a3.Thm_GlobalTheory_RowReal_exists_ptTop_conj
 -- name    : GlobalTheory.RowReal.exists_ptTop_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T11:05:18.191796+00:00
 -- url     : https://prove2.me/theorems/9ea36ccc-b1a9-5268-9d33-8dedb1b9f25c

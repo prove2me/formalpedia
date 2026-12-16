@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_2c.Thm_GlobalTheory_T_whittaker_partial_coeff_block
 -- name    : GlobalTheory.T.whittaker_partial_coeff_block
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:10:50.565311+00:00
 -- url     : https://prove2.me/theorems/b42cc946-0c4d-5830-94f0-7d4c17f67ffa

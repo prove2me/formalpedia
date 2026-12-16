@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_b6.Thm_GlobalTheory_Mum_Two_weilIs_iff_of_lbIso
 -- name    : GlobalTheory.Mum.Two.weilIs_iff_of_lbIso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:39:43.264419+00:00
 -- url     : https://prove2.me/theorems/9bb66c4a-42ea-5e4c-9caa-1a692fe01bc2

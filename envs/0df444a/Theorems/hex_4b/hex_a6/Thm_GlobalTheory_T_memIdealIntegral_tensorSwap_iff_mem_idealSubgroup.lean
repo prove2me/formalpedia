@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_a6.Thm_GlobalTheory_T_memIdealIntegral_tensorSwap_iff_mem_idealSubgroup
 -- name    : GlobalTheory.T.memIdealIntegral_tensorSwap_iff_mem_idealSubgroup
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:41:46.654491+00:00
 -- url     : https://prove2.me/theorems/4ba68246-cb88-51f1-a4fc-321f0b563a17

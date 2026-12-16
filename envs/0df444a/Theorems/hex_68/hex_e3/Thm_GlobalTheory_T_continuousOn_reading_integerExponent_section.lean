@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_e3.Thm_GlobalTheory_T_continuousOn_reading_integerExponent_section
 -- name    : GlobalTheory.T.continuousOn_reading_integerExponent_section
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T19:09:22.525369+00:00
 -- url     : https://prove2.me/theorems/68e35882-346b-5096-8713-ad2a1b606fcb

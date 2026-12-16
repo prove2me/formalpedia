@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_4b.Thm_GlobalTheory_Mum_Two_WeilCmp_isRatio_cmp
 -- name    : GlobalTheory.Mum.Two.WeilCmp.isRatio_cmp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:42:15.664426+00:00
 -- url     : https://prove2.me/theorems/db4be496-1163-5c4a-a79b-0454fc4ccf96

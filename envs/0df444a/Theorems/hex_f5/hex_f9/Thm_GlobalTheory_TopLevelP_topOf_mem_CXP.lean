@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_f9.Thm_GlobalTheory_TopLevelP_topOf_mem_CXP
 -- name    : GlobalTheory.TopLevelP.topOf_mem_CXP
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T12:01:28.366262+00:00
 -- url     : https://prove2.me/theorems/f5f943bd-2d1a-56c4-90e7-abb861d98269

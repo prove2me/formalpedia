@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_4e.Thm_GlobalTheory_T_chart_tied_level_chain_host
 -- name    : GlobalTheory.T.chart_tied_level_chain_host
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:32:29.479488+00:00
 -- url     : https://prove2.me/theorems/d14e64da-c183-52ea-a9b7-6bd3c6245921

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_bc.Thm_GlobalTheory_Mem_Top_Bl_Model3_ijIdx_same
 -- name    : GlobalTheory.Mem.Top.Bl.Model3.ijIdx_same
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T15:04:05.347407+00:00
 -- url     : https://prove2.me/theorems/25bc7035-727d-58e4-8c82-c8e5ebfcc9ef

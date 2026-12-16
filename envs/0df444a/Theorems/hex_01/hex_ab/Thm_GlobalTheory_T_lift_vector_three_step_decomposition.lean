@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_ab.Thm_GlobalTheory_T_lift_vector_three_step_decomposition
 -- name    : GlobalTheory.T.lift_vector_three_step_decomposition
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:40:11.001383+00:00
 -- url     : https://prove2.me/theorems/01ab5f43-071b-56e2-bbfd-e467dc2064e1

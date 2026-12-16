@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_28.Thm_GlobalTheory_Desc_spanBy_sections_eq_of_flat
 -- name    : GlobalTheory.Desc.spanBy_sections_eq_of_flat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T12:18:18.274909+00:00
 -- url     : https://prove2.me/theorems/2028448b-3f25-57c9-baab-ecd83194bbdd

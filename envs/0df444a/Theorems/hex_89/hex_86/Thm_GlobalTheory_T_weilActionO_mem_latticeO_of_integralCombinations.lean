@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_86.Thm_GlobalTheory_T_weilActionO_mem_latticeO_of_integralCombinations
 -- name    : GlobalTheory.T.weilActionO_mem_latticeO_of_integralCombinations
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:13:40.321478+00:00
 -- url     : https://prove2.me/theorems/89862da9-8bd8-510c-96f9-f7d49889749c

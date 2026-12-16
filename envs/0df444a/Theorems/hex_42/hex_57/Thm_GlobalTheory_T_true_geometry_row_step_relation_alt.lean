@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_57.Thm_GlobalTheory_T_true_geometry_row_step_relation_alt
 -- name    : GlobalTheory.T.true_geometry_row_step_relation_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:05:26.584363+00:00
 -- url     : https://prove2.me/theorems/42572148-187e-528e-815f-074f20100828

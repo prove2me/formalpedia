@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_7b.Thm_GlobalTheory_T_true_geometry_twist_local_value
 -- name    : GlobalTheory.T.true_geometry_twist_local_value
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:02:05.857032+00:00
 -- url     : https://prove2.me/theorems/787bbd82-065f-5ca3-8478-afb88529e3ef

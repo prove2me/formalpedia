@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_af.Thm_GlobalTheory_T_squareDecomposition_descends_to_finiteExtension
 -- name    : GlobalTheory.T.squareDecomposition_descends_to_finiteExtension
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:41:52.217479+00:00
 -- url     : https://prove2.me/theorems/41af209e-f671-5a5b-bf9c-7c061f26bbfe

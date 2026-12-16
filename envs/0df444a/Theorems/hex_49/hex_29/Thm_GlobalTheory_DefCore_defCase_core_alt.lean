@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_29.Thm_GlobalTheory_DefCore_defCase_core_alt
 -- name    : GlobalTheory.DefCore.defCase_core_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T22:36:11.841964+00:00
 -- url     : https://prove2.me/theorems/4929dffd-891f-56a9-bc62-80276703fa75

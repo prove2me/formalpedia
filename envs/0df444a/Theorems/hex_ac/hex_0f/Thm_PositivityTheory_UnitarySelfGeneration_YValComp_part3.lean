@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_0f.Thm_PositivityTheory_UnitarySelfGeneration_YValComp_part3
 -- name    : PositivityTheory.UnitarySelfGeneration.YValComp.part3
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T00:49:28.604294+00:00
 -- url     : https://prove2.me/theorems/ac0f65c5-2e12-57c0-a01b-850636de0a23

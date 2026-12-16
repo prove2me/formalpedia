@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_41.Thm_GlobalTheory_T_centred_point_phi_positive
 -- name    : GlobalTheory.T.centred_point_phi_positive
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:01:10.687281+00:00
 -- url     : https://prove2.me/theorems/214170b6-fff5-5699-a4b7-c5c6115dbf41

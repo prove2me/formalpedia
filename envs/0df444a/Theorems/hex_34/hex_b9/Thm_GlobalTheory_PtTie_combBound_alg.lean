@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_b9.Thm_GlobalTheory_PtTie_combBound_alg
 -- name    : GlobalTheory.PtTie.combBound_alg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T12:52:21.012213+00:00
 -- url     : https://prove2.me/theorems/34b9566b-1935-5e5c-896d-9bddf6b84b7b

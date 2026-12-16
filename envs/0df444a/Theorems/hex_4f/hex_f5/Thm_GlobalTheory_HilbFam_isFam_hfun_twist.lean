@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_f5.Thm_GlobalTheory_HilbFam_isFam_hfun_twist
 -- name    : GlobalTheory.HilbFam.isFam_hfun_twist
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T05:44:57.383882+00:00
 -- url     : https://prove2.me/theorems/4ff5be74-32e9-5099-8a90-7db476593ef0

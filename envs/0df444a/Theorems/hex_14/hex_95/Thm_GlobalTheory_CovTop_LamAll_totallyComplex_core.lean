@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_95.Thm_GlobalTheory_CovTop_LamAll_totallyComplex_core
 -- name    : GlobalTheory.CovTop.LamAll.totallyComplex_core
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:42:57.74575+00:00
 -- url     : https://prove2.me/theorems/1495ffc3-06c3-591e-8ac6-f82748c77747

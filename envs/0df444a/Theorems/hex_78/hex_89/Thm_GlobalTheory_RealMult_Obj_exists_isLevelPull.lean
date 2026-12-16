@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_89.Thm_GlobalTheory_RealMult_Obj_exists_isLevelPull
 -- name    : GlobalTheory.RealMult.Obj.exists_isLevelPull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:50:01.984476+00:00
 -- url     : https://prove2.me/theorems/78896eaf-89e3-50da-8862-c2fc2634ed7e

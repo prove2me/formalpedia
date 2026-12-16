@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_82.Thm_GlobalTheory_ChartQ_chartTie_toQ
 -- name    : GlobalTheory.ChartQ.chartTie_toQ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:34:22.219484+00:00
 -- url     : https://prove2.me/theorems/8482270b-2a2f-57ab-9780-907e53e867de

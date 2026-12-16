@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_ab.Thm_GlobalTheory_T_torsion_point_defined_over_base
 -- name    : GlobalTheory.T.torsion_point_defined_over_base
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:53:36.683552+00:00
 -- url     : https://prove2.me/theorems/7fab3094-c89b-52de-a3e0-ad83c02abfc6

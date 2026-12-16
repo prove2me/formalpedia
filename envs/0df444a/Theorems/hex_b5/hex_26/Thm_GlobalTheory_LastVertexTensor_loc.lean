@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_26.Thm_GlobalTheory_LastVertexTensor_loc
 -- name    : GlobalTheory.LastVertexTensor.loc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:40:06.642458+00:00
 -- url     : https://prove2.me/theorems/b526f029-ec19-5a7d-87f7-c1c4dcb768eb

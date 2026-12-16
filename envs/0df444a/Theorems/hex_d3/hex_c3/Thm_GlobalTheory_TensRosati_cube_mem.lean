@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_c3.Thm_GlobalTheory_TensRosati_cube_mem
 -- name    : GlobalTheory.TensRosati.cube_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:34:54.529724+00:00
 -- url     : https://prove2.me/theorems/d3c31378-fb64-5a99-8413-4e1f303c7e4c

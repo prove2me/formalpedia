@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_39.Thm_GlobalTheory_T_exists_pairwise_same_choices_at_geo
 -- name    : GlobalTheory.T.exists_pairwise_same_choices_at_geo
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T16:11:54.273999+00:00
 -- url     : https://prove2.me/theorems/cb395bc6-a263-5f36-90a7-4e48961dfc4b

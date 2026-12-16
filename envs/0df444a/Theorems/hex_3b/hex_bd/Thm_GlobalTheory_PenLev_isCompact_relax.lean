@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_bd.Thm_GlobalTheory_PenLev_isCompact_relax
 -- name    : GlobalTheory.PenLev.isCompact_relax
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T09:33:59.901205+00:00
 -- url     : https://prove2.me/theorems/3bbd6bf2-39e2-5d03-8667-f6a954ab337b

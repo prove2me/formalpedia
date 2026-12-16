@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_f9.Thm_GlobalTheory_TensorLatO_isSBHalf_tensorAt_latO
 -- name    : GlobalTheory.TensorLatO.isSBHalf_tensorAt_latO
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:19:19.507723+00:00
 -- url     : https://prove2.me/theorems/11f9c857-e84f-53e8-b2e3-3a9bf6dfda56

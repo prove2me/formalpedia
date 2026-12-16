@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_01.Thm_GlobalTheory_ThFam_exists_readGen
 -- name    : GlobalTheory.ThFam.exists_readGen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:43:28.180236+00:00
 -- url     : https://prove2.me/theorems/670172a0-de5e-5de4-9251-b535ee760f73

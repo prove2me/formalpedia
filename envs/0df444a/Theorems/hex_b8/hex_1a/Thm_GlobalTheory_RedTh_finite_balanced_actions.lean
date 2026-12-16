@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_1a.Thm_GlobalTheory_RedTh_finite_balanced_actions
 -- name    : GlobalTheory.RedTh.finite_balanced_actions
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:53:56.291865+00:00
 -- url     : https://prove2.me/theorems/b81a643c-af5e-512c-8932-fe8bfa550e4b

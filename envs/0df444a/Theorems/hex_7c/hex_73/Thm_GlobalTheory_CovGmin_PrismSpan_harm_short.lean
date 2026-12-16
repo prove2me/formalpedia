@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_73.Thm_GlobalTheory_CovGmin_PrismSpan_harm_short
 -- name    : GlobalTheory.CovGmin.PrismSpan.harm_short
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:19:28.921661+00:00
 -- url     : https://prove2.me/theorems/7c738bea-b64c-5426-9387-db64daa05649

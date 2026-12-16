@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_e9.Thm_GlobalTheory_T_weight_module_invariant_pairing
 -- name    : GlobalTheory.T.weight_module_invariant_pairing
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:08:30.554121+00:00
 -- url     : https://prove2.me/theorems/45e94423-a9fa-59e1-a2fd-1df65564a6d1

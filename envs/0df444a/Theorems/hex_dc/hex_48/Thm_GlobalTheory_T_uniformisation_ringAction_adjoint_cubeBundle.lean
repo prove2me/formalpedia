@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_48.Thm_GlobalTheory_T_uniformisation_ringAction_adjoint_cubeBundle
 -- name    : GlobalTheory.T.uniformisation_ringAction_adjoint_cubeBundle
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:12:38.861579+00:00
 -- url     : https://prove2.me/theorems/dc486df2-47fa-5282-9790-25f1cc03bdf3

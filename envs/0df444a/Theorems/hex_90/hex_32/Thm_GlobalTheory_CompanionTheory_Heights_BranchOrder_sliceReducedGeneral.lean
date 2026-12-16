@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_32.Thm_GlobalTheory_CompanionTheory_Heights_BranchOrder_sliceReducedGeneral
 -- name    : GlobalTheory.CompanionTheory.Heights.BranchOrder.sliceReducedGeneral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:45:08.334479+00:00
 -- url     : https://prove2.me/theorems/90327451-9a7a-5176-bebb-9b8be0cde9f8

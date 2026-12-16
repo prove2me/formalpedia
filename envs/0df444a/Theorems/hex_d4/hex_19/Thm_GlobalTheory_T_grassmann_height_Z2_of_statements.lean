@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_19.Thm_GlobalTheory_T_grassmann_height_Z2_of_statements
 -- name    : GlobalTheory.T.grassmann_height_Z2_of_statements
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:07:03.011951+00:00
 -- url     : https://prove2.me/theorems/d419d595-d9d1-5b48-a3b0-fe8248fa28da

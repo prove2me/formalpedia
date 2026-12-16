@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_fc.Thm_GlobalTheory_T_exists_shifted_vector_shintani_formula_ramified
 -- name    : GlobalTheory.T.exists_shifted_vector_shintani_formula_ramified
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:41:14.575935+00:00
 -- url     : https://prove2.me/theorems/91fc6c1c-cb62-5220-969a-23b7e03ce0a2

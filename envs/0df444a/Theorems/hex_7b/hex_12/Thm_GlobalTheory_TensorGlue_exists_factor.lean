@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_12.Thm_GlobalTheory_TensorGlue_exists_factor
 -- name    : GlobalTheory.TensorGlue.exists_factor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:38:33.00649+00:00
 -- url     : https://prove2.me/theorems/7b1220ff-ce50-5923-860c-c7ff4218f6a1

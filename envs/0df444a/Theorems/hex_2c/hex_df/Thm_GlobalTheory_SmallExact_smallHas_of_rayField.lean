@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_df.Thm_GlobalTheory_SmallExact_smallHas_of_rayField
 -- name    : GlobalTheory.SmallExact.smallHas_of_rayField
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T11:52:26.904196+00:00
 -- url     : https://prove2.me/theorems/2cdf1369-226f-5b1e-9f10-d7733a86b794

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_62.Thm_GlobalTheory_FlatTw_exists_twSec_flat
 -- name    : GlobalTheory.FlatTw.exists_twSec_flat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:51:59.960191+00:00
 -- url     : https://prove2.me/theorems/9c628be3-7a22-57da-a34d-49eb50aa0d90

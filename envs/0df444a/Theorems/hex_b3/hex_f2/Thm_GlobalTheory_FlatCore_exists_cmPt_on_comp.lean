@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_f2.Thm_GlobalTheory_FlatCore_exists_cmPt_on_comp
 -- name    : GlobalTheory.FlatCore.exists_cmPt_on_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T00:37:12.90995+00:00
 -- url     : https://prove2.me/theorems/b3f26046-da28-507c-9f92-16b1020eb935

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_93.Thm_GlobalTheory_T_exists_unitaryCentralizer_of_commute_padicPoints_split
 -- name    : GlobalTheory.T.exists_unitaryCentralizer_of_commute_padicPoints_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:42:13.62523+00:00
 -- url     : https://prove2.me/theorems/ba93c968-e858-53eb-b477-088e4f015476

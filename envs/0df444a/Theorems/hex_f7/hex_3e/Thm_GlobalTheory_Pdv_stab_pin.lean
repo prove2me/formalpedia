@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_3e.Thm_GlobalTheory_Pdv_stab_pin
 -- name    : GlobalTheory.Pdv.stab_pin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T09:34:40.460935+00:00
 -- url     : https://prove2.me/theorems/f73e5889-9553-5170-aece-8d574151be5f

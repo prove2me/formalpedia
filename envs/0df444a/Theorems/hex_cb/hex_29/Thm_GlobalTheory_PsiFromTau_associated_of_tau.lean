@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_29.Thm_GlobalTheory_PsiFromTau_associated_of_tau
 -- name    : GlobalTheory.PsiFromTau.associated_of_tau
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:27:13.777629+00:00
 -- url     : https://prove2.me/theorems/cb29c217-251b-5a08-9d95-22a359016288

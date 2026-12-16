@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_1e.Thm_GlobalTheory_RowVac_moved_isVac
 -- name    : GlobalTheory.RowVac.moved_isVac
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T11:15:12.653351+00:00
 -- url     : https://prove2.me/theorems/9b1e46f2-28af-593d-b4da-531bcad4dfd5

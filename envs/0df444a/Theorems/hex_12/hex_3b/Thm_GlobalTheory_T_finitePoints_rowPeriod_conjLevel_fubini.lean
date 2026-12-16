@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_3b.Thm_GlobalTheory_T_finitePoints_rowPeriod_conjLevel_fubini
 -- name    : GlobalTheory.T.finitePoints_rowPeriod_conjLevel_fubini
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:45:17.30121+00:00
 -- url     : https://prove2.me/theorems/123b8b5b-b12b-5950-aa80-9baea28e438a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_e8.Thm_GlobalTheory_TwistField_ratG_of_clauses
 -- name    : GlobalTheory.TwistField.ratG_of_clauses
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T16:20:49.408513+00:00
 -- url     : https://prove2.me/theorems/68e87104-03d9-5b6d-8fb8-c1edb6480e46

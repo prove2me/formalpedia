@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_18.Thm_GlobalTheory_ThK_ConeLocInt_exists_compact_of_annih
 -- name    : GlobalTheory.ThK.ConeLocInt.exists_compact_of_annih
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:38:25.494591+00:00
 -- url     : https://prove2.me/theorems/60180321-7dbd-573e-8cb4-f73908a75531

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_33.Thm_GlobalTheory_CompanionTheory_Ar_PB_flagVarieties_flagSys
 -- name    : GlobalTheory.CompanionTheory.Ar.PB.flagVarieties_flagSys
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T21:19:44.853213+00:00
 -- url     : https://prove2.me/theorems/3f331d65-8896-5de7-bc62-2485d125c4a1

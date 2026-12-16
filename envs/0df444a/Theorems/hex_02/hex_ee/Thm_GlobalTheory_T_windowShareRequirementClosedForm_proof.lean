@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_ee.Thm_GlobalTheory_T_windowShareRequirementClosedForm_proof
 -- name    : GlobalTheory.T.windowShareRequirementClosedForm_proof
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:13:30.853626+00:00
 -- url     : https://prove2.me/theorems/02ee94f1-840f-5723-9e19-ec5862bf0bdb

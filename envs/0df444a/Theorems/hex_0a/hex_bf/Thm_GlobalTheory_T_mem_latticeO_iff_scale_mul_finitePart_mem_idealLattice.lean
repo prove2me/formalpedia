@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_bf.Thm_GlobalTheory_T_mem_latticeO_iff_scale_mul_finitePart_mem_idealLattice
 -- name    : GlobalTheory.T.mem_latticeO_iff_scale_mul_finitePart_mem_idealLattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-11T05:37:19.595427+00:00
 -- url     : https://prove2.me/theorems/0abff763-580f-5eb6-a8d9-7b1195256ccd

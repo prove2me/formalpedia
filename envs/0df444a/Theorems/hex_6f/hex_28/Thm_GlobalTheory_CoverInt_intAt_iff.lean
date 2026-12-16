@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_28.Thm_GlobalTheory_CoverInt_intAt_iff
 -- name    : GlobalTheory.CoverInt.intAt_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:11:01.247916+00:00
 -- url     : https://prove2.me/theorems/6f281bbc-e4b4-578c-8be4-5de0769f92ec

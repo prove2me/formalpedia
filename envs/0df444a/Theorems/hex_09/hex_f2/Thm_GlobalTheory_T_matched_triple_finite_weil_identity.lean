@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_f2.Thm_GlobalTheory_T_matched_triple_finite_weil_identity
 -- name    : GlobalTheory.T.matched_triple_finite_weil_identity
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:38:17.461045+00:00
 -- url     : https://prove2.me/theorems/09f25939-13f0-598b-ab5b-f089cf2bf0b7

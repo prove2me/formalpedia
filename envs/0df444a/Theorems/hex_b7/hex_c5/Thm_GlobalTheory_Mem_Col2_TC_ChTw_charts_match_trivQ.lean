@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_c5.Thm_GlobalTheory_Mem_Col2_TC_ChTw_charts_match_trivQ
 -- name    : GlobalTheory.Mem.Col2.TC.ChTw.charts_match_trivQ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T05:58:36.107091+00:00
 -- url     : https://prove2.me/theorems/b7c57076-dc36-54c3-a91a-2473a6174dba

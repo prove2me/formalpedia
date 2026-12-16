@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_92.Thm_GlobalTheory_T_volume_periodProjectionSet_eq_familyLevel
 -- name    : GlobalTheory.T.volume_periodProjectionSet_eq_familyLevel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:09:38.94249+00:00
 -- url     : https://prove2.me/theorems/069287ed-a336-5b82-8f85-c5b75b6154ab

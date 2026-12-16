@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_2a.Thm_GlobalTheory_SeeSaw_LocPlModel_exists_closed
 -- name    : GlobalTheory.SeeSaw.LocPlModel.exists_closed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T15:44:36.555521+00:00
 -- url     : https://prove2.me/theorems/932a9740-1f99-5daa-bee7-48b54875cb5a

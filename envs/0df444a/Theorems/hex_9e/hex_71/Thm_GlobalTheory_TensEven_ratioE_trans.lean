@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_71.Thm_GlobalTheory_TensEven_ratioE_trans
 -- name    : GlobalTheory.TensEven.ratioE_trans
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:39:44.517434+00:00
 -- url     : https://prove2.me/theorems/9e71e638-ead3-5bfa-9279-b68268a4f0ab

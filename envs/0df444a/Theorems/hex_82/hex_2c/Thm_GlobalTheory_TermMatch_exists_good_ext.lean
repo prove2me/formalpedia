@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_2c.Thm_GlobalTheory_TermMatch_exists_good_ext
 -- name    : GlobalTheory.TermMatch.exists_good_ext
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:40:34.929776+00:00
 -- url     : https://prove2.me/theorems/822c5c41-7f4a-5ca7-9a2e-7d4265981d95

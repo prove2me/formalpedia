@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_ad.Thm_GlobalTheory_T_lastSeeSawDatumAtSplitPlaces_proof
 -- name    : GlobalTheory.T.lastSeeSawDatumAtSplitPlaces_proof
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:34:02.241434+00:00
 -- url     : https://prove2.me/theorems/6fad17a1-367d-5f8f-aeae-2053e1ecc986

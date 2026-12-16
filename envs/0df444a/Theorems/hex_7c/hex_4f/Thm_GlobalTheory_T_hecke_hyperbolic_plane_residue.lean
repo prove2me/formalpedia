@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_4f.Thm_GlobalTheory_T_hecke_hyperbolic_plane_residue
 -- name    : GlobalTheory.T.hecke_hyperbolic_plane_residue
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T11:12:48.648488+00:00
 -- url     : https://prove2.me/theorems/7c4f79bd-029f-5527-afb5-2d93529012c1

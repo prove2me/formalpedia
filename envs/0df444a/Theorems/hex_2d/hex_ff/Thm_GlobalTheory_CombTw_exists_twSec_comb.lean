@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_ff.Thm_GlobalTheory_CombTw_exists_twSec_comb
 -- name    : GlobalTheory.CombTw.exists_twSec_comb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:40:04.968477+00:00
 -- url     : https://prove2.me/theorems/2dff96e2-e791-597e-a81a-c8e45d07ae0a

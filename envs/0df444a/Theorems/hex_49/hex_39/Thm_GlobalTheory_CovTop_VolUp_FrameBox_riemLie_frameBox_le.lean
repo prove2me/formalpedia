@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_39.Thm_GlobalTheory_CovTop_VolUp_FrameBox_riemLie_frameBox_le
 -- name    : GlobalTheory.CovTop.VolUp.FrameBox.riemLie_frameBox_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:22:00.362485+00:00
 -- url     : https://prove2.me/theorems/4939f5e1-28ec-52f1-98a9-c51e9c2a05a8

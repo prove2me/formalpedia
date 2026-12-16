@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_1f.Thm_GlobalTheory_HCFGLct_exists_ct_map
 -- name    : GlobalTheory.HCFGLct.exists_ct_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:17:04.375662+00:00
 -- url     : https://prove2.me/theorems/0e1fa464-842f-59b8-8122-8ff1d819ef0e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_85.Thm_GlobalTheory_T_true_geometry_level_spherical_alt
 -- name    : GlobalTheory.T.true_geometry_level_spherical_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:00:53.386916+00:00
 -- url     : https://prove2.me/theorems/3c850303-3c2b-5a33-b01b-0bdd217f0066

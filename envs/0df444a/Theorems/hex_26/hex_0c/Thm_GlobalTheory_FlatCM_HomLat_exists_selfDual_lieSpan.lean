@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_0c.Thm_GlobalTheory_FlatCM_HomLat_exists_selfDual_lieSpan
 -- name    : GlobalTheory.FlatCM.HomLat.exists_selfDual_lieSpan
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T12:55:52.068464+00:00
 -- url     : https://prove2.me/theorems/260cccef-55e2-5f97-8fb6-8c117770b937

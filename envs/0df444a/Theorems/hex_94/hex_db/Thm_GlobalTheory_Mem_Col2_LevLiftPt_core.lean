@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_db.Thm_GlobalTheory_Mem_Col2_LevLiftPt_core
 -- name    : GlobalTheory.Mem.Col2.LevLiftPt.core
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:06:30.200843+00:00
 -- url     : https://prove2.me/theorems/94db6d6d-292b-558c-984b-a27826312ced

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_c9.Thm_GlobalTheory_ThAutSmall_isPair_small
 -- name    : GlobalTheory.ThAutSmall.isPair_small
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T11:28:09.101569+00:00
 -- url     : https://prove2.me/theorems/44c9b26d-62da-5281-85d7-f6379b951ecb

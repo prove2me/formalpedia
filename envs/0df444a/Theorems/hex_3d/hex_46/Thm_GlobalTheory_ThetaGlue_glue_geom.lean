@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_46.Thm_GlobalTheory_ThetaGlue_glue_geom
 -- name    : GlobalTheory.ThetaGlue.glue_geom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:30:31.699404+00:00
 -- url     : https://prove2.me/theorems/3d469b8b-07c0-5f30-a415-6409620b7127

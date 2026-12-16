@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_41.Thm_GlobalTheory_ThK_CuspidalComponentGap_exists_gap
 -- name    : GlobalTheory.ThK.CuspidalComponentGap.exists_gap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:44:36.10304+00:00
 -- url     : https://prove2.me/theorems/fc41ba43-9137-535b-a700-8104ddee5d03

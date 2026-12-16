@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_74.Thm_GlobalTheory_T_node_function_levi_decomposition
 -- name    : GlobalTheory.T.node_function_levi_decomposition
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T11:16:17.994621+00:00
 -- url     : https://prove2.me/theorems/20740955-56fc-5c35-b0ad-59e81f8b61c6

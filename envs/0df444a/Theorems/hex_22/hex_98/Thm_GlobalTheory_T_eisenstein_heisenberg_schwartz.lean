@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_98.Thm_GlobalTheory_T_eisenstein_heisenberg_schwartz
 -- name    : GlobalTheory.T.eisenstein_heisenberg_schwartz
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T09:50:21.933058+00:00
 -- url     : https://prove2.me/theorems/22981433-9407-5601-ac5f-99e36130e8df

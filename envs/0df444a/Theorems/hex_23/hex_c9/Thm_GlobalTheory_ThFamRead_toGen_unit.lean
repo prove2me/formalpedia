@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_c9.Thm_GlobalTheory_ThFamRead_toGen_unit
 -- name    : GlobalTheory.ThFamRead.toGen_unit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:29:16.858635+00:00
 -- url     : https://prove2.me/theorems/23c94603-8df0-54f4-a62f-0dfba6d05205

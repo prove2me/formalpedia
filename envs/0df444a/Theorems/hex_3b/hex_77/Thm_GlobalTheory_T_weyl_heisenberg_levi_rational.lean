@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_77.Thm_GlobalTheory_T_weyl_heisenberg_levi_rational
 -- name    : GlobalTheory.T.weyl_heisenberg_levi_rational
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:16:22.927608+00:00
 -- url     : https://prove2.me/theorems/3b774436-ab0a-54d1-b4c3-fa343adb09a9

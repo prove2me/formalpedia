@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_ae.Thm_GlobalTheory_SeeSaw_perX_of_clsPinD
 -- name    : GlobalTheory.SeeSaw.perX_of_clsPinD
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T11:31:30.730052+00:00
 -- url     : https://prove2.me/theorems/18ae68b5-b573-5957-b61b-ab78c7fd9dee

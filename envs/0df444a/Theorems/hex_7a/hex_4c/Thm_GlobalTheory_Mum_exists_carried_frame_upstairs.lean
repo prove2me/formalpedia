@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_4c.Thm_GlobalTheory_Mum_exists_carried_frame_upstairs
 -- name    : GlobalTheory.Mum.exists_carried_frame_upstairs
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:56:57.330485+00:00
 -- url     : https://prove2.me/theorems/7a4cc4c8-4e2a-5caf-8f93-f1448e5bdf44

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_08.Thm_GlobalTheory_T_first_column_type_twist_datum_eq_given_function
 -- name    : GlobalTheory.T.first_column_type_twist_datum_eq_given_function
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:36:21.94091+00:00
 -- url     : https://prove2.me/theorems/64085e32-ea5b-5984-b7f7-890486dc1274

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_68.Thm_GlobalTheory_CompanionTheory_Ar_SegreChart_Chart_PtsSheetOnlyNull
 -- name    : GlobalTheory.CompanionTheory.Ar.SegreChart.Chart.PtsSheetOnlyNull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:20:37.995694+00:00
 -- url     : https://prove2.me/theorems/d5685e6b-d065-5095-95b5-8a534f839378

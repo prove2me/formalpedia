@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_d2.Thm_GlobalTheory_T_twistCombination_splits_singlePlace_vacuum
 -- name    : GlobalTheory.T.twistCombination_splits_singlePlace_vacuum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:09:08.711723+00:00
 -- url     : https://prove2.me/theorems/04d24c39-5fe4-5b5c-83cb-eec553202e8b

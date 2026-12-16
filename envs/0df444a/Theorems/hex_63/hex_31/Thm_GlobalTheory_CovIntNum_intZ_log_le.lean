@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_31.Thm_GlobalTheory_CovIntNum_intZ_log_le
 -- name    : GlobalTheory.CovIntNum.intZ_log_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:51:35.385485+00:00
 -- url     : https://prove2.me/theorems/63319251-86fa-578a-a289-2e3a6b517d4b

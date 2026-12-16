@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_c0.Thm_GlobalTheory_T_continuous_chartLevelCharacters_adelic_tuple
 -- name    : GlobalTheory.T.continuous_chartLevelCharacters_adelic_tuple
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T12:21:53.858699+00:00
 -- url     : https://prove2.me/theorems/52c0b214-e10a-561f-b0f2-5299ec199fb2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_2c.Thm_GlobalTheory_TensBal_SpanPf_P_add
 -- name    : GlobalTheory.TensBal.SpanPf.P_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:15:30.88947+00:00
 -- url     : https://prove2.me/theorems/e02c8b20-b5c8-57df-842d-0f8a51626b1c

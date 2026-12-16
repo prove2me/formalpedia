@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_16.Thm_GlobalTheory_CovTop_TypeLattice_log_card_le
 -- name    : GlobalTheory.CovTop.TypeLattice.log_card_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:41:25.276352+00:00
 -- url     : https://prove2.me/theorems/a716d969-cecc-5af7-ac3f-d355c7844601

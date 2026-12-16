@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_2b.Thm_GlobalTheory_Proof_Corev_convergent_both_orientations
 -- name    : GlobalTheory.Proof.Corev.convergent_both_orientations
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:25:33.809284+00:00
 -- url     : https://prove2.me/theorems/702b199e-47d3-52dd-873c-78d5ea51be75

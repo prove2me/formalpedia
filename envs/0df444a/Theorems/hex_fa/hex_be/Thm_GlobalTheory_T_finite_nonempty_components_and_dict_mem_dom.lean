@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_be.Thm_GlobalTheory_T_finite_nonempty_components_and_dict_mem_dom
 -- name    : GlobalTheory.T.finite_nonempty_components_and_dict_mem_dom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T05:15:33.013754+00:00
 -- url     : https://prove2.me/theorems/fabe3fba-a2cb-529f-8488-c782d62df960

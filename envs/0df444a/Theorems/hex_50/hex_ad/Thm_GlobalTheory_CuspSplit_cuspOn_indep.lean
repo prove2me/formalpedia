@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_ad.Thm_GlobalTheory_CuspSplit_cuspOn_indep
 -- name    : GlobalTheory.CuspSplit.cuspOn_indep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:47:37.114399+00:00
 -- url     : https://prove2.me/theorems/50ad305d-3627-520e-bb70-74ee2c0d4b6f

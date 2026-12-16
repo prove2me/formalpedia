@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_28.Thm_GlobalTheory_T_thetaLiftChain_onto_cuspForms_of_innerProduct
 -- name    : GlobalTheory.T.thetaLiftChain_onto_cuspForms_of_innerProduct
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T11:37:45.914504+00:00
 -- url     : https://prove2.me/theorems/c9289b4b-4935-561a-a6ea-3d88d5d69da7

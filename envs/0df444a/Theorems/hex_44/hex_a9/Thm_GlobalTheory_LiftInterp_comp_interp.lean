@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_a9.Thm_GlobalTheory_LiftInterp_comp_interp
 -- name    : GlobalTheory.LiftInterp.comp_interp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-11T06:44:36.49582+00:00
 -- url     : https://prove2.me/theorems/44a903b3-a0fa-5c70-af2f-e6bdf8916a5a

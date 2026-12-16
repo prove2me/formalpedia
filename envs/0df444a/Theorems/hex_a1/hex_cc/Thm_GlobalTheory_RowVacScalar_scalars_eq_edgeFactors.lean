@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_cc.Thm_GlobalTheory_RowVacScalar_scalars_eq_edgeFactors
 -- name    : GlobalTheory.RowVacScalar.scalars_eq_edgeFactors
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T11:24:45.431671+00:00
 -- url     : https://prove2.me/theorems/a1cc1f8d-70e0-58fa-a126-7c242caa2ff4

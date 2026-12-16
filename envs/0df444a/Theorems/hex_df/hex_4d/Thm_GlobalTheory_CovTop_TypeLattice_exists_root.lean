@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_4d.Thm_GlobalTheory_CovTop_TypeLattice_exists_root
 -- name    : GlobalTheory.CovTop.TypeLattice.exists_root
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:42:35.180814+00:00
 -- url     : https://prove2.me/theorems/df4d1678-e1cc-55eb-b48b-6a66a27155c4

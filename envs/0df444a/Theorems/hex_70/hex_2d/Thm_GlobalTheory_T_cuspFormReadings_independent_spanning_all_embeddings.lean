@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_2d.Thm_GlobalTheory_T_cuspFormReadings_independent_spanning_all_embeddings
 -- name    : GlobalTheory.T.cuspFormReadings_independent_spanning_all_embeddings
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T11:09:45.627039+00:00
 -- url     : https://prove2.me/theorems/702d2359-0346-51ba-afab-8a36220df6b8

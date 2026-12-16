@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_f3.Thm_GlobalTheory_ThK_DescB_LevRatInv_polData_of_polMatch
 -- name    : GlobalTheory.ThK.DescB.LevRatInv.polData_of_polMatch
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:37:13.605484+00:00
 -- url     : https://prove2.me/theorems/e8f3a0fd-689a-5ffc-94de-81e4c628fe7e

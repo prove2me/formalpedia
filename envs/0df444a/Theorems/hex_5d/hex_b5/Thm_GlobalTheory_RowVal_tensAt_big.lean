@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_b5.Thm_GlobalTheory_RowVal_tensAt_big
 -- name    : GlobalTheory.RowVal.tensAt_big
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T11:23:29.030557+00:00
 -- url     : https://prove2.me/theorems/5db5e69a-060d-5c6e-97c0-0739841c697c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_2d.Thm_GlobalTheory_Core_Rk_Small_exists_small_vac_vec
 -- name    : GlobalTheory.Core.Rk.Small.exists_small_vac_vec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:49:25.470864+00:00
 -- url     : https://prove2.me/theorems/082d8fab-d142-5766-8622-50cb57ce2da2

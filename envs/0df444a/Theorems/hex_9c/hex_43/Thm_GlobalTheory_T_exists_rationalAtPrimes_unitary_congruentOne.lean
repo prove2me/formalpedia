@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_43.Thm_GlobalTheory_T_exists_rationalAtPrimes_unitary_congruentOne
 -- name    : GlobalTheory.T.exists_rationalAtPrimes_unitary_congruentOne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:38:24.846365+00:00
 -- url     : https://prove2.me/theorems/9c433792-781e-53a0-ab3a-e995da9ff04e

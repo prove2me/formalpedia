@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_27.Thm_GlobalTheory_T_minimiser_cell_function_min_finitely_many_combinations
 -- name    : GlobalTheory.T.minimiser_cell_function_min_finitely_many_combinations
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:54:36.391065+00:00
 -- url     : https://prove2.me/theorems/f6274d91-7207-5937-80a6-bbbca35840a6

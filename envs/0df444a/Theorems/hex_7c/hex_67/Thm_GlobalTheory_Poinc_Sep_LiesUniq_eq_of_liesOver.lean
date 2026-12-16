@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_67.Thm_GlobalTheory_Poinc_Sep_LiesUniq_eq_of_liesOver
 -- name    : GlobalTheory.Poinc.Sep.LiesUniq.eq_of_liesOver
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:49:57.475981+00:00
 -- url     : https://prove2.me/theorems/7c67169d-0cac-528f-aad7-b9b69ebab689

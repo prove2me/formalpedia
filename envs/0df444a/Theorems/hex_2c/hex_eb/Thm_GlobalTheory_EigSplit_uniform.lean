@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_eb.Thm_GlobalTheory_EigSplit_uniform
 -- name    : GlobalTheory.EigSplit.uniform
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-11T06:16:43.087982+00:00
 -- url     : https://prove2.me/theorems/2ceb7543-aaf6-5251-a03b-449584de3ffd

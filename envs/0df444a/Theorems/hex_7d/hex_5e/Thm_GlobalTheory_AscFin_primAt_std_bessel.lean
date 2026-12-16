@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_5e.Thm_GlobalTheory_AscFin_primAt_std_bessel
 -- name    : GlobalTheory.AscFin.primAt_std_bessel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:02:28.443903+00:00
 -- url     : https://prove2.me/theorems/7d5efbe7-74d8-50e9-a1f7-b5e1e4273b1a

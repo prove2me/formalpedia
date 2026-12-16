@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_72.Thm_GlobalTheory_AdForm_TupEx_pointOf
 -- name    : GlobalTheory.AdForm.TupEx.pointOf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:41:01.340748+00:00
 -- url     : https://prove2.me/theorems/61722480-87f6-5255-8dec-04058b121631

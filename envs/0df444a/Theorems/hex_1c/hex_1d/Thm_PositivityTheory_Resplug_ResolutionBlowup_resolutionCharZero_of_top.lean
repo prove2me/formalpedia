@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_1d.Thm_PositivityTheory_Resplug_ResolutionBlowup_resolutionCharZero_of_top
 -- name    : PositivityTheory.Resplug.ResolutionBlowup.resolutionCharZero_of_top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T13:57:11.938876+00:00
 -- url     : https://prove2.me/theorems/1c1d0722-76d8-5392-9a2c-b79530cd0ec6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_fe.Thm_GlobalTheory_Mum_finiteModif_regular
 -- name    : GlobalTheory.Mum.finiteModif_regular
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T08:16:33.534481+00:00
 -- url     : https://prove2.me/theorems/defebb1e-d351-5517-8dda-821e375ac5a9

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_0f.Thm_GlobalTheory_AdForm_comp_fixes_stdPair
 -- name    : GlobalTheory.AdForm.comp_fixes_stdPair
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:44:23.465565+00:00
 -- url     : https://prove2.me/theorems/9a0f6329-3142-588c-a5e4-072920cd5656

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_71.Thm_GlobalTheory_T_root_of_unity_theta_twist
 -- name    : GlobalTheory.T.root_of_unity_theta_twist
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:24:27.649095+00:00
 -- url     : https://prove2.me/theorems/fe715933-71f1-5a0a-bb0d-f7efd4ee7f68

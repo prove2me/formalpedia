@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_7d.Thm_GlobalTheory_LevProd_Bwd_onePlace_alt
 -- name    : GlobalTheory.LevProd.Bwd.onePlace_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T03:37:33.404236+00:00
 -- url     : https://prove2.me/theorems/007dba55-cc43-5eaf-991d-7acc7533da8c

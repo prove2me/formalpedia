@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_e5.Thm_GlobalTheory_T_real_rational_point_acts_harmonic_substitution
 -- name    : GlobalTheory.T.real_rational_point_acts_harmonic_substitution
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:24:33.638351+00:00
 -- url     : https://prove2.me/theorems/d0e59411-395e-5db3-b8f6-d343332b7dbb

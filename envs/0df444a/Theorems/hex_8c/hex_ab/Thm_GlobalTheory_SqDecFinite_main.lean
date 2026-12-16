@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_ab.Thm_GlobalTheory_SqDecFinite_main
 -- name    : GlobalTheory.SqDecFinite.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T11:59:58.126841+00:00
 -- url     : https://prove2.me/theorems/8caba1d0-3c53-590b-b446-246dd84cee13

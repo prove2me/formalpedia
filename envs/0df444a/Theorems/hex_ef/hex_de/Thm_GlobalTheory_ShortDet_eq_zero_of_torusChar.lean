@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_de.Thm_GlobalTheory_ShortDet_eq_zero_of_torusChar
 -- name    : GlobalTheory.ShortDet.eq_zero_of_torusChar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:14:50.949419+00:00
 -- url     : https://prove2.me/theorems/efde9349-9588-5463-ad97-9e26594a4069

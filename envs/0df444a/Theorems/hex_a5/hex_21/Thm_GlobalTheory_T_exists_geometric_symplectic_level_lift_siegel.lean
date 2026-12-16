@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_21.Thm_GlobalTheory_T_exists_geometric_symplectic_level_lift_siegel
 -- name    : GlobalTheory.T.exists_geometric_symplectic_level_lift_siegel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:15:54.168654+00:00
 -- url     : https://prove2.me/theorems/a521f481-a87d-5bcd-8e1c-a3d479f4ecbb

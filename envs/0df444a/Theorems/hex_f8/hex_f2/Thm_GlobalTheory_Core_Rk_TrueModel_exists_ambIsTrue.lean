@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_f2.Thm_GlobalTheory_Core_Rk_TrueModel_exists_ambIsTrue
 -- name    : GlobalTheory.Core.Rk.TrueModel.exists_ambIsTrue
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T13:00:00.33014+00:00
 -- url     : https://prove2.me/theorems/f8f23c95-06fd-50ca-9e1b-5475b2af1e55

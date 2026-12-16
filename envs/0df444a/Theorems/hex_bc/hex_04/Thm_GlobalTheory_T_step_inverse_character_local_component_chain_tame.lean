@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_04.Thm_GlobalTheory_T_step_inverse_character_local_component_chain_tame
 -- name    : GlobalTheory.T.step_inverse_character_local_component_chain_tame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:48:32.683179+00:00
 -- url     : https://prove2.me/theorems/bc042df1-b6a1-58d2-b050-eb13811b2fa7

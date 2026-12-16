@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_3e.Thm_GlobalTheory_TermScales_isHaar_of_isAt
 -- name    : GlobalTheory.TermScales.isHaar_of_isAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:37:36.351208+00:00
 -- url     : https://prove2.me/theorems/a33e11d0-4cd3-5edf-a0a2-dbe9b0669cdf

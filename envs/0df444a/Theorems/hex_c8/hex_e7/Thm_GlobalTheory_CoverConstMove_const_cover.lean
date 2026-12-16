@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_e7.Thm_GlobalTheory_CoverConstMove_const_cover
 -- name    : GlobalTheory.CoverConstMove.const_cover
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T21:01:16.17361+00:00
 -- url     : https://prove2.me/theorems/c8e70503-da8d-58b1-a1fb-7eef38d8782c

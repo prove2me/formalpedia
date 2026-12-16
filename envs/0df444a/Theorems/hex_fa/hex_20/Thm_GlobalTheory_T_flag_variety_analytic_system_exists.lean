@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_20.Thm_GlobalTheory_T_flag_variety_analytic_system_exists
 -- name    : GlobalTheory.T.flag_variety_analytic_system_exists
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T23:08:52.960065+00:00
 -- url     : https://prove2.me/theorems/fa209d5f-ae53-52da-8fac-cb7f63bce54b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_d6.Thm_GlobalTheory_RefLevel_coprime_level
 -- name    : GlobalTheory.RefLevel.coprime_level
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:14:20.791075+00:00
 -- url     : https://prove2.me/theorems/14d619dd-d6e1-5f2f-9cee-06b0d98954de

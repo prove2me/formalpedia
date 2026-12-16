@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_df.Thm_GlobalTheory_Mem_Col2_ChExM_trace_not_mem_twistPrime_under
 -- name    : GlobalTheory.Mem.Col2.ChExM.trace_not_mem_twistPrime_under
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T05:56:54.370788+00:00
 -- url     : https://prove2.me/theorems/47dfbd15-9eb9-5d51-96dc-9f33b107cf4f

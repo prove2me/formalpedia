@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_2b.Thm_GlobalTheory_T_exists_descent_linearised_lineBundle_finiteGroup_quotient
 -- name    : GlobalTheory.T.exists_descent_linearised_lineBundle_finiteGroup_quotient
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T17:51:49.002707+00:00
 -- url     : https://prove2.me/theorems/b92b5373-32b1-5017-b382-2b1b15ab2800

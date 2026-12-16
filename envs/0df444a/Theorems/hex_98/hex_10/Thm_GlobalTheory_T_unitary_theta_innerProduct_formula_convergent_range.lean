@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_10.Thm_GlobalTheory_T_unitary_theta_innerProduct_formula_convergent_range
 -- name    : GlobalTheory.T.unitary_theta_innerProduct_formula_convergent_range
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:12:17.336234+00:00
 -- url     : https://prove2.me/theorems/9810fbee-2783-5180-ad7e-2fce04ca5a0c

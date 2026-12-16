@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_a6.Thm_GlobalTheory_TSq_sq_ratio
 -- name    : GlobalTheory.TSq.sq_ratio
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:12:19.226658+00:00
 -- url     : https://prove2.me/theorems/74a6b92a-40b8-55e3-9b35-a7a4f7cb1db2

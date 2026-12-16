@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_84.Thm_GlobalTheory_T_exists_hilbertEisenstein_fourierCoeffFamily
 -- name    : GlobalTheory.T.exists_hilbertEisenstein_fourierCoeffFamily
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-14T06:04:53.533487+00:00
 -- url     : https://prove2.me/theorems/b3845985-6294-5b46-9ccf-480978164c97

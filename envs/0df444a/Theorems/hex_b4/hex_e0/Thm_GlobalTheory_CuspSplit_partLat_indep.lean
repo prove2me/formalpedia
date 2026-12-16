@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_e0.Thm_GlobalTheory_CuspSplit_partLat_indep
 -- name    : GlobalTheory.CuspSplit.partLat_indep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:47:32.439425+00:00
 -- url     : https://prove2.me/theorems/b4e0ee05-358c-5e0c-ad5d-ae8e35403d6c

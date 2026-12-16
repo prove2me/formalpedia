@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_47.Thm_GlobalTheory_UnitaryCentreLoc_cayley_mem
 -- name    : GlobalTheory.UnitaryCentreLoc.cayley_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T17:25:22.439235+00:00
 -- url     : https://prove2.me/theorems/2e474a45-4da2-5db0-b868-a4f64f5451b6

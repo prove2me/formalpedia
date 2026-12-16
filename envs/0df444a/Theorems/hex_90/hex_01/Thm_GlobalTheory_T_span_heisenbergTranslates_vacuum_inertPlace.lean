@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_01.Thm_GlobalTheory_T_span_heisenbergTranslates_vacuum_inertPlace
 -- name    : GlobalTheory.T.span_heisenbergTranslates_vacuum_inertPlace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:41:32.798792+00:00
 -- url     : https://prove2.me/theorems/90012966-648f-546d-aa5f-b9588512793e

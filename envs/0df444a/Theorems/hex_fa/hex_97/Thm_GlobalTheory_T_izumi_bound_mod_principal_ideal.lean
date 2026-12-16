@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_97.Thm_GlobalTheory_T_izumi_bound_mod_principal_ideal
 -- name    : GlobalTheory.T.izumi_bound_mod_principal_ideal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:15:50.520574+00:00
 -- url     : https://prove2.me/theorems/fa97365e-2c4b-58f2-9786-d9e8fa28f7d9

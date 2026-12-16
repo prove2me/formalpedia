@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_b3.Thm_GlobalTheory_T_selfDualLattice_splitsOff_unitNormLine_at_place
 -- name    : GlobalTheory.T.selfDualLattice_splitsOff_unitNormLine_at_place
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T17:02:58.49722+00:00
 -- url     : https://prove2.me/theorems/d8b3e989-02b8-50ba-851f-30839576e223

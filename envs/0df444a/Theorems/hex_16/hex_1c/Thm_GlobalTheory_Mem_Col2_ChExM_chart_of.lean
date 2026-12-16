@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_1c.Thm_GlobalTheory_Mem_Col2_ChExM_chart_of
 -- name    : GlobalTheory.Mem.Col2.ChExM.chart_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T05:49:16.594646+00:00
 -- url     : https://prove2.me/theorems/161c9ac7-ebcc-5696-b887-ae7e08443eb2

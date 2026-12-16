@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_7c.Thm_GlobalTheory_ThK_EvChangeUniq_ratInc_injective
 -- name    : GlobalTheory.ThK.EvChangeUniq.ratInc_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:36:33.966932+00:00
 -- url     : https://prove2.me/theorems/f27c06d8-7249-55e5-bc93-97501ae4d71e

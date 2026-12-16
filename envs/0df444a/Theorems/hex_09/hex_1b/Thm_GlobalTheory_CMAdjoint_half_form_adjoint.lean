@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_1b.Thm_GlobalTheory_CMAdjoint_half_form_adjoint
 -- name    : GlobalTheory.CMAdjoint.half_form_adjoint
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T11:01:49.712737+00:00
 -- url     : https://prove2.me/theorems/091bc398-c777-5557-a34b-dc4a9e26d86a

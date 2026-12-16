@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_b3.Thm_GlobalTheory_AscFinNe_flat_ne_zero
 -- name    : GlobalTheory.AscFinNe.flat_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-11T05:53:30.134063+00:00
 -- url     : https://prove2.me/theorems/13b3d5c5-2695-50e1-a610-9a5b0645969a

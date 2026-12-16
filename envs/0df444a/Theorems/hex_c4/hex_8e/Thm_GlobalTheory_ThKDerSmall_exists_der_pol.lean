@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_8e.Thm_GlobalTheory_ThKDerSmall_exists_der_pol
 -- name    : GlobalTheory.ThKDerSmall.exists_der_pol
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:05:08.721276+00:00
 -- url     : https://prove2.me/theorems/c48e8a6f-345b-520d-9d9c-677def0d4680

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_f4.Thm_GlobalTheory_FlipTop_prodHalf_topFn_eq_givenFn
 -- name    : GlobalTheory.FlipTop.prodHalf_topFn_eq_givenFn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:08:26.44859+00:00
 -- url     : https://prove2.me/theorems/e5f49894-a94d-531a-b25f-b2b98ee26a6b

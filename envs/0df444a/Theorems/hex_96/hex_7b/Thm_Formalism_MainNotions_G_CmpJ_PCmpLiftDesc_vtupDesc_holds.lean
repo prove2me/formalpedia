@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_7b.Thm_Formalism_MainNotions_G_CmpJ_PCmpLiftDesc_vtupDesc_holds
 -- name    : Formalism.MainNotions.G.CmpJ.PCmpLiftDesc.vtupDesc_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:42:45.746196+00:00
 -- url     : https://prove2.me/theorems/967bfc0f-9bfe-536f-b4c9-421dc5e574a2

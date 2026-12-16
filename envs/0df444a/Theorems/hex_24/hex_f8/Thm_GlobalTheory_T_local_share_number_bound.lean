@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_f8.Thm_GlobalTheory_T_local_share_number_bound
 -- name    : GlobalTheory.T.local_share_number_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:47:24.12854+00:00
 -- url     : https://prove2.me/theorems/24f86a14-eb33-539c-a1df-1c6e310167d3

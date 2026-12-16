@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_fa.Thm_GlobalTheory_TaylorInj_taylor_injective
 -- name    : GlobalTheory.TaylorInj.taylor_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:40:03.593067+00:00
 -- url     : https://prove2.me/theorems/28fa296e-f50b-5955-9eb3-b8442e0e6d1a

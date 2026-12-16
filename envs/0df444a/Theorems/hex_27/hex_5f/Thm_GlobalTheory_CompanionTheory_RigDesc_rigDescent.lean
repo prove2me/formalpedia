@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_5f.Thm_GlobalTheory_CompanionTheory_RigDesc_rigDescent
 -- name    : GlobalTheory.CompanionTheory.RigDesc.rigDescent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-11T06:21:51.946901+00:00
 -- url     : https://prove2.me/theorems/275f5379-8acb-5a6f-8313-8b00c2e4ea40

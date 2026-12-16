@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_30.Thm_GlobalTheory_ThK_LiftAdm_tens_inj
 -- name    : GlobalTheory.ThK.LiftAdm.tens_inj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:44:09.097474+00:00
 -- url     : https://prove2.me/theorems/be303227-6487-583e-aac5-941d21bbe6d5

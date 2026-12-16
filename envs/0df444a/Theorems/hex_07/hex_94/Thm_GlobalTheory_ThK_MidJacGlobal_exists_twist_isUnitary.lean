@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_94.Thm_GlobalTheory_ThK_MidJacGlobal_exists_twist_isUnitary
 -- name    : GlobalTheory.ThK.MidJacGlobal.exists_twist_isUnitary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:44:46.007121+00:00
 -- url     : https://prove2.me/theorems/07948a84-421a-55d3-a605-900bd73fd393

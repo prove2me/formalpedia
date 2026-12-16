@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_f2.Thm_GlobalTheory_CompHS_exists_ptN_sub_le
 -- name    : GlobalTheory.CompHS.exists_ptN_sub_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:46:52.892486+00:00
 -- url     : https://prove2.me/theorems/b9f28c92-4b0f-5ad0-8911-1c0c7c608e23

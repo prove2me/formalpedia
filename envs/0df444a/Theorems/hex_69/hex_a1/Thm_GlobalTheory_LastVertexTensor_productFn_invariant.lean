@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_a1.Thm_GlobalTheory_LastVertexTensor_productFn_invariant
 -- name    : GlobalTheory.LastVertexTensor.productFn_invariant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:45:08.860557+00:00
 -- url     : https://prove2.me/theorems/69a1d244-75d4-510d-b86c-8fc5a3030415

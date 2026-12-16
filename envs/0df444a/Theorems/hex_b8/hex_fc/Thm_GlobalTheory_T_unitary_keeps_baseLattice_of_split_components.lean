@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_fc.Thm_GlobalTheory_T_unitary_keeps_baseLattice_of_split_components
 -- name    : GlobalTheory.T.unitary_keeps_baseLattice_of_split_components
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:06:15.52609+00:00
 -- url     : https://prove2.me/theorems/b8fc56fa-2cc1-5231-9acf-9437e41db3f8

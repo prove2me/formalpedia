@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_94.Thm_GlobalTheory_HorizProof_horizSt
 -- name    : GlobalTheory.HorizProof.horizSt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:02:00.975758+00:00
 -- url     : https://prove2.me/theorems/bf94f933-c755-5ac1-bcbd-877cca3d6725

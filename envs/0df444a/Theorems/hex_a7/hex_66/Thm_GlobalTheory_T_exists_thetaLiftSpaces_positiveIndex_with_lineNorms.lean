@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_66.Thm_GlobalTheory_T_exists_thetaLiftSpaces_positiveIndex_with_lineNorms
 -- name    : GlobalTheory.T.exists_thetaLiftSpaces_positiveIndex_with_lineNorms
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T17:42:27.680558+00:00
 -- url     : https://prove2.me/theorems/a766395a-1dda-57a3-8549-47af92bd6e6c

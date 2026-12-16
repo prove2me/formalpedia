@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_c6.Thm_GlobalTheory_CovTop_BadRep_sum_entN
 -- name    : GlobalTheory.CovTop.BadRep.sum_entN
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:37:36.402754+00:00
 -- url     : https://prove2.me/theorems/55c6ba74-93f4-5ab0-8ad3-654f58ba7523

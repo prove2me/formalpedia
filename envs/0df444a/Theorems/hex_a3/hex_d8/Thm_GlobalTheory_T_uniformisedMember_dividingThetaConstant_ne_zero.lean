@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_d8.Thm_GlobalTheory_T_uniformisedMember_dividingThetaConstant_ne_zero
 -- name    : GlobalTheory.T.uniformisedMember_dividingThetaConstant_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:10:32.495167+00:00
 -- url     : https://prove2.me/theorems/a3d8a11b-7259-5397-b739-ca1cb5164ec1

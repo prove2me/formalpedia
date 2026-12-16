@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_f6.Thm_GlobalTheory_HalfEx_half_exists
 -- name    : GlobalTheory.HalfEx.half_exists
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T12:46:26.565825+00:00
 -- url     : https://prove2.me/theorems/26f6b21a-2159-5e50-8e78-cece6acb3761

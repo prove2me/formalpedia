@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_a9.Thm_GlobalTheory_T_weilPairing_e8Power_depends_on_form
 -- name    : GlobalTheory.T.weilPairing_e8Power_depends_on_form
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:11:17.298926+00:00
 -- url     : https://prove2.me/theorems/cba9486e-7bb7-5cfc-b70e-2d0d137ce1b2

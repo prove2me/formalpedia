@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_a1.Thm_GlobalTheory_LatAway_locP_companion
 -- name    : GlobalTheory.LatAway.locP_companion
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-11T06:44:04.221958+00:00
 -- url     : https://prove2.me/theorems/ada1d51e-dbed-5d79-b208-b5c43f52a55d

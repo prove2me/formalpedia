@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_89.Thm_GlobalTheory_T_thetaChain_realZeta_nonvanishing
 -- name    : GlobalTheory.T.thetaChain_realZeta_nonvanishing
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:50:26.565132+00:00
 -- url     : https://prove2.me/theorems/4389258f-da3e-56fc-a8c2-3c728c4b2a5b

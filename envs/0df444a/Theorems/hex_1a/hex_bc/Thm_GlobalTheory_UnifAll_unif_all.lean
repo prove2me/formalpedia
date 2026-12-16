@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_bc.Thm_GlobalTheory_UnifAll_unif_all
 -- name    : GlobalTheory.UnifAll.unif_all
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T11:08:08.297485+00:00
 -- url     : https://prove2.me/theorems/1abcb4af-c1ea-5e99-a558-52cbec0d79ff

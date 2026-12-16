@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_9c.Thm_GlobalTheory_TermsMove_exists_pull_iso
 -- name    : GlobalTheory.TermsMove.exists_pull_iso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:23:59.514487+00:00
 -- url     : https://prove2.me/theorems/f99caa63-7851-56c9-af85-0c88f079d3fc

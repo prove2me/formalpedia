@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_e1.Thm_GlobalTheory_TensRos_vecHom_axv
 -- name    : GlobalTheory.TensRos.vecHom_axv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:41:58.771275+00:00
 -- url     : https://prove2.me/theorems/dfe10c00-7f70-56bf-a0a6-fe3f89fa6b34

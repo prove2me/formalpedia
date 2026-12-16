@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_ac.Thm_GlobalTheory_RowBaseUniq_isBase_eq
 -- name    : GlobalTheory.RowBaseUniq.isBase_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T11:02:32.06507+00:00
 -- url     : https://prove2.me/theorems/45ac5e89-49b0-53f0-afa0-a30fdf2441a6

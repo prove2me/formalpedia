@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_d9.Thm_GlobalTheory_ThK_Bot_CoefFin_archRest_triv
 -- name    : GlobalTheory.ThK.Bot.CoefFin.archRest_triv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:34:43.437315+00:00
 -- url     : https://prove2.me/theorems/fad97a89-c3e4-58b4-93a1-38a40af008e3

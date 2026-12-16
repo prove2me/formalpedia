@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_77.Thm_GlobalTheory_T_snc_chart_descends
 -- name    : GlobalTheory.T.snc_chart_descends
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:42:37.488633+00:00
 -- url     : https://prove2.me/theorems/ea7711dd-64bc-5bf6-a3cd-95391de31ad8

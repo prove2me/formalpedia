@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_b7.Thm_GlobalTheory_KeyRootTw_val_root
 -- name    : GlobalTheory.KeyRootTw.val_root
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:39:44.34273+00:00
 -- url     : https://prove2.me/theorems/86b7b4b9-e7de-5de4-8019-992edee1174e

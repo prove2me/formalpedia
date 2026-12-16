@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_f3.Thm_GlobalTheory_AmpleRigid_levelRigid_of_serreAmple
 -- name    : GlobalTheory.AmpleRigid.levelRigid_of_serreAmple
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:55:03.220635+00:00
 -- url     : https://prove2.me/theorems/b2f3052e-707f-5fb6-a0cc-021f26b95eff

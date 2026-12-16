@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_ea.Thm_GlobalTheory_T_unfoldedProduct_depends_on_dataProduct
 -- name    : GlobalTheory.T.unfoldedProduct_depends_on_dataProduct
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T05:46:28.462007+00:00
 -- url     : https://prove2.me/theorems/93ead109-6ab7-5c96-a3d2-bef5f4c41aea

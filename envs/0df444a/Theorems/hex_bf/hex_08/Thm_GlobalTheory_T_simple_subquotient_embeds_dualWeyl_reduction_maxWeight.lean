@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_08.Thm_GlobalTheory_T_simple_subquotient_embeds_dualWeyl_reduction_maxWeight
 -- name    : GlobalTheory.T.simple_subquotient_embeds_dualWeyl_reduction_maxWeight
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:34:48.362486+00:00
 -- url     : https://prove2.me/theorems/bf08fe3b-214e-5006-86a5-cbe6cbca7316

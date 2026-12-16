@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_fe.Thm_GlobalTheory_TermsMove_coef_ext
 -- name    : GlobalTheory.TermsMove.coef_ext
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:33:17.494481+00:00
 -- url     : https://prove2.me/theorems/81fe1a4d-02c5-5ed2-bcb5-961ff7e779e0

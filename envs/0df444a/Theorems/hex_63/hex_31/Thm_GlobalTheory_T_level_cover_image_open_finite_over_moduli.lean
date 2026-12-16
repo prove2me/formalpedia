@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_31.Thm_GlobalTheory_T_level_cover_image_open_finite_over_moduli
 -- name    : GlobalTheory.T.level_cover_image_open_finite_over_moduli
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:29:40.774428+00:00
 -- url     : https://prove2.me/theorems/63319dd9-1f7f-52e1-ad18-ca4382d9249f

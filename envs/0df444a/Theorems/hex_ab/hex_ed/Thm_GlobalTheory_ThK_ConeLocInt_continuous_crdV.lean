@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_ed.Thm_GlobalTheory_ThK_ConeLocInt_continuous_crdV
 -- name    : GlobalTheory.ThK.ConeLocInt.continuous_crdV
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:40:24.680306+00:00
 -- url     : https://prove2.me/theorems/abedef40-79e3-5b70-856a-116dd258c777

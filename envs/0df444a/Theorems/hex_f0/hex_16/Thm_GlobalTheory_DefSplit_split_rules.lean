@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_16.Thm_GlobalTheory_DefSplit_split_rules
 -- name    : GlobalTheory.DefSplit.split_rules
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:42:03.151633+00:00
 -- url     : https://prove2.me/theorems/f0167297-4a53-5fe7-9d7c-d78e5f94ea16

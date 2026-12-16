@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_0a.Thm_GlobalTheory_RefSum_UnramCurveField_exists_unram_curveOver
 -- name    : GlobalTheory.RefSum.UnramCurveField.exists_unram_curveOver
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:54:41.278476+00:00
 -- url     : https://prove2.me/theorems/1a0a0d53-1215-55e3-be52-cb4794b00be2

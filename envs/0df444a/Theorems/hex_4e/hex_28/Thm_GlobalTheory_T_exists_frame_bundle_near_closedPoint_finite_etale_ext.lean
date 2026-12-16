@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_28.Thm_GlobalTheory_T_exists_frame_bundle_near_closedPoint_finite_etale_ext
 -- name    : GlobalTheory.T.exists_frame_bundle_near_closedPoint_finite_etale_ext
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:12:03.67556+00:00
 -- url     : https://prove2.me/theorems/4e28f37e-3f2b-50a8-b3c3-1292c9543cd7

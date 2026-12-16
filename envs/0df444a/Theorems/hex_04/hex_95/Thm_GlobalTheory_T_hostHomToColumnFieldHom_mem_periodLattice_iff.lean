@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_95.Thm_GlobalTheory_T_hostHomToColumnFieldHom_mem_periodLattice_iff
 -- name    : GlobalTheory.T.hostHomToColumnFieldHom_mem_periodLattice_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:07:27.764627+00:00
 -- url     : https://prove2.me/theorems/0495e14c-d413-59d5-8d0e-c8d4b0046b9e

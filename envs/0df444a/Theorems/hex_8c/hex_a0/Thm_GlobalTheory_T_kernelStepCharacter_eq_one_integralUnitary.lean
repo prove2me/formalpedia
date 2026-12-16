@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_a0.Thm_GlobalTheory_T_kernelStepCharacter_eq_one_integralUnitary
 -- name    : GlobalTheory.T.kernelStepCharacter_eq_one_integralUnitary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:22:19.096823+00:00
 -- url     : https://prove2.me/theorems/8ca0a76a-15c2-5dc0-94af-2bc87ab35411

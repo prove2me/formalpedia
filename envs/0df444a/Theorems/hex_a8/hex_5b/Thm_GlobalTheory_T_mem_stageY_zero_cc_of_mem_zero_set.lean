@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_5b.Thm_GlobalTheory_T_mem_stageY_zero_cc_of_mem_zero_set
 -- name    : GlobalTheory.T.mem_stageY_zero_cc_of_mem_zero_set
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T17:24:30.849788+00:00
 -- url     : https://prove2.me/theorems/a85b8fa1-343c-57a7-9f3f-afc46fec417e

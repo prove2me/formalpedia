@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_d2.Thm_GlobalTheory_MovedDict_actO_latO_moved
 -- name    : GlobalTheory.MovedDict.actO_latO_moved
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:26:05.42291+00:00
 -- url     : https://prove2.me/theorems/19d2944a-c778-5b26-9808-55893e6f7dda

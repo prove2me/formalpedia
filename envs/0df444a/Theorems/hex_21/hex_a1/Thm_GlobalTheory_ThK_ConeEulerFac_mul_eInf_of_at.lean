@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_a1.Thm_GlobalTheory_ThK_ConeEulerFac_mul_eInf_of_at
 -- name    : GlobalTheory.ThK.ConeEulerFac.mul_eInf_of_at
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:36:04.98823+00:00
 -- url     : https://prove2.me/theorems/21a16898-8a6c-5c0e-87dc-df6e3f616670

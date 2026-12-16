@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_7d.Thm_GlobalTheory_GridJoin_exists_arrows
 -- name    : GlobalTheory.GridJoin.exists_arrows
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T03:56:53.18054+00:00
 -- url     : https://prove2.me/theorems/1e7dc415-ae61-5336-9be9-6e0e536a23f0

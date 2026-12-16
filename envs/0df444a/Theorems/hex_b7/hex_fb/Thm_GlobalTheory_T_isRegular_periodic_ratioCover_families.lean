@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_fb.Thm_GlobalTheory_T_isRegular_periodic_ratioCover_families
 -- name    : GlobalTheory.T.isRegular_periodic_ratioCover_families
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:23:15.068614+00:00
 -- url     : https://prove2.me/theorems/b7fb9561-cafa-5373-8bfa-35c1371a8571

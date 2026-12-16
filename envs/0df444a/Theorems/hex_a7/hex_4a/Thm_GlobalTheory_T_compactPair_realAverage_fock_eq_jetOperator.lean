@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_4a.Thm_GlobalTheory_T_compactPair_realAverage_fock_eq_jetOperator
 -- name    : GlobalTheory.T.compactPair_realAverage_fock_eq_jetOperator
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:36:10.295363+00:00
 -- url     : https://prove2.me/theorems/a74a6ae0-b4cf-505f-ac8b-554d49f3fbb7

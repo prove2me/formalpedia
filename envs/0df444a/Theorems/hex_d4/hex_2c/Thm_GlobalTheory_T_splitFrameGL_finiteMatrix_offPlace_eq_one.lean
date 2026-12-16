@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_2c.Thm_GlobalTheory_T_splitFrameGL_finiteMatrix_offPlace_eq_one
 -- name    : GlobalTheory.T.splitFrameGL_finiteMatrix_offPlace_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:47:37.340119+00:00
 -- url     : https://prove2.me/theorems/d42cbdd1-44e2-5b1a-8b1d-97fc07c840a3

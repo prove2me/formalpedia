@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_76.Thm_GlobalTheory_T_unramified_linear_model_at_base_place
 -- name    : GlobalTheory.T.unramified_linear_model_at_base_place
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T16:15:15.688316+00:00
 -- url     : https://prove2.me/theorems/0076a589-a11e-5542-b2a1-c2847b41a610

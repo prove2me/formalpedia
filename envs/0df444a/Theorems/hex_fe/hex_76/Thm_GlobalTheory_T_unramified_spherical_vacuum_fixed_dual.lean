@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_76.Thm_GlobalTheory_T_unramified_spherical_vacuum_fixed_dual
 -- name    : GlobalTheory.T.unramified_spherical_vacuum_fixed_dual
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:08:39.519212+00:00
 -- url     : https://prove2.me/theorems/fe768b95-9cec-5389-b07c-849efd9c8a1d

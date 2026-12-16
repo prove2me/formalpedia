@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_a1.Thm_GlobalTheory_ThK_IndCentre_exists_isCentral_of_central
 -- name    : GlobalTheory.ThK.IndCentre.exists_isCentral_of_central
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:41:05.716825+00:00
 -- url     : https://prove2.me/theorems/18a12043-d593-59d8-a7f2-aa6d2d995d27

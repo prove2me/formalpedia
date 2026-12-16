@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_1d.Thm_GlobalTheory_ChartDesc_chart_desc
 -- name    : GlobalTheory.ChartDesc.chart_desc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T11:17:13.45093+00:00
 -- url     : https://prove2.me/theorems/2b1d825e-5ba6-5300-bf3e-c4a2cc798420

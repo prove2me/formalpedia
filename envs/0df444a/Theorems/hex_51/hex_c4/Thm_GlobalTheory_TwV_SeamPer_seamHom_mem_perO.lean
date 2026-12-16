@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_c4.Thm_GlobalTheory_TwV_SeamPer_seamHom_mem_perO
 -- name    : GlobalTheory.TwV.SeamPer.seamHom_mem_perO
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T17:04:11.227573+00:00
 -- url     : https://prove2.me/theorems/51c4f643-7639-5d12-b2a9-38454acc3a96

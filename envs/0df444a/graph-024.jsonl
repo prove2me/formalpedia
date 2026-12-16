@@ -66997,11 +66997,11 @@
 {"parent": "MohriFoML_OnlineToBatch_regret", "child": "MohriFoML_OnlineToBatch_hypSeq", "via": ["statement"]}
 {"parent": "Moise.EuclideanComplex.isConnected_tfae", "child": "Moise_Ch0_Ch1_Extra", "via": ["solution", "statement"]}
 {"parent": "Moise.EuclideanComplex.isConnected_tfae", "child": "Moise_EuclideanComplex", "via": ["statement"]}
-{"parent": "Moise.combinatorialEquiv_iff_plHomeomorph", "child": "Moise_Ch0_Ch1_Extra", "via": ["statement"]}
-{"parent": "Moise.combinatorialEquiv_iff_plHomeomorph", "child": "Moise_EuclideanComplex", "via": ["statement"]}
+{"parent": "Moise.combinatorialEquiv_iff_plHomeomorph", "child": "Moise_Ch0_Ch1_Extra", "via": ["solution", "statement"]}
+{"parent": "Moise.combinatorialEquiv_iff_plHomeomorph", "child": "Moise_EuclideanComplex", "via": ["solution", "statement"]}
 {"parent": "Moise.common_subdivision_of_eq_polyhedron", "child": "Moise_EuclideanComplex", "via": ["statement"]}
-{"parent": "Moise.exists_subdivision_mesh_lt", "child": "Moise_EuclideanComplex", "via": ["statement"]}
-{"parent": "Moise.isPLHomeomorph_symm", "child": "Moise_EuclideanComplex", "via": ["statement"]}
+{"parent": "Moise.exists_subdivision_mesh_lt", "child": "Moise_EuclideanComplex", "via": ["solution", "statement"]}
+{"parent": "Moise.isPLHomeomorph_symm", "child": "Moise_EuclideanComplex", "via": ["solution", "statement"]}
 {"parent": "Moise.manifoldBoundary_chart_invariant", "child": "Moise_Ch0_Ch1_Extra", "via": ["statement"]}
 {"parent": "Moise.polygonal_jordan_curve", "child": "Moise_EuclideanComplex", "via": ["solution", "statement"]}
 {"parent": "Moise.polygonal_schoenflies_2d", "child": "Moise_EuclideanComplex", "via": ["solution", "statement"]}

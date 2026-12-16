@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_74.Thm_GlobalTheory_RealMult_DetGen_smul_cancel
 -- name    : GlobalTheory.RealMult.DetGen.smul_cancel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:47:54.280563+00:00
 -- url     : https://prove2.me/theorems/2c7443ff-b768-56d1-bb8c-2cb44592dcbf

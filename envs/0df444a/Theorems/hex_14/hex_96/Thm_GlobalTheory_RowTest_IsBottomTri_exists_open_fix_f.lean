@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_96.Thm_GlobalTheory_RowTest_IsBottomTri_exists_open_fix_f
 -- name    : GlobalTheory.RowTest.IsBottomTri.exists_open_fix_f
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T11:19:09.174355+00:00
 -- url     : https://prove2.me/theorems/1496ba35-c7a8-53bc-bdfd-876dc3708ad6

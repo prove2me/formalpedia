@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_7a.Thm_GlobalTheory_RowShape_topL_selfDual_orthAt
 -- name    : GlobalTheory.RowShape.topL_selfDual_orthAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T11:19:26.93554+00:00
 -- url     : https://prove2.me/theorems/e57a40ef-7817-5869-80c6-82abe77505d0

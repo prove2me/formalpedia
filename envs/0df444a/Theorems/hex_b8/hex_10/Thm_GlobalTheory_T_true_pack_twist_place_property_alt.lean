@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_10.Thm_GlobalTheory_T_true_pack_twist_place_property_alt
 -- name    : GlobalTheory.T.true_pack_twist_place_property_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:01:14.043116+00:00
 -- url     : https://prove2.me/theorems/b810141f-b7e0-59a0-826c-52f541679652

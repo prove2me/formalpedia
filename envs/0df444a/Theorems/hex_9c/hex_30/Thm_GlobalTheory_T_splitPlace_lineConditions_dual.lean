@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_30.Thm_GlobalTheory_T_splitPlace_lineConditions_dual
 -- name    : GlobalTheory.T.splitPlace_lineConditions_dual
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:45:02.162874+00:00
 -- url     : https://prove2.me/theorems/9c3074d8-fc8b-50bd-8ea0-b2345d0c76e1

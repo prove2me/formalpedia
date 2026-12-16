@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_1d.Thm_GlobalTheory_FlipMatch_local_match
 -- name    : GlobalTheory.FlipMatch.local_match
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:57:58.593484+00:00
 -- url     : https://prove2.me/theorems/e01daa40-319a-51ab-be6b-62241e8fd4e3

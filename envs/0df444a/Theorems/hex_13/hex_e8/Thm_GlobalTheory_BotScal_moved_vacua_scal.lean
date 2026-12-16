@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_e8.Thm_GlobalTheory_BotScal_moved_vacua_scal
 -- name    : GlobalTheory.BotScal.moved_vacua_scal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T22:12:39.533484+00:00
 -- url     : https://prove2.me/theorems/13e88b12-831a-5a24-9cb2-c01846f70577

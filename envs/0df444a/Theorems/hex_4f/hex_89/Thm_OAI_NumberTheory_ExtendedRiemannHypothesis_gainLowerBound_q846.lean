@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_89.Thm_OAI_NumberTheory_ExtendedRiemannHypothesis_gainLowerBound_q846
 -- name    : OAI.NumberTheory.ExtendedRiemannHypothesis.gainLowerBound_q846
--- status  : Open
+-- status  : Proved
 -- author  : @dbenbenn
 -- created : 2026-12-16T14:57:38.765318+00:00
 -- url     : https://prove2.me/theorems/4f89fb24-084e-5cd5-b18e-d6820cc03fa8

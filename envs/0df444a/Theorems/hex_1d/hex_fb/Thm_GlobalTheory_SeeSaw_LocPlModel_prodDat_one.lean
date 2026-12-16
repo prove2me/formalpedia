@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_fb.Thm_GlobalTheory_SeeSaw_LocPlModel_prodDat_one
 -- name    : GlobalTheory.SeeSaw.LocPlModel.prodDat_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T15:41:40.187639+00:00
 -- url     : https://prove2.me/theorems/1dfb8e8f-d0af-5f3d-acac-eb82d9628381

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_1e.Thm_UpperTheory_Lit_weilThetaConvergence
 -- name    : UpperTheory.Lit.weilThetaConvergence
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T13:05:28.297845+00:00
 -- url     : https://prove2.me/theorems/3c1e40af-fbce-50b4-b594-60213370be99

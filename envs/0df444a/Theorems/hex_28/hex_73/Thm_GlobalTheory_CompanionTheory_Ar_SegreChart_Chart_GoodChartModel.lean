@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_73.Thm_GlobalTheory_CompanionTheory_Ar_SegreChart_Chart_GoodChartModel
 -- name    : GlobalTheory.CompanionTheory.Ar.SegreChart.Chart.GoodChartModel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:23:21.187118+00:00
 -- url     : https://prove2.me/theorems/2873d309-11a7-59a3-9ae9-781c7b96b8a0

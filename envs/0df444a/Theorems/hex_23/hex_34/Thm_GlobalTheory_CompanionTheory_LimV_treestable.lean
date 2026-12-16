@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_34.Thm_GlobalTheory_CompanionTheory_LimV_treestable
 -- name    : GlobalTheory.CompanionTheory.LimV.treestable
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:52:21.47349+00:00
 -- url     : https://prove2.me/theorems/2334fb12-0ab5-5ca1-ab4c-7f2d523be7be

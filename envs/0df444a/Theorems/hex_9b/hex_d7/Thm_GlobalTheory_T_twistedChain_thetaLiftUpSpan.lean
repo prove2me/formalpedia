@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_d7.Thm_GlobalTheory_T_twistedChain_thetaLiftUpSpan
 -- name    : GlobalTheory.T.twistedChain_thetaLiftUpSpan
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:07:08.689712+00:00
 -- url     : https://prove2.me/theorems/9bd72d45-a68c-5468-80a7-ca34bf8f85af

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_ab.Thm_GlobalTheory_ThK_EvChangeUniq_exists_rat
 -- name    : GlobalTheory.ThK.EvChangeUniq.exists_rat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:37:19.290655+00:00
 -- url     : https://prove2.me/theorems/c1ab963c-65a0-5c74-a327-93aa3807c5a1

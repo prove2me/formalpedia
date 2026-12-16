@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_2b.Thm_GlobalTheory_Mum_TensPos_scalars
 -- name    : GlobalTheory.Mum.TensPos.scalars
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:24:54.595241+00:00
 -- url     : https://prove2.me/theorems/0a2bd8ee-9e2f-5710-9a08-a580ed8b9226

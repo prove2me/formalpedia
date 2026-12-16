@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_fa.Thm_GlobalTheory_LevelKeeps_rdU_transl_mem
 -- name    : GlobalTheory.LevelKeeps.rdU_transl_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T13:28:08.105929+00:00
 -- url     : https://prove2.me/theorems/99fa3f4f-1faa-5cff-89c0-9864eca03e78

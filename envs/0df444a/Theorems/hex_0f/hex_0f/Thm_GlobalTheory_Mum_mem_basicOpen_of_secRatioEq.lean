@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_0f.Thm_GlobalTheory_Mum_mem_basicOpen_of_secRatioEq
 -- name    : GlobalTheory.Mum.mem_basicOpen_of_secRatioEq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T08:22:55.960072+00:00
 -- url     : https://prove2.me/theorems/0f0f00c3-7ccf-5e33-9a73-d8851f50207b

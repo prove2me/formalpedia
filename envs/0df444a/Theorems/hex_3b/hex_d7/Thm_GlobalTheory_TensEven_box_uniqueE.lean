@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_d7.Thm_GlobalTheory_TensEven_box_uniqueE
 -- name    : GlobalTheory.TensEven.box_uniqueE
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:26:30.727538+00:00
 -- url     : https://prove2.me/theorems/3bd7e64c-584a-5270-b158-0d90fb1a8527

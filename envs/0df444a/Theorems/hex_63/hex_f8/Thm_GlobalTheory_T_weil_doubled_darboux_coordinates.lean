@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_f8.Thm_GlobalTheory_T_weil_doubled_darboux_coordinates
 -- name    : GlobalTheory.T.weil_doubled_darboux_coordinates
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:07:58.741575+00:00
 -- url     : https://prove2.me/theorems/63f85e76-8def-5adb-8a60-ff215c930d55

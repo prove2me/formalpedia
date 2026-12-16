@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_34.Thm_GlobalTheory_T_small_tuple_statement_alt
 -- name    : GlobalTheory.T.small_tuple_statement_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:31:50.353667+00:00
 -- url     : https://prove2.me/theorems/693450a9-b63e-5a8d-b676-f01f71704d84

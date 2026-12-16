@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_de.Thm_GlobalTheory_PrimPull_isPullDeg_of_primitive
 -- name    : GlobalTheory.PrimPull.isPullDeg_of_primitive
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:33:48.910985+00:00
 -- url     : https://prove2.me/theorems/2ddef8e7-a585-56a9-80d1-6eb7ab776fd9

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_d7.Thm_GlobalTheory_T_config_A_matched_integral
 -- name    : GlobalTheory.T.config_A_matched_integral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:40:41.560499+00:00
 -- url     : https://prove2.me/theorems/45d787ea-434d-5ec9-b820-b3f10a418a06

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_45.Thm_GlobalTheory_RefTwist_nval_le_add_of_mul
 -- name    : GlobalTheory.RefTwist.nval_le_add_of_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:43:35.686118+00:00
 -- url     : https://prove2.me/theorems/fc45daf3-f981-5654-8bb6-b9ed832cbfd6

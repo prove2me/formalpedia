@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_ef.Thm_GlobalTheory_T_uniformisedModel_baseChange_complete_dvr_extension
 -- name    : GlobalTheory.T.uniformisedModel_baseChange_complete_dvr_extension
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:13:32.85793+00:00
 -- url     : https://prove2.me/theorems/36effe7b-0dc9-5bd9-a246-559d84cc2969

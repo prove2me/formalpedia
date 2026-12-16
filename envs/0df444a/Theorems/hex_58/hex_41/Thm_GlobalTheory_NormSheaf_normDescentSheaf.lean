@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_41.Thm_GlobalTheory_NormSheaf_normDescentSheaf
 -- name    : GlobalTheory.NormSheaf.normDescentSheaf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T09:22:04.724307+00:00
 -- url     : https://prove2.me/theorems/5841dfaf-ca96-5e67-8cd8-953c54b3f4d9

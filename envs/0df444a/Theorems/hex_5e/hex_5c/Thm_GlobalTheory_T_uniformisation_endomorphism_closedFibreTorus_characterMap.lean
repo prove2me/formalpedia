@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_5c.Thm_GlobalTheory_T_uniformisation_endomorphism_closedFibreTorus_characterMap
 -- name    : GlobalTheory.T.uniformisation_endomorphism_closedFibreTorus_characterMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:11:12.305605+00:00
 -- url     : https://prove2.me/theorems/5e5c9412-9a2c-5eb7-aa2f-aa4b05582ad3

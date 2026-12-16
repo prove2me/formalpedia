@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_2f.Thm_GlobalTheory_T_self_dual_lattices_consecutive_step
 -- name    : GlobalTheory.T.self_dual_lattices_consecutive_step
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:25:20.422324+00:00
 -- url     : https://prove2.me/theorems/6a2f02be-e84c-571a-a2fe-1b8a50563702

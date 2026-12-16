@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_25.Thm_GlobalTheory_Mum_OffClosed_exists_section
 -- name    : GlobalTheory.Mum.OffClosed.exists_section
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:21:42.997551+00:00
 -- url     : https://prove2.me/theorems/3425abf6-19e5-5f3d-b038-20bdb908291a

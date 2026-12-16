@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_18.Thm_GlobalTheory_T_section_value_eq_at_first_order_of_tangents
 -- name    : GlobalTheory.T.section_value_eq_at_first_order_of_tangents
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T17:53:54.58624+00:00
 -- url     : https://prove2.me/theorems/ed1804d3-2948-5209-bf24-48d637164b31

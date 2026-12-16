@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_bc.Thm_GlobalTheory_ShareOn_levelCondition_restrict_of_halfUnipotent
 -- name    : GlobalTheory.ShareOn.levelCondition_restrict_of_halfUnipotent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-11T05:37:16.247751+00:00
 -- url     : https://prove2.me/theorems/debc264c-6a33-51ac-adf7-4fcade09a694

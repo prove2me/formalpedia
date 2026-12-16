@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_f7.Thm_GlobalTheory_SiegelConv_avg_conv
 -- name    : GlobalTheory.SiegelConv.avg_conv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T11:49:08.400585+00:00
 -- url     : https://prove2.me/theorems/c7f79929-ee12-5260-96b8-a57c5da05019

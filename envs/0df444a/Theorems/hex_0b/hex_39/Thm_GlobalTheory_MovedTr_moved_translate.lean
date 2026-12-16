@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_39.Thm_GlobalTheory_MovedTr_moved_translate
 -- name    : GlobalTheory.MovedTr.moved_translate
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:22:07.36166+00:00
 -- url     : https://prove2.me/theorems/0b39d413-646f-53bb-8e1c-5b807bf52273

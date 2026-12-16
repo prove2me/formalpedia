@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_9b.Thm_GlobalTheory_SympQ_compatible_symplectic_bases
 -- name    : GlobalTheory.SympQ.compatible_symplectic_bases
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:22:49.630351+00:00
 -- url     : https://prove2.me/theorems/799b3ef6-fed6-5104-84f1-5c9502d6817e

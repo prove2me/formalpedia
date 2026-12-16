@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_26.Thm_GlobalTheory_ThK_ConeEulerFac_archRest_triv
 -- name    : GlobalTheory.ThK.ConeEulerFac.archRest_triv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:45:03.098245+00:00
 -- url     : https://prove2.me/theorems/9526d9be-1718-5606-b6a9-f56a82784ceb

@@ -17367,7 +17367,7 @@
 {"parent": "Couret.InterIA.TwoPoint.equal_doubles_gap", "child": "Couret_TwoPointCollision_eefa36a5b454", "via": ["solution", "statement"]}
 {"parent": "Couret.InterIA.TwoPoint.gap_produces_translation", "child": "Couret_ConvolutionParity_aa654fd002fc", "via": ["solution", "statement"]}
 {"parent": "Couret.InterIA.TwoPoint.gap_produces_translation", "child": "Couret_TwoPointCollision_eefa36a5b454", "via": ["solution", "statement"]}
-{"parent": "Couret.Palomar.classification", "child": "Couret_Strobo2TorsCore_3589e2e5b464", "via": ["statement"]}
+{"parent": "Couret.Palomar.classification", "child": "Couret_Strobo2TorsCore_3589e2e5b464", "via": ["solution", "statement"]}
 {"parent": "Couret.RECOHComparison.actual_probe_covariance", "child": "Couret.RECOHComparison.fourier_sum_eq_support_probe", "via": ["solution", "statement"]}
 {"parent": "Couret.RECOHComparison.actual_probe_covariance", "child": "Couret_RecohFibreOptimal_b9d6825ce497", "via": ["solution", "statement"]}
 {"parent": "Couret.RECOHComparison.actual_probe_covariance", "child": "Couret_RecohFourierCovarianceBridge_d0f4471a4239", "via": ["solution", "statement"]}

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_b7.Thm_GlobalTheory_LowKInto_lowPart_map_into
 -- name    : GlobalTheory.LowKInto.lowPart_map_into
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T05:17:44.365611+00:00
 -- url     : https://prove2.me/theorems/aab76df0-4f2d-5e56-8ee5-b98f0649a141

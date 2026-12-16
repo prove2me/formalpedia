@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_f6.Thm_GlobalTheory_T_levelCover_component_over_base_rational_isometry
 -- name    : GlobalTheory.T.levelCover_component_over_base_rational_isometry
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T14:02:08.081959+00:00
 -- url     : https://prove2.me/theorems/81f6b370-4375-52e8-970d-145a360a89f8

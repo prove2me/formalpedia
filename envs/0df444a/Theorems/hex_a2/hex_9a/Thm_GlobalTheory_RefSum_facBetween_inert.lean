@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_9a.Thm_GlobalTheory_RefSum_facBetween_inert
 -- name    : GlobalTheory.RefSum.facBetween_inert
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:55:14.599185+00:00
 -- url     : https://prove2.me/theorems/a29a6f84-8caf-51ea-9589-709afb02f401

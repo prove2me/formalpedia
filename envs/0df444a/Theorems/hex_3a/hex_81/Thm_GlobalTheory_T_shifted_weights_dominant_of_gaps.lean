@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_81.Thm_GlobalTheory_T_shifted_weights_dominant_of_gaps
 -- name    : GlobalTheory.T.shifted_weights_dominant_of_gaps
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:26:21.367861+00:00
 -- url     : https://prove2.me/theorems/3a81e221-c074-5b49-a9b1-7330e76e680c

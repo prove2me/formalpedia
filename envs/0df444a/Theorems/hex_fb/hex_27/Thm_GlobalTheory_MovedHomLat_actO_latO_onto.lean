@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_27.Thm_GlobalTheory_MovedHomLat_actO_latO_onto
 -- name    : GlobalTheory.MovedHomLat.actO_latO_onto
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-11T05:13:24.187482+00:00
 -- url     : https://prove2.me/theorems/fb27e5be-c386-5006-9a9d-3fb8798b3b4f

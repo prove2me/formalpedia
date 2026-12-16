@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_53.Thm_GlobalTheory_Mem_Top_Bl_TieModel_lDim_eq
 -- name    : GlobalTheory.Mem.Top.Bl.TieModel.lDim_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T14:46:11.781398+00:00
 -- url     : https://prove2.me/theorems/8f5397b6-ddf6-5cd3-a945-e8e1e6fe776c

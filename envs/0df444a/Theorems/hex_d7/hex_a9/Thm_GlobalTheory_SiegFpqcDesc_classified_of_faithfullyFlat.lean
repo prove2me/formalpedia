@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_a9.Thm_GlobalTheory_SiegFpqcDesc_classified_of_faithfullyFlat
 -- name    : GlobalTheory.SiegFpqcDesc.classified_of_faithfullyFlat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T11:37:22.305327+00:00
 -- url     : https://prove2.me/theorems/d7a96b67-ac21-5682-b052-e2753821652b

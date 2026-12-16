@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_a7.Thm_GlobalTheory_T_matched_low_part_K_equivariant
 -- name    : GlobalTheory.T.matched_low_part_K_equivariant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:35:25.390483+00:00
 -- url     : https://prove2.me/theorems/0ca7acf5-2e54-5871-9a51-70bae54432e2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_cf.Thm_GlobalTheory_TensEven_pt_mul
 -- name    : GlobalTheory.TensEven.pt_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:18:35.726489+00:00
 -- url     : https://prove2.me/theorems/dccf1566-a312-554f-ae35-b57e7a22a7d2

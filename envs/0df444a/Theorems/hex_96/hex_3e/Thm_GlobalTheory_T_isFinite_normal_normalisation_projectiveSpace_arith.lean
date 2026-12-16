@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_3e.Thm_GlobalTheory_T_isFinite_normal_normalisation_projectiveSpace_arith
 -- name    : GlobalTheory.T.isFinite_normal_normalisation_projectiveSpace_arith
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:19:23.257579+00:00
 -- url     : https://prove2.me/theorems/963ee901-d3d9-5039-a426-e917868b9e1b

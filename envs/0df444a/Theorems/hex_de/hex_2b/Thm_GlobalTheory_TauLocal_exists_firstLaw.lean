@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_2b.Thm_GlobalTheory_TauLocal_exists_firstLaw
 -- name    : GlobalTheory.TauLocal.exists_firstLaw
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:17:33.890154+00:00
 -- url     : https://prove2.me/theorems/de2b38fd-45f9-5b55-9ef2-251890026bcc

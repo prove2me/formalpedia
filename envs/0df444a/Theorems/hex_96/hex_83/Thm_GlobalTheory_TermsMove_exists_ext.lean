@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_83.Thm_GlobalTheory_TermsMove_exists_ext
 -- name    : GlobalTheory.TermsMove.exists_ext
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:30:58.257259+00:00
 -- url     : https://prove2.me/theorems/96839752-5525-5ba0-a672-9f163b918cdf

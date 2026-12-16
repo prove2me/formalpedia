@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_72.Thm_GlobalTheory_PolFan_StrictData_perModule_bound
 -- name    : GlobalTheory.PolFan.StrictData.perModule_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:32:35.666832+00:00
 -- url     : https://prove2.me/theorems/177234e3-0149-5537-ac0c-392acae61fd8

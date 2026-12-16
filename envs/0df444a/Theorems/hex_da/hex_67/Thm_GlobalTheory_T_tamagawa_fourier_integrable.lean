@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_67.Thm_GlobalTheory_T_tamagawa_fourier_integrable
 -- name    : GlobalTheory.T.tamagawa_fourier_integrable
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:40:17.713724+00:00
 -- url     : https://prove2.me/theorems/da670c4e-1450-58a0-b65e-f15743e1b27f

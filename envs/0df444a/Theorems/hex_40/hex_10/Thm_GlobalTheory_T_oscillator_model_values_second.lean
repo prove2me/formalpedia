@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_10.Thm_GlobalTheory_T_oscillator_model_values_second
 -- name    : GlobalTheory.T.oscillator_model_values_second
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T00:39:22.163942+00:00
 -- url     : https://prove2.me/theorems/4010b65e-5395-59a3-b496-b0862ab39019

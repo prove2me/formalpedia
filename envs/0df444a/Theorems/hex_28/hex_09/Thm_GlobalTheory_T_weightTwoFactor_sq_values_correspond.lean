@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_09.Thm_GlobalTheory_T_weightTwoFactor_sq_values_correspond
 -- name    : GlobalTheory.T.weightTwoFactor_sq_values_correspond
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:13:02.754245+00:00
 -- url     : https://prove2.me/theorems/28090b14-7733-50b1-8b1d-1fc1af83274d

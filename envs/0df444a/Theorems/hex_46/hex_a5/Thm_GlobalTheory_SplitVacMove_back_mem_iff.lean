@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_a5.Thm_GlobalTheory_SplitVacMove_back_mem_iff
 -- name    : GlobalTheory.SplitVacMove.back_mem_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T17:53:14.526663+00:00
 -- url     : https://prove2.me/theorems/46a55933-8e84-5622-93fa-fa493b8d3339

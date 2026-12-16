@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_4c.Thm_GlobalTheory_Mem_Col2_LevLiftPt_pt_of_lift
 -- name    : GlobalTheory.Mem.Col2.LevLiftPt.pt_of_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T05:51:37.763639+00:00
 -- url     : https://prove2.me/theorems/f64cc340-932e-5215-8c31-4f62e826c3a3

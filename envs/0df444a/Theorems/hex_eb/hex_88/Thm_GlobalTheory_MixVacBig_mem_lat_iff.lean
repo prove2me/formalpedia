@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_88.Thm_GlobalTheory_MixVacBig_mem_lat_iff
 -- name    : GlobalTheory.MixVacBig.mem_lat_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:20:49.795368+00:00
 -- url     : https://prove2.me/theorems/eb8824a0-9eeb-5d8a-9436-9f2512468766

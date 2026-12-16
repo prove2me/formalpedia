@@ -37840,20 +37840,20 @@
 {"parent": "UpperTheory.GalS.charP_res", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_ChebotarevDegreeOne", "via": ["solution", "statement"]}
 {"parent": "UpperTheory.GalS.charP_res", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_CycZBridge", "via": ["solution", "statement"]}
 {"parent": "UpperTheory.GalS.charP_res", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_TypePrimeCompletionDegreeOneCountProof", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.DictMove.rdU_actLev_eq", "child": "GlobalTheory.UT.SymFrame.GRep.triv", "via": ["statement"]}
-{"parent": "GlobalTheory.DictMove.rdU_actLev_eq", "child": "Development_AbelianVarietyTheory_Proofs_UnitaryExistence_ExistsEqNsmulOfDvdPairing", "via": ["statement"]}
-{"parent": "GlobalTheory.DictMove.rdU_actLev_eq", "child": "Development_AbelianVarietyTheory_Proofs_HeightProofs_MarkedIsometryHalf", "via": ["statement"]}
-{"parent": "GlobalTheory.DictMove.rdU_actLev_eq", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_RightTranslationLiftEqLevelMoveUnitConst", "via": ["statement"]}
-{"parent": "GlobalTheory.DictMove.rdU_actLev_eq", "child": "Development_AbelianVarietyTheory_Proofs_ThetaShiftProofs_PointExpEqOfIsometry", "via": ["statement"]}
-{"parent": "GlobalTheory.DictMove.rdU_actLev_eq", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_LevelGroupActionEqZeroOfNoLift", "via": ["statement"]}
-{"parent": "GlobalTheory.DictMove.rdU_actLev_eq", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_LevelCharacterEmbeddingCompat", "via": ["statement"]}
-{"parent": "GlobalTheory.DictMove.rdU_actLev_eq", "child": "Development_AbelianVarietyTheory_Proofs_JetHarmonics_LevelActionMemCuspForms", "via": ["statement"]}
-{"parent": "GlobalTheory.DictMove.rdU_actLev_eq", "child": "Development_AbelianVarietyTheory_Proofs_JetHarmonics_ExistsIsometryTriangularPeriodsOfFramePointMove", "via": ["statement"]}
-{"parent": "GlobalTheory.DictMove.rdU_actLev_eq", "child": "Development_AbelianVarietyTheory_Proofs_CubicalLineBundles_CongruenceActionMemFrameOrbit", "via": ["statement"]}
-{"parent": "GlobalTheory.DictMove.rdU_actLev_eq", "child": "Development_AbelianVarietyTheory_Proofs_FoundationProofs_SplitOffBadOfSuppSplitOff", "via": ["statement"]}
-{"parent": "GlobalTheory.DictMove.rdU_actLev_eq", "child": "Development_AbelianVarietyTheory_Proofs_ThetaShiftProofs_ArithmeticCMKnownTheoremsProof", "via": ["statement"]}
-{"parent": "GlobalTheory.DictMove.rdU_actLev_eq", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_MemGroupOfCongruent", "via": ["statement"]}
-{"parent": "GlobalTheory.DictMove.rdU_actLev_eq", "child": "GlobalTheory.TrivSubscheme.TrivOver.triv", "via": ["statement"]}
+{"parent": "GlobalTheory.DictMove.rdU_actLev_eq", "child": "GlobalTheory.UT.SymFrame.GRep.triv", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.DictMove.rdU_actLev_eq", "child": "Development_AbelianVarietyTheory_Proofs_UnitaryExistence_ExistsEqNsmulOfDvdPairing", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.DictMove.rdU_actLev_eq", "child": "Development_AbelianVarietyTheory_Proofs_HeightProofs_MarkedIsometryHalf", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.DictMove.rdU_actLev_eq", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_RightTranslationLiftEqLevelMoveUnitConst", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.DictMove.rdU_actLev_eq", "child": "Development_AbelianVarietyTheory_Proofs_ThetaShiftProofs_PointExpEqOfIsometry", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.DictMove.rdU_actLev_eq", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_LevelGroupActionEqZeroOfNoLift", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.DictMove.rdU_actLev_eq", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_LevelCharacterEmbeddingCompat", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.DictMove.rdU_actLev_eq", "child": "Development_AbelianVarietyTheory_Proofs_JetHarmonics_LevelActionMemCuspForms", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.DictMove.rdU_actLev_eq", "child": "Development_AbelianVarietyTheory_Proofs_JetHarmonics_ExistsIsometryTriangularPeriodsOfFramePointMove", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.DictMove.rdU_actLev_eq", "child": "Development_AbelianVarietyTheory_Proofs_CubicalLineBundles_CongruenceActionMemFrameOrbit", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.DictMove.rdU_actLev_eq", "child": "Development_AbelianVarietyTheory_Proofs_FoundationProofs_SplitOffBadOfSuppSplitOff", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.DictMove.rdU_actLev_eq", "child": "Development_AbelianVarietyTheory_Proofs_ThetaShiftProofs_ArithmeticCMKnownTheoremsProof", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.DictMove.rdU_actLev_eq", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_MemGroupOfCongruent", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.DictMove.rdU_actLev_eq", "child": "GlobalTheory.TrivSubscheme.TrivOver.triv", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CutAtGood.atPlace_add", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_GaloisCohomology__OneSubPhiOntoOfFilZero_780206c7eb754b4a", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CutAtGood.atPlace_add", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_GaloisCohomology__RationalDualityOfAllCoefficients_8c9efc4f333ec483", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CutAtGood.atPlace_add", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_GaloisCohomology__BhattScholzeCrystallineLattices_f7c19956c6994ea9", "via": ["solution", "statement"]}

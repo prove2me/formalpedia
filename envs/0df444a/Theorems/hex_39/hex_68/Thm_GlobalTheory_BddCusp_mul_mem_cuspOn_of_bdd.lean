@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_68.Thm_GlobalTheory_BddCusp_mul_mem_cuspOn_of_bdd
 -- name    : GlobalTheory.BddCusp.mul_mem_cuspOn_of_bdd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:48:35.225611+00:00
 -- url     : https://prove2.me/theorems/39684e05-2455-5be6-b32f-561d98a2d31f

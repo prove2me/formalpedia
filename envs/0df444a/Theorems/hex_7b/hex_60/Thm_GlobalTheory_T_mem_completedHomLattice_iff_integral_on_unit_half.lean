@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_60.Thm_GlobalTheory_T_mem_completedHomLattice_iff_integral_on_unit_half
 -- name    : GlobalTheory.T.mem_completedHomLattice_iff_integral_on_unit_half
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:31:05.525766+00:00
 -- url     : https://prove2.me/theorems/7b604e1f-348a-5ec6-8066-7de2e2685140

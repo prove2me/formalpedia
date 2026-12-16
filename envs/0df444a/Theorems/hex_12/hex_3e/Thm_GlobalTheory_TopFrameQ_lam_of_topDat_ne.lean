@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_3e.Thm_GlobalTheory_TopFrameQ_lam_of_topDat_ne
 -- name    : GlobalTheory.TopFrameQ.lam_of_topDat_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-11T05:41:59.380842+00:00
 -- url     : https://prove2.me/theorems/123ec401-dcf5-5f76-96ab-578db4a29377

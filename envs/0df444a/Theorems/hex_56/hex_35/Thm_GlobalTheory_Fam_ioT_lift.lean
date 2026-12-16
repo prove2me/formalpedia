@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_35.Thm_GlobalTheory_Fam_ioT_lift
 -- name    : GlobalTheory.Fam.ioT_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-11T06:17:18.031487+00:00
 -- url     : https://prove2.me/theorems/5635694d-634a-574b-9659-33db725a1fd1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_bd.Thm_GlobalTheory_LatJet_jetLift_of_deformation_of_deRham
 -- name    : GlobalTheory.LatJet.jetLift_of_deformation_of_deRham
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T05:42:21.669676+00:00
 -- url     : https://prove2.me/theorems/cebd6616-092d-5822-b6b7-8e628855718b

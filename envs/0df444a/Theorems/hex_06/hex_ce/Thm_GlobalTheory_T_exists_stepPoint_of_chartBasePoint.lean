@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_ce.Thm_GlobalTheory_T_exists_stepPoint_of_chartBasePoint
 -- name    : GlobalTheory.T.exists_stepPoint_of_chartBasePoint
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:38:34.363964+00:00
 -- url     : https://prove2.me/theorems/06ce3ba4-02c0-5398-b959-db2d0618c7de

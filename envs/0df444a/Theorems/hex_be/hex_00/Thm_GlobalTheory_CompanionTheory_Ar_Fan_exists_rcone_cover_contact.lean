@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_00.Thm_GlobalTheory_CompanionTheory_Ar_Fan_exists_rcone_cover_contact
 -- name    : GlobalTheory.CompanionTheory.Ar.Fan.exists_rcone_cover_contact
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T11:21:14.682742+00:00
 -- url     : https://prove2.me/theorems/be002f75-0067-5712-9238-90c446e3383f

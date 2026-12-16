@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_33.Thm_GlobalTheory_RowReal_invLine_of_iso
 -- name    : GlobalTheory.RowReal.invLine_of_iso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T11:10:20.419484+00:00
 -- url     : https://prove2.me/theorems/7d33fa78-36d6-5889-a930-0885ec828612

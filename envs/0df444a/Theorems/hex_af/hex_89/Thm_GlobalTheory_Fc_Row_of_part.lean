@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_89.Thm_GlobalTheory_Fc_Row_of_part
 -- name    : GlobalTheory.Fc.Row.of_part
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T15:40:01.951008+00:00
 -- url     : https://prove2.me/theorems/af89be86-c493-5b23-a830-2d74c8988fb5

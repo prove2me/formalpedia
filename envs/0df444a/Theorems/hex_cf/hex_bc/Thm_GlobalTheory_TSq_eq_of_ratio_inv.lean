@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_bc.Thm_GlobalTheory_TSq_eq_of_ratio_inv
 -- name    : GlobalTheory.TSq.eq_of_ratio_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:11:23.589569+00:00
 -- url     : https://prove2.me/theorems/cfbcd896-e676-5a08-84a0-f2b239dc545c

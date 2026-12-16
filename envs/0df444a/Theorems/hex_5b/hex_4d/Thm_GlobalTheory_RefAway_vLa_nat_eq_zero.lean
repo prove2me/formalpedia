@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_4d.Thm_GlobalTheory_RefAway_vLa_nat_eq_zero
 -- name    : GlobalTheory.RefAway.vLa_nat_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:42:23.185214+00:00
 -- url     : https://prove2.me/theorems/5b4dfbb7-05d9-5227-8b75-f3f641ee6ace

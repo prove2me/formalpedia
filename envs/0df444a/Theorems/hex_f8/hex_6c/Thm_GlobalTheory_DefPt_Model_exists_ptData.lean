@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_6c.Thm_GlobalTheory_DefPt_Model_exists_ptData
 -- name    : GlobalTheory.DefPt.Model.exists_ptData
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:56:08.663858+00:00
 -- url     : https://prove2.me/theorems/f86c5515-46ce-5d55-93d1-bdd346bd3c82

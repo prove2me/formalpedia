@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_8e.Thm_GlobalTheory_Izumi_small_mod_principal
 -- name    : GlobalTheory.Izumi.small_mod_principal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T03:52:54.933924+00:00
 -- url     : https://prove2.me/theorems/8a8e784b-9e77-560c-bb0c-a7e5e2ab0c8b

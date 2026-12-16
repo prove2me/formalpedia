@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_65.Thm_GlobalTheory_T_vacuum_translate_sum_conjugateHalf_ne_zero
 -- name    : GlobalTheory.T.vacuum_translate_sum_conjugateHalf_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:14:46.263071+00:00
 -- url     : https://prove2.me/theorems/8265b972-8c4e-5b4f-86d6-16d60f6af14f

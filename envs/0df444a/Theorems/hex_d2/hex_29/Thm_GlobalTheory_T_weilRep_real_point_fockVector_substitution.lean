@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_29.Thm_GlobalTheory_T_weilRep_real_point_fockVector_substitution
 -- name    : GlobalTheory.T.weilRep_real_point_fockVector_substitution
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:10:47.152482+00:00
 -- url     : https://prove2.me/theorems/d2297dd0-4180-5e79-9b05-23c5bdd6df69

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_94.Thm_GlobalTheory_T_truncation_specialUnitary_mem_closure_strongApprox
 -- name    : GlobalTheory.T.truncation_specialUnitary_mem_closure_strongApprox
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:00:31.034008+00:00
 -- url     : https://prove2.me/theorems/429467b9-eb4d-5cf2-bcc9-8447181f7831

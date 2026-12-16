@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_60.Thm_GlobalTheory_T_goodCover_component_extends_to_rankOne_cusp_data
 -- name    : GlobalTheory.T.goodCover_component_extends_to_rankOne_cusp_data
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T12:49:22.694544+00:00
 -- url     : https://prove2.me/theorems/f260dd15-89ae-5990-b602-f19304e63a5e

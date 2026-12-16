@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_f8.Thm_GlobalTheory_T_trace_heckeOperator_split_one_place
 -- name    : GlobalTheory.T.trace_heckeOperator_split_one_place
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:06:01.880485+00:00
 -- url     : https://prove2.me/theorems/8af8cfc6-93cb-5ac8-a2bf-1e0e2cbc45e8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_85.Thm_GlobalTheory_T_placed_bessel_away_places
 -- name    : GlobalTheory.T.placed_bessel_away_places
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:09:27.112628+00:00
 -- url     : https://prove2.me/theorems/a78535de-b384-5e05-8756-86e99f70e6e3

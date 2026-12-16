@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_42.Thm_GlobalTheory_EtaBoundForm_exists_etaOK
 -- name    : GlobalTheory.EtaBoundForm.exists_etaOK
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T12:58:46.906533+00:00
 -- url     : https://prove2.me/theorems/d2426f54-f1fd-5705-91a0-29920fac693b

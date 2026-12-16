@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_ee.Thm_GlobalTheory_LiftSpan_liftsSpan_of_guard
 -- name    : GlobalTheory.LiftSpan.liftsSpan_of_guard
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T18:37:53.674166+00:00
 -- url     : https://prove2.me/theorems/f7ee9445-6586-5422-a3be-fd6f6b425ee4

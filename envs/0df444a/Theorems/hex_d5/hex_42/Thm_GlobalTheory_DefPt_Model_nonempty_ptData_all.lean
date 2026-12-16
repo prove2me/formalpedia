@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_42.Thm_GlobalTheory_DefPt_Model_nonempty_ptData_all
 -- name    : GlobalTheory.DefPt.Model.nonempty_ptData_all
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:58:09.046669+00:00
 -- url     : https://prove2.me/theorems/d5422ee2-62b9-5c7e-8054-a26c05ab3710

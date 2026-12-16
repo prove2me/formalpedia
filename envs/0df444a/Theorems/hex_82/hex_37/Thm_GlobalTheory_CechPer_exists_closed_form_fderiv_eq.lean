@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_37.Thm_GlobalTheory_CechPer_exists_closed_form_fderiv_eq
 -- name    : GlobalTheory.CechPer.exists_closed_form_fderiv_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:40:18.657081+00:00
 -- url     : https://prove2.me/theorems/823723cc-9749-513a-bbc3-4d51918bf650

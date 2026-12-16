@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_e8.Thm_GlobalTheory_T_topFormDerivationDetPairing_change_matrix
 -- name    : GlobalTheory.T.topFormDerivationDetPairing_change_matrix
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:51:07.008278+00:00
 -- url     : https://prove2.me/theorems/e1e8f01d-48b6-5aba-bf01-a8b272498cb6

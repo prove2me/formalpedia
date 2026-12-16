@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_ae.Thm_GlobalTheory_Mum_nonempty_isPullDeg_of_galAct
 -- name    : GlobalTheory.Mum.nonempty_isPullDeg_of_galAct
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T08:20:56.485417+00:00
 -- url     : https://prove2.me/theorems/17ae2f28-1e8c-5a7c-94cb-59d7b0e832f6

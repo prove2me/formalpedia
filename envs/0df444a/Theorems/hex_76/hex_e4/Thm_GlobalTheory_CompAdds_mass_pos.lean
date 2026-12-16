@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_e4.Thm_GlobalTheory_CompAdds_mass_pos
 -- name    : GlobalTheory.CompAdds.mass_pos
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:41:35.806157+00:00
 -- url     : https://prove2.me/theorems/76e4012f-9073-5c15-876d-5f3fbd916f9a

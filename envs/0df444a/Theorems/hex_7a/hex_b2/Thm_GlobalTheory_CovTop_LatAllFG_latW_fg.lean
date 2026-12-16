@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_b2.Thm_GlobalTheory_CovTop_LatAllFG_latW_fg
 -- name    : GlobalTheory.CovTop.LatAllFG.latW_fg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:37:01.136208+00:00
 -- url     : https://prove2.me/theorems/7ab201c6-bf48-5e6d-aaf7-39e2682b262d

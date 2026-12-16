@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_c4.Thm_GlobalTheory_T_monomial_level_form_dvr_point
 -- name    : GlobalTheory.T.monomial_level_form_dvr_point
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:53:11.034577+00:00
 -- url     : https://prove2.me/theorems/f1c48a97-c8cd-5a0c-9b47-a35035a16bad

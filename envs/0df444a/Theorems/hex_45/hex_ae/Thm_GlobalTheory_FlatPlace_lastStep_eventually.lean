@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_ae.Thm_GlobalTheory_FlatPlace_lastStep_eventually
 -- name    : GlobalTheory.FlatPlace.lastStep_eventually
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T05:33:47.705353+00:00
 -- url     : https://prove2.me/theorems/45aee8a0-ba98-5e2d-959a-300f04f6059f

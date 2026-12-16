@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_67.Thm_GlobalTheory_ThK_BotRam_exists_sep
 -- name    : GlobalTheory.ThK.BotRam.exists_sep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:34:40.214751+00:00
 -- url     : https://prove2.me/theorems/b9677f3e-6835-5e65-ae82-a5eb255f1df9

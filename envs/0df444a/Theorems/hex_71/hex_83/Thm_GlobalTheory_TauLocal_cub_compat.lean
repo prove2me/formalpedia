@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_83.Thm_GlobalTheory_TauLocal_cub_compat
 -- name    : GlobalTheory.TauLocal.cub_compat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:17:40.396978+00:00
 -- url     : https://prove2.me/theorems/7183983b-a73c-54a9-a915-fe41255e57dc

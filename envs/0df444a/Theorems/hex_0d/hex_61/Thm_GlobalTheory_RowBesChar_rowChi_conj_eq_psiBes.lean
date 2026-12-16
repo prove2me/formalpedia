@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_61.Thm_GlobalTheory_RowBesChar_rowChi_conj_eq_psiBes
 -- name    : GlobalTheory.RowBesChar.rowChi_conj_eq_psiBes
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T15:02:40.50875+00:00
 -- url     : https://prove2.me/theorems/0d612a86-424e-5bb6-98bb-c8d440d99c1c

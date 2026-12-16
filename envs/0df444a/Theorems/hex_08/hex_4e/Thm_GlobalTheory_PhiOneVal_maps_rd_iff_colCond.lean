@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_4e.Thm_GlobalTheory_PhiOneVal_maps_rd_iff_colCond
 -- name    : GlobalTheory.PhiOneVal.maps_rd_iff_colCond
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T09:38:14.888386+00:00
 -- url     : https://prove2.me/theorems/084e7978-44d2-54a0-8d78-576a1ad4d1bd

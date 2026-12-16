@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_7d.Thm_GlobalTheory_HTSummand_Corep_exists_summand_lie_p
 -- name    : GlobalTheory.HTSummand.Corep.exists_summand_lie_p
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T05:11:16.354701+00:00
 -- url     : https://prove2.me/theorems/ab7dd568-79fa-5a05-ae01-6c6befeee0c2

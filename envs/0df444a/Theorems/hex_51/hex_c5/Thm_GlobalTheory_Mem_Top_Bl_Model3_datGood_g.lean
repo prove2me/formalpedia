@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_c5.Thm_GlobalTheory_Mem_Top_Bl_Model3_datGood_g
 -- name    : GlobalTheory.Mem.Top.Bl.Model3.datGood_g
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T15:12:27.062587+00:00
 -- url     : https://prove2.me/theorems/51c5a956-40db-5a9d-8a91-d781557ec241

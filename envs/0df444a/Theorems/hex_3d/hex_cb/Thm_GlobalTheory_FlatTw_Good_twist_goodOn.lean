@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_cb.Thm_GlobalTheory_FlatTw_Good_twist_goodOn
 -- name    : GlobalTheory.FlatTw.Good.twist_goodOn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:44:24.982036+00:00
 -- url     : https://prove2.me/theorems/3dcb4e6e-1f8c-583a-8360-218be48697c7

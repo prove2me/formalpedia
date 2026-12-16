@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_71.Thm_GlobalTheory_SecDivision_exists_quotient
 -- name    : GlobalTheory.SecDivision.exists_quotient
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T00:32:08.41219+00:00
 -- url     : https://prove2.me/theorems/8d71deeb-c415-5b53-bd96-b41dc879ab1f

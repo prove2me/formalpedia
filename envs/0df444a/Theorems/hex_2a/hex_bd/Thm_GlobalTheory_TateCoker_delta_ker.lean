@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_bd.Thm_GlobalTheory_TateCoker_delta_ker
 -- name    : GlobalTheory.TateCoker.delta_ker
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:16:20.090036+00:00
 -- url     : https://prove2.me/theorems/2abd0066-d32f-5bee-b126-aef874c65224

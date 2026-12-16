@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_9c.Thm_GlobalTheory_T_thetaFamilySectionEquivariance_smul_of_ne_zero
 -- name    : GlobalTheory.T.thetaFamilySectionEquivariance_smul_of_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:40:33.126009+00:00
 -- url     : https://prove2.me/theorems/1b9cafbc-8c83-5601-83dc-0511b82ff4f1

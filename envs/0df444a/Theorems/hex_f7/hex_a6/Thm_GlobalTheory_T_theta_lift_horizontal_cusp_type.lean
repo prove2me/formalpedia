@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_a6.Thm_GlobalTheory_T_theta_lift_horizontal_cusp_type
 -- name    : GlobalTheory.T.theta_lift_horizontal_cusp_type
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:54:59.721528+00:00
 -- url     : https://prove2.me/theorems/f7a68a9c-9770-53bb-9247-b67cfc030b2f

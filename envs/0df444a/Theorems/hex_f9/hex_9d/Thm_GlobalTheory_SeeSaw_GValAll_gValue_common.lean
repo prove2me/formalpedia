@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_9d.Thm_GlobalTheory_SeeSaw_GValAll_gValue_common
 -- name    : GlobalTheory.SeeSaw.GValAll.gValue_common
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T11:33:54.816489+00:00
 -- url     : https://prove2.me/theorems/f99d9e94-8fea-5ca5-8717-027d44d8239c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_f5.Thm_GlobalTheory_T_exists_goodLevel_multiple_same_adelicPart
 -- name    : GlobalTheory.T.exists_goodLevel_multiple_same_adelicPart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:48:20.791545+00:00
 -- url     : https://prove2.me/theorems/4af5fc0c-5c22-5be4-998f-07ba6602dc6a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_53.Thm_GlobalTheory_T_base_chain_step_weil_datum_alt
 -- name    : GlobalTheory.T.base_chain_step_weil_datum_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T17:11:20.389651+00:00
 -- url     : https://prove2.me/theorems/7f53a833-e69a-5530-b387-c64085e25cc4

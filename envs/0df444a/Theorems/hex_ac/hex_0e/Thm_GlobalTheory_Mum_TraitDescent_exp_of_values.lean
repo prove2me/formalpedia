@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_0e.Thm_GlobalTheory_Mum_TraitDescent_exp_of_values
 -- name    : GlobalTheory.Mum.TraitDescent.exp_of_values
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:38:44.261387+00:00
 -- url     : https://prove2.me/theorems/ac0e1e14-86af-5e06-b23b-c15cf54414c3

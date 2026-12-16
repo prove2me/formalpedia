@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_cd.Thm_GlobalTheory_T_maps_rd_iff_colCond_toHom
 -- name    : GlobalTheory.T.maps_rd_iff_colCond_toHom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:36:58.895861+00:00
 -- url     : https://prove2.me/theorems/6fcd15b5-29c5-5a13-9f42-ea2aa528cf20

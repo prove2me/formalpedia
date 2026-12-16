@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_76.Thm_GlobalTheory_NetOrders_netTie_record
 -- name    : GlobalTheory.NetOrders.netTie_record
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:13:49.667805+00:00
 -- url     : https://prove2.me/theorems/60763407-691a-5536-af1a-1e49c4e0b19b

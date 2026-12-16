@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_20.Thm_GlobalTheory_JR_LinDesc_descent
 -- name    : GlobalTheory.JR.LinDesc.descent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T03:53:18.141348+00:00
 -- url     : https://prove2.me/theorems/fc2089f1-160c-50db-9d6d-b2b17d580639

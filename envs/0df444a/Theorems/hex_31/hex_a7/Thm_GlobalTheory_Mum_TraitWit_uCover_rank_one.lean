@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_a7.Thm_GlobalTheory_Mum_TraitWit_uCover_rank_one
 -- name    : GlobalTheory.Mum.TraitWit.uCover_rank_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:38:25.271008+00:00
 -- url     : https://prove2.me/theorems/31a7373a-161e-504e-9d89-4b60ac6c9387

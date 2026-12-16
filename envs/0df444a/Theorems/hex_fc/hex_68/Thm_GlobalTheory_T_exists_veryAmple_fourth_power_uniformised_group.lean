@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_68.Thm_GlobalTheory_T_exists_veryAmple_fourth_power_uniformised_group
 -- name    : GlobalTheory.T.exists_veryAmple_fourth_power_uniformised_group
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:47:41.146047+00:00
 -- url     : https://prove2.me/theorems/fc68fb1f-bd33-56ad-ba10-9674a84895c2

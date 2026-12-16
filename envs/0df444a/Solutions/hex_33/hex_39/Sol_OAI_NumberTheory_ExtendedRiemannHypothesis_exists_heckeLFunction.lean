@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for OAI.NumberTheory.ExtendedRiemannHypothesis.exists_heckeLFunction
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @dbenbenn
 -- created : 2026-12-16T15:33:16.991466+00:00
 -- url     : https://prove2.me/submissions/f6dbc0ea-3633-4b74-b233-da0a70a52b6a
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Lean
 import Mathlib.Algebra.Algebra.Hom.Rat

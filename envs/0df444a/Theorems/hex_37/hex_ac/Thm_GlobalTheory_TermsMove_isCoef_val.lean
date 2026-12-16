@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_ac.Thm_GlobalTheory_TermsMove_isCoef_val
 -- name    : GlobalTheory.TermsMove.isCoef_val
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:39:45.789415+00:00
 -- url     : https://prove2.me/theorems/37ac6d3b-032b-5d4a-8848-4528b95326b2

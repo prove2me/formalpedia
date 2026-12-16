@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_e7.Thm_GlobalTheory_SeeSaw_LocPlModel_prodDat_sum
 -- name    : GlobalTheory.SeeSaw.LocPlModel.prodDat_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T15:41:40.80712+00:00
 -- url     : https://prove2.me/theorems/c8e7a24f-8e50-5993-befc-60e808f4c72d

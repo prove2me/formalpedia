@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_fd.Thm_GlobalTheory_TangentVecUnique_eq_of_isDiff_of_isTangent
 -- name    : GlobalTheory.TangentVecUnique.eq_of_isDiff_of_isTangent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:17:10.575806+00:00
 -- url     : https://prove2.me/theorems/95fdf3bf-0210-504f-b61a-f968a4c1379b

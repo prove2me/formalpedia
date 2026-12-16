@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_bf.Thm_GlobalTheory_TensorDevissage_of_subsingleton
 -- name    : GlobalTheory.TensorDevissage.of_subsingleton
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T05:13:02.39758+00:00
 -- url     : https://prove2.me/theorems/c5bfe85a-b3e9-51f5-8b95-8612096cc44e

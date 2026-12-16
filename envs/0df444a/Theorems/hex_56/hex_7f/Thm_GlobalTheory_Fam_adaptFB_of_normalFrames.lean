@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_7f.Thm_GlobalTheory_Fam_adaptFB_of_normalFrames
 -- name    : GlobalTheory.Fam.adaptFB_of_normalFrames
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:06:53.486395+00:00
 -- url     : https://prove2.me/theorems/567f9808-c5ec-5cd3-aeb3-1574e5f5e276

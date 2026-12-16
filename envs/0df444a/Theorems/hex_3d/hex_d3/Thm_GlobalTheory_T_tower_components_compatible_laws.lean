@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_d3.Thm_GlobalTheory_T_tower_components_compatible_laws
 -- name    : GlobalTheory.T.tower_components_compatible_laws
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T09:29:58.171616+00:00
 -- url     : https://prove2.me/theorems/3dd323d8-bd34-53fc-bcb5-6e843b1f20f3

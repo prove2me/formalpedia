@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_16.Thm_GlobalTheory_ThK_DescB_CTAdd_span_contInv
 -- name    : GlobalTheory.ThK.DescB.CTAdd.span_contInv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:44:07.871719+00:00
 -- url     : https://prove2.me/theorems/59166fb6-03ee-5651-bfbf-096c0ed0b191

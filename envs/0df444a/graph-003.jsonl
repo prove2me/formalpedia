@@ -22655,19 +22655,19 @@
 {"parent": "CalamaiMore_QP_IsAlgorithm61Run", "child": "CalamaiMore_QP_proj", "via": ["statement"]}
 {"parent": "CalendarDependentRM.display_3", "child": "CalendarDependentRM_PolicyRun", "via": ["solution", "statement"]}
 {"parent": "CalendarDependentRM.display_4", "child": "CalendarDependentRM_PolicyRun", "via": ["solution", "statement"]}
-{"parent": "CalendarDependentRM.lemma_5_1", "child": "CalendarDependentRM_PolicyRun", "via": ["statement"]}
+{"parent": "CalendarDependentRM.lemma_5_1", "child": "CalendarDependentRM_PolicyRun", "via": ["solution", "statement"]}
 {"parent": "CalendarDependentRM.lemma_5_2", "child": "CalendarDependentRM_PolicyRun", "via": ["solution", "statement"]}
-{"parent": "CalendarDependentRM.lemma_5_3", "child": "CalendarDependentRM_PolicyRun", "via": ["statement"]}
+{"parent": "CalendarDependentRM.lemma_5_3", "child": "CalendarDependentRM_PolicyRun", "via": ["solution", "statement"]}
 {"parent": "CalendarDependentRM.lemma_B_1", "child": "CalendarDependentRM_Instance_Jtilde", "via": ["solution", "statement"]}
 {"parent": "CalendarDependentRM.lemma_B_2", "child": "CalendarDependentRM_Instance_IsFeasible12", "via": ["solution", "statement"]}
 {"parent": "CalendarDependentRM.lemma_B_3", "child": "CalendarDependentRM_Instance_IsFeasible12", "via": ["solution", "statement"]}
 {"parent": "CalendarDependentRM.lemma_J_1", "child": "CalendarDependentRM_DemandChain_Qker", "via": ["solution", "statement"]}
 {"parent": "CalendarDependentRM.lemma_J_2", "child": "CalendarDependentRM_DemandChain", "via": ["statement"]}
-{"parent": "CalendarDependentRM.lemma_J_3", "child": "CalendarDependentRM_PolicyRun", "via": ["statement"]}
+{"parent": "CalendarDependentRM.lemma_J_3", "child": "CalendarDependentRM_PolicyRun", "via": ["solution", "statement"]}
 {"parent": "CalendarDependentRM.relaxed_dominates", "child": "CalendarDependentRM_Instance_Jtilde", "via": ["solution", "statement"]}
 {"parent": "CalendarDependentRM.section_I", "child": "CalendarDependentRM_PolicyRun", "via": ["solution", "statement"]}
 {"parent": "CalendarDependentRM.theorem_3_1", "child": "CalendarDependentRM_Instance", "via": ["solution", "statement"]}
-{"parent": "CalendarDependentRM.theorem_4_1", "child": "CalendarDependentRM_PolicyRun", "via": ["statement"]}
+{"parent": "CalendarDependentRM.theorem_4_1", "child": "CalendarDependentRM_PolicyRun", "via": ["solution", "statement"]}
 {"parent": "CalendarDependentRM_DemandChain_Qker", "child": "CalendarDependentRM_DemandChain", "via": ["statement"]}
 {"parent": "CalendarDependentRM_Instance", "child": "CalendarDependentRM_DemandChain", "via": ["statement"]}
 {"parent": "CalendarDependentRM_Instance_IsFeasible12", "child": "CalendarDependentRM_Instance", "via": ["statement"]}

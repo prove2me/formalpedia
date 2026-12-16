@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_6e.Thm_GlobalTheory_T_unfolding_conditions_from_second_mixedCoordinate
 -- name    : GlobalTheory.T.unfolding_conditions_from_second_mixedCoordinate
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:15:37.336177+00:00
 -- url     : https://prove2.me/theorems/156e2c26-832f-5162-82f4-28e119ecba8c

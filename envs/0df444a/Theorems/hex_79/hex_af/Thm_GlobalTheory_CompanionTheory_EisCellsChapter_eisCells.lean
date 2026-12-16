@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_af.Thm_GlobalTheory_CompanionTheory_EisCellsChapter_eisCells
 -- name    : GlobalTheory.CompanionTheory.EisCellsChapter.eisCells
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T11:24:55.793978+00:00
 -- url     : https://prove2.me/theorems/79af352e-8ce4-563a-b1d6-0b11f7a2c8f0

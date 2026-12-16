@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_6e.Thm_GlobalTheory_ThFamRead_ptR_eq
 -- name    : GlobalTheory.ThFamRead.ptR_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:39:27.127022+00:00
 -- url     : https://prove2.me/theorems/2f6e805a-f7b2-5075-b49a-826231f0255b

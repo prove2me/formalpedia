@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_bc.Thm_GlobalTheory_SeeSaw_LocPlModel_comb_comb
 -- name    : GlobalTheory.SeeSaw.LocPlModel.comb_comb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T15:45:03.875334+00:00
 -- url     : https://prove2.me/theorems/ffbcfa0c-f300-54b1-b1e4-72d50efc5379

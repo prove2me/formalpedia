@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_5a.Thm_GlobalTheory_T_cone_conditions_cover_models
 -- name    : GlobalTheory.T.cone_conditions_cover_models
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:43:22.647266+00:00
 -- url     : https://prove2.me/theorems/255a0b64-7fb3-5960-add7-efb5a1672564

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_3e.Thm_GlobalTheory_T_siegelFamily_classified_of_local
 -- name    : GlobalTheory.T.siegelFamily_classified_of_local
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:07:08.020488+00:00
 -- url     : https://prove2.me/theorems/153e1550-e060-516a-83c2-990414856ede

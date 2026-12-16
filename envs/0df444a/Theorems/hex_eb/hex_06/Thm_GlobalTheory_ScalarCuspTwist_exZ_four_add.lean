@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_06.Thm_GlobalTheory_ScalarCuspTwist_exZ_four_add
 -- name    : GlobalTheory.ScalarCuspTwist.exZ_four_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:12:22.258111+00:00
 -- url     : https://prove2.me/theorems/eb06088a-e1f5-5fbb-82a3-897085cda49c

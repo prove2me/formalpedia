@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_ae.Thm_GlobalTheory_RefSum_SizeTZ_pow_le_PP
 -- name    : GlobalTheory.RefSum.SizeTZ.pow_le_PP
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:48:20.856589+00:00
 -- url     : https://prove2.me/theorems/0baea38a-8f02-5d58-9f76-0e990899311a

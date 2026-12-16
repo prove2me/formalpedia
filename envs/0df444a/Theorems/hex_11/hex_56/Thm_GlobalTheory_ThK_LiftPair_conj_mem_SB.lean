@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_56.Thm_GlobalTheory_ThK_LiftPair_conj_mem_SB
 -- name    : GlobalTheory.ThK.LiftPair.conj_mem_SB
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:44:36.100202+00:00
 -- url     : https://prove2.me/theorems/11565116-6ac7-5168-a78c-460a3dbe6b55

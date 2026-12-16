@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_1b.Thm_GlobalTheory_CompanionTheory_Ar_SegreChart_Chart_ConeMapAreaOne
 -- name    : GlobalTheory.CompanionTheory.Ar.SegreChart.Chart.ConeMapAreaOne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:20:38.929712+00:00
 -- url     : https://prove2.me/theorems/d31b27ff-318b-5d99-bf5d-a00f31a198a2

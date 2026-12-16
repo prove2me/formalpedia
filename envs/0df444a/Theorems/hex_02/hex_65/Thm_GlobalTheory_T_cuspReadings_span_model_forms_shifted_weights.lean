@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_65.Thm_GlobalTheory_T_cuspReadings_span_model_forms_shifted_weights
 -- name    : GlobalTheory.T.cuspReadings_span_model_forms_shifted_weights
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T09:31:03.696823+00:00
 -- url     : https://prove2.me/theorems/0265f972-5b44-5156-aada-4c7a4bc82fd0

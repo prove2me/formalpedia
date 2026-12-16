@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_c8.Thm_GlobalTheory_ThK_EvFactor_finRelG_of_isEv
 -- name    : GlobalTheory.ThK.EvFactor.finRelG_of_isEv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:35:25.204843+00:00
 -- url     : https://prove2.me/theorems/68c8e3ef-ec9f-5bf0-830a-ce0024215f35

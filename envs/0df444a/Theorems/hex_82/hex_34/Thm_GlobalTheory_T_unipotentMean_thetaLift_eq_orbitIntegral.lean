@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_34.Thm_GlobalTheory_T_unipotentMean_thetaLift_eq_orbitIntegral
 -- name    : GlobalTheory.T.unipotentMean_thetaLift_eq_orbitIntegral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T16:07:09.510986+00:00
 -- url     : https://prove2.me/theorems/823427c0-dce8-5a77-9e27-db63c709b463

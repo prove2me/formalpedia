@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_a7.Thm_PositivityTheory_Rg_Rsw_L_LPartFT_key3
 -- name    : PositivityTheory.Rg.Rsw.L.LPartFT.key3
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T14:56:36.425583+00:00
 -- url     : https://prove2.me/theorems/4aa7555b-965b-5a16-b866-cbb39cd33813

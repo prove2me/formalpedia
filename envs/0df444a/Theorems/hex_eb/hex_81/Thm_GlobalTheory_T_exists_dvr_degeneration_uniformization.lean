@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_81.Thm_GlobalTheory_T_exists_dvr_degeneration_uniformization
 -- name    : GlobalTheory.T.exists_dvr_degeneration_uniformization
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:07:17.293175+00:00
 -- url     : https://prove2.me/theorems/eb81260a-313e-5d21-9628-cd7a029b53ac

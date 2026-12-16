@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_97.Thm_GlobalTheory_LevRingDesc_fibConst_zero
 -- name    : GlobalTheory.LevRingDesc.fibConst_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:40:32.411428+00:00
 -- url     : https://prove2.me/theorems/e0975ee0-ce91-53f3-a4bf-63f7f29c79b8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_2a.Thm_GlobalTheory_SeeSaw_VacShape_vacOfShape
 -- name    : GlobalTheory.SeeSaw.VacShape.vacOfShape
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T11:37:22.009056+00:00
 -- url     : https://prove2.me/theorems/1a2aa339-3aae-5e41-a76e-187587075f83

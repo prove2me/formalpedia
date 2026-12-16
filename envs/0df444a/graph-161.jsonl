@@ -56938,9 +56938,9 @@
 {"parent": "GlobalTheory.RowClaim.rowSum_of_hypotheses", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_SumOKEx", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.RowClaim.rowSum_of_hypotheses", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ContinuousReGLSymm", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.RowClaim.rowSum_of_hypotheses", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_GridKernelPairingIndependentOfExpansionStatement", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Giv.grassmannian_height_bound_of_systems", "child": "Development_WeilBound_CoreStatements_AutomorphicKernels_MoriwakiBigness_HilbertSamuelApplications_InputsOfUse", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Giv.grassmannian_height_bound_of_systems", "child": "Development_WeilBound_CoreStatements_AutomorphicKernels_MoriwakiBigness_HilbertSamuelApplications_GrassmannianHeightBoundOfSystems", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Giv.grassmannian_height_bound_of_systems", "child": "Development_AutomorphicSpectrum_Proofs_MetricProofs_GrassmannHeightZ2OfStatements", "via": ["statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Giv.grassmannian_height_bound_of_systems", "child": "Development_WeilBound_CoreStatements_AutomorphicKernels_MoriwakiBigness_HilbertSamuelApplications_InputsOfUse", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Giv.grassmannian_height_bound_of_systems", "child": "Development_WeilBound_CoreStatements_AutomorphicKernels_MoriwakiBigness_HilbertSamuelApplications_GrassmannianHeightBoundOfSystems", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Giv.grassmannian_height_bound_of_systems", "child": "Development_AutomorphicSpectrum_Proofs_MetricProofs_GrassmannHeightZ2OfStatements", "via": ["solution", "statement"]}
 {"parent": "CompanionTheory_RealGroups_BaseChange_ArchimedeanBaseChange_TensorCompletions_SkewFieldFrames_PLocDict", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_IsNormalisedThetaSub", "via": ["statement"]}
 {"parent": "CompanionTheory_RealGroups_BaseChange_ArchimedeanBaseChange_TensorCompletions_SkewFieldFrames_PLocDict", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_PlaceConjugationPropertiesCmField", "via": ["statement"]}
 {"parent": "CompanionTheory_RealGroups_BaseChange_ArchimedeanBaseChange_TensorCompletions_SkewFieldFrames_PLocDict", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsConjGLOfCharpolyEqOfSeparable", "via": ["statement"]}
@@ -81416,17 +81416,17 @@
 {"parent": "PositivityTheory.Rg.Rs.JDict.pi_eq_borel", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_IsAddHaarMeasureUnipMeasure", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.Rg.Rs.JDict.pi_eq_borel", "child": "Development_WeilBound_RepresentationTheoryGL_ResidualSpectrum_ExponentialNegativity_NormalisedExistence_ExistsNormed", "via": ["solution", "statement"]}
 {"parent": "Tile.Construction.Travel.TrvComponentOrient.oriented_fs", "child": "Tile_Construction_Travel_TrvRouteAdmitted_grp", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.PB.flagVarieties_flagSys", "child": "P2M_GroundTheory_Heights__Heights_PlaneSliceMass_line_ae198cc5be7f", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.PB.flagVarieties_flagSys", "child": "Development_AutomorphicSpectrum_Proofs_MetricProofs_FlagCoverDegreeOneRealisationStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.PB.flagVarieties_flagSys", "child": "Development_AutomorphicSpectrum_Proofs_MetricProofs_FlagAnalyticDataFubiniStudyStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.PB.flagVarieties_flagSys", "child": "Development_AutomorphicSpectrum_Proofs_MetricProofs_FlagCoverRealisationPullbackStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.PB.flagVarieties_flagSys", "child": "Development_AutomorphicSpectrum_Proofs_MetricProofs_FlagVarietyModelBaseMetricStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.PB.flagVarieties_flagSys", "child": "Development_AutomorphicSpectrum_Proofs_MetricProofs_FlagVarietyAnalyticSystemExists", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.PB.flagVarieties_flagSys", "child": "Development_AutomorphicSpectrum_Proofs_MetricProofs_FlagVarietyArithmeticStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.PB.flagVarieties_flagSys", "child": "Development_AutomorphicSpectrum_Definitions_MetricPeriods_IsPeriodOn", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.PB.flagVarieties_flagSys", "child": "Development_AutomorphicSpectrum_Statements_MetricStatements_AgreementIffGuarded", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.PB.flagVarieties_flagSys", "child": "Development_AutomorphicSpectrum_Proofs_MetricProofs_FlagAnalyticDataUniformisedStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.PB.flagVarieties_flagSys", "child": "Development_AutomorphicSpectrum_Definitions_MetricPeriods_Pull1", "via": ["statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.PB.flagVarieties_flagSys", "child": "P2M_GroundTheory_Heights__Heights_PlaneSliceMass_line_ae198cc5be7f", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.PB.flagVarieties_flagSys", "child": "Development_AutomorphicSpectrum_Proofs_MetricProofs_FlagCoverDegreeOneRealisationStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.PB.flagVarieties_flagSys", "child": "Development_AutomorphicSpectrum_Proofs_MetricProofs_FlagAnalyticDataFubiniStudyStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.PB.flagVarieties_flagSys", "child": "Development_AutomorphicSpectrum_Proofs_MetricProofs_FlagCoverRealisationPullbackStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.PB.flagVarieties_flagSys", "child": "Development_AutomorphicSpectrum_Proofs_MetricProofs_FlagVarietyModelBaseMetricStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.PB.flagVarieties_flagSys", "child": "Development_AutomorphicSpectrum_Proofs_MetricProofs_FlagVarietyAnalyticSystemExists", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.PB.flagVarieties_flagSys", "child": "Development_AutomorphicSpectrum_Proofs_MetricProofs_FlagVarietyArithmeticStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.PB.flagVarieties_flagSys", "child": "Development_AutomorphicSpectrum_Definitions_MetricPeriods_IsPeriodOn", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.PB.flagVarieties_flagSys", "child": "Development_AutomorphicSpectrum_Statements_MetricStatements_AgreementIffGuarded", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.PB.flagVarieties_flagSys", "child": "Development_AutomorphicSpectrum_Proofs_MetricProofs_FlagAnalyticDataUniformisedStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.PB.flagVarieties_flagSys", "child": "Development_AutomorphicSpectrum_Definitions_MetricPeriods_Pull1", "via": ["solution", "statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsStandardUnitaryFrameConjEq", "child": "ReciprocityTheory.ChartRestriction.G.Geo.Tor.IsCub.comm", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsStandardUnitaryFrameConjEq", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_FrConjApply", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsStandardUnitaryFrameConjEq", "child": "GlobalTheory.CoverDS.UnitEquiv.trans", "via": ["statement"]}

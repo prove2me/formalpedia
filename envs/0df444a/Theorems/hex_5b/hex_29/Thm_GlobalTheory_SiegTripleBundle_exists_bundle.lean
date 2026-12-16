@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_29.Thm_GlobalTheory_SiegTripleBundle_exists_bundle
 -- name    : GlobalTheory.SiegTripleBundle.exists_bundle
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T11:44:40.605963+00:00
 -- url     : https://prove2.me/theorems/5b29995d-5237-59c8-9e83-e1e1e8e7413d

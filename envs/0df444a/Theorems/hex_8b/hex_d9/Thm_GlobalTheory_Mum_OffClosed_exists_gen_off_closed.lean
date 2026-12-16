@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_d9.Thm_GlobalTheory_Mum_OffClosed_exists_gen_off_closed
 -- name    : GlobalTheory.Mum.OffClosed.exists_gen_off_closed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:20:41.805615+00:00
 -- url     : https://prove2.me/theorems/8bd957dc-0a71-5d3d-ad56-be49f86ceed1

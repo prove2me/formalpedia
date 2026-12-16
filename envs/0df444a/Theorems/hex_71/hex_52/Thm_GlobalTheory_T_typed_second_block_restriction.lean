@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_52.Thm_GlobalTheory_T_typed_second_block_restriction
 -- name    : GlobalTheory.T.typed_second_block_restriction
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:11:40.686655+00:00
 -- url     : https://prove2.me/theorems/7152e347-e26c-5eff-925e-a11612e46391

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_15.Thm_GlobalTheory_TensBalNeg_triv_neg
 -- name    : GlobalTheory.TensBalNeg.triv_neg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:14:22.414702+00:00
 -- url     : https://prove2.me/theorems/f1151d88-8363-5e71-b047-745f376fa01a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_5f.Thm_GlobalTheory_TwV_AdInt_xiTop_intOff_of_psi
 -- name    : GlobalTheory.TwV.AdInt.xiTop_intOff_of_psi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T17:10:14.501819+00:00
 -- url     : https://prove2.me/theorems/aa5f2139-6c25-5298-911e-09ef19d729af

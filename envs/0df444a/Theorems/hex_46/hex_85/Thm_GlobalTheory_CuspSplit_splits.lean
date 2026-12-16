@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_85.Thm_GlobalTheory_CuspSplit_splits
 -- name    : GlobalTheory.CuspSplit.splits
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:45:05.167309+00:00
 -- url     : https://prove2.me/theorems/4685f3fe-0cc5-52d5-abee-1d3da21a8a3f

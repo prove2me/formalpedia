@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_50.Thm_GlobalTheory_T_hilbert_eisenstein_jet_smul_direction
 -- name    : GlobalTheory.T.hilbert_eisenstein_jet_smul_direction
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:10:17.416788+00:00
 -- url     : https://prove2.me/theorems/4d5058e1-5113-5c51-ab82-d094ced8bb5e

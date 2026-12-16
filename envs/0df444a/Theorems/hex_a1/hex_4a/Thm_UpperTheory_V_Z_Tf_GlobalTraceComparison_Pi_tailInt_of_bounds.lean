@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_4a.Thm_UpperTheory_V_Z_Tf_GlobalTraceComparison_Pi_tailInt_of_bounds
 -- name    : UpperTheory.V.Z.Tf.GlobalTraceComparison.Pi.tailInt_of_bounds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:38:39.005944+00:00
 -- url     : https://prove2.me/theorems/a14a2873-e105-53a5-9c1f-baa52d427171

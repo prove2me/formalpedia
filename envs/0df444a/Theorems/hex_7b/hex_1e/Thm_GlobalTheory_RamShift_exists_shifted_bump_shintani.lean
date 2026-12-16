@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_1e.Thm_GlobalTheory_RamShift_exists_shifted_bump_shintani
 -- name    : GlobalTheory.RamShift.exists_shifted_bump_shintani
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:49:38.990749+00:00
 -- url     : https://prove2.me/theorems/7b1ea50e-56e7-5b86-8217-65e54a3ef414

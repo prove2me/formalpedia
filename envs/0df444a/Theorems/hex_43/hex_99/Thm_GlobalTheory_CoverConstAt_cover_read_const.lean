@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_99.Thm_GlobalTheory_CoverConstAt_cover_read_const
 -- name    : GlobalTheory.CoverConstAt.cover_read_const
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T07:12:02.776643+00:00
 -- url     : https://prove2.me/theorems/43997793-1a6c-5f24-8c45-e2d274321170

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_99.Thm_GlobalTheory_T_unitaryTraitLabels_surjective_kernel
 -- name    : GlobalTheory.T.unitaryTraitLabels_surjective_kernel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:11:08.756484+00:00
 -- url     : https://prove2.me/theorems/1799cbd3-bbe8-53c1-a49f-d682a818f62a

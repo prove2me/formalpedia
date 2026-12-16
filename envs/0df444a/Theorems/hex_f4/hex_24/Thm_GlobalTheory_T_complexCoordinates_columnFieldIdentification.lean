@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_24.Thm_GlobalTheory_T_complexCoordinates_columnFieldIdentification
 -- name    : GlobalTheory.T.complexCoordinates_columnFieldIdentification
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:40:51.341882+00:00
 -- url     : https://prove2.me/theorems/f424a6e9-9b8b-5452-8be4-df2289c0782d

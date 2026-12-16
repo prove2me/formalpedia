@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_b9.Thm_GlobalTheory_RowShape_moves0_of_selfDual
 -- name    : GlobalTheory.RowShape.moves0_of_selfDual
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T11:20:05.956169+00:00
 -- url     : https://prove2.me/theorems/13b9cf83-d8b7-59ad-8e1d-5459592a49d1

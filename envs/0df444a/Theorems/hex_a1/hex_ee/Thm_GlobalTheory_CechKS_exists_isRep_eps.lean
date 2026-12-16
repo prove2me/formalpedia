@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_ee.Thm_GlobalTheory_CechKS_exists_isRep_eps
 -- name    : GlobalTheory.CechKS.exists_isRep_eps
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T11:14:40.856938+00:00
 -- url     : https://prove2.me/theorems/a1eeb9dc-f6a6-5320-87fd-2a9f2cdf8c81

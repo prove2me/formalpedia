@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_7b.Thm_GlobalTheory_T_representation_at_every_place
 -- name    : GlobalTheory.T.representation_at_every_place
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:15:48.487535+00:00
 -- url     : https://prove2.me/theorems/f67b99f1-1179-510e-8e31-ac444de894ea

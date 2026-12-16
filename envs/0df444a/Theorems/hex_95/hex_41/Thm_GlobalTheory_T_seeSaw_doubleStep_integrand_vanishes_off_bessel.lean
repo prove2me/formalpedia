@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_41.Thm_GlobalTheory_T_seeSaw_doubleStep_integrand_vanishes_off_bessel
 -- name    : GlobalTheory.T.seeSaw_doubleStep_integrand_vanishes_off_bessel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:28:53.396652+00:00
 -- url     : https://prove2.me/theorems/9541a9e1-547e-5fc8-a613-8014db4dd667

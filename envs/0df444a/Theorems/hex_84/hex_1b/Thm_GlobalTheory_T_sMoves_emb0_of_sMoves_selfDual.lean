@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_1b.Thm_GlobalTheory_T_sMoves_emb0_of_sMoves_selfDual
 -- name    : GlobalTheory.T.sMoves_emb0_of_sMoves_selfDual
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:23:50.353896+00:00
 -- url     : https://prove2.me/theorems/841be754-a8c3-5c28-a915-9f3d185d5498

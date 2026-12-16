@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_7e.Thm_GlobalTheory_T_placed_bessel_pair_identity_alt
 -- name    : GlobalTheory.T.placed_bessel_pair_identity_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:10:29.184486+00:00
 -- url     : https://prove2.me/theorems/407e97c0-cdfe-5e87-bcdc-631835441074

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_23.Thm_GlobalTheory_T_exists_finite_normalization_integral_sections
 -- name    : GlobalTheory.T.exists_finite_normalization_integral_sections
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:13:41.27138+00:00
 -- url     : https://prove2.me/theorems/5023b48f-dbbf-57b7-addf-c810aba5f9e2

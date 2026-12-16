@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_bb.Thm_GlobalTheory_T_vacuum_value_algebraic_congruence
 -- name    : GlobalTheory.T.vacuum_value_algebraic_congruence
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:21:22.086403+00:00
 -- url     : https://prove2.me/theorems/0fbba76f-92e1-5a31-8a70-b9de5eb27b8f

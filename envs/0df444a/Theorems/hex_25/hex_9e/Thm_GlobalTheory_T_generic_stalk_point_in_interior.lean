@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_9e.Thm_GlobalTheory_T_generic_stalk_point_in_interior
 -- name    : GlobalTheory.T.generic_stalk_point_in_interior
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T05:37:37.178481+00:00
 -- url     : https://prove2.me/theorems/259ee21c-9bcf-56b1-bf62-190b1541455a

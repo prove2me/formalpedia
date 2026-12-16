@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_a5.Thm_GlobalTheory_T_vector_of_mem_extra_projection
 -- name    : GlobalTheory.T.vector_of_mem_extra_projection
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T15:04:37.981912+00:00
 -- url     : https://prove2.me/theorems/05a512de-ba04-557a-856b-6e629e7f69fa

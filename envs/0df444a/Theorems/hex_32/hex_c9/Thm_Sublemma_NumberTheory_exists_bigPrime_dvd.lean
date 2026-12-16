@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_c9.Thm_Sublemma_NumberTheory_exists_bigPrime_dvd
 -- name    : Sublemma.NumberTheory.exists_bigPrime_dvd
--- status  : Open
+-- status  : Proved
 -- author  : @1-13rm0d
 -- created : 2026-12-16T16:15:49.738235+00:00
 -- url     : https://prove2.me/theorems/32c9c764-1cf8-5d0e-bc3c-1a7fafd22cf2

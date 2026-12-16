@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_2e.Thm_GlobalTheory_T_cellSumRelationsPassToIntegrals_proof
 -- name    : GlobalTheory.T.cellSumRelationsPassToIntegrals_proof
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-14T06:04:11.450887+00:00
 -- url     : https://prove2.me/theorems/242e2967-829c-5409-a97a-0eb80ed54dc6

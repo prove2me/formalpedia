@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_39.Thm_Moise_combinatorialEquiv_iff_plHomeomorph
 -- name    : Moise.combinatorialEquiv_iff_plHomeomorph
--- status  : Open
+-- status  : Proved
 -- author  : @wojtek_politarczyk
 -- created : 2026-11-24T18:50:45.502046+00:00
 -- url     : https://prove2.me/theorems/b1399baa-2539-4615-b8ee-43c20f5b280f

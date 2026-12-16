@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_57.Thm_GlobalTheory_RoadE_passl
 -- name    : GlobalTheory.RoadE.passl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T11:06:04.339478+00:00
 -- url     : https://prove2.me/theorems/5d5714a3-dd0c-5ca4-bb2f-2e13d2dd083a

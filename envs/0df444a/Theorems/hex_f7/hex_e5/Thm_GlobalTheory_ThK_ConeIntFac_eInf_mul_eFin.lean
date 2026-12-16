@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_e5.Thm_GlobalTheory_ThK_ConeIntFac_eInf_mul_eFin
 -- name    : GlobalTheory.ThK.ConeIntFac.eInf_mul_eFin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:37:49.73257+00:00
 -- url     : https://prove2.me/theorems/f7e52b48-70ce-5b87-b78c-3d9d6c1b50e6

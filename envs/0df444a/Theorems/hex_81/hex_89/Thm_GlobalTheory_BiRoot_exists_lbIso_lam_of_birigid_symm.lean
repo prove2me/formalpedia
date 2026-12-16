@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_89.Thm_GlobalTheory_BiRoot_exists_lbIso_lam_of_birigid_symm
 -- name    : GlobalTheory.BiRoot.exists_lbIso_lam_of_birigid_symm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:32:09.213405+00:00
 -- url     : https://prove2.me/theorems/81892ce2-0cce-5d97-9bab-6e41423ca3ba

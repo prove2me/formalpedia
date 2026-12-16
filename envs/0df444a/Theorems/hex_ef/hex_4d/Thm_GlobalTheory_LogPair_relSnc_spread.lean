@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_4d.Thm_GlobalTheory_LogPair_relSnc_spread
 -- name    : GlobalTheory.LogPair.relSnc_spread
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:27:35.99032+00:00
 -- url     : https://prove2.me/theorems/ef4d1b0d-d3e2-50a5-b357-340b654f695f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_34.Thm_GlobalTheory_TangentCrit_formallyUnramified_of_dual_const_field
 -- name    : GlobalTheory.TangentCrit.formallyUnramified_of_dual_const_field
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:17:21.710651+00:00
 -- url     : https://prove2.me/theorems/5d34cbb7-1f11-56de-a0bb-8beaf0b11643

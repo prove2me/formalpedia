@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_7d.Thm_GlobalTheory_T_expansion_oddMultiplicationPullback_at_trait
 -- name    : GlobalTheory.T.expansion_oddMultiplicationPullback_at_trait
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:45:34.84649+00:00
 -- url     : https://prove2.me/theorems/b77d666c-3432-5255-b6c8-aee85985a100

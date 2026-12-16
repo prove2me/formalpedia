@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_85.Thm_GlobalTheory_T_representative_image_point_of_lift
 -- name    : GlobalTheory.T.representative_image_point_of_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:19:36.020588+00:00
 -- url     : https://prove2.me/theorems/bb85d6be-87e4-590f-8771-e1b20a723978

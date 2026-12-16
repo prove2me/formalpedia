@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_64.Thm_GlobalTheory_QLastOne_lastOne
 -- name    : GlobalTheory.QLastOne.lastOne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T11:45:25.814481+00:00
 -- url     : https://prove2.me/theorems/7364795e-a8c7-5a9d-93d8-1f35a0b9ac65

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_e6.Thm_GlobalTheory_LastTAllPf_main
 -- name    : GlobalTheory.LastTAllPf.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T16:58:48.053116+00:00
 -- url     : https://prove2.me/theorems/07e6c8d7-fb1b-537b-9ad6-6eab43297a17

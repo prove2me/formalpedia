@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_7e.Thm_GlobalTheory_AdForm_exists_readsG_of_level
 -- name    : GlobalTheory.AdForm.exists_readsG_of_level
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:25:00.371158+00:00
 -- url     : https://prove2.me/theorems/477eec11-74b0-5015-afda-f8edcc3dc644

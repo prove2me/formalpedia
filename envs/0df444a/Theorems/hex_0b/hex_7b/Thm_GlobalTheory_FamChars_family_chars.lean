@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_7b.Thm_GlobalTheory_FamChars_family_chars
 -- name    : GlobalTheory.FamChars.family_chars
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T06:20:59.421424+00:00
 -- url     : https://prove2.me/theorems/0b7b18f4-c3bb-5410-b866-697d339320c6

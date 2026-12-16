@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_2f.Thm_GlobalTheory_T_twisted_character_rational_values
 -- name    : GlobalTheory.T.twisted_character_rational_values
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:02:57.084326+00:00
 -- url     : https://prove2.me/theorems/de2f94f5-7d59-5d72-83dc-91377ebbcb07

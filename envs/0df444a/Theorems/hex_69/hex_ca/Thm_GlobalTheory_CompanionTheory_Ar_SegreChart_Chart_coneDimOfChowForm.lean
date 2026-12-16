@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_ca.Thm_GlobalTheory_CompanionTheory_Ar_SegreChart_Chart_coneDimOfChowForm
 -- name    : GlobalTheory.CompanionTheory.Ar.SegreChart.Chart.coneDimOfChowForm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:17:54.532302+00:00
 -- url     : https://prove2.me/theorems/69caab74-9a32-582e-b9b8-21b938968bbc

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_c7.Thm_GlobalTheory_T_exists_selfDual_lattice_cmHomomorphisms_definite
 -- name    : GlobalTheory.T.exists_selfDual_lattice_cmHomomorphisms_definite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:42:25.65849+00:00
 -- url     : https://prove2.me/theorems/5dc70bd3-4e1b-5d70-8760-dc3ebee034e7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_4f.Thm_GlobalTheory_ThetaIsoGood_exists_zeta
 -- name    : GlobalTheory.ThetaIsoGood.exists_zeta
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T17:05:23.867615+00:00
 -- url     : https://prove2.me/theorems/3e4fceb3-1cf2-551a-bb83-614d3e6eec90

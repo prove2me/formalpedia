@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_3c.Thm_GlobalTheory_PolFan_StrictData_uniform_bound
 -- name    : GlobalTheory.PolFan.StrictData.uniform_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:33:02.308842+00:00
 -- url     : https://prove2.me/theorems/4a3cec01-cd6a-5a5d-828e-dd52c00eef55

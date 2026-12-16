@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_da.Thm_GlobalTheory_spMap_fromSpecStalk_top_le_iff
 -- name    : GlobalTheory.spMap_fromSpecStalk_top_le_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T17:17:22.699827+00:00
 -- url     : https://prove2.me/theorems/23da3ed5-51d6-5045-b3b7-308d4fbb51ca

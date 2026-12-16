@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_73.Thm_GlobalTheory_T_moved_vacua_scalar_multiples_reference_tuple
 -- name    : GlobalTheory.T.moved_vacua_scalar_multiples_reference_tuple
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:57:51.354421+00:00
 -- url     : https://prove2.me/theorems/7e7374c8-dcb3-5eed-9807-bbb3c9d47935

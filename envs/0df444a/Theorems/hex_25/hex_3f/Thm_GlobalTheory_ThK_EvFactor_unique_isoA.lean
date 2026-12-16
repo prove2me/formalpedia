@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_3f.Thm_GlobalTheory_ThK_EvFactor_unique_isoA
 -- name    : GlobalTheory.ThK.EvFactor.unique_isoA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:35:17.132151+00:00
 -- url     : https://prove2.me/theorems/253faab4-a3ff-51f6-9063-e382aa63057e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_aa.Thm_GlobalTheory_CompanionTheory_BZPsiPG_exists_fibInt_eq
 -- name    : GlobalTheory.CompanionTheory.BZPsiPG.exists_fibInt_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:53:55.81685+00:00
 -- url     : https://prove2.me/theorems/e0aae278-8a05-5ad5-89f7-bda5bf3a4c87

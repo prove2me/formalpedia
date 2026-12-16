@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_cf.Thm_Couret_Palomar_classification
 -- name    : Couret.Palomar.classification
--- status  : Open
+-- status  : Proved
 -- author  : @alexcour
 -- created : 2026-11-19T21:22:18.449241+00:00
 -- url     : https://prove2.me/theorems/7dcf21c6-0cf3-4b00-b853-09284897c18c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_36.Thm_GlobalTheory_TauCoordQuot_main
 -- name    : GlobalTheory.TauCoordQuot.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T11:30:29.923625+00:00
 -- url     : https://prove2.me/theorems/43365357-b229-5f9b-9e7a-30eaa884f1b1

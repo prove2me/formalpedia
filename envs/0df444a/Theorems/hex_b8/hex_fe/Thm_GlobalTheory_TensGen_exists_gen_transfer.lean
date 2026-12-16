@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_fe.Thm_GlobalTheory_TensGen_exists_gen_transfer
 -- name    : GlobalTheory.TensGen.exists_gen_transfer
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:41:44.030632+00:00
 -- url     : https://prove2.me/theorems/b8feec8f-e374-56cf-b418-92aa0af08ef5

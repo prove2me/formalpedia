@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_8a.Thm_GlobalTheory_T_matched_maps_real_finite
 -- name    : GlobalTheory.T.matched_maps_real_finite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:54:23.272065+00:00
 -- url     : https://prove2.me/theorems/7e8acead-46b9-5677-afa0-d76ce8d0f2de

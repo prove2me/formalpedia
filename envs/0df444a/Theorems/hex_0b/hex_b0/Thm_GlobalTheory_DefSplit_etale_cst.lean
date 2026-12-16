@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_b0.Thm_GlobalTheory_DefSplit_etale_cst
 -- name    : GlobalTheory.DefSplit.etale_cst
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:48:46.317018+00:00
 -- url     : https://prove2.me/theorems/0bb0614a-7308-593d-b737-38c7f8d265a6

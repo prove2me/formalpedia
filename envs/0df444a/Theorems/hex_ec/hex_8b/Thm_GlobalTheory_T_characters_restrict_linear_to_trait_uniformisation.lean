@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_8b.Thm_GlobalTheory_T_characters_restrict_linear_to_trait_uniformisation
 -- name    : GlobalTheory.T.characters_restrict_linear_to_trait_uniformisation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:32:15.720484+00:00
 -- url     : https://prove2.me/theorems/ec8b5b31-1507-5b21-bc50-45e51319e03e

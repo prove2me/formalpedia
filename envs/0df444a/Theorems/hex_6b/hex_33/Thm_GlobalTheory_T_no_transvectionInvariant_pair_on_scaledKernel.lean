@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_33.Thm_GlobalTheory_T_no_transvectionInvariant_pair_on_scaledKernel
 -- name    : GlobalTheory.T.no_transvectionInvariant_pair_on_scaledKernel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:54:33.637912+00:00
 -- url     : https://prove2.me/theorems/6b33466f-5e0a-50bf-8e11-9560bf4f1374

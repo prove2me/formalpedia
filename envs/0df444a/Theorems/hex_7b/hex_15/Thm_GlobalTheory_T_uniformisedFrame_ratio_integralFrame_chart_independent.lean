@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_15.Thm_GlobalTheory_T_uniformisedFrame_ratio_integralFrame_chart_independent
 -- name    : GlobalTheory.T.uniformisedFrame_ratio_integralFrame_chart_independent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:11:24.304562+00:00
 -- url     : https://prove2.me/theorems/7b150578-1029-5a8a-a32e-c869a6781e85

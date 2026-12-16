@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_f9.Thm_GlobalTheory_T_addChar_symplectic_finitePartRest_eq_one
 -- name    : GlobalTheory.T.addChar_symplectic_finitePartRest_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:24:59.268485+00:00
 -- url     : https://prove2.me/theorems/5cf9de7d-38f0-5546-8990-73b227fecbb3

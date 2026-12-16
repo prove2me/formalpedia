@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_5c.Thm_GlobalTheory_CompanionTheory_BZPsiPG_Hand_phiLin_surj
 -- name    : GlobalTheory.CompanionTheory.BZPsiPG.Hand.phiLin_surj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T09:22:11.903774+00:00
 -- url     : https://prove2.me/theorems/a85cb484-6b74-548b-aadd-ff17bda2a190

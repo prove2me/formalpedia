@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_7f.Thm_GlobalTheory_CovTop_FlatSz_flatDegVal_covers_alt
 -- name    : GlobalTheory.CovTop.FlatSz.flatDegVal_covers_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:48:20.425398+00:00
 -- url     : https://prove2.me/theorems/167feddd-dff1-53a1-a0ff-9e5944e0a8b9

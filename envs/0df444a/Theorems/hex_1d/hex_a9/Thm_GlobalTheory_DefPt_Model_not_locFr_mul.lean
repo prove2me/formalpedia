@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_a9.Thm_GlobalTheory_DefPt_Model_not_locFr_mul
 -- name    : GlobalTheory.DefPt.Model.not_locFr_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:53:00.032776+00:00
 -- url     : https://prove2.me/theorems/1da9f93a-bfa3-5d3b-92db-15ba0947b919

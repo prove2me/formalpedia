@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_ea.Thm_GlobalTheory_T_exists_unit_adic_sum_origin_values_integral_family
 -- name    : GlobalTheory.T.exists_unit_adic_sum_origin_values_integral_family
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:44:16.541159+00:00
 -- url     : https://prove2.me/theorems/19ea7860-8dd4-5e28-8893-ba212de6463a

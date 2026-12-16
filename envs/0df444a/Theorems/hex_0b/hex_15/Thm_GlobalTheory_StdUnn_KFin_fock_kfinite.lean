@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_15.Thm_GlobalTheory_StdUnn_KFin_fock_kfinite
 -- name    : GlobalTheory.StdUnn.KFin.fock_kfinite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T17:39:47.623257+00:00
 -- url     : https://prove2.me/theorems/0b151724-a574-56bd-a19a-115341a6e863

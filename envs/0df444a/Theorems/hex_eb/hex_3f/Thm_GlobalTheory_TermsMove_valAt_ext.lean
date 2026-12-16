@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_3f.Thm_GlobalTheory_TermsMove_valAt_ext
 -- name    : GlobalTheory.TermsMove.valAt_ext
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:15:16.382547+00:00
 -- url     : https://prove2.me/theorems/eb3f1379-fc98-5506-b17c-00d5dc99b9e1

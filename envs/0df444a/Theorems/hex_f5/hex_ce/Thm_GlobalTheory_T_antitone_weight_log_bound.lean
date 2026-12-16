@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_ce.Thm_GlobalTheory_T_antitone_weight_log_bound
 -- name    : GlobalTheory.T.antitone_weight_log_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:40:43.681179+00:00
 -- url     : https://prove2.me/theorems/f5ce19b4-9b84-5555-988b-38006169b953

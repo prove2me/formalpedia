@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_e3.Thm_GlobalTheory_KeyRootTw_le_lineDeg_root
 -- name    : GlobalTheory.KeyRootTw.le_lineDeg_root
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:42:19.867739+00:00
 -- url     : https://prove2.me/theorems/a4e3c922-7627-55b6-8eaf-eea4c50684db

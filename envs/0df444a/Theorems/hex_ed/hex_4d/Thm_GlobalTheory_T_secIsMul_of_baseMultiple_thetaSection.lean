@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_4d.Thm_GlobalTheory_T_secIsMul_of_baseMultiple_thetaSection
 -- name    : GlobalTheory.T.secIsMul_of_baseMultiple_thetaSection
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:26:40.353696+00:00
 -- url     : https://prove2.me/theorems/ed4de07c-4525-5491-9919-31554a6ee904

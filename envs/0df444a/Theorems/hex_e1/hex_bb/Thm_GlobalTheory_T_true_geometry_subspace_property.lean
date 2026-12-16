@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_bb.Thm_GlobalTheory_T_true_geometry_subspace_property
 -- name    : GlobalTheory.T.true_geometry_subspace_property
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:57:50.218194+00:00
 -- url     : https://prove2.me/theorems/e1bbd252-c648-542f-a1ef-e14a16d3508b

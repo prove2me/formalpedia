@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_fa.Thm_GlobalTheory_T_exists_deRham_class_of_rigidified_extension
 -- name    : GlobalTheory.T.exists_deRham_class_of_rigidified_extension
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:07:18.047381+00:00
 -- url     : https://prove2.me/theorems/44fa845d-31e9-5234-bf48-d4121324e877

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_d9.Thm_GlobalTheory_ChartReps_twDat_reps
 -- name    : GlobalTheory.ChartReps.twDat_reps
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:02:51.990396+00:00
 -- url     : https://prove2.me/theorems/07d9f242-3062-5b19-97a8-667f240e1adf

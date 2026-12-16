@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_c8.Thm_GlobalTheory_T_true_geometry_lattice_measure_value
 -- name    : GlobalTheory.T.true_geometry_lattice_measure_value
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:58:50.047272+00:00
 -- url     : https://prove2.me/theorems/3fc8b003-6184-51da-adde-d381afc3892c

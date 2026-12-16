@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_00.Thm_GlobalTheory_T_tensorData_psi_mem_maximalIdeal_tendsto_zero
 -- name    : GlobalTheory.T.tensorData_psi_mem_maximalIdeal_tendsto_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:46:46.339598+00:00
 -- url     : https://prove2.me/theorems/3c00c579-cafc-58d6-8b97-ad384533f2b2

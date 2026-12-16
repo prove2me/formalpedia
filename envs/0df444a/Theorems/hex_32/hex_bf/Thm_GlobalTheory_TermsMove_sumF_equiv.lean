@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_bf.Thm_GlobalTheory_TermsMove_sumF_equiv
 -- name    : GlobalTheory.TermsMove.sumF_equiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:37:00.049611+00:00
 -- url     : https://prove2.me/theorems/32bf37e6-2e21-5e2f-9223-8bdc43323548

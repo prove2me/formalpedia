@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_b1.Thm_GlobalTheory_T_polynomial_data_local_smooth_vector
 -- name    : GlobalTheory.T.polynomial_data_local_smooth_vector
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:09:48.146134+00:00
 -- url     : https://prove2.me/theorems/4db10562-5d01-5a7a-845d-fb956b737dd2

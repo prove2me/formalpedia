@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_2c.Thm_PositivityTheory_ThKW_S_exists_isWeilDatumOF
 -- name    : PositivityTheory.ThKW.S.exists_isWeilDatumOF
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:59:50.629359+00:00
 -- url     : https://prove2.me/theorems/0c2c9107-5955-564c-b13d-fcd106781602

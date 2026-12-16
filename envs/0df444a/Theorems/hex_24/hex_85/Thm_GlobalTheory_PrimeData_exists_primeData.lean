@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_85.Thm_GlobalTheory_PrimeData_exists_primeData
 -- name    : GlobalTheory.PrimeData.exists_primeData
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:42:29.165523+00:00
 -- url     : https://prove2.me/theorems/248530d8-0d32-534b-ba64-c41d8f046f81

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_fc.Thm_GlobalTheory_LatAway_decoAt_eq
 -- name    : GlobalTheory.LatAway.decoAt_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-11T06:42:20.004929+00:00
 -- url     : https://prove2.me/theorems/76fcfb0a-e4b4-5ed5-bc37-6056b8eb81af

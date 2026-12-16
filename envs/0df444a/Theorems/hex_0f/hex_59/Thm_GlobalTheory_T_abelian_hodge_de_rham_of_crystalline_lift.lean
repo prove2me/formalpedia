@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_59.Thm_GlobalTheory_T_abelian_hodge_de_rham_of_crystalline_lift
 -- name    : GlobalTheory.T.abelian_hodge_de_rham_of_crystalline_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:30:28.532903+00:00
 -- url     : https://prove2.me/theorems/0f59be1b-a912-56d7-903f-05351a6d15c2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_cb.Thm_GlobalTheory_TauCoordQuot_gm_psi
 -- name    : GlobalTheory.TauCoordQuot.gm_psi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:41:13.950688+00:00
 -- url     : https://prove2.me/theorems/c5cb5d68-78d2-5425-a5cf-17e54eb57b13

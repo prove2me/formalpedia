@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_23.Thm_GlobalTheory_T_true_geometry_row_pair_value_alt
 -- name    : GlobalTheory.T.true_geometry_row_pair_value_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:59:56.298788+00:00
 -- url     : https://prove2.me/theorems/7b230426-9c4f-5d36-9753-b440d696b693

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_89.Thm_GlobalTheory_LiftDat_level_datum_eq
 -- name    : GlobalTheory.LiftDat.level_datum_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:54:02.150664+00:00
 -- url     : https://prove2.me/theorems/23896cbf-fe6e-57b5-b909-77f217033128

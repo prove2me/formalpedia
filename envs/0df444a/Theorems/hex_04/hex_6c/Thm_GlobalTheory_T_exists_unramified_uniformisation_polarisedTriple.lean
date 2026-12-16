@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_6c.Thm_GlobalTheory_T_exists_unramified_uniformisation_polarisedTriple
 -- name    : GlobalTheory.T.exists_unramified_uniformisation_polarisedTriple
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-11T05:37:28.876407+00:00
 -- url     : https://prove2.me/theorems/046c1ed1-dcad-547b-a478-68bf88b7f020

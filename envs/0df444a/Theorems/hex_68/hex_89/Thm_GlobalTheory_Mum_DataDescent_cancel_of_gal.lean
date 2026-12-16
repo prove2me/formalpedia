@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_89.Thm_GlobalTheory_Mum_DataDescent_cancel_of_gal
 -- name    : GlobalTheory.Mum.DataDescent.cancel_of_gal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:43:35.776763+00:00
 -- url     : https://prove2.me/theorems/6889337e-6f98-53fc-9c0f-d39282e80ad6

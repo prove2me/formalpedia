@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_b9.Thm_GlobalTheory_KeyArchNorm_lieFacZ_mul
 -- name    : GlobalTheory.KeyArchNorm.lieFacZ_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:20:03.257688+00:00
 -- url     : https://prove2.me/theorems/1cb93af1-7373-5369-a64c-01521b383fe0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_53.Thm_GlobalTheory_ChainColRead_givenFn_eq_extDat
 -- name    : GlobalTheory.ChainColRead.givenFn_eq_extDat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T12:17:52.194831+00:00
 -- url     : https://prove2.me/theorems/3e5303d2-a1b5-5fe6-b731-35271e5ea8f3

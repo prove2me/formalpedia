@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_21.Thm_GlobalTheory_AdTh_exists_ccIs_equivAt_serOf_oneMapRow_core_nc
 -- name    : GlobalTheory.AdTh.exists_ccIs_equivAt_serOf_oneMapRow_core_nc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T00:29:10.407219+00:00
 -- url     : https://prove2.me/theorems/3521eb5b-43c5-5f7f-ada1-5e53f7b98a6b

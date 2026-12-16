@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_fd.Thm_GlobalTheory_Unf_FB_unfF_continuous_invariant
 -- name    : GlobalTheory.Unf.FB.unfF_continuous_invariant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T13:40:41.720661+00:00
 -- url     : https://prove2.me/theorems/d8fd9dcb-6a1d-5d9d-aa75-77c8bcb73c22

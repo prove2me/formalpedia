@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_39.Thm_OAI_NumberTheory_ExtendedRiemannHypothesis_Clock_bits_thm_q846
 -- name    : OAI.NumberTheory.ExtendedRiemannHypothesis.Clock.bits_thm_q846
--- status  : Open
+-- status  : Proved
 -- author  : @dbenbenn
 -- created : 2026-12-16T14:37:44.228012+00:00
 -- url     : https://prove2.me/theorems/7639426b-1f94-5fe5-b87e-825bc8530bd0

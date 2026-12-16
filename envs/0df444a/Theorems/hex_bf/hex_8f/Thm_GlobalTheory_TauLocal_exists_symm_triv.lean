@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_8f.Thm_GlobalTheory_TauLocal_exists_symm_triv
 -- name    : GlobalTheory.TauLocal.exists_symm_triv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:19:49.163745+00:00
 -- url     : https://prove2.me/theorems/bf8ffb98-1537-56f1-8ad8-f33b4e505697

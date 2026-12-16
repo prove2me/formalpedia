@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_76.Thm_GlobalTheory_SmallDatumPure_exists_datum_pure_selfdual
 -- name    : GlobalTheory.SmallDatumPure.exists_datum_pure_selfdual
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:07:58.063653+00:00
 -- url     : https://prove2.me/theorems/6a76e406-b5cd-5ecf-9a57-88fb4acee106

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_6b.Thm_GlobalTheory_Poinc_finite_types
 -- name    : GlobalTheory.Poinc.finite_types
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:01:41.49275+00:00
 -- url     : https://prove2.me/theorems/566b0a01-c2cc-5684-8a4e-c442ad8dedad

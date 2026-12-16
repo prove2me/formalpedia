@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_18.Thm_GlobalTheory_RefSum_Clear_clear
 -- name    : GlobalTheory.RefSum.Clear.clear
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:10:37.879628+00:00
 -- url     : https://prove2.me/theorems/a8181702-3f0c-5826-8dc1-2131796e69ee

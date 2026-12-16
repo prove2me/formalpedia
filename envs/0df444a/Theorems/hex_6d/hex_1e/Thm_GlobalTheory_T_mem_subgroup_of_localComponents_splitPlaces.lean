@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_1e.Thm_GlobalTheory_T_mem_subgroup_of_localComponents_splitPlaces
 -- name    : GlobalTheory.T.mem_subgroup_of_localComponents_splitPlaces
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:58:50.164417+00:00
 -- url     : https://prove2.me/theorems/6d1ec179-1786-56f9-ba73-df01f9842de1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_8b.Thm_GlobalTheory_TensBal_triv_zero
 -- name    : GlobalTheory.TensBal.triv_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:17:04.021434+00:00
 -- url     : https://prove2.me/theorems/5d8b9fc3-bf25-53bd-bd06-0f4a8d86e184

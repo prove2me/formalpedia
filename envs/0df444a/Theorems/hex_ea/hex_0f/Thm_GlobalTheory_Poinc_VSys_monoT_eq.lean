@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_0f.Thm_GlobalTheory_Poinc_VSys_monoT_eq
 -- name    : GlobalTheory.Poinc.VSys.monoT_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T14:49:22.134483+00:00
 -- url     : https://prove2.me/theorems/ea0f191c-71b6-5417-bbdb-5ce1360e2835

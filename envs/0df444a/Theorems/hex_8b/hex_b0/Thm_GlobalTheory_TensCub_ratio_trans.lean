@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_b0.Thm_GlobalTheory_TensCub_ratio_trans
 -- name    : GlobalTheory.TensCub.ratio_trans
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:16:17.922486+00:00
 -- url     : https://prove2.me/theorems/8bb08235-862a-571b-93a7-b7336ec67a54

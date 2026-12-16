@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_d1.Thm_GlobalTheory_T_weil_vacuum_lattice_indicator
 -- name    : GlobalTheory.T.weil_vacuum_lattice_indicator
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:17:52.858508+00:00
 -- url     : https://prove2.me/theorems/95d1619b-1664-54c1-ab62-1ecb4eabe46f

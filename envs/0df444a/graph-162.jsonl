@@ -45262,19 +45262,19 @@
 {"parent": "RamanujanLostNotebook.PartI.entry_13_6_1_y2", "child": "RamanujanLostNotebook_PartI_ch13_ch13Y", "via": ["solution", "statement"]}
 {"parent": "RamanujanLostNotebook.PartI.entry_13_6_1_y2", "child": "RamanujanLostNotebook_PartI_shared_qPoch", "via": ["solution", "statement"]}
 {"parent": "RamanujanLostNotebook.PartI.entry_13_6_1_y2", "child": "RamanujanLostNotebook_PartI_ch13_ch13Partitions", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Giv.grassmann_height_Z2_of_systems", "child": "Development_AutomorphicSpectrum_Proofs_MetricProofs_HsLinksOfMoriwaki", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Giv.grassmann_height_Z2_of_systems", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovGeometry_MoriwakiSt", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Giv.grassmann_height_Z2_of_systems", "child": "Development_AutomorphicSpectrum_Definitions_MetricPeriods_MetricsProjectionFormulaNef", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Giv.grassmann_height_Z2_of_systems", "child": "Development_AutomorphicSpectrum_Proofs_MetricProofs_GrassmannHeightZ2OfInputsAndZ2Statement", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Giv.grassmann_height_Z2_of_systems", "child": "GroundTheory_HeightsAndTheta_Heights_HodgeLowerBound_StatementsPushDown", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Giv.grassmann_height_Z2_of_systems", "child": "GroundTheory_HeightsAndTheta_Heights_HodgeLowerBound_FlagIndices", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Giv.grassmann_height_Z2_of_systems", "child": "GroundTheory_HeightsAndTheta_Heights_KernelsLattice", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Giv.grassmann_height_Z2_of_systems", "child": "Development_AutomorphicSpectrum_Proofs_MetricProofs_PullbackInputsOfStatementsStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Giv.grassmann_height_Z2_of_systems", "child": "GroundTheory_HeightsAndTheta_Heights_HodgeLowerBound_StatementsFlagGrassPush", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Giv.grassmann_height_Z2_of_systems", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_BlowupProjections_BlowupProjStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Giv.grassmann_height_Z2_of_systems", "child": "Development_AutomorphicSpectrum_Statements_MetricStatements_AgreementIffGuarded", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Giv.grassmann_height_Z2_of_systems", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_InterNamed", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Giv.grassmann_height_Z2_of_systems", "child": "Development_AutomorphicSpectrum_Proofs_MetricProofs_GrassmannHeightZ2OfStatements", "via": ["statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Giv.grassmann_height_Z2_of_systems", "child": "Development_AutomorphicSpectrum_Proofs_MetricProofs_HsLinksOfMoriwaki", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Giv.grassmann_height_Z2_of_systems", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovGeometry_MoriwakiSt", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Giv.grassmann_height_Z2_of_systems", "child": "Development_AutomorphicSpectrum_Definitions_MetricPeriods_MetricsProjectionFormulaNef", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Giv.grassmann_height_Z2_of_systems", "child": "Development_AutomorphicSpectrum_Proofs_MetricProofs_GrassmannHeightZ2OfInputsAndZ2Statement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Giv.grassmann_height_Z2_of_systems", "child": "GroundTheory_HeightsAndTheta_Heights_HodgeLowerBound_StatementsPushDown", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Giv.grassmann_height_Z2_of_systems", "child": "GroundTheory_HeightsAndTheta_Heights_HodgeLowerBound_FlagIndices", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Giv.grassmann_height_Z2_of_systems", "child": "GroundTheory_HeightsAndTheta_Heights_KernelsLattice", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Giv.grassmann_height_Z2_of_systems", "child": "Development_AutomorphicSpectrum_Proofs_MetricProofs_PullbackInputsOfStatementsStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Giv.grassmann_height_Z2_of_systems", "child": "GroundTheory_HeightsAndTheta_Heights_HodgeLowerBound_StatementsFlagGrassPush", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Giv.grassmann_height_Z2_of_systems", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_BlowupProjections_BlowupProjStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Giv.grassmann_height_Z2_of_systems", "child": "Development_AutomorphicSpectrum_Statements_MetricStatements_AgreementIffGuarded", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Giv.grassmann_height_Z2_of_systems", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_InterNamed", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Giv.grassmann_height_Z2_of_systems", "child": "Development_AutomorphicSpectrum_Proofs_MetricProofs_GrassmannHeightZ2OfStatements", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp14_k3141", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp14_k1478", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CentralShift.inner_eq_of_norm", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_ParahoricLevelLiftsExist", "via": ["solution", "statement"]}
@@ -56979,11 +56979,11 @@
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_TwistedOrbitalIntegralSphericalUnit", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_EventuallyBezoutSeparableDerivativeAdicIntegersStatement", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_TwistedOrbitalIntegralSphericalUnit", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_InertIntegralTwistedConjugatesTwistedCentralizerStatement", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_TwistedOrbitalIntegralSphericalUnit", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_IsUnifAt", "via": ["statement"]}
-{"parent": "GlobalTheory.T.flag_variety_analytic_system_exists", "child": "P2M_GroundTheory_Heights__Heights_PlaneSliceMass_line_ae198cc5be7f", "via": ["statement"]}
-{"parent": "GlobalTheory.T.flag_variety_analytic_system_exists", "child": "Development_AutomorphicSpectrum_Proofs_MetricProofs_FlagVarietyAnalyticSystemExists", "via": ["statement"]}
-{"parent": "GlobalTheory.T.flag_variety_analytic_system_exists", "child": "Development_AutomorphicSpectrum_Statements_MetricStatements_AgreementIffGuarded", "via": ["statement"]}
-{"parent": "GlobalTheory.T.flag_variety_analytic_system_exists", "child": "Development_AutomorphicSpectrum_Definitions_MetricPeriods_Pull1", "via": ["statement"]}
-{"parent": "GlobalTheory.T.flag_variety_analytic_system_exists", "child": "Development_AutomorphicSpectrum_Proofs_MetricProofs_FlagVarietyAnalyticSystemExistsStatement", "via": ["statement"]}
+{"parent": "GlobalTheory.T.flag_variety_analytic_system_exists", "child": "P2M_GroundTheory_Heights__Heights_PlaneSliceMass_line_ae198cc5be7f", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.flag_variety_analytic_system_exists", "child": "Development_AutomorphicSpectrum_Proofs_MetricProofs_FlagVarietyAnalyticSystemExists", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.flag_variety_analytic_system_exists", "child": "Development_AutomorphicSpectrum_Statements_MetricStatements_AgreementIffGuarded", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.flag_variety_analytic_system_exists", "child": "Development_AutomorphicSpectrum_Definitions_MetricPeriods_Pull1", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.flag_variety_analytic_system_exists", "child": "Development_AutomorphicSpectrum_Proofs_MetricProofs_FlagVarietyAnalyticSystemExistsStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.TwV.Xc.embT_mem_qbar", "child": "Development_AbelianVarietyTheory_Definitions_GaloisGeometry_NatCastMemOfPlace", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.TwV.Xc.embT_mem_qbar", "child": "Development_AbelianVarietyTheory_Proofs_SatakeParameters_KapGEqCharInf", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.TwV.Xc.embT_mem_qbar", "child": "Development_AbelianVarietyTheory_Definitions_GaloisGeometry_SameOffRefl", "via": ["solution", "statement"]}

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_1f.Thm_GlobalTheory_ConeEulerGen_om_pure
 -- name    : GlobalTheory.ConeEulerGen.om_pure
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:00:04.484486+00:00
 -- url     : https://prove2.me/theorems/a31f0bfb-1483-55ed-b889-6220a4e4c361

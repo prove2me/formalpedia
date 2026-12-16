@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_3e.Thm_GlobalTheory_T_typed_first_block_restriction
 -- name    : GlobalTheory.T.typed_first_block_restriction
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:08:24.96151+00:00
 -- url     : https://prove2.me/theorems/a43e56c6-4fd8-50b7-b936-bc0f9301583b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_77.Thm_GlobalTheory_T_exists_exponent_polynomial_discrete
 -- name    : GlobalTheory.T.exists_exponent_polynomial_discrete
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:15:07.36043+00:00
 -- url     : https://prove2.me/theorems/067743d6-22f3-533f-9b41-2fa50f8dae72

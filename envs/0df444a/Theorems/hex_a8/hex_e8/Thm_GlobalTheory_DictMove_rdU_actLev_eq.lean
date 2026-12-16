@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_e8.Thm_GlobalTheory_DictMove_rdU_actLev_eq
 -- name    : GlobalTheory.DictMove.rdU_actLev_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:29:33.871727+00:00
 -- url     : https://prove2.me/theorems/a8e8e3e7-fede-59a9-8834-4bcc3a8bfd8f

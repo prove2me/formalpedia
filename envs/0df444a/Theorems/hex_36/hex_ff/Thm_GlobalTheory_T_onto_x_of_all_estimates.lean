@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_ff.Thm_GlobalTheory_T_onto_x_of_all_estimates
 -- name    : GlobalTheory.T.onto_x_of_all_estimates
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:06:43.567384+00:00
 -- url     : https://prove2.me/theorems/36ffee90-70e4-507f-9124-c91282a67d0a

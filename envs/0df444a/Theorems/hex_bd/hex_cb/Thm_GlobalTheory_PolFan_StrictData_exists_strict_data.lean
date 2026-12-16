@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_cb.Thm_GlobalTheory_PolFan_StrictData_exists_strict_data
 -- name    : GlobalTheory.PolFan.StrictData.exists_strict_data
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:33:16.89439+00:00
 -- url     : https://prove2.me/theorems/bdcb9a38-66c5-5d29-8f82-6ef445fce7f7

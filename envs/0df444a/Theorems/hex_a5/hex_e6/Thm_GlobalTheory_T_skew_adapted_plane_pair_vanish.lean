@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_e6.Thm_GlobalTheory_T_skew_adapted_plane_pair_vanish
 -- name    : GlobalTheory.T.skew_adapted_plane_pair_vanish
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:37:18.220566+00:00
 -- url     : https://prove2.me/theorems/a5e6da42-9f82-5995-9ccb-9ef1e933887f

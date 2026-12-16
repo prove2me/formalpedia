@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_23.Thm_GlobalTheory_T_isAbelianVarietyAmpleClass_add
 -- name    : GlobalTheory.T.isAbelianVarietyAmpleClass_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:22:18.962993+00:00
 -- url     : https://prove2.me/theorems/31232a4a-9796-5d79-8281-f7bb335e5cff

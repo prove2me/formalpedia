@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_85.Thm_GlobalTheory_TensBalLat_prod_eq_logHom
 -- name    : GlobalTheory.TensBalLat.prod_eq_logHom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:41:14.204792+00:00
 -- url     : https://prove2.me/theorems/f585f0a1-054a-5a7a-a90b-b8cd9a44ce3f

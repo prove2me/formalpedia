@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_fb.Thm_GlobalTheory_AdForm_FrameTriv_frame_trivial_off
 -- name    : GlobalTheory.AdForm.FrameTriv.frame_trivial_off
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T11:15:24.796174+00:00
 -- url     : https://prove2.me/theorems/d0fb547b-f8a8-5f18-bdd3-cac7178eb59f

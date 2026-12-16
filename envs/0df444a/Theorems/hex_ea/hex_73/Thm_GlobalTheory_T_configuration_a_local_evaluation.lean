@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_73.Thm_GlobalTheory_T_configuration_a_local_evaluation
 -- name    : GlobalTheory.T.configuration_a_local_evaluation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:47:18.753953+00:00
 -- url     : https://prove2.me/theorems/ea73cee7-c548-5dae-8167-67511dee4935

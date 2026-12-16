@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_0b.Thm_GlobalTheory_CompanionTheory_ThTot_weil_fock_mem
 -- name    : GlobalTheory.CompanionTheory.ThTot.weil_fock_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T11:45:56.321945+00:00
 -- url     : https://prove2.me/theorems/100b79ff-cc6c-5278-bda4-24dd2e8e4ca8

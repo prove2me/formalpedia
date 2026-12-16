@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_0d.Thm_GlobalTheory_ThK_EvChangeUniq_incL_injective
 -- name    : GlobalTheory.ThK.EvChangeUniq.incL_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:38:13.285155+00:00
 -- url     : https://prove2.me/theorems/6d0dbe0d-dce8-5acc-bff4-f9630f7cb439

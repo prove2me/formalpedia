@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_7d.Thm_GlobalTheory_CompanionTheory_LimV_NodeFlat_flatFn_nodeFn
 -- name    : GlobalTheory.CompanionTheory.LimV.NodeFlat.flatFn_nodeFn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:42:20.46861+00:00
 -- url     : https://prove2.me/theorems/d97d35d9-8f63-53e9-be21-ffd2944038c9

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_58.Thm_GlobalTheory_MultEqHead_multEq_of_classicalTheorems
 -- name    : GlobalTheory.MultEqHead.multEq_of_classicalTheorems
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T16:09:26.614056+00:00
 -- url     : https://prove2.me/theorems/8e58a5e1-4eac-5ad9-9c72-4a6afad97a29

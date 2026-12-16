@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_eb.Thm_GlobalTheory_T_derivationTaylorPowerSeries_injective_localRing
 -- name    : GlobalTheory.T.derivationTaylorPowerSeries_injective_localRing
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:37:02.350177+00:00
 -- url     : https://prove2.me/theorems/82eb5f23-47fb-5536-9011-716270fdb5b6

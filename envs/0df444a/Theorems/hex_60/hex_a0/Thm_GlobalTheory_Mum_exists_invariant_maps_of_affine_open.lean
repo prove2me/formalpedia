@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_a0.Thm_GlobalTheory_Mum_exists_invariant_maps_of_affine_open
 -- name    : GlobalTheory.Mum.exists_invariant_maps_of_affine_open
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T08:05:20.668858+00:00
 -- url     : https://prove2.me/theorems/60a01a89-1f3c-5161-a790-03e2db495792

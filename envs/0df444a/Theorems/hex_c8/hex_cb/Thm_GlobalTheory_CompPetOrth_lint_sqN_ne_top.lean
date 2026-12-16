@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_cb.Thm_GlobalTheory_CompPetOrth_lint_sqN_ne_top
 -- name    : GlobalTheory.CompPetOrth.lint_sqN_ne_top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:10:49.675995+00:00
 -- url     : https://prove2.me/theorems/c8cb6e6d-b956-5582-8b71-5d4bc80e2a2e

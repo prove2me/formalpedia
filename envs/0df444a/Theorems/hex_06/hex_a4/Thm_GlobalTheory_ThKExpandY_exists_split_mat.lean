@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_a4.Thm_GlobalTheory_ThKExpandY_exists_split_mat
 -- name    : GlobalTheory.ThKExpandY.exists_split_mat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T17:08:50.13318+00:00
 -- url     : https://prove2.me/theorems/06a43fe2-730f-5532-b73c-29efbc3d1a2a

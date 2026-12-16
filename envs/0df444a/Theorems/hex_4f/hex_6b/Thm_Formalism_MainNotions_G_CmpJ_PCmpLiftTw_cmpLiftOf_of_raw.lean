@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_6b.Thm_Formalism_MainNotions_G_CmpJ_PCmpLiftTw_cmpLiftOf_of_raw
 -- name    : Formalism.MainNotions.G.CmpJ.PCmpLiftTw.cmpLiftOf_of_raw
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T11:16:20.623049+00:00
 -- url     : https://prove2.me/theorems/4f6be328-eafe-5264-b504-6d068db91582

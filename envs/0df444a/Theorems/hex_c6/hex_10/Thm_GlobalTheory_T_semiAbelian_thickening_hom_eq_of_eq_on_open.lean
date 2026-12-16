@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_10.Thm_GlobalTheory_T_semiAbelian_thickening_hom_eq_of_eq_on_open
 -- name    : GlobalTheory.T.semiAbelian_thickening_hom_eq_of_eq_on_open
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:28:33.335887+00:00
 -- url     : https://prove2.me/theorems/c61094a4-125f-53d5-b8fb-6b141d102796

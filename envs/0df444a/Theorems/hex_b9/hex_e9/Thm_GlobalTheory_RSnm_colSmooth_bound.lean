@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_e9.Thm_GlobalTheory_RSnm_colSmooth_bound
 -- name    : GlobalTheory.RSnm.colSmooth_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:41:56.856108+00:00
 -- url     : https://prove2.me/theorems/b9e964ab-2edf-5cce-8f2a-0ffabbb8e109

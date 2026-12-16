@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_ee.Thm_GlobalTheory_T_exists_symplecticSimilitude_action_on_levelFamily
 -- name    : GlobalTheory.T.exists_symplecticSimilitude_action_on_levelFamily
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:54:01.265681+00:00
 -- url     : https://prove2.me/theorems/06eea0fe-c5bb-571d-b1eb-a651d4f734fc

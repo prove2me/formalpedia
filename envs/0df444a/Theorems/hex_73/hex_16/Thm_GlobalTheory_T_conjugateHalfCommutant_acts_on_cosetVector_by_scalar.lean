@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_16.Thm_GlobalTheory_T_conjugateHalfCommutant_acts_on_cosetVector_by_scalar
 -- name    : GlobalTheory.T.conjugateHalfCommutant_acts_on_cosetVector_by_scalar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:48:11.677017+00:00
 -- url     : https://prove2.me/theorems/7316f28b-5536-5dfb-8999-b8b4e93d3607

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_57.Thm_GlobalTheory_T_exists_dual_integral_arrowKernel_fock_eq_fockComp_top
 -- name    : GlobalTheory.T.exists_dual_integral_arrowKernel_fock_eq_fockComp_top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:08:18.927756+00:00
 -- url     : https://prove2.me/theorems/cf57aac3-b8b7-5f33-a7de-0aa91b5698c8

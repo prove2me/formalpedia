@@ -16651,7 +16651,7 @@
 {"parent": "XORFullTilt.Hardness.cube_soundness", "child": "XORFullTilt_Hardness_TiltedGame", "via": ["statement"]}
 {"parent": "XORFullTilt.Hardness.gapped_re_complete", "child": "XORFullTilt_Hardness_EffectiveGames", "via": ["statement"]}
 {"parent": "XORFullTilt.Hardness.quantum_cubes", "child": "XORFullTilt_Hardness_TiltedGame", "via": ["statement"]}
-{"parent": "XORFullTilt.Hardness.relaxation_comparison", "child": "XORFullTilt_Hardness_TiltedGame", "via": ["statement"]}
+{"parent": "XORFullTilt.Hardness.relaxation_comparison", "child": "XORFullTilt_Hardness_TiltedGame", "via": ["solution", "statement"]}
 {"parent": "XORFullTilt.Hardness.robust_product", "child": "XORFullTilt_Hardness_TiltedGame", "via": ["statement"]}
 {"parent": "XORFullTilt.Hardness.succinct_re_complete", "child": "XORFullTilt_Hardness_EffectiveGames", "via": ["statement"]}
 {"parent": "XORFullTilt.Hardness.symmetric_structure", "child": "XORFullTilt_Hardness_VectorDual", "via": ["statement"]}

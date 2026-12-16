@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_17.Thm_GlobalTheory_T_definiteBottom_localDoublingIntegral_converges
 -- name    : GlobalTheory.T.definiteBottom_localDoublingIntegral_converges
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:48:36.614216+00:00
 -- url     : https://prove2.me/theorems/a417b424-ac8a-5bc8-af12-af0aedc3e1cd

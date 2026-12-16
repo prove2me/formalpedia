@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_3e.Thm_GlobalTheory_T_exists_upperArithmeticGroup_unipotentUnitary
 -- name    : GlobalTheory.T.exists_upperArithmeticGroup_unipotentUnitary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:43:54.080313+00:00
 -- url     : https://prove2.me/theorems/1d3e48b1-1d4d-51f0-ab44-621b7344487a

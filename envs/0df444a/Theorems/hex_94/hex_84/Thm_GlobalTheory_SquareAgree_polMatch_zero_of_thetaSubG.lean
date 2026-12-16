@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_84.Thm_GlobalTheory_SquareAgree_polMatch_zero_of_thetaSubG
 -- name    : GlobalTheory.SquareAgree.polMatch_zero_of_thetaSubG
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:04:12.779549+00:00
 -- url     : https://prove2.me/theorems/9484b849-96cf-586d-bace-868b36fbfd68

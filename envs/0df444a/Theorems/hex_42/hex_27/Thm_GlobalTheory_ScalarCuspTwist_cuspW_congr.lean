@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_27.Thm_GlobalTheory_ScalarCuspTwist_cuspW_congr
 -- name    : GlobalTheory.ScalarCuspTwist.cuspW_congr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:15:05.522057+00:00
 -- url     : https://prove2.me/theorems/4227f55b-917b-5680-b62d-68ed4ec53f42

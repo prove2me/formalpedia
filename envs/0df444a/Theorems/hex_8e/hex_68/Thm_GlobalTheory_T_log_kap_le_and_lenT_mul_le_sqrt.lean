@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_68.Thm_GlobalTheory_T_log_kap_le_and_lenT_mul_le_sqrt
 -- name    : GlobalTheory.T.log_kap_le_and_lenT_mul_le_sqrt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:11:20.230474+00:00
 -- url     : https://prove2.me/theorems/8e681406-8fc5-5216-96fa-c79dcad75716

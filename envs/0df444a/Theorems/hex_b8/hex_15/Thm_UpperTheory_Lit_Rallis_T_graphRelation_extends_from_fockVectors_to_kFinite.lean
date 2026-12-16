@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_15.Thm_UpperTheory_Lit_Rallis_T_graphRelation_extends_from_fockVectors_to_kFinite
 -- name    : UpperTheory.Lit.Rallis.T.graphRelation_extends_from_fockVectors_to_kFinite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T05:42:35.186268+00:00
 -- url     : https://prove2.me/theorems/b815da9b-9954-5f6e-8e1d-80593ac4fd6b

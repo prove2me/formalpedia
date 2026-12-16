@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_32.Thm_GlobalTheory_Mem_Col2_TC_TwModel_kerEquivC_of_isTw
 -- name    : GlobalTheory.Mem.Col2.TC.TwModel.kerEquivC_of_isTw
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T09:36:07.459407+00:00
 -- url     : https://prove2.me/theorems/3a32f0cd-a61f-58fd-aa4d-f9632c5b9fc7

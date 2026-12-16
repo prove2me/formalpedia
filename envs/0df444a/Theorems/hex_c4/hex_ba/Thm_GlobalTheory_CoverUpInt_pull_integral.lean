@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_ba.Thm_GlobalTheory_CoverUpInt_pull_integral
 -- name    : GlobalTheory.CoverUpInt.pull_integral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:11:13.249003+00:00
 -- url     : https://prove2.me/theorems/c4baf002-1311-567e-97c9-4ee3f071088c

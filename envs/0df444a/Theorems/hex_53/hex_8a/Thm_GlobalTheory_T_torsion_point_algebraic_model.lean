@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_8a.Thm_GlobalTheory_T_torsion_point_algebraic_model
 -- name    : GlobalTheory.T.torsion_point_algebraic_model
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:54:45.469642+00:00
 -- url     : https://prove2.me/theorems/538a5a6b-7cbf-5cdc-84a0-378af02b3a2e

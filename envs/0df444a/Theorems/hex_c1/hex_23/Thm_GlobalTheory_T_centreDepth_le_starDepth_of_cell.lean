@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_23.Thm_GlobalTheory_T_centreDepth_le_starDepth_of_cell
 -- name    : GlobalTheory.T.centreDepth_le_starDepth_of_cell
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T05:43:51.280188+00:00
 -- url     : https://prove2.me/theorems/c123e538-09f8-5f9b-8928-7682c70a2fb3

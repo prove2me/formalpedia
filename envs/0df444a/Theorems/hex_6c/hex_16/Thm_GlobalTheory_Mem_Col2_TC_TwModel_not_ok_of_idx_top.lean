@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_16.Thm_GlobalTheory_Mem_Col2_TC_TwModel_not_ok_of_idx_top
 -- name    : GlobalTheory.Mem.Col2.TC.TwModel.not_ok_of_idx_top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T09:37:08.140903+00:00
 -- url     : https://prove2.me/theorems/6c16f854-3b00-53f6-9ea0-d48b9fc90ca6

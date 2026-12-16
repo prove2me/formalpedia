@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_4c.Thm_GlobalTheory_T_thetaStepVector_eq_tupleComb_of_levelComb
 -- name    : GlobalTheory.T.thetaStepVector_eq_tupleComb_of_levelComb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:11:25.26491+00:00
 -- url     : https://prove2.me/theorems/714c214d-2030-54ed-9a7f-65db924097da

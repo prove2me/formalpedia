@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_f3.Thm_GlobalTheory_TauLocal_firstLaw_unique
 -- name    : GlobalTheory.TauLocal.firstLaw_unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:15:48.435336+00:00
 -- url     : https://prove2.me/theorems/8df313b3-31db-5cec-8d66-e455a4ed6a0b

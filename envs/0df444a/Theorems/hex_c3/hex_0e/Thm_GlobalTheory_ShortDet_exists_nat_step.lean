@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_0e.Thm_GlobalTheory_ShortDet_exists_nat_step
 -- name    : GlobalTheory.ShortDet.exists_nat_step
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:13:20.130341+00:00
 -- url     : https://prove2.me/theorems/c30e39aa-c796-572b-ac88-cdf0e545ec6f

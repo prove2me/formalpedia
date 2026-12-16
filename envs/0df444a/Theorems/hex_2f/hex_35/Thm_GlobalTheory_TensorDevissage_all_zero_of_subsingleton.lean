@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_35.Thm_GlobalTheory_TensorDevissage_all_zero_of_subsingleton
 -- name    : GlobalTheory.TensorDevissage.all_zero_of_subsingleton
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:40:23.260515+00:00
 -- url     : https://prove2.me/theorems/2f35f238-113e-5a75-83f0-12586c657d77

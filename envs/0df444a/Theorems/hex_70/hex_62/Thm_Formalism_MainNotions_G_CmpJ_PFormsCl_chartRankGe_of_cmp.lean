@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_62.Thm_Formalism_MainNotions_G_CmpJ_PFormsCl_chartRankGe_of_cmp
 -- name    : Formalism.MainNotions.G.CmpJ.PFormsCl.chartRankGe_of_cmp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T09:16:04.108543+00:00
 -- url     : https://prove2.me/theorems/70622246-d729-5190-9734-1ccd601eb981

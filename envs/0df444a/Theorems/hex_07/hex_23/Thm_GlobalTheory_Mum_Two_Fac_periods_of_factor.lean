@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_23.Thm_GlobalTheory_Mum_Two_Fac_periods_of_factor
 -- name    : GlobalTheory.Mum.Two.Fac.periods_of_factor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-14T06:06:54.039774+00:00
 -- url     : https://prove2.me/theorems/0723a099-db09-5163-ad03-e322b5b30ad7

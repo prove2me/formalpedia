@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_e7.Thm_GlobalTheory_LevProd_phi_mem_H
 -- name    : GlobalTheory.LevProd.phi_mem_H
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T03:49:53.036194+00:00
 -- url     : https://prove2.me/theorems/a5e796f3-ab4f-5fa3-a671-41b48bf5f3a8

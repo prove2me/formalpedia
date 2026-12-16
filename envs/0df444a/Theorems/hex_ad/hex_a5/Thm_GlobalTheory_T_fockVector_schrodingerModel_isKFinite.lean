@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_a5.Thm_GlobalTheory_T_fockVector_schrodingerModel_isKFinite
 -- name    : GlobalTheory.T.fockVector_schrodingerModel_isKFinite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:23:10.174065+00:00
 -- url     : https://prove2.me/theorems/ada5b9f8-83c2-595f-a43b-d196ba2694e5

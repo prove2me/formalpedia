@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_fe.Thm_GlobalTheory_T_arithmetic_forms_span_invariant
 -- name    : GlobalTheory.T.arithmetic_forms_span_invariant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:48:00.191878+00:00
 -- url     : https://prove2.me/theorems/82fed38a-a563-50da-9c41-8a1613a72e7c

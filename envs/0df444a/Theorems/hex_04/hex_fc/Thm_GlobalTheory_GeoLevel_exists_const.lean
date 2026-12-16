@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_fc.Thm_GlobalTheory_GeoLevel_exists_const
 -- name    : GlobalTheory.GeoLevel.exists_const
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T08:48:44.934968+00:00
 -- url     : https://prove2.me/theorems/04fce0d5-a732-5226-9fc0-5edd5f109b24

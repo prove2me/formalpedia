@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_25.Thm_GlobalTheory_KeyRootTw_homN_root
 -- name    : GlobalTheory.KeyRootTw.homN_root
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:43:10.434359+00:00
 -- url     : https://prove2.me/theorems/c925acbc-6723-505d-9eff-5fee7f660ad4

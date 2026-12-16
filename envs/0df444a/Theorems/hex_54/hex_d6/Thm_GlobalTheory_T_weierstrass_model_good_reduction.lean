@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_d6.Thm_GlobalTheory_T_weierstrass_model_good_reduction
 -- name    : GlobalTheory.T.weierstrass_model_good_reduction
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:12:10.353161+00:00
 -- url     : https://prove2.me/theorems/54d69091-a965-5151-9d1f-0e6ae2df90b1

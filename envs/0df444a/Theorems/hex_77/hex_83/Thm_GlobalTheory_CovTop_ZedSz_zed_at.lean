@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_83.Thm_GlobalTheory_CovTop_ZedSz_zed_at
 -- name    : GlobalTheory.CovTop.ZedSz.zed_at
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:42:25.406838+00:00
 -- url     : https://prove2.me/theorems/7783a86f-531a-54b8-9b06-434671da6058

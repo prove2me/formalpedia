@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_0c.Thm_GlobalTheory_T_sum_mul_pulledBack_functions_genericFibre_eq
 -- name    : GlobalTheory.T.sum_mul_pulledBack_functions_genericFibre_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:42:32.590488+00:00
 -- url     : https://prove2.me/theorems/7c0c35b5-f391-5052-ba35-32114b236a39

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_3a.Thm_GlobalTheory_TensBalLat_vecLat_zero
 -- name    : GlobalTheory.TensBalLat.vecLat_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:17:01.489513+00:00
 -- url     : https://prove2.me/theorems/f63a3587-f972-55b4-b86e-42f85a94838d

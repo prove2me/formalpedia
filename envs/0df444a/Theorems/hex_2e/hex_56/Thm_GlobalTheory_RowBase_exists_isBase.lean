@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_56.Thm_GlobalTheory_RowBase_exists_isBase
 -- name    : GlobalTheory.RowBase.exists_isBase
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T11:07:13.420623+00:00
 -- url     : https://prove2.me/theorems/2e562e9c-f3f6-5f70-b62c-db0e937c6a30

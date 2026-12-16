@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_28.Thm_GlobalTheory_T_unipotent_action_finite_set_schwartz_invariant
 -- name    : GlobalTheory.T.unipotent_action_finite_set_schwartz_invariant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:21:53.78463+00:00
 -- url     : https://prove2.me/theorems/6328279a-b084-5a0e-9d0c-933fc6eb472b

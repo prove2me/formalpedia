@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_f7.Thm_GlobalTheory_ThK_ExponentNeZero_ne_zero_of_isExponent
 -- name    : GlobalTheory.ThK.ExponentNeZero.ne_zero_of_isExponent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:42:00.617579+00:00
 -- url     : https://prove2.me/theorems/9cf76799-d849-50cd-8920-2a686df78d64

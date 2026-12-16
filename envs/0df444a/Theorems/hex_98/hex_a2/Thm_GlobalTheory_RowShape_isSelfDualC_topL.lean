@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_a2.Thm_GlobalTheory_RowShape_isSelfDualC_topL
 -- name    : GlobalTheory.RowShape.isSelfDualC_topL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T11:20:00.923686+00:00
 -- url     : https://prove2.me/theorems/98a23079-22cc-5f17-869b-1823efc3ded6

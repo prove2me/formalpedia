@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_50.Thm_RootFieldNumerics_frameVals
 -- name    : RootFieldNumerics.frameVals
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T13:12:05.739884+00:00
 -- url     : https://prove2.me/theorems/b050756d-202f-595b-b349-ab613ba5a051

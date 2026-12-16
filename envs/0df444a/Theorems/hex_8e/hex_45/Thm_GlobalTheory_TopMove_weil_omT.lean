@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_45.Thm_GlobalTheory_TopMove_weil_omT
 -- name    : GlobalTheory.TopMove.weil_omT
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:12:15.984541+00:00
 -- url     : https://prove2.me/theorems/8e45eebc-5cbf-58a5-af9f-99c69d4266d2

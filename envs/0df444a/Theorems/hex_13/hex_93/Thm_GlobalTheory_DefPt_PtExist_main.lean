@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_93.Thm_GlobalTheory_DefPt_PtExist_main
 -- name    : GlobalTheory.DefPt.PtExist.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T00:35:46.997579+00:00
 -- url     : https://prove2.me/theorems/13936250-a89b-5d0b-bf7a-ad01ec7bacdb

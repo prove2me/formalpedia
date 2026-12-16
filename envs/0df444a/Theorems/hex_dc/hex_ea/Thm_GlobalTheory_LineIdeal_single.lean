@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_ea.Thm_GlobalTheory_LineIdeal_single
 -- name    : GlobalTheory.LineIdeal.single
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:41:18.051656+00:00
 -- url     : https://prove2.me/theorems/dceaabdb-109f-512b-9372-7862c891b441

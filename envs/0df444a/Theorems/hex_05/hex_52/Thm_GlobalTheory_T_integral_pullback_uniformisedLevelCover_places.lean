@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_52.Thm_GlobalTheory_T_integral_pullback_uniformisedLevelCover_places
 -- name    : GlobalTheory.T.integral_pullback_uniformisedLevelCover_places
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:51:59.050133+00:00
 -- url     : https://prove2.me/theorems/0552c4fa-7b2c-553d-8421-22142f27b446

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_d9.Thm_GlobalTheory_AbelianHodge_abelianDeRham_hodge
 -- name    : GlobalTheory.AbelianHodge.abelianDeRham_hodge
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:17:00.986358+00:00
 -- url     : https://prove2.me/theorems/71d95a2c-d2b2-57ff-89cb-4a86b11ecf93

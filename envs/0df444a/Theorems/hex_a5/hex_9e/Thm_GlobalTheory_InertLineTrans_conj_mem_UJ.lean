@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_9e.Thm_GlobalTheory_InertLineTrans_conj_mem_UJ
 -- name    : GlobalTheory.InertLineTrans.conj_mem_UJ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:00:16.692652+00:00
 -- url     : https://prove2.me/theorems/a59e0442-5bdf-5d1a-8fac-06444e9c72b3

@@ -55469,14 +55469,14 @@
 {"parent": "DualSepClusterLP_TriangleDataPPP0", "child": "DualSepClusterLP_TriangleCertificateChecker", "via": ["statement"]}
 {"parent": "DualSepClusterLP_TriangleDataPPP1", "child": "DualSepClusterLP_TriangleCertificateChecker", "via": ["statement"]}
 {"parent": "DualSepClusterLP_TriangleDataPPP2", "child": "DualSepClusterLP_TriangleCertificateChecker", "via": ["statement"]}
-{"parent": "DualTwoStageRO.first_dualization", "child": "DualTwoStageRO_Assumption1", "via": ["statement"]}
-{"parent": "DualTwoStageRO.first_dualization", "child": "DualTwoStageRO_dualSet", "via": ["statement"]}
-{"parent": "DualTwoStageRO.inf_weighted_sum_eq_neg_inf_perspConj", "child": "DualTwoStageRO_perspConj", "via": ["statement"]}
-{"parent": "DualTwoStageRO.lagrange_duality_refined_slater", "child": "DualTwoStageRO_IsAffineFun", "via": ["statement"]}
-{"parent": "DualTwoStageRO.primalValue_eq_dualValue", "child": "DualTwoStageRO_Assumption1", "via": ["statement"]}
-{"parent": "DualTwoStageRO.primalValue_eq_dualValue", "child": "DualTwoStageRO_dualValue", "via": ["statement"]}
-{"parent": "DualTwoStageRO.theorem_1", "child": "DualTwoStageRO_Assumption1", "via": ["statement"]}
-{"parent": "DualTwoStageRO.theorem_1", "child": "DualTwoStageRO_dualValue", "via": ["statement"]}
+{"parent": "DualTwoStageRO.first_dualization", "child": "DualTwoStageRO_Assumption1", "via": ["solution", "statement"]}
+{"parent": "DualTwoStageRO.first_dualization", "child": "DualTwoStageRO_dualSet", "via": ["solution", "statement"]}
+{"parent": "DualTwoStageRO.inf_weighted_sum_eq_neg_inf_perspConj", "child": "DualTwoStageRO_perspConj", "via": ["solution", "statement"]}
+{"parent": "DualTwoStageRO.lagrange_duality_refined_slater", "child": "DualTwoStageRO_IsAffineFun", "via": ["solution", "statement"]}
+{"parent": "DualTwoStageRO.primalValue_eq_dualValue", "child": "DualTwoStageRO_Assumption1", "via": ["solution", "statement"]}
+{"parent": "DualTwoStageRO.primalValue_eq_dualValue", "child": "DualTwoStageRO_dualValue", "via": ["solution", "statement"]}
+{"parent": "DualTwoStageRO.theorem_1", "child": "DualTwoStageRO_Assumption1", "via": ["solution", "statement"]}
+{"parent": "DualTwoStageRO.theorem_1", "child": "DualTwoStageRO_dualValue", "via": ["solution", "statement"]}
 {"parent": "DualTwoStageRO_Assumption1", "child": "DualTwoStageRO_IsAffineFun", "via": ["statement"]}
 {"parent": "DualTwoStageRO_Assumption1", "child": "DualTwoStageRO_primalValue", "via": ["statement"]}
 {"parent": "DualTwoStageRO_dualSet", "child": "DualTwoStageRO_Problem", "via": ["statement"]}
@@ -56701,19 +56701,19 @@
 {"parent": "DynOracleConn_Supplement_Exec", "child": "DynOracleConn_Supplement_Machine", "via": ["statement"]}
 {"parent": "DynOracleConn_Supplement_Incremental", "child": "DynOracleConn_Oracles", "via": ["statement"]}
 {"parent": "DynOracleConn_Supplement_Incremental", "child": "DynOracleConn_RandAlg", "via": ["statement"]}
-{"parent": "DynPricingCov.corollary_1", "child": "DynPricingCov_Model", "via": ["statement"]}
-{"parent": "DynPricingCov.corollary_1", "child": "DynPricingCov_UCBPricing", "via": ["statement"]}
-{"parent": "DynPricingCov.corollary_1", "child": "SelfNormalizedProcess", "via": ["statement"]}
-{"parent": "DynPricingCov.eq_26", "child": "DynPricingCov_Model", "via": ["statement"]}
-{"parent": "DynPricingCov.eq_26", "child": "DynPricingCov_UCBPricing", "via": ["statement"]}
+{"parent": "DynPricingCov.corollary_1", "child": "DynPricingCov_Model", "via": ["solution", "statement"]}
+{"parent": "DynPricingCov.corollary_1", "child": "DynPricingCov_UCBPricing", "via": ["solution", "statement"]}
+{"parent": "DynPricingCov.corollary_1", "child": "SelfNormalizedProcess", "via": ["solution", "statement"]}
+{"parent": "DynPricingCov.eq_26", "child": "DynPricingCov_Model", "via": ["solution", "statement"]}
+{"parent": "DynPricingCov.eq_26", "child": "DynPricingCov_UCBPricing", "via": ["solution", "statement"]}
 {"parent": "DynPricingCov.lemma_3", "child": "DynPricingCov_Model", "via": ["solution", "statement"]}
 {"parent": "DynPricingCov.lemma_4", "child": "SelfNormalizedProcess", "via": ["solution", "statement"]}
-{"parent": "DynPricingCov.proposition_1", "child": "DynPricingCov_Model", "via": ["statement"]}
-{"parent": "DynPricingCov.proposition_1", "child": "DynPricingCov_UCBPricing", "via": ["statement"]}
-{"parent": "DynPricingCov.proposition_1", "child": "SelfNormalizedProcess", "via": ["statement"]}
-{"parent": "DynPricingCov.theorem_1", "child": "DynPricingCov_Model", "via": ["statement"]}
-{"parent": "DynPricingCov.theorem_1", "child": "DynPricingCov_UCBPricing", "via": ["statement"]}
-{"parent": "DynPricingCov.theorem_1", "child": "SelfNormalizedProcess", "via": ["statement"]}
+{"parent": "DynPricingCov.proposition_1", "child": "DynPricingCov_Model", "via": ["solution", "statement"]}
+{"parent": "DynPricingCov.proposition_1", "child": "DynPricingCov_UCBPricing", "via": ["solution", "statement"]}
+{"parent": "DynPricingCov.proposition_1", "child": "SelfNormalizedProcess", "via": ["solution", "statement"]}
+{"parent": "DynPricingCov.theorem_1", "child": "DynPricingCov_Model", "via": ["solution", "statement"]}
+{"parent": "DynPricingCov.theorem_1", "child": "DynPricingCov_UCBPricing", "via": ["solution", "statement"]}
+{"parent": "DynPricingCov.theorem_1", "child": "SelfNormalizedProcess", "via": ["solution", "statement"]}
 {"parent": "DynPricingCov_Model", "child": "SelfNormalizedProcess", "via": ["statement"]}
 {"parent": "DynPricingCov_UCBPricing", "child": "DynPricingCov_Model", "via": ["statement"]}
 {"parent": "DynPricingCov_UCBPricing", "child": "SelfNormalizedProcess", "via": ["statement"]}

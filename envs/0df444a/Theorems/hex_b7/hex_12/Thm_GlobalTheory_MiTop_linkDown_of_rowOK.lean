@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_12.Thm_GlobalTheory_MiTop_linkDown_of_rowOK
 -- name    : GlobalTheory.MiTop.linkDown_of_rowOK
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T15:50:08.918813+00:00
 -- url     : https://prove2.me/theorems/b7127521-d093-5c14-bdc9-ab4e5543f98f

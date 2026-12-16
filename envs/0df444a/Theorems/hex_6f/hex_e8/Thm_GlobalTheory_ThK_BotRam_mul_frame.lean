@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_e8.Thm_GlobalTheory_ThK_BotRam_mul_frame
 -- name    : GlobalTheory.ThK.BotRam.mul_frame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:30:08.737694+00:00
 -- url     : https://prove2.me/theorems/6fe8a95f-d144-5194-a729-7f0c4e17d5d0

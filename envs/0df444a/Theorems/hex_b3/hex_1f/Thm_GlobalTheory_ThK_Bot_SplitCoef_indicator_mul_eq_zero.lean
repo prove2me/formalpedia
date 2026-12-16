@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_1f.Thm_GlobalTheory_ThK_Bot_SplitCoef_indicator_mul_eq_zero
 -- name    : GlobalTheory.ThK.Bot.SplitCoef.indicator_mul_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:38:28.593038+00:00
 -- url     : https://prove2.me/theorems/b31f4f20-bcf9-542e-b4b8-c801517109a0

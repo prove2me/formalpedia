@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_87.Thm_GlobalTheory_T_true_geometry_chain_descent
 -- name    : GlobalTheory.T.true_geometry_chain_descent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:58:16.322465+00:00
 -- url     : https://prove2.me/theorems/27878b7c-d5af-5c20-bc67-0ed77acfce20

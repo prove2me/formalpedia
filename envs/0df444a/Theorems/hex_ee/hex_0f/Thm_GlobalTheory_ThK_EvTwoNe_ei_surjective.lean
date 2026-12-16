@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_0f.Thm_GlobalTheory_ThK_EvTwoNe_ei_surjective
 -- name    : GlobalTheory.ThK.EvTwoNe.ei_surjective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:39:23.18241+00:00
 -- url     : https://prove2.me/theorems/ee0ff4ba-2c5b-5132-9daa-b62f2515dccd

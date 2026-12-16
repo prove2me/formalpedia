@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_8e.Thm_GlobalTheory_ThFam_exists_genB
 -- name    : GlobalTheory.ThFam.exists_genB
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:25:18.576474+00:00
 -- url     : https://prove2.me/theorems/888e952e-edd0-5a40-b00c-28d51de6dbb2

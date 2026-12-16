@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_ac.Thm_GlobalTheory_ThK_Heightsridge_norm_absPow
 -- name    : GlobalTheory.ThK.Heightsridge.norm_absPow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:37:14.589955+00:00
 -- url     : https://prove2.me/theorems/bcac0fe0-5665-5471-a7cf-adc9d8b44283

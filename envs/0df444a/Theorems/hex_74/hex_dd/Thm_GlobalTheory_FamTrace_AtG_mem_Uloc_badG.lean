@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_dd.Thm_GlobalTheory_FamTrace_AtG_mem_Uloc_badG
 -- name    : GlobalTheory.FamTrace.AtG.mem_Uloc_badG
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T12:23:05.21557+00:00
 -- url     : https://prove2.me/theorems/74dde3e7-616b-5e2b-bca6-8491d1d5708c

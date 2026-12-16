@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_fa.Thm_GlobalTheory_PolFan_inRCone_cons_mono
 -- name    : GlobalTheory.PolFan.inRCone_cons_mono
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:45:30.472894+00:00
 -- url     : https://prove2.me/theorems/a5fa7a0c-0886-559c-8b7e-f00c4940cdb4

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_a2.Thm_GlobalTheory_T_sharpOver_of_polarized_pullback
 -- name    : GlobalTheory.T.sharpOver_of_polarized_pullback
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:31:43.316132+00:00
 -- url     : https://prove2.me/theorems/23a2ccf4-2df0-5fcb-848d-97a152836bdf

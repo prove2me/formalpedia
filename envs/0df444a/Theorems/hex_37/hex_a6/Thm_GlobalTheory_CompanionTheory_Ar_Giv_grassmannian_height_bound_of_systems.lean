@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_a6.Thm_GlobalTheory_CompanionTheory_Ar_Giv_grassmannian_height_bound_of_systems
 -- name    : GlobalTheory.CompanionTheory.Ar.Giv.grassmannian_height_bound_of_systems
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T23:29:01.814835+00:00
 -- url     : https://prove2.me/theorems/37a67f3e-3b96-5288-b193-5efea5c7daa7

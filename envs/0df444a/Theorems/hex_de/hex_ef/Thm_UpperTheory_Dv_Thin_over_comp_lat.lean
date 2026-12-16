@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_ef.Thm_UpperTheory_Dv_Thin_over_comp_lat
 -- name    : UpperTheory.Dv.Thin.over_comp_lat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T13:42:41.391621+00:00
 -- url     : https://prove2.me/theorems/deef0361-f1ff-52e1-a717-b0666c108ee6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_94.Thm_GlobalTheory_BdryUnit_const_length_of_reads
 -- name    : GlobalTheory.BdryUnit.const_length_of_reads
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T18:02:17.369287+00:00
 -- url     : https://prove2.me/theorems/4594bdc1-ffe7-57fa-84c7-06f2ace2cb19

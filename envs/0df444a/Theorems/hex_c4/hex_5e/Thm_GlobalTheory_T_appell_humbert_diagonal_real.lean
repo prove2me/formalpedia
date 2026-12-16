@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_5e.Thm_GlobalTheory_T_appell_humbert_diagonal_real
 -- name    : GlobalTheory.T.appell_humbert_diagonal_real
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:24:54.683072+00:00
 -- url     : https://prove2.me/theorems/c45e5ba6-0ad8-5ffa-a67d-d69cd683a541

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_6c.Thm_GlobalTheory_AdelicSim_exists_mem_KN
 -- name    : GlobalTheory.AdelicSim.exists_mem_KN
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T09:13:38.02427+00:00
 -- url     : https://prove2.me/theorems/586cee9e-94f3-555f-9446-7a17a0d2ee8c

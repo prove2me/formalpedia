@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_54.Thm_GlobalTheory_RefAway_le_nval_place
 -- name    : GlobalTheory.RefAway.le_nval_place
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:19:36.833659+00:00
 -- url     : https://prove2.me/theorems/9054f0b5-cf2f-5cc1-a289-a2008df37e77

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_10.Thm_GlobalTheory_ChainOnto_ontoAll_of_classicalTheorems
 -- name    : GlobalTheory.ChainOnto.ontoAll_of_classicalTheorems
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:35:47.444573+00:00
 -- url     : https://prove2.me/theorems/b410f3b6-1a50-5d4e-b00f-11959b8f5148

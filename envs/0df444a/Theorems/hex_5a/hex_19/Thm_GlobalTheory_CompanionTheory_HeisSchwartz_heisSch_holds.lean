@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_19.Thm_GlobalTheory_CompanionTheory_HeisSchwartz_heisSch_holds
 -- name    : GlobalTheory.CompanionTheory.HeisSchwartz.heisSch_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T08:41:01.711701+00:00
 -- url     : https://prove2.me/theorems/5a19f726-4851-55ef-b332-225070b0a873

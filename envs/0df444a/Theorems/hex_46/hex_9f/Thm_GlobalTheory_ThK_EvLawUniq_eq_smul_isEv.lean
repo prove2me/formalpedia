@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_9f.Thm_GlobalTheory_ThK_EvLawUniq_eq_smul_isEv
 -- name    : GlobalTheory.ThK.EvLawUniq.eq_smul_isEv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-14T05:59:20.893698+00:00
 -- url     : https://prove2.me/theorems/469f0fd3-3ee0-58a0-81eb-7e4898a11b0c

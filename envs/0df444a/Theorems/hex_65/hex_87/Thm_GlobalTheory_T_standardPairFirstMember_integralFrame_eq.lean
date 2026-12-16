@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_87.Thm_GlobalTheory_T_standardPairFirstMember_integralFrame_eq
 -- name    : GlobalTheory.T.standardPairFirstMember_integralFrame_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:41:51.47559+00:00
 -- url     : https://prove2.me/theorems/6587566d-3910-5834-8aed-3ddd71b8a408

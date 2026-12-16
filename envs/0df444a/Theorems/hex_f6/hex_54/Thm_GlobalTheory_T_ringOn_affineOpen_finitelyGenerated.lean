@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_54.Thm_GlobalTheory_T_ringOn_affineOpen_finitelyGenerated
 -- name    : GlobalTheory.T.ringOn_affineOpen_finitelyGenerated
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:26:46.589485+00:00
 -- url     : https://prove2.me/theorems/f654df82-9094-526c-83d0-75bc074d646b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_a7.Thm_GlobalTheory_TensBal_SpanPf_axv_eq
 -- name    : GlobalTheory.TensBal.SpanPf.axv_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:42:54.615189+00:00
 -- url     : https://prove2.me/theorems/e1a76871-6685-5ebe-af53-702faa1af358

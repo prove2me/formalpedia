@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_e0.Thm_GlobalTheory_CompanionTheory_LimV_NodeCarry_nodeFn_slice
 -- name    : GlobalTheory.CompanionTheory.LimV.NodeCarry.nodeFn_slice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T05:29:59.980084+00:00
 -- url     : https://prove2.me/theorems/48e030bc-76d5-5d9d-b2c9-5f750db6ce16

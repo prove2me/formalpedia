@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_c7.Thm_GlobalTheory_TensCub_cubV_tens
 -- name    : GlobalTheory.TensCub.cubV_tens
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:18:44.89328+00:00
 -- url     : https://prove2.me/theorems/d4c7b9f6-509c-587f-88e5-f3defdb68f97

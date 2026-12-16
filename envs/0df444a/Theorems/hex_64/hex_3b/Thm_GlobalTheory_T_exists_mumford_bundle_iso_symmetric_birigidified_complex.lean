@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_3b.Thm_GlobalTheory_T_exists_mumford_bundle_iso_symmetric_birigidified_complex
 -- name    : GlobalTheory.T.exists_mumford_bundle_iso_symmetric_birigidified_complex
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:41:46.564901+00:00
 -- url     : https://prove2.me/theorems/643bc061-6e98-5c10-943a-418d243641c6

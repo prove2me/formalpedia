@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_80.Thm_GlobalTheory_TwU_MuUnr_finPart_eq_one
 -- name    : GlobalTheory.TwU.MuUnr.finPart_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T17:13:08.658016+00:00
 -- url     : https://prove2.me/theorems/8180ae15-de12-52ac-a691-db49cf523657

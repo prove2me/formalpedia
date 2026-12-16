@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_36.Thm_GlobalTheory_T_normalFrame_place_yZero_primitive_in_hom_lattice
 -- name    : GlobalTheory.T.normalFrame_place_yZero_primitive_in_hom_lattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T11:43:13.651503+00:00
 -- url     : https://prove2.me/theorems/91361bd3-284a-57ad-a840-f3e9cf3499b9

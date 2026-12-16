@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_4c.Thm_GlobalTheory_LevPullNorm_petE_pull_good
 -- name    : GlobalTheory.LevPullNorm.petE_pull_good
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T06:47:35.956833+00:00
 -- url     : https://prove2.me/theorems/2c4c2883-720e-5ce1-bc02-aa38a140bdc8

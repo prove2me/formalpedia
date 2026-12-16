@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_77.Thm_GlobalTheory_CompanionTheory_KillU_killU
 -- name    : GlobalTheory.CompanionTheory.KillU.killU
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T11:26:18.982603+00:00
 -- url     : https://prove2.me/theorems/c8776563-6348-54bf-abc5-9b3476605ec0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_97.Thm_GlobalTheory_FramedExt_exists_framed_ext
 -- name    : GlobalTheory.FramedExt.exists_framed_ext
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:15:01.581473+00:00
 -- url     : https://prove2.me/theorems/ab9760d9-52b3-54a2-be2f-c13e536d078c

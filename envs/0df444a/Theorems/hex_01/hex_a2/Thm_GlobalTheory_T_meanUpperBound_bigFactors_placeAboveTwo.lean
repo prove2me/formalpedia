@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_a2.Thm_GlobalTheory_T_meanUpperBound_bigFactors_placeAboveTwo
 -- name    : GlobalTheory.T.meanUpperBound_bigFactors_placeAboveTwo
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:51:25.96208+00:00
 -- url     : https://prove2.me/theorems/01a2d6a3-0468-544b-bb5e-86cfd3daec70

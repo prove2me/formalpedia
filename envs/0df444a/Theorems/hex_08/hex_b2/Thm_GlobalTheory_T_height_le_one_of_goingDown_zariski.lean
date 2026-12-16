@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_b2.Thm_GlobalTheory_T_height_le_one_of_goingDown_zariski
 -- name    : GlobalTheory.T.height_le_one_of_goingDown_zariski
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T17:15:32.072019+00:00
 -- url     : https://prove2.me/theorems/08b28271-e261-59c2-a312-383078418f91

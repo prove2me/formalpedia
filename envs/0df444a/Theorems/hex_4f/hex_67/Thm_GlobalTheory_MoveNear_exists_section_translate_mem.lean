@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_67.Thm_GlobalTheory_MoveNear_exists_section_translate_mem
 -- name    : GlobalTheory.MoveNear.exists_section_translate_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:21:16.102833+00:00
 -- url     : https://prove2.me/theorems/4f670f29-b480-5fae-b5d9-307ab3eef5e1

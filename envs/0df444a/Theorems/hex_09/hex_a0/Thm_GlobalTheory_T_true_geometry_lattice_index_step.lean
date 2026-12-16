@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_a0.Thm_GlobalTheory_T_true_geometry_lattice_index_step
 -- name    : GlobalTheory.T.true_geometry_lattice_index_step
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:59:52.616606+00:00
 -- url     : https://prove2.me/theorems/09a063cb-56c3-5c90-a330-4da658f59e78

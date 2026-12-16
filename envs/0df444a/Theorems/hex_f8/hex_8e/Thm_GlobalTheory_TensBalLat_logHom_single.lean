@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_8e.Thm_GlobalTheory_TensBalLat_logHom_single
 -- name    : GlobalTheory.TensBalLat.logHom_single
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:16:49.135586+00:00
 -- url     : https://prove2.me/theorems/f88e447d-b761-5291-a7b7-b716d850fca2

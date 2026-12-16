@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_05.Thm_GlobalTheory_CompanionTheory_HeightNu_heightNu
 -- name    : GlobalTheory.CompanionTheory.HeightNu.heightNu
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:38:46.39108+00:00
 -- url     : https://prove2.me/theorems/92050390-a439-58db-a1c5-245d5ba1551a

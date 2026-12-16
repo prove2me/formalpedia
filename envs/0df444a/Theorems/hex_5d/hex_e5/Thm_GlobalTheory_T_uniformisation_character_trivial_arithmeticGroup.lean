@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_e5.Thm_GlobalTheory_T_uniformisation_character_trivial_arithmeticGroup
 -- name    : GlobalTheory.T.uniformisation_character_trivial_arithmeticGroup
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:16:11.967551+00:00
 -- url     : https://prove2.me/theorems/5de51cf8-b406-5e69-bb76-8b85e8ae5779

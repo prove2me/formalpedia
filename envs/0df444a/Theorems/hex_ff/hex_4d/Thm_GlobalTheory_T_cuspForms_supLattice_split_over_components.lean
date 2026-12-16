@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_4d.Thm_GlobalTheory_T_cuspForms_supLattice_split_over_components
 -- name    : GlobalTheory.T.cuspForms_supLattice_split_over_components
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:12:21.242844+00:00
 -- url     : https://prove2.me/theorems/ff4d87a0-9737-578e-b2d3-289d5ade691c

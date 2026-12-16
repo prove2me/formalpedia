@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_00.Thm_GlobalTheory_T_exists_frame_denominator_dominant_weight_cm
 -- name    : GlobalTheory.T.exists_frame_denominator_dominant_weight_cm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:14:51.0534+00:00
 -- url     : https://prove2.me/theorems/7c00533e-6685-5b77-b5ff-4583e734c719

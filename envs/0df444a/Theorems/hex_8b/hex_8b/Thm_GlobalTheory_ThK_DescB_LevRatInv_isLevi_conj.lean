@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_8b.Thm_GlobalTheory_ThK_DescB_LevRatInv_isLevi_conj
 -- name    : GlobalTheory.ThK.DescB.LevRatInv.isLevi_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:44:21.241491+00:00
 -- url     : https://prove2.me/theorems/8b8baafc-400a-5542-9126-c66ec28cc133

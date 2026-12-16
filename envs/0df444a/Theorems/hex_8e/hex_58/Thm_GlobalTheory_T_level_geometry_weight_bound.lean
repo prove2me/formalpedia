@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_58.Thm_GlobalTheory_T_level_geometry_weight_bound
 -- name    : GlobalTheory.T.level_geometry_weight_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:52:23.116193+00:00
 -- url     : https://prove2.me/theorems/8e58142c-5946-5f19-9051-28babca4cdea

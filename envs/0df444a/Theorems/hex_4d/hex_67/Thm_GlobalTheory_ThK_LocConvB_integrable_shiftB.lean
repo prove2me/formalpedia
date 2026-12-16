@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_67.Thm_GlobalTheory_ThK_LocConvB_integrable_shiftB
 -- name    : GlobalTheory.ThK.LocConvB.integrable_shiftB
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:43:24.879361+00:00
 -- url     : https://prove2.me/theorems/4d679c3d-0cee-5f7e-9350-be8de6caf81b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_7f.Thm_GlobalTheory_T_level_group_property_closed_mul
 -- name    : GlobalTheory.T.level_group_property_closed_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:20:06.469853+00:00
 -- url     : https://prove2.me/theorems/5c7f0fda-4ae4-565d-af24-080729fb01a8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_24.Thm_GlobalTheory_Poinc_Sep_E8Fibration_Lab_exists_symplectic_labels
 -- name    : GlobalTheory.Poinc.Sep.E8Fibration.Lab.exists_symplectic_labels
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:32:11.424998+00:00
 -- url     : https://prove2.me/theorems/bf243aa5-179f-5877-a566-7a68a848b2a0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_5b.Thm_GlobalTheory_BergRank_abs_modelWt_le
 -- name    : GlobalTheory.BergRank.abs_modelWt_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:14:48.938992+00:00
 -- url     : https://prove2.me/theorems/e45bc60b-8587-5033-b5f1-7587329c9b30

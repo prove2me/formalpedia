@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_ab.Thm_GlobalTheory_T_traitExpansions_same_family_proportional
 -- name    : GlobalTheory.T.traitExpansions_same_family_proportional
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:53:03.665923+00:00
 -- url     : https://prove2.me/theorems/3aab38d2-1d1f-50b5-ac82-2f257424861f

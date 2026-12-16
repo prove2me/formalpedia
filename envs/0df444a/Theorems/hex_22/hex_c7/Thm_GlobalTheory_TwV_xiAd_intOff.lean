@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_c7.Thm_GlobalTheory_TwV_xiAd_intOff
 -- name    : GlobalTheory.TwV.xiAd_intOff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T17:12:20.524075+00:00
 -- url     : https://prove2.me/theorems/22c7508a-da7a-5fed-9d40-c9e458c73987

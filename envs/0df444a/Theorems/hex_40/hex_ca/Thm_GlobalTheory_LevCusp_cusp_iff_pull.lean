@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_ca.Thm_GlobalTheory_LevCusp_cusp_iff_pull
 -- name    : GlobalTheory.LevCusp.cusp_iff_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T08:48:48.431878+00:00
 -- url     : https://prove2.me/theorems/40ca9e08-246c-58a3-a6ab-78e34bb84da5

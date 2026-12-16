@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_6c.Thm_GlobalTheory_T_upperLevel_trivial_definite_noContraction
 -- name    : GlobalTheory.T.upperLevel_trivial_definite_noContraction
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:08:47.688012+00:00
 -- url     : https://prove2.me/theorems/c66c7c43-6463-5c3e-8161-e1ba8437af13

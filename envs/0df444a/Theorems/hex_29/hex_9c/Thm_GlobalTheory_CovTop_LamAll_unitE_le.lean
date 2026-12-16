@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_9c.Thm_GlobalTheory_CovTop_LamAll_unitE_le
 -- name    : GlobalTheory.CovTop.LamAll.unitE_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:44:05.349596+00:00
 -- url     : https://prove2.me/theorems/299c8489-8197-567c-ba9e-e8df769db8a7

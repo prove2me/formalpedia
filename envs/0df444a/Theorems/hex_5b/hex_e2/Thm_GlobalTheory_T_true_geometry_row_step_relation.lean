@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_e2.Thm_GlobalTheory_T_true_geometry_row_step_relation
 -- name    : GlobalTheory.T.true_geometry_row_step_relation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:01:24.001256+00:00
 -- url     : https://prove2.me/theorems/5be2c1d6-9756-5a95-88ee-9951b3323c03

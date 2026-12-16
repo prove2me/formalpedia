@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_25.Thm_GlobalTheory_T_schwartzBruhatHalf_adelicHomPairAction_levels
 -- name    : GlobalTheory.T.schwartzBruhatHalf_adelicHomPairAction_levels
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:13:02.782924+00:00
 -- url     : https://prove2.me/theorems/ad25f8b4-ffef-5e0e-b1b5-f7152858c153

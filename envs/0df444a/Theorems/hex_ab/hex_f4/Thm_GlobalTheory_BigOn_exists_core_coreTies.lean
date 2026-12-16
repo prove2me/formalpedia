@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_f4.Thm_GlobalTheory_BigOn_exists_core_coreTies
 -- name    : GlobalTheory.BigOn.exists_core_coreTies
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T07:54:15.509391+00:00
 -- url     : https://prove2.me/theorems/abf4a4fa-c5b2-5072-8f4f-84086e2373c5

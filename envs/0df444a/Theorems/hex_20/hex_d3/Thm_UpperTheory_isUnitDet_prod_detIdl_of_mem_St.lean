@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_d3.Thm_UpperTheory_isUnitDet_prod_detIdl_of_mem_St
 -- name    : UpperTheory.isUnitDet_prod_detIdl_of_mem_St
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T15:50:32.391784+00:00
 -- url     : https://prove2.me/theorems/20d3c1f1-545a-5aa5-ab10-11b91be6bb64

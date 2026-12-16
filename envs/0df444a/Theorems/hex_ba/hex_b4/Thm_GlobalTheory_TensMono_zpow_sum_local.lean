@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_b4.Thm_GlobalTheory_TensMono_zpow_sum_local
 -- name    : GlobalTheory.TensMono.zpow_sum_local
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:37:21.853324+00:00
 -- url     : https://prove2.me/theorems/bab4a2ca-ff31-5a51-bcbe-fded564ae3f9

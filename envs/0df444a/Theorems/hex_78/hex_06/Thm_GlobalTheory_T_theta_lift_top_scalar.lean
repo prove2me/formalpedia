@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_06.Thm_GlobalTheory_T_theta_lift_top_scalar
 -- name    : GlobalTheory.T.theta_lift_top_scalar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:48:15.55049+00:00
 -- url     : https://prove2.me/theorems/780675b1-abfe-5c17-8d42-f7999e8d233e

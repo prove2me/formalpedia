@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_4c.Thm_GlobalTheory_Mum_AdjEnd_rosati_unique
 -- name    : GlobalTheory.Mum.AdjEnd.rosati_unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:22:04.48701+00:00
 -- url     : https://prove2.me/theorems/764ceaa8-e816-5243-933c-ea820d2383fa

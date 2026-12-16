@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_db.Thm_GlobalTheory_ShFam_nonempty_sys
 -- name    : GlobalTheory.ShFam.nonempty_sys
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T02:09:57.757772+00:00
 -- url     : https://prove2.me/theorems/b4dbcc3f-4251-55d6-83d6-7445dbdd13b5

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_d9.Thm_GlobalTheory_MovedDat_moved_datum_eq_prod_alt
 -- name    : GlobalTheory.MovedDat.moved_datum_eq_prod_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:27:54.575707+00:00
 -- url     : https://prove2.me/theorems/39d90217-e464-5daa-9c2a-b30c5933bd0a

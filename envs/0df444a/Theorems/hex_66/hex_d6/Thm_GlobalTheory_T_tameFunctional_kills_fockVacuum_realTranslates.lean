@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_d6.Thm_GlobalTheory_T_tameFunctional_kills_fockVacuum_realTranslates
 -- name    : GlobalTheory.T.tameFunctional_kills_fockVacuum_realTranslates
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:41:41.208894+00:00
 -- url     : https://prove2.me/theorems/66d6e412-02df-5fe8-b218-415602f8e427

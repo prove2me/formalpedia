@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_40.Thm_GlobalTheory_T_true_geometry_exists_kernel_alt
 -- name    : GlobalTheory.T.true_geometry_exists_kernel_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:58:41.901935+00:00
 -- url     : https://prove2.me/theorems/2b406329-2aa8-5a71-aac6-9b51b31075e5

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_3f.Thm_GlobalTheory_spec_map_field_cancel
 -- name    : GlobalTheory.spec_map_field_cancel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:40:54.281491+00:00
 -- url     : https://prove2.me/theorems/b53f1677-4227-593f-ad2c-29c25d045c56

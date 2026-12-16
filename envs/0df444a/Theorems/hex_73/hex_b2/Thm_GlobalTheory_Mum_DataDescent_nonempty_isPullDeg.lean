@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_b2.Thm_GlobalTheory_Mum_DataDescent_nonempty_isPullDeg
 -- name    : GlobalTheory.Mum.DataDescent.nonempty_isPullDeg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:36:59.23364+00:00
 -- url     : https://prove2.me/theorems/73b26101-7b9f-5dca-bd53-27e908533dd2

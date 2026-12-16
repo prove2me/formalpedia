@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_8a.Thm_GlobalTheory_ThK_LiftAdm_continuous_glReindex
 -- name    : GlobalTheory.ThK.LiftAdm.continuous_glReindex
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:37:26.249099+00:00
 -- url     : https://prove2.me/theorems/e28aeabc-eef4-51b5-b89e-39b0ec57414d

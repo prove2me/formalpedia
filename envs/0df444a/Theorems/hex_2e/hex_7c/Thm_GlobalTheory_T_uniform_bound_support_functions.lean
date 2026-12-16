@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_7c.Thm_GlobalTheory_T_uniform_bound_support_functions
 -- name    : GlobalTheory.T.uniform_bound_support_functions
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:13:38.250219+00:00
 -- url     : https://prove2.me/theorems/2e7c8d73-bcc2-5cca-8057-50ddf95d6101

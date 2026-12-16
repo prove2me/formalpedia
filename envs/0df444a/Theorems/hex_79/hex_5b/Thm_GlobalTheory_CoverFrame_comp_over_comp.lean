@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_5b.Thm_GlobalTheory_CoverFrame_comp_over_comp
 -- name    : GlobalTheory.CoverFrame.comp_over_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T12:38:27.231802+00:00
 -- url     : https://prove2.me/theorems/795b7bf3-a395-5051-ac2f-da3f9c919f39

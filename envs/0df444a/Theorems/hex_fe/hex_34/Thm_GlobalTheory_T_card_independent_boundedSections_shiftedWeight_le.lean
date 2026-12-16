@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_34.Thm_GlobalTheory_T_card_independent_boundedSections_shiftedWeight_le
 -- name    : GlobalTheory.T.card_independent_boundedSections_shiftedWeight_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T13:40:47.113418+00:00
 -- url     : https://prove2.me/theorems/fe340fb7-93a2-52e5-9fc9-4a19b438fec6

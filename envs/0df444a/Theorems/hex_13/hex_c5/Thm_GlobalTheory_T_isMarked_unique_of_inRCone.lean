@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_c5.Thm_GlobalTheory_T_isMarked_unique_of_inRCone
 -- name    : GlobalTheory.T.isMarked_unique_of_inRCone
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:21:16.519993+00:00
 -- url     : https://prove2.me/theorems/13c506b0-af3e-5c82-bd65-eb47ffc407aa

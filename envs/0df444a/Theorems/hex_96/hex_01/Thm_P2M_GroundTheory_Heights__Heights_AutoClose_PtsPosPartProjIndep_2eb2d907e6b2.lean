@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_01.Thm_P2M_GroundTheory_Heights__Heights_AutoClose_PtsPosPartProjIndep_2eb2d907e6b2
 -- name    : P2M_GroundTheory_Heights__Heights_AutoClose_PtsPosPartProjIndep_2eb2d907e6b2
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:04:39.872469+00:00
 -- url     : https://prove2.me/theorems/9601eb87-5466-5d0d-918e-44822c20d1a0

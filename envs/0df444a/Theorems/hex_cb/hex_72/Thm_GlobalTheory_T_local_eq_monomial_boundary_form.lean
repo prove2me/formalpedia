@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_72.Thm_GlobalTheory_T_local_eq_monomial_boundary_form
 -- name    : GlobalTheory.T.local_eq_monomial_boundary_form
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:36:09.482717+00:00
 -- url     : https://prove2.me/theorems/cb72081c-19fc-563c-8fe5-62c059e402c9

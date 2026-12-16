@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_43.Thm_GlobalTheory_T_regular_sequence_stalk_snc
 -- name    : GlobalTheory.T.regular_sequence_stalk_snc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:27:15.679917+00:00
 -- url     : https://prove2.me/theorems/734356e8-7de4-5989-8a8c-4e635bd057f7

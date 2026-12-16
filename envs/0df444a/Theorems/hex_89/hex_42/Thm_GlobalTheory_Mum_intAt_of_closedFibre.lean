@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_42.Thm_GlobalTheory_Mum_intAt_of_closedFibre
 -- name    : GlobalTheory.Mum.intAt_of_closedFibre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T08:18:03.554327+00:00
 -- url     : https://prove2.me/theorems/8942a50c-49eb-541b-a948-d2214b9e07d6

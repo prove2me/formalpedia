@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_01.Thm_GlobalTheory_ChainTw_qPar_twist_lFactor
 -- name    : GlobalTheory.ChainTw.qPar_twist_lFactor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-11T06:07:47.436088+00:00
 -- url     : https://prove2.me/theorems/0201b5d1-e3e9-547f-988c-fd2dc7375602

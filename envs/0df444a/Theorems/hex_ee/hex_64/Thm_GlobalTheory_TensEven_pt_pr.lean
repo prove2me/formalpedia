@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_64.Thm_GlobalTheory_TensEven_pt_pr
 -- name    : GlobalTheory.TensEven.pt_pr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:16:04.841487+00:00
 -- url     : https://prove2.me/theorems/ee64a907-8e9a-5507-9aaa-d2e8119d7540

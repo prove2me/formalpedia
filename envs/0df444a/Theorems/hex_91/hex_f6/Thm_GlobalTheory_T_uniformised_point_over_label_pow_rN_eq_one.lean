@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_f6.Thm_GlobalTheory_T_uniformised_point_over_label_pow_rN_eq_one
 -- name    : GlobalTheory.T.uniformised_point_over_label_pow_rN_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:09:31.667599+00:00
 -- url     : https://prove2.me/theorems/91f6cb5f-9f95-5a49-87c7-107bfef3c33f

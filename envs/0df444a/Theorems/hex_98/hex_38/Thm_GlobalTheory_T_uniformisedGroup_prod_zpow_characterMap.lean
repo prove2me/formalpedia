@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_38.Thm_GlobalTheory_T_uniformisedGroup_prod_zpow_characterMap
 -- name    : GlobalTheory.T.uniformisedGroup_prod_zpow_characterMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:06:39.611928+00:00
 -- url     : https://prove2.me/theorems/98381abd-97d2-5294-9a1f-f6d31caee4e8

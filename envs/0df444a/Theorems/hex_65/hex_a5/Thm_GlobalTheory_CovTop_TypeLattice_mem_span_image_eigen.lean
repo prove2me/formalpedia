@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_a5.Thm_GlobalTheory_CovTop_TypeLattice_mem_span_image_eigen
 -- name    : GlobalTheory.CovTop.TypeLattice.mem_span_image_eigen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:44:29.375168+00:00
 -- url     : https://prove2.me/theorems/65a548d2-a334-5eba-915d-e7ed67d5e27e

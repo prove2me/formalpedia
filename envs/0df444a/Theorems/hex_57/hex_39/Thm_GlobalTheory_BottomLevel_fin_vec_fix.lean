@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_39.Thm_GlobalTheory_BottomLevel_fin_vec_fix
 -- name    : GlobalTheory.BottomLevel.fin_vec_fix
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T05:26:29.068483+00:00
 -- url     : https://prove2.me/theorems/57399bee-56e5-55f8-97f6-7c90b7ad58b8

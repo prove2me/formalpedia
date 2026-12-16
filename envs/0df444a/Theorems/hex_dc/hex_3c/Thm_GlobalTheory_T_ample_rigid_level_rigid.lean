@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_3c.Thm_GlobalTheory_T_ample_rigid_level_rigid
 -- name    : GlobalTheory.T.ample_rigid_level_rigid
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:28:18.351619+00:00
 -- url     : https://prove2.me/theorems/dc3ccdfa-6b0d-5eb7-a90a-f27e49e7803b

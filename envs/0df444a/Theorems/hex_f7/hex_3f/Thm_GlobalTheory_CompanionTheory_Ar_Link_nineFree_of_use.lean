@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_3f.Thm_GlobalTheory_CompanionTheory_Ar_Link_nineFree_of_use
 -- name    : GlobalTheory.CompanionTheory.Ar.Link.nineFree_of_use
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T09:39:38.425357+00:00
 -- url     : https://prove2.me/theorems/f73fa822-21ac-5407-91a4-17a97f2dfbc7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_2e.Thm_GlobalTheory_T_clearingInteger_shortSeries_integral_coprimeLevel
 -- name    : GlobalTheory.T.clearingInteger_shortSeries_integral_coprimeLevel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:14:01.759547+00:00
 -- url     : https://prove2.me/theorems/982eedef-25fa-5968-bb45-1f2d431741fb

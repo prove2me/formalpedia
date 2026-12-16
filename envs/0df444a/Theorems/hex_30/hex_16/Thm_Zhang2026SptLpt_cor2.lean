@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_16.Thm_Zhang2026SptLpt_cor2
 -- name    : Zhang2026SptLpt.cor2
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-13T14:59:03.592342+00:00
 -- url     : https://prove2.me/theorems/3016f709-0ae6-5d0f-ac37-60c2fda32ace

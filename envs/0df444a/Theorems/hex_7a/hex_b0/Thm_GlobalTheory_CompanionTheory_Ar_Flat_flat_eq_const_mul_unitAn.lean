@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_b0.Thm_GlobalTheory_CompanionTheory_Ar_Flat_flat_eq_const_mul_unitAn
 -- name    : GlobalTheory.CompanionTheory.Ar.Flat.flat_eq_const_mul_unitAn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T05:18:41.336534+00:00
 -- url     : https://prove2.me/theorems/7ab0eb7d-e7ad-5ca5-ab3c-e6665871cb08

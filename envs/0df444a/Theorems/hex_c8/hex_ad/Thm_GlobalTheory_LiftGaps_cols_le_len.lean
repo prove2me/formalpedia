@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_ad.Thm_GlobalTheory_LiftGaps_cols_le_len
 -- name    : GlobalTheory.LiftGaps.cols_le_len
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:56:14.476488+00:00
 -- url     : https://prove2.me/theorems/c8ad9293-d92a-515b-9853-665bca68b160

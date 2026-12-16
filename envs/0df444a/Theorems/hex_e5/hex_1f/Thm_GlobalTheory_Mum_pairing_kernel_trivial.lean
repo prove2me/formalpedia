@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_1f.Thm_GlobalTheory_Mum_pairing_kernel_trivial
 -- name    : GlobalTheory.Mum.pairing_kernel_trivial
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T08:22:36.471757+00:00
 -- url     : https://prove2.me/theorems/e51f0e4d-2638-52b0-8798-c20afeff99ef

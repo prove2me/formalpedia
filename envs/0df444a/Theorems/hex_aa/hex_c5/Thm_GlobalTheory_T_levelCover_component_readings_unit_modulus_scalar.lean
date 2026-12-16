@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_c5.Thm_GlobalTheory_T_levelCover_component_readings_unit_modulus_scalar
 -- name    : GlobalTheory.T.levelCover_component_readings_unit_modulus_scalar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T07:05:02.012685+00:00
 -- url     : https://prove2.me/theorems/aac537bb-0571-5af4-9549-51f4cf38dde6

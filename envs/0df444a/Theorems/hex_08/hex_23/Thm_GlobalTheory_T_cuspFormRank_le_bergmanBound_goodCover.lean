@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_23.Thm_GlobalTheory_T_cuspFormRank_le_bergmanBound_goodCover
 -- name    : GlobalTheory.T.cuspFormRank_le_bergmanBound_goodCover
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:41:50.556489+00:00
 -- url     : https://prove2.me/theorems/0823e108-4c39-5cdc-b1db-96ec97a77c12

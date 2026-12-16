@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_04.Thm_GlobalTheory_T_true_geometry_twist_chain_relation_alt
 -- name    : GlobalTheory.T.true_geometry_twist_chain_relation_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:05:33.27087+00:00
 -- url     : https://prove2.me/theorems/1304877f-7cec-5ab5-ba19-c3cdfa122bfc

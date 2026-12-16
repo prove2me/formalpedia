@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_a0.Thm_GlobalTheory_TermsMove_tors_mul
 -- name    : GlobalTheory.TermsMove.tors_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:35:50.177156+00:00
 -- url     : https://prove2.me/theorems/84a0f153-5c14-5fb2-a456-e70e1d0f4346

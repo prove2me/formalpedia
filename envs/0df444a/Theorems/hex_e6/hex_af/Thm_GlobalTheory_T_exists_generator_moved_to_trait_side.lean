@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_af.Thm_GlobalTheory_T_exists_generator_moved_to_trait_side
 -- name    : GlobalTheory.T.exists_generator_moved_to_trait_side
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:18:06.008324+00:00
 -- url     : https://prove2.me/theorems/e6af20f6-8027-5e4e-803c-c7e318fee9a0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_f5.Thm_GlobalTheory_T_flat_node_function
 -- name    : GlobalTheory.T.flat_node_function
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:53:43.975845+00:00
 -- url     : https://prove2.me/theorems/59f5d40b-c972-5af1-a69a-9894ae1f251e

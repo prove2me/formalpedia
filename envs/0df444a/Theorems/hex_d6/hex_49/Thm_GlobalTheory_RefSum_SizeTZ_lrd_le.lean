@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_49.Thm_GlobalTheory_RefSum_SizeTZ_lrd_le
 -- name    : GlobalTheory.RefSum.SizeTZ.lrd_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:45:23.687174+00:00
 -- url     : https://prove2.me/theorems/d649469e-fde8-50b3-9fb1-fca519dfcd95

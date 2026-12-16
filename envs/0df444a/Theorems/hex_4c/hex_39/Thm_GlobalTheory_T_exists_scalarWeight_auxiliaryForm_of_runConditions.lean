@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_39.Thm_GlobalTheory_T_exists_scalarWeight_auxiliaryForm_of_runConditions
 -- name    : GlobalTheory.T.exists_scalarWeight_auxiliaryForm_of_runConditions
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T13:19:48.768114+00:00
 -- url     : https://prove2.me/theorems/4c39d2e9-75ba-5c3a-90f0-2999303e3234

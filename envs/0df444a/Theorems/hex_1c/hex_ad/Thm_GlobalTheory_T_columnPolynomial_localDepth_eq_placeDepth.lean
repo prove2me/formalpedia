@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_ad.Thm_GlobalTheory_T_columnPolynomial_localDepth_eq_placeDepth
 -- name    : GlobalTheory.T.columnPolynomial_localDepth_eq_placeDepth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:41:50.531004+00:00
 -- url     : https://prove2.me/theorems/1cadad62-e91b-52b3-b92c-db28df48d500

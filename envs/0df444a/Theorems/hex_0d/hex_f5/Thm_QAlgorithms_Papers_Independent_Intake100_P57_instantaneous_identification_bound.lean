@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_f5.Thm_QAlgorithms_Papers_Independent_Intake100_P57_instantaneous_identification_bound
 -- name    : QAlgorithms.Papers.Independent.Intake100.P57.instantaneous_identification_bound
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-10-30T13:59:24.186491+00:00
 -- url     : https://prove2.me/theorems/0df51f66-5626-43d4-9737-3763a83d8b98

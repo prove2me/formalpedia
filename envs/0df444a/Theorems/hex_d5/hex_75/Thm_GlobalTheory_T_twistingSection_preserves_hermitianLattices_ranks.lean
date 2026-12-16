@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_75.Thm_GlobalTheory_T_twistingSection_preserves_hermitianLattices_ranks
 -- name    : GlobalTheory.T.twistingSection_preserves_hermitianLattices_ranks
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:15:32.60779+00:00
 -- url     : https://prove2.me/theorems/d575476f-cca7-5f46-9db8-5f862fb0e4b7

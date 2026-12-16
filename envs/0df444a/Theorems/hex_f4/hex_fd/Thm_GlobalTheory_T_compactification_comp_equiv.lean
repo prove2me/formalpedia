@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_fd.Thm_GlobalTheory_T_compactification_comp_equiv
 -- name    : GlobalTheory.T.compactification_comp_equiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T00:37:41.023388+00:00
 -- url     : https://prove2.me/theorems/f4fdf1cb-f547-5807-bb47-1c95c7f61a58

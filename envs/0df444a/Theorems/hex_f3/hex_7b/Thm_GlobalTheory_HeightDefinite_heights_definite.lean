@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_7b.Thm_GlobalTheory_HeightDefinite_heights_definite
 -- name    : GlobalTheory.HeightDefinite.heights_definite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:26:55.084214+00:00
 -- url     : https://prove2.me/theorems/f37be077-700b-57cc-8695-c152dc5918db

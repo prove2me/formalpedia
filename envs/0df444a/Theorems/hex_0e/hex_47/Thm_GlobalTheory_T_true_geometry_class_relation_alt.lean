@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_47.Thm_GlobalTheory_T_true_geometry_class_relation_alt
 -- name    : GlobalTheory.T.true_geometry_class_relation_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:59:30.895708+00:00
 -- url     : https://prove2.me/theorems/0e47c84b-a3ed-5197-ac67-868d8774da07

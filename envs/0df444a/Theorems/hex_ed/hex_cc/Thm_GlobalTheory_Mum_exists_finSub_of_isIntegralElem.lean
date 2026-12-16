@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_cc.Thm_GlobalTheory_Mum_exists_finSub_of_isIntegralElem
 -- name    : GlobalTheory.Mum.exists_finSub_of_isIntegralElem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T08:02:45.507143+00:00
 -- url     : https://prove2.me/theorems/edcc2590-5668-59ee-89ae-c9d5d9d0cc8e

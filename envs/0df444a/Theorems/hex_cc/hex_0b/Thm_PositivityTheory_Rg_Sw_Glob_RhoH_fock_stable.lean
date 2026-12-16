@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_0b.Thm_PositivityTheory_Rg_Sw_Glob_RhoH_fock_stable
 -- name    : PositivityTheory.Rg.Sw.Glob.RhoH.fock_stable
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:16:10.743452+00:00
 -- url     : https://prove2.me/theorems/cc0beb00-4af8-53d8-8a62-21a576f12d62

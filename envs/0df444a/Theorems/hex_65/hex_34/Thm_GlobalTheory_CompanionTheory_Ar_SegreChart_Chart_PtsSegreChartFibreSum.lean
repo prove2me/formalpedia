@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_34.Thm_GlobalTheory_CompanionTheory_Ar_SegreChart_Chart_PtsSegreChartFibreSum
 -- name    : GlobalTheory.CompanionTheory.Ar.SegreChart.Chart.PtsSegreChartFibreSum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:22:53.783679+00:00
 -- url     : https://prove2.me/theorems/65344c55-9cac-5747-868a-e06114937bdf

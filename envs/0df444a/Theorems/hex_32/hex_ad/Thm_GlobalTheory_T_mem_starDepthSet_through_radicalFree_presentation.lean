@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_ad.Thm_GlobalTheory_T_mem_starDepthSet_through_radicalFree_presentation
 -- name    : GlobalTheory.T.mem_starDepthSet_through_radicalFree_presentation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:54:02.650677+00:00
 -- url     : https://prove2.me/theorems/32adfcfe-f0ec-5457-a3b2-526f56a40e64

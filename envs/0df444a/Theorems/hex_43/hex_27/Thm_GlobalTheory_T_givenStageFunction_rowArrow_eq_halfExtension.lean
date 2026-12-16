@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_27.Thm_GlobalTheory_T_givenStageFunction_rowArrow_eq_halfExtension
 -- name    : GlobalTheory.T.givenStageFunction_rowArrow_eq_halfExtension
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:10:15.142855+00:00
 -- url     : https://prove2.me/theorems/4327e9cb-8b1a-5030-ba68-56482ba138fe

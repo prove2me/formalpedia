@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_75.Thm_GlobalTheory_IntFrameDiag_diag_unit_of_intFr
 -- name    : GlobalTheory.IntFrameDiag.diag_unit_of_intFr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-11T06:35:48.373808+00:00
 -- url     : https://prove2.me/theorems/d975ddc7-18d7-5d19-8846-9494b059aea1

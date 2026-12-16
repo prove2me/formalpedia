@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_47.Thm_GlobalTheory_T_kernelChainCharacters_algebraic_unitaryPoints
 -- name    : GlobalTheory.T.kernelChainCharacters_algebraic_unitaryPoints
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:22:59.297467+00:00
 -- url     : https://prove2.me/theorems/9b47c4cd-08b8-57be-ba6a-8777932b409f

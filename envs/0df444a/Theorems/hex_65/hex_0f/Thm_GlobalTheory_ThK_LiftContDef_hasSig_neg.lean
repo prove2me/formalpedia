@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_0f.Thm_GlobalTheory_ThK_LiftContDef_hasSig_neg
 -- name    : GlobalTheory.ThK.LiftContDef.hasSig_neg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:44:23.3965+00:00
 -- url     : https://prove2.me/theorems/650ff1e6-1c3d-5383-b1e0-93f16a41c24b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_8a.Thm_GlobalTheory_TensBalUniq_gm_locU
 -- name    : GlobalTheory.TensBalUniq.gm_locU
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:14:50.031487+00:00
 -- url     : https://prove2.me/theorems/c08ae4e3-7707-5523-b16b-a045dc8836d4

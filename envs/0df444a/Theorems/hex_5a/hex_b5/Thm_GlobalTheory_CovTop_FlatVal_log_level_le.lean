@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_b5.Thm_GlobalTheory_CovTop_FlatVal_log_level_le
 -- name    : GlobalTheory.CovTop.FlatVal.log_level_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:12:45.145163+00:00
 -- url     : https://prove2.me/theorems/5ab51033-1cc0-5ec0-91de-f27d790ed912

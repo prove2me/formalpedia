@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_df.Thm_GlobalTheory_CompPetOrth_petE_rdU_ne_top
 -- name    : GlobalTheory.CompPetOrth.petE_rdU_ne_top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:14:26.510576+00:00
 -- url     : https://prove2.me/theorems/e9df22ba-bc8b-5a17-bba7-d072ddc75d8f

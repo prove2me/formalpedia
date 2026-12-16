@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_c2.Thm_GlobalTheory_FlipReps_flip_reps
 -- name    : GlobalTheory.FlipReps.flip_reps
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T03:26:11.278032+00:00
 -- url     : https://prove2.me/theorems/64c2a8e0-7724-58bc-a466-12f8e1723830

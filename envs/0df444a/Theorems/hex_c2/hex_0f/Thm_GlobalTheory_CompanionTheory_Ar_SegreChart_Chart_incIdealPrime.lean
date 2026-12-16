@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_0f.Thm_GlobalTheory_CompanionTheory_Ar_SegreChart_Chart_incIdealPrime
 -- name    : GlobalTheory.CompanionTheory.Ar.SegreChart.Chart.incIdealPrime
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:22:31.183007+00:00
 -- url     : https://prove2.me/theorems/c20f0c0a-a44f-5ed9-a923-ad7a42a2e0de

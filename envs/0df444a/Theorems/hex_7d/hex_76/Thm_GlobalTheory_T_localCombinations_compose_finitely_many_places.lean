@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_76.Thm_GlobalTheory_T_localCombinations_compose_finitely_many_places
 -- name    : GlobalTheory.T.localCombinations_compose_finitely_many_places
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:25:27.78811+00:00
 -- url     : https://prove2.me/theorems/7d768b46-333f-5181-9a30-b635770b3848

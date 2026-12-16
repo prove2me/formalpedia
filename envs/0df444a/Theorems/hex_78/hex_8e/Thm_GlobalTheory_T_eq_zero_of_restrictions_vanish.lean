@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_8e.Thm_GlobalTheory_T_eq_zero_of_restrictions_vanish
 -- name    : GlobalTheory.T.eq_zero_of_restrictions_vanish
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T13:53:18.786552+00:00
 -- url     : https://prove2.me/theorems/788e006d-5e9c-50dc-a718-7606dc1c36b5

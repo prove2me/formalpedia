@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_4a.Thm_GlobalTheory_FlatTw_Mul_twSec_mulEquiv_integral
 -- name    : GlobalTheory.FlatTw.Mul.twSec_mulEquiv_integral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:43:12.564589+00:00
 -- url     : https://prove2.me/theorems/3e4aa034-c64e-5768-b890-fbb211d257e6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_57.Thm_GlobalTheory_T_weil_datum_splitting_characters
 -- name    : GlobalTheory.T.weil_datum_splitting_characters
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:11:43.213758+00:00
 -- url     : https://prove2.me/theorems/7457b443-ba10-5e9b-bd20-cece75633285

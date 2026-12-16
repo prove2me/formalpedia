@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_61.Thm_GlobalTheory_T_pair_double_descent
 -- name    : GlobalTheory.T.pair_double_descent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-14T06:03:23.754289+00:00
 -- url     : https://prove2.me/theorems/4361a5b1-fe02-52ed-8c5c-63494ad1756b

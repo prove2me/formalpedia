@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_6f.Thm_GlobalTheory_CompanionTheory_Ar_SegreChart_Chart_PtsGenericCount
 -- name    : GlobalTheory.CompanionTheory.Ar.SegreChart.Chart.PtsGenericCount
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:21:13.528549+00:00
 -- url     : https://prove2.me/theorems/9b6f5f38-2c3b-51ff-af96-d21b7c15121c

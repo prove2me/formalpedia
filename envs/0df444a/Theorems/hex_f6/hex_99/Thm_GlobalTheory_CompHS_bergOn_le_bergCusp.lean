@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_99.Thm_GlobalTheory_CompHS_bergOn_le_bergCusp
 -- name    : GlobalTheory.CompHS.bergOn_le_bergCusp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:42:04.224149+00:00
 -- url     : https://prove2.me/theorems/f699e844-c967-58ac-870e-85b15ad1fb45

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_79.Thm_OAI_NumberTheory_ERH_extended_riemann_hypothesis
 -- name    : OAI.NumberTheory.ERH.extended_riemann_hypothesis
--- status  : Open
+-- status  : Proved
 -- author  : @dbenbenn
 -- created : 2026-12-14T22:00:50.014375+00:00
 -- url     : https://prove2.me/theorems/5e799c0e-cb20-5a73-bd25-1e80135bfb84

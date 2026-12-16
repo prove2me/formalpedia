@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_dc.Thm_GlobalTheory_T_log_kappa_length_bounds
 -- name    : GlobalTheory.T.log_kappa_length_bounds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:51:09.635426+00:00
 -- url     : https://prove2.me/theorems/aadca0f7-642a-5fca-9df2-60bbcffd0cfa

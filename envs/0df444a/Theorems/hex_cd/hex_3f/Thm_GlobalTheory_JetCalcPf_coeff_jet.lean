@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_3f.Thm_GlobalTheory_JetCalcPf_coeff_jet
 -- name    : GlobalTheory.JetCalcPf.coeff_jet
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:14:51.773542+00:00
 -- url     : https://prove2.me/theorems/cd3f9f18-53c8-5910-993e-85c06cdd71bd

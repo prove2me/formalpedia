@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_17.Thm_GlobalTheory_ThK_EvFactor_eq_smul_of_loc
 -- name    : GlobalTheory.ThK.EvFactor.eq_smul_of_loc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:35:13.952571+00:00
 -- url     : https://prove2.me/theorems/3317bf14-3b37-5a8b-b54c-27fde31d5478

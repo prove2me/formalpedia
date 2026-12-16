@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_ef.Thm_GlobalTheory_ThK_Bot_SplitVal_pow_combine
 -- name    : GlobalTheory.ThK.Bot.SplitVal.pow_combine
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:32:23.471896+00:00
 -- url     : https://prove2.me/theorems/86efd274-0130-5764-9413-d48886cc678b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_7a.Thm_GlobalTheory_T_published_local_theory_consequence
 -- name    : GlobalTheory.T.published_local_theory_consequence
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T22:06:17.767481+00:00
 -- url     : https://prove2.me/theorems/f37a1253-c82b-5fdd-8d6f-eab7f2940bef

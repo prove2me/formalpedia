@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_29.Thm_GlobalTheory_FlatCore_cuspOn_cancel
 -- name    : GlobalTheory.FlatCore.cuspOn_cancel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T21:09:50.753948+00:00
 -- url     : https://prove2.me/theorems/01298ac2-07ec-58d7-9264-18679b3bb9eb

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_b6.Thm_GlobalTheory_RealMult_Obj_invertible_detOmega
 -- name    : GlobalTheory.RealMult.Obj.invertible_detOmega
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:34:25.818065+00:00
 -- url     : https://prove2.me/theorems/ecb6b2f0-85b6-5dfc-966c-e39d94f7f411

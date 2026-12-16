@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_75.Thm_GlobalTheory_CovDetect_exists_good_cmPt_frame_ne_zero
 -- name    : GlobalTheory.CovDetect.exists_good_cmPt_frame_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T17:16:58.316386+00:00
 -- url     : https://prove2.me/theorems/e9755619-3fa2-5255-96a7-ce1084e5dfbe

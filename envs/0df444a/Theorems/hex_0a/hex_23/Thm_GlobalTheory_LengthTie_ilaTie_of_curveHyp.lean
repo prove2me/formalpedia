@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_23.Thm_GlobalTheory_LengthTie_ilaTie_of_curveHyp
 -- name    : GlobalTheory.LengthTie.ilaTie_of_curveHyp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:13:30.243572+00:00
 -- url     : https://prove2.me/theorems/0a2395e2-45c8-55fa-a7bb-1c646d8d526f

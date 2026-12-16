@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_15.Thm_GlobalTheory_ThK_LiftContDef_polData_le_schA
 -- name    : GlobalTheory.ThK.LiftContDef.polData_le_schA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:43:54.604601+00:00
 -- url     : https://prove2.me/theorems/f715b611-b684-574d-85fa-19b7bf5aaaae

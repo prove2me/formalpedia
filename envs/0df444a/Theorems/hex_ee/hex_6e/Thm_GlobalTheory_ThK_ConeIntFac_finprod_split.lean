@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_6e.Thm_GlobalTheory_ThK_ConeIntFac_finprod_split
 -- name    : GlobalTheory.ThK.ConeIntFac.finprod_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:39:13.178485+00:00
 -- url     : https://prove2.me/theorems/ee6ed788-5455-54cd-a3d4-13c2a86fb122

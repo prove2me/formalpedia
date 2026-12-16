@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_de.Thm_GlobalTheory_T_exists_framedPoint_liesOn_component_cmCurve_field
 -- name    : GlobalTheory.T.exists_framedPoint_liesOn_component_cmCurve_field
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:16:19.188584+00:00
 -- url     : https://prove2.me/theorems/83de6b82-c6b6-5f6a-8a21-b969c4bbffc1

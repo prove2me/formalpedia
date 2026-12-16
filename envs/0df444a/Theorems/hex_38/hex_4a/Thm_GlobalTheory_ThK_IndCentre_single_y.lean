@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_4a.Thm_GlobalTheory_ThK_IndCentre_single_y
 -- name    : GlobalTheory.ThK.IndCentre.single_y
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:40:33.390818+00:00
 -- url     : https://prove2.me/theorems/384a0c40-75d4-57fd-992a-ebd4d5f35654

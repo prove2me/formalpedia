@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_b6.Thm_GlobalTheory_TensRosati_sum_left
 -- name    : GlobalTheory.TensRosati.sum_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:21:56.011347+00:00
 -- url     : https://prove2.me/theorems/1fb65faf-a374-5fae-a379-9eab0b703cbc

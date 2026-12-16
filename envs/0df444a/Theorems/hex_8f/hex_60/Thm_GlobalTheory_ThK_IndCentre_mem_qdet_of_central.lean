@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_60.Thm_GlobalTheory_ThK_IndCentre_mem_qdet_of_central
 -- name    : GlobalTheory.ThK.IndCentre.mem_qdet_of_central
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:43:00.90587+00:00
 -- url     : https://prove2.me/theorems/8f60f15a-2f68-56a1-86cf-938d44a63f54

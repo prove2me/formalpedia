@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_2f.Thm_GlobalTheory_AdForm_VacAll_vacT_one
 -- name    : GlobalTheory.AdForm.VacAll.vacT_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:40:12.613929+00:00
 -- url     : https://prove2.me/theorems/622fa77d-a32f-5dac-a629-f87c1d27740e

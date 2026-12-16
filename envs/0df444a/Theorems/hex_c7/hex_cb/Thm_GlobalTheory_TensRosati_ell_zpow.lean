@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_cb.Thm_GlobalTheory_TensRosati_ell_zpow
 -- name    : GlobalTheory.TensRosati.ell_zpow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:39:03.022119+00:00
 -- url     : https://prove2.me/theorems/c7cb08dd-718b-5ae9-a71b-a2ca6b0f5798

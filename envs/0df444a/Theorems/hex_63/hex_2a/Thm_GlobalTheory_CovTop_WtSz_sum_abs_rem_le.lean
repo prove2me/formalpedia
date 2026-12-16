@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_2a.Thm_GlobalTheory_CovTop_WtSz_sum_abs_rem_le
 -- name    : GlobalTheory.CovTop.WtSz.sum_abs_rem_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:17:03.078493+00:00
 -- url     : https://prove2.me/theorems/632a746b-e648-5c3a-9a13-ced748e0900a

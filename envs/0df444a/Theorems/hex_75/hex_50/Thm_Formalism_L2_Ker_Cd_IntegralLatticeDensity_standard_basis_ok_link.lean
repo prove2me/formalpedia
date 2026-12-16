@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_50.Thm_Formalism_L2_Ker_Cd_IntegralLatticeDensity_standard_basis_ok_link
 -- name    : Formalism.L2.Ker.Cd.IntegralLatticeDensity.standard_basis_ok_link
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T09:22:01.289733+00:00
 -- url     : https://prove2.me/theorems/7550b3e1-1494-5fb6-a77c-6df7019d8de6

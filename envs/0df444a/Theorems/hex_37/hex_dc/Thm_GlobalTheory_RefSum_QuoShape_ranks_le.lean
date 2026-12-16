@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_dc.Thm_GlobalTheory_RefSum_QuoShape_ranks_le
 -- name    : GlobalTheory.RefSum.QuoShape.ranks_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:14:45.792564+00:00
 -- url     : https://prove2.me/theorems/37dc51ea-0606-5037-8952-229ffa95f6ca

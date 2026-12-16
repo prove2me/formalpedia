@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_5c.Thm_GlobalTheory_T_weil_pair_rational_invariance
 -- name    : GlobalTheory.T.weil_pair_rational_invariance
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T17:37:48.561407+00:00
 -- url     : https://prove2.me/theorems/525cd1f9-d8bc-5321-84aa-f1a4d777dc01

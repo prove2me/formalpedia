@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_fd.Thm_GlobalTheory_T_torus_spread_lattice_map_commutes_endomorphisms
 -- name    : GlobalTheory.T.torus_spread_lattice_map_commutes_endomorphisms
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:52:42.471254+00:00
 -- url     : https://prove2.me/theorems/d1fde5f6-ee29-5338-8107-9e69ba66c586

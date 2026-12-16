@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_b6.Thm_GlobalTheory_Core_Mi_LatMatch_SplitOff_splitsAt
 -- name    : GlobalTheory.Core.Mi.LatMatch.SplitOff.splitsAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-11T06:20:08.819857+00:00
 -- url     : https://prove2.me/theorems/2eb61aee-c0fa-5170-87c6-ce67bc52d0b8

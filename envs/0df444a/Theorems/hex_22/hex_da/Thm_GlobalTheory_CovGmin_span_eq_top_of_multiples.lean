@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_da.Thm_GlobalTheory_CovGmin_span_eq_top_of_multiples
 -- name    : GlobalTheory.CovGmin.span_eq_top_of_multiples
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:43:28.456828+00:00
 -- url     : https://prove2.me/theorems/22da318a-4246-55ba-820b-75ee3822af65

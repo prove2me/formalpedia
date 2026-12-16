@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_dd.Thm_GlobalTheory_FinPl_ScalarDual_cond_dual
 -- name    : GlobalTheory.FinPl.ScalarDual.cond_dual
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T03:00:57.058604+00:00
 -- url     : https://prove2.me/theorems/32dda989-7dc1-585a-a5de-60b43d6b6c5f

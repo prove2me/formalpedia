@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_14.Thm_GlobalTheory_T_trace_shortSeries_eq_mul_adelicSeries
 -- name    : GlobalTheory.T.trace_shortSeries_eq_mul_adelicSeries
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:57:49.821612+00:00
 -- url     : https://prove2.me/theorems/46146def-619d-5403-b08c-fcc745345f2f

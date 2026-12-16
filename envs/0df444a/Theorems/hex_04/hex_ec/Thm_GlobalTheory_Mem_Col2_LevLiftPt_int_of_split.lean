@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_ec.Thm_GlobalTheory_Mem_Col2_LevLiftPt_int_of_split
 -- name    : GlobalTheory.Mem.Col2.LevLiftPt.int_of_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T05:51:15.997872+00:00
 -- url     : https://prove2.me/theorems/04ec6e4a-cabe-50de-9aa8-7b5ddd8032b3

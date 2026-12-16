@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_15.Thm_GlobalTheory_ThFam_secScal_generic
 -- name    : GlobalTheory.ThFam.secScal_generic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:40:09.133506+00:00
 -- url     : https://prove2.me/theorems/aa15a1b9-7906-522e-ad29-04d5e4a1d78f

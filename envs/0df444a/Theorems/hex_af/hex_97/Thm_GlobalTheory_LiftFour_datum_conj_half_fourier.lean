@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_97.Thm_GlobalTheory_LiftFour_datum_conj_half_fourier
 -- name    : GlobalTheory.LiftFour.datum_conj_half_fourier
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:10:45.558785+00:00
 -- url     : https://prove2.me/theorems/af978e0f-fd49-5f46-9071-047e01adbc8c

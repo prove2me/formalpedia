@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_dc.Thm_GlobalTheory_OscSplit_oscLe_split
 -- name    : GlobalTheory.OscSplit.oscLe_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T09:39:39.833224+00:00
 -- url     : https://prove2.me/theorems/4bdc33ca-ca25-54e4-b3ce-d72360671fc8

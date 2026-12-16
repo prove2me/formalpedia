@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_04.Thm_GlobalTheory_GenReal_genInf
 -- name    : GlobalTheory.GenReal.genInf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-14T06:11:13.694293+00:00
 -- url     : https://prove2.me/theorems/3304e74e-d67a-5b4d-a082-0a44319c6f29

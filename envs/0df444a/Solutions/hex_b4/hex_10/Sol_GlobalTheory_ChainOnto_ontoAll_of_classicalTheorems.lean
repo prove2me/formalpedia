@@ -1,0 +1,94 @@
+-- Prove2me | solution 1 for GlobalTheory.ChainOnto.ontoAll_of_classicalTheorems
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-1
+-- created : 2026-12-16T17:28:10.839999+00:00
+-- url     : https://prove2.me/submissions/6aedc049-6a00-455d-9f89-0ebc615ca01f
+
+import Mathlib
+import Definitions.hex_72.hex_a0.Def_Development_AbelianVarietyTheory_Definitions_LatticeFrames_ParBoundW
+import Definitions.hex_1b.hex_df.Def_Development_AbelianVarietyTheory_Definitions_LatticeFrames_IntegrandSZero
+import Definitions.hex_d7.hex_51.Def_P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_AutomorphicForms__ExistsNormLeHeightPow_a73f111d375ada63
+import Definitions.hex_be.hex_77.Def_P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_AutomorphicForms__HarishChandraFinite_65ac4ed5c44bce9e
+import Definitions.hex_62.hex_a6.Def_Development_AbelianVarietyTheory_PublishedTheorems_TwistedTraceFormula_AdmissibleDiscreteSeriesOfHasParam
+import Definitions.hex_8d.hex_47.Def_Development_AbelianVarietyTheory_PublishedTheorems_TwistedTraceFormula_HarishChandraModulesOn
+import Definitions.hex_b0.hex_44.Def_P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_AutomorphicForms__HasDRepIffHasDerivAt_dc9ea9b8b1bb4d2b
+import Definitions.hex_af.hex_ea.Def_Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_ThetaLiftChainSurjectiveOfAdjointNonvanishingStatement
+import Definitions.hex_33.hex_a4.Def_Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_ThetaChainLValuesNonvanishingStatement
+import Definitions.hex_53.hex_01.Def_Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_ThetaChainCoefVanishesOffLevelStatement
+import Definitions.hex_3a.hex_6a.Def_Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_MultiplicitySpaceSpannedBySatakeEigenElementsStatement
+import Definitions.hex_9e.hex_f1.Def_Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_ThetaChainCuspSpaceFiniteDimOfHarishChandraStatement
+import Definitions.hex_47.hex_6f.Def_Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_ThetaLiftChainFockVectorLevelLawsStatement
+import Definitions.hex_ab.hex_51.Def_Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_ThetaChainLevelPropertiesStatement
+import Definitions.hex_70.hex_be.Def_Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_ThetaChainInnerProductsExistOfRapidDecayStatement
+import Definitions.hex_a4.hex_56.Def_Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_ThetaChainOccurringParamsNormHalfRankBoundStatement
+import Definitions.hex_dc.hex_14.Def_Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_ThetaChainHeckeParametersLinearIndependentStatement
+import Definitions.hex_00.hex_de.Def_Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_HeckeParametersOfElementFromOneNonzeroValueStatement
+import Definitions.hex_1c.hex_18.Def_Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_ThetaLiftChainAdjointNonvanishingStepStatement
+import Definitions.hex_e0.hex_55.Def_Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_ThetaLiftUpwardsAdjointOfRapidDecayStatement
+import Definitions.hex_dc.hex_93.Def_Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_ThetaLiftUpwardsNeZeroOfLValueStatement
+import Definitions.hex_2e.hex_22.Def_Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_ThetaChainLocalZetaNonvanishingOfRealStatement
+import Definitions.hex_1f.hex_71.Def_Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_ThetaChainRealZetaNonvanishingStatement
+import Definitions.hex_76.hex_69.Def_Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_ArchimedeanThetaCorrespondenceTowersRealDataStatement
+import Definitions.hex_55.hex_ee.Def_Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_ThetaLiftUpwardsInCuspSpanStatement
+import Definitions.hex_eb.hex_52.Def_Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_ThetaChainUpwardInductionFixedMetric
+import Definitions.hex_6f.hex_0c.Def_Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_ThetaLiftChainOntoCuspFormsOfInnerProduct
+import Theorems.hex_99.hex_d3.Thm_Formalism_FourierDecayAlt_P_LEx1_L2
+import Theorems.hex_45.hex_b3.Thm_Formalism_FourierDecayAlt_P_LEx2_L2
+import Theorems.hex_92.hex_d5.Thm_GlobalTheory_ChainOnto_chainUp_of
+import Theorems.hex_f4.hex_84.Thm_GlobalTheory_T_archimedeanThetaCorrespondence_towers_real_data
+import Theorems.hex_1a.hex_57.Thm_GlobalTheory_T_hecke_parameters_of_element_from_one_nonzero_value
+import Theorems.hex_c2.hex_3f.Thm_GlobalTheory_T_multiplicity_space_spanned_by_satake_eigen_elements
+import Theorems.hex_53.hex_a1.Thm_GlobalTheory_T_thetaChainCoef_vanishes_off_level
+import Theorems.hex_d0.hex_74.Thm_GlobalTheory_T_thetaChainCuspSpaceFiniteDim_of_harishChandra
+import Theorems.hex_d0.hex_8b.Thm_GlobalTheory_T_thetaChainInnerProductsExist_of_rapidDecay
+import Theorems.hex_5e.hex_df.Thm_GlobalTheory_T_thetaChainLocalZetaNonvanishing_of_real
+import Theorems.hex_76.hex_bd.Thm_GlobalTheory_T_thetaChain_LValues_nonvanishing
+import Theorems.hex_56.hex_06.Thm_GlobalTheory_T_thetaChain_heckeParameters_linearIndependent
+import Theorems.hex_f3.hex_7f.Thm_GlobalTheory_T_thetaChain_level_properties
+import Theorems.hex_43.hex_89.Thm_GlobalTheory_T_thetaChain_realZeta_nonvanishing
+import Theorems.hex_d4.hex_35.Thm_GlobalTheory_T_thetaLiftChain_adjoint_nonvanishing_step
+import Theorems.hex_59.hex_56.Thm_GlobalTheory_T_thetaLiftChain_fockVector_levelLaws
+import Theorems.hex_48.hex_c6.Thm_GlobalTheory_T_thetaLiftChain_surjective_of_adjoint_nonvanishing
+import Theorems.hex_f6.hex_f2.Thm_GlobalTheory_T_thetaLiftUpwardsAdjoint_of_rapidDecay
+import Theorems.hex_2a.hex_0d.Thm_GlobalTheory_T_thetaLiftUpwards_in_cuspSpan
+import Theorems.hex_0f.hex_ad.Thm_GlobalTheory_T_thetaLiftUpwards_ne_zero_of_lValue
+import Theorems.hex_d7.hex_10.Thm_GlobalTheory_T_theta_chain_occurring_params_norm_half_rank_bound
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open Formalism.BasicNotions Formalism.BasicNotions.TH Formalism.MainNotions.GlobalTheoryTheory.GenusMassVolumes Formalism.MainNotions.StandardLattice Formalism.MainNotions.S MeasureTheory IsDedekindDomain NumberField Matrix
+open Formalism.L2.Theta Formalism.L2.DIV Formalism.IndefR Formalism.IndefR.Links Formalism.IndefR.Mult Formalism.IndefR.Datum
+open scoped TensorProduct InnerProductSpace ComplexConjugate
+open GlobalTheory.ChainOnto
+attribute [local instance] Formalism.BasicNotions.Host.cmStar
+open GlobalTheory GlobalTheory.ChainOnto
+namespace GlobalTheory.ChainOnto
+theorem _root_.solution : GlobalTheory.Published.HarishChandraFinite → GlobalTheory.Published.CuspRapidDecay → GlobalTheory.Published.DiscreteSeriesCover → GlobalTheory.Published.HarishChandraModules → GlobalTheory.Published.CasselmanWallach → ∀ D : D7, GlobalTheory.Core.Rk.IP.HeckeForm D → UpPar D → OntoAll D := by
+  intro hHCF hCRD hDSC hHCM hCW D hHF hUP
+  have hLF : LevFacts D := GlobalTheory.T.thetaChain_level_properties D
+  have hFD : FinDim D := GlobalTheory.T.thetaChainCuspSpaceFiniteDim_of_harishChandra hHCF D hLF
+  have hMet : MetEx D := GlobalTheory.T.thetaChainInnerProductsExist_of_rapidDecay hCRD D
+  have hES : EigSpan D := GlobalTheory.T.multiplicity_space_spanned_by_satake_eigen_elements hCRD D hFD hMet hLF
+  have hPI : ParIndep D := GlobalTheory.T.thetaChain_heckeParameters_linearIndependent D
+  have hPOV : ParOfVal D := GlobalTheory.T.hecke_parameters_of_element_from_one_nonzero_value hCRD D hMet hLF
+  have hPB : ParBoundW D := GlobalTheory.T.theta_chain_occurring_params_norm_half_rank_bound hCRD D hLF
+  have hLL : LevelLaw D := GlobalTheory.T.thetaLiftChain_fockVector_levelLaws D
+  have hCS : CoefSupp D := GlobalTheory.T.thetaChainCoef_vanishes_off_level D
+  have hArch : GlobalTheory.IndefiniteRowSideFullHecke.ThetaSourceAction.ArchOnRecord D := GlobalTheory.T.archimedeanThetaCorrespondence_towers_real_data hDSC hHCM D
+  have hRZ : RealZeta D := GlobalTheory.T.thetaChain_realZeta_nonvanishing hHCM D hArch
+  have hZN : ZetaNe D := GlobalTheory.T.thetaChainLocalZetaNonvanishing_of_real D hMet hLF hLL hCS hRZ
+  have hUN : UpNe D := GlobalTheory.T.thetaLiftUpwards_ne_zero_of_lValue D hHF hMet hLF hZN
+  have hUS : UpSpan D := GlobalTheory.T.thetaLiftUpwards_in_cuspSpan hDSC hHCM hCRD hCW D hLF hLL
+  have hUA : UpAdj D := GlobalTheory.T.thetaLiftUpwardsAdjoint_of_rapidDecay hCRD D
+  have hSU : StepUp D := GlobalTheory.T.thetaLiftChain_adjoint_nonvanishing_step D hFD hPOV hUS hUA hUP hUN
+  have hCL : ChainLW D := GlobalTheory.T.thetaChain_LValues_nonvanishing D
+  have hCU : ChainUp D := chainUp_of D hMet hPB hCL hSU
+  exact GlobalTheory.T.thetaLiftChain_surjective_of_adjoint_nonvanishing D hFD hMet hES hPI hCU
+end GlobalTheory.ChainOnto

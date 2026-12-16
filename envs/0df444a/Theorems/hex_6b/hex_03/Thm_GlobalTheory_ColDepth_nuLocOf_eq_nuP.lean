@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_03.Thm_GlobalTheory_ColDepth_nuLocOf_eq_nuP
 -- name    : GlobalTheory.ColDepth.nuLocOf_eq_nuP
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T06:06:25.172006+00:00
 -- url     : https://prove2.me/theorems/6b031e8d-416a-5706-8295-a5296d0d6470

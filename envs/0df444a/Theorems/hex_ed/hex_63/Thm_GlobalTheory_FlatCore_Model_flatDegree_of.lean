@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_63.Thm_GlobalTheory_FlatCore_Model_flatDegree_of
 -- name    : GlobalTheory.FlatCore.Model.flatDegree_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T01:29:34.35869+00:00
 -- url     : https://prove2.me/theorems/ed6322ac-d082-59a7-95ed-af0c552e08c5

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_32.Thm_GlobalTheory_T_top_vector_mem_extra_projection
 -- name    : GlobalTheory.T.top_vector_mem_extra_projection
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T13:36:09.588088+00:00
 -- url     : https://prove2.me/theorems/9d325a5f-640a-52fa-9951-298931f687f4

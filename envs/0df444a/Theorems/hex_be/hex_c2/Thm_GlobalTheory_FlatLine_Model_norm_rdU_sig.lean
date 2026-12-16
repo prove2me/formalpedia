@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_c2.Thm_GlobalTheory_FlatLine_Model_norm_rdU_sig
 -- name    : GlobalTheory.FlatLine.Model.norm_rdU_sig
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:15:25.010394+00:00
 -- url     : https://prove2.me/theorems/bec23b8a-1ed7-5aa4-89e3-5d8c57de20d6

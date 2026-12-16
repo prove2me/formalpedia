@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_5b.Thm_GlobalTheory_CoverInt_pull_intAt_iff
 -- name    : GlobalTheory.CoverInt.pull_intAt_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:12:41.504933+00:00
 -- url     : https://prove2.me/theorems/425b7094-dd91-505e-84f9-7d80d8b777d6

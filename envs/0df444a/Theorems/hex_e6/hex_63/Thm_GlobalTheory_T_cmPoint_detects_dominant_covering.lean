@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_63.Thm_GlobalTheory_T_cmPoint_detects_dominant_covering
 -- name    : GlobalTheory.T.cmPoint_detects_dominant_covering
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:53:05.832616+00:00
 -- url     : https://prove2.me/theorems/e663e8c5-f220-50fb-bfe9-ac9d53065f61

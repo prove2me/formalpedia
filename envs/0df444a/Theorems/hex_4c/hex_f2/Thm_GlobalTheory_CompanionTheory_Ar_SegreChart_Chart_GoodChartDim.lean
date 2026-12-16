@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_f2.Thm_GlobalTheory_CompanionTheory_Ar_SegreChart_Chart_GoodChartDim
 -- name    : GlobalTheory.CompanionTheory.Ar.SegreChart.Chart.GoodChartDim
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:23:03.456584+00:00
 -- url     : https://prove2.me/theorems/4cf20eb3-eccc-5dc5-bdb1-8ea70c8c5120

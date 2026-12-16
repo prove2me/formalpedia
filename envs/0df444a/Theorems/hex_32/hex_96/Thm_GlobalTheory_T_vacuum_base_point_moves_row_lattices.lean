@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_96.Thm_GlobalTheory_T_vacuum_base_point_moves_row_lattices
 -- name    : GlobalTheory.T.vacuum_base_point_moves_row_lattices
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:09:44.504527+00:00
 -- url     : https://prove2.me/theorems/3296a21e-c6b2-5046-863f-7efb615e490c

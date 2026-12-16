@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_4c.Thm_GlobalTheory_Mem_Top_Bl_TieModel_isCrd_determines
 -- name    : GlobalTheory.Mem.Top.Bl.TieModel.isCrd_determines
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T14:46:02.363407+00:00
 -- url     : https://prove2.me/theorems/074cd9b1-951d-52fb-909d-521cd1786c34

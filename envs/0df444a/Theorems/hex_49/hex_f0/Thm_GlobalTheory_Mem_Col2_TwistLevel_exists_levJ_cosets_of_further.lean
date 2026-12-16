@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_f0.Thm_GlobalTheory_Mem_Col2_TwistLevel_exists_levJ_cosets_of_further
 -- name    : GlobalTheory.Mem.Col2.TwistLevel.exists_levJ_cosets_of_further
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T05:57:00.504739+00:00
 -- url     : https://prove2.me/theorems/49f035be-45ae-5f9f-b8c5-da684e0f2e5b

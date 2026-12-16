@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_c8.Thm_GlobalTheory_Nef_ratRigid_of_fibre
 -- name    : GlobalTheory.Nef.ratRigid_of_fibre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:17:51.821424+00:00
 -- url     : https://prove2.me/theorems/12c88da7-4986-5570-8de6-74b2486ce96f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_58.Thm_GlobalTheory_FockTransl_tame_kills_real_translates
 -- name    : GlobalTheory.FockTransl.tame_kills_real_translates
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:53:25.213015+00:00
 -- url     : https://prove2.me/theorems/5558161f-f87a-5c6a-a947-630e58e26e27

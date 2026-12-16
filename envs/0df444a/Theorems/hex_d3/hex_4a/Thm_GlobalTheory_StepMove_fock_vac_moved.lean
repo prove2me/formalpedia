@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_4a.Thm_GlobalTheory_StepMove_fock_vac_moved
 -- name    : GlobalTheory.StepMove.fock_vac_moved
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:11:18.65104+00:00
 -- url     : https://prove2.me/theorems/d34a6d9d-9cc3-57fa-9df9-7b014865df6b

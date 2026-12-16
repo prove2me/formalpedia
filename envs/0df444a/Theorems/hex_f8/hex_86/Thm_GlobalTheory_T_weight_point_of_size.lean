@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_86.Thm_GlobalTheory_T_weight_point_of_size
 -- name    : GlobalTheory.T.weight_point_of_size
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:13:46.550508+00:00
 -- url     : https://prove2.me/theorems/f886832c-709d-5e3f-b570-ea1ee8693931

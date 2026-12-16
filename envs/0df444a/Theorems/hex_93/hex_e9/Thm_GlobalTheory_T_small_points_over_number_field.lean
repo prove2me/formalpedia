@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_e9.Thm_GlobalTheory_T_small_points_over_number_field
 -- name    : GlobalTheory.T.small_points_over_number_field
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:33:06.246015+00:00
 -- url     : https://prove2.me/theorems/93e9a292-3e13-5713-af7d-73132ccc89ae

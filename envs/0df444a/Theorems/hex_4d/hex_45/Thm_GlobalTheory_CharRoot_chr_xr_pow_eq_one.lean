@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_45.Thm_GlobalTheory_CharRoot_chr_xr_pow_eq_one
 -- name    : GlobalTheory.CharRoot.chr_xr_pow_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:34:21.308129+00:00
 -- url     : https://prove2.me/theorems/4d452459-210e-5941-b832-9a2063f4906f

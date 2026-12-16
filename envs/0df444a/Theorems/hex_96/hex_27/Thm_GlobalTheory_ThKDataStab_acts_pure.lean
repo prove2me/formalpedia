@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_27.Thm_GlobalTheory_ThKDataStab_acts_pure
 -- name    : GlobalTheory.ThKDataStab.acts_pure
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T11:36:33.109944+00:00
 -- url     : https://prove2.me/theorems/96279adf-e443-5345-a740-52688a43e96d

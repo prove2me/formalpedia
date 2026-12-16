@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_07.Thm_GlobalTheory_T_uniformisedGroupHom_induced_maps_unique
 -- name    : GlobalTheory.T.uniformisedGroupHom_induced_maps_unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:10:39.900635+00:00
 -- url     : https://prove2.me/theorems/f807492a-079b-59ef-a020-d2758000cb3c

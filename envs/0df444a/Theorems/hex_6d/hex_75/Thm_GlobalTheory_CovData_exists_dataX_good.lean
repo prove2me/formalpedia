@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_75.Thm_GlobalTheory_CovData_exists_dataX_good
 -- name    : GlobalTheory.CovData.exists_dataX_good
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T10:47:52.137896+00:00
 -- url     : https://prove2.me/theorems/6d7537c8-b0e5-5667-bf4b-41bc2ada0fa5

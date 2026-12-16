@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_e9.Thm_GlobalTheory_T_baseChain_stageX_is_of_pkHyp
 -- name    : GlobalTheory.T.baseChain_stageX_is_of_pkHyp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T17:24:08.052849+00:00
 -- url     : https://prove2.me/theorems/f5e98aac-0f55-52e6-95e5-e869714d5d8d

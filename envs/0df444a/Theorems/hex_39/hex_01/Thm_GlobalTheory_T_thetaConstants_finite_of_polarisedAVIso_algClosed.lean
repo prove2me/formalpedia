@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_01.Thm_GlobalTheory_T_thetaConstants_finite_of_polarisedAVIso_algClosed
 -- name    : GlobalTheory.T.thetaConstants_finite_of_polarisedAVIso_algClosed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:47:27.485655+00:00
 -- url     : https://prove2.me/theorems/3901c5ef-df37-5928-ab62-4c355f7ca939

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_35.Thm_GlobalTheory_ShareOn_Definite_share_definite
 -- name    : GlobalTheory.ShareOn.Definite.share_definite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T11:33:31.392484+00:00
 -- url     : https://prove2.me/theorems/fe35843d-b02e-5865-af26-968217abe63a

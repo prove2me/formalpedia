@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_be.Thm_GlobalTheory_T_associated_psi_coordinates_of_tau_units
 -- name    : GlobalTheory.T.associated_psi_coordinates_of_tau_units
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:25:00.638615+00:00
 -- url     : https://prove2.me/theorems/debe58a7-0f15-5a39-b75d-076bfcd4fd99

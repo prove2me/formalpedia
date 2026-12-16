@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_79.Thm_GlobalTheory_T_rationalSquaringPathsRigid_of_fibre
 -- name    : GlobalTheory.T.rationalSquaringPathsRigid_of_fibre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:42:56.15362+00:00
 -- url     : https://prove2.me/theorems/f079d071-a2ce-534f-88b8-1ca7ffae4044

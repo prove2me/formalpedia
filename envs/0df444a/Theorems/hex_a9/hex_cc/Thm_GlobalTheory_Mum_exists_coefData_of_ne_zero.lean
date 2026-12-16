@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_cc.Thm_GlobalTheory_Mum_exists_coefData_of_ne_zero
 -- name    : GlobalTheory.Mum.exists_coefData_of_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T08:05:23.422638+00:00
 -- url     : https://prove2.me/theorems/a9cc63fc-4434-5d81-a4f2-c6bf3a00f78d

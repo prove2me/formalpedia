@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_c7.Thm_P2M_GlobalTheory_T_realEq_of_colOK__18b5080f1c5a
 -- name    : P2M_GlobalTheory_T_realEq_of_colOK__18b5080f1c5a
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T15:05:34.231509+00:00
 -- url     : https://prove2.me/theorems/a1c7484c-f342-50c7-9df9-6f2f08709082

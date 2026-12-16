@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_07.Thm_GlobalTheory_Mem_Col2_ChExM_exists_charts
 -- name    : GlobalTheory.Mem.Col2.ChExM.exists_charts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T03:08:21.898229+00:00
 -- url     : https://prove2.me/theorems/4c07019b-1d5b-5c26-83cf-e5bb60186b8d

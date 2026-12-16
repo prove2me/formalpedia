@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_7f.Thm_GlobalTheory_T_thetaCoefficient_bounded_along_holomorphicArc
 -- name    : GlobalTheory.T.thetaCoefficient_bounded_along_holomorphicArc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:46:37.279792+00:00
 -- url     : https://prove2.me/theorems/9b7f6095-ad9f-5dd0-9179-157a105420d2

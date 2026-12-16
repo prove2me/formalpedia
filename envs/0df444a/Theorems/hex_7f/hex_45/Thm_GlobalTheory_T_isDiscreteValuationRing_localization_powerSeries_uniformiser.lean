@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_45.Thm_GlobalTheory_T_isDiscreteValuationRing_localization_powerSeries_uniformiser
 -- name    : GlobalTheory.T.isDiscreteValuationRing_localization_powerSeries_uniformiser
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:18:53.68865+00:00
 -- url     : https://prove2.me/theorems/7f4552ec-e3c5-5cbe-a213-e892e0a54e25

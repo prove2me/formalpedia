@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_23.Thm_GlobalTheory_T_besselLastVector_mem_homLattice_iff_integral
 -- name    : GlobalTheory.T.besselLastVector_mem_homLattice_iff_integral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:26:18.676418+00:00
 -- url     : https://prove2.me/theorems/dc230f7a-ba57-549b-886b-e23cb7dae211

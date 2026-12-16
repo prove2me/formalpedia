@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_d5.Thm_GlobalTheory_ArcNormal_theta_const_bounded
 -- name    : GlobalTheory.ArcNormal.theta_const_bounded
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:21:14.50225+00:00
 -- url     : https://prove2.me/theorems/5bd5c715-ba41-5b05-a639-cb80c07406cc

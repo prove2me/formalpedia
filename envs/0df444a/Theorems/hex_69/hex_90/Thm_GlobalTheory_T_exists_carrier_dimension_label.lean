@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_90.Thm_GlobalTheory_T_exists_carrier_dimension_label
 -- name    : GlobalTheory.T.exists_carrier_dimension_label
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:04:10.888472+00:00
 -- url     : https://prove2.me/theorems/699047a9-d955-5fb1-9c75-dcf701b1ab04

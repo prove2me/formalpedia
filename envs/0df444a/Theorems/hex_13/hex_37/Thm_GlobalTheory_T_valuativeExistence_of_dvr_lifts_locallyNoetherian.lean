@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_37.Thm_GlobalTheory_T_valuativeExistence_of_dvr_lifts_locallyNoetherian
 -- name    : GlobalTheory.T.valuativeExistence_of_dvr_lifts_locallyNoetherian
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:13:21.244284+00:00
 -- url     : https://prove2.me/theorems/133796d7-4590-5eed-bfc6-21fd3a4c7b56

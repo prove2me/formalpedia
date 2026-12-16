@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_cb.Thm_GlobalTheory_T_flat_degree_log_form_abs_le
 -- name    : GlobalTheory.T.flat_degree_log_form_abs_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:53:24.584914+00:00
 -- url     : https://prove2.me/theorems/61cb00bf-f3df-5ac1-aae8-a9462a28323e

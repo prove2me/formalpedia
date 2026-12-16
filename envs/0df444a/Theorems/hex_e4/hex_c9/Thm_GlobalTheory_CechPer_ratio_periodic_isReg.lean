@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_c9.Thm_GlobalTheory_CechPer_ratio_periodic_isReg
 -- name    : GlobalTheory.CechPer.ratio_periodic_isReg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T02:59:51.368256+00:00
 -- url     : https://prove2.me/theorems/e4c9a110-6c80-533b-b777-9d718d611931

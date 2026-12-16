@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_70.Thm_GlobalTheory_LogKSDiv_topPair_frameChange
 -- name    : GlobalTheory.LogKSDiv.topPair_frameChange
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:26:32.594352+00:00
 -- url     : https://prove2.me/theorems/f7707412-9457-5533-a54f-00ec11e6c3aa

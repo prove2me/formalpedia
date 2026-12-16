@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_c6.Thm_GlobalTheory_T_proj_model_baseChange_standard_open_app_surjective
 -- name    : GlobalTheory.T.proj_model_baseChange_standard_open_app_surjective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:10:25.513484+00:00
 -- url     : https://prove2.me/theorems/0ec68082-b9df-5684-9bf3-ba34c7ee9d23

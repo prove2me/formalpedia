@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_08.Thm_GlobalTheory_Poinc_Sep_TermsCompare_terms_eq
 -- name    : GlobalTheory.Poinc.Sep.TermsCompare.terms_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T09:55:14.986488+00:00
 -- url     : https://prove2.me/theorems/b1083fa0-0657-5b1e-ab7c-8fc9772abe13

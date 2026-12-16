@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_dd.Thm_GlobalTheory_FlatTw_Good_exists_twist_scalar
 -- name    : GlobalTheory.FlatTw.Good.exists_twist_scalar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:48:07.518588+00:00
 -- url     : https://prove2.me/theorems/30dde8f0-1d00-5a2b-8935-c7d8ac7ba9e5

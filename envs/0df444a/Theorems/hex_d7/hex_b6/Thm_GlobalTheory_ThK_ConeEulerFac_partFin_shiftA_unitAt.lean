@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_b6.Thm_GlobalTheory_ThK_ConeEulerFac_partFin_shiftA_unitAt
 -- name    : GlobalTheory.ThK.ConeEulerFac.partFin_shiftA_unitAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:36:03.848821+00:00
 -- url     : https://prove2.me/theorems/d7b62355-8e7a-5fdc-8161-b180c27204c6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_84.Thm_GlobalTheory_T_trace_hecke_levelVectors_eq_dim_mul_local_traces
 -- name    : GlobalTheory.T.trace_hecke_levelVectors_eq_dim_mul_local_traces
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T17:44:51.654437+00:00
 -- url     : https://prove2.me/theorems/1084977d-3d01-5ecf-ab9f-1b20f5d7f638

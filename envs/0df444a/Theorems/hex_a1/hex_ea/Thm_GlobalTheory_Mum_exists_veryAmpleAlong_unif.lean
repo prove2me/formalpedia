@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_ea.Thm_GlobalTheory_Mum_exists_veryAmpleAlong_unif
 -- name    : GlobalTheory.Mum.exists_veryAmpleAlong_unif
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T08:19:31.609479+00:00
 -- url     : https://prove2.me/theorems/a1ea04d0-2c15-5e95-9faf-3d0116a9f546

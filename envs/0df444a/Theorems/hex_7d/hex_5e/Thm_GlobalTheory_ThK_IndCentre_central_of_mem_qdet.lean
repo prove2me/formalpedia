@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_5e.Thm_GlobalTheory_ThK_IndCentre_central_of_mem_qdet
 -- name    : GlobalTheory.ThK.IndCentre.central_of_mem_qdet
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:41:56.782569+00:00
 -- url     : https://prove2.me/theorems/7d5e4a72-0680-5683-b0f6-6c49eaf31294

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_a8.Thm_GlobalTheory_ThK_CuspCompV_isCuspOn_zero
 -- name    : GlobalTheory.ThK.CuspCompV.isCuspOn_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:45:10.987206+00:00
 -- url     : https://prove2.me/theorems/c0a8a934-0666-5701-b610-7a9ab152b8db

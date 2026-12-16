@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_2c.Thm_GlobalTheory_Mem_Top_Bl_TieModel_rDim_eq
 -- name    : GlobalTheory.Mem.Top.Bl.TieModel.rDim_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T14:49:44.493328+00:00
 -- url     : https://prove2.me/theorems/492c0972-c4ed-5949-8653-08a8969293ca

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_41.Thm_GlobalTheory_FibreCorr_locbound
 -- name    : GlobalTheory.FibreCorr.locbound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:40:25.379462+00:00
 -- url     : https://prove2.me/theorems/22410b12-1a22-553f-a281-652b32f8534f

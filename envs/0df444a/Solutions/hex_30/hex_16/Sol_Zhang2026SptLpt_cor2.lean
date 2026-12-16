@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for Zhang2026SptLpt.cor2
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @ichxorya
 -- created : 2026-12-16T11:34:11.972141+00:00
 -- url     : https://prove2.me/submissions/e4903408-cdc4-425e-8b1c-6867e6338457
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Definitions.hex_1f.hex_8f.Def_Zhang2026SptLpt_Defs
 import Theorems.hex_8e.hex_dd.Thm_Zhang2026SptLpt_thm3

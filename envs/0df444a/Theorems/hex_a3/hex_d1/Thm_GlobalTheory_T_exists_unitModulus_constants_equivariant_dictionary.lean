@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_d1.Thm_GlobalTheory_T_exists_unitModulus_constants_equivariant_dictionary
 -- name    : GlobalTheory.T.exists_unitModulus_constants_equivariant_dictionary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T20:44:59.320129+00:00
 -- url     : https://prove2.me/theorems/a3d1e129-7a5a-5308-abb2-06f30dfc7fb4

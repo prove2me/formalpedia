@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_93.Thm_GlobalTheory_Mem_Col2_ChExM_lvQ_open
 -- name    : GlobalTheory.Mem.Col2.ChExM.lvQ_open
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T05:51:29.770122+00:00
 -- url     : https://prove2.me/theorems/7c930623-e5cc-59dd-ab81-8f45e500e697

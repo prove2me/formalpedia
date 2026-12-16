@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_93.Thm_GlobalTheory_TensBal_prod_support_eq
 -- name    : GlobalTheory.TensBal.prod_support_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:17:19.037804+00:00
 -- url     : https://prove2.me/theorems/69937c12-f556-57be-b121-c1cb86e1ccb9

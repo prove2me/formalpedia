@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_73.Thm_GlobalTheory_ThK_CuspComponentDifferences_polData_of_polMatch
 -- name    : GlobalTheory.ThK.CuspComponentDifferences.polData_of_polMatch
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:41:20.695264+00:00
 -- url     : https://prove2.me/theorems/2873e254-a782-5c9a-85af-38b74eb2e931

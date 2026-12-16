@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_0f.Thm_GlobalTheory_Mum_exists_unit_origin_sum
 -- name    : GlobalTheory.Mum.exists_unit_origin_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T08:08:21.021544+00:00
 -- url     : https://prove2.me/theorems/040fdad7-8838-590d-bf6b-20424a905831

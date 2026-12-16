@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_27.Thm_GlobalTheory_T_hecke_character_family_conductor
 -- name    : GlobalTheory.T.hecke_character_family_conductor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T07:46:39.245957+00:00
 -- url     : https://prove2.me/theorems/95279675-c42a-5625-b5bf-394dde81f3ab

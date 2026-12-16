@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_0e.Thm_GlobalTheory_JetsOne_col_fix
 -- name    : GlobalTheory.JetsOne.col_fix
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:07:29.919804+00:00
 -- url     : https://prove2.me/theorems/a20e5f0b-b937-5d02-ac5a-9e9c98507b51

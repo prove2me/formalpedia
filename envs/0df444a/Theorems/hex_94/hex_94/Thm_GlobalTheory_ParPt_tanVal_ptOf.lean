@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_94.Thm_GlobalTheory_ParPt_tanVal_ptOf
 -- name    : GlobalTheory.ParPt.tanVal_ptOf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T09:33:09.466422+00:00
 -- url     : https://prove2.me/theorems/9494b8e6-f7e5-5d35-b7c7-ab4c8283d776

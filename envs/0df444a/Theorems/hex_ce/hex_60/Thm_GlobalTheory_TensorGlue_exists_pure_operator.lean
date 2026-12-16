@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_60.Thm_GlobalTheory_TensorGlue_exists_pure_operator
 -- name    : GlobalTheory.TensorGlue.exists_pure_operator
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:36:51.122695+00:00
 -- url     : https://prove2.me/theorems/ce60ec55-e798-5169-837c-cd47bac551d4

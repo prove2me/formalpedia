@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_20.Thm_GlobalTheory_TauLocal_exists_tau_local
 -- name    : GlobalTheory.TauLocal.exists_tau_local
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-11T05:07:40.491105+00:00
 -- url     : https://prove2.me/theorems/2920ec2b-96e7-5d32-aefd-47ec58f9e988

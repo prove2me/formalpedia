@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_15.Thm_GlobalTheory_T_polarisedDegeneration_tensorPower_monomial
 -- name    : GlobalTheory.T.polarisedDegeneration_tensorPower_monomial
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:10:14.421404+00:00
 -- url     : https://prove2.me/theorems/e415311e-f7e0-599e-9d90-b937d0dfc93d

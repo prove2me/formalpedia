@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_86.Thm_PositivityTheory_PfWsf_Hand_TupleUntupling_mem_schwartzA_of_sb
 -- name    : PositivityTheory.PfWsf.Hand.TupleUntupling.mem_schwartzA_of_sb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T15:48:16.261477+00:00
 -- url     : https://prove2.me/theorems/6986c670-c579-5d67-aad0-26eafe61d793

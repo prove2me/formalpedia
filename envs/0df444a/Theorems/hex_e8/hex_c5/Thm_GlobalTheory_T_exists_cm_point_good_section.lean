@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_c5.Thm_GlobalTheory_T_exists_cm_point_good_section
 -- name    : GlobalTheory.T.exists_cm_point_good_section
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:14:46.656465+00:00
 -- url     : https://prove2.me/theorems/e8c5de6b-ff94-52b9-aaa9-d1c4329f7043

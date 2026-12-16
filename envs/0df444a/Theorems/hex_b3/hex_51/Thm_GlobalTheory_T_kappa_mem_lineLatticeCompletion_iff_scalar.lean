@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_51.Thm_GlobalTheory_T_kappa_mem_lineLatticeCompletion_iff_scalar
 -- name    : GlobalTheory.T.kappa_mem_lineLatticeCompletion_iff_scalar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:23:30.161933+00:00
 -- url     : https://prove2.me/theorems/b351a00d-15fe-56e5-8795-6303fa1f9158

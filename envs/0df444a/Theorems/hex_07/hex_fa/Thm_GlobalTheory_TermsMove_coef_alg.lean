@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_fa.Thm_GlobalTheory_TermsMove_coef_alg
 -- name    : GlobalTheory.TermsMove.coef_alg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:33:58.639567+00:00
 -- url     : https://prove2.me/theorems/07fae6cd-bbfa-5ea0-957e-be2919d9d321

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_eb.Thm_GlobalTheory_NeatOne_free_half
 -- name    : GlobalTheory.NeatOne.free_half
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:41:52.904245+00:00
 -- url     : https://prove2.me/theorems/70eb4d5b-0185-5d53-b3fb-98979765c042

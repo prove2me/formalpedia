@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_f4.Thm_GlobalTheory_RowBesChar_besselLevel_chi_conj_eq_finite_bessel_character
 -- name    : GlobalTheory.RowBesChar.besselLevel_chi_conj_eq_finite_bessel_character
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T15:01:47.574578+00:00
 -- url     : https://prove2.me/theorems/c9f40c4a-1a40-5695-8923-ee2b57dcff8c

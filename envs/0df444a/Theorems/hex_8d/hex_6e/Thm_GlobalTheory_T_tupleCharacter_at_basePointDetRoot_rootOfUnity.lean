@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_6e.Thm_GlobalTheory_T_tupleCharacter_at_basePointDetRoot_rootOfUnity
 -- name    : GlobalTheory.T.tupleCharacter_at_basePointDetRoot_rootOfUnity
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T17:53:40.766481+00:00
 -- url     : https://prove2.me/theorems/8d6e2b12-9001-52bb-bc44-725a06a1ae9b

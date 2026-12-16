@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_56.Thm_GlobalTheory_Mum_Enlarge_exists_rational_ext
 -- name    : GlobalTheory.Mum.Enlarge.exists_rational_ext
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:37:00.222853+00:00
 -- url     : https://prove2.me/theorems/7e56f68f-d54a-5b54-bbc3-da72f29b68a3

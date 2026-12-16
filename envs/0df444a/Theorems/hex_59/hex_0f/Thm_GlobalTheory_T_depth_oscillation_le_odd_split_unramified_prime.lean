@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_0f.Thm_GlobalTheory_T_depth_oscillation_le_odd_split_unramified_prime
 -- name    : GlobalTheory.T.depth_oscillation_le_odd_split_unramified_prime
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:49:09.087486+00:00
 -- url     : https://prove2.me/theorems/590fbaff-1051-582e-982c-d0be986762e2

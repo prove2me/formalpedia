@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_6f.Thm_GlobalTheory_T_value_unitSection_smul_genericFibre_section
 -- name    : GlobalTheory.T.value_unitSection_smul_genericFibre_section
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:10:28.560386+00:00
 -- url     : https://prove2.me/theorems/6b6f7002-70d3-5b6d-b8b8-d64c2cbdb133

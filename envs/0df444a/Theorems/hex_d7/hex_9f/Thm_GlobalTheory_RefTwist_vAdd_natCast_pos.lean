@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_9f.Thm_GlobalTheory_RefTwist_vAdd_natCast_pos
 -- name    : GlobalTheory.RefTwist.vAdd_natCast_pos
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:37:40.587613+00:00
 -- url     : https://prove2.me/theorems/d79f2433-f86d-5ddb-854f-e796fc9c5160

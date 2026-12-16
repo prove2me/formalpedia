@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_4f.Thm_GlobalTheory_RawThetaSup_homN_smul_raw_le
 -- name    : GlobalTheory.RawThetaSup.homN_smul_raw_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:20:32.985168+00:00
 -- url     : https://prove2.me/theorems/ef4f93a3-8c4b-54ef-8548-c2c94d223dde

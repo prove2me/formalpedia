@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_28.Thm_GlobalTheory_T_uniformisation_cubical_structure_generic_fibre
 -- name    : GlobalTheory.T.uniformisation_cubical_structure_generic_fibre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:08:30.201715+00:00
 -- url     : https://prove2.me/theorems/a228543d-aa16-5ea2-bc83-0ea7be9af9c1

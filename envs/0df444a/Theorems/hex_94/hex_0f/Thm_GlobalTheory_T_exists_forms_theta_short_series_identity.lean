@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_0f.Thm_GlobalTheory_T_exists_forms_theta_short_series_identity
 -- name    : GlobalTheory.T.exists_forms_theta_short_series_identity
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T10:33:10.985056+00:00
 -- url     : https://prove2.me/theorems/940f2a66-1577-5fc8-9364-34204265fbc1

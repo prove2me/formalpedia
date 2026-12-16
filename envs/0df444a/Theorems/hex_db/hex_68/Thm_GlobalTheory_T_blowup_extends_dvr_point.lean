@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_68.Thm_GlobalTheory_T_blowup_extends_dvr_point
 -- name    : GlobalTheory.T.blowup_extends_dvr_point
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:28:44.220293+00:00
 -- url     : https://prove2.me/theorems/db68b2f5-dde2-56f7-ad38-234b2d3591fd

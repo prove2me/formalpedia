@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_29.Thm_GlobalTheory_T_unfoldedBesselJacobiKernel_laws
 -- name    : GlobalTheory.T.unfoldedBesselJacobiKernel_laws
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T13:54:14.395702+00:00
 -- url     : https://prove2.me/theorems/1b299369-bca4-591f-ba72-740c526f2158

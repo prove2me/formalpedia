@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_ca.Thm_GlobalTheory_TwU_MuUnr_one_sub_eps_eq
 -- name    : GlobalTheory.TwU.MuUnr.one_sub_eps_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T17:07:25.558901+00:00
 -- url     : https://prove2.me/theorems/b8ca1845-7373-50e1-a887-96adce684d73

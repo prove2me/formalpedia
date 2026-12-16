@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_0c.Thm_GlobalTheory_LiftDat_RowKer_rowRed_eq_zero_iff
 -- name    : GlobalTheory.LiftDat.RowKer.rowRed_eq_zero_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:16:26.364556+00:00
 -- url     : https://prove2.me/theorems/a70cd192-75d6-5188-bf7e-db7dc276ac32

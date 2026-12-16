@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_88.Thm_GlobalTheory_QuoWt_quo_unique
 -- name    : GlobalTheory.QuoWt.quo_unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:42:34.233142+00:00
 -- url     : https://prove2.me/theorems/af881e85-51fa-5716-ac40-969976a0e3ee

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_26.Thm_GlobalTheory_T_twisted_sum_terms_eq_theta_constant_translate
 -- name    : GlobalTheory.T.twisted_sum_terms_eq_theta_constant_translate
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:08:28.981391+00:00
 -- url     : https://prove2.me/theorems/b026e5e1-5108-5f85-8154-c5932998bce7

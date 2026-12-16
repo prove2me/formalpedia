@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_c7.Thm_GlobalTheory_CompAdds_goodW_of
 -- name    : GlobalTheory.CompAdds.goodW_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:39:47.102499+00:00
 -- url     : https://prove2.me/theorems/d9c72abc-b42b-520d-a65a-d31b5e33790a

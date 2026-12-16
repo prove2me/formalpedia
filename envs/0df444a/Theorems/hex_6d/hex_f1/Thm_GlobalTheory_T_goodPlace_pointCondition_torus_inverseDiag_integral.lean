@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_f1.Thm_GlobalTheory_T_goodPlace_pointCondition_torus_inverseDiag_integral
 -- name    : GlobalTheory.T.goodPlace_pointCondition_torus_inverseDiag_integral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:59:53.289232+00:00
 -- url     : https://prove2.me/theorems/6df19db6-b33c-5d50-8da8-a64fc5df254a

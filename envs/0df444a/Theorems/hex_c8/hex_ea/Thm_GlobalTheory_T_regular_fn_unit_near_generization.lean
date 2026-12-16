@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_ea.Thm_GlobalTheory_T_regular_fn_unit_near_generization
 -- name    : GlobalTheory.T.regular_fn_unit_near_generization
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:22:19.156274+00:00
 -- url     : https://prove2.me/theorems/c8eae17d-6aea-5126-a883-16b7b6b816b8

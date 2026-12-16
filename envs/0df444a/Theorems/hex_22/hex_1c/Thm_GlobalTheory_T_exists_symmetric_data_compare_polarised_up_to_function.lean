@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_1c.Thm_GlobalTheory_T_exists_symmetric_data_compare_polarised_up_to_function
 -- name    : GlobalTheory.T.exists_symmetric_data_compare_polarised_up_to_function
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:36:15.649657+00:00
 -- url     : https://prove2.me/theorems/221c1933-102c-5dac-a332-7f6622ca45ef

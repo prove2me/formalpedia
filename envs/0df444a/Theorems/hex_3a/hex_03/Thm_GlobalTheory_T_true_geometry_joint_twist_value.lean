@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_03.Thm_GlobalTheory_T_true_geometry_joint_twist_value
 -- name    : GlobalTheory.T.true_geometry_joint_twist_value
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:57:14.67078+00:00
 -- url     : https://prove2.me/theorems/3a03e7c6-49c9-5af9-9508-8d7f68a3be6e

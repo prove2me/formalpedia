@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_c8.Thm_GlobalTheory_Mum_exists_unit_value_at_unit
 -- name    : GlobalTheory.Mum.exists_unit_value_at_unit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T08:14:05.686132+00:00
 -- url     : https://prove2.me/theorems/21c8dd5f-8930-5732-9002-31cd296a4641

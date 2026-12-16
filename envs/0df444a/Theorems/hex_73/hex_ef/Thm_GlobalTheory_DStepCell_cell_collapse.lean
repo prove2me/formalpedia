@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_ef.Thm_GlobalTheory_DStepCell_cell_collapse
 -- name    : GlobalTheory.DStepCell.cell_collapse
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:59:08.726166+00:00
 -- url     : https://prove2.me/theorems/73ef535b-8d4c-5f6e-8a44-27c395eea14d

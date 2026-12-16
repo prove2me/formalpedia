@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_8b.Thm_GlobalTheory_Fc_zsc_eq_ind
 -- name    : GlobalTheory.Fc.zsc_eq_ind
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T15:44:27.218525+00:00
 -- url     : https://prove2.me/theorems/478b1b53-42f5-52ad-a295-06d44ca2dd82

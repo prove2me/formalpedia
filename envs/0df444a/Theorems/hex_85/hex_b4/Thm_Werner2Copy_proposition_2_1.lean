@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_b4.Thm_Werner2Copy_proposition_2_1
 -- name    : Werner2Copy.proposition_2_1
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T05:12:01.722357+00:00
 -- url     : https://prove2.me/theorems/85b4a77b-7222-5e1a-8774-2f724848bccc

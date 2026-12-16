@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_fc.Thm_GlobalTheory_Nef_ratFunc_C_laurent
 -- name    : GlobalTheory.Nef.ratFunc_C_laurent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:13:25.36785+00:00
 -- url     : https://prove2.me/theorems/69fc29cb-ead8-556a-94f4-2a43178133c8

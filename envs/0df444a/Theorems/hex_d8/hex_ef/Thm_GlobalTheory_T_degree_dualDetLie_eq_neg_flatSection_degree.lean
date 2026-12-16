@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_ef.Thm_GlobalTheory_T_degree_dualDetLie_eq_neg_flatSection_degree
 -- name    : GlobalTheory.T.degree_dualDetLie_eq_neg_flatSection_degree
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-11T05:14:25.350478+00:00
 -- url     : https://prove2.me/theorems/d8ef2b95-1303-5df5-aef0-09b981576adc

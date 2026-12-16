@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_8a.Thm_GlobalTheory_MixXDblChar_exists_cont_char
 -- name    : GlobalTheory.MixXDblChar.exists_cont_char
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:13:10.097986+00:00
 -- url     : https://prove2.me/theorems/628a6d86-92b9-553a-bc15-bc9ec46c5c30

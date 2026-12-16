@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_71.Thm_GlobalTheory_T_true_geometry_lattice_measure_step
 -- name    : GlobalTheory.T.true_geometry_lattice_measure_step
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:00:58.835484+00:00
 -- url     : https://prove2.me/theorems/5c712ed5-0a4f-5e94-8734-0fcb544f7614

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_b8.Thm_GlobalTheory_SeeSaw_LevelTest_arith_of_pins
 -- name    : GlobalTheory.SeeSaw.LevelTest.arith_of_pins
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T14:56:06.245578+00:00
 -- url     : https://prove2.me/theorems/61b8ab8a-5c1a-5e23-b137-1a4c2192bfc8

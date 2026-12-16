@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_a2.Thm_GlobalTheory_CompAdds_adds
 -- name    : GlobalTheory.CompAdds.adds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:52:01.118844+00:00
 -- url     : https://prove2.me/theorems/28a27ebd-934b-5399-a7d1-f1028b3fd836

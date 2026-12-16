@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_e6.Thm_GlobalTheory_T_semiAbelian_pullback_abelian_over_open
 -- name    : GlobalTheory.T.semiAbelian_pullback_abelian_over_open
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:27:17.566184+00:00
 -- url     : https://prove2.me/theorems/b5e6fc06-e271-5d43-bc88-a6af467a0ca2

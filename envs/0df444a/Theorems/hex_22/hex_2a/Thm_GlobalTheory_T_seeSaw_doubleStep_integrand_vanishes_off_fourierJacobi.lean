@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_2a.Thm_GlobalTheory_T_seeSaw_doubleStep_integrand_vanishes_off_fourierJacobi
 -- name    : GlobalTheory.T.seeSaw_doubleStep_integrand_vanishes_off_fourierJacobi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:28:25.125239+00:00
 -- url     : https://prove2.me/theorems/222a349f-a48d-50d6-abb6-fee14928c821

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_73.Thm_Prove2MeBabaiPathSpectrum_spectrum_eq_interval
 -- name    : Prove2MeBabaiPathSpectrum.spectrum_eq_interval
--- status  : Open
+-- status  : Proved
 -- author  : @cinna-davis
 -- created : 2026-12-08T05:30:59.503395+00:00
 -- url     : https://prove2.me/theorems/3e73ddea-585c-51de-a78e-1ce5a53534e0

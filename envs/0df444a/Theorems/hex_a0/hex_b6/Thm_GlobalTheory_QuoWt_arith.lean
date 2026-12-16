@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_b6.Thm_GlobalTheory_QuoWt_arith
 -- name    : GlobalTheory.QuoWt.arith
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:44:51.719864+00:00
 -- url     : https://prove2.me/theorems/a0b6fad0-f231-5926-bf79-a92ca549e30b

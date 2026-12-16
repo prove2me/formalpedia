@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_c0.Thm_GlobalTheory_T_realFockThetaLift_vanishing_of_generating_vectors
 -- name    : GlobalTheory.T.realFockThetaLift_vanishing_of_generating_vectors
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:22:02.478308+00:00
 -- url     : https://prove2.me/theorems/24c08436-76fc-5bb0-861b-34db7c023416

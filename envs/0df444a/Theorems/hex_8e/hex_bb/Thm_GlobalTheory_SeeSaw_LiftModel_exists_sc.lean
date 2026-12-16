@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_bb.Thm_GlobalTheory_SeeSaw_LiftModel_exists_sc
 -- name    : GlobalTheory.SeeSaw.LiftModel.exists_sc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T17:11:55.17263+00:00
 -- url     : https://prove2.me/theorems/8ebb184d-f19a-5b86-8925-6ad07f0a1066

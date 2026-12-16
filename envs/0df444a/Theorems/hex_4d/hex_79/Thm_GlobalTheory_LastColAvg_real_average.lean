@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_79.Thm_GlobalTheory_LastColAvg_real_average
 -- name    : GlobalTheory.LastColAvg.real_average
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T17:07:47.349019+00:00
 -- url     : https://prove2.me/theorems/4d795932-5e2e-5ac0-9123-38424cd1e124

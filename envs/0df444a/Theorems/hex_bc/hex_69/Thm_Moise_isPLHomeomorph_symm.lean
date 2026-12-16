@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_69.Thm_Moise_isPLHomeomorph_symm
 -- name    : Moise.isPLHomeomorph_symm
--- status  : Open
+-- status  : Proved
 -- author  : @wojtek_politarczyk
 -- created : 2026-11-24T18:29:44.514497+00:00
 -- url     : https://prove2.me/theorems/bc69e247-33e7-4dd2-a33e-c9fffd901a5c

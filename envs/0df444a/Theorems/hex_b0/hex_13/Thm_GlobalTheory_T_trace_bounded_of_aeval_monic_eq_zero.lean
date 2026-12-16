@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_13.Thm_GlobalTheory_T_trace_bounded_of_aeval_monic_eq_zero
 -- name    : GlobalTheory.T.trace_bounded_of_aeval_monic_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:59:20.440267+00:00
 -- url     : https://prove2.me/theorems/b0133472-39b7-552e-a295-68683d6ea567

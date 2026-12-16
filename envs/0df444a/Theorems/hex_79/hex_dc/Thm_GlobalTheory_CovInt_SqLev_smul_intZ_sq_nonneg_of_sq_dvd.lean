@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_dc.Thm_GlobalTheory_CovInt_SqLev_smul_intZ_sq_nonneg_of_sq_dvd
 -- name    : GlobalTheory.CovInt.SqLev.smul_intZ_sq_nonneg_of_sq_dvd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:48:00.576967+00:00
 -- url     : https://prove2.me/theorems/79dcdf61-ea66-57c6-b722-538d9425a258

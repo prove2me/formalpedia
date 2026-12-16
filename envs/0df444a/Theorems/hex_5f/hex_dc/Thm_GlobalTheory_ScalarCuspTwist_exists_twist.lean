@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_dc.Thm_GlobalTheory_ScalarCuspTwist_exists_twist
 -- name    : GlobalTheory.ScalarCuspTwist.exists_twist
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:12:41.532856+00:00
 -- url     : https://prove2.me/theorems/5fdcada5-4ab8-54c6-9243-51fb02187086

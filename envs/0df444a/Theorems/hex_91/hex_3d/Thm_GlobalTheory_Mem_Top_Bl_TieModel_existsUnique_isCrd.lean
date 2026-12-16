@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_3d.Thm_GlobalTheory_Mem_Top_Bl_TieModel_existsUnique_isCrd
 -- name    : GlobalTheory.Mem.Top.Bl.TieModel.existsUnique_isCrd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T14:45:55.434847+00:00
 -- url     : https://prove2.me/theorems/913d0ade-f699-54cb-b21e-9041b26b719c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_04.Thm_GlobalTheory_OneMapPhaseOne_exists_oneMapOf_one_ofFive
 -- name    : GlobalTheory.OneMapPhaseOne.exists_oneMapOf_one_ofFive
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T05:18:05.529398+00:00
 -- url     : https://prove2.me/theorems/1904e44f-7a7e-532c-b30b-f4497abd02a0

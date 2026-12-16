@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_0a.Thm_BassanSimonSkermanSpiro2026_conductance_le_half_add_sqrt
 -- name    : BassanSimonSkermanSpiro2026.conductance_le_half_add_sqrt
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-10T02:36:41.837516+00:00
 -- url     : https://prove2.me/theorems/590aef52-8649-56fc-95d0-6a98e5d8db7b

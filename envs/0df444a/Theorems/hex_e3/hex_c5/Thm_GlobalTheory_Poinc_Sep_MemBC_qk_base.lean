@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_c5.Thm_GlobalTheory_Poinc_Sep_MemBC_qk_base
 -- name    : GlobalTheory.Poinc.Sep.MemBC.qk_base
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:01:29.596478+00:00
 -- url     : https://prove2.me/theorems/e3c534fe-f05a-5931-be9f-faee5109a3a2

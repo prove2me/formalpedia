@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_9f.Thm_GlobalTheory_CovTop_SupImage_linearIndependent_of_form
 -- name    : GlobalTheory.CovTop.SupImage.linearIndependent_of_form
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:39:44.861556+00:00
 -- url     : https://prove2.me/theorems/229f2100-9775-5c73-9a76-44703dcd096a

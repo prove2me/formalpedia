@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_ab.Thm_GlobalTheory_TauCoordQuot_alg_quot
 -- name    : GlobalTheory.TauCoordQuot.alg_quot
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:18:14.334728+00:00
 -- url     : https://prove2.me/theorems/20ab4d5f-373d-5636-8d6d-09f3094b46b3

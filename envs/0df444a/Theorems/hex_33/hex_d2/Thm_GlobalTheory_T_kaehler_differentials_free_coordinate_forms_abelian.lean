@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_d2.Thm_GlobalTheory_T_kaehler_differentials_free_coordinate_forms_abelian
 -- name    : GlobalTheory.T.kaehler_differentials_free_coordinate_forms_abelian
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T03:44:40.77703+00:00
 -- url     : https://prove2.me/theorems/33d25d60-7528-5ee7-bb73-cae7ff165865

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_16.Thm_GlobalTheory_PrimIn_liftTests_and_mLat_of_ties
 -- name    : GlobalTheory.PrimIn.liftTests_and_mLat_of_ties
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:24:01.767612+00:00
 -- url     : https://prove2.me/theorems/7216547e-a573-592f-92e6-aae4faa2493e

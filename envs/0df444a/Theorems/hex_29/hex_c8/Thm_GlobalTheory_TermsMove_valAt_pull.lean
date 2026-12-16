@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_c8.Thm_GlobalTheory_TermsMove_valAt_pull
 -- name    : GlobalTheory.TermsMove.valAt_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:10:32.62348+00:00
 -- url     : https://prove2.me/theorems/29c859d1-8548-586e-a47f-23ddc52c003a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_5b.Thm_Formalism_L2_Ker_Cd_IntegralLatticeDensity_partition_link
 -- name    : Formalism.L2.Ker.Cd.IntegralLatticeDensity.partition_link
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T12:58:37.893784+00:00
 -- url     : https://prove2.me/theorems/ae5bf082-1d8a-555b-a549-61c8d10f9109

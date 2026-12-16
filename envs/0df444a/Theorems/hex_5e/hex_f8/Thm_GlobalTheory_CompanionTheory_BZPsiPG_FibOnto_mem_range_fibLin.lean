@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_f8.Thm_GlobalTheory_CompanionTheory_BZPsiPG_FibOnto_mem_range_fibLin
 -- name    : GlobalTheory.CompanionTheory.BZPsiPG.FibOnto.mem_range_fibLin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:46:52.09923+00:00
 -- url     : https://prove2.me/theorems/5ef8118e-d56d-5dc8-bf2d-654842c93aa9

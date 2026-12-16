@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_bb.Thm_GlobalTheory_DefPt_ThetaDeg_arch_clause
 -- name    : GlobalTheory.DefPt.ThetaDeg.arch_clause
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:09:33.343826+00:00
 -- url     : https://prove2.me/theorems/9cbbb978-fd8b-58e7-a529-30ec1845f718

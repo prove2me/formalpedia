@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_f6.Thm_GlobalTheory_T_orbitInterpolation_detWeight_freeBall_indefinite
 -- name    : GlobalTheory.T.orbitInterpolation_detWeight_freeBall_indefinite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T17:10:53.008733+00:00
 -- url     : https://prove2.me/theorems/39f6797d-0adb-5baa-a7d9-63a3c319b7d8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_c0.Thm_GlobalTheory_T_standard_evaluation_good_model
 -- name    : GlobalTheory.T.standard_evaluation_good_model
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:47:36.995712+00:00
 -- url     : https://prove2.me/theorems/30c09c68-5204-59a9-b2e8-4a8d01b105b9

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_23.Thm_GlobalTheory_JetCalcPf_jetCalc
 -- name    : GlobalTheory.JetCalcPf.jetCalc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:18:04.569369+00:00
 -- url     : https://prove2.me/theorems/ae23568b-59f7-5098-bb82-1f76961eb76e

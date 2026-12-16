@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_8e.Thm_GlobalTheory_AdForm_TupEx_comp
 -- name    : GlobalTheory.AdForm.TupEx.comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:28:31.97831+00:00
 -- url     : https://prove2.me/theorems/888e5aee-fc3b-5cd3-b526-a0300a85c61d

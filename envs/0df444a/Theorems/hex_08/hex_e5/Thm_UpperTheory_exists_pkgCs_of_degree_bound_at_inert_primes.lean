@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_e5.Thm_UpperTheory_exists_pkgCs_of_degree_bound_at_inert_primes
 -- name    : UpperTheory.exists_pkgCs_of_degree_bound_at_inert_primes
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:39:31.589226+00:00
 -- url     : https://prove2.me/theorems/08e58b06-40f0-5ecc-85ee-ec22561cec3d

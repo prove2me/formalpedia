@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_e0.Thm_GlobalTheory_IndLine_twPart_irred_real
 -- name    : GlobalTheory.IndLine.twPart_irred_real
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T03:27:12.099764+00:00
 -- url     : https://prove2.me/theorems/76e0a110-487d-5f0b-a7e6-74bcb9abee50

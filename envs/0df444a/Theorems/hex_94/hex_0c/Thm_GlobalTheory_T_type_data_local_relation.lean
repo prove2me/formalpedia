@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_0c.Thm_GlobalTheory_T_type_data_local_relation
 -- name    : GlobalTheory.T.type_data_local_relation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:03:32.828565+00:00
 -- url     : https://prove2.me/theorems/940c3e42-808c-57a0-bbf4-b43497f21cc5

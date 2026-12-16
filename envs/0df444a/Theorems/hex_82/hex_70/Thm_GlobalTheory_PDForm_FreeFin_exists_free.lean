@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_70.Thm_GlobalTheory_PDForm_FreeFin_exists_free
 -- name    : GlobalTheory.PDForm.FreeFin.exists_free
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T09:30:17.170159+00:00
 -- url     : https://prove2.me/theorems/8270b5f5-e2ba-5dcd-9c7f-4afd9bd824a5

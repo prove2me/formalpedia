@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_12.Thm_GlobalTheory_T_standardChar_halfSymplectic_movedFinitePoint_trivial
 -- name    : GlobalTheory.T.standardChar_halfSymplectic_movedFinitePoint_trivial
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:41:31.239575+00:00
 -- url     : https://prove2.me/theorems/3c121cc4-ee96-5c3a-9384-59dd7471d619

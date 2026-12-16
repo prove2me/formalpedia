@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_9a.Thm_GlobalTheory_TermsMove_frExt_isGen
 -- name    : GlobalTheory.TermsMove.frExt_isGen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:39:25.529277+00:00
 -- url     : https://prove2.me/theorems/429a5d8b-ed9b-5a00-a4ad-ef1051ea537f

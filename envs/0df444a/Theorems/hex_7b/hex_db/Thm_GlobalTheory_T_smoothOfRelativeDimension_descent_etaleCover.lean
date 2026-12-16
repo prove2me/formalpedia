@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_db.Thm_GlobalTheory_T_smoothOfRelativeDimension_descent_etaleCover
 -- name    : GlobalTheory.T.smoothOfRelativeDimension_descent_etaleCover
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:31:11.002207+00:00
 -- url     : https://prove2.me/theorems/7bdbe857-61ea-5e74-8643-443fec968348

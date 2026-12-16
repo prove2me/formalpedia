@@ -66430,30 +66430,30 @@
 {"parent": "Formalism.FourierDecayAlt.Final.nf_normalFormFromModuleOfParts", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_FinitePointSets", "via": ["solution", "statement"]}
 {"parent": "Formalism.FourierDecayAlt.Final.nf_normalFormFromModuleOfParts", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_FixedPointsGramVector", "via": ["solution", "statement"]}
 {"parent": "Formalism.FourierDecayAlt.Final.nf_normalFormFromModuleOfParts", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_LeftTypeAction", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.PB.CovMap.flag_cover_map", "child": "Development_AutomorphicSpectrum_Proofs_MetricProofs_LogResolutionMapLocallyAnalyticStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.PB.CovMap.flag_cover_map", "child": "Development_AutomorphicSpectrum_Definitions_MetricPeriods_Pull1", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.PB.CovMap.flag_cover_map", "child": "GroundTheory.Automorphic.HermitianForm.Isometric.trans", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.PB.CovMap.flag_cover_map", "child": "Development_AutomorphicSpectrum_Proofs_MetricProofs_SameOrbitRefl", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.PB.CovMap.flag_cover_map", "child": "GroundTheory.LocalField.IsUnramified.trans", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.PB.CovMap.flag_cover_map", "child": "Development_AutomorphicSpectrum_Proofs_MetricProofs_FlagModelBaseProjectionPointsStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.PB.CovMap.flag_cover_map", "child": "Development_AutomorphicSpectrum_Proofs_MetricProofs_FlagCoverArithmeticSecondStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.PB.CovMap.flag_cover_map", "child": "Development_AutomorphicSpectrum_Proofs_MetricProofs_FlagCoverArithmeticEighthStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.PB.CovMap.flag_cover_map", "child": "Development_AutomorphicSpectrum_Proofs_MetricProofs_IsImg", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.PB.CovMap.flag_cover_map", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_IsMultiHomogOfPullWeight", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.PB.CovMap.flag_cover_map", "child": "Development_AutomorphicSpectrum_Proofs_MetricProofs_FlagCoverArithmeticFifthStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.PB.CovMap.flag_cover_map", "child": "GroundTheory.Automorphic.IsCongr.trans", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.PB.CovMap.flag_cover_map", "child": "Development_AutomorphicSpectrum_Proofs_MetricProofs_FlagCoverArithmeticSeventhStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.PB.CovMap.flag_cover_map", "child": "Development_AutomorphicSpectrum_Proofs_MetricProofs_LogResolutionCompatiblePullbackStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.PB.CovMap.flag_cover_map", "child": "Development_AutomorphicSpectrum_Proofs_MetricProofs_FlagCoverArithmeticThirdStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.PB.CovMap.flag_cover_map", "child": "Development_AutomorphicSpectrum_Proofs_MetricProofs_FlagCoverArithmeticFirstStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.PB.CovMap.flag_cover_map", "child": "Development_AutomorphicSpectrum_Proofs_MetricProofs_FlagCoverArithmeticNinthStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.PB.CovMap.flag_cover_map", "child": "P2M_GroundTheory_Heights__Heights_HilbertSamuel_GenOnFibres_IsRep_lift_a77fb64b07a2", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.PB.CovMap.flag_cover_map", "child": "Development_AutomorphicSpectrum_Proofs_MetricProofs_IsMultiHomogIdealMap", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.PB.CovMap.flag_cover_map", "child": "Development_AutomorphicSpectrum_Proofs_MetricProofs_FlagCoverArithmeticFourthStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.PB.CovMap.flag_cover_map", "child": "Development_AutomorphicSpectrum_Definitions_MetricPeriods_IsPeriodOn", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.PB.CovMap.flag_cover_map", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_PtsOverPt", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.PB.CovMap.flag_cover_map", "child": "GroundTheory.Automorphic.LocCongr.trans", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.PB.CovMap.flag_cover_map", "child": "Development_AutomorphicSpectrum_Proofs_MetricProofs_FlagCoverArithmeticSixthStatement", "via": ["statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.PB.CovMap.flag_cover_map", "child": "Development_AutomorphicSpectrum_Proofs_MetricProofs_LogResolutionMapLocallyAnalyticStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.PB.CovMap.flag_cover_map", "child": "Development_AutomorphicSpectrum_Definitions_MetricPeriods_Pull1", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.PB.CovMap.flag_cover_map", "child": "GroundTheory.Automorphic.HermitianForm.Isometric.trans", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.PB.CovMap.flag_cover_map", "child": "Development_AutomorphicSpectrum_Proofs_MetricProofs_SameOrbitRefl", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.PB.CovMap.flag_cover_map", "child": "GroundTheory.LocalField.IsUnramified.trans", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.PB.CovMap.flag_cover_map", "child": "Development_AutomorphicSpectrum_Proofs_MetricProofs_FlagModelBaseProjectionPointsStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.PB.CovMap.flag_cover_map", "child": "Development_AutomorphicSpectrum_Proofs_MetricProofs_FlagCoverArithmeticSecondStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.PB.CovMap.flag_cover_map", "child": "Development_AutomorphicSpectrum_Proofs_MetricProofs_FlagCoverArithmeticEighthStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.PB.CovMap.flag_cover_map", "child": "Development_AutomorphicSpectrum_Proofs_MetricProofs_IsImg", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.PB.CovMap.flag_cover_map", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_IsMultiHomogOfPullWeight", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.PB.CovMap.flag_cover_map", "child": "Development_AutomorphicSpectrum_Proofs_MetricProofs_FlagCoverArithmeticFifthStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.PB.CovMap.flag_cover_map", "child": "GroundTheory.Automorphic.IsCongr.trans", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.PB.CovMap.flag_cover_map", "child": "Development_AutomorphicSpectrum_Proofs_MetricProofs_FlagCoverArithmeticSeventhStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.PB.CovMap.flag_cover_map", "child": "Development_AutomorphicSpectrum_Proofs_MetricProofs_LogResolutionCompatiblePullbackStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.PB.CovMap.flag_cover_map", "child": "Development_AutomorphicSpectrum_Proofs_MetricProofs_FlagCoverArithmeticThirdStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.PB.CovMap.flag_cover_map", "child": "Development_AutomorphicSpectrum_Proofs_MetricProofs_FlagCoverArithmeticFirstStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.PB.CovMap.flag_cover_map", "child": "Development_AutomorphicSpectrum_Proofs_MetricProofs_FlagCoverArithmeticNinthStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.PB.CovMap.flag_cover_map", "child": "P2M_GroundTheory_Heights__Heights_HilbertSamuel_GenOnFibres_IsRep_lift_a77fb64b07a2", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.PB.CovMap.flag_cover_map", "child": "Development_AutomorphicSpectrum_Proofs_MetricProofs_IsMultiHomogIdealMap", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.PB.CovMap.flag_cover_map", "child": "Development_AutomorphicSpectrum_Proofs_MetricProofs_FlagCoverArithmeticFourthStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.PB.CovMap.flag_cover_map", "child": "Development_AutomorphicSpectrum_Definitions_MetricPeriods_IsPeriodOn", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.PB.CovMap.flag_cover_map", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_PtsOverPt", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.PB.CovMap.flag_cover_map", "child": "GroundTheory.Automorphic.LocCongr.trans", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.PB.CovMap.flag_cover_map", "child": "Development_AutomorphicSpectrum_Proofs_MetricProofs_FlagCoverArithmeticSixthStatement", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.AlgTh.KH.half_of", "child": "Formalism.L2.Ker.lf_mulLat", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.AlgTh.KH.half_of", "child": "Formalism.L2.Ker.expS_eq_one", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.AlgTh.KH.half_of", "child": "Formalism.L2.Ker.ti_exists_lift", "via": ["solution", "statement"]}

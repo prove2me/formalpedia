@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_ff.Thm_GlobalTheory_ScalarCuspTwist_wtOf_four_fst
 -- name    : GlobalTheory.ScalarCuspTwist.wtOf_four_fst
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:12:57.639926+00:00
 -- url     : https://prove2.me/theorems/e8ff6929-5b97-5f04-88e4-2a08274b3f77

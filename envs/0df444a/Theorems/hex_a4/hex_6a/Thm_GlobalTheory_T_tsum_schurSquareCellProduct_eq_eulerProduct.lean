@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_6a.Thm_GlobalTheory_T_tsum_schurSquareCellProduct_eq_eulerProduct
 -- name    : GlobalTheory.T.tsum_schurSquareCellProduct_eq_eulerProduct
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:59:55.78473+00:00
 -- url     : https://prove2.me/theorems/a46a9506-46b5-5def-9962-6c40fc817b34

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_fc.Thm_GlobalTheory_DefRead_Transport_transport_general
 -- name    : GlobalTheory.DefRead.Transport.transport_general
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:15:42.402925+00:00
 -- url     : https://prove2.me/theorems/bdfc1f48-103e-5aec-a19a-3496ea511296

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_39.Thm_OAI_NumberTheory_ExtendedRiemannHypothesis_exists_heckeLFunction
 -- name    : OAI.NumberTheory.ExtendedRiemannHypothesis.exists_heckeLFunction
--- status  : Open
+-- status  : Proved
 -- author  : @dbenbenn
 -- created : 2026-12-14T21:59:47.243975+00:00
 -- url     : https://prove2.me/theorems/333940b4-ff31-582b-969f-774076bc0cd8

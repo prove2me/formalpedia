@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_4f.Thm_GlobalTheory_SmallTrait_exists_unif_trait_complex
 -- name    : GlobalTheory.SmallTrait.exists_unif_trait_complex
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T11:57:05.75876+00:00
 -- url     : https://prove2.me/theorems/f44f49b7-84d1-543d-867d-00d3389f31f6

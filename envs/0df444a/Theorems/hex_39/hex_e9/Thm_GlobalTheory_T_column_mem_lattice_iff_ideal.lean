@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_e9.Thm_GlobalTheory_T_column_mem_lattice_iff_ideal
 -- name    : GlobalTheory.T.column_mem_lattice_iff_ideal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:40:21.937489+00:00
 -- url     : https://prove2.me/theorems/39e9c637-e8f6-5204-b79d-d6d9f213c992

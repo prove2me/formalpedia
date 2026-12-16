@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_35.Thm_GlobalTheory_QCells_finite_cells
 -- name    : GlobalTheory.QCells.finite_cells
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:29:50.022589+00:00
 -- url     : https://prove2.me/theorems/7135a856-7c4c-5bbb-90d3-9534aebea766

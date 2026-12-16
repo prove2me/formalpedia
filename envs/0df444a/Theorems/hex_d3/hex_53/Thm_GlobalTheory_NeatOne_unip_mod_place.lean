@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_53.Thm_GlobalTheory_NeatOne_unip_mod_place
 -- name    : GlobalTheory.NeatOne.unip_mod_place
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:52:23.59848+00:00
 -- url     : https://prove2.me/theorems/d353fbce-76c5-500a-af70-0b6c71a1c304

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_a8.Thm_GlobalTheory_CovTop_CovSz_kapT
 -- name    : GlobalTheory.CovTop.CovSz.kapT
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:15:56.567507+00:00
 -- url     : https://prove2.me/theorems/c7a8654f-866b-5853-bc2e-04b04e7ca64b

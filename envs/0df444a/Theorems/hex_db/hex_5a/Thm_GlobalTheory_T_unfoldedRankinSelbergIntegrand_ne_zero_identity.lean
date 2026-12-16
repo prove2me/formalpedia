@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_5a.Thm_GlobalTheory_T_unfoldedRankinSelbergIntegrand_ne_zero_identity
 -- name    : GlobalTheory.T.unfoldedRankinSelbergIntegrand_ne_zero_identity
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:16:42.940522+00:00
 -- url     : https://prove2.me/theorems/db5a3271-64a0-5756-a496-5ce7eaeda15d

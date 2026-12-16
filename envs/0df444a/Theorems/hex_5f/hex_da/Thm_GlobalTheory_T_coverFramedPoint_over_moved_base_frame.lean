@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_da.Thm_GlobalTheory_T_coverFramedPoint_over_moved_base_frame
 -- name    : GlobalTheory.T.coverFramedPoint_over_moved_base_frame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T06:59:13.775893+00:00
 -- url     : https://prove2.me/theorems/5fdaded2-9d71-5857-91ea-4f9fb9d597d5

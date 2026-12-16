@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_9e.Thm_GlobalTheory_CompAdds_degRes_eq
 -- name    : GlobalTheory.CompAdds.degRes_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:45:01.957433+00:00
 -- url     : https://prove2.me/theorems/ff9e574c-8585-5452-8cc3-d67258f61a3a

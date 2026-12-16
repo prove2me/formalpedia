@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_aa.Thm_GlobalTheory_TwU_MuUnr_val_afIso_eq_one
 -- name    : GlobalTheory.TwU.MuUnr.val_afIso_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T17:07:02.30992+00:00
 -- url     : https://prove2.me/theorems/1aaac963-dc28-5786-96f5-5ad87dc55529

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_48.Thm_GlobalTheory_HkIntegral_heckeFrameInt
 -- name    : GlobalTheory.HkIntegral.heckeFrameInt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:43:33.574925+00:00
 -- url     : https://prove2.me/theorems/21483886-ed01-50db-92de-cc4fc622d04b

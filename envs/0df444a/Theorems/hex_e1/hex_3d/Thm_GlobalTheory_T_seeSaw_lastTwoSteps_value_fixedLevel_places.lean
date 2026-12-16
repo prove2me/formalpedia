@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_3d.Thm_GlobalTheory_T_seeSaw_lastTwoSteps_value_fixedLevel_places
 -- name    : GlobalTheory.T.seeSaw_lastTwoSteps_value_fixedLevel_places
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T16:12:44.371515+00:00
 -- url     : https://prove2.me/theorems/e13d74d4-61a6-567c-ab23-ff66c520c040

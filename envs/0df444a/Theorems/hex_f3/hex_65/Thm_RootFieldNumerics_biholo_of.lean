@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_65.Thm_RootFieldNumerics_biholo_of
 -- name    : RootFieldNumerics.biholo_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T17:29:38.30492+00:00
 -- url     : https://prove2.me/theorems/f3658ba3-8dee-54f5-80de-fe485f2b2f67

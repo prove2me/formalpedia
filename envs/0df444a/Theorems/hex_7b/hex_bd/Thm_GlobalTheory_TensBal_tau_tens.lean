@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_bd.Thm_GlobalTheory_TensBal_tau_tens
 -- name    : GlobalTheory.TensBal.tau_tens
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:17:37.471485+00:00
 -- url     : https://prove2.me/theorems/7bbd0c5c-6f34-5cfe-a27d-2ad26c04a742

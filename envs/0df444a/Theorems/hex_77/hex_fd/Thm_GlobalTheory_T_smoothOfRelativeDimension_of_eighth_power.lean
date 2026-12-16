@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_fd.Thm_GlobalTheory_T_smoothOfRelativeDimension_of_eighth_power
 -- name    : GlobalTheory.T.smoothOfRelativeDimension_of_eighth_power
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:30:10.856233+00:00
 -- url     : https://prove2.me/theorems/77fd51fc-8b7b-5dac-903a-eb70cda24fe3

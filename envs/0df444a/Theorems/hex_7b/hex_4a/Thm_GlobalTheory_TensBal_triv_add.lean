@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_4a.Thm_GlobalTheory_TensBal_triv_add
 -- name    : GlobalTheory.TensBal.triv_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:18:07.668776+00:00
 -- url     : https://prove2.me/theorems/7b4ab252-d74d-5ca6-8a6b-5dde5f8cb117

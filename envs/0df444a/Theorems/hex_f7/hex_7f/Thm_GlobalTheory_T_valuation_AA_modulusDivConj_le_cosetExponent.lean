@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_7f.Thm_GlobalTheory_T_valuation_AA_modulusDivConj_le_cosetExponent
 -- name    : GlobalTheory.T.valuation_AA_modulusDivConj_le_cosetExponent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:16:21.334498+00:00
 -- url     : https://prove2.me/theorems/f77fb7d4-e0e5-5922-ae4f-f674d8f3e36b

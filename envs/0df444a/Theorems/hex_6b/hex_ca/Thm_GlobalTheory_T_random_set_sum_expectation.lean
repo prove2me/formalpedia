@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_ca.Thm_GlobalTheory_T_random_set_sum_expectation
 -- name    : GlobalTheory.T.random_set_sum_expectation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:09:29.42524+00:00
 -- url     : https://prove2.me/theorems/6bca48c8-cc23-5f9b-a9f7-1a2f65262a19

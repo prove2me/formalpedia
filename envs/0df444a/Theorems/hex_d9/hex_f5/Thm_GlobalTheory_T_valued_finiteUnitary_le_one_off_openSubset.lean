@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_f5.Thm_GlobalTheory_T_valued_finiteUnitary_le_one_off_openSubset
 -- name    : GlobalTheory.T.valued_finiteUnitary_le_one_off_openSubset
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:13:04.422191+00:00
 -- url     : https://prove2.me/theorems/d9f584de-9d58-5788-a2b5-aa4616679bf8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_f0.Thm_GlobalTheory_T_thetaLattice_depth_le_unscaled_add_boundary
 -- name    : GlobalTheory.T.thetaLattice_depth_le_unscaled_add_boundary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T12:25:33.647094+00:00
 -- url     : https://prove2.me/theorems/cff03d6d-29a1-5202-af2a-d31b826b2fe6

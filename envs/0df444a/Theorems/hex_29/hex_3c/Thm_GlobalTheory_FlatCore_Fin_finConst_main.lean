@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_3c.Thm_GlobalTheory_FlatCore_Fin_finConst_main
 -- name    : GlobalTheory.FlatCore.Fin.finConst_main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T09:00:57.221133+00:00
 -- url     : https://prove2.me/theorems/293c4c3d-b7c1-524e-bca8-debf35cb28a5

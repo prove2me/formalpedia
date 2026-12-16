@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_ea.Thm_GlobalTheory_StabDecInf_stab_decomp_at
 -- name    : GlobalTheory.StabDecInf.stab_decomp_at
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:10:15.073337+00:00
 -- url     : https://prove2.me/theorems/00eae13b-e200-5f61-839c-bdcbf4890896

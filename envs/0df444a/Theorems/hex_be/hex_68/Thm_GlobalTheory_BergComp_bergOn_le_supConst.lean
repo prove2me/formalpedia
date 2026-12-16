@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_68.Thm_GlobalTheory_BergComp_bergOn_le_supConst
 -- name    : GlobalTheory.BergComp.bergOn_le_supConst
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:10:21.313576+00:00
 -- url     : https://prove2.me/theorems/be687853-399a-598c-bbd3-f7f772be98e7

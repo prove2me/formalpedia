@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_f3.Thm_GlobalTheory_ThFamRead_commGroup_mul_eq_mul_mul_div
 -- name    : GlobalTheory.ThFamRead.commGroup_mul_eq_mul_mul_div
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:37:28.857526+00:00
 -- url     : https://prove2.me/theorems/98f35722-9ae8-5e6f-a418-d5c3451041eb

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_12.Thm_GlobalTheory_CovTop_BadRep_isUniUp_iff
 -- name    : GlobalTheory.CovTop.BadRep.isUniUp_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:41:25.539191+00:00
 -- url     : https://prove2.me/theorems/b612b7da-571d-5118-876e-67415fcaaf1e

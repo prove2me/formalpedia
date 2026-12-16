@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_f7.Thm_GlobalTheory_FlatCore_rdU_eq_of_rdU_mul
 -- name    : GlobalTheory.FlatCore.rdU_eq_of_rdU_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T21:04:45.453505+00:00
 -- url     : https://prove2.me/theorems/adf7a7f3-c88e-571e-b9a6-c09dadb8fa59

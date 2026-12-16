@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_e9.Thm_GlobalTheory_T_primeSetExponent_transport_fieldIsomorphism
 -- name    : GlobalTheory.T.primeSetExponent_transport_fieldIsomorphism
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:05:23.198827+00:00
 -- url     : https://prove2.me/theorems/d2e9f705-da39-556d-beb1-6276efa58963

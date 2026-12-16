@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_c0.Thm_GlobalTheory_Poinc_Eq8_Labels_commutatorPairing_eighthPower_bundle
 -- name    : GlobalTheory.Poinc.Eq8.Labels.commutatorPairing_eighthPower_bundle
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T09:45:04.513413+00:00
 -- url     : https://prove2.me/theorems/4dc0d5b0-64c1-57f1-a4e8-ea114739fc14

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_ba.Thm_GlobalTheory_T_torusExtensionPoint_fixed_of_chartValues_fixed
 -- name    : GlobalTheory.T.torusExtensionPoint_fixed_of_chartValues_fixed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:59:31.455025+00:00
 -- url     : https://prove2.me/theorems/57bacab2-6aa2-52f4-8c72-a57c7a3fd54a

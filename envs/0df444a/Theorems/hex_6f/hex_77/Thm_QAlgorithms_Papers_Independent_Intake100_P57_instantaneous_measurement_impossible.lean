@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_77.Thm_QAlgorithms_Papers_Independent_Intake100_P57_instantaneous_measurement_impossible
 -- name    : QAlgorithms.Papers.Independent.Intake100.P57.instantaneous_measurement_impossible
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-10-30T14:00:23.997695+00:00
 -- url     : https://prove2.me/theorems/6f77935d-f2f3-49fd-a881-aa2a6bcd3098

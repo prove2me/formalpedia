@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_d6.Thm_GlobalTheory_MumCmp_exists_iso_twist_of_translate
 -- name    : GlobalTheory.MumCmp.exists_iso_twist_of_translate
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T08:55:11.797127+00:00
 -- url     : https://prove2.me/theorems/1cd652e6-b8d9-5e19-80f8-67e214cd6d4e

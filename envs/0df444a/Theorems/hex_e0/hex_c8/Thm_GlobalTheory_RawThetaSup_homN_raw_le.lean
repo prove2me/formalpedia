@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_c8.Thm_GlobalTheory_RawThetaSup_homN_raw_le
 -- name    : GlobalTheory.RawThetaSup.homN_raw_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:14:21.926373+00:00
 -- url     : https://prove2.me/theorems/e0c8d7ec-8c1c-5f0b-8619-6617ba27da14

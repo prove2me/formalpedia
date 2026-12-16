@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_5a.Thm_GlobalTheory_Core_Mi_ChainLast_mem_idAt_of_idV
 -- name    : GlobalTheory.Core.Mi.ChainLast.mem_idAt_of_idV
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-14T06:01:39.012568+00:00
 -- url     : https://prove2.me/theorems/3e5a8ae7-76ba-5712-9149-21adf3d681da

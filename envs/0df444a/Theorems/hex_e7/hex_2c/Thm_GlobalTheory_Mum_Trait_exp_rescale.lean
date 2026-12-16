@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_2c.Thm_GlobalTheory_Mum_Trait_exp_rescale
 -- name    : GlobalTheory.Mum.Trait.exp_rescale
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:42:51.814355+00:00
 -- url     : https://prove2.me/theorems/e72cee80-164c-569d-b019-bef7cca28479

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_c5.Thm_GlobalTheory_T_transport_permuted_directSum_complexification
 -- name    : GlobalTheory.T.transport_permuted_directSum_complexification
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:42:02.033793+00:00
 -- url     : https://prove2.me/theorems/c6c55ebd-8949-5091-ab72-5db235381de1

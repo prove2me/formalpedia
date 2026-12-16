@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_0c.Thm_GlobalTheory_T_restriction_omd_intertwines_of_fixes_incV
 -- name    : GlobalTheory.T.restriction_omd_intertwines_of_fixes_incV
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:23:50.073484+00:00
 -- url     : https://prove2.me/theorems/c70ce1ee-e675-5217-83a4-c448635b8f53

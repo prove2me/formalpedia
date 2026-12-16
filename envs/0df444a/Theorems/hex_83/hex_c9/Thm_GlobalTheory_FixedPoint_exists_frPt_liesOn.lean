@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_c9.Thm_GlobalTheory_FixedPoint_exists_frPt_liesOn
 -- name    : GlobalTheory.FixedPoint.exists_frPt_liesOn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:49:55.858709+00:00
 -- url     : https://prove2.me/theorems/83c9499c-01dd-5c72-a09f-a22b989ed05d

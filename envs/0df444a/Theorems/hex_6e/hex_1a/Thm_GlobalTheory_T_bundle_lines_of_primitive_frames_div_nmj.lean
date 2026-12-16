@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_1a.Thm_GlobalTheory_T_bundle_lines_of_primitive_frames_div_nmj
 -- name    : GlobalTheory.T.bundle_lines_of_primitive_frames_div_nmj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:33:59.899493+00:00
 -- url     : https://prove2.me/theorems/6e1abd67-53e7-587a-b2c3-bddaea7143e3

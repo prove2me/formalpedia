@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_73.Thm_GlobalTheory_Mum_galMap_unique
 -- name    : GlobalTheory.Mum.galMap_unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T08:17:33.945222+00:00
 -- url     : https://prove2.me/theorems/d07336cc-f9ce-55fa-b261-c36e781cc91d

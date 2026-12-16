@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_65.Thm_GlobalTheory_DRFlag_exists_isDRFlag
 -- name    : GlobalTheory.DRFlag.exists_isDRFlag
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-11T06:27:04.50078+00:00
 -- url     : https://prove2.me/theorems/5c65fec1-1215-5796-baab-3e7f9f2bdc29

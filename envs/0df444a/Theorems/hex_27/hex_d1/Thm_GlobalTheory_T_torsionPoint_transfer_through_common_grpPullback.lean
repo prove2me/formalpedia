@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_d1.Thm_GlobalTheory_T_torsionPoint_transfer_through_common_grpPullback
 -- name    : GlobalTheory.T.torsionPoint_transfer_through_common_grpPullback
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:58:42.669994+00:00
 -- url     : https://prove2.me/theorems/27d1288c-9944-57d0-ab6c-e619a459714d

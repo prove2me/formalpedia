@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_fe.Thm_Lyu2026GHZDepth_cor1_flip
 -- name    : Lyu2026GHZDepth.cor1_flip
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-13T15:01:23.349045+00:00
 -- url     : https://prove2.me/theorems/f9fef3d5-9b7f-5e64-a452-5129499f60ac

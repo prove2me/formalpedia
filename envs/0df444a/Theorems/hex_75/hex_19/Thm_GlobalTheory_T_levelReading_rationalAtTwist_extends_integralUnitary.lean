@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_19.Thm_GlobalTheory_T_levelReading_rationalAtTwist_extends_integralUnitary
 -- name    : GlobalTheory.T.levelReading_rationalAtTwist_extends_integralUnitary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:38:33.776197+00:00
 -- url     : https://prove2.me/theorems/7519ccf6-33dd-52d9-af2f-8c38f0e7ce0a

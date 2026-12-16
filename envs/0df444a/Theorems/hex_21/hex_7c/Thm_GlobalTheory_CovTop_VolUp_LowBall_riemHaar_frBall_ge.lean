@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_7c.Thm_GlobalTheory_CovTop_VolUp_LowBall_riemHaar_frBall_ge
 -- name    : GlobalTheory.CovTop.VolUp.LowBall.riemHaar_frBall_ge
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T06:23:51.083976+00:00
 -- url     : https://prove2.me/theorems/217c5dde-0f46-5529-8fca-335efe692e2a

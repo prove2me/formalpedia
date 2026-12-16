@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_7b.Thm_GlobalTheory_SeeSaw_LevelTest_inLev0_iff_unip
 -- name    : GlobalTheory.SeeSaw.LevelTest.inLev0_iff_unip
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T14:41:23.813076+00:00
 -- url     : https://prove2.me/theorems/a27bded7-4dc4-5fac-975e-60ab995593cd

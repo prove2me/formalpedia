@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_47.Thm_GlobalTheory_Mum_TensPos_psi_pos_tendsto
 -- name    : GlobalTheory.Mum.TensPos.psi_pos_tendsto
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T09:51:25.22991+00:00
 -- url     : https://prove2.me/theorems/ea47e3ef-1669-5213-8ec5-4a007817e995

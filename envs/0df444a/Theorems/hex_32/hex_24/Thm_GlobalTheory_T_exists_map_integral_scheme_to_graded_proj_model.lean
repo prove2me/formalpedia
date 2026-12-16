@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_24.Thm_GlobalTheory_T_exists_map_integral_scheme_to_graded_proj_model
 -- name    : GlobalTheory.T.exists_map_integral_scheme_to_graded_proj_model
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:26:51.624215+00:00
 -- url     : https://prove2.me/theorems/3224187a-c23f-5a7e-ab6b-d0c04d45809f

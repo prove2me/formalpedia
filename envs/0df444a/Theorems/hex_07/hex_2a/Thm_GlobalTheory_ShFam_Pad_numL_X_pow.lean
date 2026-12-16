@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_2a.Thm_GlobalTheory_ShFam_Pad_numL_X_pow
 -- name    : GlobalTheory.ShFam.Pad.numL_X_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:43:52.788477+00:00
 -- url     : https://prove2.me/theorems/072a5297-9b45-5bc6-9bd2-bf8c79d522ee

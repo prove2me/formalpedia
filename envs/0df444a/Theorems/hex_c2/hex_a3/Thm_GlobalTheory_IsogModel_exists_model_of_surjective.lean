@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_a3.Thm_GlobalTheory_IsogModel_exists_model_of_surjective
 -- name    : GlobalTheory.IsogModel.exists_model_of_surjective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:45:40.726699+00:00
 -- url     : https://prove2.me/theorems/c2a3845c-9c72-57e2-8cea-7460c7c5dd03

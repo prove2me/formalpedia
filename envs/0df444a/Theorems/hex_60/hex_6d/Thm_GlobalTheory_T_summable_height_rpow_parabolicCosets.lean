@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_6d.Thm_GlobalTheory_T_summable_height_rpow_parabolicCosets
 -- name    : GlobalTheory.T.summable_height_rpow_parabolicCosets
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:40:48.386868+00:00
 -- url     : https://prove2.me/theorems/606d3ba0-cb14-5dde-b956-869fe3f4f232

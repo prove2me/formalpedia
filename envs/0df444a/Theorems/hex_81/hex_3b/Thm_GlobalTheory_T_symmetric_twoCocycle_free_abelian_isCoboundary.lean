@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_3b.Thm_GlobalTheory_T_symmetric_twoCocycle_free_abelian_isCoboundary
 -- name    : GlobalTheory.T.symmetric_twoCocycle_free_abelian_isCoboundary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:41:07.91996+00:00
 -- url     : https://prove2.me/theorems/813b7d21-396f-52d7-b605-0c605230eee1

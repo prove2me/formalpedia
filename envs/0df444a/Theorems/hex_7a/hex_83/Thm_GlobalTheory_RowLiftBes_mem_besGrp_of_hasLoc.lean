@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_83.Thm_GlobalTheory_RowLiftBes_mem_besGrp_of_hasLoc
 -- name    : GlobalTheory.RowLiftBes.mem_besGrp_of_hasLoc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T11:15:25.348791+00:00
 -- url     : https://prove2.me/theorems/7a837781-53a9-5ce1-811e-753931e75e0a

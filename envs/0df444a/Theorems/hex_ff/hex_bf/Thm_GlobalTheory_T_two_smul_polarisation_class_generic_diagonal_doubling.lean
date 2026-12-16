@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_bf.Thm_GlobalTheory_T_two_smul_polarisation_class_generic_diagonal_doubling
 -- name    : GlobalTheory.T.two_smul_polarisation_class_generic_diagonal_doubling
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:04:45.564428+00:00
 -- url     : https://prove2.me/theorems/ffbf2f03-6b0e-5b21-b652-2019e13cd23a

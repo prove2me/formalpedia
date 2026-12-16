@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_88.Thm_GlobalTheory_T_true_geometry_subspace_property_alt
 -- name    : GlobalTheory.T.true_geometry_subspace_property_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:00:34.429018+00:00
 -- url     : https://prove2.me/theorems/f388cd1a-874b-57e6-99d2-25d1f95d335a

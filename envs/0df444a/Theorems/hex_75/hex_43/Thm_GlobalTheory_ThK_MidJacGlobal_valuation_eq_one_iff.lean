@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_43.Thm_GlobalTheory_ThK_MidJacGlobal_valuation_eq_one_iff
 -- name    : GlobalTheory.ThK.MidJacGlobal.valuation_eq_one_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:44:17.656799+00:00
 -- url     : https://prove2.me/theorems/7543392b-d7cb-52ba-8e05-554e3b1ed383

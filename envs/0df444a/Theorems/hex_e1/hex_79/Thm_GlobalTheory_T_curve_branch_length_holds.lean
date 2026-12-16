@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_79.Thm_GlobalTheory_T_curve_branch_length_holds
 -- name    : GlobalTheory.T.curve_branch_length_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:10:10.390421+00:00
 -- url     : https://prove2.me/theorems/e17979ea-dc93-53bb-ad0a-999d1ae626c9

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_a4.Thm_GlobalTheory_T_quotient_abelian_scheme_descends
 -- name    : GlobalTheory.T.quotient_abelian_scheme_descends
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:16:54.313749+00:00
 -- url     : https://prove2.me/theorems/dca4792f-653c-5ccf-b881-da1ddc007033

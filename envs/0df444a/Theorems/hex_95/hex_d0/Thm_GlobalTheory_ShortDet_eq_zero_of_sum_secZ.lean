@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_d0.Thm_GlobalTheory_ShortDet_eq_zero_of_sum_secZ
 -- name    : GlobalTheory.ShortDet.eq_zero_of_sum_secZ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:16:34.298949+00:00
 -- url     : https://prove2.me/theorems/95d01194-9b25-5ddd-8b4a-575f27a5dd60

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_a7.Thm_GlobalTheory_T_factorDepth_upperBound_oddUnramifiedPrime
 -- name    : GlobalTheory.T.factorDepth_upperBound_oddUnramifiedPrime
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:42:49.130199+00:00
 -- url     : https://prove2.me/theorems/24a710e8-8a71-561d-9b50-e85557683159

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_7e.Thm_GlobalTheory_EvZeroUniq_uniqB
 -- name    : GlobalTheory.EvZeroUniq.uniqB
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T02:54:56.020015+00:00
 -- url     : https://prove2.me/theorems/437e0154-5799-5a96-b9bf-55b14cc45e97

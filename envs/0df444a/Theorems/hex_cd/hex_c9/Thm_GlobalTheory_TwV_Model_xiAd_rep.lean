@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_c9.Thm_GlobalTheory_TwV_Model_xiAd_rep
 -- name    : GlobalTheory.TwV.Model.xiAd_rep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T17:15:59.046702+00:00
 -- url     : https://prove2.me/theorems/cdc964da-cef0-56fe-a605-2fc05a884814

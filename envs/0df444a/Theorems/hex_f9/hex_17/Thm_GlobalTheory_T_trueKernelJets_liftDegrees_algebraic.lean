@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_17.Thm_GlobalTheory_T_trueKernelJets_liftDegrees_algebraic
 -- name    : GlobalTheory.T.trueKernelJets_liftDegrees_algebraic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:53:54.867525+00:00
 -- url     : https://prove2.me/theorems/f917319e-63f3-5830-891a-58dad9043a57

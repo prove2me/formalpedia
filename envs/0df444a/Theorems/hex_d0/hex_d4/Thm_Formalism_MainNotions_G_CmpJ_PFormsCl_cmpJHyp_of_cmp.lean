@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_d4.Thm_Formalism_MainNotions_G_CmpJ_PFormsCl_cmpJHyp_of_cmp
 -- name    : Formalism.MainNotions.G.CmpJ.PFormsCl.cmpJHyp_of_cmp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T09:12:18.038849+00:00
 -- url     : https://prove2.me/theorems/d0d47ac0-2d64-55f7-8432-946e4a1f4de9

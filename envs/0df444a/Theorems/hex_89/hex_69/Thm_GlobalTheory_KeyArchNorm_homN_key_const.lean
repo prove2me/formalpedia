@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_69.Thm_GlobalTheory_KeyArchNorm_homN_key_const
 -- name    : GlobalTheory.KeyArchNorm.homN_key_const
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:15:33.397558+00:00
 -- url     : https://prove2.me/theorems/8969e203-6d11-5d62-bfdd-15d88d6be0ac

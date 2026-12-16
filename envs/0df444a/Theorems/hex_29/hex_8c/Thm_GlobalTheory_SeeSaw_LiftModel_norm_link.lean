@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_8c.Thm_GlobalTheory_SeeSaw_LiftModel_norm_link
 -- name    : GlobalTheory.SeeSaw.LiftModel.norm_link
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T17:10:38.045704+00:00
 -- url     : https://prove2.me/theorems/298ce1b4-ee55-5b15-8163-2f3e0e88bdca

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_3a.Thm_GlobalTheory_T_unramified_local_lattice_theta
 -- name    : GlobalTheory.T.unramified_local_lattice_theta
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T12:17:58.764296+00:00
 -- url     : https://prove2.me/theorems/d03af24e-bc08-59a5-805d-9100afa3f324

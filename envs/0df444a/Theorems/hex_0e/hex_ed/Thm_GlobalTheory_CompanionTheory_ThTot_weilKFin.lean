@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_ed.Thm_GlobalTheory_CompanionTheory_ThTot_weilKFin
 -- name    : GlobalTheory.CompanionTheory.ThTot.weilKFin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T11:43:02.820243+00:00
 -- url     : https://prove2.me/theorems/0eed8dbe-050f-5113-a21c-92f076977fe2

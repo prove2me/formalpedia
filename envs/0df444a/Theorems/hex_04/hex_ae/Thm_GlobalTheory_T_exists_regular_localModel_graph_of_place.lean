@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_ae.Thm_GlobalTheory_T_exists_regular_localModel_graph_of_place
 -- name    : GlobalTheory.T.exists_regular_localModel_graph_of_place
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:34:00.177907+00:00
 -- url     : https://prove2.me/theorems/04ae8ed2-aed2-52a4-a7a1-cfd35ae606e5

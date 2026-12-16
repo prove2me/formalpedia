@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_f8.Thm_GlobalTheory_T_torusExtensionPointAction_period_value_fractionField
 -- name    : GlobalTheory.T.torusExtensionPointAction_period_value_fractionField
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:57:54.649766+00:00
 -- url     : https://prove2.me/theorems/57f834da-fade-5e36-ad4a-a0a6dc505299

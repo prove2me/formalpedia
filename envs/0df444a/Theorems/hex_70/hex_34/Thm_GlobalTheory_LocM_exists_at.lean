@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_34.Thm_GlobalTheory_LocM_exists_at
 -- name    : GlobalTheory.LocM.exists_at
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:34:19.021028+00:00
 -- url     : https://prove2.me/theorems/70344181-6e5a-5f39-9881-678f7a53533b

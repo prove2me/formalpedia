@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_1e.Thm_GlobalTheory_LiftInterp_exists_form_one_lift
 -- name    : GlobalTheory.LiftInterp.exists_form_one_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-11T06:45:13.119119+00:00
 -- url     : https://prove2.me/theorems/571e2813-29b2-58e7-8884-233b8a1ef90a

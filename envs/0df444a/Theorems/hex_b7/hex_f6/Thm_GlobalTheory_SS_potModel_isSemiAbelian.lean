@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_f6.Thm_GlobalTheory_SS_potModel_isSemiAbelian
 -- name    : GlobalTheory.SS.potModel_isSemiAbelian
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T09:08:21.308484+00:00
 -- url     : https://prove2.me/theorems/b7f6cb50-270e-5a3e-870e-4dc0b6d8f7ff

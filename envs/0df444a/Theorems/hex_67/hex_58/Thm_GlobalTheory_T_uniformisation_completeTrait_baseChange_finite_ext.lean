@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_58.Thm_GlobalTheory_T_uniformisation_completeTrait_baseChange_finite_ext
 -- name    : GlobalTheory.T.uniformisation_completeTrait_baseChange_finite_ext
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:15:20.750734+00:00
 -- url     : https://prove2.me/theorems/6758125c-1248-5581-99db-12f71aa05e00

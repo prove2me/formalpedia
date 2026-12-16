@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_95.Thm_GlobalTheory_T_weilPair_moves_phasedHeisenbergTranslate
 -- name    : GlobalTheory.T.weilPair_moves_phasedHeisenbergTranslate
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T09:26:46.682937+00:00
 -- url     : https://prove2.me/theorems/949542f7-a9a4-5019-85ee-ed6d3cc0d5ed

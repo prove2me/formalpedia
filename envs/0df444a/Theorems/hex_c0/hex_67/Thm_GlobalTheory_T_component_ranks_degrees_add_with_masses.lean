@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_67.Thm_GlobalTheory_T_component_ranks_degrees_add_with_masses
 -- name    : GlobalTheory.T.component_ranks_degrees_add_with_masses
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:10:21.389108+00:00
 -- url     : https://prove2.me/theorems/c0676d0a-fd36-5e27-86b4-113a1f341897

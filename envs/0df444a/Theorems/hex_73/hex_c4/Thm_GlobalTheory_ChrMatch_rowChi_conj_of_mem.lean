@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_c4.Thm_GlobalTheory_ChrMatch_rowChi_conj_of_mem
 -- name    : GlobalTheory.ChrMatch.rowChi_conj_of_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T05:16:51.019276+00:00
 -- url     : https://prove2.me/theorems/73c44a93-68f0-5a22-987d-3d16c39b9e86

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_ad.Thm_GlobalTheory_CovDetectDom_exists_good_cmPt_frame_ne_zero_of_dominant
 -- name    : GlobalTheory.CovDetectDom.exists_good_cmPt_frame_ne_zero_of_dominant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:50:37.587664+00:00
 -- url     : https://prove2.me/theorems/c5adf407-36bc-5463-8313-85d26dc89a12

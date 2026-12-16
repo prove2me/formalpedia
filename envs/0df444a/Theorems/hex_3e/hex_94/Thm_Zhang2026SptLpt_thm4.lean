@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_94.Thm_Zhang2026SptLpt_thm4
 -- name    : Zhang2026SptLpt.thm4
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-13T15:04:34.85931+00:00
 -- url     : https://prove2.me/theorems/3e94df62-7c89-5765-9289-389830e6add4

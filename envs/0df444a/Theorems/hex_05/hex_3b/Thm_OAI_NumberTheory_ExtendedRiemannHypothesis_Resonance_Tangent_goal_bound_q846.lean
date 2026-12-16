@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_3b.Thm_OAI_NumberTheory_ExtendedRiemannHypothesis_Resonance_Tangent_goal_bound_q846
 -- name    : OAI.NumberTheory.ExtendedRiemannHypothesis.Resonance.Tangent.goal_bound_q846
--- status  : Open
+-- status  : Proved
 -- author  : @dbenbenn
 -- created : 2026-12-16T16:35:59.750563+00:00
 -- url     : https://prove2.me/theorems/053b69dc-cdcc-52e3-adb2-5917a0b6d723

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_2a.Thm_GlobalTheory_T_lift_datum_conjugate_half_finite_fourier_sum
 -- name    : GlobalTheory.T.lift_datum_conjugate_half_finite_fourier_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:38:40.119295+00:00
 -- url     : https://prove2.me/theorems/362a95a5-79c1-56a8-bede-2e49fd9f14ce

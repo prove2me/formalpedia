@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_cf.Thm_GlobalTheory_CovTop_HodgeGapBounds_laOf_add_smul
 -- name    : GlobalTheory.CovTop.HodgeGapBounds.laOf_add_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:36:08.033971+00:00
 -- url     : https://prove2.me/theorems/16cfe05f-22d4-533f-bdfb-4ab741d2b417

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_2e.Thm_GlobalTheory_T_abelianVariety_potential_semiAbelian_model
 -- name    : GlobalTheory.T.abelianVariety_potential_semiAbelian_model
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T09:09:49.591075+00:00
 -- url     : https://prove2.me/theorems/432ee37b-29f5-5e5b-8311-412fcfda5286

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_25.Thm_GlobalTheory_T_uniformisedFibre_frame_at_origin_eq_rigidification
 -- name    : GlobalTheory.T.uniformisedFibre_frame_at_origin_eq_rigidification
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:13:35.838955+00:00
 -- url     : https://prove2.me/theorems/0125fc03-c53a-521c-8544-462be3ece0e1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_94.Thm_GlobalTheory_PtDegArch_good_case
 -- name    : GlobalTheory.PtDegArch.good_case
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T12:54:10.915232+00:00
 -- url     : https://prove2.me/theorems/bc9450d7-de75-55cc-89e9-03718e16e31f

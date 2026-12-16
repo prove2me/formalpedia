@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_ac.Thm_GlobalTheory_RamStepZero_normStepZero
 -- name    : GlobalTheory.RamStepZero.normStepZero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:45:12.213488+00:00
 -- url     : https://prove2.me/theorems/e5ac7a3d-07a8-510d-868a-3b93f3902737
