@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_68.Thm_GlobalTheory_SiegLoc_siegAt_iff
 -- name    : GlobalTheory.SiegLoc.siegAt_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:35:55.61972+00:00
 -- url     : https://prove2.me/theorems/d368009e-851f-5747-a161-536ed410ab8f

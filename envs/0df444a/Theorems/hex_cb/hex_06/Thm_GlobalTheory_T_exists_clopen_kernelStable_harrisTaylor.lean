@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_06.Thm_GlobalTheory_T_exists_clopen_kernelStable_harrisTaylor
 -- name    : GlobalTheory.T.exists_clopen_kernelStable_harrisTaylor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:40:32.080269+00:00
 -- url     : https://prove2.me/theorems/cb06058e-50ed-5c9c-a7c4-a95041f27414

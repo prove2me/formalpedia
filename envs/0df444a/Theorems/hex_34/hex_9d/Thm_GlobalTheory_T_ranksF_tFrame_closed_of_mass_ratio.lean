@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_9d.Thm_GlobalTheory_T_ranksF_tFrame_closed_of_mass_ratio
 -- name    : GlobalTheory.T.ranksF_tFrame_closed_of_mass_ratio
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T12:09:12.502821+00:00
 -- url     : https://prove2.me/theorems/349d7dfe-5f6b-5c14-a7f1-48ab6b951f48

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_e4.Thm_GlobalTheory_T_finite_dvr_limits_correspondence_finite_snd
 -- name    : GlobalTheory.T.finite_dvr_limits_correspondence_finite_snd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:38:04.234757+00:00
 -- url     : https://prove2.me/theorems/d7e4b3a7-721f-582c-ae3a-d0fed829426a

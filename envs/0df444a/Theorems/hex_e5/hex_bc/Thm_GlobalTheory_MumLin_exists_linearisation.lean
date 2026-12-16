@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_bc.Thm_GlobalTheory_MumLin_exists_linearisation
 -- name    : GlobalTheory.MumLin.exists_linearisation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:22:13.66434+00:00
 -- url     : https://prove2.me/theorems/e5bc6a8d-f3c6-59f7-9e99-8781459d94a6

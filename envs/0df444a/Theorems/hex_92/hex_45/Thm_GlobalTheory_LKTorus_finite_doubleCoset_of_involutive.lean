@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_45.Thm_GlobalTheory_LKTorus_finite_doubleCoset_of_involutive
 -- name    : GlobalTheory.LKTorus.finite_doubleCoset_of_involutive
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T06:51:05.905684+00:00
 -- url     : https://prove2.me/theorems/924506b3-2b60-5666-b0bc-201c23f8c9f1

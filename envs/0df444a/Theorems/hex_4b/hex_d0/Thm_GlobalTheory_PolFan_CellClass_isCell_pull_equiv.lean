@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_d0.Thm_GlobalTheory_PolFan_CellClass_isCell_pull_equiv
 -- name    : GlobalTheory.PolFan.CellClass.isCell_pull_equiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:45:16.598324+00:00
 -- url     : https://prove2.me/theorems/4bd04a7d-a6ca-5ecc-8861-7ea748ee60bd

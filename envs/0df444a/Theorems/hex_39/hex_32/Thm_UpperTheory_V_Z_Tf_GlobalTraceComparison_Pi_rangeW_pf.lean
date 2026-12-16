@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_32.Thm_UpperTheory_V_Z_Tf_GlobalTraceComparison_Pi_rangeW_pf
 -- name    : UpperTheory.V.Z.Tf.GlobalTraceComparison.Pi.rangeW_pf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:38:24.575169+00:00
 -- url     : https://prove2.me/theorems/393226d5-0b92-5705-a70f-8363e6274166

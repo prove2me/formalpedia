@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_e9.Thm_GlobalTheory_T_eventually_small_of_seeEx_primitive
 -- name    : GlobalTheory.T.eventually_small_of_seeEx_primitive
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:46:23.955348+00:00
 -- url     : https://prove2.me/theorems/04e919eb-6826-5fbf-a4cf-e96184a73e08

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_99.Thm_GlobalTheory_UPel_HT_ES_KerUPart_exists_subgroup
 -- name    : GlobalTheory.UPel.HT.ES.KerUPart.exists_subgroup
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:40:56.171259+00:00
 -- url     : https://prove2.me/theorems/6d9920a5-3e07-5a93-9264-7efcdcc58291

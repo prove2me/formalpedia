@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_b1.Thm_UpperTheory_Gal_FiniteEtaleModels_finModel_holds
 -- name    : UpperTheory.Gal.FiniteEtaleModels.finModel_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:40:07.101553+00:00
 -- url     : https://prove2.me/theorems/85b137e2-7aa4-591c-8860-87a3f34497c0

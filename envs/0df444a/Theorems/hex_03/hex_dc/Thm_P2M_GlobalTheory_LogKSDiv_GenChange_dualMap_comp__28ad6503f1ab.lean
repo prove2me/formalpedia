@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_dc.Thm_P2M_GlobalTheory_LogKSDiv_GenChange_dualMap_comp__28ad6503f1ab
 -- name    : P2M_GlobalTheory_LogKSDiv_GenChange_dualMap_comp__28ad6503f1ab
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:39:50.165357+00:00
 -- url     : https://prove2.me/theorems/03dc2555-4ce1-52f1-99f3-7d54752f698c

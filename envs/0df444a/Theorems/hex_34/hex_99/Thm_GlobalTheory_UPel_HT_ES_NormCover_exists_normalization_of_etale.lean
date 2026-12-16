@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_99.Thm_GlobalTheory_UPel_HT_ES_NormCover_exists_normalization_of_etale
 -- name    : GlobalTheory.UPel.HT.ES.NormCover.exists_normalization_of_etale
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:36:37.073011+00:00
 -- url     : https://prove2.me/theorems/3499230d-f265-564b-8d1a-56296e94209f

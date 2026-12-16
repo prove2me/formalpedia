@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_2f.Thm_GlobalTheory_T_mu_bound_not_algebraically_closed
 -- name    : GlobalTheory.T.mu_bound_not_algebraically_closed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:41:09.723483+00:00
 -- url     : https://prove2.me/theorems/a92ff218-3c73-5a11-8ce4-13bfd0de9814

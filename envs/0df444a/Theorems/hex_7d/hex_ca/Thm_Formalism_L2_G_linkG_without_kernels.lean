@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_ca.Thm_Formalism_L2_G_linkG_without_kernels
 -- name    : Formalism.L2.G.linkG_without_kernels
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:19:05.782733+00:00
 -- url     : https://prove2.me/theorems/7dcafe14-dc0f-5876-a7ad-e3dd864862a6

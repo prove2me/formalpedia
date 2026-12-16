@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_b8.Thm_BBMS2026_P_five_three
 -- name    : BBMS2026.P_five_three
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-15T18:23:42.311335+00:00
 -- url     : https://prove2.me/theorems/95b89001-8845-5a4f-8f6a-09c07217db97

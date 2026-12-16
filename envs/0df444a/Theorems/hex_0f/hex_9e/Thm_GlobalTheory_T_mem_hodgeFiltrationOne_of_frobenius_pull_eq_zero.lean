@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_9e.Thm_GlobalTheory_T_mem_hodgeFiltrationOne_of_frobenius_pull_eq_zero
 -- name    : GlobalTheory.T.mem_hodgeFiltrationOne_of_frobenius_pull_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:42:48.618393+00:00
 -- url     : https://prove2.me/theorems/0f9e65df-45b6-5b0e-87cb-c720e8e58561

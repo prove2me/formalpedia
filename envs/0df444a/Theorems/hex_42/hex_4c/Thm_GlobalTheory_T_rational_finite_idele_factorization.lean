@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_4c.Thm_GlobalTheory_T_rational_finite_idele_factorization
 -- name    : GlobalTheory.T.rational_finite_idele_factorization
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:34:02.157898+00:00
 -- url     : https://prove2.me/theorems/424c9225-270a-5ba4-b6e5-b8bee22dedf5

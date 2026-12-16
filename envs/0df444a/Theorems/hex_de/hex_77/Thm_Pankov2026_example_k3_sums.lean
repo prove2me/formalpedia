@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_77.Thm_Pankov2026_example_k3_sums
 -- name    : Pankov2026.example_k3_sums
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-15T22:30:38.594731+00:00
 -- url     : https://prove2.me/theorems/de77f1bf-7f07-506f-97dd-1fd5a82e5003

@@ -99494,13 +99494,13 @@
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_AbelianDeRhamFreeOfCrystallineComparison", "child": "P2M_Formalism_BasicNotions_Examples__exampleRanks_n_ddfb24727e1c", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_AbelianDeRhamFreeOfCrystallineComparison", "child": "P2M_GlobalTheory_hochschildD__trivialCoaction_d0af9f793cf0", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_AbelianDeRhamFreeOfCrystallineComparison", "child": "GlobalTheory.QCoh.pointOfPrime_primeIdealOf", "via": ["statement"]}
-{"parent": "GlobalTheory.T.indefinite_scale_theta_nonvanishing", "child": "Formalism.FourierDecayAlt.P.MAx2.R2.hT", "via": ["statement"]}
-{"parent": "GlobalTheory.T.indefinite_scale_theta_nonvanishing", "child": "Formalism.FourierDecayAlt.P.LEx2.L2", "via": ["statement"]}
-{"parent": "GlobalTheory.T.indefinite_scale_theta_nonvanishing", "child": "Formalism.FourierDecayAlt.P.LEx1.L2", "via": ["statement"]}
-{"parent": "GlobalTheory.T.indefinite_scale_theta_nonvanishing", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_DiscreteSeriesUnitary__DiscreteSeriesClassificationIff_9075060b63dba916", "via": ["statement"]}
-{"parent": "GlobalTheory.T.indefinite_scale_theta_nonvanishing", "child": "Formalism_LocalToGlobal_IndefiniteReal_RealPins", "via": ["statement"]}
-{"parent": "GlobalTheory.T.indefinite_scale_theta_nonvanishing", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_IndefiniteScaleThetaNonvanishingStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.T.indefinite_scale_theta_nonvanishing", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_IndefiniteScaleThetaNonvanishing", "via": ["statement"]}
+{"parent": "GlobalTheory.T.indefinite_scale_theta_nonvanishing", "child": "Formalism.FourierDecayAlt.P.MAx2.R2.hT", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.indefinite_scale_theta_nonvanishing", "child": "Formalism.FourierDecayAlt.P.LEx2.L2", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.indefinite_scale_theta_nonvanishing", "child": "Formalism.FourierDecayAlt.P.LEx1.L2", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.indefinite_scale_theta_nonvanishing", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_DiscreteSeriesUnitary__DiscreteSeriesClassificationIff_9075060b63dba916", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.indefinite_scale_theta_nonvanishing", "child": "Formalism_LocalToGlobal_IndefiniteReal_RealPins", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.indefinite_scale_theta_nonvanishing", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_IndefiniteScaleThetaNonvanishingStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.indefinite_scale_theta_nonvanishing", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_IndefiniteScaleThetaNonvanishing", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.NondegSpread.eq_one_of_generic_nondeg", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_AbelianSchemeLawsUnconditional", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.NondegSpread.eq_one_of_generic_nondeg", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_UniformisationConclusion", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.NondegSpread.eq_one_of_generic_nondeg", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_NondegeneratePairingOfGenericFibre", "via": ["solution", "statement"]}

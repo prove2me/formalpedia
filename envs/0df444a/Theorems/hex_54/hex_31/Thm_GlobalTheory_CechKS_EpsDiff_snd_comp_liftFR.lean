@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_31.Thm_GlobalTheory_CechKS_EpsDiff_snd_comp_liftFR
 -- name    : GlobalTheory.CechKS.EpsDiff.snd_comp_liftFR
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:38:10.191967+00:00
 -- url     : https://prove2.me/theorems/54314ee3-14b2-516d-9621-c506d4efaa6b

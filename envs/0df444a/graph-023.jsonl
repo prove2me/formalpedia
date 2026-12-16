@@ -29010,23 +29010,23 @@
 {"parent": "MayersQKD.info_bound", "child": "MayersQKD_testEffect", "via": ["statement"]}
 {"parent": "MayersQKD.info_bound", "child": "MayersQKD_transcript", "via": ["statement"]}
 {"parent": "MayersQKD.info_bound", "child": "WildeQIT_FinDist", "via": ["statement"]}
-{"parent": "MayersQKD.lemma_1", "child": "MayersQKD_Attack", "via": ["statement"]}
-{"parent": "MayersQKD.lemma_1", "child": "MayersQKD_Bits", "via": ["statement"]}
-{"parent": "MayersQKD.lemma_1", "child": "MayersQKD_HasSmallDistance", "via": ["statement"]}
-{"parent": "MayersQKD.lemma_1", "child": "MayersQKD_transcript", "via": ["statement"]}
-{"parent": "MayersQKD.matEntry_shift", "child": "MayersQKD_rhoX", "via": ["statement"]}
-{"parent": "MayersQKD.random_f_distance", "child": "MayersQKD_Bits", "via": ["statement"]}
-{"parent": "MayersQKD.random_f_distance", "child": "WildeQIT_binaryEntropy", "via": ["statement"]}
+{"parent": "MayersQKD.lemma_1", "child": "MayersQKD_Attack", "via": ["solution", "statement"]}
+{"parent": "MayersQKD.lemma_1", "child": "MayersQKD_Bits", "via": ["solution", "statement"]}
+{"parent": "MayersQKD.lemma_1", "child": "MayersQKD_HasSmallDistance", "via": ["solution", "statement"]}
+{"parent": "MayersQKD.lemma_1", "child": "MayersQKD_transcript", "via": ["solution", "statement"]}
+{"parent": "MayersQKD.matEntry_shift", "child": "MayersQKD_rhoX", "via": ["solution", "statement"]}
+{"parent": "MayersQKD.random_f_distance", "child": "MayersQKD_Bits", "via": ["solution", "statement"]}
+{"parent": "MayersQKD.random_f_distance", "child": "WildeQIT_binaryEntropy", "via": ["solution", "statement"]}
 {"parent": "MayersQKD.ratio_bound", "child": "MayersQKD_Attack", "via": ["statement"]}
 {"parent": "MayersQKD.ratio_bound", "child": "MayersQKD_testEffect", "via": ["statement"]}
 {"parent": "MayersQKD.rhoPrefix_entry", "child": "MayersQKD_rhoX", "via": ["solution", "statement"]}
 {"parent": "MayersQKD.rhoX_entry", "child": "MayersQKD_rhoX", "via": ["solution", "statement"]}
-{"parent": "MayersQKD.rhoX_eq_shift", "child": "MayersQKD_rhoX", "via": ["statement"]}
-{"parent": "MayersQKD.sampling_bound", "child": "MayersQKD_Attack", "via": ["statement"]}
-{"parent": "MayersQKD.sampling_bound", "child": "MayersQKD_Lsub", "via": ["statement"]}
-{"parent": "MayersQKD.sampling_bound", "child": "MayersQKD_T0", "via": ["statement"]}
-{"parent": "MayersQKD.sampling_bound", "child": "MayersQKD_condLaw", "via": ["statement"]}
-{"parent": "MayersQKD.sampling_bound", "child": "MayersQKD_testEffect", "via": ["statement"]}
+{"parent": "MayersQKD.rhoX_eq_shift", "child": "MayersQKD_rhoX", "via": ["solution", "statement"]}
+{"parent": "MayersQKD.sampling_bound", "child": "MayersQKD_Attack", "via": ["solution", "statement"]}
+{"parent": "MayersQKD.sampling_bound", "child": "MayersQKD_Lsub", "via": ["solution", "statement"]}
+{"parent": "MayersQKD.sampling_bound", "child": "MayersQKD_T0", "via": ["solution", "statement"]}
+{"parent": "MayersQKD.sampling_bound", "child": "MayersQKD_condLaw", "via": ["solution", "statement"]}
+{"parent": "MayersQKD.sampling_bound", "child": "MayersQKD_testEffect", "via": ["solution", "statement"]}
 {"parent": "MayersQKD.string_qot_security", "child": "MayersQKD_Attack", "via": ["statement"]}
 {"parent": "MayersQKD.string_qot_security", "child": "MayersQKD_Bits", "via": ["statement"]}
 {"parent": "MayersQKD.string_qot_security", "child": "MayersQKD_transcript", "via": ["statement"]}
@@ -56386,11 +56386,11 @@
 {"parent": "MinSumClust.lemma_7", "child": "MinSumClust_cost", "via": ["statement"]}
 {"parent": "MinSumClust.observation_39", "child": "MinSumClust_IsCritical", "via": ["solution", "statement"]}
 {"parent": "MinSumClust.observation_39", "child": "MinSumClust_cost", "via": ["solution", "statement"]}
-{"parent": "MinSumClust.theorem_1", "child": "MinSumClust_Inst", "via": ["statement"]}
-{"parent": "MinSumClust.theorem_1", "child": "MinSumClust_coinAvg", "via": ["statement"]}
-{"parent": "MinSumClust.theorem_1", "child": "MinSumClust_encInst", "via": ["statement"]}
-{"parent": "MinSumClust.theorem_1", "child": "MinSumClust_opt", "via": ["statement"]}
-{"parent": "MinSumClust.theorem_1", "child": "OnlineCRS_Combine_Sym", "via": ["statement"]}
+{"parent": "MinSumClust.theorem_1", "child": "MinSumClust_Inst", "via": ["solution", "statement"]}
+{"parent": "MinSumClust.theorem_1", "child": "MinSumClust_coinAvg", "via": ["solution", "statement"]}
+{"parent": "MinSumClust.theorem_1", "child": "MinSumClust_encInst", "via": ["solution", "statement"]}
+{"parent": "MinSumClust.theorem_1", "child": "MinSumClust_opt", "via": ["solution", "statement"]}
+{"parent": "MinSumClust.theorem_1", "child": "OnlineCRS_Combine_Sym", "via": ["solution", "statement"]}
 {"parent": "MinSumClust.theorem_2", "child": "MinSumClust_Inst", "via": ["statement"]}
 {"parent": "MinSumClust.theorem_2", "child": "MinSumClust_encInst", "via": ["statement"]}
 {"parent": "MinSumClust.theorem_2", "child": "MinSumClust_opt", "via": ["statement"]}

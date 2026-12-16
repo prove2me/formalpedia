@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_86.Thm_UpperTheory_Gal_crystallineComparison_Mod_ordKSE_of
 -- name    : UpperTheory.Gal.crystallineComparison.Mod.ordKSE_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:39:36.661484+00:00
 -- url     : https://prove2.me/theorems/b986f2de-a392-565f-8035-cd58b71f2f69

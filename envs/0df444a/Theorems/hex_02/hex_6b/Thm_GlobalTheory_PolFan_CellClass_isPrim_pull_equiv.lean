@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_6b.Thm_GlobalTheory_PolFan_CellClass_isPrim_pull_equiv
 -- name    : GlobalTheory.PolFan.CellClass.isPrim_pull_equiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:45:55.041845+00:00
 -- url     : https://prove2.me/theorems/026b3968-d8dd-5312-8902-75e38c17ddf1

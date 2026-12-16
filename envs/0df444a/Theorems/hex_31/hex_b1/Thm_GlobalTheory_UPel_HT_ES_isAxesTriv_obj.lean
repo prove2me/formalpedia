@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_b1.Thm_GlobalTheory_UPel_HT_ES_isAxesTriv_obj
 -- name    : GlobalTheory.UPel.HT.ES.isAxesTriv_obj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:35:25.252802+00:00
 -- url     : https://prove2.me/theorems/31b1721c-ea06-58fb-a7ff-a1b6301c3c59

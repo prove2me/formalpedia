@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_2e.Thm_GlobalTheory_UPel_HT_ES_KerUPart_exists_elt
 -- name    : GlobalTheory.UPel.HT.ES.KerUPart.exists_elt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:40:56.184939+00:00
 -- url     : https://prove2.me/theorems/972e5667-e954-5c54-bec1-57640c8090f9

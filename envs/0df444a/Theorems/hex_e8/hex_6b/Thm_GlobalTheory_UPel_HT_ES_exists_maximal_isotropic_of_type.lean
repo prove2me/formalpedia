@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_6b.Thm_GlobalTheory_UPel_HT_ES_exists_maximal_isotropic_of_type
 -- name    : GlobalTheory.UPel.HT.ES.exists_maximal_isotropic_of_type
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:40:24.007602+00:00
 -- url     : https://prove2.me/theorems/e86b6298-b6f2-50c8-8da7-5ef97d17f703

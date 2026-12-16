@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_a2.Thm_GlobalTheory_PolDeg_Wit_exists_pos_refined
 -- name    : GlobalTheory.PolDeg.Wit.exists_pos_refined
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:38:46.395672+00:00
 -- url     : https://prove2.me/theorems/9fa2ff8a-2ccb-5f36-9d4e-0b89c0f0dcd8

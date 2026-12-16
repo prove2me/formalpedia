@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_1c.Thm_GlobalTheory_CompanionTheory_CapScal_core
 -- name    : GlobalTheory.CompanionTheory.CapScal.core
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:43:15.947856+00:00
 -- url     : https://prove2.me/theorems/0c1c33f0-8e95-50e1-ad19-05dc6bd61092

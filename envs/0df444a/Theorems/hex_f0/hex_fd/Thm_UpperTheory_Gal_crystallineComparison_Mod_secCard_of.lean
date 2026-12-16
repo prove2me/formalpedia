@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_fd.Thm_UpperTheory_Gal_crystallineComparison_Mod_secCard_of
 -- name    : UpperTheory.Gal.crystallineComparison.Mod.secCard_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:42:11.177633+00:00
 -- url     : https://prove2.me/theorems/f0fdc4a5-1658-56c2-bd48-29175542a358

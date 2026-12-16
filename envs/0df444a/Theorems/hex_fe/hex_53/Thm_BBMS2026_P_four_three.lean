@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_53.Thm_BBMS2026_P_four_three
 -- name    : BBMS2026.P_four_three
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-15T18:23:31.202335+00:00
 -- url     : https://prove2.me/theorems/fe53ab93-b89c-59d8-83b6-aea0d3502829

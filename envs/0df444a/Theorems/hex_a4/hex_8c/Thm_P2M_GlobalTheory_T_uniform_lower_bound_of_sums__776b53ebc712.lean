@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_8c.Thm_P2M_GlobalTheory_T_uniform_lower_bound_of_sums__776b53ebc712
 -- name    : P2M_GlobalTheory_T_uniform_lower_bound_of_sums__776b53ebc712
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T15:39:16.038558+00:00
 -- url     : https://prove2.me/theorems/a48c16ac-4057-591b-8fa7-e192184978d4

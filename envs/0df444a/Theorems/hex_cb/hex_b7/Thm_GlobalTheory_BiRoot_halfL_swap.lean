@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_b7.Thm_GlobalTheory_BiRoot_halfL_swap
 -- name    : GlobalTheory.BiRoot.halfL_swap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:29:21.719949+00:00
 -- url     : https://prove2.me/theorems/cbb72496-c550-5b98-92da-7ff80beddb0c

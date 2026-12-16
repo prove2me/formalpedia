@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_9d.Thm_GlobalTheory_Mum_GalEq_galEqN
 -- name    : GlobalTheory.Mum.GalEq.galEqN
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:37:55.801706+00:00
 -- url     : https://prove2.me/theorems/e59df262-46ca-55ce-9e2f-84fd6eaeb732

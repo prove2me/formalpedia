@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_e1.Thm_GlobalTheory_T_uniform_lower_bound_of_sums
 -- name    : GlobalTheory.T.uniform_lower_bound_of_sums
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T13:05:21.460623+00:00
 -- url     : https://prove2.me/theorems/6ce18ddb-1605-551d-aae5-57241937a8a2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_bc.Thm_GlobalTheory_UPel_HT_ES_tjAt_iff_tjAt_pull
 -- name    : GlobalTheory.UPel.HT.ES.tjAt_iff_tjAt_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:35:43.373965+00:00
 -- url     : https://prove2.me/theorems/21bc4b58-1de9-5032-b5c4-c0677957c3d6

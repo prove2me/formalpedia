@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_83.Thm_PositivityTheory_Rg_BcB_E1_growthJ_holds
 -- name    : PositivityTheory.Rg.BcB.E1.growthJ_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T05:34:40.187273+00:00
 -- url     : https://prove2.me/theorems/bd8381b0-f145-5ef0-8575-23d53b3776b1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_99.Thm_PositivityTheory_SiegelWeilFormula_Tunit_T_chart
 -- name    : PositivityTheory.SiegelWeilFormula.Tunit.T_chart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:07:10.591487+00:00
 -- url     : https://prove2.me/theorems/d2993374-9c56-5ec5-8dc8-e020693da4c2

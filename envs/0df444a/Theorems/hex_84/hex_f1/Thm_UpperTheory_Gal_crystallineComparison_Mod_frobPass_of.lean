@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_f1.Thm_UpperTheory_Gal_crystallineComparison_Mod_frobPass_of
 -- name    : UpperTheory.Gal.crystallineComparison.Mod.frobPass_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:45:54.016509+00:00
 -- url     : https://prove2.me/theorems/84f1265d-d8f3-59c1-a493-c4fc3d673080

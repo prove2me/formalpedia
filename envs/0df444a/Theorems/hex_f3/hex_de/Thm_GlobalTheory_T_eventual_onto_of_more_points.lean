@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_de.Thm_GlobalTheory_T_eventual_onto_of_more_points
 -- name    : GlobalTheory.T.eventual_onto_of_more_points
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:43:15.340264+00:00
 -- url     : https://prove2.me/theorems/f3dee36c-1e21-5740-8fab-9613d21e6a74

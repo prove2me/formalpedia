@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_67.Thm_GlobalTheory_RayEv_Transport_Loc_germ
 -- name    : GlobalTheory.RayEv.Transport.Loc.germ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T17:10:08.20876+00:00
 -- url     : https://prove2.me/theorems/4867db32-ea49-56e7-bf53-f8bfce336df2

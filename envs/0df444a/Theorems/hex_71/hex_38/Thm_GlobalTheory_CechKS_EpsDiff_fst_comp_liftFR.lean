@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_38.Thm_GlobalTheory_CechKS_EpsDiff_fst_comp_liftFR
 -- name    : GlobalTheory.CechKS.EpsDiff.fst_comp_liftFR
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:37:53.12577+00:00
 -- url     : https://prove2.me/theorems/71386707-174f-5989-8b3e-f067b5cca803

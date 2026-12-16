@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_79.Thm_GlobalTheory_TorusRM_exists_isFactorAH_lam_diag
 -- name    : GlobalTheory.TorusRM.exists_isFactorAH_lam_diag
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:16:13.460185+00:00
 -- url     : https://prove2.me/theorems/ac792e86-1535-58d0-b446-9ae2bdadde1f

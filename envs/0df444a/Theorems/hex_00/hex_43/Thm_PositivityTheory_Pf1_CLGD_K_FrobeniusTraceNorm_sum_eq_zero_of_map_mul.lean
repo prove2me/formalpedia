@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_43.Thm_PositivityTheory_Pf1_CLGD_K_FrobeniusTraceNorm_sum_eq_zero_of_map_mul
 -- name    : PositivityTheory.Pf1.CLGD.K.FrobeniusTraceNorm.sum_eq_zero_of_map_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:40:08.605895+00:00
 -- url     : https://prove2.me/theorems/00436bf3-1525-5171-b7d6-1b45f6e67dc7

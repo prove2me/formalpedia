@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_cd.Thm_GlobalTheory_JetIntegral_sz_prod
 -- name    : GlobalTheory.JetIntegral.sz_prod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:21:01.083806+00:00
 -- url     : https://prove2.me/theorems/70cdb10b-b164-5af3-8e37-e40ccc84d87e

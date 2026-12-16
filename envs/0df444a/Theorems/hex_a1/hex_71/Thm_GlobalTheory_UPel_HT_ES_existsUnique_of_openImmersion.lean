@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_71.Thm_GlobalTheory_UPel_HT_ES_existsUnique_of_openImmersion
 -- name    : GlobalTheory.UPel.HT.ES.existsUnique_of_openImmersion
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:40:35.45874+00:00
 -- url     : https://prove2.me/theorems/a171a945-a6c1-5032-a308-6e389b2c9de2

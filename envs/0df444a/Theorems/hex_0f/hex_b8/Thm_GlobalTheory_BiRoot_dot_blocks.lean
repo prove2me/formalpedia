@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_b8.Thm_GlobalTheory_BiRoot_dot_blocks
 -- name    : GlobalTheory.BiRoot.dot_blocks
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:32:08.727945+00:00
 -- url     : https://prove2.me/theorems/0fb86b8e-e135-5ecc-a11f-a7aca17bdce9

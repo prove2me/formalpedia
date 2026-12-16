@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_f8.Thm_DiscreteGroups_T1_G_Dcy_chi_le_one
 -- name    : DiscreteGroups.T1.G.Dcy.chi_le_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:43:54.946691+00:00
 -- url     : https://prove2.me/theorems/b1f8c855-9010-51a9-9fde-ce6f37f5e0e4

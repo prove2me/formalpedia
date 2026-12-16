@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_7c.Thm_GlobalTheory_Obs_BC_extO1
 -- name    : GlobalTheory.Obs.BC.extO1
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:33:14.272851+00:00
 -- url     : https://prove2.me/theorems/657c1a71-4355-5263-bd61-04ebc662994f

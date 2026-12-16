@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_23.Thm_GlobalTheory_TwU_IntegralHilbert90Unramified_le_exp_neg_one_of_lt_one
 -- name    : GlobalTheory.TwU.IntegralHilbert90Unramified.le_exp_neg_one_of_lt_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:38:55.742671+00:00
 -- url     : https://prove2.me/theorems/b6236371-e1a2-5c61-a90f-b60a2fe5c065

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_b1.Thm_PositivityTheory_Rg_Rs_PrAdm_cofin_annZ
 -- name    : PositivityTheory.Rg.Rs.PrAdm.cofin_annZ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:39:29.82916+00:00
 -- url     : https://prove2.me/theorems/b7b16246-e179-56fa-9276-7f0efe628483

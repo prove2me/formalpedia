@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_56.Thm_GlobalTheory_Mum_TraitWit_polar_tq
 -- name    : GlobalTheory.Mum.TraitWit.polar_tq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:32:45.158333+00:00
 -- url     : https://prove2.me/theorems/2c561443-66ab-59da-be4a-14e071461982

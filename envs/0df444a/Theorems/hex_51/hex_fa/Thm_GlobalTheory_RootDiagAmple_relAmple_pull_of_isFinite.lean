@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_fa.Thm_GlobalTheory_RootDiagAmple_relAmple_pull_of_isFinite
 -- name    : GlobalTheory.RootDiagAmple.relAmple_pull_of_isFinite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:33:44.370331+00:00
 -- url     : https://prove2.me/theorems/51fae440-52af-552e-a49f-bd20e40d79ee

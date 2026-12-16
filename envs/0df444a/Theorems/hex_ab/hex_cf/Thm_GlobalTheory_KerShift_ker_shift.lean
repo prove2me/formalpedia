@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_cf.Thm_GlobalTheory_KerShift_ker_shift
 -- name    : GlobalTheory.KerShift.ker_shift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:34:11.956523+00:00
 -- url     : https://prove2.me/theorems/abcfe0ce-a77a-5cf4-8a40-459a8b23a853

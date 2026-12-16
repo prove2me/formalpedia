@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_a6.Thm_GlobalTheory_T_classInvariant_descent_coprimeLevel_modPow
 -- name    : GlobalTheory.T.classInvariant_descent_coprimeLevel_modPow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T17:14:15.328607+00:00
 -- url     : https://prove2.me/theorems/e0a6517e-ab5c-5fe2-9bf0-eb564d612691

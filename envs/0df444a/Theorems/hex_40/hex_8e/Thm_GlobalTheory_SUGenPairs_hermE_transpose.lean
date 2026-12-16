@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_8e.Thm_GlobalTheory_SUGenPairs_hermE_transpose
 -- name    : GlobalTheory.SUGenPairs.hermE_transpose
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:25:12.453315+00:00
 -- url     : https://prove2.me/theorems/408e858b-f606-57b4-b11d-3e5704238cb1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_e4.Thm_GlobalTheory_RefSum_NumSizes_lenT_mul_le
 -- name    : GlobalTheory.RefSum.NumSizes.lenT_mul_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T16:12:40.729532+00:00
 -- url     : https://prove2.me/theorems/ace47e0b-6cbe-58fa-94ab-dbef39e1c724

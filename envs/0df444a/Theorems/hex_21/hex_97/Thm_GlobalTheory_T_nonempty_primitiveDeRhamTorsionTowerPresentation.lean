@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_97.Thm_GlobalTheory_T_nonempty_primitiveDeRhamTorsionTowerPresentation
 -- name    : GlobalTheory.T.nonempty_primitiveDeRhamTorsionTowerPresentation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T15:07:01.096988+00:00
 -- url     : https://prove2.me/theorems/21979b6c-3b55-572a-b11d-db6e5a3e2948

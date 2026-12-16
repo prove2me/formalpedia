@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_4d.Thm_UpperTheory_Gal_crystallineComparison_Mod_levPull_of
 -- name    : UpperTheory.Gal.crystallineComparison.Mod.levPull_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:39:48.907052+00:00
 -- url     : https://prove2.me/theorems/3e4d53d9-b1ff-5b1e-875d-5f58ba99f221

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_70.Thm_GlobalTheory_UPel_HT_TateCompare_ev_nsmul
 -- name    : GlobalTheory.UPel.HT.TateCompare.ev_nsmul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:35:44.655481+00:00
 -- url     : https://prove2.me/theorems/b7706682-b904-56df-93b3-51fc09a8ae0c

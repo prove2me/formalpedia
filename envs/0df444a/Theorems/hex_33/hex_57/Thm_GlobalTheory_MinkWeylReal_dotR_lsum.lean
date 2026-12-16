@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_57.Thm_GlobalTheory_MinkWeylReal_dotR_lsum
 -- name    : GlobalTheory.MinkWeylReal.dotR_lsum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:44:44.226074+00:00
 -- url     : https://prove2.me/theorems/3357dd9f-f8ce-5fe2-90e5-dfa2f7766594

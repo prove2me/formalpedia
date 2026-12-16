@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_ef.Thm_GlobalTheory_Obs_exists_isFun_of_isOb2_zero
 -- name    : GlobalTheory.Obs.exists_isFun_of_isOb2_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T13:30:08.168705+00:00
 -- url     : https://prove2.me/theorems/d3efe779-a38e-5577-8852-3bda889f0b17

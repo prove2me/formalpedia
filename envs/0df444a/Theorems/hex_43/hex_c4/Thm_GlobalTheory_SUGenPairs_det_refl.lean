@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_c4.Thm_GlobalTheory_SUGenPairs_det_refl
 -- name    : GlobalTheory.SUGenPairs.det_refl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:32:57.581643+00:00
 -- url     : https://prove2.me/theorems/43c44fcd-ec59-563c-9e94-1e7e81f258a5

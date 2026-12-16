@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_0e.Thm_UpperTheory_Gal_crystallineComparison_Mod_powExt_of
 -- name    : UpperTheory.Gal.crystallineComparison.Mod.powExt_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:45:56.019977+00:00
 -- url     : https://prove2.me/theorems/d80e4ff2-0ccf-5436-864a-16f2d52632e4

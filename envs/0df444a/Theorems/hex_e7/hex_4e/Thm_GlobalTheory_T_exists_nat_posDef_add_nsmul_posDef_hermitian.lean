@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_4e.Thm_GlobalTheory_T_exists_nat_posDef_add_nsmul_posDef_hermitian
 -- name    : GlobalTheory.T.exists_nat_posDef_add_nsmul_posDef_hermitian
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:36:00.465247+00:00
 -- url     : https://prove2.me/theorems/e74e925f-acb4-550a-9e17-619805b79b71

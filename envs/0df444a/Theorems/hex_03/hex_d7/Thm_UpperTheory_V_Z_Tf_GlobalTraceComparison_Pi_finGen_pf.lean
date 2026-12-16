@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_d7.Thm_UpperTheory_V_Z_Tf_GlobalTraceComparison_Pi_finGen_pf
 -- name    : UpperTheory.V.Z.Tf.GlobalTraceComparison.Pi.finGen_pf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:45:43.666774+00:00
 -- url     : https://prove2.me/theorems/03d79876-453b-5ecd-bd2a-37cd5662f631

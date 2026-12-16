@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_b5.Thm_GlobalTheory_UPel_HT_Hecke_eta_nsmul
 -- name    : GlobalTheory.UPel.HT.Hecke.eta_nsmul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:39:31.327766+00:00
 -- url     : https://prove2.me/theorems/c9b50e8b-49de-586b-9a3d-48f1fe1f2a54

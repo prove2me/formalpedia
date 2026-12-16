@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_b6.Thm_GlobalTheory_PolDeg_Wit_not_isPos_tate_zero
 -- name    : GlobalTheory.PolDeg.Wit.not_isPos_tate_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:34:47.383395+00:00
 -- url     : https://prove2.me/theorems/e0b67cb0-9611-52df-9363-ceda5ad6408d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_82.Thm_GlobalTheory_LogKSDiv_generic_coeff_unique
 -- name    : GlobalTheory.LogKSDiv.generic_coeff_unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T17:10:06.380743+00:00
 -- url     : https://prove2.me/theorems/4882e3f2-e8b1-5067-8177-8f43018a3bc5

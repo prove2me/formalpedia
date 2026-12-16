@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_ac.Thm_GlobalTheory_HolUnifHom_exists_linear_factor
 -- name    : GlobalTheory.HolUnifHom.exists_linear_factor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:16:12.725244+00:00
 -- url     : https://prove2.me/theorems/75ac2c1c-798a-5184-8e2c-3301ebbf6a65

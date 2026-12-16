@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_e9.Thm_GlobalTheory_Poinc_Setup_projM
 -- name    : GlobalTheory.Poinc.Setup.projM
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-11T05:11:54.288646+00:00
 -- url     : https://prove2.me/theorems/69e90c3a-69d8-51f6-8c6b-bd8e86db2d58

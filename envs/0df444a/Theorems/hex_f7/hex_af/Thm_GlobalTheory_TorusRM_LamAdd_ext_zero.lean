@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_af.Thm_GlobalTheory_TorusRM_LamAdd_ext_zero
 -- name    : GlobalTheory.TorusRM.LamAdd.ext_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:36:12.892498+00:00
 -- url     : https://prove2.me/theorems/f7afa1e5-c168-54c3-8e0f-02e63f57f26f

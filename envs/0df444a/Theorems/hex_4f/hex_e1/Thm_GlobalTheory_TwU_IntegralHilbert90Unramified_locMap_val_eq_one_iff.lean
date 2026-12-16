@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_e1.Thm_GlobalTheory_TwU_IntegralHilbert90Unramified_locMap_val_eq_one_iff
 -- name    : GlobalTheory.TwU.IntegralHilbert90Unramified.locMap_val_eq_one_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-11T05:45:20.356238+00:00
 -- url     : https://prove2.me/theorems/4fe11c06-dbeb-5907-9cb2-f18cb453c7cf

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_9e.Thm_OAI_NumberTheory_Vojta_strong_bombieri_lang
 -- name    : OAI.NumberTheory.Vojta.strong_bombieri_lang
--- status  : Open
+-- status  : Proved
 -- author  : @dbenbenn
 -- created : 2026-12-14T22:14:05.631725+00:00
 -- url     : https://prove2.me/theorems/ea9eace0-2c9e-5ab4-850a-e671ed5f6335

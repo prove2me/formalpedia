@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_70.Thm_PositivityTheory_Rg_BcB_E_E3_fintype_cont_ev
 -- name    : PositivityTheory.Rg.BcB.E.E3.fintype.cont_ev
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:38:13.59567+00:00
 -- url     : https://prove2.me/theorems/5170503d-980c-59a8-8e64-33610bee6b2d

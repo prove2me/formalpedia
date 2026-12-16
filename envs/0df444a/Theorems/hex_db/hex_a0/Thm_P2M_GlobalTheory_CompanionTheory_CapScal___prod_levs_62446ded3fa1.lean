@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_a0.Thm_P2M_GlobalTheory_CompanionTheory_CapScal___prod_levs_62446ded3fa1
 -- name    : P2M_GlobalTheory_CompanionTheory_CapScal___prod_levs_62446ded3fa1
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:41:27.497882+00:00
 -- url     : https://prove2.me/theorems/dba02fba-4cfc-5af1-89f9-8ba185273e6e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_5a.Thm_PositivityTheory_Rg_Rs_JFinTr_ltr_mem_goodCT
 -- name    : PositivityTheory.Rg.Rs.JFinTr.ltr_mem_goodCT
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:36:27.460935+00:00
 -- url     : https://prove2.me/theorems/3e5ad0a1-e337-5012-b6e9-016eaf25fe72

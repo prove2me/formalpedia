@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_60.Thm_GlobalTheory_UPel_HT_ES_exists_tjCorr_diag
 -- name    : GlobalTheory.UPel.HT.ES.exists_tjCorr_diag
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:34:50.871707+00:00
 -- url     : https://prove2.me/theorems/6b6049df-98c9-5fde-ac76-a78345110c69

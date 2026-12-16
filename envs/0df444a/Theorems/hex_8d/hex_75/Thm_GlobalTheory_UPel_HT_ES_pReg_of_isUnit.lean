@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_75.Thm_GlobalTheory_UPel_HT_ES_pReg_of_isUnit
 -- name    : GlobalTheory.UPel.HT.ES.pReg_of_isUnit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:35:16.29633+00:00
 -- url     : https://prove2.me/theorems/8d755b04-b0c8-51f6-a970-a1ed706247bd

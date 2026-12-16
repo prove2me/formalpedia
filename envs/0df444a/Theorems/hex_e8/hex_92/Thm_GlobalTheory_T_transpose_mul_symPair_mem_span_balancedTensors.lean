@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_92.Thm_GlobalTheory_T_transpose_mul_symPair_mem_span_balancedTensors
 -- name    : GlobalTheory.T.transpose_mul_symPair_mem_span_balancedTensors
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:38:31.949299+00:00
 -- url     : https://prove2.me/theorems/e892e48d-95ac-5aa4-b9fe-ecea25a017f2

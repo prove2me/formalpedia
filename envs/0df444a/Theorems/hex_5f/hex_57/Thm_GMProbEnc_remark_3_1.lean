@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_57.Thm_GMProbEnc_remark_3_1
 -- name    : GMProbEnc.remark_3_1
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T05:17:18.420586+00:00
 -- url     : https://prove2.me/theorems/5f577c21-732f-5e3c-9528-2fb05b390be8

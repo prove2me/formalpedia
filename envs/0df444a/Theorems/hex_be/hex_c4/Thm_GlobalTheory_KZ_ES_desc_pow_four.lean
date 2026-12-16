@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_c4.Thm_GlobalTheory_KZ_ES_desc_pow_four
 -- name    : GlobalTheory.KZ.ES.desc_pow_four
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T22:41:02.159975+00:00
 -- url     : https://prove2.me/theorems/bec44970-a411-539e-ae06-eb2faf5e9974

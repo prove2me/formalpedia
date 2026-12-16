@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_f2.Thm_GlobalTheory_TorusRM_LamAdd_charProd
 -- name    : GlobalTheory.TorusRM.LamAdd.charProd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:40:05.247607+00:00
 -- url     : https://prove2.me/theorems/84f21aeb-a129-5751-ba99-3aab1d574cc5

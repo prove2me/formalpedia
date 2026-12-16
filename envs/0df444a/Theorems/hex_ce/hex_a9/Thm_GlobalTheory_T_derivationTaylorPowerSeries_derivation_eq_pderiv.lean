@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_a9.Thm_GlobalTheory_T_derivationTaylorPowerSeries_derivation_eq_pderiv
 -- name    : GlobalTheory.T.derivationTaylorPowerSeries_derivation_eq_pderiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:34:25.879943+00:00
 -- url     : https://prove2.me/theorems/cea9b149-93fb-5267-8393-606f06fb14b9

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_1d.Thm_FiniteEnergyPlane_endCoord_close_compactRange_of_close_puncturedDisk
 -- name    : FiniteEnergyPlane.endCoord_close_compactRange_of_close_puncturedDisk
--- status  : Open
+-- status  : Proved
 -- author  : @Mazecto
 -- created : 2026-12-13T21:04:56.77447+00:00
 -- url     : https://prove2.me/theorems/eb1d41ce-3fba-53c1-bccd-26dd67bf54b7

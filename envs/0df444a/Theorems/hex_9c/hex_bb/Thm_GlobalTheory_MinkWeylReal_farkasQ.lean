@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_bb.Thm_GlobalTheory_MinkWeylReal_farkasQ
 -- name    : GlobalTheory.MinkWeylReal.farkasQ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:42:52.39401+00:00
 -- url     : https://prove2.me/theorems/9cbbd138-9b5f-54dc-a994-dc51b58fe049

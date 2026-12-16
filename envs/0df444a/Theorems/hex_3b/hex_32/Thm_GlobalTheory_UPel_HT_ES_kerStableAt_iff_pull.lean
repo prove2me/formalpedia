@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_32.Thm_GlobalTheory_UPel_HT_ES_kerStableAt_iff_pull
 -- name    : GlobalTheory.UPel.HT.ES.kerStableAt_iff_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:40:40.778479+00:00
 -- url     : https://prove2.me/theorems/3b32594e-378f-5c80-9396-cbe3305e895a

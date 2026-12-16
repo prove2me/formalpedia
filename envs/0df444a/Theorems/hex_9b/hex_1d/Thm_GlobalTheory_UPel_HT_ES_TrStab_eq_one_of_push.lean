@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_1d.Thm_GlobalTheory_UPel_HT_ES_TrStab_eq_one_of_push
 -- name    : GlobalTheory.UPel.HT.ES.TrStab.eq_one_of_push
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:35:45.740263+00:00
 -- url     : https://prove2.me/theorems/9b1d9041-234f-5354-b78d-e711ee2905ae

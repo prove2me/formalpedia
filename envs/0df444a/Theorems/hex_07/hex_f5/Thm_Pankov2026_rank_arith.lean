@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_f5.Thm_Pankov2026_rank_arith
 -- name    : Pankov2026.rank_arith
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-15T22:29:55.868517+00:00
 -- url     : https://prove2.me/theorems/07f5cbe5-bd5a-5c79-a925-5af1ee597f06

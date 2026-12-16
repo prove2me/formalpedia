@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_f2.Thm_Pankov2026_k4_no_central_block
 -- name    : Pankov2026.k4_no_central_block
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-15T22:41:07.501656+00:00
 -- url     : https://prove2.me/theorems/15f237b1-67d9-55b4-8ac4-6d761d77a2f1

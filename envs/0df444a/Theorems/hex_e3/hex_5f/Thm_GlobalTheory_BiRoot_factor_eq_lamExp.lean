@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_5f.Thm_GlobalTheory_BiRoot_factor_eq_lamExp
 -- name    : GlobalTheory.BiRoot.factor_eq_lamExp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:33:03.628824+00:00
 -- url     : https://prove2.me/theorems/e35f8d61-4826-5fc0-bdd0-bac38a9933e8

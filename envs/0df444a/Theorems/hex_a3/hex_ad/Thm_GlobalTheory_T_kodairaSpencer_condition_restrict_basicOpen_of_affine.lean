@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_ad.Thm_GlobalTheory_T_kodairaSpencer_condition_restrict_basicOpen_of_affine
 -- name    : GlobalTheory.T.kodairaSpencer_condition_restrict_basicOpen_of_affine
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:35:18.820584+00:00
 -- url     : https://prove2.me/theorems/a3ad6057-ed86-579b-8dfd-9e02325d359a

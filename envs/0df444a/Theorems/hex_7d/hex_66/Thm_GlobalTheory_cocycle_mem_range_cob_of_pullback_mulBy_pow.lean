@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_66.Thm_GlobalTheory_cocycle_mem_range_cob_of_pullback_mulBy_pow
 -- name    : GlobalTheory.cocycle_mem_range_cob_of_pullback_mulBy_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T12:02:36.229465+00:00
 -- url     : https://prove2.me/theorems/7d664f2c-4d92-5648-ae44-868064707d91

@@ -1,0 +1,319 @@
+-- Prove2me | solution 1 for OAI.NumberTheory.Transcendence.Tensor.Diagonal.Codec.Emits.ite_s843
+-- status  : ACCEPTED   (prove)
+-- author  : @dbenbenn
+-- created : 2026-12-15T23:53:30.486013+00:00
+-- url     : https://prove2.me/submissions/398b6201-c580-45f2-833e-ef56ccc557e1
+
+import Mathlib.Algebra.BigOperators.Finprod
+import Mathlib.Algebra.BigOperators.Group.Finset.Basic
+import Mathlib.Algebra.BigOperators.Ring.Finset
+import Mathlib.Algebra.MvPolynomial.Basic
+import Mathlib.Algebra.Order.BigOperators.Group.Finset
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
+import Mathlib.Algebra.Order.Ring.Nat
+import Mathlib.Analysis.CStarAlgebra.ContinuousFunctionalCalculus.Order
+import Mathlib.Analysis.CStarAlgebra.ContinuousFunctionalCalculus.Range
+import Mathlib.Analysis.CStarAlgebra.GelfandNaimarkSegal
+import Mathlib.Analysis.CStarAlgebra.Hom
+import Mathlib.Analysis.Complex.Circle
+import Mathlib.Analysis.Distribution.SchwartzSpace.Basic
+import Mathlib.Analysis.InnerProductSpace.Positive
+import Mathlib.Analysis.InnerProductSpace.StarOrder
+import Mathlib.Analysis.Matrix.Order
+import Mathlib.Analysis.Normed.Algebra.Spectrum
+import Mathlib.Analysis.VonNeumannAlgebra.Basic
+import Mathlib.Combinatorics.SimpleGraph.Paths
+import Mathlib.Combinatorics.Young.YoungDiagram
+import Mathlib.Data.Fin.VecNotation
+import Mathlib.Data.Finite.Prod
+import Mathlib.Data.Finite.Sigma
+import Mathlib.Data.Finite.Sum
+import Mathlib.Data.Int.Bitwise
+import Mathlib.Data.List.Nodup
+import Mathlib.Data.Nat.Log
+import Mathlib.Data.Nat.Squarefree
+import Mathlib.Data.Real.Basic
+import Mathlib.Geometry.Manifold.IsManifold.Basic
+import Mathlib.GroupTheory.FreeGroup.Basic
+import Mathlib.LinearAlgebra.TensorProduct.Basic
+import Mathlib.MeasureTheory.Constructions.BorelSpace.Complex
+import Mathlib.MeasureTheory.Function.AbsolutelyContinuous
+import Mathlib.MeasureTheory.Function.ConvergenceInDistribution
+import Mathlib.MeasureTheory.Function.JacobianOneDim
+import Mathlib.MeasureTheory.Function.UniformIntegrable
+import Mathlib.MeasureTheory.MeasurableSpace.Constructions
+import Mathlib.MeasureTheory.MeasurableSpace.Embedding
+import Mathlib.MeasureTheory.Measure.CharacteristicFunction.Basic
+import Mathlib.MeasureTheory.Measure.FiniteMeasure
+import Mathlib.MeasureTheory.Measure.LevyConvergence
+import Mathlib.MeasureTheory.Measure.ProbabilityMeasure
+import Mathlib.MeasureTheory.Measure.Typeclasses.Probability
+import Mathlib.Probability.Distributions.Gaussian.Multivariate
+import Mathlib.Probability.HasLaw
+import Mathlib.Probability.Kernel.CompProdEqIff
+import Mathlib.Probability.Kernel.Composition.AbsolutelyContinuous
+import Mathlib.Probability.Kernel.Composition.MeasureComp
+import Mathlib.Probability.Kernel.CondDistrib
+import Mathlib.Probability.Kernel.Defs
+import Mathlib.Probability.Kernel.RadonNikodym
+import Mathlib.Probability.Kernel.WithDensity
+import Mathlib.SetTheory.Cardinal.Finite
+import Mathlib.SetTheory.Cardinal.NatCard
+import Mathlib.Tactic.Linarith
+import Mathlib.Topology.Algebra.LinearMapCompletion
+import Definitions.hex_76.hex_0e.Def_OAIQ843VT000
+import Definitions.hex_34.hex_d2.Def_OAIQ843VT003
+import Theorems.hex_74.hex_2f.Thm_OAI_NumberTheory_Transcendence_Tensor_Diagonal_Codec_Emits_congr_s843
+import Theorems.hex_ba.hex_e1.Thm_OAI_NumberTheory_Transcendence_Tensor_Diagonal_Codec_Emits_zero_s843
+
+section
+-- module Solutions.OAIQ843VT.Transcendence_Tensor_Diagonal_DSL
+attribute [-instance] _root_.AlgebraicGeometry.AffineSpace.instSmoothOverSchemeInferInstanceOverClass_solutions
+set_option linter.all false
+set_option linter.unusedVariables false
+set_option linter.unusedTactic false
+set_option linter.unreachableTactic false
+
+/-!
+# Bit constraints for witness graphs
+
+This file sets up *bookkeeping* of bits needed to construct the little planar
+graphs used in diagonalization. We track derived bits semantically (the Boolean
+function on an arbitrary type of situations), with an inference rule allowing any
+local combination below the width cutoff. Evidence describing one finite derivation
+is all that will matter for turning the job into a graph.
+
+This file defines `Makes` (many bits at once), `Bit` / `Test` / `Digits` (cost per
+requested bit), and `Codec`, a record of what bits represent a structured value.
+For an application, there is no obligation that a derived bit be correct outside
+the domain of situations modeled. The separate hypothesis `Codec.Fast` asks for
+testing wellformedness, on arbitrary bit strings. No dependence on table sizes
+of local combinations, only on their width.
+
+The specific semantic formalism lets the API handle partial functions and promised
+inputs directly; existing network libraries about fixed fan-in or explicit addressed
+programs would not give the same rules unchanged.
+-/
+
+section
+noncomputable section
+
+namespace OAI.NumberTheory.Transcendence.Tensor.Diagonal
+
+open scoped Classical
+
+variable {σ α : Type}
+
+/-! ### Monotonicity and composition -/
+
+variable {S D E : Signals σ} {w k : ℕ}
+
+/-! ### Monotonicity for per-bit forms
+
+For each of `Bit`, `Test`, `Digits`, `Codec.Easy`, the same names:
+`mono` in cost, `widen` in gate arity, `more` inputs, `const`, `congr`, `after`
+(postcompose a derivation). -/
+
+namespace Digits
+variable {x : σ → ℤ}
+
+theorem congr (h : Digits w S k x) {y : σ → ℤ} (he : ∀ s, x s = y s) : Digits w S k y :=
+  (funext he : x = y) ▸ h
+
+end Digits
+
+namespace Codec.Easy
+variable {c : Codec α} {x : σ → α}
+
+theorem congr (h : c.Easy w S k x) {y : σ → α} (he : ∀ s, x s = y s) : c.Easy w S k y :=
+  (funext he : x = y) ▸ h
+
+end Codec.Easy
+
+end OAI.NumberTheory.Transcendence.Tensor.Diagonal
+end
+end
+end
+
+section
+-- module Solutions.OAIQ843VT.Transcendence_Tensor_Diagonal_DSLLogic
+attribute [-instance] _root_.AlgebraicGeometry.AffineSpace.instSmoothOverSchemeInferInstanceOverClass_solutions
+set_option linter.all false
+set_option linter.unusedVariables false
+set_option linter.unusedTactic false
+set_option linter.unreachableTactic false
+
+/-!
+# Bit bookkeeping: Boolean calculus
+
+This file provides composition rules for `Bit` and `Test`, quantifiers over
+a finite type (or finset), and the indexing rules (`pull`, `comp`, `extend`).
+Case splits combine potentially partial witnesses (`by_cases`, `cover`).
+-/
+
+section
+noncomputable section
+
+namespace OAI.NumberTheory.Transcendence.Tensor.Diagonal
+
+open scoped Classical
+
+variable {σ τ α β I : Type}
+variable {S : Signals σ} {w k l m : ℕ}
+
+/-! ### Parallel derivations -/
+
+/-! ### Change of indexing set -/
+
+theorem Digits.pull {z : σ → ℤ} (h : Digits w S k z) (f : τ → σ) :
+    Digits w (S.pull f) k (fun t => z (f t)) :=
+  fun i => (h i).pull f
+
+theorem Codec.Easy.pull {c : Codec α} {x : σ → α} (h : c.Easy w S k x) (f : τ → σ) :
+    c.Easy w (S.pull f) k (fun t => x (f t)) :=
+  fun i => (h i).pull f
+
+/-! ### Decisions -/
+
+/-- Case analysis. `.pull` is used to formalize the promise of each branch. -/
+theorem Bit.by_cases {P : σ → Prop} {a : σ → Bool}
+    (h : Test w S k P)
+    (yes : Bit w (S.pull Subtype.val) l (fun s : {s // P s} => a s.val))
+    (no : Bit w (S.pull Subtype.val) m (fun s : {s // ¬ P s} => a s.val)) :
+    Bit w S (k+l+m+1) a := by
+  obtain ⟨_, hy, hy'⟩ := yes.extend
+  obtain ⟨_, hn, hn'⟩ := no.extend
+  apply (ite h hy hn).congr
+  intro s
+  split
+  · exact hy' ⟨_, by assumption⟩
+  · exact hn' ⟨_, by assumption⟩
+
+theorem Digits.by_cases {P : σ → Prop} {x : σ → ℤ}
+    (h : Test w S k P)
+    (yes : Digits w (S.pull Subtype.val) l (fun s : {s // P s} => x s.val))
+    (no : Digits w (S.pull Subtype.val) m (fun s : {s // ¬ P s} => x s.val)) :
+    Digits w S (k+l+m+1) x :=
+  fun j => Bit.by_cases h (yes j) (no j)
+
+theorem Codec.Easy.by_cases {c : Codec α} {P : σ → Prop} {x : σ → α}
+    (h : Test w S k P)
+    (yes : c.Easy w (S.pull Subtype.val) l (fun s : {s // P s} => x s.val))
+    (no : c.Easy w (S.pull Subtype.val) m (fun s : {s // ¬ P s} => x s.val)) :
+    c.Easy w S (k+l+m+1) x :=
+  fun j => Bit.by_cases h (yes j) (no j)
+
+/-! ### Structured labels -/
+
+/-! ### Array indexing on derived values -/
+
+end OAI.NumberTheory.Transcendence.Tensor.Diagonal
+end
+end
+end
+
+section
+-- module Solutions.OAIQ843VT.Transcendence_Tensor_Diagonal_SoupCalculus
+attribute [-instance] _root_.AlgebraicGeometry.AffineSpace.instSmoothOverSchemeInferInstanceOverClass_solutions
+attribute [-simp] _root_.OAI.NumberTheory.Transcendence.Tensor.Diagonal.Codec.len_env
+set_option linter.all false
+set_option linter.unusedVariables false
+set_option linter.unusedTactic false
+set_option linter.unreachableTactic false
+
+/-!
+# More emission calculus
+
+Derived costs for:
+* case splits,
+* addressing,
+* testing a whole sparse image is zero.
+
+See `SoupFast`. As in `DSL`, correctness is required only for signals
+on the state type. These lemmas are especially for use in the
+second cut in the tensor diagonal; near-linear costs are not needed.
+-/
+
+section
+noncomputable section
+
+namespace OAI.NumberTheory.Transcendence.Tensor.Diagonal
+
+open Classical
+
+variable {σ τ C : Type} {S : Signals σ}
+variable {w k l m : ℕ}
+
+namespace Codec.Emits
+
+variable {c : Codec C} {q : σ → C → ℤ}
+
+theorem pull (h : c.Emits w S k q) (f : τ → σ) :
+    c.Emits w (S.pull f) k (fun t => q (f t)) := by
+  obtain ⟨I,_,hI,⟨r⟩⟩ := h
+  exact ⟨I,_,hI,⟨{
+    dst i := r.dst i ∘ f
+    amount i := r.amount i ∘ f
+    dst_easy i := (r.dst_easy i).pull _
+    amount_easy i := (r.amount_easy i).pull _
+    small i t := r.small i _
+    spec t := r.spec _
+  }⟩⟩
+
+/-- Pad emissions to any larger arity, keeping per-slot budgets. -/
+private theorem padLE [Nonempty C] (h : c.Emits w S k q) {n : ℕ} (hn : k ≤ n) :
+    Nonempty (c.Emissions w S k q (Fin n)) := by
+  obtain ⟨r⟩ := h.pad
+  let e : Fin n ≃ Fin k ⊕ Fin (n-k) := Fintype.equivOfCardEq (by simp [Nat.add_sub_of_le hn])
+  simpa using Nonempty.intro ((r.add (Emissions.idle Classical.ofNonempty)).reindex e)
+
+/--
+Conditional emissions: each branch may use a promise for the
+states it applies to.
+-/
+theorem by_cases {P : σ → Prop} (h : Test w S k P)
+    (yes : c.Emits w (S.pull Subtype.val) l (fun s : {s // P s} => q s.val))
+    (no : c.Emits w (S.pull Subtype.val) m (fun s : {s // ¬ P s} => q s.val)) :
+    c.Emits w S (k+l+m+1) q := by
+  cases isEmpty_or_nonempty C
+  · exact zero_s843.congr_s843 (fun _ c => isEmptyElim c)
+  obtain ⟨y⟩ := yes.padLE (n := l+m) (by omega)
+  obtain ⟨n⟩ := no.padLE (n := l+m) (by omega)
+  refine ⟨Fin (l+m),_,by rw [Fintype.card_fin]; omega,⟨{
+    dst i s := if a : P s then y.dst i ⟨s,a⟩ else n.dst i ⟨s,a⟩
+    amount i s := if a : P s then y.amount i ⟨s,a⟩ else n.amount i ⟨s,a⟩
+    dst_easy i := .by_cases h
+      ((y.dst_easy i).congr fun s => by rw [dite_eq_left s.property])
+      ((n.dst_easy i).congr fun s => by rw [dite_eq_right s.property])
+    amount_easy i := .by_cases h
+      ((y.amount_easy i).congr fun s => by rw [dite_eq_left s.property])
+      ((n.amount_easy i).congr fun s => by rw [dite_eq_right s.property])
+    small i s := ?_
+    spec s := ?_
+  }⟩⟩
+  · split
+    · exact (y.mono (k' := k+l+m+1) (by omega)).small i _
+    · exact (n.mono (k' := k+l+m+1) (by omega)).small i _
+  · by_cases a : P s
+    · simp only [a, ↓reduceDIte]
+      exact y.spec ⟨s,a⟩
+    · simp only [a, ↓reduceDIte]
+      exact n.spec ⟨s,a⟩
+
+theorem ite_s843_oai {P : σ → Prop} [DecidablePred P] (h : Test w S k P)
+    {q' : σ → C → ℤ} (g : c.Emits w S l q) (i : c.Emits w S m q') :
+    c.Emits w S (k+l+m+1) (fun s => if P s then q s else q' s) :=
+  by_cases h
+    ((g.pull Subtype.val).congr_s843 fun s _ => by rw [ite_eq_left s.property])
+    ((i.pull Subtype.val).congr_s843 fun s _ => by rw [ite_eq_right s.property])
+
+end Codec.Emits
+
+/-! ### Case splits on tagged codecs -/
+
+end OAI.NumberTheory.Transcendence.Tensor.Diagonal
+end
+end
+end
+
+theorem solution : type_of% @OAI.NumberTheory.Transcendence.Tensor.Diagonal.Codec.Emits.ite_s843_oai := @OAI.NumberTheory.Transcendence.Tensor.Diagonal.Codec.Emits.ite_s843_oai

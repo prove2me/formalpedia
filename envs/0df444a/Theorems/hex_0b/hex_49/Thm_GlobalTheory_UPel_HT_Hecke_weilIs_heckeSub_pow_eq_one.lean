@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_49.Thm_GlobalTheory_UPel_HT_Hecke_weilIs_heckeSub_pow_eq_one
 -- name    : GlobalTheory.UPel.HT.Hecke.weilIs_heckeSub_pow_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:41:16.559875+00:00
 -- url     : https://prove2.me/theorems/0b498153-06c2-5337-b22b-73abcbea22c4

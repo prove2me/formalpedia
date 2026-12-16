@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_92.Thm_GlobalTheory_BiRoot_swapE_natAdd
 -- name    : GlobalTheory.BiRoot.swapE_natAdd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:32:09.705484+00:00
 -- url     : https://prove2.me/theorems/19922702-4367-55e4-b855-410b5151c97c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_00.Thm_GlobalTheory_Obs_BC_extendedCoefficients_pullback_compat
 -- name    : GlobalTheory.Obs.BC.extendedCoefficients_pullback_compat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:33:32.970048+00:00
 -- url     : https://prove2.me/theorems/db00f246-c9b7-5651-9a9a-e3161e88cf38

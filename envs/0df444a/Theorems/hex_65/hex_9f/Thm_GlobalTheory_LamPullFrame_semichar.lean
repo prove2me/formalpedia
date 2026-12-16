@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_9f.Thm_GlobalTheory_LamPullFrame_semichar
 -- name    : GlobalTheory.LamPullFrame.semichar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:33:49.923997+00:00
 -- url     : https://prove2.me/theorems/659f7c13-c8c6-547f-a0d0-61245f88cea1

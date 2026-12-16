@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_eb.Thm_GlobalTheory_UPel_HT_ES_card_kerW_eq_pow
 -- name    : GlobalTheory.UPel.HT.ES.card_kerW_eq_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:44:34.56337+00:00
 -- url     : https://prove2.me/theorems/bbebcf77-fabd-5090-aa8d-0a9f9703b7fb

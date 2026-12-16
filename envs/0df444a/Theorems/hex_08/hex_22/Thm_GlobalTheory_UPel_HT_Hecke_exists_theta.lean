@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_22.Thm_GlobalTheory_UPel_HT_Hecke_exists_theta
 -- name    : GlobalTheory.UPel.HT.Hecke.exists_theta
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:39:43.192238+00:00
 -- url     : https://prove2.me/theorems/08222174-1381-556f-a656-4a973323f3ed

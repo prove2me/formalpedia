@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_f5.Thm_GlobalTheory_BiRoot_dot_comp_equiv
 -- name    : GlobalTheory.BiRoot.dot_comp_equiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:32:57.926963+00:00
 -- url     : https://prove2.me/theorems/c8f5a0c8-1c97-5706-98c5-d629431f87ee

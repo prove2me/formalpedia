@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_9b.Thm_GlobalTheory_UPel_HT_ES_KerUPart_exists_conj
 -- name    : GlobalTheory.UPel.HT.ES.KerUPart.exists_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:44:34.514498+00:00
 -- url     : https://prove2.me/theorems/389b7029-67f6-54d6-8534-0735853a44c9

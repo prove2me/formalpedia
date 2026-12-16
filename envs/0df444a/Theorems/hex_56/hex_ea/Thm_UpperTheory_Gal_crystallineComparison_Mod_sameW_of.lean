@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_ea.Thm_UpperTheory_Gal_crystallineComparison_Mod_sameW_of
 -- name    : UpperTheory.Gal.crystallineComparison.Mod.sameW_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:39:12.700852+00:00
 -- url     : https://prove2.me/theorems/56eaca6c-e756-5a0a-a46e-7e4b26c3d832

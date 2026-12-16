@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_aa.Thm_GlobalTheory_KSLin_snd_sectionValue_translate_list_prod_induction
 -- name    : GlobalTheory.KSLin.snd_sectionValue_translate_list_prod_induction
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T16:39:34.861809+00:00
 -- url     : https://prove2.me/theorems/b8aaa0bc-3bd7-5451-ad1d-2198e010cf19

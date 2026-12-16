@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_4e.Thm_PositivityTheory_Rg_Rs_PrSt_isStable_square_integrable_forms
 -- name    : PositivityTheory.Rg.Rs.PrSt.isStable_square_integrable_forms
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T06:10:29.59051+00:00
 -- url     : https://prove2.me/theorems/374e0ad6-ed15-5688-abad-fcef3ab67b40

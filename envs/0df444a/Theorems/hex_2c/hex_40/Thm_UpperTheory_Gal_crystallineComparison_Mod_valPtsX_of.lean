@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_40.Thm_UpperTheory_Gal_crystallineComparison_Mod_valPtsX_of
 -- name    : UpperTheory.Gal.crystallineComparison.Mod.valPtsX_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:39:21.15489+00:00
 -- url     : https://prove2.me/theorems/2c409d8c-8e9b-56b5-8c6a-e20092da88ea

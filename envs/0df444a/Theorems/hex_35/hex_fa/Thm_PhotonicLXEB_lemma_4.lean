@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_fa.Thm_PhotonicLXEB_lemma_4
 -- name    : PhotonicLXEB.lemma_4
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T09:17:03.895483+00:00
 -- url     : https://prove2.me/theorems/35faf271-5386-5197-b21b-1fc988e6b3dd

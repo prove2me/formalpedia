@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_ba.Thm_GlobalTheory_LatValUnr_sz_neg
 -- name    : GlobalTheory.LatValUnr.sz_neg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-14T05:36:30.596766+00:00
 -- url     : https://prove2.me/theorems/e0ba9023-4f56-53ed-a555-e5c9610a23cc

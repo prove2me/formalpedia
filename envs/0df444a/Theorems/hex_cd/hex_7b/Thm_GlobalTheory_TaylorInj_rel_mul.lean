@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_7b.Thm_GlobalTheory_TaylorInj_rel_mul
 -- name    : GlobalTheory.TaylorInj.rel_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-11T05:11:07.801761+00:00
 -- url     : https://prove2.me/theorems/cd7bdd9c-9fef-555d-b517-aaa325b5f511

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_77.Thm_GlobalTheory_CovTop_WtShape_one_le_parPP
 -- name    : GlobalTheory.CovTop.WtShape.one_le_parPP
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:44:43.678371+00:00
 -- url     : https://prove2.me/theorems/2a7796ee-eb22-5b22-99de-8624e9918ecc

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_d7.Thm_GlobalTheory_InvForm_dVal_semiDerHom
 -- name    : GlobalTheory.InvForm.dVal_semiDerHom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:01:33.132116+00:00
 -- url     : https://prove2.me/theorems/a5d7a671-018c-564c-99ea-48d49ecb104f

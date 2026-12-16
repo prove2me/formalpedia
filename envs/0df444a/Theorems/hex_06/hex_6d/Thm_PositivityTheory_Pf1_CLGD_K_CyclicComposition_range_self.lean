@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_6d.Thm_PositivityTheory_Pf1_CLGD_K_CyclicComposition_range_self
 -- name    : PositivityTheory.Pf1.CLGD.K.CyclicComposition.range_self
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:40:50.819793+00:00
 -- url     : https://prove2.me/theorems/066dbd06-3233-520f-a865-49db79f7e372

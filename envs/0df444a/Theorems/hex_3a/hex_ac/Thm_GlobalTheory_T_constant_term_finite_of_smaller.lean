@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_ac.Thm_GlobalTheory_T_constant_term_finite_of_smaller
 -- name    : GlobalTheory.T.constant_term_finite_of_smaller
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T17:04:10.790334+00:00
 -- url     : https://prove2.me/theorems/3aac808e-5776-5c32-9631-7a386f829023

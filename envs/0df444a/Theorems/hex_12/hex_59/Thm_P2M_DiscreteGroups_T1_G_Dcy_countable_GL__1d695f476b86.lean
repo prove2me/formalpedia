@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_59.Thm_P2M_DiscreteGroups_T1_G_Dcy_countable_GL__1d695f476b86
 -- name    : P2M_DiscreteGroups_T1_G_Dcy_countable_GL__1d695f476b86
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:42:22.898804+00:00
 -- url     : https://prove2.me/theorems/125900a2-ba48-5e14-8a48-953fada2cb91

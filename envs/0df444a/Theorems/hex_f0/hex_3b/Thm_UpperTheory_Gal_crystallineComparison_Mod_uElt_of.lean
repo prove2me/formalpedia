@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_3b.Thm_UpperTheory_Gal_crystallineComparison_Mod_uElt_of
 -- name    : UpperTheory.Gal.crystallineComparison.Mod.uElt_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:39:21.560768+00:00
 -- url     : https://prove2.me/theorems/f03bea52-93d9-56d6-97c2-d630ea4eccb6

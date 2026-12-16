@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_ba.Thm_GlobalTheory_T_final_row_weight_gram_algebraic
 -- name    : GlobalTheory.T.final_row_weight_gram_algebraic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:41:25.640392+00:00
 -- url     : https://prove2.me/theorems/90ba7c74-ba29-5b51-ba41-b0d450cd8af4

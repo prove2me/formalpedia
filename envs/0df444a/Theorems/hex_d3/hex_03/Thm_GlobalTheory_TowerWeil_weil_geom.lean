@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_03.Thm_GlobalTheory_TowerWeil_weil_geom
 -- name    : GlobalTheory.TowerWeil.weil_geom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:39:28.303557+00:00
 -- url     : https://prove2.me/theorems/d3037474-afb2-57e1-848d-283b6c52fcf8

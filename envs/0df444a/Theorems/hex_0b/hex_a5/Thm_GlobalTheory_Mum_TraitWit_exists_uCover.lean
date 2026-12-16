@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_a5.Thm_GlobalTheory_Mum_TraitWit_exists_uCover
 -- name    : GlobalTheory.Mum.TraitWit.exists_uCover
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:22:51.856635+00:00
 -- url     : https://prove2.me/theorems/0ba55b6e-8358-56dc-9752-f28ba2eae6c5

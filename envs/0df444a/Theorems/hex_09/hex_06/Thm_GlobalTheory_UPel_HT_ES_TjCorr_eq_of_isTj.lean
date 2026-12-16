@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_06.Thm_GlobalTheory_UPel_HT_ES_TjCorr_eq_of_isTj
 -- name    : GlobalTheory.UPel.HT.ES.TjCorr.eq_of_isTj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:38:25.212949+00:00
 -- url     : https://prove2.me/theorems/0906f166-4969-5111-a56b-aeb1523a013a

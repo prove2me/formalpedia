@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_0a.Thm_Formalism_MainNotions_Proposition5Numerics_wc_geom
 -- name    : Formalism.MainNotions.Proposition5Numerics.wc_geom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T21:59:19.053524+00:00
 -- url     : https://prove2.me/theorems/320a804f-5a80-56f3-b9d8-0b5cac97639d

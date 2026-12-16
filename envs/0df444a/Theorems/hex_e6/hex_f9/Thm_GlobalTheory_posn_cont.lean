@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_f9.Thm_GlobalTheory_posn_cont
 -- name    : GlobalTheory.posn_cont
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:38:01.468393+00:00
 -- url     : https://prove2.me/theorems/e6f978a0-bd72-565d-ac93-b2465405ca31

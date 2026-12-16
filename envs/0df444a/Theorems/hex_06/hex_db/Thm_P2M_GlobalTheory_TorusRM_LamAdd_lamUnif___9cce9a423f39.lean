@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_db.Thm_P2M_GlobalTheory_TorusRM_LamAdd_lamUnif___9cce9a423f39
 -- name    : P2M_GlobalTheory_TorusRM_LamAdd_lamUnif___9cce9a423f39
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:36:43.592484+00:00
 -- url     : https://prove2.me/theorems/06dbe333-a259-5126-a492-09e9ac32c18f

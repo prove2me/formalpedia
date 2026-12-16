@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_ee.Thm_GlobalTheory_LatJet_An_Check_jet_coord
 -- name    : GlobalTheory.LatJet.An.Check.jet_coord
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:32:12.252495+00:00
 -- url     : https://prove2.me/theorems/8fee4f69-1ca6-509c-859d-10ce45e905ef

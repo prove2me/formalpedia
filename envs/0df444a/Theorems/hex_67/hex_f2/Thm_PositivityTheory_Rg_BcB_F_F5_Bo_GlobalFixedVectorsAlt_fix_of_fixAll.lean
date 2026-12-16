@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_f2.Thm_PositivityTheory_Rg_BcB_F_F5_Bo_GlobalFixedVectorsAlt_fix_of_fixAll
 -- name    : PositivityTheory.Rg.BcB.F.F5.Bo.GlobalFixedVectorsAlt.fix_of_fixAll
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:39:14.259739+00:00
 -- url     : https://prove2.me/theorems/67f221bf-bfa9-5b0a-be19-f4810c07316c

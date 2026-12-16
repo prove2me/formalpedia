@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_16.Thm_UpperTheory_Gal_crystallineComparison_Mod_pulledRead_of
 -- name    : UpperTheory.Gal.crystallineComparison.Mod.pulledRead_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:39:10.225666+00:00
 -- url     : https://prove2.me/theorems/031654de-67d1-50a5-8bb0-0351247ff4af

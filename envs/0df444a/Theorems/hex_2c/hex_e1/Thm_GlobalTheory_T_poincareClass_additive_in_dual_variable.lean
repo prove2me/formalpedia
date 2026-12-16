@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_e1.Thm_GlobalTheory_T_poincareClass_additive_in_dual_variable
 -- name    : GlobalTheory.T.poincareClass_additive_in_dual_variable
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-14T06:10:31.372019+00:00
 -- url     : https://prove2.me/theorems/2ce14ad4-b6fd-56c6-9533-402e87c89a09

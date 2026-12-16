@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_e4.Thm_GlobalTheory_PtExt_cocycle_mem_range_cob_of_diagSum_eq_zero
 -- name    : GlobalTheory.PtExt.cocycle_mem_range_cob_of_diagSum_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T13:38:59.629223+00:00
 -- url     : https://prove2.me/theorems/fee417b2-9455-5b7a-8f45-f34b1963bb59

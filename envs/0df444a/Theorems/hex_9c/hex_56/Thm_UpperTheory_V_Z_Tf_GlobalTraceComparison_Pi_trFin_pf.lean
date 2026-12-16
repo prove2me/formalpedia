@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_56.Thm_UpperTheory_V_Z_Tf_GlobalTraceComparison_Pi_trFin_pf
 -- name    : UpperTheory.V.Z.Tf.GlobalTraceComparison.Pi.trFin_pf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:42:51.847571+00:00
 -- url     : https://prove2.me/theorems/9c564207-5eb3-56d5-9ca4-cd4811781674

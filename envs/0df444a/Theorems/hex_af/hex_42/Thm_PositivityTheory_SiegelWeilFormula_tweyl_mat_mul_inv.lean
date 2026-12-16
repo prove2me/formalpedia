@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_42.Thm_PositivityTheory_SiegelWeilFormula_tweyl_mat_mul_inv
 -- name    : PositivityTheory.SiegelWeilFormula.tweyl.mat_mul_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:38:04.332234+00:00
 -- url     : https://prove2.me/theorems/af4255cb-efd4-5f2f-8235-c454fafdc716

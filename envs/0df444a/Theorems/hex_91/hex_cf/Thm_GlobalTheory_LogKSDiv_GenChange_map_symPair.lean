@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_cf.Thm_GlobalTheory_LogKSDiv_GenChange_map_symPair
 -- name    : GlobalTheory.LogKSDiv.GenChange.map_symPair
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:32:37.800206+00:00
 -- url     : https://prove2.me/theorems/91cfc379-7736-5f87-a50a-320a432649ad

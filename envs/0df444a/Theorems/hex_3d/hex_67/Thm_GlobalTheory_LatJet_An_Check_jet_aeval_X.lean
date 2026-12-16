@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_67.Thm_GlobalTheory_LatJet_An_Check_jet_aeval_X
 -- name    : GlobalTheory.LatJet.An.Check.jet_aeval_X
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:37:59.699732+00:00
 -- url     : https://prove2.me/theorems/3d6758bb-7544-59f4-8051-2df6ac3789a2

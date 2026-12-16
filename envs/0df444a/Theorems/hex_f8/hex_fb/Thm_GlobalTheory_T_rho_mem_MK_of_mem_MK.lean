@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_fb.Thm_GlobalTheory_T_rho_mem_MK_of_mem_MK
 -- name    : GlobalTheory.T.rho_mem_MK_of_mem_MK
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T16:14:26.443531+00:00
 -- url     : https://prove2.me/theorems/f8fb1e70-43d1-5949-a9dc-d0e49f2e8ea4

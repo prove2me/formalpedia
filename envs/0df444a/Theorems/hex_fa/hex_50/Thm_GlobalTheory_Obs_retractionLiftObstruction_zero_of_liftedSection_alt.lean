@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_50.Thm_GlobalTheory_Obs_retractionLiftObstruction_zero_of_liftedSection_alt
 -- name    : GlobalTheory.Obs.retractionLiftObstruction_zero_of_liftedSection_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T14:09:17.902232+00:00
 -- url     : https://prove2.me/theorems/fa50b135-c564-5ffc-a230-6274c082dbbc

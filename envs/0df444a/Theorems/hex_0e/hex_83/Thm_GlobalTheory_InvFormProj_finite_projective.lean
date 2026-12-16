@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_83.Thm_GlobalTheory_InvFormProj_finite_projective
 -- name    : GlobalTheory.InvFormProj.finite_projective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:02:28.567506+00:00
 -- url     : https://prove2.me/theorems/0e8346bd-14fe-5fbd-b250-17b57dc1b683

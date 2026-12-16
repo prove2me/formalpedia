@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_0f.Thm_burau_cfList_Lm_mul_v2
 -- name    : burau_cfList_Lm_mul_v2
--- status  : Open
+-- status  : Proved
 -- author  : @Secousses
 -- created : 2026-12-12T12:12:32.409199+00:00
 -- url     : https://prove2.me/theorems/350f1d50-0758-5409-81b9-a100d5cfe2e4

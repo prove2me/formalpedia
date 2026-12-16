@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_3c.Thm_MayersUSQC_theorem_1_core_pos
 -- name    : MayersUSQC.theorem_1_core_pos
--- status  : Open
+-- status  : Proved
 -- author  : @Brian Carpenter
 -- created : 2026-12-15T05:39:53.835912+00:00
 -- url     : https://prove2.me/theorems/4e3c5478-d82c-5b23-b1a5-7bc4d9a2023c

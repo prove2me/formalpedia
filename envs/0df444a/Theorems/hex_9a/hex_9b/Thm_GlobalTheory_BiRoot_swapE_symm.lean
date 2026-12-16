@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_9b.Thm_GlobalTheory_BiRoot_swapE_symm
 -- name    : GlobalTheory.BiRoot.swapE_symm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:30:43.900481+00:00
 -- url     : https://prove2.me/theorems/9a9bb13c-18e5-5c57-aa31-ccaea03882d5

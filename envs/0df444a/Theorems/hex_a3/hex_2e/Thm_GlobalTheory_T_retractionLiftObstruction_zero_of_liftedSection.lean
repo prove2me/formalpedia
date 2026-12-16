@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_2e.Thm_GlobalTheory_T_retractionLiftObstruction_zero_of_liftedSection
 -- name    : GlobalTheory.T.retractionLiftObstruction_zero_of_liftedSection
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T16:21:32.824299+00:00
 -- url     : https://prove2.me/theorems/a32ec85f-2022-5ed2-81d0-098f012b42fc

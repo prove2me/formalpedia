@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_c9.Thm_PositivityTheory_Rg_BcB_Desc_Tw_thetaF_eq
 -- name    : PositivityTheory.Rg.BcB.Desc.Tw.thetaF_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:39:21.99918+00:00
 -- url     : https://prove2.me/theorems/92c90302-705c-50c8-9a96-461f3d490d91

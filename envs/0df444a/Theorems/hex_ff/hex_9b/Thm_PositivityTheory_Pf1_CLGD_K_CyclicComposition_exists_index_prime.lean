@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_9b.Thm_PositivityTheory_Pf1_CLGD_K_CyclicComposition_exists_index_prime
 -- name    : PositivityTheory.Pf1.CLGD.K.CyclicComposition.exists_index_prime
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:40:49.972904+00:00
 -- url     : https://prove2.me/theorems/ff9b720e-d22f-50fa-b5cd-4d57b8b749ad

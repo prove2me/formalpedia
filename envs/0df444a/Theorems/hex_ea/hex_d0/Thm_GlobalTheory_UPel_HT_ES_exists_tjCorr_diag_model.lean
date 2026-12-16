@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_d0.Thm_GlobalTheory_UPel_HT_ES_exists_tjCorr_diag_model
 -- name    : GlobalTheory.UPel.HT.ES.exists_tjCorr_diag_model
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:38:22.017192+00:00
 -- url     : https://prove2.me/theorems/ead05ddf-7779-5cb8-886d-962ad4bfaaa3

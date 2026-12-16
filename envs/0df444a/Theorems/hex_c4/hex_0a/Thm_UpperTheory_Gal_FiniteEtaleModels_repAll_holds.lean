@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_0a.Thm_UpperTheory_Gal_FiniteEtaleModels_repAll_holds
 -- name    : UpperTheory.Gal.FiniteEtaleModels.repAll_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:40:41.562485+00:00
 -- url     : https://prove2.me/theorems/c40a0746-ad45-5928-9472-d5b2ea2fc148

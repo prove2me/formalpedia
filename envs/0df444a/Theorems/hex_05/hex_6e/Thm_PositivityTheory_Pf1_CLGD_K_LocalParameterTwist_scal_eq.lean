@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_6e.Thm_PositivityTheory_Pf1_CLGD_K_LocalParameterTwist_scal_eq
 -- name    : PositivityTheory.Pf1.CLGD.K.LocalParameterTwist.scal_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:41:12.586162+00:00
 -- url     : https://prove2.me/theorems/056eae7b-a061-5a9f-96df-6511b7955eac

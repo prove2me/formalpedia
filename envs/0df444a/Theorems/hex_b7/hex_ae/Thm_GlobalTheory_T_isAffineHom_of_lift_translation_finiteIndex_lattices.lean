@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_ae.Thm_GlobalTheory_T_isAffineHom_of_lift_translation_finiteIndex_lattices
 -- name    : GlobalTheory.T.isAffineHom_of_lift_translation_finiteIndex_lattices
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:36:40.568298+00:00
 -- url     : https://prove2.me/theorems/b7aeb43e-feb3-55e7-a523-8a88a26ae1b4

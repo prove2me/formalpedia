@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_bc.Thm_UpperTheory_V_Z_Tf_GlobalTraceComparison_Pi_uncutOf_pf
 -- name    : UpperTheory.V.Z.Tf.GlobalTraceComparison.Pi.uncutOf_pf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:43:14.491267+00:00
 -- url     : https://prove2.me/theorems/20bc2759-8749-54fb-bbe0-80e4544ae25a

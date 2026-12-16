@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_4f.Thm_UpperTheory_Gal_crystallineComparison_Mod_killLocal_of
 -- name    : UpperTheory.Gal.crystallineComparison.Mod.killLocal_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:39:19.567555+00:00
 -- url     : https://prove2.me/theorems/624f3019-d5cb-53ba-90ff-0f89da9e0c03

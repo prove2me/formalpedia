@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_d1.Thm_GlobalTheory_HolUnifSec_continuous_pt
 -- name    : GlobalTheory.HolUnifSec.continuous_pt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:28:54.988024+00:00
 -- url     : https://prove2.me/theorems/bfd13e48-8e41-5fe9-8106-bfcd4bcfcfb6

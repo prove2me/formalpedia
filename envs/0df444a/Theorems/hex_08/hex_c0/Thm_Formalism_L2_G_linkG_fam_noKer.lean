@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_c0.Thm_Formalism_L2_G_linkG_fam_noKer
 -- name    : Formalism.L2.G.linkG_fam_noKer
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:21:32.499848+00:00
 -- url     : https://prove2.me/theorems/08c00735-28b8-5be4-a526-6be563185692

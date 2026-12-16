@@ -65952,8 +65952,8 @@
 {"parent": "AnyPriceShare.Bidding.theorem_4_3", "child": "AnyPriceShare_Bidding_Game", "via": ["solution", "statement"]}
 {"parent": "AnyPriceShare_Bidding_Game", "child": "AnyPriceShare_Bidding_Basic", "via": ["statement"]}
 {"parent": "AnyWE.CEFCorrectness.corollary_5_7", "child": "AnyWE_CEFCorrectness_Sampler", "via": ["statement"]}
-{"parent": "AnyWE.CEFCorrectness.corollary_7_6", "child": "AnyWE_CEFCorrectness_CorrectnessProofs", "via": ["statement"]}
-{"parent": "AnyWE.CEFCorrectness.corollary_7_6", "child": "AnyWE_CEFCorrectness_WEPrime", "via": ["statement"]}
+{"parent": "AnyWE.CEFCorrectness.corollary_7_6", "child": "AnyWE_CEFCorrectness_CorrectnessProofs", "via": ["solution", "statement"]}
+{"parent": "AnyWE.CEFCorrectness.corollary_7_6", "child": "AnyWE_CEFCorrectness_WEPrime", "via": ["solution", "statement"]}
 {"parent": "AnyWE.CEFCorrectness.theorem_5_6", "child": "AnyWE_CEFCorrectness_Sampler", "via": ["solution", "statement"]}
 {"parent": "AnyWE_CEFCorrectness_CorrectnessProofs", "child": "AnyWE_CEFCorrectness_Primitives", "via": ["statement"]}
 {"parent": "AnyWE_CEFCorrectness_CorrectnessProofs", "child": "AnyWE_CEFCorrectness_Sampler", "via": ["statement"]}

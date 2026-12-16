@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_4b.Thm_GlobalTheory_T_commutatorPairing_heckeTranslate_eq_zeta
 -- name    : GlobalTheory.T.commutatorPairing_heckeTranslate_eq_zeta
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:35:14.953677+00:00
 -- url     : https://prove2.me/theorems/ae4b1539-c473-5a38-8e07-16e58fb49267

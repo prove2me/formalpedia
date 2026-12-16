@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_25.Thm_GlobalTheory_T_exists_ringHom_eq_taylor
 -- name    : GlobalTheory.T.exists_ringHom_eq_taylor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T21:44:56.962829+00:00
 -- url     : https://prove2.me/theorems/72251830-6dc9-5f6d-9875-cd0777ba0df1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_a3.Thm_GlobalTheory_PtExt_Dat_pullTwo_res_coc
 -- name    : GlobalTheory.PtExt.Dat.pullTwo_res_coc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T21:47:33.359891+00:00
 -- url     : https://prove2.me/theorems/d1a32cdb-0619-544c-8bb3-afbf13cb2276

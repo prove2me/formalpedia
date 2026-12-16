@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_7a.Thm_Formalism_L2_DIV_divRows3_iff_G
 -- name    : Formalism.L2.DIV.divRows3_iff_G
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T12:05:34.29218+00:00
 -- url     : https://prove2.me/theorems/767a49b3-365b-5a6e-bc4e-ff71e1d29fec

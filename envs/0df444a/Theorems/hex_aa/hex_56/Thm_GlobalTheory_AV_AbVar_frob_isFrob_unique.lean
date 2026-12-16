@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_56.Thm_GlobalTheory_AV_AbVar_frob_isFrob_unique
 -- name    : GlobalTheory.AV.AbVar.frob_isFrob_unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:09:51.866153+00:00
 -- url     : https://prove2.me/theorems/aa56c7dd-5bcf-5ea3-928f-97ae728d8970

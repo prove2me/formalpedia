@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_4a.Thm_GlobalTheory_RealMultChart_exists_pow_eq
 -- name    : GlobalTheory.RealMultChart.exists_pow_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T05:11:34.164699+00:00
 -- url     : https://prove2.me/theorems/0c4ac04b-8aa9-537b-8ba1-fd282c251f91

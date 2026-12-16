@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_24.Thm_GlobalTheory_CoefDuty_OPinModel_opin_iff
 -- name    : GlobalTheory.CoefDuty.OPinModel.opin_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T17:03:44.299236+00:00
 -- url     : https://prove2.me/theorems/a4249881-d4d0-5b71-b819-9433f040c357

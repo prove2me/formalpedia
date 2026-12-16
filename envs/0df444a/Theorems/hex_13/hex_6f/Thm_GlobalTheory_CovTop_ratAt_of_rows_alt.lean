@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_6f.Thm_GlobalTheory_CovTop_ratAt_of_rows_alt
 -- name    : GlobalTheory.CovTop.ratAt_of_rows_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T22:24:30.813634+00:00
 -- url     : https://prove2.me/theorems/136f3e9a-9136-530e-be33-4cb6237ef57b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_a9.Thm_GlobalTheory_T_deRhamHypercohomologyOne_baseChange_flat_bijective
 -- name    : GlobalTheory.T.deRhamHypercohomologyOne_baseChange_flat_bijective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T17:06:54.68122+00:00
 -- url     : https://prove2.me/theorems/97a92cbc-f7c8-5a16-8556-1281659a3732

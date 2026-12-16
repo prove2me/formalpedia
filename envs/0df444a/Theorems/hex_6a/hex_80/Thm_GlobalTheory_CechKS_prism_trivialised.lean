@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_80.Thm_GlobalTheory_CechKS_prism_trivialised
 -- name    : GlobalTheory.CechKS.prism_trivialised
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-11T06:07:19.037315+00:00
 -- url     : https://prove2.me/theorems/6a803c5e-9fcf-573f-876e-2c33d3980bf8

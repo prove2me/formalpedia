@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_b9.Thm_GlobalTheory_LogKSDiv_GenChange_der_through
 -- name    : GlobalTheory.LogKSDiv.GenChange.der_through
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:32:11.796436+00:00
 -- url     : https://prove2.me/theorems/ecb9f95c-3df4-5796-a86a-dc444dbd67f6

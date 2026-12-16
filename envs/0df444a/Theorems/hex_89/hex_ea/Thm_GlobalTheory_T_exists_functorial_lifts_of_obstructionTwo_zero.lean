@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_ea.Thm_GlobalTheory_T_exists_functorial_lifts_of_obstructionTwo_zero
 -- name    : GlobalTheory.T.exists_functorial_lifts_of_obstructionTwo_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T15:51:45.802181+00:00
 -- url     : https://prove2.me/theorems/89ea04dd-a035-565c-be29-b3f3356c2eeb

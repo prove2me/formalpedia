@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_ab.Thm_GlobalTheory_HolUnifSec_isOpen_pre_source
 -- name    : GlobalTheory.HolUnifSec.isOpen_pre_source
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:18:48.326893+00:00
 -- url     : https://prove2.me/theorems/bcabe356-ab34-53dc-a22a-31d48690160e

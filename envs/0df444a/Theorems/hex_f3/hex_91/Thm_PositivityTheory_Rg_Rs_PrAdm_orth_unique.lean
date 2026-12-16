@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_91.Thm_PositivityTheory_Rg_Rs_PrAdm_orth_unique
 -- name    : PositivityTheory.Rg.Rs.PrAdm.orth_unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:34:44.367991+00:00
 -- url     : https://prove2.me/theorems/f39112e7-bf6b-52ba-b78f-8563eb5f1045

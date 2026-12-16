@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_ca.Thm_GlobalTheory_TorusRM_DiagFrame_isFactorAH_diagUnif
 -- name    : GlobalTheory.TorusRM.DiagFrame.isFactorAH_diagUnif
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:42:40.002215+00:00
 -- url     : https://prove2.me/theorems/79ca2fe5-befd-58c7-81d7-c19bb1b70eed

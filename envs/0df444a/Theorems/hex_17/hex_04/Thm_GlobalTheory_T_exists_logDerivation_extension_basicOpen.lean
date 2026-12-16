@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_04.Thm_GlobalTheory_T_exists_logDerivation_extension_basicOpen
 -- name    : GlobalTheory.T.exists_logDerivation_extension_basicOpen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:37:01.809105+00:00
 -- url     : https://prove2.me/theorems/17049f9e-9931-5290-9635-3bf6dc75cdf3

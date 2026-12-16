@@ -43868,41 +43868,41 @@
 {"parent": "GlobalTheory.AdjVecLocal.frMapAdj_smul", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_ThetaFunctionSplitProductDatumIsPureTensorStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.AdjVecLocal.frMapAdj_smul", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_DefiniteThetaLiftLocalVector", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp11_k4015", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.PlacePrep.exists_good_chart_allRat", "child": "GlobalTheory.Unif.PolyStep.Rel.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.PlacePrep.exists_good_chart_allRat", "child": "GlobalTheory.WeilCube.IsRatio.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.PlacePrep.exists_good_chart_allRat", "child": "GlobalTheory.SS.FrobLB.Fix.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.PlacePrep.exists_good_chart_allRat", "child": "GlobalTheory.IsAdicFamily.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.PlacePrep.exists_good_chart_allRat", "child": "GlobalTheory.TrivSubscheme.LocTrivOver.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.PlacePrep.exists_good_chart_allRat", "child": "GlobalTheory.UU.IsCPMap.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.PlacePrep.exists_good_chart_allRat", "child": "GlobalTheory.FormalPoint.HasCoords.comp", "via": ["statement"]}
+{"parent": "GlobalTheory.PlacePrep.exists_good_chart_allRat", "child": "GlobalTheory.Unif.PolyStep.Rel.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.PlacePrep.exists_good_chart_allRat", "child": "GlobalTheory.WeilCube.IsRatio.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.PlacePrep.exists_good_chart_allRat", "child": "GlobalTheory.SS.FrobLB.Fix.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.PlacePrep.exists_good_chart_allRat", "child": "GlobalTheory.IsAdicFamily.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.PlacePrep.exists_good_chart_allRat", "child": "GlobalTheory.TrivSubscheme.LocTrivOver.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.PlacePrep.exists_good_chart_allRat", "child": "GlobalTheory.UU.IsCPMap.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.PlacePrep.exists_good_chart_allRat", "child": "GlobalTheory.FormalPoint.HasCoords.comp", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.PlacePrep.exists_good_chart_allRat", "child": "Development_AbelianVarietyTheory_Proofs_RingsOfIntegers_ExistsCdvrFiniteExtension", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.PlacePrep.exists_good_chart_allRat", "child": "GlobalTheory.AbLaw.CubeGen.TrivAt.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.PlacePrep.exists_good_chart_allRat", "child": "GlobalTheory.ZH.RatModel.IsHom.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.PlacePrep.exists_good_chart_allRat", "child": "GlobalTheory.LocLift.IsExp.comp", "via": ["statement"]}
+{"parent": "GlobalTheory.PlacePrep.exists_good_chart_allRat", "child": "GlobalTheory.AbLaw.CubeGen.TrivAt.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.PlacePrep.exists_good_chart_allRat", "child": "GlobalTheory.ZH.RatModel.IsHom.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.PlacePrep.exists_good_chart_allRat", "child": "GlobalTheory.LocLift.IsExp.comp", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.PlacePrep.exists_good_chart_allRat", "child": "Development_AbelianVarietyTheory_Proofs_RingsOfIntegers_ExistsUniformisedChartAfterValuationRingExtStatement", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.PlacePrep.exists_good_chart_allRat", "child": "GlobalTheory.IsPolynomialFunction.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.PlacePrep.exists_good_chart_allRat", "child": "GlobalTheory.MemKL.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.PlacePrep.exists_good_chart_allRat", "child": "GlobalTheory.SecRingIso.Corresp.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.PlacePrep.exists_good_chart_allRat", "child": "GlobalTheory.RelExp.HolAt.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.PlacePrep.exists_good_chart_allRat", "child": "GlobalTheory.UU.InK.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.PlacePrep.exists_good_chart_allRat", "child": "ReciprocityTheory.ChartRestriction.G.Geo.Tor.IsGrpPullback.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.PlacePrep.exists_good_chart_allRat", "child": "GlobalTheory.SS.FrobSub.Raises.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.PlacePrep.exists_good_chart_allRat", "child": "GlobalTheory.MapToProj.Propor.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.PlacePrep.exists_good_chart_allRat", "child": "GlobalTheory.TrivSubscheme.TrivOver.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.PlacePrep.exists_good_chart_allRat", "child": "GlobalTheory.SS.Translates.Ext.comp", "via": ["statement"]}
+{"parent": "GlobalTheory.PlacePrep.exists_good_chart_allRat", "child": "GlobalTheory.IsPolynomialFunction.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.PlacePrep.exists_good_chart_allRat", "child": "GlobalTheory.MemKL.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.PlacePrep.exists_good_chart_allRat", "child": "GlobalTheory.SecRingIso.Corresp.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.PlacePrep.exists_good_chart_allRat", "child": "GlobalTheory.RelExp.HolAt.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.PlacePrep.exists_good_chart_allRat", "child": "GlobalTheory.UU.InK.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.PlacePrep.exists_good_chart_allRat", "child": "ReciprocityTheory.ChartRestriction.G.Geo.Tor.IsGrpPullback.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.PlacePrep.exists_good_chart_allRat", "child": "GlobalTheory.SS.FrobSub.Raises.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.PlacePrep.exists_good_chart_allRat", "child": "GlobalTheory.MapToProj.Propor.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.PlacePrep.exists_good_chart_allRat", "child": "GlobalTheory.TrivSubscheme.TrivOver.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.PlacePrep.exists_good_chart_allRat", "child": "GlobalTheory.SS.Translates.Ext.comp", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.PlacePrep.exists_good_chart_allRat", "child": "Development_AbelianVarietyTheory_Proofs_RingsOfIntegers_ExistsIntegralFramedPointBaseChangeCdvrTransitivStatement", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.PlacePrep.exists_good_chart_allRat", "child": "GlobalTheory.ZV.ActsBy.comp", "via": ["statement"]}
+{"parent": "GlobalTheory.PlacePrep.exists_good_chart_allRat", "child": "GlobalTheory.ZV.ActsBy.comp", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.PlacePrep.exists_good_chart_allRat", "child": "Development_AbelianVarietyTheory_Proofs_RingsOfIntegers_ExistsFiniteExtUniformisedChartRationalTorsion", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.PlacePrep.exists_good_chart_allRat", "child": "GlobalTheory.IsGradedMap.comp", "via": ["statement"]}
+{"parent": "GlobalTheory.PlacePrep.exists_good_chart_allRat", "child": "GlobalTheory.IsGradedMap.comp", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.PlacePrep.exists_good_chart_allRat", "child": "Development_AbelianVarietyTheory_Definitions_PlaceAdaptation_AdaptStd", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.PlacePrep.exists_good_chart_allRat", "child": "GlobalTheory.IntegralExpansion.SecIsMul.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.PlacePrep.exists_good_chart_allRat", "child": "GlobalTheory.AbelianExp.HolOn.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.PlacePrep.exists_good_chart_allRat", "child": "GlobalTheory.UU.CubWeil.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.PlacePrep.exists_good_chart_allRat", "child": "GlobalTheory.UU.RedOnto.Coords.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.PlacePrep.exists_good_chart_allRat", "child": "GlobalTheory.ComplexPointsGroup.IsContFamily.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.PlacePrep.exists_good_chart_allRat", "child": "GlobalTheory.SepPoints.SameGerms.comp", "via": ["statement"]}
+{"parent": "GlobalTheory.PlacePrep.exists_good_chart_allRat", "child": "GlobalTheory.IntegralExpansion.SecIsMul.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.PlacePrep.exists_good_chart_allRat", "child": "GlobalTheory.AbelianExp.HolOn.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.PlacePrep.exists_good_chart_allRat", "child": "GlobalTheory.UU.CubWeil.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.PlacePrep.exists_good_chart_allRat", "child": "GlobalTheory.UU.RedOnto.Coords.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.PlacePrep.exists_good_chart_allRat", "child": "GlobalTheory.ComplexPointsGroup.IsContFamily.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.PlacePrep.exists_good_chart_allRat", "child": "GlobalTheory.SepPoints.SameGerms.comp", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.PlacePrep.exists_good_chart_allRat", "child": "Development_AbelianVarietyTheory_Proofs_RingsOfIntegers_TorsionRationalOverFiniteExtensionLevelStructureStatement", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.PlacePrep.exists_good_chart_allRat", "child": "GlobalTheory.FormalValue.HasCoords.comp", "via": ["statement"]}
+{"parent": "GlobalTheory.PlacePrep.exists_good_chart_allRat", "child": "GlobalTheory.FormalValue.HasCoords.comp", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.PlacePrep.exists_good_chart_allRat", "child": "Development_AbelianVarietyTheory_Proofs_RingsOfIntegers_ExistsFiniteExtIntegralChartUniformisedModelStatement", "via": ["solution", "statement"]}
 {"parent": "CompanionTheory.Groth.GrothendieckPhiBijection.ell_apply", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_SegmentProductWordInShuffleStatement", "via": ["solution", "statement"]}
 {"parent": "CompanionTheory.Groth.GrothendieckPhiBijection.ell_apply", "child": "CompanionTheory_AutomorphicTheory_TemperedLocalSpectra_BernsteinZelevinsky_TopAdm", "via": ["solution", "statement"]}

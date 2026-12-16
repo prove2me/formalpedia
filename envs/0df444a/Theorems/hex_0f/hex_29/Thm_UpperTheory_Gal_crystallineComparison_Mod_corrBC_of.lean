@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_29.Thm_UpperTheory_Gal_crystallineComparison_Mod_corrBC_of
 -- name    : UpperTheory.Gal.crystallineComparison.Mod.corrBC_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:40:40.56177+00:00
 -- url     : https://prove2.me/theorems/0f29fe68-249f-5f54-a409-e62e159cf599

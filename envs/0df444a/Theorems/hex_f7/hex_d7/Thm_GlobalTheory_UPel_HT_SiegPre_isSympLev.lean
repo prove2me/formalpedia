@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_d7.Thm_GlobalTheory_UPel_HT_SiegPre_isSympLev
 -- name    : GlobalTheory.UPel.HT.SiegPre.isSympLev
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:35:26.664721+00:00
 -- url     : https://prove2.me/theorems/f7d76956-6763-56fa-b92a-108564505d4d

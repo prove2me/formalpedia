@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_80.Thm_PositivityTheory_Pf1_CLGD_K_LocalParameterTwist_isPlaceOver_under
 -- name    : PositivityTheory.Pf1.CLGD.K.LocalParameterTwist.isPlaceOver_under
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:40:28.227565+00:00
 -- url     : https://prove2.me/theorems/e0801f81-a8be-5d64-a60b-deabd070634d

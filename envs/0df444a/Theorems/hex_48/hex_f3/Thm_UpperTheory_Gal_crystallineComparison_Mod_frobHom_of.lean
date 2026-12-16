@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_f3.Thm_UpperTheory_Gal_crystallineComparison_Mod_frobHom_of
 -- name    : UpperTheory.Gal.crystallineComparison.Mod.frobHom_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:45:29.823205+00:00
 -- url     : https://prove2.me/theorems/48f31c0d-c8f9-597a-95b4-622df820d1da

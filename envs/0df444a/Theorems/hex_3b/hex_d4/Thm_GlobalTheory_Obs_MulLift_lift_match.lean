@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_d4.Thm_GlobalTheory_Obs_MulLift_lift_match
 -- name    : GlobalTheory.Obs.MulLift.lift_match
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:32:43.804487+00:00
 -- url     : https://prove2.me/theorems/3bd421e5-6933-53ca-834f-f8dedcdd1778

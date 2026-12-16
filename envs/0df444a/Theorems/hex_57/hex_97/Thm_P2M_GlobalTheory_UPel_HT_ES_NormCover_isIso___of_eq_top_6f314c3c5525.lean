@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_97.Thm_P2M_GlobalTheory_UPel_HT_ES_NormCover_isIso___of_eq_top_6f314c3c5525
 -- name    : P2M_GlobalTheory_UPel_HT_ES_NormCover_isIso___of_eq_top_6f314c3c5525
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:39:34.864485+00:00
 -- url     : https://prove2.me/theorems/57977de2-61b2-57a9-a3b7-a230b9e7a415

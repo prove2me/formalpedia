@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_e8.Thm_GlobalTheory_PtExt_PushSec_isSec_sec
 -- name    : GlobalTheory.PtExt.PushSec.isSec_sec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:37:19.24819+00:00
 -- url     : https://prove2.me/theorems/52e8bdfb-75fa-527b-b76f-e71b28538583

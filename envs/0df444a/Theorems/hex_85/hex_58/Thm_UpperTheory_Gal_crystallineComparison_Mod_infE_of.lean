@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_58.Thm_UpperTheory_Gal_crystallineComparison_Mod_infE_of
 -- name    : UpperTheory.Gal.crystallineComparison.Mod.infE_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:39:03.69492+00:00
 -- url     : https://prove2.me/theorems/8558783a-21a7-5777-99e8-1058f3982bbf

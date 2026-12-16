@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_f2.Thm_GlobalTheory_SUGenPairs_conjE_apply
 -- name    : GlobalTheory.SUGenPairs.conjE_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:33:14.753952+00:00
 -- url     : https://prove2.me/theorems/b1f24aae-f65a-57c1-b168-077bac95884c

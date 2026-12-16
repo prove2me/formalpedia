@@ -69204,12 +69204,12 @@
 {"parent": "CrystallinePoints.Pd.Inn.mono", "child": "P2M_GlobalTheory_pic_groupAlgebra_of_isIntegrallyClosed__4f9bdb8fe068", "via": ["solution", "statement"]}
 {"parent": "CrystallinePoints.Pd.Inn.mono", "child": "ReciprocityTheory.L2DbarEstimates.Ck.mono", "via": ["statement"]}
 {"parent": "CrystallinePoints.Pd.Inn.mono", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_Divisors__IsAdditiveOfUniversal_4912411629687fdc", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.SUGenPairs.hermE_transpose", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ClosureDivMem", "via": ["statement"]}
-{"parent": "GlobalTheory.SUGenPairs.hermE_transpose", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_SpecialUnitaryEqProdQuasiReflectionPairs", "via": ["statement"]}
-{"parent": "GlobalTheory.SUGenPairs.hermE_transpose", "child": "Development_AbelianVarietyTheory_Proofs_AdelicLatticeProofs_UnitaryMatrixEqProdQuasiReflections", "via": ["statement"]}
-{"parent": "GlobalTheory.SUGenPairs.hermE_transpose", "child": "Development_AbelianVarietyTheory_Proofs_AdelicLatticeProofs_UnitaryQuasiReflectionLaws", "via": ["statement"]}
-{"parent": "GlobalTheory.SUGenPairs.hermE_transpose", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_TruncMemSUAdelic", "via": ["statement"]}
-{"parent": "GlobalTheory.SUGenPairs.hermE_transpose", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_WeilDatumTwistByHeckeCharactersTrivialBase", "via": ["statement"]}
+{"parent": "GlobalTheory.SUGenPairs.hermE_transpose", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ClosureDivMem", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.SUGenPairs.hermE_transpose", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_SpecialUnitaryEqProdQuasiReflectionPairs", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.SUGenPairs.hermE_transpose", "child": "Development_AbelianVarietyTheory_Proofs_AdelicLatticeProofs_UnitaryMatrixEqProdQuasiReflections", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.SUGenPairs.hermE_transpose", "child": "Development_AbelianVarietyTheory_Proofs_AdelicLatticeProofs_UnitaryQuasiReflectionLaws", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.SUGenPairs.hermE_transpose", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_TruncMemSUAdelic", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.SUGenPairs.hermE_transpose", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_WeilDatumTwistByHeckeCharactersTrivialBase", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.CapCoeff.leftInv_closure", "child": "Development_WeilBound_RepresentationTheoryGL_ResidualSpectrum_ExponentialNegativity_CommonEigenvectors_KillPoly", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.CapCoeff.leftInv_closure", "child": "Development_WeilBound_RepresentationTheoryGL_ArchimedeanBaseChange_ArchimedeanBaseChangeProof_InfinitesimalCharacterLimits_AllLeaves", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.CapCoeff.leftInv_closure", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_CapelliLeviFactorizationSum", "via": ["solution", "statement"]}
@@ -96153,27 +96153,27 @@
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsEtaleAwayOfBijectiveMapBaseChangeStatement", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_AutomorphicForms__MumfordConstruction_21e99bcdbc2b8b99", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsEtaleAwayOfBijectiveMapBaseChangeStatement", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsEtaleAwayOfBijectiveMapBaseChange", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsEtaleAwayOfBijectiveMapBaseChangeStatement", "child": "Development_AbelianVarietyTheory_Definitions_Degenerations_AdmissibleBaseOfCompleteDvr", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.CapScal.core", "child": "Formalism.IndefR.Cx.CxCore.h2", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.CapScal.core", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_ScalarActionFifthReal", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.CapScal.core", "child": "GlobalTheory.LFun.HasParamOff.card", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.CapScal.core", "child": "GlobalTheory.GKExtLevel.lev", "via": ["statement"]}
+{"parent": "GlobalTheory.CompanionTheory.CapScal.core", "child": "Formalism.IndefR.Cx.CxCore.h2", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.CapScal.core", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_ScalarActionFifthReal", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.CapScal.core", "child": "GlobalTheory.LFun.HasParamOff.card", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.CapScal.core", "child": "GlobalTheory.GKExtLevel.lev", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.CapScal.core", "child": "GlobalTheory.InertChar.core", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.CapScal.core", "child": "GlobalTheory.LFun.HasSatGL.card", "via": ["statement"]}
+{"parent": "GlobalTheory.CompanionTheory.CapScal.core", "child": "GlobalTheory.LFun.HasSatGL.card", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.CapScal.core", "child": "GlobalTheory.SectionRingIso.core", "via": ["statement"]}
 {"parent": "GlobalTheory.CompanionTheory.CapScal.core", "child": "Formalism.ThetaLiftIndependence.GaussOperatorLemmas.core", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.CapScal.core", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_CommutingHeckeCapelliOperators", "via": ["statement"]}
+{"parent": "GlobalTheory.CompanionTheory.CapScal.core", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_CommutingHeckeCapelliOperators", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.CapScal.core", "child": "GlobalTheory.InertSign.core", "via": ["statement"]}
 {"parent": "GlobalTheory.CompanionTheory.CapScal.core", "child": "GlobalTheory.InertDoubleCoset.core", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.CapScal.core", "child": "ReciprocityTheory.L2DbarEstimates.Y.b", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.CapScal.core", "child": "Formalism.L2.Host.Frame.range", "via": ["statement"]}
+{"parent": "GlobalTheory.CompanionTheory.CapScal.core", "child": "ReciprocityTheory.L2DbarEstimates.Y.b", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.CapScal.core", "child": "Formalism.L2.Host.Frame.range", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.CapScal.core", "child": "GlobalTheory.UnRep.WeakApprox.core", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.CapScal.core", "child": "GlobalTheory.FiltrationEquivalenceRelation.blk", "via": ["statement"]}
+{"parent": "GlobalTheory.CompanionTheory.CapScal.core", "child": "GlobalTheory.FiltrationEquivalenceRelation.blk", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.CapScal.core", "child": "Formalism.FourierDecayAlt.P.B1.core", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.CapScal.core", "child": "Development_WeilBound_RepresentationTheoryGL_ArchimedeanBaseChange_ArchimedeanBaseChangeProof_RealDescent_RealLeviDescent_LeviCommutantWordReduction", "via": ["statement"]}
+{"parent": "GlobalTheory.CompanionTheory.CapScal.core", "child": "Development_WeilBound_RepresentationTheoryGL_ArchimedeanBaseChange_ArchimedeanBaseChangeProof_RealDescent_RealLeviDescent_LeviCommutantWordReduction", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.CapScal.core", "child": "Formalism.L2.Col.Fields.Ok.core", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.CapScal.core", "child": "GlobalTheory.CuspRep.CG.HasSat.card", "via": ["statement"]}
+{"parent": "GlobalTheory.CompanionTheory.CapScal.core", "child": "GlobalTheory.CuspRep.CG.HasSat.card", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.CapScal.core", "child": "GlobalTheory.SphJet.core", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.CapScal.core", "child": "Formalism.DivisionValues.W5.blk", "via": ["statement"]}
+{"parent": "GlobalTheory.CompanionTheory.CapScal.core", "child": "Formalism.DivisionValues.W5.blk", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.CapScal.core", "child": "GlobalTheory.QuadSymbol.NormIndex.core", "via": ["statement"]}
 {"parent": "DynApproxIdx.Main.native_parse_levels_compiler_input", "child": "DynApproxIdx_Main_NativeParseLevelsCompilerInput", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.level_group_property_closed_mul", "child": "Formalism.FourierDecayAlt.P.LEx1.L2", "via": ["statement"]}

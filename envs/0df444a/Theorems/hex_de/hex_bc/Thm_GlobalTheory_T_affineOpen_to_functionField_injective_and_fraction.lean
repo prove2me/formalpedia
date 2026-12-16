@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_bc.Thm_GlobalTheory_T_affineOpen_to_functionField_injective_and_fraction
 -- name    : GlobalTheory.T.affineOpen_to_functionField_injective_and_fraction
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:40:19.50776+00:00
 -- url     : https://prove2.me/theorems/debc4502-49e6-52ef-b2b9-3c04042aa7cf

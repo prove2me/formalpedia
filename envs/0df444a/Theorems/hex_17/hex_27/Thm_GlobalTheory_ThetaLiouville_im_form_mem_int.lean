@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_27.Thm_GlobalTheory_ThetaLiouville_im_form_mem_int
 -- name    : GlobalTheory.ThetaLiouville.im_form_mem_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:21:57.931993+00:00
 -- url     : https://prove2.me/theorems/17277d79-e25b-51df-9d53-77231d4e9280

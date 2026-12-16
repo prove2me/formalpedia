@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_36.Thm_GlobalTheory_T_indefinite_scale_theta_nonvanishing
 -- name    : GlobalTheory.T.indefinite_scale_theta_nonvanishing
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T05:25:06.528701+00:00
 -- url     : https://prove2.me/theorems/96363ad6-313c-5e30-bcdf-59a08cc59107

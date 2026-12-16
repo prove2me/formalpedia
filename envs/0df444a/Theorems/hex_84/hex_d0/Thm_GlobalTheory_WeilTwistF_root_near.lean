@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_d0.Thm_GlobalTheory_WeilTwistF_root_near
 -- name    : GlobalTheory.WeilTwistF.root_near
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:35:47.265366+00:00
 -- url     : https://prove2.me/theorems/84d0e5ca-530d-5bdd-b0cf-468f9c1ccd12

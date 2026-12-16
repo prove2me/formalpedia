@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_8b.Thm_PositivityTheory_Pf1_CLGD_K_FrobeniusTraceNorm_trace_eq_zero_of_frobPoly
 -- name    : PositivityTheory.Pf1.CLGD.K.FrobeniusTraceNorm.trace_eq_zero_of_frobPoly
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:45:51.413248+00:00
 -- url     : https://prove2.me/theorems/998be473-27c2-5f93-bcd6-0e16c2738c02

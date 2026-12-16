@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_3d.Thm_GlobalTheory_TwU_IntegralHilbert90Unramified_exists_val_add_eq_one
 -- name    : GlobalTheory.TwU.IntegralHilbert90Unramified.exists_val_add_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:34:53.414684+00:00
 -- url     : https://prove2.me/theorems/b33db609-95c4-5fbc-a67e-55c81515a272

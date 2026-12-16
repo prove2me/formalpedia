@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_62.Thm_GlobalTheory_PullIsoExt_lbIso_pull_ext
 -- name    : GlobalTheory.PullIsoExt.lbIso_pull_ext
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:37:58.543627+00:00
 -- url     : https://prove2.me/theorems/7e62c6ce-253e-5e4e-8370-c6161f929a4f

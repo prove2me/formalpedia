@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_96.Thm_GlobalTheory_TorCls_Borel_tc_rat
 -- name    : GlobalTheory.TorCls.Borel.tc_rat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:36:42.322707+00:00
 -- url     : https://prove2.me/theorems/7e969d8e-7b0e-5af7-bf39-2835b595f1db

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_43.Thm_PositivityTheory_Pf1_CLGD_K_CyclicComposition_range_resG
 -- name    : PositivityTheory.Pf1.CLGD.K.CyclicComposition.range_resG
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:44:54.172676+00:00
 -- url     : https://prove2.me/theorems/ed43e8f3-f807-59cb-8240-c72ee78da678

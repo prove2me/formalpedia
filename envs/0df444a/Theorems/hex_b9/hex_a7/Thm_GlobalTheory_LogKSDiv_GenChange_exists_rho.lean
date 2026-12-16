@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_a7.Thm_GlobalTheory_LogKSDiv_GenChange_exists_rho
 -- name    : GlobalTheory.LogKSDiv.GenChange.exists_rho
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:32:36.217511+00:00
 -- url     : https://prove2.me/theorems/b9a79dac-5c13-5416-b523-aebd0809342e

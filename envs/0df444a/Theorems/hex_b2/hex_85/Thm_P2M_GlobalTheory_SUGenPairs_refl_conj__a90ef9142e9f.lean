@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_85.Thm_P2M_GlobalTheory_SUGenPairs_refl_conj__a90ef9142e9f
 -- name    : P2M_GlobalTheory_SUGenPairs_refl_conj__a90ef9142e9f
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:35:41.937516+00:00
 -- url     : https://prove2.me/theorems/b28552c0-625c-57c5-b9c4-3afb09c230d2

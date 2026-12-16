@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_26.Thm_GlobalTheory_UPel_HT_ES_exists_submodule_killed_card_eq_pow
 -- name    : GlobalTheory.UPel.HT.ES.exists_submodule_killed_card_eq_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:35:05.247301+00:00
 -- url     : https://prove2.me/theorems/75263299-8348-5e86-9d4e-0b1524a87661

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_f5.Thm_GlobalTheory_WeilTwistF_root_mul
 -- name    : GlobalTheory.WeilTwistF.root_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:36:47.654403+00:00
 -- url     : https://prove2.me/theorems/94f5720f-e734-5cae-a42d-7099f6769bae

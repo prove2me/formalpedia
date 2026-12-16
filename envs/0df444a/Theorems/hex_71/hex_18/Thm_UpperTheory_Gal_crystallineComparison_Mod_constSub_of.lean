@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_18.Thm_UpperTheory_Gal_crystallineComparison_Mod_constSub_of
 -- name    : UpperTheory.Gal.crystallineComparison.Mod.constSub_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:46:27.583065+00:00
 -- url     : https://prove2.me/theorems/7118a92d-c704-58ca-86f8-7e81b89e2dd1

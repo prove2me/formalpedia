@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_ec.Thm_GlobalTheory_SemiProd_isSemiAbelian_tensor
 -- name    : GlobalTheory.SemiProd.isSemiAbelian_tensor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:33:44.539223+00:00
 -- url     : https://prove2.me/theorems/e2ec1763-da52-519b-ac74-e94fa75174e3

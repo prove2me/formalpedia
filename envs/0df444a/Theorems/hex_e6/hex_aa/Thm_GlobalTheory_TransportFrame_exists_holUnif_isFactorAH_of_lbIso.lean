@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_aa.Thm_GlobalTheory_TransportFrame_exists_holUnif_isFactorAH_of_lbIso
 -- name    : GlobalTheory.TransportFrame.exists_holUnif_isFactorAH_of_lbIso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:35:33.236802+00:00
 -- url     : https://prove2.me/theorems/e6aa0908-7bf1-543a-8682-050c99600287

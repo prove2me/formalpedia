@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_e7.Thm_UpperTheory_Gal_crystallineComparison_Mod_repHomog_of
 -- name    : UpperTheory.Gal.crystallineComparison.Mod.repHomog_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:39:06.020949+00:00
 -- url     : https://prove2.me/theorems/f3e761d9-a764-5492-a95f-58b8a019ab1d

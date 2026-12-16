@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_1e.Thm_GlobalTheory_T_pullback_model_arc_polarization
 -- name    : GlobalTheory.T.pullback_model_arc_polarization
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T12:58:12.166491+00:00
 -- url     : https://prove2.me/theorems/911e7c24-bda8-5bd4-8982-314bb7830975

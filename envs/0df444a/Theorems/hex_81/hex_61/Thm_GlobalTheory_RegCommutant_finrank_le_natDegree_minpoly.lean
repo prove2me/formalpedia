@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_61.Thm_GlobalTheory_RegCommutant_finrank_le_natDegree_minpoly
 -- name    : GlobalTheory.RegCommutant.finrank_le_natDegree_minpoly
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:37:09.210636+00:00
 -- url     : https://prove2.me/theorems/81610383-ec94-5e1c-bfcc-ada50c523bd7

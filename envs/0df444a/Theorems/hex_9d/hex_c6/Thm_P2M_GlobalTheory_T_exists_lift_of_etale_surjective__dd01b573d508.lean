@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_c6.Thm_P2M_GlobalTheory_T_exists_lift_of_etale_surjective__dd01b573d508
 -- name    : P2M_GlobalTheory_T_exists_lift_of_etale_surjective__dd01b573d508
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:42:14.998481+00:00
 -- url     : https://prove2.me/theorems/9dc6e1a2-b152-507c-b2f6-b2eb8ef4ffdd

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_09.Thm_GlobalTheory_LatValUnr_sz_neg_one_pow_mul
 -- name    : GlobalTheory.LatValUnr.sz_neg_one_pow_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-14T05:36:23.814668+00:00
 -- url     : https://prove2.me/theorems/a009b723-3ecd-5c5a-8f20-9431cf33e306

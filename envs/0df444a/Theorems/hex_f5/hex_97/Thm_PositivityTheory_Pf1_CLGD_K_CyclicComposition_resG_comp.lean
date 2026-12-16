@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_97.Thm_PositivityTheory_Pf1_CLGD_K_CyclicComposition_resG_comp
 -- name    : PositivityTheory.Pf1.CLGD.K.CyclicComposition.resG_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:43:33.325624+00:00
 -- url     : https://prove2.me/theorems/f5977ee9-212a-5a59-859c-f3f76b02427d

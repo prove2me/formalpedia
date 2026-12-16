@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_a6.Thm_GlobalTheory_TorCls_Borel_continuous_locMap
 -- name    : GlobalTheory.TorCls.Borel.continuous_locMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:34:25.872508+00:00
 -- url     : https://prove2.me/theorems/c5a62410-2a1d-5979-b27e-7c22aa5d21b8

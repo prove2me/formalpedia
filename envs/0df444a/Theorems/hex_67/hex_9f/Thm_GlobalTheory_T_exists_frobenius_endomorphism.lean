@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_9f.Thm_GlobalTheory_T_exists_frobenius_endomorphism
 -- name    : GlobalTheory.T.exists_frobenius_endomorphism
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:42:35.462484+00:00
 -- url     : https://prove2.me/theorems/679f7369-e87d-5257-b028-97cbed609ad0

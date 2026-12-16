@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_9d.Thm_UpperTheory_Gal_crystallineComparison_Mod_grCard_of
 -- name    : UpperTheory.Gal.crystallineComparison.Mod.grCard_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:44:56.931107+00:00
 -- url     : https://prove2.me/theorems/e99d725b-323a-59ff-9cbf-f7e502e840b1

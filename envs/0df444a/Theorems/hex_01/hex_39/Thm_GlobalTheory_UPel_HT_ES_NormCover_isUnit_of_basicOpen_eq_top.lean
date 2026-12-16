@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_39.Thm_GlobalTheory_UPel_HT_ES_NormCover_isUnit_of_basicOpen_eq_top
 -- name    : GlobalTheory.UPel.HT.ES.NormCover.isUnit_of_basicOpen_eq_top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:38:41.634474+00:00
 -- url     : https://prove2.me/theorems/0139033e-6231-5092-b7ca-ceb3d4d8a6ce

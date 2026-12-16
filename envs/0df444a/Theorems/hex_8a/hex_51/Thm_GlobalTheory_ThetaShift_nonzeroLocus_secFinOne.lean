@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_51.Thm_GlobalTheory_ThetaShift_nonzeroLocus_secFinOne
 -- name    : GlobalTheory.ThetaShift.nonzeroLocus_secFinOne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:42:38.219655+00:00
 -- url     : https://prove2.me/theorems/8a519200-9cbf-525a-975d-0245b5f8c9a3

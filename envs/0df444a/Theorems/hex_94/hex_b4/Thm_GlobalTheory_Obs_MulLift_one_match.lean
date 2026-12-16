@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_b4.Thm_GlobalTheory_Obs_MulLift_one_match
 -- name    : GlobalTheory.Obs.MulLift.one_match
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:32:45.996481+00:00
 -- url     : https://prove2.me/theorems/94b436c0-e209-5e18-a10a-3cd4ce82be58

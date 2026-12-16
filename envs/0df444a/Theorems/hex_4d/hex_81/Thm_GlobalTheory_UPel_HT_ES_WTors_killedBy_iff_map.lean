@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_81.Thm_GlobalTheory_UPel_HT_ES_WTors_killedBy_iff_map
 -- name    : GlobalTheory.UPel.HT.ES.WTors.killedBy_iff_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:44:34.519568+00:00
 -- url     : https://prove2.me/theorems/4d81cecb-12a1-522e-8297-ed81ca62c79f

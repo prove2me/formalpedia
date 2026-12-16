@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_27.Thm_Formalism_MainNotions_Pk_closed_large_pos
 -- name    : Formalism.MainNotions.Pk.closed_large_pos
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-14T06:06:13.472558+00:00
 -- url     : https://prove2.me/theorems/b227da8a-ad80-5923-a539-fba316c5e9f9

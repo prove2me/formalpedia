@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_87.Thm_GlobalTheory_sec_mul_diff
 -- name    : GlobalTheory.sec_mul_diff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T15:54:32.566392+00:00
 -- url     : https://prove2.me/theorems/ab872e78-1b4e-5b7a-8c58-141be9c5fed0

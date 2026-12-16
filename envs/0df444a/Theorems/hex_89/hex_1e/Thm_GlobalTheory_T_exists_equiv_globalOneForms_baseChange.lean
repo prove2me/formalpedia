@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_1e.Thm_GlobalTheory_T_exists_equiv_globalOneForms_baseChange
 -- name    : GlobalTheory.T.exists_equiv_globalOneForms_baseChange
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T14:08:04.812971+00:00
 -- url     : https://prove2.me/theorems/891ec50f-b997-5292-af3e-daceb2262879

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_53.Thm_PositivityTheory_Rg_Rs_PrAdm_zalg_comm_act
 -- name    : PositivityTheory.Rg.Rs.PrAdm.zalg_comm_act
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:37:34.239241+00:00
 -- url     : https://prove2.me/theorems/83534e23-5c06-555c-9dea-cb30dbcb1013

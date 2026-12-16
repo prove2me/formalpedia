@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_de.Thm_GlobalTheory_LatValUnr_sz_prod
 -- name    : GlobalTheory.LatValUnr.sz_prod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-14T05:47:18.547988+00:00
 -- url     : https://prove2.me/theorems/e4de235a-4711-5df6-867d-b1e1cec9f6ac

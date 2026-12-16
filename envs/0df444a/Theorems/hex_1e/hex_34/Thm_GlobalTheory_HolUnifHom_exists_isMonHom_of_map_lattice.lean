@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_34.Thm_GlobalTheory_HolUnifHom_exists_isMonHom_of_map_lattice
 -- name    : GlobalTheory.HolUnifHom.exists_isMonHom_of_map_lattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:14:56.916592+00:00
 -- url     : https://prove2.me/theorems/1e34b1ed-deb6-551b-9e6d-d6c8f8d4c88f

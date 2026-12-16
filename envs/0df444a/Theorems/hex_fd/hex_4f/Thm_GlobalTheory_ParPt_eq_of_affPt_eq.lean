@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_4f.Thm_GlobalTheory_ParPt_eq_of_affPt_eq
 -- name    : GlobalTheory.ParPt.eq_of_affPt_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:30:51.49282+00:00
 -- url     : https://prove2.me/theorems/fd4faea4-899e-52fd-950b-322fa11995c2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_08.Thm_MayersUSQC_theorem_1
 -- name    : MayersUSQC.theorem_1
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T09:22:19.315202+00:00
 -- url     : https://prove2.me/theorems/e7081e39-a8d4-5afb-ae61-90eb54deb515

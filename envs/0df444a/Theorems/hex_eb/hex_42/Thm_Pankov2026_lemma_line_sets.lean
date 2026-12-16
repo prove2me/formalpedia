@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_42.Thm_Pankov2026_lemma_line_sets
 -- name    : Pankov2026.lemma_line_sets
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-15T22:29:28.435378+00:00
 -- url     : https://prove2.me/theorems/eb426522-6aac-55bd-9b5a-c59ee4f8307c

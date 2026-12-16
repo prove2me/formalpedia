@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_0f.Thm_GlobalTheory_T_two_defBound_sub_unitError_le_muCore_alt
 -- name    : GlobalTheory.T.two_defBound_sub_unitError_le_muCore_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:42:32.604917+00:00
 -- url     : https://prove2.me/theorems/d60f6707-6376-5bac-ba07-76777ca9c8e0

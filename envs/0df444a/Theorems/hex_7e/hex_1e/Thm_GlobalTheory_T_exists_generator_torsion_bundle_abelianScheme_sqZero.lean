@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_1e.Thm_GlobalTheory_T_exists_generator_torsion_bundle_abelianScheme_sqZero
 -- name    : GlobalTheory.T.exists_generator_torsion_bundle_abelianScheme_sqZero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:38:04.302018+00:00
 -- url     : https://prove2.me/theorems/7e1e2aeb-9752-5773-8dea-48404f5f14bc

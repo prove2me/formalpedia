@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for MayersUSQC.theorem_1
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @Brian Carpenter
 -- created : 2026-12-15T05:40:18.602286+00:00
 -- url     : https://prove2.me/submissions/b0408b04-4f92-47fb-8e26-e1e0f55d05b8
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Mathlib
 import Definitions.hex_b8.hex_48.Def_MayersUSQC_Protocol

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_74.Thm_GlobalTheory_T_existsUnique_cmOrderActionMatrix_on_affineOpen
 -- name    : GlobalTheory.T.existsUnique_cmOrderActionMatrix_on_affineOpen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:36:43.457488+00:00
 -- url     : https://prove2.me/theorems/8f74d5dc-8763-5809-85f9-15113ca686d2

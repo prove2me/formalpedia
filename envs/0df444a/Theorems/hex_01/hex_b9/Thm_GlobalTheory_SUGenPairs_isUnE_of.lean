@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_b9.Thm_GlobalTheory_SUGenPairs_isUnE_of
 -- name    : GlobalTheory.SUGenPairs.isUnE_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:34:01.676776+00:00
 -- url     : https://prove2.me/theorems/01b9283d-47d4-53e5-b93a-bee3ad849925

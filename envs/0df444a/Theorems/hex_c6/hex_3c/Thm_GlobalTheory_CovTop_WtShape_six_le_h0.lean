@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_3c.Thm_GlobalTheory_CovTop_WtShape_six_le_h0
 -- name    : GlobalTheory.CovTop.WtShape.six_le_h0
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:38:52.615474+00:00
 -- url     : https://prove2.me/theorems/c63c1181-5cd4-56b8-acca-c864dce96a39

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_51.Thm_GlobalTheory_JetIntegral_sz_sign
 -- name    : GlobalTheory.JetIntegral.sz_sign
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:19:24.597833+00:00
 -- url     : https://prove2.me/theorems/5451b32d-0da5-5567-bb7d-c0aee340a217

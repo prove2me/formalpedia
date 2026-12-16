@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_fc.Thm_GlobalTheory_T_kawamataViehweg_vanishing_of_nadel_pairs
 -- name    : GlobalTheory.T.kawamataViehweg_vanishing_of_nadel_pairs
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T14:50:06.400886+00:00
 -- url     : https://prove2.me/theorems/59fcf97f-be62-59ca-844b-23572c568bac

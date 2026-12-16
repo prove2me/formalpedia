@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_e0.Thm_MayersUSQC_sphere_key_l1
 -- name    : MayersUSQC.sphere_key_l1
--- status  : Open
+-- status  : Proved
 -- author  : @Brian Carpenter
 -- created : 2026-12-15T19:01:32.347051+00:00
 -- url     : https://prove2.me/theorems/47e0ad5b-2645-5992-8b2b-9e9df31f5297

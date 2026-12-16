@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_ba.Thm_GlobalTheory_T_exists_defect_coboundary_of_obstructionClass_zero
 -- name    : GlobalTheory.T.exists_defect_coboundary_of_obstructionClass_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T12:06:48.446508+00:00
 -- url     : https://prove2.me/theorems/65ba8e9a-8a3b-5f1e-b965-8cbe6824bd1f

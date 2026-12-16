@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_3c.Thm_GlobalTheory_RegCommutant_exists_not_commute_of_two_le_finrank
 -- name    : GlobalTheory.RegCommutant.exists_not_commute_of_two_le_finrank
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:33:40.838825+00:00
 -- url     : https://prove2.me/theorems/e53c913b-653e-542e-8e58-c8204084233e

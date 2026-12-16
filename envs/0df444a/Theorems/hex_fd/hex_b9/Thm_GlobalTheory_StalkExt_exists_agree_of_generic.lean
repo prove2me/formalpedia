@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_b9.Thm_GlobalTheory_StalkExt_exists_agree_of_generic
 -- name    : GlobalTheory.StalkExt.exists_agree_of_generic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:42:32.550237+00:00
 -- url     : https://prove2.me/theorems/fdb9094e-78b9-537b-b11a-a3a620b9902c

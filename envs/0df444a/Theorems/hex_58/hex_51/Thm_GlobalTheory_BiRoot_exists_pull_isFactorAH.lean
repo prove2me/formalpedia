@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_51.Thm_GlobalTheory_BiRoot_exists_pull_isFactorAH
 -- name    : GlobalTheory.BiRoot.exists_pull_isFactorAH
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:33:01.939485+00:00
 -- url     : https://prove2.me/theorems/5851f53f-1367-5658-82fe-a54cb913a19c

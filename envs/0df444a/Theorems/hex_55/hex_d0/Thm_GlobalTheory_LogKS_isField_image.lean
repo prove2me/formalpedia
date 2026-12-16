@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_d0.Thm_GlobalTheory_LogKS_isField_image
 -- name    : GlobalTheory.LogKS.isField_image
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T16:11:19.456701+00:00
 -- url     : https://prove2.me/theorems/55d04bea-e484-54e8-a05f-12e3a8e3d1c6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_f1.Thm_GlobalTheory_T_semiAbelian_hom_extends_from_generic_fibre
 -- name    : GlobalTheory.T.semiAbelian_hom_extends_from_generic_fibre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:41:07.01982+00:00
 -- url     : https://prove2.me/theorems/d4f135c2-044d-57b3-bc5e-7957372c1781

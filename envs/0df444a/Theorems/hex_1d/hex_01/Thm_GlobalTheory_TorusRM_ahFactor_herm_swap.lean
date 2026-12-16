@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_01.Thm_GlobalTheory_TorusRM_ahFactor_herm_swap
 -- name    : GlobalTheory.TorusRM.ahFactor_herm_swap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:34:50.855665+00:00
 -- url     : https://prove2.me/theorems/1d018ae1-905f-5ae6-98c5-a9218d91fda8

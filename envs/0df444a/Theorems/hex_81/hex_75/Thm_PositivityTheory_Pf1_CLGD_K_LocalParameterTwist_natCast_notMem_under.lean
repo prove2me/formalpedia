@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_75.Thm_PositivityTheory_Pf1_CLGD_K_LocalParameterTwist_natCast_notMem_under
 -- name    : PositivityTheory.Pf1.CLGD.K.LocalParameterTwist.natCast_notMem_under
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:45:25.231652+00:00
 -- url     : https://prove2.me/theorems/8175b9f2-1e6a-5857-88e8-f5d656c7b885

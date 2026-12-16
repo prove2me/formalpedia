@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_65.Thm_PositivityTheory_Pf1_CLGD_K_CyclicComposition_isCyclic_of_cyc
 -- name    : PositivityTheory.Pf1.CLGD.K.CyclicComposition.isCyclic_of_cyc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:40:27.459553+00:00
 -- url     : https://prove2.me/theorems/6d65336d-95a0-56a1-8c29-fa68aa4b740c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_77.Thm_UpperTheory_V_Z_Tf_GlobalTraceComparison_Pi_flip_pf
 -- name    : UpperTheory.V.Z.Tf.GlobalTraceComparison.Pi.flip_pf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:37:53.17418+00:00
 -- url     : https://prove2.me/theorems/7277c41c-1e24-5f3f-9674-e81ac05e3506

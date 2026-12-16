@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_3c.Thm_UpperTheory_Cb_exists_mem_uIdeal_idempotent_mod_prime_pow
 -- name    : UpperTheory.Cb.exists_mem_uIdeal_idempotent_mod_prime_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:39:05.051964+00:00
 -- url     : https://prove2.me/theorems/b63cf7fa-5c4c-5125-ab54-38828421b26a

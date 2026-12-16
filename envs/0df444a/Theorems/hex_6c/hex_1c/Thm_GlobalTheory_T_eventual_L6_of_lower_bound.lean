@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_1c.Thm_GlobalTheory_T_eventual_L6_of_lower_bound
 -- name    : GlobalTheory.T.eventual_L6_of_lower_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:43:08.601637+00:00
 -- url     : https://prove2.me/theorems/6c1cd610-5fff-5ddc-bb70-5ef2bbcab6ed

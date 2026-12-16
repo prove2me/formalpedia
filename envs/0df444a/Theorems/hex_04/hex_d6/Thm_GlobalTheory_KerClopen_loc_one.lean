@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_d6.Thm_GlobalTheory_KerClopen_loc_one
 -- name    : GlobalTheory.KerClopen.loc_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:22:09.278946+00:00
 -- url     : https://prove2.me/theorems/04d63989-0b94-5901-92fa-7875003d61ee

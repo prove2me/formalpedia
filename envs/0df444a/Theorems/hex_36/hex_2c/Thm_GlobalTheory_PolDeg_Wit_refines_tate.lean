@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_2c.Thm_GlobalTheory_PolDeg_Wit_refines_tate
 -- name    : GlobalTheory.PolDeg.Wit.refines_tate
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:33:50.578342+00:00
 -- url     : https://prove2.me/theorems/362cd390-e0c3-5de7-b22c-ab4368ac9af0

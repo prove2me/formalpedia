@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_22.Thm_GlobalTheory_RootDiagAmple_relAmple_of_relAmple_pow
 -- name    : GlobalTheory.RootDiagAmple.relAmple_of_relAmple_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:33:41.990826+00:00
 -- url     : https://prove2.me/theorems/6022fb1c-71b8-58c9-aa7c-5dde58e1bd14

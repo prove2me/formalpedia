@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_5a.Thm_GlobalTheory_liftSemi_pullHyp1_bijective_of_finite
 -- name    : GlobalTheory.liftSemi_pullHyp1_bijective_of_finite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T14:12:45.53831+00:00
 -- url     : https://prove2.me/theorems/7c5ad145-7d2e-59cb-8da8-c324a536acb5

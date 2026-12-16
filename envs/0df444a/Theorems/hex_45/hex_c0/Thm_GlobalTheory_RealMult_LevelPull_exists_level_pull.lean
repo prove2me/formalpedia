@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_c0.Thm_GlobalTheory_RealMult_LevelPull_exists_level_pull
 -- name    : GlobalTheory.RealMult.LevelPull.exists_level_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:42:18.182299+00:00
 -- url     : https://prove2.me/theorems/45c0f957-58ac-5304-bebb-b6c03d7d5017

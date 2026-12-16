@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_0d.Thm_GlobalTheory_T_lineBundleIso_pullback_extend_DVR
 -- name    : GlobalTheory.T.lineBundleIso_pullback_extend_DVR
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:36:17.779697+00:00
 -- url     : https://prove2.me/theorems/a50db323-d6d8-52d5-969c-16bc9d057709

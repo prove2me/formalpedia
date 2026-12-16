@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_b4.Thm_GlobalTheory_T_pullback_model_arc_limit
 -- name    : GlobalTheory.T.pullback_model_arc_limit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:34:23.619662+00:00
 -- url     : https://prove2.me/theorems/16b450d7-c652-57fd-9696-e36848ccc8b3

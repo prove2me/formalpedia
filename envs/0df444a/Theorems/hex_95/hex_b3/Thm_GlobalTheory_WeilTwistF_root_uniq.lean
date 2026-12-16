@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_b3.Thm_GlobalTheory_WeilTwistF_root_uniq
 -- name    : GlobalTheory.WeilTwistF.root_uniq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:35:08.996311+00:00
 -- url     : https://prove2.me/theorems/95b3c51f-cd20-5fb0-a39f-0c4ea6039e6a

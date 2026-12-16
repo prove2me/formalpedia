@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_74.Thm_GlobalTheory_CoefDuty_OPinModel_labDat_gen_tame_at_plGw
 -- name    : GlobalTheory.CoefDuty.OPinModel.labDat_gen_tame_at_plGw
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:45:58.44813+00:00
 -- url     : https://prove2.me/theorems/7d74aad8-32db-555b-84e2-f860b863374e

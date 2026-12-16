@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_2e.Thm_GlobalTheory_KerShift_evc_congr
 -- name    : GlobalTheory.KerShift.evc_congr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:34:07.79201+00:00
 -- url     : https://prove2.me/theorems/272e3b99-52b5-5415-9e1f-f83bbcda1898

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_b9.Thm_Pankov2026_fano_no_common_line
 -- name    : Pankov2026.fano_no_common_line
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-15T22:38:58.526939+00:00
 -- url     : https://prove2.me/theorems/45b98446-2137-5261-999e-cb445d3212f1

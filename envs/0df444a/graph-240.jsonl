@@ -77408,7 +77408,6 @@
 {"parent": "Helfgott.etaTwo_pointwise_level_book", "child": "Helfgott.etaTwo_dirichlet_approx_book", "via": ["solution"]}
 {"parent": "Helfgott.etaTwo_pointwise_level_book", "child": "Helfgott.etaTwo_second_case_book", "via": ["solution"]}
 {"parent": "Helfgott.etaTwo_pointwise_level_book", "child": "Helfgott.gxbook_antitoneOn_book", "via": ["solution"]}
-{"parent": "Helfgott.etaTwo_pointwise_level_book", "child": "Helfgott.etaTwo_gx_first_case_book", "via": ["solution"]}
 {"parent": "Helfgott.etaTwo_pointwise_level_book", "child": "Helfgott.etaTwo_offArc_denominator_book", "via": ["solution"]}
 {"parent": "Helfgott.cor_7_1_3_book", "child": "Helfgott.cor_7_1_3_q_one_book", "via": ["solution"]}
 {"parent": "Helfgott.cor_7_1_3_book", "child": "Helfgott.cor_7_1_3_q_ge_two_book", "via": ["solution"]}

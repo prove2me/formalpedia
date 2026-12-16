@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_fd.Thm_GlobalTheory_T_isCombAtZeroSection_eigenBlock_flattened_frame
 -- name    : GlobalTheory.T.isCombAtZeroSection_eigenBlock_flattened_frame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:40:37.127271+00:00
 -- url     : https://prove2.me/theorems/37fde742-0512-5ef2-9078-7e270f111fff

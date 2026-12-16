@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_1d.Thm_GlobalTheory_WeilSchUnique_weil_unique
 -- name    : GlobalTheory.WeilSchUnique.weil_unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:39:00.320107+00:00
 -- url     : https://prove2.me/theorems/2b1d27ba-d9ef-50a6-8819-925773afc62d

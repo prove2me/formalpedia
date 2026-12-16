@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_be.Thm_Pankov2026_fano_P
 -- name    : Pankov2026.fano_P
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-15T22:32:53.403802+00:00
 -- url     : https://prove2.me/theorems/61bec9f7-8ac4-51cf-8e6d-08f36e132841

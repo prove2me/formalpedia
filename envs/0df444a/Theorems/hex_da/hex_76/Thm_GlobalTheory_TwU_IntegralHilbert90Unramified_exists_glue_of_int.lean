@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_76.Thm_GlobalTheory_TwU_IntegralHilbert90Unramified_exists_glue_of_int
 -- name    : GlobalTheory.TwU.IntegralHilbert90Unramified.exists_glue_of_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:34:18.950943+00:00
 -- url     : https://prove2.me/theorems/da76fb67-be38-5de5-a5da-fdf4ce90da20

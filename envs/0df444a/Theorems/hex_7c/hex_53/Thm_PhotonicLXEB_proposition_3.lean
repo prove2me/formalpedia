@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_53.Thm_PhotonicLXEB_proposition_3
 -- name    : PhotonicLXEB.proposition_3
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T09:15:38.487485+00:00
 -- url     : https://prove2.me/theorems/7c5349ad-80f1-5acc-b36d-29b8148edfa9

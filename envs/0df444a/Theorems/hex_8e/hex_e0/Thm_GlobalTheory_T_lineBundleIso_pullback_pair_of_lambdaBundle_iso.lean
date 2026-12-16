@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_e0.Thm_GlobalTheory_T_lineBundleIso_pullback_pair_of_lambdaBundle_iso
 -- name    : GlobalTheory.T.lineBundleIso_pullback_pair_of_lambdaBundle_iso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:35:35.210818+00:00
 -- url     : https://prove2.me/theorems/8ee0fed4-c8ad-5654-99f2-1cd8e33bd4a0

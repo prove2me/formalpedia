@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_2c.Thm_GlobalTheory_Mum_LabCover_exists_toric_rank_one
 -- name    : GlobalTheory.Mum.LabCover.exists_toric_rank_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-11T05:10:23.464084+00:00
 -- url     : https://prove2.me/theorems/8f2ce6ac-57eb-5af0-9ad8-d9ce9b05597d

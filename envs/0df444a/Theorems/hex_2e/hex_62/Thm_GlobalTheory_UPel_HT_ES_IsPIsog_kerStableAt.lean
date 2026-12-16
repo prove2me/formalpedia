@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_62.Thm_GlobalTheory_UPel_HT_ES_IsPIsog_kerStableAt
 -- name    : GlobalTheory.UPel.HT.ES.IsPIsog.kerStableAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:37:34.266664+00:00
 -- url     : https://prove2.me/theorems/2e622842-5339-592c-95d5-f0770eb24c0d

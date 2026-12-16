@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_c6.Thm_GlobalTheory_UPel_HT_ES_TjCorr_w_ne_top
 -- name    : GlobalTheory.UPel.HT.ES.TjCorr.w_ne_top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:39:48.578823+00:00
 -- url     : https://prove2.me/theorems/8bc6be23-90fe-5604-ac63-9fedfcb13f8f

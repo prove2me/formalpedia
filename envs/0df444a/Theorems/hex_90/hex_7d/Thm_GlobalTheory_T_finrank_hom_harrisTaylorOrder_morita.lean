@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_7d.Thm_GlobalTheory_T_finrank_hom_harrisTaylorOrder_morita
 -- name    : GlobalTheory.T.finrank_hom_harrisTaylorOrder_morita
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T11:57:19.785573+00:00
 -- url     : https://prove2.me/theorems/907de3c6-3bb2-5c51-8a87-b0113cb70ae5

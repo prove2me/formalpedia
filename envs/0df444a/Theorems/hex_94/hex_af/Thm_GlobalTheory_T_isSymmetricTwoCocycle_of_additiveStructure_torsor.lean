@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_af.Thm_GlobalTheory_T_isSymmetricTwoCocycle_of_additiveStructure_torsor
 -- name    : GlobalTheory.T.isSymmetricTwoCocycle_of_additiveStructure_torsor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T15:50:07.802214+00:00
 -- url     : https://prove2.me/theorems/94af2c6f-a447-5730-802f-ec2b6c0b13cf

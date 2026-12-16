@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_95.Thm_UpperTheory_Gal_crystallineComparison_Mod_wModEx_of
 -- name    : UpperTheory.Gal.crystallineComparison.Mod.wModEx_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:43:23.072752+00:00
 -- url     : https://prove2.me/theorems/f995b2d6-5fbf-5bcc-b55c-bd953eaa8ce2

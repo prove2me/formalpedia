@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_76.Thm_GlobalTheory_UPel_HT_ES_PIsogExt_comp_pow_pt
 -- name    : GlobalTheory.UPel.HT.ES.PIsogExt.comp_pow_pt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:43:24.875897+00:00
 -- url     : https://prove2.me/theorems/dc768d99-5fb3-515b-8984-f64152f3efd8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_6e.Thm_GlobalTheory_TowerWeil_map_unitOn
 -- name    : GlobalTheory.TowerWeil.map_unitOn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:37:49.551282+00:00
 -- url     : https://prove2.me/theorems/776e2a02-487a-5ed1-961e-2444392f8633

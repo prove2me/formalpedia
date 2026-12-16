@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_1a.Thm_GlobalTheory_T_log_group_order_bound
 -- name    : GlobalTheory.T.log_group_order_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:43:46.874821+00:00
 -- url     : https://prove2.me/theorems/971a5a1e-bcac-5d01-bf6e-4fa904b61a9a

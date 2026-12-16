@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_be.Thm_GlobalTheory_TraitGen_exists_polGen_extends
 -- name    : GlobalTheory.TraitGen.exists_polGen_extends
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T15:40:02.694563+00:00
 -- url     : https://prove2.me/theorems/73be2998-1a4c-52d1-b3c2-7faf9248431f

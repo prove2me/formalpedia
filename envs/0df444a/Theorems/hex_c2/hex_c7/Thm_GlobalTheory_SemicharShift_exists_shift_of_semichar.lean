@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_c7.Thm_GlobalTheory_SemicharShift_exists_shift_of_semichar
 -- name    : GlobalTheory.SemicharShift.exists_shift_of_semichar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:35:16.032905+00:00
 -- url     : https://prove2.me/theorems/c2c72038-20a6-5458-a08c-2c5c8a2c6b5d

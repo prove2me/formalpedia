@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_67.Thm_PositivityTheory_Rg_BcB_F_F5_Bo_GlobalFixedVectorsAlt_exists_finset_of_mem_nhds
 -- name    : PositivityTheory.Rg.BcB.F.F5.Bo.GlobalFixedVectorsAlt.exists_finset_of_mem_nhds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:39:22.454355+00:00
 -- url     : https://prove2.me/theorems/8b674913-1518-5c66-a766-d46d6b1f88b0

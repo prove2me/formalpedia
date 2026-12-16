@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_b5.Thm_GlobalTheory_exists_holUnif_tensor_self
 -- name    : GlobalTheory.exists_holUnif_tensor_self
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:50:23.763038+00:00
 -- url     : https://prove2.me/theorems/23b587d1-fde1-5a68-a138-20f57d0bbe16

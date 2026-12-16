@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_2a.Thm_GlobalTheory_posn_quad_add
 -- name    : GlobalTheory.posn_quad_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:38:54.006421+00:00
 -- url     : https://prove2.me/theorems/5f2aea00-c2a7-5000-9ec5-2fc36e6b99da

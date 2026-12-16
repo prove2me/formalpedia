@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_2c.Thm_GlobalTheory_BiRoot_exists_theta_of_gen
 -- name    : GlobalTheory.BiRoot.exists_theta_of_gen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:30:42.341863+00:00
 -- url     : https://prove2.me/theorems/452c3572-777e-586c-9bed-e61645275162

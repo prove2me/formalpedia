@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_26.Thm_GlobalTheory_UPel_HT_ES_CorrQF_isSeparated_structure_morphism_model
 -- name    : GlobalTheory.UPel.HT.ES.CorrQF.isSeparated_structure_morphism_model
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:38:09.22393+00:00
 -- url     : https://prove2.me/theorems/70263a04-fda9-5557-974f-9dec69773fff

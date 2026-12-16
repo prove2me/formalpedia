@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_ef.Thm_GlobalTheory_T_exists_linearization_prod
 -- name    : GlobalTheory.T.exists_linearization_prod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:38:11.267815+00:00
 -- url     : https://prove2.me/theorems/5befd2f4-83ba-5163-87bf-47906f755fb5

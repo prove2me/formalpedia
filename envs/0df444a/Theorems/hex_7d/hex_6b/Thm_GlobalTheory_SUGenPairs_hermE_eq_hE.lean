@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_6b.Thm_GlobalTheory_SUGenPairs_hermE_eq_hE
 -- name    : GlobalTheory.SUGenPairs.hermE_eq_hE
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:15:59.402514+00:00
 -- url     : https://prove2.me/theorems/7d6bc847-3909-58d7-9cec-21b979135cd4

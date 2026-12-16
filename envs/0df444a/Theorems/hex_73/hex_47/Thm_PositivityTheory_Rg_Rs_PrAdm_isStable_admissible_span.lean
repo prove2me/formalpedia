@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_47.Thm_PositivityTheory_Rg_Rs_PrAdm_isStable_admissible_span
 -- name    : PositivityTheory.Rg.Rs.PrAdm.isStable_admissible_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T21:07:50.561311+00:00
 -- url     : https://prove2.me/theorems/7347bbcc-f2c4-585f-a94c-efea6de71bbf

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_5a.Thm_Formalism_MainNotions_PairMembershipBlocks_restGeo
 -- name    : Formalism.MainNotions.PairMembershipBlocks.restGeo
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:06:14.983435+00:00
 -- url     : https://prove2.me/theorems/f75a943d-734d-5f22-81ee-75032c303413

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_76.Thm_GlobalTheory_CoefDuty_OPinModel_isGenSys_gen
 -- name    : GlobalTheory.CoefDuty.OPinModel.isGenSys_gen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T17:09:08.747194+00:00
 -- url     : https://prove2.me/theorems/91767ae4-1cc4-5bd0-8c55-772ecbe321db

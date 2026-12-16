@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_c3.Thm_GlobalTheory_T_eventually_norm_bound_of_more_points
 -- name    : GlobalTheory.T.eventually_norm_bound_of_more_points
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:44:06.25561+00:00
 -- url     : https://prove2.me/theorems/d7c337f9-f5ba-5777-8be6-90e6246f3b6c

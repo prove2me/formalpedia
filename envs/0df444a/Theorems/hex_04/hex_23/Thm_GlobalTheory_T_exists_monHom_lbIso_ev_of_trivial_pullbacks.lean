@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_23.Thm_GlobalTheory_T_exists_monHom_lbIso_ev_of_trivial_pullbacks
 -- name    : GlobalTheory.T.exists_monHom_lbIso_ev_of_trivial_pullbacks
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:42:00.824051+00:00
 -- url     : https://prove2.me/theorems/042336e7-8273-5d2f-8146-5a73a3ad48c0

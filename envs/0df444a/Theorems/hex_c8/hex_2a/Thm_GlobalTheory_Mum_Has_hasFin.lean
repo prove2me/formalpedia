@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_2a.Thm_GlobalTheory_Mum_Has_hasFin
 -- name    : GlobalTheory.Mum.Has.hasFin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:39:22.567412+00:00
 -- url     : https://prove2.me/theorems/c82a083a-502c-5c77-b1dd-133933e9aa39

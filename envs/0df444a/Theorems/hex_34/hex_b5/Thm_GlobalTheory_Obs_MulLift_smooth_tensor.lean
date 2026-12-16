@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_b5.Thm_GlobalTheory_Obs_MulLift_smooth_tensor
 -- name    : GlobalTheory.Obs.MulLift.smooth_tensor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:32:19.903497+00:00
 -- url     : https://prove2.me/theorems/34b5c6b4-1b3f-5cd6-b2c3-510683e57c91

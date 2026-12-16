@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_8b.Thm_UpperTheory_Gal_CertificateRingHomMap_pClassFin_of
 -- name    : UpperTheory.Gal.CertificateRingHomMap.pClassFin_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:36:57.329128+00:00
 -- url     : https://prove2.me/theorems/938b520f-ca90-5349-b41c-1655a533947e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_7f.Thm_GlobalTheory_TorusRM_ahFactor_im_int
 -- name    : GlobalTheory.TorusRM.ahFactor_im_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:16:36.237663+00:00
 -- url     : https://prove2.me/theorems/b07ff8fc-e1ca-5538-9045-55476d3151c0

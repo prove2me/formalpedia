@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_c5.Thm_GlobalTheory_BiRoot_halfR_swap
 -- name    : GlobalTheory.BiRoot.halfR_swap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:32:11.303432+00:00
 -- url     : https://prove2.me/theorems/30c50114-d6d6-5a44-8574-dcaf37cc79b9

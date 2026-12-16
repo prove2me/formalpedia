@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_bf.Thm_GlobalTheory_UPel_HT_relMap_lower
 -- name    : GlobalTheory.UPel.HT.relMap_lower
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:37:24.190289+00:00
 -- url     : https://prove2.me/theorems/bebf6034-8ca0-5b24-8adf-12a564197149

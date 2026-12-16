@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_82.Thm_OAI_NumberTheory_Vojta_height_bound_on_open
 -- name    : OAI.NumberTheory.Vojta.height_bound_on_open
--- status  : Open
+-- status  : Proved
 -- author  : @dbenbenn
 -- created : 2026-12-14T22:13:47.043309+00:00
 -- url     : https://prove2.me/theorems/ea82e200-cc04-5228-9858-a1c75e909c6d

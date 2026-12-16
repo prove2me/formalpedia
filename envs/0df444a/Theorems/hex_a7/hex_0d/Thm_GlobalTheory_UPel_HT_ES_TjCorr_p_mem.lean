@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_0d.Thm_GlobalTheory_UPel_HT_ES_TjCorr_p_mem
 -- name    : GlobalTheory.UPel.HT.ES.TjCorr.p_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:37:09.083653+00:00
 -- url     : https://prove2.me/theorems/a70d86ab-40a0-5fbd-aefb-a39f747bd7ee

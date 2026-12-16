@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_bd.Thm_GlobalTheory_frobDR_eq_zero_mem_F1prim
 -- name    : GlobalTheory.frobDR_eq_zero_mem_F1prim
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:45:52.907733+00:00
 -- url     : https://prove2.me/theorems/5fbd30bf-c896-5d58-92f1-678422398cac

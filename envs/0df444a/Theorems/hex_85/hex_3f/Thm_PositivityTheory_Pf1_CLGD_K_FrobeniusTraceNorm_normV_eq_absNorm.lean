@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_3f.Thm_PositivityTheory_Pf1_CLGD_K_FrobeniusTraceNorm_normV_eq_absNorm
 -- name    : PositivityTheory.Pf1.CLGD.K.FrobeniusTraceNorm.normV_eq_absNorm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:40:19.36447+00:00
 -- url     : https://prove2.me/theorems/853f3d16-2570-5039-bafd-d6739710ecd0

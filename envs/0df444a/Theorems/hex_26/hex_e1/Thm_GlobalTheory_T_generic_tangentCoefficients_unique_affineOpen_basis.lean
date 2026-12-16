@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_e1.Thm_GlobalTheory_T_generic_tangentCoefficients_unique_affineOpen_basis
 -- name    : GlobalTheory.T.generic_tangentCoefficients_unique_affineOpen_basis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:36:10.874056+00:00
 -- url     : https://prove2.me/theorems/26e183d4-3c45-5d03-813f-3258c2033d2d

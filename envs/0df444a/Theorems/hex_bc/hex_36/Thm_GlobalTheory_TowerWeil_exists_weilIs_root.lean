@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_36.Thm_GlobalTheory_TowerWeil_exists_weilIs_root
 -- name    : GlobalTheory.TowerWeil.exists_weilIs_root
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:35:30.454339+00:00
 -- url     : https://prove2.me/theorems/bc36b1d6-d166-5b77-a0c0-296680e1f9f8

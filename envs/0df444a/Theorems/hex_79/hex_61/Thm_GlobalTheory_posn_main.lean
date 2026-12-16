@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_61.Thm_GlobalTheory_posn_main
 -- name    : GlobalTheory.posn_main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:38:18.97407+00:00
 -- url     : https://prove2.me/theorems/796147ca-f494-50e7-a5dd-e7420f7c0835

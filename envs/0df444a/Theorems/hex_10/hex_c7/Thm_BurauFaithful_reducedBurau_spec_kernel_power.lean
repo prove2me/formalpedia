@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_c7.Thm_BurauFaithful_reducedBurau_spec_kernel_power
 -- name    : BurauFaithful.reducedBurau_spec_kernel_power
--- status  : Open
+-- status  : Proved
 -- author  : @lt9
 -- created : 2026-10-01T15:05:31.576562+00:00
 -- url     : https://prove2.me/theorems/10c76aef-48da-4e17-b705-0c72698d8630

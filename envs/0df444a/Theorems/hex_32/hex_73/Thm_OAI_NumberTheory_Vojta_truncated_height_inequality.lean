@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_73.Thm_OAI_NumberTheory_Vojta_truncated_height_inequality
 -- name    : OAI.NumberTheory.Vojta.truncated_height_inequality
--- status  : Open
+-- status  : Proved
 -- author  : @dbenbenn
 -- created : 2026-12-14T22:13:10.53404+00:00
 -- url     : https://prove2.me/theorems/32736640-39cb-5762-8062-d40c92a2c7f3

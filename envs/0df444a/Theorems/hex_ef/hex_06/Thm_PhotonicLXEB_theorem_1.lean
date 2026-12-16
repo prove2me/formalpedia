@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_06.Thm_PhotonicLXEB_theorem_1
 -- name    : PhotonicLXEB.theorem_1
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T09:17:43.056644+00:00
 -- url     : https://prove2.me/theorems/ef0622f0-942e-59dc-a50b-b3fe3eea6279

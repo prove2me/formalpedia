@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_39.Thm_GlobalTheory_Mum_Modif_exists_nontrivial
 -- name    : GlobalTheory.Mum.Modif.exists_nontrivial
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:38:49.610509+00:00
 -- url     : https://prove2.me/theorems/49395994-131e-5e7b-bac9-f1e6ac776203

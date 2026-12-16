@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_2e.Thm_GlobalTheory_T_ranks_frames_closed
 -- name    : GlobalTheory.T.ranks_frames_closed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T10:14:21.708386+00:00
 -- url     : https://prove2.me/theorems/042eb7cd-a5f0-5690-b11f-00a7589b8b5f

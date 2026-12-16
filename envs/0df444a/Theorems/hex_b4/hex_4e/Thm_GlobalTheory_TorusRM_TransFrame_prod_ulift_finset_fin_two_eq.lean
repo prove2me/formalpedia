@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_4e.Thm_GlobalTheory_TorusRM_TransFrame_prod_ulift_finset_fin_two_eq
 -- name    : GlobalTheory.TorusRM.TransFrame.prod_ulift_finset_fin_two_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:34:51.698203+00:00
 -- url     : https://prove2.me/theorems/b44e85e2-5904-5f34-b7a7-87d35295a01d

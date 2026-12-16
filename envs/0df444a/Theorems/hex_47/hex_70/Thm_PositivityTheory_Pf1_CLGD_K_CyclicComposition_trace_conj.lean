@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_70.Thm_PositivityTheory_Pf1_CLGD_K_CyclicComposition_trace_conj
 -- name    : PositivityTheory.Pf1.CLGD.K.CyclicComposition.trace_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:42:34.319208+00:00
 -- url     : https://prove2.me/theorems/47704b49-6b1e-5195-b3c4-d81fec8b4b3f

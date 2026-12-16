@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_47.Thm_GlobalTheory_UPel_HT_ES_isReduced_normalModel_of_generic
 -- name    : GlobalTheory.UPel.HT.ES.isReduced_normalModel_of_generic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T17:51:19.662751+00:00
 -- url     : https://prove2.me/theorems/ca4746ae-d263-5219-8823-c5f620f8df05

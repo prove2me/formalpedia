@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_93.Thm_P2M_GlobalTheory_CechKS_PrismDlog_snd_l__fc864e365152
 -- name    : P2M_GlobalTheory_CechKS_PrismDlog_snd_l__fc864e365152
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:37:47.130828+00:00
 -- url     : https://prove2.me/theorems/7493c0ce-6e9e-5d36-87d8-c4f782679425

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_20.Thm_GlobalTheory_TorusRM_LamAdd_prod_ulift
 -- name    : GlobalTheory.TorusRM.LamAdd.prod_ulift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:34:24.19181+00:00
 -- url     : https://prove2.me/theorems/6320418b-4b31-593d-97a2-89802c0639e0

@@ -30975,9 +30975,9 @@
 {"parent": "GraphTensorCP.theorem_1_2", "child": "GraphTensorCP_uCPDelta", "via": ["statement"]}
 {"parent": "GraphTensorCP.theorem_1_2", "child": "GraphTensorCP_wt", "via": ["statement"]}
 {"parent": "GraphTensorCP.theorem_1_2", "child": "mme_tensor_rank", "via": ["statement"]}
-{"parent": "GraphTensorCP.theorem_2_20", "child": "GraphTensorCP_AsympRestrict", "via": ["statement"]}
-{"parent": "GraphTensorCP.theorem_2_20", "child": "GraphTensorCP_specWeight", "via": ["statement"]}
-{"parent": "GraphTensorCP.theorem_2_20", "child": "mme_tensor_rank", "via": ["statement"]}
+{"parent": "GraphTensorCP.theorem_2_20", "child": "GraphTensorCP_AsympRestrict", "via": ["solution", "statement"]}
+{"parent": "GraphTensorCP.theorem_2_20", "child": "GraphTensorCP_specWeight", "via": ["solution", "statement"]}
+{"parent": "GraphTensorCP.theorem_2_20", "child": "mme_tensor_rank", "via": ["solution", "statement"]}
 {"parent": "GraphTensorCP.theorem_4_10", "child": "GraphTensorCP_wt", "via": ["statement"]}
 {"parent": "GraphTensorCP.theorem_4_10", "child": "mme_tensor_rank", "via": ["statement"]}
 {"parent": "GraphTensorCP_AsympRestrict", "child": "mme_tensor", "via": ["statement"]}

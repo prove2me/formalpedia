@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_71.Thm_GlobalTheory_Overlattice_imForm_nondegenerate
 -- name    : GlobalTheory.Overlattice.imForm_nondegenerate
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:31:04.100655+00:00
 -- url     : https://prove2.me/theorems/da713b23-4b3e-5422-9591-95a5972f399e

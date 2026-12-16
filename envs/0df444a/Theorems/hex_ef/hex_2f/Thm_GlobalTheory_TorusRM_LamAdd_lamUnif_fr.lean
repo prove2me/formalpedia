@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_2f.Thm_GlobalTheory_TorusRM_LamAdd_lamUnif_fr
 -- name    : GlobalTheory.TorusRM.LamAdd.lamUnif_fr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:36:38.723469+00:00
 -- url     : https://prove2.me/theorems/ef2f69f9-343d-5954-b4a9-b6d232b9e464

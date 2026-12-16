@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_db.Thm_GlobalTheory_Mum_TraitWit_isAct_gauss
 -- name    : GlobalTheory.Mum.TraitWit.isAct_gauss
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:38:10.505371+00:00
 -- url     : https://prove2.me/theorems/abdb49b6-b61b-50df-af21-98bdc735a4aa

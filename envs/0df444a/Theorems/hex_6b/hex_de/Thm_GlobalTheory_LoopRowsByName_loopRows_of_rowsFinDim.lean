@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_de.Thm_GlobalTheory_LoopRowsByName_loopRows_of_rowsFinDim
 -- name    : GlobalTheory.LoopRowsByName.loopRows_of_rowsFinDim
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T13:48:02.059668+00:00
 -- url     : https://prove2.me/theorems/6bde8e68-e314-506c-a6ee-f1f999838017

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_d6.Thm_GlobalTheory_SUGenPairs_det_prod
 -- name    : GlobalTheory.SUGenPairs.det_prod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:33:55.692325+00:00
 -- url     : https://prove2.me/theorems/e3d69927-30e7-5478-9af5-a14cd59bee07

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_e0.Thm_UpperTheory_Gal_crystallineComparison_Mod_chainRing_of
 -- name    : UpperTheory.Gal.crystallineComparison.Mod.chainRing_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:46:27.424317+00:00
 -- url     : https://prove2.me/theorems/bfe0b35b-76a1-50a6-a79f-4a422303b91a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_ec.Thm_GlobalTheory_Obs_exists_natural_lift_of_ob1_eq_zero
 -- name    : GlobalTheory.Obs.exists_natural_lift_of_ob1_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T13:20:16.649155+00:00
 -- url     : https://prove2.me/theorems/ccecbce6-c763-5ba0-9c3e-058666f125cc

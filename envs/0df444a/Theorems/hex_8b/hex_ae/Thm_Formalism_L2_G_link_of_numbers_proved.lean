@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_ae.Thm_Formalism_L2_G_link_of_numbers_proved
 -- name    : Formalism.L2.G.link_of_numbers_proved
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:21:00.054435+00:00
 -- url     : https://prove2.me/theorems/8baeb3c3-66f8-55e6-bf7a-f03ce3d6d2a8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_00.Thm_GlobalTheory_KernelThickening_mono_of_proper
 -- name    : GlobalTheory.KernelThickening.mono_of_proper
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:34:02.560543+00:00
 -- url     : https://prove2.me/theorems/dd00768c-b63d-5885-bdf5-8b7a6a5539fa

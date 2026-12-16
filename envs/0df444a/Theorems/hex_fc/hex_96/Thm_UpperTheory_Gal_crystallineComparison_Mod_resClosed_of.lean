@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_96.Thm_UpperTheory_Gal_crystallineComparison_Mod_resClosed_of
 -- name    : UpperTheory.Gal.crystallineComparison.Mod.resClosed_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:45:06.873702+00:00
 -- url     : https://prove2.me/theorems/fc963076-63b2-56af-8ce3-b25fe3027dd6

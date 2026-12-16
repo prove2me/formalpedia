@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_6f.Thm_GlobalTheory_UPel_HT_ES_PIsogExt_lbIso_extend
 -- name    : GlobalTheory.UPel.HT.ES.PIsogExt.lbIso_extend
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:40:17.86008+00:00
 -- url     : https://prove2.me/theorems/fc6f9b42-5318-5716-b342-8ee63a6c9b5c

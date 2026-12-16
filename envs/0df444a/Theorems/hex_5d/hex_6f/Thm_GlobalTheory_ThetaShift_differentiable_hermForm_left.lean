@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_6f.Thm_GlobalTheory_ThetaShift_differentiable_hermForm_left
 -- name    : GlobalTheory.ThetaShift.differentiable_hermForm_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:36:36.334556+00:00
 -- url     : https://prove2.me/theorems/5d6f2445-05a3-54d3-bf04-fc588f197d24

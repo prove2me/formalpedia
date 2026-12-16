@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_21.Thm_GlobalTheory_LatJet_An_Check_steps_nonvacuous
 -- name    : GlobalTheory.LatJet.An.Check.steps_nonvacuous
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:35:17.452634+00:00
 -- url     : https://prove2.me/theorems/0221dc2c-aa21-5fcc-8f65-e9f6b5f2ae61

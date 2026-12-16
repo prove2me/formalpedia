@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_b0.Thm_BBMS2026_P_five_four
 -- name    : BBMS2026.P_five_four
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-15T18:23:55.160869+00:00
 -- url     : https://prove2.me/theorems/1eb0d40b-b666-5266-937a-79d5a677107b

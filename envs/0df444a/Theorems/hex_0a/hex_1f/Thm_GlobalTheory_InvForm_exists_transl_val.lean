@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_1f.Thm_GlobalTheory_InvForm_exists_transl_val
 -- name    : GlobalTheory.InvForm.exists_transl_val
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:01:50.859414+00:00
 -- url     : https://prove2.me/theorems/0a1f1bb2-8764-58eb-86ce-e1d9c0ea9b05

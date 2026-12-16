@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_6f.Thm_GlobalTheory_Mum_Factor_isFactor
 -- name    : GlobalTheory.Mum.Factor.isFactor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:38:34.097757+00:00
 -- url     : https://prove2.me/theorems/a36f3c5a-8426-5f55-9faa-ed4d2ff3076e

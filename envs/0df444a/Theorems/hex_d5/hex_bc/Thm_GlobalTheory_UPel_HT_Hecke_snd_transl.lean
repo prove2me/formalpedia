@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_bc.Thm_GlobalTheory_UPel_HT_Hecke_snd_transl
 -- name    : GlobalTheory.UPel.HT.Hecke.snd_transl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:40:59.02948+00:00
 -- url     : https://prove2.me/theorems/d5bc76f2-7aed-5004-8108-ed99bced1c7d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_c2.Thm_PositivityTheory_Rg_BcB_E_E3_fintype_wl_le
 -- name    : PositivityTheory.Rg.BcB.E.E3.fintype.wl_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:38:13.501633+00:00
 -- url     : https://prove2.me/theorems/ffc2e3f6-021f-54d0-8712-60992288bad4

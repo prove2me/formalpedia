@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_0a.Thm_UpperTheory_Gal_FiniteEtaleModels_idealInd_holds
 -- name    : UpperTheory.Gal.FiniteEtaleModels.idealInd_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:35:53.286394+00:00
 -- url     : https://prove2.me/theorems/ca0a2d7e-084f-5560-b772-b9eeeb588834

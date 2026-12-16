@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_b9.Thm_GlobalTheory_TaylorInj_iterOp_single
 -- name    : GlobalTheory.TaylorInj.iterOp_single
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:35:04.388392+00:00
 -- url     : https://prove2.me/theorems/ceb92c17-91c8-5ce3-b705-377646bfa9b1

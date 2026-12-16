@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_3f.Thm_GlobalTheory_TanBaseChange_tan_comb_baseChange
 -- name    : GlobalTheory.TanBaseChange.tan_comb_baseChange
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T17:17:22.528488+00:00
 -- url     : https://prove2.me/theorems/453ffb1b-ae94-545f-ba39-613175aae4a5

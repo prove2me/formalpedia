@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_5f.Thm_P2M_PositivityTheory_SiegelWeilFormula_Kdil_gIdil__fed962dcec04
 -- name    : P2M_PositivityTheory_SiegelWeilFormula_Kdil_gIdil__fed962dcec04
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T13:52:28.948662+00:00
 -- url     : https://prove2.me/theorems/fa5fc8a7-3ec5-550a-9b85-62e2b2b0b8a1

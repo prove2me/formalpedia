@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_ca.Thm_GlobalTheory_LogKSDiv_GenChange_basic_loc
 -- name    : GlobalTheory.LogKSDiv.GenChange.basic_loc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:33:06.046358+00:00
 -- url     : https://prove2.me/theorems/b4caa4ab-bbce-5846-a291-1abbc04ba090

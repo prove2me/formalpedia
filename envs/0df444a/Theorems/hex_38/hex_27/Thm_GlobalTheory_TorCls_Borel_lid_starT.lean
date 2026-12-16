@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_27.Thm_GlobalTheory_TorCls_Borel_lid_starT
 -- name    : GlobalTheory.TorCls.Borel.lid_starT
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:35:06.384983+00:00
 -- url     : https://prove2.me/theorems/38276dd1-dd6a-5224-8142-0ca8750ef20f

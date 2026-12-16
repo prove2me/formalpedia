@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_36.Thm_GlobalTheory_PtExt_exists_isSecDiff
 -- name    : GlobalTheory.PtExt.exists_isSecDiff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:41:53.043551+00:00
 -- url     : https://prove2.me/theorems/fd3637b1-1acb-5e63-b083-af26e1a2c287

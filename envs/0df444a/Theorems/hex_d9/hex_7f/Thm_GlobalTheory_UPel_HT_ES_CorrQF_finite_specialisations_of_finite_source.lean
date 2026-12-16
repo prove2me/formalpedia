@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_7f.Thm_GlobalTheory_UPel_HT_ES_CorrQF_finite_specialisations_of_finite_source
 -- name    : GlobalTheory.UPel.HT.ES.CorrQF.finite_specialisations_of_finite_source
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:35:42.280734+00:00
 -- url     : https://prove2.me/theorems/d97f72a0-7c5f-5744-80c4-d021b6d5502e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_ba.Thm_GlobalTheory_CompanionTheory_CTFin_ctFin
 -- name    : GlobalTheory.CompanionTheory.CTFin.ctFin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T14:22:03.05746+00:00
 -- url     : https://prove2.me/theorems/58bad218-52b6-5ef4-b37a-2b61d95e5886

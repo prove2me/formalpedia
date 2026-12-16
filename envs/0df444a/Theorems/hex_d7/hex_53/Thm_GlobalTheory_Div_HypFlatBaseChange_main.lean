@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_53.Thm_GlobalTheory_Div_HypFlatBaseChange_main
 -- name    : GlobalTheory.Div.HypFlatBaseChange.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T21:14:02.977956+00:00
 -- url     : https://prove2.me/theorems/d75352df-f847-53b8-b9ba-1aea43bf9815

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_09.Thm_GlobalTheory_LogKSDiv_GenChange_der_ext_frac
 -- name    : GlobalTheory.LogKSDiv.GenChange.der_ext_frac
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:34:22.022745+00:00
 -- url     : https://prove2.me/theorems/2b09d9d4-81ec-5836-a971-ba2b6131ec95

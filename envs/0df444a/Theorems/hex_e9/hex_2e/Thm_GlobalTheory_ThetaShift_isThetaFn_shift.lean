@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_2e.Thm_GlobalTheory_ThetaShift_isThetaFn_shift
 -- name    : GlobalTheory.ThetaShift.isThetaFn_shift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:37:10.472499+00:00
 -- url     : https://prove2.me/theorems/e92ecce2-6170-5700-8f77-c736081bf95b

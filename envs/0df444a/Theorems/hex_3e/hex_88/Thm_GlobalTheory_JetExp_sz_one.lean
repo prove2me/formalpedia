@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_88.Thm_GlobalTheory_JetExp_sz_one
 -- name    : GlobalTheory.JetExp.sz_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:20:49.625613+00:00
 -- url     : https://prove2.me/theorems/3e88fd2f-d247-5895-a4c1-d5c4a253a0d6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_40.Thm_GlobalTheory_UPel_HT_relMap_mul
 -- name    : GlobalTheory.UPel.HT.relMap_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:37:27.225972+00:00
 -- url     : https://prove2.me/theorems/91403bc9-e453-50c7-af80-d13e81245dee

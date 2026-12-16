@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_64.Thm_GlobalTheory_TorusRM_TransFrame_transUnif_fr
 -- name    : GlobalTheory.TorusRM.TransFrame.transUnif_fr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:37:47.35391+00:00
 -- url     : https://prove2.me/theorems/ef64b9f5-8a8a-59f5-bbc8-4b3b70ead726

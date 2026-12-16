@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_c8.Thm_GlobalTheory_T_row_character_times_inverse_unitary
 -- name    : GlobalTheory.T.row_character_times_inverse_unitary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T13:05:19.233354+00:00
 -- url     : https://prove2.me/theorems/71c83024-9a95-5c45-9ff1-8737a53d8b3b

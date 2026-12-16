@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_ac.Thm_GlobalTheory_LiftAffine_isAffineHom_of_lift
 -- name    : GlobalTheory.LiftAffine.isAffineHom_of_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:38:58.47785+00:00
 -- url     : https://prove2.me/theorems/75ac39f4-2693-5831-984c-bc0cd18ccefd

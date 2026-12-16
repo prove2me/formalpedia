@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_dc.Thm_UpperTheory_Gal_crystallineComparison_Mod_sameE_of
 -- name    : UpperTheory.Gal.crystallineComparison.Mod.sameE_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:39:17.620892+00:00
 -- url     : https://prove2.me/theorems/99dcf414-3c31-523f-b918-c99c613ed8a9

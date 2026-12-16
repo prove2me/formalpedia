@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_f5.Thm_GlobalTheory_T_chartPullback_lineBundle_transition_eq_appLE
 -- name    : GlobalTheory.T.chartPullback_lineBundle_transition_eq_appLE
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:34:53.065741+00:00
 -- url     : https://prove2.me/theorems/83f5d629-6fb1-5fc3-b88b-b23894165410

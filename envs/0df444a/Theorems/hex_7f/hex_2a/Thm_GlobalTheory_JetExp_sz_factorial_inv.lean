@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_2a.Thm_GlobalTheory_JetExp_sz_factorial_inv
 -- name    : GlobalTheory.JetExp.sz_factorial_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:20:19.259462+00:00
 -- url     : https://prove2.me/theorems/7f2afa21-6009-57f6-a977-f9610d927897

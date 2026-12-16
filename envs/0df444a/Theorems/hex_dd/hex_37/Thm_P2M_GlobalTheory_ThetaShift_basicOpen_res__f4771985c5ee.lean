@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_37.Thm_P2M_GlobalTheory_ThetaShift_basicOpen_res__f4771985c5ee
 -- name    : P2M_GlobalTheory_ThetaShift_basicOpen_res__f4771985c5ee
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:35:22.455094+00:00
 -- url     : https://prove2.me/theorems/dd37ddb9-8ae9-5b05-8dcf-03adbd0c314c

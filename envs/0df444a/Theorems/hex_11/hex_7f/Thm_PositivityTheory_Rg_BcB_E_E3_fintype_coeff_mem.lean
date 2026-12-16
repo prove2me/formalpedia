@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_7f.Thm_PositivityTheory_Rg_BcB_E_E3_fintype_coeff_mem
 -- name    : PositivityTheory.Rg.BcB.E.E3.fintype.coeff_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T21:07:23.896656+00:00
 -- url     : https://prove2.me/theorems/117f97a5-e5c5-54da-9d5f-f627007c23c0

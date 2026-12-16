@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_47.Thm_GlobalTheory_PinchHom_main
 -- name    : GlobalTheory.PinchHom.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T05:07:13.220041+00:00
 -- url     : https://prove2.me/theorems/3f47cbf1-5aa5-577a-b69c-f3c86800161e

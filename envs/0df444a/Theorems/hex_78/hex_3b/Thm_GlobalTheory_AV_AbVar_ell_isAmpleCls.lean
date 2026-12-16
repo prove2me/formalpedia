@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_3b.Thm_GlobalTheory_AV_AbVar_ell_isAmpleCls
 -- name    : GlobalTheory.AV.AbVar.ell_isAmpleCls
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:40:08.893434+00:00
 -- url     : https://prove2.me/theorems/783b605d-ff88-5a50-8fd6-0b35b4af7005

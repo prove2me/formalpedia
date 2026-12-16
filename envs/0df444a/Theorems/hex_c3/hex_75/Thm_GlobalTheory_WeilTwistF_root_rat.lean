@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_75.Thm_GlobalTheory_WeilTwistF_root_rat
 -- name    : GlobalTheory.WeilTwistF.root_rat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:33:54.48662+00:00
 -- url     : https://prove2.me/theorems/c3751e70-e669-570b-831f-dec0554cf0cf

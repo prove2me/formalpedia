@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_6f.Thm_PositivityTheory_Pf1_CLGD_K_CharPolyRestriction_natCast_mem_iff
 -- name    : PositivityTheory.Pf1.CLGD.K.CharPolyRestriction.natCast_mem_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:36:53.284193+00:00
 -- url     : https://prove2.me/theorems/886f85f4-8ed9-5588-8a8c-590d66aea808

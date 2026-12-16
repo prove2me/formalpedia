@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_38.Thm_GlobalTheory_UPel_HT_ES_tjAt_pull_one_left
 -- name    : GlobalTheory.UPel.HT.ES.tjAt_pull_one_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:40:43.466781+00:00
 -- url     : https://prove2.me/theorems/06381797-2e59-5997-b941-783950f83ad8

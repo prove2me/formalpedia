@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_d1.Thm_Formalism_L2_G_ServT_closed_imp_class
 -- name    : Formalism.L2.G.ServT.closed_imp_class
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:44:55.643617+00:00
 -- url     : https://prove2.me/theorems/5fd194db-33b2-533d-b1b3-143cb0f79c15

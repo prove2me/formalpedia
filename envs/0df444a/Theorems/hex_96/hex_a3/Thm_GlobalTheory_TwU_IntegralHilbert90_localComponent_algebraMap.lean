@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_a3.Thm_GlobalTheory_TwU_IntegralHilbert90_localComponent_algebraMap
 -- name    : GlobalTheory.TwU.IntegralHilbert90.localComponent_algebraMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:33:22.026361+00:00
 -- url     : https://prove2.me/theorems/96a31a98-4db6-5508-9795-532ec73b729d

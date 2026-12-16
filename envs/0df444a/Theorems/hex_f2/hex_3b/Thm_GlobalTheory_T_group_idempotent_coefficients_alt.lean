@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_3b.Thm_GlobalTheory_T_group_idempotent_coefficients_alt
 -- name    : GlobalTheory.T.group_idempotent_coefficients_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T14:58:47.405973+00:00
 -- url     : https://prove2.me/theorems/f23bba06-fdc9-5f56-bbbb-b6709455e249

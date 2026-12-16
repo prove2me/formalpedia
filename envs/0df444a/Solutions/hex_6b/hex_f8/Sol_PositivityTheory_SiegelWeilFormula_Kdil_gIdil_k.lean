@@ -1,0 +1,52 @@
+-- Prove2me | solution 1 for PositivityTheory.SiegelWeilFormula.Kdil.gIdil_k
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-1
+-- created : 2026-12-15T22:58:02.815274+00:00
+-- url     : https://prove2.me/submissions/a0779322-6917-4091-bf68-2c4c8e0ffec9
+
+import Definitions.hex_8f.hex_87.Def_Development_WeilBound_CoreStatements_AutomorphicKernels_SiegelWeilFormula_DilationDecomposition_DecompW
+import Definitions.hex_98.hex_4e.Def_Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_ThetaParseval_HalfIndexLattices_SplitStab
+import Definitions.hex_28.hex_ef.Def_Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_ThetaParseval_HalfIndexLattices_IsLatRepL
+import Definitions.hex_1e.hex_26.Def_Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_ThetaParseval_ThetaKernels_SiegelWeilKdilSteps
+import Definitions.hex_d2.hex_79.Def_Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_ThetaParseval_ThetaKernels_SiegelWeilDatumProperties
+import Definitions.hex_c6.hex_47.Def_Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_ThetaParseval_ThetaKernels_SiegelWeilKsplitSplitW
+import Definitions.hex_8d.hex_0b.Def_Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_ThetaParseval_ThetaKernels_AdDecompK
+import Definitions.hex_c5.hex_74.Def_Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_ThetaParseval_ThetaKernels_SiegelWeilKdilAssembly
+import Definitions.hex_86.hex_d8.Def_Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_ThetaParseval_ThetaKernels_SiegelWeilKdilTheta
+import Definitions.hex_f0.hex_83.Def_Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_ThetaParseval_ThetaKernels_SiegelWeilKdilSplit
+import Definitions.hex_8b.hex_f2.Def_Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_ThetaParseval_ThetaKernels_SiegelWeilKdilTbBdd
+import Definitions.hex_fa.hex_7f.Def_Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_ThetaParseval_ThetaKernels_SiegelWeilKdilFinal
+import Theorems.hex_ee.hex_1e.Thm_PositivityTheory_SiegelWeilFormula_Kdil_decompW_k
+import Theorems.hex_27.hex_5f.Thm_PositivityTheory_SiegelWeilFormula_KFock_isSw_fP
+import Theorems.hex_e4.hex_c2.Thm_PositivityTheory_SiegelWeilFormula_KSplitW_decompW_k
+import Theorems.hex_6e.hex_7c.Thm_PositivityTheory_SiegelWeilFormula_Kdil_derCont
+import Theorems.hex_d7.hex_a0.Thm_PositivityTheory_SiegelWeilFormula_Kdil_gIdil_of_k
+import Theorems.hex_8f.hex_bd.Thm_PositivityTheory_SiegelWeilFormula_Kdil_holMean
+import Theorems.hex_88.hex_d2.Thm_PositivityTheory_SiegelWeilFormula_Kdil_matCount
+import Theorems.hex_e6.hex_3a.Thm_PositivityTheory_SiegelWeilFormula_Kdil_splitDom_of_k
+import Theorems.hex_d9.hex_ba.Thm_PositivityTheory_SiegelWeilFormula_Kdil_stripOK
+import Theorems.hex_26.hex_08.Thm_PositivityTheory_SiegelWeilFormula_Kdil_thetaBdd_of_k
+import Theorems.hex_8c.hex_58.Thm_PositivityTheory_SiegelWeilFormula_Kdil_thetaPt_of_k
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+set_option synthInstance.maxHeartbeats 200000
+noncomputable section
+open scoped TensorProduct NNReal Matrix SchwartzMap Classical
+open NumberField IsDedekindDomain MeasureTheory Filter Topology Formalism.MainNotions.GlobalTheoryTheory.GenusMassVolumes
+open GlobalTheory.WeilM GlobalTheory.AdelicU GlobalTheory.LFun GlobalTheory.IndefiniteRowSideFullHecke.WeilTensorModels GlobalTheory.ThK.Dbl GlobalTheory.Cont PositivityTheory.Rg.Sw
+open GlobalTheory.Doubling (absE)
+open PositivityTheory PositivityTheory.SiegelWeilFormula PositivityTheory.SiegelWeilFormula.Kdil
+namespace PositivityTheory.SiegelWeilFormula.Kdil
+theorem _root_.solution (hT : _root_.PositivityTheory.SiegelWeilFormula.TAll_k) (hAux : _root_.PositivityTheory.SiegelWeilFormula.SiegelWeilDatumProperties) (hLE : _root_.PositivityTheory.SiegelWeilFormula.LocOpEx_k) (hAw : _root_.PositivityTheory.SiegelWeilFormula.AwayAct_k) (hS : GlobalTheory.Published.SiegelSetUnitary)
+    (hLF : _root_.PositivityTheory.SiegelWeilFormula.Kdil.LocFamG_k) (hBD : BigDense) : _root_.PositivityTheory.SiegelWeilFormula.GIdil_k :=
+  _root_.PositivityTheory.SiegelWeilFormula.Kdil.gIdil_of_k hT hAux hLE (_root_.PositivityTheory.SiegelWeilFormula.Kdil.thetaPt_of_k hT) (fun _ _ P => KFock.isSw_fP P) matCount (_root_.PositivityTheory.SiegelWeilFormula.Kdil.splitDom_of_k hT hAw _root_.PositivityTheory.SiegelWeilFormula.Kdil.decompW_k)
+    (_root_.PositivityTheory.SiegelWeilFormula.Kdil.thetaBdd_of_k hS) hLF hBD holMean derCont stripOK
+end PositivityTheory.SiegelWeilFormula.Kdil

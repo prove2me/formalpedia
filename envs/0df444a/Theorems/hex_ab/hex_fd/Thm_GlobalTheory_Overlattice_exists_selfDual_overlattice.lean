@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_fd.Thm_GlobalTheory_Overlattice_exists_selfDual_overlattice
 -- name    : GlobalTheory.Overlattice.exists_selfDual_overlattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:32:18.891159+00:00
 -- url     : https://prove2.me/theorems/abfd36eb-66ba-54f7-878c-caba948f8001

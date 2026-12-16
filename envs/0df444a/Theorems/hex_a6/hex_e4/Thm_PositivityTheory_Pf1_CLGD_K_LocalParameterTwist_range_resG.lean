@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_e4.Thm_PositivityTheory_Pf1_CLGD_K_LocalParameterTwist_range_resG
 -- name    : PositivityTheory.Pf1.CLGD.K.LocalParameterTwist.range_resG
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:44:16.609377+00:00
 -- url     : https://prove2.me/theorems/a6e412fd-5f16-5a02-8fe0-665c73ad69a0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_fb.Thm_GlobalTheory_LieFrameLoc_scaleD_scaleD
 -- name    : GlobalTheory.LieFrameLoc.scaleD_scaleD
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:44:02.410957+00:00
 -- url     : https://prove2.me/theorems/69fbbb39-d8ce-542c-954e-6664e1d5e08f

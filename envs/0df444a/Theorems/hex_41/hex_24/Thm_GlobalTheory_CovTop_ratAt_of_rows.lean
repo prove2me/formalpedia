@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_24.Thm_GlobalTheory_CovTop_ratAt_of_rows
 -- name    : GlobalTheory.CovTop.ratAt_of_rows
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T15:05:18.069399+00:00
 -- url     : https://prove2.me/theorems/41242379-6a42-5f72-b94f-2185e48d9cdf

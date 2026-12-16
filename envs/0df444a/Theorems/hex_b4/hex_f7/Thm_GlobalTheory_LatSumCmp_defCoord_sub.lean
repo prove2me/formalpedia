@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_f7.Thm_GlobalTheory_LatSumCmp_defCoord_sub
 -- name    : GlobalTheory.LatSumCmp.defCoord_sub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-14T05:38:56.571511+00:00
 -- url     : https://prove2.me/theorems/b4f7780f-0251-58d7-adf5-79ed043feb05

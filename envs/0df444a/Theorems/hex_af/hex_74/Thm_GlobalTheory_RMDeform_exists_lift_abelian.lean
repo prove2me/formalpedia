@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_74.Thm_GlobalTheory_RMDeform_exists_lift_abelian
 -- name    : GlobalTheory.RMDeform.exists_lift_abelian
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:41:42.789432+00:00
 -- url     : https://prove2.me/theorems/af747096-f480-5d32-93e6-54de6dc34009

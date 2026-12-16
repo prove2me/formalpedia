@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_f3.Thm_Pankov2026_weight_distance
 -- name    : Pankov2026.weight_distance
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-15T22:29:00.482587+00:00
 -- url     : https://prove2.me/theorems/e9f39afe-f337-57d1-bd1a-c83b8ebdefd2

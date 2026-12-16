@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_3b.Thm_GlobalTheory_LatValUnr_sz_mono
 -- name    : GlobalTheory.LatValUnr.sz_mono
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-14T05:38:05.170788+00:00
 -- url     : https://prove2.me/theorems/d03b0061-930e-54a6-ae91-8959df15b63b

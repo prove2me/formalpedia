@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_7f.Thm_GlobalTheory_smooth_lifts_over_sqZero
 -- name    : GlobalTheory.smooth_lifts_over_sqZero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T16:16:11.885167+00:00
 -- url     : https://prove2.me/theorems/ec7fc049-abf7-5563-be3e-bb26cd4266f7

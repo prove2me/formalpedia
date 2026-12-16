@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_55.Thm_GlobalTheory_Obs_MulLift_isPullback_tensor
 -- name    : GlobalTheory.Obs.MulLift.isPullback_tensor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:32:18.898871+00:00
 -- url     : https://prove2.me/theorems/27556ddf-de59-5110-b7f8-9da3f07bc584

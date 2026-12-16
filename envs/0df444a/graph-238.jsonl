@@ -77260,7 +77260,7 @@
 {"parent": "LoeffenRenaud2010.Bridges.actual_generator_add_scaled", "child": "AvramDividend_Classical_SpectrallyNegativeLevy", "via": ["solution", "statement"]}
 {"parent": "OneShotDecoupling_Basic", "child": "LeftoverQKD_Basic", "via": ["statement"]}
 {"parent": "OneShotDecoupling_Basic", "child": "QFairEx_kronMap", "via": ["statement"]}
-{"parent": "PhotonicLXEB.lemma_4", "child": "PhotonicLXEB_AC", "via": ["statement"]}
+{"parent": "PhotonicLXEB.lemma_4", "child": "PhotonicLXEB_AC", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp18_k4434", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "LoeffenRenaud2010.Bridges.barrier_clip_regularity", "child": "LoeffenRenaud2010_Model", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp18_k3853", "child": "GoldbachSieve", "via": ["solution", "statement"]}
@@ -82066,8 +82066,8 @@
 {"parent": "DCPSim.theorem_7", "child": "DCPSim_Circuit", "via": ["statement"]}
 {"parent": "LoeffenRenaud2010.Bridges.actual_affine_verification_aggregation", "child": "LoeffenRenaud2010_Model", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp16_k2360", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "PhotonicLXEB.proposition_3", "child": "PhotonicLXEB_lxeRef", "via": ["statement"]}
-{"parent": "PhotonicLXEB.proposition_3", "child": "PhotonicLXEB_poch", "via": ["statement"]}
+{"parent": "PhotonicLXEB.proposition_3", "child": "PhotonicLXEB_lxeRef", "via": ["solution", "statement"]}
+{"parent": "PhotonicLXEB.proposition_3", "child": "PhotonicLXEB_poch", "via": ["solution", "statement"]}
 {"parent": "Common_PureShimura_IsAut", "child": "Common_PureShimura_hermitianDomain", "via": ["statement"]}
 {"parent": "Common_PureShimura_IsAut", "child": "Common_PureShimura_arithmeticAction", "via": ["statement"]}
 {"parent": "BombieriLangHeights_AbcStatement_Pair_IsLogForm", "child": "BombieriLangHeights_AbcStatement_Pair_logJacobian", "via": ["statement"]}
@@ -84033,8 +84033,8 @@
 {"parent": "LocalInfoDeficit_ErasureCost", "child": "LocalInfoDeficit_CLOCC", "via": ["statement"]}
 {"parent": "LocalInfoDeficit_ErasureCost", "child": "LocalInfoDeficit_Separable", "via": ["statement"]}
 {"parent": "TrotterError_Expansion", "child": "TrotterError_Basic", "via": ["statement"]}
-{"parent": "PhotonicLXEB.proposition_1", "child": "PhotonicLXEB_youngProj", "via": ["statement"]}
-{"parent": "PhotonicLXEB.proposition_1", "child": "PhotonicLXEB_lxeRef", "via": ["statement"]}
+{"parent": "PhotonicLXEB.proposition_1", "child": "PhotonicLXEB_youngProj", "via": ["solution", "statement"]}
+{"parent": "PhotonicLXEB.proposition_1", "child": "PhotonicLXEB_lxeRef", "via": ["solution", "statement"]}
 {"parent": "BOLDSelect.Balance.poisson_pairwise_exact_rate", "child": "BOLDSelect.Balance.rateI_poisson", "via": ["solution", "statement"]}
 {"parent": "BOLDSelect.Balance.poisson_pairwise_exact_rate", "child": "BOLDSelect.Balance.pairwise_exact_rate_legendre", "via": ["solution", "statement"]}
 {"parent": "BrandaoWitnessEnt.proposition_9", "child": "BrandaoWitnessEnt_Bipartite", "via": ["statement"]}
@@ -84989,8 +84989,8 @@
 {"parent": "ModiDiscord_Witness", "child": "MadhokDiscord_Basic", "via": ["statement"]}
 {"parent": "FermiTrotter.proposition_5", "child": "RealTsirelson_Fermion", "via": ["solution", "statement"]}
 {"parent": "FermiTrotter.proposition_5", "child": "FermiTrotter_Basic", "via": ["solution", "statement"]}
-{"parent": "PhotonicLXEB.theorem_1", "child": "PhotonicLXEB_AC", "via": ["statement"]}
-{"parent": "PhotonicLXEB.theorem_1", "child": "PhotonicLXEB_IsAvgAnticonc", "via": ["statement"]}
+{"parent": "PhotonicLXEB.theorem_1", "child": "PhotonicLXEB_AC", "via": ["solution", "statement"]}
+{"parent": "PhotonicLXEB.theorem_1", "child": "PhotonicLXEB_IsAvgAnticonc", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp18_k4510", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "AbcInequalityFields.statement_v2", "child": "AbcInequalityFields_Statement_v2", "via": ["statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp18_k3877", "child": "GoldbachSieve", "via": ["solution", "statement"]}

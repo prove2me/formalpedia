@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_00.Thm_GlobalTheory_derivation_extend_completion_localization_atPrime
 -- name    : GlobalTheory.derivation_extend_completion_localization_atPrime
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:40:35.19216+00:00
 -- url     : https://prove2.me/theorems/2f0072fe-8880-585b-a7c5-c9021c13ab9a

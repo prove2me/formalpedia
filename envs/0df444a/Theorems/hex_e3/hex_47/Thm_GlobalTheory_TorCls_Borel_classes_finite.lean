@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_47.Thm_GlobalTheory_TorCls_Borel_classes_finite
 -- name    : GlobalTheory.TorCls.Borel.classes_finite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T09:04:31.532846+00:00
 -- url     : https://prove2.me/theorems/e3474167-7805-5260-8e39-f0de97d0cb2d

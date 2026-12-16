@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_f3.Thm_GlobalTheory_ProdUnifSq_sqUnif_ex_append
 -- name    : GlobalTheory.ProdUnifSq.sqUnif_ex_append
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:33:33.13685+00:00
 -- url     : https://prove2.me/theorems/1ff35b63-5d30-5e99-ba42-55ff99ebbfbc

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_f8.Thm_GlobalTheory_PtExt_isSec_pull
 -- name    : GlobalTheory.PtExt.isSec_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:43:32.081701+00:00
 -- url     : https://prove2.me/theorems/8bf8bf4f-d5fe-5b46-9462-bac9ff100bb9

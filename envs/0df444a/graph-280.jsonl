@@ -70116,25 +70116,25 @@
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp19_k3167", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp19_k2801", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "AirrOpenFranklFrontier.frankl_38_percent_barrier", "child": "AirrOpenFranklFrontier", "via": ["statement"]}
-{"parent": "Formalism.MainNotions.Pk.closed_large_pos", "child": "Formalism_SharpRestriction_AdmissibleParameterJoins_GandSab", "via": ["statement"]}
-{"parent": "Formalism.MainNotions.Pk.closed_large_pos", "child": "Formalism_PeriodIntegrals_OrbitalBoundsConclusion_SzEatI", "via": ["statement"]}
-{"parent": "Formalism.MainNotions.Pk.closed_large_pos", "child": "Formalism_SharpRestriction_Divisibility_JetPolynomialLogs_UniformBoundAllData", "via": ["statement"]}
-{"parent": "Formalism.MainNotions.Pk.closed_large_pos", "child": "Formalism_PeriodIntegrals_SzEatI", "via": ["statement"]}
-{"parent": "Formalism.MainNotions.Pk.closed_large_pos", "child": "Formalism_SharpRestriction_AdmissibleParameterJoins_DIVfromGLm", "via": ["statement"]}
-{"parent": "Formalism.MainNotions.Pk.closed_large_pos", "child": "Formalism_SharpRestriction_CuspSpanNormBounds_NonemptyParameterModels_SixteenLeMulOfStdOfHypOfHyp0", "via": ["statement"]}
-{"parent": "Formalism.MainNotions.Pk.closed_large_pos", "child": "Formalism_SharpRestriction_GrowthBounds_JointsTw", "via": ["statement"]}
-{"parent": "Formalism.MainNotions.Pk.closed_large_pos", "child": "Formalism_PeriodIntegrals_SzCt", "via": ["statement"]}
-{"parent": "Formalism.MainNotions.Pk.closed_large_pos", "child": "Formalism_SharpRestriction_GrowthBounds_AdmissibleIntegers", "via": ["statement"]}
-{"parent": "Formalism.MainNotions.Pk.closed_large_pos", "child": "Formalism_SharpRestriction_Divisibility_JetPolynomialLogs_LocalBoundElevenComparison", "via": ["statement"]}
-{"parent": "Formalism.MainNotions.Pk.closed_large_pos", "child": "Formalism_SharpRestriction_Divisibility_JetPolynomialLogs_LogbAddOneNonneg", "via": ["statement"]}
-{"parent": "Formalism.MainNotions.Pk.closed_large_pos", "child": "Formalism_SharpRestriction_SmoothDesignExistence_SumOverPrimesHypotheses", "via": ["statement"]}
-{"parent": "Formalism.MainNotions.Pk.closed_large_pos", "child": "Formalism_PeriodIntegrals_OrbitalBoundsConclusion_SzConstantTerm", "via": ["statement"]}
-{"parent": "Formalism.MainNotions.Pk.closed_large_pos", "child": "Formalism_SharpRestriction_Divisibility_ChainOperators_GenericFramesLetters", "via": ["statement"]}
-{"parent": "Formalism.MainNotions.Pk.closed_large_pos", "child": "Formalism_SharpRestriction_Divisibility_LocalNonemptiness_OrbitAdmissibleOfSplitBound", "via": ["statement"]}
-{"parent": "Formalism.MainNotions.Pk.closed_large_pos", "child": "Formalism_SharpRestriction_SmoothDesignExistence_ProvedFamilyStatementClosed", "via": ["statement"]}
-{"parent": "Formalism.MainNotions.Pk.closed_large_pos", "child": "Formalism_LocalRingCardinality_CoeNeZeroOfNotMem", "via": ["statement"]}
-{"parent": "Formalism.MainNotions.Pk.closed_large_pos", "child": "Formalism_PeriodIntegrals_OrbitalBoundsConclusion_PrimeLogOverP", "via": ["statement"]}
-{"parent": "Formalism.MainNotions.Pk.closed_large_pos", "child": "Formalism_SharpRestriction_Divisibility_ChainOperators_OrbitEntryBounds", "via": ["statement"]}
+{"parent": "Formalism.MainNotions.Pk.closed_large_pos", "child": "Formalism_SharpRestriction_AdmissibleParameterJoins_GandSab", "via": ["solution", "statement"]}
+{"parent": "Formalism.MainNotions.Pk.closed_large_pos", "child": "Formalism_PeriodIntegrals_OrbitalBoundsConclusion_SzEatI", "via": ["solution", "statement"]}
+{"parent": "Formalism.MainNotions.Pk.closed_large_pos", "child": "Formalism_SharpRestriction_Divisibility_JetPolynomialLogs_UniformBoundAllData", "via": ["solution", "statement"]}
+{"parent": "Formalism.MainNotions.Pk.closed_large_pos", "child": "Formalism_PeriodIntegrals_SzEatI", "via": ["solution", "statement"]}
+{"parent": "Formalism.MainNotions.Pk.closed_large_pos", "child": "Formalism_SharpRestriction_AdmissibleParameterJoins_DIVfromGLm", "via": ["solution", "statement"]}
+{"parent": "Formalism.MainNotions.Pk.closed_large_pos", "child": "Formalism_SharpRestriction_CuspSpanNormBounds_NonemptyParameterModels_SixteenLeMulOfStdOfHypOfHyp0", "via": ["solution", "statement"]}
+{"parent": "Formalism.MainNotions.Pk.closed_large_pos", "child": "Formalism_SharpRestriction_GrowthBounds_JointsTw", "via": ["solution", "statement"]}
+{"parent": "Formalism.MainNotions.Pk.closed_large_pos", "child": "Formalism_PeriodIntegrals_SzCt", "via": ["solution", "statement"]}
+{"parent": "Formalism.MainNotions.Pk.closed_large_pos", "child": "Formalism_SharpRestriction_GrowthBounds_AdmissibleIntegers", "via": ["solution", "statement"]}
+{"parent": "Formalism.MainNotions.Pk.closed_large_pos", "child": "Formalism_SharpRestriction_Divisibility_JetPolynomialLogs_LocalBoundElevenComparison", "via": ["solution", "statement"]}
+{"parent": "Formalism.MainNotions.Pk.closed_large_pos", "child": "Formalism_SharpRestriction_Divisibility_JetPolynomialLogs_LogbAddOneNonneg", "via": ["solution", "statement"]}
+{"parent": "Formalism.MainNotions.Pk.closed_large_pos", "child": "Formalism_SharpRestriction_SmoothDesignExistence_SumOverPrimesHypotheses", "via": ["solution", "statement"]}
+{"parent": "Formalism.MainNotions.Pk.closed_large_pos", "child": "Formalism_PeriodIntegrals_OrbitalBoundsConclusion_SzConstantTerm", "via": ["solution", "statement"]}
+{"parent": "Formalism.MainNotions.Pk.closed_large_pos", "child": "Formalism_SharpRestriction_Divisibility_ChainOperators_GenericFramesLetters", "via": ["solution", "statement"]}
+{"parent": "Formalism.MainNotions.Pk.closed_large_pos", "child": "Formalism_SharpRestriction_Divisibility_LocalNonemptiness_OrbitAdmissibleOfSplitBound", "via": ["solution", "statement"]}
+{"parent": "Formalism.MainNotions.Pk.closed_large_pos", "child": "Formalism_SharpRestriction_SmoothDesignExistence_ProvedFamilyStatementClosed", "via": ["solution", "statement"]}
+{"parent": "Formalism.MainNotions.Pk.closed_large_pos", "child": "Formalism_LocalRingCardinality_CoeNeZeroOfNotMem", "via": ["solution", "statement"]}
+{"parent": "Formalism.MainNotions.Pk.closed_large_pos", "child": "Formalism_PeriodIntegrals_OrbitalBoundsConclusion_PrimeLogOverP", "via": ["solution", "statement"]}
+{"parent": "Formalism.MainNotions.Pk.closed_large_pos", "child": "Formalism_SharpRestriction_Divisibility_ChainOperators_OrbitEntryBounds", "via": ["solution", "statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_IsPolPull", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ExistsChartOfTwistedMapStatement", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_IsPolPull", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_CoefficientFieldIntegersDedekindFractionField", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_IsPolPull", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_PolarizationTransferWithFunction", "via": ["statement"]}

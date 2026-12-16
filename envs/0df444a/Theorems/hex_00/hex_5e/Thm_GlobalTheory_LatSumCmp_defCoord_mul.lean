@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_5e.Thm_GlobalTheory_LatSumCmp_defCoord_mul
 -- name    : GlobalTheory.LatSumCmp.defCoord_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-14T05:37:30.971706+00:00
 -- url     : https://prove2.me/theorems/005e5a1a-57ce-500a-a271-baecfffe58a0

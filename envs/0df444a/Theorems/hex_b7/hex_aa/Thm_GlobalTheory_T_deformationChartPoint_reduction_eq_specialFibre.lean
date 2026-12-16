@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_aa.Thm_GlobalTheory_T_deformationChartPoint_reduction_eq_specialFibre
 -- name    : GlobalTheory.T.deformationChartPoint_reduction_eq_specialFibre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:35:30.724659+00:00
 -- url     : https://prove2.me/theorems/b7aae7b9-1009-5513-aa69-0d82e7451ada

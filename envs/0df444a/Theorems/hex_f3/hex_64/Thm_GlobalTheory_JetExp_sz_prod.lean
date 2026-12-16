@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_64.Thm_GlobalTheory_JetExp_sz_prod
 -- name    : GlobalTheory.JetExp.sz_prod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:22:28.69014+00:00
 -- url     : https://prove2.me/theorems/f364385e-715c-5315-8c82-fbc2406dbfab

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_54.Thm_GlobalTheory_MinkWeylReal_mem_rcone_empty
 -- name    : GlobalTheory.MinkWeylReal.mem_rcone_empty
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:42:47.99225+00:00
 -- url     : https://prove2.me/theorems/b15416d8-8083-5cc4-8b8c-f14f3d436616

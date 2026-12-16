@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_5f.Thm_GlobalTheory_T_isDeformationChartPoint_spec_map
 -- name    : GlobalTheory.T.isDeformationChartPoint_spec_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:35:16.061234+00:00
 -- url     : https://prove2.me/theorems/945fb7bd-f2c8-5119-b3d4-05e17e93b049

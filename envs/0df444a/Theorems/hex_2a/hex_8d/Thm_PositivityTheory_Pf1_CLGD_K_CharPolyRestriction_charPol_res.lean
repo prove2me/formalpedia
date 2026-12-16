@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_8d.Thm_PositivityTheory_Pf1_CLGD_K_CharPolyRestriction_charPol_res
 -- name    : PositivityTheory.Pf1.CLGD.K.CharPolyRestriction.charPol_res
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:39:58.530113+00:00
 -- url     : https://prove2.me/theorems/2a8d5df7-5ad1-5dff-9ed8-04695aa75ae9

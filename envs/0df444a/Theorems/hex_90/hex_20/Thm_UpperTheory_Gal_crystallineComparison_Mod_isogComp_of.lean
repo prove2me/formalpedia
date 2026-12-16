@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_20.Thm_UpperTheory_Gal_crystallineComparison_Mod_isogComp_of
 -- name    : UpperTheory.Gal.crystallineComparison.Mod.isogComp_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:39:18.081612+00:00
 -- url     : https://prove2.me/theorems/90206372-b1bc-5b3b-8989-ac86379c6fd9

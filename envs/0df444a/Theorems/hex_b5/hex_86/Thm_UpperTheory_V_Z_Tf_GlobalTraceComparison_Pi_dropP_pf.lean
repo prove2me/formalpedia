@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_86.Thm_UpperTheory_V_Z_Tf_GlobalTraceComparison_Pi_dropP_pf
 -- name    : UpperTheory.V.Z.Tf.GlobalTraceComparison.Pi.dropP_pf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:37:32.952088+00:00
 -- url     : https://prove2.me/theorems/b586d233-582c-56fb-ad23-9c56b7a1ab5a

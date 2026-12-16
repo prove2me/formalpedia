@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_e1.Thm_GlobalTheory_JetIntegral_sz_pow
 -- name    : GlobalTheory.JetIntegral.sz_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:16:27.508244+00:00
 -- url     : https://prove2.me/theorems/39e136da-3726-5e05-bed1-6b2c0b77a778

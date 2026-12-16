@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_e5.Thm_GlobalTheory_UPel_HT_ES_ObjMapPts_push_left
 -- name    : GlobalTheory.UPel.HT.ES.ObjMapPts.push_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:40:31.823515+00:00
 -- url     : https://prove2.me/theorems/0be5cfaa-c4b6-59fa-92f2-8c573788c367

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_18.Thm_GlobalTheory_T_indefinite_scale_theta_nonvanishing_alt
 -- name    : GlobalTheory.T.indefinite_scale_theta_nonvanishing_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T05:15:45.419721+00:00
 -- url     : https://prove2.me/theorems/e018d8a1-2311-52f9-9fff-e3c6c04a2b03

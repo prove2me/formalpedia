@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_59.Thm_GlobalTheory_TorusRM_KerTriv_exp_swap
 -- name    : GlobalTheory.TorusRM.KerTriv.exp_swap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:38:01.124622+00:00
 -- url     : https://prove2.me/theorems/5459f817-9802-5d5b-a0fb-7f7f3b7a837e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_b5.Thm_UpperTheory_Gal_FiniteEtaleModels_crtProj_holds
 -- name    : UpperTheory.Gal.FiniteEtaleModels.crtProj_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:40:02.663984+00:00
 -- url     : https://prove2.me/theorems/6db54a23-2910-5d5d-926c-59f7f7d9649d

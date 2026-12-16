@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_19.Thm_GlobalTheory_T_pinchingSquare_glue_lineBundle_of_local_generators
 -- name    : GlobalTheory.T.pinchingSquare_glue_lineBundle_of_local_generators
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T17:10:24.492331+00:00
 -- url     : https://prove2.me/theorems/dd197ae1-f47d-5018-b252-d048c7227f99

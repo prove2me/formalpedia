@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_09.Thm_GlobalTheory_UPel_HT_ES_exists_clopen_kerStableAt
 -- name    : GlobalTheory.UPel.HT.ES.exists_clopen_kerStableAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:38:54.463584+00:00
 -- url     : https://prove2.me/theorems/8d09fc04-54f5-502b-8448-2069123a953a

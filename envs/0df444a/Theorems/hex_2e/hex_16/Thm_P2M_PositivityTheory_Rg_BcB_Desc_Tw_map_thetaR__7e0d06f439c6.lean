@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_16.Thm_P2M_PositivityTheory_Rg_BcB_Desc_Tw_map_thetaR__7e0d06f439c6
 -- name    : P2M_PositivityTheory_Rg_BcB_Desc_Tw_map_thetaR__7e0d06f439c6
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:45:09.351489+00:00
 -- url     : https://prove2.me/theorems/2e169ff2-cd69-5e5d-8e4e-6eeaec056bac

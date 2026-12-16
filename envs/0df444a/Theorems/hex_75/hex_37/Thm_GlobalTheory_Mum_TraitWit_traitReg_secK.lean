@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_37.Thm_GlobalTheory_Mum_TraitWit_traitReg_secK
 -- name    : GlobalTheory.Mum.TraitWit.traitReg_secK
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:32:56.350942+00:00
 -- url     : https://prove2.me/theorems/753724e7-0ff3-5331-bf6b-7747c8a2c108

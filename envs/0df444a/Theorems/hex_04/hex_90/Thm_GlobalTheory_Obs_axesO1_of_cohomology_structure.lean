@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_90.Thm_GlobalTheory_Obs_axesO1_of_cohomology_structure
 -- name    : GlobalTheory.Obs.axesO1_of_cohomology_structure
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T10:11:41.530437+00:00
 -- url     : https://prove2.me/theorems/04909671-c677-51ed-ab52-98d568b602d3

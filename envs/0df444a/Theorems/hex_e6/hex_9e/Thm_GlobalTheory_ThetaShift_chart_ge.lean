@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_9e.Thm_GlobalTheory_ThetaShift_chart_ge
 -- name    : GlobalTheory.ThetaShift.chart_ge
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:35:12.068473+00:00
 -- url     : https://prove2.me/theorems/e69efa7b-0c0f-53da-9a95-5f4743305a94

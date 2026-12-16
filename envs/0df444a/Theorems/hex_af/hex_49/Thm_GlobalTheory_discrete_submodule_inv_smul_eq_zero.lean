@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_49.Thm_GlobalTheory_discrete_submodule_inv_smul_eq_zero
 -- name    : GlobalTheory.discrete_submodule_inv_smul_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:39:50.366503+00:00
 -- url     : https://prove2.me/theorems/af49115f-1006-53a3-9e54-f48ea5d81201

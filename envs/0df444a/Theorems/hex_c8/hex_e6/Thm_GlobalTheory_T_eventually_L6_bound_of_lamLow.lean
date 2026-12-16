@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_e6.Thm_GlobalTheory_T_eventually_L6_bound_of_lamLow
 -- name    : GlobalTheory.T.eventually_L6_bound_of_lamLow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:43:40.206623+00:00
 -- url     : https://prove2.me/theorems/c8e6d7b1-9f44-5db7-a76f-59f359b41600

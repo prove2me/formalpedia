@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_20.Thm_P2M_GlobalTheory_KSFrameChange_sum_four_comm__cce2d40c710d
 -- name    : P2M_GlobalTheory_KSFrameChange_sum_four_comm__cce2d40c710d
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:35:33.877985+00:00
 -- url     : https://prove2.me/theorems/7b201538-a360-5773-b436-f41f0cce3d07

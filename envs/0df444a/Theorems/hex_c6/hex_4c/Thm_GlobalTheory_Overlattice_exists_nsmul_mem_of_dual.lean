@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_4c.Thm_GlobalTheory_Overlattice_exists_nsmul_mem_of_dual
 -- name    : GlobalTheory.Overlattice.exists_nsmul_mem_of_dual
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:29:46.257105+00:00
 -- url     : https://prove2.me/theorems/c64c9d72-6e36-58e6-b5cb-2cc352c18141

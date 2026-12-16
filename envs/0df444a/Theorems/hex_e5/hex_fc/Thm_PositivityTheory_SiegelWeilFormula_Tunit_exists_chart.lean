@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_fc.Thm_PositivityTheory_SiegelWeilFormula_Tunit_exists_chart
 -- name    : PositivityTheory.SiegelWeilFormula.Tunit.exists_chart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:37:50.693152+00:00
 -- url     : https://prove2.me/theorems/e5fc8d0a-1c41-5115-83ea-4d30804a514d

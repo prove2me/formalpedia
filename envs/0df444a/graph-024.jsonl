@@ -98911,12 +98911,12 @@
 {"parent": "NearestDSM.theorem_3_10", "child": "NearestDSM_IsConnectedMat", "via": ["solution", "statement"]}
 {"parent": "NearestDSM.theorem_3_10", "child": "NearestDSM_IsMaximalM", "via": ["solution", "statement"]}
 {"parent": "NearestDSM.theorem_3_10", "child": "NearestDSM_equivClass", "via": ["solution", "statement"]}
-{"parent": "NearestDSM.theorem_3_17", "child": "NearestDSM_IsVertexSelector", "via": ["statement"]}
-{"parent": "NearestDSM.theorem_3_17", "child": "NearestDSM_newtonStep", "via": ["statement"]}
-{"parent": "NearestDSM.theorem_3_17", "child": "NearestDSM_solSet", "via": ["statement"]}
-{"parent": "NearestDSM.theorem_3_17_one_step", "child": "NearestDSM_IsVertexSelector", "via": ["statement"]}
-{"parent": "NearestDSM.theorem_3_17_one_step", "child": "NearestDSM_newtonStep", "via": ["statement"]}
-{"parent": "NearestDSM.theorem_3_17_one_step", "child": "NearestDSM_solSet", "via": ["statement"]}
+{"parent": "NearestDSM.theorem_3_17", "child": "NearestDSM_IsVertexSelector", "via": ["solution", "statement"]}
+{"parent": "NearestDSM.theorem_3_17", "child": "NearestDSM_newtonStep", "via": ["solution", "statement"]}
+{"parent": "NearestDSM.theorem_3_17", "child": "NearestDSM_solSet", "via": ["solution", "statement"]}
+{"parent": "NearestDSM.theorem_3_17_one_step", "child": "NearestDSM_IsVertexSelector", "via": ["solution", "statement"]}
+{"parent": "NearestDSM.theorem_3_17_one_step", "child": "NearestDSM_newtonStep", "via": ["solution", "statement"]}
+{"parent": "NearestDSM.theorem_3_17_one_step", "child": "NearestDSM_solSet", "via": ["solution", "statement"]}
 {"parent": "NearestDSM.theorem_3_4", "child": "NearestDSM_IsConnectedMat", "via": ["solution", "statement"]}
 {"parent": "NearestDSM.theorem_3_4", "child": "NearestDSM_equivClass", "via": ["solution", "statement"]}
 {"parent": "NearestDSM.theorem_3_9", "child": "NearestDSM_blockShift", "via": ["solution", "statement"]}

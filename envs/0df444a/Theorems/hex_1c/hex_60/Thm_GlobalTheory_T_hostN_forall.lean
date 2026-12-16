@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_60.Thm_GlobalTheory_T_hostN_forall
 -- name    : GlobalTheory.T.hostN_forall
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:43:28.328237+00:00
 -- url     : https://prove2.me/theorems/1c60df6c-ded8-5dd5-ae32-6e667ec8302a

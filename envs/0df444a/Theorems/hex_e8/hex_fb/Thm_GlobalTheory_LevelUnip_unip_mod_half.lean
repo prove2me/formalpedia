@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_fb.Thm_GlobalTheory_LevelUnip_unip_mod_half
 -- name    : GlobalTheory.LevelUnip.unip_mod_half
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T17:03:25.896505+00:00
 -- url     : https://prove2.me/theorems/e8fb60ba-e3e3-54ed-99b7-a9b6fdd4286e

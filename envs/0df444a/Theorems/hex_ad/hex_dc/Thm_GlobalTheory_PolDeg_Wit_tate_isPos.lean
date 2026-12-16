@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_dc.Thm_GlobalTheory_PolDeg_Wit_tate_isPos
 -- name    : GlobalTheory.PolDeg.Wit.tate_isPos
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:34:52.917172+00:00
 -- url     : https://prove2.me/theorems/addc4c2a-eaee-578e-87da-693d804303b3

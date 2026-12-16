@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_e0.Thm_GlobalTheory_TaylorInj_ker_le_span
 -- name    : GlobalTheory.TaylorInj.ker_le_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:34:44.390405+00:00
 -- url     : https://prove2.me/theorems/8de0355d-3c47-5f61-82b1-be0191b83287

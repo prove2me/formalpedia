@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_a9.Thm_UpperTheory_Cb_polKerAt_pullback_of_isGrpPullback
 -- name    : UpperTheory.Cb.polKerAt_pullback_of_isGrpPullback
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:40:10.165321+00:00
 -- url     : https://prove2.me/theorems/b7a9a36d-28c3-5e1e-9c5c-bf241a3d82af

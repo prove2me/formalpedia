@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_b1.Thm_UpperTheory_Gal_crystallineComparison_Mod_oMod_of
 -- name    : UpperTheory.Gal.crystallineComparison.Mod.oMod_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:39:23.671485+00:00
 -- url     : https://prove2.me/theorems/ccb1acf1-87b2-59a6-9fbb-97932af5afa0

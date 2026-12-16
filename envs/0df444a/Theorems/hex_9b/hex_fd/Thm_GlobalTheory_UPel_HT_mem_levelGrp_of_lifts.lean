@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_fd.Thm_GlobalTheory_UPel_HT_mem_levelGrp_of_lifts
 -- name    : GlobalTheory.UPel.HT.mem_levelGrp_of_lifts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:37:06.235054+00:00
 -- url     : https://prove2.me/theorems/9bfd3555-5c72-5ac3-8335-522d899da878

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_1e.Thm_PositivityTheory_SiegelWeilFormula_Kdil_decompW_k
 -- name    : PositivityTheory.SiegelWeilFormula.Kdil.decompW_k
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T15:42:12.223727+00:00
 -- url     : https://prove2.me/theorems/ee1e4521-265e-5e67-a9bc-3224db68f514

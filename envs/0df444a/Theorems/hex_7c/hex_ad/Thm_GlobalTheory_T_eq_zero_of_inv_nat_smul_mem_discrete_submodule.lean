@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_ad.Thm_GlobalTheory_T_eq_zero_of_inv_nat_smul_mem_discrete_submodule
 -- name    : GlobalTheory.T.eq_zero_of_inv_nat_smul_mem_discrete_submodule
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:37:50.392977+00:00
 -- url     : https://prove2.me/theorems/7cadfd4b-178f-574a-ac02-5baa3ed25e7e

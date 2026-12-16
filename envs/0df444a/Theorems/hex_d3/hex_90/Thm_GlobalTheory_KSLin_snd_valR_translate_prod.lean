@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_90.Thm_GlobalTheory_KSLin_snd_valR_translate_prod
 -- name    : GlobalTheory.KSLin.snd_valR_translate_prod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T16:47:14.773688+00:00
 -- url     : https://prove2.me/theorems/d3907a53-fcfd-512e-95d5-02cdf38dd05f

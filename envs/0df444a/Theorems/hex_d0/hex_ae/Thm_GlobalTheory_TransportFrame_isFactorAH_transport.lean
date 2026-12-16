@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_ae.Thm_GlobalTheory_TransportFrame_isFactorAH_transport
 -- name    : GlobalTheory.TransportFrame.isFactorAH_transport
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:35:28.161234+00:00
 -- url     : https://prove2.me/theorems/d0ae3743-39c4-5c17-9f7c-5ee56a582eac

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_44.Thm_GlobalTheory_T_isProper_of_dvr_lift_through_finite_correspondence
 -- name    : GlobalTheory.T.isProper_of_dvr_lift_through_finite_correspondence
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:40:15.783482+00:00
 -- url     : https://prove2.me/theorems/0c44c26c-089a-53bc-8a75-9c7b8170e978

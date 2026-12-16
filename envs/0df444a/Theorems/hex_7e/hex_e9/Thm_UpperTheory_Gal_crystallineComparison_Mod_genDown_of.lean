@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_e9.Thm_UpperTheory_Gal_crystallineComparison_Mod_genDown_of
 -- name    : UpperTheory.Gal.crystallineComparison.Mod.genDown_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:39:01.877185+00:00
 -- url     : https://prove2.me/theorems/7ee9fc9c-6e29-55fd-bb36-ac07408c5ec9

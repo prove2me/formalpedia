@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_d0.Thm_GlobalTheory_LatSumCmp_defCoord_zero
 -- name    : GlobalTheory.LatSumCmp.defCoord_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-14T05:39:28.228437+00:00
 -- url     : https://prove2.me/theorems/4dd0be6f-d90c-528c-a43a-624183029566

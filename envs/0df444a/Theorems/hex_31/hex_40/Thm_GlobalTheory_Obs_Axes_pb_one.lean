@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_40.Thm_GlobalTheory_Obs_Axes_pb_one
 -- name    : GlobalTheory.Obs.Axes.pb_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T10:11:08.348662+00:00
 -- url     : https://prove2.me/theorems/31404f67-6791-5cc7-bf26-ae2385694445

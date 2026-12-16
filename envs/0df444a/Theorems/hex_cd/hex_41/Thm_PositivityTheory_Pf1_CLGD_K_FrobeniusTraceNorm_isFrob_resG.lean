@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_41.Thm_PositivityTheory_Pf1_CLGD_K_FrobeniusTraceNorm_isFrob_resG
 -- name    : PositivityTheory.Pf1.CLGD.K.FrobeniusTraceNorm.isFrob_resG
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:44:58.497155+00:00
 -- url     : https://prove2.me/theorems/cd417c9f-9857-5f5a-9cbd-9858b1c8d774

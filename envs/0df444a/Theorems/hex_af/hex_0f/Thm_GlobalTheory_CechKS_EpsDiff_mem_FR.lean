@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_0f.Thm_GlobalTheory_CechKS_EpsDiff_mem_FR
 -- name    : GlobalTheory.CechKS.EpsDiff.mem_FR
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:35:05.071466+00:00
 -- url     : https://prove2.me/theorems/af0f99ff-8a3e-5ac1-b44a-0135c4cb98f3

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_9c.Thm_GlobalTheory_LogKSDiv_GenChange_der_sum_apply
 -- name    : GlobalTheory.LogKSDiv.GenChange.der_sum_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:32:57.168477+00:00
 -- url     : https://prove2.me/theorems/cb9cd44f-4fce-531d-8d99-29eb1a1114b7

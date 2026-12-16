@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_af.Thm_PositivityTheory_Pf1_CLGD_K_FrobeniusTraceNorm_isPlaceOver_under
 -- name    : PositivityTheory.Pf1.CLGD.K.FrobeniusTraceNorm.isPlaceOver_under
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:43:24.405474+00:00
 -- url     : https://prove2.me/theorems/e2aff87d-c38c-528b-a97d-8b1ba89ac6ad

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_12.Thm_GlobalTheory_T_row_norm_has_gram_of_conditions
 -- name    : GlobalTheory.T.row_norm_has_gram_of_conditions
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:43:34.122585+00:00
 -- url     : https://prove2.me/theorems/0a12bf93-4d9d-5373-b572-cfc48252fa44

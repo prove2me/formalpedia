@@ -68607,7 +68607,7 @@
 {"parent": "ZeroCapacityChannels.eq_3", "child": "ZeroCapacityChannels_QA", "via": ["statement"]}
 {"parent": "ZeroCapacityChannels.eq_3", "child": "ZeroCapacityChannels_coherentInfo", "via": ["statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp17_k3522", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "GMProbEnc.remark_3_1", "child": "GMProbEnc_UTP", "via": ["statement"]}
+{"parent": "GMProbEnc.remark_3_1", "child": "GMProbEnc_UTP", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp17_k2608", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "TCS500.Atlas.TCS2339", "child": "TCS500_B_Learning", "via": ["statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp17_k3475", "child": "GoldbachSieve", "via": ["solution", "statement"]}

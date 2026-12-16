@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_d9.Thm_GlobalTheory_KernelThickening_kernel_trivial_of_nilpotent
 -- name    : GlobalTheory.KernelThickening.kernel_trivial_of_nilpotent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:35:13.725857+00:00
 -- url     : https://prove2.me/theorems/e8d97939-90b6-5484-bde6-41f0c0b09d38

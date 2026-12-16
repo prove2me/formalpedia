@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_26.Thm_GlobalTheory_TorCls_Borel_map_ofId_eq
 -- name    : GlobalTheory.TorCls.Borel.map_ofId_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:36:51.964876+00:00
 -- url     : https://prove2.me/theorems/1b26d859-50c9-525a-975c-8cc1cabcf399

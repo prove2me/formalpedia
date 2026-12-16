@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_43.Thm_GlobalTheory_Poinc_OrdEq_mem_O
 -- name    : GlobalTheory.Poinc.OrdEq.mem_O
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:43:47.057879+00:00
 -- url     : https://prove2.me/theorems/7543f706-f9fd-549e-b088-51f192e70246

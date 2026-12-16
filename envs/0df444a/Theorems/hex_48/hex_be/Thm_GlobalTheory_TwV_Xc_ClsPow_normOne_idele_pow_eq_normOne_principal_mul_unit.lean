@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_be.Thm_GlobalTheory_TwV_Xc_ClsPow_normOne_idele_pow_eq_normOne_principal_mul_unit
 -- name    : GlobalTheory.TwV.Xc.ClsPow.normOne_idele_pow_eq_normOne_principal_mul_unit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T14:48:07.057651+00:00
 -- url     : https://prove2.me/theorems/48be0291-9c0b-5235-a503-ccfd197c322f

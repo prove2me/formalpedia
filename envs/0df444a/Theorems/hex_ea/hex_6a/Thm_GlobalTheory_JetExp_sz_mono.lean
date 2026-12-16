@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_6a.Thm_GlobalTheory_JetExp_sz_mono
 -- name    : GlobalTheory.JetExp.sz_mono
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:22:08.03868+00:00
 -- url     : https://prove2.me/theorems/ea6a75e3-3981-53e1-8bb1-4841234b85cc

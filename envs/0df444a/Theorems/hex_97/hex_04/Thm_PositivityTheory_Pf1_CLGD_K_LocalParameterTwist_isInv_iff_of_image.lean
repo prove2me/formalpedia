@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_04.Thm_PositivityTheory_Pf1_CLGD_K_LocalParameterTwist_isInv_iff_of_image
 -- name    : PositivityTheory.Pf1.CLGD.K.LocalParameterTwist.isInv_iff_of_image
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:39:52.272438+00:00
 -- url     : https://prove2.me/theorems/97048098-fef8-5f1c-8836-63813f720efd

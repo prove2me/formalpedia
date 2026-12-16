@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_85.Thm_GlobalTheory_ProdLin_exists_linearisation_prod
 -- name    : GlobalTheory.ProdLin.exists_linearisation_prod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:35:36.293508+00:00
 -- url     : https://prove2.me/theorems/31852141-ce6c-5861-8b8c-d8407c16ff57

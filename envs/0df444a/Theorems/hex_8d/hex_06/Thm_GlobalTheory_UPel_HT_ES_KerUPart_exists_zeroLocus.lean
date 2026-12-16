@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_06.Thm_GlobalTheory_UPel_HT_ES_KerUPart_exists_zeroLocus
 -- name    : GlobalTheory.UPel.HT.ES.KerUPart.exists_zeroLocus
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:40:55.846492+00:00
 -- url     : https://prove2.me/theorems/8d0602a6-9d2d-5293-8530-a89524305ea9

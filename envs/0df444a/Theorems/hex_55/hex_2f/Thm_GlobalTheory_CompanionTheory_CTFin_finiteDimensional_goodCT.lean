@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_2f.Thm_GlobalTheory_CompanionTheory_CTFin_finiteDimensional_goodCT
 -- name    : GlobalTheory.CompanionTheory.CTFin.finiteDimensional_goodCT
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T14:27:32.071577+00:00
 -- url     : https://prove2.me/theorems/552fc3be-95c8-5288-9109-d2516a1d6945

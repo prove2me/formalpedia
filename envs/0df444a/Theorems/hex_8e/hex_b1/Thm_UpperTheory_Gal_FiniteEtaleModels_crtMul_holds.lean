@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_b1.Thm_UpperTheory_Gal_FiniteEtaleModels_crtMul_holds
 -- name    : UpperTheory.Gal.FiniteEtaleModels.crtMul_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:39:36.286487+00:00
 -- url     : https://prove2.me/theorems/8eb1607f-0826-5aeb-ad44-1a287fd74589

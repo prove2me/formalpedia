@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_1b.Thm_GlobalTheory_VanishEmbedded_subsingleton_coh_canon_tens
 -- name    : GlobalTheory.VanishEmbedded.subsingleton_coh_canon_tens
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T17:07:31.39702+00:00
 -- url     : https://prove2.me/theorems/151b9664-d825-5155-be7f-52b80a6c5573

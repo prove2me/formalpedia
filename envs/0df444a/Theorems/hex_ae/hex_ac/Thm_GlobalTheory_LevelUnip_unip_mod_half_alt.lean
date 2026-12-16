@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_ac.Thm_GlobalTheory_LevelUnip_unip_mod_half_alt
 -- name    : GlobalTheory.LevelUnip.unip_mod_half_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T22:53:30.426005+00:00
 -- url     : https://prove2.me/theorems/aeac2f61-2505-5323-a456-9a163d3d347b

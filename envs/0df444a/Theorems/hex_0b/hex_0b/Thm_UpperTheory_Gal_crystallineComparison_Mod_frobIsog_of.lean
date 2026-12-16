@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_0b.Thm_UpperTheory_Gal_crystallineComparison_Mod_frobIsog_of
 -- name    : UpperTheory.Gal.crystallineComparison.Mod.frobIsog_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:43:57.437482+00:00
 -- url     : https://prove2.me/theorems/0b0b6451-415b-5d89-bb97-ee5fac99db25

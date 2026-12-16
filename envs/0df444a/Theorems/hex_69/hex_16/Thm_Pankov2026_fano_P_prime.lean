@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_16.Thm_Pankov2026_fano_P_prime
 -- name    : Pankov2026.fano_P_prime
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-15T22:38:04.182189+00:00
 -- url     : https://prove2.me/theorems/6916ea99-263e-5950-9882-c71973c2a268

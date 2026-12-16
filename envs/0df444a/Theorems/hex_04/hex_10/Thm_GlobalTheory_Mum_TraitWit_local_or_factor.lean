@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_10.Thm_GlobalTheory_Mum_TraitWit_local_or_factor
 -- name    : GlobalTheory.Mum.TraitWit.local_or_factor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:33:38.190617+00:00
 -- url     : https://prove2.me/theorems/0410ea40-fb7e-53bb-8d10-f79f25185164

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_e1.Thm_GlobalTheory_WeilTwistF_exists_root
 -- name    : GlobalTheory.WeilTwistF.exists_root
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:33:53.391628+00:00
 -- url     : https://prove2.me/theorems/cce1aa59-1258-5a6a-a35e-e5cd0ffb7809

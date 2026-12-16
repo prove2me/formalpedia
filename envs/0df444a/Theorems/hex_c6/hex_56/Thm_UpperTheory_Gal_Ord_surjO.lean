@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_56.Thm_UpperTheory_Gal_Ord_surjO
 -- name    : UpperTheory.Gal.Ord.surjO
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:40:18.590985+00:00
 -- url     : https://prove2.me/theorems/c6564a3f-f0c9-51fe-8b6a-d8e44751bc7b

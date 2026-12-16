@@ -12275,9 +12275,9 @@
 {"parent": "GlobalTheory.TopIntegral.exists_avg_form", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_UnitaryEquivEqSmul", "via": ["solution", "statement"]}
 {"parent": "Formalism.MainNotions.ColumnSystems.Pf.weight_tgWN", "child": "Formalism_SharpRestriction_GrowthBounds_StandardPolynomials_IoDVariableLastEqTopEnd", "via": ["solution", "statement"]}
 {"parent": "Formalism.MainNotions.ColumnSystems.Pf.weight_tgWN", "child": "Formalism_SharpRestriction_GrowthBounds_StandardPolynomials_TopWeightFalseZeroEqOne", "via": ["solution", "statement"]}
-{"parent": "PositivityTheory.Rg.BcB.E1.growthJ_holds", "child": "Development_WeilBound_RepresentationTheoryGL_ArchimedeanBaseChange_ArchimedeanBaseChangeProof_ThetaCellCovers_KernelDiagonalIntegrableHolds", "via": ["statement"]}
-{"parent": "PositivityTheory.Rg.BcB.E1.growthJ_holds", "child": "Development_WeilBound_RepresentationTheoryGL_ArchimedeanBaseChange_ArchimedeanBaseChangeProof_QuotientVanishing_LocalQuotientIntegrals_EllFormula2J", "via": ["statement"]}
-{"parent": "PositivityTheory.Rg.BcB.E1.growthJ_holds", "child": "Development_WeilBound_RepresentationTheoryGL_ArchimedeanBaseChange_ArchimedeanBaseChangeProof_ThetaCellCovers_GrowthOut", "via": ["statement"]}
+{"parent": "PositivityTheory.Rg.BcB.E1.growthJ_holds", "child": "Development_WeilBound_RepresentationTheoryGL_ArchimedeanBaseChange_ArchimedeanBaseChangeProof_ThetaCellCovers_KernelDiagonalIntegrableHolds", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.Rg.BcB.E1.growthJ_holds", "child": "Development_WeilBound_RepresentationTheoryGL_ArchimedeanBaseChange_ArchimedeanBaseChangeProof_QuotientVanishing_LocalQuotientIntegrals_EllFormula2J", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.Rg.BcB.E1.growthJ_holds", "child": "Development_WeilBound_RepresentationTheoryGL_ArchimedeanBaseChange_ArchimedeanBaseChangeProof_ThetaCellCovers_GrowthOut", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.BirigidLift.lift_unique_of_additive", "child": "ReciprocityTheory.ChartRestriction.G.Out.TLinPf.hA", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.BirigidLift.lift_unique_of_additive", "child": "GlobalTheory.UU.IsWt.pull", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.BirigidLift.lift_unique_of_additive", "child": "GlobalTheory.IsSymplecticBasis.swap", "via": ["solution", "statement"]}
@@ -14932,17 +14932,17 @@
 {"parent": "Formalism.MainNotions.ColumnSystems.Pf.GenusGluing.nuS_one", "child": "Formalism_SharpRestriction_GrowthBounds_StandardPolynomials_ColXCnt", "via": ["solution", "statement"]}
 {"parent": "Formalism.MainNotions.ColumnSystems.Pf.GenusGluing.nuS_one", "child": "Formalism_SharpRestriction_GrowthBounds_StandardPolynomials_ColsS", "via": ["solution", "statement"]}
 {"parent": "Formalism.MainNotions.ColumnSystems.Pf.GenusGluing.nuS_one", "child": "Formalism_SharpRestriction_GrowthBounds_StandardPolynomials_ColXSeg", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.T.indefinite_scale_theta_nonvanishing_alt", "child": "Formalism.FourierDecayAlt.P.MAx2.R2.hT", "via": ["statement"]}
-{"parent": "GlobalTheory.T.indefinite_scale_theta_nonvanishing_alt", "child": "Development_AutomorphicArithmetic_ThetaCorrespondence_ThetaPairLifts_ThirdPlaceSeries_PlacementOfRealisation", "via": ["statement"]}
-{"parent": "GlobalTheory.T.indefinite_scale_theta_nonvanishing_alt", "child": "Formalism.FourierDecayAlt.P.LEx2.L2", "via": ["statement"]}
-{"parent": "GlobalTheory.T.indefinite_scale_theta_nonvanishing_alt", "child": "Development_AutomorphicArithmetic_ThetaCorrespondence_ThetaPairLifts_ThirdPlaceSeries_IndefRRealPins", "via": ["statement"]}
-{"parent": "GlobalTheory.T.indefinite_scale_theta_nonvanishing_alt", "child": "Development_AutomorphicArithmetic_ThetaCorrespondence_ThetaPairLifts_ThirdPlaceSeries_PlacementOfRealisationStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.T.indefinite_scale_theta_nonvanishing_alt", "child": "Development_AutomorphicArithmetic_ThetaCorrespondence_ThetaPairLifts_ThirdPlaceSeries_CohomologicalCsdTempered", "via": ["statement"]}
-{"parent": "GlobalTheory.T.indefinite_scale_theta_nonvanishing_alt", "child": "Formalism.FourierDecayAlt.P.LEx1.L2", "via": ["statement"]}
-{"parent": "GlobalTheory.T.indefinite_scale_theta_nonvanishing_alt", "child": "Development_AutomorphicArithmetic_ThetaCorrespondence_ThetaPairLifts_ThirdPlaceSeries_LayerTwoFamilyClass", "via": ["statement"]}
-{"parent": "GlobalTheory.T.indefinite_scale_theta_nonvanishing_alt", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_IndefiniteScaleThetaNonvanishingStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.T.indefinite_scale_theta_nonvanishing_alt", "child": "Development_AutomorphicArithmetic_ThetaCorrespondence_ThetaPairLifts_ThirdPlaceSeries_IndefRRealT", "via": ["statement"]}
-{"parent": "GlobalTheory.T.indefinite_scale_theta_nonvanishing_alt", "child": "Development_AutomorphicArithmetic_ThetaCorrespondence_ThetaPairLifts_ThirdPlaceSeries_STiesR", "via": ["statement"]}
+{"parent": "GlobalTheory.T.indefinite_scale_theta_nonvanishing_alt", "child": "Formalism.FourierDecayAlt.P.MAx2.R2.hT", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.indefinite_scale_theta_nonvanishing_alt", "child": "Development_AutomorphicArithmetic_ThetaCorrespondence_ThetaPairLifts_ThirdPlaceSeries_PlacementOfRealisation", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.indefinite_scale_theta_nonvanishing_alt", "child": "Formalism.FourierDecayAlt.P.LEx2.L2", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.indefinite_scale_theta_nonvanishing_alt", "child": "Development_AutomorphicArithmetic_ThetaCorrespondence_ThetaPairLifts_ThirdPlaceSeries_IndefRRealPins", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.indefinite_scale_theta_nonvanishing_alt", "child": "Development_AutomorphicArithmetic_ThetaCorrespondence_ThetaPairLifts_ThirdPlaceSeries_PlacementOfRealisationStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.indefinite_scale_theta_nonvanishing_alt", "child": "Development_AutomorphicArithmetic_ThetaCorrespondence_ThetaPairLifts_ThirdPlaceSeries_CohomologicalCsdTempered", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.indefinite_scale_theta_nonvanishing_alt", "child": "Formalism.FourierDecayAlt.P.LEx1.L2", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.indefinite_scale_theta_nonvanishing_alt", "child": "Development_AutomorphicArithmetic_ThetaCorrespondence_ThetaPairLifts_ThirdPlaceSeries_LayerTwoFamilyClass", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.indefinite_scale_theta_nonvanishing_alt", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_IndefiniteScaleThetaNonvanishingStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.indefinite_scale_theta_nonvanishing_alt", "child": "Development_AutomorphicArithmetic_ThetaCorrespondence_ThetaPairLifts_ThirdPlaceSeries_IndefRRealT", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.indefinite_scale_theta_nonvanishing_alt", "child": "Development_AutomorphicArithmetic_ThetaCorrespondence_ThetaPairLifts_ThirdPlaceSeries_STiesR", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.Rg.BcB.F.Ell.integrable_cut", "child": "Development_WeilBound_RepresentationTheoryGL_ArchimedeanBaseChange_ArchimedeanBaseChangeProof_HeckeFubiniCompatibility_ContinuousEmbInf", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.Rg.BcB.F.Ell.integrable_cut", "child": "Development_WeilBound_RepresentationTheoryGL_ArchimedeanBaseChange_ArchimedeanBaseChangeProof_ThetaCellCovers_KernelDiagonalIntegrableHolds", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.Rg.BcB.F.Ell.integrable_cut", "child": "Development_WeilBound_RepresentationTheoryGL_ArchimedeanBaseChange_ArchimedeanBaseChangeProof_SatakeExponents_UniformizerValuations_AdelRep", "via": ["solution", "statement"]}

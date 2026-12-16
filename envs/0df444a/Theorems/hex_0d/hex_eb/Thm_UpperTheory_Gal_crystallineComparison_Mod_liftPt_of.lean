@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_eb.Thm_UpperTheory_Gal_crystallineComparison_Mod_liftPt_of
 -- name    : UpperTheory.Gal.crystallineComparison.Mod.liftPt_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:39:19.580578+00:00
 -- url     : https://prove2.me/theorems/0deb5454-259b-5800-8f86-53cf3efe1ee9

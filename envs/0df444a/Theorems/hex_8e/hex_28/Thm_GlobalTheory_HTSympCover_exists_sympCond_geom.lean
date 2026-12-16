@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_28.Thm_GlobalTheory_HTSympCover_exists_sympCond_geom
 -- name    : GlobalTheory.HTSympCover.exists_sympCond_geom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:16:13.14726+00:00
 -- url     : https://prove2.me/theorems/8e2863c9-281e-51da-8f0f-568d088cdd52

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_48.Thm_GlobalTheory_PtExt_PushSec_sec_spec
 -- name    : GlobalTheory.PtExt.PushSec.sec_spec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:37:24.001584+00:00
 -- url     : https://prove2.me/theorems/9f4868c1-bdae-5fe6-819e-c4cf47f5aaf1

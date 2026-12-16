@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_c5.Thm_GlobalTheory_KeyAtFam_exists_keyAt_of_point
 -- name    : GlobalTheory.KeyAtFam.exists_keyAt_of_point
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T21:39:42.710093+00:00
 -- url     : https://prove2.me/theorems/5ac5e6fd-67f8-5f47-94ac-5b64fd422cef

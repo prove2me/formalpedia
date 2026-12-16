@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_4e.Thm_GlobalTheory_T_final_row_gram_algebraic_section
 -- name    : GlobalTheory.T.final_row_gram_algebraic_section
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:45:00.940582+00:00
 -- url     : https://prove2.me/theorems/f84e002e-b265-5c5c-8ce7-8099158ca411

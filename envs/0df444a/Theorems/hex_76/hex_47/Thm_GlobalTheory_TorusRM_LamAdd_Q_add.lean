@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_47.Thm_GlobalTheory_TorusRM_LamAdd_Q_add
 -- name    : GlobalTheory.TorusRM.LamAdd.Q_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:33:57.849723+00:00
 -- url     : https://prove2.me/theorems/76475d0b-b482-5175-8f76-dd2bf4f3c156

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_87.Thm_GlobalTheory_T_recursion_of_gram_bound
 -- name    : GlobalTheory.T.recursion_of_gram_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T16:21:58.939244+00:00
 -- url     : https://prove2.me/theorems/5e879737-c4d9-51e3-ae66-9f471a86a75b
