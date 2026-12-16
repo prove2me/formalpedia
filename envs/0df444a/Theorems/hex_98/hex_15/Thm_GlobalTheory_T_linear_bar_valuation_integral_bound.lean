@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_15.Thm_GlobalTheory_T_linear_bar_valuation_integral_bound
 -- name    : GlobalTheory.T.linear_bar_valuation_integral_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T12:09:19.298336+00:00
 -- url     : https://prove2.me/theorems/9815c396-86b0-50fe-91b1-93cd4c6f4ec4

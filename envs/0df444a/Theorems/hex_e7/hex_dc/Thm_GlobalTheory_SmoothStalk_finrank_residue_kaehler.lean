@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_dc.Thm_GlobalTheory_SmoothStalk_finrank_residue_kaehler
 -- name    : GlobalTheory.SmoothStalk.finrank_residue_kaehler
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T11:49:29.249043+00:00
 -- url     : https://prove2.me/theorems/e7dca301-b15f-556d-9850-83d8b2eb349c

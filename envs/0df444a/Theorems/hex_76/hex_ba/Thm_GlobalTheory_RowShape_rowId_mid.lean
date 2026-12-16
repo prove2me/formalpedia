@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_ba.Thm_GlobalTheory_RowShape_rowId_mid
 -- name    : GlobalTheory.RowShape.rowId_mid
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T11:19:09.338558+00:00
 -- url     : https://prove2.me/theorems/76ba1d57-d447-5913-9042-5149c19eadc0

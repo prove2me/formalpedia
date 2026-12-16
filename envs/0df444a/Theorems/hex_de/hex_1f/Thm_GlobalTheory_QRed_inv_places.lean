@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_1f.Thm_GlobalTheory_QRed_inv_places
 -- name    : GlobalTheory.QRed.inv_places
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:38:44.777068+00:00
 -- url     : https://prove2.me/theorems/de1f0444-1d3a-553f-88d7-8f562e9adfe6

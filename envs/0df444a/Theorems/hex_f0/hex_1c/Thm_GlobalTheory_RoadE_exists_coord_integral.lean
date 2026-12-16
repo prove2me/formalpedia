@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_1c.Thm_GlobalTheory_RoadE_exists_coord_integral
 -- name    : GlobalTheory.RoadE.exists_coord_integral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T11:06:10.219618+00:00
 -- url     : https://prove2.me/theorems/f01cdc60-819b-5fd1-90f8-d16a438fe9af

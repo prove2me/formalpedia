@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_b2.Thm_GlobalTheory_T_exists_carries_transport_uniformising_iso
 -- name    : GlobalTheory.T.exists_carries_transport_uniformising_iso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:06:07.732631+00:00
 -- url     : https://prove2.me/theorems/14b2ec86-1454-5b86-a1a8-af6d9f3b03a4

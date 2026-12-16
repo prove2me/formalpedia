@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_d4.Thm_GlobalTheory_T_doubling_pair_lattice_theta
 -- name    : GlobalTheory.T.doubling_pair_lattice_theta
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:51:04.613766+00:00
 -- url     : https://prove2.me/theorems/8cd43525-5a80-5fa5-9435-b80ac8cda788

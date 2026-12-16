@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_ab.Thm_GlobalTheory_T_exists_compatible_inverseSystem_latticeMaps
 -- name    : GlobalTheory.T.exists_compatible_inverseSystem_latticeMaps
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:07:13.835399+00:00
 -- url     : https://prove2.me/theorems/f2ab5e89-5ec9-592f-857f-55030bbdac73

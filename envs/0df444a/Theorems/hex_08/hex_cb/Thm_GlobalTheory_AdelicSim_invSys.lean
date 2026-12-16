@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_cb.Thm_GlobalTheory_AdelicSim_invSys
 -- name    : GlobalTheory.AdelicSim.invSys
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T09:07:40.094052+00:00
 -- url     : https://prove2.me/theorems/08cb110b-36f0-5cf0-b39e-5087ac40545f

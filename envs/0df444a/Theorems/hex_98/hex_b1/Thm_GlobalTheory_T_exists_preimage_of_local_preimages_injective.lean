@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_b1.Thm_GlobalTheory_T_exists_preimage_of_local_preimages_injective
 -- name    : GlobalTheory.T.exists_preimage_of_local_preimages_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:34:07.207404+00:00
 -- url     : https://prove2.me/theorems/98b1719d-4639-53f9-b606-56d1a6a5fc37

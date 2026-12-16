@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_35.Thm_GlobalTheory_WRightChar_unitaryW_char
 -- name    : GlobalTheory.WRightChar.unitaryW_char
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T14:09:50.290042+00:00
 -- url     : https://prove2.me/theorems/b4356664-f11b-536b-9e5e-ed3b550a3418

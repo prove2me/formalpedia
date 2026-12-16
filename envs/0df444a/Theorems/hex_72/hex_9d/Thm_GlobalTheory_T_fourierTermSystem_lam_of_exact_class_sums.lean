@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_9d.Thm_GlobalTheory_T_fourierTermSystem_lam_of_exact_class_sums
 -- name    : GlobalTheory.T.fourierTermSystem_lam_of_exact_class_sums
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:56:36.233123+00:00
 -- url     : https://prove2.me/theorems/729deed7-66be-53c5-98e6-d127dfba88f4

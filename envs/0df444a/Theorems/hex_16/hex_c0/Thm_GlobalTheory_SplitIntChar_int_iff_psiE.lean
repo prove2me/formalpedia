@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_c0.Thm_GlobalTheory_SplitIntChar_int_iff_psiE
 -- name    : GlobalTheory.SplitIntChar.int_iff_psiE
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:00:11.478211+00:00
 -- url     : https://prove2.me/theorems/16c0c6c2-8ba6-52bd-ba41-b03308870bbe

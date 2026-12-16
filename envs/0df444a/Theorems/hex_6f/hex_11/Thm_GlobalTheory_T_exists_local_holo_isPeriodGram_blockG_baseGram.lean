@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_11.Thm_GlobalTheory_T_exists_local_holo_isPeriodGram_blockG_baseGram
 -- name    : GlobalTheory.T.exists_local_holo_isPeriodGram_blockG_baseGram
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:31:17.809589+00:00
 -- url     : https://prove2.me/theorems/6f116eae-aafe-5748-827b-8b76fd0c535b

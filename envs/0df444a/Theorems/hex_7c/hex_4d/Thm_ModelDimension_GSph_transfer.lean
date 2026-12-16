@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_4d.Thm_ModelDimension_GSph_transfer
 -- name    : ModelDimension.GSph.transfer
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:42:48.604487+00:00
 -- url     : https://prove2.me/theorems/7c4d13c8-baae-5b4d-a902-43ce281f4f17

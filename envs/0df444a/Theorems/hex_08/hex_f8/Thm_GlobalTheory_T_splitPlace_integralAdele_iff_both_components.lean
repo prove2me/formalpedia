@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_f8.Thm_GlobalTheory_T_splitPlace_integralAdele_iff_both_components
 -- name    : GlobalTheory.T.splitPlace_integralAdele_iff_both_components
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:26:03.911145+00:00
 -- url     : https://prove2.me/theorems/08f8651d-c0f6-50e0-9e8a-553e1a0126d1

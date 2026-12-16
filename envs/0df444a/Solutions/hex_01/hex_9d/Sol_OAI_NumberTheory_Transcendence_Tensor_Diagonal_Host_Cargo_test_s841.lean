@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for OAI.NumberTheory.Transcendence.Tensor.Diagonal.Host.Cargo.test_s841
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @dbenbenn
 -- created : 2026-12-16T11:41:41.157559+00:00
 -- url     : https://prove2.me/submissions/ba1e01d0-72c8-44bf-8646-f4c2f4087651
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Mathlib.Algebra.BigOperators.Fin
 import Mathlib.Algebra.BigOperators.Finprod

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_c9.Thm_GlobalTheory_GenByIo_forms_vanish_of_io
 -- name    : GlobalTheory.GenByIo.forms_vanish_of_io
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T22:50:36.318424+00:00
 -- url     : https://prove2.me/theorems/d4c931a2-923f-5592-a7f5-e5cf302473d5

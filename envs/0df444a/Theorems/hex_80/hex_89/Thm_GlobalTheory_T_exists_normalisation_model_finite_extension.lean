@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_89.Thm_GlobalTheory_T_exists_normalisation_model_finite_extension
 -- name    : GlobalTheory.T.exists_normalisation_model_finite_extension
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:29:03.397624+00:00
 -- url     : https://prove2.me/theorems/8089c545-574e-5144-acf7-686f0798704a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_99.Thm_GlobalTheory_SeeSaw_idV_natInv_mul_le
 -- name    : GlobalTheory.SeeSaw.idV_natInv_mul_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T21:48:59.312168+00:00
 -- url     : https://prove2.me/theorems/dd992286-dc3d-588c-8441-143c5b465e7d

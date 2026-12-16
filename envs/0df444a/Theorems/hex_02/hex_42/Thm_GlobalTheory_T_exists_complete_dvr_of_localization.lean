@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_42.Thm_GlobalTheory_T_exists_complete_dvr_of_localization
 -- name    : GlobalTheory.T.exists_complete_dvr_of_localization
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:07:05.697865+00:00
 -- url     : https://prove2.me/theorems/02422fe9-aadc-5ed0-bd92-a5d094081d15

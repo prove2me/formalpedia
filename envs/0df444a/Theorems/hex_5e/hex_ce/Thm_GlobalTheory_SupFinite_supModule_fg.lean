@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_ce.Thm_GlobalTheory_SupFinite_supModule_fg
 -- name    : GlobalTheory.SupFinite.supModule_fg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T15:07:31.434477+00:00
 -- url     : https://prove2.me/theorems/5ece1278-217b-596b-a247-d75cd08a2c53

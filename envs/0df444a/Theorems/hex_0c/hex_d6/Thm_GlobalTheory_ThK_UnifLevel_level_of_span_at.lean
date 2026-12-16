@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_d6.Thm_GlobalTheory_ThK_UnifLevel_level_of_span_at
 -- name    : GlobalTheory.ThK.UnifLevel.level_of_span_at
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T12:02:14.65953+00:00
 -- url     : https://prove2.me/theorems/0cd6818f-fcda-51f6-9831-0c2c44a2725f

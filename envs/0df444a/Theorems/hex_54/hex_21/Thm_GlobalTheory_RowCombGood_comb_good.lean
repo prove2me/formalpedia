@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_21.Thm_GlobalTheory_RowCombGood_comb_good
 -- name    : GlobalTheory.RowCombGood.comb_good
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T11:03:56.50808+00:00
 -- url     : https://prove2.me/theorems/54212deb-3e11-5961-8458-b73f0ca566f4

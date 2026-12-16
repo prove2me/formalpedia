@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_dc.Thm_GlobalTheory_LowerCx_formRel
 -- name    : GlobalTheory.LowerCx.formRel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T05:18:03.430485+00:00
 -- url     : https://prove2.me/theorems/15dc76bb-fb70-5aa4-918d-582d28e338cc

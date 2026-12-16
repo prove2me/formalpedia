@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_d6.Thm_GlobalTheory_Unf_FB_unfolded_integrable
 -- name    : GlobalTheory.Unf.FB.unfolded_integrable
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T11:21:09.80587+00:00
 -- url     : https://prove2.me/theorems/71d6dc15-24a6-5f65-a17d-9473c79ef19a

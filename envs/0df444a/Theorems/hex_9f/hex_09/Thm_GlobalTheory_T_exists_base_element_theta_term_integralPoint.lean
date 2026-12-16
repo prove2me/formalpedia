@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_09.Thm_GlobalTheory_T_exists_base_element_theta_term_integralPoint
 -- name    : GlobalTheory.T.exists_base_element_theta_term_integralPoint
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:57:02.961131+00:00
 -- url     : https://prove2.me/theorems/9f093703-9437-5a99-81f5-ebe5d4b2a55e

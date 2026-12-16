@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_10.Thm_GlobalTheory_T_exists_selfDualLineLattice_splitting_sum
 -- name    : GlobalTheory.T.exists_selfDualLineLattice_splitting_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T11:17:39.520604+00:00
 -- url     : https://prove2.me/theorems/c3104bc0-26dd-5aa9-a96f-9bbf3fb2f42f

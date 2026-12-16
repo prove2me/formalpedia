@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_79.Thm_GlobalTheory_RealisationValues_values_eq_ord
 -- name    : GlobalTheory.RealisationValues.values_eq_ord
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T03:53:02.738296+00:00
 -- url     : https://prove2.me/theorems/3079f2f1-623b-58d7-9b36-cc3f0a0263d0

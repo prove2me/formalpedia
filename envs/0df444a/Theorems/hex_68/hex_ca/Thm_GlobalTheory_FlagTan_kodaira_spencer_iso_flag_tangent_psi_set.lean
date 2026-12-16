@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_ca.Thm_GlobalTheory_FlagTan_kodaira_spencer_iso_flag_tangent_psi_set
 -- name    : GlobalTheory.FlagTan.kodaira_spencer_iso_flag_tangent_psi_set
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T17:27:41.230685+00:00
 -- url     : https://prove2.me/theorems/68cabe49-2112-5b37-a033-aa206fe46ee3

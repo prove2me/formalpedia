@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_2e.Thm_GlobalTheory_T_trueColumns_row_sharp_bounds
 -- name    : GlobalTheory.T.trueColumns_row_sharp_bounds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T13:36:45.569401+00:00
 -- url     : https://prove2.me/theorems/3c2ed8e6-d4de-5ade-b652-52629fa3159a

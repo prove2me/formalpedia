@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_a7.Thm_OAI_NumberTheory_Transcendence_Mobile_Layout_ideal_obstruction_s841
 -- name    : OAI.NumberTheory.Transcendence.Mobile.Layout.ideal_obstruction_s841
--- status  : Open
+-- status  : Proved
 -- author  : @dbenbenn
 -- created : 2026-12-16T12:43:28.511964+00:00
 -- url     : https://prove2.me/theorems/21a7c658-cbbe-5474-b62d-4c0abe36877a

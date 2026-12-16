@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_2b.Thm_Formalism_MainNotions_G_CmpJ_PEvValChain_evValLe_of_wt
 -- name    : Formalism.MainNotions.G.CmpJ.PEvValChain.evValLe_of_wt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:26:34.126482+00:00
 -- url     : https://prove2.me/theorems/052b122c-5765-5871-8c21-17bcb79c03e5

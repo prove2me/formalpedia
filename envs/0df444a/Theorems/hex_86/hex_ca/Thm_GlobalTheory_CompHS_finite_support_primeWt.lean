@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_ca.Thm_GlobalTheory_CompHS_finite_support_primeWt
 -- name    : GlobalTheory.CompHS.finite_support_primeWt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:18:13.904276+00:00
 -- url     : https://prove2.me/theorems/86ca8811-0add-51ae-aeb5-bbec97e971e2

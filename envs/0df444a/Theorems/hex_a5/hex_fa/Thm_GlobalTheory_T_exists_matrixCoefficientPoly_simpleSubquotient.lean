@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_fa.Thm_GlobalTheory_T_exists_matrixCoefficientPoly_simpleSubquotient
 -- name    : GlobalTheory.T.exists_matrixCoefficientPoly_simpleSubquotient
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:34:53.692343+00:00
 -- url     : https://prove2.me/theorems/a5fa5dcc-0450-5db8-8af0-d99352be00d1

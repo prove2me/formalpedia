@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_b9.Thm_GlobalTheory_UkPart_ukPart_zmod
 -- name    : GlobalTheory.UkPart.ukPart_zmod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T12:06:20.289452+00:00
 -- url     : https://prove2.me/theorems/60b9cbb8-e048-5d9f-9d97-5607535d278e

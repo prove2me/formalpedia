@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_2f.Thm_GlobalTheory_LevelSeries_SerId_exists_forms_of_transSum
 -- name    : GlobalTheory.LevelSeries.SerId.exists_forms_of_transSum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T10:31:29.868932+00:00
 -- url     : https://prove2.me/theorems/da2fe925-8a6d-5db8-b501-ed2565119188

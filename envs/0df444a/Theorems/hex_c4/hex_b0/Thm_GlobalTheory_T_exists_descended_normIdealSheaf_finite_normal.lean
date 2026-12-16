@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_b0.Thm_GlobalTheory_T_exists_descended_normIdealSheaf_finite_normal
 -- name    : GlobalTheory.T.exists_descended_normIdealSheaf_finite_normal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:07:15.929882+00:00
 -- url     : https://prove2.me/theorems/c4b02bca-4663-516b-80fb-86b8cb9ec767

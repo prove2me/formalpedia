@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_cc.Thm_GlobalTheory_T_couplingCosetInFrames_preimage_under_lift
 -- name    : GlobalTheory.T.couplingCosetInFrames_preimage_under_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:45:21.391937+00:00
 -- url     : https://prove2.me/theorems/56cc8af9-3c1a-5d99-a371-1fff30f03d25

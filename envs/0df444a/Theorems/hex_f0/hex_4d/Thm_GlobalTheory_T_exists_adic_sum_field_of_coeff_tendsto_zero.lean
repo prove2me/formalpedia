@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_4d.Thm_GlobalTheory_T_exists_adic_sum_field_of_coeff_tendsto_zero
 -- name    : GlobalTheory.T.exists_adic_sum_field_of_coeff_tendsto_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:00:00.479168+00:00
 -- url     : https://prove2.me/theorems/f04dd66a-dd25-55e8-9ac1-dfd09d6f23af

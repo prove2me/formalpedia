@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_c1.Thm_GlobalTheory_T_chain_ideal_index_product
 -- name    : GlobalTheory.T.chain_ideal_index_product
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:34:38.354291+00:00
 -- url     : https://prove2.me/theorems/67c14727-d5dc-5b88-9435-30a0bb3b958b

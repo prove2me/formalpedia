@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_6d.Thm_GlobalTheory_QPl_LastOrb_lst_model
 -- name    : GlobalTheory.QPl.LastOrb.lst_model
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T16:19:46.664418+00:00
 -- url     : https://prove2.me/theorems/206d750d-2688-5dfe-b5e8-96a129f50eed

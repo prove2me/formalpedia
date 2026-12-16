@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_58.Thm_GlobalTheory_ThetaIsoGood_range_indVal
 -- name    : GlobalTheory.ThetaIsoGood.range_indVal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T17:09:56.661939+00:00
 -- url     : https://prove2.me/theorems/fc58c834-fedb-57e5-bb2b-0c5e408b5f8f

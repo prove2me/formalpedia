@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_8c.Thm_GlobalTheory_T_dualNumberReduction_tangent_framedPoint
 -- name    : GlobalTheory.T.dualNumberReduction_tangent_framedPoint
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:55:40.100054+00:00
 -- url     : https://prove2.me/theorems/b38ca19b-ff26-5f65-9c51-4136ed261d77

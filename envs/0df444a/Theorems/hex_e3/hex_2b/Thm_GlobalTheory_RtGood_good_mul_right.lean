@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_2b.Thm_GlobalTheory_RtGood_good_mul_right
 -- name    : GlobalTheory.RtGood.good_mul_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T02:53:21.730606+00:00
 -- url     : https://prove2.me/theorems/e32b211e-fc65-5b71-be1f-2c93f8c18581

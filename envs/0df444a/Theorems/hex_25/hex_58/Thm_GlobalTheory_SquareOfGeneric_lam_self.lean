@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_58.Thm_GlobalTheory_SquareOfGeneric_lam_self
 -- name    : GlobalTheory.SquareOfGeneric.lam_self
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:05:14.768592+00:00
 -- url     : https://prove2.me/theorems/2558b21d-9f27-5478-b708-91fbe004b33f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_64.Thm_GlobalTheory_T_exists_finite_normalization_iso
 -- name    : GlobalTheory.T.exists_finite_normalization_iso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:16:03.633479+00:00
 -- url     : https://prove2.me/theorems/c564228b-b026-5f85-8774-d8f1a00004e8

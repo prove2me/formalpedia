@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_37.Thm_GlobalTheory_T_exists_real_multiplication_uniformization
 -- name    : GlobalTheory.T.exists_real_multiplication_uniformization
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:36:14.647523+00:00
 -- url     : https://prove2.me/theorems/283754b6-dba3-5a8f-8f8d-3f115e2cbcdd

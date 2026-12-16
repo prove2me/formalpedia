@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_38.Thm_GlobalTheory_SiegLift_sq_eq_one_of_translDiff
 -- name    : GlobalTheory.SiegLift.sq_eq_one_of_translDiff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T21:51:01.506486+00:00
 -- url     : https://prove2.me/theorems/19381f89-9087-5b23-9215-aabe35db23c0

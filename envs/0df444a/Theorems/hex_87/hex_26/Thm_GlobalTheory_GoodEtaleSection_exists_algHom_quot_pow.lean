@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_26.Thm_GlobalTheory_GoodEtaleSection_exists_algHom_quot_pow
 -- name    : GlobalTheory.GoodEtaleSection.exists_algHom_quot_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T12:35:42.407331+00:00
 -- url     : https://prove2.me/theorems/8726308d-4375-50ff-b62e-af7606ec466c

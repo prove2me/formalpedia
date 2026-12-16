@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_82.Thm_GlobalTheory_T_crystallineClass_mem_hodgeFiltration_of_cechRep_zero
 -- name    : GlobalTheory.T.crystallineClass_mem_hodgeFiltration_of_cechRep_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:51:57.746764+00:00
 -- url     : https://prove2.me/theorems/11822a53-019f-5c1b-9dcf-c1bc48ddb1e7

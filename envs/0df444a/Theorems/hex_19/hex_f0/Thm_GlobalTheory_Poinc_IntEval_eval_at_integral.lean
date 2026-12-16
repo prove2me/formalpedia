@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_f0.Thm_GlobalTheory_Poinc_IntEval_eval_at_integral
 -- name    : GlobalTheory.Poinc.IntEval.eval_at_integral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T09:46:20.821918+00:00
 -- url     : https://prove2.me/theorems/19f06208-9043-582d-b266-6f96be3b4705

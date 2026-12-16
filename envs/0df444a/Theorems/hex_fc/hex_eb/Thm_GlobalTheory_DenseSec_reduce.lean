@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_eb.Thm_GlobalTheory_DenseSec_reduce
 -- name    : GlobalTheory.DenseSec.reduce
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T11:58:22.553017+00:00
 -- url     : https://prove2.me/theorems/fceb20ef-15d7-5289-9b01-54afc0c15421

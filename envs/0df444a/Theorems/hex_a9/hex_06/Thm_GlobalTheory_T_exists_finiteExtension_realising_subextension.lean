@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_06.Thm_GlobalTheory_T_exists_finiteExtension_realising_subextension
 -- name    : GlobalTheory.T.exists_finiteExtension_realising_subextension
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:11:10.238637+00:00
 -- url     : https://prove2.me/theorems/a9062b1d-8a11-5e03-b2f5-c54cc8188a6c

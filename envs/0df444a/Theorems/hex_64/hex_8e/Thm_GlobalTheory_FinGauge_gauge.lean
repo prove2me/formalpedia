@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_8e.Thm_GlobalTheory_FinGauge_gauge
 -- name    : GlobalTheory.FinGauge.gauge
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T12:48:13.725152+00:00
 -- url     : https://prove2.me/theorems/648e0436-add1-5ca6-bfa5-5a6bceb882e4

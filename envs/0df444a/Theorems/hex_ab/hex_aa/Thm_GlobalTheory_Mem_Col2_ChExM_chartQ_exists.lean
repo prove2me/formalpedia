@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_aa.Thm_GlobalTheory_Mem_Col2_ChExM_chartQ_exists
 -- name    : GlobalTheory.Mem.Col2.ChExM.chartQ_exists
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:50:30.691673+00:00
 -- url     : https://prove2.me/theorems/abaa1234-d5d4-510f-8ec3-ddb2d61c55ad

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_39.Thm_GlobalTheory_UPel_HT_SympAct_exists_sympActs
 -- name    : GlobalTheory.UPel.HT.SympAct.exists_sympActs
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:57:05.159597+00:00
 -- url     : https://prove2.me/theorems/fa39ae9d-59a0-51ba-808f-d9241d76e6f3

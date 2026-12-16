@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_ca.Thm_GlobalTheory_UnitaryEmbeddingColumns_mem_latV_iff
 -- name    : GlobalTheory.UnitaryEmbeddingColumns.mem_latV_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T17:17:47.553706+00:00
 -- url     : https://prove2.me/theorems/59ca3888-b272-50bb-808c-12d7d8277c3b

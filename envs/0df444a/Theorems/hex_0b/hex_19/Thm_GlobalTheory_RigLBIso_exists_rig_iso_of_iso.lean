@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_19.Thm_GlobalTheory_RigLBIso_exists_rig_iso_of_iso
 -- name    : GlobalTheory.RigLBIso.exists_rig_iso_of_iso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:59:16.885276+00:00
 -- url     : https://prove2.me/theorems/0b19f574-0a57-5d2a-97a0-8eca71cbb1b2

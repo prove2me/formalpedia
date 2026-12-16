@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_e6.Thm_GlobalTheory_SeeSawLaws_gsupp2_all
 -- name    : GlobalTheory.SeeSawLaws.gsupp2_all
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T11:30:45.060192+00:00
 -- url     : https://prove2.me/theorems/a2e6f3b7-1876-5d33-9c64-ecf661cc908b

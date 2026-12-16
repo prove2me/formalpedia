@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_7d.Thm_GlobalTheory_RowTens_jPer_van
 -- name    : GlobalTheory.RowTens.jPer_van
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T11:14:21.387571+00:00
 -- url     : https://prove2.me/theorems/db7d47ea-9721-5ff7-96af-8f998c05976c

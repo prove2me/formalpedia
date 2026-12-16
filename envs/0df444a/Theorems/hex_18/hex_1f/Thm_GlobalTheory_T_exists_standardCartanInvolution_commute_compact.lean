@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_1f.Thm_GlobalTheory_T_exists_standardCartanInvolution_commute_compact
 -- name    : GlobalTheory.T.exists_standardCartanInvolution_commute_compact
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-11T05:11:02.790069+00:00
 -- url     : https://prove2.me/theorems/181f0784-c541-58e2-bf5e-8b9c938793ba

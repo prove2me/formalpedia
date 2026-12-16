@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_60.Thm_GlobalTheory_RowKFix_LocProd_detIdl_eq
 -- name    : GlobalTheory.RowKFix.LocProd.detIdl_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T11:12:42.621772+00:00
 -- url     : https://prove2.me/theorems/9b60eed9-5e13-5b59-8746-6a6dbd758ba7

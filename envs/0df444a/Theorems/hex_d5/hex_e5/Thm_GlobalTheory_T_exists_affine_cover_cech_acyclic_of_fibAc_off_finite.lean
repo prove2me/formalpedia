@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_e5.Thm_GlobalTheory_T_exists_affine_cover_cech_acyclic_of_fibAc_off_finite
 -- name    : GlobalTheory.T.exists_affine_cover_cech_acyclic_of_fibAc_off_finite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:00:27.211032+00:00
 -- url     : https://prove2.me/theorems/d5e5e65c-1adc-5d78-8b25-0dd9b6016fa0

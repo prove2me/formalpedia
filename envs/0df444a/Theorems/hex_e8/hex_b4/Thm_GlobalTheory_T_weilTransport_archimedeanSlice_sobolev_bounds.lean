@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_b4.Thm_GlobalTheory_T_weilTransport_archimedeanSlice_sobolev_bounds
 -- name    : GlobalTheory.T.weilTransport_archimedeanSlice_sobolev_bounds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T13:06:20.961483+00:00
 -- url     : https://prove2.me/theorems/e8b4dc72-cd0e-5de7-82a6-44c8242e1a98

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_14.Thm_GlobalTheory_T_definiteLift_comm_levelPrimeOperators
 -- name    : GlobalTheory.T.definiteLift_comm_levelPrimeOperators
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:55:03.800843+00:00
 -- url     : https://prove2.me/theorems/cc14a5f2-d7c1-504b-bf4b-dfe64983b516

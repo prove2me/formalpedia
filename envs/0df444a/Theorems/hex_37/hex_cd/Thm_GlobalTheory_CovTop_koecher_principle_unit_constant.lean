@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_cd.Thm_GlobalTheory_CovTop_koecher_principle_unit_constant
 -- name    : GlobalTheory.CovTop.koecher_principle_unit_constant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T12:53:35.731397+00:00
 -- url     : https://prove2.me/theorems/37cd31a3-bc6a-50da-98ee-53b3a2e676b2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_da.Thm_GlobalTheory_HeckeTrace_heckeTrace_eq_orbital
 -- name    : GlobalTheory.HeckeTrace.heckeTrace_eq_orbital
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:06:58.656989+00:00
 -- url     : https://prove2.me/theorems/18da9250-ed75-5651-8014-ce9e8c5ee3e6

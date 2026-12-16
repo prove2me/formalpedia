@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_6c.Thm_GlobalTheory_KxPoint_pointOf_base
 -- name    : GlobalTheory.KxPoint.pointOf_base
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T03:40:31.612533+00:00
 -- url     : https://prove2.me/theorems/606c21f4-04e6-5ca5-83b2-895261050f43

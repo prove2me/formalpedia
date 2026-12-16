@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_bb.Thm_GlobalTheory_T_exists_pullback_eighth_power_endomorphisms_field_point
 -- name    : GlobalTheory.T.exists_pullback_eighth_power_endomorphisms_field_point
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:33:32.102686+00:00
 -- url     : https://prove2.me/theorems/babbf8d1-4ccd-5d32-be57-fc55fe0f256a

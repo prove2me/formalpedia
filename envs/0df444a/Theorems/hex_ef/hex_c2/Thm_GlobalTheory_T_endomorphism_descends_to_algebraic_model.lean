@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_c2.Thm_GlobalTheory_T_endomorphism_descends_to_algebraic_model
 -- name    : GlobalTheory.T.endomorphism_descends_to_algebraic_model
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:55:02.791656+00:00
 -- url     : https://prove2.me/theorems/efc25f6b-bf4b-5bf7-93b6-95939780b4d2

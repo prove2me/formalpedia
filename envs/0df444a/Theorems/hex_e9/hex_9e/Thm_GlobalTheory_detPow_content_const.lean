@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_9e.Thm_GlobalTheory_detPow_content_const
 -- name    : GlobalTheory.detPow_content_const
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T16:18:09.97067+00:00
 -- url     : https://prove2.me/theorems/e99e3154-3c81-51ac-a228-c8292d64a49f

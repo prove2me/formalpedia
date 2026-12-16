@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_1f.Thm_GlobalTheory_T_deep_existence_statement
 -- name    : GlobalTheory.T.deep_existence_statement
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:55:04.772814+00:00
 -- url     : https://prove2.me/theorems/b31f6a78-3584-59ae-8ce1-5f31b9bd9e7b

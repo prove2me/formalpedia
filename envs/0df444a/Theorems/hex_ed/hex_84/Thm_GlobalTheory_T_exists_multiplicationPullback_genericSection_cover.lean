@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_84.Thm_GlobalTheory_T_exists_multiplicationPullback_genericSection_cover
 -- name    : GlobalTheory.T.exists_multiplicationPullback_genericSection_cover
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:27:02.14742+00:00
 -- url     : https://prove2.me/theorems/ed844b80-2fda-53b0-a0d7-ba1ca3763d16

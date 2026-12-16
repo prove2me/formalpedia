@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_ca.Thm_GlobalTheory_FockBridge_Bridge_L_eigtop
 -- name    : GlobalTheory.FockBridge.Bridge.L_eigtop
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T12:53:57.548641+00:00
 -- url     : https://prove2.me/theorems/a7ca33f1-ef14-5d87-85fe-340f36d719b4

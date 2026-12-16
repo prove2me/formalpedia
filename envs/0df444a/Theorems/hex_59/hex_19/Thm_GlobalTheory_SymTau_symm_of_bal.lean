@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_19.Thm_GlobalTheory_SymTau_symm_of_bal
 -- name    : GlobalTheory.SymTau.symm_of_bal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:19:53.545735+00:00
 -- url     : https://prove2.me/theorems/5919064b-8047-5be3-86bc-b34d07d57519

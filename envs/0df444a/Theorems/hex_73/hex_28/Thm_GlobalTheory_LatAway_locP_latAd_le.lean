@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_28.Thm_GlobalTheory_LatAway_locP_latAd_le
 -- name    : GlobalTheory.LatAway.locP_latAd_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-11T06:44:16.783425+00:00
 -- url     : https://prove2.me/theorems/73287674-dae8-5944-9d3f-9a3956a7daf0

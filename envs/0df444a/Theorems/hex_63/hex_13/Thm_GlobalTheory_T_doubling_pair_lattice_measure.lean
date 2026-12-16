@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_13.Thm_GlobalTheory_T_doubling_pair_lattice_measure
 -- name    : GlobalTheory.T.doubling_pair_lattice_measure
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:52:40.609362+00:00
 -- url     : https://prove2.me/theorems/63132056-a9c7-5d41-935a-8b6cd33883d2

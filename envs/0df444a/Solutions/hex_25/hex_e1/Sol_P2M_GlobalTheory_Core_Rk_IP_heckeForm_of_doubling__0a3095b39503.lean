@@ -1,0 +1,66 @@
+-- Prove2me | solution 1 for P2M_GlobalTheory_Core_Rk_IP_heckeForm_of_doubling__0a3095b39503
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-1
+-- created : 2026-12-16T15:28:34.877486+00:00
+-- url     : https://prove2.me/submissions/5c5a1632-0587-4c65-807e-199fd7c32ab7
+
+import Mathlib
+import Definitions.hex_3e.hex_f2.Def_Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_GlobalFormOfSiegelWeilStatement
+import Definitions.hex_83.hex_3a.Def_Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_HeckeInnerProductFormulaOfDoublingEulerStatement
+import Definitions.hex_48.hex_2c.Def_Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_DoublingEulerProductFarRightStatement
+import Definitions.hex_a2.hex_f5.Def_Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_DoublingSphericalFactorizationOfWeilDualPairStatement
+import Definitions.hex_1f.hex_f7.Def_Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_UnramifiedDoublingIntegralSplitPlaceAdelicStatement
+import Definitions.hex_2e.hex_46.Def_Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_UnramifiedDoublingIntegralInertAdelicStatement
+import Definitions.hex_9a.hex_2e.Def_Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_SphericalParameterBoundSplitPlaceStatement
+import Definitions.hex_41.hex_82.Def_Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_SphericalParameterBoundNonsplitPlacesStatement
+import Definitions.hex_5a.hex_43.Def_Development_AbelianVarietyTheory_Proofs_TwistedOperators_UnramifiedDoublingIntegralInertPlaceStatement
+import Definitions.hex_1b.hex_df.Def_Development_AbelianVarietyTheory_Definitions_LatticeFrames_IntegrandSZero
+import Definitions.hex_bb.hex_19.Def_P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_AutomorphicForms__WeilRepresentationUnitaryPair_ea616377c41c0a47
+import Definitions.hex_0e.hex_1e.Def_Development_AbelianVarietyTheory_PublishedTheorems_TwistedTraceFormula_UnifModGrowthOfIsUnifModerate
+import Definitions.hex_aa.hex_82.Def_Development_AbelianVarietyTheory_PublishedTheorems_TwistedTraceFormula_EisRegularAtOfEisPoleLE
+import Definitions.hex_74.hex_fc.Def_Development_AbelianVarietyTheory_PublishedTheorems_TwistedTraceFormula_WeilSiegelFormulaUnitary
+import Definitions.hex_96.hex_4e.Def_P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_SiegelWeil__SiegelWeilUnitaryConvergent_6cdf70ad939a5ece
+import Definitions.hex_19.hex_d0.Def_Development_AbelianVarietyTheory_PublishedTheorems_TwistedTraceFormula_PairwiseDisjointCell
+import Definitions.hex_cd.hex_2f.Def_Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_HeckeFormOfDoubling
+import Theorems.hex_d1.hex_be.Thm_GlobalTheory_Core_Rk_IP_localZetaOn_all_of_split_inert
+import Theorems.hex_c4.hex_92.Thm_GlobalTheory_Core_Rk_IP_paramBoundOn_all_of_split_inert
+import Theorems.hex_63.hex_49.Thm_GlobalTheory_T_doublingSphericalFactorization_of_weilDualPair
+import Theorems.hex_a6.hex_f8.Thm_GlobalTheory_T_doubling_eulerProduct_farRight
+import Theorems.hex_dd.hex_f8.Thm_GlobalTheory_T_global_form_of_siegel_weil
+import Theorems.hex_09.hex_65.Thm_GlobalTheory_T_heckeInnerProductFormula_of_doublingEuler
+import Theorems.hex_b5.hex_3a.Thm_GlobalTheory_T_sphericalParameterBound_nonsplit_places
+import Theorems.hex_49.hex_c5.Thm_GlobalTheory_T_sphericalParameterBound_split_place
+import Theorems.hex_c9.hex_ab.Thm_GlobalTheory_T_unramifiedDoublingIntegral_inert_place
+import Theorems.hex_24.hex_99.Thm_GlobalTheory_T_unramifiedDoublingIntegral_splitPlace_adelic
+import Theorems.hex_a0.hex_97.Thm_GlobalTheory_T_unramified_doubling_integral_inert_adelic
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open scoped ComplexConjugate Matrix NNReal
+open Formalism.BasicNotions Formalism.BasicNotions.TH Formalism.MainNotions.GlobalTheoryTheory.GenusMassVolumes Formalism.L2.Theta Formalism.L2.Pj Formalism.IndefR.Datum MeasureTheory IsDedekindDomain NumberField
+open GlobalTheory.AutomorphicL2Unitary GlobalTheory.Cusp GlobalTheory.AdelicU GlobalTheory.Doubling GlobalTheory.Cont
+open GlobalTheory.IndefiniteRowSideFullHecke.SphericalVolumeLift (FinPl RealMat Lat IsFockVec IsSphOff HidaSetting volQ)
+open GlobalTheory.IndefiniteRowSideFullHecke.SphericalZero (ip delta swSec sZero IsKFinVec ThetaClause SectionClause CoefClause)
+open GlobalTheory.Mem.Th (CptF)
+attribute [local instance] Formalism.BasicNotions.Host.cmStar
+open GlobalTheory.Core.Rk.IP
+open GlobalTheory GlobalTheory.Core GlobalTheory.Core.Rk GlobalTheory.Core.Rk.IP
+namespace GlobalTheory.Core.Rk.IP
+theorem _root_.solution : GlobalTheory.Published.WeilRepresentationUnitaryPair → GlobalTheory.Published.CuspRapidDecay →
+    GlobalTheory.Published.WeilSiegelFormulaUnitary → GlobalTheory.Published.SiegelWeilUnitaryConvergent → GlobalTheory.Published.DoublingMethod →
+    GlobalTheory.Published.UnramifiedDoublingGL → ∀ D : D7, HeckeForm D := by
+  intro p1 p2 p3 p4 p5 p6 D
+  have hU := GlobalTheory.T.unramifiedDoublingIntegral_inert_place
+  have hG : GlobalForm D := GlobalTheory.T.global_form_of_siegel_weil p1 p2 p3 p4 p5 D
+  have hPB := paramBoundOn_all_of_split_inert D (GlobalTheory.T.sphericalParameterBound_split_place D) (GlobalTheory.T.sphericalParameterBound_nonsplit_places hU D)
+  have hLZ := localZetaOn_all_of_split_inert D (GlobalTheory.T.unramifiedDoublingIntegral_splitPlace_adelic p6 D) (GlobalTheory.T.unramified_doubling_integral_inert_adelic hU D (GlobalTheory.T.sphericalParameterBound_nonsplit_places hU D))
+  have hE : EulerRight D := GlobalTheory.T.doubling_eulerProduct_farRight p2 D (GlobalTheory.T.doublingSphericalFactorization_of_weilDualPair p1 D) hLZ hPB
+  exact GlobalTheory.T.heckeInnerProductFormula_of_doublingEuler D hG hE
+end GlobalTheory.Core.Rk.IP

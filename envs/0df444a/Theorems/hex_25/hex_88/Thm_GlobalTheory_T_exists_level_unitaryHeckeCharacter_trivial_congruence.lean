@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_88.Thm_GlobalTheory_T_exists_level_unitaryHeckeCharacter_trivial_congruence
 -- name    : GlobalTheory.T.exists_level_unitaryHeckeCharacter_trivial_congruence
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:27:13.935074+00:00
 -- url     : https://prove2.me/theorems/25885b57-f46e-563f-afef-2a255b03c7fd

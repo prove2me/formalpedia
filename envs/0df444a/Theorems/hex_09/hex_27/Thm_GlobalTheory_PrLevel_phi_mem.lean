@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_27.Thm_GlobalTheory_PrLevel_phi_mem
 -- name    : GlobalTheory.PrLevel.phi_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:20:27.689483+00:00
 -- url     : https://prove2.me/theorems/0927952d-8905-5068-beea-0d17b10c5dfe

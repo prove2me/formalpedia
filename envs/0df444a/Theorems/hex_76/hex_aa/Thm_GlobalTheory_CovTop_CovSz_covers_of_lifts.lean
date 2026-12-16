@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_aa.Thm_GlobalTheory_CovTop_CovSz_covers_of_lifts
 -- name    : GlobalTheory.CovTop.CovSz.covers_of_lifts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:45:03.995645+00:00
 -- url     : https://prove2.me/theorems/76aa9ed9-9dd8-543f-8bf2-550af45c4936

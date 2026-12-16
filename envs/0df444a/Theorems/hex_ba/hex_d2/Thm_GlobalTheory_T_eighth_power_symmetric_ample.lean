@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_d2.Thm_GlobalTheory_T_eighth_power_symmetric_ample
 -- name    : GlobalTheory.T.eighth_power_symmetric_ample
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:54:04.524846+00:00
 -- url     : https://prove2.me/theorems/bad2b3b1-54fe-50f6-add5-1e91d04e9706

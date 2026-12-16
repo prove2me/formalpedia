@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_9e.Thm_GlobalTheory_TwV_AwayLat_sup_smul_le_locP
 -- name    : GlobalTheory.TwV.AwayLat.sup_smul_le_locP
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T17:12:30.465569+00:00
 -- url     : https://prove2.me/theorems/4e9e6f3e-6d9e-5188-a019-beee69d28af4

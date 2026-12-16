@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_9c.Thm_GlobalTheory_RSTheta_continuous_of_mem_or
 -- name    : GlobalTheory.RSTheta.continuous_of_mem_or
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-14T06:03:06.889173+00:00
 -- url     : https://prove2.me/theorems/cb9cd0e4-f7cb-55a2-909e-95e59091a80a

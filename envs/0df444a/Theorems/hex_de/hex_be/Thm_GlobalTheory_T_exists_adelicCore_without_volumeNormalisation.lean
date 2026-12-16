@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_be.Thm_GlobalTheory_T_exists_adelicCore_without_volumeNormalisation
 -- name    : GlobalTheory.T.exists_adelicCore_without_volumeNormalisation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T07:48:12.366031+00:00
 -- url     : https://prove2.me/theorems/debe10c9-1d4f-504a-8f4f-a383f0d4ad4e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_cf.Thm_GlobalTheory_CompanionTheory_Ar_Short_Crofton_LayerCake_le_lay_add_one
 -- name    : GlobalTheory.CompanionTheory.Ar.Short.Crofton.LayerCake.le_lay_add_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:16:28.711168+00:00
 -- url     : https://prove2.me/theorems/e3cf50af-ed56-516a-b4d3-b842848fce7c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_58.Thm_PositivityTheory_Rg_Sw_Glob_AW_uniq_dec
 -- name    : PositivityTheory.Rg.Sw.Glob.AW.uniq_dec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T15:05:12.652529+00:00
 -- url     : https://prove2.me/theorems/bf58061c-8bf7-51f0-b039-790e89d29a5d

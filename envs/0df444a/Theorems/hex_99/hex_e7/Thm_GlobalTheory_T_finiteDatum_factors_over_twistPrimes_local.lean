@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_e7.Thm_GlobalTheory_T_finiteDatum_factors_over_twistPrimes_local
 -- name    : GlobalTheory.T.finiteDatum_factors_over_twistPrimes_local
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:06:29.864768+00:00
 -- url     : https://prove2.me/theorems/99e7f1c0-0db9-547b-810d-90dbb1e02375

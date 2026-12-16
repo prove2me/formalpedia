@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_56.Thm_GlobalTheory_T_etaleExtension_degreeTwo_constants
 -- name    : GlobalTheory.T.etaleExtension_degreeTwo_constants
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T12:32:37.841851+00:00
 -- url     : https://prove2.me/theorems/7e56e5c4-9276-53ef-8acb-0d2a979fd1ca

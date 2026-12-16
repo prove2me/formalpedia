@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_ab.Thm_GlobalTheory_InertLineTrans_glue_mulVec
 -- name    : GlobalTheory.InertLineTrans.glue_mulVec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T11:53:42.972581+00:00
 -- url     : https://prove2.me/theorems/9fab37cd-80ec-597f-8600-01e9a85b5f36

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_39.Thm_GlobalTheory_GraphLocal_exists_locModel_graph
 -- name    : GlobalTheory.GraphLocal.exists_locModel_graph
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T12:56:15.829662+00:00
 -- url     : https://prove2.me/theorems/af3926c2-2724-554a-9436-95c95e6ac2d2

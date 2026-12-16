@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_2a.Thm_GlobalTheory_SubstIntertw_isStd_stdChar
 -- name    : GlobalTheory.SubstIntertw.isStd_stdChar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T21:44:00.476704+00:00
 -- url     : https://prove2.me/theorems/b52ac4da-9e3f-5102-aa83-49f0c2dfeaf8

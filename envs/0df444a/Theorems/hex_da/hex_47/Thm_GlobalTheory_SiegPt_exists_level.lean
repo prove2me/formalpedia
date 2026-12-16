@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_47.Thm_GlobalTheory_SiegPt_exists_level
 -- name    : GlobalTheory.SiegPt.exists_level
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T05:15:09.169758+00:00
 -- url     : https://prove2.me/theorems/da474a54-843d-5dcf-8147-06883d993875

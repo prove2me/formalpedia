@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_65.Thm_GlobalTheory_RowRep_locAt_row
 -- name    : GlobalTheory.RowRep.locAt_row
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T11:11:33.157137+00:00
 -- url     : https://prove2.me/theorems/0865af5a-d3e5-539a-9084-2c573851f98d

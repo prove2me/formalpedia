@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_ba.Thm_GlobalTheory_FinPl_Frame_isLat_intVec_iff
 -- name    : GlobalTheory.FinPl.Frame.isLat_intVec_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:17:08.508046+00:00
 -- url     : https://prove2.me/theorems/78babb31-5ad9-5e1b-b17a-c262596dbd73

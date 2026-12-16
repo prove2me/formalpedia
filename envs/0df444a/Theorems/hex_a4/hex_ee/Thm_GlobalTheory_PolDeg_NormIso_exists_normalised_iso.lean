@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_ee.Thm_GlobalTheory_PolDeg_NormIso_exists_normalised_iso
 -- name    : GlobalTheory.PolDeg.NormIso.exists_normalised_iso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:09:54.409121+00:00
 -- url     : https://prove2.me/theorems/a4eed5bb-4da3-521c-8d73-c33b8b9eb816

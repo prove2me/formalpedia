@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_ef.Thm_GlobalTheory_T_exists_finite_normal_noetherian_cover_fractionFieldExt
 -- name    : GlobalTheory.T.exists_finite_normal_noetherian_cover_fractionFieldExt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:09:44.679249+00:00
 -- url     : https://prove2.me/theorems/29ef5acc-d4e6-58e8-afa5-94f3790583c2

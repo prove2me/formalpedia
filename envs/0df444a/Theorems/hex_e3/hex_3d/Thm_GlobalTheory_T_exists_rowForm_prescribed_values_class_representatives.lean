@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_3d.Thm_GlobalTheory_T_exists_rowForm_prescribed_values_class_representatives
 -- name    : GlobalTheory.T.exists_rowForm_prescribed_values_class_representatives
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:31:48.166561+00:00
 -- url     : https://prove2.me/theorems/e33d8eec-18e2-5988-a095-67f33e28a8ba

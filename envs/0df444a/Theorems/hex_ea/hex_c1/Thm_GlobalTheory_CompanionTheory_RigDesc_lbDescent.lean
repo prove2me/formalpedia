@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_c1.Thm_GlobalTheory_CompanionTheory_RigDesc_lbDescent
 -- name    : GlobalTheory.CompanionTheory.RigDesc.lbDescent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-11T06:18:35.57069+00:00
 -- url     : https://prove2.me/theorems/eac16e86-3ff6-5ed4-b5e3-8eaa3df43541

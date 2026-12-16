@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_ef.Thm_GlobalTheory_T_deeperTheta_value_image_eq_image_value
 -- name    : GlobalTheory.T.deeperTheta_value_image_eq_image_value
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:52:40.692721+00:00
 -- url     : https://prove2.me/theorems/a0ef1282-1473-5985-8ffc-0a68e7fd7355

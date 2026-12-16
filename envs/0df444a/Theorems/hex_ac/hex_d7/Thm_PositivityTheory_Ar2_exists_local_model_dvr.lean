@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_d7.Thm_PositivityTheory_Ar2_exists_local_model_dvr
 -- name    : PositivityTheory.Ar2.exists_local_model_dvr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:31:49.659808+00:00
 -- url     : https://prove2.me/theorems/acd704b0-f3e9-55c6-a949-4522fa3bdb2e

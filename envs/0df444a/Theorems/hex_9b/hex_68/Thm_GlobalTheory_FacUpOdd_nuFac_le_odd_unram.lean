@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_68.Thm_GlobalTheory_FacUpOdd_nuFac_le_odd_unram
 -- name    : GlobalTheory.FacUpOdd.nuFac_le_odd_unram
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:09:46.812338+00:00
 -- url     : https://prove2.me/theorems/9b68f0dc-cb98-5292-81b0-2aef12bec8d0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_5e.Thm_GlobalTheory_T_eighthPower_trivialisation_eq_unit_mul_monomial
 -- name    : GlobalTheory.T.eighthPower_trivialisation_eq_unit_mul_monomial
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:55:33.092084+00:00
 -- url     : https://prove2.me/theorems/555ec15e-b4b6-5c3c-a2f1-d224c70c6f8b

@@ -261,12 +261,12 @@
 {"parent": "GlobalTheory.PtExt.lift_spOver", "child": "GlobalTheory.ZJ.KerSubgroup.Rel.comp", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.PtExt.lift_spOver", "child": "GlobalTheory.MemKL.comp", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.PtExt.lift_spOver", "child": "GlobalTheory.MapToProj.Propor.comp", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.T.freeBallCentre_interpolation_detWeight_smallSignature", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_ExistsArchOne", "via": ["statement"]}
-{"parent": "GlobalTheory.T.freeBallCentre_interpolation_detWeight_smallSignature", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_FreeBallCentreInterpolationDetWeightSmallSignatu", "via": ["statement"]}
-{"parent": "GlobalTheory.T.freeBallCentre_interpolation_detWeight_smallSignature", "child": "Development_AbelianVarietyTheory_BlockTheory_PoincareCuspForms_SmallUnipotentElements", "via": ["statement"]}
-{"parent": "GlobalTheory.T.freeBallCentre_interpolation_detWeight_smallSignature", "child": "GlobalTheory.ThetaTrace.IsRepsModTors.card", "via": ["statement"]}
-{"parent": "GlobalTheory.T.freeBallCentre_interpolation_detWeight_smallSignature", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_FreeBallCentreInterpolationDetWeightSmallSignatuStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.T.freeBallCentre_interpolation_detWeight_smallSignature", "child": "Development_AbelianVarietyTheory_Definitions_UpperBounds_FreeBallIffOfDimXEqZero", "via": ["statement"]}
+{"parent": "GlobalTheory.T.freeBallCentre_interpolation_detWeight_smallSignature", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_ExistsArchOne", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.freeBallCentre_interpolation_detWeight_smallSignature", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_FreeBallCentreInterpolationDetWeightSmallSignatu", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.freeBallCentre_interpolation_detWeight_smallSignature", "child": "Development_AbelianVarietyTheory_BlockTheory_PoincareCuspForms_SmallUnipotentElements", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.freeBallCentre_interpolation_detWeight_smallSignature", "child": "GlobalTheory.ThetaTrace.IsRepsModTors.card", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.freeBallCentre_interpolation_detWeight_smallSignature", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_FreeBallCentreInterpolationDetWeightSmallSignatuStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.freeBallCentre_interpolation_detWeight_smallSignature", "child": "Development_AbelianVarietyTheory_Definitions_UpperBounds_FreeBallIffOfDimXEqZero", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.HopfLe.th_backS", "child": "GlobalTheory.SpecialTorsion.Killed.comp", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.HopfLe.th_backS", "child": "GlobalTheory.ZH.RatModel.IsHom.comp", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.HopfLe.th_backS", "child": "GlobalTheory.IsAlgebraicIn.comp", "via": ["solution", "statement"]}
@@ -4465,24 +4465,24 @@
 {"parent": "GlobalTheory.Core.Rk.IP.normSq_theta_modGrowth_big", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_DoublingMapThetaIdentityAnyWeilData", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Core.Rk.IP.normSq_theta_modGrowth_big", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_DoublingSiegelWeilSectionMemDegeneratePrincipalSStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Core.Rk.IP.normSq_theta_modGrowth_big", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_ImportsBis", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.IntWtRead.cuspW_eq_zero_of_reading", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_Divisors__DenseInterior_23def473f6482931", "via": ["statement"]}
-{"parent": "GlobalTheory.IntWtRead.cuspW_eq_zero_of_reading", "child": "Development_AbelianVarietyTheory_Proofs_UnitaryExistence_ExistsFramedPointBaseChangeAlgebraMap", "via": ["statement"]}
-{"parent": "GlobalTheory.IntWtRead.cuspW_eq_zero_of_reading", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_EqZeroOfRestrictionsVanish", "via": ["statement"]}
-{"parent": "GlobalTheory.IntWtRead.cuspW_eq_zero_of_reading", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_AbelianSchemeLawsUnconditional", "via": ["statement"]}
-{"parent": "GlobalTheory.IntWtRead.cuspW_eq_zero_of_reading", "child": "Development_AbelianVarietyTheory_Proofs_HeightProofs_VolPairExAndFinVol", "via": ["statement"]}
-{"parent": "GlobalTheory.IntWtRead.cuspW_eq_zero_of_reading", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_P22", "via": ["statement"]}
-{"parent": "GlobalTheory.IntWtRead.cuspW_eq_zero_of_reading", "child": "Development_AbelianVarietyTheory_Proofs_UnitaryExistence_FramedModuliAlgebraicLawsChartWeightIntegrality", "via": ["statement"]}
-{"parent": "GlobalTheory.IntWtRead.cuspW_eq_zero_of_reading", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_ExistsCoreGoodMatch", "via": ["statement"]}
-{"parent": "GlobalTheory.IntWtRead.cuspW_eq_zero_of_reading", "child": "ReciprocityTheory.L2DbarEstimates.Ck.d", "via": ["statement"]}
-{"parent": "GlobalTheory.IntWtRead.cuspW_eq_zero_of_reading", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_Divisors__CrysToDRBijective_ca93d872d6a16924", "via": ["statement"]}
-{"parent": "GlobalTheory.IntWtRead.cuspW_eq_zero_of_reading", "child": "Formalism_LocalToGlobal_ProjectiveLattices_ReadQuot", "via": ["statement"]}
-{"parent": "GlobalTheory.IntWtRead.cuspW_eq_zero_of_reading", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_WellChosen", "via": ["statement"]}
-{"parent": "GlobalTheory.IntWtRead.cuspW_eq_zero_of_reading", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_ToKnownTheoremsOf", "via": ["statement"]}
-{"parent": "GlobalTheory.IntWtRead.cuspW_eq_zero_of_reading", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_Divisors__GeometricallyConnectedOfIsIsoRestrict_f3ea578707b0384e", "via": ["statement"]}
-{"parent": "GlobalTheory.IntWtRead.cuspW_eq_zero_of_reading", "child": "Development_AbelianVarietyTheory_Counterexamples_LevelGroupExamples_LocClauseOfUnifPlaces", "via": ["statement"]}
-{"parent": "GlobalTheory.IntWtRead.cuspW_eq_zero_of_reading", "child": "Formalism_LocalToGlobal_ProjectiveLattices_ReadLeaves", "via": ["statement"]}
-{"parent": "GlobalTheory.IntWtRead.cuspW_eq_zero_of_reading", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_Divisors__IsLogCanonicalMultipleCanonical_ba147a4b1805030e", "via": ["statement"]}
-{"parent": "GlobalTheory.IntWtRead.cuspW_eq_zero_of_reading", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_CuspIso", "via": ["statement"]}
+{"parent": "GlobalTheory.IntWtRead.cuspW_eq_zero_of_reading", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_Divisors__DenseInterior_23def473f6482931", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.IntWtRead.cuspW_eq_zero_of_reading", "child": "Development_AbelianVarietyTheory_Proofs_UnitaryExistence_ExistsFramedPointBaseChangeAlgebraMap", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.IntWtRead.cuspW_eq_zero_of_reading", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_EqZeroOfRestrictionsVanish", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.IntWtRead.cuspW_eq_zero_of_reading", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_AbelianSchemeLawsUnconditional", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.IntWtRead.cuspW_eq_zero_of_reading", "child": "Development_AbelianVarietyTheory_Proofs_HeightProofs_VolPairExAndFinVol", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.IntWtRead.cuspW_eq_zero_of_reading", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_P22", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.IntWtRead.cuspW_eq_zero_of_reading", "child": "Development_AbelianVarietyTheory_Proofs_UnitaryExistence_FramedModuliAlgebraicLawsChartWeightIntegrality", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.IntWtRead.cuspW_eq_zero_of_reading", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_ExistsCoreGoodMatch", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.IntWtRead.cuspW_eq_zero_of_reading", "child": "ReciprocityTheory.L2DbarEstimates.Ck.d", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.IntWtRead.cuspW_eq_zero_of_reading", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_Divisors__CrysToDRBijective_ca93d872d6a16924", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.IntWtRead.cuspW_eq_zero_of_reading", "child": "Formalism_LocalToGlobal_ProjectiveLattices_ReadQuot", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.IntWtRead.cuspW_eq_zero_of_reading", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_WellChosen", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.IntWtRead.cuspW_eq_zero_of_reading", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_ToKnownTheoremsOf", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.IntWtRead.cuspW_eq_zero_of_reading", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_Divisors__GeometricallyConnectedOfIsIsoRestrict_f3ea578707b0384e", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.IntWtRead.cuspW_eq_zero_of_reading", "child": "Development_AbelianVarietyTheory_Counterexamples_LevelGroupExamples_LocClauseOfUnifPlaces", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.IntWtRead.cuspW_eq_zero_of_reading", "child": "Formalism_LocalToGlobal_ProjectiveLattices_ReadLeaves", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.IntWtRead.cuspW_eq_zero_of_reading", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_Divisors__IsLogCanonicalMultipleCanonical_ba147a4b1805030e", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.IntWtRead.cuspW_eq_zero_of_reading", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_CuspIso", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ConjRefTup.conjFun_base_root", "child": "GlobalTheory.Phase.IsMu.ph", "via": ["statement"]}
 {"parent": "GlobalTheory.ConjRefTup.conjFun_base_root", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_GenReads", "via": ["statement"]}
 {"parent": "GlobalTheory.ConjRefTup.conjFun_base_root", "child": "Development_AbelianVarietyTheory_Definitions_NonGaloisDescent_ConjTupRefl", "via": ["statement"]}

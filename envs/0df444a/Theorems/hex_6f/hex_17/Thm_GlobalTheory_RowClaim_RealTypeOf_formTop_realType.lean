@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_17.Thm_GlobalTheory_RowClaim_RealTypeOf_formTop_realType
 -- name    : GlobalTheory.RowClaim.RealTypeOf.formTop_realType
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T11:05:28.260757+00:00
 -- url     : https://prove2.me/theorems/6f1743e5-7f00-5eb0-b5f1-6ae1163dd1ce

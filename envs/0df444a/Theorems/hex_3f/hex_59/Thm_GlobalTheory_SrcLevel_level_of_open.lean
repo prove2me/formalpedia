@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_59.Thm_GlobalTheory_SrcLevel_level_of_open
 -- name    : GlobalTheory.SrcLevel.level_of_open
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:11:04.401576+00:00
 -- url     : https://prove2.me/theorems/3f59ecc6-4fdf-5c1b-93b8-4480ce393286

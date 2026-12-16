@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_a0.Thm_GlobalTheory_EtaAn_etEx_deg_two
 -- name    : GlobalTheory.EtaAn.etEx_deg_two
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T12:15:47.673685+00:00
 -- url     : https://prove2.me/theorems/4fa0bf25-3492-582b-acf7-3032a56c888e

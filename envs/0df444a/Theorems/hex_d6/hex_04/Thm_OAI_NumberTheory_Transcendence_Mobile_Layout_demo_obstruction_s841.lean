@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_04.Thm_OAI_NumberTheory_Transcendence_Mobile_Layout_demo_obstruction_s841
 -- name    : OAI.NumberTheory.Transcendence.Mobile.Layout.demo_obstruction_s841
--- status  : Open
+-- status  : Proved
 -- author  : @dbenbenn
 -- created : 2026-12-16T12:39:36.001712+00:00
 -- url     : https://prove2.me/theorems/d604cf19-4361-5104-acb9-668ee76a9dab

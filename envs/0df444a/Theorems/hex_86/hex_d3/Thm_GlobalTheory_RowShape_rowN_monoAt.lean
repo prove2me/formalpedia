@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_d3.Thm_GlobalTheory_RowShape_rowN_monoAt
 -- name    : GlobalTheory.RowShape.rowN_monoAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T11:20:17.65318+00:00
 -- url     : https://prove2.me/theorems/86d3cb38-da77-5427-b0e5-bc3849bb6745

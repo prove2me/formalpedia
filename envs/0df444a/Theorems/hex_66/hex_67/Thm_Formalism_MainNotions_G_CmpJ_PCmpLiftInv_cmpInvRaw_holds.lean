@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_67.Thm_Formalism_MainNotions_G_CmpJ_PCmpLiftInv_cmpInvRaw_holds
 -- name    : Formalism.MainNotions.G.CmpJ.PCmpLiftInv.cmpInvRaw_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T11:46:31.544485+00:00
 -- url     : https://prove2.me/theorems/6667ef30-a99e-5bf8-aae2-d8885e22bb0c

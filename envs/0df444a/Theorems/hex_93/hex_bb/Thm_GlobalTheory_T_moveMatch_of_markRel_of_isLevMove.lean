@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_bb.Thm_GlobalTheory_T_moveMatch_of_markRel_of_isLevMove
 -- name    : GlobalTheory.T.moveMatch_of_markRel_of_isLevMove
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T08:45:57.638168+00:00
 -- url     : https://prove2.me/theorems/93bb3ed2-00c9-5ab9-91a3-6a3c308a488a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_c9.Thm_GlobalTheory_T_summable_absDet_rational_points_godement
 -- name    : GlobalTheory.T.summable_absDet_rational_points_godement
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T15:47:53.373985+00:00
 -- url     : https://prove2.me/theorems/42c9219e-0ec6-572a-b83f-2cf64d1e1a4e

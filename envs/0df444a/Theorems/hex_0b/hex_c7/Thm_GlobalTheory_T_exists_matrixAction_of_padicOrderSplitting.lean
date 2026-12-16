@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_c7.Thm_GlobalTheory_T_exists_matrixAction_of_padicOrderSplitting
 -- name    : GlobalTheory.T.exists_matrixAction_of_padicOrderSplitting
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:30:16.828555+00:00
 -- url     : https://prove2.me/theorems/0bc745aa-3a97-5bbf-b386-1a9f46e4cfdc

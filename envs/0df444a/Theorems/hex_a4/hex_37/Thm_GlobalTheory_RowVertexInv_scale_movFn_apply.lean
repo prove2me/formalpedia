@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_37.Thm_GlobalTheory_RowVertexInv_scale_movFn_apply
 -- name    : GlobalTheory.RowVertexInv.scale_movFn_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T11:28:15.499265+00:00
 -- url     : https://prove2.me/theorems/a4374f63-0f76-5a1c-948a-d2b47a9f5b1e

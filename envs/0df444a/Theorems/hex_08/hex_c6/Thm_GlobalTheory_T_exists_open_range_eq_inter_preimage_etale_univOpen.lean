@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_c6.Thm_GlobalTheory_T_exists_open_range_eq_inter_preimage_etale_univOpen
 -- name    : GlobalTheory.T.exists_open_range_eq_inter_preimage_etale_univOpen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:28:26.723294+00:00
 -- url     : https://prove2.me/theorems/08c63bf3-26c2-527d-9585-a9f1d571d07b

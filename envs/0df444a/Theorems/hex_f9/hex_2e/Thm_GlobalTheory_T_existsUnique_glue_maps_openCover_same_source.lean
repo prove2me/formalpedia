@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_2e.Thm_GlobalTheory_T_existsUnique_glue_maps_openCover_same_source
 -- name    : GlobalTheory.T.existsUnique_glue_maps_openCover_same_source
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:00:57.866438+00:00
 -- url     : https://prove2.me/theorems/f92e28e5-b153-5c59-bc14-fd25a4aef738

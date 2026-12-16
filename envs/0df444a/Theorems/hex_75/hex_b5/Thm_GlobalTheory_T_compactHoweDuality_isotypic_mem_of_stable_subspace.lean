@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_b5.Thm_GlobalTheory_T_compactHoweDuality_isotypic_mem_of_stable_subspace
 -- name    : GlobalTheory.T.compactHoweDuality_isotypic_mem_of_stable_subspace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T17:14:31.685111+00:00
 -- url     : https://prove2.me/theorems/75b5bce1-993b-5e5a-ade3-d029a2f1aa36

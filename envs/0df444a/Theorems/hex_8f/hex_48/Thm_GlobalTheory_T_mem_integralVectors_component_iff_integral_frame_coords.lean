@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_48.Thm_GlobalTheory_T_mem_integralVectors_component_iff_integral_frame_coords
 -- name    : GlobalTheory.T.mem_integralVectors_component_iff_integral_frame_coords
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:28:33.477863+00:00
 -- url     : https://prove2.me/theorems/8f488d9b-83f7-56d9-8092-8198543d2047

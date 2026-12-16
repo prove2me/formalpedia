@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_2b.Thm_GlobalTheory_T_doubleThetaLift_lastSteps_couplingCoset_orbit_invariant
 -- name    : GlobalTheory.T.doubleThetaLift_lastSteps_couplingCoset_orbit_invariant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:55:10.988356+00:00
 -- url     : https://prove2.me/theorems/bb2b5872-bea4-59d2-9d7c-f7150a78f979

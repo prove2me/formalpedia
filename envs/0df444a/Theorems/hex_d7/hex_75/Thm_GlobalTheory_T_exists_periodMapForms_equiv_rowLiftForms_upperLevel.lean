@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_75.Thm_GlobalTheory_T_exists_periodMapForms_equiv_rowLiftForms_upperLevel
 -- name    : GlobalTheory.T.exists_periodMapForms_equiv_rowLiftForms_upperLevel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:28:15.370788+00:00
 -- url     : https://prove2.me/theorems/d7750bfa-a675-597c-8d9f-97c6688ab65f

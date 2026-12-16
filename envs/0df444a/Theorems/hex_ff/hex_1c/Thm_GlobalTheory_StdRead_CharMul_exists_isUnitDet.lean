@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_1c.Thm_GlobalTheory_StdRead_CharMul_exists_isUnitDet
 -- name    : GlobalTheory.StdRead.CharMul.exists_isUnitDet
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:08:36.682559+00:00
 -- url     : https://prove2.me/theorems/ff1c8afe-7d32-5413-88ab-3e838f2d84ba

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_13.Thm_GlobalTheory_T_exists_integral_generator_rigidification_all_levels
 -- name    : GlobalTheory.T.exists_integral_generator_rigidification_all_levels
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:19:44.613116+00:00
 -- url     : https://prove2.me/theorems/23130178-2d85-5e3e-be59-1d7af363e39f

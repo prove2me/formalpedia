@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_03.Thm_GlobalTheory_RowRep_locAt_tilt
 -- name    : GlobalTheory.RowRep.locAt_tilt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T09:00:37.46308+00:00
 -- url     : https://prove2.me/theorems/7703ce4e-c6a9-5baa-96de-b2ef23930bbf

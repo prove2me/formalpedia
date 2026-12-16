@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_5b.Thm_GlobalTheory_T_exists_veryAmple_fourthPower_polarisedAbelian_field
 -- name    : GlobalTheory.T.exists_veryAmple_fourthPower_polarisedAbelian_field
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:42:05.061045+00:00
 -- url     : https://prove2.me/theorems/645b34ff-0f33-54fb-8edb-4e0d5f1a7751

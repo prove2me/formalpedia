@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_4a.Thm_GlobalTheory_T_exists_liftSystemDefect_cocycle_globalForms
 -- name    : GlobalTheory.T.exists_liftSystemDefect_cocycle_globalForms
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:28:50.519545+00:00
 -- url     : https://prove2.me/theorems/814a2d0d-c92b-5fbe-9769-6d5f9e504494

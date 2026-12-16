@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_c8.Thm_GlobalTheory_T_exists_selfDual_lattice
 -- name    : GlobalTheory.T.exists_selfDual_lattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:35:02.215564+00:00
 -- url     : https://prove2.me/theorems/4bc82f0d-6be9-577f-ac30-2c16cc581282

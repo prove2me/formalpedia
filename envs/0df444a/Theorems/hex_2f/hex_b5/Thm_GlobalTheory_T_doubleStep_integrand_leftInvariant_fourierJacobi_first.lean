@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_b5.Thm_GlobalTheory_T_doubleStep_integrand_leftInvariant_fourierJacobi_first
 -- name    : GlobalTheory.T.doubleStep_integrand_leftInvariant_fourierJacobi_first
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T17:16:25.870823+00:00
 -- url     : https://prove2.me/theorems/2fb5178c-b43f-56fb-87eb-a5ad1700d614

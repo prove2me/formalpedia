@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_13.Thm_GlobalTheory_StabMove_finE_mem_St
 -- name    : GlobalTheory.StabMove.finE_mem_St
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:03:48.694459+00:00
 -- url     : https://prove2.me/theorems/da13fa9e-aeea-5297-9ff0-89bf00fa8259

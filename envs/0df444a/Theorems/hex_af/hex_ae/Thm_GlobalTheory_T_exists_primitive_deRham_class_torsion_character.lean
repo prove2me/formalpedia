@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_ae.Thm_GlobalTheory_T_exists_primitive_deRham_class_torsion_character
 -- name    : GlobalTheory.T.exists_primitive_deRham_class_torsion_character
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:37:00.820629+00:00
 -- url     : https://prove2.me/theorems/afaebc6f-3a54-5064-a547-ea5664a640c2

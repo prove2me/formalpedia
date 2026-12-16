@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_9e.Thm_GlobalTheory_HeckePointIdent_exists_coset_frBor_of_lift
 -- name    : GlobalTheory.HeckePointIdent.exists_coset_frBor_of_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T09:31:18.059125+00:00
 -- url     : https://prove2.me/theorems/4f9eaa77-e0b5-52e5-ab8f-1e0609b60feb

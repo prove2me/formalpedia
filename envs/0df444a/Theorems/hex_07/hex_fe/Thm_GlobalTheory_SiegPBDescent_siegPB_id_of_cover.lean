@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_fe.Thm_GlobalTheory_SiegPBDescent_siegPB_id_of_cover
 -- name    : GlobalTheory.SiegPBDescent.siegPB_id_of_cover
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T11:41:12.237154+00:00
 -- url     : https://prove2.me/theorems/07fe6e8c-7c3c-5a9d-b284-ee94a3d214b8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_dc.Thm_GlobalTheory_RowReal_om_ptTop_movedVec
 -- name    : GlobalTheory.RowReal.om_ptTop_movedVec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T11:13:51.061317+00:00
 -- url     : https://prove2.me/theorems/0adc9391-5525-587d-adee-9470e14db490

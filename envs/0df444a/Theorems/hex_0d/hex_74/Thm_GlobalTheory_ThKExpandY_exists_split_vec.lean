@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_74.Thm_GlobalTheory_ThKExpandY_exists_split_vec
 -- name    : GlobalTheory.ThKExpandY.exists_split_vec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T17:07:50.611154+00:00
 -- url     : https://prove2.me/theorems/0d74eee8-d04f-5d45-9866-a4ca73038b43

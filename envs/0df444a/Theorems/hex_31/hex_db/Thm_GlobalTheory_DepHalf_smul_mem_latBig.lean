@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_db.Thm_GlobalTheory_DepHalf_smul_mem_latBig
 -- name    : GlobalTheory.DepHalf.smul_mem_latBig
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:40:35.382951+00:00
 -- url     : https://prove2.me/theorems/31db46fe-5839-53cd-8c83-114f2ed08c33

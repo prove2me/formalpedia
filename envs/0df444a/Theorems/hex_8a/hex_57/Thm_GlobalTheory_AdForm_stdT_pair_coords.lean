@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_57.Thm_GlobalTheory_AdForm_stdT_pair_coords
 -- name    : GlobalTheory.AdForm.stdT_pair_coords
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T16:52:39.951016+00:00
 -- url     : https://prove2.me/theorems/8a57643a-46db-58d7-bc32-1b506a710d11

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_bd.Thm_GlobalTheory_T_exists_lift_residueFieldPoint_smooth_completeLocal
 -- name    : GlobalTheory.T.exists_lift_residueFieldPoint_smooth_completeLocal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:24:02.612897+00:00
 -- url     : https://prove2.me/theorems/5abda6d3-668d-59b0-8b1e-a675607f9ab8

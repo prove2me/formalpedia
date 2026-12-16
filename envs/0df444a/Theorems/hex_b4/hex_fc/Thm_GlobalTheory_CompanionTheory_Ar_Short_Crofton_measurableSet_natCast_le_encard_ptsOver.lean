@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_fc.Thm_GlobalTheory_CompanionTheory_Ar_Short_Crofton_measurableSet_natCast_le_encard_ptsOver
 -- name    : GlobalTheory.CompanionTheory.Ar.Short.Crofton.measurableSet_natCast_le_encard_ptsOver
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:16:13.839798+00:00
 -- url     : https://prove2.me/theorems/b4fcc395-004a-5a74-a171-6c1ffecbf6c8

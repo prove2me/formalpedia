@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_e4.Thm_GlobalTheory_T_isSelfDual_gridRowMovedLattice_largeDepth
 -- name    : GlobalTheory.T.isSelfDual_gridRowMovedLattice_largeDepth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:17:48.918456+00:00
 -- url     : https://prove2.me/theorems/d2e4c6d5-f7ac-511b-b3a2-e8e08e3ee097

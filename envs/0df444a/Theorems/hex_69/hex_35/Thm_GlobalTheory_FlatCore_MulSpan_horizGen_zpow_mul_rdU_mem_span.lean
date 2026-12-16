@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_35.Thm_GlobalTheory_FlatCore_MulSpan_horizGen_zpow_mul_rdU_mem_span
 -- name    : GlobalTheory.FlatCore.MulSpan.horizGen_zpow_mul_rdU_mem_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T06:16:45.521902+00:00
 -- url     : https://prove2.me/theorems/6935bff8-f73a-55bd-bcf9-307e21760be7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_95.Thm_GlobalTheory_T_productDepth_sum_rounding_oscillation
 -- name    : GlobalTheory.T.productDepth_sum_rounding_oscillation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T17:11:32.322873+00:00
 -- url     : https://prove2.me/theorems/3d95b563-7041-5542-b739-dc5536a831bb

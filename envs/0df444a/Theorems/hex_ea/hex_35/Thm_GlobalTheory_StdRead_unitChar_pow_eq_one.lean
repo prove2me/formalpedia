@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_35.Thm_GlobalTheory_StdRead_unitChar_pow_eq_one
 -- name    : GlobalTheory.StdRead.unitChar_pow_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:08:51.853907+00:00
 -- url     : https://prove2.me/theorems/ea3596e5-fa0f-5c83-968c-8be1b90f6d04

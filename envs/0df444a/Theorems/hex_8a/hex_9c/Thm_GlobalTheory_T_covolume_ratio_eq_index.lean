@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_9c.Thm_GlobalTheory_T_covolume_ratio_eq_index
 -- name    : GlobalTheory.T.covolume_ratio_eq_index
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:56:28.673629+00:00
 -- url     : https://prove2.me/theorems/8a9c5eec-833a-515b-9c1e-741b37cd8e93

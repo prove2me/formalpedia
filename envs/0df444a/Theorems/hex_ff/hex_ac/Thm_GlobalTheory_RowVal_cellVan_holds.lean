@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_ac.Thm_GlobalTheory_RowVal_cellVan_holds
 -- name    : GlobalTheory.RowVal.cellVan_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T11:19:18.534129+00:00
 -- url     : https://prove2.me/theorems/fface65b-0b67-58cd-a325-5ce0bb596957

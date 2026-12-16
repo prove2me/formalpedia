@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_79.Thm_GlobalTheory_SiegJoin_minor_model
 -- name    : GlobalTheory.SiegJoin.minor_model
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T11:41:32.724532+00:00
 -- url     : https://prove2.me/theorems/52795918-2978-5150-a182-b1bdf20aa1b4

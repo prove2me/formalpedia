@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_81.Thm_GlobalTheory_T_exists_common_field_of_fieldPoints_same_point
 -- name    : GlobalTheory.T.exists_common_field_of_fieldPoints_same_point
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:03:48.116996+00:00
 -- url     : https://prove2.me/theorems/5181f91b-893b-5d8d-8674-3bc7097fd659

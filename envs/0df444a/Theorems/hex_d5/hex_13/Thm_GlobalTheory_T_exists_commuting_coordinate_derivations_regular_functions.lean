@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_13.Thm_GlobalTheory_T_exists_commuting_coordinate_derivations_regular_functions
 -- name    : GlobalTheory.T.exists_commuting_coordinate_derivations_regular_functions
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:05:02.256136+00:00
 -- url     : https://prove2.me/theorems/d5134bba-c2f0-5e48-a47a-7cc61e1c0c74

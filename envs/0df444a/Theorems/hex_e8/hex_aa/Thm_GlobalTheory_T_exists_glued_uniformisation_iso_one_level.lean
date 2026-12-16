@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_aa.Thm_GlobalTheory_T_exists_glued_uniformisation_iso_one_level
 -- name    : GlobalTheory.T.exists_glued_uniformisation_iso_one_level
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:14:54.192478+00:00
 -- url     : https://prove2.me/theorems/e8aa0d06-ab09-5ad0-b43b-a9e274d7d4d2

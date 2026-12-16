@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_31.Thm_GlobalTheory_StdRead_CongOneChar_unitChar_cong
 -- name    : GlobalTheory.StdRead.CongOneChar.unitChar_cong
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:10:45.483466+00:00
 -- url     : https://prove2.me/theorems/84312864-3168-5fe2-acd9-910f6fdadb0c

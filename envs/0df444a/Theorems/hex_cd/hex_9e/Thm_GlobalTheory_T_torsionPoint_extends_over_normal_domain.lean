@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_9e.Thm_GlobalTheory_T_torsionPoint_extends_over_normal_domain
 -- name    : GlobalTheory.T.torsionPoint_extends_over_normal_domain
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-14T06:10:54.679711+00:00
 -- url     : https://prove2.me/theorems/cd9eb023-6de8-581a-938c-0f71044e5334

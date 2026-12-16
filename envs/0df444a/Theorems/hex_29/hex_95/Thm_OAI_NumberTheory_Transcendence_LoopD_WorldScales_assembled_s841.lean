@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_95.Thm_OAI_NumberTheory_Transcendence_LoopD_WorldScales_assembled_s841
 -- name    : OAI.NumberTheory.Transcendence.LoopD.WorldScales.assembled_s841
--- status  : Open
+-- status  : Proved
 -- author  : @dbenbenn
 -- created : 2026-12-16T11:37:28.150223+00:00
 -- url     : https://prove2.me/theorems/29950439-f234-5baa-8054-e5e51a9f1a7d

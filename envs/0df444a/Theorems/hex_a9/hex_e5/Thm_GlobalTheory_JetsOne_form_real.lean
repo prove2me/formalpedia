@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_e5.Thm_GlobalTheory_JetsOne_form_real
 -- name    : GlobalTheory.JetsOne.form_real
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T17:54:49.285515+00:00
 -- url     : https://prove2.me/theorems/a9e52956-0c10-59a8-bd8c-434ec59d014b

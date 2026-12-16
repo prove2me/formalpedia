@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_16.Thm_GlobalTheory_T_conjIdealIndicator_unitBlockTranslate_reads_weilOperator
 -- name    : GlobalTheory.T.conjIdealIndicator_unitBlockTranslate_reads_weilOperator
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:43:38.550062+00:00
 -- url     : https://prove2.me/theorems/fc1658fd-cc57-550a-9ffc-847c327351ea

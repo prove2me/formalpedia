@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_17.Thm_GlobalTheory_ShortVecDecay_exists_le_norm_vecMul
 -- name    : GlobalTheory.ShortVecDecay.exists_le_norm_vecMul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-14T05:46:16.882737+00:00
 -- url     : https://prove2.me/theorems/e3173f37-0974-5244-a525-b6081191e8d1

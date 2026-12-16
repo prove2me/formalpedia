@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_66.Thm_GlobalTheory_T_canonical_iso_hodge_filtration_eq_range_invariant_forms
 -- name    : GlobalTheory.T.canonical_iso_hodge_filtration_eq_range_invariant_forms
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:35:38.03568+00:00
 -- url     : https://prove2.me/theorems/5b66b3eb-54e3-5d78-aea1-0fae19c50210

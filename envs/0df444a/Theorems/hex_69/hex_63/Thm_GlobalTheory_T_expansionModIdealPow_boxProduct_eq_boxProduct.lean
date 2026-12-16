@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_63.Thm_GlobalTheory_T_expansionModIdealPow_boxProduct_eq_boxProduct
 -- name    : GlobalTheory.T.expansionModIdealPow_boxProduct_eq_boxProduct
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:44:19.982664+00:00
 -- url     : https://prove2.me/theorems/69630ba0-5803-5151-8763-4a30a34803ad

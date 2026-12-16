@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_7d.Thm_GlobalTheory_T_conjugate_uniformization_differential_zero
 -- name    : GlobalTheory.T.conjugate_uniformization_differential_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:46:01.221481+00:00
 -- url     : https://prove2.me/theorems/df7dcb8b-2865-5231-8149-198f26b1e56c

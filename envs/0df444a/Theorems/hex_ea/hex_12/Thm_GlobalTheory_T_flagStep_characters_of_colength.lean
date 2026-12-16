@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_12.Thm_GlobalTheory_T_flagStep_characters_of_colength
 -- name    : GlobalTheory.T.flagStep_characters_of_colength
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T17:37:55.045502+00:00
 -- url     : https://prove2.me/theorems/ea127fc4-ee48-592a-9d27-4133dabc179a

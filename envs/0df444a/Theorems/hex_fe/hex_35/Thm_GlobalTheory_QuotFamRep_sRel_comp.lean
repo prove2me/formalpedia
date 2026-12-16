@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_35.Thm_GlobalTheory_QuotFamRep_sRel_comp
 -- name    : GlobalTheory.QuotFamRep.sRel_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:59:26.699964+00:00
 -- url     : https://prove2.me/theorems/fe357094-fa2b-5302-a789-ee2d32644b42

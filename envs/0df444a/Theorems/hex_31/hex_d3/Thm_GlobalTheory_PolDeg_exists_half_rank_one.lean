@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_d3.Thm_GlobalTheory_PolDeg_exists_half_rank_one
 -- name    : GlobalTheory.PolDeg.exists_half_rank_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:11:17.108684+00:00
 -- url     : https://prove2.me/theorems/31d39729-152f-53f9-a156-2a76e32964c1

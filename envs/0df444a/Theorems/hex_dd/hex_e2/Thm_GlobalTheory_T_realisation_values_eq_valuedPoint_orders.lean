@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_e2.Thm_GlobalTheory_T_realisation_values_eq_valuedPoint_orders
 -- name    : GlobalTheory.T.realisation_values_eq_valuedPoint_orders
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T04:05:39.422485+00:00
 -- url     : https://prove2.me/theorems/dde2b371-f731-5687-bf36-566bd108bce8

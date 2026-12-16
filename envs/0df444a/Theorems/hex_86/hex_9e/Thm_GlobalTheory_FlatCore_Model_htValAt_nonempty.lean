@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_9e.Thm_GlobalTheory_FlatCore_Model_htValAt_nonempty
 -- name    : GlobalTheory.FlatCore.Model.htValAt_nonempty
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T01:31:34.108346+00:00
 -- url     : https://prove2.me/theorems/869ede47-070e-51c5-b08c-d12a4fac8cf6

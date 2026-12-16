@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_8b.Thm_GlobalTheory_DegVal_exists_phiAt_pos
 -- name    : GlobalTheory.DegVal.exists_phiAt_pos
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:56:34.939964+00:00
 -- url     : https://prove2.me/theorems/b88b6b85-e58a-5646-91fa-8c81ea0660ef

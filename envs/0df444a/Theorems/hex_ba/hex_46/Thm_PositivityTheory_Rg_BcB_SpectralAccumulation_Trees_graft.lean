@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_46.Thm_PositivityTheory_Rg_BcB_SpectralAccumulation_Trees_graft
 -- name    : PositivityTheory.Rg.BcB.SpectralAccumulation.Trees.graft
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T10:07:33.013693+00:00
 -- url     : https://prove2.me/theorems/ba469b2b-fc8d-5654-98d2-f9664ba1b728

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_e5.Thm_GlobalTheory_SymmetricJacobianSignature_frame_symN
 -- name    : GlobalTheory.SymmetricJacobianSignature.frame_symN
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:16:56.273288+00:00
 -- url     : https://prove2.me/theorems/23e51a1b-7d32-5c3a-a677-fa32b81cf606

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_56.Thm_GlobalTheory_SplitStab_stab_of_split_components
 -- name    : GlobalTheory.SplitStab.stab_of_split_components
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T11:59:47.527088+00:00
 -- url     : https://prove2.me/theorems/b1562a3e-e465-51f0-91b6-58ebf07ad9de

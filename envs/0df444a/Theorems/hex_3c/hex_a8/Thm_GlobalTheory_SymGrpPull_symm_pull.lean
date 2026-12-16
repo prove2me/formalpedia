@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_a8.Thm_GlobalTheory_SymGrpPull_symm_pull
 -- name    : GlobalTheory.SymGrpPull.symm_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:19:56.090036+00:00
 -- url     : https://prove2.me/theorems/3ca8204c-e3e4-5402-8d67-884add747925

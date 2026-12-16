@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_63.Thm_GlobalTheory_Poinc_Sep_MemBC_aA_comm
 -- name    : GlobalTheory.Poinc.Sep.MemBC.aA_comm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T02:46:27.50496+00:00
 -- url     : https://prove2.me/theorems/fd6309d0-d0ec-598a-83ef-9807c7b1b4bb

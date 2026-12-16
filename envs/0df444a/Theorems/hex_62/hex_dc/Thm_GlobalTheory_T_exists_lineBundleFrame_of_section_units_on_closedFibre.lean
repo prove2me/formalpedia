@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_dc.Thm_GlobalTheory_T_exists_lineBundleFrame_of_section_units_on_closedFibre
 -- name    : GlobalTheory.T.exists_lineBundleFrame_of_section_units_on_closedFibre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:25:00.34916+00:00
 -- url     : https://prove2.me/theorems/62dc74cf-bf76-5678-9851-ecb80ff43952

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_ec.Thm_GlobalTheory_StepConst_cI_mul_idx
 -- name    : GlobalTheory.StepConst.cI_mul_idx
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:19:19.648239+00:00
 -- url     : https://prove2.me/theorems/36ecd3e1-5256-587e-a2a5-2f1e58ebed95

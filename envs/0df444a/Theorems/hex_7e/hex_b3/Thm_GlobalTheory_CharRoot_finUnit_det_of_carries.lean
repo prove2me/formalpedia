@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_b3.Thm_GlobalTheory_CharRoot_finUnit_det_of_carries
 -- name    : GlobalTheory.CharRoot.finUnit_det_of_carries
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:37:27.922042+00:00
 -- url     : https://prove2.me/theorems/7eb36c94-0f12-5d9d-ae63-a49776601b17

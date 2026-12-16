@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_13.Thm_GlobalTheory_Mum_secK_lift_of_local_lift
 -- name    : GlobalTheory.Mum.secK_lift_of_local_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T08:21:47.502085+00:00
 -- url     : https://prove2.me/theorems/9913f0e2-26e5-530f-9908-ef6f44480127

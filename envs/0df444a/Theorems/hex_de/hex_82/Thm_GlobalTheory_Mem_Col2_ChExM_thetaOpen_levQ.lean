@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_82.Thm_GlobalTheory_Mem_Col2_ChExM_thetaOpen_levQ
 -- name    : GlobalTheory.Mem.Col2.ChExM.thetaOpen_levQ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T05:52:17.544093+00:00
 -- url     : https://prove2.me/theorems/de82b2dd-1ed5-57da-85d0-f773ab2addd2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_23.Thm_GlobalTheory_SiegLift_exists_level_lift
 -- name    : GlobalTheory.SiegLift.exists_level_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T11:40:49.89729+00:00
 -- url     : https://prove2.me/theorems/0c238a4b-6c5c-507f-bc4e-f3c78069260b

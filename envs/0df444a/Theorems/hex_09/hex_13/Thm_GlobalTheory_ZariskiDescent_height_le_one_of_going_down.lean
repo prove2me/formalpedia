@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_13.Thm_GlobalTheory_ZariskiDescent_height_le_one_of_going_down
 -- name    : GlobalTheory.ZariskiDescent.height_le_one_of_going_down
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T14:58:29.732799+00:00
 -- url     : https://prove2.me/theorems/09137126-d12d-5461-8fb5-c6793b338330

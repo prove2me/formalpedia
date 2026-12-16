@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_f5.Thm_GlobalTheory_T_principalSiegelObject_determined_over_artinianPinch
 -- name    : GlobalTheory.T.principalSiegelObject_determined_over_artinianPinch
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:14:17.76551+00:00
 -- url     : https://prove2.me/theorems/74f5711a-879b-51d1-bf11-301a87e9e755

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_88.Thm_GlobalTheory_T_exists_dvr_factor_point_padicAlgClosure
 -- name    : GlobalTheory.T.exists_dvr_factor_point_padicAlgClosure
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:07:03.455752+00:00
 -- url     : https://prove2.me/theorems/f588286f-c09a-5fbd-9069-3a3ba022eab1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_e9.Thm_GlobalTheory_SiegTh_ThInt_pullS_comp
 -- name    : GlobalTheory.SiegTh.ThInt.pullS_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T11:44:33.410602+00:00
 -- url     : https://prove2.me/theorems/98e9e148-0aa2-5467-9182-71499fb1ce25

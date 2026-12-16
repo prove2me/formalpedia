@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_28.Thm_GlobalTheory_SimilitudeLevel_part_two
 -- name    : GlobalTheory.SimilitudeLevel.part_two
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T11:45:34.911027+00:00
 -- url     : https://prove2.me/theorems/b6286430-0ade-5943-a6f2-4bfdd9d4b245

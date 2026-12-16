@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_be.Thm_GlobalTheory_T_cubeBundleIso_uniformisedGroup_genericFibre
 -- name    : GlobalTheory.T.cubeBundleIso_uniformisedGroup_genericFibre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:54:41.068643+00:00
 -- url     : https://prove2.me/theorems/9cbe3c41-d2a0-52ae-95a0-0529ce63ab06

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_cf.Thm_GlobalTheory_XcSplit_prime_not_stable
 -- name    : GlobalTheory.XcSplit.prime_not_stable
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T14:44:41.595994+00:00
 -- url     : https://prove2.me/theorems/e0cf58d8-a2bf-58f0-bb76-55cc16ee62cd

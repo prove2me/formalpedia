@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_c4.Thm_GlobalTheory_Poinc_exists_supports_cm
 -- name    : GlobalTheory.Poinc.exists_supports_cm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:06:34.905145+00:00
 -- url     : https://prove2.me/theorems/e7c490ce-e91a-5308-8e67-2e8a121922e8

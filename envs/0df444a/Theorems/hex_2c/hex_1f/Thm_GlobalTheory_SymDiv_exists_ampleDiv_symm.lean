@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_1f.Thm_GlobalTheory_SymDiv_exists_ampleDiv_symm
 -- name    : GlobalTheory.SymDiv.exists_ampleDiv_symm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:21:29.060623+00:00
 -- url     : https://prove2.me/theorems/2c1fc2e8-0998-54fe-8629-8eb1c1272340

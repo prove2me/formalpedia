@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_a9.Thm_GlobalTheory_T_eventually_place_ring
 -- name    : GlobalTheory.T.eventually_place_ring
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:59:33.977862+00:00
 -- url     : https://prove2.me/theorems/7da9ba59-83dd-5a91-964d-5cd85862b1ec

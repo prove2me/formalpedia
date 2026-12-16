@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_64.Thm_GlobalTheory_PtExt_exists_isCan_rigToExt_eq
 -- name    : GlobalTheory.PtExt.exists_isCan_rigToExt_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T23:08:46.332599+00:00
 -- url     : https://prove2.me/theorems/5764fd13-7f1f-52a0-8d7e-7c1c660a20f5

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_ec.Thm_GlobalTheory_Mem_Col2_ChExM_lev_iffQ
 -- name    : GlobalTheory.Mem.Col2.ChExM.lev_iffQ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T05:54:58.126012+00:00
 -- url     : https://prove2.me/theorems/05ecee27-06c8-51b4-a985-ac09a34f182c

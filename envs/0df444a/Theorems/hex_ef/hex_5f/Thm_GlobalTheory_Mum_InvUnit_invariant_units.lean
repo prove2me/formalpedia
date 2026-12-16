@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_5f.Thm_GlobalTheory_Mum_InvUnit_invariant_units
 -- name    : GlobalTheory.Mum.InvUnit.invariant_units
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:02:27.791207+00:00
 -- url     : https://prove2.me/theorems/ef5f5588-4f9b-5aef-b5c4-d9f75ba8220e

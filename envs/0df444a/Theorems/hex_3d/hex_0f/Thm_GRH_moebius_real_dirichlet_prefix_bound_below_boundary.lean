@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_0f.Thm_GRH_moebius_real_dirichlet_prefix_bound_below_boundary
 -- name    : GRH.moebius_real_dirichlet_prefix_bound_below_boundary
--- status  : Open
+-- status  : Proved
 -- author  : @scuba8684
 -- created : 2026-11-26T11:53:33.279698+00:00
 -- url     : https://prove2.me/theorems/3d0f5f87-992d-564b-8a7c-52ef2eed4b75

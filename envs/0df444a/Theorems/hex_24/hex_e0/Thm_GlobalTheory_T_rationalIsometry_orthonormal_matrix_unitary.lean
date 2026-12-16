@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_e0.Thm_GlobalTheory_T_rationalIsometry_orthonormal_matrix_unitary
 -- name    : GlobalTheory.T.rationalIsometry_orthonormal_matrix_unitary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T21:06:16.312346+00:00
 -- url     : https://prove2.me/theorems/24e0ad57-f81e-50fb-ae87-fc1258682a85

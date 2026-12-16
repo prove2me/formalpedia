@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_35.Thm_GlobalTheory_T_isSmoothAdmissibleFan_of_cellMult_one_CMField
 -- name    : GlobalTheory.T.isSmoothAdmissibleFan_of_cellMult_one_CMField
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:55:02.669483+00:00
 -- url     : https://prove2.me/theorems/053502af-e079-5eec-b405-a294d7393701

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_f0.Thm_GlobalTheory_FrameHomZ_frPoly_secZ_degree_eq_any
 -- name    : GlobalTheory.FrameHomZ.frPoly_secZ_degree_eq_any
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:43:39.107063+00:00
 -- url     : https://prove2.me/theorems/f6f04c64-9a24-597c-b763-f3989924c7ba

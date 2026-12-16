@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_2e.Thm_GlobalTheory_SplitVacFixLeft_vac_fixed_split_left
 -- name    : GlobalTheory.SplitVacFixLeft.vac_fixed_split_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:10:46.216921+00:00
 -- url     : https://prove2.me/theorems/082e11df-880f-505e-92ff-9034f02d668b

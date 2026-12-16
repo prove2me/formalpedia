@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_22.Thm_GlobalTheory_T_exists_polynomialModel_value_rational_step
 -- name    : GlobalTheory.T.exists_polynomialModel_value_rational_step
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:29:13.661684+00:00
 -- url     : https://prove2.me/theorems/8c22dbc6-59fa-53c9-bd37-8ad3d839b4ee

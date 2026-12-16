@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_3c.Thm_GlobalTheory_TopLevQ_levQTop_eq_twTt
 -- name    : GlobalTheory.TopLevQ.levQTop_eq_twTt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T17:21:25.825371+00:00
 -- url     : https://prove2.me/theorems/613cf1df-38bf-5f07-b7bb-8fec21b6035a

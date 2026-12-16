@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_cf.Thm_GlobalTheory_T_eq_zero_of_divisible_in_lattice
 -- name    : GlobalTheory.T.eq_zero_of_divisible_in_lattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:54:40.751487+00:00
 -- url     : https://prove2.me/theorems/97cf194d-6bf3-5825-a8ae-cfd2953b2388

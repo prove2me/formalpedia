@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_4c.Thm_GlobalTheory_T_finite_even_cubical_values_not_mem_maximalIdeal_pow
 -- name    : GlobalTheory.T.finite_even_cubical_values_not_mem_maximalIdeal_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:18:47.691317+00:00
 -- url     : https://prove2.me/theorems/4d4c05be-e64b-5dab-b6bc-4e3459384638

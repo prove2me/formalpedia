@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_ee.Thm_GlobalTheory_SiegLoc_inCone_of_sq_monomial
 -- name    : GlobalTheory.SiegLoc.inCone_of_sq_monomial
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T11:43:05.069367+00:00
 -- url     : https://prove2.me/theorems/6deed658-7051-5236-a99a-c1bb58a169ca

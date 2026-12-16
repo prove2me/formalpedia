@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_0d.Thm_GlobalTheory_CompHS_supBdWt_iff
 -- name    : GlobalTheory.CompHS.supBdWt_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:19:16.317988+00:00
 -- url     : https://prove2.me/theorems/880dce14-c403-5273-83b2-d1b3272d92ba

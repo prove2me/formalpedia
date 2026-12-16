@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_2f.Thm_GlobalTheory_SqDatum_exists_sq_descent
 -- name    : GlobalTheory.SqDatum.exists_sq_descent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:02:32.231391+00:00
 -- url     : https://prove2.me/theorems/c22f5c14-42ae-5e89-9bd1-97acb0a1e01d

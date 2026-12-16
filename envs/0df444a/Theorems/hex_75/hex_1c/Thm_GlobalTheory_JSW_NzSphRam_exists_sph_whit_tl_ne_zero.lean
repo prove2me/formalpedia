@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_1c.Thm_GlobalTheory_JSW_NzSphRam_exists_sph_whit_tl_ne_zero
 -- name    : GlobalTheory.JSW.NzSphRam.exists_sph_whit_tl_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:21:29.230476+00:00
 -- url     : https://prove2.me/theorems/751cd01b-1e75-5dcc-a7c4-6aba984d8014

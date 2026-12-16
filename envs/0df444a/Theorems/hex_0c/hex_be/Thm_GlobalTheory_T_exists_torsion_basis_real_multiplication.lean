@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_be.Thm_GlobalTheory_T_exists_torsion_basis_real_multiplication
 -- name    : GlobalTheory.T.exists_torsion_basis_real_multiplication
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:42:34.90782+00:00
 -- url     : https://prove2.me/theorems/0cbe8f94-361d-57c5-988e-a459b991375b

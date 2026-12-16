@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_27.Thm_GlobalTheory_SplitOffRed_redFn_eq_one_off
 -- name    : GlobalTheory.SplitOffRed.redFn_eq_one_off
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:34:27.950057+00:00
 -- url     : https://prove2.me/theorems/7a27d350-f370-5dcb-a07a-445931cc1584

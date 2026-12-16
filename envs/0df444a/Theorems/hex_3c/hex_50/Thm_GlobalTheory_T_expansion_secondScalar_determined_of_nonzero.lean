@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_50.Thm_GlobalTheory_T_expansion_secondScalar_determined_of_nonzero
 -- name    : GlobalTheory.T.expansion_secondScalar_determined_of_nonzero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:43:27.691489+00:00
 -- url     : https://prove2.me/theorems/3c507e13-0cda-5ecc-9911-ad58090c502d

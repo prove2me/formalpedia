@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_bc.Thm_GlobalTheory_T_exists_twisted_open_exponent
 -- name    : GlobalTheory.T.exists_twisted_open_exponent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:42:10.682009+00:00
 -- url     : https://prove2.me/theorems/6abcc9b2-2354-5309-b30c-9c722308ef05

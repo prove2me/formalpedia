@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_75.Thm_GlobalTheory_T_exists_lineBundleIso_const_of_genericIso_dvr
 -- name    : GlobalTheory.T.exists_lineBundleIso_const_of_genericIso_dvr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:25:42.427845+00:00
 -- url     : https://prove2.me/theorems/43754416-2910-558a-8ef4-6170416dc8be

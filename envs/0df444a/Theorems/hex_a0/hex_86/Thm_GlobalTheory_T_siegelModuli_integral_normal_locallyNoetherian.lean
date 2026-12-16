@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_86.Thm_GlobalTheory_T_siegelModuli_integral_normal_locallyNoetherian
 -- name    : GlobalTheory.T.siegelModuli_integral_normal_locallyNoetherian
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T05:19:34.13502+00:00
 -- url     : https://prove2.me/theorems/a08680af-d4e1-52b4-9c7f-6eea06bb96c1

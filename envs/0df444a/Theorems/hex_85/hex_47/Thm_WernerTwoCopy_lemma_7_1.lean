@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_47.Thm_WernerTwoCopy_lemma_7_1
 -- name    : WernerTwoCopy.lemma_7_1
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:19:50.725229+00:00
 -- url     : https://prove2.me/theorems/85476ce9-3249-5c1a-9427-0f49c0a89886

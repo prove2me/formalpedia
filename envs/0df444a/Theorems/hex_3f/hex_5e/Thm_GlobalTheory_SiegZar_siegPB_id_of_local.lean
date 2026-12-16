@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_5e.Thm_GlobalTheory_SiegZar_siegPB_id_of_local
 -- name    : GlobalTheory.SiegZar.siegPB_id_of_local
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T11:45:15.673094+00:00
 -- url     : https://prove2.me/theorems/3f5e663a-3b4a-56a2-acd2-c8ab1e0ba3f6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_6d.Thm_GlobalTheory_T_equivariant_linearExtension_to_algClosedField
 -- name    : GlobalTheory.T.equivariant_linearExtension_to_algClosedField
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:57:24.806807+00:00
 -- url     : https://prove2.me/theorems/7a6d7009-58c3-5a19-b712-53554022a8a1

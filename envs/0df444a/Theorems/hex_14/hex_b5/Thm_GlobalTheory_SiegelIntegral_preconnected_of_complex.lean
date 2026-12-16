@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_b5.Thm_GlobalTheory_SiegelIntegral_preconnected_of_complex
 -- name    : GlobalTheory.SiegelIntegral.preconnected_of_complex
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T11:45:16.115293+00:00
 -- url     : https://prove2.me/theorems/14b516cd-dff6-5f71-b163-b0fcec199a7d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_38.Thm_GlobalTheory_T_firstCoupledStepDatum_rationalUnitary_equivariant
 -- name    : GlobalTheory.T.firstCoupledStepDatum_rationalUnitary_equivariant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:43:49.769569+00:00
 -- url     : https://prove2.me/theorems/09387de0-9d3e-523a-8c39-9cc1735a1c26

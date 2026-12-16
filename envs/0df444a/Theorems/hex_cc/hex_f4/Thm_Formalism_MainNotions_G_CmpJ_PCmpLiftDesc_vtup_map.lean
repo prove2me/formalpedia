@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_f4.Thm_Formalism_MainNotions_G_CmpJ_PCmpLiftDesc_vtup_map
 -- name    : Formalism.MainNotions.G.CmpJ.PCmpLiftDesc.vtup_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:40:24.38188+00:00
 -- url     : https://prove2.me/theorems/ccf4f851-a5a0-55de-86c2-92c5a2c46cc3

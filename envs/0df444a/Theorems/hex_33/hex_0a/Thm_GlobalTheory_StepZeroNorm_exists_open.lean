@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_0a.Thm_GlobalTheory_StepZeroNorm_exists_open
 -- name    : GlobalTheory.StepZeroNorm.exists_open
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:17:11.295615+00:00
 -- url     : https://prove2.me/theorems/330a6609-e878-5b2b-84fb-b3f916007ef7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_4a.Thm_GlobalTheory_Poinc_FieldConj_exists_aut_eq_of_comp_eq
 -- name    : GlobalTheory.Poinc.FieldConj.exists_aut_eq_of_comp_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T09:44:35.555267+00:00
 -- url     : https://prove2.me/theorems/5a4a81d1-be6a-5b4a-b8d6-c0bd04609406

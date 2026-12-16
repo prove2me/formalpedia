@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_eb.Thm_GlobalTheory_InertLineTrans_entries_of_stab
 -- name    : GlobalTheory.InertLineTrans.entries_of_stab
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:01:30.800478+00:00
 -- url     : https://prove2.me/theorems/f9ebb0f6-b49a-5236-8e0b-321a13937bbc

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_3a.Thm_GlobalTheory_T_exists_open_subgroup_invariant
 -- name    : GlobalTheory.T.exists_open_subgroup_invariant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T13:42:12.810144+00:00
 -- url     : https://prove2.me/theorems/143a9bce-1017-5f78-b17f-c8761dcea40a

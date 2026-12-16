@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_f6.Thm_GlobalTheory_RowHoweAvg_rhoK_invTr_inv
 -- name    : GlobalTheory.RowHoweAvg.rhoK_invTr_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T11:08:26.849856+00:00
 -- url     : https://prove2.me/theorems/55f61237-a03d-5816-9581-09b441ae01f9

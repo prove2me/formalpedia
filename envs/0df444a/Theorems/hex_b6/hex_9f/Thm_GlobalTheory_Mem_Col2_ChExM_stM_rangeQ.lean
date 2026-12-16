@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_9f.Thm_GlobalTheory_Mem_Col2_ChExM_stM_rangeQ
 -- name    : GlobalTheory.Mem.Col2.ChExM.stM_rangeQ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T05:55:01.739475+00:00
 -- url     : https://prove2.me/theorems/b69f43e7-92d7-5135-b361-29f37dd1a9dd

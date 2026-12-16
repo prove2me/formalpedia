@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_18.Thm_GlobalTheory_T_exists_natTrans_lifts_over_affine_pairs
 -- name    : GlobalTheory.T.exists_natTrans_lifts_over_affine_pairs
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:30:22.313074+00:00
 -- url     : https://prove2.me/theorems/75183d80-1128-5a3d-af6f-16e6fbee5e25

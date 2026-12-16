@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_2d.Thm_GlobalTheory_T_exists_weilComparisonGenerator_normalised_zeroSection
 -- name    : GlobalTheory.T.exists_weilComparisonGenerator_normalised_zeroSection
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:44:41.117236+00:00
 -- url     : https://prove2.me/theorems/272d380c-8585-5ab9-bad7-cba7e3f9e775

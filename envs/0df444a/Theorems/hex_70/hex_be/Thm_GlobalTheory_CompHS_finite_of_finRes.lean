@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_be.Thm_GlobalTheory_CompHS_finite_of_finRes
 -- name    : GlobalTheory.CompHS.finite_of_finRes
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:43:26.659522+00:00
 -- url     : https://prove2.me/theorems/70be63b2-c8f5-5435-925e-58e11ec4c702

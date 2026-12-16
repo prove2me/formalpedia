@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_28.Thm_PositivityTheory_SiegelWeilFormulaUnitary_weilSiegelFormulaUnitary_of_two
 -- name    : PositivityTheory.SiegelWeilFormulaUnitary.weilSiegelFormulaUnitary_of_two
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T12:07:25.837998+00:00
 -- url     : https://prove2.me/theorems/70287231-841c-5148-92e2-582e346c7e87

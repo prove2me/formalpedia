@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_dd.Thm_GlobalTheory_T_eigen_frame_function_compare
 -- name    : GlobalTheory.T.eigen_frame_function_compare
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:09:39.254809+00:00
 -- url     : https://prove2.me/theorems/dbddf97b-b36c-5413-9a02-25ffd5c71557

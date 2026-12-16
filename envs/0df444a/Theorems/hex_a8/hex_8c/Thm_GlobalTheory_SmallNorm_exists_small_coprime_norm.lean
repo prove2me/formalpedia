@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_8c.Thm_GlobalTheory_SmallNorm_exists_small_coprime_norm
 -- name    : GlobalTheory.SmallNorm.exists_small_coprime_norm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T11:51:00.685265+00:00
 -- url     : https://prove2.me/theorems/a88ca3a8-e42d-5425-a2ce-907d79c16673

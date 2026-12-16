@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_2e.Thm_GlobalTheory_UnipConjIdeal_pow_sub_one_mem_conj_ideal_smul
 -- name    : GlobalTheory.UnipConjIdeal.pow_sub_one_mem_conj_ideal_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T13:40:14.654942+00:00
 -- url     : https://prove2.me/theorems/272eea1e-5aaa-5c3d-9f5b-8a9a92864a2c

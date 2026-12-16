@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_b8.Thm_GlobalTheory_T_translation_isos_commute_of_commutatorPairing_one
 -- name    : GlobalTheory.T.translation_isos_commute_of_commutatorPairing_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:35:43.000955+00:00
 -- url     : https://prove2.me/theorems/9eb8b9da-b68c-5284-8e70-a78870b618cc

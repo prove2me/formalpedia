@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_18.Thm_GlobalTheory_T_exists_integral_germ_on_copies_same_value
 -- name    : GlobalTheory.T.exists_integral_germ_on_copies_same_value
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:23:58.159625+00:00
 -- url     : https://prove2.me/theorems/c918e446-1834-5075-b527-1ec823dd211e

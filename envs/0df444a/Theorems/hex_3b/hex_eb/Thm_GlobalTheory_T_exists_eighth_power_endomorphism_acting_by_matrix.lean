@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_eb.Thm_GlobalTheory_T_exists_eighth_power_endomorphism_acting_by_matrix
 -- name    : GlobalTheory.T.exists_eighth_power_endomorphism_acting_by_matrix
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:08:45.201125+00:00
 -- url     : https://prove2.me/theorems/3bebc356-e533-508f-b490-ef56c6670b0a

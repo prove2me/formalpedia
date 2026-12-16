@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_84.Thm_GlobalTheory_RowRep_jacGrp_mem_symR
 -- name    : GlobalTheory.RowRep.jacGrp_mem_symR
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T11:13:15.96898+00:00
 -- url     : https://prove2.me/theorems/bd848901-7846-5492-9146-b59db0af19fa

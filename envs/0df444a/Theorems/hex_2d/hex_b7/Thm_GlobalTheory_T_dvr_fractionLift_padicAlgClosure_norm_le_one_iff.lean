@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_b7.Thm_GlobalTheory_T_dvr_fractionLift_padicAlgClosure_norm_le_one_iff
 -- name    : GlobalTheory.T.dvr_fractionLift_padicAlgClosure_norm_le_one_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:55:39.822483+00:00
 -- url     : https://prove2.me/theorems/2db75e7e-4fd0-5be8-93b1-0c00ce8fabc6

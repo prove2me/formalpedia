@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_aa.Thm_OAI_NumberTheory_Transcendence_Mobile_Layout_gas_le_s841
 -- name    : OAI.NumberTheory.Transcendence.Mobile.Layout.gas_le_s841
--- status  : Open
+-- status  : Proved
 -- author  : @dbenbenn
 -- created : 2026-12-16T12:43:28.441162+00:00
 -- url     : https://prove2.me/theorems/d7aa1904-0e4f-518b-b0b5-7b1862dab2e6

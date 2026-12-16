@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_06.Thm_GlobalTheory_T_exists_thetaLabel_common_generic_fibre_pullback
 -- name    : GlobalTheory.T.exists_thetaLabel_common_generic_fibre_pullback
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:15:18.732087+00:00
 -- url     : https://prove2.me/theorems/9a065b7e-3b9f-5953-98c2-369ced8b9fb8

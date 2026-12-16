@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_a0.Thm_GlobalTheory_T_exists_finite_dim_compact_stable
 -- name    : GlobalTheory.T.exists_finite_dim_compact_stable
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:14:43.168384+00:00
 -- url     : https://prove2.me/theorems/ada003e0-ee0c-5e7c-8aab-d38bda066dec

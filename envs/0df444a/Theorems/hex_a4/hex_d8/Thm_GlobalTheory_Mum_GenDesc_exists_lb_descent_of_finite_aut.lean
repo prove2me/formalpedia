@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_d8.Thm_GlobalTheory_Mum_GenDesc_exists_lb_descent_of_finite_aut
 -- name    : GlobalTheory.Mum.GenDesc.exists_lb_descent_of_finite_aut
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:56:31.689574+00:00
 -- url     : https://prove2.me/theorems/a4d87a5f-5aa0-574f-9ecf-31f72270bba1

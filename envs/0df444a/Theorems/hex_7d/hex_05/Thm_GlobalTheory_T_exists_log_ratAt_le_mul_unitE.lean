@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_05.Thm_GlobalTheory_T_exists_log_ratAt_le_mul_unitE
 -- name    : GlobalTheory.T.exists_log_ratAt_le_mul_unitE
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:29:03.322146+00:00
 -- url     : https://prove2.me/theorems/7d05770d-51ca-5eee-9d03-c8b5c7c66fcf

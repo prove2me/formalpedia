@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_25.Thm_GlobalTheory_T_exists_stalk_lift_finite_cover_normal_local
 -- name    : GlobalTheory.T.exists_stalk_lift_finite_cover_normal_local
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:34:03.767632+00:00
 -- url     : https://prove2.me/theorems/94259362-0809-5961-8443-bc73ae405bd8

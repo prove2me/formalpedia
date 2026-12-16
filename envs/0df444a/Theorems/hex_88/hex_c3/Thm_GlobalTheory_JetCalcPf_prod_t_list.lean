@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_c3.Thm_GlobalTheory_JetCalcPf_prod_t_list
 -- name    : GlobalTheory.JetCalcPf.prod_t_list
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:19:25.147482+00:00
 -- url     : https://prove2.me/theorems/88c36089-2409-5146-9506-17514d46115d

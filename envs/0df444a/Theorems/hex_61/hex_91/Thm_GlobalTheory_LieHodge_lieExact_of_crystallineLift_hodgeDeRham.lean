@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_91.Thm_GlobalTheory_LieHodge_lieExact_of_crystallineLift_hodgeDeRham
 -- name    : GlobalTheory.LieHodge.lieExact_of_crystallineLift_hodgeDeRham
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T11:58:52.064027+00:00
 -- url     : https://prove2.me/theorems/6191826f-a66b-5349-9e9b-e0506f178eb9

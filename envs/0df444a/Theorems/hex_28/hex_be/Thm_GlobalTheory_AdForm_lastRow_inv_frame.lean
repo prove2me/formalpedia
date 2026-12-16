@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_be.Thm_GlobalTheory_AdForm_lastRow_inv_frame
 -- name    : GlobalTheory.AdForm.lastRow_inv_frame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:23:49.07164+00:00
 -- url     : https://prove2.me/theorems/28bee87a-7614-506f-b8da-1e5adb4ee981

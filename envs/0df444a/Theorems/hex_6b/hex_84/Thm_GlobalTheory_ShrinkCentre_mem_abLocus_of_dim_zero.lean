@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_84.Thm_GlobalTheory_ShrinkCentre_mem_abLocus_of_dim_zero
 -- name    : GlobalTheory.ShrinkCentre.mem_abLocus_of_dim_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T11:37:16.701566+00:00
 -- url     : https://prove2.me/theorems/6b843d49-88a1-540a-beb8-0d6ec4fa4fc9

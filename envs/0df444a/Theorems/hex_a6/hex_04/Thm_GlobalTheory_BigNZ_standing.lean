@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_04.Thm_GlobalTheory_BigNZ_standing
 -- name    : GlobalTheory.BigNZ.standing
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:55:01.873653+00:00
 -- url     : https://prove2.me/theorems/a6045bd3-79a3-5934-a3df-39367df4ff05

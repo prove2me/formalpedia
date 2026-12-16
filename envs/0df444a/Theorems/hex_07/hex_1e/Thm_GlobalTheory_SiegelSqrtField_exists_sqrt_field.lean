@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_1e.Thm_GlobalTheory_SiegelSqrtField_exists_sqrt_field
 -- name    : GlobalTheory.SiegelSqrtField.exists_sqrt_field
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T11:48:24.033219+00:00
 -- url     : https://prove2.me/theorems/071e2634-a408-5aaf-a086-dc9b68c23750

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_16.Thm_GlobalTheory_AdForm_ChiCont_chi_continuous
 -- name    : GlobalTheory.AdForm.ChiCont.chi_continuous
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T11:55:08.206085+00:00
 -- url     : https://prove2.me/theorems/1616af14-7b3e-5443-a1e3-fc39b49246c4

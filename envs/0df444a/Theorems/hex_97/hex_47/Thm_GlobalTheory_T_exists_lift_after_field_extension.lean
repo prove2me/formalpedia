@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_47.Thm_GlobalTheory_T_exists_lift_after_field_extension
 -- name    : GlobalTheory.T.exists_lift_after_field_extension
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:25:48.676377+00:00
 -- url     : https://prove2.me/theorems/97475e28-a1d9-5a8d-9c30-bf4432a3c4bf

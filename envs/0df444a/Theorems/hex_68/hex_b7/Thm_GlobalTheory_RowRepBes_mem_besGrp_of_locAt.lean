@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_b7.Thm_GlobalTheory_RowRepBes_mem_besGrp_of_locAt
 -- name    : GlobalTheory.RowRepBes.mem_besGrp_of_locAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T11:17:55.901521+00:00
 -- url     : https://prove2.me/theorems/68b706e5-a067-5587-b9f0-fa3f552974d4

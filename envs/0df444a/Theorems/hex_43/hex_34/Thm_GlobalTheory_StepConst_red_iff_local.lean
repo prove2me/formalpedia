@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_34.Thm_GlobalTheory_StepConst_red_iff_local
 -- name    : GlobalTheory.StepConst.red_iff_local
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T21:54:19.953271+00:00
 -- url     : https://prove2.me/theorems/43342a94-0958-5177-ae41-15c2edebb8ea

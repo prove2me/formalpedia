@@ -1,10 +1,8 @@
 -- Prove2me | solution 2 for GRH.centered_moebius_progression_bilinear_power_bound
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @scuba8684
 -- created : 2026-11-26T08:16:05.231806+00:00
 -- url     : https://prove2.me/submissions/daba75a7-092e-4f3d-8c1b-ee38b3be09c3
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Theorems.hex_81.hex_63.Thm_GRH_centered_moebius_small_product_and_diagonal
 import Theorems.hex_45.hex_79.Thm_GRH_centered_moebius_large_product_upper_triangle_bound

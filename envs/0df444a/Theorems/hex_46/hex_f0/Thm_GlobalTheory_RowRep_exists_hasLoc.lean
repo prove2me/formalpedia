@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_f0.Thm_GlobalTheory_RowRep_exists_hasLoc
 -- name    : GlobalTheory.RowRep.exists_hasLoc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T09:07:01.912876+00:00
 -- url     : https://prove2.me/theorems/46f025a2-a0dc-576a-a6ec-e613fa569983

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_6f.Thm_GlobalTheory_T_cmLattice_exists_multiple_integral_prime_to_l
 -- name    : GlobalTheory.T.cmLattice_exists_multiple_integral_prime_to_l
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:35:26.276542+00:00
 -- url     : https://prove2.me/theorems/a46f5c43-76b5-5ea6-83ed-7d233a6fa58d

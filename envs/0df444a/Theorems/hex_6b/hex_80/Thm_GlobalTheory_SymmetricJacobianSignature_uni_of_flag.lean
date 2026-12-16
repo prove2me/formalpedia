@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_80.Thm_GlobalTheory_SymmetricJacobianSignature_uni_of_flag
 -- name    : GlobalTheory.SymmetricJacobianSignature.uni_of_flag
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:19:56.225843+00:00
 -- url     : https://prove2.me/theorems/6b803dfa-6ac2-592f-947d-1994cdcca21a

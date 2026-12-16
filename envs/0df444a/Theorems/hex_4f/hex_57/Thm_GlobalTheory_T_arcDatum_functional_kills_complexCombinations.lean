@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_57.Thm_GlobalTheory_T_arcDatum_functional_kills_complexCombinations
 -- name    : GlobalTheory.T.arcDatum_functional_kills_complexCombinations
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:05:25.448639+00:00
 -- url     : https://prove2.me/theorems/4f57f860-ffc9-59e4-b52f-81d54c596544

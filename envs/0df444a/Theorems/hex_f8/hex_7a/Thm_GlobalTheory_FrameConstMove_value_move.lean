@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_7a.Thm_GlobalTheory_FrameConstMove_value_move
 -- name    : GlobalTheory.FrameConstMove.value_move
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T17:14:50.76948+00:00
 -- url     : https://prove2.me/theorems/f87a5335-728f-5b1f-a050-4def488ece2a

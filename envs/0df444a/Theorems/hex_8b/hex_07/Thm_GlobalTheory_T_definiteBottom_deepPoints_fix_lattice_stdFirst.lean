@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_07.Thm_GlobalTheory_T_definiteBottom_deepPoints_fix_lattice_stdFirst
 -- name    : GlobalTheory.T.definiteBottom_deepPoints_fix_lattice_stdFirst
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:50:07.285432+00:00
 -- url     : https://prove2.me/theorems/8b079f46-1c8d-57ee-86d8-2e002f7f8509

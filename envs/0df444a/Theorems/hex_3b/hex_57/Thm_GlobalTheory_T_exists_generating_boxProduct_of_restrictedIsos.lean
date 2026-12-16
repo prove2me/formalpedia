@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_57.Thm_GlobalTheory_T_exists_generating_boxProduct_of_restrictedIsos
 -- name    : GlobalTheory.T.exists_generating_boxProduct_of_restrictedIsos
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:17:06.638769+00:00
 -- url     : https://prove2.me/theorems/3b57e2c9-5c0e-5ad8-ab9e-3631e8c1e7a4

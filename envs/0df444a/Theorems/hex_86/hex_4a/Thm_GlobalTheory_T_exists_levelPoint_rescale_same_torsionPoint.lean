@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_4a.Thm_GlobalTheory_T_exists_levelPoint_rescale_same_torsionPoint
 -- name    : GlobalTheory.T.exists_levelPoint_rescale_same_torsionPoint
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:28:58.738493+00:00
 -- url     : https://prove2.me/theorems/864a3c56-2db2-5e2e-902c-9348e9356c25

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_23.Thm_GlobalTheory_T_exists_ample_symmetric_lineBundle_grpScheme
 -- name    : GlobalTheory.T.exists_ample_symmetric_lineBundle_grpScheme
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:00:42.355857+00:00
 -- url     : https://prove2.me/theorems/16237e50-d300-5025-90b6-59d3854b22da

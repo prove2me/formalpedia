@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_d0.Thm_GlobalTheory_CompanionTheory_Ar_Plug_GeoReadModel_unique
 -- name    : GlobalTheory.CompanionTheory.Ar.Plug.GeoReadModel.unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:19:40.070024+00:00
 -- url     : https://prove2.me/theorems/97d0497c-d893-517d-82b4-15ec51b99aad

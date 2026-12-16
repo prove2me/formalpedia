@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_95.Thm_GlobalTheory_StdPairTop_hasVal_of_single
 -- name    : GlobalTheory.StdPairTop.hasVal_of_single
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:09:06.857813+00:00
 -- url     : https://prove2.me/theorems/5c9570a2-1a40-5257-a391-cbc43eccf9e1

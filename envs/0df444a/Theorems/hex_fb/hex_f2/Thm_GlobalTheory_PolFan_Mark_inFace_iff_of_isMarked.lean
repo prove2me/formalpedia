@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_f2.Thm_GlobalTheory_PolFan_Mark_inFace_iff_of_isMarked
 -- name    : GlobalTheory.PolFan.Mark.inFace_iff_of_isMarked
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T05:26:56.35466+00:00
 -- url     : https://prove2.me/theorems/fbf29512-998d-539c-a9d8-ec0755fe93a6

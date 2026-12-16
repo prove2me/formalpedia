@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_fa.Thm_GlobalTheory_T_siegelClassified_at_prime_spreads_basicOpen
 -- name    : GlobalTheory.T.siegelClassified_at_prime_spreads_basicOpen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:57:55.175203+00:00
 -- url     : https://prove2.me/theorems/c6fac7b9-1c6a-5d7a-87e5-ca1c6073d8f7

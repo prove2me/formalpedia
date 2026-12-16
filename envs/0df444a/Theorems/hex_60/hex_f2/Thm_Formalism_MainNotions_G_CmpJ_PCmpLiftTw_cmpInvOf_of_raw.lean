@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_f2.Thm_Formalism_MainNotions_G_CmpJ_PCmpLiftTw_cmpInvOf_of_raw
 -- name    : Formalism.MainNotions.G.CmpJ.PCmpLiftTw.cmpInvOf_of_raw
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T11:14:49.781295+00:00
 -- url     : https://prove2.me/theorems/60f214d4-fa63-5160-8445-72b423a25329

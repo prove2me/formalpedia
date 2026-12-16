@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_5b.Thm_GlobalTheory_Mum_isSymmetric_of_pull_iso_unif
 -- name    : GlobalTheory.Mum.isSymmetric_of_pull_iso_unif
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T08:18:57.233621+00:00
 -- url     : https://prove2.me/theorems/165b7bae-389e-5a6c-8345-84b48b73f6e3

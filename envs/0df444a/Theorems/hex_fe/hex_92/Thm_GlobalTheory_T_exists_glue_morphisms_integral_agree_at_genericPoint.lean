@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_92.Thm_GlobalTheory_T_exists_glue_morphisms_integral_agree_at_genericPoint
 -- name    : GlobalTheory.T.exists_glue_morphisms_integral_agree_at_genericPoint
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:16:58.85404+00:00
 -- url     : https://prove2.me/theorems/fe9252f9-1185-5e35-b5c0-9c35e5441c1c

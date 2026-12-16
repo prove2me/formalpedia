@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_84.Thm_GlobalTheory_SiegTh_PullO1_valF_linComb_g
 -- name    : GlobalTheory.SiegTh.PullO1.valF_linComb_g
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T11:43:25.278251+00:00
 -- url     : https://prove2.me/theorems/2c8460d6-7ec9-5afa-b955-2895c3477a57

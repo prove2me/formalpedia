@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_0e.Thm_GlobalTheory_T_oneFormMap_allTuples_coeffField_of_clauses
 -- name    : GlobalTheory.T.oneFormMap_allTuples_coeffField_of_clauses
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T13:48:52.958575+00:00
 -- url     : https://prove2.me/theorems/570eb05c-2a39-5841-b6be-3b3a2c242b10

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_af.Thm_GlobalTheory_T_vertical_tangentFrame_jacobian_det_one
 -- name    : GlobalTheory.T.vertical_tangentFrame_jacobian_det_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T17:56:48.456316+00:00
 -- url     : https://prove2.me/theorems/37af4ef7-e5a4-5fb0-baf1-add05b5f0a28

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_4d.Thm_GlobalTheory_DnMove_dnNatTieG_cols
 -- name    : GlobalTheory.DnMove.dnNatTieG_cols
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T16:53:39.035399+00:00
 -- url     : https://prove2.me/theorems/164dbd26-9fdd-5e82-af45-1c055c0b3751

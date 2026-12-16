@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_71.Thm_GlobalTheory_T_exists_maximalLevel_moves_standardPairSupport_to_unitCoset
 -- name    : GlobalTheory.T.exists_maximalLevel_moves_standardPairSupport_to_unitCoset
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:29:55.552131+00:00
 -- url     : https://prove2.me/theorems/24712927-f3a2-524c-a2a7-aed11d658a0a

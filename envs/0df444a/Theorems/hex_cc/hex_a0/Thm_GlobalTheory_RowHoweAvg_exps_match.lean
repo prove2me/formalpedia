@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_a0.Thm_GlobalTheory_RowHoweAvg_exps_match
 -- name    : GlobalTheory.RowHoweAvg.exps_match
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T21:43:26.623911+00:00
 -- url     : https://prove2.me/theorems/cca0ef06-29aa-551f-847c-0f91254732d2

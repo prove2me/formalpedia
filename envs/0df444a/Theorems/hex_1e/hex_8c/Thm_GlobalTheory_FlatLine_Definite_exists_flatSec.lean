@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_8c.Thm_GlobalTheory_FlatLine_Definite_exists_flatSec
 -- name    : GlobalTheory.FlatLine.Definite.exists_flatSec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T00:49:31.272486+00:00
 -- url     : https://prove2.me/theorems/1e8cbfb5-e70c-5672-9b1b-1911491ce067

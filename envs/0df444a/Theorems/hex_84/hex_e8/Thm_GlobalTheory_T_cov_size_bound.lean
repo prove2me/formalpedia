@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_e8.Thm_GlobalTheory_T_cov_size_bound
 -- name    : GlobalTheory.T.cov_size_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:56:30.150483+00:00
 -- url     : https://prove2.me/theorems/84e89430-9c15-54a4-9fa6-fa244343c140

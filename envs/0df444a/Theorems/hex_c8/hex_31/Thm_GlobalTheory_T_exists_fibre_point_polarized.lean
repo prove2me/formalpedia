@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_31.Thm_GlobalTheory_T_exists_fibre_point_polarized
 -- name    : GlobalTheory.T.exists_fibre_point_polarized
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:15:14.969541+00:00
 -- url     : https://prove2.me/theorems/c831bd8e-bcb3-5cc4-894e-9398d17542e3

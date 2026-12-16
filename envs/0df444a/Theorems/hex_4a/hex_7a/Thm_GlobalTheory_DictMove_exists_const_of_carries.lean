@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_7a.Thm_GlobalTheory_DictMove_exists_const_of_carries
 -- name    : GlobalTheory.DictMove.exists_const_of_carries
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T22:51:04.359013+00:00
 -- url     : https://prove2.me/theorems/4a7a55ee-2c57-52ee-a370-e5164eae1342

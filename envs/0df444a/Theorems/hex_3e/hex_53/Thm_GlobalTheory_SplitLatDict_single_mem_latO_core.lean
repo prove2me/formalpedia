@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_53.Thm_GlobalTheory_SplitLatDict_single_mem_latO_core
 -- name    : GlobalTheory.SplitLatDict.single_mem_latO_core
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T11:59:03.565754+00:00
 -- url     : https://prove2.me/theorems/3e53a79c-fd42-5339-ae66-25887e54c195

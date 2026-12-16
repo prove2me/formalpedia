@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_61.Thm_GlobalTheory_GenCoef_coef_mem
 -- name    : GlobalTheory.GenCoef.coef_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T16:55:33.290349+00:00
 -- url     : https://prove2.me/theorems/1e61f258-2b67-54b4-8f64-6fa8dc13b6e7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_fb.Thm_GlobalTheory_T_firstRow_cosetVectors_isLocalThetaVector
 -- name    : GlobalTheory.T.firstRow_cosetVectors_isLocalThetaVector
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:37:18.567919+00:00
 -- url     : https://prove2.me/theorems/dbfb7974-a14d-5d02-99c6-c4a9bc84885b

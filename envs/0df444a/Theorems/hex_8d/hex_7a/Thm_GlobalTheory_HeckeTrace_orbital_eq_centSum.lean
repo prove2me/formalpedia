@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_7a.Thm_GlobalTheory_HeckeTrace_orbital_eq_centSum
 -- name    : GlobalTheory.HeckeTrace.orbital_eq_centSum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:11:22.939682+00:00
 -- url     : https://prove2.me/theorems/8d7a6190-8f19-5c2f-95e2-7a5b84709d9f

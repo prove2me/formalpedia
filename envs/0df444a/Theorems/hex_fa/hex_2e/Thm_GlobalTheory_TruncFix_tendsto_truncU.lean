@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_2e.Thm_GlobalTheory_TruncFix_tendsto_truncU
 -- name    : GlobalTheory.TruncFix.tendsto_truncU
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:04:13.777074+00:00
 -- url     : https://prove2.me/theorems/fa2e5dc3-be46-593b-a41a-1866118944df

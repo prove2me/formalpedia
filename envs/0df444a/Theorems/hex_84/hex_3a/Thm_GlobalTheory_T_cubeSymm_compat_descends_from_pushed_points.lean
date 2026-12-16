@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_3a.Thm_GlobalTheory_T_cubeSymm_compat_descends_from_pushed_points
 -- name    : GlobalTheory.T.cubeSymm_compat_descends_from_pushed_points
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:49:40.428554+00:00
 -- url     : https://prove2.me/theorems/843a2c12-5bc9-5d98-80b1-4a7c9b42df75

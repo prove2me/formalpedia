@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_91.Thm_GlobalTheory_T_exists_finite_local_domain_cover
 -- name    : GlobalTheory.T.exists_finite_local_domain_cover
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:11:57.315992+00:00
 -- url     : https://prove2.me/theorems/d291327a-eb57-585b-bcd4-b614ba883c15

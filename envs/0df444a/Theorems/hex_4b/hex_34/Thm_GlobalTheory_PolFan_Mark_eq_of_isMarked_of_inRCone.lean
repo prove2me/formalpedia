@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_34.Thm_GlobalTheory_PolFan_Mark_eq_of_isMarked_of_inRCone
 -- name    : GlobalTheory.PolFan.Mark.eq_of_isMarked_of_inRCone
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T05:23:00.337404+00:00
 -- url     : https://prove2.me/theorems/4b34f20f-0f08-525d-957f-89ec4893b0d3

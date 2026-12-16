@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_a8.Thm_GlobalTheory_T_exists_common_scaling_descends_to_fractionField
 -- name    : GlobalTheory.T.exists_common_scaling_descends_to_fractionField
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:05:55.042414+00:00
 -- url     : https://prove2.me/theorems/f5a8455e-ac01-5d74-b0ed-a673758ffe9d

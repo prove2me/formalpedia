@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_11.Thm_GlobalTheory_SWACase_Model_hypsMet
 -- name    : GlobalTheory.SWACase.Model.hypsMet
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:43:47.798079+00:00
 -- url     : https://prove2.me/theorems/e1115aa5-c2d1-5cb9-9f20-ebe716b4c535

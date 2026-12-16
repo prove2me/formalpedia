@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_dd.Thm_GlobalTheory_BigNZ_Tied_isSkew_conjLat
 -- name    : GlobalTheory.BigNZ.Tied.isSkew_conjLat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T11:36:45.180481+00:00
 -- url     : https://prove2.me/theorems/ccdd8912-e1da-5c18-a7da-02f48e5e5426

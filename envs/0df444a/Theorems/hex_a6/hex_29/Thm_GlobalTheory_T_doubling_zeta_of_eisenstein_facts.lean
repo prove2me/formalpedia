@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_29.Thm_GlobalTheory_T_doubling_zeta_of_eisenstein_facts
 -- name    : GlobalTheory.T.doubling_zeta_of_eisenstein_facts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:51:39.659342+00:00
 -- url     : https://prove2.me/theorems/a6292916-00be-54e2-be00-3fb499334d8b

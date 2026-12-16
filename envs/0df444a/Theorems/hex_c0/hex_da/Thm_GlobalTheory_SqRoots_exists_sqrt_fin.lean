@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_da.Thm_GlobalTheory_SqRoots_exists_sqrt_fin
 -- name    : GlobalTheory.SqRoots.exists_sqrt_fin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T11:59:04.701979+00:00
 -- url     : https://prove2.me/theorems/c0da8117-473d-5b57-a13a-ed430d0b788d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_1f.Thm_P2M_GlobalTheory_CompanionTheory_Hypotheses__ConstFin_Rg_constAlong_mem_formsOn_dad92ceb3cda
 -- name    : P2M_GlobalTheory_CompanionTheory_Hypotheses__ConstFin_Rg_constAlong_mem_formsOn_dad92ceb3cda
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:35:29.378989+00:00
 -- url     : https://prove2.me/theorems/051f27fc-8949-551f-80f9-f2b309202c80

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_bc.Thm_GlobalTheory_T_levelMove_stabiliser_character_det
 -- name    : GlobalTheory.T.levelMove_stabiliser_character_det
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T00:43:58.489318+00:00
 -- url     : https://prove2.me/theorems/c4bc48b6-b964-5eb7-8442-e60741933776

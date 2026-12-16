@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_cd.Thm_GlobalTheory_DictMove_rdU_eq_of_carries
 -- name    : GlobalTheory.DictMove.rdU_eq_of_carries
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:31:33.518488+00:00
 -- url     : https://prove2.me/theorems/7fcd12b3-02fc-5eff-8c0b-64c4e13e3612

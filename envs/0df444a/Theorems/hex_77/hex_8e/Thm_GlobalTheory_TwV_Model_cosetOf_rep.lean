@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_8e.Thm_GlobalTheory_TwV_Model_cosetOf_rep
 -- name    : GlobalTheory.TwV.Model.cosetOf_rep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T17:07:04.674047+00:00
 -- url     : https://prove2.me/theorems/778e2b3a-fa28-5092-a640-e00f9ef40b2c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_ac.Thm_GlobalTheory_TwU_IntegralHilbert90Unramified_exists_integral_h90_preimage_trivial_where_trivial
 -- name    : GlobalTheory.TwU.IntegralHilbert90Unramified.exists_integral_h90_preimage_trivial_where_trivial
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-11T05:47:00.724404+00:00
 -- url     : https://prove2.me/theorems/dcac3ab9-d6cc-56be-bd1d-73e7a6818cab

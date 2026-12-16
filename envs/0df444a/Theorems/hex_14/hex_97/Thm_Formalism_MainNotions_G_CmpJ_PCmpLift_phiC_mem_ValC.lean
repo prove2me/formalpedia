@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_97.Thm_Formalism_MainNotions_G_CmpJ_PCmpLift_phiC_mem_ValC
 -- name    : Formalism.MainNotions.G.CmpJ.PCmpLift.phiC_mem_ValC
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:04:17.238938+00:00
 -- url     : https://prove2.me/theorems/14978b6c-2f1e-532d-87f1-1ac23466d6ca

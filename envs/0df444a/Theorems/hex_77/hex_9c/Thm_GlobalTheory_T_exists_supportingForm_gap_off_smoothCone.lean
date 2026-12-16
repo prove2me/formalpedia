@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_9c.Thm_GlobalTheory_T_exists_supportingForm_gap_off_smoothCone
 -- name    : GlobalTheory.T.exists_supportingForm_gap_off_smoothCone
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:38:22.714813+00:00
 -- url     : https://prove2.me/theorems/779c2b0a-a8ef-56ed-b6d5-cc1756116f34

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_68.Thm_GlobalTheory_T_cell_multiplicity_positive_cone
 -- name    : GlobalTheory.T.cell_multiplicity_positive_cone
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:36:09.575145+00:00
 -- url     : https://prove2.me/theorems/bb681240-3e20-5561-82f8-b6569946c9f8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_b9.Thm_GlobalTheory_RelevantSpaceNonzero_so_reG
 -- name    : GlobalTheory.RelevantSpaceNonzero.so_reG
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T11:02:14.475546+00:00
 -- url     : https://prove2.me/theorems/2db956ec-d1db-55aa-9a42-d3be80b0e890

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_93.Thm_GlobalTheory_SizeRat_sz_rat_exp
 -- name    : GlobalTheory.SizeRat.sz_rat_exp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T11:57:43.439631+00:00
 -- url     : https://prove2.me/theorems/0e936d13-f769-530b-bd8d-e239e65b8695

@@ -77462,19 +77462,19 @@
 {"parent": "GlobalTheory.CompanionTheory.ThTw.phase_weyl", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_BlockMatrixInjective", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.ThTw.phase_weyl", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_ThetaSumInvariantWeylInvolution", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.ThTw.phase_weyl", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_ContinuousHalfTr", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.SpanFamily.exists_family", "child": "Development_AbelianVarietyTheory_Definitions_NonGaloisDescent_IntFormsSubset", "via": ["statement"]}
-{"parent": "GlobalTheory.SpanFamily.exists_family", "child": "Development_AbelianVarietyTheory_Proofs_ThetaShiftProofs_FramedPointEvalNaturalWeightScaling", "via": ["statement"]}
-{"parent": "GlobalTheory.SpanFamily.exists_family", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_ExistsSectionFamilyNoCommonZeroLargeWeight", "via": ["statement"]}
-{"parent": "GlobalTheory.SpanFamily.exists_family", "child": "ReciprocityTheory.L2DbarEstimates.Y.b", "via": ["statement"]}
-{"parent": "GlobalTheory.SpanFamily.exists_family", "child": "Development_AbelianVarietyTheory_Proofs_GenericRegularity_EvaluationLawsGenericFramesAtlasHold", "via": ["statement"]}
+{"parent": "GlobalTheory.SpanFamily.exists_family", "child": "Development_AbelianVarietyTheory_Definitions_NonGaloisDescent_IntFormsSubset", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.SpanFamily.exists_family", "child": "Development_AbelianVarietyTheory_Proofs_ThetaShiftProofs_FramedPointEvalNaturalWeightScaling", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.SpanFamily.exists_family", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_ExistsSectionFamilyNoCommonZeroLargeWeight", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.SpanFamily.exists_family", "child": "ReciprocityTheory.L2DbarEstimates.Y.b", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.SpanFamily.exists_family", "child": "Development_AbelianVarietyTheory_Proofs_GenericRegularity_EvaluationLawsGenericFramesAtlasHold", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.SpanFamily.exists_family", "child": "GlobalTheory.GeneratorLaw.Rep.exists_family", "via": ["statement"]}
-{"parent": "GlobalTheory.SpanFamily.exists_family", "child": "Formalism.L2.Host.Frame.range", "via": ["statement"]}
-{"parent": "GlobalTheory.SpanFamily.exists_family", "child": "Development_AbelianVarietyTheory_Definitions_ExistenceOfLattices_CoeSelfDualLatticeInFrameCoordinatesEq", "via": ["statement"]}
+{"parent": "GlobalTheory.SpanFamily.exists_family", "child": "Formalism.L2.Host.Frame.range", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.SpanFamily.exists_family", "child": "Development_AbelianVarietyTheory_Definitions_ExistenceOfLattices_CoeSelfDualLatticeInFrameCoordinatesEq", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.SpanFamily.exists_family", "child": "GlobalTheory.StabFlat.exists_family", "via": ["statement"]}
-{"parent": "GlobalTheory.SpanFamily.exists_family", "child": "Development_AbelianVarietyTheory_Definitions_HeightFunctions_XiValIffXiAt", "via": ["statement"]}
-{"parent": "GlobalTheory.SpanFamily.exists_family", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_ExistsDominantWeightCuspSectionsNoCommonZeroStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.SpanFamily.exists_family", "child": "Development_AbelianVarietyTheory_Proofs_UnitaryExistence_MemHolSubIff", "via": ["statement"]}
-{"parent": "GlobalTheory.SpanFamily.exists_family", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_HolomorphicCuspSectionsLeSpanAlgebraicCuspForms", "via": ["statement"]}
+{"parent": "GlobalTheory.SpanFamily.exists_family", "child": "Development_AbelianVarietyTheory_Definitions_HeightFunctions_XiValIffXiAt", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.SpanFamily.exists_family", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_ExistsDominantWeightCuspSectionsNoCommonZeroStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.SpanFamily.exists_family", "child": "Development_AbelianVarietyTheory_Proofs_UnitaryExistence_MemHolSubIff", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.SpanFamily.exists_family", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_HolomorphicCuspSectionsLeSpanAlgebraicCuspForms", "via": ["solution", "statement"]}
 {"parent": "HaagEntropic.theorem_2_2", "child": "HaagEntropic_Spin", "via": ["statement"]}
 {"parent": "HaagEntropic.theorem_2_2", "child": "HaagEntropic_Chain", "via": ["statement"]}
 {"parent": "GlobalTheory.HomExtNormal.isOpenImmersion_quasiFiniteLocus_of_isIntegral", "child": "P2M_GlobalTheory_exists_baseChange_surjective_of_dense__a932f7bbd364", "via": ["solution", "statement"]}
@@ -92534,14 +92534,14 @@
 {"parent": "Helfgott.Gq_mR_le_book", "child": "Helfgott_LargeSieveArcs", "via": ["solution", "statement"]}
 {"parent": "Helfgott.Gq_mR_le_book", "child": "Helfgott_LargeSieveFarc", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp17_k2593", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.T.exists_dominantWeight_cuspSections_noCommonZero", "child": "Formalism_LocalToGlobal_ProjectiveLattices_ThProps", "via": ["statement"]}
-{"parent": "GlobalTheory.T.exists_dominantWeight_cuspSections_noCommonZero", "child": "Development_AbelianVarietyTheory_Definitions_NonGaloisDescent_IntFormsSubset", "via": ["statement"]}
-{"parent": "GlobalTheory.T.exists_dominantWeight_cuspSections_noCommonZero", "child": "Development_AbelianVarietyTheory_Definitions_HeightFunctions_XiValIffXiAt", "via": ["statement"]}
-{"parent": "GlobalTheory.T.exists_dominantWeight_cuspSections_noCommonZero", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_ExistsDominantWeightCuspSectionsNoCommonZero", "via": ["statement"]}
-{"parent": "GlobalTheory.T.exists_dominantWeight_cuspSections_noCommonZero", "child": "Development_AbelianVarietyTheory_Definitions_ExistenceOfLattices_CoeSelfDualLatticeInFrameCoordinatesEq", "via": ["statement"]}
-{"parent": "GlobalTheory.T.exists_dominantWeight_cuspSections_noCommonZero", "child": "ReciprocityTheory.L2DbarEstimates.Y.b", "via": ["statement"]}
-{"parent": "GlobalTheory.T.exists_dominantWeight_cuspSections_noCommonZero", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_ExistsDominantWeightCuspSectionsNoCommonZeroStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.T.exists_dominantWeight_cuspSections_noCommonZero", "child": "Formalism_LocalToGlobal_ProjectiveLattices_CuspFormsFiniteDimensionalOf", "via": ["statement"]}
+{"parent": "GlobalTheory.T.exists_dominantWeight_cuspSections_noCommonZero", "child": "Formalism_LocalToGlobal_ProjectiveLattices_ThProps", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.exists_dominantWeight_cuspSections_noCommonZero", "child": "Development_AbelianVarietyTheory_Definitions_NonGaloisDescent_IntFormsSubset", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.exists_dominantWeight_cuspSections_noCommonZero", "child": "Development_AbelianVarietyTheory_Definitions_HeightFunctions_XiValIffXiAt", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.exists_dominantWeight_cuspSections_noCommonZero", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_ExistsDominantWeightCuspSectionsNoCommonZero", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.exists_dominantWeight_cuspSections_noCommonZero", "child": "Development_AbelianVarietyTheory_Definitions_ExistenceOfLattices_CoeSelfDualLatticeInFrameCoordinatesEq", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.exists_dominantWeight_cuspSections_noCommonZero", "child": "ReciprocityTheory.L2DbarEstimates.Y.b", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.exists_dominantWeight_cuspSections_noCommonZero", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_ExistsDominantWeightCuspSectionsNoCommonZeroStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.exists_dominantWeight_cuspSections_noCommonZero", "child": "Formalism_LocalToGlobal_ProjectiveLattices_CuspFormsFiniteDimensionalOf", "via": ["solution", "statement"]}
 {"parent": "ShadowIncapacity.remark_S10", "child": "WildeQIT_binaryEntropy", "via": ["statement"]}
 {"parent": "ShadowIncapacity.remark_S10", "child": "ShadowIncapacity_Activation", "via": ["statement"]}
 {"parent": "ShadowIncapacity.remark_S10", "child": "ShadowIncapacity_Orders", "via": ["statement"]}

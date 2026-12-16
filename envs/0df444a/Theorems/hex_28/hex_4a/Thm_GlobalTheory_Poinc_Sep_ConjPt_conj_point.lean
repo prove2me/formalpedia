@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_4a.Thm_GlobalTheory_Poinc_Sep_ConjPt_conj_point
 -- name    : GlobalTheory.Poinc.Sep.ConjPt.conj_point
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:24:20.137056+00:00
 -- url     : https://prove2.me/theorems/284a78b3-1d35-5288-84cf-e4722eba8295

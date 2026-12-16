@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_26.Thm_GlobalTheory_T_bigOn_canEx
 -- name    : GlobalTheory.T.bigOn_canEx
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:32:20.205285+00:00
 -- url     : https://prove2.me/theorems/f4261fb2-4937-523a-8cac-9c9a5b0d1816

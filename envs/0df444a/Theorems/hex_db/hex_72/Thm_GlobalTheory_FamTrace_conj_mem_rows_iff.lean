@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_72.Thm_GlobalTheory_FamTrace_conj_mem_rows_iff
 -- name    : GlobalTheory.FamTrace.conj_mem_rows_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:07:49.858303+00:00
 -- url     : https://prove2.me/theorems/db725db2-1885-544b-9ebe-e165d202f442

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_7d.Thm_GlobalTheory_Poinc_integralClosure_stalk_fibre
 -- name    : GlobalTheory.Poinc.integralClosure_stalk_fibre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-14T06:02:30.577477+00:00
 -- url     : https://prove2.me/theorems/f07d694a-06f5-5b91-8735-1abe62c0a3b4

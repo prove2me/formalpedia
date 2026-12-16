@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_c1.Thm_GlobalTheory_T_exists_locallyFree_subsheaf_det_iso
 -- name    : GlobalTheory.T.exists_locallyFree_subsheaf_det_iso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:25:11.715906+00:00
 -- url     : https://prove2.me/theorems/f8c1f9c9-cf05-5028-b865-97fd7342181c

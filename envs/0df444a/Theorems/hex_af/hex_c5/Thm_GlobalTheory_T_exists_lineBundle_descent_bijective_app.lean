@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_c5.Thm_GlobalTheory_T_exists_lineBundle_descent_bijective_app
 -- name    : GlobalTheory.T.exists_lineBundle_descent_bijective_app
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:27:48.441037+00:00
 -- url     : https://prove2.me/theorems/afc5ce46-ad79-5ec4-a18e-74cfe1b11a2b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_dd.Thm_GlobalTheory_T_cm_periods_algebraic_nonzero
 -- name    : GlobalTheory.T.cm_periods_algebraic_nonzero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:39:43.85881+00:00
 -- url     : https://prove2.me/theorems/2ddd9f00-1cfb-54e7-bb01-7667b8a2edb7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_a4.Thm_WernerTwoCopy_corollary_C
 -- name    : WernerTwoCopy.corollary_C
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:19:53.7586+00:00
 -- url     : https://prove2.me/theorems/58a494f3-ecff-5c88-adb4-1e1149c662b3

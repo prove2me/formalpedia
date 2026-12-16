@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_87.Thm_GlobalTheory_CompanionTheory_Ar_Short_Crofton_eval_nrmGroups_ne_zero
 -- name    : GlobalTheory.CompanionTheory.Ar.Short.Crofton.eval_nrmGroups_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:18:32.0614+00:00
 -- url     : https://prove2.me/theorems/ad878d4a-ef11-5cc2-8987-58a6a38f916c

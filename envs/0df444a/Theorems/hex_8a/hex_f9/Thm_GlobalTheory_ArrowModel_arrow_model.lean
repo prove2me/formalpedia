@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_f9.Thm_GlobalTheory_ArrowModel_arrow_model
 -- name    : GlobalTheory.ArrowModel.arrow_model
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T05:02:07.155694+00:00
 -- url     : https://prove2.me/theorems/8af947a3-7edb-5ec6-aa38-356116a36bb9

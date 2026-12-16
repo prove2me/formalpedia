@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_08.Thm_GlobalTheory_T_exists_polarized_fibres_of_signature
 -- name    : GlobalTheory.T.exists_polarized_fibres_of_signature
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:34:34.109908+00:00
 -- url     : https://prove2.me/theorems/33087722-a4fc-545b-9562-5ce81f026236

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_64.Thm_GlobalTheory_LevModel_over_comp
 -- name    : GlobalTheory.LevModel.over_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:50:30.366642+00:00
 -- url     : https://prove2.me/theorems/ed64a0a9-1525-5089-947d-8b67d76abffe

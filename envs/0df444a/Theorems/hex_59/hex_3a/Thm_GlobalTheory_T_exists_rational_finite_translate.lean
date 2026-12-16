@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_3a.Thm_GlobalTheory_T_exists_rational_finite_translate
 -- name    : GlobalTheory.T.exists_rational_finite_translate
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:41:24.697566+00:00
 -- url     : https://prove2.me/theorems/593ae149-d2f1-573a-ab9e-ac994309adc4

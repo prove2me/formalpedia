@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_de.Thm_GlobalTheory_StdRead_IdealDict_inId_of_mem
 -- name    : GlobalTheory.StdRead.IdealDict.inId_of_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:11:19.138804+00:00
 -- url     : https://prove2.me/theorems/49de98d8-1938-5f2c-be6d-1276d4fba451

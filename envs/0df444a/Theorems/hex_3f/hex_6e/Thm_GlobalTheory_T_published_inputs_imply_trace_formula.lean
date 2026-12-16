@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_6e.Thm_GlobalTheory_T_published_inputs_imply_trace_formula
 -- name    : GlobalTheory.T.published_inputs_imply_trace_formula
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T13:47:29.338777+00:00
 -- url     : https://prove2.me/theorems/3f6ee65b-6fab-5abd-894d-b3349ad00dfe

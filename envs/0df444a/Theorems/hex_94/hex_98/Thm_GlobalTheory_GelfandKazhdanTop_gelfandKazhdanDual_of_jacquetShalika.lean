@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_98.Thm_GlobalTheory_GelfandKazhdanTop_gelfandKazhdanDual_of_jacquetShalika
 -- name    : GlobalTheory.GelfandKazhdanTop.gelfandKazhdanDual_of_jacquetShalika
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T17:19:46.683485+00:00
 -- url     : https://prove2.me/theorems/9498a77c-495b-5719-91bc-e35ffac7a863

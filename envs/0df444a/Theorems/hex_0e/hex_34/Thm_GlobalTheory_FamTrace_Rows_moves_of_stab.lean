@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_34.Thm_GlobalTheory_FamTrace_Rows_moves_of_stab
 -- name    : GlobalTheory.FamTrace.Rows.moves_of_stab
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T17:54:15.250346+00:00
 -- url     : https://prove2.me/theorems/0e34426e-ca4d-561d-9b2c-b6192ea785d1

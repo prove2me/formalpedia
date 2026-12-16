@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_36.Thm_GlobalTheory_RosatiDescent_lift_left_fst
 -- name    : GlobalTheory.RosatiDescent.lift_left_fst
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T11:01:05.289889+00:00
 -- url     : https://prove2.me/theorems/27367aba-84e4-5bd9-9fcd-812e7d03b6a3

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_7d.Thm_GlobalTheory_T_exists_mixed_bundle_frame_from_part_frames
 -- name    : GlobalTheory.T.exists_mixed_bundle_frame_from_part_frames
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:27:10.011922+00:00
 -- url     : https://prove2.me/theorems/387d559e-342f-50e1-a210-9db81d993ae7

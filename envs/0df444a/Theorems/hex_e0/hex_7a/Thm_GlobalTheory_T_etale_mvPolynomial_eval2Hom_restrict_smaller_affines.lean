@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_7a.Thm_GlobalTheory_T_etale_mvPolynomial_eval2Hom_restrict_smaller_affines
 -- name    : GlobalTheory.T.etale_mvPolynomial_eval2Hom_restrict_smaller_affines
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:59:43.373744+00:00
 -- url     : https://prove2.me/theorems/e07a2b96-6091-54bf-9425-34de420a21e5

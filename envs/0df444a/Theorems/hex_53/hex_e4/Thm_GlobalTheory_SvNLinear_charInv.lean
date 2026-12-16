@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_e4.Thm_GlobalTheory_SvNLinear_charInv
 -- name    : GlobalTheory.SvNLinear.charInv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:14:15.716618+00:00
 -- url     : https://prove2.me/theorems/53e4b8be-51c6-58e1-9041-b022053723d7

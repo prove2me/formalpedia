@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_a8.Thm_GlobalTheory_SeeSaw_YRat_spaces_of_index
 -- name    : GlobalTheory.SeeSaw.YRat.spaces_of_index
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T11:27:50.552863+00:00
 -- url     : https://prove2.me/theorems/2ba842ea-b10e-53c4-a4a2-4464db4aa6b1

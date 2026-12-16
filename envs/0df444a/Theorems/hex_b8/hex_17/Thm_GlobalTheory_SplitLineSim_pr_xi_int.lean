@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_17.Thm_GlobalTheory_SplitLineSim_pr_xi_int
 -- name    : GlobalTheory.SplitLineSim.pr_xi_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:00:37.430205+00:00
 -- url     : https://prove2.me/theorems/b817bf80-5840-5281-94be-5f9e4e8dd2eb

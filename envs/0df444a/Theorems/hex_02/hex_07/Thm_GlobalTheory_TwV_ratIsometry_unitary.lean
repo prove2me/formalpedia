@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_07.Thm_GlobalTheory_TwV_ratIsometry_unitary
 -- name    : GlobalTheory.TwV.ratIsometry_unitary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T17:10:34.014471+00:00
 -- url     : https://prove2.me/theorems/020783aa-cd62-5d16-b11a-c4ca9aca11a2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_31.Thm_GlobalTheory_T_exists_affineOpen_translate_baseChange
 -- name    : GlobalTheory.T.exists_affineOpen_translate_baseChange
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:00:33.867057+00:00
 -- url     : https://prove2.me/theorems/b7315298-eda7-5950-a9d6-17a34dc4a010

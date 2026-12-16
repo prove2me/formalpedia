@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_45.Thm_GlobalTheory_SplitVacMove_back_injective
 -- name    : GlobalTheory.SplitVacMove.back_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T17:46:25.589325+00:00
 -- url     : https://prove2.me/theorems/30459705-2a10-5cfb-90da-0d0e7a4e4346

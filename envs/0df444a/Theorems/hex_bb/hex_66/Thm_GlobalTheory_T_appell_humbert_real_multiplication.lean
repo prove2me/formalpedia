@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_66.Thm_GlobalTheory_T_appell_humbert_real_multiplication
 -- name    : GlobalTheory.T.appell_humbert_real_multiplication
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:29:51.696592+00:00
 -- url     : https://prove2.me/theorems/bb66f05a-8582-5807-9af5-59f8d427682c

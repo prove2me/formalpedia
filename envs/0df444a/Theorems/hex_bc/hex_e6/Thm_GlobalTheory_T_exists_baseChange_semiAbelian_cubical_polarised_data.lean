@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_e6.Thm_GlobalTheory_T_exists_baseChange_semiAbelian_cubical_polarised_data
 -- name    : GlobalTheory.T.exists_baseChange_semiAbelian_cubical_polarised_data
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:58:22.139764+00:00
 -- url     : https://prove2.me/theorems/bce646b0-f324-59d9-b83f-a1aa9b3e0633

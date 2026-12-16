@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_03.Thm_GlobalTheory_SplitLastPt_line_iff
 -- name    : GlobalTheory.SplitLastPt.line_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T11:58:29.995707+00:00
 -- url     : https://prove2.me/theorems/d0039066-3db5-5042-a44d-1aeed3dd5856

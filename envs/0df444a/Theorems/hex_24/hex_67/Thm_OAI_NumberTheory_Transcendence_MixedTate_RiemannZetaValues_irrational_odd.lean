@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_67.Thm_OAI_NumberTheory_Transcendence_MixedTate_RiemannZetaValues_irrational_odd
 -- name    : OAI.NumberTheory.Transcendence.MixedTate.RiemannZetaValues.irrational_odd
--- status  : Open
+-- status  : Proved
 -- author  : @dbenbenn
 -- created : 2026-12-14T15:19:01.798481+00:00
 -- url     : https://prove2.me/theorems/24672320-fd4b-5378-b129-928e4154ef45

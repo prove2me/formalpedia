@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_bc.Thm_GlobalTheory_T_moderateGrowth_integral_norm_kernel_bigVertexRoute
 -- name    : GlobalTheory.T.moderateGrowth_integral_norm_kernel_bigVertexRoute
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T14:00:53.950409+00:00
 -- url     : https://prove2.me/theorems/b8bc717a-fe21-590b-9c6f-b7ddd4f7d064

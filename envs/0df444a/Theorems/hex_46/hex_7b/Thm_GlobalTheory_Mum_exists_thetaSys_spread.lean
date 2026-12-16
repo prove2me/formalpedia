@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_7b.Thm_GlobalTheory_Mum_exists_thetaSys_spread
 -- name    : GlobalTheory.Mum.exists_thetaSys_spread
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T08:07:58.392488+00:00
 -- url     : https://prove2.me/theorems/467b1fb7-c131-551c-b6af-574753435b03

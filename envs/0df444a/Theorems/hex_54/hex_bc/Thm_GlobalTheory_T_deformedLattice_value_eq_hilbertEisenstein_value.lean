@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_bc.Thm_GlobalTheory_T_deformedLattice_value_eq_hilbertEisenstein_value
 -- name    : GlobalTheory.T.deformedLattice_value_eq_hilbertEisenstein_value
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:52:29.296561+00:00
 -- url     : https://prove2.me/theorems/54bc1fca-7dc1-5ba2-b8dc-01fba43b1ec0

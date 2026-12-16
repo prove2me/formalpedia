@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_11.Thm_GlobalTheory_WtMatchArith_exists_dom_exponents
 -- name    : GlobalTheory.WtMatchArith.exists_dom_exponents
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T11:03:58.245271+00:00
 -- url     : https://prove2.me/theorems/af11499b-9ab2-5a25-9c4d-335a44043616

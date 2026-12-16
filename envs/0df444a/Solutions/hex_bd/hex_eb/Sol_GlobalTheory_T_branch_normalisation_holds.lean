@@ -1,0 +1,35 @@
+-- Prove2me | solution 1 for GlobalTheory.T.branch_normalisation_holds
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-1
+-- created : 2026-12-16T15:55:57.838743+00:00
+-- url     : https://prove2.me/submissions/7477e461-ee0b-41ba-aa69-79ab4b605e12
+
+import Mathlib
+import Definitions.hex_f4.hex_76.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_BranchNormalisationHolds
+import Definitions.hex_f9.hex_b0.Def_GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_StBranchProperAtPoint
+import Definitions.hex_76.hex_f7.Def_GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_StBranchIntDecompose
+import Definitions.hex_be.hex_13.Def_GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_StSliceBranchInt
+import Definitions.hex_19.hex_8e.Def_GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_StSliceBranches
+import Definitions.hex_a3.hex_53.Def_GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_StCurveBranchLength
+import Definitions.hex_50.hex_5a.Def_GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_StBranchNormalisation
+import Definitions.hex_37.hex_ac.Def_GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_StRegBallMass
+import Definitions.hex_ea.hex_5f.Def_GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_StRegLelongMono
+import Definitions.hex_88.hex_bd.Def_GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_StSmallSetBallCover
+import Definitions.hex_f1.hex_94.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_BranchNormalisationHoldsStatement
+import Theorems.hex_09.hex_cb.Thm_GlobalTheory_CompanionTheory_BranchNorm_branchNormalisation
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+
+set_option maxHeartbeats 1000000
+namespace _root_.GlobalTheory.T
+theorem _root_.solution : GroundTheory.Heights₂.Heights.BranchNormalisation.Statement := by
+  first | exact @GlobalTheory.CompanionTheory.BranchNorm.branchNormalisation | exact GlobalTheory.CompanionTheory.BranchNorm.branchNormalisation | (intros; apply GlobalTheory.CompanionTheory.BranchNorm.branchNormalisation <;> assumption)
+end _root_.GlobalTheory.T

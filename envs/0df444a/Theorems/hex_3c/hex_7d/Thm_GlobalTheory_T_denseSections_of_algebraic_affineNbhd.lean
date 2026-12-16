@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_7d.Thm_GlobalTheory_T_denseSections_of_algebraic_affineNbhd
 -- name    : GlobalTheory.T.denseSections_of_algebraic_affineNbhd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:53:03.544726+00:00
 -- url     : https://prove2.me/theorems/3c7db773-7588-57fc-a26d-2a15fe3a0f3e

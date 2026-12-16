@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_0e.Thm_GlobalTheory_LastTAllPf_biVac_biComb_off
 -- name    : GlobalTheory.LastTAllPf.biVac_biComb_off
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T06:54:51.452346+00:00
 -- url     : https://prove2.me/theorems/9a0e71fb-7027-597f-9604-9326631e52b4

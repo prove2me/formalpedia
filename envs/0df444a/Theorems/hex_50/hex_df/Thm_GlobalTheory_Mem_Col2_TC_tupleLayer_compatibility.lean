@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_df.Thm_GlobalTheory_Mem_Col2_TC_tupleLayer_compatibility
 -- name    : GlobalTheory.Mem.Col2.TC.tupleLayer_compatibility
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T06:47:56.910575+00:00
 -- url     : https://prove2.me/theorems/50df7f20-36ea-5b4e-a0cb-18e5f6900e5f

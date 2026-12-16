@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_10.Thm_GlobalTheory_Mem_Col2_ChExM_cls_bijQ
 -- name    : GlobalTheory.Mem.Col2.ChExM.cls_bijQ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T05:53:49.439379+00:00
 -- url     : https://prove2.me/theorems/3910c699-2661-5ac2-9693-b733732127a0

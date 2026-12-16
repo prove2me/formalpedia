@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_d2.Thm_GlobalTheory_T_exists_genericFibre_pullback_siegelTrait_model
 -- name    : GlobalTheory.T.exists_genericFibre_pullback_siegelTrait_model
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:15:19.963482+00:00
 -- url     : https://prove2.me/theorems/6cd2243d-e5f2-57a6-8edc-c8718d42a5a4

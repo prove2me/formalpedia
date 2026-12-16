@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_43.Thm_GlobalTheory_T_exists_translated_expansion_coefficients
 -- name    : GlobalTheory.T.exists_translated_expansion_coefficients
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:45:12.658792+00:00
 -- url     : https://prove2.me/theorems/7b43cad9-aca0-5d80-bd3b-eda9045577f0

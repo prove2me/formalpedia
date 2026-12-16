@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_7d.Thm_GlobalTheory_ConLinR_contrLin_one_big
 -- name    : GlobalTheory.ConLinR.contrLin_one_big
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T11:51:52.560371+00:00
 -- url     : https://prove2.me/theorems/927d87b5-3494-5ea2-a910-b66b79dcbb47

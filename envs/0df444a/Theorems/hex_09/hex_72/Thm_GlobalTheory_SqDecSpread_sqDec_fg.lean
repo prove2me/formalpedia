@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_72.Thm_GlobalTheory_SqDecSpread_sqDec_fg
 -- name    : GlobalTheory.SqDecSpread.sqDec_fg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T11:59:53.712909+00:00
 -- url     : https://prove2.me/theorems/0972a03d-dd10-54af-9b44-0e961b381816

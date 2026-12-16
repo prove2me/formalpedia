@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_1b.Thm_GlobalTheory_T_tame_at_small_place
 -- name    : GlobalTheory.T.tame_at_small_place
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T13:05:56.911624+00:00
 -- url     : https://prove2.me/theorems/f71b0941-2ec5-539b-b902-720a839bb206

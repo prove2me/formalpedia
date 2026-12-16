@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_a4.Thm_GlobalTheory_PlugPt_side_upd_ties_rays
 -- name    : GlobalTheory.PlugPt.side_upd_ties_rays
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T09:49:08.356638+00:00
 -- url     : https://prove2.me/theorems/1ca438ef-ab61-55b1-bd2d-dbc6d48de739

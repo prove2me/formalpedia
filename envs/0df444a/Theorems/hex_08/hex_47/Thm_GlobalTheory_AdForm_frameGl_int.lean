@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_47.Thm_GlobalTheory_AdForm_frameGl_int
 -- name    : GlobalTheory.AdForm.frameGl_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:32:06.020788+00:00
 -- url     : https://prove2.me/theorems/0847b1cd-9112-5614-a184-53e26b2f8c55

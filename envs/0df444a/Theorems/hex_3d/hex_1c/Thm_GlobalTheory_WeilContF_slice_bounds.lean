@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_1c.Thm_GlobalTheory_WeilContF_slice_bounds
 -- name    : GlobalTheory.WeilContF.slice_bounds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T12:58:28.957306+00:00
 -- url     : https://prove2.me/theorems/3d1cf731-8164-5e2c-9acd-435bf7e49495

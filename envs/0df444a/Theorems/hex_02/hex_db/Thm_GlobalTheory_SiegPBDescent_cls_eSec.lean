@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_db.Thm_GlobalTheory_SiegPBDescent_cls_eSec
 -- name    : GlobalTheory.SiegPBDescent.cls_eSec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:10:32.976982+00:00
 -- url     : https://prove2.me/theorems/02dbeadb-7230-536a-8248-901e173d72e4

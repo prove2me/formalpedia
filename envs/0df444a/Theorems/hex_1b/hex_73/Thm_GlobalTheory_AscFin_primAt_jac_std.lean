@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_73.Thm_GlobalTheory_AscFin_primAt_jac_std
 -- name    : GlobalTheory.AscFin.primAt_jac_std
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:07:18.876007+00:00
 -- url     : https://prove2.me/theorems/1b735584-818d-5dc4-a05b-32a314767025

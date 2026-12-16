@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_9d.Thm_GlobalTheory_CompHS_SupBdWt_of_bergOn
 -- name    : GlobalTheory.CompHS.SupBdWt.of_bergOn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:16:01.935572+00:00
 -- url     : https://prove2.me/theorems/999d1316-fa02-57bc-895f-1b5fff116ce2

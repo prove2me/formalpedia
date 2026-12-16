@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_84.Thm_GlobalTheory_T_nonempty_closure_of_embedding
 -- name    : GlobalTheory.T.nonempty_closure_of_embedding
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T10:17:59.72224+00:00
 -- url     : https://prove2.me/theorems/c684fd01-32cf-5132-8c24-9a8ce2f23be0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_50.Thm_GlobalTheory_FamTrace_Rows_main
 -- name    : GlobalTheory.FamTrace.Rows.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T17:44:41.027075+00:00
 -- url     : https://prove2.me/theorems/6c50f4fb-41c8-5a38-a0c1-793921ea555a

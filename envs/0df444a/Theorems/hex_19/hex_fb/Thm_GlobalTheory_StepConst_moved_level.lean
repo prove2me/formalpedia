@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_fb.Thm_GlobalTheory_StepConst_moved_level
 -- name    : GlobalTheory.StepConst.moved_level
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T21:45:55.031519+00:00
 -- url     : https://prove2.me/theorems/19fbf427-430e-5bab-a0c6-1e429354d41a

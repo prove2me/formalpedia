@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_55.Thm_GlobalTheory_Mum_exists_flat_chart_etale_of_quasiFiniteAt
 -- name    : GlobalTheory.Mum.exists_flat_chart_etale_of_quasiFiniteAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T08:02:13.53288+00:00
 -- url     : https://prove2.me/theorems/04550d2d-bae3-586b-a463-2fa464083b33

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_de.Thm_GlobalTheory_GeoLevel_comp_unique
 -- name    : GlobalTheory.GeoLevel.comp_unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T08:48:32.439599+00:00
 -- url     : https://prove2.me/theorems/b1dee99e-d3f6-5bee-9015-af7aa9e3068f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_e5.Thm_WernerTwoCopy_ppt_undistillable
 -- name    : WernerTwoCopy.ppt_undistillable
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:19:41.092599+00:00
 -- url     : https://prove2.me/theorems/9ce5c903-73ca-5d1c-9bf9-e54a09bce3f5

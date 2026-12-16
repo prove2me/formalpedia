@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_65.Thm_GlobalTheory_T_exists_exponents_thetaSystem_big_odd_prime
 -- name    : GlobalTheory.T.exists_exponents_thetaSystem_big_odd_prime
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:08:28.251148+00:00
 -- url     : https://prove2.me/theorems/d565bb8b-cbfd-5469-b247-799cc98630a6

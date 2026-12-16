@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_8c.Thm_GlobalTheory_CompanionTheory_Ar_Rec_ReadEx_read_core
 -- name    : GlobalTheory.CompanionTheory.Ar.Rec.ReadEx.read_core
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T06:44:38.209776+00:00
 -- url     : https://prove2.me/theorems/fd8cd7f9-0ea0-58a9-a1e3-55a9b6971e09

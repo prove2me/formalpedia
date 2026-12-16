@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_a5.Thm_GlobalTheory_SiegelLawDblTargetF_char_det_one
 -- name    : GlobalTheory.SiegelLawDblTargetF.char_det_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:35:00.444138+00:00
 -- url     : https://prove2.me/theorems/2ba512da-c41a-5adb-a4e5-a1d93999800c

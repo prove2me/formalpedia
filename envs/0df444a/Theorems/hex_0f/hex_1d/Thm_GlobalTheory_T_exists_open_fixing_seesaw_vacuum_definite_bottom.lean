@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_1d.Thm_GlobalTheory_T_exists_open_fixing_seesaw_vacuum_definite_bottom
 -- name    : GlobalTheory.T.exists_open_fixing_seesaw_vacuum_definite_bottom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:32:57.265477+00:00
 -- url     : https://prove2.me/theorems/0f1d1a21-379a-540e-8ce2-0d3ab55ad056

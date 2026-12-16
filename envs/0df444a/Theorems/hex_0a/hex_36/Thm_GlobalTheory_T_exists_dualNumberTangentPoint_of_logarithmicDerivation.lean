@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_36.Thm_GlobalTheory_T_exists_dualNumberTangentPoint_of_logarithmicDerivation
 -- name    : GlobalTheory.T.exists_dualNumberTangentPoint_of_logarithmicDerivation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:13:47.702563+00:00
 -- url     : https://prove2.me/theorems/0a36c001-0e96-5fc8-9e74-7b55595c015f

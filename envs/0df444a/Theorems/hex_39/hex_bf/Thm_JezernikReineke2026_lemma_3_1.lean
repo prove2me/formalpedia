@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_bf.Thm_JezernikReineke2026_lemma_3_1
 -- name    : JezernikReineke2026.lemma_3_1
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-10T02:55:38.864663+00:00
 -- url     : https://prove2.me/theorems/39bfd44b-501e-51d4-bac3-7601d952be8c

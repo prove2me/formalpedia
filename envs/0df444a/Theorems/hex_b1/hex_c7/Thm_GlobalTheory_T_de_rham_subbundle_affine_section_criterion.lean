@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_c7.Thm_GlobalTheory_T_de_rham_subbundle_affine_section_criterion
 -- name    : GlobalTheory.T.de_rham_subbundle_affine_section_criterion
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:29:25.996507+00:00
 -- url     : https://prove2.me/theorems/b1c78fc2-6056-55ee-a6f6-9e836295131d

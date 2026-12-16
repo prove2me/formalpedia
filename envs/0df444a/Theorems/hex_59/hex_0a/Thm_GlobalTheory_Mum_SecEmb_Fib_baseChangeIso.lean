@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_0a.Thm_GlobalTheory_Mum_SecEmb_Fib_baseChangeIso
 -- name    : GlobalTheory.Mum.SecEmb.Fib.baseChangeIso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:27:46.903811+00:00
 -- url     : https://prove2.me/theorems/590a00be-964d-5d96-86c1-bd9ef140eed8

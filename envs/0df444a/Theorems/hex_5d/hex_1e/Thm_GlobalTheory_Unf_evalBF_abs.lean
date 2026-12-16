@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_1e.Thm_GlobalTheory_Unf_evalBF_abs
 -- name    : GlobalTheory.Unf.evalBF_abs
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T09:30:14.369438+00:00
 -- url     : https://prove2.me/theorems/5d1e9b79-af72-5acd-bba0-a88f84410ccd

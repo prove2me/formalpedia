@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_b8.Thm_GlobalTheory_T_exists_smooth_nhds_of_smooth_over_local_scheme
 -- name    : GlobalTheory.T.exists_smooth_nhds_of_smooth_over_local_scheme
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:34:51.121284+00:00
 -- url     : https://prove2.me/theorems/a4b8e86e-8719-5576-b451-f36d6c97a458

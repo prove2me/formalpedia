@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_e5.Thm_GlobalTheory_RealMult_LevFlat_inj_of_ne
 -- name    : GlobalTheory.RealMult.LevFlat.inj_of_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:48:10.935489+00:00
 -- url     : https://prove2.me/theorems/38e50b52-678f-54fa-a9b2-d51dd752bff3

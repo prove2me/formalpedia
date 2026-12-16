@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_f3.Thm_GlobalTheory_RowBaseUniq_supp_base
 -- name    : GlobalTheory.RowBaseUniq.supp_base
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T11:00:07.810485+00:00
 -- url     : https://prove2.me/theorems/c6f3fb75-5815-520f-91d8-971790db2b3c

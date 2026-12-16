@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_7f.Thm_GlobalTheory_T_exists_geometric_measure_volume
 -- name    : GlobalTheory.T.exists_geometric_measure_volume
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:14:32.099175+00:00
 -- url     : https://prove2.me/theorems/2b7f95e5-6976-5560-b756-3ca8322e8c4c

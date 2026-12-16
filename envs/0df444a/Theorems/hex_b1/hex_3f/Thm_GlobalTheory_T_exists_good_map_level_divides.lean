@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_3f.Thm_GlobalTheory_T_exists_good_map_level_divides
 -- name    : GlobalTheory.T.exists_good_map_level_divides
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:14:41.489936+00:00
 -- url     : https://prove2.me/theorems/b13f4893-bd52-5984-827f-493ca372bd26

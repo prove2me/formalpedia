@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_7e.Thm_GlobalTheory_CompanionTheory_KillU_levi_kill
 -- name    : GlobalTheory.CompanionTheory.KillU.levi_kill
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T11:27:06.669486+00:00
 -- url     : https://prove2.me/theorems/d77eaf37-84ad-54a6-b0ce-2ab01dac3d98

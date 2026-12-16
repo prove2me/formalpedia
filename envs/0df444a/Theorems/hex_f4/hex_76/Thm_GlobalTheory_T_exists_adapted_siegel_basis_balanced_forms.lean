@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_76.Thm_GlobalTheory_T_exists_adapted_siegel_basis_balanced_forms
 -- name    : GlobalTheory.T.exists_adapted_siegel_basis_balanced_forms
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:54:38.562612+00:00
 -- url     : https://prove2.me/theorems/f476023b-7fbe-5af8-b980-0e47a41680cb

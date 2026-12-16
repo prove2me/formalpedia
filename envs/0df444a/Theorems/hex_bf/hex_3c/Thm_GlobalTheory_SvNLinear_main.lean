@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_3c.Thm_GlobalTheory_SvNLinear_main
 -- name    : GlobalTheory.SvNLinear.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T05:07:51.447485+00:00
 -- url     : https://prove2.me/theorems/bf3c6628-a229-5fda-b809-17d0a4554aa7

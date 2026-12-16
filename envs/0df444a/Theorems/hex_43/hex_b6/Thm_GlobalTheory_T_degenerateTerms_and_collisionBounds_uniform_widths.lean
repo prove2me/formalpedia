@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_b6.Thm_GlobalTheory_T_degenerateTerms_and_collisionBounds_uniform_widths
 -- name    : GlobalTheory.T.degenerateTerms_and_collisionBounds_uniform_widths
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:50:28.567955+00:00
 -- url     : https://prove2.me/theorems/43b69eea-bc12-5349-9276-6d2227a5b33b

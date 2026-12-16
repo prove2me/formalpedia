@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_aa.Thm_GlobalTheory_T_eighthPowerPresentation_endomorphisms_pullback
 -- name    : GlobalTheory.T.eighthPowerPresentation_endomorphisms_pullback
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:59:02.185934+00:00
 -- url     : https://prove2.me/theorems/d4aa6578-9e98-591e-b846-f4a0a0acb70d

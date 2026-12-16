@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_a0.Thm_GlobalTheory_SplitLatDict_inc_r_mem_IhE
 -- name    : GlobalTheory.SplitLatDict.inc_r_mem_IhE
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:09:00.896626+00:00
 -- url     : https://prove2.me/theorems/fca0ca5a-99a5-5079-81a9-b8f8b049ef82

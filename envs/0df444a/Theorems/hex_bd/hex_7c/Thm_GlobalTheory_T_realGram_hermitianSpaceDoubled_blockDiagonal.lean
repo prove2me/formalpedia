@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_7c.Thm_GlobalTheory_T_realGram_hermitianSpaceDoubled_blockDiagonal
 -- name    : GlobalTheory.T.realGram_hermitianSpaceDoubled_blockDiagonal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T11:59:53.52046+00:00
 -- url     : https://prove2.me/theorems/bd7ce4fb-e25a-5cb4-bccc-76819ea30123

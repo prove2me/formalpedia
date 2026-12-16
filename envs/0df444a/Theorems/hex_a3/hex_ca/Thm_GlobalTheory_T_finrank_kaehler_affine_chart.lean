@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_ca.Thm_GlobalTheory_T_finrank_kaehler_affine_chart
 -- name    : GlobalTheory.T.finrank_kaehler_affine_chart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:30:40.032921+00:00
 -- url     : https://prove2.me/theorems/a3caa298-1efd-535b-802d-09ebbd65dd23

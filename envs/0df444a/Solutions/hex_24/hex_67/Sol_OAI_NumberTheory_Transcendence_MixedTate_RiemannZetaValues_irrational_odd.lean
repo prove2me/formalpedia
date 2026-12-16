@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for OAI.NumberTheory.Transcendence.MixedTate.RiemannZetaValues.irrational_odd
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @dbenbenn
 -- created : 2026-12-15T09:13:55.243159+00:00
 -- url     : https://prove2.me/submissions/c3277045-8c5f-48cb-a0ef-e5973d5eec2d
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Theorems.hex_29.hex_ad.Thm_OAI_NumberTheory_Transcendence_MixedTate_Hoffman_algebraicIndependent_pi_oddZeta
 import Mathlib.RingTheory.AlgebraicIndependent.Transcendental

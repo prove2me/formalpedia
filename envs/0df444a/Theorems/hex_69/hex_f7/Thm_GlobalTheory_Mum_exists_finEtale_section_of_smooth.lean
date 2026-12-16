@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_f7.Thm_GlobalTheory_Mum_exists_finEtale_section_of_smooth
 -- name    : GlobalTheory.Mum.exists_finEtale_section_of_smooth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:56:11.438821+00:00
 -- url     : https://prove2.me/theorems/69f71c3d-c7cc-59ef-a5d3-6c4c4da770a2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_6e.Thm_GlobalTheory_T_isIteratedInvariantIntegral_linear_and_congr
 -- name    : GlobalTheory.T.isIteratedInvariantIntegral_linear_and_congr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:17:40.86739+00:00
 -- url     : https://prove2.me/theorems/ce6e7673-a901-56a0-bb0d-10f940fad420

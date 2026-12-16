@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_30.Thm_GlobalTheory_LineIdeal_int_of_smul
 -- name    : GlobalTheory.LineIdeal.int_of_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:19:11.372559+00:00
 -- url     : https://prove2.me/theorems/3030a28b-cec4-5914-bce7-c9c616179e0d

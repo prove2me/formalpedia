@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_00.Thm_GlobalTheory_T_exists_specialization_closed_in_affine_neighbourhood
 -- name    : GlobalTheory.T.exists_specialization_closed_in_affine_neighbourhood
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:32:00.5452+00:00
 -- url     : https://prove2.me/theorems/4e00f8b8-7531-5ccd-b139-c697027277dd

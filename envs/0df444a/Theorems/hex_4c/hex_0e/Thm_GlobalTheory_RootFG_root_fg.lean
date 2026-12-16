@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_0e.Thm_GlobalTheory_RootFG_root_fg
 -- name    : GlobalTheory.RootFG.root_fg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:57:53.71407+00:00
 -- url     : https://prove2.me/theorems/4c0ef50f-9b31-5eb5-91b4-0fe4d8897a06

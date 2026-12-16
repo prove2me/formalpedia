@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_77.Thm_GlobalTheory_CompanionTheory_BranchNorm_placeHasBranch
 -- name    : GlobalTheory.CompanionTheory.BranchNorm.placeHasBranch
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:09:07.338303+00:00
 -- url     : https://prove2.me/theorems/9277b1a8-bc0a-5fde-a6fb-1495c2630fa3

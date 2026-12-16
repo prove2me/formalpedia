@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_f3.Thm_GlobalTheory_MumCmp_TranslC_exists_flat_transport
 -- name    : GlobalTheory.MumCmp.TranslC.exists_flat_transport
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T08:52:46.057175+00:00
 -- url     : https://prove2.me/theorems/70f35136-508b-51ef-adda-e1e0ad570e6c

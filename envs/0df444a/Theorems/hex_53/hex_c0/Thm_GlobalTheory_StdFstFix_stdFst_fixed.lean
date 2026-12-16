@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_c0.Thm_GlobalTheory_StdFstFix_stdFst_fixed
 -- name    : GlobalTheory.StdFstFix.stdFst_fixed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:10:47.678579+00:00
 -- url     : https://prove2.me/theorems/53c0d3a1-30d4-5997-9188-e05f8863cd2f

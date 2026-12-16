@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_b5.Thm_GlobalTheory_T_etale_coordinates_kaehler_basis
 -- name    : GlobalTheory.T.etale_coordinates_kaehler_basis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:59:33.243302+00:00
 -- url     : https://prove2.me/theorems/1bb53da9-cd67-53b4-bd1b-824eec1b4246

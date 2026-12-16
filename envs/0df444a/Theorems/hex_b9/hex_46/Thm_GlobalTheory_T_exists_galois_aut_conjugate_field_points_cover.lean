@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_46.Thm_GlobalTheory_T_exists_galois_aut_conjugate_field_points_cover
 -- name    : GlobalTheory.T.exists_galois_aut_conjugate_field_points_cover
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T03:16:31.781963+00:00
 -- url     : https://prove2.me/theorems/b946ca3e-c0c8-52ee-8411-e2109e7ac967

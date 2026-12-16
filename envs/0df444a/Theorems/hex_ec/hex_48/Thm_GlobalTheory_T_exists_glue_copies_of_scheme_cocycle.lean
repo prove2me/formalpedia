@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_48.Thm_GlobalTheory_T_exists_glue_copies_of_scheme_cocycle
 -- name    : GlobalTheory.T.exists_glue_copies_of_scheme_cocycle
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:20:46.10298+00:00
 -- url     : https://prove2.me/theorems/ec480ae2-8576-52f5-bdbb-d4a753b5affe

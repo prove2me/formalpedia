@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_c7.Thm_GlobalTheory_StabOff_prV_comm
 -- name    : GlobalTheory.StabOff.prV_comm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T16:52:22.259739+00:00
 -- url     : https://prove2.me/theorems/d9c7b9eb-621d-5361-a468-f4a46e52de48

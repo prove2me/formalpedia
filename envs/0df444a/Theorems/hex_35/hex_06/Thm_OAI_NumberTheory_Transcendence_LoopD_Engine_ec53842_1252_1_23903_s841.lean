@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_06.Thm_OAI_NumberTheory_Transcendence_LoopD_Engine_ec53842_1252_1_23903_s841
 -- name    : OAI.NumberTheory.Transcendence.LoopD.Engine.ec53842_1252_1_23903_s841
--- status  : Open
+-- status  : Proved
 -- author  : @dbenbenn
 -- created : 2026-12-16T12:24:09.296486+00:00
 -- url     : https://prove2.me/theorems/3506ad7f-05d8-50af-88dd-2df8553570f2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_91.Thm_GlobalTheory_RowReal_topFrame_orthonormal
 -- name    : GlobalTheory.RowReal.topFrame_orthonormal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T11:09:46.925243+00:00
 -- url     : https://prove2.me/theorems/be91118d-5681-511d-8649-024034873df8

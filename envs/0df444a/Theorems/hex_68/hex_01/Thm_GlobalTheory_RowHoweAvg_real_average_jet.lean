@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_01.Thm_GlobalTheory_RowHoweAvg_real_average_jet
 -- name    : GlobalTheory.RowHoweAvg.real_average_jet
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T11:04:43.263775+00:00
 -- url     : https://prove2.me/theorems/6801fac7-4c39-5a13-938c-00b81ec2f25c

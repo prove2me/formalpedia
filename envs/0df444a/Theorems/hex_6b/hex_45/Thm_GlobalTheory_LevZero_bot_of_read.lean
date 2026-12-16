@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_45.Thm_GlobalTheory_LevZero_bot_of_read
 -- name    : GlobalTheory.LevZero.bot_of_read
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T03:51:58.613819+00:00
 -- url     : https://prove2.me/theorems/6b4559b5-3d72-55ee-972d-f7ba9ea14b5d

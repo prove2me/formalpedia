@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_71.Thm_GlobalTheory_FlatLine_PlaceConst_nval_det_frChg_const
 -- name    : GlobalTheory.FlatLine.PlaceConst.nval_det_frChg_const
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T23:45:46.435357+00:00
 -- url     : https://prove2.me/theorems/b17140a2-1d12-5a8a-88e1-5a55afaffeb9

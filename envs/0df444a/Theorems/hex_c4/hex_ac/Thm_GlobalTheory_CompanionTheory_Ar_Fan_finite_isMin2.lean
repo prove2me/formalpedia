@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_ac.Thm_GlobalTheory_CompanionTheory_Ar_Fan_finite_isMin2
 -- name    : GlobalTheory.CompanionTheory.Ar.Fan.finite_isMin2
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T11:24:19.34541+00:00
 -- url     : https://prove2.me/theorems/c4acdef7-9c22-5d45-9679-8ee1d31be7c1

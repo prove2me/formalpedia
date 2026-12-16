@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_28.Thm_GlobalTheory_T_exists_cubeBundle_iso_externalTensor_first_factor
 -- name    : GlobalTheory.T.exists_cubeBundle_iso_externalTensor_first_factor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:07:53.084005+00:00
 -- url     : https://prove2.me/theorems/8c28054a-cb2b-5f0d-a6f4-dcfb8aede713

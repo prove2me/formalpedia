@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_fc.Thm_GlobalTheory_T_exists_prod_localComponents_eq_primePart
 -- name    : GlobalTheory.T.exists_prod_localComponents_eq_primePart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:31:24.875917+00:00
 -- url     : https://prove2.me/theorems/61fcda06-cb56-52b0-8be1-dba4e13a1ff5

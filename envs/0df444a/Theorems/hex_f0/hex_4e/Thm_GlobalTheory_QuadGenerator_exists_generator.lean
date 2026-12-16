@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_4e.Thm_GlobalTheory_QuadGenerator_exists_generator
 -- name    : GlobalTheory.QuadGenerator.exists_generator
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:38:05.191407+00:00
 -- url     : https://prove2.me/theorems/f04e8990-815c-5523-9629-477838634bc1

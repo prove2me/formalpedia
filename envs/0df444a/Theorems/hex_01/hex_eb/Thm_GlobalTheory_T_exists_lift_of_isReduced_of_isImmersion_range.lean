@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_eb.Thm_GlobalTheory_T_exists_lift_of_isReduced_of_isImmersion_range
 -- name    : GlobalTheory.T.exists_lift_of_isReduced_of_isImmersion_range
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:27:41.515881+00:00
 -- url     : https://prove2.me/theorems/01eb6247-47bb-5f78-bd57-2d096ae8ebae

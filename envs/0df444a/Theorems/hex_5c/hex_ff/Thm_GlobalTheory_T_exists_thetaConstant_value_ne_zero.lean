@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_ff.Thm_GlobalTheory_T_exists_thetaConstant_value_ne_zero
 -- name    : GlobalTheory.T.exists_thetaConstant_value_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:41:42.268003+00:00
 -- url     : https://prove2.me/theorems/5cffd39b-5d1e-5588-9a3f-a03197c5cba2

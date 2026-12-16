@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_6c.Thm_GlobalTheory_SplitDegOnePow_stdChar_placeIdem_div_pow
 -- name    : GlobalTheory.SplitDegOnePow.stdChar_placeIdem_div_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:05:02.60681+00:00
 -- url     : https://prove2.me/theorems/366c1453-4399-572d-82ab-8e8f1bf3ffc0

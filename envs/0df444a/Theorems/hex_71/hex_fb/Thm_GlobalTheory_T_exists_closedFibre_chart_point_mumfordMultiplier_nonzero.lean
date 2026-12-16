@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_fb.Thm_GlobalTheory_T_exists_closedFibre_chart_point_mumfordMultiplier_nonzero
 -- name    : GlobalTheory.T.exists_closedFibre_chart_point_mumfordMultiplier_nonzero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:08:49.290358+00:00
 -- url     : https://prove2.me/theorems/71fbfaaa-83cf-5c87-95b4-faf7bf1b0c4e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_78.Thm_GlobalTheory_FockBridge_Bridge_fock_bridge
 -- name    : GlobalTheory.FockBridge.Bridge.fock_bridge
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T12:55:21.858968+00:00
 -- url     : https://prove2.me/theorems/617834af-abc8-52b4-b6fd-bfdd8ba085a8

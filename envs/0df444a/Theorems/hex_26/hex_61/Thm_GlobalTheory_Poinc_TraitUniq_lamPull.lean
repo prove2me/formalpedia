@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_61.Thm_GlobalTheory_Poinc_TraitUniq_lamPull
 -- name    : GlobalTheory.Poinc.TraitUniq.lamPull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T09:56:39.350321+00:00
 -- url     : https://prove2.me/theorems/26619ea8-865b-59db-9e92-f4e1426217a1

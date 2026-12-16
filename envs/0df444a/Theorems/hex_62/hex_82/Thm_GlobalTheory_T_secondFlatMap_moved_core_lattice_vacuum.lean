@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_82.Thm_GlobalTheory_T_secondFlatMap_moved_core_lattice_vacuum
 -- name    : GlobalTheory.T.secondFlatMap_moved_core_lattice_vacuum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T16:13:12.654644+00:00
 -- url     : https://prove2.me/theorems/62824647-4957-5ccb-9e22-65af00cf8996

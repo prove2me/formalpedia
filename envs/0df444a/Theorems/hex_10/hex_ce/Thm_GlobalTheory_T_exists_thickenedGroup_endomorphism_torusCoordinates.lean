@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_ce.Thm_GlobalTheory_T_exists_thickenedGroup_endomorphism_torusCoordinates
 -- name    : GlobalTheory.T.exists_thickenedGroup_endomorphism_torusCoordinates
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:44:55.799094+00:00
 -- url     : https://prove2.me/theorems/10cec148-84f5-52f3-8a13-8bf685cb55b1

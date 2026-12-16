@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_d3.Thm_GlobalTheory_QPl_PinComb_pinTup_combAt
 -- name    : GlobalTheory.QPl.PinComb.pinTup_combAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:02:42.87366+00:00
 -- url     : https://prove2.me/theorems/0ad346df-2ece-5395-8d8b-d8e189a901cc

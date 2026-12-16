@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_1b.Thm_GlobalTheory_PrLevel_Adapted_uni
 -- name    : GlobalTheory.PrLevel.Adapted.uni
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:19:53.865261+00:00
 -- url     : https://prove2.me/theorems/911b31f0-21fc-5fb9-a157-dfc5f4c21142

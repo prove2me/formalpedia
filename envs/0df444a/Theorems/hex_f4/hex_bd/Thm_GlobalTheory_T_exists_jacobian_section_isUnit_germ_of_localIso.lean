@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_bd.Thm_GlobalTheory_T_exists_jacobian_section_isUnit_germ_of_localIso
 -- name    : GlobalTheory.T.exists_jacobian_section_isUnit_germ_of_localIso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T14:14:06.680276+00:00
 -- url     : https://prove2.me/theorems/f4bd38ae-703f-55fa-b682-9752c1b6e3ed

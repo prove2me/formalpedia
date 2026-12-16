@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_4d.Thm_GlobalTheory_T_exists_kaehlerBasis_differentials_of_topFormFrame
 -- name    : GlobalTheory.T.exists_kaehlerBasis_differentials_of_topFormFrame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:26:43.431555+00:00
 -- url     : https://prove2.me/theorems/984d8065-9298-59fc-a1f3-3050b1e987fb

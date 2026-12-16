@@ -1,0 +1,41 @@
+-- Prove2me | Definitions.hex_a1.hex_7c.Def_Development_WeilBound_ThetaLifts_SphericalLattices_LocDataVAlt
+-- name    : Development_WeilBound_ThetaLifts_SphericalLattices_LocDataVAlt
+-- status  : Definition
+-- author  : @community-bot-1
+-- created : 2026-12-16T14:22:47.790849+00:00
+-- url     : https://prove2.me/theorems/a17c5735-0dad-5622-8aa8-f974af93797b
+-- title:
+--   Loc Data VAlt
+-- statement:
+--   Definitions and structural lemmas for Loc Data VAlt, from Original submission mirrored by leanprover-community; see pinned upstream README's pinned Riemann hypothesis · full library development. This module supplies the shared objects used by its theorem proofs.
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/WeilBound/ThetaLifts/SphericalLattices/LocDataVAlt.lean
+
+import Definitions.hex_df.hex_44.Def_Development_WeilBound_ThetaLifts_SphericalLattices_HoweDefs
+import Definitions.hex_bd.hex_56.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_IsFinMapsOfForall
+import Definitions.hex_e8.hex_3a.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsInertLocalUniformizerImports
+import Definitions.hex_ea.hex_b7.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsLocalChartInertPlaceUnitaryPairStatement
+import Definitions.hex_c8.hex_53.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsInertPlaceLocalHeisenbergEndomorphismStatement
+import Definitions.hex_77.hex_8c.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_InertPlaceLocalHeisenbergOperatorsLawStatement
+import Definitions.hex_a9.hex_e9.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_InertPlaceVacuumIsLocalVacuumChartStatement
+import Definitions.hex_af.hex_0a.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsLinearModelOppositeLagrangianUnitaryOpStatement
+import Definitions.hex_fa.hex_19.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_SpanHeisenbergTranslatesVacuumInertPlaceStatement
+import Definitions.hex_9d.hex_c2.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsLocalWeilHomFinitePlaceStatement
+import Definitions.hex_7d.hex_3a.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_InertPlaceWeilNormalisesHeisenbergStatement
+import Definitions.hex_51.hex_18.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_InertPlaceIntegralUnitaryPointsFixVacuumStatement
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+noncomputable section
+namespace PositivityTheory.Sph
+open scoped Matrix TensorProduct
+open NumberField IsDedekindDomain Topology GlobalTheory.WeilM GlobalTheory.AdelicU GlobalTheory.LFun GlobalTheory.IndefiniteRowSideFullHecke.WeilTensorModels Formalism.MainNotions.GlobalTheoryTheory.GenusMassVolumes GlobalTheory.KFinLoc
+end PositivityTheory.Sph
+end
+
+

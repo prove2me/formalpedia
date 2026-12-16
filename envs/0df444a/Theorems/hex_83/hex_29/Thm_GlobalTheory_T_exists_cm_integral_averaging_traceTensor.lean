@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_29.Thm_GlobalTheory_T_exists_cm_integral_averaging_traceTensor
 -- name    : GlobalTheory.T.exists_cm_integral_averaging_traceTensor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T15:02:19.123683+00:00
 -- url     : https://prove2.me/theorems/8329fa04-96b7-56d1-aeb2-8bacb1b8d72a

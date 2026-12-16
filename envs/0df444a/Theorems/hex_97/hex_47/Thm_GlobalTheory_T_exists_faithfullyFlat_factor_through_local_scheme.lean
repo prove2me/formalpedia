@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_47.Thm_GlobalTheory_T_exists_faithfullyFlat_factor_through_local_scheme
 -- name    : GlobalTheory.T.exists_faithfullyFlat_factor_through_local_scheme
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:15:22.396484+00:00
 -- url     : https://prove2.me/theorems/9747d3b6-6470-56ae-b03b-f661a5b4c43c

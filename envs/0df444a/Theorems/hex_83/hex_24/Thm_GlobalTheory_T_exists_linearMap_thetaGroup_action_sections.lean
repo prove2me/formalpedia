@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_24.Thm_GlobalTheory_T_exists_linearMap_thetaGroup_action_sections
 -- name    : GlobalTheory.T.exists_linearMap_thetaGroup_action_sections
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:24:37.464297+00:00
 -- url     : https://prove2.me/theorems/8324b472-47e8-56d3-9ea3-35db0de9bc28

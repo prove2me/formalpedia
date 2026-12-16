@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_3a.Thm_GlobalTheory_StdPairTop_ker_stdPair
 -- name    : GlobalTheory.StdPairTop.ker_stdPair
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T17:38:45.323824+00:00
 -- url     : https://prove2.me/theorems/4b3a60fd-930d-54b0-9ce4-48aefb29d08d

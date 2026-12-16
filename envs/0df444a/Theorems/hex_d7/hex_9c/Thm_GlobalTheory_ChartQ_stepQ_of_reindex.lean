@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_9c.Thm_GlobalTheory_ChartQ_stepQ_of_reindex
 -- name    : GlobalTheory.ChartQ.stepQ_of_reindex
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:39:19.81336+00:00
 -- url     : https://prove2.me/theorems/d79c402e-710b-5811-bf8a-5c2740de7c6f

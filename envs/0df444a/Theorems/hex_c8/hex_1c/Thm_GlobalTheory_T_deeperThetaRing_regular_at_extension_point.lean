@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_1c.Thm_GlobalTheory_T_deeperThetaRing_regular_at_extension_point
 -- name    : GlobalTheory.T.deeperThetaRing_regular_at_extension_point
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:49:48.089334+00:00
 -- url     : https://prove2.me/theorems/c81cf49a-80b2-531f-aa2a-7e615fd2d668

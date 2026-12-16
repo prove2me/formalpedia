@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_79.Thm_GRH_centered_moebius_large_product_upper_triangle_bound
 -- name    : GRH.centered_moebius_large_product_upper_triangle_bound
--- status  : Open
+-- status  : Proved
 -- author  : @scuba8684
 -- created : 2026-11-26T08:14:27.207237+00:00
 -- url     : https://prove2.me/theorems/45798063-cde7-4696-817b-c085c4176dbb

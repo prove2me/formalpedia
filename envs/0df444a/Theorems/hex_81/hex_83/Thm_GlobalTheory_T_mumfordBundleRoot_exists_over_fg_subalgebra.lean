@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_83.Thm_GlobalTheory_T_mumfordBundleRoot_exists_over_fg_subalgebra
 -- name    : GlobalTheory.T.mumfordBundleRoot_exists_over_fg_subalgebra
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:16:28.624585+00:00
 -- url     : https://prove2.me/theorems/818352c4-3e8b-58da-80a7-7ddb1143ca73

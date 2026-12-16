@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_5f.Thm_GlobalTheory_Mem_Col2_ChExM_exists_pt_inv
 -- name    : GlobalTheory.Mem.Col2.ChExM.exists_pt_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T03:09:33.002142+00:00
 -- url     : https://prove2.me/theorems/ba5fd34e-0f31-5f4f-9fbd-49da8ad64314

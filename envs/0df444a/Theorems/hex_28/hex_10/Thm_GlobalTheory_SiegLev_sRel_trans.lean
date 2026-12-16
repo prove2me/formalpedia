@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_10.Thm_GlobalTheory_SiegLev_sRel_trans
 -- name    : GlobalTheory.SiegLev.sRel_trans
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T11:42:42.706919+00:00
 -- url     : https://prove2.me/theorems/2810eb89-aaa1-5627-9282-1e0e318fddff

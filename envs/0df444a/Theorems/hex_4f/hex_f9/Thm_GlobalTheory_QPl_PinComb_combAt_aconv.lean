@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_f9.Thm_GlobalTheory_QPl_PinComb_combAt_aconv
 -- name    : GlobalTheory.QPl.PinComb.combAt_aconv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T11:34:21.6061+00:00
 -- url     : https://prove2.me/theorems/4ff92bec-4705-562e-95be-41205388939c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_f0.Thm_GlobalTheory_RowShape_MonoRow_monoAt_jacDec
 -- name    : GlobalTheory.RowShape.MonoRow.monoAt_jacDec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T11:13:48.998104+00:00
 -- url     : https://prove2.me/theorems/ebf0ccb3-633d-51de-8d92-d292fc181d05

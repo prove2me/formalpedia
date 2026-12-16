@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_c2.Thm_GlobalTheory_RowShape_big_primAt_rowJac
 -- name    : GlobalTheory.RowShape.big_primAt_rowJac
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T11:11:41.957366+00:00
 -- url     : https://prove2.me/theorems/72c2247d-42fd-583a-b9dd-31049f4dd77f

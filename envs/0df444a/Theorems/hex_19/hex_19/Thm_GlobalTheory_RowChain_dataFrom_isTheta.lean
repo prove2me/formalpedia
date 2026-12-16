@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_19.Thm_GlobalTheory_RowChain_dataFrom_isTheta
 -- name    : GlobalTheory.RowChain.dataFrom_isTheta
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T11:01:37.758963+00:00
 -- url     : https://prove2.me/theorems/19198cd3-e3f9-56cc-b440-2d9f5f0fd926

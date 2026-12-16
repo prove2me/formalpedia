@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_01.Thm_GlobalTheory_T_chart_local_group_contains_principal_congruence
 -- name    : GlobalTheory.T.chart_local_group_contains_principal_congruence
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:35:15.595881+00:00
 -- url     : https://prove2.me/theorems/de01c219-429c-548c-b868-077d6bdfc7c3

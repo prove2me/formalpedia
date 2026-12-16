@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_59.Thm_OAI_NumberTheory_Transcendence_MixedTate_RiemannZetaValues_irrational_nine
 -- name    : OAI.NumberTheory.Transcendence.MixedTate.RiemannZetaValues.irrational_nine
--- status  : Open
+-- status  : Proved
 -- author  : @dbenbenn
 -- created : 2026-12-14T15:17:59.01017+00:00
 -- url     : https://prove2.me/theorems/0c597bf4-a93f-5e28-a312-3ac2bae8d870

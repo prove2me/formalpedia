@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_67.Thm_GRH_moebius_square_mertens_harmonic_residual_below_boundary
 -- name    : GRH.moebius_square_mertens_harmonic_residual_below_boundary
--- status  : Open
+-- status  : Proved
 -- author  : @scuba8684
 -- created : 2026-11-26T11:07:14.861472+00:00
 -- url     : https://prove2.me/theorems/4267fa34-f5fc-4de7-a1fd-d4169b15fa7e

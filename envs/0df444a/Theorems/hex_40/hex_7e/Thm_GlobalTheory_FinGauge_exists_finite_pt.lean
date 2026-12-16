@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_7e.Thm_GlobalTheory_FinGauge_exists_finite_pt
 -- name    : GlobalTheory.FinGauge.exists_finite_pt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T12:57:26.544646+00:00
 -- url     : https://prove2.me/theorems/407e0ad0-bde0-5d10-be3c-3325d270755a

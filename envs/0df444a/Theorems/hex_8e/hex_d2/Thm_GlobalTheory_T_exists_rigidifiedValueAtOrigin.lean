@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_d2.Thm_GlobalTheory_T_exists_rigidifiedValueAtOrigin
 -- name    : GlobalTheory.T.exists_rigidifiedValueAtOrigin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:33:35.918662+00:00
 -- url     : https://prove2.me/theorems/8ed2e117-ff63-514c-bea7-35c079647d24

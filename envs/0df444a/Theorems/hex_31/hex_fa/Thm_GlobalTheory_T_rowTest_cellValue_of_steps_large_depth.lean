@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_fa.Thm_GlobalTheory_T_rowTest_cellValue_of_steps_large_depth
 -- name    : GlobalTheory.T.rowTest_cellValue_of_steps_large_depth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:35:06.936896+00:00
 -- url     : https://prove2.me/theorems/31fa6bf7-c870-5966-a26b-1531d284b3dd

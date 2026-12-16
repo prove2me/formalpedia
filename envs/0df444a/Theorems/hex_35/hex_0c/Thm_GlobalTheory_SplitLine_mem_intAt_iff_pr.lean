@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_0c.Thm_GlobalTheory_SplitLine_mem_intAt_iff_pr
 -- name    : GlobalTheory.SplitLine.mem_intAt_iff_pr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T16:52:26.13856+00:00
 -- url     : https://prove2.me/theorems/350cbd72-8540-5baa-bb00-36fb47fc85f0

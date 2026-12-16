@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_77.Thm_P2M_GlobalTheory_T_exists_proper_semiAbelian_family__d10b56450dfa
 -- name    : P2M_GlobalTheory_T_exists_proper_semiAbelian_family__d10b56450dfa
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:27:18.95114+00:00
 -- url     : https://prove2.me/theorems/f077350b-7ea3-58eb-89aa-8040e9d02893

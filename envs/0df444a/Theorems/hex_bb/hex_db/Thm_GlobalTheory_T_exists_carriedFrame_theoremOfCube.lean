@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_db.Thm_GlobalTheory_T_exists_carriedFrame_theoremOfCube
 -- name    : GlobalTheory.T.exists_carriedFrame_theoremOfCube
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:02:33.625179+00:00
 -- url     : https://prove2.me/theorems/bbdb903e-e467-51f5-aa20-1f92d1db8c2f

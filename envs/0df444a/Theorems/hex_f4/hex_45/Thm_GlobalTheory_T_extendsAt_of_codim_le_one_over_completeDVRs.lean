@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_45.Thm_GlobalTheory_T_extendsAt_of_codim_le_one_over_completeDVRs
 -- name    : GlobalTheory.T.extendsAt_of_codim_le_one_over_completeDVRs
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:43:51.747027+00:00
 -- url     : https://prove2.me/theorems/f4455c0f-2091-5a43-8eac-5fd4c653f1ed

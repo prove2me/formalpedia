@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_d1.Thm_GlobalTheory_ProdBoxIso_exists_wiso
 -- name    : GlobalTheory.ProdBoxIso.exists_wiso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:23:16.525113+00:00
 -- url     : https://prove2.me/theorems/1bd1b35c-b445-5bbb-9614-ec513a465456

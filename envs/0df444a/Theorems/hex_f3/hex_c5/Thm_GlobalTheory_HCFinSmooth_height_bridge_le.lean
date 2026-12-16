@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_c5.Thm_GlobalTheory_HCFinSmooth_height_bridge_le
 -- name    : GlobalTheory.HCFinSmooth.height_bridge_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:38:36.089793+00:00
 -- url     : https://prove2.me/theorems/f3c5b638-9147-510f-95df-ba6d4e27f5e6

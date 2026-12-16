@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_91.Thm_GlobalTheory_RapidKernelDecay_decays_integral
 -- name    : GlobalTheory.RapidKernelDecay.decays_integral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:45:32.639159+00:00
 -- url     : https://prove2.me/theorems/3a9127e0-4f03-5c07-ba37-16c50d679337

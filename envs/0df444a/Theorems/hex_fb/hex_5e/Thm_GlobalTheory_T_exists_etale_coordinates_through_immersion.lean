@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_5e.Thm_GlobalTheory_T_exists_etale_coordinates_through_immersion
 -- name    : GlobalTheory.T.exists_etale_coordinates_through_immersion
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:14:55.421473+00:00
 -- url     : https://prove2.me/theorems/fb5e1ef2-586f-5603-bddb-db7e9b8fbb72

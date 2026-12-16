@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_03.Thm_OAI_NumberTheory_Transcendence_MixedTate_Hoffman_hoffman_basis_alg
 -- name    : OAI.NumberTheory.Transcendence.MixedTate.Hoffman.hoffman_basis_alg
--- status  : Open
+-- status  : Proved
 -- author  : @dbenbenn
 -- created : 2026-12-14T15:16:28.424302+00:00
 -- url     : https://prove2.me/theorems/34034aff-3859-5a20-bf0c-76d21fe0762e

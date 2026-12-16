@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_cc.Thm_GlobalTheory_RoadE_exists_level
 -- name    : GlobalTheory.RoadE.exists_level
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:34:07.927887+00:00
 -- url     : https://prove2.me/theorems/e4ccc092-562c-5c11-8629-3b414adbd8f2

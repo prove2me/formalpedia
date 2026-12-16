@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_85.Thm_GlobalTheory_TwV_FnlAwayCpl_exists_latS_pullV
 -- name    : GlobalTheory.TwV.FnlAwayCpl.exists_latS_pullV
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:40:41.852711+00:00
 -- url     : https://prove2.me/theorems/2d8599c8-7907-5424-88ae-b4333da7a03e

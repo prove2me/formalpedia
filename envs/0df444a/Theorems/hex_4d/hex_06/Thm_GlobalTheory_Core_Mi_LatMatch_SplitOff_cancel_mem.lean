@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_06.Thm_GlobalTheory_Core_Mi_LatMatch_SplitOff_cancel_mem
 -- name    : GlobalTheory.Core.Mi.LatMatch.SplitOff.cancel_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-11T06:16:34.258626+00:00
 -- url     : https://prove2.me/theorems/4d06f6a8-b085-56d7-b427-bcae1ad750bb

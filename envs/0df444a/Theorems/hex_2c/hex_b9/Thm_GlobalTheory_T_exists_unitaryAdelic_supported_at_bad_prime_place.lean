@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_b9.Thm_GlobalTheory_T_exists_unitaryAdelic_supported_at_bad_prime_place
 -- name    : GlobalTheory.T.exists_unitaryAdelic_supported_at_bad_prime_place
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:43:53.077753+00:00
 -- url     : https://prove2.me/theorems/2cb926a7-d2e7-5dc1-97d7-abc6b1c8ff2c

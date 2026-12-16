@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_ee.Thm_GlobalTheory_SympQ_PushPow_wp_pushRep
 -- name    : GlobalTheory.SympQ.PushPow.wp_pushRep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:22:24.978488+00:00
 -- url     : https://prove2.me/theorems/3eee6900-58a8-55b0-8d4e-66138b132ebc

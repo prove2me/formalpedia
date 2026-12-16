@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_ee.Thm_GlobalTheory_ShFam_FinalTheorems_unf
 -- name    : GlobalTheory.ShFam.FinalTheorems.unf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T02:10:27.636894+00:00
 -- url     : https://prove2.me/theorems/74ee1cca-9702-5e56-b7a7-615bbb6f1801

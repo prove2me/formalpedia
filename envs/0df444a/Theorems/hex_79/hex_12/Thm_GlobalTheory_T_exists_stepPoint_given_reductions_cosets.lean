@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_12.Thm_GlobalTheory_T_exists_stepPoint_given_reductions_cosets
 -- name    : GlobalTheory.T.exists_stepPoint_given_reductions_cosets
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:30:58.565635+00:00
 -- url     : https://prove2.me/theorems/79125a79-c5aa-5e89-aab0-08d1eda1175c

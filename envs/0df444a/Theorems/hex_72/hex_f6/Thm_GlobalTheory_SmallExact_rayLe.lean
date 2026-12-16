@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_f6.Thm_GlobalTheory_SmallExact_rayLe
 -- name    : GlobalTheory.SmallExact.rayLe
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T11:59:15.140148+00:00
 -- url     : https://prove2.me/theorems/72f6fd05-e331-518a-8be9-b419acf8aa3e

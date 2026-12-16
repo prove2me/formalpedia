@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_a2.Thm_GlobalTheory_T_exists_dvr_centred_point_generic_both_models
 -- name    : GlobalTheory.T.exists_dvr_centred_point_generic_both_models
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:06:45.297788+00:00
 -- url     : https://prove2.me/theorems/46a2883f-12c7-54aa-9d27-c51345fca085

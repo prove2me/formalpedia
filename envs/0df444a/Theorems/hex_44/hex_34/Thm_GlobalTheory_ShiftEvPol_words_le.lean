@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_34.Thm_GlobalTheory_ShiftEvPol_words_le
 -- name    : GlobalTheory.ShiftEvPol.words_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T11:42:14.18256+00:00
 -- url     : https://prove2.me/theorems/443400c7-52b9-568b-a162-cf7a312a1784

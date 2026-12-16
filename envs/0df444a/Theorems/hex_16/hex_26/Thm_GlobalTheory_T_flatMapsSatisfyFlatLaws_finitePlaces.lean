@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_26.Thm_GlobalTheory_T_flatMapsSatisfyFlatLaws_finitePlaces
 -- name    : GlobalTheory.T.flatMapsSatisfyFlatLaws_finitePlaces
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T12:07:32.297693+00:00
 -- url     : https://prove2.me/theorems/1626abe2-b879-5922-b537-a7a01975bf3f

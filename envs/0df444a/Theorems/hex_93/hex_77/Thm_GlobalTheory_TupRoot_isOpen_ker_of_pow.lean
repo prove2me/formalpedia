@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_77.Thm_GlobalTheory_TupRoot_isOpen_ker_of_pow
 -- name    : GlobalTheory.TupRoot.isOpen_ker_of_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T17:08:35.421775+00:00
 -- url     : https://prove2.me/theorems/9377b949-ee45-57a4-bb96-0c49a8b51c5a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_7e.Thm_GlobalTheory_FamTrace_Rows_red_iff
 -- name    : GlobalTheory.FamTrace.Rows.red_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T17:47:30.71178+00:00
 -- url     : https://prove2.me/theorems/df7e474e-0653-581e-af5f-c931370ba024

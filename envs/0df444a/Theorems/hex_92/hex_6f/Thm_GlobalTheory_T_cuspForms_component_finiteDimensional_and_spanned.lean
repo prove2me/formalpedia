@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_6f.Thm_GlobalTheory_T_cuspForms_component_finiteDimensional_and_spanned
 -- name    : GlobalTheory.T.cuspForms_component_finiteDimensional_and_spanned
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T06:15:40.350959+00:00
 -- url     : https://prove2.me/theorems/926f17fa-758b-5765-a9d6-e2ad61a54a2c

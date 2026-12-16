@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_32.Thm_GlobalTheory_Fam_AdaptSplit_line_bes
 -- name    : GlobalTheory.Fam.AdaptSplit.line_bes
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:39:52.661052+00:00
 -- url     : https://prove2.me/theorems/643232b5-070a-5ac8-a667-c4a6e59d3a35

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_b9.Thm_GlobalTheory_T_exists_finiteType_away_of_finiteType_atPrime
 -- name    : GlobalTheory.T.exists_finiteType_away_of_finiteType_atPrime
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:11:19.569841+00:00
 -- url     : https://prove2.me/theorems/18b9f7a6-a458-522b-9eb1-99a47df3798d

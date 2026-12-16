@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_31.Thm_GlobalTheory_StdPairPlaces_natCast_two_q_d_notMem
 -- name    : GlobalTheory.StdPairPlaces.natCast_two_q_d_notMem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:02:26.151006+00:00
 -- url     : https://prove2.me/theorems/df314402-4bc7-52a6-bf1b-583927df69e2

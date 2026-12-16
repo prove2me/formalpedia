@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_0d.Thm_GlobalTheory_BigNZ_Tied_isHerm_conjLat
 -- name    : GlobalTheory.BigNZ.Tied.isHerm_conjLat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T11:33:57.612559+00:00
 -- url     : https://prove2.me/theorems/090d21ab-617e-54a8-bd8d-09ae0c3d89b3

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_aa.Thm_GlobalTheory_RowBaseUniq_stair_off
 -- name    : GlobalTheory.RowBaseUniq.stair_off
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T11:11:05.706088+00:00
 -- url     : https://prove2.me/theorems/18aa4a66-b586-5dbc-81e1-502dada510cf

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_f5.Thm_GlobalTheory_CompanionTheory_Ar_Short_Crofton_ae_eval_nrmGroups_coefRows_ne_zero
 -- name    : GlobalTheory.CompanionTheory.Ar.Short.Crofton.ae_eval_nrmGroups_coefRows_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:16:49.059539+00:00
 -- url     : https://prove2.me/theorems/a2f586d3-d57f-59fe-a303-e04f3624d1c5

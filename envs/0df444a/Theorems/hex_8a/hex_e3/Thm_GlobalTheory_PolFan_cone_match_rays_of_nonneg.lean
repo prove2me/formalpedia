@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_e3.Thm_GlobalTheory_PolFan_cone_match_rays_of_nonneg
 -- name    : GlobalTheory.PolFan.cone_match_rays_of_nonneg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:08:19.975963+00:00
 -- url     : https://prove2.me/theorems/8ae38d2c-0585-5829-9c94-518209526048

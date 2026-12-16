@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_65.Thm_GlobalTheory_T_extra_column_range_membership
 -- name    : GlobalTheory.T.extra_column_range_membership
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T21:45:53.907133+00:00
 -- url     : https://prove2.me/theorems/8d65e418-ab19-56aa-b329-38856bc2ed79

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_19.Thm_GlobalTheory_FlipMatch_exists_mixed
 -- name    : GlobalTheory.FlipMatch.exists_mixed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:02:27.686217+00:00
 -- url     : https://prove2.me/theorems/eb199732-54c8-519c-97c7-480f5a43c72c

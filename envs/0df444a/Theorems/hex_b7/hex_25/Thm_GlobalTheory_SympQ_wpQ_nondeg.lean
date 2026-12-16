@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_25.Thm_GlobalTheory_SympQ_wpQ_nondeg
 -- name    : GlobalTheory.SympQ.wpQ_nondeg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:24:13.345926+00:00
 -- url     : https://prove2.me/theorems/b7258fed-74ec-57d6-bce9-cd2280722459

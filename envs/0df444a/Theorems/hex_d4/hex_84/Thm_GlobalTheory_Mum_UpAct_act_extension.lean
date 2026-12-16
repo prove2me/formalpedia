@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_84.Thm_GlobalTheory_Mum_UpAct_act_extension
 -- name    : GlobalTheory.Mum.UpAct.act_extension
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:44:43.068384+00:00
 -- url     : https://prove2.me/theorems/d484c37a-9509-5c14-abfc-bf2ab9f9b42a

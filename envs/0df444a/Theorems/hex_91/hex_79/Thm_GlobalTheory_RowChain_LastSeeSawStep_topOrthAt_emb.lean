@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_79.Thm_GlobalTheory_RowChain_LastSeeSawStep_topOrthAt_emb
 -- name    : GlobalTheory.RowChain.LastSeeSawStep.topOrthAt_emb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:57:50.637616+00:00
 -- url     : https://prove2.me/theorems/91793cca-5351-5ac1-b985-908a72b9ba09

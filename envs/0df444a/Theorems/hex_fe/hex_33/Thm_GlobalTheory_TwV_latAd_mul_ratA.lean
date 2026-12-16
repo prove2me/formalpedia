@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_33.Thm_GlobalTheory_TwV_latAd_mul_ratA
 -- name    : GlobalTheory.TwV.latAd_mul_ratA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T17:02:39.008743+00:00
 -- url     : https://prove2.me/theorems/fe338f27-c066-5b05-9003-344d894d1cf6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_6e.Thm_GlobalTheory_ShareEig_dom_eq_image
 -- name    : GlobalTheory.ShareEig.dom_eq_image
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T11:35:51.54882+00:00
 -- url     : https://prove2.me/theorems/6d6eced5-c83e-5db6-b26e-b4081ce96ba7

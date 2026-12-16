@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_02.Thm_GlobalTheory_QPl_LastPt_kernel_eq_sum
 -- name    : GlobalTheory.QPl.LastPt.kernel_eq_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T16:15:14.651538+00:00
 -- url     : https://prove2.me/theorems/e20278ca-29b6-58e4-89c8-e9090fbe053e

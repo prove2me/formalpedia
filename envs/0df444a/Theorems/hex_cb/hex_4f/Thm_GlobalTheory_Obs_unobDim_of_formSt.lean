@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_4f.Thm_GlobalTheory_Obs_unobDim_of_formSt
 -- name    : GlobalTheory.Obs.unobDim_of_formSt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T09:37:04.685485+00:00
 -- url     : https://prove2.me/theorems/cb4f6734-bdc7-51ec-be6b-5752a79ee5fc

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_9f.Thm_GlobalTheory_CuspReg_exists_cover_noPole
 -- name    : GlobalTheory.CuspReg.exists_cover_noPole
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T20:31:35.380767+00:00
 -- url     : https://prove2.me/theorems/b79f1265-f96e-5069-91f6-8d02ccbca5c3

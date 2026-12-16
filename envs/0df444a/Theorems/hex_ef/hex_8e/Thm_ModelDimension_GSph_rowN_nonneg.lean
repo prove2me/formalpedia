@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_8e.Thm_ModelDimension_GSph_rowN_nonneg
 -- name    : ModelDimension.GSph.rowN_nonneg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:41:20.038414+00:00
 -- url     : https://prove2.me/theorems/ef8e2352-7915-5825-9fec-aab1efabff9e

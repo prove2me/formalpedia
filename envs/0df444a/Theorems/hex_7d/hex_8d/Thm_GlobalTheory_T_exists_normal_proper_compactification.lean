@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_8d.Thm_GlobalTheory_T_exists_normal_proper_compactification
 -- name    : GlobalTheory.T.exists_normal_proper_compactification
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:27:41.894663+00:00
 -- url     : https://prove2.me/theorems/7d8da775-04ae-5709-8c66-b134c3be02e2

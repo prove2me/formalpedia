@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_13.Thm_GlobalTheory_SiegAct_sRel_comp
 -- name    : GlobalTheory.SiegAct.sRel_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T05:44:03.450106+00:00
 -- url     : https://prove2.me/theorems/ad137930-aae0-5876-950b-89270932fa5d

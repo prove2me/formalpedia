@@ -14208,89 +14208,89 @@
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_IntegralModuleOfCharPolyStatement", "child": "Formalism_RealPlaceAnalysis_ThirdArithmeticHolds", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_IntegralModuleOfCharPolyStatement", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_IntegralModuleOfCharPoly", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_IntegralModuleOfCharPolyStatement", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_MemNilRad", "via": ["statement"]}
-{"parent": "GlobalTheory.DictMove.carries_unique", "child": "GlobalTheory.PowUnif.IsHolFamily.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.DictMove.carries_unique", "child": "GlobalTheory.MapToProj.Propor.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.DictMove.carries_unique", "child": "GlobalTheory.IntegralExpansion.SecIsMul.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.DictMove.carries_unique", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_LevelCharacterEmbeddingCompat", "via": ["statement"]}
-{"parent": "GlobalTheory.DictMove.carries_unique", "child": "Development_AbelianVarietyTheory_Proofs_ThetaShiftProofs_PointExpEqOfIsometry", "via": ["statement"]}
-{"parent": "GlobalTheory.DictMove.carries_unique", "child": "GlobalTheory.PerfectPairing.Val.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.DictMove.carries_unique", "child": "Development_AbelianVarietyTheory_Proofs_UnitaryExistence_ExistsEqNsmulOfDvdPairing", "via": ["statement"]}
-{"parent": "GlobalTheory.DictMove.carries_unique", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_RightTranslationLiftEqLevelMoveUnitConst", "via": ["statement"]}
-{"parent": "GlobalTheory.DictMove.carries_unique", "child": "GlobalTheory.FamRep.IsTM.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.DictMove.carries_unique", "child": "GlobalTheory.RelExp.HolAt.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.DictMove.carries_unique", "child": "GlobalTheory.IsPolynomialFunction.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.DictMove.carries_unique", "child": "GlobalTheory.UU.InK.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.DictMove.carries_unique", "child": "GlobalTheory.MemKL.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.DictMove.carries_unique", "child": "GlobalTheory.RigidGeneric.Pulls.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.DictMove.carries_unique", "child": "GlobalTheory.HolHom.HolAt.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.DictMove.carries_unique", "child": "ReciprocityTheory.L2DbarEstimates.CkR.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.DictMove.carries_unique", "child": "GlobalTheory.UU.RedOnto.Coords.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.DictMove.carries_unique", "child": "GlobalTheory.ZV.ActsBy.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.DictMove.carries_unique", "child": "GlobalTheory.SepPoints.SameGerms.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.DictMove.carries_unique", "child": "GlobalTheory.SpecialTorsion.Killed.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.DictMove.carries_unique", "child": "GlobalTheory.TrivSubscheme.LocTrivOver.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.DictMove.carries_unique", "child": "Formalism.MainNotions.G.KapIDef.le", "via": ["statement"]}
-{"parent": "GlobalTheory.DictMove.carries_unique", "child": "GlobalTheory.MoveCalc.Carry.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.DictMove.carries_unique", "child": "Development_AbelianVarietyTheory_Proofs_CubicalLineBundles_CongruenceActionMemFrameOrbit", "via": ["statement"]}
-{"parent": "GlobalTheory.DictMove.carries_unique", "child": "ReciprocityTheory.ChartRestriction.G.Out.TLinPf.hA", "via": ["statement"]}
-{"parent": "GlobalTheory.DictMove.carries_unique", "child": "GlobalTheory.TrivSubscheme.TrivOver.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.DictMove.carries_unique", "child": "GlobalTheory.IsAlgebraicIn.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.DictMove.carries_unique", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_LevelGroupActionEqZeroOfNoLift", "via": ["statement"]}
-{"parent": "GlobalTheory.DictMove.carries_unique", "child": "GlobalTheory.FrameFinite.Det.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.DictMove.carries_unique", "child": "GlobalTheory.IsRigFrame.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.DictMove.carries_unique", "child": "GlobalTheory.CM.HermSq.IsSumOfNorms.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.DictMove.carries_unique", "child": "GlobalTheory.KTrivSpread.TrivAlong.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.DictMove.carries_unique", "child": "GlobalTheory.ComplexPointsGroup.IsContFamily.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.DictMove.carries_unique", "child": "Formalism.MainNotions.G.EpDef.le", "via": ["statement"]}
-{"parent": "GlobalTheory.DictMove.carries_unique", "child": "GlobalTheory.KeyFam.LamIs.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.DictMove.carries_unique", "child": "GlobalTheory.SiegelPointUnique.TriplePB.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.DictMove.carries_unique", "child": "ReciprocityTheory.ChartRestriction.G.Geo.Tor.IsGrpPullback.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.DictMove.carries_unique", "child": "GlobalTheory.UU.IsCPMap.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.DictMove.carries_unique", "child": "GlobalTheory.ZM.UnivProp.TBy.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.DictMove.carries_unique", "child": "GlobalTheory.AbLaw.CubeGen.TrivAt.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.DictMove.carries_unique", "child": "GlobalTheory.IsGradedMap.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.DictMove.carries_unique", "child": "GlobalTheory.ZM.TMap.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.DictMove.carries_unique", "child": "GlobalTheory.LevQuot.SemiTwist.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.DictMove.carries_unique", "child": "GlobalTheory.ZJ.KerSubgroup.Rel.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.DictMove.carries_unique", "child": "GlobalTheory.UT.CoefVal.HV.le", "via": ["statement"]}
-{"parent": "GlobalTheory.DictMove.carries_unique", "child": "GlobalTheory.LevelTheta.Above.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.DictMove.carries_unique", "child": "GlobalTheory.ThetaSpecialise.IsPull.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.DictMove.carries_unique", "child": "Development_AbelianVarietyTheory_Proofs_HeightProofs_MarkedIsometryHalf", "via": ["statement"]}
-{"parent": "GlobalTheory.DictMove.carries_unique", "child": "GlobalTheory.Unif.PolyStep.Rel.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.DictMove.carries_unique", "child": "GlobalTheory.GenSystem.Rel.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.DictMove.carries_unique", "child": "GlobalTheory.SS.FrobSub.Raises.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.DictMove.carries_unique", "child": "GlobalTheory.PureType.IsHomFamily.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.DictMove.carries_unique", "child": "Formalism.MainNotions.Lnk.Mod.hm", "via": ["statement"]}
-{"parent": "GlobalTheory.DictMove.carries_unique", "child": "GlobalTheory.IsAdicFamily.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.DictMove.carries_unique", "child": "GlobalTheory.SecRingIso.Corresp.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.DictMove.carries_unique", "child": "GlobalTheory.DedekindExt.Agree.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.DictMove.carries_unique", "child": "GlobalTheory.FormalValue.HasCoords.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.DictMove.carries_unique", "child": "GlobalTheory.ThetaAffineGlue.IsMap.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.DictMove.carries_unique", "child": "GlobalTheory.LocLift.IsExp.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.DictMove.carries_unique", "child": "Development_AbelianVarietyTheory_Proofs_JetHarmonics_LevelActionMemCuspForms", "via": ["statement"]}
-{"parent": "GlobalTheory.DictMove.carries_unique", "child": "GlobalTheory.Specialise.Specializes.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.DictMove.carries_unique", "child": "GlobalTheory.Degen.FormalEmb.Rel.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.DictMove.carries_unique", "child": "Development_AbelianVarietyTheory_Proofs_JetHarmonics_ExistsIsometryTriangularPeriodsOfFramePointMove", "via": ["statement"]}
-{"parent": "GlobalTheory.DictMove.carries_unique", "child": "GlobalTheory.HolHom.IsDerivAt.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.DictMove.carries_unique", "child": "GlobalTheory.UU.CubWeil.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.DictMove.carries_unique", "child": "ReciprocityTheory.L2DbarEstimates.SmoothR.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.DictMove.carries_unique", "child": "GlobalTheory.Ex.RealAt.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.DictMove.carries_unique", "child": "GlobalTheory.RepUniq.Frame.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.DictMove.carries_unique", "child": "GlobalTheory.ThetaCocycle.PullsBack.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.DictMove.carries_unique", "child": "GlobalTheory.AmpleLocal.IsLoc.le", "via": ["statement"]}
-{"parent": "GlobalTheory.DictMove.carries_unique", "child": "GlobalTheory.RepUniq.Same.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.DictMove.carries_unique", "child": "Development_AbelianVarietyTheory_Proofs_ThetaShiftProofs_ArithmeticCMKnownTheoremsProof", "via": ["statement"]}
-{"parent": "GlobalTheory.DictMove.carries_unique", "child": "GlobalTheory.TUniq.Compat.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.DictMove.carries_unique", "child": "GlobalTheory.KeyFam.SameLam.IsProd.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.DictMove.carries_unique", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_MemGroupOfCongruent", "via": ["statement"]}
-{"parent": "GlobalTheory.DictMove.carries_unique", "child": "GlobalTheory.AbelianExp.HolOn.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.DictMove.carries_unique", "child": "GlobalTheory.ZM.NearBuild.FibData.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.DictMove.carries_unique", "child": "GlobalTheory.WeilCube.IsRatio.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.DictMove.carries_unique", "child": "Development_AbelianVarietyTheory_Proofs_FoundationProofs_SplitOffBadOfSuppSplitOff", "via": ["statement"]}
-{"parent": "GlobalTheory.DictMove.carries_unique", "child": "GlobalTheory.ZH.RatModel.IsHom.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.DictMove.carries_unique", "child": "GlobalTheory.SS.Translates.Ext.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.DictMove.carries_unique", "child": "GlobalTheory.SS.FrobLB.Fix.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.DictMove.carries_unique", "child": "GlobalTheory.FormalPoint.HasCoords.comp", "via": ["statement"]}
+{"parent": "GlobalTheory.DictMove.carries_unique", "child": "GlobalTheory.PowUnif.IsHolFamily.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.DictMove.carries_unique", "child": "GlobalTheory.MapToProj.Propor.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.DictMove.carries_unique", "child": "GlobalTheory.IntegralExpansion.SecIsMul.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.DictMove.carries_unique", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_LevelCharacterEmbeddingCompat", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.DictMove.carries_unique", "child": "Development_AbelianVarietyTheory_Proofs_ThetaShiftProofs_PointExpEqOfIsometry", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.DictMove.carries_unique", "child": "GlobalTheory.PerfectPairing.Val.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.DictMove.carries_unique", "child": "Development_AbelianVarietyTheory_Proofs_UnitaryExistence_ExistsEqNsmulOfDvdPairing", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.DictMove.carries_unique", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_RightTranslationLiftEqLevelMoveUnitConst", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.DictMove.carries_unique", "child": "GlobalTheory.FamRep.IsTM.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.DictMove.carries_unique", "child": "GlobalTheory.RelExp.HolAt.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.DictMove.carries_unique", "child": "GlobalTheory.IsPolynomialFunction.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.DictMove.carries_unique", "child": "GlobalTheory.UU.InK.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.DictMove.carries_unique", "child": "GlobalTheory.MemKL.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.DictMove.carries_unique", "child": "GlobalTheory.RigidGeneric.Pulls.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.DictMove.carries_unique", "child": "GlobalTheory.HolHom.HolAt.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.DictMove.carries_unique", "child": "ReciprocityTheory.L2DbarEstimates.CkR.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.DictMove.carries_unique", "child": "GlobalTheory.UU.RedOnto.Coords.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.DictMove.carries_unique", "child": "GlobalTheory.ZV.ActsBy.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.DictMove.carries_unique", "child": "GlobalTheory.SepPoints.SameGerms.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.DictMove.carries_unique", "child": "GlobalTheory.SpecialTorsion.Killed.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.DictMove.carries_unique", "child": "GlobalTheory.TrivSubscheme.LocTrivOver.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.DictMove.carries_unique", "child": "Formalism.MainNotions.G.KapIDef.le", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.DictMove.carries_unique", "child": "GlobalTheory.MoveCalc.Carry.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.DictMove.carries_unique", "child": "Development_AbelianVarietyTheory_Proofs_CubicalLineBundles_CongruenceActionMemFrameOrbit", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.DictMove.carries_unique", "child": "ReciprocityTheory.ChartRestriction.G.Out.TLinPf.hA", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.DictMove.carries_unique", "child": "GlobalTheory.TrivSubscheme.TrivOver.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.DictMove.carries_unique", "child": "GlobalTheory.IsAlgebraicIn.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.DictMove.carries_unique", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_LevelGroupActionEqZeroOfNoLift", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.DictMove.carries_unique", "child": "GlobalTheory.FrameFinite.Det.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.DictMove.carries_unique", "child": "GlobalTheory.IsRigFrame.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.DictMove.carries_unique", "child": "GlobalTheory.CM.HermSq.IsSumOfNorms.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.DictMove.carries_unique", "child": "GlobalTheory.KTrivSpread.TrivAlong.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.DictMove.carries_unique", "child": "GlobalTheory.ComplexPointsGroup.IsContFamily.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.DictMove.carries_unique", "child": "Formalism.MainNotions.G.EpDef.le", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.DictMove.carries_unique", "child": "GlobalTheory.KeyFam.LamIs.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.DictMove.carries_unique", "child": "GlobalTheory.SiegelPointUnique.TriplePB.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.DictMove.carries_unique", "child": "ReciprocityTheory.ChartRestriction.G.Geo.Tor.IsGrpPullback.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.DictMove.carries_unique", "child": "GlobalTheory.UU.IsCPMap.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.DictMove.carries_unique", "child": "GlobalTheory.ZM.UnivProp.TBy.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.DictMove.carries_unique", "child": "GlobalTheory.AbLaw.CubeGen.TrivAt.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.DictMove.carries_unique", "child": "GlobalTheory.IsGradedMap.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.DictMove.carries_unique", "child": "GlobalTheory.ZM.TMap.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.DictMove.carries_unique", "child": "GlobalTheory.LevQuot.SemiTwist.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.DictMove.carries_unique", "child": "GlobalTheory.ZJ.KerSubgroup.Rel.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.DictMove.carries_unique", "child": "GlobalTheory.UT.CoefVal.HV.le", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.DictMove.carries_unique", "child": "GlobalTheory.LevelTheta.Above.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.DictMove.carries_unique", "child": "GlobalTheory.ThetaSpecialise.IsPull.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.DictMove.carries_unique", "child": "Development_AbelianVarietyTheory_Proofs_HeightProofs_MarkedIsometryHalf", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.DictMove.carries_unique", "child": "GlobalTheory.Unif.PolyStep.Rel.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.DictMove.carries_unique", "child": "GlobalTheory.GenSystem.Rel.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.DictMove.carries_unique", "child": "GlobalTheory.SS.FrobSub.Raises.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.DictMove.carries_unique", "child": "GlobalTheory.PureType.IsHomFamily.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.DictMove.carries_unique", "child": "Formalism.MainNotions.Lnk.Mod.hm", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.DictMove.carries_unique", "child": "GlobalTheory.IsAdicFamily.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.DictMove.carries_unique", "child": "GlobalTheory.SecRingIso.Corresp.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.DictMove.carries_unique", "child": "GlobalTheory.DedekindExt.Agree.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.DictMove.carries_unique", "child": "GlobalTheory.FormalValue.HasCoords.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.DictMove.carries_unique", "child": "GlobalTheory.ThetaAffineGlue.IsMap.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.DictMove.carries_unique", "child": "GlobalTheory.LocLift.IsExp.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.DictMove.carries_unique", "child": "Development_AbelianVarietyTheory_Proofs_JetHarmonics_LevelActionMemCuspForms", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.DictMove.carries_unique", "child": "GlobalTheory.Specialise.Specializes.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.DictMove.carries_unique", "child": "GlobalTheory.Degen.FormalEmb.Rel.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.DictMove.carries_unique", "child": "Development_AbelianVarietyTheory_Proofs_JetHarmonics_ExistsIsometryTriangularPeriodsOfFramePointMove", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.DictMove.carries_unique", "child": "GlobalTheory.HolHom.IsDerivAt.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.DictMove.carries_unique", "child": "GlobalTheory.UU.CubWeil.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.DictMove.carries_unique", "child": "ReciprocityTheory.L2DbarEstimates.SmoothR.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.DictMove.carries_unique", "child": "GlobalTheory.Ex.RealAt.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.DictMove.carries_unique", "child": "GlobalTheory.RepUniq.Frame.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.DictMove.carries_unique", "child": "GlobalTheory.ThetaCocycle.PullsBack.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.DictMove.carries_unique", "child": "GlobalTheory.AmpleLocal.IsLoc.le", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.DictMove.carries_unique", "child": "GlobalTheory.RepUniq.Same.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.DictMove.carries_unique", "child": "Development_AbelianVarietyTheory_Proofs_ThetaShiftProofs_ArithmeticCMKnownTheoremsProof", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.DictMove.carries_unique", "child": "GlobalTheory.TUniq.Compat.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.DictMove.carries_unique", "child": "GlobalTheory.KeyFam.SameLam.IsProd.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.DictMove.carries_unique", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_MemGroupOfCongruent", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.DictMove.carries_unique", "child": "GlobalTheory.AbelianExp.HolOn.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.DictMove.carries_unique", "child": "GlobalTheory.ZM.NearBuild.FibData.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.DictMove.carries_unique", "child": "GlobalTheory.WeilCube.IsRatio.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.DictMove.carries_unique", "child": "Development_AbelianVarietyTheory_Proofs_FoundationProofs_SplitOffBadOfSuppSplitOff", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.DictMove.carries_unique", "child": "GlobalTheory.ZH.RatModel.IsHom.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.DictMove.carries_unique", "child": "GlobalTheory.SS.Translates.Ext.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.DictMove.carries_unique", "child": "GlobalTheory.SS.FrobLB.Fix.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.DictMove.carries_unique", "child": "GlobalTheory.FormalPoint.HasCoords.comp", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.FlipRun.liftT_sum", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_RangeSndRel", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.FlipRun.liftT_sum", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_SpecialisedUniversalSeriesEqTwistedThetaSeries", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.FlipRun.liftT_sum", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_PathArgsOfNotMem", "via": ["solution", "statement"]}
@@ -66618,21 +66618,21 @@
 {"parent": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_FixedByUnitaryIntegralPointsOfLevelFixed", "child": "Development_AbelianVarietyTheory_Definitions_AutomorphicMembership_RingSpecNormalisedCharacterEq", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_FixedByUnitaryIntegralPointsOfLevelFixed", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_GaloisCohomology__StandardCosocleGL_b40d423be58a90da", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_FixedByUnitaryIntegralPointsOfLevelFixed", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_IsUnramifiedOfSphericalVectorDictionary", "via": ["statement"]}
-{"parent": "GlobalTheory.realPtNZ_of_curveHyp", "child": "Formalism_LocalToGlobal_ProjectiveLattices_CurveLocInst", "via": ["statement"]}
-{"parent": "GlobalTheory.realPtNZ_of_curveHyp", "child": "Development_AbelianVarietyTheory_Proofs_GenericRegularity_CountQAtStGenericSectionPrimes", "via": ["statement"]}
-{"parent": "GlobalTheory.realPtNZ_of_curveHyp", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_LawsFieldsSeparately", "via": ["statement"]}
-{"parent": "GlobalTheory.realPtNZ_of_curveHyp", "child": "Development_AbelianVarietyTheory_Proofs_GenericRegularity_RealPtNZOfCurveHyp", "via": ["statement"]}
-{"parent": "GlobalTheory.realPtNZ_of_curveHyp", "child": "Formalism_LocalToGlobal_ProjectiveLattices_RealPtMain", "via": ["statement"]}
-{"parent": "GlobalTheory.realPtNZ_of_curveHyp", "child": "Development_AbelianVarietyTheory_Proofs_GenericRegularity_NumericalConsequencesOfPins", "via": ["statement"]}
-{"parent": "GlobalTheory.realPtNZ_of_curveHyp", "child": "Development_AbelianVarietyTheory_Proofs_UnitaryExistence_ExistsIntegralFramesModelInvertiblePushforward", "via": ["statement"]}
-{"parent": "GlobalTheory.realPtNZ_of_curveHyp", "child": "Formalism_LocalToGlobal_ProjectiveLattices_TieInst", "via": ["statement"]}
-{"parent": "GlobalTheory.realPtNZ_of_curveHyp", "child": "Formalism_LocalToGlobal_ProjectiveLattices_PtOfSPf", "via": ["statement"]}
-{"parent": "GlobalTheory.realPtNZ_of_curveHyp", "child": "Formalism_LocalToGlobal_ProjectiveLattices_CompFin", "via": ["statement"]}
-{"parent": "GlobalTheory.realPtNZ_of_curveHyp", "child": "Formalism_LocalToGlobal_ProjectiveLattices_RegXInst", "via": ["statement"]}
-{"parent": "GlobalTheory.realPtNZ_of_curveHyp", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_CompactifiedModuliExistenceAndModuliScheme", "via": ["statement"]}
-{"parent": "GlobalTheory.realPtNZ_of_curveHyp", "child": "Formalism_LocalToGlobal_ProjectiveLattices_RealPtPf", "via": ["statement"]}
-{"parent": "GlobalTheory.realPtNZ_of_curveHyp", "child": "Development_AbelianVarietyTheory_Proofs_UnitaryExistence_FramedModuliAlgebraicLawsChartWeightIntegrality", "via": ["statement"]}
-{"parent": "GlobalTheory.realPtNZ_of_curveHyp", "child": "Development_AbelianVarietyTheory_Proofs_UnitaryExistence_NatCastMemMaximalIdealOfOverLa", "via": ["statement"]}
+{"parent": "GlobalTheory.realPtNZ_of_curveHyp", "child": "Formalism_LocalToGlobal_ProjectiveLattices_CurveLocInst", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.realPtNZ_of_curveHyp", "child": "Development_AbelianVarietyTheory_Proofs_GenericRegularity_CountQAtStGenericSectionPrimes", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.realPtNZ_of_curveHyp", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_LawsFieldsSeparately", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.realPtNZ_of_curveHyp", "child": "Development_AbelianVarietyTheory_Proofs_GenericRegularity_RealPtNZOfCurveHyp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.realPtNZ_of_curveHyp", "child": "Formalism_LocalToGlobal_ProjectiveLattices_RealPtMain", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.realPtNZ_of_curveHyp", "child": "Development_AbelianVarietyTheory_Proofs_GenericRegularity_NumericalConsequencesOfPins", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.realPtNZ_of_curveHyp", "child": "Development_AbelianVarietyTheory_Proofs_UnitaryExistence_ExistsIntegralFramesModelInvertiblePushforward", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.realPtNZ_of_curveHyp", "child": "Formalism_LocalToGlobal_ProjectiveLattices_TieInst", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.realPtNZ_of_curveHyp", "child": "Formalism_LocalToGlobal_ProjectiveLattices_PtOfSPf", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.realPtNZ_of_curveHyp", "child": "Formalism_LocalToGlobal_ProjectiveLattices_CompFin", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.realPtNZ_of_curveHyp", "child": "Formalism_LocalToGlobal_ProjectiveLattices_RegXInst", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.realPtNZ_of_curveHyp", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_CompactifiedModuliExistenceAndModuliScheme", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.realPtNZ_of_curveHyp", "child": "Formalism_LocalToGlobal_ProjectiveLattices_RealPtPf", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.realPtNZ_of_curveHyp", "child": "Development_AbelianVarietyTheory_Proofs_UnitaryExistence_FramedModuliAlgebraicLawsChartWeightIntegrality", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.realPtNZ_of_curveHyp", "child": "Development_AbelianVarietyTheory_Proofs_UnitaryExistence_NatCastMemMaximalIdealOfOverLa", "via": ["solution", "statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_SatakeParameters_LocalRepOfReadingLawsStatement", "child": "Development_AbelianVarietyTheory_Definitions_GaloisGeometry_ThetaMod", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_SatakeParameters_LocalRepOfReadingLawsStatement", "child": "P2M_Formalism_BasicNotions_Examples__LocF_isLocalField_abf02d17db6b", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_SatakeParameters_LocalRepOfReadingLawsStatement", "child": "GlobalTheory.LocalData.isLocalField", "via": ["statement"]}

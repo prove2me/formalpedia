@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_34.Thm_GlobalTheory_SumDeg_exists_sum
 -- name    : GlobalTheory.SumDeg.exists_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:19:23.658016+00:00
 -- url     : https://prove2.me/theorems/cc34260c-e0d7-5de9-a6a6-bd8006a676bf

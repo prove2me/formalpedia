@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_a0.Thm_Formalism_MainNotions_G_CmpJ_PCmpLift_cmpLiftOf_of
 -- name    : Formalism.MainNotions.G.CmpJ.PCmpLift.cmpLiftOf_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:29:27.446924+00:00
 -- url     : https://prove2.me/theorems/b6a02628-5805-573e-8baf-476a2b8ceda3

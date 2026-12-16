@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_a0.Thm_GlobalTheory_T_cutoff_bound_statement
 -- name    : GlobalTheory.T.cutoff_bound_statement
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:49:25.824057+00:00
 -- url     : https://prove2.me/theorems/72a0d422-a16e-5ae7-b537-818912d35e00

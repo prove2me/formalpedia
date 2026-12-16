@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_f8.Thm_GlobalTheory_LineIdeal_last_ideal
 -- name    : GlobalTheory.LineIdeal.last_ideal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:20:29.626262+00:00
 -- url     : https://prove2.me/theorems/6ff879df-b995-5791-849e-a03bc08076c8

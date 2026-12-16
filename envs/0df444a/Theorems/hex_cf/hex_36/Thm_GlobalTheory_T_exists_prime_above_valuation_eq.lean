@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_36.Thm_GlobalTheory_T_exists_prime_above_valuation_eq
 -- name    : GlobalTheory.T.exists_prime_above_valuation_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:30:10.431677+00:00
 -- url     : https://prove2.me/theorems/cf36402f-b75b-5b52-90df-c707e3c5c7d6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_39.Thm_GlobalTheory_T_exists_idele_change_finitely_many_split_places
 -- name    : GlobalTheory.T.exists_idele_change_finitely_many_split_places
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:12:14.773811+00:00
 -- url     : https://prove2.me/theorems/ae3952bf-3aae-51eb-98d6-41c040b78dec

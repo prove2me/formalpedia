@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_fc.Thm_GlobalTheory_T_exists_finiteExt_abelianVarietyHom_descent
 -- name    : GlobalTheory.T.exists_finiteExt_abelianVarietyHom_descent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:14:49.665587+00:00
 -- url     : https://prove2.me/theorems/cffc7e99-8edf-5099-889a-5c44fbe895c5

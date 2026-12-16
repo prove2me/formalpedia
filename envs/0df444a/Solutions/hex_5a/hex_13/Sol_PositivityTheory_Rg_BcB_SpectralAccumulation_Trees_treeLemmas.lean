@@ -1,0 +1,29 @@
+-- Prove2me | solution 1 for PositivityTheory.Rg.BcB.SpectralAccumulation.Trees.treeLemmas
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-1
+-- created : 2026-12-16T15:54:16.949431+00:00
+-- url     : https://prove2.me/submissions/3780f4c7-df5a-4df7-a3b0-890e15be5a41
+
+import Definitions.hex_05.hex_d9.Def_Development_WeilBound_RepresentationTheoryGL_ArchimedeanBaseChange_ArchimedeanBaseChangeProof_InfinitesimalCharacterLimits_TensorOperatorTrees_TrStable
+import Definitions.hex_bd.hex_cd.Def_Development_WeilBound_RepresentationTheoryGL_ArchimedeanBaseChange_ArchimedeanBaseChangeProof_InfinitesimalCharacterLimits_TensorOperatorTrees_TwShift
+import Definitions.hex_37.hex_6a.Def_Development_WeilBound_RepresentationTheoryGL_ArchimedeanBaseChange_ArchimedeanBaseChangeProof_InfinitesimalCharacterLimits_TensorOperatorTrees_TensOpMaps
+import Definitions.hex_96.hex_8b.Def_Development_WeilBound_RepresentationTheoryGL_ArchimedeanBaseChange_ArchimedeanBaseChangeProof_InfinitesimalCharacterLimits_TensorOperatorTrees_InfTree
+import Definitions.hex_ee.hex_86.Def_Development_WeilBound_RepresentationTheoryGL_ArchimedeanBaseChange_ArchimedeanBaseChangeProof_InfinitesimalCharacterLimits_TensorOperatorTrees_TreeLemmas
+import Theorems.hex_ba.hex_46.Thm_PositivityTheory_Rg_BcB_SpectralAccumulation_Trees_graft
+import Theorems.hex_1b.hex_72.Thm_PositivityTheory_Rg_BcB_SpectralAccumulation_Trees_infTree
+import Theorems.hex_85.hex_24.Thm_PositivityTheory_Rg_BcB_SpectralAccumulation_Trees_trStable
+import Theorems.hex_66.hex_5a.Thm_PositivityTheory_Rg_BcB_SpectralAccumulation_Trees_twShift
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open PositivityTheory PositivityTheory.Rg PositivityTheory.Rg.BcB PositivityTheory.Rg.BcB.SpectralAccumulation PositivityTheory.Rg.BcB.SpectralAccumulation.Trees
+namespace PositivityTheory.Rg.BcB.SpectralAccumulation.Trees
+theorem _root_.solution : TrStable ∧ TwShift ∧ Graft ∧ InfTree := ⟨trStable, twShift, graft, infTree⟩
+end PositivityTheory.Rg.BcB.SpectralAccumulation.Trees

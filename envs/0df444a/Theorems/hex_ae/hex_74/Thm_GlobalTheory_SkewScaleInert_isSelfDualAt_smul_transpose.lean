@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_74.Thm_GlobalTheory_SkewScaleInert_isSelfDualAt_smul_transpose
 -- name    : GlobalTheory.SkewScaleInert.isSelfDualAt_smul_transpose
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T11:56:20.215802+00:00
 -- url     : https://prove2.me/theorems/ae749589-d4a2-59fc-8807-ef4bacbe1685

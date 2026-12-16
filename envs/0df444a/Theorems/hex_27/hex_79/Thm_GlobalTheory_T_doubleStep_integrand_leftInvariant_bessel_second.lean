@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_79.Thm_GlobalTheory_T_doubleStep_integrand_leftInvariant_bessel_second
 -- name    : GlobalTheory.T.doubleStep_integrand_leftInvariant_bessel_second
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T17:15:55.592577+00:00
 -- url     : https://prove2.me/theorems/27795c5e-a585-5f15-9726-11ca3a45abb9

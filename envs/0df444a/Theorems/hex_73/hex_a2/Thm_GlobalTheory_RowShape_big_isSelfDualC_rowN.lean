@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_a2.Thm_GlobalTheory_RowShape_big_isSelfDualC_rowN
 -- name    : GlobalTheory.RowShape.big_isSelfDualC_rowN
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T11:11:21.638327+00:00
 -- url     : https://prove2.me/theorems/73a24d76-d425-57a4-967f-e187cb818081

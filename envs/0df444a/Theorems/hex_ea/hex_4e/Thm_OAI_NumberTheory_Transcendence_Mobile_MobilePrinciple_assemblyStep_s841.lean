@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_4e.Thm_OAI_NumberTheory_Transcendence_Mobile_MobilePrinciple_assemblyStep_s841
 -- name    : OAI.NumberTheory.Transcendence.Mobile.MobilePrinciple.assemblyStep_s841
--- status  : Open
+-- status  : Proved
 -- author  : @dbenbenn
 -- created : 2026-12-16T13:02:08.098617+00:00
 -- url     : https://prove2.me/theorems/ea4e8b78-d0f9-5490-a68e-2e729c75f977

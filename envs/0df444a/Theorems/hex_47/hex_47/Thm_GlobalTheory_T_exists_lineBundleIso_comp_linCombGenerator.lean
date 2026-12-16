@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_47.Thm_GlobalTheory_T_exists_lineBundleIso_comp_linCombGenerator
 -- name    : GlobalTheory.T.exists_lineBundleIso_comp_linCombGenerator
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:24:07.531426+00:00
 -- url     : https://prove2.me/theorems/47471e8f-b7d3-58c8-b38d-53028cdb02f8

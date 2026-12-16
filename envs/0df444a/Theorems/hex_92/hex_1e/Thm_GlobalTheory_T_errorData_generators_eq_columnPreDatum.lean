@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_1e.Thm_GlobalTheory_T_errorData_generators_eq_columnPreDatum
 -- name    : GlobalTheory.T.errorData_generators_eq_columnPreDatum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:55:36.161485+00:00
 -- url     : https://prove2.me/theorems/921e0afc-6b19-5c87-af26-e43e086d2714

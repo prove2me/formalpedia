@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_b7.Thm_GlobalTheory_SympDescent_isSymplectic_of_subring
 -- name    : GlobalTheory.SympDescent.isSymplectic_of_subring
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:21:10.952484+00:00
 -- url     : https://prove2.me/theorems/96b70bfb-8ea5-57c0-a295-b4328b8204a6

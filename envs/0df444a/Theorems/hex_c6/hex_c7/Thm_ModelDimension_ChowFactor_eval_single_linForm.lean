@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_c7.Thm_ModelDimension_ChowFactor_eval_single_linForm
 -- name    : ModelDimension.ChowFactor.eval_single_linForm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:12:54.619084+00:00
 -- url     : https://prove2.me/theorems/c6c7923d-a746-538f-8d17-522cce345d1d

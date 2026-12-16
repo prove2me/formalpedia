@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_ed.Thm_GlobalTheory_TwV_AdInt_intOff_of_isIntegral
 -- name    : GlobalTheory.TwV.AdInt.intOff_of_isIntegral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T17:07:17.792093+00:00
 -- url     : https://prove2.me/theorems/d4ed35db-b923-5ee4-b692-34c67e5cef1c

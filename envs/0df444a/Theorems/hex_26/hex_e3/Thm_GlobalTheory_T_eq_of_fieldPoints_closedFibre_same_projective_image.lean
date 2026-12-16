@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_e3.Thm_GlobalTheory_T_eq_of_fieldPoints_closedFibre_same_projective_image
 -- name    : GlobalTheory.T.eq_of_fieldPoints_closedFibre_same_projective_image
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:59:47.713861+00:00
 -- url     : https://prove2.me/theorems/26e30154-95a2-5b26-8a0a-470767459c00

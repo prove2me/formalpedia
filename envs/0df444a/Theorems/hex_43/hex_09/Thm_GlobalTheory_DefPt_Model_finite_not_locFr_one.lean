@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_09.Thm_GlobalTheory_DefPt_Model_finite_not_locFr_one
 -- name    : GlobalTheory.DefPt.Model.finite_not_locFr_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:55:54.525579+00:00
 -- url     : https://prove2.me/theorems/43094e7b-a55b-5a85-8645-f9eb0ed361ae

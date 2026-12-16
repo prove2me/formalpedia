@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_bc.Thm_GlobalTheory_SplitLastPt_pairing_mem_intAt
 -- name    : GlobalTheory.SplitLastPt.pairing_mem_intAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:06:04.784213+00:00
 -- url     : https://prove2.me/theorems/50bc2424-12ac-5a7e-bfa5-54f26d944ce8

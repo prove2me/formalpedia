@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_a0.Thm_GlobalTheory_FinRestComm_char_sympl_rest_eq_one
 -- name    : GlobalTheory.FinRestComm.char_sympl_rest_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T12:28:34.139349+00:00
 -- url     : https://prove2.me/theorems/2aa0d8b3-04e0-50b9-92c5-4b930c61a330

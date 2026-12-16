@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_6d.Thm_GlobalTheory_SeeSaw_mem_latA_iff_mul_inv
 -- name    : GlobalTheory.SeeSaw.mem_latA_iff_mul_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T11:27:41.179975+00:00
 -- url     : https://prove2.me/theorems/e86d3ebb-8525-568f-ba44-6ae66d22aa48

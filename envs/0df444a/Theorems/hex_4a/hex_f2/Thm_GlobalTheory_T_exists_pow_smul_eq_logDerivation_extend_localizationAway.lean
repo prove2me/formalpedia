@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_f2.Thm_GlobalTheory_T_exists_pow_smul_eq_logDerivation_extend_localizationAway
 -- name    : GlobalTheory.T.exists_pow_smul_eq_logDerivation_extend_localizationAway
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:34:26.776287+00:00
 -- url     : https://prove2.me/theorems/4af20191-2801-528b-9f35-fdcb1e14a619

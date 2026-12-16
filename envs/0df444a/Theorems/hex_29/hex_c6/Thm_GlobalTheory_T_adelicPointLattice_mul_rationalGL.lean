@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_c6.Thm_GlobalTheory_T_adelicPointLattice_mul_rationalGL
 -- name    : GlobalTheory.T.adelicPointLattice_mul_rationalGL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:20:13.059001+00:00
 -- url     : https://prove2.me/theorems/29c61edc-f199-5def-bf46-944715594c76

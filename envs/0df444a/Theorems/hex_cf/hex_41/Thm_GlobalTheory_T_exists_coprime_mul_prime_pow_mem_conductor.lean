@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_41.Thm_GlobalTheory_T_exists_coprime_mul_prime_pow_mem_conductor
 -- name    : GlobalTheory.T.exists_coprime_mul_prime_pow_mem_conductor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:09:03.123497+00:00
 -- url     : https://prove2.me/theorems/cf4160d5-89dc-5735-8f7b-ee92dd3d59c6

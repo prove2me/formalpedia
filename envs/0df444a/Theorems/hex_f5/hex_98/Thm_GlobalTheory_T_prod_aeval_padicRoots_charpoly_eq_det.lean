@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_98.Thm_GlobalTheory_T_prod_aeval_padicRoots_charpoly_eq_det
 -- name    : GlobalTheory.T.prod_aeval_padicRoots_charpoly_eq_det
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T23:02:56.391941+00:00
 -- url     : https://prove2.me/theorems/f5980946-9c8d-584a-b451-6299bf5f4ba1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_aa.Thm_GlobalTheory_T_elliptic_curve_abelian_scheme_model
 -- name    : GlobalTheory.T.elliptic_curve_abelian_scheme_model
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:56:45.208083+00:00
 -- url     : https://prove2.me/theorems/34aa043c-8554-577e-b3d4-db96128d3d49

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_ba.Thm_GlobalTheory_T_exists_e8ThetaPower_over_moduli_domain
 -- name    : GlobalTheory.T.exists_e8ThetaPower_over_moduli_domain
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:09:19.859397+00:00
 -- url     : https://prove2.me/theorems/f3baf71f-8915-5c52-b91f-5f0bc404ef13

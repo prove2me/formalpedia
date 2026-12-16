@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_6d.Thm_GlobalTheory_T_exists_rowsDatum_prescribedTuples_definedWeights
 -- name    : GlobalTheory.T.exists_rowsDatum_prescribedTuples_definedWeights
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:32:33.202484+00:00
 -- url     : https://prove2.me/theorems/596d792d-1dd4-54bd-bbf6-c646b9c03bb9

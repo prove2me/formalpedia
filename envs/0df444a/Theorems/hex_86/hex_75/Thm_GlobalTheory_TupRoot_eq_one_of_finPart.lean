@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_75.Thm_GlobalTheory_TupRoot_eq_one_of_finPart
 -- name    : GlobalTheory.TupRoot.eq_one_of_finPart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T16:32:24.07585+00:00
 -- url     : https://prove2.me/theorems/86759901-07f9-51a2-bfe3-85b5f3dd374f

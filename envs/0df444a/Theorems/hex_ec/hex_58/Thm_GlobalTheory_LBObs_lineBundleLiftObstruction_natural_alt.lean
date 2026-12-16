@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_58.Thm_GlobalTheory_LBObs_lineBundleLiftObstruction_natural_alt
 -- name    : GlobalTheory.LBObs.lineBundleLiftObstruction_natural_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T06:42:50.399201+00:00
 -- url     : https://prove2.me/theorems/ec58c327-7fa5-5892-9fee-f9687d069d54

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_8d.Thm_GlobalTheory_T_exists_baseChange_raw_degenerationData_injective
 -- name    : GlobalTheory.T.exists_baseChange_raw_degenerationData_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:00:45.476939+00:00
 -- url     : https://prove2.me/theorems/078d7b00-c804-58c6-adbc-556a0360ac3e

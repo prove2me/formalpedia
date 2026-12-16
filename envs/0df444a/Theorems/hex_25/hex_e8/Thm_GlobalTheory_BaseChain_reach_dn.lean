@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_e8.Thm_GlobalTheory_BaseChain_reach_dn
 -- name    : GlobalTheory.BaseChain.reach_dn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:58:23.30769+00:00
 -- url     : https://prove2.me/theorems/25e8f00c-7e41-5905-a0e4-8cdad5d95283

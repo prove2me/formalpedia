@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_3e.Thm_PositivityTheory_Resplug_ResolutionBlowup_isBlowupSeq_topMap
 -- name    : PositivityTheory.Resplug.ResolutionBlowup.isBlowupSeq_topMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T13:57:37.714655+00:00
 -- url     : https://prove2.me/theorems/403ea23a-2556-5c0c-98a7-1e1d9ff6abcd

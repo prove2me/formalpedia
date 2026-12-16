@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_90.Thm_GlobalTheory_T_exists_pullback_tangent_lift_of_modelTangent
 -- name    : GlobalTheory.T.exists_pullback_tangent_lift_of_modelTangent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T17:23:14.06658+00:00
 -- url     : https://prove2.me/theorems/f59042e9-2b16-5960-b3fd-0dbf37d387e8

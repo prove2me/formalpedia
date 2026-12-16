@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_3e.Thm_GlobalTheory_T_componentImageDegree_between_of_proportionality
 -- name    : GlobalTheory.T.componentImageDegree_between_of_proportionality
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:37:42.007796+00:00
 -- url     : https://prove2.me/theorems/e33e5d43-b582-50b0-80c3-fe8414acb755

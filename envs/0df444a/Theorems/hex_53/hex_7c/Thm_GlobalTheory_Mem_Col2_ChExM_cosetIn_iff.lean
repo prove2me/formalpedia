@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_7c.Thm_GlobalTheory_Mem_Col2_ChExM_cosetIn_iff
 -- name    : GlobalTheory.Mem.Col2.ChExM.cosetIn_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T03:12:31.522855+00:00
 -- url     : https://prove2.me/theorems/537ca1b8-b140-5353-a34e-eaa22934cb4b

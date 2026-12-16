@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_9f.Thm_GlobalTheory_ShareOn_OneFrame_exists_marking_tri
 -- name    : GlobalTheory.ShareOn.OneFrame.exists_marking_tri
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-11T05:41:42.388151+00:00
 -- url     : https://prove2.me/theorems/279f9295-d3df-5d82-9e59-8e760abd0f54

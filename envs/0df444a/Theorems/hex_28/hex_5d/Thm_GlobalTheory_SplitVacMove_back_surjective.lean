@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_5d.Thm_GlobalTheory_SplitVacMove_back_surjective
 -- name    : GlobalTheory.SplitVacMove.back_surjective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T17:46:01.017489+00:00
 -- url     : https://prove2.me/theorems/285d7d63-9b6b-5659-a4ea-095fb0e07d55

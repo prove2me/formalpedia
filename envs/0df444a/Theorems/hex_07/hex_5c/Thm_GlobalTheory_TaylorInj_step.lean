@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_5c.Thm_GlobalTheory_TaylorInj_step
 -- name    : GlobalTheory.TaylorInj.step
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:34:50.541574+00:00
 -- url     : https://prove2.me/theorems/075c728b-4c79-58f9-b1f1-39c3d4f590d4

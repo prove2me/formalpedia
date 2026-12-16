@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_13.Thm_PositivityTheory_Rg_BcB_SpectralAccumulation_Trees_treeLemmas
 -- name    : PositivityTheory.Rg.BcB.SpectralAccumulation.Trees.treeLemmas
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T11:37:48.04923+00:00
 -- url     : https://prove2.me/theorems/5a13d5d9-413d-59b7-a9dc-db8bc3f086bf

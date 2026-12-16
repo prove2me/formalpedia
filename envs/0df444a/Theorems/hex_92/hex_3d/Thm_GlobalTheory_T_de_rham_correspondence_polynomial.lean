@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_3d.Thm_GlobalTheory_T_de_rham_correspondence_polynomial
 -- name    : GlobalTheory.T.de_rham_correspondence_polynomial
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:51:24.825657+00:00
 -- url     : https://prove2.me/theorems/923dff7d-a097-57d6-b26b-421b527a8a64

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_3a.Thm_GlobalTheory_CechKS_LiftDiff_liftVal_sub_snd
 -- name    : GlobalTheory.CechKS.LiftDiff.liftVal_sub_snd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T11:06:40.001525+00:00
 -- url     : https://prove2.me/theorems/373a3ffb-a57f-5aa6-89d3-37e06e161423

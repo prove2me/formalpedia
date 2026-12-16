@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_3c.Thm_GlobalTheory_T_couplingCoset_moves_with_frameChange
 -- name    : GlobalTheory.T.couplingCoset_moves_with_frameChange
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:38:40.900481+00:00
 -- url     : https://prove2.me/theorems/3a3c0add-abb8-5a09-af87-c0a8ddeecae8

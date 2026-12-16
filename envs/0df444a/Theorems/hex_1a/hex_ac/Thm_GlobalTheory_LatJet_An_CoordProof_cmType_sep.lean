@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_ac.Thm_GlobalTheory_LatJet_An_CoordProof_cmType_sep
 -- name    : GlobalTheory.LatJet.An.CoordProof.cmType_sep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T05:10:33.861611+00:00
 -- url     : https://prove2.me/theorems/1aac0553-6775-57c9-9307-618eb8a9e724

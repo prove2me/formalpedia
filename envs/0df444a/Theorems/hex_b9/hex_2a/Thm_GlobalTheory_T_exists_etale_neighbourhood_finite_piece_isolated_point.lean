@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_2a.Thm_GlobalTheory_T_exists_etale_neighbourhood_finite_piece_isolated_point
 -- name    : GlobalTheory.T.exists_etale_neighbourhood_finite_piece_isolated_point
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:13:52.034411+00:00
 -- url     : https://prove2.me/theorems/b92a88d5-6887-519e-9d43-30c58944fc37

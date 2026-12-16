@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_fa.Thm_GlobalTheory_T_exists_section_pointwiseOneCocycle_openCover
 -- name    : GlobalTheory.T.exists_section_pointwiseOneCocycle_openCover
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:40:44.798436+00:00
 -- url     : https://prove2.me/theorems/62fae2cd-bb7a-5af5-bcec-a72e190a22c9

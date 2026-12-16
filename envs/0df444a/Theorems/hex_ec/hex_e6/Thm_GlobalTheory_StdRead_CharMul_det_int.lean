@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_e6.Thm_GlobalTheory_StdRead_CharMul_det_int
 -- name    : GlobalTheory.StdRead.CharMul.det_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:07:08.187595+00:00
 -- url     : https://prove2.me/theorems/ece6cbd4-f504-5d91-82bd-cbfc6a7fccff

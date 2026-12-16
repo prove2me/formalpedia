@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_46.Thm_GlobalTheory_Fam_PenLoc_penXi_isLocFac_of_allTrue
 -- name    : GlobalTheory.Fam.PenLoc.penXi_isLocFac_of_allTrue
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T12:33:03.151263+00:00
 -- url     : https://prove2.me/theorems/a4462ea2-d1c6-5f8c-b8cf-2de291ef1f5a

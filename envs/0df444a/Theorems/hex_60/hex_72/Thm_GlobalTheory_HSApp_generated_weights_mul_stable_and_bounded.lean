@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_72.Thm_GlobalTheory_HSApp_generated_weights_mul_stable_and_bounded
 -- name    : GlobalTheory.HSApp.generated_weights_mul_stable_and_bounded
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-11T06:27:11.322876+00:00
 -- url     : https://prove2.me/theorems/60723063-fa19-54a7-b6a1-1a4b3842bfd5

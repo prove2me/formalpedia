@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_ea.Thm_GlobalTheory_T_exists_badPrime_over_bad_place_of_chain
 -- name    : GlobalTheory.T.exists_badPrime_over_bad_place_of_chain
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:56:33.235152+00:00
 -- url     : https://prove2.me/theorems/70ea5ccb-662a-5ed3-a833-54ac0c94cd9f

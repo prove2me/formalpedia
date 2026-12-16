@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_4c.Thm_GlobalTheory_QResChar_psiE_max
 -- name    : GlobalTheory.QResChar.psiE_max
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:38:37.388655+00:00
 -- url     : https://prove2.me/theorems/604c844c-39ae-531f-bf63-608e33409435

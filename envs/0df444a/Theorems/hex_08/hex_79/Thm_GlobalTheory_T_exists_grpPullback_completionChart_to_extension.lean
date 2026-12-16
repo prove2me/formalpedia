@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_79.Thm_GlobalTheory_T_exists_grpPullback_completionChart_to_extension
 -- name    : GlobalTheory.T.exists_grpPullback_completionChart_to_extension
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:17:23.677648+00:00
 -- url     : https://prove2.me/theorems/0879bf91-194c-53d7-9fbd-8e40aa640f93

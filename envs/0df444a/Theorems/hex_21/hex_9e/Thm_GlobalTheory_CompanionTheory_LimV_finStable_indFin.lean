@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_9e.Thm_GlobalTheory_CompanionTheory_LimV_finStable_indFin
 -- name    : GlobalTheory.CompanionTheory.LimV.finStable_indFin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:47:56.348559+00:00
 -- url     : https://prove2.me/theorems/219e4a76-8fe3-5050-a953-682bbaff2912

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_08.Thm_GlobalTheory_Reg_exists_frameShift_frShFin
 -- name    : GlobalTheory.Reg.exists_frameShift_frShFin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:16:12.830561+00:00
 -- url     : https://prove2.me/theorems/8f08dd8d-9278-5970-bcb6-2ea5a789c45d

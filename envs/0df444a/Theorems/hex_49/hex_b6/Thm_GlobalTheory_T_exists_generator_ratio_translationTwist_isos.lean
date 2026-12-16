@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_b6.Thm_GlobalTheory_T_exists_generator_ratio_translationTwist_isos
 -- name    : GlobalTheory.T.exists_generator_ratio_translationTwist_isos
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:22:28.831507+00:00
 -- url     : https://prove2.me/theorems/49b6396b-2b3e-5c2c-8662-bf526ebc3d39

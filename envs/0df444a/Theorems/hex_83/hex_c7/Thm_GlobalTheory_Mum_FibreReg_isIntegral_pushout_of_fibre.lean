@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_c7.Thm_GlobalTheory_Mum_FibreReg_isIntegral_pushout_of_fibre
 -- name    : GlobalTheory.Mum.FibreReg.isIntegral_pushout_of_fibre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:54:35.407275+00:00
 -- url     : https://prove2.me/theorems/83c7df3d-c40c-551f-b5e1-ee0f1b10908d

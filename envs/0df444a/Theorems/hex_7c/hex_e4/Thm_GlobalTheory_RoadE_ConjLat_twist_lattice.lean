@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_e4.Thm_GlobalTheory_RoadE_ConjLat_twist_lattice
 -- name    : GlobalTheory.RoadE.ConjLat.twist_lattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T11:04:01.715075+00:00
 -- url     : https://prove2.me/theorems/7ce48819-7c87-50ce-9212-ab520ac8b07f

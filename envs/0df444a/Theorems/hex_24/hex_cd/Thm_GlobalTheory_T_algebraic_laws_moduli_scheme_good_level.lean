@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_cd.Thm_GlobalTheory_T_algebraic_laws_moduli_scheme_good_level
 -- name    : GlobalTheory.T.algebraic_laws_moduli_scheme_good_level
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:17:34.996503+00:00
 -- url     : https://prove2.me/theorems/24cdfe0c-0910-57e0-87e1-f42d5a61f5fd

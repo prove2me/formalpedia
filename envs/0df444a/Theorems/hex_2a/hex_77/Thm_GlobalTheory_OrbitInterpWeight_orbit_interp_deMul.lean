@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_77.Thm_GlobalTheory_OrbitInterpWeight_orbit_interp_deMul
 -- name    : GlobalTheory.OrbitInterpWeight.orbit_interp_deMul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T14:43:11.917265+00:00
 -- url     : https://prove2.me/theorems/2a77f8c6-6ad6-5bda-8c70-772bfa25cdd0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_92.Thm_GlobalTheory_T_eisenstein_terms_uniformly_summable
 -- name    : GlobalTheory.T.eisenstein_terms_uniformly_summable
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:57:22.612033+00:00
 -- url     : https://prove2.me/theorems/9f927180-b345-5a1b-9302-74a9fad836b2

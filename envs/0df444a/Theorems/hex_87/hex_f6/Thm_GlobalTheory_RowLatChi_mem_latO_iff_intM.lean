@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_f6.Thm_GlobalTheory_RowLatChi_mem_latO_iff_intM
 -- name    : GlobalTheory.RowLatChi.mem_latO_iff_intM
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:19:53.11138+00:00
 -- url     : https://prove2.me/theorems/87f6d3c3-62fb-5dc3-9bd6-00e8a45a2ad6

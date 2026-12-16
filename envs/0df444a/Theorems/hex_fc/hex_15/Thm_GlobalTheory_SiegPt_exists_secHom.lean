@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_15.Thm_GlobalTheory_SiegPt_exists_secHom
 -- name    : GlobalTheory.SiegPt.exists_secHom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T11:43:08.949149+00:00
 -- url     : https://prove2.me/theorems/fc158019-0629-53f5-aa3b-1b20539131a4

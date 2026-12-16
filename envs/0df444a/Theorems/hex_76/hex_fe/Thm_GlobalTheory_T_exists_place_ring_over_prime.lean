@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_fe.Thm_GlobalTheory_T_exists_place_ring_over_prime
 -- name    : GlobalTheory.T.exists_place_ring_over_prime
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:33:39.496916+00:00
 -- url     : https://prove2.me/theorems/76fee03a-12bb-5359-9c8f-1b7392535a34

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_e6.Thm_GlobalTheory_T_bigRoute_seesaw_arrow_kernels_product
 -- name    : GlobalTheory.T.bigRoute_seesaw_arrow_kernels_product
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:27:08.139482+00:00
 -- url     : https://prove2.me/theorems/a4e699eb-429c-5d12-b9ef-848852106bc9

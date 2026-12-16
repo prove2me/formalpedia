@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_ab.Thm_GlobalTheory_T_exists_galois_quotient_invariant_open
 -- name    : GlobalTheory.T.exists_galois_quotient_invariant_open
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:18:00.391402+00:00
 -- url     : https://prove2.me/theorems/9dab2a2d-e28c-5749-88f0-9468e862b65f

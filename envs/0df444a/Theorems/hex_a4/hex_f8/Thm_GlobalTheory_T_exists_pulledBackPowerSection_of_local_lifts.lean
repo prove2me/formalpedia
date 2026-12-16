@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_f8.Thm_GlobalTheory_T_exists_pulledBackPowerSection_of_local_lifts
 -- name    : GlobalTheory.T.exists_pulledBackPowerSection_of_local_lifts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:31:38.696481+00:00
 -- url     : https://prove2.me/theorems/a4f8cbbf-7fb2-506d-abf1-ac75228b9701

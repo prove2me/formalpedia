@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_da.Thm_GlobalTheory_QResChar_char_eq_prod
 -- name    : GlobalTheory.QResChar.char_eq_prod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:43:22.658555+00:00
 -- url     : https://prove2.me/theorems/ecdafe9f-ceae-534a-bbda-e792e9b6449c

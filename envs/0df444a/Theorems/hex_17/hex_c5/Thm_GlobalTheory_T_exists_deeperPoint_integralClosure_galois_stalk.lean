@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_c5.Thm_GlobalTheory_T_exists_deeperPoint_integralClosure_galois_stalk
 -- name    : GlobalTheory.T.exists_deeperPoint_integralClosure_galois_stalk
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:06:20.074352+00:00
 -- url     : https://prove2.me/theorems/17c5a790-3513-5c0e-b290-1659310bb652

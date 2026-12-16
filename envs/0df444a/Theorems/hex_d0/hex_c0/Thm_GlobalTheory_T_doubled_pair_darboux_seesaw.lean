@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_c0.Thm_GlobalTheory_T_doubled_pair_darboux_seesaw
 -- name    : GlobalTheory.T.doubled_pair_darboux_seesaw
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:49:54.654704+00:00
 -- url     : https://prove2.me/theorems/d0c08109-d5e5-50ed-a579-404ca503c69c

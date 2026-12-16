@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_a0.Thm_GlobalTheory_GalDescent_exAff
 -- name    : GlobalTheory.GalDescent.exAff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T12:57:39.654012+00:00
 -- url     : https://prove2.me/theorems/56a03c35-868b-55d7-adf5-2f6ee801f8dc

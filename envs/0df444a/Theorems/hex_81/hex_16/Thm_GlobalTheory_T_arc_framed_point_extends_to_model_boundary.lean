@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_16.Thm_GlobalTheory_T_arc_framed_point_extends_to_model_boundary
 -- name    : GlobalTheory.T.arc_framed_point_extends_to_model_boundary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T18:21:55.951245+00:00
 -- url     : https://prove2.me/theorems/81167542-2c5e-5133-a82f-86327e661007

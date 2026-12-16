@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_2e.Thm_GlobalTheory_T_exists_localHom_completeDVR_principal_maximalIdeal
 -- name    : GlobalTheory.T.exists_localHom_completeDVR_principal_maximalIdeal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:26:59.872436+00:00
 -- url     : https://prove2.me/theorems/182e0dcb-0047-516c-ad91-e9aa7a3dc8f0

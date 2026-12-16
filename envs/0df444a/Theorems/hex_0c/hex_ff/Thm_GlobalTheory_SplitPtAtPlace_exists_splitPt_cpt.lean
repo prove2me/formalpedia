@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_ff.Thm_GlobalTheory_SplitPtAtPlace_exists_splitPt_cpt
 -- name    : GlobalTheory.SplitPtAtPlace.exists_splitPt_cpt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:05:49.582772+00:00
 -- url     : https://prove2.me/theorems/0cffe281-6020-5f45-affe-1a5ecf05b9ae

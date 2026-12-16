@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_a9.Thm_GlobalTheory_Fam_famOf_eps_mem
 -- name    : GlobalTheory.Fam.famOf_eps_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:32:18.240648+00:00
 -- url     : https://prove2.me/theorems/d5a91e33-1fe1-5ff2-bda1-d262f7f5f576

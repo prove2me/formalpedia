@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_58.Thm_GlobalTheory_HilbFam_LatticeUp_exists_mul_integral
 -- name    : GlobalTheory.HilbFam.LatticeUp.exists_mul_integral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:01:04.777008+00:00
 -- url     : https://prove2.me/theorems/c0588e06-5b07-5f6d-b6f2-d5d8323313df

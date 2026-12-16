@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_b6.Thm_GlobalTheory_SplitProj_continuous_proj
 -- name    : GlobalTheory.SplitProj.continuous_proj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:03:33.441599+00:00
 -- url     : https://prove2.me/theorems/45b66393-4b9d-55c1-894a-02e082167746

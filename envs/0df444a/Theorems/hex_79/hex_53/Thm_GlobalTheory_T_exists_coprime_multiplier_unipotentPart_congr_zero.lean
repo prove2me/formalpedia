@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_53.Thm_GlobalTheory_T_exists_coprime_multiplier_unipotentPart_congr_zero
 -- name    : GlobalTheory.T.exists_coprime_multiplier_unipotentPart_congr_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T13:46:12.247095+00:00
 -- url     : https://prove2.me/theorems/7953c95d-ae88-565f-8434-67c1c7ea4f98

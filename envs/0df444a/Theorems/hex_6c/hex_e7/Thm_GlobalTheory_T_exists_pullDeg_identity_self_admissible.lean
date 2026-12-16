@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_e7.Thm_GlobalTheory_T_exists_pullDeg_identity_self_admissible
 -- name    : GlobalTheory.T.exists_pullDeg_identity_self_admissible
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:33:33.839549+00:00
 -- url     : https://prove2.me/theorems/6ce7b673-9800-58ef-bf66-0a8ef06ccbb9

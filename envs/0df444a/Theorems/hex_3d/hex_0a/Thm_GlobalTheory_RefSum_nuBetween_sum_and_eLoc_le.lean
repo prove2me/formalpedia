@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_0a.Thm_GlobalTheory_RefSum_nuBetween_sum_and_eLoc_le
 -- name    : GlobalTheory.RefSum.nuBetween_sum_and_eLoc_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T11:01:41.854926+00:00
 -- url     : https://prove2.me/theorems/3d0ab804-d8a2-5493-a518-58dc694097a8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_fb.Thm_GlobalTheory_DRFlag_stage_succ
 -- name    : GlobalTheory.DRFlag.stage_succ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-11T06:21:17.107923+00:00
 -- url     : https://prove2.me/theorems/43fb8962-899b-5030-809a-6f831b393535

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_e1.Thm_P2M_GlobalTheory_Core_Rk_IP_heckeForm_of_doubling__0a3095b39503
 -- name    : P2M_GlobalTheory_Core_Rk_IP_heckeForm_of_doubling__0a3095b39503
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T21:15:48.535487+00:00
 -- url     : https://prove2.me/theorems/25e1540a-3ca5-5e30-a38a-275da3a2a976

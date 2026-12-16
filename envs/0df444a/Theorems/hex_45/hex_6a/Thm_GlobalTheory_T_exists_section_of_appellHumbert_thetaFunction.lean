@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_6a.Thm_GlobalTheory_T_exists_section_of_appellHumbert_thetaFunction
 -- name    : GlobalTheory.T.exists_section_of_appellHumbert_thetaFunction
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:34:53.455321+00:00
 -- url     : https://prove2.me/theorems/456a04e5-f6ba-5c7c-a004-0f57fbddfff7

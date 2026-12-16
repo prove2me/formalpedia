@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_e7.Thm_GlobalTheory_HTSummand_summand_of_liftedCoords
 -- name    : GlobalTheory.HTSummand.summand_of_liftedCoords
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T03:53:07.546965+00:00
 -- url     : https://prove2.me/theorems/e4e7cfb3-9140-596d-9faa-1bc74e462cdf

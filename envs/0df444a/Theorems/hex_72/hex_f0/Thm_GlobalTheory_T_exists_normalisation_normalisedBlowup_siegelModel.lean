@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_f0.Thm_GlobalTheory_T_exists_normalisation_normalisedBlowup_siegelModel
 -- name    : GlobalTheory.T.exists_normalisation_normalisedBlowup_siegelModel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:29:35.80528+00:00
 -- url     : https://prove2.me/theorems/72f07842-5495-5db9-b823-71e563e4d8c9

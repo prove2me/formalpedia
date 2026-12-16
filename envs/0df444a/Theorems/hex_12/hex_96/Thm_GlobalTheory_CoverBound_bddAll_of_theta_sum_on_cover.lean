@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_96.Thm_GlobalTheory_CoverBound_bddAll_of_theta_sum_on_cover
 -- name    : GlobalTheory.CoverBound.bddAll_of_theta_sum_on_cover
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T03:14:09.022402+00:00
 -- url     : https://prove2.me/theorems/12963af7-f4fd-5a2c-90ec-e8014b26c4bd

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_25.Thm_GlobalTheory_SiegTh_PullO1_lbIso_of_vals
 -- name    : GlobalTheory.SiegTh.PullO1.lbIso_of_vals
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T11:42:04.680615+00:00
 -- url     : https://prove2.me/theorems/0925f9bf-98f5-54b1-a484-b4d4b88a46a1

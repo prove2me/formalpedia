@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_1b.Thm_GlobalTheory_Core_Mi_LatMatch_homothetic_of_monomial_primitive_selfDual_cores
 -- name    : GlobalTheory.Core.Mi.LatMatch.homothetic_of_monomial_primitive_selfDual_cores
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T12:03:30.535261+00:00
 -- url     : https://prove2.me/theorems/9b1bb471-bfe7-5cbe-9ffc-30b1389c19e2

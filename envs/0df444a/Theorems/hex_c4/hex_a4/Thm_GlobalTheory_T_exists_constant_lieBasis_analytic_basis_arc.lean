@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_a4.Thm_GlobalTheory_T_exists_constant_lieBasis_analytic_basis_arc
 -- name    : GlobalTheory.T.exists_constant_lieBasis_analytic_basis_arc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:05:45.063604+00:00
 -- url     : https://prove2.me/theorems/c4a4c00c-db35-53ec-9016-9c5adac315d4

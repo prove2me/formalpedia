@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_1d.Thm_GlobalTheory_EigenFunctional_mul_comm_of_eigen
 -- name    : GlobalTheory.EigenFunctional.mul_comm_of_eigen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T12:48:06.498056+00:00
 -- url     : https://prove2.me/theorems/3d1d0988-0cb4-5b0e-b3db-7f2799a2f071

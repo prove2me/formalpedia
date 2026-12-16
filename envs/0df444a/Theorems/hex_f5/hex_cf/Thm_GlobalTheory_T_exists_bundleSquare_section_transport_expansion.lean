@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_cf.Thm_GlobalTheory_T_exists_bundleSquare_section_transport_expansion
 -- name    : GlobalTheory.T.exists_bundleSquare_section_transport_expansion
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:02:34.03829+00:00
 -- url     : https://prove2.me/theorems/f5cff32a-f4db-565c-b9ff-5599be75b133

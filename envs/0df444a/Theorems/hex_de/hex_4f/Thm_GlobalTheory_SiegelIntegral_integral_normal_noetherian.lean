@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_4f.Thm_GlobalTheory_SiegelIntegral_integral_normal_noetherian
 -- name    : GlobalTheory.SiegelIntegral.integral_normal_noetherian
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T11:44:29.228521+00:00
 -- url     : https://prove2.me/theorems/de4f4507-43fd-5118-9461-2501551f02f3

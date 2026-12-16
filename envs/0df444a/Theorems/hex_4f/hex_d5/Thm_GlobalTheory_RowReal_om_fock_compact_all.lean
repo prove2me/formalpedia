@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_d5.Thm_GlobalTheory_RowReal_om_fock_compact_all
 -- name    : GlobalTheory.RowReal.om_fock_compact_all
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T11:07:59.017879+00:00
 -- url     : https://prove2.me/theorems/4fd51e79-752f-5587-ba70-803a01013fb3

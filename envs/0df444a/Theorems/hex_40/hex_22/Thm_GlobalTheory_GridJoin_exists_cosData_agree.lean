@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_22.Thm_GlobalTheory_GridJoin_exists_cosData_agree
 -- name    : GlobalTheory.GridJoin.exists_cosData_agree
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T06:29:47.888628+00:00
 -- url     : https://prove2.me/theorems/402266c9-4035-525a-8973-f16006015414

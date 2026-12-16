@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_c8.Thm_GlobalTheory_StdRead_CharVal_not_mem_of_inert
 -- name    : GlobalTheory.StdRead.CharVal.not_mem_of_inert
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:12:38.717839+00:00
 -- url     : https://prove2.me/theorems/b6c8313c-912e-532d-8d95-1de4d29b45bd

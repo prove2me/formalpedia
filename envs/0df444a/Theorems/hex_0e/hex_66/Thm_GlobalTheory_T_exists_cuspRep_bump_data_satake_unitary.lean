@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_66.Thm_GlobalTheory_T_exists_cuspRep_bump_data_satake_unitary
 -- name    : GlobalTheory.T.exists_cuspRep_bump_data_satake_unitary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:04:37.964733+00:00
 -- url     : https://prove2.me/theorems/0e66ab27-122d-5acc-b8bf-d692d97df26c

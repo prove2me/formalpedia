@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_b0.Thm_GlobalTheory_T_exists_fanOrder_ideal_glued_clopen_pieces
 -- name    : GlobalTheory.T.exists_fanOrder_ideal_glued_clopen_pieces
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:11:41.135424+00:00
 -- url     : https://prove2.me/theorems/a1b07ce0-e150-545f-9ad2-7ae1f60bbe77

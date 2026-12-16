@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_e3.Thm_GlobalTheory_Poinc_TraitUniq_genFib
 -- name    : GlobalTheory.Poinc.TraitUniq.genFib
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T09:07:22.13923+00:00
 -- url     : https://prove2.me/theorems/b8e37755-aeba-5151-9f1a-c6af7d54634a

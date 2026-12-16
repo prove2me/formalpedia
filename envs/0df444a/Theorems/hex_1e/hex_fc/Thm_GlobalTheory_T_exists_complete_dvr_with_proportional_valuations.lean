@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_fc.Thm_GlobalTheory_T_exists_complete_dvr_with_proportional_valuations
 -- name    : GlobalTheory.T.exists_complete_dvr_with_proportional_valuations
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:07:27.315929+00:00
 -- url     : https://prove2.me/theorems/1efced6b-dc5e-561b-91dd-597b824ddcfd

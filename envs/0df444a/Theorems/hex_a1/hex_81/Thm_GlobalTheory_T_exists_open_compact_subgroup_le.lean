@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_81.Thm_GlobalTheory_T_exists_open_compact_subgroup_le
 -- name    : GlobalTheory.T.exists_open_compact_subgroup_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:27:10.51656+00:00
 -- url     : https://prove2.me/theorems/a181e491-f4c7-5766-8095-4e52380899d0

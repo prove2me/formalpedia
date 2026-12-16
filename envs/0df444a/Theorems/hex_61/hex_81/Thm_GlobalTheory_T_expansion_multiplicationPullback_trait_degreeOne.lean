@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_81.Thm_GlobalTheory_T_expansion_multiplicationPullback_trait_degreeOne
 -- name    : GlobalTheory.T.expansion_multiplicationPullback_trait_degreeOne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:43:53.460839+00:00
 -- url     : https://prove2.me/theorems/6181e6fd-754f-5ece-bd7a-2bde09363672

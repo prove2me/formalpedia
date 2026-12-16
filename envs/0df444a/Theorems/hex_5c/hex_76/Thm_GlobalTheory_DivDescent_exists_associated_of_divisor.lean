@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_76.Thm_GlobalTheory_DivDescent_exists_associated_of_divisor
 -- name    : GlobalTheory.DivDescent.exists_associated_of_divisor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:53:45.484924+00:00
 -- url     : https://prove2.me/theorems/5c76645b-05ec-53ef-bd81-469e2b788f64

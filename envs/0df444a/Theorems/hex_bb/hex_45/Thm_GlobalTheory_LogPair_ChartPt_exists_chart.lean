@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_45.Thm_GlobalTheory_LogPair_ChartPt_exists_chart
 -- name    : GlobalTheory.LogPair.ChartPt.exists_chart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:32:19.716657+00:00
 -- url     : https://prove2.me/theorems/bb4597ac-e662-5799-b698-f961aae11f5b

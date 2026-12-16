@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_3f.Thm_GlobalTheory_T_exists_mumfordBundleIso_value_one_origin_polarised
 -- name    : GlobalTheory.T.exists_mumfordBundleIso_value_one_origin_polarised
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:28:45.633942+00:00
 -- url     : https://prove2.me/theorems/7f3f34d3-793a-527b-b177-c1b65df8bc56

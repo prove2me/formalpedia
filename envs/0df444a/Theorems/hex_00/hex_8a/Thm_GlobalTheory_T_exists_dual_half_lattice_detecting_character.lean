@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_8a.Thm_GlobalTheory_T_exists_dual_half_lattice_detecting_character
 -- name    : GlobalTheory.T.exists_dual_half_lattice_detecting_character
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:08:01.87158+00:00
 -- url     : https://prove2.me/theorems/008a3d58-39f0-5fd2-aaac-64da45103b36

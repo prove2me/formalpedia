@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_17.Thm_ModelDimension_GSph_nrm_sc
 -- name    : ModelDimension.GSph.nrm_sc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:41:53.439351+00:00
 -- url     : https://prove2.me/theorems/bc1750a0-a879-5c46-99c3-fbc6e0c460b3

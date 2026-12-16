@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_d7.Thm_GlobalTheory_MumCmp_TranslC_formEq_twist
 -- name    : GlobalTheory.MumCmp.TranslC.formEq_twist
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T08:51:31.348571+00:00
 -- url     : https://prove2.me/theorems/edd75b39-4047-52b9-a8dd-7910e00736db

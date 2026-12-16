@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_02.Thm_GlobalTheory_SumDeg_isSumDeg_sumPre
 -- name    : GlobalTheory.SumDeg.isSumDeg_sumPre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:15:52.284901+00:00
 -- url     : https://prove2.me/theorems/9f0283ed-ab97-525c-8085-577bb2821c5e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_37.Thm_GlobalTheory_Corev_kappa_mem_latO_iff
 -- name    : GlobalTheory.Corev.kappa_mem_latO_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T11:56:05.772052+00:00
 -- url     : https://prove2.me/theorems/2e377a20-ba50-51d7-b123-b9a32958933c

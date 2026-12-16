@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_97.Thm_GlobalTheory_SiegMin_finite_preimage_singleton_of_qFin
 -- name    : GlobalTheory.SiegMin.finite_preimage_singleton_of_qFin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:49:59.007333+00:00
 -- url     : https://prove2.me/theorems/39971b3c-7098-50fc-8502-1ef631467f20

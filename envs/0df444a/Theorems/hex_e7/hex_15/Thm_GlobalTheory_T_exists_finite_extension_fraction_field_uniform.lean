@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_15.Thm_GlobalTheory_T_exists_finite_extension_fraction_field_uniform
 -- name    : GlobalTheory.T.exists_finite_extension_fraction_field_uniform
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:08:11.948158+00:00
 -- url     : https://prove2.me/theorems/e7152d59-4dc2-556e-ac15-3ee4f14077cd

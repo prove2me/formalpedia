@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_96.Thm_GlobalTheory_T_exists_complete_dvr_injective_local
 -- name    : GlobalTheory.T.exists_complete_dvr_injective_local
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:03:44.139858+00:00
 -- url     : https://prove2.me/theorems/019651f6-9642-57ae-8c74-bc9f0f560aa4

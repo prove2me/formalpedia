@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_4a.Thm_GlobalTheory_TwV_coordRat_inFr
 -- name    : GlobalTheory.TwV.coordRat_inFr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T17:16:15.491902+00:00
 -- url     : https://prove2.me/theorems/074abfc0-ee12-56c0-8de0-241d83fcbc46

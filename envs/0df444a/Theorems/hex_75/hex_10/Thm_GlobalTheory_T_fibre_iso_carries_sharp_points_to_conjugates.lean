@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_10.Thm_GlobalTheory_T_fibre_iso_carries_sharp_points_to_conjugates
 -- name    : GlobalTheory.T.fibre_iso_carries_sharp_points_to_conjugates
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T12:22:21.436096+00:00
 -- url     : https://prove2.me/theorems/751043f3-464b-5291-8b7e-e1062625c46b

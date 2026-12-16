@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_86.Thm_GlobalTheory_T_exists_commonPullback_fractionField_finiteLocalExt
 -- name    : GlobalTheory.T.exists_commonPullback_fractionField_finiteLocalExt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:05:11.029321+00:00
 -- url     : https://prove2.me/theorems/f886eebc-bd13-5add-85df-688ccbf52f90

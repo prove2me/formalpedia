@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_81.Thm_GlobalTheory_T_exists_degenerationValues_algClosed_field
 -- name    : GlobalTheory.T.exists_degenerationValues_algClosed_field
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:11:49.409502+00:00
 -- url     : https://prove2.me/theorems/86819f69-5a78-514a-a4f6-058e757a846a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_a6.Thm_GlobalTheory_CompanionTheory_Ar_Short_Crofton_measurable_cntOver
 -- name    : GlobalTheory.CompanionTheory.Ar.Short.Crofton.measurable_cntOver
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:18:57.501483+00:00
 -- url     : https://prove2.me/theorems/caa634a6-1d0b-54b0-83f0-e1556ac14875

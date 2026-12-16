@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_f7.Thm_GlobalTheory_Fam_AdaptSplit_line_jac
 -- name    : GlobalTheory.Fam.AdaptSplit.line_jac
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:46:55.971983+00:00
 -- url     : https://prove2.me/theorems/bdf730fc-00c4-5c6a-9deb-4a8953872caf

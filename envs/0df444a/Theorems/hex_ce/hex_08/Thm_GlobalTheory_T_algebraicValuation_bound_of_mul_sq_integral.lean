@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_08.Thm_GlobalTheory_T_algebraicValuation_bound_of_mul_sq_integral
 -- name    : GlobalTheory.T.algebraicValuation_bound_of_mul_sq_integral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:26:04.01183+00:00
 -- url     : https://prove2.me/theorems/ce085766-9d75-55c8-ae5a-d677978f752c

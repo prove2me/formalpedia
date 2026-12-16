@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_a0.Thm_GlobalTheory_T_expansion_originValues_sum_modPow
 -- name    : GlobalTheory.T.expansion_originValues_sum_modPow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:44:47.628475+00:00
 -- url     : https://prove2.me/theorems/43a07bf8-2f01-5d78-8971-f7d34bca53b7

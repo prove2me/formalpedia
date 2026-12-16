@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_b5.Thm_DynApproxIdx_Main_native_good_prepared_empty_decoder_rebase
 -- name    : DynApproxIdx.Main.native_good_prepared_empty_decoder_rebase
--- status  : Open
+-- status  : Proved
 -- author  : @jonas
 -- created : 2026-12-13T04:52:59.227114+00:00
 -- url     : https://prove2.me/theorems/e0b52dd3-fe3a-5bc0-ae16-39e3d360934a

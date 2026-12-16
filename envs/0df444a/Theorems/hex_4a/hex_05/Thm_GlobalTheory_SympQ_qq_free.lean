@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_05.Thm_GlobalTheory_SympQ_qq_free
 -- name    : GlobalTheory.SympQ.qq_free
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:22:18.853+00:00
 -- url     : https://prove2.me/theorems/4a05fa18-2700-587c-a022-df21fb203c21

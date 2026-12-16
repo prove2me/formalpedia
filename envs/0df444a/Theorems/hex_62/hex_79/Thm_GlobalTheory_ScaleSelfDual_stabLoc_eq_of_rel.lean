@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_79.Thm_GlobalTheory_ScaleSelfDual_stabLoc_eq_of_rel
 -- name    : GlobalTheory.ScaleSelfDual.stabLoc_eq_of_rel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T11:21:58.884+00:00
 -- url     : https://prove2.me/theorems/62797eee-474a-5b46-a2ef-078b0bd90244

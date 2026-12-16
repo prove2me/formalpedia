@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_f5.Thm_GlobalTheory_DepthShift_mem_latO_shift
 -- name    : GlobalTheory.DepthShift.mem_latO_shift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T12:08:30.655482+00:00
 -- url     : https://prove2.me/theorems/ebf5af8a-03e8-5274-9c8f-af042cc51889

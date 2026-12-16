@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_58.Thm_GlobalTheory_LatTorus_cm_equiv
 -- name    : GlobalTheory.LatTorus.cm_equiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:14:31.603054+00:00
 -- url     : https://prove2.me/theorems/cd583e1c-5c2e-5fee-8b4b-fb16df2cb1b2

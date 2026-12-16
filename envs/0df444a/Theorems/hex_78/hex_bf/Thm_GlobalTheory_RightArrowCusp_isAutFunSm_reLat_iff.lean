@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_bf.Thm_GlobalTheory_RightArrowCusp_isAutFunSm_reLat_iff
 -- name    : GlobalTheory.RightArrowCusp.isAutFunSm_reLat_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T11:06:09.871205+00:00
 -- url     : https://prove2.me/theorems/78bfc025-0f86-5693-8c51-02ab7bef93d4

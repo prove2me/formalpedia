@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_26.Thm_Formalism_L2_G_EvLe_gen_mem
 -- name    : Formalism.L2.G.EvLe.gen_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T09:31:41.765203+00:00
 -- url     : https://prove2.me/theorems/c5261313-9453-53bf-a658-b4d8e2e7f741

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_ab.Thm_GlobalTheory_SWInt_exists_complMet
 -- name    : GlobalTheory.SWInt.exists_complMet
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T11:29:35.179706+00:00
 -- url     : https://prove2.me/theorems/ddab6949-1c0d-5483-8c71-28d64857104b

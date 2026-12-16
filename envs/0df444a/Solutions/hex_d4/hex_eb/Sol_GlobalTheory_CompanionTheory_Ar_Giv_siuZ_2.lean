@@ -1,0 +1,38 @@
+-- Prove2me | solution 2 for GlobalTheory.CompanionTheory.Ar.Giv.siuZ
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-1
+-- created : 2026-12-16T15:31:48.860358+00:00
+-- url     : https://prove2.me/submissions/f1768636-3d05-415d-9f08-691a798cd304
+
+import Mathlib
+import Definitions.hex_a3.hex_3d.Def_ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovGeometry_KleimanNefness_TargetSt
+import Definitions.hex_ff.hex_20.Def_GroundTheory_HeightsAndTheta_Heights_KleimanAmpleness_GenericPointSectionHypotheses
+import Definitions.hex_2a.hex_e7.Def_GroundTheory_HeightsAndTheta_Heights_KleimanAmpleness_IsFieldSubalgebraSelf
+import Definitions.hex_b4.hex_3d.Def_GroundTheory_HeightsAndTheta_Heights_HilbertSamuel_StatementsKodairaGeneric
+import Definitions.hex_03.hex_fe.Def_GroundTheory_HeightsAndTheta_Heights_SemipositiveHeights_OfRemaining
+import Definitions.hex_b4.hex_ee.Def_Development_AutomorphicSpectrum_Proofs_AlgebraProofs_KleimanGenericPointSectionInput
+import Definitions.hex_ce.hex_42.Def_Development_AutomorphicSpectrum_Proofs_AlgebraProofs_KleimanInputNefAmpleSectionCount
+import Definitions.hex_0d.hex_cc.Def_Development_AutomorphicSpectrum_Proofs_AlgebraProofs_KodairaGenericOfAmpleSectionCount
+import Definitions.hex_8d.hex_4b.Def_Development_AutomorphicSpectrum_Proofs_AlgebraProofs_SiuInequalityIntegralHolds
+import Theorems.hex_f4.hex_02.Thm_GlobalTheory_CompanionTheory_Relay_kleiman_genericPointSectionInput
+import Theorems.hex_fb.hex_b8.Thm_GlobalTheory_CompanionTheory_Relay_kleiman_input_nef_ample_section_count
+import Theorems.hex_22.hex_04.Thm_GlobalTheory_CompanionTheory_Relay_kodaira_generic_of_ample_section_count
+import Theorems.hex_43.hex_dd.Thm_P2M_GroundTheory_Heights__Heights_ForSecondHalf_SiuZB_of_kodaira_87e42c87b98b
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open MvPolynomial ReciprocityTheory.ChartRestriction.G.ArakelovGeometry.KH GroundTheory.Heights₂.Heights.IndefiniteRowSideFullHecke.Kleiman2
+open GlobalTheory GlobalTheory.CompanionTheory GlobalTheory.CompanionTheory.Ar GlobalTheory.CompanionTheory.Ar.Giv
+namespace GlobalTheory.CompanionTheory.Ar.Giv
+theorem _root_.solution : SiuZStatement := by
+  have hR4 := GlobalTheory.CompanionTheory.Relay.kleiman_genericPointSectionInput
+  obtain ⟨-, hVA, hSC⟩ := GlobalTheory.CompanionTheory.Relay.kleiman_input_nef_ample_section_count hR4
+  exact GroundTheory.Heights₂.Heights.ForSecondHalf.SiuZB.of_kodaira (GlobalTheory.CompanionTheory.Relay.kodaira_generic_of_ample_section_count hVA hSC)
+end GlobalTheory.CompanionTheory.Ar.Giv

@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for OAI.NumberTheory.Transcendence.MixedTate.ZagierMZV.zagier_conjecture
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @dbenbenn
 -- created : 2026-12-16T11:23:25.5573+00:00
 -- url     : https://prove2.me/submissions/b6dc2b28-dd27-46e4-8eb5-4cd1074b1252
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Lean
 import Mathlib.Algebra.Algebra.Hom

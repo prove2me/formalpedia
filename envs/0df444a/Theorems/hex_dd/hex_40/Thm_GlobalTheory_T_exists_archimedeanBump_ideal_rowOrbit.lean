@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_40.Thm_GlobalTheory_T_exists_archimedeanBump_ideal_rowOrbit
 -- name    : GlobalTheory.T.exists_archimedeanBump_ideal_rowOrbit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:01:31.262913+00:00
 -- url     : https://prove2.me/theorems/dd406195-be36-5791-af9c-e89fcc64c345

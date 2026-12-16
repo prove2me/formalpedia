@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_93.Thm_GlobalTheory_T_exists_invariant_localEquation_cartier_finiteQuotient
 -- name    : GlobalTheory.T.exists_invariant_localEquation_cartier_finiteQuotient
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:28:52.170748+00:00
 -- url     : https://prove2.me/theorems/8c934f1b-7580-55b1-94bf-a4184688d705

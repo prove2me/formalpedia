@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_dd.Thm_GlobalTheory_Mem_Col2_ChExM_frExact_of_isPtOf
 -- name    : GlobalTheory.Mem.Col2.ChExM.frExact_of_isPtOf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:38:31.995645+00:00
 -- url     : https://prove2.me/theorems/31ddb8b1-ec82-5945-a868-dbc58d84e781

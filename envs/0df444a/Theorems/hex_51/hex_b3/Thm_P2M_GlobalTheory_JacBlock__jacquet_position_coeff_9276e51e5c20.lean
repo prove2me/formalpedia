@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_b3.Thm_P2M_GlobalTheory_JacBlock__jacquet_position_coeff_9276e51e5c20
 -- name    : P2M_GlobalTheory_JacBlock__jacquet_position_coeff_9276e51e5c20
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T10:22:21.035355+00:00
 -- url     : https://prove2.me/theorems/51b3e466-3a6d-58df-9889-13c8ce2b6406

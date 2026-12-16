@@ -60256,7 +60256,7 @@
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp03_k0909", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp03_k0289", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp03_k0501", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "JezernikReineke2026.lemma_3_1", "child": "JezernikReineke2026_Defs", "via": ["statement"]}
+{"parent": "JezernikReineke2026.lemma_3_1", "child": "JezernikReineke2026_Defs", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp03_k2000", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp03_k1708", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp03_k1990", "child": "GoldbachSieve", "via": ["solution", "statement"]}
@@ -61484,7 +61484,7 @@
 {"parent": "LeeHildebrand2026.features_iff", "child": "LeeHildebrand2026_Defs", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp03_k1455", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp03_k0319", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "JezernikReineke2026.thm_3_3", "child": "JezernikReineke2026_Defs", "via": ["statement"]}
+{"parent": "JezernikReineke2026.thm_3_3", "child": "JezernikReineke2026_Defs", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp03_k0269", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp03_k0273", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "ConantFreitagMubayiTerry2026.pow3_sum_injective", "child": "ConantFreitagMubayiTerry2026_Defs", "via": ["solution", "statement"]}
@@ -68870,84 +68870,84 @@
 {"parent": "GlobalTheory.LocM.Cht.img_spz", "child": "Development_AbelianVarietyTheory_Definitions_AutomorphicMembership_MultiplicationLatticeSecond", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.LocM.Cht.img_spz", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_OneArc", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.LocM.Cht.img_spz", "child": "Development_AbelianVarietyTheory_Definitions_AutomorphicMembership_MemMaximalIdealBall", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.PtDegOrtho.homFac_eq_gram_ortho", "child": "GlobalTheory.GenSystem.Rel.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.PtDegOrtho.homFac_eq_gram_ortho", "child": "GlobalTheory.HolHom.HolAt.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.PtDegOrtho.homFac_eq_gram_ortho", "child": "ReciprocityTheory.L2DbarEstimates.CkR.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.PtDegOrtho.homFac_eq_gram_ortho", "child": "GlobalTheory.ThetaAffineGlue.IsMap.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.PtDegOrtho.homFac_eq_gram_ortho", "child": "GlobalTheory.RelExp.HolAt.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.PtDegOrtho.homFac_eq_gram_ortho", "child": "GlobalTheory.SS.FrobSub.Raises.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.PtDegOrtho.homFac_eq_gram_ortho", "child": "ReciprocityTheory.MultiplicativeHeights.Closed.gram", "via": ["statement"]}
-{"parent": "GlobalTheory.PtDegOrtho.homFac_eq_gram_ortho", "child": "Development_AbelianVarietyTheory_Proofs_CubicalLineBundles_ImDiagEqTrace", "via": ["statement"]}
-{"parent": "GlobalTheory.PtDegOrtho.homFac_eq_gram_ortho", "child": "GlobalTheory.TrivSubscheme.LocTrivOver.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.PtDegOrtho.homFac_eq_gram_ortho", "child": "GlobalTheory.ZJ.KerSubgroup.Rel.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.PtDegOrtho.homFac_eq_gram_ortho", "child": "GlobalTheory.DedekindExt.Agree.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.PtDegOrtho.homFac_eq_gram_ortho", "child": "GlobalTheory.PerfectPairing.Val.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.PtDegOrtho.homFac_eq_gram_ortho", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_FrameCoord", "via": ["statement"]}
-{"parent": "GlobalTheory.PtDegOrtho.homFac_eq_gram_ortho", "child": "GlobalTheory.HTLat.OmegaRank.Corr.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.PtDegOrtho.homFac_eq_gram_ortho", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_HomogeneousNormFactorFlatLineOrthonormalFrameStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.PtDegOrtho.homFac_eq_gram_ortho", "child": "GlobalTheory.ComplexPointsGroup.IsContFamily.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.PtDegOrtho.homFac_eq_gram_ortho", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_NormFactorFlatLineEqGramOrthonormalFrame", "via": ["statement"]}
-{"parent": "GlobalTheory.PtDegOrtho.homFac_eq_gram_ortho", "child": "GlobalTheory.UU.CubWeil.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.PtDegOrtho.homFac_eq_gram_ortho", "child": "GlobalTheory.VB.IsCohSub.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.PtDegOrtho.homFac_eq_gram_ortho", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_PullbackSections_NonemptyUnitAt", "via": ["statement"]}
-{"parent": "GlobalTheory.PtDegOrtho.homFac_eq_gram_ortho", "child": "GlobalTheory.SepPoints.SameGerms.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.PtDegOrtho.homFac_eq_gram_ortho", "child": "GlobalTheory.SS.Translates.Ext.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.PtDegOrtho.homFac_eq_gram_ortho", "child": "GlobalTheory.RepUniq.Frame.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.PtDegOrtho.homFac_eq_gram_ortho", "child": "GlobalTheory.Degen.FormalEmb.Rel.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.PtDegOrtho.homFac_eq_gram_ortho", "child": "GlobalTheory.ZM.NearBuild.FibData.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.PtDegOrtho.homFac_eq_gram_ortho", "child": "GlobalTheory.ZM.UnivProp.TBy.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.PtDegOrtho.homFac_eq_gram_ortho", "child": "GlobalTheory.MemKL.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.PtDegOrtho.homFac_eq_gram_ortho", "child": "GlobalTheory.FamRep.IsTM.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.PtDegOrtho.homFac_eq_gram_ortho", "child": "GlobalTheory.IsAdicFamily.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.PtDegOrtho.homFac_eq_gram_ortho", "child": "GlobalTheory.TrivSubscheme.TrivOver.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.PtDegOrtho.homFac_eq_gram_ortho", "child": "GlobalTheory.PowUnif.IsHolFamily.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.PtDegOrtho.homFac_eq_gram_ortho", "child": "Formalism.GradedWeylDivisibility.CoeffHom.algebraMap", "via": ["statement"]}
-{"parent": "GlobalTheory.PtDegOrtho.homFac_eq_gram_ortho", "child": "GlobalTheory.AutFin.Acts.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.PtDegOrtho.homFac_eq_gram_ortho", "child": "GlobalTheory.Ex.RealAt.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.PtDegOrtho.homFac_eq_gram_ortho", "child": "GlobalTheory.ZM.TMap.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.PtDegOrtho.homFac_eq_gram_ortho", "child": "GlobalTheory.FrameFinite.Det.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.PtDegOrtho.homFac_eq_gram_ortho", "child": "GlobalTheory.LocalQuad.HermClass.Congr.det", "via": ["statement"]}
-{"parent": "GlobalTheory.PtDegOrtho.homFac_eq_gram_ortho", "child": "GlobalTheory.FormalValue.HasCoords.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.PtDegOrtho.homFac_eq_gram_ortho", "child": "GlobalTheory.WeilCube.IsRatio.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.PtDegOrtho.homFac_eq_gram_ortho", "child": "GlobalTheory.PureType.IsHomFamily.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.PtDegOrtho.homFac_eq_gram_ortho", "child": "GlobalTheory.TUniq.Compat.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.PtDegOrtho.homFac_eq_gram_ortho", "child": "GlobalTheory.MapToProj.Propor.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.PtDegOrtho.homFac_eq_gram_ortho", "child": "GlobalTheory.RigidGeneric.Pulls.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.PtDegOrtho.homFac_eq_gram_ortho", "child": "GlobalTheory.RepUniq.Same.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.PtDegOrtho.homFac_eq_gram_ortho", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_FrameGramDetEqUniformizationHermFormStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.PtDegOrtho.homFac_eq_gram_ortho", "child": "GlobalTheory.LocLift.IsExp.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.PtDegOrtho.homFac_eq_gram_ortho", "child": "GlobalTheory.SS.FrobLB.Fix.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.PtDegOrtho.homFac_eq_gram_ortho", "child": "GlobalTheory.SecRingIso.Corresp.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.PtDegOrtho.homFac_eq_gram_ortho", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_DetGramLowerTriangularCoordVecReStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.PtDegOrtho.homFac_eq_gram_ortho", "child": "Formalism.REAL.diagChar", "via": ["statement"]}
-{"parent": "GlobalTheory.PtDegOrtho.homFac_eq_gram_ortho", "child": "GlobalTheory.UU.RedOnto.Coords.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.PtDegOrtho.homFac_eq_gram_ortho", "child": "GlobalTheory.IsPolynomialFunction.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.PtDegOrtho.homFac_eq_gram_ortho", "child": "GlobalTheory.LevelTheta.Above.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.PtDegOrtho.homFac_eq_gram_ortho", "child": "GlobalTheory.KTrivSpread.TrivAlong.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.PtDegOrtho.homFac_eq_gram_ortho", "child": "GlobalTheory.SpecialTorsion.Killed.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.PtDegOrtho.homFac_eq_gram_ortho", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_VolMeasureOfAdd", "via": ["statement"]}
-{"parent": "GlobalTheory.PtDegOrtho.homFac_eq_gram_ortho", "child": "ReciprocityTheory.L2DbarEstimates.Ck.re", "via": ["statement"]}
-{"parent": "GlobalTheory.PtDegOrtho.homFac_eq_gram_ortho", "child": "GlobalTheory.UU.IsCPMap.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.PtDegOrtho.homFac_eq_gram_ortho", "child": "GlobalTheory.ThetaCocycle.PullsBack.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.PtDegOrtho.homFac_eq_gram_ortho", "child": "GlobalTheory.LevQuot.SemiTwist.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.PtDegOrtho.homFac_eq_gram_ortho", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_NormDiagonalTorusCharacterFlatLineWeightStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.PtDegOrtho.homFac_eq_gram_ortho", "child": "GlobalTheory.AbelianExp.HolOn.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.PtDegOrtho.homFac_eq_gram_ortho", "child": "GlobalTheory.ThetaSpecialise.IsPull.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.PtDegOrtho.homFac_eq_gram_ortho", "child": "GlobalTheory.FormalPoint.HasCoords.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.PtDegOrtho.homFac_eq_gram_ortho", "child": "GlobalTheory.IsRigFrame.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.PtDegOrtho.homFac_eq_gram_ortho", "child": "GlobalTheory.Unif.PolyStep.Rel.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.PtDegOrtho.homFac_eq_gram_ortho", "child": "GlobalTheory.AbLaw.CubeGen.TrivAt.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.PtDegOrtho.homFac_eq_gram_ortho", "child": "GlobalTheory.HolHom.IsDerivAt.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.PtDegOrtho.homFac_eq_gram_ortho", "child": "ReciprocityTheory.L2DbarEstimates.SmoothR.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.PtDegOrtho.homFac_eq_gram_ortho", "child": "GlobalTheory.IsAlgebraicIn.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.PtDegOrtho.homFac_eq_gram_ortho", "child": "GlobalTheory.Specialise.Specializes.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.PtDegOrtho.homFac_eq_gram_ortho", "child": "GlobalTheory.IntegralExpansion.SecIsMul.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.PtDegOrtho.homFac_eq_gram_ortho", "child": "GlobalTheory.IsGradedMap.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.PtDegOrtho.homFac_eq_gram_ortho", "child": "GlobalTheory.UU.InK.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.PtDegOrtho.homFac_eq_gram_ortho", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_PullbackSections_HolomorphicFamilies_SupAtUnit", "via": ["statement"]}
-{"parent": "GlobalTheory.PtDegOrtho.homFac_eq_gram_ortho", "child": "GlobalTheory.ZH.RatModel.IsHom.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.PtDegOrtho.homFac_eq_gram_ortho", "child": "GlobalTheory.ZV.ActsBy.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.PtDegOrtho.homFac_eq_gram_ortho", "child": "ReciprocityTheory.ChartRestriction.G.Geo.Tor.IsGrpPullback.comp", "via": ["statement"]}
+{"parent": "GlobalTheory.PtDegOrtho.homFac_eq_gram_ortho", "child": "GlobalTheory.GenSystem.Rel.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.PtDegOrtho.homFac_eq_gram_ortho", "child": "GlobalTheory.HolHom.HolAt.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.PtDegOrtho.homFac_eq_gram_ortho", "child": "ReciprocityTheory.L2DbarEstimates.CkR.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.PtDegOrtho.homFac_eq_gram_ortho", "child": "GlobalTheory.ThetaAffineGlue.IsMap.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.PtDegOrtho.homFac_eq_gram_ortho", "child": "GlobalTheory.RelExp.HolAt.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.PtDegOrtho.homFac_eq_gram_ortho", "child": "GlobalTheory.SS.FrobSub.Raises.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.PtDegOrtho.homFac_eq_gram_ortho", "child": "ReciprocityTheory.MultiplicativeHeights.Closed.gram", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.PtDegOrtho.homFac_eq_gram_ortho", "child": "Development_AbelianVarietyTheory_Proofs_CubicalLineBundles_ImDiagEqTrace", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.PtDegOrtho.homFac_eq_gram_ortho", "child": "GlobalTheory.TrivSubscheme.LocTrivOver.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.PtDegOrtho.homFac_eq_gram_ortho", "child": "GlobalTheory.ZJ.KerSubgroup.Rel.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.PtDegOrtho.homFac_eq_gram_ortho", "child": "GlobalTheory.DedekindExt.Agree.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.PtDegOrtho.homFac_eq_gram_ortho", "child": "GlobalTheory.PerfectPairing.Val.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.PtDegOrtho.homFac_eq_gram_ortho", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_FrameCoord", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.PtDegOrtho.homFac_eq_gram_ortho", "child": "GlobalTheory.HTLat.OmegaRank.Corr.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.PtDegOrtho.homFac_eq_gram_ortho", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_HomogeneousNormFactorFlatLineOrthonormalFrameStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.PtDegOrtho.homFac_eq_gram_ortho", "child": "GlobalTheory.ComplexPointsGroup.IsContFamily.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.PtDegOrtho.homFac_eq_gram_ortho", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_NormFactorFlatLineEqGramOrthonormalFrame", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.PtDegOrtho.homFac_eq_gram_ortho", "child": "GlobalTheory.UU.CubWeil.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.PtDegOrtho.homFac_eq_gram_ortho", "child": "GlobalTheory.VB.IsCohSub.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.PtDegOrtho.homFac_eq_gram_ortho", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_PullbackSections_NonemptyUnitAt", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.PtDegOrtho.homFac_eq_gram_ortho", "child": "GlobalTheory.SepPoints.SameGerms.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.PtDegOrtho.homFac_eq_gram_ortho", "child": "GlobalTheory.SS.Translates.Ext.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.PtDegOrtho.homFac_eq_gram_ortho", "child": "GlobalTheory.RepUniq.Frame.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.PtDegOrtho.homFac_eq_gram_ortho", "child": "GlobalTheory.Degen.FormalEmb.Rel.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.PtDegOrtho.homFac_eq_gram_ortho", "child": "GlobalTheory.ZM.NearBuild.FibData.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.PtDegOrtho.homFac_eq_gram_ortho", "child": "GlobalTheory.ZM.UnivProp.TBy.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.PtDegOrtho.homFac_eq_gram_ortho", "child": "GlobalTheory.MemKL.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.PtDegOrtho.homFac_eq_gram_ortho", "child": "GlobalTheory.FamRep.IsTM.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.PtDegOrtho.homFac_eq_gram_ortho", "child": "GlobalTheory.IsAdicFamily.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.PtDegOrtho.homFac_eq_gram_ortho", "child": "GlobalTheory.TrivSubscheme.TrivOver.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.PtDegOrtho.homFac_eq_gram_ortho", "child": "GlobalTheory.PowUnif.IsHolFamily.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.PtDegOrtho.homFac_eq_gram_ortho", "child": "Formalism.GradedWeylDivisibility.CoeffHom.algebraMap", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.PtDegOrtho.homFac_eq_gram_ortho", "child": "GlobalTheory.AutFin.Acts.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.PtDegOrtho.homFac_eq_gram_ortho", "child": "GlobalTheory.Ex.RealAt.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.PtDegOrtho.homFac_eq_gram_ortho", "child": "GlobalTheory.ZM.TMap.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.PtDegOrtho.homFac_eq_gram_ortho", "child": "GlobalTheory.FrameFinite.Det.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.PtDegOrtho.homFac_eq_gram_ortho", "child": "GlobalTheory.LocalQuad.HermClass.Congr.det", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.PtDegOrtho.homFac_eq_gram_ortho", "child": "GlobalTheory.FormalValue.HasCoords.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.PtDegOrtho.homFac_eq_gram_ortho", "child": "GlobalTheory.WeilCube.IsRatio.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.PtDegOrtho.homFac_eq_gram_ortho", "child": "GlobalTheory.PureType.IsHomFamily.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.PtDegOrtho.homFac_eq_gram_ortho", "child": "GlobalTheory.TUniq.Compat.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.PtDegOrtho.homFac_eq_gram_ortho", "child": "GlobalTheory.MapToProj.Propor.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.PtDegOrtho.homFac_eq_gram_ortho", "child": "GlobalTheory.RigidGeneric.Pulls.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.PtDegOrtho.homFac_eq_gram_ortho", "child": "GlobalTheory.RepUniq.Same.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.PtDegOrtho.homFac_eq_gram_ortho", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_FrameGramDetEqUniformizationHermFormStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.PtDegOrtho.homFac_eq_gram_ortho", "child": "GlobalTheory.LocLift.IsExp.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.PtDegOrtho.homFac_eq_gram_ortho", "child": "GlobalTheory.SS.FrobLB.Fix.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.PtDegOrtho.homFac_eq_gram_ortho", "child": "GlobalTheory.SecRingIso.Corresp.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.PtDegOrtho.homFac_eq_gram_ortho", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_DetGramLowerTriangularCoordVecReStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.PtDegOrtho.homFac_eq_gram_ortho", "child": "Formalism.REAL.diagChar", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.PtDegOrtho.homFac_eq_gram_ortho", "child": "GlobalTheory.UU.RedOnto.Coords.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.PtDegOrtho.homFac_eq_gram_ortho", "child": "GlobalTheory.IsPolynomialFunction.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.PtDegOrtho.homFac_eq_gram_ortho", "child": "GlobalTheory.LevelTheta.Above.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.PtDegOrtho.homFac_eq_gram_ortho", "child": "GlobalTheory.KTrivSpread.TrivAlong.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.PtDegOrtho.homFac_eq_gram_ortho", "child": "GlobalTheory.SpecialTorsion.Killed.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.PtDegOrtho.homFac_eq_gram_ortho", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_VolMeasureOfAdd", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.PtDegOrtho.homFac_eq_gram_ortho", "child": "ReciprocityTheory.L2DbarEstimates.Ck.re", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.PtDegOrtho.homFac_eq_gram_ortho", "child": "GlobalTheory.UU.IsCPMap.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.PtDegOrtho.homFac_eq_gram_ortho", "child": "GlobalTheory.ThetaCocycle.PullsBack.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.PtDegOrtho.homFac_eq_gram_ortho", "child": "GlobalTheory.LevQuot.SemiTwist.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.PtDegOrtho.homFac_eq_gram_ortho", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_NormDiagonalTorusCharacterFlatLineWeightStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.PtDegOrtho.homFac_eq_gram_ortho", "child": "GlobalTheory.AbelianExp.HolOn.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.PtDegOrtho.homFac_eq_gram_ortho", "child": "GlobalTheory.ThetaSpecialise.IsPull.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.PtDegOrtho.homFac_eq_gram_ortho", "child": "GlobalTheory.FormalPoint.HasCoords.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.PtDegOrtho.homFac_eq_gram_ortho", "child": "GlobalTheory.IsRigFrame.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.PtDegOrtho.homFac_eq_gram_ortho", "child": "GlobalTheory.Unif.PolyStep.Rel.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.PtDegOrtho.homFac_eq_gram_ortho", "child": "GlobalTheory.AbLaw.CubeGen.TrivAt.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.PtDegOrtho.homFac_eq_gram_ortho", "child": "GlobalTheory.HolHom.IsDerivAt.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.PtDegOrtho.homFac_eq_gram_ortho", "child": "ReciprocityTheory.L2DbarEstimates.SmoothR.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.PtDegOrtho.homFac_eq_gram_ortho", "child": "GlobalTheory.IsAlgebraicIn.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.PtDegOrtho.homFac_eq_gram_ortho", "child": "GlobalTheory.Specialise.Specializes.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.PtDegOrtho.homFac_eq_gram_ortho", "child": "GlobalTheory.IntegralExpansion.SecIsMul.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.PtDegOrtho.homFac_eq_gram_ortho", "child": "GlobalTheory.IsGradedMap.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.PtDegOrtho.homFac_eq_gram_ortho", "child": "GlobalTheory.UU.InK.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.PtDegOrtho.homFac_eq_gram_ortho", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_PullbackSections_HolomorphicFamilies_SupAtUnit", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.PtDegOrtho.homFac_eq_gram_ortho", "child": "GlobalTheory.ZH.RatModel.IsHom.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.PtDegOrtho.homFac_eq_gram_ortho", "child": "GlobalTheory.ZV.ActsBy.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.PtDegOrtho.homFac_eq_gram_ortho", "child": "ReciprocityTheory.ChartRestriction.G.Geo.Tor.IsGrpPullback.comp", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.PfSWUS.SwMatch.exists_ext_infFam", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_CmTypeFromConjugateComplement", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.PfSWUS.SwMatch.exists_ext_infFam", "child": "Development_WeilBound_CoreStatements_AutomorphicKernels_UnitarySchrodingerModel_UnitarySchrodingerLemmas_SchrodingerMatching_PsiVal", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.PfSWUS.SwMatch.exists_ext_infFam", "child": "Development_AbelianVarietyTheory_Proofs_UnitaryExistence_RealAdelesCmFieldEquivComplexCmType", "via": ["solution", "statement"]}

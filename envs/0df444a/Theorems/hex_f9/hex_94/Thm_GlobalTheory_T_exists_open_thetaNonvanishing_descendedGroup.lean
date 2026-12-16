@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_94.Thm_GlobalTheory_T_exists_open_thetaNonvanishing_descendedGroup
 -- name    : GlobalTheory.T.exists_open_thetaNonvanishing_descendedGroup
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:34:35.704698+00:00
 -- url     : https://prove2.me/theorems/f994c719-f083-5714-8280-4361a2b1eea9

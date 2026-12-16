@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_82.Thm_GlobalTheory_SiegFpqcDesc_siegPB_of_fpqc_cover
 -- name    : GlobalTheory.SiegFpqcDesc.siegPB_of_fpqc_cover
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T11:38:54.884518+00:00
 -- url     : https://prove2.me/theorems/b0822db2-b2d2-5649-925a-7f784303e71f

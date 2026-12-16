@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_e2.Thm_GlobalTheory_T_exists_crossRelation_sections_ample_source_power
 -- name    : GlobalTheory.T.exists_crossRelation_sections_ample_source_power
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:10:03.712481+00:00
 -- url     : https://prove2.me/theorems/98e222d3-c79a-59f6-a754-478ab87fb1a4

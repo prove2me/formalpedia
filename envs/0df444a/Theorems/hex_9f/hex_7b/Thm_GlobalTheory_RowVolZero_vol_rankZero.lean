@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_7b.Thm_GlobalTheory_RowVolZero_vol_rankZero
 -- name    : GlobalTheory.RowVolZero.vol_rankZero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T11:19:40.059539+00:00
 -- url     : https://prove2.me/theorems/9f7b3a0b-8056-5a73-a682-067948aeb024

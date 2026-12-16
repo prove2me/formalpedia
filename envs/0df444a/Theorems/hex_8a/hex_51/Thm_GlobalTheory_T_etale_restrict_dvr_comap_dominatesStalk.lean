@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_51.Thm_GlobalTheory_T_etale_restrict_dvr_comap_dominatesStalk
 -- name    : GlobalTheory.T.etale_restrict_dvr_comap_dominatesStalk
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T17:09:24.143541+00:00
 -- url     : https://prove2.me/theorems/8a516831-ab42-5718-8a0f-048486c4aeab

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_a4.Thm_GlobalTheory_SplitLine_wbar
 -- name    : GlobalTheory.SplitLine.wbar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:02:49.898638+00:00
 -- url     : https://prove2.me/theorems/5da4ea5b-f82f-56ab-8a45-6f2b13706391

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_a2.Thm_GlobalTheory_QuotFamRep_sRel_principal
 -- name    : GlobalTheory.QuotFamRep.sRel_principal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:03:11.613534+00:00
 -- url     : https://prove2.me/theorems/cea21936-098c-51ea-82f7-c197550ea874

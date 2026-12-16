@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_49.Thm_GlobalTheory_T_exists_level_structure_geometric_fibre_pullback
 -- name    : GlobalTheory.T.exists_level_structure_geometric_fibre_pullback
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:25:44.990489+00:00
 -- url     : https://prove2.me/theorems/fe49730b-e8e6-5838-8ed7-5b9784e40639

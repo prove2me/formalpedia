@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_fe.Thm_GlobalTheory_T_exists_hermitianLine_vector_prescribed_norm
 -- name    : GlobalTheory.T.exists_hermitianLine_vector_prescribed_norm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:13:06.051484+00:00
 -- url     : https://prove2.me/theorems/2bfe6f80-c96f-536c-9fca-cfdcb3a04427

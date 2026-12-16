@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_74.Thm_GlobalTheory_Mum_qkPt_algClosure_bijective
 -- name    : GlobalTheory.Mum.qkPt_algClosure_bijective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T09:55:09.399257+00:00
 -- url     : https://prove2.me/theorems/d974cbc2-382b-56c7-9380-9876a5ddb52f

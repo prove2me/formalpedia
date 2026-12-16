@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_84.Thm_GlobalTheory_RowClaim_JetsAssembly_jetsAt_of_one
 -- name    : GlobalTheory.RowClaim.JetsAssembly.jetsAt_of_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:58:23.1952+00:00
 -- url     : https://prove2.me/theorems/8d847db9-a541-5c05-b8d7-6aa458beb5c3

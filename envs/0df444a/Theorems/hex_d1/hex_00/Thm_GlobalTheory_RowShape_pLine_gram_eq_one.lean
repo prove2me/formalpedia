@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_00.Thm_GlobalTheory_RowShape_pLine_gram_eq_one
 -- name    : GlobalTheory.RowShape.pLine_gram_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T11:19:12.5193+00:00
 -- url     : https://prove2.me/theorems/d1007c40-708f-5b11-93d1-642dd5f2f1fb

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_6f.Thm_GlobalTheory_T_cuspFormBound_goodPoints_extends_allPoints
 -- name    : GlobalTheory.T.cuspFormBound_goodPoints_extends_allPoints
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:06:19.529568+00:00
 -- url     : https://prove2.me/theorems/ab6ffb42-d1bd-5f59-bac4-f766173bb735

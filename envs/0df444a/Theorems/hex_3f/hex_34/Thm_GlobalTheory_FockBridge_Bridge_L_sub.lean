@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_34.Thm_GlobalTheory_FockBridge_Bridge_L_sub
 -- name    : GlobalTheory.FockBridge.Bridge.L_sub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T12:50:20.611299+00:00
 -- url     : https://prove2.me/theorems/3f34ee78-613c-5e69-bb8c-446bac89f130

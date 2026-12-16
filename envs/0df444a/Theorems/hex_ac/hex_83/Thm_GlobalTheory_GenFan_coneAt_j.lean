@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_83.Thm_GlobalTheory_GenFan_coneAt_j
 -- name    : GlobalTheory.GenFan.coneAt_j
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:00:47.51404+00:00
 -- url     : https://prove2.me/theorems/ac83c180-c6b1-5eb0-ab81-8e2a4c565871

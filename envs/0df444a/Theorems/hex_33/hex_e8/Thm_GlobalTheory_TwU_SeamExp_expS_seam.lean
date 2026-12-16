@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_e8.Thm_GlobalTheory_TwU_SeamExp_expS_seam
 -- name    : GlobalTheory.TwU.SeamExp.expS_seam
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T16:22:39.339725+00:00
 -- url     : https://prove2.me/theorems/33e8d2ab-6a8b-532a-b38b-f7d9926b4f3e

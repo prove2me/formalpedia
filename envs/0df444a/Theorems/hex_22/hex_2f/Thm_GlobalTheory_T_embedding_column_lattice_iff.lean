@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_2f.Thm_GlobalTheory_T_embedding_column_lattice_iff
 -- name    : GlobalTheory.T.embedding_column_lattice_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:58:03.179477+00:00
 -- url     : https://prove2.me/theorems/222f546b-2f4c-5c57-baf5-1f746e914ecc

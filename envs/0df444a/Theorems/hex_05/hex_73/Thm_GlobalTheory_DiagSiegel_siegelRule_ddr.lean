@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_73.Thm_GlobalTheory_DiagSiegel_siegelRule_ddr
 -- name    : GlobalTheory.DiagSiegel.siegelRule_ddr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T12:47:13.530498+00:00
 -- url     : https://prove2.me/theorems/0573752f-dd11-5039-a2d1-53d98120bdf6

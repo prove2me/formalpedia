@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_f2.Thm_GlobalTheory_T_exists_basicOpen_topFormFrame_of_stalkKaehlerBasis
 -- name    : GlobalTheory.T.exists_basicOpen_topFormFrame_of_stalkKaehlerBasis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:01:42.139986+00:00
 -- url     : https://prove2.me/theorems/5df255e4-8055-5e67-bf05-17736428dd0c

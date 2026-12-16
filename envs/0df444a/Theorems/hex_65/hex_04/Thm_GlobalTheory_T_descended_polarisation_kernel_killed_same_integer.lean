@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_04.Thm_GlobalTheory_T_descended_polarisation_kernel_killed_same_integer
 -- name    : GlobalTheory.T.descended_polarisation_kernel_killed_same_integer
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:50:22.747549+00:00
 -- url     : https://prove2.me/theorems/650481b1-3dea-54e4-8f20-57640d278866

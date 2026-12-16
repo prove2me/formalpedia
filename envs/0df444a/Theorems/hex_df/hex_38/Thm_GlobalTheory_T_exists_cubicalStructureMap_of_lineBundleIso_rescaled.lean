@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_38.Thm_GlobalTheory_T_exists_cubicalStructureMap_of_lineBundleIso_rescaled
 -- name    : GlobalTheory.T.exists_cubicalStructureMap_of_lineBundleIso_rescaled
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:08:38.051508+00:00
 -- url     : https://prove2.me/theorems/df38cd5e-ae96-5fc2-85c7-6b90c4315c91

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_40.Thm_GlobalTheory_Poinc_DomTuple_exists_tuple
 -- name    : GlobalTheory.Poinc.DomTuple.exists_tuple
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T09:47:51.647102+00:00
 -- url     : https://prove2.me/theorems/f9409665-33e0-5ba9-afab-7d140b30d6b5

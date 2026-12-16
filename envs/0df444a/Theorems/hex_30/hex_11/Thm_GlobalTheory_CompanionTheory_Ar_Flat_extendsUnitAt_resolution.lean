@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_11.Thm_GlobalTheory_CompanionTheory_Ar_Flat_extendsUnitAt_resolution
 -- name    : GlobalTheory.CompanionTheory.Ar.Flat.extendsUnitAt_resolution
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T22:42:38.49836+00:00
 -- url     : https://prove2.me/theorems/30116105-ff11-5c8e-88f8-1d8ae287c63f

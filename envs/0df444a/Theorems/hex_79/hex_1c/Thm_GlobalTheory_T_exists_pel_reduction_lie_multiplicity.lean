@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_1c.Thm_GlobalTheory_T_exists_pel_reduction_lie_multiplicity
 -- name    : GlobalTheory.T.exists_pel_reduction_lie_multiplicity
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:31:07.574731+00:00
 -- url     : https://prove2.me/theorems/791c8526-e8ee-5f38-8208-37bd5d2fe07d

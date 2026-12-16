@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_0c.Thm_GlobalTheory_ShareEig_inv_of_SS
 -- name    : GlobalTheory.ShareEig.inv_of_SS
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:44:32.951666+00:00
 -- url     : https://prove2.me/theorems/2b0cb653-19ec-5385-b693-ead521127242

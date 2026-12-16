@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_ef.Thm_GlobalTheory_T_exists_conjugated_chartData_localLevel_at_Q
 -- name    : GlobalTheory.T.exists_conjugated_chartData_localLevel_at_Q
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:04:46.677498+00:00
 -- url     : https://prove2.me/theorems/64ef104d-2118-52fa-ba4b-9400843c5400

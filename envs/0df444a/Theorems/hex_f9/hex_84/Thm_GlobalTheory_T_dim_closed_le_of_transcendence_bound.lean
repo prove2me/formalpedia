@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_84.Thm_GlobalTheory_T_dim_closed_le_of_transcendence_bound
 -- name    : GlobalTheory.T.dim_closed_le_of_transcendence_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:55:01.384604+00:00
 -- url     : https://prove2.me/theorems/f984d51c-c5fa-5c63-b349-1dfbe5f17703

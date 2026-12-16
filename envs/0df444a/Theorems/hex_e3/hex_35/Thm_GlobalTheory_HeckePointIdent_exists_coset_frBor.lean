@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_35.Thm_GlobalTheory_HeckePointIdent_exists_coset_frBor
 -- name    : GlobalTheory.HeckePointIdent.exists_coset_frBor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T09:31:26.801476+00:00
 -- url     : https://prove2.me/theorems/e3353c1a-9edc-5485-bcc8-8a9ab3e11111

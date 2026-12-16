@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_33.Thm_GlobalTheory_MiTop_centralRatio_red_eq_one
 -- name    : GlobalTheory.MiTop.centralRatio_red_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:07:01.746743+00:00
 -- url     : https://prove2.me/theorems/3333c710-c48f-594e-8d07-bb68b772948e

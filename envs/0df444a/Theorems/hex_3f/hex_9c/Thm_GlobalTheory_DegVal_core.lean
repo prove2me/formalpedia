@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_9c.Thm_GlobalTheory_DegVal_core
 -- name    : GlobalTheory.DegVal.core
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T17:23:07.246065+00:00
 -- url     : https://prove2.me/theorems/3f9c09f6-a368-57e0-83d4-ba9bbb5fd767

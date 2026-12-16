@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_b1.Thm_GlobalTheory_T_flatMapPreservesVacuum_proof
 -- name    : GlobalTheory.T.flatMapPreservesVacuum_proof
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T16:23:55.61834+00:00
 -- url     : https://prove2.me/theorems/4ab1441b-dc49-503c-9136-efacfa856e11

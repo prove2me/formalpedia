@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_e0.Thm_GlobalTheory_HeightDefinite_Ties_ordTies_of_pins
 -- name    : GlobalTheory.HeightDefinite.Ties.ordTies_of_pins
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T03:30:26.779638+00:00
 -- url     : https://prove2.me/theorems/cce027f7-0ac8-58f9-8cd9-7fe08907aebf

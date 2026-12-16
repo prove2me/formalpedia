@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_70.Thm_GlobalTheory_FamTrace_TraceFwd_colGroup_of_red
 -- name    : GlobalTheory.FamTrace.TraceFwd.colGroup_of_red
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:16:56.868811+00:00
 -- url     : https://prove2.me/theorems/ac70b945-174a-5b31-8b0a-2d6e0ea37361

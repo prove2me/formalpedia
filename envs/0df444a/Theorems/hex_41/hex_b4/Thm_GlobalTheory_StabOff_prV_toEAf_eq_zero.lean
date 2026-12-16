@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_b4.Thm_GlobalTheory_StabOff_prV_toEAf_eq_zero
 -- name    : GlobalTheory.StabOff.prV_toEAf_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T17:08:15.164914+00:00
 -- url     : https://prove2.me/theorems/41b4181b-1cb9-579f-9d81-700ca9d7c8ab

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_23.Thm_GlobalTheory_SymmetricJacobianSignature_conjLevel_eq
 -- name    : GlobalTheory.SymmetricJacobianSignature.conjLevel_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:21:16.611551+00:00
 -- url     : https://prove2.me/theorems/882314d7-8149-5793-b41e-f2d75f76fac5

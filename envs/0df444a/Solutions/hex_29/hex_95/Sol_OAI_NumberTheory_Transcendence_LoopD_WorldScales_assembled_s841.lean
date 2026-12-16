@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for OAI.NumberTheory.Transcendence.LoopD.WorldScales.assembled_s841
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @dbenbenn
 -- created : 2026-12-16T12:37:33.574306+00:00
 -- url     : https://prove2.me/submissions/a02aa65c-d01e-4e80-b33d-c9235f71b3f3
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Lean
 import Mathlib.Algebra.Algebra.Hom.Rat

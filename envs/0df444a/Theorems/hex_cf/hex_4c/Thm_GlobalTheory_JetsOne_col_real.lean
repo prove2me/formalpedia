@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_4c.Thm_GlobalTheory_JetsOne_col_real
 -- name    : GlobalTheory.JetsOne.col_real
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:02:36.664637+00:00
 -- url     : https://prove2.me/theorems/cf4c3d6a-72b6-544b-8aa0-7c557a5309e4

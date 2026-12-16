@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_59.Thm_GlobalTheory_CompanionTheory_BZPsiPG_FibKer_exists_sum_eq_zero_abs
 -- name    : GlobalTheory.CompanionTheory.BZPsiPG.FibKer.exists_sum_eq_zero_abs
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T11:26:38.207021+00:00
 -- url     : https://prove2.me/theorems/17590090-95a4-5941-9e15-73576b5fc30a

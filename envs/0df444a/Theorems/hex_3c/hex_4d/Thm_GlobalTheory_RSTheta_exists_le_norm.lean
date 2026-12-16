@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_4d.Thm_GlobalTheory_RSTheta_exists_le_norm
 -- name    : GlobalTheory.RSTheta.exists_le_norm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T02:49:59.551738+00:00
 -- url     : https://prove2.me/theorems/3c4ddd60-08c2-56f5-992f-4bce65e45c7b

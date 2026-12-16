@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_10.Thm_GlobalTheory_Transport_Last_read_cong
 -- name    : GlobalTheory.Transport.Last.read_cong
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T14:10:16.168517+00:00
 -- url     : https://prove2.me/theorems/d010a0cc-631e-5631-aed2-f6ff4898faa5

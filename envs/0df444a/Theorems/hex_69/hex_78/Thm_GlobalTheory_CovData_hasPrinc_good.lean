@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_78.Thm_GlobalTheory_CovData_hasPrinc_good
 -- name    : GlobalTheory.CovData.hasPrinc_good
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T10:48:30.998563+00:00
 -- url     : https://prove2.me/theorems/697801a3-5771-5c51-b07a-dbbf91ebbcdb

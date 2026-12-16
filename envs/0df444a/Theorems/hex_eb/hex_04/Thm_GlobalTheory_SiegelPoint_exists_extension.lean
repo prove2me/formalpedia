@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_04.Thm_GlobalTheory_SiegelPoint_exists_extension
 -- name    : GlobalTheory.SiegelPoint.exists_extension
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T11:45:32.613489+00:00
 -- url     : https://prove2.me/theorems/eb04655e-3c9c-5e41-8e20-4006971ac561

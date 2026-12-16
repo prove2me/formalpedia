@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_d0.Thm_GlobalTheory_IntegralHilbertNinety_exists_int_unit_root
 -- name    : GlobalTheory.IntegralHilbertNinety.exists_int_unit_root
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:24:37.41391+00:00
 -- url     : https://prove2.me/theorems/bdd0e6a0-071f-5bc4-8865-11429bcbff9b

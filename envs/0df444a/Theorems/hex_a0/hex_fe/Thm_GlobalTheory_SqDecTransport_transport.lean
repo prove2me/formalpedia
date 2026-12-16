@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_fe.Thm_GlobalTheory_SqDecTransport_transport
 -- name    : GlobalTheory.SqDecTransport.transport
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T17:39:24.106065+00:00
 -- url     : https://prove2.me/theorems/a0fe54ed-9620-5376-9c2e-8fe423ffe28b

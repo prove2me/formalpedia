@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for zeta3_over_pi3_irrational
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @dbenbenn
 -- created : 2026-12-16T11:23:51.267768+00:00
 -- url     : https://prove2.me/submissions/6a453537-eb96-4750-8919-0e3ee833d6f9
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Mathlib
 import Theorems.hex_29.hex_ad.Thm_OAI_NumberTheory_Transcendence_MixedTate_Hoffman_algebraicIndependent_pi_oddZeta

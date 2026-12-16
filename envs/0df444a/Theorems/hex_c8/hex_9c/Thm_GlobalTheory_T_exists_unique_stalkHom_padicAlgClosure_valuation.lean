@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_9c.Thm_GlobalTheory_T_exists_unique_stalkHom_padicAlgClosure_valuation
 -- name    : GlobalTheory.T.exists_unique_stalkHom_padicAlgClosure_valuation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:43:56.847859+00:00
 -- url     : https://prove2.me/theorems/c89c22ab-a18c-5f21-ba10-dba8e316c4ac

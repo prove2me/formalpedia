@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_4d.Thm_GlobalTheory_QuotModel_exists_quotModel
 -- name    : GlobalTheory.QuotModel.exists_quotModel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:37:56.400674+00:00
 -- url     : https://prove2.me/theorems/d84d8e64-cee7-57cf-9d84-a1d1389d8d0d

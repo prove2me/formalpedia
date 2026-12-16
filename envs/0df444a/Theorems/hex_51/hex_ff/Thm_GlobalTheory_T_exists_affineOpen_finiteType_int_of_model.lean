@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_ff.Thm_GlobalTheory_T_exists_affineOpen_finiteType_int_of_model
 -- name    : GlobalTheory.T.exists_affineOpen_finiteType_int_of_model
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:00:24.391779+00:00
 -- url     : https://prove2.me/theorems/51ffe7df-37f0-5c60-8ef4-57159d3214d1

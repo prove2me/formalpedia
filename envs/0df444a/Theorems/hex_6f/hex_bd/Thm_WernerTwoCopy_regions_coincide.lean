@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_bd.Thm_WernerTwoCopy_regions_coincide
 -- name    : WernerTwoCopy.regions_coincide
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:20:10.197954+00:00
 -- url     : https://prove2.me/theorems/6fbde5cd-0e5a-5276-af26-ff89cf67c258

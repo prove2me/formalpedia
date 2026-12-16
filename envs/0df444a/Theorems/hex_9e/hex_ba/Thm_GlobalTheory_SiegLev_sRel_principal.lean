@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_ba.Thm_GlobalTheory_SiegLev_sRel_principal
 -- name    : GlobalTheory.SiegLev.sRel_principal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T11:41:30.954028+00:00
 -- url     : https://prove2.me/theorems/9ebaa187-c15a-5665-88d4-574eb579428e

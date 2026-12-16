@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_bf.Thm_GlobalTheory_IntWtRead_cuspW_eq_zero_of_reading
 -- name    : GlobalTheory.IntWtRead.cuspW_eq_zero_of_reading
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T11:53:47.59348+00:00
 -- url     : https://prove2.me/theorems/dfbfc500-fdbf-5cc6-af94-f94ab8704be4

@@ -95229,21 +95229,21 @@
 {"parent": "GlobalTheory.StU.pow_eq_zero_field", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_AutomorphicForms__DeRhamPotSemistable_a8a97212175ac1d0", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.StU.pow_eq_zero_field", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ExistsKurOfActStFixed", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.StU.pow_eq_zero_field", "child": "Development_AbelianVarietyTheory_Definitions_NonGaloisDescent_AcrisTorsionFreeComplete", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.CoverExp.ex_comp_eq", "child": "GlobalTheory.Specialise.Specializes.map", "via": ["statement"]}
-{"parent": "GlobalTheory.CoverExp.ex_comp_eq", "child": "Development_AbelianVarietyTheory_Proofs_ThetaShiftProofs_PointExpEqOfIsometry", "via": ["statement"]}
-{"parent": "GlobalTheory.CoverExp.ex_comp_eq", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_ExistsObjMapOfCoprime", "via": ["statement"]}
-{"parent": "GlobalTheory.CoverExp.ex_comp_eq", "child": "Development_AbelianVarietyTheory_Proofs_ThetaShiftProofs_ObjMapUniqueOfIsDominant", "via": ["statement"]}
-{"parent": "GlobalTheory.CoverExp.ex_comp_eq", "child": "GlobalTheory.KeyRoot.IsVal.map", "via": ["statement"]}
-{"parent": "GlobalTheory.CoverExp.ex_comp_eq", "child": "ReciprocityTheory.ChartRestriction.G.Out.TLinPf.hA", "via": ["statement"]}
-{"parent": "GlobalTheory.CoverExp.ex_comp_eq", "child": "GlobalTheory.KeyKa.KoszulEx.Resolves.ex", "via": ["statement"]}
-{"parent": "GlobalTheory.CoverExp.ex_comp_eq", "child": "GlobalTheory.Ex.OneGen.UnivBasis.ex", "via": ["statement"]}
-{"parent": "GlobalTheory.CoverExp.ex_comp_eq", "child": "GlobalTheory.SqZero.UnitInChart.map", "via": ["statement"]}
-{"parent": "GlobalTheory.CoverExp.ex_comp_eq", "child": "GlobalTheory.SegreCoord.RankOne.map", "via": ["statement"]}
-{"parent": "GlobalTheory.CoverExp.ex_comp_eq", "child": "Development_AbelianVarietyTheory_Proofs_CubicalLineBundles_SabMapCancelAndCompOver", "via": ["statement"]}
-{"parent": "GlobalTheory.CoverExp.ex_comp_eq", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_PointEqIffIsometryClosed", "via": ["statement"]}
-{"parent": "GlobalTheory.CoverExp.ex_comp_eq", "child": "Development_AbelianVarietyTheory_Proofs_ThetaShiftProofs_ArithmeticCMKnownTheoremsProof", "via": ["statement"]}
-{"parent": "GlobalTheory.CoverExp.ex_comp_eq", "child": "GlobalTheory.KeyRoot.IsValAt.map", "via": ["statement"]}
-{"parent": "GlobalTheory.CoverExp.ex_comp_eq", "child": "GlobalTheory.FormalIsogeny.FiniteReduction.map", "via": ["statement"]}
+{"parent": "GlobalTheory.CoverExp.ex_comp_eq", "child": "GlobalTheory.Specialise.Specializes.map", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CoverExp.ex_comp_eq", "child": "Development_AbelianVarietyTheory_Proofs_ThetaShiftProofs_PointExpEqOfIsometry", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CoverExp.ex_comp_eq", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_ExistsObjMapOfCoprime", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CoverExp.ex_comp_eq", "child": "Development_AbelianVarietyTheory_Proofs_ThetaShiftProofs_ObjMapUniqueOfIsDominant", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CoverExp.ex_comp_eq", "child": "GlobalTheory.KeyRoot.IsVal.map", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CoverExp.ex_comp_eq", "child": "ReciprocityTheory.ChartRestriction.G.Out.TLinPf.hA", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CoverExp.ex_comp_eq", "child": "GlobalTheory.KeyKa.KoszulEx.Resolves.ex", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CoverExp.ex_comp_eq", "child": "GlobalTheory.Ex.OneGen.UnivBasis.ex", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CoverExp.ex_comp_eq", "child": "GlobalTheory.SqZero.UnitInChart.map", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CoverExp.ex_comp_eq", "child": "GlobalTheory.SegreCoord.RankOne.map", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CoverExp.ex_comp_eq", "child": "Development_AbelianVarietyTheory_Proofs_CubicalLineBundles_SabMapCancelAndCompOver", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CoverExp.ex_comp_eq", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_PointEqIffIsometryClosed", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CoverExp.ex_comp_eq", "child": "Development_AbelianVarietyTheory_Proofs_ThetaShiftProofs_ArithmeticCMKnownTheoremsProof", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CoverExp.ex_comp_eq", "child": "GlobalTheory.KeyRoot.IsValAt.map", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CoverExp.ex_comp_eq", "child": "GlobalTheory.FormalIsogeny.FiniteReduction.map", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.FlatLine.DefinitePoint.isAlgebraic_kap", "child": "Development_AbelianVarietyTheory_Proofs_FoundationProofs_ExistsNumberFieldPoint", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.FlatLine.DefinitePoint.isAlgebraic_kap", "child": "Development_AbelianVarietyTheory_Definitions_Foundations_ExistsFlatSecRankZero", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.FlatLine.DefinitePoint.isAlgebraic_kap", "child": "Development_AbelianVarietyTheory_Proofs_FoundationProofs_IsOpenImmersionOfSection", "via": ["solution", "statement"]}

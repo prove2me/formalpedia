@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_c0.Thm_GlobalTheory_T_exists_squareBundle_descent_of_defect_killed
 -- name    : GlobalTheory.T.exists_squareBundle_descent_of_defect_killed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:36:02.032323+00:00
 -- url     : https://prove2.me/theorems/48c06653-61b7-51a7-9885-5f1d5617d50d

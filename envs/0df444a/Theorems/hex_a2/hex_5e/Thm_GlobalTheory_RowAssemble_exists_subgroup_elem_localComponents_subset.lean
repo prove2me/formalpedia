@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_5e.Thm_GlobalTheory_RowAssemble_exists_subgroup_elem_localComponents_subset
 -- name    : GlobalTheory.RowAssemble.exists_subgroup_elem_localComponents_subset
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T11:08:36.561885+00:00
 -- url     : https://prove2.me/theorems/a25edf71-ac3e-5590-89be-c993cf0c2223

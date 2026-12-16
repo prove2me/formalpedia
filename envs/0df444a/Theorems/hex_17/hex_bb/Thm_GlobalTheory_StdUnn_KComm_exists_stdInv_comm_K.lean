@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_bb.Thm_GlobalTheory_StdUnn_KComm_exists_stdInv_comm_K
 -- name    : GlobalTheory.StdUnn.KComm.exists_stdInv_comm_K
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:06:06.009923+00:00
 -- url     : https://prove2.me/theorems/17bb7933-fa29-52f1-8570-1f0f1f8ed319

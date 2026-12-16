@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_de.Thm_GlobalTheory_CompanionTheory_Ar_Plug_ArchimedeanSections_over_unique
 -- name    : GlobalTheory.CompanionTheory.Ar.Plug.ArchimedeanSections.over_unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T17:36:38.629728+00:00
 -- url     : https://prove2.me/theorems/0fde8091-9d28-522b-b82d-7bc205882954

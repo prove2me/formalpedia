@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_92.Thm_GlobalTheory_T_carrierDimInvFun_hostFixingAut_invariant
 -- name    : GlobalTheory.T.carrierDimInvFun_hostFixingAut_invariant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:31:56.996781+00:00
 -- url     : https://prove2.me/theorems/72925f81-25aa-538d-a026-af4291aaf765

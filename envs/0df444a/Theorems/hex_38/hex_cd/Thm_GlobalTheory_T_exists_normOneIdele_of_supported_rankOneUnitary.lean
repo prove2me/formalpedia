@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_cd.Thm_GlobalTheory_T_exists_normOneIdele_of_supported_rankOneUnitary
 -- name    : GlobalTheory.T.exists_normOneIdele_of_supported_rankOneUnitary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:25:14.08932+00:00
 -- url     : https://prove2.me/theorems/38cd3ab8-ea0b-5997-9292-322bbeab2bf7

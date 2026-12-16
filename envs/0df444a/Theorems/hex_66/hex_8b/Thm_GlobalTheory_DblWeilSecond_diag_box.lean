@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_8b.Thm_GlobalTheory_DblWeilSecond_diag_box
 -- name    : GlobalTheory.DblWeilSecond.diag_box
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T11:55:38.985865+00:00
 -- url     : https://prove2.me/theorems/668b229d-9c71-59c2-8015-aa67c914e2a1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_3c.Thm_GlobalTheory_StabDecInf_mul_inv_mem_unip_one
 -- name    : GlobalTheory.StabDecInf.mul_inv_mem_unip_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:12:05.98337+00:00
 -- url     : https://prove2.me/theorems/623c20e7-cf56-5351-8300-b38710706c71

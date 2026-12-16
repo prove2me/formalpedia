@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_70.Thm_GlobalTheory_BaseChain_stepY_is
 -- name    : GlobalTheory.BaseChain.stepY_is
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:58:54.916489+00:00
 -- url     : https://prove2.me/theorems/c5707026-f663-507f-8a54-ffb6261ab4ee

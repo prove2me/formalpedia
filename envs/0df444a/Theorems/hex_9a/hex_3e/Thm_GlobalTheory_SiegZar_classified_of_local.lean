@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_3e.Thm_GlobalTheory_SiegZar_classified_of_local
 -- name    : GlobalTheory.SiegZar.classified_of_local
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T11:48:29.586281+00:00
 -- url     : https://prove2.me/theorems/9a3eeb2f-5184-5aee-83fd-34855a9161fb

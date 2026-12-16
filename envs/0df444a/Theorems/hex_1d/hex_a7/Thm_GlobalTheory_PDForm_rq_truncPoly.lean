@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_a7.Thm_GlobalTheory_PDForm_rq_truncPoly
 -- name    : GlobalTheory.PDForm.rq_truncPoly
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T09:32:16.752369+00:00
 -- url     : https://prove2.me/theorems/1da792d9-9397-528a-9b73-7f9c67ac7f01

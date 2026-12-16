@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_19.Thm_GlobalTheory_Lev_conj_frame_matrix
 -- name    : GlobalTheory.Lev.conj_frame_matrix
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T03:37:27.030673+00:00
 -- url     : https://prove2.me/theorems/991917db-6bdf-5c2a-a1df-2c7876b8d524

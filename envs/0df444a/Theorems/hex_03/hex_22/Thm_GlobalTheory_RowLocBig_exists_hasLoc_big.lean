@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_22.Thm_GlobalTheory_RowLocBig_exists_hasLoc_big
 -- name    : GlobalTheory.RowLocBig.exists_hasLoc_big
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T11:12:28.918125+00:00
 -- url     : https://prove2.me/theorems/0322c755-08d1-5773-b289-0114c37ba0e0

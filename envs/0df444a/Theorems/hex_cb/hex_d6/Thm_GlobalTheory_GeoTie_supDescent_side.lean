@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_d6.Thm_GlobalTheory_GeoTie_supDescent_side
 -- name    : GlobalTheory.GeoTie.supDescent_side
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T00:21:51.350027+00:00
 -- url     : https://prove2.me/theorems/cbd65c81-c3c7-57e8-9f22-ef5c9c801c0c

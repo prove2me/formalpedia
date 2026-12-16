@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_03.Thm_GlobalTheory_T_exists_lineBundleIso_restrict_along_section
 -- name    : GlobalTheory.T.exists_lineBundleIso_restrict_along_section
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:26:21.751353+00:00
 -- url     : https://prove2.me/theorems/8203e077-aa07-5272-b725-ff6b91a317f3

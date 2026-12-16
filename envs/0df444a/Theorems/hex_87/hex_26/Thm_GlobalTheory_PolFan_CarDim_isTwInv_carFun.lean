@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_26.Thm_GlobalTheory_PolFan_CarDim_isTwInv_carFun
 -- name    : GlobalTheory.PolFan.CarDim.isTwInv_carFun
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:06:49.47958+00:00
 -- url     : https://prove2.me/theorems/87263615-b91a-5cb6-be59-c894506a316c

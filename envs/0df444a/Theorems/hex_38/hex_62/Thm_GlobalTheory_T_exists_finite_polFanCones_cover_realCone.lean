@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_62.Thm_GlobalTheory_T_exists_finite_polFanCones_cover_realCone
 -- name    : GlobalTheory.T.exists_finite_polFanCones_cover_realCone
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:10:55.030681+00:00
 -- url     : https://prove2.me/theorems/3862b1bc-e6c6-5585-8263-7e9cca0a26f7

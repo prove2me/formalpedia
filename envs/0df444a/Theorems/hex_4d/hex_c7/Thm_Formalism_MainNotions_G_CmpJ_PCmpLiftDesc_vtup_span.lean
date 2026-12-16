@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_c7.Thm_Formalism_MainNotions_G_CmpJ_PCmpLiftDesc_vtup_span
 -- name    : Formalism.MainNotions.G.CmpJ.PCmpLiftDesc.vtup_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:43:02.112728+00:00
 -- url     : https://prove2.me/theorems/4dc7f61a-4007-50b0-9275-4869f68dbcdf

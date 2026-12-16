@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_8a.Thm_GlobalTheory_MBLow_Adapt_main
 -- name    : GlobalTheory.MBLow.Adapt.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T05:24:10.445605+00:00
 -- url     : https://prove2.me/theorems/2a8a4214-3242-5cf6-a807-8b29d7f8ed88

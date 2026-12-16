@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_ca.Thm_GlobalTheory_PDForm_LiftNat_main
 -- name    : GlobalTheory.PDForm.LiftNat.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T12:22:46.185822+00:00
 -- url     : https://prove2.me/theorems/26ca6d90-63e3-5f3d-a3dd-3015e525ed4c

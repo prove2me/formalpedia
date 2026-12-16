@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_2e.Thm_GlobalTheory_T_exists_mem_nonzeroLocus_of_weightZero_expansion
 -- name    : GlobalTheory.T.exists_mem_nonzeroLocus_of_weightZero_expansion
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:29:36.447572+00:00
 -- url     : https://prove2.me/theorems/ba2eb6c2-5919-544f-b4f6-0f268955cdab

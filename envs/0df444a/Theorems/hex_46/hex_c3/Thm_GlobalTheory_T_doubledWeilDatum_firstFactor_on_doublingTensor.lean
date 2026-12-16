@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_c3.Thm_GlobalTheory_T_doubledWeilDatum_firstFactor_on_doublingTensor
 -- name    : GlobalTheory.T.doubledWeilDatum_firstFactor_on_doublingTensor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:49:39.889486+00:00
 -- url     : https://prove2.me/theorems/46c3c933-36ab-5efc-9738-29d44cd6ecac

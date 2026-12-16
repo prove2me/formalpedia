@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_cb.Thm_Formalism_L2_G_EvLe_evC_le
 -- name    : Formalism.L2.G.EvLe.evC_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T09:38:00.890883+00:00
 -- url     : https://prove2.me/theorems/6acb61f0-4003-5a63-9184-6149606c69a0

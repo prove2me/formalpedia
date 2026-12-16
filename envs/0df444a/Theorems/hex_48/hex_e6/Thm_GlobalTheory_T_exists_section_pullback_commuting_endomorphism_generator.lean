@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_e6.Thm_GlobalTheory_T_exists_section_pullback_commuting_endomorphism_generator
 -- name    : GlobalTheory.T.exists_section_pullback_commuting_endomorphism_generator
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:30:53.221696+00:00
 -- url     : https://prove2.me/theorems/48e685a2-f708-5913-a325-85547069e646

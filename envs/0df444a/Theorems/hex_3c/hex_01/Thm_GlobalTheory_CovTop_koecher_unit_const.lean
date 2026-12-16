@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_01.Thm_GlobalTheory_CovTop_koecher_unit_const
 -- name    : GlobalTheory.CovTop.koecher_unit_const
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T10:53:38.737112+00:00
 -- url     : https://prove2.me/theorems/3c01db8a-2284-5643-ac9b-59c96113cfed

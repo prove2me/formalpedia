@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_a0.Thm_GlobalTheory_Poinc_Sep_Frames_thetaTerms_integral
 -- name    : GlobalTheory.Poinc.Sep.Frames.thetaTerms_integral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T17:57:13.152113+00:00
 -- url     : https://prove2.me/theorems/e8a019ef-d41f-53fe-b581-35a802a33c74

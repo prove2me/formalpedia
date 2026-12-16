@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_05.Thm_GlobalTheory_T_good_reduction_model_everywhere
 -- name    : GlobalTheory.T.good_reduction_model_everywhere
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T23:48:09.27949+00:00
 -- url     : https://prove2.me/theorems/d8055149-3c89-5932-b03a-262ba190cafa

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_54.Thm_GlobalTheory_T_exists_componentStalkDerivation_of_functionField_extension
 -- name    : GlobalTheory.T.exists_componentStalkDerivation_of_functionField_extension
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:12:14.759041+00:00
 -- url     : https://prove2.me/theorems/40548fbe-d79b-534d-8119-36a6022d47f0

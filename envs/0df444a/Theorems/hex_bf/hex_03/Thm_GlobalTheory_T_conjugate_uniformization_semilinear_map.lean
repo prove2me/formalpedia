@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_03.Thm_GlobalTheory_T_conjugate_uniformization_semilinear_map
 -- name    : GlobalTheory.T.conjugate_uniformization_semilinear_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:40:50.41703+00:00
 -- url     : https://prove2.me/theorems/bf0363fa-2c8c-5be8-a22b-abebe054d815

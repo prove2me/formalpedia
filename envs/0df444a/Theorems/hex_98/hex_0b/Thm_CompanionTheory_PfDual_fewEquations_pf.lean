@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_0b.Thm_CompanionTheory_PfDual_fewEquations_pf
 -- name    : CompanionTheory.PfDual.fewEquations_pf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:04:52.959679+00:00
 -- url     : https://prove2.me/theorems/980b0e16-faeb-5378-8207-32593a65e7c7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_d8.Thm_GlobalTheory_SymmetricJacobianSignature_idem_unique
 -- name    : GlobalTheory.SymmetricJacobianSignature.idem_unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:18:45.804551+00:00
 -- url     : https://prove2.me/theorems/c1d85dc4-3320-5249-b658-3cb892fae72f

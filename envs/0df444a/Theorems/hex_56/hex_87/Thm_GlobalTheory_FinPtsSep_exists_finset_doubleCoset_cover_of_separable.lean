@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_87.Thm_GlobalTheory_FinPtsSep_exists_finset_doubleCoset_cover_of_separable
 -- name    : GlobalTheory.FinPtsSep.exists_finset_doubleCoset_cover_of_separable
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:05:32.847652+00:00
 -- url     : https://prove2.me/theorems/5687baa0-96fc-5640-887e-3081be290c9d

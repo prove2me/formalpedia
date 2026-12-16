@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_aa.Thm_GlobalTheory_T_exists_dimSucc_generating_sections_infiniteField
 -- name    : GlobalTheory.T.exists_dimSucc_generating_sections_infiniteField
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:12:12.848484+00:00
 -- url     : https://prove2.me/theorems/aaaa2a43-6ce1-5122-910f-e8d703c5aec3

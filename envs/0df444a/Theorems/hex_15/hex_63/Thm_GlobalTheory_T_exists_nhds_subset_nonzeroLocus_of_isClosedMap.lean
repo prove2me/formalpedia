@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_63.Thm_GlobalTheory_T_exists_nhds_subset_nonzeroLocus_of_isClosedMap
 -- name    : GlobalTheory.T.exists_nhds_subset_nonzeroLocus_of_isClosedMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:32:20.998389+00:00
 -- url     : https://prove2.me/theorems/15633146-08be-5020-ae32-ecf9a890f2f4

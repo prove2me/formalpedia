@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_b1.Thm_GlobalTheory_T_exists_spMap_residueField_of_forall_eq_closedPoint
 -- name    : GlobalTheory.T.exists_spMap_residueField_of_forall_eq_closedPoint
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:34:56.964394+00:00
 -- url     : https://prove2.me/theorems/d5b1c4aa-32b3-5a6b-a726-26e9efb84d61

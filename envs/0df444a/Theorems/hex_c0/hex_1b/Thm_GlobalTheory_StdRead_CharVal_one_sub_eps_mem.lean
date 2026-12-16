@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_1b.Thm_GlobalTheory_StdRead_CharVal_one_sub_eps_mem
 -- name    : GlobalTheory.StdRead.CharVal.one_sub_eps_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T17:52:20.006087+00:00
 -- url     : https://prove2.me/theorems/c01bcaa9-b165-5e1f-8d07-feea63ae0d0c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_e9.Thm_GlobalTheory_T_coverReading_eq_pow_mul_movedFrameReading
 -- name    : GlobalTheory.T.coverReading_eq_pow_mul_movedFrameReading
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T12:16:06.932914+00:00
 -- url     : https://prove2.me/theorems/dbe92da4-c785-54ab-ba4f-86b8aa103d1f

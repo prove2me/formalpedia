@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_32.Thm_GlobalTheory_T_eq_zero_of_fderiv_regular_functions_affineOpen
 -- name    : GlobalTheory.T.eq_zero_of_fderiv_regular_functions_affineOpen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:57:35.028268+00:00
 -- url     : https://prove2.me/theorems/ca32e1d6-bd6b-5647-900b-dcb4b35aa6e9

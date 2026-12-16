@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for GRH.centered_moebius_large_product_upper_triangle_bound
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @scuba8684
 -- created : 2026-11-26T11:10:13.088001+00:00
 -- url     : https://prove2.me/submissions/d06d5dd7-448c-45eb-837a-2bab930eb443
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Theorems.hex_b1.hex_cc.Thm_GRH_centered_moebius_bound_iff_square_mertens_residual
 import Theorems.hex_42.hex_67.Thm_GRH_moebius_square_mertens_harmonic_residual_below_boundary

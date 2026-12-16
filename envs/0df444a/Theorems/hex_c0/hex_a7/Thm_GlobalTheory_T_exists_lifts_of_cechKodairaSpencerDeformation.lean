@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_a7.Thm_GlobalTheory_T_exists_lifts_of_cechKodairaSpencerDeformation
 -- name    : GlobalTheory.T.exists_lifts_of_cechKodairaSpencerDeformation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:25:31.603691+00:00
 -- url     : https://prove2.me/theorems/c0a749f6-58b5-5b0f-a463-025f473dda23

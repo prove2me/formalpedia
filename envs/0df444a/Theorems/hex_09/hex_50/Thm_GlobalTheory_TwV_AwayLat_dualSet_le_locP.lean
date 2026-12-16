@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_50.Thm_GlobalTheory_TwV_AwayLat_dualSet_le_locP
 -- name    : GlobalTheory.TwV.AwayLat.dualSet_le_locP
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T17:17:17.534164+00:00
 -- url     : https://prove2.me/theorems/0950c121-2504-5bcf-8fe9-20cee54d492a

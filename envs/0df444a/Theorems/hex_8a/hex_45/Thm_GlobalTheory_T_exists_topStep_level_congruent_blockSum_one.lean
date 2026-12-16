@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_45.Thm_GlobalTheory_T_exists_topStep_level_congruent_blockSum_one
 -- name    : GlobalTheory.T.exists_topStep_level_congruent_blockSum_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:43:02.647824+00:00
 -- url     : https://prove2.me/theorems/8a4518dd-f0bb-54ae-8914-188ea803347d

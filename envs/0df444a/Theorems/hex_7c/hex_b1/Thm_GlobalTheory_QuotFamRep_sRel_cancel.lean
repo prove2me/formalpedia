@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_b1.Thm_GlobalTheory_QuotFamRep_sRel_cancel
 -- name    : GlobalTheory.QuotFamRep.sRel_cancel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:06:51.542482+00:00
 -- url     : https://prove2.me/theorems/7cb194dc-216f-548a-8920-20cd3465fd81

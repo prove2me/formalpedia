@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_46.Thm_GlobalTheory_ArcExtForm_exists_arcData_mul_ram
 -- name    : GlobalTheory.ArcExtForm.exists_arcData_mul_ram
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:10:07.758759+00:00
 -- url     : https://prove2.me/theorems/5c466160-6bd5-5e56-b89e-40b556faa8e4

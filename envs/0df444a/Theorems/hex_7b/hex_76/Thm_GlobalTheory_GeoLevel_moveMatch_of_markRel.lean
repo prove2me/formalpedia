@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_76.Thm_GlobalTheory_GeoLevel_moveMatch_of_markRel
 -- name    : GlobalTheory.GeoLevel.moveMatch_of_markRel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:10:38.256149+00:00
 -- url     : https://prove2.me/theorems/7b7679ba-6eb1-5fcc-a150-a229147f1e28

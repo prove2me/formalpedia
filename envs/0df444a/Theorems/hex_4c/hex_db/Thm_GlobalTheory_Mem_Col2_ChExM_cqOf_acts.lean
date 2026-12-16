@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_db.Thm_GlobalTheory_Mem_Col2_ChExM_cqOf_acts
 -- name    : GlobalTheory.Mem.Col2.ChExM.cqOf_acts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T03:09:53.15538+00:00
 -- url     : https://prove2.me/theorems/4cdb9244-fc1c-5fde-9bb8-938e9db8d4d0

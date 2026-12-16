@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_d3.Thm_DynApproxIdx_Main_native_parse_levels_text_image_schedule
 -- name    : DynApproxIdx.Main.native_parse_levels_text_image_schedule
--- status  : Open
+-- status  : Proved
 -- author  : @jonas
 -- created : 2026-12-12T03:47:49.719521+00:00
 -- url     : https://prove2.me/theorems/e8d3b3a4-43a3-5a4b-9d39-f2a88bfdf0c2

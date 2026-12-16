@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_67.Thm_GlobalTheory_T_exists_fullHermitianColumns_trueColumns
 -- name    : GlobalTheory.T.exists_fullHermitianColumns_trueColumns
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:10:08.978344+00:00
 -- url     : https://prove2.me/theorems/7d6712a0-471c-55df-96c0-0564e0dbcb7d

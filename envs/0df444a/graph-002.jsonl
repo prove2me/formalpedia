@@ -19932,7 +19932,7 @@
 {"parent": "BleedFeed.ControlLimit.Supplement.theorem_4_counterexample", "child": "BleedFeed_ControlLimit_Supplement_RegulatoryValue", "via": ["solution", "statement"]}
 {"parent": "BleedFeed.ControlLimit.Supplement.theorem_5_counterexample", "child": "BleedFeed_ControlLimit_Supplement_Condition8", "via": ["solution", "statement"]}
 {"parent": "BleedFeed.ControlLimit.corollary_1", "child": "BleedFeed_ControlLimit_Model", "via": ["solution", "statement"]}
-{"parent": "BleedFeed.ControlLimit.model_facts", "child": "BleedFeed_ControlLimit_Model", "via": ["statement"]}
+{"parent": "BleedFeed.ControlLimit.model_facts", "child": "BleedFeed_ControlLimit_Model", "via": ["solution", "statement"]}
 {"parent": "BleedFeed.ControlLimit.proposition_1", "child": "BleedFeed_ControlLimit_Model", "via": ["statement"]}
 {"parent": "BleedFeed.ControlLimit.proposition_2", "child": "BleedFeed_ControlLimit_Model", "via": ["statement"]}
 {"parent": "BleedFeed.ControlLimit.proposition_3", "child": "BleedFeed_ControlLimit_Model", "via": ["statement"]}

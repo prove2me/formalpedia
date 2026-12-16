@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_45.Thm_GlobalTheory_DStepSuppSecond_integ_support
 -- name    : GlobalTheory.DStepSuppSecond.integ_support
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T22:23:31.138378+00:00
 -- url     : https://prove2.me/theorems/e1455d1b-92ef-511a-b3cb-4278d37ecbf3

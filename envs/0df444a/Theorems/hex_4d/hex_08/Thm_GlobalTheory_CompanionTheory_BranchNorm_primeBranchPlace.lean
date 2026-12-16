@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_08.Thm_GlobalTheory_CompanionTheory_BranchNorm_primeBranchPlace
 -- name    : GlobalTheory.CompanionTheory.BranchNorm.primeBranchPlace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:12:32.530482+00:00
 -- url     : https://prove2.me/theorems/4d08c151-96e9-5a04-be8b-5dfa63dbf8ae

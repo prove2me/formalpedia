@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_ef.Thm_GlobalTheory_RSPole_EulerPole_toReal_eulD_eq_exp
 -- name    : GlobalTheory.RSPole.EulerPole.toReal_eulD_eq_exp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:45:43.621545+00:00
 -- url     : https://prove2.me/theorems/c5eff51e-4a55-5e9c-bc5f-22f3ba966b32

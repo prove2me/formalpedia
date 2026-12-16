@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_8a.Thm_GlobalTheory_InertSpan_span_translates_vac
 -- name    : GlobalTheory.InertSpan.span_translates_vac
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:15:15.457538+00:00
 -- url     : https://prove2.me/theorems/318af908-16d0-56f1-9ada-0cec9ad0d8a8

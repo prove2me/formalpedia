@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_c5.Thm_GlobalTheory_IndLine_frobInf_offEig
 -- name    : GlobalTheory.IndLine.frobInf_offEig
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:47:32.793626+00:00
 -- url     : https://prove2.me/theorems/83c549e4-a400-582d-a1b2-99791d422281

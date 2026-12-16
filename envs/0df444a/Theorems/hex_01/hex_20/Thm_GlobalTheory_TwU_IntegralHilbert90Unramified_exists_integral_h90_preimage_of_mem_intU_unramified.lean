@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_20.Thm_GlobalTheory_TwU_IntegralHilbert90Unramified_exists_integral_h90_preimage_of_mem_intU_unramified
 -- name    : GlobalTheory.TwU.IntegralHilbert90Unramified.exists_integral_h90_preimage_of_mem_intU_unramified
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:33:18.335585+00:00
 -- url     : https://prove2.me/theorems/01205053-e9e5-54ee-a1bd-46a5bbe4fdfe

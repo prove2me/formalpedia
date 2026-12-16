@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_cb.Thm_GlobalTheory_CompanionTheory_BranchNorm_branchNormalisation
 -- name    : GlobalTheory.CompanionTheory.BranchNorm.branchNormalisation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:10:42.592558+00:00
 -- url     : https://prove2.me/theorems/09cbbc10-da65-54ca-ad5d-ec07865c46e8

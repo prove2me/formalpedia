@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_72.Thm_GlobalTheory_T_exists_finite_extension_compatible_embedding
 -- name    : GlobalTheory.T.exists_finite_extension_compatible_embedding
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:11:43.503825+00:00
 -- url     : https://prove2.me/theorems/5572708c-cc50-5791-85ba-bb41329c6fe3

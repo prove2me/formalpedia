@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_42.Thm_GlobalTheory_Mem_Col2_ChExM_qb_chr_root
 -- name    : GlobalTheory.Mem.Col2.ChExM.qb_chr_root
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T05:51:42.150725+00:00
 -- url     : https://prove2.me/theorems/9d427258-a7f2-597c-aaad-b3cd9710dc70

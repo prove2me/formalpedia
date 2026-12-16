@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_b8.Thm_GlobalTheory_Poinc_Eq8_PullAlong_main
 -- name    : GlobalTheory.Poinc.Eq8.PullAlong.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-14T05:39:41.152085+00:00
 -- url     : https://prove2.me/theorems/45b8b08e-13f3-5da4-bbba-e61d4f2dd49e

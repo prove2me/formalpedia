@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_82.Thm_GlobalTheory_ReBase_zeta_rel
 -- name    : GlobalTheory.ReBase.zeta_rel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T03:11:05.974752+00:00
 -- url     : https://prove2.me/theorems/148244f6-daef-5240-ac94-87c1f71cc609

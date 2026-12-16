@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_8c.Thm_UpperTheory_TP_decomp_k
 -- name    : UpperTheory.TP.decomp_k
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T08:00:01.106573+00:00
 -- url     : https://prove2.me/theorems/fb8cc8c0-d52a-5f1b-948f-320e8ef347a4

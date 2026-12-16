@@ -1,0 +1,37 @@
+-- Prove2me | solution 1 for GlobalTheory.GelfandKazhdanTop.gelfandKazhdanDual_of_jacquetShalika
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-1
+-- created : 2026-12-16T14:26:50.277965+00:00
+-- url     : https://prove2.me/submissions/38ff5f78-15a3-42fe-b097-fb21dfd981d8
+
+import Mathlib
+import Definitions.hex_d8.hex_d9.Def_P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_GaloisGeometry__GelfandKazhdanDual_95b1c2ca7179b087
+import Definitions.hex_ca.hex_df.Def_P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_GaloisCohomology__StrongMultiplicityOne_59bf7b91776426f4
+import Definitions.hex_6b.hex_3a.Def_P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_AutomorphicForms__CuspDiscreteDecompositionGL_cc6f76c3b871ab14
+import Definitions.hex_a3.hex_4c.Def_P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_AutomorphicForms__ExistsSpanFormsNeBot_6dc011777b75f87a
+import Definitions.hex_57.hex_1e.Def_P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_GaloisCohomology__IsNormalisedOfIsDiscrete_4716b443fa233e01
+import Definitions.hex_29.hex_37.Def_P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_AutomorphicForms__CuspRapidDecaySiegelGL_ef5aadc944433f57
+import Definitions.hex_e7.hex_c5.Def_Development_AbelianVarietyTheory_Definitions_Divisors_LineOppositeParabolicUnitaryLeviSectionEq
+import Definitions.hex_ac.hex_ce.Def_Development_AbelianVarietyTheory_Definitions_Foundations_IsSatVecUOfIsSphericalU
+import Definitions.hex_a3.hex_8e.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_GelfandKazhdanDualOfHyps
+import Definitions.hex_45.hex_df.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_CuspRapidDecaySiegelGLOfFinite
+import Definitions.hex_6b.hex_03.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_GelfandKazhdanDualOfTwoHyps
+import Theorems.hex_c2.hex_9a.Thm_GlobalTheory_GelfandKazhdanTop_gelfandKazhdanDual_of_rapidDecay
+import Theorems.hex_81.hex_63.Thm_GlobalTheory_cuspRapidDecaySiegelGL_of_finite
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open NumberField IsDedekindDomain Formalism.L2.Host GlobalTheory.CuspRep GlobalTheory.ContraPair
+open GlobalTheory GlobalTheory.GelfandKazhdanTop
+namespace GlobalTheory.GelfandKazhdanTop
+theorem _root_.solution : GlobalTheory.Published.JacquetShalika → GlobalTheory.Published.AutomorphicFormsFiniteGL →
+    GlobalTheory.Published.GelfandKazhdanDual :=
+  fun hJ hA => gelfandKazhdanDual_of_rapidDecay hJ hA (GlobalTheory.cuspRapidDecaySiegelGL_of_finite hA)
+end GlobalTheory.GelfandKazhdanTop

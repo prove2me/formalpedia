@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_ed.Thm_GlobalTheory_TopLevelP_vector_of_mem_cxp
 -- name    : GlobalTheory.TopLevelP.vector_of_mem_cxp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T13:37:11.623539+00:00
 -- url     : https://prove2.me/theorems/25ed6a6a-ddd5-5477-b93d-93fddd4f6f24

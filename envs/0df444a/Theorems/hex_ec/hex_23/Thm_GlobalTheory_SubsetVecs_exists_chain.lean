@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_23.Thm_GlobalTheory_SubsetVecs_exists_chain
 -- name    : GlobalTheory.SubsetVecs.exists_chain
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:28:14.942512+00:00
 -- url     : https://prove2.me/theorems/ec2365bf-28fb-5e93-93aa-79a170807828

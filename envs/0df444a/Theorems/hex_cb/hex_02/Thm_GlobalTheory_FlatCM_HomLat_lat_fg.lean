@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_02.Thm_GlobalTheory_FlatCM_HomLat_lat_fg
 -- name    : GlobalTheory.FlatCM.HomLat.lat_fg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-11T06:25:56.736514+00:00
 -- url     : https://prove2.me/theorems/cb026fd9-6356-595c-adf5-c6aa1fea41c1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_be.Thm_GlobalTheory_ArcLieCoord_sep_laurent
 -- name    : GlobalTheory.ArcLieCoord.sep_laurent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:23:15.309308+00:00
 -- url     : https://prove2.me/theorems/45be3abc-2335-559f-a40d-3d017be41c68

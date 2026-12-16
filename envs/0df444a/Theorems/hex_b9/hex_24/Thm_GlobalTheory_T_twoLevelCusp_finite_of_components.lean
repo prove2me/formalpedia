@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_24.Thm_GlobalTheory_T_twoLevelCusp_finite_of_components
 -- name    : GlobalTheory.T.twoLevelCusp_finite_of_components
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T13:42:21.800482+00:00
 -- url     : https://prove2.me/theorems/b9247378-c259-56d5-9265-321e3c4fef17

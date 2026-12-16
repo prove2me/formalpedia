@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_f6.Thm_ModelDimension_ChowFactor_linForm_ne_zero
 -- name    : ModelDimension.ChowFactor.linForm_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:13:24.541863+00:00
 -- url     : https://prove2.me/theorems/e4f6353b-4ec4-59da-8f66-d987e080920d

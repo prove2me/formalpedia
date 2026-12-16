@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_99.Thm_GlobalTheory_T_affine_chart_bundle_sections
 -- name    : GlobalTheory.T.affine_chart_bundle_sections
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T16:10:20.442269+00:00
 -- url     : https://prove2.me/theorems/6999fb48-c93a-58d6-b15c-b90be35ff04d

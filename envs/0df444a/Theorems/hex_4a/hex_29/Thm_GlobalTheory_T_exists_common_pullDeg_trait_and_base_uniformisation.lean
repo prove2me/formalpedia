@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_29.Thm_GlobalTheory_T_exists_common_pullDeg_trait_and_base_uniformisation
 -- name    : GlobalTheory.T.exists_common_pullDeg_trait_and_base_uniformisation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:02:50.369883+00:00
 -- url     : https://prove2.me/theorems/4a29f065-7f38-5796-b57b-a15724e11cc7

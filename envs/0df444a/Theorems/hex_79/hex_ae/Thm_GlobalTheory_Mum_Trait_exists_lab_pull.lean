@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_ae.Thm_GlobalTheory_Mum_Trait_exists_lab_pull
 -- name    : GlobalTheory.Mum.Trait.exists_lab_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:39:21.687231+00:00
 -- url     : https://prove2.me/theorems/79aec9bc-fa6c-5ca1-a488-a7dce36f0bc6

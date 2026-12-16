@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_df.Thm_GlobalTheory_T_exists_principalCMTriple_exponential_of_period
 -- name    : GlobalTheory.T.exists_principalCMTriple_exponential_of_period
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T00:39:49.468708+00:00
 -- url     : https://prove2.me/theorems/c7df425f-5b5a-56d1-a233-cf2257e638aa

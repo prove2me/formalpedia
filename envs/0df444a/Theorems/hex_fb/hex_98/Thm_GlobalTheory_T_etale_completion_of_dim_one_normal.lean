@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_98.Thm_GlobalTheory_T_etale_completion_of_dim_one_normal
 -- name    : GlobalTheory.T.etale_completion_of_dim_one_normal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:54:34.695136+00:00
 -- url     : https://prove2.me/theorems/fb985c73-be77-502a-848c-6b2117299744

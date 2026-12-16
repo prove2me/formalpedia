@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_75.Thm_OAI_NumberTheory_Transcendence_Mobile_Layout_one_le_quota_s841
 -- name    : OAI.NumberTheory.Transcendence.Mobile.Layout.one_le_quota_s841
--- status  : Open
+-- status  : Proved
 -- author  : @dbenbenn
 -- created : 2026-12-16T12:49:15.908009+00:00
 -- url     : https://prove2.me/theorems/0275a406-3fcd-59f2-86cf-c98c034703a3

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_73.Thm_GlobalTheory_T_exists_integralSection_splitPlace_componentMap
 -- name    : GlobalTheory.T.exists_integralSection_splitPlace_componentMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:15:29.888483+00:00
 -- url     : https://prove2.me/theorems/d073b076-186d-5aab-9cec-761b3a2f6139

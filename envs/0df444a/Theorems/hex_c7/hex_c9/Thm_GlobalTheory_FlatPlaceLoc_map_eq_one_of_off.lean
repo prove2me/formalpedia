@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_c9.Thm_GlobalTheory_FlatPlaceLoc_map_eq_one_of_off
 -- name    : GlobalTheory.FlatPlaceLoc.map_eq_one_of_off
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T12:50:48.042509+00:00
 -- url     : https://prove2.me/theorems/c7c99f96-50f4-52f6-a4f1-dc6da427524a

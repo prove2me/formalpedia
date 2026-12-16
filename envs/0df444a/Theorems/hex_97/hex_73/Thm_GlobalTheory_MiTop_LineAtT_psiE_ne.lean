@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_73.Thm_GlobalTheory_MiTop_LineAtT_psiE_ne
 -- name    : GlobalTheory.MiTop.LineAtT.psiE_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:13:17.442364+00:00
 -- url     : https://prove2.me/theorems/9773d4a2-19ce-51da-8ee5-81028dc98fd6

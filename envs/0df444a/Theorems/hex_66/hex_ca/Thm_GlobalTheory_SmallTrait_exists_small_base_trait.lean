@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_ca.Thm_GlobalTheory_SmallTrait_exists_small_base_trait
 -- name    : GlobalTheory.SmallTrait.exists_small_base_trait
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T11:50:38.209408+00:00
 -- url     : https://prove2.me/theorems/66cac2d6-c94f-5ad0-8ade-1270a7cae0a1

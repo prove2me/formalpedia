@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_5f.Thm_GlobalTheory_T_torusExtension_translate_liesOver_product_torsionFrame
 -- name    : GlobalTheory.T.torusExtension_translate_liesOver_product_torsionFrame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T09:51:06.327789+00:00
 -- url     : https://prove2.me/theorems/645f9788-8972-5af8-a0e5-4354e8063eb4

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_d4.Thm_GlobalTheory_ShrinkCentre_exists_shrink
 -- name    : GlobalTheory.ShrinkCentre.exists_shrink
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T11:37:14.28767+00:00
 -- url     : https://prove2.me/theorems/bad45586-8db9-5865-96f9-b1ce63acf0e4

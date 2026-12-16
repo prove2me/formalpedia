@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_d4.Thm_GlobalTheory_DefPt_ArchVal_cInf_eq_norm_div_norm_det
 -- name    : GlobalTheory.DefPt.ArchVal.cInf_eq_norm_div_norm_det
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T12:48:21.680474+00:00
 -- url     : https://prove2.me/theorems/2cd438a6-3c8c-5527-9281-37591e96d746

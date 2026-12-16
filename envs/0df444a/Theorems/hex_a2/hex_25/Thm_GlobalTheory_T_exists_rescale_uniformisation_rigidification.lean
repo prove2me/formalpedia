@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_25.Thm_GlobalTheory_T_exists_rescale_uniformisation_rigidification
 -- name    : GlobalTheory.T.exists_rescale_uniformisation_rigidification
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:36:39.372685+00:00
 -- url     : https://prove2.me/theorems/a22533ed-b2d4-5bbd-ba5d-ed775305a030

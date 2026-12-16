@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_f7.Thm_GlobalTheory_LastVertexLoc_row_scalar
 -- name    : GlobalTheory.LastVertexLoc.row_scalar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:39:10.83703+00:00
 -- url     : https://prove2.me/theorems/88f7644d-47dd-5dca-934d-a3ccf8c3f53d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_85.Thm_GlobalTheory_T_exists_selfDualLattice_vacuumReading
 -- name    : GlobalTheory.T.exists_selfDualLattice_vacuumReading
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:33:30.786735+00:00
 -- url     : https://prove2.me/theorems/f0850571-bff5-5606-8c5d-ca181a902e10

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_b8.Thm_GlobalTheory_HeightCounting_FitAll_nAllC_withLoc
 -- name    : GlobalTheory.HeightCounting.FitAll.nAllC_withLoc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-11T06:28:54.085517+00:00
 -- url     : https://prove2.me/theorems/5cb82db3-b2fd-5605-9fea-4277a865222a

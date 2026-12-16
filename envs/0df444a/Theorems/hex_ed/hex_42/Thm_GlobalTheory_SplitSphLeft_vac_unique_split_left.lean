@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_42.Thm_GlobalTheory_SplitSphLeft_vac_unique_split_left
 -- name    : GlobalTheory.SplitSphLeft.vac_unique_split_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:41:10.669296+00:00
 -- url     : https://prove2.me/theorems/ed428c41-f237-5394-a947-c9e056880727

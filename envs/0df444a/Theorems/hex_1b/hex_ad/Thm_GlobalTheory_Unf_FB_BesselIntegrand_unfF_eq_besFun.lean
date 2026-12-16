@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_ad.Thm_GlobalTheory_Unf_FB_BesselIntegrand_unfF_eq_besFun
 -- name    : GlobalTheory.Unf.FB.BesselIntegrand.unfF_eq_besFun
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T10:14:47.348162+00:00
 -- url     : https://prove2.me/theorems/1bad7299-cdd6-51c3-917d-c4504c6b5005

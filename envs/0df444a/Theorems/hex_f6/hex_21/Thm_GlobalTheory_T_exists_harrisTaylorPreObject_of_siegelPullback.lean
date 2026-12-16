@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_21.Thm_GlobalTheory_T_exists_harrisTaylorPreObject_of_siegelPullback
 -- name    : GlobalTheory.T.exists_harrisTaylorPreObject_of_siegelPullback
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T23:01:09.044685+00:00
 -- url     : https://prove2.me/theorems/f6214285-b072-559b-afa6-49e170dcca1d

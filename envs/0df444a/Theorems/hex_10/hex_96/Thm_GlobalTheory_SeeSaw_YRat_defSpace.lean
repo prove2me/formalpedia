@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_96.Thm_GlobalTheory_SeeSaw_YRat_defSpace
 -- name    : GlobalTheory.SeeSaw.YRat.defSpace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T11:31:47.39758+00:00
 -- url     : https://prove2.me/theorems/1096e5dd-0c59-515c-988f-6a4191fac00f

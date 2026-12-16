@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_58.Thm_GlobalTheory_T_exists_spread_morphism_basicOpen_agree_flat
 -- name    : GlobalTheory.T.exists_spread_morphism_basicOpen_agree_flat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:32:27.282925+00:00
 -- url     : https://prove2.me/theorems/db583766-442d-5319-855e-70b0ea98db08

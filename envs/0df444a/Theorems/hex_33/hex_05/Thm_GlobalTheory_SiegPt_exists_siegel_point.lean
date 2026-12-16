@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_05.Thm_GlobalTheory_SiegPt_exists_siegel_point
 -- name    : GlobalTheory.SiegPt.exists_siegel_point
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T11:42:51.373722+00:00
 -- url     : https://prove2.me/theorems/330575d2-d466-5daf-9bee-ee0f15e70d9d

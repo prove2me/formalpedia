@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_1b.Thm_GlobalTheory_T_gaussian_matrix_measure_pos_finite
 -- name    : GlobalTheory.T.gaussian_matrix_measure_pos_finite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:40:39.746484+00:00
 -- url     : https://prove2.me/theorems/a01b2551-cdc1-5f8f-beec-4c0a1bab9a7a

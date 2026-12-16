@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_c2.Thm_GlobalTheory_T_exists_open_finite_onto_of_levelCover
 -- name    : GlobalTheory.T.exists_open_finite_onto_of_levelCover
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:27:33.256478+00:00
 -- url     : https://prove2.me/theorems/86c2209c-34b2-5bb6-b7d3-397b4745ecf4

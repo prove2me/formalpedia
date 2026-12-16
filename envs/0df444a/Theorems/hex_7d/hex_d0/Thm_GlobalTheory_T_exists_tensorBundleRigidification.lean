@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_d0.Thm_GlobalTheory_T_exists_tensorBundleRigidification
 -- name    : GlobalTheory.T.exists_tensorBundleRigidification
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:42:11.125801+00:00
 -- url     : https://prove2.me/theorems/7dd043b1-ca65-5da3-86cc-8cc89be26928

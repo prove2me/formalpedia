@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_db.Thm_GlobalTheory_T_exists_spread_polarisedAbelianVariety_finitely_many_points
 -- name    : GlobalTheory.T.exists_spread_polarisedAbelianVariety_finitely_many_points
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:38:28.631686+00:00
 -- url     : https://prove2.me/theorems/d0db3e55-ba9e-595e-bd11-14b3ff515a5e

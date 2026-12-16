@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_9e.Thm_GlobalTheory_SplitVacMove_exists_finQ
 -- name    : GlobalTheory.SplitVacMove.exists_finQ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:05:11.108184+00:00
 -- url     : https://prove2.me/theorems/fe9eef9a-441f-5f01-95df-cf87817ede45

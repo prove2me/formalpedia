@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_74.Thm_GlobalTheory_CompHS_JacFin_mono
 -- name    : GlobalTheory.CompHS.JacFin.mono
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:22:29.592961+00:00
 -- url     : https://prove2.me/theorems/2f7420a6-fc3f-564e-b0e4-926caf392c12

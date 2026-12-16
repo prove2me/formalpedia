@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_71.Thm_GlobalTheory_T_exists_trivialCharLevel_elt_rational_at_twistPrimes
 -- name    : GlobalTheory.T.exists_trivialCharLevel_elt_rational_at_twistPrimes
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:41:50.237189+00:00
 -- url     : https://prove2.me/theorems/b271129f-f5b0-5f12-9158-a8a9042c5a6d

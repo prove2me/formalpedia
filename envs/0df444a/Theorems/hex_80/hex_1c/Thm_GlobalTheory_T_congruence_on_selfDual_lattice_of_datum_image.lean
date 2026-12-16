@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_1c.Thm_GlobalTheory_T_congruence_on_selfDual_lattice_of_datum_image
 -- name    : GlobalTheory.T.congruence_on_selfDual_lattice_of_datum_image
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:42:08.674114+00:00
 -- url     : https://prove2.me/theorems/801cff92-7eb1-56ba-89d7-f7e689823b5d

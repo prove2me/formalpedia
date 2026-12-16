@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_54.Thm_GlobalTheory_Desc_Spread_exists_ext
 -- name    : GlobalTheory.Desc.Spread.exists_ext
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T12:11:02.819091+00:00
 -- url     : https://prove2.me/theorems/65540b95-bd74-5e74-8c92-3b49c6760e5f

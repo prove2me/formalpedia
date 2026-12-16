@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_1a.Thm_GlobalTheory_T_exists_lineBundle_galoisDescent_abelianVariety_finite
 -- name    : GlobalTheory.T.exists_lineBundle_galoisDescent_abelianVariety_finite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:26:34.832615+00:00
 -- url     : https://prove2.me/theorems/a81ac3b0-d6be-5a64-b466-dff1c43f15d6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_ed.Thm_GlobalTheory_T_exists_vector_sameCouplingCoset_all_bad_primes
 -- name    : GlobalTheory.T.exists_vector_sameCouplingCoset_all_bad_primes
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:42:14.50079+00:00
 -- url     : https://prove2.me/theorems/9fed2b61-4799-5c16-9515-9c9374249da5

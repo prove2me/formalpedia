@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_29.Thm_GlobalTheory_T_exists_biextension_generator_bezout_combination
 -- name    : GlobalTheory.T.exists_biextension_generator_bezout_combination
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:59:47.679664+00:00
 -- url     : https://prove2.me/theorems/82297064-0832-5cb0-bf96-af92e3e9d316

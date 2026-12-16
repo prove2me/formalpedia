@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_c5.Thm_GlobalTheory_SeeSaw_GValMid_gValue_mid
 -- name    : GlobalTheory.SeeSaw.GValMid.gValue_mid
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T14:11:20.477484+00:00
 -- url     : https://prove2.me/theorems/c5c5d5ff-a273-5fb9-866f-662313cfb4ef

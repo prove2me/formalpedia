@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_c8.Thm_GlobalTheory_LogKSDiv_exists_boundary_param
 -- name    : GlobalTheory.LogKSDiv.exists_boundary_param
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T06:47:42.483851+00:00
 -- url     : https://prove2.me/theorems/dec89b8f-e274-5c57-9ef8-7651b9068477

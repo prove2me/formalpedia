@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_9e.Thm_UpperTheory_exists_stdFst_ne_zero_of_rank_le
 -- name    : UpperTheory.exists_stdFst_ne_zero_of_rank_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T16:00:39.76035+00:00
 -- url     : https://prove2.me/theorems/ef9e77db-66d6-5922-9cdc-8e8e532017b3

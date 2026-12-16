@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_da.Thm_GlobalTheory_ConLinR_contrLin_one_of
 -- name    : GlobalTheory.ConLinR.contrLin_one_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T11:51:12.528193+00:00
 -- url     : https://prove2.me/theorems/a0dae5e8-1a0c-5147-9050-b00cef4623d4

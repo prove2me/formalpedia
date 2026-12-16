@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_3f.Thm_GlobalTheory_T_exists_finite_maps_split_place
 -- name    : GlobalTheory.T.exists_finite_maps_split_place
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:12:33.289913+00:00
 -- url     : https://prove2.me/theorems/913fea91-af98-540d-8f0d-ca45d7516a96

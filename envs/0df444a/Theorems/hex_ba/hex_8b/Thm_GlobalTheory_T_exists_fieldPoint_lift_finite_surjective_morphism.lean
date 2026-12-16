@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_8b.Thm_GlobalTheory_T_exists_fieldPoint_lift_finite_surjective_morphism
 -- name    : GlobalTheory.T.exists_fieldPoint_lift_finite_surjective_morphism
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:11:30.675723+00:00
 -- url     : https://prove2.me/theorems/ba8baf02-e25b-5114-94c8-bcd03350d5dc

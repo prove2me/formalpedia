@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_92.Thm_GlobalTheory_LKTrip_HTGroup_bijective_locP
 -- name    : GlobalTheory.LKTrip.HTGroup.bijective_locP
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T08:59:52.125483+00:00
 -- url     : https://prove2.me/theorems/689290c6-8221-5470-b1a1-15fc559a12f3

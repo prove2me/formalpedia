@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_96.Thm_GlobalTheory_SiegLoc_exists_cycAway_finite
 -- name    : GlobalTheory.SiegLoc.exists_cycAway_finite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T11:40:43.607304+00:00
 -- url     : https://prove2.me/theorems/b296bab1-f83a-54cb-9d1f-5f47fafdf428

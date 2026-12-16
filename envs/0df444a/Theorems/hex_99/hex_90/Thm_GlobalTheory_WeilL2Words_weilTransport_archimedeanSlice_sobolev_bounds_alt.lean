@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_90.Thm_GlobalTheory_WeilL2Words_weilTransport_archimedeanSlice_sobolev_bounds_alt
 -- name    : GlobalTheory.WeilL2Words.weilTransport_archimedeanSlice_sobolev_bounds_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T11:11:28.556737+00:00
 -- url     : https://prove2.me/theorems/9990ad09-79a7-5f85-ae1e-4b75d56afecb

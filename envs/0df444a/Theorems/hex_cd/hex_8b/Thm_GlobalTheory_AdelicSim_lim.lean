@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_8b.Thm_GlobalTheory_AdelicSim_lim
 -- name    : GlobalTheory.AdelicSim.lim
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T09:14:16.256545+00:00
 -- url     : https://prove2.me/theorems/cd8b82d2-740b-5186-80df-1b9df8d019ba

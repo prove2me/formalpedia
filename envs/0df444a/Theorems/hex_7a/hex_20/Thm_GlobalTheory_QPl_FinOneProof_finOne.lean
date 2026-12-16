@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_20.Thm_GlobalTheory_QPl_FinOneProof_finOne
 -- name    : GlobalTheory.QPl.FinOneProof.finOne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T14:45:25.039848+00:00
 -- url     : https://prove2.me/theorems/7a20aaff-2a08-517c-8e28-8899abfa6d0e

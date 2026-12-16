@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_80.Thm_GlobalTheory_PolFan_StrictData_strictWith_of_ratCone
 -- name    : GlobalTheory.PolFan.StrictData.strictWith_of_ratCone
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:13:31.526645+00:00
 -- url     : https://prove2.me/theorems/d68033c0-df6c-506f-8ebd-caf71149c3dd

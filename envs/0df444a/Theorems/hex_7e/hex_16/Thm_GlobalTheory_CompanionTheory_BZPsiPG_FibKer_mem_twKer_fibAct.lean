@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_16.Thm_GlobalTheory_CompanionTheory_BZPsiPG_FibKer_mem_twKer_fibAct
 -- name    : GlobalTheory.CompanionTheory.BZPsiPG.FibKer.mem_twKer_fibAct
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T11:26:00.720896+00:00
 -- url     : https://prove2.me/theorems/7e160b1f-ab0a-5055-8cea-06cb79ec0927

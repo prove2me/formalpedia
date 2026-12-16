@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_74.Thm_GlobalTheory_SeeSawAll_vr_ne_zero
 -- name    : GlobalTheory.SeeSawAll.vr_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T11:40:47.865484+00:00
 -- url     : https://prove2.me/theorems/7c74c4c9-3665-5db7-8593-3fe599529e7a

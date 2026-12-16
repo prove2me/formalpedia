@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_5a.Thm_GlobalTheory_Mem_Col2_TC_ChTw_match_base_trivQ
 -- name    : GlobalTheory.Mem.Col2.TC.ChTw.match_base_trivQ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T05:53:35.971026+00:00
 -- url     : https://prove2.me/theorems/095a87d0-64e7-59c9-b460-9671f7f68deb

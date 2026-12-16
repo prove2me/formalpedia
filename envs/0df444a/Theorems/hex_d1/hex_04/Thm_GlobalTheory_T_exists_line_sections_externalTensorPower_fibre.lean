@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_04.Thm_GlobalTheory_T_exists_line_sections_externalTensorPower_fibre
 -- name    : GlobalTheory.T.exists_line_sections_externalTensorPower_fibre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:27:43.497249+00:00
 -- url     : https://prove2.me/theorems/d1048760-1e89-5911-9f30-2f974dd420c1

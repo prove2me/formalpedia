@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_04.Thm_GlobalTheory_LevZero_bot_of_placedBy
 -- name    : GlobalTheory.LevZero.bot_of_placedBy
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T17:37:13.532982+00:00
 -- url     : https://prove2.me/theorems/e904848d-489b-50a4-9bec-4e11abcce7ff

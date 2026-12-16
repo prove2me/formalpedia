@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_1f.Thm_GlobalTheory_CompanionTheory_Ar_Short_Crofton_logGap_levelSet
 -- name    : GlobalTheory.CompanionTheory.Ar.Short.Crofton.logGap_levelSet
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:15:46.346841+00:00
 -- url     : https://prove2.me/theorems/8f1f8124-8c19-5266-a8eb-61207168ed98

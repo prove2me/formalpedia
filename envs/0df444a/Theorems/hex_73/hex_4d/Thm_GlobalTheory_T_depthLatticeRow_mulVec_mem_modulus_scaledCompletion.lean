@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_4d.Thm_GlobalTheory_T_depthLatticeRow_mulVec_mem_modulus_scaledCompletion
 -- name    : GlobalTheory.T.depthLatticeRow_mulVec_mem_modulus_scaledCompletion
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:51:35.479767+00:00
 -- url     : https://prove2.me/theorems/734d7c07-5c2b-507d-a4b1-3da22af81e92

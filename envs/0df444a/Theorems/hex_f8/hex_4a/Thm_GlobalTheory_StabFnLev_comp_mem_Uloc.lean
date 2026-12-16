@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_4a.Thm_GlobalTheory_StabFnLev_comp_mem_Uloc
 -- name    : GlobalTheory.StabFnLev.comp_mem_Uloc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:03:28.171486+00:00
 -- url     : https://prove2.me/theorems/f84a65c0-adb5-59d5-b7bd-3a24527c82d5

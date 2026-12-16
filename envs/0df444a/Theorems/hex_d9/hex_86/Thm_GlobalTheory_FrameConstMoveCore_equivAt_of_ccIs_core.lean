@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_86.Thm_GlobalTheory_FrameConstMoveCore_equivAt_of_ccIs_core
 -- name    : GlobalTheory.FrameConstMoveCore.equivAt_of_ccIs_core
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T00:42:05.111851+00:00
 -- url     : https://prove2.me/theorems/d98689db-7d1d-5baa-896b-70f9d54b176b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_ed.Thm_OAI_NumberTheory_Transcendence_LoopD_DQual_assembled_s841
 -- name    : OAI.NumberTheory.Transcendence.LoopD.DQual.assembled_s841
--- status  : Open
+-- status  : Proved
 -- author  : @dbenbenn
 -- created : 2026-12-16T11:27:35.987306+00:00
 -- url     : https://prove2.me/theorems/a1ed0085-b4d9-584b-b457-62cb06627990

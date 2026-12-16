@@ -44968,7 +44968,7 @@
 {"parent": "SEF.dirichlet_seven_eighths", "child": "OAI.DirichletCharacter.LFunction_ne_zero_of_seven_eighths_lt_re", "via": ["solution"]}
 {"parent": "SEF.dirichlet_seven_eighths", "child": "SEF_hecke", "via": ["solution", "statement"]}
 {"parent": "SEF.dirichlet_seven_eighths", "child": "SEF_theta", "via": ["solution", "statement"]}
-{"parent": "SEF.hecke_seven_eighths", "child": "SEF_hecke", "via": ["statement"]}
+{"parent": "SEF.hecke_seven_eighths", "child": "SEF_hecke", "via": ["solution", "statement"]}
 {"parent": "SEF.hecke_seven_eighths", "child": "SEF_theta", "via": ["statement"]}
 {"parent": "SEF.riemann_seven_eighths", "child": "OAI.riemannZeta_ne_zero_of_seven_eighths_lt_re", "via": ["solution"]}
 {"parent": "SEF.riemann_seven_eighths", "child": "SEF_hecke", "via": ["solution", "statement"]}

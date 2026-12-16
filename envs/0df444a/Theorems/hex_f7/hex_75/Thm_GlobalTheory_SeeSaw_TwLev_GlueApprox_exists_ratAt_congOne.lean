@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_75.Thm_GlobalTheory_SeeSaw_TwLev_GlueApprox_exists_ratAt_congOne
 -- name    : GlobalTheory.SeeSaw.TwLev.GlueApprox.exists_ratAt_congOne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T11:35:38.479567+00:00
 -- url     : https://prove2.me/theorems/f77513db-8789-5465-8851-273180079055

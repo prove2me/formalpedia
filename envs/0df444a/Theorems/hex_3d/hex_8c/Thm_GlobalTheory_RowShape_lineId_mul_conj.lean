@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_8c.Thm_GlobalTheory_RowShape_lineId_mul_conj
 -- name    : GlobalTheory.RowShape.lineId_mul_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T08:55:25.032967+00:00
 -- url     : https://prove2.me/theorems/3d8ce3e1-aeb3-5690-8ae8-95eaeead4812

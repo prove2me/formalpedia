@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_a7.Thm_GlobalTheory_T_exists_derivation_extend_localization_atPrime
 -- name    : GlobalTheory.T.exists_derivation_extend_localization_atPrime
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:11:38.886695+00:00
 -- url     : https://prove2.me/theorems/10a73dee-474c-5bd2-a411-018bcc4eabbf

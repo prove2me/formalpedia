@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_c4.Thm_GlobalTheory_DegVal_compDeg_between
 -- name    : GlobalTheory.DegVal.compDeg_between
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:05:06.703187+00:00
 -- url     : https://prove2.me/theorems/07c40567-5b73-56cc-a734-8269cf8c2192

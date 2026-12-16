@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_80.Thm_GlobalTheory_T_exists_cmHomGramMatrix_det_ne_zero_definite
 -- name    : GlobalTheory.T.exists_cmHomGramMatrix_det_ne_zero_definite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:03:03.153483+00:00
 -- url     : https://prove2.me/theorems/9d80df24-79c2-5158-8863-631958b108a6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_23.Thm_GlobalTheory_T_compactChain_topPair_movedVector_rowCharacter
 -- name    : GlobalTheory.T.compactChain_topPair_movedVector_rowCharacter
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:42:30.973102+00:00
 -- url     : https://prove2.me/theorems/d823e35f-5feb-5945-aee5-fa11205c00c2

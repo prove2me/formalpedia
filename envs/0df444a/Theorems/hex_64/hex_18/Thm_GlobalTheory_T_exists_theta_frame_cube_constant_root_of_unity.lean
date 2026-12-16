@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_18.Thm_GlobalTheory_T_exists_theta_frame_cube_constant_root_of_unity
 -- name    : GlobalTheory.T.exists_theta_frame_cube_constant_root_of_unity
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:41:59.90179+00:00
 -- url     : https://prove2.me/theorems/6418e357-39f4-5695-a769-b71228521db4

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_b1.Thm_GlobalTheory_LiftSys_sysHom_of_K_eq
 -- name    : GlobalTheory.LiftSys.sysHom_of_K_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:11:34.588321+00:00
 -- url     : https://prove2.me/theorems/a1b1ce09-47c0-5385-b9ad-19d53e2a7e4c

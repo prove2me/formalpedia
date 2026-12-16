@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_3c.Thm_GlobalTheory_MiTop_LineAtT_psiE_triv
 -- name    : GlobalTheory.MiTop.LineAtT.psiE_triv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T05:58:15.419857+00:00
 -- url     : https://prove2.me/theorems/223cf578-9a6e-5c4c-b000-e7e0f9029347

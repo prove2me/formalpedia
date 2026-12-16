@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_0f.Thm_GlobalTheory_T_exists_normalNoetherianStalk_factor_of_fieldPoint
 -- name    : GlobalTheory.T.exists_normalNoetherianStalk_factor_of_fieldPoint
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:27:08.578802+00:00
 -- url     : https://prove2.me/theorems/fb0f7521-e7d6-5abe-8ccd-23909773ef49

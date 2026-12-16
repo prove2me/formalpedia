@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_56.Thm_GlobalTheory_RowHoweAvg_realAct_inv_coe
 -- name    : GlobalTheory.RowHoweAvg.realAct_inv_coe
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T21:12:46.246614+00:00
 -- url     : https://prove2.me/theorems/b456a7b0-594c-54bf-a916-120d1169561a

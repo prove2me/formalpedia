@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_bd.Thm_GlobalTheory_FrameGlInt_exists_int
 -- name    : GlobalTheory.FrameGlInt.exists_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:11:15.648974+00:00
 -- url     : https://prove2.me/theorems/afbd2f6b-4e09-54eb-871e-29071a7e437d

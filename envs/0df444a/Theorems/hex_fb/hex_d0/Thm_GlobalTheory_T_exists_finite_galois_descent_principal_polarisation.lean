@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_d0.Thm_GlobalTheory_T_exists_finite_galois_descent_principal_polarisation
 -- name    : GlobalTheory.T.exists_finite_galois_descent_principal_polarisation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:08:57.141998+00:00
 -- url     : https://prove2.me/theorems/fbd069c0-6c0e-50e8-9a7f-ee04f5d64248

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_85.Thm_GlobalTheory_SympQ_wp_pushRep_pow
 -- name    : GlobalTheory.SympQ.wp_pushRep_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:22:25.1479+00:00
 -- url     : https://prove2.me/theorems/d5850efb-62e4-5e41-bc99-a728cd2c8b35

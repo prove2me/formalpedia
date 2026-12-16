@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_52.Thm_GlobalTheory_SeeSaw_GValMid_one_place
 -- name    : GlobalTheory.SeeSaw.GValMid.one_place
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T14:00:10.690741+00:00
 -- url     : https://prove2.me/theorems/b252c71e-3d4a-5cec-9122-5621ca5e24a6

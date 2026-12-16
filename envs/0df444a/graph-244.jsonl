@@ -33304,13 +33304,13 @@
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp02_k2615", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "DynApproxIdx_Main_NativeSnapshotHistory", "child": "DynApproxIdx_Main_PhaseSlicing", "via": ["statement"]}
 {"parent": "DynApproxIdx_Main_NativeSnapshotHistory", "child": "DynApproxIdx_Main_NativeRotationArenas", "via": ["statement"]}
-{"parent": "GlobalTheory.FlatCore.exists_framesOn_rdU_ne_zero", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_SecZEqZeroOfGenVal", "via": ["statement"]}
-{"parent": "GlobalTheory.FlatCore.exists_framesOn_rdU_ne_zero", "child": "Formalism_LocalToGlobal_ProjectiveLattices_TieGenDense", "via": ["statement"]}
-{"parent": "GlobalTheory.FlatCore.exists_framesOn_rdU_ne_zero", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_UnfoldingSectionsFiniteType", "via": ["statement"]}
-{"parent": "GlobalTheory.FlatCore.exists_framesOn_rdU_ne_zero", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ContinuousOnReadingIntegerExponentSectionStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.FlatCore.exists_framesOn_rdU_ne_zero", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_CuspSectionAnnihilator", "via": ["statement"]}
-{"parent": "GlobalTheory.FlatCore.exists_framesOn_rdU_ne_zero", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_FramesOnEqModel", "via": ["statement"]}
-{"parent": "GlobalTheory.FlatCore.exists_framesOn_rdU_ne_zero", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_HtValOnSubset", "via": ["statement"]}
+{"parent": "GlobalTheory.FlatCore.exists_framesOn_rdU_ne_zero", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_SecZEqZeroOfGenVal", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FlatCore.exists_framesOn_rdU_ne_zero", "child": "Formalism_LocalToGlobal_ProjectiveLattices_TieGenDense", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FlatCore.exists_framesOn_rdU_ne_zero", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_UnfoldingSectionsFiniteType", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FlatCore.exists_framesOn_rdU_ne_zero", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ContinuousOnReadingIntegerExponentSectionStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FlatCore.exists_framesOn_rdU_ne_zero", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_CuspSectionAnnihilator", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FlatCore.exists_framesOn_rdU_ne_zero", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_FramesOnEqModel", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FlatCore.exists_framesOn_rdU_ne_zero", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_HtValOnSubset", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp02_k1956", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp02_k2418", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp02_k1525", "child": "GoldbachSieve", "via": ["solution", "statement"]}

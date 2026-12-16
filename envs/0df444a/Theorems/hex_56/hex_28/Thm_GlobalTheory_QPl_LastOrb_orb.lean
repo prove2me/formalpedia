@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_28.Thm_GlobalTheory_QPl_LastOrb_orb
 -- name    : GlobalTheory.QPl.LastOrb.orb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T16:11:23.643339+00:00
 -- url     : https://prove2.me/theorems/56280d4b-0b4d-5ca0-9993-8ea7875335bc

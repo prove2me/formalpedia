@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_33.Thm_GlobalTheory_Core_Mi_LatMatch_SplitOff_natInv_mul_mem_intAt
 -- name    : GlobalTheory.Core.Mi.LatMatch.SplitOff.natInv_mul_mem_intAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-11T06:18:11.534478+00:00
 -- url     : https://prove2.me/theorems/6f333b6e-5144-5a03-a680-10da1d8555eb

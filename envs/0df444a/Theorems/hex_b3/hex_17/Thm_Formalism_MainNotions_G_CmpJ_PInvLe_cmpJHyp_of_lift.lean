@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_17.Thm_Formalism_MainNotions_G_CmpJ_PInvLe_cmpJHyp_of_lift
 -- name    : Formalism.MainNotions.G.CmpJ.PInvLe.cmpJHyp_of_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T08:55:02.387392+00:00
 -- url     : https://prove2.me/theorems/b317242b-6c6c-5713-94ef-74780f12a921

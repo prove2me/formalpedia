@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_2c.Thm_GlobalTheory_SymAmple_exists_isAmpleLB_symm
 -- name    : GlobalTheory.SymAmple.exists_isAmpleLB_symm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:16:50.849474+00:00
 -- url     : https://prove2.me/theorems/482c0269-d784-5f7e-96b2-5a08bb22f3db

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_a5.Thm_GlobalTheory_RowStart_liftA_right_eq
 -- name    : GlobalTheory.RowStart.liftA_right_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T11:29:05.814993+00:00
 -- url     : https://prove2.me/theorems/15a5f070-af81-54da-a288-3347659b3e13

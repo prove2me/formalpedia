@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_80.Thm_GlobalTheory_T_exists_lie_comp_hodgeToOmega_eq_linearForm
 -- name    : GlobalTheory.T.exists_lie_comp_hodgeToOmega_eq_linearForm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T23:05:03.83286+00:00
 -- url     : https://prove2.me/theorems/318043c1-7453-5fc7-b86d-9203c2293bcb

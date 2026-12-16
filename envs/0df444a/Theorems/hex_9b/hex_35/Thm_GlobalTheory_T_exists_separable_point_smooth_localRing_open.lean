@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_35.Thm_GlobalTheory_T_exists_separable_point_smooth_localRing_open
 -- name    : GlobalTheory.T.exists_separable_point_smooth_localRing_open
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:39:01.324133+00:00
 -- url     : https://prove2.me/theorems/9b35f8f6-8c79-52b7-8576-7fe74a46d42d

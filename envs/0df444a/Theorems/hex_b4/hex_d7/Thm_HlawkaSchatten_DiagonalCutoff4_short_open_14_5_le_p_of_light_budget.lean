@@ -1,0 +1,57 @@
+-- Prove2me | Theorems.hex_b4.hex_d7.Thm_HlawkaSchatten_DiagonalCutoff4_short_open_14_5_le_p_of_light_budget
+-- name    : HlawkaSchatten.DiagonalCutoff4.short_open_14_5_le_p_of_light_budget
+-- status  : Open
+-- author  : @loader3229
+-- created : 2026-12-16T13:58:17.190068+00:00
+-- url     : https://prove2.me/theorems/b4d793fb-ee75-507d-b32c-f79a21aec832
+-- title:
+--   Open-region slice 14/5 <= p of the sharp Hlawka light-pair budget
+-- statement:
+--   Shorter p-interval subregion of the sharp Hlawka light-pair budget.
+--
+--   Same common hypotheses and conclusion as the parent theorem, but restricted to the parameter slice 14/5 <= p (within the parent's p-range).
+--
+--   In this slice, the excluded regions R2, R3, R5, R6 have a p-guard incompatible with the slice and are therefore automatically excluded, so only the regions R1, R4, R7, R8 need to be excluded explicitly.  Hence this is a shorter statement of a genuine subregion of the parent's open (unproven) region.  The conclusion is the scalar light-pair budget: existence of alpha : Fin 3 -> R with alpha_j >= 0, sum_j alpha_j <= cap and, for every x : Fin 3 -> R, a shift h with sum_i w_i |(c_i-h)/2|^q <= sum_j alpha_j |x_j|^q.
+-- source:
+--   Reduction child of HlawkaSchatten.DiagonalCutoff4.sharp_light_budget_outside_light_ratios_wider_head_and_lower_exponent (https://prove2.me/theorems/6fb18ac8-a24d-5036-9906-fa06da1e4ad5): the open parameter region is cut by p-intervals; in each interval the excluded regions whose p-guard is impossible are dropped, giving a shorter subregion statement. Official Hlawka proof https://prove2.me/theorems/d3436a5a-57c7-5968-9aa7-33178bbdd84d in mission https://prove2.me/missions/8bd305ac-af51-4e25-b5da-91b56a28b99a.
+
+import Definitions.hex_f1.hex_24.Def_HlawkaSchatten_DiagonalConstruction_Basic
+import Definitions.hex_c4.hex_c4.Def_HlawkaSchatten_DiagonalConstruction_Cyclic
+import Mathlib.Data.Fin.VecNotation
+
+open scoped BigOperators
+open HlawkaSchatten.DiagonalConstruction
+
+theorem HlawkaSchatten.DiagonalCutoff4.short_open_14_5_le_p_of_light_budget :
+∀ p : ℝ, Real.log 3/Real.log (3/2)≤p → p≤(16/5:ℝ) →
+      ∀ w : Fin 4 → ℝ,
+        (∀ i, 0≤w i) → (∑ i,w i)=1 → w 0<1/2 →
+        (∀ i, i≠0 → w i≤(2*cyclicConstant p-1)^(1-p/(p-1))*w 0) →
+        ¬(w 1=w 2 ∧ w 2=w 3) →
+        let q := p/(p-1)
+        let K := cyclicConstant p
+        let cap := w 0*(1/K)^q+(1-w 0)*(2-1/K)^q
+        cap < 2*(1-w 0) →
+        (∀ i, cap < 1+2*w i) →
+        (14/5:ℝ) ≤ p →
+        ¬((11/4:ℝ)≤p ∧
+          ((w 2+w 3≤1/25 ∨ ((14/5:ℝ)≤p ∧ w 2+w 3≤1/20)) ∨
+          (w 1+w 3≤1/25 ∨ ((14/5:ℝ)≤p ∧ w 1+w 3≤1/20)) ∨
+          (w 2+w 1≤1/25 ∨ ((14/5:ℝ)≤p ∧ w 2+w 1≤1/20)))) →
+        ¬((p≤(11/4:ℝ) ∧ (239/500:ℝ)≤w 0 ∧
+          (∀ i : Fin 4, i≠0 → (19/100:ℝ)≤w i/(1-w 0))) ∨
+        ((11/4:ℝ)≤p ∧ (467/1000:ℝ)≤w 0 ∧
+          ∀ i : Fin 4, i≠0 → (3/10:ℝ)≤w i/(1-w 0))) →
+        ¬(w 0≤47/100 ∧
+          (((11/4:ℝ)≤p ∧ (w 2+w 3≤13/100 ∨ w 1+w 3≤13/100 ∨ w 2+w 1≤13/100)) ∨
+           ((68/25:ℝ)≤p ∧ p≤11/4 ∧ (w 2+w 3≤21/200 ∨ w 1+w 3≤21/200 ∨ w 2+w 1≤21/200)))) →
+        ¬(((14/5:ℝ)≤p ∧ w 0≤49/100 ∧
+          (w 2+w 3≤59/500 ∨ w 1+w 3≤59/500 ∨ w 2+w 1≤59/500)) ∨
+         ((1357/500:ℝ)≤p ∧ p≤68/25 ∧ w 0≤47/100 ∧
+          (w 2+w 3≤93/1000 ∨ w 1+w 3≤93/1000 ∨ w 2+w 1≤93/1000))) →
+        ∃ α : Fin 3 → ℝ, (∀ j, 0≤α j) ∧
+          (∑ j,α j)≤w 0*(1/K)^q+(1-w 0)*(2-1/K)^q ∧
+          ∀ x : Fin 3 → ℝ, ∃ h : ℝ,
+            let c : Fin 4 → ℝ :=
+              ![x 0+x 1+x 2,x 0-x 1-x 2,-x 0+x 1-x 2,-x 0-x 1+x 2]
+            (∑ i,w i*|(c i-h)/2|^q)≤∑ j,α j*|x j|^q := by sorry

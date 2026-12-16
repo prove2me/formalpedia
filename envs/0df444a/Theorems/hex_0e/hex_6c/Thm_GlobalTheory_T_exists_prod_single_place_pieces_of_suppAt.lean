@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_6c.Thm_GlobalTheory_T_exists_prod_single_place_pieces_of_suppAt
 -- name    : GlobalTheory.T.exists_prod_single_place_pieces_of_suppAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:36:56.186783+00:00
 -- url     : https://prove2.me/theorems/0e6c7b76-fed7-5848-9cbb-b6db5f22640e

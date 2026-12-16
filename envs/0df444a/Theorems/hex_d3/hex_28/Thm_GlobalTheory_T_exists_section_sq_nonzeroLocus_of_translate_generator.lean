@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_28.Thm_GlobalTheory_T_exists_section_sq_nonzeroLocus_of_translate_generator
 -- name    : GlobalTheory.T.exists_section_sq_nonzeroLocus_of_translate_generator
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:36:52.994478+00:00
 -- url     : https://prove2.me/theorems/d328bcc7-10c4-5f08-be06-aa69ebc42257

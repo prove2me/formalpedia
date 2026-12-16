@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_5e.Thm_GlobalTheory_CompanionTheory_Ar_Short_Crofton_measurableSet_linProj_meets
 -- name    : GlobalTheory.CompanionTheory.Ar.Short.Crofton.measurableSet_linProj_meets
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:16:01.933791+00:00
 -- url     : https://prove2.me/theorems/dc5ef92a-1724-5525-bbfe-a4f73fcccb1a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_f6.Thm_GlobalTheory_SiegelPoint_exists_finite_siegel_point
 -- name    : GlobalTheory.SiegelPoint.exists_finite_siegel_point
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T11:46:24.648647+00:00
 -- url     : https://prove2.me/theorems/50f6ed52-63af-53e3-90bd-35f6036c3353

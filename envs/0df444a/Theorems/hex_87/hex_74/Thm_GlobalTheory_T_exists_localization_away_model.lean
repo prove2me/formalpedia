@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_74.Thm_GlobalTheory_T_exists_localization_away_model
 -- name    : GlobalTheory.T.exists_localization_away_model
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:27:07.486235+00:00
 -- url     : https://prove2.me/theorems/87747e4b-5d56-5c7c-9e2c-e2f2b80fda18

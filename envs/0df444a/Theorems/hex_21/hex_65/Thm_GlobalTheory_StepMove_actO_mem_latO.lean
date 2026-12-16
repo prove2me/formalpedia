@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_65.Thm_GlobalTheory_StepMove_actO_mem_latO
 -- name    : GlobalTheory.StepMove.actO_mem_latO
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:12:59.100838+00:00
 -- url     : https://prove2.me/theorems/21655f6e-5036-5294-9161-683152525335

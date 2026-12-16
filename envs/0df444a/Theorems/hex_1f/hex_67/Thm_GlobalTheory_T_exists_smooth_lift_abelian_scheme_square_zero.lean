@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_67.Thm_GlobalTheory_T_exists_smooth_lift_abelian_scheme_square_zero
 -- name    : GlobalTheory.T.exists_smooth_lift_abelian_scheme_square_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:34:44.267149+00:00
 -- url     : https://prove2.me/theorems/1f676eaf-2348-58cc-883d-bd011074b4b3

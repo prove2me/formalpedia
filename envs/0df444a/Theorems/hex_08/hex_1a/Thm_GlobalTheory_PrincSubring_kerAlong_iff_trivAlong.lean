@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_1a.Thm_GlobalTheory_PrincSubring_kerAlong_iff_trivAlong
 -- name    : GlobalTheory.PrincSubring.kerAlong_iff_trivAlong
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:28:04.370895+00:00
 -- url     : https://prove2.me/theorems/081aea6e-18b5-5732-b091-4d81dc35b4f1

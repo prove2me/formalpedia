@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_4f.Thm_GlobalTheory_T_definiteFormsAllTuples_coordinateLaws
 -- name    : GlobalTheory.T.definiteFormsAllTuples_coordinateLaws
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:53:02.590757+00:00
 -- url     : https://prove2.me/theorems/f14f15b6-0084-51e0-b144-86d537fbe55a

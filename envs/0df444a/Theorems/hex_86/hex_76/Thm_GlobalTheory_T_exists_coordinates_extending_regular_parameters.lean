@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_76.Thm_GlobalTheory_T_exists_coordinates_extending_regular_parameters
 -- name    : GlobalTheory.T.exists_coordinates_extending_regular_parameters
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:10:59.489585+00:00
 -- url     : https://prove2.me/theorems/86760f61-0d2b-51cf-8ff6-83f0fbb187f1

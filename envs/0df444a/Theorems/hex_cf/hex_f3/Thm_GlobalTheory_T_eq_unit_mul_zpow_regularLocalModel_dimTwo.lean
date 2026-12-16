@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_f3.Thm_GlobalTheory_T_eq_unit_mul_zpow_regularLocalModel_dimTwo
 -- name    : GlobalTheory.T.eq_unit_mul_zpow_regularLocalModel_dimTwo
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:00:29.182484+00:00
 -- url     : https://prove2.me/theorems/cff31166-38a2-55f4-8fb5-bee92c2f0ec6

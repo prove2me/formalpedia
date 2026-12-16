@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_30.Thm_GlobalTheory_SplitWeilDict_splitWeil_eq
 -- name    : GlobalTheory.SplitWeilDict.splitWeil_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:02:25.458461+00:00
 -- url     : https://prove2.me/theorems/ac3066ab-c272-5632-be8a-178f8c587439

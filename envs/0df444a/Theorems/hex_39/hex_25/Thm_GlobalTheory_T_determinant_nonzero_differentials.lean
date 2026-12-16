@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_25.Thm_GlobalTheory_T_determinant_nonzero_differentials
 -- name    : GlobalTheory.T.determinant_nonzero_differentials
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:49:53.313491+00:00
 -- url     : https://prove2.me/theorems/3925c1e3-1396-5c69-92ff-e6f23bce9800

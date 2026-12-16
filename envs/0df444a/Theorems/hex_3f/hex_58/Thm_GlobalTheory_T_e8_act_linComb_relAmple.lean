@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_58.Thm_GlobalTheory_T_e8_act_linComb_relAmple
 -- name    : GlobalTheory.T.e8_act_linComb_relAmple
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:53:20.716525+00:00
 -- url     : https://prove2.me/theorems/3f5894ee-1ee2-539f-9fcb-b52dcf0c7a4b

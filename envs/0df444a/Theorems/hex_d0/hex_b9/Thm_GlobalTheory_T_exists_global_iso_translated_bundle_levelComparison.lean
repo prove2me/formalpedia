@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_b9.Thm_GlobalTheory_T_exists_global_iso_translated_bundle_levelComparison
 -- name    : GlobalTheory.T.exists_global_iso_translated_bundle_levelComparison
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:17:29.419854+00:00
 -- url     : https://prove2.me/theorems/d0b930f5-d209-5a6f-8054-f7fb2201cbf5

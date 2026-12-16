@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_c2.Thm_GlobalTheory_T_exists_uniformisation_pullback_to_pullDeg
 -- name    : GlobalTheory.T.exists_uniformisation_pullback_to_pullDeg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:44:06.736787+00:00
 -- url     : https://prove2.me/theorems/03c26b0b-359f-5a13-b96d-5ff0ccfdb709

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_00.Thm_GlobalTheory_T_exists_point_of_trivial_O1_pullback
 -- name    : GlobalTheory.T.exists_point_of_trivial_O1_pullback
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:31:35.109675+00:00
 -- url     : https://prove2.me/theorems/9300f05f-5323-56c6-86f4-90ad6982abde

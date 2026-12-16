@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_17.Thm_GlobalTheory_T_exists_vector_prescribed_residues_in_frames
 -- name    : GlobalTheory.T.exists_vector_prescribed_residues_in_frames
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:42:57.814013+00:00
 -- url     : https://prove2.me/theorems/21175ad3-1e4e-5528-af20-7eb6595aca8c

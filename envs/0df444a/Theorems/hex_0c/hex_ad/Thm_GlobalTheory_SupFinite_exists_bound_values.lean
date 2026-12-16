@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_ad.Thm_GlobalTheory_SupFinite_exists_bound_values
 -- name    : GlobalTheory.SupFinite.exists_bound_values
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T15:07:30.920236+00:00
 -- url     : https://prove2.me/theorems/0cadb4bd-1ffc-5361-8d75-bad96bfad3c7

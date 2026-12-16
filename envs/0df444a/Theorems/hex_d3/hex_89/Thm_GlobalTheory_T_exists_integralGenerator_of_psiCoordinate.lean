@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_89.Thm_GlobalTheory_T_exists_integralGenerator_of_psiCoordinate
 -- name    : GlobalTheory.T.exists_integralGenerator_of_psiCoordinate
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:19:11.033014+00:00
 -- url     : https://prove2.me/theorems/d389b268-af43-52dc-924b-0d02d03f53ca

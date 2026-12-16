@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_93.Thm_GlobalTheory_T_exists_isGrpPullback_of_compatible_retracts
 -- name    : GlobalTheory.T.exists_isGrpPullback_of_compatible_retracts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:20:42.974867+00:00
 -- url     : https://prove2.me/theorems/4293ecf1-afdb-56ee-a1d0-00a616f0ed9b

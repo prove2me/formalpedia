@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_8d.Thm_GlobalTheory_T_localDepth_stable_under_prime_pow_perturbation
 -- name    : GlobalTheory.T.localDepth_stable_under_prime_pow_perturbation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T17:27:50.702284+00:00
 -- url     : https://prove2.me/theorems/9d8df072-c6fb-5931-9526-550caa6039a8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_8f.Thm_GlobalTheory_InvFormRetract_injective_baseChange
 -- name    : GlobalTheory.InvFormRetract.injective_baseChange
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:02:10.875263+00:00
 -- url     : https://prove2.me/theorems/358f73cb-779b-56d9-9a0c-2a10d3a663d6

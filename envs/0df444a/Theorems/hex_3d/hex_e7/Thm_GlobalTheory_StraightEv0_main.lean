@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_e7.Thm_GlobalTheory_StraightEv0_main
 -- name    : GlobalTheory.StraightEv0.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T08:50:11.428013+00:00
 -- url     : https://prove2.me/theorems/3de7ee6b-9fa8-57aa-bc86-09ec89c85a1f

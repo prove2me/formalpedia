@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_95.Thm_GlobalTheory_RowShape_coreL_selfDual_split
 -- name    : GlobalTheory.RowShape.coreL_selfDual_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T11:14:34.766822+00:00
 -- url     : https://prove2.me/theorems/3c95e8df-a5e8-57ee-93a6-e7e42b198b0d

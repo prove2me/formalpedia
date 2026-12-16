@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_8b.Thm_GlobalTheory_T_exists_baseMul_section_of_germ_dvd_flat_domain
 -- name    : GlobalTheory.T.exists_baseMul_section_of_germ_dvd_flat_domain
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:00:19.102102+00:00
 -- url     : https://prove2.me/theorems/ac8b4469-e77d-51da-a02b-f4057e30723e

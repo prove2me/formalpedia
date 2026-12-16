@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_38.Thm_GlobalTheory_PrLevel_pr_iff
 -- name    : GlobalTheory.PrLevel.pr_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:19:42.195634+00:00
 -- url     : https://prove2.me/theorems/8538b818-c497-5ba7-aada-9ca8e7952a4d

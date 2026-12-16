@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_63.Thm_GlobalTheory_T_exists_section_power_nonvanishing
 -- name    : GlobalTheory.T.exists_section_power_nonvanishing
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:36:13.289944+00:00
 -- url     : https://prove2.me/theorems/cd639f1b-5ee3-585e-8280-86661cb4ae3e

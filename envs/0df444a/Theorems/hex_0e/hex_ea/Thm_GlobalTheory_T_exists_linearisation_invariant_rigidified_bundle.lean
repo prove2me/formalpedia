@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_ea.Thm_GlobalTheory_T_exists_linearisation_invariant_rigidified_bundle
 -- name    : GlobalTheory.T.exists_linearisation_invariant_rigidified_bundle
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:23:58.168561+00:00
 -- url     : https://prove2.me/theorems/0eea588e-16ce-5154-b375-15a9e3af2133

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_ca.Thm_GlobalTheory_T_crystallineDeRhamRelation_natural_smoothLift_morphism
 -- name    : GlobalTheory.T.crystallineDeRhamRelation_natural_smoothLift_morphism
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:51:48.203484+00:00
 -- url     : https://prove2.me/theorems/e0ca2f5d-03ac-5053-b9d2-2f46208a7089

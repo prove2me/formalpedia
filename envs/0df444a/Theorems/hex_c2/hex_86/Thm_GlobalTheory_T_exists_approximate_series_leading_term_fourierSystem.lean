@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_86.Thm_GlobalTheory_T_exists_approximate_series_leading_term_fourierSystem
 -- name    : GlobalTheory.T.exists_approximate_series_leading_term_fourierSystem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:15:43.62686+00:00
 -- url     : https://prove2.me/theorems/c286ddfd-2899-58c6-b3f0-a7c25ed3e9e9

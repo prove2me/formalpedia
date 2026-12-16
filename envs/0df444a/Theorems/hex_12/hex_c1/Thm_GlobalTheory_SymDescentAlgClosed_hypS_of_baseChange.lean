@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_c1.Thm_GlobalTheory_SymDescentAlgClosed_hypS_of_baseChange
 -- name    : GlobalTheory.SymDescentAlgClosed.hypS_of_baseChange
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:21:34.775647+00:00
 -- url     : https://prove2.me/theorems/12c16464-a800-5b2a-bba8-913f854cb3f2

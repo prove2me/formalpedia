@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_d6.Thm_GlobalTheory_T_exists_invariant_projection
 -- name    : GlobalTheory.T.exists_invariant_projection
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:21:53.4683+00:00
 -- url     : https://prove2.me/theorems/b9d60eea-69e5-5d0f-8362-b02a5fd61440

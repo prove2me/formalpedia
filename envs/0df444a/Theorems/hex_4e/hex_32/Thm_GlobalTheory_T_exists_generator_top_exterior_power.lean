@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_32.Thm_GlobalTheory_T_exists_generator_top_exterior_power
 -- name    : GlobalTheory.T.exists_generator_top_exterior_power
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:17:47.369104+00:00
 -- url     : https://prove2.me/theorems/4e3235ae-51d1-5029-875f-a332ae66d8b2

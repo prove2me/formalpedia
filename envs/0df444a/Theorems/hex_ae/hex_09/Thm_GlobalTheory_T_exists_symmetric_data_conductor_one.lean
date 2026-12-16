@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_09.Thm_GlobalTheory_T_exists_symmetric_data_conductor_one
 -- name    : GlobalTheory.T.exists_symmetric_data_conductor_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:43:55.848952+00:00
 -- url     : https://prove2.me/theorems/ae09bd2f-091b-518a-b12f-f1fa0d514b00

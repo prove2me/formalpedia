@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_b0.Thm_GlobalTheory_T_depthLatticeGridRow_smul_mem_selfDualModulusShift
 -- name    : GlobalTheory.T.depthLatticeGridRow_smul_mem_selfDualModulusShift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:54:46.641314+00:00
 -- url     : https://prove2.me/theorems/96b0a2ad-d753-5832-9c42-1284919241f4

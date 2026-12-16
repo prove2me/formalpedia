@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_d1.Thm_GlobalTheory_T_exists_monHom_extension_openPart_field
 -- name    : GlobalTheory.T.exists_monHom_extension_openPart_field
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:32:51.278399+00:00
 -- url     : https://prove2.me/theorems/7bd17d46-f198-5d6c-84dc-ef7c27dbc2de

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_07.Thm_GlobalTheory_SymmetricJacobianSignature_mem_flagN
 -- name    : GlobalTheory.SymmetricJacobianSignature.mem_flagN
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:02:43.633116+00:00
 -- url     : https://prove2.me/theorems/ba073b85-ea3c-5c32-b23f-68f4419da26b

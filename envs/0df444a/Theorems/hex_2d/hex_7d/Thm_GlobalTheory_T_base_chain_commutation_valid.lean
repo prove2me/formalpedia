@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_7d.Thm_GlobalTheory_T_base_chain_commutation_valid
 -- name    : GlobalTheory.T.base_chain_commutation_valid
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:12:33.400508+00:00
 -- url     : https://prove2.me/theorems/2d7d032b-a4c3-5528-a16b-6d62fae7d3b6

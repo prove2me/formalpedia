@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_84.Thm_BleedFeed_ControlLimit_model_facts
 -- name    : BleedFeed.ControlLimit.model_facts
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-20T12:44:45.416252+00:00
 -- url     : https://prove2.me/theorems/f0847d6f-5e83-4e0f-8fd0-f34faf9f7807

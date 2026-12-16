@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_95.Thm_GlobalTheory_SummandEig_main_alt_alt
 -- name    : GlobalTheory.SummandEig.main_alt_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:20:55.20648+00:00
 -- url     : https://prove2.me/theorems/5495d5d3-c01a-57a6-ae22-37f229cd3904

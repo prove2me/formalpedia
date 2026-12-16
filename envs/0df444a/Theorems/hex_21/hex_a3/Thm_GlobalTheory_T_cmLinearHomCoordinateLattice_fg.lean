@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_a3.Thm_GlobalTheory_T_cmLinearHomCoordinateLattice_fg
 -- name    : GlobalTheory.T.cmLinearHomCoordinateLattice_fg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:35:23.117842+00:00
 -- url     : https://prove2.me/theorems/21a3caf3-dc29-5b42-8754-1972ed20d4ac

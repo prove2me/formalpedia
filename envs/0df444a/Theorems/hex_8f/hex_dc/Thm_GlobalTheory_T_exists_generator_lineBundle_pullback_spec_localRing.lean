@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_dc.Thm_GlobalTheory_T_exists_generator_lineBundle_pullback_spec_localRing
 -- name    : GlobalTheory.T.exists_generator_lineBundle_pullback_spec_localRing
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:18:24.270765+00:00
 -- url     : https://prove2.me/theorems/8fdc1ba5-c322-521e-9b22-fcd9ea71d113

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_80.Thm_GlobalTheory_T_completedHomLattice_modulus_depth_mem_shift
 -- name    : GlobalTheory.T.completedHomLattice_modulus_depth_mem_shift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:13:29.090179+00:00
 -- url     : https://prove2.me/theorems/df80c2e6-2c87-59d9-92c4-53ddfebca095

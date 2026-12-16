@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_1b.Thm_GlobalTheory_SizeSqIntegral_sz_nat_val
 -- name    : GlobalTheory.SizeSqIntegral.sz_nat_val
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T11:53:22.497428+00:00
 -- url     : https://prove2.me/theorems/ef1baffa-03dc-5130-8e5a-0127008741cc

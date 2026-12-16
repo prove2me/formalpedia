@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_95.Thm_GlobalTheory_LevelLast_lst_theta
 -- name    : GlobalTheory.LevelLast.lst_theta
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T14:09:19.390135+00:00
 -- url     : https://prove2.me/theorems/819513d8-2fd0-5ac6-9158-e4fab25f316a

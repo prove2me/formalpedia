@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_77.Thm_GlobalTheory_Poinc_polFn_cell_eq_min_integral
 -- name    : GlobalTheory.Poinc.polFn_cell_eq_min_integral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:08:02.872777+00:00
 -- url     : https://prove2.me/theorems/fa77d321-4f7d-5ec8-adf4-ab1fe6bf0dcc

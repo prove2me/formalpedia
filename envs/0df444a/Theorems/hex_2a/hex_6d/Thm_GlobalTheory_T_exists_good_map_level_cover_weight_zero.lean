@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_6d.Thm_GlobalTheory_T_exists_good_map_level_cover_weight_zero
 -- name    : GlobalTheory.T.exists_good_map_level_cover_weight_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:14:38.531926+00:00
 -- url     : https://prove2.me/theorems/2a6de87e-af33-59f3-aec3-9b30bcf64ea8

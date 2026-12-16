@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_f2.Thm_GlobalTheory_T_theta_fourth_power_under_isogeny
 -- name    : GlobalTheory.T.theta_fourth_power_under_isogeny
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:39:31.467353+00:00
 -- url     : https://prove2.me/theorems/97f28109-440e-5741-a3a8-aea0628274b5

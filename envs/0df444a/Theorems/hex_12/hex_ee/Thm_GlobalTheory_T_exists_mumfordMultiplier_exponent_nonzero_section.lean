@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_ee.Thm_GlobalTheory_T_exists_mumfordMultiplier_exponent_nonzero_section
 -- name    : GlobalTheory.T.exists_mumfordMultiplier_exponent_nonzero_section
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:26:51.228017+00:00
 -- url     : https://prove2.me/theorems/12ee29bd-95ff-5ff6-8d07-c4661ca887a4

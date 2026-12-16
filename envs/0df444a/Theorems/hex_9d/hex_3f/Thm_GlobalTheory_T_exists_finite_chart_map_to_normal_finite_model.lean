@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_3f.Thm_GlobalTheory_T_exists_finite_chart_map_to_normal_finite_model
 -- name    : GlobalTheory.T.exists_finite_chart_map_to_normal_finite_model
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:13:27.422195+00:00
 -- url     : https://prove2.me/theorems/9d3f8e18-7cdb-54fb-b3d5-656b6d81c26f

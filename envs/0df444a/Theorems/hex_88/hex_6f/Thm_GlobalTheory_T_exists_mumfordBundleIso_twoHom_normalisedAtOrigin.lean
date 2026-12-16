@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_6f.Thm_GlobalTheory_T_exists_mumfordBundleIso_twoHom_normalisedAtOrigin
 -- name    : GlobalTheory.T.exists_mumfordBundleIso_twoHom_normalisedAtOrigin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:29:20.66748+00:00
 -- url     : https://prove2.me/theorems/886f526a-a500-5434-8da6-cbc89a5e5c0b

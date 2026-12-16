@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_f9.Thm_GlobalTheory_T_exists_finiteType_subring_model_abelian_lineBundle
 -- name    : GlobalTheory.T.exists_finiteType_subring_model_abelian_lineBundle
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:14:59.820359+00:00
 -- url     : https://prove2.me/theorems/72f989cf-5a18-562e-b1d0-41cf59583acf

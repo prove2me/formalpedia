@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_38.Thm_GlobalTheory_T_exists_torus_factor_baseChange_field
 -- name    : GlobalTheory.T.exists_torus_factor_baseChange_field
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:41:43.106204+00:00
 -- url     : https://prove2.me/theorems/2e38211b-04ae-5737-8f4c-97658b6edfba

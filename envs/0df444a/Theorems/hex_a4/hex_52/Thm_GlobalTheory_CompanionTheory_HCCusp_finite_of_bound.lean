@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_52.Thm_GlobalTheory_CompanionTheory_HCCusp_finite_of_bound
 -- name    : GlobalTheory.CompanionTheory.HCCusp.finite_of_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T09:10:27.129555+00:00
 -- url     : https://prove2.me/theorems/a4528e76-348c-5a43-9170-0704b2f7d6c0

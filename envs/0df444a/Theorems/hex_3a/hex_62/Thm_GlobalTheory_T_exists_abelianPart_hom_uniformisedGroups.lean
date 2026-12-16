@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_62.Thm_GlobalTheory_T_exists_abelianPart_hom_uniformisedGroups
 -- name    : GlobalTheory.T.exists_abelianPart_hom_uniformisedGroups
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:58:55.046402+00:00
 -- url     : https://prove2.me/theorems/3a62cdc8-dbee-52bb-bf2b-2de139923415

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_13.Thm_GlobalTheory_T_exists_degenerationFactor_pairing_iso_pullback
 -- name    : GlobalTheory.T.exists_degenerationFactor_pairing_iso_pullback
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:06:24.362284+00:00
 -- url     : https://prove2.me/theorems/7213c023-e083-56c7-a090-224f3d9c4e27

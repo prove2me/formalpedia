@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_6d.Thm_GlobalTheory_T_exists_degenerationData_pullback_injective_localHom
 -- name    : GlobalTheory.T.exists_degenerationData_pullback_injective_localHom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:07:07.756568+00:00
 -- url     : https://prove2.me/theorems/d36d86e0-7d67-51e6-9b99-17a5ed4c14ec

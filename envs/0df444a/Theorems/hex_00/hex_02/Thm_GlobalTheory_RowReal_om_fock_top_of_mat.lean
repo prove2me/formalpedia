@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_02.Thm_GlobalTheory_RowReal_om_fock_top_of_mat
 -- name    : GlobalTheory.RowReal.om_fock_top_of_mat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T11:06:35.884667+00:00
 -- url     : https://prove2.me/theorems/0002f298-34d5-5b25-8d24-e9d8f9a269a9

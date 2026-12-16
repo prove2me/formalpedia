@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_1e.Thm_GlobalTheory_IntFrameDiag_integralFrame_transport
 -- name    : GlobalTheory.IntFrameDiag.integralFrame_transport
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-11T05:42:33.663485+00:00
 -- url     : https://prove2.me/theorems/d81e51f2-2575-562d-8a78-b1f681f6a347

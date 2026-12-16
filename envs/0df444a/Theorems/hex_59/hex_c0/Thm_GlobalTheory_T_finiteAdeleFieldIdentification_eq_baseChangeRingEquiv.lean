@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_c0.Thm_GlobalTheory_T_finiteAdeleFieldIdentification_eq_baseChangeRingEquiv
 -- name    : GlobalTheory.T.finiteAdeleFieldIdentification_eq_baseChangeRingEquiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:44:15.652484+00:00
 -- url     : https://prove2.me/theorems/59c0e89e-0242-5756-a57f-1d04f474c0af

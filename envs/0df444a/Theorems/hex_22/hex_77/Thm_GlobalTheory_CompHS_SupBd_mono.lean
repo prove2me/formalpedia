@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_77.Thm_GlobalTheory_CompHS_SupBd_mono
 -- name    : GlobalTheory.CompHS.SupBd.mono
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:19:27.964959+00:00
 -- url     : https://prove2.me/theorems/227784b5-c643-5799-8474-738b0367b2c5

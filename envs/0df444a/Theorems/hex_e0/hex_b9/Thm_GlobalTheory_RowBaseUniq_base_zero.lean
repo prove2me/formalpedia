@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_b9.Thm_GlobalTheory_RowBaseUniq_base_zero
 -- name    : GlobalTheory.RowBaseUniq.base_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T11:02:25.518001+00:00
 -- url     : https://prove2.me/theorems/e0b9abaf-a9ce-58af-8069-e4c80e550c8a

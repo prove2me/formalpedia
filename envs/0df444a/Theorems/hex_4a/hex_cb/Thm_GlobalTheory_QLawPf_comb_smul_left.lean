@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_cb.Thm_GlobalTheory_QLawPf_comb_smul_left
 -- name    : GlobalTheory.QLawPf.comb_smul_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T11:36:16.658681+00:00
 -- url     : https://prove2.me/theorems/4acbd49b-93dc-5a74-b67f-6bddf2e5a243

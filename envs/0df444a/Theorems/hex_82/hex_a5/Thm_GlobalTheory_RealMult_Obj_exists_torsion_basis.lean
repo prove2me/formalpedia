@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_a5.Thm_GlobalTheory_RealMult_Obj_exists_torsion_basis
 -- name    : GlobalTheory.RealMult.Obj.exists_torsion_basis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:50:13.046554+00:00
 -- url     : https://prove2.me/theorems/82a5094a-84fb-51f9-a2bb-389ad649e04a

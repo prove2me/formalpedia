@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_dc.Thm_GlobalTheory_T_dvr_arc_extension_generic_fibre
 -- name    : GlobalTheory.T.dvr_arc_extension_generic_fibre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:56:21.446289+00:00
 -- url     : https://prove2.me/theorems/1edc0a1b-4c93-5ad7-9119-6af145d34c9f

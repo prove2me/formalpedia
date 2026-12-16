@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_b1.Thm_GlobalTheory_T_exists_splitLocalPlaceData_at_splitPlace
 -- name    : GlobalTheory.T.exists_splitLocalPlaceData_at_splitPlace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T17:36:47.007802+00:00
 -- url     : https://prove2.me/theorems/feb18da6-ae9f-50df-aa0d-1ee65fae019c

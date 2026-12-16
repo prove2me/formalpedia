@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_9e.Thm_GlobalTheory_T_eq_of_same_expansion_thickening_open
 -- name    : GlobalTheory.T.eq_of_same_expansion_thickening_open
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:59:19.7435+00:00
 -- url     : https://prove2.me/theorems/9d9e52a6-5891-5c55-b865-ce133913c20c

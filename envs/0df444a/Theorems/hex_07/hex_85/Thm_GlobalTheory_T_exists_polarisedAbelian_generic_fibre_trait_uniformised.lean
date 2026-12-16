@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_85.Thm_GlobalTheory_T_exists_polarisedAbelian_generic_fibre_trait_uniformised
 -- name    : GlobalTheory.T.exists_polarisedAbelian_generic_fibre_trait_uniformised
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:34:28.198485+00:00
 -- url     : https://prove2.me/theorems/07852aa9-633f-5f94-9c56-496d211ffed0

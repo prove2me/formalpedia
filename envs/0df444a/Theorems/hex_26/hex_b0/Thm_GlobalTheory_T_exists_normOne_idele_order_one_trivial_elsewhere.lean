@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_b0.Thm_GlobalTheory_T_exists_normOne_idele_order_one_trivial_elsewhere
 -- name    : GlobalTheory.T.exists_normOne_idele_order_one_trivial_elsewhere
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T17:07:45.648078+00:00
 -- url     : https://prove2.me/theorems/26b058fc-f9a3-5c6f-aac0-241e12a5cb74

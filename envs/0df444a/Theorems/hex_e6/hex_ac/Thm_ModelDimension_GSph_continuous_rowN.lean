@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_ac.Thm_ModelDimension_GSph_continuous_rowN
 -- name    : ModelDimension.GSph.continuous_rowN
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:39:20.613046+00:00
 -- url     : https://prove2.me/theorems/e6aca054-7ce8-5584-a081-ab84fc734c7f

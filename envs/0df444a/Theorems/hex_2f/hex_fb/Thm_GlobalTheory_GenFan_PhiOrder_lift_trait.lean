@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_fb.Thm_GlobalTheory_GenFan_PhiOrder_lift_trait
 -- name    : GlobalTheory.GenFan.PhiOrder.lift_trait
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T12:53:52.850149+00:00
 -- url     : https://prove2.me/theorems/2ffbe2ff-249e-5d52-aad8-345080045fad

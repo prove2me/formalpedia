@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_b0.Thm_GlobalTheory_SplitComp_proj_tensCast_section
 -- name    : GlobalTheory.SplitComp.proj_tensCast_section
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:12:31.889069+00:00
 -- url     : https://prove2.me/theorems/7db0eea0-ab70-5fd7-8b73-65eb23018cdb

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_f8.Thm_GlobalTheory_SplitDegOnePow_fin_part
 -- name    : GlobalTheory.SplitDegOnePow.fin_part
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:07:36.329194+00:00
 -- url     : https://prove2.me/theorems/acf89cb4-3145-5398-92a4-366b0756f5fb

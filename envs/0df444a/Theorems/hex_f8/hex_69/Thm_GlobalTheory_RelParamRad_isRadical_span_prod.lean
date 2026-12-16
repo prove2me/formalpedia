@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_69.Thm_GlobalTheory_RelParamRad_isRadical_span_prod
 -- name    : GlobalTheory.RelParamRad.isRadical_span_prod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:55:36.86821+00:00
 -- url     : https://prove2.me/theorems/f86969ea-36a4-55c2-97cf-8ffe487eec25

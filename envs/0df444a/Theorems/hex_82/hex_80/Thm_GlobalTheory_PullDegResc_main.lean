@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_80.Thm_GlobalTheory_PullDegResc_main
 -- name    : GlobalTheory.PullDegResc.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:26:53.358492+00:00
 -- url     : https://prove2.me/theorems/828080cb-7ed3-545b-b954-553916543cc1

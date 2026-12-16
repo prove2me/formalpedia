@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_99.Thm_GlobalTheory_IsoFinExt_exists_finite_iso
 -- name    : GlobalTheory.IsoFinExt.exists_finite_iso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:31:30.706753+00:00
 -- url     : https://prove2.me/theorems/9899a1f8-9b06-5a90-9be6-454dfe0e0380

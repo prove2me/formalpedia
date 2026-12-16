@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_d3.Thm_GlobalTheory_FamTrace_Rows_main_alt_alt
 -- name    : GlobalTheory.FamTrace.Rows.main_alt_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:12:37.666997+00:00
 -- url     : https://prove2.me/theorems/5cd326f8-1471-5bb7-869d-962f94501e06

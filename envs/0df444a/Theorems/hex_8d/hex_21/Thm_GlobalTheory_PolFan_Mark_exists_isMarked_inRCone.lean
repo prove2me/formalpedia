@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_21.Thm_GlobalTheory_PolFan_Mark_exists_isMarked_inRCone
 -- name    : GlobalTheory.PolFan.Mark.exists_isMarked_inRCone
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T05:27:27.782601+00:00
 -- url     : https://prove2.me/theorems/8d21bd38-385b-51f5-9db2-f841b0d64516

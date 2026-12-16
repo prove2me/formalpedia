@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_a6.Thm_Formalism_MainNotions_G_CmpJ_PCmpLiftDesc_vsp_map
 -- name    : Formalism.MainNotions.G.CmpJ.PCmpLiftDesc.vsp_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:44:34.873225+00:00
 -- url     : https://prove2.me/theorems/94a6e509-5aea-595f-aa25-b523ac68b676

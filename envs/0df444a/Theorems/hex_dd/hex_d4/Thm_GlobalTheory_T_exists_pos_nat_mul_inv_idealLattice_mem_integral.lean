@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_d4.Thm_GlobalTheory_T_exists_pos_nat_mul_inv_idealLattice_mem_integral
 -- name    : GlobalTheory.T.exists_pos_nat_mul_inv_idealLattice_mem_integral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:33:52.546377+00:00
 -- url     : https://prove2.me/theorems/ddd41ad5-8a08-524f-9c38-da7b76ee3e97

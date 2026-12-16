@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_d7.Thm_GlobalTheory_FirstRowScalar_vac_scalar
 -- name    : GlobalTheory.FirstRowScalar.vac_scalar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T12:44:04.617485+00:00
 -- url     : https://prove2.me/theorems/59d783ae-a97d-5a5e-a521-91fecded5394

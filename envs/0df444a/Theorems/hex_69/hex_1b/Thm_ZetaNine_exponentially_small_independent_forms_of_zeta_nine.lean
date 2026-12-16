@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_1b.Thm_ZetaNine_exponentially_small_independent_forms_of_zeta_nine
 -- name    : ZetaNine.exponentially_small_independent_forms_of_zeta_nine
--- status  : Open
+-- status  : Proved
 -- author  : @Yuxuan Xu
 -- created : 2026-09-25T02:42:32.712136+00:00
 -- url     : https://prove2.me/theorems/691b1665-f122-47f7-a3e4-2c28a06055f2

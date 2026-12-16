@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_e8.Thm_GlobalTheory_MumCmp_TranslLev_exists_iso_translate_global
 -- name    : GlobalTheory.MumCmp.TranslLev.exists_iso_translate_global
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T08:52:12.707802+00:00
 -- url     : https://prove2.me/theorems/e5e8276f-fdce-52e7-95b5-79d969d77795

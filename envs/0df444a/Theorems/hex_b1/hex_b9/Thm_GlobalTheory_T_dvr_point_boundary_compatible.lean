@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_b9.Thm_GlobalTheory_T_dvr_point_boundary_compatible
 -- name    : GlobalTheory.T.dvr_point_boundary_compatible
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:53:38.867486+00:00
 -- url     : https://prove2.me/theorems/b1b99431-2a7e-59ac-8ef4-eda641fcd5fe

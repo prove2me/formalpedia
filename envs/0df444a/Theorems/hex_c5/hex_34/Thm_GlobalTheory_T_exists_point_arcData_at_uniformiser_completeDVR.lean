@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_34.Thm_GlobalTheory_T_exists_point_arcData_at_uniformiser_completeDVR
 -- name    : GlobalTheory.T.exists_point_arcData_at_uniformiser_completeDVR
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:29:59.168019+00:00
 -- url     : https://prove2.me/theorems/c534cbc9-1a97-5b70-8fcd-017ec7980949

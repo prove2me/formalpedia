@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_5b.Thm_GlobalTheory_T_exists_selfDual_lineLatticeTrace_at_place
 -- name    : GlobalTheory.T.exists_selfDual_lineLatticeTrace_at_place
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:32:11.167795+00:00
 -- url     : https://prove2.me/theorems/905ba490-3f85-5bf2-92c0-8d8f13d8797d

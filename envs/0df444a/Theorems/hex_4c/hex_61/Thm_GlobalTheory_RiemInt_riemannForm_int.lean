@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_61.Thm_GlobalTheory_RiemInt_riemannForm_int
 -- name    : GlobalTheory.RiemInt.riemannForm_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T11:02:46.358685+00:00
 -- url     : https://prove2.me/theorems/4c612fbc-f775-508f-8c40-be66941ac474

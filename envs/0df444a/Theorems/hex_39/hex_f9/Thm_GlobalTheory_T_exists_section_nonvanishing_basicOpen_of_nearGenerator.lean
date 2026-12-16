@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_f9.Thm_GlobalTheory_T_exists_section_nonvanishing_basicOpen_of_nearGenerator
 -- name    : GlobalTheory.T.exists_section_nonvanishing_basicOpen_of_nearGenerator
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:38:21.913102+00:00
 -- url     : https://prove2.me/theorems/39f96f3d-d779-5b80-9529-8c0c4ec80604

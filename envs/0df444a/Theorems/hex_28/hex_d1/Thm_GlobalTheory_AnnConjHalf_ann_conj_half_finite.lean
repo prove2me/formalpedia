@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_d1.Thm_GlobalTheory_AnnConjHalf_ann_conj_half_finite
 -- name    : GlobalTheory.AnnConjHalf.ann_conj_half_finite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-11T05:10:13.292487+00:00
 -- url     : https://prove2.me/theorems/28d13c14-51b5-5c43-b232-5ee5c0e4ddd5

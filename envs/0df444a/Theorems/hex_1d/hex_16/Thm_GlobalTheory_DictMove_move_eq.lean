@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_16.Thm_GlobalTheory_DictMove_move_eq
 -- name    : GlobalTheory.DictMove.move_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T22:39:09.445727+00:00
 -- url     : https://prove2.me/theorems/1d168a2a-506b-5659-8cb4-4db23cc9867b

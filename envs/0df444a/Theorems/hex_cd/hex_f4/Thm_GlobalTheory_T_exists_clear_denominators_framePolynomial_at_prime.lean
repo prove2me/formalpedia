@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_f4.Thm_GlobalTheory_T_exists_clear_denominators_framePolynomial_at_prime
 -- name    : GlobalTheory.T.exists_clear_denominators_framePolynomial_at_prime
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:05:32.426852+00:00
 -- url     : https://prove2.me/theorems/cdf41a0c-12f9-5175-b717-7d2b1af97220

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_bc.Thm_GlobalTheory_T_de_rham_rank_eq_cm_degree
 -- name    : GlobalTheory.T.de_rham_rank_eq_cm_degree
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:48:48.954756+00:00
 -- url     : https://prove2.me/theorems/d9bc696e-85d1-5655-a3b5-f0806cfb5fe9

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_6c.Thm_GlobalTheory_T_exists_local_normal_domain_finite_extension
 -- name    : GlobalTheory.T.exists_local_normal_domain_finite_extension
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:29:29.65966+00:00
 -- url     : https://prove2.me/theorems/476cc5c1-33f1-56be-a494-84b70428f589

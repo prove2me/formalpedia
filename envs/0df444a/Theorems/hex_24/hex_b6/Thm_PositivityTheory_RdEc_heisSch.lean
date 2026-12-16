@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_b6.Thm_PositivityTheory_RdEc_heisSch
 -- name    : PositivityTheory.RdEc.heisSch
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T09:24:25.193799+00:00
 -- url     : https://prove2.me/theorems/24b64db1-81cc-5770-8161-f6b288d8d4d3

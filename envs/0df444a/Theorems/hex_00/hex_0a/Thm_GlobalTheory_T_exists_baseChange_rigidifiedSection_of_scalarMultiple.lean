@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_0a.Thm_GlobalTheory_T_exists_baseChange_rigidifiedSection_of_scalarMultiple
 -- name    : GlobalTheory.T.exists_baseChange_rigidifiedSection_of_scalarMultiple
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:58:09.056654+00:00
 -- url     : https://prove2.me/theorems/000a4d8e-87d9-5a04-8bfd-da331265a4ab

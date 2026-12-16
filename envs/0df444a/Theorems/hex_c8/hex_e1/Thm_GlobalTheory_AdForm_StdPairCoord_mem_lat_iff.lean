@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_e1.Thm_GlobalTheory_AdForm_StdPairCoord_mem_lat_iff
 -- name    : GlobalTheory.AdForm.StdPairCoord.mem_lat_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:26:42.062403+00:00
 -- url     : https://prove2.me/theorems/c8e1da1a-d461-57bf-b1e3-7573cc75dee4

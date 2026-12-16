@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_ba.Thm_GlobalTheory_T_constant_vectors_lieBasis_of_complex_arc
 -- name    : GlobalTheory.T.constant_vectors_lieBasis_of_complex_arc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T00:33:11.732595+00:00
 -- url     : https://prove2.me/theorems/15ba13f4-7c0a-5179-af6b-eb8bf678d7c3

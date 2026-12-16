@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_e3.Thm_GlobalTheory_RealMult_Obj_exists_isPullBy
 -- name    : GlobalTheory.RealMult.Obj.exists_isPullBy
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:30:07.993489+00:00
 -- url     : https://prove2.me/theorems/4fe3b83a-b2b6-5cb0-8453-dae62106fd57

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_98.Thm_GlobalTheory_HeightTop_Ties_ordTies_of_pins
 -- name    : GlobalTheory.HeightTop.Ties.ordTies_of_pins
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T04:37:25.009854+00:00
 -- url     : https://prove2.me/theorems/cd9831ac-23f4-5d70-bb16-71bf07bf9d60

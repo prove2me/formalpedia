@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_1b.Thm_GlobalTheory_T_degreeOneFamily_term_eq_psi_thetaValue_character
 -- name    : GlobalTheory.T.degreeOneFamily_term_eq_psi_thetaValue_character
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:54:13.449398+00:00
 -- url     : https://prove2.me/theorems/ed1bfd25-0d19-577c-be8a-f2590c34ee00

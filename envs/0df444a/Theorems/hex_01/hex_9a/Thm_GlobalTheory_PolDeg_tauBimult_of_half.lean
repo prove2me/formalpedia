@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_9a.Thm_GlobalTheory_PolDeg_tauBimult_of_half
 -- name    : GlobalTheory.PolDeg.tauBimult_of_half
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:07:34.250547+00:00
 -- url     : https://prove2.me/theorems/019a9104-a484-5305-9b0c-18918c8b953a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_5d.Thm_GlobalTheory_T_diagUniformizerBlock_eq_diagonal_pow_mul_integralGL
 -- name    : GlobalTheory.T.diagUniformizerBlock_eq_diagonal_pow_mul_integralGL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:55:19.268849+00:00
 -- url     : https://prove2.me/theorems/c15db1d2-2080-56c0-a84f-b569814e9063

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_0f.Thm_GlobalTheory_T_dvr_arc_extension_of_mono
 -- name    : GlobalTheory.T.dvr_arc_extension_of_mono
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:08:29.324182+00:00
 -- url     : https://prove2.me/theorems/6c0f6358-8d6e-5595-8d12-8ee8203e50d0

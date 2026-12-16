@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_53.Thm_GlobalTheory_SplitProj_proj_of_nonSplit
 -- name    : GlobalTheory.SplitProj.proj_of_nonSplit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:03:41.262358+00:00
 -- url     : https://prove2.me/theorems/1d53e9dd-7040-5691-ae63-50ad087c942f

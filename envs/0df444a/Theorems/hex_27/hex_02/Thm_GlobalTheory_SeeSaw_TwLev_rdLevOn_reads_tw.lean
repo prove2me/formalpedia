@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_02.Thm_GlobalTheory_SeeSaw_TwLev_rdLevOn_reads_tw
 -- name    : GlobalTheory.SeeSaw.TwLev.rdLevOn_reads_tw
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T11:34:06.739652+00:00
 -- url     : https://prove2.me/theorems/2702cb69-78f4-5861-9fde-afe263ce1a6c

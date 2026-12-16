@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_ac.Thm_GlobalTheory_FamTrace_lastRow_cong_of_keepsPairs
 -- name    : GlobalTheory.FamTrace.lastRow_cong_of_keepsPairs
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T12:23:58.815692+00:00
 -- url     : https://prove2.me/theorems/40acecf8-c157-5e2e-a4a9-df575e82ebd5

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_49.Thm_GlobalTheory_LatTorus_lat_span
 -- name    : GlobalTheory.LatTorus.lat_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:20:34.57869+00:00
 -- url     : https://prove2.me/theorems/f149d820-7be0-505c-90dc-363fbf4571f1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_77.Thm_GlobalTheory_LatAway_exists_awayScale
 -- name    : GlobalTheory.LatAway.exists_awayScale
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-11T06:51:46.349024+00:00
 -- url     : https://prove2.me/theorems/a777c9cf-edbf-5903-9fa6-2c49d4b83806

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_bd.Thm_GlobalTheory_T_config_A_triple_theta_lift
 -- name    : GlobalTheory.T.config_A_triple_theta_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:47:49.065623+00:00
 -- url     : https://prove2.me/theorems/c8bdeaf2-fe65-5084-ac8e-41d276873a3b

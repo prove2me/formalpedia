@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_b6.Thm_GlobalTheory_T_exists_gridCosetData_eq_weilCosetVectors
 -- name    : GlobalTheory.T.exists_gridCosetData_eq_weilCosetVectors
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:18:46.396048+00:00
 -- url     : https://prove2.me/theorems/d4b65e88-fe4c-5154-bca8-e7fa5f3ce462

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_d7.Thm_GlobalTheory_T_exists_iso_refinements_same_polarised
 -- name    : GlobalTheory.T.exists_iso_refinements_same_polarised
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:27:01.90337+00:00
 -- url     : https://prove2.me/theorems/47d7b915-1f7e-51ab-bdac-6818e3251ac7

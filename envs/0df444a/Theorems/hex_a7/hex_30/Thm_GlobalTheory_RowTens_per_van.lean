@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_30.Thm_GlobalTheory_RowTens_per_van
 -- name    : GlobalTheory.RowTens.per_van
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T11:14:26.545071+00:00
 -- url     : https://prove2.me/theorems/a730644e-f155-5ca6-bd89-3913e5feac71

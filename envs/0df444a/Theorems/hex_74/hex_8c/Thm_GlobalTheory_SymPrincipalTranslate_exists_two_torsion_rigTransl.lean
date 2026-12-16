@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_8c.Thm_GlobalTheory_SymPrincipalTranslate_exists_two_torsion_rigTransl
 -- name    : GlobalTheory.SymPrincipalTranslate.exists_two_torsion_rigTransl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:21:26.563117+00:00
 -- url     : https://prove2.me/theorems/748c5b81-81be-52d0-bab7-a40b98c8ce57

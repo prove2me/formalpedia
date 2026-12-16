@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_ab.Thm_GlobalTheory_RosatiDescent_lbIso_act_descent
 -- name    : GlobalTheory.RosatiDescent.lbIso_act_descent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T11:07:05.697959+00:00
 -- url     : https://prove2.me/theorems/d7ab4385-cb88-5545-9207-7921e21ea4d0

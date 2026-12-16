@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_64.Thm_GlobalTheory_T_even_cubical_tensor_posDef_form_positive
 -- name    : GlobalTheory.T.even_cubical_tensor_posDef_form_positive
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:01:31.124506+00:00
 -- url     : https://prove2.me/theorems/f5640cf6-df61-59cc-b3f5-bee9868cedde

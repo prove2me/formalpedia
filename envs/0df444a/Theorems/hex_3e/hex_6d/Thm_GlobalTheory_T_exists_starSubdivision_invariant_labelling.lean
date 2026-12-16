@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_6d.Thm_GlobalTheory_T_exists_starSubdivision_invariant_labelling
 -- name    : GlobalTheory.T.exists_starSubdivision_invariant_labelling
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:40:35.721909+00:00
 -- url     : https://prove2.me/theorems/3e6d85e6-c5c5-5271-8d36-bb0882f19a6e

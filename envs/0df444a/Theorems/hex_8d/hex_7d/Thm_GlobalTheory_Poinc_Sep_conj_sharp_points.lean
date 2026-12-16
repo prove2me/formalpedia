@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_7d.Thm_GlobalTheory_Poinc_Sep_conj_sharp_points
 -- name    : GlobalTheory.Poinc.Sep.conj_sharp_points
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T09:57:33.92097+00:00
 -- url     : https://prove2.me/theorems/8d7d4a67-b112-50b4-9cb0-86dd0712d995

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_82.Thm_GlobalTheory_T_definiteNode_cartan_orthonormalBasis_allPlaces
 -- name    : GlobalTheory.T.definiteNode_cartan_orthonormalBasis_allPlaces
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T17:38:38.484311+00:00
 -- url     : https://prove2.me/theorems/2e820e17-6b64-52af-a4ea-1887ed2f7795

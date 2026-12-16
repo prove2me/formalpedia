@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_5a.Thm_GlobalTheory_T_exists_nsmul_annihilator_half_mem_standardHom
 -- name    : GlobalTheory.T.exists_nsmul_annihilator_half_mem_standardHom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:26:39.662983+00:00
 -- url     : https://prove2.me/theorems/245a4b52-702e-5ee8-bc11-f3d4747bf31a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_90.Thm_GlobalTheory_T_deformation_class_pullback_eq_constant_add_eps
 -- name    : GlobalTheory.T.deformation_class_pullback_eq_constant_add_eps
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:52:29.375226+00:00
 -- url     : https://prove2.me/theorems/34905450-89b2-58a1-9c24-d6dd8d9ea71c

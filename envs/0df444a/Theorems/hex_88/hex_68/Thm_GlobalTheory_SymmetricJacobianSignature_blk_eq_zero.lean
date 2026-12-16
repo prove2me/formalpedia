@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_68.Thm_GlobalTheory_SymmetricJacobianSignature_blk_eq_zero
 -- name    : GlobalTheory.SymmetricJacobianSignature.blk_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:21:03.728539+00:00
 -- url     : https://prove2.me/theorems/88688f0b-fd53-5471-bdf5-7201a5888d95

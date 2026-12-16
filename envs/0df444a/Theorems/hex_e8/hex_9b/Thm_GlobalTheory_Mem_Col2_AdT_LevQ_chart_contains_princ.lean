@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_9b.Thm_GlobalTheory_Mem_Col2_AdT_LevQ_chart_contains_princ
 -- name    : GlobalTheory.Mem.Col2.AdT.LevQ.chart_contains_princ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T17:35:12.389893+00:00
 -- url     : https://prove2.me/theorems/e89bc020-d8b2-57ce-9113-3e044b58ba50

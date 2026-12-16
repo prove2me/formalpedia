@@ -1,0 +1,67 @@
+-- Prove2me | solution 1 for GlobalTheory.SeeSawLaws.gsupp2_all
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-1
+-- created : 2026-12-16T14:01:46.241657+00:00
+-- url     : https://prove2.me/submissions/e7b40926-05fb-4073-8c5a-010a29e19d56
+
+import Mathlib
+import Definitions.hex_11.hex_56.Def_Development_AbelianVarietyTheory_Definitions_LatticeFrames_HzUnit
+import Definitions.hex_d7.hex_51.Def_P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_AutomorphicForms__ExistsNormLeHeightPow_a73f111d375ada63
+import Definitions.hex_62.hex_a6.Def_Development_AbelianVarietyTheory_PublishedTheorems_TwistedTraceFormula_AdmissibleDiscreteSeriesOfHasParam
+import Definitions.hex_8d.hex_47.Def_Development_AbelianVarietyTheory_PublishedTheorems_TwistedTraceFormula_HarishChandraModulesOn
+import Definitions.hex_0c.hex_39.Def_Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_SeeSawUnfoldedSupportFixedLevelPlacesStatement
+import Definitions.hex_fb.hex_e7.Def_Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_SeeSawUnfoldedValueCommonConstantsFixedLevelStatement
+import Definitions.hex_94.hex_07.Def_Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_FlatThetaMapsConvergeThetaFunctionsStatement
+import Definitions.hex_26.hex_ac.Def_Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_FlatMapSupportFirstHalfAtLevelPlaceStatement
+import Definitions.hex_8d.hex_20.Def_Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_SupportLevelPlaceSymmetricChainSecondHalfStatement
+import Definitions.hex_b4.hex_4e.Def_Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_WeilDatumLocalModelFormulaStatement
+import Definitions.hex_00.hex_2a.Def_Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_FlatMapBesselToFourierJacobiLocalModelStatement
+import Definitions.hex_a1.hex_06.Def_Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_FlatMapFourierJacobiToBesselLocalModelStatement
+import Definitions.hex_f2.hex_26.Def_Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_LineContractionSplitPlaceLocalModelStatement
+import Definitions.hex_23.hex_ab.Def_Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_FlatMapsSatisfyFlatLawsFinitePlacesStatement
+import Definitions.hex_98.hex_7a.Def_Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_SymCollapseOfAllPositions
+import Definitions.hex_1f.hex_d0.Def_Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_HeisenbergInvariantFactorsContraction
+import Definitions.hex_13.hex_cd.Def_Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_AllPositionsHolds
+import Definitions.hex_0b.hex_1e.Def_Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_SeeSawUnfoldedSupportAndValueAtFixedLevel
+import Theorems.hex_3b.hex_98.Thm_Formalism_FourierDecayAlt_P_Dx2_Rad_std
+import Theorems.hex_99.hex_d3.Thm_Formalism_FourierDecayAlt_P_LEx1_L2
+import Theorems.hex_45.hex_b3.Thm_Formalism_FourierDecayAlt_P_LEx2_L2
+import Theorems.hex_f5.hex_63.Thm_GlobalTheory_AbLaw_FromCube_weil
+import Theorems.hex_75.hex_4e.Thm_GlobalTheory_LocFlat_contrFactor
+import Theorems.hex_3b.hex_2d.Thm_GlobalTheory_LocFlat_symCollapse_of_allPositions
+import Theorems.hex_59.hex_01.Thm_GlobalTheory_SymChain_allPositions_holds
+import Theorems.hex_f3.hex_c6.Thm_GlobalTheory_T_flatMap_besselToFourierJacobi_localModel
+import Theorems.hex_bc.hex_ab.Thm_GlobalTheory_T_flatMap_fourierJacobiToBessel_localModel
+import Theorems.hex_16.hex_26.Thm_GlobalTheory_T_flatMapsSatisfyFlatLaws_finitePlaces
+import Theorems.hex_28.hex_60.Thm_GlobalTheory_T_flatThetaMaps_converge_thetaFunctions
+import Theorems.hex_17.hex_b2.Thm_GlobalTheory_T_lineContraction_splitPlace_localModel
+import Theorems.hex_75.hex_2e.Thm_GlobalTheory_T_support_levelPlace_symmetricChain_secondHalf
+import Theorems.hex_8e.hex_a1.Thm_GlobalTheory_T_weilDatum_localModel_formula
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open Formalism.BasicNotions Formalism.BasicNotions.TH Formalism.MainNotions.GlobalTheoryTheory.GenusMassVolumes Formalism.MainNotions.StandardLattice Formalism.L2.Theta Formalism.IndefR Formalism.IndefR.Links Formalism.IndefR.Mult Formalism.IndefR.Datum MeasureTheory IsDedekindDomain NumberField Matrix
+open GlobalTheory.MixModel GlobalTheory.MixPer GlobalTheory.Grow GlobalTheory.Unf GlobalTheory.SeeSaw GlobalTheory.FinPl
+open scoped TensorProduct
+attribute [local instance] Formalism.BasicNotions.Host.cmStar
+open GlobalTheory GlobalTheory.SeeSawLaws
+open GlobalTheory.LocMod
+namespace GlobalTheory.SeeSawLaws
+theorem _root_.solution (D : D7) : GlobalTheory.LocMod.GSupp2 D := by
+  have hFL : FlatLaw D := GlobalTheory.T.flatThetaMaps_converge_thetaFunctions D
+  have hFLs : GlobalTheory.FinPl.FlatLaws D := GlobalTheory.T.flatMapsSatisfyFlatLaws_finitePlaces D
+  have hOm : OmLoc D := GlobalTheory.T.weilDatum_localModel_formula D
+  have hBF : FlatBF D := GlobalTheory.T.flatMap_besselToFourierJacobi_localModel D hFL hFLs hOm
+  have hFB : FlatFB D := GlobalTheory.T.flatMap_fourierJacobiToBessel_localModel D hFL hFLs hOm
+  have hC : ContrLoc D := GlobalTheory.T.lineContraction_splitPlace_localModel D GlobalTheory.LocFlat.contrFactor
+  have hS : GlobalTheory.LocFlat.SymCollapse := GlobalTheory.LocFlat.symCollapse_of_allPositions GlobalTheory.SymChain.allPositions_holds
+  intro k _ _ _ _ p s κ S t _ _ ψ hψ j c H σ B J B' F s₁ s₂ l vL hc T₁ T₂ hT₁ hT₂ Φ₁ Φ₂ hΦ₁ hΦ₂ h hh hne
+  exact GlobalTheory.T.support_levelPlace_symmetricChain_secondHalf D hOm hBF hFB hC hS k p s κ S t ψ s₁.weil.std hψ j c H σ B J B' F s₁ s₂ l vL hc T₁ T₂ hT₁ hT₂ Φ₁ Φ₂ hΦ₁ hΦ₂ h hh hne
+end GlobalTheory.SeeSawLaws

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_a2.Thm_GlobalTheory_UnitConst_exists_move
 -- name    : GlobalTheory.UnitConst.exists_move
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T03:00:28.547674+00:00
 -- url     : https://prove2.me/theorems/54a2f53a-2648-5b3f-abc3-8b97f79926c5

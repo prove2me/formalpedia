@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_39.Thm_PositivityTheory_Tls2_Pl_stokesOnVariety
 -- name    : PositivityTheory.Tls2.Pl.stokesOnVariety
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:14:29.738786+00:00
 -- url     : https://prove2.me/theorems/37390633-4f1a-5a28-be64-f1482787fa06

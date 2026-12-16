@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_b9.Thm_GlobalTheory_WeylShift_mem_weyl_add_one
 -- name    : GlobalTheory.WeylShift.mem_weyl_add_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T13:46:39.644723+00:00
 -- url     : https://prove2.me/theorems/beb96fe4-9329-5593-a4f2-42b7e14802ea

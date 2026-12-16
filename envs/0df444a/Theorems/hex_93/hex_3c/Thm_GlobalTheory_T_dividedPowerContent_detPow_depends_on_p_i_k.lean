@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_3c.Thm_GlobalTheory_T_dividedPowerContent_detPow_depends_on_p_i_k
 -- name    : GlobalTheory.T.dividedPowerContent_detPow_depends_on_p_i_k
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:52:43.023793+00:00
 -- url     : https://prove2.me/theorems/933c198c-7ce6-5500-ae98-685d56893f84

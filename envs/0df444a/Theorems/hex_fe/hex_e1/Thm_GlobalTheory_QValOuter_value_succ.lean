@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_e1.Thm_GlobalTheory_QValOuter_value_succ
 -- name    : GlobalTheory.QValOuter.value_succ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:37:08.295943+00:00
 -- url     : https://prove2.me/theorems/fee17a19-9b33-5554-92eb-861b571ecec3

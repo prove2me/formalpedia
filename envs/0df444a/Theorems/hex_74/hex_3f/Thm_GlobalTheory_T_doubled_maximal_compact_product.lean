@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_3f.Thm_GlobalTheory_T_doubled_maximal_compact_product
 -- name    : GlobalTheory.T.doubled_maximal_compact_product
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:52:46.556922+00:00
 -- url     : https://prove2.me/theorems/743f3164-1305-501f-94b3-82ff65b3998c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_59.Thm_GlobalTheory_PrincSubring_kerAlong_of_pull
 -- name    : GlobalTheory.PrincSubring.kerAlong_of_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:19:11.621703+00:00
 -- url     : https://prove2.me/theorems/38596ad9-c664-54de-887d-ae710ecec0dd

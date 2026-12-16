@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_6f.Thm_GlobalTheory_T_exists_twisted_simplicial_star_label
 -- name    : GlobalTheory.T.exists_twisted_simplicial_star_label
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:44:48.339495+00:00
 -- url     : https://prove2.me/theorems/886f1743-7b2b-52cb-bc59-34c19e83578e

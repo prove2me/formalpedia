@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_3c.Thm_GlobalTheory_FinPl_flatFB_om_shift
 -- name    : GlobalTheory.FinPl.flatFB_om_shift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T14:05:13.157378+00:00
 -- url     : https://prove2.me/theorems/e13cf53b-691c-50f5-a29d-351c5ce88ef2

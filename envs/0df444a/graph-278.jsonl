@@ -95314,22 +95314,22 @@
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp08_k3282", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "UnconditionalPebbling.prop_4_2_indep_ceiling", "child": "UnconditionalPebblingCore_8EJRFV", "via": ["solution", "statement"]}
 {"parent": "UnconditionalPebbling.pebStep_from_oneTwo", "child": "UnconditionalPebblingCore_8EJRFV", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.LatFull.CMInt.exists_coeff_denom_intWt", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsClearDenominatorsFramePolynomialAtPrimeStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.LatFull.CMInt.exists_coeff_denom_intWt", "child": "GlobalTheory.LocalQuad.HermClass.Congr.det", "via": ["statement"]}
-{"parent": "GlobalTheory.LatFull.CMInt.exists_coeff_denom_intWt", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_ToKnownTheoremsOf", "via": ["statement"]}
-{"parent": "GlobalTheory.LatFull.CMInt.exists_coeff_denom_intWt", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_FgIntOfForallIsIntegral", "via": ["statement"]}
-{"parent": "GlobalTheory.LatFull.CMInt.exists_coeff_denom_intWt", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_Divisors__IsLogCanonicalMultipleCanonical_ba147a4b1805030e", "via": ["statement"]}
-{"parent": "GlobalTheory.LatFull.CMInt.exists_coeff_denom_intWt", "child": "GlobalTheory.UnipotentInvariant.BiInvariant.transpose", "via": ["statement"]}
-{"parent": "GlobalTheory.LatFull.CMInt.exists_coeff_denom_intWt", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_CuspIso", "via": ["statement"]}
-{"parent": "GlobalTheory.LatFull.CMInt.exists_coeff_denom_intWt", "child": "Development_AbelianVarietyTheory_Definitions_CMLattices_IntegralOf", "via": ["statement"]}
-{"parent": "GlobalTheory.LatFull.CMInt.exists_coeff_denom_intWt", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_P22", "via": ["statement"]}
-{"parent": "GlobalTheory.LatFull.CMInt.exists_coeff_denom_intWt", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_Divisors__CrysToDRBijective_ca93d872d6a16924", "via": ["statement"]}
-{"parent": "GlobalTheory.LatFull.CMInt.exists_coeff_denom_intWt", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_WellChosen", "via": ["statement"]}
-{"parent": "GlobalTheory.LatFull.CMInt.exists_coeff_denom_intWt", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_FramePolynomialCoeffIntegralAlmostAllPrimesStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.LatFull.CMInt.exists_coeff_denom_intWt", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsCommonDenomFramePolynomialsCmPoint", "via": ["statement"]}
-{"parent": "GlobalTheory.LatFull.CMInt.exists_coeff_denom_intWt", "child": "ReciprocityTheory.L2DbarEstimates.Y.b", "via": ["statement"]}
-{"parent": "GlobalTheory.LatFull.CMInt.exists_coeff_denom_intWt", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_Divisors__DenseInterior_23def473f6482931", "via": ["statement"]}
-{"parent": "GlobalTheory.LatFull.CMInt.exists_coeff_denom_intWt", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_Divisors__GeometricallyConnectedOfIsIsoRestrict_f3ea578707b0384e", "via": ["statement"]}
+{"parent": "GlobalTheory.LatFull.CMInt.exists_coeff_denom_intWt", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsClearDenominatorsFramePolynomialAtPrimeStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.LatFull.CMInt.exists_coeff_denom_intWt", "child": "GlobalTheory.LocalQuad.HermClass.Congr.det", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.LatFull.CMInt.exists_coeff_denom_intWt", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_ToKnownTheoremsOf", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.LatFull.CMInt.exists_coeff_denom_intWt", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_FgIntOfForallIsIntegral", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.LatFull.CMInt.exists_coeff_denom_intWt", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_Divisors__IsLogCanonicalMultipleCanonical_ba147a4b1805030e", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.LatFull.CMInt.exists_coeff_denom_intWt", "child": "GlobalTheory.UnipotentInvariant.BiInvariant.transpose", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.LatFull.CMInt.exists_coeff_denom_intWt", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_CuspIso", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.LatFull.CMInt.exists_coeff_denom_intWt", "child": "Development_AbelianVarietyTheory_Definitions_CMLattices_IntegralOf", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.LatFull.CMInt.exists_coeff_denom_intWt", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_P22", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.LatFull.CMInt.exists_coeff_denom_intWt", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_Divisors__CrysToDRBijective_ca93d872d6a16924", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.LatFull.CMInt.exists_coeff_denom_intWt", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_WellChosen", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.LatFull.CMInt.exists_coeff_denom_intWt", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_FramePolynomialCoeffIntegralAlmostAllPrimesStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.LatFull.CMInt.exists_coeff_denom_intWt", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsCommonDenomFramePolynomialsCmPoint", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.LatFull.CMInt.exists_coeff_denom_intWt", "child": "ReciprocityTheory.L2DbarEstimates.Y.b", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.LatFull.CMInt.exists_coeff_denom_intWt", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_Divisors__DenseInterior_23def473f6482931", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.LatFull.CMInt.exists_coeff_denom_intWt", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_Divisors__GeometricallyConnectedOfIsIsoRestrict_f3ea578707b0384e", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp08_k3283", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp09_k1466", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp07_k3469", "child": "GoldbachSieve", "via": ["solution", "statement"]}
@@ -95612,130 +95612,130 @@
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp07_k3426", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "QuantumMarginalMonogamy.three_qubit_acin_marginal_and_polygon_identities", "child": "QuantumMarginalMonogamy_8NZR4H", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp09_k1496", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.LatModel.HalfLower.corr_lower", "child": "Development_AbelianVarietyTheory_BlockTheory_DivisorBase_PolarisationModuleIndex", "via": ["statement"]}
-{"parent": "GlobalTheory.LatModel.HalfLower.corr_lower", "child": "GlobalTheory.FrameFinite.Det.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.LatModel.HalfLower.corr_lower", "child": "GlobalTheory.UU.CubWeil.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.LatModel.HalfLower.corr_lower", "child": "ReciprocityTheory.ChartRestriction.G.Geo.Tor.LBIso.symm", "via": ["statement"]}
-{"parent": "GlobalTheory.LatModel.HalfLower.corr_lower", "child": "GlobalTheory.IsAlgebraicIn.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.LatModel.HalfLower.corr_lower", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_PolarizationFormsCommensurable", "via": ["statement"]}
-{"parent": "GlobalTheory.LatModel.HalfLower.corr_lower", "child": "GlobalTheory.FlagTan.IsShift.baseChange", "via": ["statement"]}
-{"parent": "GlobalTheory.LatModel.HalfLower.corr_lower", "child": "Formalism.BaseCaseIdentities.OrdGE.X", "via": ["statement"]}
-{"parent": "GlobalTheory.LatModel.HalfLower.corr_lower", "child": "GlobalTheory.SiegelPointUnique.TriplePB.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.LatModel.HalfLower.corr_lower", "child": "GlobalTheory.KTrivSpread.TrivAlong.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.LatModel.HalfLower.corr_lower", "child": "GlobalTheory.PowUnif.IsHolFamily.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.LatModel.HalfLower.corr_lower", "child": "GlobalTheory.RepUniq.Same.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.LatModel.HalfLower.corr_lower", "child": "GlobalTheory.FlagTan.IsWedgeOrd.baseChange", "via": ["statement"]}
-{"parent": "GlobalTheory.LatModel.HalfLower.corr_lower", "child": "GlobalTheory.DeRham.IsLieImage.baseChange", "via": ["statement"]}
-{"parent": "GlobalTheory.LatModel.HalfLower.corr_lower", "child": "GlobalTheory.IsSymplecticBasis.baseChange", "via": ["statement"]}
-{"parent": "GlobalTheory.LatModel.HalfLower.corr_lower", "child": "GlobalTheory.Published.HasseNorm.cm", "via": ["statement"]}
-{"parent": "GlobalTheory.LatModel.HalfLower.corr_lower", "child": "GlobalTheory.ThetaCocycle.PullsBack.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.LatModel.HalfLower.corr_lower", "child": "GlobalTheory.IsQuasiRegularSeq.baseChange", "via": ["statement"]}
-{"parent": "GlobalTheory.LatModel.HalfLower.corr_lower", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsPolFormBaseChange", "via": ["statement"]}
-{"parent": "GlobalTheory.LatModel.HalfLower.corr_lower", "child": "GlobalTheory.IntegralExpansion.SecIsMul.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.LatModel.HalfLower.corr_lower", "child": "GlobalTheory.SepPoints.SameGerms.symm", "via": ["statement"]}
-{"parent": "GlobalTheory.LatModel.HalfLower.corr_lower", "child": "ReciprocityTheory.L2DbarEstimates.SmoothR.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.LatModel.HalfLower.corr_lower", "child": "GlobalTheory.ComplexPointsGroup.IsContFamily.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.LatModel.HalfLower.corr_lower", "child": "GlobalTheory.FlagTan.IsTanFrame.baseChange", "via": ["statement"]}
-{"parent": "GlobalTheory.LatModel.HalfLower.corr_lower", "child": "GlobalTheory.FrameCmp.TraitCmp.symm", "via": ["statement"]}
-{"parent": "GlobalTheory.LatModel.HalfLower.corr_lower", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_WedgeOrdVpBaseChangeOfNeBot", "via": ["statement"]}
-{"parent": "GlobalTheory.LatModel.HalfLower.corr_lower", "child": "GlobalTheory.FormalValue.HasCoords.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.LatModel.HalfLower.corr_lower", "child": "GlobalTheory.TUniq.GeoGood.symm", "via": ["statement"]}
-{"parent": "GlobalTheory.LatModel.HalfLower.corr_lower", "child": "GlobalTheory.UU.InK.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.LatModel.HalfLower.corr_lower", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_JetAnalytic", "via": ["statement"]}
-{"parent": "GlobalTheory.LatModel.HalfLower.corr_lower", "child": "GlobalTheory.AbLaw.CechOne.IsCocycle.diag", "via": ["statement"]}
-{"parent": "GlobalTheory.LatModel.HalfLower.corr_lower", "child": "GlobalTheory.RepUniq.Same.symm", "via": ["statement"]}
-{"parent": "GlobalTheory.LatModel.HalfLower.corr_lower", "child": "GlobalTheory.SS.Translates.Ext.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.LatModel.HalfLower.corr_lower", "child": "GlobalTheory.HolHom.HolAt.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.LatModel.HalfLower.corr_lower", "child": "GlobalTheory.IsPolynomialFunction.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.LatModel.HalfLower.corr_lower", "child": "GlobalTheory.ThetaAffineGlue.IsMap.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.LatModel.HalfLower.corr_lower", "child": "GlobalTheory.DeRham.IsKSValue.baseChange", "via": ["statement"]}
-{"parent": "GlobalTheory.LatModel.HalfLower.corr_lower", "child": "GlobalTheory.PerfectPairing.Val.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.LatModel.HalfLower.corr_lower", "child": "GlobalTheory.Ex.RealAt.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.LatModel.HalfLower.corr_lower", "child": "GlobalTheory.FlagTan.IsWedgeVal.baseChange", "via": ["statement"]}
-{"parent": "GlobalTheory.LatModel.HalfLower.corr_lower", "child": "GlobalTheory.TrivSubscheme.TrivOver.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.LatModel.HalfLower.corr_lower", "child": "GlobalTheory.SS.ArcInf.Rel.symm", "via": ["statement"]}
-{"parent": "GlobalTheory.LatModel.HalfLower.corr_lower", "child": "GlobalTheory.GenSystem.Rel.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.LatModel.HalfLower.corr_lower", "child": "GlobalTheory.AbLaw.CubeGen.TrivAt.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.LatModel.HalfLower.corr_lower", "child": "GlobalTheory.TrivSubscheme.LocTrivOver.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.LatModel.HalfLower.corr_lower", "child": "GlobalTheory.FamSiegel.baseChange", "via": ["statement"]}
-{"parent": "GlobalTheory.LatModel.HalfLower.corr_lower", "child": "GlobalTheory.RigidGeneric.Agr.symm", "via": ["statement"]}
-{"parent": "GlobalTheory.LatModel.HalfLower.corr_lower", "child": "GlobalTheory.FlagTan.IsVert.baseChange", "via": ["statement"]}
-{"parent": "GlobalTheory.LatModel.HalfLower.corr_lower", "child": "GlobalTheory.IsAdicFamily.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.LatModel.HalfLower.corr_lower", "child": "GlobalTheory.MemKL.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.LatModel.HalfLower.corr_lower", "child": "GlobalTheory.SecRingIso.Corresp.symm", "via": ["statement"]}
-{"parent": "GlobalTheory.LatModel.HalfLower.corr_lower", "child": "GlobalTheory.TorusConst.Glue.symm", "via": ["statement"]}
-{"parent": "GlobalTheory.LatModel.HalfLower.corr_lower", "child": "GlobalTheory.AbelianExp.HolOn.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.LatModel.HalfLower.corr_lower", "child": "GlobalTheory.UU.IsCPMap.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.LatModel.HalfLower.corr_lower", "child": "GlobalTheory.ZM.UnivProp.TBy.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.LatModel.HalfLower.corr_lower", "child": "Development_AbelianVarietyTheory_Proofs_DegenerationProofs_ExistsProjectiveModel", "via": ["statement"]}
-{"parent": "GlobalTheory.LatModel.HalfLower.corr_lower", "child": "GlobalTheory.ZM.TMap.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.LatModel.HalfLower.corr_lower", "child": "GlobalTheory.VB.IsCohSub.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.LatModel.HalfLower.corr_lower", "child": "GlobalTheory.ZJ.KerSubgroup.Rel.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.LatModel.HalfLower.corr_lower", "child": "GlobalTheory.KerPow.LocGen.baseChange", "via": ["statement"]}
-{"parent": "GlobalTheory.LatModel.HalfLower.corr_lower", "child": "GlobalTheory.FlagTan.IsJacVal.baseChange", "via": ["statement"]}
-{"parent": "GlobalTheory.LatModel.HalfLower.corr_lower", "child": "ReciprocityTheory.ChartRestriction.G.Geo.Tor.IsGrpPullback.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.LatModel.HalfLower.corr_lower", "child": "GlobalTheory.DedekindExt.Agree.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.LatModel.HalfLower.corr_lower", "child": "GlobalTheory.FlagTan.IsKS.baseChange", "via": ["statement"]}
-{"parent": "GlobalTheory.LatModel.HalfLower.corr_lower", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_Divisors__CrysToDRBijective_ca93d872d6a16924", "via": ["statement"]}
-{"parent": "GlobalTheory.LatModel.HalfLower.corr_lower", "child": "GlobalTheory.KeyFam.LamIs.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.LatModel.HalfLower.corr_lower", "child": "GlobalTheory.FormalPoint.HasCoords.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.LatModel.HalfLower.corr_lower", "child": "GlobalTheory.Reg.Reframe.baseChange", "via": ["statement"]}
-{"parent": "GlobalTheory.LatModel.HalfLower.corr_lower", "child": "GlobalTheory.SS.FrobSub.Raises.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.LatModel.HalfLower.corr_lower", "child": "GlobalTheory.ZV.ActsBy.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.LatModel.HalfLower.corr_lower", "child": "GlobalTheory.ShFam.Amb.cm", "via": ["statement"]}
-{"parent": "GlobalTheory.LatModel.HalfLower.corr_lower", "child": "GlobalTheory.RepUniq.Frame.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.LatModel.HalfLower.corr_lower", "child": "GlobalTheory.Specialise.Specializes.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.LatModel.HalfLower.corr_lower", "child": "GlobalTheory.KnownTwist.IsTranslate.baseChange", "via": ["statement"]}
-{"parent": "GlobalTheory.LatModel.HalfLower.corr_lower", "child": "GlobalTheory.RelExp.HolAt.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.LatModel.HalfLower.corr_lower", "child": "GlobalTheory.FrameCmp.Cmp.symm", "via": ["statement"]}
-{"parent": "GlobalTheory.LatModel.HalfLower.corr_lower", "child": "GlobalTheory.SS.FrobLB.Fix.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.LatModel.HalfLower.corr_lower", "child": "GlobalTheory.ZM.NearBuild.FibData.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.LatModel.HalfLower.corr_lower", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_CmEllipticCurveIsPureHodgeEndomorphismBaseChange", "via": ["statement"]}
-{"parent": "GlobalTheory.LatModel.HalfLower.corr_lower", "child": "GlobalTheory.SpecialTorsion.Killed.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.LatModel.HalfLower.corr_lower", "child": "GlobalTheory.KeyFam.GeomInt.baseChange", "via": ["statement"]}
-{"parent": "GlobalTheory.LatModel.HalfLower.corr_lower", "child": "GlobalTheory.GtBaseChange.HasWeight.baseChange", "via": ["statement"]}
-{"parent": "GlobalTheory.LatModel.HalfLower.corr_lower", "child": "ReciprocityTheory.ChartRestriction.G.Geo.Tor.ArcWit.baseChange", "via": ["statement"]}
-{"parent": "GlobalTheory.LatModel.HalfLower.corr_lower", "child": "GlobalTheory.PolSpread.GrpModel.baseChange", "via": ["statement"]}
-{"parent": "GlobalTheory.LatModel.HalfLower.corr_lower", "child": "GlobalTheory.Unif.PolyStep.Rel.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.LatModel.HalfLower.corr_lower", "child": "GlobalTheory.FamRep.IsTM.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.LatModel.HalfLower.corr_lower", "child": "GlobalTheory.PureType.IsHomFamily.baseChange", "via": ["statement"]}
-{"parent": "GlobalTheory.LatModel.HalfLower.corr_lower", "child": "GlobalTheory.IsGradedMap.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.LatModel.HalfLower.corr_lower", "child": "GlobalTheory.SecRingIso.Corresp.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.LatModel.HalfLower.corr_lower", "child": "GlobalTheory.SegreCoord.Loc.baseChange", "via": ["statement"]}
-{"parent": "GlobalTheory.LatModel.HalfLower.corr_lower", "child": "GlobalTheory.FlagTan.IsJacOrd.baseChange", "via": ["statement"]}
-{"parent": "GlobalTheory.LatModel.HalfLower.corr_lower", "child": "GlobalTheory.LevelTheta.Above.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.LatModel.HalfLower.corr_lower", "child": "GlobalTheory.LocLift.IsExp.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.LatModel.HalfLower.corr_lower", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_Divisors__PeriodComparison_70ce16d2ffafd38f", "via": ["statement"]}
-{"parent": "GlobalTheory.LatModel.HalfLower.corr_lower", "child": "ReciprocityTheory.PGsh.a0", "via": ["statement"]}
-{"parent": "GlobalTheory.LatModel.HalfLower.corr_lower", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_Divisors__ExistsCrystalPairing_2ad229ba9dec169c", "via": ["statement"]}
-{"parent": "GlobalTheory.LatModel.HalfLower.corr_lower", "child": "GlobalTheory.EvenTriv.Compat.ev", "via": ["statement"]}
-{"parent": "GlobalTheory.LatModel.HalfLower.corr_lower", "child": "GlobalTheory.ThetaFn.HasAnConst.act", "via": ["statement"]}
-{"parent": "GlobalTheory.LatModel.HalfLower.corr_lower", "child": "GlobalTheory.AddLaw.Proportional.symm", "via": ["statement"]}
-{"parent": "GlobalTheory.LatModel.HalfLower.corr_lower", "child": "Development_AbelianVarietyTheory_BlockTheory_DivisorBase_ConjugateOrderData", "via": ["statement"]}
-{"parent": "GlobalTheory.LatModel.HalfLower.corr_lower", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_Divisors__TateUnramifiedOfTorsionUnramified_0b5d84df6035189c", "via": ["statement"]}
-{"parent": "GlobalTheory.LatModel.HalfLower.corr_lower", "child": "GlobalTheory.KeyFam.SameLam.IsProd.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.LatModel.HalfLower.corr_lower", "child": "GlobalTheory.LevQuot.SemiTwist.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.LatModel.HalfLower.corr_lower", "child": "GlobalTheory.IsBicharacter.baseChange", "via": ["statement"]}
-{"parent": "GlobalTheory.LatModel.HalfLower.corr_lower", "child": "GlobalTheory.AutFin.Acts.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.LatModel.HalfLower.corr_lower", "child": "GlobalTheory.FlagTan.IsDef.baseChange", "via": ["statement"]}
-{"parent": "GlobalTheory.LatModel.HalfLower.corr_lower", "child": "GlobalTheory.RigidGeneric.Pulls.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.LatModel.HalfLower.corr_lower", "child": "Formalism.GradedWeylDivisibility.CoeffHom.algebraMap", "via": ["statement"]}
-{"parent": "GlobalTheory.LatModel.HalfLower.corr_lower", "child": "GlobalTheory.UU.RedOnto.Coords.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.LatModel.HalfLower.corr_lower", "child": "GlobalTheory.IsRigFrame.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.LatModel.HalfLower.corr_lower", "child": "GlobalTheory.Degen.FormalEmb.Rel.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.LatModel.HalfLower.corr_lower", "child": "GlobalTheory.MapToProj.Propor.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.LatModel.HalfLower.corr_lower", "child": "GlobalTheory.SepPoints.SameGerms.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.LatModel.HalfLower.corr_lower", "child": "GlobalTheory.WeilCube.IsRatio.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.LatModel.HalfLower.corr_lower", "child": "GlobalTheory.LocalQuad.HermClass.Congr.symm", "via": ["statement"]}
-{"parent": "GlobalTheory.LatModel.HalfLower.corr_lower", "child": "GlobalTheory.IsPerfectBicharacter.baseChange", "via": ["statement"]}
-{"parent": "GlobalTheory.LatModel.HalfLower.corr_lower", "child": "GlobalTheory.PureType.IsHomFamily.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.LatModel.HalfLower.corr_lower", "child": "GlobalTheory.HolHom.IsDerivAt.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.LatModel.HalfLower.corr_lower", "child": "GlobalTheory.ThetaSpecialise.IsPull.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.LatModel.HalfLower.corr_lower", "child": "ReciprocityTheory.L2DbarEstimates.CkR.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.LatModel.HalfLower.corr_lower", "child": "GlobalTheory.ZM.Coord.baseChange", "via": ["statement"]}
-{"parent": "GlobalTheory.LatModel.HalfLower.corr_lower", "child": "GlobalTheory.TUniq.Compat.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.LatModel.HalfLower.corr_lower", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_IsPlaceRing", "via": ["statement"]}
-{"parent": "GlobalTheory.LatModel.HalfLower.corr_lower", "child": "GlobalTheory.ZH.RatModel.IsHom.comp", "via": ["statement"]}
+{"parent": "GlobalTheory.LatModel.HalfLower.corr_lower", "child": "Development_AbelianVarietyTheory_BlockTheory_DivisorBase_PolarisationModuleIndex", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.LatModel.HalfLower.corr_lower", "child": "GlobalTheory.FrameFinite.Det.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.LatModel.HalfLower.corr_lower", "child": "GlobalTheory.UU.CubWeil.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.LatModel.HalfLower.corr_lower", "child": "ReciprocityTheory.ChartRestriction.G.Geo.Tor.LBIso.symm", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.LatModel.HalfLower.corr_lower", "child": "GlobalTheory.IsAlgebraicIn.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.LatModel.HalfLower.corr_lower", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_PolarizationFormsCommensurable", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.LatModel.HalfLower.corr_lower", "child": "GlobalTheory.FlagTan.IsShift.baseChange", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.LatModel.HalfLower.corr_lower", "child": "Formalism.BaseCaseIdentities.OrdGE.X", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.LatModel.HalfLower.corr_lower", "child": "GlobalTheory.SiegelPointUnique.TriplePB.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.LatModel.HalfLower.corr_lower", "child": "GlobalTheory.KTrivSpread.TrivAlong.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.LatModel.HalfLower.corr_lower", "child": "GlobalTheory.PowUnif.IsHolFamily.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.LatModel.HalfLower.corr_lower", "child": "GlobalTheory.RepUniq.Same.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.LatModel.HalfLower.corr_lower", "child": "GlobalTheory.FlagTan.IsWedgeOrd.baseChange", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.LatModel.HalfLower.corr_lower", "child": "GlobalTheory.DeRham.IsLieImage.baseChange", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.LatModel.HalfLower.corr_lower", "child": "GlobalTheory.IsSymplecticBasis.baseChange", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.LatModel.HalfLower.corr_lower", "child": "GlobalTheory.Published.HasseNorm.cm", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.LatModel.HalfLower.corr_lower", "child": "GlobalTheory.ThetaCocycle.PullsBack.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.LatModel.HalfLower.corr_lower", "child": "GlobalTheory.IsQuasiRegularSeq.baseChange", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.LatModel.HalfLower.corr_lower", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsPolFormBaseChange", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.LatModel.HalfLower.corr_lower", "child": "GlobalTheory.IntegralExpansion.SecIsMul.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.LatModel.HalfLower.corr_lower", "child": "GlobalTheory.SepPoints.SameGerms.symm", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.LatModel.HalfLower.corr_lower", "child": "ReciprocityTheory.L2DbarEstimates.SmoothR.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.LatModel.HalfLower.corr_lower", "child": "GlobalTheory.ComplexPointsGroup.IsContFamily.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.LatModel.HalfLower.corr_lower", "child": "GlobalTheory.FlagTan.IsTanFrame.baseChange", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.LatModel.HalfLower.corr_lower", "child": "GlobalTheory.FrameCmp.TraitCmp.symm", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.LatModel.HalfLower.corr_lower", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_WedgeOrdVpBaseChangeOfNeBot", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.LatModel.HalfLower.corr_lower", "child": "GlobalTheory.FormalValue.HasCoords.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.LatModel.HalfLower.corr_lower", "child": "GlobalTheory.TUniq.GeoGood.symm", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.LatModel.HalfLower.corr_lower", "child": "GlobalTheory.UU.InK.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.LatModel.HalfLower.corr_lower", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_JetAnalytic", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.LatModel.HalfLower.corr_lower", "child": "GlobalTheory.AbLaw.CechOne.IsCocycle.diag", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.LatModel.HalfLower.corr_lower", "child": "GlobalTheory.RepUniq.Same.symm", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.LatModel.HalfLower.corr_lower", "child": "GlobalTheory.SS.Translates.Ext.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.LatModel.HalfLower.corr_lower", "child": "GlobalTheory.HolHom.HolAt.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.LatModel.HalfLower.corr_lower", "child": "GlobalTheory.IsPolynomialFunction.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.LatModel.HalfLower.corr_lower", "child": "GlobalTheory.ThetaAffineGlue.IsMap.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.LatModel.HalfLower.corr_lower", "child": "GlobalTheory.DeRham.IsKSValue.baseChange", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.LatModel.HalfLower.corr_lower", "child": "GlobalTheory.PerfectPairing.Val.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.LatModel.HalfLower.corr_lower", "child": "GlobalTheory.Ex.RealAt.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.LatModel.HalfLower.corr_lower", "child": "GlobalTheory.FlagTan.IsWedgeVal.baseChange", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.LatModel.HalfLower.corr_lower", "child": "GlobalTheory.TrivSubscheme.TrivOver.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.LatModel.HalfLower.corr_lower", "child": "GlobalTheory.SS.ArcInf.Rel.symm", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.LatModel.HalfLower.corr_lower", "child": "GlobalTheory.GenSystem.Rel.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.LatModel.HalfLower.corr_lower", "child": "GlobalTheory.AbLaw.CubeGen.TrivAt.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.LatModel.HalfLower.corr_lower", "child": "GlobalTheory.TrivSubscheme.LocTrivOver.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.LatModel.HalfLower.corr_lower", "child": "GlobalTheory.FamSiegel.baseChange", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.LatModel.HalfLower.corr_lower", "child": "GlobalTheory.RigidGeneric.Agr.symm", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.LatModel.HalfLower.corr_lower", "child": "GlobalTheory.FlagTan.IsVert.baseChange", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.LatModel.HalfLower.corr_lower", "child": "GlobalTheory.IsAdicFamily.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.LatModel.HalfLower.corr_lower", "child": "GlobalTheory.MemKL.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.LatModel.HalfLower.corr_lower", "child": "GlobalTheory.SecRingIso.Corresp.symm", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.LatModel.HalfLower.corr_lower", "child": "GlobalTheory.TorusConst.Glue.symm", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.LatModel.HalfLower.corr_lower", "child": "GlobalTheory.AbelianExp.HolOn.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.LatModel.HalfLower.corr_lower", "child": "GlobalTheory.UU.IsCPMap.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.LatModel.HalfLower.corr_lower", "child": "GlobalTheory.ZM.UnivProp.TBy.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.LatModel.HalfLower.corr_lower", "child": "Development_AbelianVarietyTheory_Proofs_DegenerationProofs_ExistsProjectiveModel", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.LatModel.HalfLower.corr_lower", "child": "GlobalTheory.ZM.TMap.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.LatModel.HalfLower.corr_lower", "child": "GlobalTheory.VB.IsCohSub.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.LatModel.HalfLower.corr_lower", "child": "GlobalTheory.ZJ.KerSubgroup.Rel.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.LatModel.HalfLower.corr_lower", "child": "GlobalTheory.KerPow.LocGen.baseChange", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.LatModel.HalfLower.corr_lower", "child": "GlobalTheory.FlagTan.IsJacVal.baseChange", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.LatModel.HalfLower.corr_lower", "child": "ReciprocityTheory.ChartRestriction.G.Geo.Tor.IsGrpPullback.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.LatModel.HalfLower.corr_lower", "child": "GlobalTheory.DedekindExt.Agree.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.LatModel.HalfLower.corr_lower", "child": "GlobalTheory.FlagTan.IsKS.baseChange", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.LatModel.HalfLower.corr_lower", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_Divisors__CrysToDRBijective_ca93d872d6a16924", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.LatModel.HalfLower.corr_lower", "child": "GlobalTheory.KeyFam.LamIs.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.LatModel.HalfLower.corr_lower", "child": "GlobalTheory.FormalPoint.HasCoords.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.LatModel.HalfLower.corr_lower", "child": "GlobalTheory.Reg.Reframe.baseChange", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.LatModel.HalfLower.corr_lower", "child": "GlobalTheory.SS.FrobSub.Raises.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.LatModel.HalfLower.corr_lower", "child": "GlobalTheory.ZV.ActsBy.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.LatModel.HalfLower.corr_lower", "child": "GlobalTheory.ShFam.Amb.cm", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.LatModel.HalfLower.corr_lower", "child": "GlobalTheory.RepUniq.Frame.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.LatModel.HalfLower.corr_lower", "child": "GlobalTheory.Specialise.Specializes.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.LatModel.HalfLower.corr_lower", "child": "GlobalTheory.KnownTwist.IsTranslate.baseChange", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.LatModel.HalfLower.corr_lower", "child": "GlobalTheory.RelExp.HolAt.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.LatModel.HalfLower.corr_lower", "child": "GlobalTheory.FrameCmp.Cmp.symm", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.LatModel.HalfLower.corr_lower", "child": "GlobalTheory.SS.FrobLB.Fix.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.LatModel.HalfLower.corr_lower", "child": "GlobalTheory.ZM.NearBuild.FibData.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.LatModel.HalfLower.corr_lower", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_CmEllipticCurveIsPureHodgeEndomorphismBaseChange", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.LatModel.HalfLower.corr_lower", "child": "GlobalTheory.SpecialTorsion.Killed.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.LatModel.HalfLower.corr_lower", "child": "GlobalTheory.KeyFam.GeomInt.baseChange", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.LatModel.HalfLower.corr_lower", "child": "GlobalTheory.GtBaseChange.HasWeight.baseChange", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.LatModel.HalfLower.corr_lower", "child": "ReciprocityTheory.ChartRestriction.G.Geo.Tor.ArcWit.baseChange", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.LatModel.HalfLower.corr_lower", "child": "GlobalTheory.PolSpread.GrpModel.baseChange", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.LatModel.HalfLower.corr_lower", "child": "GlobalTheory.Unif.PolyStep.Rel.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.LatModel.HalfLower.corr_lower", "child": "GlobalTheory.FamRep.IsTM.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.LatModel.HalfLower.corr_lower", "child": "GlobalTheory.PureType.IsHomFamily.baseChange", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.LatModel.HalfLower.corr_lower", "child": "GlobalTheory.IsGradedMap.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.LatModel.HalfLower.corr_lower", "child": "GlobalTheory.SecRingIso.Corresp.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.LatModel.HalfLower.corr_lower", "child": "GlobalTheory.SegreCoord.Loc.baseChange", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.LatModel.HalfLower.corr_lower", "child": "GlobalTheory.FlagTan.IsJacOrd.baseChange", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.LatModel.HalfLower.corr_lower", "child": "GlobalTheory.LevelTheta.Above.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.LatModel.HalfLower.corr_lower", "child": "GlobalTheory.LocLift.IsExp.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.LatModel.HalfLower.corr_lower", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_Divisors__PeriodComparison_70ce16d2ffafd38f", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.LatModel.HalfLower.corr_lower", "child": "ReciprocityTheory.PGsh.a0", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.LatModel.HalfLower.corr_lower", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_Divisors__ExistsCrystalPairing_2ad229ba9dec169c", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.LatModel.HalfLower.corr_lower", "child": "GlobalTheory.EvenTriv.Compat.ev", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.LatModel.HalfLower.corr_lower", "child": "GlobalTheory.ThetaFn.HasAnConst.act", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.LatModel.HalfLower.corr_lower", "child": "GlobalTheory.AddLaw.Proportional.symm", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.LatModel.HalfLower.corr_lower", "child": "Development_AbelianVarietyTheory_BlockTheory_DivisorBase_ConjugateOrderData", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.LatModel.HalfLower.corr_lower", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_Divisors__TateUnramifiedOfTorsionUnramified_0b5d84df6035189c", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.LatModel.HalfLower.corr_lower", "child": "GlobalTheory.KeyFam.SameLam.IsProd.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.LatModel.HalfLower.corr_lower", "child": "GlobalTheory.LevQuot.SemiTwist.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.LatModel.HalfLower.corr_lower", "child": "GlobalTheory.IsBicharacter.baseChange", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.LatModel.HalfLower.corr_lower", "child": "GlobalTheory.AutFin.Acts.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.LatModel.HalfLower.corr_lower", "child": "GlobalTheory.FlagTan.IsDef.baseChange", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.LatModel.HalfLower.corr_lower", "child": "GlobalTheory.RigidGeneric.Pulls.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.LatModel.HalfLower.corr_lower", "child": "Formalism.GradedWeylDivisibility.CoeffHom.algebraMap", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.LatModel.HalfLower.corr_lower", "child": "GlobalTheory.UU.RedOnto.Coords.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.LatModel.HalfLower.corr_lower", "child": "GlobalTheory.IsRigFrame.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.LatModel.HalfLower.corr_lower", "child": "GlobalTheory.Degen.FormalEmb.Rel.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.LatModel.HalfLower.corr_lower", "child": "GlobalTheory.MapToProj.Propor.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.LatModel.HalfLower.corr_lower", "child": "GlobalTheory.SepPoints.SameGerms.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.LatModel.HalfLower.corr_lower", "child": "GlobalTheory.WeilCube.IsRatio.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.LatModel.HalfLower.corr_lower", "child": "GlobalTheory.LocalQuad.HermClass.Congr.symm", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.LatModel.HalfLower.corr_lower", "child": "GlobalTheory.IsPerfectBicharacter.baseChange", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.LatModel.HalfLower.corr_lower", "child": "GlobalTheory.PureType.IsHomFamily.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.LatModel.HalfLower.corr_lower", "child": "GlobalTheory.HolHom.IsDerivAt.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.LatModel.HalfLower.corr_lower", "child": "GlobalTheory.ThetaSpecialise.IsPull.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.LatModel.HalfLower.corr_lower", "child": "ReciprocityTheory.L2DbarEstimates.CkR.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.LatModel.HalfLower.corr_lower", "child": "GlobalTheory.ZM.Coord.baseChange", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.LatModel.HalfLower.corr_lower", "child": "GlobalTheory.TUniq.Compat.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.LatModel.HalfLower.corr_lower", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_IsPlaceRing", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.LatModel.HalfLower.corr_lower", "child": "GlobalTheory.ZH.RatModel.IsHom.comp", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp08_k3331", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "QuantumMarginalMonogamy.three_qubit_midpoint_and_tangle_duality", "child": "QuantumMarginalMonogamy_8NZR4H", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp09_k1506", "child": "GoldbachSieve", "via": ["solution", "statement"]}

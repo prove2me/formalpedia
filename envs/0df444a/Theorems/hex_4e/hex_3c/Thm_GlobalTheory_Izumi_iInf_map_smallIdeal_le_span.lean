@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_3c.Thm_GlobalTheory_Izumi_iInf_map_smallIdeal_le_span
 -- name    : GlobalTheory.Izumi.iInf_map_smallIdeal_le_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T03:28:49.321484+00:00
 -- url     : https://prove2.me/theorems/4e3c8717-a337-59ed-b036-2ce9cc0b9806

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_37.Thm_GlobalTheory_FlatCore_flatDegree_of_steps
 -- name    : GlobalTheory.FlatCore.flatDegree_of_steps
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T10:55:34.279106+00:00
 -- url     : https://prove2.me/theorems/4937044b-5f4a-5fd6-8e8d-58364b3d10e7

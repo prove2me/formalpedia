@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_c8.Thm_GlobalTheory_AwayMat_xiAt_cong
 -- name    : GlobalTheory.AwayMat.xiAt_cong
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:45:59.933762+00:00
 -- url     : https://prove2.me/theorems/6ac8edbf-9392-5697-b7dd-63bafd5d43a7

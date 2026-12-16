@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_9f.Thm_GlobalTheory_SmallExact_rayLeC
 -- name    : GlobalTheory.SmallExact.rayLeC
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T11:55:52.695544+00:00
 -- url     : https://prove2.me/theorems/0c9f2151-0d21-58e1-b6c6-69e0edce652c

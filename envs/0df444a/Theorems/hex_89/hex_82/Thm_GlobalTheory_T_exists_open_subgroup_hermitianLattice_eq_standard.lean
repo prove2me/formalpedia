@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_82.Thm_GlobalTheory_T_exists_open_subgroup_hermitianLattice_eq_standard
 -- name    : GlobalTheory.T.exists_open_subgroup_hermitianLattice_eq_standard
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:34:52.970333+00:00
 -- url     : https://prove2.me/theorems/89826e96-de6e-559c-8d6b-fc9db2e7fb7c

@@ -44209,17 +44209,17 @@
 {"parent": "SplitPMSGame.observation_1", "child": "SplitPMSGame_IsCoreAlloc", "via": ["solution", "statement"]}
 {"parent": "SplitPMSGame.observation_2", "child": "SplitPMSGame_IsCoreAlloc", "via": ["solution", "statement"]}
 {"parent": "SplitPMSGame.observation_2", "child": "SplitPMSGame_unitGame", "via": ["solution", "statement"]}
-{"parent": "SplitPMSGame.pmsGame_totallyBalanced", "child": "SplitPMSGame_IsCoreAlloc", "via": ["statement"]}
-{"parent": "SplitPMSGame.pmsGame_totallyBalanced", "child": "SplitPMSGame_pmsCost", "via": ["statement"]}
+{"parent": "SplitPMSGame.pmsGame_totallyBalanced", "child": "SplitPMSGame_IsCoreAlloc", "via": ["solution", "statement"]}
+{"parent": "SplitPMSGame.pmsGame_totallyBalanced", "child": "SplitPMSGame_pmsCost", "via": ["solution", "statement"]}
 {"parent": "SplitPMSGame.proposition_A_1", "child": "SplitPMSGame_unitGame", "via": ["solution", "statement"]}
 {"parent": "SplitPMSGame.theorem_1", "child": "SplitPMSGame_marginalInc", "via": ["solution", "statement"]}
 {"parent": "SplitPMSGame.theorem_1", "child": "SplitPMSGame_pmsCost", "via": ["solution", "statement"]}
-{"parent": "SplitPMSGame.theorem_2", "child": "SplitPMSGame_IsCoreAlloc", "via": ["statement"]}
-{"parent": "SplitPMSGame.theorem_2", "child": "SplitPMSGame_unitGame", "via": ["statement"]}
-{"parent": "SplitPMSGame.theorem_3", "child": "SplitPMSGame_ConstrainedTotallyBalanced", "via": ["statement"]}
-{"parent": "SplitPMSGame.theorem_3", "child": "SplitPMSGame_IsCoreAlloc", "via": ["statement"]}
-{"parent": "SplitPMSGame.theorem_3", "child": "SplitPMSGame_pmsCost", "via": ["statement"]}
-{"parent": "SplitPMSGame.theorem_3", "child": "SplitPMSGame_ucbGame", "via": ["statement"]}
+{"parent": "SplitPMSGame.theorem_2", "child": "SplitPMSGame_IsCoreAlloc", "via": ["solution", "statement"]}
+{"parent": "SplitPMSGame.theorem_2", "child": "SplitPMSGame_unitGame", "via": ["solution", "statement"]}
+{"parent": "SplitPMSGame.theorem_3", "child": "SplitPMSGame_ConstrainedTotallyBalanced", "via": ["solution", "statement"]}
+{"parent": "SplitPMSGame.theorem_3", "child": "SplitPMSGame_IsCoreAlloc", "via": ["solution", "statement"]}
+{"parent": "SplitPMSGame.theorem_3", "child": "SplitPMSGame_pmsCost", "via": ["solution", "statement"]}
+{"parent": "SplitPMSGame.theorem_3", "child": "SplitPMSGame_ucbGame", "via": ["solution", "statement"]}
 {"parent": "SplitPMSGame_marginalInc", "child": "SplitPMSGame_pmsCost", "via": ["statement"]}
 {"parent": "SplitPMSGame_pmsCost", "child": "SplitPMSGame_sptCost", "via": ["statement"]}
 {"parent": "SplitPMSGame_ucbGame", "child": "SplitPMSGame_sptCost", "via": ["statement"]}
@@ -54162,31 +54162,31 @@
 {"parent": "StrategicNRM_Instance", "child": "StrategicNRM_PoissonCrowd", "via": ["statement"]}
 {"parent": "StrategicNRM_Mechanism", "child": "StrategicNRM_Instance", "via": ["statement"]}
 {"parent": "StrategicNRM_Virtual", "child": "StrategicNRM_Fluid", "via": ["statement"]}
-{"parent": "StrategicObfuscation.claim_threshold", "child": "StrategicObfuscation_IsDetection", "via": ["statement"]}
-{"parent": "StrategicObfuscation.claim_threshold", "child": "StrategicObfuscation_IsEffort", "via": ["statement"]}
-{"parent": "StrategicObfuscation.claim_threshold", "child": "StrategicObfuscation_sigmaBarOne", "via": ["statement"]}
-{"parent": "StrategicObfuscation.claim_threshold", "child": "StrategicObfuscation_sigmaBarTwo", "via": ["statement"]}
+{"parent": "StrategicObfuscation.claim_threshold", "child": "StrategicObfuscation_IsDetection", "via": ["solution", "statement"]}
+{"parent": "StrategicObfuscation.claim_threshold", "child": "StrategicObfuscation_IsEffort", "via": ["solution", "statement"]}
+{"parent": "StrategicObfuscation.claim_threshold", "child": "StrategicObfuscation_sigmaBarOne", "via": ["solution", "statement"]}
+{"parent": "StrategicObfuscation.claim_threshold", "child": "StrategicObfuscation_sigmaBarTwo", "via": ["solution", "statement"]}
 {"parent": "StrategicObfuscation.effort_monotone", "child": "StrategicObfuscation_IsDetection", "via": ["solution", "statement"]}
 {"parent": "StrategicObfuscation.effort_monotone", "child": "StrategicObfuscation_IsEffort", "via": ["solution", "statement"]}
-{"parent": "StrategicObfuscation.example_backfire", "child": "StrategicObfuscation_IsDetection", "via": ["statement"]}
-{"parent": "StrategicObfuscation.example_backfire", "child": "StrategicObfuscation_IsEffort", "via": ["statement"]}
-{"parent": "StrategicObfuscation.example_backfire", "child": "StrategicObfuscation_IsEquilibriumFamily", "via": ["statement"]}
-{"parent": "StrategicObfuscation.example_backfire", "child": "StrategicObfuscation_conditionFiveLHS", "via": ["statement"]}
-{"parent": "StrategicObfuscation.example_backfire", "child": "StrategicObfuscation_equilibriumPayoff", "via": ["statement"]}
-{"parent": "StrategicObfuscation.example_backfire", "child": "StrategicObfuscation_exampleAlpha", "via": ["statement"]}
-{"parent": "StrategicObfuscation.example_backfire", "child": "StrategicObfuscation_exampleBelief", "via": ["statement"]}
-{"parent": "StrategicObfuscation.example_backfire", "child": "StrategicObfuscation_exampleEffort", "via": ["statement"]}
-{"parent": "StrategicObfuscation.example_backfire", "child": "StrategicObfuscation_examplePi", "via": ["statement"]}
-{"parent": "StrategicObfuscation.example_backfire", "child": "StrategicObfuscation_sigmaBarOne", "via": ["statement"]}
-{"parent": "StrategicObfuscation.example_backfire", "child": "StrategicObfuscation_sigmaBarTwo", "via": ["statement"]}
+{"parent": "StrategicObfuscation.example_backfire", "child": "StrategicObfuscation_IsDetection", "via": ["solution", "statement"]}
+{"parent": "StrategicObfuscation.example_backfire", "child": "StrategicObfuscation_IsEffort", "via": ["solution", "statement"]}
+{"parent": "StrategicObfuscation.example_backfire", "child": "StrategicObfuscation_IsEquilibriumFamily", "via": ["solution", "statement"]}
+{"parent": "StrategicObfuscation.example_backfire", "child": "StrategicObfuscation_conditionFiveLHS", "via": ["solution", "statement"]}
+{"parent": "StrategicObfuscation.example_backfire", "child": "StrategicObfuscation_equilibriumPayoff", "via": ["solution", "statement"]}
+{"parent": "StrategicObfuscation.example_backfire", "child": "StrategicObfuscation_exampleAlpha", "via": ["solution", "statement"]}
+{"parent": "StrategicObfuscation.example_backfire", "child": "StrategicObfuscation_exampleBelief", "via": ["solution", "statement"]}
+{"parent": "StrategicObfuscation.example_backfire", "child": "StrategicObfuscation_exampleEffort", "via": ["solution", "statement"]}
+{"parent": "StrategicObfuscation.example_backfire", "child": "StrategicObfuscation_examplePi", "via": ["solution", "statement"]}
+{"parent": "StrategicObfuscation.example_backfire", "child": "StrategicObfuscation_sigmaBarOne", "via": ["solution", "statement"]}
+{"parent": "StrategicObfuscation.example_backfire", "child": "StrategicObfuscation_sigmaBarTwo", "via": ["solution", "statement"]}
 {"parent": "StrategicObfuscation.no_obfuscation_equilibria", "child": "StrategicObfuscation_IsDetection", "via": ["solution", "statement"]}
 {"parent": "StrategicObfuscation.no_obfuscation_equilibria", "child": "StrategicObfuscation_IsEffort", "via": ["solution", "statement"]}
 {"parent": "StrategicObfuscation.no_obfuscation_equilibria", "child": "StrategicObfuscation_IsEquilibrium", "via": ["solution", "statement"]}
-{"parent": "StrategicObfuscation.obfuscation_equilibria", "child": "StrategicObfuscation_IsDetection", "via": ["statement"]}
-{"parent": "StrategicObfuscation.obfuscation_equilibria", "child": "StrategicObfuscation_IsEffort", "via": ["statement"]}
-{"parent": "StrategicObfuscation.obfuscation_equilibria", "child": "StrategicObfuscation_IsEquilibrium", "via": ["statement"]}
-{"parent": "StrategicObfuscation.obfuscation_equilibria", "child": "StrategicObfuscation_SolvesFour", "via": ["statement"]}
-{"parent": "StrategicObfuscation.obfuscation_equilibria", "child": "StrategicObfuscation_sigmaBarTwo", "via": ["statement"]}
+{"parent": "StrategicObfuscation.obfuscation_equilibria", "child": "StrategicObfuscation_IsDetection", "via": ["solution", "statement"]}
+{"parent": "StrategicObfuscation.obfuscation_equilibria", "child": "StrategicObfuscation_IsEffort", "via": ["solution", "statement"]}
+{"parent": "StrategicObfuscation.obfuscation_equilibria", "child": "StrategicObfuscation_IsEquilibrium", "via": ["solution", "statement"]}
+{"parent": "StrategicObfuscation.obfuscation_equilibria", "child": "StrategicObfuscation_SolvesFour", "via": ["solution", "statement"]}
+{"parent": "StrategicObfuscation.obfuscation_equilibria", "child": "StrategicObfuscation_sigmaBarTwo", "via": ["solution", "statement"]}
 {"parent": "StrategicObfuscation.payoff_formulas", "child": "StrategicObfuscation_IsDetection", "via": ["solution", "statement"]}
 {"parent": "StrategicObfuscation.payoff_formulas", "child": "StrategicObfuscation_IsEffort", "via": ["solution", "statement"]}
 {"parent": "StrategicObfuscation.payoff_formulas", "child": "StrategicObfuscation_IsEquilibrium", "via": ["solution", "statement"]}
@@ -54198,13 +54198,13 @@
 {"parent": "StrategicObfuscation.proposition_1", "child": "StrategicObfuscation_IsEffort", "via": ["solution", "statement"]}
 {"parent": "StrategicObfuscation.proposition_1", "child": "StrategicObfuscation_IsEquilibrium", "via": ["solution", "statement"]}
 {"parent": "StrategicObfuscation.proposition_1", "child": "StrategicObfuscation_SolvesFour", "via": ["solution", "statement"]}
-{"parent": "StrategicObfuscation.proposition_2", "child": "StrategicObfuscation_IsDetection", "via": ["statement"]}
-{"parent": "StrategicObfuscation.proposition_2", "child": "StrategicObfuscation_IsEffort", "via": ["statement"]}
-{"parent": "StrategicObfuscation.proposition_2", "child": "StrategicObfuscation_IsEquilibriumFamily", "via": ["statement"]}
-{"parent": "StrategicObfuscation.proposition_2", "child": "StrategicObfuscation_conditionFiveLHS", "via": ["statement"]}
-{"parent": "StrategicObfuscation.proposition_2", "child": "StrategicObfuscation_equilibriumPayoff", "via": ["statement"]}
-{"parent": "StrategicObfuscation.proposition_2", "child": "StrategicObfuscation_sigmaBarOne", "via": ["statement"]}
-{"parent": "StrategicObfuscation.proposition_2", "child": "StrategicObfuscation_sigmaBarTwo", "via": ["statement"]}
+{"parent": "StrategicObfuscation.proposition_2", "child": "StrategicObfuscation_IsDetection", "via": ["solution", "statement"]}
+{"parent": "StrategicObfuscation.proposition_2", "child": "StrategicObfuscation_IsEffort", "via": ["solution", "statement"]}
+{"parent": "StrategicObfuscation.proposition_2", "child": "StrategicObfuscation_IsEquilibriumFamily", "via": ["solution", "statement"]}
+{"parent": "StrategicObfuscation.proposition_2", "child": "StrategicObfuscation_conditionFiveLHS", "via": ["solution", "statement"]}
+{"parent": "StrategicObfuscation.proposition_2", "child": "StrategicObfuscation_equilibriumPayoff", "via": ["solution", "statement"]}
+{"parent": "StrategicObfuscation.proposition_2", "child": "StrategicObfuscation_sigmaBarOne", "via": ["solution", "statement"]}
+{"parent": "StrategicObfuscation.proposition_2", "child": "StrategicObfuscation_sigmaBarTwo", "via": ["solution", "statement"]}
 {"parent": "StrategicObfuscation_IsEffort", "child": "StrategicObfuscation_IsBestResponse", "via": ["statement"]}
 {"parent": "StrategicObfuscation_IsEquilibriumFamily", "child": "StrategicObfuscation_IsEquilibrium", "via": ["statement"]}
 {"parent": "StrategicObfuscation_IsEquilibriumFamily", "child": "StrategicObfuscation_equilibriumEffort", "via": ["statement"]}

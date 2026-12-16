@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_3b.Thm_GlobalTheory_T_exists_mul_pow_mem_cartierMultiple_of_regular_locus
 -- name    : GlobalTheory.T.exists_mul_pow_mem_cartierMultiple_of_regular_locus
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:32:46.147709+00:00
 -- url     : https://prove2.me/theorems/5a3b1940-dd44-5c27-8526-c5ac4d668312

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_b0.Thm_GlobalTheory_RowChain_dbl_hand_eq_biLift
 -- name    : GlobalTheory.RowChain.dbl_hand_eq_biLift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:54:28.479509+00:00
 -- url     : https://prove2.me/theorems/e8b07322-7a1e-5a9a-996b-70d5ac31a8cf

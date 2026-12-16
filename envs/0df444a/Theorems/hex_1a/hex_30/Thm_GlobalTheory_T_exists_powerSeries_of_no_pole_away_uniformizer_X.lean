@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_30.Thm_GlobalTheory_T_exists_powerSeries_of_no_pole_away_uniformizer_X
 -- name    : GlobalTheory.T.exists_powerSeries_of_no_pole_away_uniformizer_X
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:35:21.487913+00:00
 -- url     : https://prove2.me/theorems/1a3044f9-f4a3-5204-a3ec-204431ea3ad9

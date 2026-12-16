@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_c1.Thm_OAI_NumberTheory_Transcendence_Tensor_Diagonal_Host_Cargo_test_step_s841
 -- name    : OAI.NumberTheory.Transcendence.Tensor.Diagonal.Host.Cargo.test_step_s841
--- status  : Open
+-- status  : Proved
 -- author  : @dbenbenn
 -- created : 2026-12-16T11:39:39.940697+00:00
 -- url     : https://prove2.me/theorems/e6c19a5c-89c1-593c-89a9-db58e3ee705a

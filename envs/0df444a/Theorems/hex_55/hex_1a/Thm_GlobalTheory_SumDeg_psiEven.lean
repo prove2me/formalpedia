@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_1a.Thm_GlobalTheory_SumDeg_psiEven
 -- name    : GlobalTheory.SumDeg.psiEven
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:13:38.45399+00:00
 -- url     : https://prove2.me/theorems/551a4fd3-860a-5238-a46e-72cfd960ea69

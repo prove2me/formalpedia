@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_b9.Thm_GlobalTheory_PrLevel_prSet_eq
 -- name    : GlobalTheory.PrLevel.prSet_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:28:09.512489+00:00
 -- url     : https://prove2.me/theorems/41b9289a-b5dc-562d-b0a3-99d018a08b68

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_fa.Thm_GlobalTheory_LevelFaithful_lev_mul_and_faithful
 -- name    : GlobalTheory.LevelFaithful.lev_mul_and_faithful
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T03:52:16.398485+00:00
 -- url     : https://prove2.me/theorems/28fa4b0f-f3d8-5321-bef5-9d92f74a605e

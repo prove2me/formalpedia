@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_28.Thm_GlobalTheory_T_exists_admissible_projective_theta_model_over_model
 -- name    : GlobalTheory.T.exists_admissible_projective_theta_model_over_model
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:58:57.801492+00:00
 -- url     : https://prove2.me/theorems/c328baa6-1784-5369-82c7-4684ae21e9fc

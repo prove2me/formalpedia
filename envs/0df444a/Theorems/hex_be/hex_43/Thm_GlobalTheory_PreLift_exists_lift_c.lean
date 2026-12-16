@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_43.Thm_GlobalTheory_PreLift_exists_lift_c
 -- name    : GlobalTheory.PreLift.exists_lift_c
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:27:43.635603+00:00
 -- url     : https://prove2.me/theorems/be433fab-3a85-5349-945f-8171801cb1ea

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_e7.Thm_GlobalTheory_CMTorsion_AlgMap_factor
 -- name    : GlobalTheory.CMTorsion.AlgMap.factor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:09:55.533054+00:00
 -- url     : https://prove2.me/theorems/dae7c836-9282-569a-9828-071c9147f8e6

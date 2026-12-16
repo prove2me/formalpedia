@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_a9.Thm_GlobalTheory_TupChars_gLoc_chars
 -- name    : GlobalTheory.TupChars.gLoc_chars
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T17:06:34.060998+00:00
 -- url     : https://prove2.me/theorems/78a9e932-5253-544d-acf9-b18fb9dcd7b5

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_99.Thm_GlobalTheory_T_mem_dualWeylProductSpan_of_factorwise_dualWeyl
 -- name    : GlobalTheory.T.mem_dualWeylProductSpan_of_factorwise_dualWeyl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T15:38:48.943732+00:00
 -- url     : https://prove2.me/theorems/d39983c0-8103-51f4-b5aa-953b527923ea

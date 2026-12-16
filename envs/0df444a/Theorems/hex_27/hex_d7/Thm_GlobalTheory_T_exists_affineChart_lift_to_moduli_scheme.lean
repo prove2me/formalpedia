@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_d7.Thm_GlobalTheory_T_exists_affineChart_lift_to_moduli_scheme
 -- name    : GlobalTheory.T.exists_affineChart_lift_to_moduli_scheme
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:57:44.444939+00:00
 -- url     : https://prove2.me/theorems/27d7ed73-5198-5986-8f7e-669a6f238385

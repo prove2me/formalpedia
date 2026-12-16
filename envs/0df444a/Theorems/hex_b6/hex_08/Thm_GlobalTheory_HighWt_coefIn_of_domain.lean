@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_08.Thm_GlobalTheory_HighWt_coefIn_of_domain
 -- name    : GlobalTheory.HighWt.coefIn_of_domain
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T17:13:20.867476+00:00
 -- url     : https://prove2.me/theorems/b608977c-9a17-5e35-8582-0a3bcda5e8d9

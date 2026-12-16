@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_ca.Thm_GlobalTheory_LocM_FJ_IsArc_pow
 -- name    : GlobalTheory.LocM.FJ.IsArc.pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:10:55.981798+00:00
 -- url     : https://prove2.me/theorems/a3ca2d47-0bb5-50ce-a458-6c47f0dea0b3

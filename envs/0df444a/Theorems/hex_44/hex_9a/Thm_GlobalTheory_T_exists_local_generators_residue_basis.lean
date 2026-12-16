@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_9a.Thm_GlobalTheory_T_exists_local_generators_residue_basis
 -- name    : GlobalTheory.T.exists_local_generators_residue_basis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:28:55.79693+00:00
 -- url     : https://prove2.me/theorems/449aa89e-8f8e-5815-9ede-5aee2269e86a

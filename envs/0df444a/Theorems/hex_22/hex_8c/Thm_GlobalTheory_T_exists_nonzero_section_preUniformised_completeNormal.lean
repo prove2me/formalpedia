@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_8c.Thm_GlobalTheory_T_exists_nonzero_section_preUniformised_completeNormal
 -- name    : GlobalTheory.T.exists_nonzero_section_preUniformised_completeNormal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:28:12.645516+00:00
 -- url     : https://prove2.me/theorems/228c91a1-6422-52b1-99ba-f53bf33584a5

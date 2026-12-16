@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_ee.Thm_GlobalTheory_TwV_AwayLat_mem_localization_of_mem_localLattice
 -- name    : GlobalTheory.TwV.AwayLat.mem_localization_of_mem_localLattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T17:06:12.086191+00:00
 -- url     : https://prove2.me/theorems/34eeef14-89ae-5ac4-9585-6452324bf878

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_63.Thm_GlobalTheory_cuspRapidDecaySiegelGL_of_finite
 -- name    : GlobalTheory.cuspRapidDecaySiegelGL_of_finite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T14:59:51.22926+00:00
 -- url     : https://prove2.me/theorems/816307b1-4abb-5f7e-a847-eb06d00c23ba

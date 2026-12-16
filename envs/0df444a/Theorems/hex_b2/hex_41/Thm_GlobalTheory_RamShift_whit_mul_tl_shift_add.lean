@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_41.Thm_GlobalTheory_RamShift_whit_mul_tl_shift_add
 -- name    : GlobalTheory.RamShift.whit_mul_tl_shift_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:49:10.025818+00:00
 -- url     : https://prove2.me/theorems/b2412052-3e73-580b-9499-cceb0dd9a952

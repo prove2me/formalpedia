@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_9b.Thm_UpperTheory_labelSetGeo_of_even_of_rankOK_of_not_dvd_discr
 -- name    : UpperTheory.labelSetGeo_of_even_of_rankOK_of_not_dvd_discr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:39:46.04959+00:00
 -- url     : https://prove2.me/theorems/cd9bc154-15d6-5d80-8169-af915dcaf17f

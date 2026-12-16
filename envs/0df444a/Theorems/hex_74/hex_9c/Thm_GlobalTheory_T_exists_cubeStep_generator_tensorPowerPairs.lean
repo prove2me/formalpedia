@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_9c.Thm_GlobalTheory_T_exists_cubeStep_generator_tensorPowerPairs
 -- name    : GlobalTheory.T.exists_cubeStep_generator_tensorPowerPairs
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:08:42.199106+00:00
 -- url     : https://prove2.me/theorems/749cfbe4-6d05-5d87-9af4-1f81889c3d17

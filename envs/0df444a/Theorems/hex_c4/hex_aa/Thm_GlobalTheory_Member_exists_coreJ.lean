@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_aa.Thm_GlobalTheory_Member_exists_coreJ
 -- name    : GlobalTheory.Member.exists_coreJ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T07:43:56.442561+00:00
 -- url     : https://prove2.me/theorems/c4aabfde-02b7-5fde-b4f0-942968d04960

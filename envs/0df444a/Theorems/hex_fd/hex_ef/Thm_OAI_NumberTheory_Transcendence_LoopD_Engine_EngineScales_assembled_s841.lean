@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_ef.Thm_OAI_NumberTheory_Transcendence_LoopD_Engine_EngineScales_assembled_s841
 -- name    : OAI.NumberTheory.Transcendence.LoopD.Engine.EngineScales.assembled_s841
--- status  : Open
+-- status  : Proved
 -- author  : @dbenbenn
 -- created : 2026-12-16T11:30:44.800949+00:00
 -- url     : https://prove2.me/theorems/fdef834a-698a-5c60-883b-6c0ee285536d

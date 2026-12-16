@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_e9.Thm_GlobalTheory_T_exists_finiteEtale_local_ext_residueField_separable
 -- name    : GlobalTheory.T.exists_finiteEtale_local_ext_residueField_separable
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:10:33.734568+00:00
 -- url     : https://prove2.me/theorems/cfe94a0a-c37f-5247-92fc-7eeb4a940af1

@@ -91264,10 +91264,10 @@
 {"parent": "GlobalTheory.UnipKill.cc_herm", "child": "GlobalTheory.FlagData.cc_herm", "via": ["statement"]}
 {"parent": "Noba2018.Periodic.sum_observation_measure_eq_count_increment", "child": "Noba2018_Periodic_Model", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp16_k2667", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.FlatCore.framesOn_eq_model", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_FramesOnEqModel", "via": ["statement"]}
-{"parent": "GlobalTheory.FlatCore.framesOn_eq_model", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_HtValOnSubset", "via": ["statement"]}
-{"parent": "GlobalTheory.FlatCore.framesOn_eq_model", "child": "Development_AbelianVarietyTheory_Proofs_GenericRegularity_ExistsBijectiveKappa", "via": ["statement"]}
-{"parent": "GlobalTheory.FlatCore.framesOn_eq_model", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ExistsEquivComp", "via": ["statement"]}
+{"parent": "GlobalTheory.FlatCore.framesOn_eq_model", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_FramesOnEqModel", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FlatCore.framesOn_eq_model", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_HtValOnSubset", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FlatCore.framesOn_eq_model", "child": "Development_AbelianVarietyTheory_Proofs_GenericRegularity_ExistsBijectiveKappa", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FlatCore.framesOn_eq_model", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ExistsEquivComp", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.LevPullModel.finite_gam", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_HolSub0LeSpanRaw", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.LevPullModel.finite_gam", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_ExistsSecOfMoveInv", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.LevPullModel.finite_gam", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_ExistsPullOfMoveInv", "via": ["solution", "statement"]}
@@ -98481,38 +98481,38 @@
 {"parent": "GlobalTheory.SeeSaw.sum_support_comb", "child": "Formalism.FourierDecayAlt.P.LEx1.L2", "via": ["solution", "statement"]}
 {"parent": "BOLDSelect.Balance.bold_total_balance_of_consistent_bernoulli", "child": "BOLDSelect_Balance_Algorithm", "via": ["statement"]}
 {"parent": "BOLDSelect.Balance.bold_total_balance_of_consistent_bernoulli", "child": "BOLDSelect.Balance.rateI_bernoulli", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Plug.ArchimedeanSections.over_unique", "child": "Development_AbelianVarietyTheory_Proofs_GenericRegularity_EvCEqZeroIffRdUEqZero", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Plug.ArchimedeanSections.over_unique", "child": "Development_AutomorphicSpectrum_Definitions_GlobalGeometry_BcMapBcVec", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Plug.ArchimedeanSections.over_unique", "child": "Development_AutomorphicSpectrum_Definitions_GlobalGeometry_CInfGood", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Plug.ArchimedeanSections.over_unique", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_TaylorDiscriminants_WickVanishing_GGConn", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Plug.ArchimedeanSections.over_unique", "child": "Development_AbelianVarietyTheory_Proofs_UnitaryExistence_GeometricLiftsOfFrames", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Plug.ArchimedeanSections.over_unique", "child": "Formalism_LocalToGlobal_IndefiniteForms_IndefiniteTree_RealCubicMeans_LogMeanShares_LogMeanStatements_HSClaim", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Plug.ArchimedeanSections.over_unique", "child": "Formalism_LocalToGlobal_IndefiniteForms_IndefiniteTree_RealCubicMeans_LogMeanShares_LogMeanStatements_LineDegreeClosedFormula", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Plug.ArchimedeanSections.over_unique", "child": "Development_AutomorphicSpectrum_Definitions_GlobalGeometry_CuspOnto", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Plug.ArchimedeanSections.over_unique", "child": "Development_AutomorphicSpectrum_Statements_GeometryStatements_FlatDegree", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Plug.ArchimedeanSections.over_unique", "child": "Development_AutomorphicSpectrum_Statements_MetricStatements_RankBound", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Plug.ArchimedeanSections.over_unique", "child": "Development_AbelianVarietyTheory_Proofs_GenericRegularity_CountableFractionRingMvPolynomial", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Plug.ArchimedeanSections.over_unique", "child": "Development_AutomorphicSpectrum_Proofs_GeometryProofs_SectionsGenericIndicators", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Plug.ArchimedeanSections.over_unique", "child": "Development_AutomorphicSpectrum_Proofs_GeometryProofs_AevalMemWeightZeroSections", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Plug.ArchimedeanSections.over_unique", "child": "Development_AbelianVarietyTheory_Proofs_GenericRegularity_SectionEqZeroOfGenericFramedPointValues", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Plug.ArchimedeanSections.over_unique", "child": "Development_AutomorphicSpectrum_Definitions_MetricPeriods_RegularFormsIsBundleProjectiveCover", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Plug.ArchimedeanSections.over_unique", "child": "Formalism_LocalToGlobal_ProjectiveLattices_CompHt", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Plug.ArchimedeanSections.over_unique", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ExistsEquivComp", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Plug.ArchimedeanSections.over_unique", "child": "Development_AbelianVarietyTheory_Definitions_Foundations_IsProbabilityMeasureMuPart", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Plug.ArchimedeanSections.over_unique", "child": "Development_AbelianVarietyTheory_Proofs_GenericRegularity_LinearDisjointAlgebraicClosure", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Plug.ArchimedeanSections.over_unique", "child": "Formalism_LocalToGlobal_IndefiniteForms_IndefiniteTree_RealCubicMeans_LogMeanShares_LogMeanStatements_ShareLow", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Plug.ArchimedeanSections.over_unique", "child": "Development_AutomorphicSpectrum_Statements_MetricStatements_SmallOnTower", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Plug.ArchimedeanSections.over_unique", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_PullbackSections_FrMapComp", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Plug.ArchimedeanSections.over_unique", "child": "Development_AutomorphicSpectrum_Definitions_GlobalGeometry_FlatChernWeightEqOfIndependence", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Plug.ArchimedeanSections.over_unique", "child": "Development_AutomorphicSpectrum_Definitions_DivisibilityTowers_GoodOrigin", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Plug.ArchimedeanSections.over_unique", "child": "Development_AutomorphicSpectrum_Definitions_CommutativeAlgebra_OnbMat", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Plug.ArchimedeanSections.over_unique", "child": "Development_AbelianVarietyTheory_Proofs_UnitaryExistence_CoefficientFieldAlgClosedInFunctionFieldsOfPerio", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Plug.ArchimedeanSections.over_unique", "child": "Development_AutomorphicSpectrum_Definitions_MetricPeriods_AdelicGLLastRowAndDetModuleUnderLeftMultiplicati", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Plug.ArchimedeanSections.over_unique", "child": "Development_AutomorphicSpectrum_Statements_GeometryStatements_ThmFlatA", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Plug.ArchimedeanSections.over_unique", "child": "GroundTheory_HeightsAndTheta_Heights_ArithmeticBezout_SpecFirstDetFormNeZero", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Plug.ArchimedeanSections.over_unique", "child": "Development_AutomorphicSpectrum_Definitions_GlobalGeometry_TwistedDualRegularFormsFiniteCover", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Plug.ArchimedeanSections.over_unique", "child": "Development_AbelianVarietyTheory_Proofs_GenericRegularity_EvaluationLawsGenericFramesAtlasHold", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Plug.ArchimedeanSections.over_unique", "child": "Development_AutomorphicSpectrum_Statements_GeometryStatements_LamLevel", "via": ["statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Plug.ArchimedeanSections.over_unique", "child": "Development_AbelianVarietyTheory_Proofs_GenericRegularity_EvCEqZeroIffRdUEqZero", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Plug.ArchimedeanSections.over_unique", "child": "Development_AutomorphicSpectrum_Definitions_GlobalGeometry_BcMapBcVec", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Plug.ArchimedeanSections.over_unique", "child": "Development_AutomorphicSpectrum_Definitions_GlobalGeometry_CInfGood", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Plug.ArchimedeanSections.over_unique", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_TaylorDiscriminants_WickVanishing_GGConn", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Plug.ArchimedeanSections.over_unique", "child": "Development_AbelianVarietyTheory_Proofs_UnitaryExistence_GeometricLiftsOfFrames", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Plug.ArchimedeanSections.over_unique", "child": "Formalism_LocalToGlobal_IndefiniteForms_IndefiniteTree_RealCubicMeans_LogMeanShares_LogMeanStatements_HSClaim", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Plug.ArchimedeanSections.over_unique", "child": "Formalism_LocalToGlobal_IndefiniteForms_IndefiniteTree_RealCubicMeans_LogMeanShares_LogMeanStatements_LineDegreeClosedFormula", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Plug.ArchimedeanSections.over_unique", "child": "Development_AutomorphicSpectrum_Definitions_GlobalGeometry_CuspOnto", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Plug.ArchimedeanSections.over_unique", "child": "Development_AutomorphicSpectrum_Statements_GeometryStatements_FlatDegree", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Plug.ArchimedeanSections.over_unique", "child": "Development_AutomorphicSpectrum_Statements_MetricStatements_RankBound", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Plug.ArchimedeanSections.over_unique", "child": "Development_AbelianVarietyTheory_Proofs_GenericRegularity_CountableFractionRingMvPolynomial", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Plug.ArchimedeanSections.over_unique", "child": "Development_AutomorphicSpectrum_Proofs_GeometryProofs_SectionsGenericIndicators", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Plug.ArchimedeanSections.over_unique", "child": "Development_AutomorphicSpectrum_Proofs_GeometryProofs_AevalMemWeightZeroSections", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Plug.ArchimedeanSections.over_unique", "child": "Development_AbelianVarietyTheory_Proofs_GenericRegularity_SectionEqZeroOfGenericFramedPointValues", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Plug.ArchimedeanSections.over_unique", "child": "Development_AutomorphicSpectrum_Definitions_MetricPeriods_RegularFormsIsBundleProjectiveCover", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Plug.ArchimedeanSections.over_unique", "child": "Formalism_LocalToGlobal_ProjectiveLattices_CompHt", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Plug.ArchimedeanSections.over_unique", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ExistsEquivComp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Plug.ArchimedeanSections.over_unique", "child": "Development_AbelianVarietyTheory_Definitions_Foundations_IsProbabilityMeasureMuPart", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Plug.ArchimedeanSections.over_unique", "child": "Development_AbelianVarietyTheory_Proofs_GenericRegularity_LinearDisjointAlgebraicClosure", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Plug.ArchimedeanSections.over_unique", "child": "Formalism_LocalToGlobal_IndefiniteForms_IndefiniteTree_RealCubicMeans_LogMeanShares_LogMeanStatements_ShareLow", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Plug.ArchimedeanSections.over_unique", "child": "Development_AutomorphicSpectrum_Statements_MetricStatements_SmallOnTower", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Plug.ArchimedeanSections.over_unique", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_PullbackSections_FrMapComp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Plug.ArchimedeanSections.over_unique", "child": "Development_AutomorphicSpectrum_Definitions_GlobalGeometry_FlatChernWeightEqOfIndependence", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Plug.ArchimedeanSections.over_unique", "child": "Development_AutomorphicSpectrum_Definitions_DivisibilityTowers_GoodOrigin", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Plug.ArchimedeanSections.over_unique", "child": "Development_AutomorphicSpectrum_Definitions_CommutativeAlgebra_OnbMat", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Plug.ArchimedeanSections.over_unique", "child": "Development_AbelianVarietyTheory_Proofs_UnitaryExistence_CoefficientFieldAlgClosedInFunctionFieldsOfPerio", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Plug.ArchimedeanSections.over_unique", "child": "Development_AutomorphicSpectrum_Definitions_MetricPeriods_AdelicGLLastRowAndDetModuleUnderLeftMultiplicati", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Plug.ArchimedeanSections.over_unique", "child": "Development_AutomorphicSpectrum_Statements_GeometryStatements_ThmFlatA", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Plug.ArchimedeanSections.over_unique", "child": "GroundTheory_HeightsAndTheta_Heights_ArithmeticBezout_SpecFirstDetFormNeZero", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Plug.ArchimedeanSections.over_unique", "child": "Development_AutomorphicSpectrum_Definitions_GlobalGeometry_TwistedDualRegularFormsFiniteCover", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Plug.ArchimedeanSections.over_unique", "child": "Development_AbelianVarietyTheory_Proofs_GenericRegularity_EvaluationLawsGenericFramesAtlasHold", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Plug.ArchimedeanSections.over_unique", "child": "Development_AutomorphicSpectrum_Statements_GeometryStatements_LamLevel", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.Ar.Plug.ArchimedeanSections.over_unique", "child": "ReciprocityTheory.ChartRestriction.G.T0.Data.over_unique", "via": ["statement"]}
 {"parent": "GlobalTheory.ClosedDvd.dvd_on_thick", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_SvalUpSec", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ClosedDvd.dvd_on_thick", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_DiscreteValuationRings_NuExtA", "via": ["solution", "statement"]}

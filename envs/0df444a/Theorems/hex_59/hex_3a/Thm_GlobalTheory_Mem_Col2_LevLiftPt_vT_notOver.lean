@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_3a.Thm_GlobalTheory_Mem_Col2_LevLiftPt_vT_notOver
 -- name    : GlobalTheory.Mem.Col2.LevLiftPt.vT_notOver
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:25:06.330487+00:00
 -- url     : https://prove2.me/theorems/593a45c4-0cb0-57e3-8e72-17c62cb21b60

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_75.Thm_GlobalTheory_CompanionTheory_BranchNorm_sameOrderBranchesMeet
 -- name    : GlobalTheory.CompanionTheory.BranchNorm.sameOrderBranchesMeet
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:11:24.395483+00:00
 -- url     : https://prove2.me/theorems/4a7541fd-d8c4-58eb-9264-bdb291e94a03

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_54.Thm_GlobalTheory_T_exists_frameCoefficient_unitGerms_finiteFree
 -- name    : GlobalTheory.T.exists_frameCoefficient_unitGerms_finiteFree
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:11:39.789203+00:00
 -- url     : https://prove2.me/theorems/5054b3b3-7fd1-5c04-a112-7aac314c9267

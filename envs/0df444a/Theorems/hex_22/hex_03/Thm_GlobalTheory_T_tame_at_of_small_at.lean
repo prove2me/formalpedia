@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_03.Thm_GlobalTheory_T_tame_at_of_small_at
 -- name    : GlobalTheory.T.tame_at_of_small_at
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T15:05:53.578937+00:00
 -- url     : https://prove2.me/theorems/22035457-404b-55a8-b829-96f0ffd70eb4

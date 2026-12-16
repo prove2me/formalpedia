@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_e0.Thm_GlobalTheory_HeckePointIdent_exists_frBor_of_dictLat
 -- name    : GlobalTheory.HeckePointIdent.exists_frBor_of_dictLat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T09:31:04.356637+00:00
 -- url     : https://prove2.me/theorems/48e0fdaa-cf96-53be-8893-135d4ab2200c

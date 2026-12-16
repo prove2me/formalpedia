@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_a4.Thm_GlobalTheory_SeeSaw_CoreGlue_exists_modify
 -- name    : GlobalTheory.SeeSaw.CoreGlue.exists_modify
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T11:29:32.586793+00:00
 -- url     : https://prove2.me/theorems/66a4ae44-d7b6-5303-a7e8-bed81bf0602f

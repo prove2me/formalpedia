@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_52.Thm_GlobalTheory_LineIdeal_all_ideal
 -- name    : GlobalTheory.LineIdeal.all_ideal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T17:51:03.899142+00:00
 -- url     : https://prove2.me/theorems/7f529818-7b09-52b8-a3f0-a03d92bbc8a5

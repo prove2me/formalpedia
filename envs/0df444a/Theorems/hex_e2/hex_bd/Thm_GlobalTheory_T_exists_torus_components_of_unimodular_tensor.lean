@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_bd.Thm_GlobalTheory_T_exists_torus_components_of_unimodular_tensor
 -- name    : GlobalTheory.T.exists_torus_components_of_unimodular_tensor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:43:52.891692+00:00
 -- url     : https://prove2.me/theorems/e2bdaa1f-a29a-50e7-aee1-9183a6f21c04

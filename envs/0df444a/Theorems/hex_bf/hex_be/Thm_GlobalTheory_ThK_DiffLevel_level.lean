@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_be.Thm_GlobalTheory_ThK_DiffLevel_level
 -- name    : GlobalTheory.ThK.DiffLevel.level
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T12:01:44.334076+00:00
 -- url     : https://prove2.me/theorems/bfbe0388-5db8-599f-9685-83455847eb7e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_46.Thm_GlobalTheory_LocMod_SpanModels_mem_iSup_range_isModel
 -- name    : GlobalTheory.LocMod.SpanModels.mem_iSup_range_isModel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:28:17.38136+00:00
 -- url     : https://prove2.me/theorems/5346a8a9-a075-543d-980e-f5f06b1ba933

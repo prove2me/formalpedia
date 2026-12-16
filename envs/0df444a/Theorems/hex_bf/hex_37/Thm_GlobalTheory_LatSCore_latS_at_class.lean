@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_37.Thm_GlobalTheory_LatSCore_latS_at_class
 -- name    : GlobalTheory.LatSCore.latS_at_class
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-11T06:46:41.282916+00:00
 -- url     : https://prove2.me/theorems/bf378798-768e-5cba-be9f-fca3559652a2

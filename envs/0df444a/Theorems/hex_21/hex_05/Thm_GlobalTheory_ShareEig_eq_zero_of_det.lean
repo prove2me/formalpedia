@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_05.Thm_GlobalTheory_ShareEig_eq_zero_of_det
 -- name    : GlobalTheory.ShareEig.eq_zero_of_det
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T11:36:16.412245+00:00
 -- url     : https://prove2.me/theorems/2105102a-8ebf-5f74-b542-0938fd5e91ef

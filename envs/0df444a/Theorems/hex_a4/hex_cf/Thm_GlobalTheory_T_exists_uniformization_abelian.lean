@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_cf.Thm_GlobalTheory_T_exists_uniformization_abelian
 -- name    : GlobalTheory.T.exists_uniformization_abelian
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:41:30.857331+00:00
 -- url     : https://prove2.me/theorems/a4cfba2c-bc7c-5631-851c-838914cde014

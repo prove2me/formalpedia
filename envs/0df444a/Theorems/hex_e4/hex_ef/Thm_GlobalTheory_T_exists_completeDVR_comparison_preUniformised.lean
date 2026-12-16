@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_ef.Thm_GlobalTheory_T_exists_completeDVR_comparison_preUniformised
 -- name    : GlobalTheory.T.exists_completeDVR_comparison_preUniformised
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:03:45.423221+00:00
 -- url     : https://prove2.me/theorems/e4ef4ca0-69a4-5cf5-a6c8-68f0f7ec1cb4

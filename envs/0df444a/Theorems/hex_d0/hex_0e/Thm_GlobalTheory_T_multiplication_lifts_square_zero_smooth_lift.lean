@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_0e.Thm_GlobalTheory_T_multiplication_lifts_square_zero_smooth_lift
 -- name    : GlobalTheory.T.multiplication_lifts_square_zero_smooth_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:38:17.058217+00:00
 -- url     : https://prove2.me/theorems/d00efe52-80c7-52fa-81d2-a5508d860666

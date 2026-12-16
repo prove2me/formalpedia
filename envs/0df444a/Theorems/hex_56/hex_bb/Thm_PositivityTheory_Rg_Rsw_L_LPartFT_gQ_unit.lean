@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_bb.Thm_PositivityTheory_Rg_Rsw_L_LPartFT_gQ_unit
 -- name    : PositivityTheory.Rg.Rsw.L.LPartFT.gQ_unit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T14:48:27.035024+00:00
 -- url     : https://prove2.me/theorems/56bbb7c8-7305-5650-ade9-786fb7789b8c

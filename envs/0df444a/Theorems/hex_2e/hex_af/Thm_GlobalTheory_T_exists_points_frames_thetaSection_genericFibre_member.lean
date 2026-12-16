@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_af.Thm_GlobalTheory_T_exists_points_frames_thetaSection_genericFibre_member
 -- name    : GlobalTheory.T.exists_points_frames_thetaSection_genericFibre_member
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:29:27.473974+00:00
 -- url     : https://prove2.me/theorems/2eafc678-02c9-5432-8c7d-b0083c343baf

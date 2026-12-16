@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_46.Thm_GlobalTheory_ShFam_UnfFam_unf
 -- name    : GlobalTheory.ShFam.UnfFam.unf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T02:08:34.217114+00:00
 -- url     : https://prove2.me/theorems/a3460e9f-ae79-5d25-aaee-1788e791309d

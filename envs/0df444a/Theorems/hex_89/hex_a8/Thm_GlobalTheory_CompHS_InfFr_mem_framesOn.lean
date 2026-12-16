@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_a8.Thm_GlobalTheory_CompHS_InfFr_mem_framesOn
 -- name    : GlobalTheory.CompHS.InfFr.mem_framesOn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:17:29.264484+00:00
 -- url     : https://prove2.me/theorems/89a8f202-2db5-5b17-8234-e3a933e29078

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_9f.Thm_GlobalTheory_FinalJoin2_exists_coreJ_noVol
 -- name    : GlobalTheory.FinalJoin2.exists_coreJ_noVol
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T07:45:49.077318+00:00
 -- url     : https://prove2.me/theorems/349f615f-ea6f-53e5-aae5-84c7d1e14428

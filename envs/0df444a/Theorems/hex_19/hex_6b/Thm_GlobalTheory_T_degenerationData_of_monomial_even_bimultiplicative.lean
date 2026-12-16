@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_6b.Thm_GlobalTheory_T_degenerationData_of_monomial_even_bimultiplicative
 -- name    : GlobalTheory.T.degenerationData_of_monomial_even_bimultiplicative
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:55:16.951723+00:00
 -- url     : https://prove2.me/theorems/196b198a-4a64-5fc6-a3fb-fffa0bb98bb3

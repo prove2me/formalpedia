@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_e7.Thm_GlobalTheory_T_exists_dominantWeight_cuspSections_noCommonZero
 -- name    : GlobalTheory.T.exists_dominantWeight_cuspSections_noCommonZero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T06:11:45.121515+00:00
 -- url     : https://prove2.me/theorems/cce758fc-deca-5b90-9b95-bf1b4e9fe10e

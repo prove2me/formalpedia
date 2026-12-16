@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_8e.Thm_GlobalTheory_HeightDefinite_Ties_exists_frameShift_ordTies
 -- name    : GlobalTheory.HeightDefinite.Ties.exists_frameShift_ordTies
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T03:29:00.903621+00:00
 -- url     : https://prove2.me/theorems/258e8348-38a1-5e71-b0f3-2a43e4992438

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_e9.Thm_GlobalTheory_ParPt_t5
 -- name    : GlobalTheory.ParPt.t5
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T09:33:08.28801+00:00
 -- url     : https://prove2.me/theorems/58e9f8a1-b8a7-539e-b684-dee94daa69c3

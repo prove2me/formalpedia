@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_76.Thm_GlobalTheory_T_exists_fieldPoint_polarised_fibre_uniformised
 -- name    : GlobalTheory.T.exists_fieldPoint_polarised_fibre_uniformised
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:09:07.989838+00:00
 -- url     : https://prove2.me/theorems/f376ee89-a13a-5f63-ae5d-f226612b43d2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_f8.Thm_GlobalTheory_Fam_AdaptSplit_psiE_triv_iff
 -- name    : GlobalTheory.Fam.AdaptSplit.psiE_triv_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:11:56.732206+00:00
 -- url     : https://prove2.me/theorems/a9f823fc-bad6-5d88-8fe8-fc03cd0c21ba

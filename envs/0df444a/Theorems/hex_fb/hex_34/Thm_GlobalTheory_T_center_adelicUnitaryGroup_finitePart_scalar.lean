@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_34.Thm_GlobalTheory_T_center_adelicUnitaryGroup_finitePart_scalar
 -- name    : GlobalTheory.T.center_adelicUnitaryGroup_finitePart_scalar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T21:44:04.805777+00:00
 -- url     : https://prove2.me/theorems/fb343a0a-1c2c-5353-9f35-aea55a156aac

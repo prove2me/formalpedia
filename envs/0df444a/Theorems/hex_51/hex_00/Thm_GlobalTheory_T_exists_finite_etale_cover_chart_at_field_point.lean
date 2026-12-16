@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_00.Thm_GlobalTheory_T_exists_finite_etale_cover_chart_at_field_point
 -- name    : GlobalTheory.T.exists_finite_etale_cover_chart_at_field_point
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:10:22.68943+00:00
 -- url     : https://prove2.me/theorems/51008a6e-6588-587a-82ec-a71865bf451a

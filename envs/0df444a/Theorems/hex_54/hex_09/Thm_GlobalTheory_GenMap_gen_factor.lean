@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_09.Thm_GlobalTheory_GenMap_gen_factor
 -- name    : GlobalTheory.GenMap.gen_factor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:52:53.828482+00:00
 -- url     : https://prove2.me/theorems/5409ef4c-045f-55d5-99ab-57d84f92570c

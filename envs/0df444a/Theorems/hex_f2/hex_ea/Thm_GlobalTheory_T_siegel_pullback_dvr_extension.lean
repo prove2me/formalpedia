@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_ea.Thm_GlobalTheory_T_siegel_pullback_dvr_extension
 -- name    : GlobalTheory.T.siegel_pullback_dvr_extension
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:07:29.074104+00:00
 -- url     : https://prove2.me/theorems/f2ea98a3-8b87-5e5f-bbd9-e676c824f755

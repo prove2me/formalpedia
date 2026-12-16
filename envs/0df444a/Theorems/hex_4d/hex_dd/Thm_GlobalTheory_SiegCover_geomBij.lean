@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_dd.Thm_GlobalTheory_SiegCover_geomBij
 -- name    : GlobalTheory.SiegCover.geomBij
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T11:37:14.529351+00:00
 -- url     : https://prove2.me/theorems/4dddbdee-9a1e-5e77-87bc-81cf2db94f36

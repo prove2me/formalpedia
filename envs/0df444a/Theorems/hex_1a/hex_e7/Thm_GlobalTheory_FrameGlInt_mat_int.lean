@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_e7.Thm_GlobalTheory_FrameGlInt_mat_int
 -- name    : GlobalTheory.FrameGlInt.mat_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:17:20.049934+00:00
 -- url     : https://prove2.me/theorems/1ae709c0-9c94-5d97-ade3-2c8d6cf9d0e9

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_f6.Thm_GlobalTheory_T_harrisTaylor_siegelObject_polarisationKernel_killed
 -- name    : GlobalTheory.T.harrisTaylor_siegelObject_polarisationKernel_killed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T23:02:28.668725+00:00
 -- url     : https://prove2.me/theorems/05f650c7-3ba7-5860-a79d-0b649e012e0c

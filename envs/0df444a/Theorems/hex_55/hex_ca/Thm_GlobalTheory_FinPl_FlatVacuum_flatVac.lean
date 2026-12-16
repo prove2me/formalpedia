@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_ca.Thm_GlobalTheory_FinPl_FlatVacuum_flatVac
 -- name    : GlobalTheory.FinPl.FlatVacuum.flatVac
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T14:13:34.870166+00:00
 -- url     : https://prove2.me/theorems/55ca90d7-73fc-5343-b967-0b153733a7b9

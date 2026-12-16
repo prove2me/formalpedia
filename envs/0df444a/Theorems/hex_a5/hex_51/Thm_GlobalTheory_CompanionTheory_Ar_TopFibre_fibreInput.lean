@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_51.Thm_GlobalTheory_CompanionTheory_Ar_TopFibre_fibreInput
 -- name    : GlobalTheory.CompanionTheory.Ar.TopFibre.fibreInput
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-11T06:07:30.476027+00:00
 -- url     : https://prove2.me/theorems/a55129bb-d627-5abb-9693-700b1d075285

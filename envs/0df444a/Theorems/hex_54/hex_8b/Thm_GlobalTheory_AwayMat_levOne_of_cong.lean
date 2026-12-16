@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_8b.Thm_GlobalTheory_AwayMat_levOne_of_cong
 -- name    : GlobalTheory.AwayMat.levOne_of_cong
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:49:28.116565+00:00
 -- url     : https://prove2.me/theorems/548b7901-1341-5e57-983b-398af9f350d2

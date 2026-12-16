@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_c8.Thm_GlobalTheory_T_finite_kTorsion_abelianPart_algClosed
 -- name    : GlobalTheory.T.finite_kTorsion_abelianPart_algClosed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:44:14.803678+00:00
 -- url     : https://prove2.me/theorems/72c8ecf5-d0ea-57b6-84d9-de49b10e16ad

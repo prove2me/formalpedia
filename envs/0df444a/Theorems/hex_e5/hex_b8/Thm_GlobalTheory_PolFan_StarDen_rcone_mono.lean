@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_b8.Thm_GlobalTheory_PolFan_StarDen_rcone_mono
 -- name    : GlobalTheory.PolFan.StarDen.rcone_mono
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:03:25.434028+00:00
 -- url     : https://prove2.me/theorems/e5b859db-ee45-5b6e-9926-73c388bb0038

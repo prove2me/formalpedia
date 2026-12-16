@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_d8.Thm_GlobalTheory_T_exists_fractionalIdeal_of_hermIdele
 -- name    : GlobalTheory.T.exists_fractionalIdeal_of_hermIdele
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:11:10.261485+00:00
 -- url     : https://prove2.me/theorems/77d82ebe-7414-5d43-bc5f-b172c814d7bc

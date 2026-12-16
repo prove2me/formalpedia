@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_62.Thm_GlobalTheory_T_unscaledDepth_le_placeOverTwo
 -- name    : GlobalTheory.T.unscaledDepth_le_placeOverTwo
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T12:17:13.661956+00:00
 -- url     : https://prove2.me/theorems/e96220d1-8b6a-5836-9e8f-aae37ae03db0

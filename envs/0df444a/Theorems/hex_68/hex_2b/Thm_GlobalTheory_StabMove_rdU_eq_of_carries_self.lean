@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_2b.Thm_GlobalTheory_StabMove_rdU_eq_of_carries_self
 -- name    : GlobalTheory.StabMove.rdU_eq_of_carries_self
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T17:54:18.624349+00:00
 -- url     : https://prove2.me/theorems/682b49de-74ce-54ad-80c8-960f58c75891

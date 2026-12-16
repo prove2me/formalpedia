@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_95.Thm_GlobalTheory_FamTrace_TraceFwd_traceAtG_of_mem
 -- name    : GlobalTheory.FamTrace.TraceFwd.traceAtG_of_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:16:09.84052+00:00
 -- url     : https://prove2.me/theorems/7095ead3-c19b-5fb5-9a18-621c29aa0fdb

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_5a.Thm_GlobalTheory_CMModel_exists_obj_of_isGrpPullback
 -- name    : GlobalTheory.CMModel.exists_obj_of_isGrpPullback
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T05:32:38.130388+00:00
 -- url     : https://prove2.me/theorems/335ac6ff-ad9e-5663-8914-2b3bd2347b35

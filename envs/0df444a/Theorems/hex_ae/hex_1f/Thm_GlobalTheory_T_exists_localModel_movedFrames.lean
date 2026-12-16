@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_1f.Thm_GlobalTheory_T_exists_localModel_movedFrames
 -- name    : GlobalTheory.T.exists_localModel_movedFrames
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:26:17.904798+00:00
 -- url     : https://prove2.me/theorems/ae1f6300-5d66-5670-9e38-07468517843e

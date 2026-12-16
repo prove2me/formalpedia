@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_02.Thm_GlobalTheory_FlatPlace_eventually_combination_of_lattice
 -- name    : GlobalTheory.FlatPlace.eventually_combination_of_lattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T05:30:24.960166+00:00
 -- url     : https://prove2.me/theorems/02025125-5efd-5ee7-b8fc-8c68983c5c33

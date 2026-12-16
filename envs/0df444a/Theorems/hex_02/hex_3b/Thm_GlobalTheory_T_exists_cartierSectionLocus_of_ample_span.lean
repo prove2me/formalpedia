@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_3b.Thm_GlobalTheory_T_exists_cartierSectionLocus_of_ample_span
 -- name    : GlobalTheory.T.exists_cartierSectionLocus_of_ample_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:03:52.463452+00:00
 -- url     : https://prove2.me/theorems/023b5a5f-b68a-5757-8e65-47c7f7f0e51a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_9e.Thm_GlobalTheory_T_one_tmul_mem_supLattice_of_mem_localUnitBall
 -- name    : GlobalTheory.T.one_tmul_mem_supLattice_of_mem_localUnitBall
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T04:18:25.24539+00:00
 -- url     : https://prove2.me/theorems/819ef400-fdf9-53d7-a37a-86b8d9e1e47f

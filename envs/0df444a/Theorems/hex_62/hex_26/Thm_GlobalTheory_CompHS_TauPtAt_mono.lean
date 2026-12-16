@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_26.Thm_GlobalTheory_CompHS_TauPtAt_mono
 -- name    : GlobalTheory.CompHS.TauPtAt.mono
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:18:38.302571+00:00
 -- url     : https://prove2.me/theorems/62263746-13f0-5988-bf4f-aeaef7ea1e5a

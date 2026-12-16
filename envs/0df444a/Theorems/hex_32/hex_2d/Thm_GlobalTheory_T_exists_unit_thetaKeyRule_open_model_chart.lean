@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_2d.Thm_GlobalTheory_T_exists_unit_thetaKeyRule_open_model_chart
 -- name    : GlobalTheory.T.exists_unit_thetaKeyRule_open_model_chart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:41:31.753257+00:00
 -- url     : https://prove2.me/theorems/322de206-8ca6-538a-9add-dd974281a54d

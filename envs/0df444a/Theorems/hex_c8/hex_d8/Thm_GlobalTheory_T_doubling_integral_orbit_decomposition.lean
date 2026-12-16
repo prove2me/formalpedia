@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_d8.Thm_GlobalTheory_T_doubling_integral_orbit_decomposition
 -- name    : GlobalTheory.T.doubling_integral_orbit_decomposition
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:54:46.873172+00:00
 -- url     : https://prove2.me/theorems/c8d8ab92-897e-52fe-b019-4bc70c52a8ba

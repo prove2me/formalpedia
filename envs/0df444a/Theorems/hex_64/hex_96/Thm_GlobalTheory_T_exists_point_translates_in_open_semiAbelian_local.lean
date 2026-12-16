@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_96.Thm_GlobalTheory_T_exists_point_translates_in_open_semiAbelian_local
 -- name    : GlobalTheory.T.exists_point_translates_in_open_semiAbelian_local
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:33:16.467607+00:00
 -- url     : https://prove2.me/theorems/64962882-0377-550a-adb7-fb5f8e195a23

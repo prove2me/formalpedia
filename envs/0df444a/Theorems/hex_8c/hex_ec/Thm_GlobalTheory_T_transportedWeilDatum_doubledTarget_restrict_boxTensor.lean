@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_ec.Thm_GlobalTheory_T_transportedWeilDatum_doubledTarget_restrict_boxTensor
 -- name    : GlobalTheory.T.transportedWeilDatum_doubledTarget_restrict_boxTensor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T12:03:17.043613+00:00
 -- url     : https://prove2.me/theorems/8cec9a5f-cf73-59de-adbc-beff12049506

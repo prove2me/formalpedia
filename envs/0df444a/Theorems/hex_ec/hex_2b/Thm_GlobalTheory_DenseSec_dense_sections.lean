@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_2b.Thm_GlobalTheory_DenseSec_dense_sections
 -- name    : GlobalTheory.DenseSec.dense_sections
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T11:57:37.114546+00:00
 -- url     : https://prove2.me/theorems/ec2b34f7-63af-5c28-9d33-edb261041613

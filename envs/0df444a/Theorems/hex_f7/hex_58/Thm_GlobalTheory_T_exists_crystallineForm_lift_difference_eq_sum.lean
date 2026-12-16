@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_58.Thm_GlobalTheory_T_exists_crystallineForm_lift_difference_eq_sum
 -- name    : GlobalTheory.T.exists_crystallineForm_lift_difference_eq_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:05:35.138516+00:00
 -- url     : https://prove2.me/theorems/f758420f-9df7-576e-a8ef-d9706e1ed31c

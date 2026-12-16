@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_98.Thm_GlobalTheory_T_exists_affine_nonzeroLocus_unit_closedFibre_semiAb
 -- name    : GlobalTheory.T.exists_affine_nonzeroLocus_unit_closedFibre_semiAb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:03:20.140817+00:00
 -- url     : https://prove2.me/theorems/0098f029-4a86-52c8-a59e-29f28fe84e29

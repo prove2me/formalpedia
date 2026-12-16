@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_6b.Thm_GlobalTheory_T_adelicFourier_mem_schwartz_totallyReal
 -- name    : GlobalTheory.T.adelicFourier_mem_schwartz_totallyReal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:22:52.597416+00:00
 -- url     : https://prove2.me/theorems/336b81de-9940-5c86-a6b1-73e5d573ca90

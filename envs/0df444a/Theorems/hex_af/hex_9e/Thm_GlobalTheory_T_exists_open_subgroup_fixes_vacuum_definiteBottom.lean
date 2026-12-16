@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_9e.Thm_GlobalTheory_T_exists_open_subgroup_fixes_vacuum_definiteBottom
 -- name    : GlobalTheory.T.exists_open_subgroup_fixes_vacuum_definiteBottom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:29:53.297636+00:00
 -- url     : https://prove2.me/theorems/af9ec538-986e-5372-b289-5cd8280aefca

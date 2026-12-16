@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_4f.Thm_GlobalTheory_GenFan_PhiOrder_form_compare
 -- name    : GlobalTheory.GenFan.PhiOrder.form_compare
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T12:50:21.073742+00:00
 -- url     : https://prove2.me/theorems/d14f6197-1f46-5791-a22e-8110a22b4b6f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_68.Thm_GlobalTheory_T_exists_holomorphicUniformisation_square_abelianVariety
 -- name    : GlobalTheory.T.exists_holomorphicUniformisation_square_abelianVariety
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:18:06.656034+00:00
 -- url     : https://prove2.me/theorems/ba683e3d-3956-5c8c-b01a-2f7a25449550

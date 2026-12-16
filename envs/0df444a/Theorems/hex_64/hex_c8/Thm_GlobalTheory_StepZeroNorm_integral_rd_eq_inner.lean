@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_c8.Thm_GlobalTheory_StepZeroNorm_integral_rd_eq_inner
 -- name    : GlobalTheory.StepZeroNorm.integral_rd_eq_inner
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:16:25.325407+00:00
 -- url     : https://prove2.me/theorems/64c8082b-46af-5a9f-9392-faa1b48585e7

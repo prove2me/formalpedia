@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_d3.Thm_GlobalTheory_CompanionTheory_Ar_Rec_comp_over
 -- name    : GlobalTheory.CompanionTheory.Ar.Rec.comp_over
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T17:19:56.217292+00:00
 -- url     : https://prove2.me/theorems/c7d3cc2e-f769-5cd8-b49b-b835a9a80855

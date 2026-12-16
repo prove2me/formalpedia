@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_4f.Thm_GlobalTheory_SymCob_exists_coboundary
 -- name    : GlobalTheory.SymCob.exists_coboundary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:18:38.45362+00:00
 -- url     : https://prove2.me/theorems/cf4f99db-ab4e-568c-8541-5cf8030a280e

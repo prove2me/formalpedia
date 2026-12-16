@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_2d.Thm_GlobalTheory_RealMult_LevFlat_surj_of_basis
 -- name    : GlobalTheory.RealMult.LevFlat.surj_of_basis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:50:54.334271+00:00
 -- url     : https://prove2.me/theorems/2d2d3e69-2feb-595f-a5cc-921eaa459dd9

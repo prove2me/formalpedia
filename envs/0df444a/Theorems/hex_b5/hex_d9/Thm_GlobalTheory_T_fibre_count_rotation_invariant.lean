@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_d9.Thm_GlobalTheory_T_fibre_count_rotation_invariant
 -- name    : GlobalTheory.T.fibre_count_rotation_invariant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:44:37.55064+00:00
 -- url     : https://prove2.me/theorems/b5d92396-fd32-57be-8caa-614c454c02f3

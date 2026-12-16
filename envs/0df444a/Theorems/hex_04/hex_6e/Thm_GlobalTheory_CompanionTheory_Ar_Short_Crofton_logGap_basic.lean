@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_6e.Thm_GlobalTheory_CompanionTheory_Ar_Short_Crofton_logGap_basic
 -- name    : GlobalTheory.CompanionTheory.Ar.Short.Crofton.logGap_basic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:15:13.368501+00:00
 -- url     : https://prove2.me/theorems/046e83b9-4584-5a23-acdb-764bf431baa0

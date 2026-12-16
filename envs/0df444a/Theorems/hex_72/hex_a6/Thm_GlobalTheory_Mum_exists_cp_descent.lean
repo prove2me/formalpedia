@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_a6.Thm_GlobalTheory_Mum_exists_cp_descent
 -- name    : GlobalTheory.Mum.exists_cp_descent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T08:02:13.060563+00:00
 -- url     : https://prove2.me/theorems/72a6ddb9-877d-5af7-87d5-471a12bbb1b5

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_5b.Thm_GlobalTheory_T_exists_base_globalUnit_abelianScheme_baseChange
 -- name    : GlobalTheory.T.exists_base_globalUnit_abelianScheme_baseChange
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:03:02.761563+00:00
 -- url     : https://prove2.me/theorems/815b6b09-3d0c-5245-924c-7c70ebc11a76

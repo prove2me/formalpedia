@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_7d.Thm_GlobalTheory_T_exists_open_of_saturated_local_scheme_baseChange
 -- name    : GlobalTheory.T.exists_open_of_saturated_local_scheme_baseChange
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:27:50.91832+00:00
 -- url     : https://prove2.me/theorems/117dd9ea-4c23-5b62-85eb-f18ebf4e3d56

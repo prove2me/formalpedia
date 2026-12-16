@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_a4.Thm_GlobalTheory_T_existsUnique_forms_functional_abelian_base_change
 -- name    : GlobalTheory.T.existsUnique_forms_functional_abelian_base_change
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:57:41.986476+00:00
 -- url     : https://prove2.me/theorems/e6a44e45-eab4-55a5-8833-2e447f6aa8da

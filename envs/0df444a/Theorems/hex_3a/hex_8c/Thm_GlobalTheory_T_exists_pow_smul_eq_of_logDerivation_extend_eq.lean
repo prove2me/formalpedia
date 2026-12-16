@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_8c.Thm_GlobalTheory_T_exists_pow_smul_eq_of_logDerivation_extend_eq
 -- name    : GlobalTheory.T.exists_pow_smul_eq_of_logDerivation_extend_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:35:30.958348+00:00
 -- url     : https://prove2.me/theorems/3a8c0a41-0f49-50c6-a59c-0c235c4d8c95

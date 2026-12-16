@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_99.Thm_GlobalTheory_T_exists_integral_sections_uniformisedGroup_power
 -- name    : GlobalTheory.T.exists_integral_sections_uniformisedGroup_power
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:20:09.120569+00:00
 -- url     : https://prove2.me/theorems/0199fdf9-143b-5e33-bff7-fad8ceec7c63

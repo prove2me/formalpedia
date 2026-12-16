@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_b5.Thm_OAI_NumberTheory_Transcendence_Tensor_Diagonal_Host_digits_sign_s841
 -- name    : OAI.NumberTheory.Transcendence.Tensor.Diagonal.Host.digits_sign_s841
--- status  : Open
+-- status  : Proved
 -- author  : @dbenbenn
 -- created : 2026-12-16T12:52:07.513253+00:00
 -- url     : https://prove2.me/theorems/aab5ccd2-99b6-597b-b47f-60b38927eb70

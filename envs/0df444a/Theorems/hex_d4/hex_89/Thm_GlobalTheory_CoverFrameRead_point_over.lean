@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_89.Thm_GlobalTheory_CoverFrameRead_point_over
 -- name    : GlobalTheory.CoverFrameRead.point_over
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T00:47:08.353626+00:00
 -- url     : https://prove2.me/theorems/d489dde1-8c52-50a1-906d-2879e7732dc8

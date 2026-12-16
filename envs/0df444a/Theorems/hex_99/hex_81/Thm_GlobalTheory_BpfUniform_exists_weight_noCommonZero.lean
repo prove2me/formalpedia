@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_81.Thm_GlobalTheory_BpfUniform_exists_weight_noCommonZero
 -- name    : GlobalTheory.BpfUniform.exists_weight_noCommonZero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T04:04:29.610944+00:00
 -- url     : https://prove2.me/theorems/998176ab-6c5a-5b00-944b-35ef92ffb352

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_e6.Thm_GlobalTheory_Mum_intElem_basicOpen_of_fibre_generic
 -- name    : GlobalTheory.Mum.intElem_basicOpen_of_fibre_generic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T08:19:17.211495+00:00
 -- url     : https://prove2.me/theorems/44e652c8-874e-5e8b-a54d-256eeb3493af

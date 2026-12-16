@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_d4.Thm_GlobalTheory_T_cuspidal_traceMatrixUnits_acts_by_sum_infinitesimalCharacter
 -- name    : GlobalTheory.T.cuspidal_traceMatrixUnits_acts_by_sum_infinitesimalCharacter
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:48:36.390025+00:00
 -- url     : https://prove2.me/theorems/01d4380e-bb2f-5cbc-b400-8333eb6d9436

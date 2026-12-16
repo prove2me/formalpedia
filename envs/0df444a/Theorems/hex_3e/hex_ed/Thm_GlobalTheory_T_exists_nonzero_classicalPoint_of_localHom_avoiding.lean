@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_ed.Thm_GlobalTheory_T_exists_nonzero_classicalPoint_of_localHom_avoiding
 -- name    : GlobalTheory.T.exists_nonzero_classicalPoint_of_localHom_avoiding
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:26:33.23748+00:00
 -- url     : https://prove2.me/theorems/3eedb75b-c5f5-5997-a514-97377f85b1b6

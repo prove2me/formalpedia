@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_c6.Thm_GlobalTheory_LevFrame_gl_mem_lev
 -- name    : GlobalTheory.LevFrame.gl_mem_lev
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T03:36:45.790702+00:00
 -- url     : https://prove2.me/theorems/08c692a6-3e72-5c09-9ed8-57e13c09e538

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_47.Thm_GlobalTheory_Poinc_Sep_coeffZero_approx
 -- name    : GlobalTheory.Poinc.Sep.coeffZero_approx
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:31:57.340506+00:00
 -- url     : https://prove2.me/theorems/a4477f8d-24fe-52f4-8995-1b8a3a71b487

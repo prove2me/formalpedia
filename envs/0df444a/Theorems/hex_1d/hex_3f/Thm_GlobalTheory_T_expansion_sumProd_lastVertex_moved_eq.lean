@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_3f.Thm_GlobalTheory_T_expansion_sumProd_lastVertex_moved_eq
 -- name    : GlobalTheory.T.expansion_sumProd_lastVertex_moved_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:44:14.746079+00:00
 -- url     : https://prove2.me/theorems/1d3fb5ce-ea64-5a0b-ba8d-936cdb4de592

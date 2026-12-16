@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_86.Thm_GlobalTheory_T_exists_point_translate_primitive_of_ample_K_trivial
 -- name    : GlobalTheory.T.exists_point_translate_primitive_of_ample_K_trivial
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:30:25.832539+00:00
 -- url     : https://prove2.me/theorems/d18669b2-3963-581a-b2f1-e4d4b271dbfe

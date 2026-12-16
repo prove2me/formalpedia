@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_ab.Thm_GlobalTheory_FockBridge_Bridge_L_irr
 -- name    : GlobalTheory.FockBridge.Bridge.L_irr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T12:50:23.955971+00:00
 -- url     : https://prove2.me/theorems/53ab2cdb-f728-596e-a9de-4b4f6ca1c143

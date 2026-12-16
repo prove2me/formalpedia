@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_bb.Thm_GlobalTheory_StabMove_phiAt_actLev_of_comp_eq
 -- name    : GlobalTheory.StabMove.phiAt_actLev_of_comp_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T17:50:06.816886+00:00
 -- url     : https://prove2.me/theorems/ccbb4d8c-9c2e-50bc-bfd4-255e48e92c63

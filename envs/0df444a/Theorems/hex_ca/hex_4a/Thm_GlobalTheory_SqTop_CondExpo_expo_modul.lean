@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_4a.Thm_GlobalTheory_SqTop_CondExpo_expo_modul
 -- name    : GlobalTheory.SqTop.CondExpo.expo_modul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:04:49.475485+00:00
 -- url     : https://prove2.me/theorems/ca4ab00d-7049-5a99-b84e-8f2011ce9b15

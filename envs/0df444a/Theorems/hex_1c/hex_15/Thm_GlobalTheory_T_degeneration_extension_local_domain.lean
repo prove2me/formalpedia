@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_15.Thm_GlobalTheory_T_degeneration_extension_local_domain
 -- name    : GlobalTheory.T.degeneration_extension_local_domain
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:51:54.64962+00:00
 -- url     : https://prove2.me/theorems/1c159088-1e3b-5199-83e7-348fdcf07f70

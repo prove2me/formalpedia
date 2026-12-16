@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_c3.Thm_GlobalTheory_PlaceLevelCosets_mem_lev_of_inK
 -- name    : GlobalTheory.PlaceLevelCosets.mem_lev_of_inK
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T09:38:45.294479+00:00
 -- url     : https://prove2.me/theorems/78c3b2c8-7a20-55b2-884a-82e4d6ba2608

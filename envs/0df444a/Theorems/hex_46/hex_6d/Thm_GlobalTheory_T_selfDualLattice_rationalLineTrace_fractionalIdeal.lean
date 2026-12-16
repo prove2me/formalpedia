@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_6d.Thm_GlobalTheory_T_selfDualLattice_rationalLineTrace_fractionalIdeal
 -- name    : GlobalTheory.T.selfDualLattice_rationalLineTrace_fractionalIdeal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T16:57:18.266064+00:00
 -- url     : https://prove2.me/theorems/466d7ecf-ca63-5ea5-8822-dc8a11457dff

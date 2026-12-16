@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_40.Thm_GlobalTheory_SmallDatumPure_exists_datum
 -- name    : GlobalTheory.SmallDatumPure.exists_datum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:38:45.680524+00:00
 -- url     : https://prove2.me/theorems/8640c130-a48f-5180-997f-b0b244d1dbb7

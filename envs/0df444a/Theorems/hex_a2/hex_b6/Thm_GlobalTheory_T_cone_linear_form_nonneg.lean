@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_b6.Thm_GlobalTheory_T_cone_linear_form_nonneg
 -- name    : GlobalTheory.T.cone_linear_form_nonneg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:43:40.733839+00:00
 -- url     : https://prove2.me/theorems/a2b6bde2-d5d7-56ad-868c-6aafa1fe0cd8

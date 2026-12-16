@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_08.Thm_GlobalTheory_PolFan_eq_subfamily_of_face
 -- name    : GlobalTheory.PolFan.eq_subfamily_of_face
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:14:59.193693+00:00
 -- url     : https://prove2.me/theorems/0c08a826-0fe8-509b-9a22-03cd6600b738

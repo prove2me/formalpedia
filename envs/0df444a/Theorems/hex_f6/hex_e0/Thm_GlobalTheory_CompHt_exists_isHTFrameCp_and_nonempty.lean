@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_e0.Thm_GlobalTheory_CompHt_exists_isHTFrameCp_and_nonempty
 -- name    : GlobalTheory.CompHt.exists_isHTFrameCp_and_nonempty
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T08:57:00.976787+00:00
 -- url     : https://prove2.me/theorems/f6e05fb4-1f45-5b99-9577-a6baf60d4d51

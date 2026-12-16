@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_32.Thm_GlobalTheory_T_exists_solve_mvPowerSeries_matrix_identity_const
 -- name    : GlobalTheory.T.exists_solve_mvPowerSeries_matrix_identity_const
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:32:59.647083+00:00
 -- url     : https://prove2.me/theorems/1632db17-e118-529d-816b-89b845f07cd9

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_cc.Thm_GlobalTheory_T_exists_affineOpen_fractions_projSpace_immersion
 -- name    : GlobalTheory.T.exists_affineOpen_fractions_projSpace_immersion
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:59:29.120412+00:00
 -- url     : https://prove2.me/theorems/e4ccd6c2-32b8-5aae-9e69-335ba6a1e9f6

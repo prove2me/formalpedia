@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_ca.Thm_GlobalTheory_T_rescale_psi_even_tau_bimult_iff
 -- name    : GlobalTheory.T.rescale_psi_even_tau_bimult_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:25:03.187109+00:00
 -- url     : https://prove2.me/theorems/cbca5a5d-b498-5e6c-a299-cacc3f5f781e

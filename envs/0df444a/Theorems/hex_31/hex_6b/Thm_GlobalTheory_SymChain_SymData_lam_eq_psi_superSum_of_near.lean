@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_6b.Thm_GlobalTheory_SymChain_SymData_lam_eq_psi_superSum_of_near
 -- name    : GlobalTheory.SymChain.SymData.lam_eq_psi_superSum_of_near
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:15:58.32043+00:00
 -- url     : https://prove2.me/theorems/316b5690-a15e-560b-8920-1652a71a85af

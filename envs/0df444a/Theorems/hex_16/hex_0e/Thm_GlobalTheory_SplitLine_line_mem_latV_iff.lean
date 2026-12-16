@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_0e.Thm_GlobalTheory_SplitLine_line_mem_latV_iff
 -- name    : GlobalTheory.SplitLine.line_mem_latV_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T17:03:12.245554+00:00
 -- url     : https://prove2.me/theorems/160eaf27-62b9-5dc9-9f67-1aa49177f626

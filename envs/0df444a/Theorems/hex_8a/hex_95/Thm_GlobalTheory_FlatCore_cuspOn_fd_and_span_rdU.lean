@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_95.Thm_GlobalTheory_FlatCore_cuspOn_fd_and_span_rdU
 -- name    : GlobalTheory.FlatCore.cuspOn_fd_and_span_rdU
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T06:14:18.937141+00:00
 -- url     : https://prove2.me/theorems/8a955e63-25cc-5be9-b0ee-f250af5cfdb8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_d4.Thm_GlobalTheory_T_deRham_degree_two_class_pullback_of_coboundary
 -- name    : GlobalTheory.T.deRham_degree_two_class_pullback_of_coboundary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:54:10.048726+00:00
 -- url     : https://prove2.me/theorems/30d4cb12-8639-5d79-b78c-7c109583eb75

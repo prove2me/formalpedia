@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_b7.Thm_GlobalTheory_StdUnn_KComm_compAt_K_comm
 -- name    : GlobalTheory.StdUnn.KComm.compAt_K_comm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:16:28.746514+00:00
 -- url     : https://prove2.me/theorems/76b70511-7b1d-5229-bc18-f53abdd400e7

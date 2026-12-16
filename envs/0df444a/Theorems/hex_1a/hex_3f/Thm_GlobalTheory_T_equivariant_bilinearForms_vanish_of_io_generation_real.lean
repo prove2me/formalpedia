@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_3f.Thm_GlobalTheory_T_equivariant_bilinearForms_vanish_of_io_generation_real
 -- name    : GlobalTheory.T.equivariant_bilinearForms_vanish_of_io_generation_real
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:57:22.082649+00:00
 -- url     : https://prove2.me/theorems/1a3fe8e4-d342-5dfd-af34-933b4a46ba95

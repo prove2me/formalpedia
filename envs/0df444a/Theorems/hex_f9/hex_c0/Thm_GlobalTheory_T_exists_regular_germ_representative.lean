@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_c0.Thm_GlobalTheory_T_exists_regular_germ_representative
 -- name    : GlobalTheory.T.exists_regular_germ_representative
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:30:34.090958+00:00
 -- url     : https://prove2.me/theorems/f9c058c2-ad72-5f8f-bdb8-db6315381837

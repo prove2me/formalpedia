@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_9a.Thm_GlobalTheory_T_weight_vector_realization_exists
 -- name    : GlobalTheory.T.weight_vector_realization_exists
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T04:16:22.347108+00:00
 -- url     : https://prove2.me/theorems/989a161f-cf40-580f-8398-4b8becbd6d88

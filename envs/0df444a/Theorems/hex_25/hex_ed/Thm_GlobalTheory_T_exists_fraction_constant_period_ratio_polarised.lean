@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_ed.Thm_GlobalTheory_T_exists_fraction_constant_period_ratio_polarised
 -- name    : GlobalTheory.T.exists_fraction_constant_period_ratio_polarised
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:11:28.215909+00:00
 -- url     : https://prove2.me/theorems/25edb181-bc7f-57b7-af99-f096487f62c6

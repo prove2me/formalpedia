@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_38.Thm_GlobalTheory_T_exists_generator_transport_linCombIso
 -- name    : GlobalTheory.T.exists_generator_transport_linCombIso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:19:33.646597+00:00
 -- url     : https://prove2.me/theorems/c13888f3-33f1-5543-90d8-056c1bbc1f50

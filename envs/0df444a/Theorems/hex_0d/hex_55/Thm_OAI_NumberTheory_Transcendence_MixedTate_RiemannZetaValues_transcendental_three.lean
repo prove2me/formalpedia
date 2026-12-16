@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_55.Thm_OAI_NumberTheory_Transcendence_MixedTate_RiemannZetaValues_transcendental_three
 -- name    : OAI.NumberTheory.Transcendence.MixedTate.RiemannZetaValues.transcendental_three
--- status  : Open
+-- status  : Proved
 -- author  : @dbenbenn
 -- created : 2026-12-14T15:19:32.823565+00:00
 -- url     : https://prove2.me/theorems/0d55c9f0-31fa-5d4a-bebb-54fac0523374

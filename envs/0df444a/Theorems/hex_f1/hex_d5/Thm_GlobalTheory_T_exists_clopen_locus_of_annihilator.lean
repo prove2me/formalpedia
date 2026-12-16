@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_d5.Thm_GlobalTheory_T_exists_clopen_locus_of_annihilator
 -- name    : GlobalTheory.T.exists_clopen_locus_of_annihilator
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:03:39.10492+00:00
 -- url     : https://prove2.me/theorems/f1d5406c-3dbf-5465-a3b0-98de25e99a7d

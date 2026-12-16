@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_d7.Thm_GlobalTheory_T_exists_equiv_cmType_realEmbeddings
 -- name    : GlobalTheory.T.exists_equiv_cmType_realEmbeddings
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:11:55.121965+00:00
 -- url     : https://prove2.me/theorems/32d79b66-ef46-5caa-adbf-1b9cb4f3c215

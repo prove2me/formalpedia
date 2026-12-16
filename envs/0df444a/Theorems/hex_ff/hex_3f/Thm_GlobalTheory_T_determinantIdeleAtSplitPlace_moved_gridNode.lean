@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_3f.Thm_GlobalTheory_T_determinantIdeleAtSplitPlace_moved_gridNode
 -- name    : GlobalTheory.T.determinantIdeleAtSplitPlace_moved_gridNode
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:49:57.625106+00:00
 -- url     : https://prove2.me/theorems/ff3f39f8-1e13-510f-b2a1-894d27344f68

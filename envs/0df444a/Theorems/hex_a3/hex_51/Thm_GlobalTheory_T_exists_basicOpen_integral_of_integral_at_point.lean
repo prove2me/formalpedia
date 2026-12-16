@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_51.Thm_GlobalTheory_T_exists_basicOpen_integral_of_integral_at_point
 -- name    : GlobalTheory.T.exists_basicOpen_integral_of_integral_at_point
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:02:29.638487+00:00
 -- url     : https://prove2.me/theorems/a3513c47-2f58-5546-bbec-244d936edde1

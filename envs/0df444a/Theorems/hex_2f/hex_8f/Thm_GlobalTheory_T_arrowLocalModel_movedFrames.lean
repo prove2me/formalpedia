@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_8f.Thm_GlobalTheory_T_arrowLocalModel_movedFrames
 -- name    : GlobalTheory.T.arrowLocalModel_movedFrames
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:23:26.647619+00:00
 -- url     : https://prove2.me/theorems/2f8f4553-a715-56ea-a783-10da54cedebc

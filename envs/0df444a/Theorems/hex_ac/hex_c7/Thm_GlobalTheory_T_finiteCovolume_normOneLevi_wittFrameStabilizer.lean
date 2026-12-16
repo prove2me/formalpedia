@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_c7.Thm_GlobalTheory_T_finiteCovolume_normOneLevi_wittFrameStabilizer
 -- name    : GlobalTheory.T.finiteCovolume_normOneLevi_wittFrameStabilizer
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T17:16:02.296361+00:00
 -- url     : https://prove2.me/theorems/acc794f4-4a43-553a-bf6d-abf4fd3f8c6b

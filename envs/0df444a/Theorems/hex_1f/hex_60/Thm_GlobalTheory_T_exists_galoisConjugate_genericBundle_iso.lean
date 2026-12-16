@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_60.Thm_GlobalTheory_T_exists_galoisConjugate_genericBundle_iso
 -- name    : GlobalTheory.T.exists_galoisConjugate_genericBundle_iso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:15:03.059105+00:00
 -- url     : https://prove2.me/theorems/1f6053b8-5f39-50bf-9883-4ff152d4692f

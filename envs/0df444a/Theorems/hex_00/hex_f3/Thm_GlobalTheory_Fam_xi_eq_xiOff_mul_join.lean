@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_f3.Thm_GlobalTheory_Fam_xi_eq_xiOff_mul_join
 -- name    : GlobalTheory.Fam.xi_eq_xiOff_mul_join
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T12:21:13.370012+00:00
 -- url     : https://prove2.me/theorems/00f3d200-6b37-5cf9-bb41-4354ea2e87a6

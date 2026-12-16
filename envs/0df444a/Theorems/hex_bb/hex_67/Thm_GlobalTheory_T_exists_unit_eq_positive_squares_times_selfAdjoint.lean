@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_67.Thm_GlobalTheory_T_exists_unit_eq_positive_squares_times_selfAdjoint
 -- name    : GlobalTheory.T.exists_unit_eq_positive_squares_times_selfAdjoint
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:41:56.80594+00:00
 -- url     : https://prove2.me/theorems/bb67668c-dde4-5206-a105-692339914385

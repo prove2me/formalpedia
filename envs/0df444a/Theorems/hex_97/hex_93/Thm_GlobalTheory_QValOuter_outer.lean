@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_93.Thm_GlobalTheory_QValOuter_outer
 -- name    : GlobalTheory.QValOuter.outer
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:40:02.779164+00:00
 -- url     : https://prove2.me/theorems/979369ac-8d64-51a7-8cb9-9c97f965264e

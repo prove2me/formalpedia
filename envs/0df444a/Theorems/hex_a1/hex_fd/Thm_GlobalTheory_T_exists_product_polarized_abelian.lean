@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_fd.Thm_GlobalTheory_T_exists_product_polarized_abelian
 -- name    : GlobalTheory.T.exists_product_polarized_abelian
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:38:03.309869+00:00
 -- url     : https://prove2.me/theorems/a1fd388c-98e0-5cff-b3cf-ba72dab6421d

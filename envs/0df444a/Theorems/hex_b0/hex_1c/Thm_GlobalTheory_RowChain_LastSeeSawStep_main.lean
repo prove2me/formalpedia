@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_1c.Thm_GlobalTheory_RowChain_LastSeeSawStep_main
 -- name    : GlobalTheory.RowChain.LastSeeSawStep.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:57:07.418538+00:00
 -- url     : https://prove2.me/theorems/b01c83e5-46bf-5078-81c2-ed3d7559f45b

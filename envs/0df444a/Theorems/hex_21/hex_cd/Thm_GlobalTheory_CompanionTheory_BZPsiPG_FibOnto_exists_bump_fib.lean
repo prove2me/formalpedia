@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_cd.Thm_GlobalTheory_CompanionTheory_BZPsiPG_FibOnto_exists_bump_fib
 -- name    : GlobalTheory.CompanionTheory.BZPsiPG.FibOnto.exists_bump_fib
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:44:01.254716+00:00
 -- url     : https://prove2.me/theorems/21cd13ae-0a40-50fb-ba6c-127055324d5c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_5f.Thm_GlobalTheory_T_cuspForm_integral_values_equal_characteristic
 -- name    : GlobalTheory.T.cuspForm_integral_values_equal_characteristic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T19:32:03.705554+00:00
 -- url     : https://prove2.me/theorems/5a5f06e6-0a33-5189-beae-c05fab957147

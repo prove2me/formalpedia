@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_17.Thm_GlobalTheory_T_pointwise_cocycle_on_cover_extends_up_to_coboundary
 -- name    : GlobalTheory.T.pointwise_cocycle_on_cover_extends_up_to_coboundary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T17:49:10.953133+00:00
 -- url     : https://prove2.me/theorems/4117c3a4-5fcc-5670-9f6a-eef180784707

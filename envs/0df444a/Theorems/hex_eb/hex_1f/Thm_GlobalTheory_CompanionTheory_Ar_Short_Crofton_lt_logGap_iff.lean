@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_1f.Thm_GlobalTheory_CompanionTheory_Ar_Short_Crofton_lt_logGap_iff
 -- name    : GlobalTheory.CompanionTheory.Ar.Short.Crofton.lt_logGap_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:16:24.690482+00:00
 -- url     : https://prove2.me/theorems/eb1f51ef-805a-5c42-aa17-5dfdc9e9b01d

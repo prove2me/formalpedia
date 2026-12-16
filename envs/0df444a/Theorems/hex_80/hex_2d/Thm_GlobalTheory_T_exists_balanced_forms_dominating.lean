@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_2d.Thm_GlobalTheory_T_exists_balanced_forms_dominating
 -- name    : GlobalTheory.T.exists_balanced_forms_dominating
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:59:05.301541+00:00
 -- url     : https://prove2.me/theorems/802de8eb-c603-5fbd-bc8d-fe5a447848e9

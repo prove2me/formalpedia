@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_e0.Thm_GlobalTheory_T_seriesUpdate_preserves_parameterFreeConditions_rayFields
 -- name    : GlobalTheory.T.seriesUpdate_preserves_parameterFreeConditions_rayFields
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-14T05:59:51.557815+00:00
 -- url     : https://prove2.me/theorems/bae0bebb-6869-5343-a31b-5fa05df63e70

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_9d.Thm_GlobalTheory_TwV_AdInt_ftY_intOff_of_psi
 -- name    : GlobalTheory.TwV.AdInt.ftY_intOff_of_psi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T17:13:02.646751+00:00
 -- url     : https://prove2.me/theorems/139d6790-37be-5a66-881a-ab3899e09923

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_32.Thm_GlobalTheory_LatModel_HalfLower_corr_lower
 -- name    : GlobalTheory.LatModel.HalfLower.corr_lower
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:45:57.201091+00:00
 -- url     : https://prove2.me/theorems/5c320935-318f-5beb-a0a6-0b77ff342884

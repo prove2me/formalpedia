@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_1a.Thm_GlobalTheory_T_measurable_fibre_count_over
 -- name    : GlobalTheory.T.measurable_fibre_count_over
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:41:22.420544+00:00
 -- url     : https://prove2.me/theorems/361a8a12-8972-5b81-8bbc-51edafca8075

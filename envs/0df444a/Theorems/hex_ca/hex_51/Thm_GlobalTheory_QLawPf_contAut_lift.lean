@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_51.Thm_GlobalTheory_QLawPf_contAut_lift
 -- name    : GlobalTheory.QLawPf.contAut_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T11:36:51.624408+00:00
 -- url     : https://prove2.me/theorems/ca51fdc0-e456-53ae-b7de-777bcc202374

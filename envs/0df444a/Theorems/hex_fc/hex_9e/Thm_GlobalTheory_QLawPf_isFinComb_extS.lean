@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_9e.Thm_GlobalTheory_QLawPf_isFinComb_extS
 -- name    : GlobalTheory.QLawPf.isFinComb_extS
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T11:36:12.852503+00:00
 -- url     : https://prove2.me/theorems/fc9ee1c5-469e-5d26-aa2f-3014c0acbe04

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_1a.Thm_GlobalTheory_StairCols_col_mem_imp
 -- name    : GlobalTheory.StairCols.col_mem_imp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:02:49.5536+00:00
 -- url     : https://prove2.me/theorems/761a02b4-1845-5838-8ad9-67dbac5ccb35

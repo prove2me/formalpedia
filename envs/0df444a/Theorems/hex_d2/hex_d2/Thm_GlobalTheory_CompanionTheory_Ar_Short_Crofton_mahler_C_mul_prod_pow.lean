@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_d2.Thm_GlobalTheory_CompanionTheory_Ar_Short_Crofton_mahler_C_mul_prod_pow
 -- name    : GlobalTheory.CompanionTheory.Ar.Short.Crofton.mahler_C_mul_prod_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:19:40.137568+00:00
 -- url     : https://prove2.me/theorems/d2d28c1b-ceef-52fb-96b5-63c892a9d2e7

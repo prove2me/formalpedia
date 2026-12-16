@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_06.Thm_GlobalTheory_JetLiftMain_exists_jetLift
 -- name    : GlobalTheory.JetLiftMain.exists_jetLift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T03:52:47.04648+00:00
 -- url     : https://prove2.me/theorems/82060605-dbf6-5776-9a22-83e9fe3a095a

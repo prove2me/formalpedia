@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_ed.Thm_Formalism_MainNotions_G_CmpJ_PCmpLiftTw_foInv_twist
 -- name    : Formalism.MainNotions.G.CmpJ.PCmpLiftTw.foInv_twist
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T11:13:11.160406+00:00
 -- url     : https://prove2.me/theorems/8fed4e15-5d55-5172-bbef-123c3662f694

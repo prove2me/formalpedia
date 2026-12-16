@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_45.Thm_GlobalTheory_T_exists_open_mul_point_on_pullback_containing_closedFibre
 -- name    : GlobalTheory.T.exists_open_mul_point_on_pullback_containing_closedFibre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:29:47.088663+00:00
 -- url     : https://prove2.me/theorems/084547b1-0613-53ef-9f2f-018b6692a67a

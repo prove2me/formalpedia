@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_cc.Thm_GlobalTheory_StepMove_mulVec_mem_latA
 -- name    : GlobalTheory.StepMove.mulVec_mem_latA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:16:38.992463+00:00
 -- url     : https://prove2.me/theorems/d0cc64f9-6a20-5be6-824f-7c0a9b724816

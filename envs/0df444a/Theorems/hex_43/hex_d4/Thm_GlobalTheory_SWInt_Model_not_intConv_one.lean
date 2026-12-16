@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_d4.Thm_GlobalTheory_SWInt_Model_not_intConv_one
 -- name    : GlobalTheory.SWInt.Model.not_intConv_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T11:23:42.849329+00:00
 -- url     : https://prove2.me/theorems/43d4c4cc-70f0-5193-9360-bc611c1fa492

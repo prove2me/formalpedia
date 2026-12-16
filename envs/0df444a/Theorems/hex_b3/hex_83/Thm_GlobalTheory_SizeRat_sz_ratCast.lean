@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_83.Thm_GlobalTheory_SizeRat_sz_ratCast
 -- name    : GlobalTheory.SizeRat.sz_ratCast
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:35:45.899709+00:00
 -- url     : https://prove2.me/theorems/b383c1b7-b4e3-51dc-a81b-f8b101ecb1f5

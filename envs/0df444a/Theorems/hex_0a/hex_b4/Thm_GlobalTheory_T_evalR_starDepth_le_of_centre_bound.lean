@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_b4.Thm_GlobalTheory_T_evalR_starDepth_le_of_centre_bound
 -- name    : GlobalTheory.T.evalR_starDepth_le_of_centre_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:35:31.341511+00:00
 -- url     : https://prove2.me/theorems/0ab41d75-6357-5374-a771-2d622ef1a5e2

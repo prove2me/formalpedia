@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for ZetaNine.irrational_zeta_nine
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @Yuxuan Xu
 -- created : 2026-09-25T02:44:23.238811+00:00
 -- url     : https://prove2.me/submissions/42bd3e13-9b9b-45e5-bfc6-e6dcc275b634
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Mathlib
 import Theorems.hex_c1.hex_14.Thm_ZetaNine_irrational_of_small_nonzero_integer_forms

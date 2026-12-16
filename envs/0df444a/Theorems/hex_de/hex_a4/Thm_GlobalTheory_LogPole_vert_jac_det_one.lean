@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_a4.Thm_GlobalTheory_LogPole_vert_jac_det_one
 -- name    : GlobalTheory.LogPole.vert_jac_det_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T06:47:53.047602+00:00
 -- url     : https://prove2.me/theorems/dea4ac75-206f-5cbb-b3d6-456fe30e103a

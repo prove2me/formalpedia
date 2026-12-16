@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_29.Thm_GlobalTheory_CompanionTheory_Ar_Short_Crofton_CntInv_cntOver_colAct
 -- name    : GlobalTheory.CompanionTheory.Ar.Short.Crofton.CntInv.cntOver_colAct
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:12:10.449483+00:00
 -- url     : https://prove2.me/theorems/8c29bb9d-ddf1-5700-883e-0b8a1a30f674

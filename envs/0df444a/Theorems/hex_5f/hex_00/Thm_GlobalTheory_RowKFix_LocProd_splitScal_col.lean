@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_00.Thm_GlobalTheory_RowKFix_LocProd_splitScal_col
 -- name    : GlobalTheory.RowKFix.LocProd.splitScal_col
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T11:11:19.10383+00:00
 -- url     : https://prove2.me/theorems/5f005682-7414-5bb0-a1d7-6265a2624a00

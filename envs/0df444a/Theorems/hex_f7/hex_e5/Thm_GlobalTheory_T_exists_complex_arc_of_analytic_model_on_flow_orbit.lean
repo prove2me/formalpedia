@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_e5.Thm_GlobalTheory_T_exists_complex_arc_of_analytic_model_on_flow_orbit
 -- name    : GlobalTheory.T.exists_complex_arc_of_analytic_model_on_flow_orbit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T00:33:49.057628+00:00
 -- url     : https://prove2.me/theorems/f7e5c48f-1ce1-5d29-b598-0b995c03eaf0

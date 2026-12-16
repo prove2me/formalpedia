@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_ea.Thm_GlobalTheory_T_exists_tangentVector_functional_globalForms_abelianScheme
 -- name    : GlobalTheory.T.exists_tangentVector_functional_globalForms_abelianScheme
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:42:58.114209+00:00
 -- url     : https://prove2.me/theorems/dfea50a3-f8c2-5138-9752-81bec9d70925

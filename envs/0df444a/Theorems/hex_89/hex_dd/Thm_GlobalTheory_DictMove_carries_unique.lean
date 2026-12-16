@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_dd.Thm_GlobalTheory_DictMove_carries_unique
 -- name    : GlobalTheory.DictMove.carries_unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T23:00:46.3603+00:00
 -- url     : https://prove2.me/theorems/89dd7314-a1ea-5ddd-8c02-36281337c507

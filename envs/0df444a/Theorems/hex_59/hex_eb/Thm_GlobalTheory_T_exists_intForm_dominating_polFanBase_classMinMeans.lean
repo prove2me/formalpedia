@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_eb.Thm_GlobalTheory_T_exists_intForm_dominating_polFanBase_classMinMeans
 -- name    : GlobalTheory.T.exists_intForm_dominating_polFanBase_classMinMeans
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:14:22.248621+00:00
 -- url     : https://prove2.me/theorems/59ebc1ee-2320-5145-a208-3b939b2fa5f5

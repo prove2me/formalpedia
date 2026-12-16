@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for ZetaNine.exponentially_small_nonzero_forms_of_zeta_nine
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @dbenbenn
 -- created : 2026-12-16T11:23:51.235022+00:00
 -- url     : https://prove2.me/submissions/d3db21dd-7c18-468e-874e-175da16ac136
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Mathlib
 import Theorems.hex_0c.hex_59.Thm_OAI_NumberTheory_Transcendence_MixedTate_RiemannZetaValues_irrational_nine

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_ce.Thm_GlobalTheory_T_exists_linearMap_torsionPoint_symmetricFrame_operator
 -- name    : GlobalTheory.T.exists_linearMap_torsionPoint_symmetricFrame_operator
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:24:32.18418+00:00
 -- url     : https://prove2.me/theorems/76cea34f-b6d3-5b51-82f6-bf29d9303910

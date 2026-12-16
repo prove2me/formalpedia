@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_28.Thm_GlobalTheory_RefSum_DivWt_wtPt_of_size
 -- name    : GlobalTheory.RefSum.DivWt.wtPt_of_size
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T11:04:22.773356+00:00
 -- url     : https://prove2.me/theorems/e628a642-2be1-59af-915b-325054a15f78

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_92.Thm_GlobalTheory_BotFormula_theta_integral_classSum
 -- name    : GlobalTheory.BotFormula.theta_integral_classSum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T12:45:33.819986+00:00
 -- url     : https://prove2.me/theorems/fb92e59d-620c-5709-ba73-76a302fd6332

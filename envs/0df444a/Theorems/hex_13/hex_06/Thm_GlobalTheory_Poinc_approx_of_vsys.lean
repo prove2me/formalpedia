@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_06.Thm_GlobalTheory_Poinc_approx_of_vsys
 -- name    : GlobalTheory.Poinc.approx_of_vsys
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:04:48.271477+00:00
 -- url     : https://prove2.me/theorems/1306ffde-abb5-5a9d-8413-7c41408f8a5a

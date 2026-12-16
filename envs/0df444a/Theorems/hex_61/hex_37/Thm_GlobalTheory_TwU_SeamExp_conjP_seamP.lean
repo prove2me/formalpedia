@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_37.Thm_GlobalTheory_TwU_SeamExp_conjP_seamP
 -- name    : GlobalTheory.TwU.SeamExp.conjP_seamP
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T16:22:51.735738+00:00
 -- url     : https://prove2.me/theorems/6137a0f0-6112-5ddf-868f-bd620957e62c

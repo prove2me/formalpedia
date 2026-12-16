@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_c2.Thm_GlobalTheory_T_uniformisation_goodEmbedding_independent_readings
 -- name    : GlobalTheory.T.uniformisation_goodEmbedding_independent_readings
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T11:05:24.971842+00:00
 -- url     : https://prove2.me/theorems/07c2765d-c120-5584-9b3e-bb873759f280

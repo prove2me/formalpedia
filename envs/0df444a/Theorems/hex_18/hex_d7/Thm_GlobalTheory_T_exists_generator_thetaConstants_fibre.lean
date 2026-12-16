@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_d7.Thm_GlobalTheory_T_exists_generator_thetaConstants_fibre
 -- name    : GlobalTheory.T.exists_generator_thetaConstants_fibre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:14:32.301714+00:00
 -- url     : https://prove2.me/theorems/18d7206b-59f4-5737-aa9b-cb233463dbe2

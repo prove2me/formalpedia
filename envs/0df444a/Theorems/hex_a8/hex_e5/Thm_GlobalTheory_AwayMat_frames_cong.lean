@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_e5.Thm_GlobalTheory_AwayMat_frames_cong
 -- name    : GlobalTheory.AwayMat.frames_cong
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:52:19.330286+00:00
 -- url     : https://prove2.me/theorems/a8e5b79d-9eb1-5d35-8357-3ff729a3feea

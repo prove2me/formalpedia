@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_9a.Thm_GlobalTheory_T_exists_mixed_section_join_bundles
 -- name    : GlobalTheory.T.exists_mixed_section_join_bundles
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:29:59.334894+00:00
 -- url     : https://prove2.me/theorems/149a144d-4c58-5832-83b4-a09aea52916e

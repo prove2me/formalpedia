@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_f1.Thm_GlobalTheory_T_sectionValue_integralPoint_eq_adicSum_terms
 -- name    : GlobalTheory.T.sectionValue_integralPoint_eq_adicSum_terms
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T02:48:53.307118+00:00
 -- url     : https://prove2.me/theorems/0af1a822-fa3b-5407-ad7f-2dbc3a4d9b4b

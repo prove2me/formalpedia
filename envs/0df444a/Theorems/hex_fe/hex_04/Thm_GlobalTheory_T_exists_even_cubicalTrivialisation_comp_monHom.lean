@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_04.Thm_GlobalTheory_T_exists_even_cubicalTrivialisation_comp_monHom
 -- name    : GlobalTheory.T.exists_even_cubicalTrivialisation_comp_monHom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:07:18.752454+00:00
 -- url     : https://prove2.me/theorems/fe04b324-bc66-5a5d-96ac-0b49c39c3001

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_ba.Thm_ModelDimension_GSph_measurable_scT
 -- name    : ModelDimension.GSph.measurable_scT
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:41:06.930933+00:00
 -- url     : https://prove2.me/theorems/a5ba8105-f9ed-5593-bd75-c09fb439f8ef

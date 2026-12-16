@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_ef.Thm_GlobalTheory_RowClaim_RealTypeOf_co_injective
 -- name    : GlobalTheory.RowClaim.RealTypeOf.co_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T11:05:52.449547+00:00
 -- url     : https://prove2.me/theorems/69ef5e7b-12fd-5859-88e3-3ca0304e02a7

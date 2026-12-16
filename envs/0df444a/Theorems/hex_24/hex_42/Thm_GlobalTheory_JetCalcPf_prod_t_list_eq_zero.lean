@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_42.Thm_GlobalTheory_JetCalcPf_prod_t_list_eq_zero
 -- name    : GlobalTheory.JetCalcPf.prod_t_list_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:13:55.993098+00:00
 -- url     : https://prove2.me/theorems/2442bd4b-5b7e-5116-b93b-5ece89381cb4

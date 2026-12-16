@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_67.Thm_GlobalTheory_T_exists_yMeas_geoMeas_volLast
 -- name    : GlobalTheory.T.exists_yMeas_geoMeas_volLast
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:43:36.766226+00:00
 -- url     : https://prove2.me/theorems/1567f0e8-04a6-5bc6-8440-cb174e2b83e4

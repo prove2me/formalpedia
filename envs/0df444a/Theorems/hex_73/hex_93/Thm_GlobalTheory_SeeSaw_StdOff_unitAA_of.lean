@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_93.Thm_GlobalTheory_SeeSaw_StdOff_unitAA_of
 -- name    : GlobalTheory.SeeSaw.StdOff.unitAA_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-11T05:37:10.00487+00:00
 -- url     : https://prove2.me/theorems/7393a101-724e-54b3-852b-876b226486cf

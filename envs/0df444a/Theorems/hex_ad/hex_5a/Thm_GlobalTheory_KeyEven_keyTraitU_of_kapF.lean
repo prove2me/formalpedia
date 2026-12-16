@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_5a.Thm_GlobalTheory_KeyEven_keyTraitU_of_kapF
 -- name    : GlobalTheory.KeyEven.keyTraitU_of_kapF
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T03:39:48.603031+00:00
 -- url     : https://prove2.me/theorems/ad5a1fb1-ae48-5f25-97b4-d51c6f6ad04b

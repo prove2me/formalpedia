@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_96.Thm_OAI_NumberTheory_Transcendence_Mobile_Layout_alphabet_cost_s841
 -- name    : OAI.NumberTheory.Transcendence.Mobile.Layout.alphabet_cost_s841
--- status  : Open
+-- status  : Proved
 -- author  : @dbenbenn
 -- created : 2026-12-16T12:59:54.590484+00:00
 -- url     : https://prove2.me/theorems/66960d5d-2393-5dcd-8568-55eb3b68b9c9

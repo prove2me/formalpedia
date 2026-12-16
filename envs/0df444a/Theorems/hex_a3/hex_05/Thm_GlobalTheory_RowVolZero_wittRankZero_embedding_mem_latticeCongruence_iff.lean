@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_05.Thm_GlobalTheory_RowVolZero_wittRankZero_embedding_mem_latticeCongruence_iff
 -- name    : GlobalTheory.RowVolZero.wittRankZero_embedding_mem_latticeCongruence_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T11:19:54.595297+00:00
 -- url     : https://prove2.me/theorems/a305ceec-7dec-5e90-9294-0479d8126c94

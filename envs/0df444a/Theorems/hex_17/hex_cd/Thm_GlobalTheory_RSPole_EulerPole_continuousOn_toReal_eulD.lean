@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_cd.Thm_GlobalTheory_RSPole_EulerPole_continuousOn_toReal_eulD
 -- name    : GlobalTheory.RSPole.EulerPole.continuousOn_toReal_eulD
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:39:03.717456+00:00
 -- url     : https://prove2.me/theorems/17cdbcad-03a1-504c-bc18-840345c05a2d

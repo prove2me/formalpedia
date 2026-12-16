@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_d0.Thm_GlobalTheory_SiegPinch_siegPB_of_pinch
 -- name    : GlobalTheory.SiegPinch.siegPB_of_pinch
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T11:42:36.997983+00:00
 -- url     : https://prove2.me/theorems/a0d0ddb2-f148-57a4-8677-377413708d00

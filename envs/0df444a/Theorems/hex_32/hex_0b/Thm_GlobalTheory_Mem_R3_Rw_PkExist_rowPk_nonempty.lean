@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_0b.Thm_GlobalTheory_Mem_R3_Rw_PkExist_rowPk_nonempty
 -- name    : GlobalTheory.Mem.R3.Rw.PkExist.rowPk_nonempty
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:01:59.130659+00:00
 -- url     : https://prove2.me/theorems/320b4a6b-f3e4-5e65-abb7-d1a786c259fb

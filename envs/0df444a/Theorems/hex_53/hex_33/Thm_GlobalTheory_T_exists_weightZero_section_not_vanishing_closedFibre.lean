@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_33.Thm_GlobalTheory_T_exists_weightZero_section_not_vanishing_closedFibre
 -- name    : GlobalTheory.T.exists_weightZero_section_not_vanishing_closedFibre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:44:03.913342+00:00
 -- url     : https://prove2.me/theorems/533377e2-46d6-5b52-b0f1-fa21628329af

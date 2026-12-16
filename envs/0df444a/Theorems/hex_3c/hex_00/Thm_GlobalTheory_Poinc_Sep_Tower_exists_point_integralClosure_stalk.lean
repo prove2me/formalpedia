@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_00.Thm_GlobalTheory_Poinc_Sep_Tower_exists_point_integralClosure_stalk
 -- name    : GlobalTheory.Poinc.Sep.Tower.exists_point_integralClosure_stalk
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T03:11:27.391574+00:00
 -- url     : https://prove2.me/theorems/3c00d0d0-36fb-5b42-8321-24cef817ab88

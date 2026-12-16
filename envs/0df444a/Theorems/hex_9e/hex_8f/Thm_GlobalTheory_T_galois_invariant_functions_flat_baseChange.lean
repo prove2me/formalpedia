@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_8f.Thm_GlobalTheory_T_galois_invariant_functions_flat_baseChange
 -- name    : GlobalTheory.T.galois_invariant_functions_flat_baseChange
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T05:11:15.800622+00:00
 -- url     : https://prove2.me/theorems/9e8fb4bc-8e12-5acc-8975-18bb3594f995

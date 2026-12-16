@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_b0.Thm_GlobalTheory_T_exists_genericFibre_product_sumPolarisedAbelianVariety
 -- name    : GlobalTheory.T.exists_genericFibre_product_sumPolarisedAbelianVariety
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:19:14.538701+00:00
 -- url     : https://prove2.me/theorems/29b0beb2-77fb-5a00-bd6c-7dbb5ebc0db0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_f0.Thm_GlobalTheory_RowRep_besGrp_mem_symR
 -- name    : GlobalTheory.RowRep.besGrp_mem_symR
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T11:14:03.793878+00:00
 -- url     : https://prove2.me/theorems/4af086be-ca57-5024-96da-ab253c8cd99d

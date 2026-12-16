@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_a6.Thm_GlobalTheory_Transport_Pen_psiAt_frames
 -- name    : GlobalTheory.Transport.Pen.psiAt_frames
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T14:03:14.865542+00:00
 -- url     : https://prove2.me/theorems/66a684c5-aa13-5e76-b1d7-c128b7593bb2

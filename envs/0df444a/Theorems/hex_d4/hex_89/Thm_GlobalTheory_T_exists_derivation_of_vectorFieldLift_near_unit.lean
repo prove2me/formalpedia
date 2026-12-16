@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_89.Thm_GlobalTheory_T_exists_derivation_of_vectorFieldLift_near_unit
 -- name    : GlobalTheory.T.exists_derivation_of_vectorFieldLift_near_unit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:13:41.330522+00:00
 -- url     : https://prove2.me/theorems/d489e58d-1d22-5426-8c0c-31aa2fd385ec

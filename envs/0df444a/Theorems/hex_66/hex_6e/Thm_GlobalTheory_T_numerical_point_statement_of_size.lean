@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_6e.Thm_GlobalTheory_T_numerical_point_statement_of_size
 -- name    : GlobalTheory.T.numerical_point_statement_of_size
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:46:36.06765+00:00
 -- url     : https://prove2.me/theorems/666e79dc-3412-53c4-b98a-efdf3397cb48

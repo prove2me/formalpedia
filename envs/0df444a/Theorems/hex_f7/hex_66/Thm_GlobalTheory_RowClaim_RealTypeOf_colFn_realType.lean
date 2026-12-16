@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_66.Thm_GlobalTheory_RowClaim_RealTypeOf_colFn_realType
 -- name    : GlobalTheory.RowClaim.RealTypeOf.colFn_realType
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T11:03:54.938857+00:00
 -- url     : https://prove2.me/theorems/f766532d-8a30-5997-87c5-a3b02827f371

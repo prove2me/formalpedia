@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_39.Thm_GlobalTheory_FlatLine_Definite_nonempty_flatSec
 -- name    : GlobalTheory.FlatLine.Definite.nonempty_flatSec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T00:49:28.209027+00:00
 -- url     : https://prove2.me/theorems/3739fbce-cb79-52f6-9636-e630acbb7635

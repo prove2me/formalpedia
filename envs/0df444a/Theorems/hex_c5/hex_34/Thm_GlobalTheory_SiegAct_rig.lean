@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_34.Thm_GlobalTheory_SiegAct_rig
 -- name    : GlobalTheory.SiegAct.rig
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T05:43:37.018367+00:00
 -- url     : https://prove2.me/theorems/c534a3ff-5177-544f-ab69-c982c10e888a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_c9.Thm_GlobalTheory_Mum_exists_finite_of_isFinSub
 -- name    : GlobalTheory.Mum.exists_finite_of_isFinSub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:57:25.554237+00:00
 -- url     : https://prove2.me/theorems/11c92439-8469-5b81-98be-3165a53fc253

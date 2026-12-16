@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_8f.Thm_GlobalTheory_QuotDescent_descent
 -- name    : GlobalTheory.QuotDescent.descent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:37:50.046829+00:00
 -- url     : https://prove2.me/theorems/c38ff0e5-f0b6-54cf-ad90-27b80e62bcdf

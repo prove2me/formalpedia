@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_46.Thm_GlobalTheory_RowDetLocal_detIdl_conj_eq_locIdele
 -- name    : GlobalTheory.RowDetLocal.detIdl_conj_eq_locIdele
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T17:48:04.105102+00:00
 -- url     : https://prove2.me/theorems/d346dd03-396f-5d5a-834d-d30cc9f84781

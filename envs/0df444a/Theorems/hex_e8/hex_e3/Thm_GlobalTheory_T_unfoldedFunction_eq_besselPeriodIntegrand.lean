@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_e3.Thm_GlobalTheory_T_unfoldedFunction_eq_besselPeriodIntegrand
 -- name    : GlobalTheory.T.unfoldedFunction_eq_besselPeriodIntegrand
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T11:42:01.706918+00:00
 -- url     : https://prove2.me/theorems/e8e318b5-961e-56bb-9429-538a393ec165

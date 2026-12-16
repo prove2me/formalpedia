@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_70.Thm_ModelDimension_GSph_isOpen_under
 -- name    : ModelDimension.GSph.isOpen_under
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:40:22.034805+00:00
 -- url     : https://prove2.me/theorems/d270280a-ed16-52e0-bb07-10ca15e3d3b8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_04.Thm_GlobalTheory_FinPl_idV_principal_at
 -- name    : GlobalTheory.FinPl.idV_principal_at
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:10:21.607591+00:00
 -- url     : https://prove2.me/theorems/c3047b19-ee06-5510-9259-bab20a57ab80

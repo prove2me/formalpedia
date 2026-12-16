@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_6e.Thm_GlobalTheory_LastVertexLoc_sum_prod_moved_eq
 -- name    : GlobalTheory.LastVertexLoc.sum_prod_moved_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:39:17.229663+00:00
 -- url     : https://prove2.me/theorems/5b6ec810-b7d0-51c4-9055-852d90911b34

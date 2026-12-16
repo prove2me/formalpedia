@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_d7.Thm_GlobalTheory_T_exists_basis_rationalForms_local_unit_ball
 -- name    : GlobalTheory.T.exists_basis_rationalForms_local_unit_ball
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:38:58.205279+00:00
 -- url     : https://prove2.me/theorems/ecd75997-8276-5d16-87d5-d60d39e8387f

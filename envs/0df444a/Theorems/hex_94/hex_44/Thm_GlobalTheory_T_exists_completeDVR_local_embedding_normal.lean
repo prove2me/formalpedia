@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_44.Thm_GlobalTheory_T_exists_completeDVR_local_embedding_normal
 -- name    : GlobalTheory.T.exists_completeDVR_local_embedding_normal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:03:16.150779+00:00
 -- url     : https://prove2.me/theorems/94444905-dca8-5669-9070-c9c3b67a7a5f

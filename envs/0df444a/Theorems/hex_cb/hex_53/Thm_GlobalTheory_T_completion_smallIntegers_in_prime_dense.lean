@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_53.Thm_GlobalTheory_T_completion_smallIntegers_in_prime_dense
 -- name    : GlobalTheory.T.completion_smallIntegers_in_prime_dense
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T12:10:21.739931+00:00
 -- url     : https://prove2.me/theorems/cb531ea8-9d16-59f7-8682-67bd881de2be

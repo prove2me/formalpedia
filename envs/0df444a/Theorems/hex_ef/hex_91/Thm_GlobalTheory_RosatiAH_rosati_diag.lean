@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_91.Thm_GlobalTheory_RosatiAH_rosati_diag
 -- name    : GlobalTheory.RosatiAH.rosati_diag
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T11:01:33.605672+00:00
 -- url     : https://prove2.me/theorems/ef91fccb-d6c0-5093-8601-1aee3ae92970

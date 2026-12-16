@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_11.Thm_GlobalTheory_SiegAct_Twist_eq_id_of_fixed
 -- name    : GlobalTheory.SiegAct.Twist.eq_id_of_fixed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T11:35:57.014122+00:00
 -- url     : https://prove2.me/theorems/98115437-9832-558d-99bb-9538a36c85bc

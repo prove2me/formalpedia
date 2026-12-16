@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_38.Thm_GlobalTheory_CompanionTheory_Ar_Plug_GeoReadModel_comp_eq
 -- name    : GlobalTheory.CompanionTheory.Ar.Plug.GeoReadModel.comp_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:17:58.16062+00:00
 -- url     : https://prove2.me/theorems/cd38bb89-e228-5b2e-9a82-4b7d39cd2d84

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_8b.Thm_GlobalTheory_T_exists_lineBundleIso_comp_pullback_id_values
 -- name    : GlobalTheory.T.exists_lineBundleIso_comp_pullback_id_values
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:25:42.012487+00:00
 -- url     : https://prove2.me/theorems/9f8b3c73-cc5d-56e2-a897-db947f68b0a7

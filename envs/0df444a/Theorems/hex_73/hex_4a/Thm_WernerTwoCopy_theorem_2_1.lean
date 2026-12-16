@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_4a.Thm_WernerTwoCopy_theorem_2_1
 -- name    : WernerTwoCopy.theorem_2_1
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:20:10.906868+00:00
 -- url     : https://prove2.me/theorems/734ab425-0baa-5360-9bec-533b320a4733

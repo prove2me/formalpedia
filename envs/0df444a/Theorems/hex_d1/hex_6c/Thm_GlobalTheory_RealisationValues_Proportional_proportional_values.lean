@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_6c.Thm_GlobalTheory_RealisationValues_Proportional_proportional_values
 -- name    : GlobalTheory.RealisationValues.Proportional.proportional_values
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:56:40.879489+00:00
 -- url     : https://prove2.me/theorems/d16c35d6-4791-5358-b7fa-0ac80188b85f

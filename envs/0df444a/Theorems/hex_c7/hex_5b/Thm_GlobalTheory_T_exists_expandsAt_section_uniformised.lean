@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_5b.Thm_GlobalTheory_T_exists_expandsAt_section_uniformised
 -- name    : GlobalTheory.T.exists_expandsAt_section_uniformised
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:13:28.533705+00:00
 -- url     : https://prove2.me/theorems/c75bd5e1-7dfa-5e3c-926a-ee5324b65dd2

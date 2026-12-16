@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_3a.Thm_GlobalTheory_StdRead_CharVal_one_sub_eps_mod
 -- name    : GlobalTheory.StdRead.CharVal.one_sub_eps_mod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T17:54:47.319485+00:00
 -- url     : https://prove2.me/theorems/433a226b-7fa7-5bf3-91c9-1236b103ebb6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_38.Thm_GlobalTheory_T_exists_mem_fiber_of_geometric_lifting
 -- name    : GlobalTheory.T.exists_mem_fiber_of_geometric_lifting
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:26:31.353395+00:00
 -- url     : https://prove2.me/theorems/39387806-a9b6-5ace-818b-fa91c10e5f44

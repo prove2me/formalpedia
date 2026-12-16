@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_0a.Thm_GlobalTheory_ProdDatum_prod_datum
 -- name    : GlobalTheory.ProdDatum.prod_datum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:25:26.081688+00:00
 -- url     : https://prove2.me/theorems/720a9f2d-1a3e-50ee-bd88-7213b2520dad

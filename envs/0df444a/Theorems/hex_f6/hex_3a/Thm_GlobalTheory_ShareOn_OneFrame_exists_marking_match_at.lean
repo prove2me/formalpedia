@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_3a.Thm_GlobalTheory_ShareOn_OneFrame_exists_marking_match_at
 -- name    : GlobalTheory.ShareOn.OneFrame.exists_marking_match_at
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T11:34:30.519607+00:00
 -- url     : https://prove2.me/theorems/f63abdcd-4a65-5e7b-a6e8-81e691a6594b

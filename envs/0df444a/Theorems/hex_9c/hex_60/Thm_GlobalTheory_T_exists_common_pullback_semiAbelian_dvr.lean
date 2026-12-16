@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_60.Thm_GlobalTheory_T_exists_common_pullback_semiAbelian_dvr
 -- name    : GlobalTheory.T.exists_common_pullback_semiAbelian_dvr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:03:20.912547+00:00
 -- url     : https://prove2.me/theorems/9c60706a-844f-598e-8d1f-ebf491b60bbd

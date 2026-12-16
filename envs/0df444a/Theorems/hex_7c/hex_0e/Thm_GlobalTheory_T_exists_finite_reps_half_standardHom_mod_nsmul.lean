@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_0e.Thm_GlobalTheory_T_exists_finite_reps_half_standardHom_mod_nsmul
 -- name    : GlobalTheory.T.exists_finite_reps_half_standardHom_mod_nsmul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:13:42.782511+00:00
 -- url     : https://prove2.me/theorems/7c0e16ce-c860-55a9-8e2f-e05c7aec7182

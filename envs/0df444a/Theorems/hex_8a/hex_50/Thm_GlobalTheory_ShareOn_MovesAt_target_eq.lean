@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_50.Thm_GlobalTheory_ShareOn_MovesAt_target_eq
 -- name    : GlobalTheory.ShareOn.MovesAt.target_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T11:37:08.033558+00:00
 -- url     : https://prove2.me/theorems/8a502e1a-2cec-57ee-ab3d-ddd079b4968d

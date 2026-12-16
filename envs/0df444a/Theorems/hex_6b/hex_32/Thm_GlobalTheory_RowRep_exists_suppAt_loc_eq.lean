@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_32.Thm_GlobalTheory_RowRep_exists_suppAt_loc_eq
 -- name    : GlobalTheory.RowRep.exists_suppAt_loc_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T09:09:10.921642+00:00
 -- url     : https://prove2.me/theorems/6b32e41f-f25a-5c63-8c00-c0e58c15c0e3

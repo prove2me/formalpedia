@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_1a.Thm_GlobalTheory_T_exists_integralSection_expanding_thetaFamily
 -- name    : GlobalTheory.T.exists_integralSection_expanding_thetaFamily
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:20:40.357067+00:00
 -- url     : https://prove2.me/theorems/8a1ac44f-5520-5842-85c3-6d02a111e290

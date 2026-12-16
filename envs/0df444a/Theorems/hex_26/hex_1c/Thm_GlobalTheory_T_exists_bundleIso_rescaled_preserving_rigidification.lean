@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_1c.Thm_GlobalTheory_T_exists_bundleIso_rescaled_preserving_rigidification
 -- name    : GlobalTheory.T.exists_bundleIso_rescaled_preserving_rigidification
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:01:26.328526+00:00
 -- url     : https://prove2.me/theorems/261c2352-2a04-5433-852d-006bc031fc43

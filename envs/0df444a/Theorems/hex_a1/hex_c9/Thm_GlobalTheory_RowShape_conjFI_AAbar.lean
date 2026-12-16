@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_c9.Thm_GlobalTheory_RowShape_conjFI_AAbar
 -- name    : GlobalTheory.RowShape.conjFI_AAbar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T11:12:34.964472+00:00
 -- url     : https://prove2.me/theorems/a1c93dbc-7d48-52e9-af59-1b5d5fc39c01

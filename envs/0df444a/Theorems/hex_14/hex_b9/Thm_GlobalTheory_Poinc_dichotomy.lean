@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_b9.Thm_GlobalTheory_Poinc_dichotomy
 -- name    : GlobalTheory.Poinc.dichotomy
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-11T05:28:35.492482+00:00
 -- url     : https://prove2.me/theorems/14b98a7c-339d-5ef7-a607-a275ce015f54

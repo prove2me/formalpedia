@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_e1.Thm_GlobalTheory_T_exists_appell_humbert_factor
 -- name    : GlobalTheory.T.exists_appell_humbert_factor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:59:28.545285+00:00
 -- url     : https://prove2.me/theorems/eae1d00a-57f9-5258-87ce-c417e721fcd7

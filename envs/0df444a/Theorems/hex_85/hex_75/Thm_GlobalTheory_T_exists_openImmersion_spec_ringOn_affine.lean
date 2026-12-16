@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_75.Thm_GlobalTheory_T_exists_openImmersion_spec_ringOn_affine
 -- name    : GlobalTheory.T.exists_openImmersion_spec_ringOn_affine
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:33:29.326484+00:00
 -- url     : https://prove2.me/theorems/8575bc8c-6359-590b-aa88-8c57222f7705

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_4c.Thm_GlobalTheory_SeeSawAll_kap_ne_zero
 -- name    : GlobalTheory.SeeSawAll.kap_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T11:33:30.52668+00:00
 -- url     : https://prove2.me/theorems/144c3860-f485-508c-b711-bb914e33e2e2

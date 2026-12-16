@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_ba.Thm_GlobalTheory_SqHorizontal_exists_of_stalk
 -- name    : GlobalTheory.SqHorizontal.exists_of_stalk
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:08:07.041044+00:00
 -- url     : https://prove2.me/theorems/82bae01f-81fe-538e-b8c7-f1e7620dad47

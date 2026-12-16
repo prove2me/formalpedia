@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_5e.Thm_GlobalTheory_CompanionTheory_Ar_Short_Crofton_LayerCake_dy_mono
 -- name    : GlobalTheory.CompanionTheory.Ar.Short.Crofton.LayerCake.dy_mono
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:15:58.515478+00:00
 -- url     : https://prove2.me/theorems/b85ee2f8-f936-59b4-845e-56c591891fad

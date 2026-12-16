@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_0e.Thm_GlobalTheory_T_exists_badPrime_over_chart_bad_place
 -- name    : GlobalTheory.T.exists_badPrime_over_chart_bad_place
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:56:17.600888+00:00
 -- url     : https://prove2.me/theorems/1b0e38ae-8728-597b-b0b2-8679dd294998

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_20.Thm_GlobalTheory_SiegLev_SQuot_eq_of_siegPB
 -- name    : GlobalTheory.SiegLev.SQuot.eq_of_siegPB
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T17:46:13.897916+00:00
 -- url     : https://prove2.me/theorems/6f20a2d4-fe1e-5c9f-addb-af07a0731507

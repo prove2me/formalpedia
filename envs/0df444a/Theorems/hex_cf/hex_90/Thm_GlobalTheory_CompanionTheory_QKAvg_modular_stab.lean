@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_90.Thm_GlobalTheory_CompanionTheory_QKAvg_modular_stab
 -- name    : GlobalTheory.CompanionTheory.QKAvg.modular_stab
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:43:47.845914+00:00
 -- url     : https://prove2.me/theorems/cf9005db-c6e2-52f8-8a9a-514ed98bad7c

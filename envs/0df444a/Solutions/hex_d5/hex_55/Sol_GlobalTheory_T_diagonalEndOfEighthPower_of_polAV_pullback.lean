@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for GlobalTheory.T.diagonalEndOfEighthPower_of_polAV_pullback
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:28:36.929562+00:00
 -- url     : https://prove2.me/submissions/ab7accf1-e5ab-420d-9294-8bc4c6f1a0ad
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Mathlib
 import Definitions.hex_d9.hex_9f.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_DiagonalEndOfEighthPowerOfPolAVPullback

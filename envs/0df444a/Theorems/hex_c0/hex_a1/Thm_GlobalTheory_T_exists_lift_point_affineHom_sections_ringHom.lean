@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_a1.Thm_GlobalTheory_T_exists_lift_point_affineHom_sections_ringHom
 -- name    : GlobalTheory.T.exists_lift_point_affineHom_sections_ringHom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:28:59.820701+00:00
 -- url     : https://prove2.me/theorems/c0a111e3-326c-56fd-a53f-6a43079f59a4

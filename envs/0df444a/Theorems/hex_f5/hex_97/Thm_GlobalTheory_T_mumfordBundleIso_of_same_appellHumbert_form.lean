@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_97.Thm_GlobalTheory_T_mumfordBundleIso_of_same_appellHumbert_form
 -- name    : GlobalTheory.T.mumfordBundleIso_of_same_appellHumbert_form
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:35:21.132343+00:00
 -- url     : https://prove2.me/theorems/f5979a01-ca73-5aaf-8d48-7be39cbf4d43

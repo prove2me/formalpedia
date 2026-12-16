@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_47.Thm_GlobalTheory_Core_Mi_LastLine_lastLine_match
 -- name    : GlobalTheory.Core.Mi.LastLine.lastLine_match
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:54:51.699468+00:00
 -- url     : https://prove2.me/theorems/a1470d33-a41d-5bce-a062-65be9a9a7a50

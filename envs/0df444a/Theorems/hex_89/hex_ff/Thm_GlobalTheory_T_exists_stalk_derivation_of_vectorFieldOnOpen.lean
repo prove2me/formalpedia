@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_ff.Thm_GlobalTheory_T_exists_stalk_derivation_of_vectorFieldOnOpen
 -- name    : GlobalTheory.T.exists_stalk_derivation_of_vectorFieldOnOpen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:33:29.985837+00:00
 -- url     : https://prove2.me/theorems/89ff09cb-0bc5-5a01-be22-50d8f67ec52d

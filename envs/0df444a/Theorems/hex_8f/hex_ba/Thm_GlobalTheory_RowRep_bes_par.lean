@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_ba.Thm_GlobalTheory_RowRep_bes_par
 -- name    : GlobalTheory.RowRep.bes_par
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T11:11:29.030547+00:00
 -- url     : https://prove2.me/theorems/8fbaa600-c5ac-5521-9f0e-a9b72777eeac

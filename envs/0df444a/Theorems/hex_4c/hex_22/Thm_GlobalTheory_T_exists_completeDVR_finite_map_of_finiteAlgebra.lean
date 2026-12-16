@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_22.Thm_GlobalTheory_T_exists_completeDVR_finite_map_of_finiteAlgebra
 -- name    : GlobalTheory.T.exists_completeDVR_finite_map_of_finiteAlgebra
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:03:15.596567+00:00
 -- url     : https://prove2.me/theorems/4c224bc4-3641-5638-9700-e9427e01d75b

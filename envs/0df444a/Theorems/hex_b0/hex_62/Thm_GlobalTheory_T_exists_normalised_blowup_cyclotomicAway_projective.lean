@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_62.Thm_GlobalTheory_T_exists_normalised_blowup_cyclotomicAway_projective
 -- name    : GlobalTheory.T.exists_normalised_blowup_cyclotomicAway_projective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:27:30.925994+00:00
 -- url     : https://prove2.me/theorems/b0621aa0-4ab3-5b50-b131-8f09b3e2847c

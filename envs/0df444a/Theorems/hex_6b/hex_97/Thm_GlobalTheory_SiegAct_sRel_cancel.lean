@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_97.Thm_GlobalTheory_SiegAct_sRel_cancel
 -- name    : GlobalTheory.SiegAct.sRel_cancel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T05:44:00.922456+00:00
 -- url     : https://prove2.me/theorems/6b97ef9a-bbf0-5f41-bb2d-1d1404ff41e2

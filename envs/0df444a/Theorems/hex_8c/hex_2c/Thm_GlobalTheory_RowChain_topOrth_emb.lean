@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_2c.Thm_GlobalTheory_RowChain_topOrth_emb
 -- name    : GlobalTheory.RowChain.topOrth_emb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T11:06:07.601242+00:00
 -- url     : https://prove2.me/theorems/8c2ce68a-f127-5adb-b7ee-c602bccc9076

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_48.Thm_GlobalTheory_squares_iso_of_lam_generic
 -- name    : GlobalTheory.squares_iso_of_lam_generic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:56:17.094417+00:00
 -- url     : https://prove2.me/theorems/ac484528-3b16-5384-bf83-b2030398f5d0

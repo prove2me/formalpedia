@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_14.Thm_MainStatements_Tam_idx
 -- name    : MainStatements.Tam.idx
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T17:32:45.340048+00:00
 -- url     : https://prove2.me/theorems/b914ec8b-7460-52f2-9381-ae030423169c

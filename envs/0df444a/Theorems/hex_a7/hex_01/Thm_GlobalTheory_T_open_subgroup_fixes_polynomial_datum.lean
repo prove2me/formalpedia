@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_01.Thm_GlobalTheory_T_open_subgroup_fixes_polynomial_datum
 -- name    : GlobalTheory.T.open_subgroup_fixes_polynomial_datum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T13:43:20.089648+00:00
 -- url     : https://prove2.me/theorems/a701db64-e3dd-5d77-88b9-7bc000a08086

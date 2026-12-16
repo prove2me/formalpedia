@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_11.Thm_GlobalTheory_LevelLast_one_place
 -- name    : GlobalTheory.LevelLast.one_place
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T14:09:51.841434+00:00
 -- url     : https://prove2.me/theorems/8e114793-e5d2-584e-a26d-70e14b561347

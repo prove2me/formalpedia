@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_5e.Thm_GlobalTheory_StairCols_colsAt_xZero
 -- name    : GlobalTheory.StairCols.colsAt_xZero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:04:07.805906+00:00
 -- url     : https://prove2.me/theorems/1c5e570f-6fa5-52e1-a155-4055f414594b

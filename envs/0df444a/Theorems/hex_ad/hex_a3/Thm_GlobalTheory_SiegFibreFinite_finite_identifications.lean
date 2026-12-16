@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_a3.Thm_GlobalTheory_SiegFibreFinite_finite_identifications
 -- name    : GlobalTheory.SiegFibreFinite.finite_identifications
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T11:42:48.089485+00:00
 -- url     : https://prove2.me/theorems/ada36f09-bb85-5b05-afe6-d8ab0afb5ecb

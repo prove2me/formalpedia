@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_d9.Thm_GlobalTheory_T_decaysAtShortRationalVectors_rapidKernelOperator
 -- name    : GlobalTheory.T.decaysAtShortRationalVectors_rapidKernelOperator
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:51:48.532483+00:00
 -- url     : https://prove2.me/theorems/e7d9dc5c-b960-5bb4-8ab3-8f58a73d6b20

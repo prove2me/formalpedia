@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_73.Thm_GlobalTheory_LevelFinite_finite_ratio_field
 -- name    : GlobalTheory.LevelFinite.finite_ratio_field
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T03:53:15.260068+00:00
 -- url     : https://prove2.me/theorems/5b73f873-71f7-53d5-a0a7-4e5b7cd5bb72

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_fa.Thm_GlobalTheory_SumDeg_tauBimult
 -- name    : GlobalTheory.SumDeg.tauBimult
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:19:28.422075+00:00
 -- url     : https://prove2.me/theorems/3dfa3870-bf67-57d9-b05a-4fdc77a4f9d0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_84.Thm_GlobalTheory_T_standardPair_frameCoordinates_integral_and_functional
 -- name    : GlobalTheory.T.standardPair_frameCoordinates_integral_and_functional
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T17:52:59.618895+00:00
 -- url     : https://prove2.me/theorems/8c84674f-fb7a-5f6d-a6c6-ef30868b3144

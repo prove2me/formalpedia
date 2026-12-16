@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_e9.Thm_GlobalTheory_CompanionTheory_Relay_flagModel_height_lower_estimate
 -- name    : GlobalTheory.CompanionTheory.Relay.flagModel_height_lower_estimate
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T21:17:55.384102+00:00
 -- url     : https://prove2.me/theorems/0be9f6bf-ddcc-5597-b920-9d8181eb2b94

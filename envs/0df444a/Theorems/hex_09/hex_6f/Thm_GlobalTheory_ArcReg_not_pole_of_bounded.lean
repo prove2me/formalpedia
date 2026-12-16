@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_6f.Thm_GlobalTheory_ArcReg_not_pole_of_bounded
 -- name    : GlobalTheory.ArcReg.not_pole_of_bounded
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-11T05:55:32.348692+00:00
 -- url     : https://prove2.me/theorems/096fbf85-fcea-5784-8e17-373fa3a7aa23

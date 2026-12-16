@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_a8.Thm_GlobalTheory_T_exists_cmSplitPoint_at_place_over_split
 -- name    : GlobalTheory.T.exists_cmSplitPoint_at_place_over_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:25:34.313474+00:00
 -- url     : https://prove2.me/theorems/e0a8ee8c-685e-5cfa-bc3b-b088c5b4e8a6

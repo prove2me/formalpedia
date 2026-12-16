@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_80.Thm_PositivityTheory_Rg_Rsw_L_LPartFT_second_block_weyl_unitary
 -- name    : PositivityTheory.Rg.Rsw.L.LPartFT.second_block_weyl_unitary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T14:56:27.654061+00:00
 -- url     : https://prove2.me/theorems/208079dc-306b-5dd4-979d-b9021cf9cb54

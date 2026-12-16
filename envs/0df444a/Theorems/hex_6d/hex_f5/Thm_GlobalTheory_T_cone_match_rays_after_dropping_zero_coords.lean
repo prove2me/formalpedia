@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_f5.Thm_GlobalTheory_T_cone_match_rays_after_dropping_zero_coords
 -- name    : GlobalTheory.T.cone_match_rays_after_dropping_zero_coords
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:14:15.730041+00:00
 -- url     : https://prove2.me/theorems/6df5ca31-b7ad-5772-b561-58a1ecafa892

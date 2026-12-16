@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_e8.Thm_GlobalTheory_HighWtEmb_embeds_of_maxWeight
 -- name    : GlobalTheory.HighWtEmb.embeds_of_maxWeight
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T03:29:37.593015+00:00
 -- url     : https://prove2.me/theorems/45e825a1-7abc-52fc-a515-62ac6ba42301

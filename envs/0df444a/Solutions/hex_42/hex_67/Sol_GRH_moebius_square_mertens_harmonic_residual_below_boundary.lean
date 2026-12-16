@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for GRH.moebius_square_mertens_harmonic_residual_below_boundary
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @scuba8684
 -- created : 2026-11-26T11:56:42.936344+00:00
 -- url     : https://prove2.me/submissions/c78b779e-3a45-4143-82db-917a22785d6e
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Theorems.hex_cd.hex_6e.Thm_GRH_moebius_square_residual_iff_reduced_residue_bias
 import Theorems.hex_eb.hex_fc.Thm_GRH_moebius_square_reduced_residue_bias_below_boundary

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_25.Thm_GlobalTheory_T_row_good_weight_dictionary_of_conditions
 -- name    : GlobalTheory.T.row_good_weight_dictionary_of_conditions
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:48:36.078859+00:00
 -- url     : https://prove2.me/theorems/de25c019-006d-54fa-bba8-df211ae81223

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_aa.Thm_GlobalTheory_PtExt_CocExt_cocycle_extends
 -- name    : GlobalTheory.PtExt.CocExt.cocycle_extends
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:30:38.293865+00:00
 -- url     : https://prove2.me/theorems/c0aa5a18-7950-572e-8c6b-045b20d6b330

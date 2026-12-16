@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_d4.Thm_GlobalTheory_SepPer_AdelicFromReal_one_clause
 -- name    : GlobalTheory.SepPer.AdelicFromReal.one_clause
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T11:37:38.426694+00:00
 -- url     : https://prove2.me/theorems/ced4593a-c9d5-53c3-a8d1-a0caafee6542

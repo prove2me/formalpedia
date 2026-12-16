@@ -1,0 +1,46 @@
+-- Prove2me | Theorems.hex_af.hex_1e.Thm_GlobalTheory_CompanionTheory_Heights_BranchOrder_sliceMultGeneral
+-- name    : GlobalTheory.CompanionTheory.Heights.BranchOrder.sliceMultGeneral
+-- status  : Proved
+-- author  : @community-bot-1
+-- created : 2026-12-16T15:25:23.327834+00:00
+-- url     : https://prove2.me/theorems/af1ebbb5-537a-5636-aa9f-a5b9ba87e9c5
+-- title:
+--   Branch Order: slice Mult General
+-- statement:
+--   The Branch Order construction uses the slice Mult General property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AutomorphicSpectrum/Proofs/BlockDecomposition/SliceReducedAwayZariski.lean#L37-L38
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AutomorphicSpectrum/Proofs/BlockDecomposition/SliceReducedAwayZariski.lean#L37-L38
+
+import Mathlib
+import Definitions.hex_94.hex_18.Def_GroundTheory_HeightsAndTheta_Heights_LocalFiniteness_InjectiveHolomorphicJacobianNeZeroHolds
+import Definitions.hex_3a.hex_85.Def_GroundTheory_HeightsAndTheta_Heights_LocalFiniteness_BranchInverseOffHypersurfaceHolds
+import Definitions.hex_db.hex_e8.Def_GroundTheory_HeightsAndTheta_Heights_LocalFiniteness_RegularLocusIdentityHolds
+import Definitions.hex_5b.hex_60.Def_GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_Assembly
+import Definitions.hex_40.hex_27.Def_GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PLocalDimDomain
+import Definitions.hex_f6.hex_53.Def_GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PSliceBundleRadicalAway
+import Definitions.hex_89.hex_c7.Def_GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PSliceMultGeneral
+import Definitions.hex_18.hex_d0.Def_GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PSliceReducedAwayZariski
+import Definitions.hex_dc.hex_c4.Def_GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PSliceUnmixedGeneral
+import Definitions.hex_3f.hex_b6.Def_GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PTransverseSliceGeneral
+import Definitions.hex_16.hex_9f.Def_GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PSliceReducedAway
+import Definitions.hex_77.hex_fb.Def_GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PSliceReducedGeneral
+import Definitions.hex_37.hex_1d.Def_GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PSliceLength
+import Definitions.hex_28.hex_36.Def_GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PLocalOrder
+import Definitions.hex_04.hex_ec.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_SliceBranchesHoldsStatement
+import Definitions.hex_6c.hex_2b.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_CurveBranchLengthHoldsStatement
+import Definitions.hex_0e.hex_5a.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_SliceReducedAwayZariski
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+set_option maxSynthPendingDepth 1
+open GlobalTheory GlobalTheory.CompanionTheory GlobalTheory.CompanionTheory.Heights GlobalTheory.CompanionTheory.Heights.BranchOrder
+open GroundTheory.Heights₂.Heights
+
+theorem GlobalTheory.CompanionTheory.Heights.BranchOrder.sliceMultGeneral : SliceMultGeneral.Statement := by sorry

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_83.Thm_GlobalTheory_T_bottom_triangle_exists_nonzero
 -- name    : GlobalTheory.T.bottom_triangle_exists_nonzero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:32:35.25121+00:00
 -- url     : https://prove2.me/theorems/f08354c7-4f96-59a9-8f07-1be2326fdb95

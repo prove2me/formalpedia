@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_1f.Thm_OAI_NumberTheory_Transcendence_MixedTate_ZagierMZV_zagier_conjecture
 -- name    : OAI.NumberTheory.Transcendence.MixedTate.ZagierMZV.zagier_conjecture
--- status  : Open
+-- status  : Proved
 -- author  : @dbenbenn
 -- created : 2026-12-14T15:16:58.691112+00:00
 -- url     : https://prove2.me/theorems/551fe5e4-dc41-5f74-be55-23008de99336

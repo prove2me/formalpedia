@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_cc.Thm_GlobalTheory_Svd_cmpLite_setDiv
 -- name    : GlobalTheory.Svd.cmpLite_setDiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:07:54.830843+00:00
 -- url     : https://prove2.me/theorems/a7ccb93b-2f56-580d-876c-73569668242f

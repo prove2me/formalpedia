@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_60.Thm_LevelTowerAlt_Val_centre_phi
 -- name    : LevelTowerAlt.Val.centre_phi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T14:05:20.904264+00:00
 -- url     : https://prove2.me/theorems/436054fc-37c7-5bf5-9635-bf9045dd9d1b

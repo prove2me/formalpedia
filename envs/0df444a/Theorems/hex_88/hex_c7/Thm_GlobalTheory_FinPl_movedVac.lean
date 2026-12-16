@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_c7.Thm_GlobalTheory_FinPl_movedVac
 -- name    : GlobalTheory.FinPl.movedVac
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T14:05:31.455375+00:00
 -- url     : https://prove2.me/theorems/88c75fec-1d8e-50ce-b015-6ba01736463a

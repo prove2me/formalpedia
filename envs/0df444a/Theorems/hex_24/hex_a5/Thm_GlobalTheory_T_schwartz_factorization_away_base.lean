@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_a5.Thm_GlobalTheory_T_schwartz_factorization_away_base
 -- name    : GlobalTheory.T.schwartz_factorization_away_base
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T11:37:08.676516+00:00
 -- url     : https://prove2.me/theorems/24a523bf-f4b2-5a2d-9eb2-73ce583f44f3

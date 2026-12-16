@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_67.Thm_GlobalTheory_FlatRInv_vanish_invariant
 -- name    : GlobalTheory.FlatRInv.vanish_invariant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T14:25:40.746686+00:00
 -- url     : https://prove2.me/theorems/1067ad8f-c7d1-5a0b-a21f-6f82171c841c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_08.Thm_GlobalTheory_LowKStep_map_mem_fockDeg_of_succ
 -- name    : GlobalTheory.LowKStep.map_mem_fockDeg_of_succ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T06:47:18.281272+00:00
 -- url     : https://prove2.me/theorems/1808ec38-f1cf-5499-81c2-8984d83c521c

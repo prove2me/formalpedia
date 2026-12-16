@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_6f.Thm_GlobalTheory_CompanionTheory_LimV_NodeApply_levi_eq_mul_cf
 -- name    : GlobalTheory.CompanionTheory.LimV.NodeApply.levi_eq_mul_cf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T11:33:47.532579+00:00
 -- url     : https://prove2.me/theorems/8b6f5b7d-583b-5994-b4ab-84890ccf2428

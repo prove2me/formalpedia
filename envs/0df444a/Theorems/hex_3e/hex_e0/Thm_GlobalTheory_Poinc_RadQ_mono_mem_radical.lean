@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_e0.Thm_GlobalTheory_Poinc_RadQ_mono_mem_radical
 -- name    : GlobalTheory.Poinc.RadQ.mono_mem_radical
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T09:56:26.728093+00:00
 -- url     : https://prove2.me/theorems/3ee00129-77ea-5a1f-9244-15cd0e3eea41

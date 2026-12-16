@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_96.Thm_GlobalTheory_T_de_rham_basis_base_change
 -- name    : GlobalTheory.T.de_rham_basis_base_change
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:48:46.983729+00:00
 -- url     : https://prove2.me/theorems/669698a9-9973-5aec-bdb5-989dc36da9a7

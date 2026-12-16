@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_31.Thm_GlobalTheory_T_exists_inverse_adeleAwayFromP_of_unitCongruences
 -- name    : GlobalTheory.T.exists_inverse_adeleAwayFromP_of_unitCongruences
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:21:21.421567+00:00
 -- url     : https://prove2.me/theorems/293133e6-1da1-539c-8a05-e20414d3a4d6

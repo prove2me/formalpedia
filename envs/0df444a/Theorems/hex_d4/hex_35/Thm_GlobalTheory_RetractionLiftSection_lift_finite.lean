@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_35.Thm_GlobalTheory_RetractionLiftSection_lift_finite
 -- name    : GlobalTheory.RetractionLiftSection.lift_finite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T11:03:11.02296+00:00
 -- url     : https://prove2.me/theorems/d43571dd-bd4b-5117-9f3c-62419cb09432

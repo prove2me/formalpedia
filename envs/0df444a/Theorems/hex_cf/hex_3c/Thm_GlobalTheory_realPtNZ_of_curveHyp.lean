@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_3c.Thm_GlobalTheory_realPtNZ_of_curveHyp
 -- name    : GlobalTheory.realPtNZ_of_curveHyp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T21:16:24.589726+00:00
 -- url     : https://prove2.me/theorems/cf3c8cc5-fde9-5860-a98f-e2f5a199ea53

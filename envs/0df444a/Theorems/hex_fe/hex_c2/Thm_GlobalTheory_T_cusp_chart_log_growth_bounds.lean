@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_c2.Thm_GlobalTheory_T_cusp_chart_log_growth_bounds
 -- name    : GlobalTheory.T.cusp_chart_log_growth_bounds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:59:06.332501+00:00
 -- url     : https://prove2.me/theorems/fec20e07-bf56-5e86-a5a5-7d4560beb2fc

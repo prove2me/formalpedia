@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_8d.Thm_GlobalTheory_CompHt_exists_isHTFrameCp
 -- name    : GlobalTheory.CompHt.exists_isHTFrameCp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T08:56:42.110044+00:00
 -- url     : https://prove2.me/theorems/b78d7776-b9c0-58ac-a645-7c9091ae2458

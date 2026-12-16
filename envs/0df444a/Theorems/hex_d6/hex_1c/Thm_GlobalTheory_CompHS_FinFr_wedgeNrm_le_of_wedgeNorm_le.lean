@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_1c.Thm_GlobalTheory_CompHS_FinFr_wedgeNrm_le_of_wedgeNorm_le
 -- name    : GlobalTheory.CompHS.FinFr.wedgeNrm_le_of_wedgeNorm_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:19:11.16993+00:00
 -- url     : https://prove2.me/theorems/d61cd42e-2948-5d8e-9d91-7c539bfa331d

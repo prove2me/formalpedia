@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_72.Thm_GlobalTheory_T_elliptic_section_from_uniformization
 -- name    : GlobalTheory.T.elliptic_section_from_uniformization
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:54:15.749286+00:00
 -- url     : https://prove2.me/theorems/3272aece-de28-5a2d-b5e3-ac845b456b8a

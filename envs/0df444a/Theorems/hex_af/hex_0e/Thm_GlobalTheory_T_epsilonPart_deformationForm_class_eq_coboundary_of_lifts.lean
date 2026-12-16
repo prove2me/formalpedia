@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_0e.Thm_GlobalTheory_T_epsilonPart_deformationForm_class_eq_coboundary_of_lifts
 -- name    : GlobalTheory.T.epsilonPart_deformationForm_class_eq_coboundary_of_lifts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:56:20.431483+00:00
 -- url     : https://prove2.me/theorems/af0eb5c1-9c4b-58c2-9275-475d96350343

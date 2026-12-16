@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_90.Thm_GlobalTheory_T_exists_factor_field_point_through_generic_point
 -- name    : GlobalTheory.T.exists_factor_field_point_through_generic_point
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:11:20.365508+00:00
 -- url     : https://prove2.me/theorems/ba906e9a-8808-5c86-a0e8-53cf74ccfc53

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_60.Thm_GlobalTheory_T_exists_primitive_lattice_multiplier
 -- name    : GlobalTheory.T.exists_primitive_lattice_multiplier
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:28:28.807563+00:00
 -- url     : https://prove2.me/theorems/ef605092-ecb5-5237-9813-61d3d068981e

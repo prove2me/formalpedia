@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_fb.Thm_GlobalTheory_LatTorus_dual_descent
 -- name    : GlobalTheory.LatTorus.dual_descent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:24:21.98837+00:00
 -- url     : https://prove2.me/theorems/66fb8277-8fac-5e0c-b494-370122881d39

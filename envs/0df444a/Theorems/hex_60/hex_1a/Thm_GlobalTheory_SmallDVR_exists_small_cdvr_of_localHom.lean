@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_1a.Thm_GlobalTheory_SmallDVR_exists_small_cdvr_of_localHom
 -- name    : GlobalTheory.SmallDVR.exists_small_cdvr_of_localHom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T11:54:21.187732+00:00
 -- url     : https://prove2.me/theorems/601abac0-352b-5523-8f0f-2e4ed0fdbd58

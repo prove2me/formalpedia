@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_a9.Thm_GlobalTheory_PtDegOrtho_homFac_eq_gram_ortho
 -- name    : GlobalTheory.PtDegOrtho.homFac_eq_gram_ortho
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T05:22:03.283781+00:00
 -- url     : https://prove2.me/theorems/42a99901-d307-5750-b760-8e8cb3532353

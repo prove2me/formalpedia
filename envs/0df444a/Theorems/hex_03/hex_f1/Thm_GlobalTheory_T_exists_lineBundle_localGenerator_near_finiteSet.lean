@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_f1.Thm_GlobalTheory_T_exists_lineBundle_localGenerator_near_finiteSet
 -- name    : GlobalTheory.T.exists_lineBundle_localGenerator_near_finiteSet
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:29:48.340216+00:00
 -- url     : https://prove2.me/theorems/03f1b5a3-5331-5194-b8af-0c5fbbd83f0b

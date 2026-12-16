@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_6b.Thm_GlobalTheory_SquareOfGeneric_diag_lam_eq
 -- name    : GlobalTheory.SquareOfGeneric.diag_lam_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:12:45.248986+00:00
 -- url     : https://prove2.me/theorems/f06b512d-c332-5024-b952-6e3356ec5bc5

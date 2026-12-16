@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_d9.Thm_GlobalTheory_T_exists_finite_group_actLev_char
 -- name    : GlobalTheory.T.exists_finite_group_actLev_char
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:19:14.626293+00:00
 -- url     : https://prove2.me/theorems/bad9c389-d2f7-5560-8e88-d1ad7af41d23

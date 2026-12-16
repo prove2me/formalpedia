@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_d7.Thm_GlobalTheory_PolFan_isStarOf_finite_cover
 -- name    : GlobalTheory.PolFan.isStarOf_finite_cover
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:58:56.435023+00:00
 -- url     : https://prove2.me/theorems/6cd7c069-abff-570b-9cf9-753fe39e3b46

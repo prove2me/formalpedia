@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_20.Thm_ModelDimension_GSph_rowN_sc
 -- name    : ModelDimension.GSph.rowN_sc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:41:20.864327+00:00
 -- url     : https://prove2.me/theorems/df2094a0-5bfd-5006-b0ff-003ab634a07b

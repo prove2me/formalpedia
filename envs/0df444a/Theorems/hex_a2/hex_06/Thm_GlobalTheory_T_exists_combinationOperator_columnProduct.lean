@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_06.Thm_GlobalTheory_T_exists_combinationOperator_columnProduct
 -- name    : GlobalTheory.T.exists_combinationOperator_columnProduct
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:02:34.99406+00:00
 -- url     : https://prove2.me/theorems/a206dccc-fbf1-5da3-81b9-b077daa65ef0

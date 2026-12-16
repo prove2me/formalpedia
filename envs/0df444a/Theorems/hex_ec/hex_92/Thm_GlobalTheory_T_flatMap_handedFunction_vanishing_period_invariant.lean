@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_92.Thm_GlobalTheory_T_flatMap_handedFunction_vanishing_period_invariant
 -- name    : GlobalTheory.T.flatMap_handedFunction_vanishing_period_invariant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T16:43:32.002363+00:00
 -- url     : https://prove2.me/theorems/ec92877c-035f-505d-8554-d64e73cbe52b

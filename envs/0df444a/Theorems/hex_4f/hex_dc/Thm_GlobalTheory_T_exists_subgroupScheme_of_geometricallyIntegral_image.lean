@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_dc.Thm_GlobalTheory_T_exists_subgroupScheme_of_geometricallyIntegral_image
 -- name    : GlobalTheory.T.exists_subgroupScheme_of_geometricallyIntegral_image
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:37:05.01109+00:00
 -- url     : https://prove2.me/theorems/4fdc95aa-7387-5c44-95c5-af0327bd7771

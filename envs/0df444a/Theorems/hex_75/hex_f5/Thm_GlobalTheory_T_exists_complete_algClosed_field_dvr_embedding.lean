@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_f5.Thm_GlobalTheory_T_exists_complete_algClosed_field_dvr_embedding
 -- name    : GlobalTheory.T.exists_complete_algClosed_field_dvr_embedding
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:05:41.796892+00:00
 -- url     : https://prove2.me/theorems/75f507e6-1140-5688-9433-e19ca39d90d2

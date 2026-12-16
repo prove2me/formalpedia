@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_37.Thm_GlobalTheory_T_finitePartQuadraticPhase_eq_cmTheta_exp
 -- name    : GlobalTheory.T.finitePartQuadraticPhase_eq_cmTheta_exp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:43:49.044344+00:00
 -- url     : https://prove2.me/theorems/bd37ff4e-b281-5274-aa22-7d23a7cf3235

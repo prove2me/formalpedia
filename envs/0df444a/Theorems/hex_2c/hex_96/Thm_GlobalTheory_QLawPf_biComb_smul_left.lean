@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_96.Thm_GlobalTheory_QLawPf_biComb_smul_left
 -- name    : GlobalTheory.QLawPf.biComb_smul_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T11:36:08.051552+00:00
 -- url     : https://prove2.me/theorems/2c96f06a-51d8-576d-92ef-a2e426291d66

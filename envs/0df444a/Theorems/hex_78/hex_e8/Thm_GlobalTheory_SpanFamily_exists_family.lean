@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_e8.Thm_GlobalTheory_SpanFamily_exists_family
 -- name    : GlobalTheory.SpanFamily.exists_family
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T07:11:01.136485+00:00
 -- url     : https://prove2.me/theorems/78e8e94a-f0e8-5323-a957-1c77ccf2a0b8

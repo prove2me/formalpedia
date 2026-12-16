@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_31.Thm_GlobalTheory_SplitLval_Lv_charFam_split
 -- name    : GlobalTheory.SplitLval.Lv_charFam_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:03:02.655258+00:00
 -- url     : https://prove2.me/theorems/a8311d1f-68bd-5ddd-8f9a-29c4c895b0ac

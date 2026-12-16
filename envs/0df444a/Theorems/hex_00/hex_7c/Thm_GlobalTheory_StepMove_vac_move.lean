@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_7c.Thm_GlobalTheory_StepMove_vac_move
 -- name    : GlobalTheory.StepMove.vac_move
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:14:13.568468+00:00
 -- url     : https://prove2.me/theorems/007c35d0-c1bd-5d27-bb6d-717ba2c68166

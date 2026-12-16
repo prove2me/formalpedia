@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_c2.Thm_GlobalTheory_TwV_Model_xiPt_rep
 -- name    : GlobalTheory.TwV.Model.xiPt_rep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T17:02:37.44205+00:00
 -- url     : https://prove2.me/theorems/f8c224d2-cca4-5cd8-91ca-d3649f53217f

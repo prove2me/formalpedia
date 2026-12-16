@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_99.Thm_GlobalTheory_LatTorus_exists_fracId
 -- name    : GlobalTheory.LatTorus.exists_fracId
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:20:48.074507+00:00
 -- url     : https://prove2.me/theorems/5599cceb-2060-5729-aaee-c45caec1f9b8

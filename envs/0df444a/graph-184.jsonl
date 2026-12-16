@@ -32646,7 +32646,7 @@
 {"parent": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_ThetaLiftGenerationFinitePlaces", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_IntegrableOnDownwardThetaLiftIntegrandStatement", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_ThetaLiftGenerationFinitePlaces", "child": "Formalism.FourierDecayAlt.P.LEx1.L2", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_ThetaLiftGenerationFinitePlaces", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_HeisOAdd", "via": ["statement"]}
-{"parent": "WernerTwoCopy.ppt_undistillable", "child": "WernerTwoCopy_Distill", "via": ["statement"]}
+{"parent": "WernerTwoCopy.ppt_undistillable", "child": "WernerTwoCopy_Distill", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.LieScalar.sgn_sq", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_CompactSubgroupsActOnFockVectorsAllSignaturesStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.LieScalar.sgn_sq", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_MulNonsingInvCancelRightGram", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.LieScalar.sgn_sq", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ContinuousOnAtTau", "via": ["solution", "statement"]}
@@ -54499,15 +54499,15 @@
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_SplitPlaceSiegelLawDiagonalLagrangianCharacter", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ReindexDblIncM", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_SplitPlaceSiegelLawDiagonalLagrangianCharacter", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_LagrInt", "via": ["statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp20_k2256", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.T.etaleExtension_degreeTwo_constants", "child": "Development_AbelianVarietyTheory_Proofs_TorusSplitting_EtaleExtensionDegreeTwoConstants", "via": ["statement"]}
-{"parent": "GlobalTheory.T.etaleExtension_degreeTwo_constants", "child": "Formalism_LocalToGlobal_ProjectiveLattices_FreeBridge", "via": ["statement"]}
-{"parent": "GlobalTheory.T.etaleExtension_degreeTwo_constants", "child": "Formalism_LocalToGlobal_ProjectiveLattices_EtArch", "via": ["statement"]}
-{"parent": "GlobalTheory.T.etaleExtension_degreeTwo_constants", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_PullbackSections_SupBoundPageRows", "via": ["statement"]}
-{"parent": "GlobalTheory.T.etaleExtension_degreeTwo_constants", "child": "Development_AbelianVarietyTheory_Definitions_TorusSections_IsTorusOf", "via": ["statement"]}
-{"parent": "GlobalTheory.T.etaleExtension_degreeTwo_constants", "child": "Formalism_LocalToGlobal_ProjectiveLattices_HostSize", "via": ["statement"]}
-{"parent": "GlobalTheory.T.etaleExtension_degreeTwo_constants", "child": "Formalism.FrobeniusOrbits.DiscrB.rdE", "via": ["statement"]}
-{"parent": "GlobalTheory.T.etaleExtension_degreeTwo_constants", "child": "Development_AbelianVarietyTheory_Proofs_TorusSplitting_EtaleExtensionDegreeTwoConstantsStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.T.etaleExtension_degreeTwo_constants", "child": "Formalism_LocalToGlobal_ProjectiveLattices_CompHt", "via": ["statement"]}
+{"parent": "GlobalTheory.T.etaleExtension_degreeTwo_constants", "child": "Development_AbelianVarietyTheory_Proofs_TorusSplitting_EtaleExtensionDegreeTwoConstants", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.etaleExtension_degreeTwo_constants", "child": "Formalism_LocalToGlobal_ProjectiveLattices_FreeBridge", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.etaleExtension_degreeTwo_constants", "child": "Formalism_LocalToGlobal_ProjectiveLattices_EtArch", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.etaleExtension_degreeTwo_constants", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_PullbackSections_SupBoundPageRows", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.etaleExtension_degreeTwo_constants", "child": "Development_AbelianVarietyTheory_Definitions_TorusSections_IsTorusOf", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.etaleExtension_degreeTwo_constants", "child": "Formalism_LocalToGlobal_ProjectiveLattices_HostSize", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.etaleExtension_degreeTwo_constants", "child": "Formalism.FrobeniusOrbits.DiscrB.rdE", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.etaleExtension_degreeTwo_constants", "child": "Development_AbelianVarietyTheory_Proofs_TorusSplitting_EtaleExtensionDegreeTwoConstantsStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.etaleExtension_degreeTwo_constants", "child": "Formalism_LocalToGlobal_ProjectiveLattices_CompHt", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.TypeLawTransport.monodromy_vanishing_iff_of_weil_deligne_rel", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_ChevalleyUnits", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.TypeLawTransport.monodromy_vanishing_iff_of_weil_deligne_rel", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_GlobalArtinReciprocityHolds", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.TypeLawTransport.monodromy_vanishing_iff_of_weil_deligne_rel", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_EquivContra", "via": ["solution", "statement"]}
@@ -76729,8 +76729,8 @@
 {"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeKrullDimLe_932e67511562", "child": "GroundTheory_HeightsAndTheta_Heights_StrongApproximation_PSAHolds", "via": ["solution", "statement"]}
 {"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeKrullDimLe_932e67511562", "child": "GroundTheory_HeightsAndTheta_Heights_ArithmeticBezout_PSphereMeanFubini", "via": ["solution", "statement"]}
 {"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_ConeKrullDimLe_932e67511562", "child": "GroundTheory_HeightsAndTheta_Heights_HeightKernels_PDualGeomDegCharts", "via": ["solution", "statement"]}
-{"parent": "WernerTwoCopy.regions_coincide", "child": "WernerTwoCopy_Distill", "via": ["statement"]}
-{"parent": "WernerTwoCopy.regions_coincide", "child": "WernerTwoCopy_Werner", "via": ["statement"]}
+{"parent": "WernerTwoCopy.regions_coincide", "child": "WernerTwoCopy_Distill", "via": ["solution", "statement"]}
+{"parent": "WernerTwoCopy.regions_coincide", "child": "WernerTwoCopy_Werner", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.SiegelUnip.continuous_blk", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_IwasawaDecompositionUnitary", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.SiegelUnip.continuous_blk", "child": "GlobalTheory.RealWeil.continuous_blk", "via": ["statement"]}
 {"parent": "GlobalTheory.CompanionTheory.SiegelUnip.continuous_blk", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_UnipotentMapContinuousAdditive", "via": ["solution", "statement"]}

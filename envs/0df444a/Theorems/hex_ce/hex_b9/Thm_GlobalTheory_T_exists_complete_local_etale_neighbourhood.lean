@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_b9.Thm_GlobalTheory_T_exists_complete_local_etale_neighbourhood
 -- name    : GlobalTheory.T.exists_complete_local_etale_neighbourhood
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:11:16.109035+00:00
 -- url     : https://prove2.me/theorems/ceb99fc8-08ec-5eb7-a1f2-837602d6e602

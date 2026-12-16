@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_d5.Thm_GlobalTheory_T_eq_subfamily_of_face_simplicialCone_primitive
 -- name    : GlobalTheory.T.eq_subfamily_of_face_simplicialCone_primitive
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T05:39:16.982518+00:00
 -- url     : https://prove2.me/theorems/5dd5ff88-d295-59cf-b222-7f9bf65000e0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_3d.Thm_GlobalTheory_T_config_b_theta_lift_compatible
 -- name    : GlobalTheory.T.config_b_theta_lift_compatible
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T15:52:38.676673+00:00
 -- url     : https://prove2.me/theorems/593df7f9-a001-5072-bec0-cf103c6a52a6

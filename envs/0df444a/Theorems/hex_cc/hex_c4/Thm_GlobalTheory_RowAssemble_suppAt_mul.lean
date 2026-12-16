@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_c4.Thm_GlobalTheory_RowAssemble_suppAt_mul
 -- name    : GlobalTheory.RowAssemble.suppAt_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T11:06:17.328488+00:00
 -- url     : https://prove2.me/theorems/ccc48874-7bc1-5e7b-9c98-dfcf006c1468

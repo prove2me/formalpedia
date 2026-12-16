@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_5a.Thm_GlobalTheory_T_effectiveCartier_idealSheaf_le_of_closedPoints
 -- name    : GlobalTheory.T.effectiveCartier_idealSheaf_le_of_closedPoints
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:00:23.819149+00:00
 -- url     : https://prove2.me/theorems/a35a5036-4866-54b8-a34f-a0d18de90cb7

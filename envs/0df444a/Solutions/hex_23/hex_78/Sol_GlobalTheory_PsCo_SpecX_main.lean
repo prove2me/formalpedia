@@ -1,0 +1,50 @@
+-- Prove2me | solution 1 for GlobalTheory.PsCo.SpecX.main
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-1
+-- created : 2026-12-16T14:03:59.807643+00:00
+-- url     : https://prove2.me/submissions/94eddbd9-3055-4776-8faf-10e30b48f43e
+
+import Mathlib
+import Definitions.hex_ef.hex_ec.Def_Development_WeilBound_CoreStatements_TemperedRepresentationTheory_FlatHermitianReps_HasDSComp
+import Definitions.hex_c8.hex_b2.Def_Development_WeilBound_CoreStatements_TemperedRepresentationTheory_FlatHermitianReps_ExistsIrreducibleSubrepresentationBis
+import Definitions.hex_3c.hex_98.Def_Development_WeilBound_CoreStatements_TemperedRepresentationTheory_FlatHermitianReps_CompSt
+import Definitions.hex_54.hex_e1.Def_Development_WeilBound_CoreStatements_TemperedRepresentationTheory_FlatHermitianReps_CptSt
+import Definitions.hex_a0.hex_0b.Def_Development_WeilBound_CoreStatements_TemperedRepresentationTheory_FlatHermitianReps_AdmissibleRepresentationFactorisation
+import Definitions.hex_43.hex_c4.Def_Development_AbelianVarietyTheory_Definitions_Divisors_TestFnConstTermVanishX
+import Definitions.hex_c4.hex_ea.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_NonFieldTypeVanishingX
+import Definitions.hex_b2.hex_07.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_IrrUnitaryTraceNeZeroCopyFinDSX
+import Definitions.hex_d0.hex_50.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_HasDSComp
+import Theorems.hex_a7.hex_ef.Thm_GlobalTheory_PsCo_SpecX_specTrace
+import Theorems.hex_12.hex_53.Thm_GlobalTheory_PsCo_Plug_parabolicT
+import Theorems.hex_d7.hex_48.Thm_GlobalTheory_SpecTraceProof_specTrace
+import Theorems.hex_cf.hex_0a.Thm_GlobalTheory_T_cuspidalOperators_vanishingRadicalIntegrals_unitaryGroup
+import Theorems.hex_ef.hex_60.Thm_MainStatements_Flath2_admissible_representation_factorisation
+import Theorems.hex_2c.hex_28.Thm_MainStatements_Flath2_compSt
+import Theorems.hex_4c.hex_67.Thm_MainStatements_Flath2_cptSt
+import Theorems.hex_6f.hex_ef.Thm_MainStatements_Flath2_irredSt
+import Theorems.hex_c1.hex_dc.Thm_MainStatements_Flath2_specTrace
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open MeasureTheory Set Filter NumberField IsDedekindDomain
+open GlobalTheory.AdelicU GlobalTheory.OpTrace GlobalTheory.Orb GlobalTheory.AutomorphicL2Unitary GlobalTheory.AutMult Formalism.MainNotions.GlobalTheoryTheory.GenusMassVolumes
+open Formalism.BasicNotions Formalism.BasicNotions.TH Formalism.L2.Theta Formalism.IndefR.Mult
+open GlobalTheory.IndefiniteRowSideFullHecke.PlusPolynomialRoots (IsTestDataX PPol Tor Phi PhiOK PhiReal ellKernel Gap NoFixed IsLatticeConj)
+open GlobalTheory.PRep (IsAdmissible)
+open GlobalTheory.TrMult
+attribute [local instance] Formalism.BasicNotions.Host.cmStar
+open scoped InnerProductSpace
+noncomputable section
+open GlobalTheory GlobalTheory.PsCo GlobalTheory.PsCo.SpecX
+open GlobalTheory GlobalTheory.SpecTraceProof MainStatements.Flath2
+namespace GlobalTheory.PsCo.SpecX
+theorem _root_.solution : GlobalTheory.Published.DiscreteSeriesClassification → GlobalTheory.Published.CuspTraceClass → GlobalTheory.TrMult.SpecTraceX :=
+  fun ds tc => specTrace irredSt compSt cptSt admissible_representation_factorisation ds tc trivial (GlobalTheory.T.cuspidalOperators_vanishingRadicalIntegrals_unitaryGroup tc) GlobalTheory.PsCo.Plug.parabolicT trivial
+end GlobalTheory.PsCo.SpecX

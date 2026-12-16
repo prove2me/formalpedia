@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_c9.Thm_GlobalTheory_LatTorus_lat_discrete
 -- name    : GlobalTheory.LatTorus.lat_discrete
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:13:42.030257+00:00
 -- url     : https://prove2.me/theorems/8ac9980e-cce0-519b-b3dc-532b9a226d60

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_e9.Thm_GlobalTheory_Fam_AdaptSplit_primAt_of_lines
 -- name    : GlobalTheory.Fam.AdaptSplit.primAt_of_lines
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:40:48.344811+00:00
 -- url     : https://prove2.me/theorems/d5e9379f-047b-5436-9780-fd7adc8898df

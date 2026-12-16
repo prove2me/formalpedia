@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_43.Thm_GlobalTheory_T_exists_linearCombination_tangentVectors_affineOpen
 -- name    : GlobalTheory.T.exists_linearCombination_tangentVectors_affineOpen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:22:59.811307+00:00
 -- url     : https://prove2.me/theorems/77439487-3a33-5e15-872b-d8f061e1fa2e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_a5.Thm_GlobalTheory_T_exists_squareZeroLiftSystem_of_summand_reduction
 -- name    : GlobalTheory.T.exists_squareZeroLiftSystem_of_summand_reduction
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:37:08.215015+00:00
 -- url     : https://prove2.me/theorems/02a54034-808f-5c6b-a9e4-10a967a49e5d

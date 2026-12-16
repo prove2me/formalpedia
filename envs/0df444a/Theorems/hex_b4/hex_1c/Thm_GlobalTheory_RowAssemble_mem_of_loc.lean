@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_1c.Thm_GlobalTheory_RowAssemble_mem_of_loc
 -- name    : GlobalTheory.RowAssemble.mem_of_loc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T11:02:46.247963+00:00
 -- url     : https://prove2.me/theorems/b41cbecf-fc0d-53da-9181-459f25e9caf4

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_26.Thm_GlobalTheory_Mem_Col2_ChExM_cqOf_form
 -- name    : GlobalTheory.Mem.Col2.ChExM.cqOf_form
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T05:56:22.204142+00:00
 -- url     : https://prove2.me/theorems/f72618c9-93f8-570e-9f21-9070bcfa5edd

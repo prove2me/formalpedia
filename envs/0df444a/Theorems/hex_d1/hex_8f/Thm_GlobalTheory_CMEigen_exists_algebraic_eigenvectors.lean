@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_8f.Thm_GlobalTheory_CMEigen_exists_algebraic_eigenvectors
 -- name    : GlobalTheory.CMEigen.exists_algebraic_eigenvectors
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T02:57:09.84909+00:00
 -- url     : https://prove2.me/theorems/d18f25c6-7496-5e5b-86b3-e8d8fb1a1776

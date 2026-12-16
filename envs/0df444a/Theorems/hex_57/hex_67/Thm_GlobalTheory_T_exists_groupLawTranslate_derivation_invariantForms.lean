@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_67.Thm_GlobalTheory_T_exists_groupLawTranslate_derivation_invariantForms
 -- name    : GlobalTheory.T.exists_groupLawTranslate_derivation_invariantForms
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:13:25.591348+00:00
 -- url     : https://prove2.me/theorems/57674480-9d85-5a81-ba3e-cce386b9d965

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_28.Thm_GlobalTheory_SmallDatumPure_exists_vac
 -- name    : GlobalTheory.SmallDatumPure.exists_vac
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:52:06.473294+00:00
 -- url     : https://prove2.me/theorems/bb282f98-96a5-57ad-b810-a17abb5be614

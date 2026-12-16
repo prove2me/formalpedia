@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_0f.Thm_Formalism_L2_G_EvLe_evValC_le
 -- name    : Formalism.L2.G.EvLe.evValC_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T09:38:19.815607+00:00
 -- url     : https://prove2.me/theorems/830f2e39-695b-53a8-962e-aa5b583093e8

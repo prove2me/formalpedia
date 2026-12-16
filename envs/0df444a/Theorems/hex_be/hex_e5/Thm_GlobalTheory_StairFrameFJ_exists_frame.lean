@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_e5.Thm_GlobalTheory_StairFrameFJ_exists_frame
 -- name    : GlobalTheory.StairFrameFJ.exists_frame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:46:20.159538+00:00
 -- url     : https://prove2.me/theorems/bee54c0a-f595-550e-af67-dc16f31e223d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_59.Thm_GlobalTheory_SqCompare_c_two_comp
 -- name    : GlobalTheory.SqCompare.c_two_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:02:59.179241+00:00
 -- url     : https://prove2.me/theorems/5859852d-9f99-5a63-ae60-515f8c656552

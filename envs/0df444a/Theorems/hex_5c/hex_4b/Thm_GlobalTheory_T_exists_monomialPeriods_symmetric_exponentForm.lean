@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_4b.Thm_GlobalTheory_T_exists_monomialPeriods_symmetric_exponentForm
 -- name    : GlobalTheory.T.exists_monomialPeriods_symmetric_exponentForm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:30:24.747914+00:00
 -- url     : https://prove2.me/theorems/5c4b558c-c3ca-52ca-8276-ce5908016f48

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_a7.Thm_GlobalTheory_T_exists_cartierDivisor_group_quotient_descent
 -- name    : GlobalTheory.T.exists_cartierDivisor_group_quotient_descent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:02:29.584356+00:00
 -- url     : https://prove2.me/theorems/fca7aa8e-a5ac-5586-a35b-abed423a290c

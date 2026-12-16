@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_07.Thm_GlobalTheory_CoverExp_ex_comp_eq
 -- name    : GlobalTheory.CoverExp.ex_comp_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:30:29.853541+00:00
 -- url     : https://prove2.me/theorems/31074440-5600-5cbb-a69e-d66436c1d728

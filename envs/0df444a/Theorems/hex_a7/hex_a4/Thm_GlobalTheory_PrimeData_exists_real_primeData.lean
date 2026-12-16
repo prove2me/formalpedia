@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_a4.Thm_GlobalTheory_PrimeData_exists_real_primeData
 -- name    : GlobalTheory.PrimeData.exists_real_primeData
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:53:38.064528+00:00
 -- url     : https://prove2.me/theorems/a7a40230-a7ea-5d25-b1a4-072243196fea

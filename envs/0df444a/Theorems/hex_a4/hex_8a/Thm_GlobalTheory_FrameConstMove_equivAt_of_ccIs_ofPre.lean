@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_8a.Thm_GlobalTheory_FrameConstMove_equivAt_of_ccIs_ofPre
 -- name    : GlobalTheory.FrameConstMove.equivAt_of_ccIs_ofPre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T00:40:33.515749+00:00
 -- url     : https://prove2.me/theorems/a48a791d-f175-59dd-864b-812ead475ec9

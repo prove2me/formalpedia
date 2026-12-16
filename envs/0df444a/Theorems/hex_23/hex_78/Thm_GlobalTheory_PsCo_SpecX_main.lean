@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_78.Thm_GlobalTheory_PsCo_SpecX_main
 -- name    : GlobalTheory.PsCo.SpecX.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T16:15:49.490488+00:00
 -- url     : https://prove2.me/theorems/237819ff-44e4-5276-8cec-d6e56a0b3047

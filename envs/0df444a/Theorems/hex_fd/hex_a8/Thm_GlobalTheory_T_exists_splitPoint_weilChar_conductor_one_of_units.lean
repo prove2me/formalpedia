@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_a8.Thm_GlobalTheory_T_exists_splitPoint_weilChar_conductor_one_of_units
 -- name    : GlobalTheory.T.exists_splitPoint_weilChar_conductor_one_of_units
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:30:50.034769+00:00
 -- url     : https://prove2.me/theorems/fda80fc9-36a1-5641-a58c-8d74f3baa786

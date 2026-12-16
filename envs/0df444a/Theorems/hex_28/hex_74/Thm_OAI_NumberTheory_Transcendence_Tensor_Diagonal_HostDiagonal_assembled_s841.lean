@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_74.Thm_OAI_NumberTheory_Transcendence_Tensor_Diagonal_HostDiagonal_assembled_s841
 -- name    : OAI.NumberTheory.Transcendence.Tensor.Diagonal.HostDiagonal.assembled_s841
--- status  : Open
+-- status  : Proved
 -- author  : @dbenbenn
 -- created : 2026-12-16T11:40:01.542212+00:00
 -- url     : https://prove2.me/theorems/28744f47-1660-5881-90f0-21e672fbff21

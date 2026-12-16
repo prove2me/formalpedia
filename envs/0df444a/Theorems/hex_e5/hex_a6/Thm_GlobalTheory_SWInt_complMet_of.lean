@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_a6.Thm_GlobalTheory_SWInt_complMet_of
 -- name    : GlobalTheory.SWInt.complMet_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T11:29:57.411998+00:00
 -- url     : https://prove2.me/theorems/e5a66877-aced-5d77-8f88-ba1068b52a05

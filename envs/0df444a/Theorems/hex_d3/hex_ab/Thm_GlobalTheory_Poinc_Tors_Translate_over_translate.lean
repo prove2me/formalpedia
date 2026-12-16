@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_ab.Thm_GlobalTheory_Poinc_Tors_Translate_over_translate
 -- name    : GlobalTheory.Poinc.Tors.Translate.over_translate
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T09:18:53.314848+00:00
 -- url     : https://prove2.me/theorems/d3ab4164-8353-559e-8edb-accd7853e69c

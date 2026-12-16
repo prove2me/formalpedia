@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_be.Thm_GlobalTheory_SubGlue_exists_sub_isVB_lbIso_det
 -- name    : GlobalTheory.SubGlue.exists_sub_isVB_lbIso_det
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:18:05.483506+00:00
 -- url     : https://prove2.me/theorems/a9beecd2-79e6-50a4-824f-2adc172ce2b0

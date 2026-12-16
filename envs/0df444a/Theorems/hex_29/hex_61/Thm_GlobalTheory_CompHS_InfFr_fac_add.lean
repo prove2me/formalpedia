@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_61.Thm_GlobalTheory_CompHS_InfFr_fac_add
 -- name    : GlobalTheory.CompHS.InfFr.fac_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:19:11.185115+00:00
 -- url     : https://prove2.me/theorems/2961da04-7023-59c8-890b-e54cee332c7c

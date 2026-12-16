@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_11.Thm_GlobalTheory_T_exists_realisationPrimeData_curve_lifting
 -- name    : GlobalTheory.T.exists_realisationPrimeData_curve_lifting
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T12:15:13.020898+00:00
 -- url     : https://prove2.me/theorems/22119d8e-93b6-5166-86fe-dd5a14dd41ac

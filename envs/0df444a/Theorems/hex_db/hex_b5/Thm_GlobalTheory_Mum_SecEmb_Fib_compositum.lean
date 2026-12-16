@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_b5.Thm_GlobalTheory_Mum_SecEmb_Fib_compositum
 -- name    : GlobalTheory.Mum.SecEmb.Fib.compositum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:22:43.576069+00:00
 -- url     : https://prove2.me/theorems/dbb54696-7cf9-5789-a57e-fbde417a8fda

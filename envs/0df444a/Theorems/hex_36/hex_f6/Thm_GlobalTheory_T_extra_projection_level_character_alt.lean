@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_f6.Thm_GlobalTheory_T_extra_projection_level_character_alt
 -- name    : GlobalTheory.T.extra_projection_level_character_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:42:14.731377+00:00
 -- url     : https://prove2.me/theorems/36f61dfe-2de9-5fdc-9aee-07af908f253a

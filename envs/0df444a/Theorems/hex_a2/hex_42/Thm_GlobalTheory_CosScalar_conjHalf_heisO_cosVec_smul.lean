@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_42.Thm_GlobalTheory_CosScalar_conjHalf_heisO_cosVec_smul
 -- name    : GlobalTheory.CosScalar.conjHalf_heisO_cosVec_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T11:58:43.191762+00:00
 -- url     : https://prove2.me/theorems/a2421ed6-39de-5453-b879-6cc1bb29ec77

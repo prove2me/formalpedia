@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_e5.Thm_GlobalTheory_SiegLift_exists_lift
 -- name    : GlobalTheory.SiegLift.exists_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T11:40:37.861313+00:00
 -- url     : https://prove2.me/theorems/aee57de8-75cf-5da7-af24-8ad3d1684a5f

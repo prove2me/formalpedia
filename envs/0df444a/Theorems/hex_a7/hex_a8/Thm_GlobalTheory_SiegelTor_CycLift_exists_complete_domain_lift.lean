@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_a8.Thm_GlobalTheory_SiegelTor_CycLift_exists_complete_domain_lift
 -- name    : GlobalTheory.SiegelTor.CycLift.exists_complete_domain_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T11:56:53.013241+00:00
 -- url     : https://prove2.me/theorems/a7a80656-e033-595b-b2b7-0517a4fa2527

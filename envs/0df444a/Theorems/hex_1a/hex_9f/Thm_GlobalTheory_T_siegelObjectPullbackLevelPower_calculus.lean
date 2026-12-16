@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_9f.Thm_GlobalTheory_T_siegelObjectPullbackLevelPower_calculus
 -- name    : GlobalTheory.T.siegelObjectPullbackLevelPower_calculus
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-11T05:06:05.027069+00:00
 -- url     : https://prove2.me/theorems/1a9fc09e-4a7f-56e0-a02a-83c59b451814

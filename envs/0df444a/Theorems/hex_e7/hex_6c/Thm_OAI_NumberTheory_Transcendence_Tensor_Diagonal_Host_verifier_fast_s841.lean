@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_6c.Thm_OAI_NumberTheory_Transcendence_Tensor_Diagonal_Host_verifier_fast_s841
 -- name    : OAI.NumberTheory.Transcendence.Tensor.Diagonal.Host.verifier_fast_s841
--- status  : Open
+-- status  : Proved
 -- author  : @dbenbenn
 -- created : 2026-12-16T12:56:48.066428+00:00
 -- url     : https://prove2.me/theorems/e76c7c41-dace-57ef-bc2b-12cd20bafd78

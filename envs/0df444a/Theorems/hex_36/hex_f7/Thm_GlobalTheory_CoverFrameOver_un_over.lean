@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_f7.Thm_GlobalTheory_CoverFrameOver_un_over
 -- name    : GlobalTheory.CoverFrameOver.un_over
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T06:59:58.010341+00:00
 -- url     : https://prove2.me/theorems/36f7de9a-3bda-5c00-8519-ec4c4888cdb1

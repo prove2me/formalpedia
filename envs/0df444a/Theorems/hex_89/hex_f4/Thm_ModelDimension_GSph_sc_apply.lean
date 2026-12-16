@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_f4.Thm_ModelDimension_GSph_sc_apply
 -- name    : ModelDimension.GSph.sc_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:41:28.96847+00:00
 -- url     : https://prove2.me/theorems/89f4d5ad-e1c3-5e49-90cf-5974e6b1fd1d

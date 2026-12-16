@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_f6.Thm_GlobalTheory_Mem_Col2_TC_ChTw_Match_match_idx
 -- name    : GlobalTheory.Mem.Col2.TC.ChTw.Match.match_idx
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-14T06:05:21.577283+00:00
 -- url     : https://prove2.me/theorems/6cf6ad04-39e6-5865-978d-bc41b5a20971

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_aa.Thm_GlobalTheory_Mem_Col2_ChExM_chr_at
 -- name    : GlobalTheory.Mem.Col2.ChExM.chr_at
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T05:52:40.825776+00:00
 -- url     : https://prove2.me/theorems/1aaa3c10-1ef0-5eff-8ad9-997ec2659de0

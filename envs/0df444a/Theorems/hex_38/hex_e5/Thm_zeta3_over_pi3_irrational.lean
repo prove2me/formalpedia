@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_e5.Thm_zeta3_over_pi3_irrational
 -- name    : zeta3_over_pi3_irrational
--- status  : Open
+-- status  : Proved
 -- author  : @tianyipeng
 -- created : 2026-05-31T21:56:26.847587+00:00
 -- url     : https://prove2.me/theorems/38e52e08-58b8-43b9-affa-1bcbc7a2e649

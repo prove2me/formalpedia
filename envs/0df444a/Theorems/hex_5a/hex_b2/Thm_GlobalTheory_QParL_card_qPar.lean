@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_b2.Thm_GlobalTheory_QParL_card_qPar
 -- name    : GlobalTheory.QParL.card_qPar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T11:34:56.875015+00:00
 -- url     : https://prove2.me/theorems/5ab26e80-f0a8-59ed-a5ec-f08b82eb0f22

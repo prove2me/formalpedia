@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_b5.Thm_GlobalTheory_T_eighthPowerProjections_baseChange_iso
 -- name    : GlobalTheory.T.eighthPowerProjections_baseChange_iso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:53:28.543358+00:00
 -- url     : https://prove2.me/theorems/d3b5b249-722d-5181-b21d-fa00cfcd98e3

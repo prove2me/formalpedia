@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_00.Thm_GlobalTheory_Core_Mi_LatMatch_match_down_flag
 -- name    : GlobalTheory.Core.Mi.LatMatch.match_down_flag
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:52:06.306724+00:00
 -- url     : https://prove2.me/theorems/10009f52-8530-5297-b405-cc46b91fa278

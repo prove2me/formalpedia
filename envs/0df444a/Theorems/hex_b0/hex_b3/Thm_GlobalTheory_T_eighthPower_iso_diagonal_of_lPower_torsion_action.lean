@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_b3.Thm_GlobalTheory_T_eighthPower_iso_diagonal_of_lPower_torsion_action
 -- name    : GlobalTheory.T.eighthPower_iso_diagonal_of_lPower_torsion_action
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:55:33.714143+00:00
 -- url     : https://prove2.me/theorems/b0b3ee03-980e-531a-b237-a9c9e4dc75a1

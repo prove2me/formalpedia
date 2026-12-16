@@ -1,10 +1,8 @@
 -- Prove2me | solution 3 for GRH.signed_square_block_moebius_means_below_boundary
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @scuba8684
 -- created : 2026-11-26T11:11:24.683743+00:00
 -- url     : https://prove2.me/submissions/45f6cab0-bc08-46b7-b9e8-8b59ead54ddb
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Theorems.hex_b1.hex_cc.Thm_GRH_centered_moebius_bound_iff_square_mertens_residual
 import Theorems.hex_42.hex_67.Thm_GRH_moebius_square_mertens_harmonic_residual_below_boundary

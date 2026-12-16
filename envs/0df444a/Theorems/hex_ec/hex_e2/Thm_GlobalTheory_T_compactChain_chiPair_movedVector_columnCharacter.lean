@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_e2.Thm_GlobalTheory_T_compactChain_chiPair_movedVector_columnCharacter
 -- name    : GlobalTheory.T.compactChain_chiPair_movedVector_columnCharacter
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:40:28.352767+00:00
 -- url     : https://prove2.me/theorems/ece2479e-5c67-546a-ae45-98e2dcbf4dd6

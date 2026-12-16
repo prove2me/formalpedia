@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_e0.Thm_GlobalTheory_T_exists_prime_under_firstFactor_at_placeOverP
 -- name    : GlobalTheory.T.exists_prime_under_firstFactor_at_placeOverP
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T17:13:20.762281+00:00
 -- url     : https://prove2.me/theorems/e5e0861d-6e3b-541d-8e8c-9b91f19296bd

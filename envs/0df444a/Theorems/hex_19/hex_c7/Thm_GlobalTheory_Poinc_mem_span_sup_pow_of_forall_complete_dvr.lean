@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_c7.Thm_GlobalTheory_Poinc_mem_span_sup_pow_of_forall_complete_dvr
 -- name    : GlobalTheory.Poinc.mem_span_sup_pow_of_forall_complete_dvr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:03:28.866743+00:00
 -- url     : https://prove2.me/theorems/19c7dc5d-b875-5567-9633-435989dba4fc

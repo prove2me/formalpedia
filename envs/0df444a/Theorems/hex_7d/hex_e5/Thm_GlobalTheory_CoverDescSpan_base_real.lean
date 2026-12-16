@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_e5.Thm_GlobalTheory_CoverDescSpan_base_real
 -- name    : GlobalTheory.CoverDescSpan.base_real
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T03:14:45.563837+00:00
 -- url     : https://prove2.me/theorems/7de565f5-e0ed-52e5-8f37-daa3eabeeebd

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_12.Thm_GlobalTheory_T_connectedSpace_pullback_restrict_open_containing_fibre
 -- name    : GlobalTheory.T.connectedSpace_pullback_restrict_open_containing_fibre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:49:18.271135+00:00
 -- url     : https://prove2.me/theorems/0512c0f3-f654-5e1c-bf0f-337a32474aa4

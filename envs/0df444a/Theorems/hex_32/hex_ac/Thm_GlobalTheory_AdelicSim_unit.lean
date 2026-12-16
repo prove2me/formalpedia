@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_ac.Thm_GlobalTheory_AdelicSim_unit
 -- name    : GlobalTheory.AdelicSim.unit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T09:14:58.921414+00:00
 -- url     : https://prove2.me/theorems/32ac5538-916b-501b-88f9-63771a7a232a

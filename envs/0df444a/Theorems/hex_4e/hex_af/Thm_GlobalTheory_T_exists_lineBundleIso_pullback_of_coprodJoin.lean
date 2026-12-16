@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_af.Thm_GlobalTheory_T_exists_lineBundleIso_pullback_of_coprodJoin
 -- name    : GlobalTheory.T.exists_lineBundleIso_pullback_of_coprodJoin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:25:43.527062+00:00
 -- url     : https://prove2.me/theorems/4eaf929e-ca7e-576f-b116-d3541cd3e1dd

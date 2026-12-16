@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_40.Thm_GlobalTheory_T_exists_weilComparisonGenerator_of_lambdaBundleIso
 -- name    : GlobalTheory.T.exists_weilComparisonGenerator_of_lambdaBundleIso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:41:30.214934+00:00
 -- url     : https://prove2.me/theorems/09406394-dbf4-5a9e-b3f5-4ad8c6a7152e

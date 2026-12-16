@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_b0.Thm_GlobalTheory_Poinc_Sep_UMem_exists_baseChange
 -- name    : GlobalTheory.Poinc.Sep.UMem.exists_baseChange
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:26:37.000686+00:00
 -- url     : https://prove2.me/theorems/f5b00332-edb5-5495-916c-2c40a9f3afd1

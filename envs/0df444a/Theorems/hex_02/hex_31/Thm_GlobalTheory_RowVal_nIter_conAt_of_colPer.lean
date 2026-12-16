@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_31.Thm_GlobalTheory_RowVal_nIter_conAt_of_colPer
 -- name    : GlobalTheory.RowVal.nIter_conAt_of_colPer
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:41:43.442869+00:00
 -- url     : https://prove2.me/theorems/02313a58-ad86-53c7-b4b8-09a4821e6e7e

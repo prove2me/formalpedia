@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_b7.Thm_GlobalTheory_RowChain_castSch_theta
 -- name    : GlobalTheory.RowChain.castSch_theta
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T11:01:36.03849+00:00
 -- url     : https://prove2.me/theorems/a9b78c0e-0e88-54a7-a254-108c2540bacd

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_60.Thm_GlobalTheory_Fam_PenLoc_penXi_isLocFac
 -- name    : GlobalTheory.Fam.PenLoc.penXi_isLocFac
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T12:24:58.060654+00:00
 -- url     : https://prove2.me/theorems/5b60a2a6-f08c-5559-8743-918a1a6573a5

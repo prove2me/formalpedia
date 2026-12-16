@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_b6.Thm_GlobalTheory_T_exists_cyclotomic_map_localization
 -- name    : GlobalTheory.T.exists_cyclotomic_map_localization
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:06:45.845591+00:00
 -- url     : https://prove2.me/theorems/c6b62a7b-0257-5984-a506-fcd59295466e

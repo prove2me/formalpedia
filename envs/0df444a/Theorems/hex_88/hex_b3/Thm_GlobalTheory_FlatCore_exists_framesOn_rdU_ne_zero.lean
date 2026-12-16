@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_b3.Thm_GlobalTheory_FlatCore_exists_framesOn_rdU_ne_zero
 -- name    : GlobalTheory.FlatCore.exists_framesOn_rdU_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T21:04:32.399377+00:00
 -- url     : https://prove2.me/theorems/88b30a25-ff2a-5eff-9a2a-f3695632d571

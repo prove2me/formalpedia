@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_e1.Thm_GlobalTheory_T_exists_isLocalHom_adicCompletion_extension_apply
 -- name    : GlobalTheory.T.exists_isLocalHom_adicCompletion_extension_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:23:07.854921+00:00
 -- url     : https://prove2.me/theorems/9be1d4f5-110b-5391-934e-4b527beb22ec

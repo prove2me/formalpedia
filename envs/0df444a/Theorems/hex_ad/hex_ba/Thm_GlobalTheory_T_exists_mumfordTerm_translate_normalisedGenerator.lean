@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_ba.Thm_GlobalTheory_T_exists_mumfordTerm_translate_normalisedGenerator
 -- name    : GlobalTheory.T.exists_mumfordTerm_translate_normalisedGenerator
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:27:31.451487+00:00
 -- url     : https://prove2.me/theorems/adbab393-765d-5082-9fad-cd8d39542ec0

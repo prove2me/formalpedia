@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_02.Thm_GlobalTheory_AdelicSim_modLim
 -- name    : GlobalTheory.AdelicSim.modLim
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T09:17:03.434219+00:00
 -- url     : https://prove2.me/theorems/0902e41f-eaa3-59ad-9b10-b501594c8524

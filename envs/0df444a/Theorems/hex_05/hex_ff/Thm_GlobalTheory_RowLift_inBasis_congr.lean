@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_ff.Thm_GlobalTheory_RowLift_inBasis_congr
 -- name    : GlobalTheory.RowLift.inBasis_congr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T11:10:18.510997+00:00
 -- url     : https://prove2.me/theorems/05ff3db5-0005-589d-ba06-12910100dd5f

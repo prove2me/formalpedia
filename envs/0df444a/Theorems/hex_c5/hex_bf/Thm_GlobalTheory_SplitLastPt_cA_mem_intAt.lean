@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_bf.Thm_GlobalTheory_SplitLastPt_cA_mem_intAt
 -- name    : GlobalTheory.SplitLastPt.cA_mem_intAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T11:51:50.067028+00:00
 -- url     : https://prove2.me/theorems/c5bf3de4-db22-524a-a67d-c522beff0afb

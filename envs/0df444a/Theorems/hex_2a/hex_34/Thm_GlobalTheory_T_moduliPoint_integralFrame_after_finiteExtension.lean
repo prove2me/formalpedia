@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_34.Thm_GlobalTheory_T_moduliPoint_integralFrame_after_finiteExtension
 -- name    : GlobalTheory.T.moduliPoint_integralFrame_after_finiteExtension
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:09:17.105398+00:00
 -- url     : https://prove2.me/theorems/2a341401-a598-5283-82c1-ca4af9393020

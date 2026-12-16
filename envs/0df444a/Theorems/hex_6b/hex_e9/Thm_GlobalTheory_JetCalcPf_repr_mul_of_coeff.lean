@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_e9.Thm_GlobalTheory_JetCalcPf_repr_mul_of_coeff
 -- name    : GlobalTheory.JetCalcPf.repr_mul_of_coeff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:12:45.311426+00:00
 -- url     : https://prove2.me/theorems/6be9efa0-995a-5b77-a4fe-c8e1664f18cb

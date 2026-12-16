@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_62.Thm_GlobalTheory_ShFam_nonempty_comp_of_isUnf
 -- name    : GlobalTheory.ShFam.nonempty_comp_of_isUnf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T02:10:20.263759+00:00
 -- url     : https://prove2.me/theorems/4062ce8b-7f6c-5fd4-88de-5f6bca271f2f

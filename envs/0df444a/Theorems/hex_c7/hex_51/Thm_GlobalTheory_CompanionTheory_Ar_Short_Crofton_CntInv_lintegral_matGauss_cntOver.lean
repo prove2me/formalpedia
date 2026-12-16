@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_51.Thm_GlobalTheory_CompanionTheory_Ar_Short_Crofton_CntInv_lintegral_matGauss_cntOver
 -- name    : GlobalTheory.CompanionTheory.Ar.Short.Crofton.CntInv.lintegral_matGauss_cntOver
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:14:56.948484+00:00
 -- url     : https://prove2.me/theorems/c7510084-3ac6-5ce1-88f5-7d93f0fef9b1

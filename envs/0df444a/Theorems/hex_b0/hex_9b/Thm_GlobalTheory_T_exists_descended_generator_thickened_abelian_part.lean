@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_9b.Thm_GlobalTheory_T_exists_descended_generator_thickened_abelian_part
 -- name    : GlobalTheory.T.exists_descended_generator_thickened_abelian_part
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:06:29.072589+00:00
 -- url     : https://prove2.me/theorems/b09b0fc7-2059-571c-9eb1-038f84096bc6

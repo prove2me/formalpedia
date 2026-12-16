@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_35.Thm_GlobalTheory_ReadCont_continuousOn_rdU
 -- name    : GlobalTheory.ReadCont.continuousOn_rdU
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T18:13:26.791459+00:00
 -- url     : https://prove2.me/theorems/5e35d5f8-8ef2-56c7-a17d-00dccff50528

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_ab.Thm_GlobalTheory_Mum_exists_act_eq_of_apply_eq
 -- name    : GlobalTheory.Mum.exists_act_eq_of_apply_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:57:56.930474+00:00
 -- url     : https://prove2.me/theorems/eeab78cb-b568-5712-97ff-c3b5a03cea9b

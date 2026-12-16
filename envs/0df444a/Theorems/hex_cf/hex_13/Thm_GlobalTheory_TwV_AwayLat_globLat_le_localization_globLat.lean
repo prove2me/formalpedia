@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_13.Thm_GlobalTheory_TwV_AwayLat_globLat_le_localization_globLat
 -- name    : GlobalTheory.TwV.AwayLat.globLat_le_localization_globLat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T17:09:19.480111+00:00
 -- url     : https://prove2.me/theorems/cf138600-9583-5a48-94e3-045ec66b08bc

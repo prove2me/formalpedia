@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_b7.Thm_GlobalTheory_Poinc_Tors_Translate_exists_liesOver
 -- name    : GlobalTheory.Poinc.Tors.Translate.exists_liesOver
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T09:47:49.113486+00:00
 -- url     : https://prove2.me/theorems/3bb79ac0-4a21-585e-bc28-4fdf04c3b580

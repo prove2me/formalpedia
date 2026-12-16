@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_05.Thm_GlobalTheory_T_exists_integralAdeleLimit_compatibleIntSystem
 -- name    : GlobalTheory.T.exists_integralAdeleLimit_compatibleIntSystem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:14:21.732223+00:00
 -- url     : https://prove2.me/theorems/9d05e6a3-a1f2-5a03-b7f1-8e07c80613ac

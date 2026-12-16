@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_b6.Thm_GlobalTheory_T_exists_complete_dvr_field_values_deeper_point
 -- name    : GlobalTheory.T.exists_complete_dvr_field_values_deeper_point
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:08:04.328358+00:00
 -- url     : https://prove2.me/theorems/c4b65d19-eb04-5d55-8ca7-7f8247c76642

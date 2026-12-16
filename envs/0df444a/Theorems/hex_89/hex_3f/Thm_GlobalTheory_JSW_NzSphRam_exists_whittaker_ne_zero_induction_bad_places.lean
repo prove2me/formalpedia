@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_3f.Thm_GlobalTheory_JSW_NzSphRam_exists_whittaker_ne_zero_induction_bad_places
 -- name    : GlobalTheory.JSW.NzSphRam.exists_whittaker_ne_zero_induction_bad_places
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:22:33.288311+00:00
 -- url     : https://prove2.me/theorems/893ff060-84ac-5077-9ed9-eaedf093873d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_ca.Thm_GlobalTheory_MovedTrChar_psi_sympl_moved_eq_one
 -- name    : GlobalTheory.MovedTrChar.psi_sympl_moved_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:21:55.089663+00:00
 -- url     : https://prove2.me/theorems/f0cab6d7-9ec8-5469-bab9-c5c58874ec81

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_a4.Thm_GlobalTheory_FinGauge_exists_finite_ext
 -- name    : GlobalTheory.FinGauge.exists_finite_ext
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T12:49:00.11385+00:00
 -- url     : https://prove2.me/theorems/cba4fa4a-692a-59db-bb82-0b79fe108324

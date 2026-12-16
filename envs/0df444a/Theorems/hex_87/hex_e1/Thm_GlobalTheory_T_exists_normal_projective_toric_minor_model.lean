@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_e1.Thm_GlobalTheory_T_exists_normal_projective_toric_minor_model
 -- name    : GlobalTheory.T.exists_normal_projective_toric_minor_model
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:30:25.874182+00:00
 -- url     : https://prove2.me/theorems/87e18285-9214-5ada-a6b1-aec93a7a62a5

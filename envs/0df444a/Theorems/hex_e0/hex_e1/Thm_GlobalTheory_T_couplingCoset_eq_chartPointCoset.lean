@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_e1.Thm_GlobalTheory_T_couplingCoset_eq_chartPointCoset
 -- name    : GlobalTheory.T.couplingCoset_eq_chartPointCoset
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:44:17.141599+00:00
 -- url     : https://prove2.me/theorems/e0e1946f-77e3-5804-b871-2f8432925e4d

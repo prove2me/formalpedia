@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_d6.Thm_GlobalTheory_T_exists_self_dual_lattice_moves
 -- name    : GlobalTheory.T.exists_self_dual_lattice_moves
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:38:55.986161+00:00
 -- url     : https://prove2.me/theorems/19d65fa6-5bc6-5858-8c07-03744a049bcb

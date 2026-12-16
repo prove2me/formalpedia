@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_60.Thm_GlobalTheory_T_exists_toric_torsion_point_of_lattice_character
 -- name    : GlobalTheory.T.exists_toric_torsion_point_of_lattice_character
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:43:44.2416+00:00
 -- url     : https://prove2.me/theorems/c8602e20-90b5-5ded-b71c-9d1132d49063

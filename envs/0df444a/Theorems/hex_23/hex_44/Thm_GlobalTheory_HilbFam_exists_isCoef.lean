@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_44.Thm_GlobalTheory_HilbFam_exists_isCoef
 -- name    : GlobalTheory.HilbFam.exists_isCoef
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-14T05:50:23.220053+00:00
 -- url     : https://prove2.me/theorems/2344d151-cc0e-5953-911a-353296d42b2c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_8a.Thm_GlobalTheory_CovTop_LocShareNum_wg_sum_le
 -- name    : GlobalTheory.CovTop.LocShareNum.wg_sum_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:44:54.388289+00:00
 -- url     : https://prove2.me/theorems/9e8a9724-53e7-5c37-82f2-7a5232524901

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_a8.Thm_GlobalTheory_RowVertexInv_movFn_other
 -- name    : GlobalTheory.RowVertexInv.movFn_other
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T11:29:23.800003+00:00
 -- url     : https://prove2.me/theorems/14a83ba3-a50c-52e0-8449-d2057b12bbe0

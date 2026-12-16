@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_49.Thm_GlobalTheory_SiegApproxModel_model_exists
 -- name    : GlobalTheory.SiegApproxModel.model_exists
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T17:12:23.237761+00:00
 -- url     : https://prove2.me/theorems/87493c2c-de13-53d2-8041-0accca8fead7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_8a.Thm_GlobalTheory_T_factorization_through_finite_modification
 -- name    : GlobalTheory.T.factorization_through_finite_modification
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:44:36.899425+00:00
 -- url     : https://prove2.me/theorems/a38aeebd-8ade-56ea-b312-fc2201ee84ad

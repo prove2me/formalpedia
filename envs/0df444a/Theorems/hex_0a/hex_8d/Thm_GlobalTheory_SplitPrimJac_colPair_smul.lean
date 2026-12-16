@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_8d.Thm_GlobalTheory_SplitPrimJac_colPair_smul
 -- name    : GlobalTheory.SplitPrimJac.colPair_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:08:00.922035+00:00
 -- url     : https://prove2.me/theorems/0a8d7fae-cd2b-55e5-a7cd-8e5ed314de40

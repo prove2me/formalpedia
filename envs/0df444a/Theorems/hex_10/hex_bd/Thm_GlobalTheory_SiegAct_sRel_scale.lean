@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_bd.Thm_GlobalTheory_SiegAct_sRel_scale
 -- name    : GlobalTheory.SiegAct.sRel_scale
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T11:36:28.509221+00:00
 -- url     : https://prove2.me/theorems/10bd5bb1-5d4f-5c4e-a5f2-df097511a3a7

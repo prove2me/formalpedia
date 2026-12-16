@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_c9.Thm_GlobalTheory_RSPoleToc_thetaZ_eq_toReal_lintegral
 -- name    : GlobalTheory.RSPoleToc.thetaZ_eq_toReal_lintegral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:45:16.85676+00:00
 -- url     : https://prove2.me/theorems/18c9b7ab-f2de-5465-b59a-f3c75f82659c

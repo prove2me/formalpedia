@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_09.Thm_GlobalTheory_T_cubePoints_fst_eq_partialSums_grpPullback
 -- name    : GlobalTheory.T.cubePoints_fst_eq_partialSums_grpPullback
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:50:08.43654+00:00
 -- url     : https://prove2.me/theorems/8209933c-9664-54b7-924a-824ba9e456f2

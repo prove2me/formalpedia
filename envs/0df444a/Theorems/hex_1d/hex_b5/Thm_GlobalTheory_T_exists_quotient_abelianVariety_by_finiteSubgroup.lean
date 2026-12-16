@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_b5.Thm_GlobalTheory_T_exists_quotient_abelianVariety_by_finiteSubgroup
 -- name    : GlobalTheory.T.exists_quotient_abelianVariety_by_finiteSubgroup
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:34:09.646832+00:00
 -- url     : https://prove2.me/theorems/1db5c674-9553-5cc6-9635-2d949e0bd8a6

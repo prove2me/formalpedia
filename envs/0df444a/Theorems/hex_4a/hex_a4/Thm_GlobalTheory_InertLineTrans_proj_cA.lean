@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_a4.Thm_GlobalTheory_InertLineTrans_proj_cA
 -- name    : GlobalTheory.InertLineTrans.proj_cA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:02:04.145244+00:00
 -- url     : https://prove2.me/theorems/4aa46b21-b9bd-5f87-b333-04b4041c143d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_87.Thm_GlobalTheory_StdRead_CharVal_eps_zeroAt
 -- name    : GlobalTheory.StdRead.CharVal.eps_zeroAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:08:17.15048+00:00
 -- url     : https://prove2.me/theorems/43871b7a-4391-5d91-a6fb-290b4b57b1b6

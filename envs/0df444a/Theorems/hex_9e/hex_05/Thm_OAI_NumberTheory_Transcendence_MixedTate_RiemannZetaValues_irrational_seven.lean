@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_05.Thm_OAI_NumberTheory_Transcendence_MixedTate_RiemannZetaValues_irrational_seven
 -- name    : OAI.NumberTheory.Transcendence.MixedTate.RiemannZetaValues.irrational_seven
--- status  : Open
+-- status  : Proved
 -- author  : @dbenbenn
 -- created : 2026-12-14T15:17:27.565676+00:00
 -- url     : https://prove2.me/theorems/9e058a8e-1e06-5ff4-8826-b9066cf345a9

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_9d.Thm_GlobalTheory_RefSum_DivWt_wt_pt_of_cov_size
 -- name    : GlobalTheory.RefSum.DivWt.wt_pt_of_cov_size
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:58:57.604143+00:00
 -- url     : https://prove2.me/theorems/de9d0d71-e2d1-5c2a-a84b-58ead5f458e0

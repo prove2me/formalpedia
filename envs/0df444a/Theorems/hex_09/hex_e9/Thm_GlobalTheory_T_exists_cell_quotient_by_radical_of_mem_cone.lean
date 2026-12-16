@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_e9.Thm_GlobalTheory_T_exists_cell_quotient_by_radical_of_mem_cone
 -- name    : GlobalTheory.T.exists_cell_quotient_by_radical_of_mem_cone
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:01:13.075386+00:00
 -- url     : https://prove2.me/theorems/09e9ed9d-995f-569e-a232-9a26fc552d34

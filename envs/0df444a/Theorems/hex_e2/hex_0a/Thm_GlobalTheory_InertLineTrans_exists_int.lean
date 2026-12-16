@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_0a.Thm_GlobalTheory_InertLineTrans_exists_int
 -- name    : GlobalTheory.InertLineTrans.exists_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:04:12.379581+00:00
 -- url     : https://prove2.me/theorems/e20aa572-a02f-5933-b88a-dde722f8f629

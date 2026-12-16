@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_d6.Thm_GlobalTheory_T_levelPoints_algClosure_fractionRing_bijective
 -- name    : GlobalTheory.T.levelPoints_algClosure_fractionRing_bijective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:11:39.772876+00:00
 -- url     : https://prove2.me/theorems/79d6037b-5899-5439-a7bb-03dd92b01e99

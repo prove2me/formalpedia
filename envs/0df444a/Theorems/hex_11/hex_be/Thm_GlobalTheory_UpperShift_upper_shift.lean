@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_be.Thm_GlobalTheory_UpperShift_upper_shift
 -- name    : GlobalTheory.UpperShift.upper_shift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T12:00:09.870037+00:00
 -- url     : https://prove2.me/theorems/11beaa68-5d94-5e1a-b2f3-2f78ca84e1ef

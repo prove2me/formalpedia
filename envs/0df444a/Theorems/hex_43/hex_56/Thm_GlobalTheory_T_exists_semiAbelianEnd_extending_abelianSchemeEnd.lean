@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_56.Thm_GlobalTheory_T_exists_semiAbelianEnd_extending_abelianSchemeEnd
 -- name    : GlobalTheory.T.exists_semiAbelianEnd_extending_abelianSchemeEnd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:37:49.312279+00:00
 -- url     : https://prove2.me/theorems/4356de48-b4fc-540c-9051-76ff700d2bde

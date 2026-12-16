@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_8d.Thm_GlobalTheory_T_e8_prod_torsion_section_bound
 -- name    : GlobalTheory.T.e8_prod_torsion_section_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:53:15.158398+00:00
 -- url     : https://prove2.me/theorems/1d8d9aa9-675e-5318-9b4a-0eb3b4eb912f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_50.Thm_GlobalTheory_CoverDescSpan_of_carries_id
 -- name    : GlobalTheory.CoverDescSpan.of_carries_id
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T03:14:22.109679+00:00
 -- url     : https://prove2.me/theorems/7750164d-057b-52d8-8f0a-d51f22a7a064

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_06.Thm_GlobalTheory_SymBiextHalf_exists_sym_lam
 -- name    : GlobalTheory.SymBiextHalf.exists_sym_lam
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:21:26.419492+00:00
 -- url     : https://prove2.me/theorems/8a0613db-d234-5614-98a5-cf2a793f698b

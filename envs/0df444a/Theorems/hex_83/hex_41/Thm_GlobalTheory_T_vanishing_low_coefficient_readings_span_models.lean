@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_41.Thm_GlobalTheory_T_vanishing_low_coefficient_readings_span_models
 -- name    : GlobalTheory.T.vanishing_low_coefficient_readings_span_models
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T09:26:40.467283+00:00
 -- url     : https://prove2.me/theorems/8341db0c-4d95-5aab-9dd1-c1194061f63d

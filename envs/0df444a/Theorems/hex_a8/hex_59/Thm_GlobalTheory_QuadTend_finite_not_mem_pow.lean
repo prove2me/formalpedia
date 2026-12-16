@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_59.Thm_GlobalTheory_QuadTend_finite_not_mem_pow
 -- name    : GlobalTheory.QuadTend.finite_not_mem_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T09:45:51.500943+00:00
 -- url     : https://prove2.me/theorems/a8594c30-d129-53da-9e17-cb0115eaad31

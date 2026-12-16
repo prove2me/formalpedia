@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_4d.Thm_GlobalTheory_UnfKer_flat_left
 -- name    : GlobalTheory.UnfKer.flat_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T12:05:33.949527+00:00
 -- url     : https://prove2.me/theorems/224d2c8e-13b6-5cca-94f1-ace5e08a0f1b

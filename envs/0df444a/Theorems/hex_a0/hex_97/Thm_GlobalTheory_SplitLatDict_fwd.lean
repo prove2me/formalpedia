@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_97.Thm_GlobalTheory_SplitLatDict_fwd
 -- name    : GlobalTheory.SplitLatDict.fwd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:01:41.665694+00:00
 -- url     : https://prove2.me/theorems/a09733d7-edba-597f-98fb-85c68e4cf3bc

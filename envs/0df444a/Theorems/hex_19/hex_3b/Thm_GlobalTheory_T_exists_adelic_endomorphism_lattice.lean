@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_3b.Thm_GlobalTheory_T_exists_adelic_endomorphism_lattice
 -- name    : GlobalTheory.T.exists_adelic_endomorphism_lattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:00:09.428587+00:00
 -- url     : https://prove2.me/theorems/193bec45-bac6-577d-a335-f0f8be089a87

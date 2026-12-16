@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_d3.Thm_GlobalTheory_CompanionTheory_HCCusp_half_of_bound
 -- name    : GlobalTheory.CompanionTheory.HCCusp.half_of_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T09:13:52.906739+00:00
 -- url     : https://prove2.me/theorems/64d3ad8a-fe54-5190-a29f-27928582c6e7

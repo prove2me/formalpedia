@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_fd.Thm_GlobalTheory_T_exists_half_dilated_reduction_residueMatrices
 -- name    : GlobalTheory.T.exists_half_dilated_reduction_residueMatrices
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:17:32.438595+00:00
 -- url     : https://prove2.me/theorems/10fd0493-85aa-572a-9546-6ea0780a7e3a

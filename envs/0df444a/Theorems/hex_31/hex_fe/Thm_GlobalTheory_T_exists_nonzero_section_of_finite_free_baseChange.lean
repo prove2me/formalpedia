@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_fe.Thm_GlobalTheory_T_exists_nonzero_section_of_finite_free_baseChange
 -- name    : GlobalTheory.T.exists_nonzero_section_of_finite_free_baseChange
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:26:33.903783+00:00
 -- url     : https://prove2.me/theorems/31fe6591-ae2c-5b70-baf2-dc266bbe0a7c

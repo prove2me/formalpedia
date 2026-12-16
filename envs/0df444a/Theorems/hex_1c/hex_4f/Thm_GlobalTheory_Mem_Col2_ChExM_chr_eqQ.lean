@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_4f.Thm_GlobalTheory_Mem_Col2_ChExM_chr_eqQ
 -- name    : GlobalTheory.Mem.Col2.ChExM.chr_eqQ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T05:53:43.490861+00:00
 -- url     : https://prove2.me/theorems/1c4fd817-a472-582b-93a9-b9ecfa162438

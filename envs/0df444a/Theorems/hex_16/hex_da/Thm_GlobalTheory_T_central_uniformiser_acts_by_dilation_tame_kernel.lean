@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_da.Thm_GlobalTheory_T_central_uniformiser_acts_by_dilation_tame_kernel
 -- name    : GlobalTheory.T.central_uniformiser_acts_by_dilation_tame_kernel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-11T05:20:46.216753+00:00
 -- url     : https://prove2.me/theorems/16dac7bb-e6c3-5670-99db-61914b0445c9

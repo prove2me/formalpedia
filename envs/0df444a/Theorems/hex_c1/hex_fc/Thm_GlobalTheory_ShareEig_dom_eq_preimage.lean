@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_fc.Thm_GlobalTheory_ShareEig_dom_eq_preimage
 -- name    : GlobalTheory.ShareEig.dom_eq_preimage
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T11:33:01.178768+00:00
 -- url     : https://prove2.me/theorems/c1fc048f-0914-5e0d-bd6d-3864cab435c5

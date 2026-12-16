@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_95.Thm_GlobalTheory_T_exists_smooth_local_factorization
 -- name    : GlobalTheory.T.exists_smooth_local_factorization
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:35:42.389489+00:00
 -- url     : https://prove2.me/theorems/92954245-f3d7-58e3-b746-7e61546242be

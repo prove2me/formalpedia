@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_38.Thm_GlobalTheory_T_exists_compatible_primitiveRoots_through
 -- name    : GlobalTheory.T.exists_compatible_primitiveRoots_through
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:02:28.958486+00:00
 -- url     : https://prove2.me/theorems/9038911c-6276-5279-a4ca-acae1f70841b

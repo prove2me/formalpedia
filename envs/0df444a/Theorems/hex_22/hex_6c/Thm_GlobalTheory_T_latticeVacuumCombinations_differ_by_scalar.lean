@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_6c.Thm_GlobalTheory_T_latticeVacuumCombinations_differ_by_scalar
 -- name    : GlobalTheory.T.latticeVacuumCombinations_differ_by_scalar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T14:49:27.341862+00:00
 -- url     : https://prove2.me/theorems/226cde77-b825-5739-b4b2-af38606683d4

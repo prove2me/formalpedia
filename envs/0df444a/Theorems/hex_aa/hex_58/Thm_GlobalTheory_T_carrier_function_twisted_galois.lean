@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_58.Thm_GlobalTheory_T_carrier_function_twisted_galois
 -- name    : GlobalTheory.T.carrier_function_twisted_galois
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:28:15.855728+00:00
 -- url     : https://prove2.me/theorems/aa586a98-af73-5ded-a534-fbe376023ed1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_00.Thm_GlobalTheory_SqGlue_exists_unit_of_locally
 -- name    : GlobalTheory.SqGlue.exists_unit_of_locally
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:00:49.935864+00:00
 -- url     : https://prove2.me/theorems/eb00398a-afde-578e-a2b4-4543c327f8cc

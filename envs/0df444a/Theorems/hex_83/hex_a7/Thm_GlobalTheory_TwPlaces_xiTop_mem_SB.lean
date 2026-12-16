@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_a7.Thm_GlobalTheory_TwPlaces_xiTop_mem_SB
 -- name    : GlobalTheory.TwPlaces.xiTop_mem_SB
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-14T06:12:19.943307+00:00
 -- url     : https://prove2.me/theorems/83a7c3e8-f51b-5b6c-b26d-4e9f02bb54ee

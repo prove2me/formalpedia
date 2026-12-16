@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_36.Thm_GlobalTheory_SeeSaw_liftS_of_exact
 -- name    : GlobalTheory.SeeSaw.liftS_of_exact
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T11:30:58.043967+00:00
 -- url     : https://prove2.me/theorems/4d366b33-3c9b-556a-862f-04dd5505f77b

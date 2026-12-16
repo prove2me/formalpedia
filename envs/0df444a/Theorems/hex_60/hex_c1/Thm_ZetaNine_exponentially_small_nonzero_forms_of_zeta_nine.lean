@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_c1.Thm_ZetaNine_exponentially_small_nonzero_forms_of_zeta_nine
 -- name    : ZetaNine.exponentially_small_nonzero_forms_of_zeta_nine
--- status  : Open
+-- status  : Proved
 -- author  : @Yuxuan Xu
 -- created : 2026-09-25T02:42:30.807762+00:00
 -- url     : https://prove2.me/theorems/60c1cf49-6b01-448c-b38a-88dc2fcb8ba0

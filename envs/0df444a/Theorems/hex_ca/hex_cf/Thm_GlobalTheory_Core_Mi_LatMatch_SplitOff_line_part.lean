@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_cf.Thm_GlobalTheory_Core_Mi_LatMatch_SplitOff_line_part
 -- name    : GlobalTheory.Core.Mi.LatMatch.SplitOff.line_part
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-11T06:13:42.4933+00:00
 -- url     : https://prove2.me/theorems/cacf3486-5df8-56bf-854c-b3c751067e6f

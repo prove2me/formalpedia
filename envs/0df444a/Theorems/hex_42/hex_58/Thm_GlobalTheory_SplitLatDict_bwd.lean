@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_58.Thm_GlobalTheory_SplitLatDict_bwd
 -- name    : GlobalTheory.SplitLatDict.bwd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:04:25.643592+00:00
 -- url     : https://prove2.me/theorems/425860cc-6231-5206-b6dc-6e11c91ddc2f

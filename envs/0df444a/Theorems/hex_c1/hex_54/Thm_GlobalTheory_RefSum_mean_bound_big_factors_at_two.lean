@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_54.Thm_GlobalTheory_RefSum_mean_bound_big_factors_at_two
 -- name    : GlobalTheory.RefSum.mean_bound_big_factors_at_two
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:59:30.409586+00:00
 -- url     : https://prove2.me/theorems/c15452a2-ec8c-56c4-80ba-d2da81ff3aaf

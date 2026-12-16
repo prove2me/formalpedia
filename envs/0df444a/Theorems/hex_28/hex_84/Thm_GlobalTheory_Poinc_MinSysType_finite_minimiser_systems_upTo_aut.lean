@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_84.Thm_GlobalTheory_Poinc_MinSysType_finite_minimiser_systems_upTo_aut
 -- name    : GlobalTheory.Poinc.MinSysType.finite_minimiser_systems_upTo_aut
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T09:55:07.98639+00:00
 -- url     : https://prove2.me/theorems/2884529a-214f-5e38-9548-2b74e65a7e50

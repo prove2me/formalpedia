@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_d2.Thm_GlobalTheory_T_exists_liftSummand_lie_residueCharZero
 -- name    : GlobalTheory.T.exists_liftSummand_lie_residueCharZero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:27:43.656214+00:00
 -- url     : https://prove2.me/theorems/6fd24410-e708-518d-af24-1f21efed2efa

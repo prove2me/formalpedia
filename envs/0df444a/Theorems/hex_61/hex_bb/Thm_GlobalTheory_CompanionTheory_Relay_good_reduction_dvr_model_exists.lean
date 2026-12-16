@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_bb.Thm_GlobalTheory_CompanionTheory_Relay_good_reduction_dvr_model_exists
 -- name    : GlobalTheory.CompanionTheory.Relay.good_reduction_dvr_model_exists
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T22:50:00.175806+00:00
 -- url     : https://prove2.me/theorems/61bb8a33-1a1a-505b-ae4e-dffbddc394cb

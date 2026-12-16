@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_24.Thm_GlobalTheory_T_functional_pos_on_squares_eq_sum_of_squares
 -- name    : GlobalTheory.T.functional_pos_on_squares_eq_sum_of_squares
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T17:33:29.804173+00:00
 -- url     : https://prove2.me/theorems/3524e5b3-ef47-5b92-8017-dd8a0c315d9f

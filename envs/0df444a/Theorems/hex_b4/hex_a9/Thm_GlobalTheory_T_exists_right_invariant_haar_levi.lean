@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_a9.Thm_GlobalTheory_T_exists_right_invariant_haar_levi
 -- name    : GlobalTheory.T.exists_right_invariant_haar_levi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:35:55.467613+00:00
 -- url     : https://prove2.me/theorems/b4a9ed9c-4fae-508b-91a6-7c303437b04e

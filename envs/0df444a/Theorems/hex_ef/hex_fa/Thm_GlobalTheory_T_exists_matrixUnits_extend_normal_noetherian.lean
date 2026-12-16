@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_fa.Thm_GlobalTheory_T_exists_matrixUnits_extend_normal_noetherian
 -- name    : GlobalTheory.T.exists_matrixUnits_extend_normal_noetherian
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:31:25.988017+00:00
 -- url     : https://prove2.me/theorems/effaf714-b521-5d8b-ab83-a484980a4313

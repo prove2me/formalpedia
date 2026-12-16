@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_90.Thm_GlobalTheory_FlatCore_framesOn_eq_model
 -- name    : GlobalTheory.FlatCore.framesOn_eq_model
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T17:17:04.240055+00:00
 -- url     : https://prove2.me/theorems/139065fd-d17f-56d4-8fa1-487e5cdc27a5

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_61.Thm_GlobalTheory_T_finiteDimensional_automorphic_forms_GL
 -- name    : GlobalTheory.T.finiteDimensional_automorphic_forms_GL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:44:42.608483+00:00
 -- url     : https://prove2.me/theorems/1061c53f-4c2e-5a76-b10b-89785fff4664

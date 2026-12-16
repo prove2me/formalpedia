@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_9b.Thm_GlobalTheory_T_exists_torsionLabels_genericFibre_trait
 -- name    : GlobalTheory.T.exists_torsionLabels_genericFibre_trait
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:43:33.662119+00:00
 -- url     : https://prove2.me/theorems/ad9b087a-9065-5304-b359-cb482a03f6f2

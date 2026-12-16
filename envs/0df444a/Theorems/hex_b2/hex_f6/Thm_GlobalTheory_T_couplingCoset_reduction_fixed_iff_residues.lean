@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_f6.Thm_GlobalTheory_T_couplingCoset_reduction_fixed_iff_residues
 -- name    : GlobalTheory.T.couplingCoset_reduction_fixed_iff_residues
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:44:02.495835+00:00
 -- url     : https://prove2.me/theorems/b2f62977-c5ef-5212-a0d6-76e6bee8eadf

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_69.Thm_GlobalTheory_T_exists_genericPoints_uniformisations_weilPairing_galois
 -- name    : GlobalTheory.T.exists_genericPoints_uniformisations_weilPairing_galois
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:13:02.204704+00:00
 -- url     : https://prove2.me/theorems/9b69f92d-e6f2-542e-88c0-0464e57d1458

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_e2.Thm_GlobalTheory_LowerBlockParam_hecke_keeps
 -- name    : GlobalTheory.LowerBlockParam.hecke_keeps
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T05:18:12.183488+00:00
 -- url     : https://prove2.me/theorems/d7e2ba69-94e4-5cd0-a52d-cd6e1d682e9c

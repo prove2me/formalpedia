@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_cc.Thm_GlobalTheory_Mum_LamComb_exists_gen_lam_comb
 -- name    : GlobalTheory.Mum.LamComb.exists_gen_lam_comb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:16:17.692819+00:00
 -- url     : https://prove2.me/theorems/15cc2bcd-0c53-5373-bfe9-6277b538aa3d

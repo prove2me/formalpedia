@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_5b.Thm_GlobalTheory_InertLineTrans_eq_glue
 -- name    : GlobalTheory.InertLineTrans.eq_glue
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:00:28.567484+00:00
 -- url     : https://prove2.me/theorems/5e5b2f6a-3321-5bc3-a7bd-d93b5921f856

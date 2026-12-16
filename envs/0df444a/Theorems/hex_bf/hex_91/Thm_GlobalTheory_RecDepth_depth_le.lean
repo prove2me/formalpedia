@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_91.Thm_GlobalTheory_RecDepth_depth_le
 -- name    : GlobalTheory.RecDepth.depth_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:24:10.339736+00:00
 -- url     : https://prove2.me/theorems/bf917e59-b3de-5c61-82b3-57ef650b9722

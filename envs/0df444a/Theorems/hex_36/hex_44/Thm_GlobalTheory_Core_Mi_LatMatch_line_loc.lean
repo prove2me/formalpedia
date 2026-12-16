@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_44.Thm_GlobalTheory_Core_Mi_LatMatch_line_loc
 -- name    : GlobalTheory.Core.Mi.LatMatch.line_loc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T03:22:19.493012+00:00
 -- url     : https://prove2.me/theorems/364483e0-aa45-51c9-8084-269cf728144f

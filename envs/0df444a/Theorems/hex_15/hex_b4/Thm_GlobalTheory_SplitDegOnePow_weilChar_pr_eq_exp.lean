@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_b4.Thm_GlobalTheory_SplitDegOnePow_weilChar_pr_eq_exp
 -- name    : GlobalTheory.SplitDegOnePow.weilChar_pr_eq_exp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:07:30.034224+00:00
 -- url     : https://prove2.me/theorems/15b4a89f-ec57-53c4-ae87-ae5cef5b5751

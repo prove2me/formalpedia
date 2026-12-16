@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_34.Thm_GlobalTheory_TopStep_ioXT_levelP
 -- name    : GlobalTheory.TopStep.ioXT_levelP
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T17:23:12.032582+00:00
 -- url     : https://prove2.me/theorems/8034a285-226a-54b2-8f2f-c39aa8bb44ea

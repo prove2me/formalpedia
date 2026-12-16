@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_0b.Thm_GlobalTheory_T_exists_finite_affine_chart_cover_over_modification
 -- name    : GlobalTheory.T.exists_finite_affine_chart_cover_over_modification
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:10:01.901489+00:00
 -- url     : https://prove2.me/theorems/960bd4b8-6ab8-5350-ae4f-8ed92e0ec8a2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_f8.Thm_GlobalTheory_Core_Mi_LatMatch_primAt_lastAt_of_lines
 -- name    : GlobalTheory.Core.Mi.LatMatch.primAt_lastAt_of_lines
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:28:46.956533+00:00
 -- url     : https://prove2.me/theorems/00f8b014-ca38-5a3e-a3da-e11256a6e86a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_07.Thm_GlobalTheory_PlugPt_ties_of_tiesB_alt
 -- name    : GlobalTheory.PlugPt.ties_of_tiesB_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:34:57.462153+00:00
 -- url     : https://prove2.me/theorems/68077f40-6ce1-5ef5-9a4d-087ccd68e5ac

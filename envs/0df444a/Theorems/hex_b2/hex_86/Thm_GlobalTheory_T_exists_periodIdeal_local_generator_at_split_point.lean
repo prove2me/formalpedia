@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_86.Thm_GlobalTheory_T_exists_periodIdeal_local_generator_at_split_point
 -- name    : GlobalTheory.T.exists_periodIdeal_local_generator_at_split_point
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:29:46.595754+00:00
 -- url     : https://prove2.me/theorems/b28696e0-8093-5a62-b00f-610113fa0522

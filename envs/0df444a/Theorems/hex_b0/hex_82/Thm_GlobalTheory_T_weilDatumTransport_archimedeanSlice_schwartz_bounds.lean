@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_82.Thm_GlobalTheory_T_weilDatumTransport_archimedeanSlice_schwartz_bounds
 -- name    : GlobalTheory.T.weilDatumTransport_archimedeanSlice_schwartz_bounds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T14:19:17.547235+00:00
 -- url     : https://prove2.me/theorems/b082ad88-0674-547a-bf0b-9f51454ce1c8

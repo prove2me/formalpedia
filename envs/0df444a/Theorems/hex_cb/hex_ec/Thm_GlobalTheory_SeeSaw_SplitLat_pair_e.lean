@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_ec.Thm_GlobalTheory_SeeSaw_SplitLat_pair_e
 -- name    : GlobalTheory.SeeSaw.SplitLat.pair_e
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T11:31:03.095002+00:00
 -- url     : https://prove2.me/theorems/cbecb2ef-8339-5c05-9d3d-aad793b012d2

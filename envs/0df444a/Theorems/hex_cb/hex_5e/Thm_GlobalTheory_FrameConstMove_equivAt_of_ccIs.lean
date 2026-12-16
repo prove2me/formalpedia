@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_5e.Thm_GlobalTheory_FrameConstMove_equivAt_of_ccIs
 -- name    : GlobalTheory.FrameConstMove.equivAt_of_ccIs
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T17:41:58.28611+00:00
 -- url     : https://prove2.me/theorems/cb5e7b20-911e-582e-8870-991b0b784ac9

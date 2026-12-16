@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_a6.Thm_GlobalTheory_CompanionTheory_Relay_cusp_weight_regularisations_tied
 -- name    : GlobalTheory.CompanionTheory.Relay.cusp_weight_regularisations_tied
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T17:00:56.482647+00:00
 -- url     : https://prove2.me/theorems/dda62682-8634-5dd4-9249-641f5932e5b6

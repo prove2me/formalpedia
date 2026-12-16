@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_5c.Thm_GlobalTheory_T_exists_galois_closure_local_domain_extension
 -- name    : GlobalTheory.T.exists_galois_closure_local_domain_extension
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:21:04.276743+00:00
 -- url     : https://prove2.me/theorems/df5c50a9-0c4c-5163-bd79-2a195f3046bd

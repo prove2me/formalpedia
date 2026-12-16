@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_b8.Thm_GlobalTheory_T_endomorphism_moves_torsionLattice_by_adjoint
 -- name    : GlobalTheory.T.endomorphism_moves_torsionLattice_by_adjoint
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:57:02.352489+00:00
 -- url     : https://prove2.me/theorems/50b80fc4-2e7a-5ea2-8539-5ae17931b7fd

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_21.Thm_GlobalTheory_RelAmpleSep_exists_sep_of_chart
 -- name    : GlobalTheory.RelAmpleSep.exists_sep_of_chart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:57:38.435498+00:00
 -- url     : https://prove2.me/theorems/1021cbfc-849c-5a77-887e-9e08b68e063b

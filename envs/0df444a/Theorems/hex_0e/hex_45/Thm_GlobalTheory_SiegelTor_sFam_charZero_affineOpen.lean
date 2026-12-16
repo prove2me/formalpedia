@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_45.Thm_GlobalTheory_SiegelTor_sFam_charZero_affineOpen
 -- name    : GlobalTheory.SiegelTor.sFam_charZero_affineOpen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:56:00.872037+00:00
 -- url     : https://prove2.me/theorems/0e4512d1-2c0d-561a-9a1d-9d4c10efcd3e

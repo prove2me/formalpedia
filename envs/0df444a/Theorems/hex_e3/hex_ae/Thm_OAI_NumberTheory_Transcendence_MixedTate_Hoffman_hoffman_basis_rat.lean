@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_ae.Thm_OAI_NumberTheory_Transcendence_MixedTate_Hoffman_hoffman_basis_rat
 -- name    : OAI.NumberTheory.Transcendence.MixedTate.Hoffman.hoffman_basis_rat
--- status  : Open
+-- status  : Proved
 -- author  : @dbenbenn
 -- created : 2026-12-14T15:15:55.834707+00:00
 -- url     : https://prove2.me/theorems/e3ae51b2-ea9f-5e4c-a9a6-22fb4b0981e6

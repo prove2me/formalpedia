@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_f9.Thm_GlobalTheory_CompanionTheory_Ar_Short_Crofton_LayerCake_dy_le_succ
 -- name    : GlobalTheory.CompanionTheory.Ar.Short.Crofton.LayerCake.dy_le_succ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:16:10.536802+00:00
 -- url     : https://prove2.me/theorems/ecf9fd1d-0954-531a-934e-87a81c1e678d

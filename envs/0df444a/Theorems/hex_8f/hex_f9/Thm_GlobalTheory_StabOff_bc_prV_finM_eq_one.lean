@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_f9.Thm_GlobalTheory_StabOff_bc_prV_finM_eq_one
 -- name    : GlobalTheory.StabOff.bc_prV_finM_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:05:59.426482+00:00
 -- url     : https://prove2.me/theorems/8ff9c97f-0e32-5761-b7af-83f71942ef75

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_4a.Thm_GlobalTheory_Mum_TensData_main
 -- name    : GlobalTheory.Mum.TensData.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:41:33.003603+00:00
 -- url     : https://prove2.me/theorems/4c4a7cc3-0815-5dd5-813a-6002b1082b1f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_c3.Thm_GlobalTheory_QuotFamRep_sRel_scale
 -- name    : GlobalTheory.QuotFamRep.sRel_scale
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:40:09.396144+00:00
 -- url     : https://prove2.me/theorems/d8c3d9f8-b2aa-5396-997a-1cde5bd9b7f2

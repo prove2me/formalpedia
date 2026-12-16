@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_25.Thm_GlobalTheory_T_exists_rational_point_of_point_over_field_extension
 -- name    : GlobalTheory.T.exists_rational_point_of_point_over_field_extension
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:36:46.913782+00:00
 -- url     : https://prove2.me/theorems/2d2579df-9024-5c69-af5f-06f3218e7eca

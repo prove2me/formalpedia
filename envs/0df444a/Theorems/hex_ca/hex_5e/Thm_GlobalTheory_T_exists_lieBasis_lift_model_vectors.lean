@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_5e.Thm_GlobalTheory_T_exists_lieBasis_lift_model_vectors
 -- name    : GlobalTheory.T.exists_lieBasis_lift_model_vectors
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:23:51.499423+00:00
 -- url     : https://prove2.me/theorems/ca5eb455-64c6-5d6f-ae2a-6282931eb4cd

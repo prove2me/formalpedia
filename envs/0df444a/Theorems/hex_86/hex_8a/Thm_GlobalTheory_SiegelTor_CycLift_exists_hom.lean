@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_8a.Thm_GlobalTheory_SiegelTor_CycLift_exists_hom
 -- name    : GlobalTheory.SiegelTor.CycLift.exists_hom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T11:49:33.27688+00:00
 -- url     : https://prove2.me/theorems/868a2cd8-b72b-5db0-82e5-f0c308f1cad1

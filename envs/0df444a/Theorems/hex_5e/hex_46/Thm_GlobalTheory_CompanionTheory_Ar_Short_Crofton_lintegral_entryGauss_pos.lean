@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_46.Thm_GlobalTheory_CompanionTheory_Ar_Short_Crofton_lintegral_entryGauss_pos
 -- name    : GlobalTheory.CompanionTheory.Ar.Short.Crofton.lintegral_entryGauss_pos
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:16:50.634569+00:00
 -- url     : https://prove2.me/theorems/5e46458a-b0a0-5759-aee5-239d4240999b

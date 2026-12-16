@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_92.Thm_GlobalTheory_LastTAllPf_biComb_eq_foldr_vac
 -- name    : GlobalTheory.LastTAllPf.biComb_eq_foldr_vac
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T06:45:45.734681+00:00
 -- url     : https://prove2.me/theorems/3a924b39-6359-5f3a-abcf-27fbc1e5c17f

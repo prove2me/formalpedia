@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_b0.Thm_GlobalTheory_FinPl_AwayLevel_mem_levelVL_base_alt
 -- name    : GlobalTheory.FinPl.AwayLevel.mem_levelVL_base_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:54:40.668846+00:00
 -- url     : https://prove2.me/theorems/58b07326-4dea-534c-9592-d43ba9e81bff

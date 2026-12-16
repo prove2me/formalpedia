@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_f9.Thm_GlobalTheory_CompanionTheory_Ar_Short_Crofton_LayerCake_iSup_dy
 -- name    : GlobalTheory.CompanionTheory.Ar.Short.Crofton.LayerCake.iSup_dy
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:17:12.833224+00:00
 -- url     : https://prove2.me/theorems/2ef94c19-a680-5d1e-92c9-8e3cf437607b

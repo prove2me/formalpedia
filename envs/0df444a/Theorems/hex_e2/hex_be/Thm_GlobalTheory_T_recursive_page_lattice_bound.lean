@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_be.Thm_GlobalTheory_T_recursive_page_lattice_bound
 -- name    : GlobalTheory.T.recursive_page_lattice_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T06:00:01.626678+00:00
 -- url     : https://prove2.me/theorems/e2befc92-331a-514a-ad03-328b6bb3b063

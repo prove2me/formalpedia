@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_4f.Thm_GlobalTheory_TwV_Xc_mem_RInt_of_quad
 -- name    : GlobalTheory.TwV.Xc.mem_RInt_of_quad
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T14:52:32.126536+00:00
 -- url     : https://prove2.me/theorems/1c4f28b7-766d-5d64-89b2-cc6144a0894c

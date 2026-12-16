@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_2f.Thm_GlobalTheory_Desc_app_surjective_of_factor
 -- name    : GlobalTheory.Desc.app_surjective_of_factor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T12:23:01.358206+00:00
 -- url     : https://prove2.me/theorems/482fcc7d-9307-5216-b91d-c2c1828bb474

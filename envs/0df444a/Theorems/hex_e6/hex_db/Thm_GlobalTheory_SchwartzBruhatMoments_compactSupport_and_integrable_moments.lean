@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_db.Thm_GlobalTheory_SchwartzBruhatMoments_compactSupport_and_integrable_moments
 -- name    : GlobalTheory.SchwartzBruhatMoments.compactSupport_and_integrable_moments
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-14T06:05:43.80466+00:00
 -- url     : https://prove2.me/theorems/e6db0b1f-c94e-59de-9799-77c2aae4d095

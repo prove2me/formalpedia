@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_a8.Thm_GlobalTheory_ArcExt_exists_hasArcData_of_unif
 -- name    : GlobalTheory.ArcExt.exists_hasArcData_of_unif
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:25:24.533418+00:00
 -- url     : https://prove2.me/theorems/03a88b40-80eb-5c9b-936e-613e413fecc0

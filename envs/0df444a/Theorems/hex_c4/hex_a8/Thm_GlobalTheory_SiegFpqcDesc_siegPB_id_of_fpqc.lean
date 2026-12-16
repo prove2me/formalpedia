@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_a8.Thm_GlobalTheory_SiegFpqcDesc_siegPB_id_of_fpqc
 -- name    : GlobalTheory.SiegFpqcDesc.siegPB_id_of_fpqc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T11:37:22.178295+00:00
 -- url     : https://prove2.me/theorems/c4a83c9f-550b-5366-a0ca-aec283db3026

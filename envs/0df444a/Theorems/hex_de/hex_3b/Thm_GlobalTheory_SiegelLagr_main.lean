@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_3b.Thm_GlobalTheory_SiegelLagr_main
 -- name    : GlobalTheory.SiegelLagr.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T05:08:48.273694+00:00
 -- url     : https://prove2.me/theorems/de3b8461-a5bc-5d20-8541-4a413fdee9c2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_5d.Thm_GlobalTheory_T_exists_externalTensor_rigidified_cubical_product
 -- name    : GlobalTheory.T.exists_externalTensor_rigidified_cubical_product
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:15:52.333455+00:00
 -- url     : https://prove2.me/theorems/285df619-26e9-535c-b568-0a2e0aee94c8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_d7.Thm_GlobalTheory_T_definiteBottomTriple_weilMove_rightTranslate
 -- name    : GlobalTheory.T.definiteBottomTriple_weilMove_rightTranslate
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:47:37.260085+00:00
 -- url     : https://prove2.me/theorems/ead715a9-b01f-53d4-b698-4352309ba184

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_b9.Thm_GlobalTheory_T_exists_globallyGenerated_ample_power_toroidalPullback
 -- name    : GlobalTheory.T.exists_globallyGenerated_ample_power_toroidalPullback
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:13:57.468091+00:00
 -- url     : https://prove2.me/theorems/16b9d6aa-d29b-5f68-9bb4-ee281560d8a8

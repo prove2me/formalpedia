@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_42.Thm_GlobalTheory_CompanionTheory_Ar_Short_Crofton_gaussM_univ_pos_lt_top
 -- name    : GlobalTheory.CompanionTheory.Ar.Short.Crofton.gaussM_univ_pos_lt_top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:14:49.479761+00:00
 -- url     : https://prove2.me/theorems/7842f18c-97aa-5a81-af57-ca1c589460a2

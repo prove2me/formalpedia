@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_f3.Thm_GlobalTheory_GVecAt_scalar
 -- name    : GlobalTheory.GVecAt.scalar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T03:26:52.21218+00:00
 -- url     : https://prove2.me/theorems/dbf353f7-5510-5c6b-9f47-68dd59e8cd65

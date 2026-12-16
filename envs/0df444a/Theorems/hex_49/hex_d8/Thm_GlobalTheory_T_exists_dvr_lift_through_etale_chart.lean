@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_d8.Thm_GlobalTheory_T_exists_dvr_lift_through_etale_chart
 -- name    : GlobalTheory.T.exists_dvr_lift_through_etale_chart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:05:51.919688+00:00
 -- url     : https://prove2.me/theorems/49d8be11-a990-5f89-b226-006e7ad6b92c

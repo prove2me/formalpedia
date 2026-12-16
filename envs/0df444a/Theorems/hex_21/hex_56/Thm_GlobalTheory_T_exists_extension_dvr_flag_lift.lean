@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_56.Thm_GlobalTheory_T_exists_extension_dvr_flag_lift
 -- name    : GlobalTheory.T.exists_extension_dvr_flag_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T17:27:52.741489+00:00
 -- url     : https://prove2.me/theorems/21562d6f-a9c4-5783-81d3-7ad77b0caafb

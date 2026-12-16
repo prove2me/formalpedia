@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_01.Thm_GlobalTheory_T_exists_linear_canonical_map_primitiveDeRham_rigExt
 -- name    : GlobalTheory.T.exists_linear_canonical_map_primitiveDeRham_rigExt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:29:05.297792+00:00
 -- url     : https://prove2.me/theorems/f501593b-0bdc-51ec-969d-37b3c54301fb

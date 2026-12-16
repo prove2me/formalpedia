@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_a2.Thm_GlobalTheory_TwU_SeamEmb_embH_seamHom
 -- name    : GlobalTheory.TwU.SeamEmb.embH_seamHom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T17:09:51.672877+00:00
 -- url     : https://prove2.me/theorems/c2a20426-d1e6-52e0-aab9-9ba0e782335f

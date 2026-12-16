@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_ab.Thm_GlobalTheory_T_freeBallCentre_interpolation_detWeight_smallSignature
 -- name    : GlobalTheory.T.freeBallCentre_interpolation_detWeight_smallSignature
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T13:04:13.448635+00:00
 -- url     : https://prove2.me/theorems/ccab4ae6-a382-5604-8ee4-9b64c5b25cda

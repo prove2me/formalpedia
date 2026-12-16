@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_14.Thm_GlobalTheory_T_frame_point_borel_section_scaling
 -- name    : GlobalTheory.T.frame_point_borel_section_scaling
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T05:19:01.892943+00:00
 -- url     : https://prove2.me/theorems/9f148d33-85ca-5c8a-b32f-f2ff8339f90b

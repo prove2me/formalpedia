@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_48.Thm_GlobalTheory_SplitWeilDict_lemC
 -- name    : GlobalTheory.SplitWeilDict.lemC
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:03:33.799056+00:00
 -- url     : https://prove2.me/theorems/5a482817-6490-519d-bf3b-13c3fa48b9eb

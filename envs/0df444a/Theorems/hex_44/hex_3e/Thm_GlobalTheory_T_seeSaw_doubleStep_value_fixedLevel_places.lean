@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_3e.Thm_GlobalTheory_T_seeSaw_doubleStep_value_fixedLevel_places
 -- name    : GlobalTheory.T.seeSaw_doubleStep_value_fixedLevel_places
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T16:12:41.001612+00:00
 -- url     : https://prove2.me/theorems/443e4aed-2e62-5a2a-b5ab-70846b14fd43

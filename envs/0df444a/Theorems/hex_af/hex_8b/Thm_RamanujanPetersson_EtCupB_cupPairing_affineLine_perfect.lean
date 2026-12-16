@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_8b.Thm_RamanujanPetersson_EtCupB_cupPairing_affineLine_perfect
 -- name    : RamanujanPetersson.EtCupB.cupPairing_affineLine_perfect
--- status  : Open
+-- status  : Proved
 -- author  : @Nickrobbins95
 -- created : 2026-12-16T13:03:01.431144+00:00
 -- url     : https://prove2.me/theorems/af8b0aeb-5c81-5971-9e9c-96ef69905abd

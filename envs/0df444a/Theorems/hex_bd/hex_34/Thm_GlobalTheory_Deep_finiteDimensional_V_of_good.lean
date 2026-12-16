@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_34.Thm_GlobalTheory_Deep_finiteDimensional_V_of_good
 -- name    : GlobalTheory.Deep.finiteDimensional_V_of_good
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T10:44:34.812354+00:00
 -- url     : https://prove2.me/theorems/bd345203-dbdb-5c5d-b5a6-a06de3ec016a

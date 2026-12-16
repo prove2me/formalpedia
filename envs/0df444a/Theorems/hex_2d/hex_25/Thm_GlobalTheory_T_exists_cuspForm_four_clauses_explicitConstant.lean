@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_25.Thm_GlobalTheory_T_exists_cuspForm_four_clauses_explicitConstant
 -- name    : GlobalTheory.T.exists_cuspForm_four_clauses_explicitConstant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:05:27.751802+00:00
 -- url     : https://prove2.me/theorems/2d2544df-0941-516b-9701-3368be1fe75e

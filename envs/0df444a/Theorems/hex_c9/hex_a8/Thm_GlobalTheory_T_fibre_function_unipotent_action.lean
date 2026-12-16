@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_a8.Thm_GlobalTheory_T_fibre_function_unipotent_action
 -- name    : GlobalTheory.T.fibre_function_unipotent_action
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:42:59.094381+00:00
 -- url     : https://prove2.me/theorems/c9a81aa7-930c-50e1-913e-ac698f5be09d

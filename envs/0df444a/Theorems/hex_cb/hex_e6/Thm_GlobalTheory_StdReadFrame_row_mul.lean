@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_e6.Thm_GlobalTheory_StdReadFrame_row_mul
 -- name    : GlobalTheory.StdReadFrame.row_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:14:15.82048+00:00
 -- url     : https://prove2.me/theorems/cbe6fcab-26a4-5bde-bb10-daad736372ae

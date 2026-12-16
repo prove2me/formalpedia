@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_48.Thm_GlobalTheory_T_exists_glued_thetaSection_nonzero_every_fibre
 -- name    : GlobalTheory.T.exists_glued_thetaSection_nonzero_every_fibre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:14:48.407635+00:00
 -- url     : https://prove2.me/theorems/2e489a58-e562-591c-8cb0-2d974fb4ebe9

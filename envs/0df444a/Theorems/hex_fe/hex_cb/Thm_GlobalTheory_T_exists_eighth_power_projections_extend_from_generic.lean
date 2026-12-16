@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_cb.Thm_GlobalTheory_T_exists_eighth_power_projections_extend_from_generic
 -- name    : GlobalTheory.T.exists_eighth_power_projections_extend_from_generic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:09:18.314208+00:00
 -- url     : https://prove2.me/theorems/fecbfd55-d996-5402-bd28-92a87f7afae0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_3a.Thm_GlobalTheory_TwU_SeamEmb_seam_coords
 -- name    : GlobalTheory.TwU.SeamEmb.seam_coords
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T17:06:24.773551+00:00
 -- url     : https://prove2.me/theorems/463af05c-b41e-5bd1-92b7-3e4fcbfae03a

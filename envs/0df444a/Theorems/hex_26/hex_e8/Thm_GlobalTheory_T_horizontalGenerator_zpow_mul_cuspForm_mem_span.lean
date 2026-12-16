@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_e8.Thm_GlobalTheory_T_horizontalGenerator_zpow_mul_cuspForm_mem_span
 -- name    : GlobalTheory.T.horizontalGenerator_zpow_mul_cuspForm_mem_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T06:17:59.099201+00:00
 -- url     : https://prove2.me/theorems/26e823e6-f357-57e2-9b6f-eb7447087031

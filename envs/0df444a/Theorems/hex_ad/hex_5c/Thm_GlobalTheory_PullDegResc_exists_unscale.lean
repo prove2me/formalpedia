@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_5c.Thm_GlobalTheory_PullDegResc_exists_unscale
 -- name    : GlobalTheory.PullDegResc.exists_unscale
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:28:01.561489+00:00
 -- url     : https://prove2.me/theorems/ad5cc4b0-775b-530a-b35e-569abfdda8f5

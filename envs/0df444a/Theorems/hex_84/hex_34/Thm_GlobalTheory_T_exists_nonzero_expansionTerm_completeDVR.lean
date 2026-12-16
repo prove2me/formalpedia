@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_34.Thm_GlobalTheory_T_exists_nonzero_expansionTerm_completeDVR
 -- name    : GlobalTheory.T.exists_nonzero_expansionTerm_completeDVR
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:26:22.855218+00:00
 -- url     : https://prove2.me/theorems/8434ada5-bd10-50d1-b98e-0fa8a284cd56

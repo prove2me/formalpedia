@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_ad.Thm_OAI_NumberTheory_Transcendence_MixedTate_Hoffman_algebraicIndependent_pi_oddZeta
 -- name    : OAI.NumberTheory.Transcendence.MixedTate.Hoffman.algebraicIndependent_pi_oddZeta
--- status  : Open
+-- status  : Proved
 -- author  : @dbenbenn
 -- created : 2026-12-14T15:20:04.455205+00:00
 -- url     : https://prove2.me/theorems/29ad50ca-56a4-5b3b-89d2-e09cef2aed61

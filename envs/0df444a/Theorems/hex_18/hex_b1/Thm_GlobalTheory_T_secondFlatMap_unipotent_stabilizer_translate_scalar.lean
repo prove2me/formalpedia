@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_b1.Thm_GlobalTheory_T_secondFlatMap_unipotent_stabilizer_translate_scalar
 -- name    : GlobalTheory.T.secondFlatMap_unipotent_stabilizer_translate_scalar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T16:20:29.478302+00:00
 -- url     : https://prove2.me/theorems/18b1043d-2f55-5c08-8bae-7d31b2acac16

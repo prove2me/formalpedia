@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_3b.Thm_GlobalTheory_T_exists_complete_normal_integralClosure_unit_degree
 -- name    : GlobalTheory.T.exists_complete_normal_integralClosure_unit_degree
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:07:46.938259+00:00
 -- url     : https://prove2.me/theorems/233bf2d9-ea88-5c92-96dc-8bd6596f6976

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_e1.Thm_GlobalTheory_T_exists_section_expansion_weightZero_coefficient
 -- name    : GlobalTheory.T.exists_section_expansion_weightZero_coefficient
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:34:57.08086+00:00
 -- url     : https://prove2.me/theorems/c0e119f1-9359-5f4b-bb29-a337292cbaf7

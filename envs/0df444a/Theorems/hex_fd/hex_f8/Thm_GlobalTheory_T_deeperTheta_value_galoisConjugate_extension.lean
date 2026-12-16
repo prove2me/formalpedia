@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_f8.Thm_GlobalTheory_T_deeperTheta_value_galoisConjugate_extension
 -- name    : GlobalTheory.T.deeperTheta_value_galoisConjugate_extension
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:48:45.010945+00:00
 -- url     : https://prove2.me/theorems/fdf865f4-e3e8-581a-b1eb-4c8e84aecbab

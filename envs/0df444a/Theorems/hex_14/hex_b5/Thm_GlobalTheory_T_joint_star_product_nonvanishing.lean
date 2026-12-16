@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_b5.Thm_GlobalTheory_T_joint_star_product_nonvanishing
 -- name    : GlobalTheory.T.joint_star_product_nonvanishing
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T17:23:01.53775+00:00
 -- url     : https://prove2.me/theorems/14b5858f-2a6f-534e-993a-52be0ff0e757

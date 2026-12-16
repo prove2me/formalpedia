@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_1a.Thm_GlobalTheory_SiegelPoint_exists_point
 -- name    : GlobalTheory.SiegelPoint.exists_point
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:01:57.395963+00:00
 -- url     : https://prove2.me/theorems/431a4077-e85f-59bf-a0a1-79550c6f61af

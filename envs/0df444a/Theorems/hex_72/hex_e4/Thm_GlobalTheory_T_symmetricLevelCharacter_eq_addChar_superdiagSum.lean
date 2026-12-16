@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_e4.Thm_GlobalTheory_T_symmetricLevelCharacter_eq_addChar_superdiagSum
 -- name    : GlobalTheory.T.symmetricLevelCharacter_eq_addChar_superdiagSum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T11:15:32.732501+00:00
 -- url     : https://prove2.me/theorems/72e49a18-25f4-5d3c-877a-dca731557ac3

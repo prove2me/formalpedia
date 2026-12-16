@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_4d.Thm_GlobalTheory_T_twistedTuple_reading_level_character
 -- name    : GlobalTheory.T.twistedTuple_reading_level_character
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:50:17.693483+00:00
 -- url     : https://prove2.me/theorems/3e4d21ab-eddc-57e4-8be9-bb11af33870f

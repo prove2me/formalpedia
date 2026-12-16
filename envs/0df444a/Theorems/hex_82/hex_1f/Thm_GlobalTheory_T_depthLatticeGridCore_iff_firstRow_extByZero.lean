@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_1f.Thm_GlobalTheory_T_depthLatticeGridCore_iff_firstRow_extByZero
 -- name    : GlobalTheory.T.depthLatticeGridCore_iff_firstRow_extByZero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:50:11.13951+00:00
 -- url     : https://prove2.me/theorems/821f81ef-ddac-5c29-bc70-62bc47c1a610

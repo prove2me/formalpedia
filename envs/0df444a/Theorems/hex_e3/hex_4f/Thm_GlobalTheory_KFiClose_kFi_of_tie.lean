@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_4f.Thm_GlobalTheory_KFiClose_kFi_of_tie
 -- name    : GlobalTheory.KFiClose.kFi_of_tie
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:27:46.408485+00:00
 -- url     : https://prove2.me/theorems/e34f7816-ba0a-5d8d-a6d5-ea4dafc08c57

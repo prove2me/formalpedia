@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_10.Thm_GlobalTheory_Core_Mi_LatMatch_FlagDown_line_gen
 -- name    : GlobalTheory.Core.Mi.LatMatch.FlagDown.line_gen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:46:59.775328+00:00
 -- url     : https://prove2.me/theorems/03106fa1-3b10-5efa-b2bb-eccc7096ca71

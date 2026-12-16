@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_3d.Thm_GlobalTheory_T_exists_completeDVR_valuation_completeNormalLocal
 -- name    : GlobalTheory.T.exists_completeDVR_valuation_completeNormalLocal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:05:05.929625+00:00
 -- url     : https://prove2.me/theorems/763d0d35-7635-54f5-9763-7490b7d86600

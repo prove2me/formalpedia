@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_25.Thm_GlobalTheory_FlipMatch_pairM_chart
 -- name    : GlobalTheory.FlipMatch.pairM_chart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:00:56.539599+00:00
 -- url     : https://prove2.me/theorems/fd259e1b-e31a-5d48-9a08-efa3c95bbc7c

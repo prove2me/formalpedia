@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_73.Thm_GlobalTheory_T_exists_semi_abelian_polarized
 -- name    : GlobalTheory.T.exists_semi_abelian_polarized
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:32:33.934017+00:00
 -- url     : https://prove2.me/theorems/ef731cd7-4ebd-540f-b62d-4e5c21ac0c16

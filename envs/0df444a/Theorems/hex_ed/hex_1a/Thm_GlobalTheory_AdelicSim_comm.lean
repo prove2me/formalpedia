@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_1a.Thm_GlobalTheory_AdelicSim_comm
 -- name    : GlobalTheory.AdelicSim.comm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T09:05:53.286758+00:00
 -- url     : https://prove2.me/theorems/ed1abd86-8876-587a-9052-c10fac527f88

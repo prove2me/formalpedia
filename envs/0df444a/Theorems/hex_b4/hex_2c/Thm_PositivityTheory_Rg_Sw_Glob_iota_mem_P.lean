@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_2c.Thm_PositivityTheory_Rg_Sw_Glob_iota_mem_P
 -- name    : PositivityTheory.Rg.Sw.Glob.iota_mem_P
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T14:52:39.827699+00:00
 -- url     : https://prove2.me/theorems/b42cf1b4-60ed-56e6-859f-44ea76d75e06

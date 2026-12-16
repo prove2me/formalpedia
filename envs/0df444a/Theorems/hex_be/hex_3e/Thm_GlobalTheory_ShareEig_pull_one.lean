@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_3e.Thm_GlobalTheory_ShareEig_pull_one
 -- name    : GlobalTheory.ShareEig.pull_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T11:35:03.019314+00:00
 -- url     : https://prove2.me/theorems/be3e4ef9-e5c5-58fc-b621-b87f5318d05c

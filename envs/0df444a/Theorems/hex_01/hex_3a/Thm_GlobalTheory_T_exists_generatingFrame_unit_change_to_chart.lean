@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_3a.Thm_GlobalTheory_T_exists_generatingFrame_unit_change_to_chart
 -- name    : GlobalTheory.T.exists_generatingFrame_unit_change_to_chart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:17:02.114458+00:00
 -- url     : https://prove2.me/theorems/013aa443-64a4-5477-b05a-220d48a4583f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_02.Thm_GlobalTheory_Mum_SecEmb_traitReg_of_secs
 -- name    : GlobalTheory.Mum.SecEmb.traitReg_of_secs
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:30:23.618243+00:00
 -- url     : https://prove2.me/theorems/4602346a-b9f9-5d7b-91bf-36f829e615bb

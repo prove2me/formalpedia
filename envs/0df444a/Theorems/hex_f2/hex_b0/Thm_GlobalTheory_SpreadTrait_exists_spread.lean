@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_b0.Thm_GlobalTheory_SpreadTrait_exists_spread
 -- name    : GlobalTheory.SpreadTrait.exists_spread
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:34:38.808618+00:00
 -- url     : https://prove2.me/theorems/f2b0746b-95a7-5aac-afa4-6a403573c521

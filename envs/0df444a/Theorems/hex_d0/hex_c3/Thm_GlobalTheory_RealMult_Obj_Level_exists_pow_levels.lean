@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_c3.Thm_GlobalTheory_RealMult_Obj_Level_exists_pow_levels
 -- name    : GlobalTheory.RealMult.Obj.Level.exists_pow_levels
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:48:39.814345+00:00
 -- url     : https://prove2.me/theorems/d0c346db-fee8-557f-966e-cf83d3ba09e8

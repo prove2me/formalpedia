@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_c1.Thm_GlobalTheory_T_dvd_of_forall_complete_dvr_dominating
 -- name    : GlobalTheory.T.dvd_of_forall_complete_dvr_dominating
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:50:02.592198+00:00
 -- url     : https://prove2.me/theorems/31c11982-dec0-55eb-8884-ba383a00b125

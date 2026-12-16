@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_cf.Thm_GlobalTheory_GalDescent_uniq
 -- name    : GlobalTheory.GalDescent.uniq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T12:56:24.061413+00:00
 -- url     : https://prove2.me/theorems/d5cf34e9-f47c-5ef3-95cd-61955fa7c294

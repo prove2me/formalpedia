@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_24.Thm_GlobalTheory_SymSemistable_potModel_semiAbelian_of_hypS
 -- name    : GlobalTheory.SymSemistable.potModel_semiAbelian_of_hypS
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:02:59.173164+00:00
 -- url     : https://prove2.me/theorems/38249b08-843e-522a-9b8f-76ccd14ba5f0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_b8.Thm_GlobalTheory_T_exists_integral_weylBasis_spanning_all_rings
 -- name    : GlobalTheory.T.exists_integral_weylBasis_spanning_all_rings
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T16:11:37.049191+00:00
 -- url     : https://prove2.me/theorems/2fb89a01-02cf-5779-b55b-ddcfb310799b

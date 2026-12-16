@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_91.Thm_GlobalTheory_T_exists_finiteEtale_section_of_smooth_closedFibre
 -- name    : GlobalTheory.T.exists_finiteEtale_section_of_smooth_closedFibre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-14T06:03:34.976705+00:00
 -- url     : https://prove2.me/theorems/eb912a46-f809-5dc9-bbcc-ef5903c50a3b

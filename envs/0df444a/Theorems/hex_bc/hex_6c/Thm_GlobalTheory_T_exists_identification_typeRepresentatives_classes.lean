@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_6c.Thm_GlobalTheory_T_exists_identification_typeRepresentatives_classes
 -- name    : GlobalTheory.T.exists_identification_typeRepresentatives_classes
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:13:00.52414+00:00
 -- url     : https://prove2.me/theorems/bc6c71eb-6219-57c1-ac9f-c59146ab242f

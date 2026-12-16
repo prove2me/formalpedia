@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_97.Thm_GlobalTheory_T_eq_zero_of_pairing_vanishes
 -- name    : GlobalTheory.T.eq_zero_of_pairing_vanishes
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:00:29.372006+00:00
 -- url     : https://prove2.me/theorems/9c9767d6-8dfc-538f-b250-18d91bf88935

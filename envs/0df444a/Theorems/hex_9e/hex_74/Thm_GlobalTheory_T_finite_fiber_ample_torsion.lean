@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_74.Thm_GlobalTheory_T_finite_fiber_ample_torsion
 -- name    : GlobalTheory.T.finite_fiber_ample_torsion
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:44:41.689978+00:00
 -- url     : https://prove2.me/theorems/9e74e29a-3c0c-5ac4-b4fd-e630e3598d96

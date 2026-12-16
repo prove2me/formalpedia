@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_ed.Thm_GlobalTheory_FinPl_AwayLevel_mem_levelVL_base
 -- name    : GlobalTheory.FinPl.AwayLevel.mem_levelVL_base
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T12:32:21.161294+00:00
 -- url     : https://prove2.me/theorems/8eed2a20-24d3-5f24-a10a-4027b30af2ef

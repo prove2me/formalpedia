@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_7f.Thm_GlobalTheory_StdRead_CongOneChar_exists_inv
 -- name    : GlobalTheory.StdRead.CongOneChar.exists_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:11:40.770487+00:00
 -- url     : https://prove2.me/theorems/6e7f4b14-131e-5c40-a293-73b92f2565ea

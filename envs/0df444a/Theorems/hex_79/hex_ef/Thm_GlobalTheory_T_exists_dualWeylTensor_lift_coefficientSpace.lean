@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_ef.Thm_GlobalTheory_T_exists_dualWeylTensor_lift_coefficientSpace
 -- name    : GlobalTheory.T.exists_dualWeylTensor_lift_coefficientSpace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:14:31.127647+00:00
 -- url     : https://prove2.me/theorems/79ef57ae-c3e2-5a34-aad4-cf51d08a77ee

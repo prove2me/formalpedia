@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_a4.Thm_GlobalTheory_Poinc_Sep_ConjPt_exists_psi
 -- name    : GlobalTheory.Poinc.Sep.ConjPt.exists_psi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:21:20.886325+00:00
 -- url     : https://prove2.me/theorems/3ba4b88d-d34a-5444-be8a-55263a66db33

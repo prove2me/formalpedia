@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_3f.Thm_ZetaNine_irrational_zeta_nine
 -- name    : ZetaNine.irrational_zeta_nine
--- status  : Open
+-- status  : Proved
 -- author  : @Yuxuan Xu
 -- created : 2026-09-24T13:15:38.397538+00:00
 -- url     : https://prove2.me/theorems/523f37b8-ae98-406c-a3f7-43aa8e002dd7

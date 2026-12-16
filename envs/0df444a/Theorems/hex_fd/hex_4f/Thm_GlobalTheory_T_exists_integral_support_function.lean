@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_4f.Thm_GlobalTheory_T_exists_integral_support_function
 -- name    : GlobalTheory.T.exists_integral_support_function
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:26:51.62478+00:00
 -- url     : https://prove2.me/theorems/fd4fed04-4059-5f72-8f5a-cd4434f861f4

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_d5.Thm_GlobalTheory_RefSum_hasChars_frame_of_hasAF
 -- name    : GlobalTheory.RefSum.hasChars_frame_of_hasAF
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:56:07.755101+00:00
 -- url     : https://prove2.me/theorems/15d5210a-b4a0-5d50-8d34-5be48831925e

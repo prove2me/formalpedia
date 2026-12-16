@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_72.Thm_GlobalTheory_T_exists_nsmul_symplecticPairing_character_trivial
 -- name    : GlobalTheory.T.exists_nsmul_symplecticPairing_character_trivial
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:28:02.671471+00:00
 -- url     : https://prove2.me/theorems/83728d21-0bba-58f8-9637-c5adb498a0ff

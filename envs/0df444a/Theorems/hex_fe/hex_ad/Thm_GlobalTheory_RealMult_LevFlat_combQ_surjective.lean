@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_ad.Thm_GlobalTheory_RealMult_LevFlat_combQ_surjective
 -- name    : GlobalTheory.RealMult.LevFlat.combQ_surjective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:48:58.882381+00:00
 -- url     : https://prove2.me/theorems/fead31c3-5827-5377-9cb8-17dad85cf34a

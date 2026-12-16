@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_9f.Thm_GlobalTheory_T_dense_image_boundary_power
 -- name    : GlobalTheory.T.dense_image_boundary_power
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:53:39.168619+00:00
 -- url     : https://prove2.me/theorems/5a9f4ccf-fc9b-5114-a973-a300d9eecb64

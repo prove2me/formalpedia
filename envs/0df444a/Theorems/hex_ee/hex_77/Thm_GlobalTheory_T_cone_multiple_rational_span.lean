@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_77.Thm_GlobalTheory_T_cone_multiple_rational_span
 -- name    : GlobalTheory.T.cone_multiple_rational_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:44:41.212536+00:00
 -- url     : https://prove2.me/theorems/ee77b62b-123d-5908-9305-465515cec53e

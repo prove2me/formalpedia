@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_c4.Thm_GlobalTheory_RowReal_om_fock_chi
 -- name    : GlobalTheory.RowReal.om_fock_chi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T11:09:36.393491+00:00
 -- url     : https://prove2.me/theorems/2ec4b183-a211-5c1d-87ec-1f43d729c3cd

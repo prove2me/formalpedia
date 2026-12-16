@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_b4.Thm_GlobalTheory_kerEntTied_hyp
 -- name    : GlobalTheory.kerEntTied_hyp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T17:20:12.983364+00:00
 -- url     : https://prove2.me/theorems/62b48a4d-e149-5d28-a061-0fc4f2da3e2a

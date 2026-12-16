@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_71.Thm_GlobalTheory_T_cusp_translate_bounded_by_derivative
 -- name    : GlobalTheory.T.cusp_translate_bounded_by_derivative
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:52:13.544038+00:00
 -- url     : https://prove2.me/theorems/0a715dfe-f105-5e2f-b4b3-e573dd2a0534

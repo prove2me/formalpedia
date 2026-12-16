@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_7b.Thm_GlobalTheory_T_exists_cubicalTrivialisation_splitTorus_field
 -- name    : GlobalTheory.T.exists_cubicalTrivialisation_splitTorus_field
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:04:48.905096+00:00
 -- url     : https://prove2.me/theorems/5d7be458-ce54-59f8-8f49-0d998f7a2555

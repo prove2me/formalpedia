@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_c4.Thm_GlobalTheory_Mem_Col2_TC_typeRead_core
 -- name    : GlobalTheory.Mem.Col2.TC.typeRead_core
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:01:10.007066+00:00
 -- url     : https://prove2.me/theorems/2dc4df14-9896-5d1f-a317-df817a736525

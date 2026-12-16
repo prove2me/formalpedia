@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_2a.Thm_GlobalTheory_ColsBFSplit_xi_unit
 -- name    : GlobalTheory.ColsBFSplit.xi_unit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T11:07:58.750742+00:00
 -- url     : https://prove2.me/theorems/072ac2f7-d6b5-50e4-99e6-3c1fa5e7a228

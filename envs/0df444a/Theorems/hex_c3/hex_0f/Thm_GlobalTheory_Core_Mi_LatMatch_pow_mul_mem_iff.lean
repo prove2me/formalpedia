@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_0f.Thm_GlobalTheory_Core_Mi_LatMatch_pow_mul_mem_iff
 -- name    : GlobalTheory.Core.Mi.LatMatch.pow_mul_mem_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T03:18:38.791235+00:00
 -- url     : https://prove2.me/theorems/c30f64e4-510f-5ed1-af4c-187acdb8fbc8

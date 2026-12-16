@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_58.Thm_GlobalTheory_BigRoute_lift_eq_integral_kerBig
 -- name    : GlobalTheory.BigRoute.lift_eq_integral_kerBig
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:28:36.427947+00:00
 -- url     : https://prove2.me/theorems/8d589e7a-9cb3-57ae-b838-88850f9a4f0e

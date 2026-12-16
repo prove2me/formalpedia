@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_21.Thm_GlobalTheory_T_cuspidal_sections_mul_mem
 -- name    : GlobalTheory.T.cuspidal_sections_mul_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:49:29.280479+00:00
 -- url     : https://prove2.me/theorems/51218c53-cde2-502f-8313-7c3ad1bdd151

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_9f.Thm_GlobalTheory_T_exists_rescaled_convergent_subsequence
 -- name    : GlobalTheory.T.exists_rescaled_convergent_subsequence
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:31:23.638556+00:00
 -- url     : https://prove2.me/theorems/2c9f0e6e-8ff7-57d8-a17a-b9366236de7e

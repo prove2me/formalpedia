@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_30.Thm_GlobalTheory_T_exists_selfPullback_degenerationData_ringAutOver
 -- name    : GlobalTheory.T.exists_selfPullback_degenerationData_ringAutOver
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:31:23.776403+00:00
 -- url     : https://prove2.me/theorems/81308373-49cd-5e6d-b637-7ddf9bb231b9

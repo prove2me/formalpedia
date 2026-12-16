@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_ef.Thm_GlobalTheory_T_equivariant_bijections_families_sections_differ_by_scalar
 -- name    : GlobalTheory.T.equivariant_bijections_families_sections_differ_by_scalar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:59:37.938582+00:00
 -- url     : https://prove2.me/theorems/03ef49b2-fc60-54bd-9f66-feca2bd20877

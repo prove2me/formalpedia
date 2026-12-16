@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_ef.Thm_GlobalTheory_PsCo_SpecX_specTrace
 -- name    : GlobalTheory.PsCo.SpecX.specTrace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:32:23.235426+00:00
 -- url     : https://prove2.me/theorems/a7ef5de8-5b6d-5da8-8761-16edc10d7542

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_36.Thm_GlobalTheory_UPoinc_LocSpread_exists_spread_of_family
 -- name    : GlobalTheory.UPoinc.LocSpread.exists_spread_of_family
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:57:36.844436+00:00
 -- url     : https://prove2.me/theorems/2d3605dc-6ce6-5b89-b1ce-dde09c07a7b6

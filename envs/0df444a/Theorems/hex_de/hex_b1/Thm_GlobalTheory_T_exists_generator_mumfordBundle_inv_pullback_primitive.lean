@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_b1.Thm_GlobalTheory_T_exists_generator_mumfordBundle_inv_pullback_primitive
 -- name    : GlobalTheory.T.exists_generator_mumfordBundle_inv_pullback_primitive
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:18:02.23618+00:00
 -- url     : https://prove2.me/theorems/deb19dd3-199f-53bd-bb74-b8bcdc69ad74

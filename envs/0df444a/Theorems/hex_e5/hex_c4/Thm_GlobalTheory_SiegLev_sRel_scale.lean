@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_c4.Thm_GlobalTheory_SiegLev_sRel_scale
 -- name    : GlobalTheory.SiegLev.sRel_scale
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T11:43:11.209265+00:00
 -- url     : https://prove2.me/theorems/e5c453b3-36ac-58cf-ba73-81348951e55b

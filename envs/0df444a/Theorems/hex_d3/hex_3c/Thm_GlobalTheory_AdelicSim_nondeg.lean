@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_3c.Thm_GlobalTheory_AdelicSim_nondeg
 -- name    : GlobalTheory.AdelicSim.nondeg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T09:15:30.786829+00:00
 -- url     : https://prove2.me/theorems/d33ca23f-c24f-5b28-93ae-58bda71c6a7c

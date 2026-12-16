@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_a4.Thm_GlobalTheory_SplitLineSim_mulVec_csec
 -- name    : GlobalTheory.SplitLineSim.mulVec_csec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T11:59:50.616231+00:00
 -- url     : https://prove2.me/theorems/8ca48d1e-1aff-5f5b-8bba-8c5629c1da22

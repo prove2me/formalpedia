@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_01.Thm_GlobalTheory_T_evenDefect_degenerationData_baseChange
 -- name    : GlobalTheory.T.evenDefect_degenerationData_baseChange
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:00:42.356006+00:00
 -- url     : https://prove2.me/theorems/db0113c7-a1fd-5aa7-ba3a-0e12fbaa1bd1

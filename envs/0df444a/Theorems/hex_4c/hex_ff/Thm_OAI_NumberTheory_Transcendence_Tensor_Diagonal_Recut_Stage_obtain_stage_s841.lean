@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_ff.Thm_OAI_NumberTheory_Transcendence_Tensor_Diagonal_Recut_Stage_obtain_stage_s841
 -- name    : OAI.NumberTheory.Transcendence.Tensor.Diagonal.Recut.Stage.obtain_stage_s841
--- status  : Open
+-- status  : Proved
 -- author  : @dbenbenn
 -- created : 2026-12-16T12:57:11.364553+00:00
 -- url     : https://prove2.me/theorems/4cff05eb-ab0c-59d7-91d9-1c0ad21bb9d1

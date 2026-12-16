@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_27.Thm_GlobalTheory_T_exists_finite_cones_siegel_level_structure
 -- name    : GlobalTheory.T.exists_finite_cones_siegel_level_structure
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:16:29.714722+00:00
 -- url     : https://prove2.me/theorems/fa27ba33-143f-56c4-b509-5448a73d1da3

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_ee.Thm_GlobalTheory_T_congruent_tuple_unimodular_image_or_large
 -- name    : GlobalTheory.T.congruent_tuple_unimodular_image_or_large
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:45:58.596465+00:00
 -- url     : https://prove2.me/theorems/23ee82d3-80e9-5a0e-b97f-b6c7576debad

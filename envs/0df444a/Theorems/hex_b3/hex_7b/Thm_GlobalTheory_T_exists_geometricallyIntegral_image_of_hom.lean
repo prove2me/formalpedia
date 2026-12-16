@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_7b.Thm_GlobalTheory_T_exists_geometricallyIntegral_image_of_hom
 -- name    : GlobalTheory.T.exists_geometricallyIntegral_image_of_hom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:17:43.561725+00:00
 -- url     : https://prove2.me/theorems/b37b4f36-2b25-54bd-9a9d-8d04c725f483

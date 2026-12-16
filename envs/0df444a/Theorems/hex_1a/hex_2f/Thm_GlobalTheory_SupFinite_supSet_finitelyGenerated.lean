@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_2f.Thm_GlobalTheory_SupFinite_supSet_finitelyGenerated
 -- name    : GlobalTheory.SupFinite.supSet_finitelyGenerated
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T15:08:24.554558+00:00
 -- url     : https://prove2.me/theorems/1a2f8cb5-f508-5f80-95c0-727fbd605f29

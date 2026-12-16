@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_67.Thm_GlobalTheory_SplitFrameRead_main
 -- name    : GlobalTheory.SplitFrameRead.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T21:38:32.091034+00:00
 -- url     : https://prove2.me/theorems/38670405-56d4-53c2-917c-a3d64a5b2030

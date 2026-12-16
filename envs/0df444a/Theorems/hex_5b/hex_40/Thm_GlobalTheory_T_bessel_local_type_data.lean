@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_40.Thm_GlobalTheory_T_bessel_local_type_data
 -- name    : GlobalTheory.T.bessel_local_type_data
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:07:52.028725+00:00
 -- url     : https://prove2.me/theorems/5b40036a-d697-5c32-b9b1-efae640c7302

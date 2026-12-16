@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_65.Thm_GlobalTheory_T_exists_semiAbelian_pullback_framed_tangent
 -- name    : GlobalTheory.T.exists_semiAbelian_pullback_framed_tangent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:40:57.677597+00:00
 -- url     : https://prove2.me/theorems/ee65d1cb-4a32-5898-9bb0-d2eb956258b0

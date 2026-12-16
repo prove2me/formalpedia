@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_a2.Thm_GlobalTheory_LevelLast_last_value
 -- name    : GlobalTheory.LevelLast.last_value
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T14:01:44.212196+00:00
 -- url     : https://prove2.me/theorems/88a2c344-c8b0-50d8-9833-e38c4633f247

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_5e.Thm_GlobalTheory_PolFan_TameZ_exists_tame
 -- name    : GlobalTheory.PolFan.TameZ.exists_tame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:14:08.355064+00:00
 -- url     : https://prove2.me/theorems/4d5e3911-7910-5fde-9669-ee31c42611a4

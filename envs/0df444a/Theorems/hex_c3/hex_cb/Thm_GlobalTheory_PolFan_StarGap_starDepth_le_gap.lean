@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_cb.Thm_GlobalTheory_PolFan_StarGap_starDepth_le_gap
 -- name    : GlobalTheory.PolFan.StarGap.starDepth_le_gap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:28:05.158521+00:00
 -- url     : https://prove2.me/theorems/c3cb229c-48ae-58a0-aba9-b484003c235f

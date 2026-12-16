@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_9e.Thm_GlobalTheory_SepPer_AdelicFromReal_term_clause
 -- name    : GlobalTheory.SepPer.AdelicFromReal.term_clause
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T11:33:40.940629+00:00
 -- url     : https://prove2.me/theorems/879e1109-bb35-5579-a818-758a7f8aa72b

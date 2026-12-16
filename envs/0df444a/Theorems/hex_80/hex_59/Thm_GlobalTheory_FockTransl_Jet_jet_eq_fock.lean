@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_59.Thm_GlobalTheory_FockTransl_Jet_jet_eq_fock
 -- name    : GlobalTheory.FockTransl.Jet.jet_eq_fock
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T12:35:15.166523+00:00
 -- url     : https://prove2.me/theorems/8059e932-848e-5239-b947-9aab64ea7fce

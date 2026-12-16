@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_2b.Thm_GlobalTheory_T_exists_polarised_E8ThetaPower_over_moduli
 -- name    : GlobalTheory.T.exists_polarised_E8ThetaPower_over_moduli
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:30:07.424301+00:00
 -- url     : https://prove2.me/theorems/fc2b5b29-2b27-5539-970a-3ceb43f6ef70

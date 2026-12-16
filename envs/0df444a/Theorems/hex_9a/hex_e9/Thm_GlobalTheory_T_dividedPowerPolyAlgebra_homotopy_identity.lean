@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_e9.Thm_GlobalTheory_T_dividedPowerPolyAlgebra_homotopy_identity
 -- name    : GlobalTheory.T.dividedPowerPolyAlgebra_homotopy_identity
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:54:59.514536+00:00
 -- url     : https://prove2.me/theorems/9ae993ef-7206-54c5-b71e-f90483c4ea4c

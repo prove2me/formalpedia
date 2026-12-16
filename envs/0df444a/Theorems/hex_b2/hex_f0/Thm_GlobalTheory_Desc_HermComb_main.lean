@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_f0.Thm_GlobalTheory_Desc_HermComb_main
 -- name    : GlobalTheory.Desc.HermComb.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:34:09.568004+00:00
 -- url     : https://prove2.me/theorems/b2f06a56-764c-52e2-b940-b3ce405319a9

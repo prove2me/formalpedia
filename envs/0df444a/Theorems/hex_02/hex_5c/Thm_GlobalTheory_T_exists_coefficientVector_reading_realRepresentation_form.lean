@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_5c.Thm_GlobalTheory_T_exists_coefficientVector_reading_realRepresentation_form
 -- name    : GlobalTheory.T.exists_coefficientVector_reading_realRepresentation_form
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:02:58.574769+00:00
 -- url     : https://prove2.me/theorems/025c4c4a-df59-5a09-8d21-f2bdcc03b904

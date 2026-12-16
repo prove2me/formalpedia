@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_da.Thm_GlobalTheory_T_exists_levelPoint_mul_level
 -- name    : GlobalTheory.T.exists_levelPoint_mul_level
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:28:59.17081+00:00
 -- url     : https://prove2.me/theorems/79da05b0-9b9d-5f74-a1f5-a491f879632f

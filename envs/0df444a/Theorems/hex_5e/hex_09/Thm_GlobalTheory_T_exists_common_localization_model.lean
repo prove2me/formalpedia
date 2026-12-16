@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_09.Thm_GlobalTheory_T_exists_common_localization_model
 -- name    : GlobalTheory.T.exists_common_localization_model
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:03:41.097666+00:00
 -- url     : https://prove2.me/theorems/5e092864-6f08-5071-9199-08c01dfb19b1

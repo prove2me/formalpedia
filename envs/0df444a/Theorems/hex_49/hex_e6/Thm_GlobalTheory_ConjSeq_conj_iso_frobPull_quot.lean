@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_e6.Thm_GlobalTheory_ConjSeq_conj_iso_frobPull_quot
 -- name    : GlobalTheory.ConjSeq.conj_iso_frobPull_quot
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:56:13.632592+00:00
 -- url     : https://prove2.me/theorems/49e6f85c-2029-5a65-b5b5-2364cc17a1b4

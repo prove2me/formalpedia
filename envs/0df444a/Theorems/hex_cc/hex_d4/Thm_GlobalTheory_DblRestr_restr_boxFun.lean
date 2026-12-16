@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_d4.Thm_GlobalTheory_DblRestr_restr_boxFun
 -- name    : GlobalTheory.DblRestr.restr_boxFun
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T10:06:05.034775+00:00
 -- url     : https://prove2.me/theorems/ccd43196-1e34-56d1-97aa-02499d268d78

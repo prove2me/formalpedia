@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_42.Thm_GlobalTheory_T_exists_nonzero_move_constant
 -- name    : GlobalTheory.T.exists_nonzero_move_constant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:28:43.960548+00:00
 -- url     : https://prove2.me/theorems/8042f146-e917-54f6-bf2c-ddd36f087677

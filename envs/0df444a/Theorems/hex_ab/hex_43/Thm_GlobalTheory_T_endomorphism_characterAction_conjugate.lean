@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_43.Thm_GlobalTheory_T_endomorphism_characterAction_conjugate
 -- name    : GlobalTheory.T.endomorphism_characterAction_conjugate
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:59:43.382651+00:00
 -- url     : https://prove2.me/theorems/ab43f223-330d-5472-ae59-60c1593cb745

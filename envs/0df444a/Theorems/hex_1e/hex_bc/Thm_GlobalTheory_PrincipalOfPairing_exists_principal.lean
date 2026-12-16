@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_bc.Thm_GlobalTheory_PrincipalOfPairing_exists_principal
 -- name    : GlobalTheory.PrincipalOfPairing.exists_principal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:23:16.096885+00:00
 -- url     : https://prove2.me/theorems/1ebc682d-2942-567c-b968-e9dd45c07fbf

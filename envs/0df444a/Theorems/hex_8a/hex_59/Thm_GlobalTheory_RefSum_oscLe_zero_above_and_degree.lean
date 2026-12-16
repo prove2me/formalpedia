@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_59.Thm_GlobalTheory_RefSum_oscLe_zero_above_and_degree
 -- name    : GlobalTheory.RefSum.oscLe_zero_above_and_degree
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:57:54.38156+00:00
 -- url     : https://prove2.me/theorems/8a59e883-7c2b-5627-96e8-bd9aea89a40a
