@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_92.Thm_GlobalTheory_T_exists_diagonal_firstNeighbourhood_retraction_forms
 -- name    : GlobalTheory.T.exists_diagonal_firstNeighbourhood_retraction_forms
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T17:16:52.495479+00:00
 -- url     : https://prove2.me/theorems/fc9222b7-5f27-5c90-ad98-845a3bc18bbf

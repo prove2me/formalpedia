@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_6b.Thm_GlobalTheory_Mum_OriginSec_formEq_zero
 -- name    : GlobalTheory.Mum.OriginSec.formEq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T09:33:51.153062+00:00
 -- url     : https://prove2.me/theorems/706bbdca-993f-5169-828f-13966f434096

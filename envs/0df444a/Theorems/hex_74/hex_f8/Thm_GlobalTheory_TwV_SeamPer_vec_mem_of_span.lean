@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_f8.Thm_GlobalTheory_TwV_SeamPer_vec_mem_of_span
 -- name    : GlobalTheory.TwV.SeamPer.vec_mem_of_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T17:06:59.27276+00:00
 -- url     : https://prove2.me/theorems/74f8b1c4-318c-5e7c-8578-061b15fef488

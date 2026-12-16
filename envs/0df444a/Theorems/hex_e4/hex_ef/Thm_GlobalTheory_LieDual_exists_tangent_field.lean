@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_ef.Thm_GlobalTheory_LieDual_exists_tangent_field
 -- name    : GlobalTheory.LieDual.exists_tangent_field
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-11T06:49:36.806622+00:00
 -- url     : https://prove2.me/theorems/e4ef8445-5f99-5e63-b67c-004b28e3fb23

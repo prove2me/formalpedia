@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_2d.Thm_GlobalTheory_Mum_CubeDesc_app_bijective
 -- name    : GlobalTheory.Mum.CubeDesc.app_bijective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:37:32.890164+00:00
 -- url     : https://prove2.me/theorems/2d2deccb-df0e-5bf8-be95-017b887e4b8e

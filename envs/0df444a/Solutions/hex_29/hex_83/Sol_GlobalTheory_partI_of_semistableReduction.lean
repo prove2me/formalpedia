@@ -1,0 +1,41 @@
+-- Prove2me | solution 1 for GlobalTheory.partI_of_semistableReduction
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-1
+-- created : 2026-12-16T10:26:12.168483+00:00
+-- url     : https://prove2.me/submissions/877a8457-0b53-4b7c-a2d7-ce0aa357b38c
+
+import Mathlib
+import Definitions.hex_11.hex_5f.Def_ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_UniformisationConclusion
+import Definitions.hex_58.hex_d6.Def_ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_HeckeKer
+import Definitions.hex_e0.hex_1e.Def_ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_IsHolPeriods
+import Definitions.hex_b4.hex_ee.Def_ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_ThetaUnifAV
+import Definitions.hex_ba.hex_ca.Def_ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ExtensionDescent_UnifUniqSt
+import Definitions.hex_fa.hex_3f.Def_P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_SemistableReduction__SemistableReductionSt_184d2c70c106979e
+import Definitions.hex_27.hex_08.Def_Development_AbelianVarietyTheory_Proofs_ModuliProofs_PartIOfSemistableReductionOfArcFam
+import Definitions.hex_b0.hex_60.Def_Development_AbelianVarietyTheory_Proofs_ModuliProofs_ExistsArcFamilyPointWithFramesProofStatement
+import Definitions.hex_84.hex_4e.Def_Development_AbelianVarietyTheory_Proofs_ModuliProofs_PartOneOfSemistableReductionPadicPolarized
+import Theorems.hex_38.hex_eb.Thm_GlobalTheory_arcFam_closed
+import Theorems.hex_18.hex_ee.Thm_GlobalTheory_partI_of_semistableReduction_of_arcFam
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open CategoryTheory CategoryTheory.Limits MonoidalCategory CartesianMonoidalCategory MonObj AlgebraicGeometry NumberField
+open ReciprocityTheory.ChartRestriction.G ReciprocityTheory.ChartRestriction.G.Semi ReciprocityTheory.ChartRestriction.G.Out ReciprocityTheory.ChartRestriction.G.Geo.Tor
+open scoped CategoryTheory.Obj
+open GlobalTheory
+open CategoryTheory CategoryTheory.Limits MonoidalCategory CartesianMonoidalCategory MonObj AlgebraicGeometry NumberField
+open scoped CategoryTheory.Obj
+namespace GlobalTheory
+namespace _root_.GlobalTheory
+theorem _root_.solution :
+    _root_.GlobalTheory.Published.SemistableReductionSt → _root_.ReciprocityTheory.ChartRestriction.G.Geo.Tor.PartI := fun h =>
+  _root_.GlobalTheory.partI_of_semistableReduction_of_arcFam h _root_.GlobalTheory.arcFam_closed
+end _root_.GlobalTheory
+end GlobalTheory

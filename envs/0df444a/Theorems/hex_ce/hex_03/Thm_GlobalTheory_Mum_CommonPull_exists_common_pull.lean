@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_03.Thm_GlobalTheory_Mum_CommonPull_exists_common_pull
 -- name    : GlobalTheory.Mum.CommonPull.exists_common_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:33:11.743464+00:00
 -- url     : https://prove2.me/theorems/ce03e50a-9156-5fc1-866b-8aea4dc4e906

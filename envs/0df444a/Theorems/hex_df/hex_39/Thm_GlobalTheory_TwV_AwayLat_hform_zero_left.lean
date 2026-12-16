@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_39.Thm_GlobalTheory_TwV_AwayLat_hform_zero_left
 -- name    : GlobalTheory.TwV.AwayLat.hform_zero_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T17:09:59.627511+00:00
 -- url     : https://prove2.me/theorems/df396e50-9790-5589-8178-f7274eab8907

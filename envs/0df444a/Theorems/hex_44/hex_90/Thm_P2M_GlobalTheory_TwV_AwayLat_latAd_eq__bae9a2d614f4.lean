@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_90.Thm_P2M_GlobalTheory_TwV_AwayLat_latAd_eq__bae9a2d614f4
 -- name    : P2M_GlobalTheory_TwV_AwayLat_latAd_eq__bae9a2d614f4
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T17:09:17.825324+00:00
 -- url     : https://prove2.me/theorems/4490b2e9-87e5-57c4-8132-2de3c364c675

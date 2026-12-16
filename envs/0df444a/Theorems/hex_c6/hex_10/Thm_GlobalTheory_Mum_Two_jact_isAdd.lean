@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_10.Thm_GlobalTheory_Mum_Two_jact_isAdd
 -- name    : GlobalTheory.Mum.Two.jact_isAdd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:42:09.735045+00:00
 -- url     : https://prove2.me/theorems/c6102dbc-e14e-50b7-9ff5-4dfeb247b4c1

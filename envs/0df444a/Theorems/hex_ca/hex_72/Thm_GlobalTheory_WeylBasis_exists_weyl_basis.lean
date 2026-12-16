@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_72.Thm_GlobalTheory_WeylBasis_exists_weyl_basis
 -- name    : GlobalTheory.WeylBasis.exists_weyl_basis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T13:52:33.48437+00:00
 -- url     : https://prove2.me/theorems/ca72d8d5-c16f-5b03-a150-e97d27f54c49

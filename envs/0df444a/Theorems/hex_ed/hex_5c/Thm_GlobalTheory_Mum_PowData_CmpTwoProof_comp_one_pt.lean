@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_5c.Thm_GlobalTheory_Mum_PowData_CmpTwoProof_comp_one_pt
 -- name    : GlobalTheory.Mum.PowData.CmpTwoProof.comp_one_pt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:21:29.879464+00:00
 -- url     : https://prove2.me/theorems/ed5cbed0-0993-5d64-b9f4-9631ada3d80f

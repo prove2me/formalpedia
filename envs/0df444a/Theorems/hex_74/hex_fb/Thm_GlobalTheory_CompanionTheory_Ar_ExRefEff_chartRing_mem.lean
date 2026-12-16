@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_fb.Thm_GlobalTheory_CompanionTheory_Ar_ExRefEff_chartRing_mem
 -- name    : GlobalTheory.CompanionTheory.Ar.ExRefEff.chartRing_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:45:47.75162+00:00
 -- url     : https://prove2.me/theorems/74fb4e8c-ee56-5fd1-9f47-46bb61f55012

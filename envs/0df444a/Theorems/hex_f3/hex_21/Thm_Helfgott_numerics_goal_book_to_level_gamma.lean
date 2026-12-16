@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_21.Thm_Helfgott_numerics_goal_book_to_level_gamma
 -- name    : Helfgott.numerics_goal_book_to_level_gamma
--- status  : Open
+-- status  : Proved
 -- author  : @Barry_Wu
 -- created : 2026-12-16T02:34:02.909466+00:00
 -- url     : https://prove2.me/theorems/f3219f67-c2e6-5f07-a638-3bdfd8267e68

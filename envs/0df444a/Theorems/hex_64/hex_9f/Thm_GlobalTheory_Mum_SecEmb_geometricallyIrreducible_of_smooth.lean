@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_9f.Thm_GlobalTheory_Mum_SecEmb_geometricallyIrreducible_of_smooth
 -- name    : GlobalTheory.Mum.SecEmb.geometricallyIrreducible_of_smooth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:28:47.525884+00:00
 -- url     : https://prove2.me/theorems/649f4cd6-de47-5aa9-a05f-4bd01c1adbf6

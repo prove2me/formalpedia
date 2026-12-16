@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_05.Thm_GlobalTheory_Mum_TensTor_PairVal_cubN_succ
 -- name    : GlobalTheory.Mum.TensTor.PairVal.cubN_succ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:26:48.72403+00:00
 -- url     : https://prove2.me/theorems/5405d6b8-8b5a-5095-976f-bd0d74cd08fa

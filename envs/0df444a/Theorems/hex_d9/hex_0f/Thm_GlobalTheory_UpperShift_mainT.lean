@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_0f.Thm_GlobalTheory_UpperShift_mainT
 -- name    : GlobalTheory.UpperShift.mainT
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T12:00:26.041731+00:00
 -- url     : https://prove2.me/theorems/d90fb85c-3266-525d-a90d-abba1ea30467

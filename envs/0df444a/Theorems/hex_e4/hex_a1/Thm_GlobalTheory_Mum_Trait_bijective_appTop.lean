@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_a1.Thm_GlobalTheory_Mum_Trait_bijective_appTop
 -- name    : GlobalTheory.Mum.Trait.bijective_appTop
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:42:27.57123+00:00
 -- url     : https://prove2.me/theorems/e4a12022-1958-5514-8a8d-3017a488edd7

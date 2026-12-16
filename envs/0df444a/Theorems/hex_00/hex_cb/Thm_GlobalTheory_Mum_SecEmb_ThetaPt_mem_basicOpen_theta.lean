@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_cb.Thm_GlobalTheory_Mum_SecEmb_ThetaPt_mem_basicOpen_theta
 -- name    : GlobalTheory.Mum.SecEmb.ThetaPt.mem_basicOpen_theta
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:27:36.859702+00:00
 -- url     : https://prove2.me/theorems/00cbb6fe-581a-56e2-b0b1-0f7962f87acc

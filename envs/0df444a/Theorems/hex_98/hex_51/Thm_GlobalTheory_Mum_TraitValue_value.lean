@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_51.Thm_GlobalTheory_Mum_TraitValue_value
 -- name    : GlobalTheory.Mum.TraitValue.value
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:42:34.777791+00:00
 -- url     : https://prove2.me/theorems/9851de9b-66ee-57c8-a407-800110e44a98

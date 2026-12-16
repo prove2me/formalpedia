@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for beal_conjecture_finite_bases
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @loader3229
 -- created : 2026-12-10T17:35:14.59629+00:00
 -- url     : https://prove2.me/submissions/82014498-9f45-44fd-9c73-f1c9e36a9cd8
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Mathlib
 import Theorems.hex_49.hex_b9.Thm_ABC_Conjecture__49b98b

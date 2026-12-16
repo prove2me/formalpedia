@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_49.Thm_GlobalTheory_TameStab_tameSt
 -- name    : GlobalTheory.TameStab.tameSt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T11:28:07.035386+00:00
 -- url     : https://prove2.me/theorems/7a493dac-8739-5da0-9cbb-5330738fdd66

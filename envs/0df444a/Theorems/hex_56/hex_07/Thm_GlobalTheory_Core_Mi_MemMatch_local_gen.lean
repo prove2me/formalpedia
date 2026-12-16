@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_07.Thm_GlobalTheory_Core_Mi_MemMatch_local_gen
 -- name    : GlobalTheory.Core.Mi.MemMatch.local_gen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T15:32:58.576164+00:00
 -- url     : https://prove2.me/theorems/5607089e-5a5e-52d2-8277-6630084c6931

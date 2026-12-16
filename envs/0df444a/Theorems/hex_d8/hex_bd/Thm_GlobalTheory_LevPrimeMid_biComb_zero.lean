@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_bd.Thm_GlobalTheory_LevPrimeMid_biComb_zero
 -- name    : GlobalTheory.LevPrimeMid.biComb_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:17:18.521721+00:00
 -- url     : https://prove2.me/theorems/d8bd05f8-a10a-561f-aa49-aa0f0ff36a83

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_93.Thm_GlobalTheory_Mum_Glue_le_iSup_preimage_affine
 -- name    : GlobalTheory.Mum.Glue.le_iSup_preimage_affine
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:56:38.595285+00:00
 -- url     : https://prove2.me/theorems/e8930a01-41d4-537d-ac44-014c8a91166b

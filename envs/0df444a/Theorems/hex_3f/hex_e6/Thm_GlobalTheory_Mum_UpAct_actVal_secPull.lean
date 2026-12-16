@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_e6.Thm_GlobalTheory_Mum_UpAct_actVal_secPull
 -- name    : GlobalTheory.Mum.UpAct.actVal_secPull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:43:38.19738+00:00
 -- url     : https://prove2.me/theorems/3fe6618d-2d44-59d9-bc46-9b62b7c9da34

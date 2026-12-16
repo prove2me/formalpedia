@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_ab.Thm_GlobalTheory_TwBound_tw_bound
 -- name    : GlobalTheory.TwBound.tw_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T09:20:22.268514+00:00
 -- url     : https://prove2.me/theorems/41ab4bbf-2e8e-572a-9dde-78271a80a9f8

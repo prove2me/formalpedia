@@ -8963,19 +8963,19 @@
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_CardTopVertexClassesLeClassNumberBoundNormPowStatement", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_CardTopVertexClassesLeClassNumberBoundNormPow", "via": ["statement"]}
 {"parent": "GlobalTheory.CompanionTheory.RankinUnfold.sum_pp", "child": "PositivityTheory_AutomorphicForms_PublishedInputs_CuspidalContinuity_ArchimedeanCuspidal_VerticalStrips_UnramifiedEulerProductIntegral", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.RankinUnfold.sum_pp", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_UnfoldingIntegralBottomRow", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.UnifGood.unif_good", "child": "Formalism.L2.Host.Frame.range", "via": ["statement"]}
-{"parent": "GlobalTheory.UnifGood.unif_good", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_AutomorphicForms__ExistsNormLeHeightPow_a73f111d375ada63", "via": ["statement"]}
-{"parent": "GlobalTheory.UnifGood.unif_good", "child": "GlobalTheory.AffineThickening.Lifts.res", "via": ["statement"]}
-{"parent": "GlobalTheory.UnifGood.unif_good", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_IsSmoothVector", "via": ["statement"]}
-{"parent": "GlobalTheory.UnifGood.unif_good", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_HilbertModelExtremalValuesEqHolomorphicCuspFormsStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.UnifGood.unif_good", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_CuspFormAdelicFunctionsIndependentGoodEmbeddingStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.UnifGood.unif_good", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_IpMSelfEqZero", "via": ["statement"]}
-{"parent": "GlobalTheory.UnifGood.unif_good", "child": "P2M_GlobalTheory_SW_RecSum_what__64d88fdf33d4", "via": ["statement"]}
-{"parent": "GlobalTheory.UnifGood.unif_good", "child": "ReciprocityTheory.L2DbarEstimates.Y.b", "via": ["statement"]}
-{"parent": "GlobalTheory.UnifGood.unif_good", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_UniformisationGoodEmbeddingIndependentReadings", "via": ["statement"]}
-{"parent": "GlobalTheory.UnifGood.unif_good", "child": "P2M_GlobalTheory_UnipotentInvariant_BiInvariant_what__0c48a7516dd9", "via": ["statement"]}
-{"parent": "GlobalTheory.UnifGood.unif_good", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_CuspFormAdelicFunctionsEqModelValuesSemilinearStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.UnifGood.unif_good", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_HolomorphicCuspSectionsEqSpanReadingsStatement", "via": ["statement"]}
+{"parent": "GlobalTheory.UnifGood.unif_good", "child": "Formalism.L2.Host.Frame.range", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.UnifGood.unif_good", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_AutomorphicForms__ExistsNormLeHeightPow_a73f111d375ada63", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.UnifGood.unif_good", "child": "GlobalTheory.AffineThickening.Lifts.res", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.UnifGood.unif_good", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_IsSmoothVector", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.UnifGood.unif_good", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_HilbertModelExtremalValuesEqHolomorphicCuspFormsStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.UnifGood.unif_good", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_CuspFormAdelicFunctionsIndependentGoodEmbeddingStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.UnifGood.unif_good", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_IpMSelfEqZero", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.UnifGood.unif_good", "child": "P2M_GlobalTheory_SW_RecSum_what__64d88fdf33d4", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.UnifGood.unif_good", "child": "ReciprocityTheory.L2DbarEstimates.Y.b", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.UnifGood.unif_good", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_UniformisationGoodEmbeddingIndependentReadings", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.UnifGood.unif_good", "child": "P2M_GlobalTheory_UnipotentInvariant_BiInvariant_what__0c48a7516dd9", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.UnifGood.unif_good", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_CuspFormAdelicFunctionsEqModelValuesSemilinearStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.UnifGood.unif_good", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_HolomorphicCuspSectionsEqSpanReadingsStatement", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.ThKR.exists_isTorus", "child": "Development_WeilBound_ThetaLifts_Reductions_SiegelGood", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.ThKR.exists_isTorus", "child": "Development_WeilBound_ThetaLifts_Reductions_SiegelPar", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.ThKR.exists_isTorus", "child": "Development_WeilBound_ThetaLifts_Reductions_SiegelParMod", "via": ["solution", "statement"]}

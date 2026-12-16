@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_df.Thm_generalized_fermat_equation
 -- name    : generalized_fermat_equation
--- status  : Open
+-- status  : Proved
 -- author  : @tianyipeng
 -- created : 2026-06-01T02:04:50.993736+00:00
 -- url     : https://prove2.me/theorems/b1dfba0d-0a6a-4b79-b786-03f5cd55b16b

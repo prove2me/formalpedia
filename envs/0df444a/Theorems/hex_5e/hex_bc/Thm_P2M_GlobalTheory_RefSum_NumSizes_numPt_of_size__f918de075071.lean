@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_bc.Thm_P2M_GlobalTheory_RefSum_NumSizes_numPt_of_size__f918de075071
 -- name    : P2M_GlobalTheory_RefSum_NumSizes_numPt_of_size__f918de075071
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:42:13.118352+00:00
 -- url     : https://prove2.me/theorems/5ebc5ba3-5640-5726-9839-a90255aa35e2

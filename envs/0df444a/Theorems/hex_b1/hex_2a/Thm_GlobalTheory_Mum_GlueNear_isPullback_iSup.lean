@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_2a.Thm_GlobalTheory_Mum_GlueNear_isPullback_iSup
 -- name    : GlobalTheory.Mum.GlueNear.isPullback_iSup
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:01:46.584054+00:00
 -- url     : https://prove2.me/theorems/b12a7c3a-f5a9-51ca-a54a-fa558ec24473

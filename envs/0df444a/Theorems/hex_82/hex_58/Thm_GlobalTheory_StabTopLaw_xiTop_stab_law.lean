@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_58.Thm_GlobalTheory_StabTopLaw_xiTop_stab_law
 -- name    : GlobalTheory.StabTopLaw.xiTop_stab_law
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T13:42:45.505359+00:00
 -- url     : https://prove2.me/theorems/82587ad4-c03c-56a6-8c31-7e116b6bd003

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_d2.Thm_GlobalTheory_T_splitPlaceChart_parahoric_level_stabiliser_height
 -- name    : GlobalTheory.T.splitPlaceChart_parahoric_level_stabiliser_height
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-11T05:10:33.727745+00:00
 -- url     : https://prove2.me/theorems/01d2eb43-ee18-5a01-bc90-751710e4f00c

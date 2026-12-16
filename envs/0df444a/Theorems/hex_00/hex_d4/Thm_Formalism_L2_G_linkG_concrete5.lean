@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_d4.Thm_Formalism_L2_G_linkG_concrete5
 -- name    : Formalism.L2.G.linkG_concrete5
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-14T05:46:08.287948+00:00
 -- url     : https://prove2.me/theorems/00d4f62d-1940-52c3-b913-49b9d5076578

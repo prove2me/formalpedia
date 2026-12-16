@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_e3.Thm_GlobalTheory_FlagTan_KSUniv_kodaira_spencer_universal
 -- name    : GlobalTheory.FlagTan.KSUniv.kodaira_spencer_universal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T14:21:49.9104+00:00
 -- url     : https://prove2.me/theorems/25e373e4-651f-57a8-ad35-596cc0977437

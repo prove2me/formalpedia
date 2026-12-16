@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_8d.Thm_GlobalTheory_AdForm_LevChiTop_deep_twist
 -- name    : GlobalTheory.AdForm.LevChiTop.deep_twist
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:22:13.303646+00:00
 -- url     : https://prove2.me/theorems/728d2d87-9e36-554e-b25d-eade323bd11b

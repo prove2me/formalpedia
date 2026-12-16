@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_51.Thm_PositivityTheory_PfWsf_Hand_TupleUntupling_exists_schwartz_of_isSchwartzArch
 -- name    : PositivityTheory.PfWsf.Hand.TupleUntupling.exists_schwartz_of_isSchwartzArch
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T15:40:42.14685+00:00
 -- url     : https://prove2.me/theorems/0751d738-6621-5f33-959f-f89b11278060

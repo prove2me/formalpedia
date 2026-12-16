@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_4a.Thm_GlobalTheory_FrameB_even_dyMat
 -- name    : GlobalTheory.FrameB.even_dyMat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:44:54.620473+00:00
 -- url     : https://prove2.me/theorems/cd4a92c5-2a48-5cf0-8503-af68f9b35ec7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_aa.Thm_GlobalTheory_MixXDblUniq_hTens_eq_zero
 -- name    : GlobalTheory.MixXDblUniq.hTens_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:11:53.1991+00:00
 -- url     : https://prove2.me/theorems/d5aac787-f40f-51e6-ab72-2626c9e01ae3

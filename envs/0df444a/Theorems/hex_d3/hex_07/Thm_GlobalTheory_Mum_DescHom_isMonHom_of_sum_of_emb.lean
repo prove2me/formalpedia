@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_07.Thm_GlobalTheory_Mum_DescHom_isMonHom_of_sum_of_emb
 -- name    : GlobalTheory.Mum.DescHom.isMonHom_of_sum_of_emb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:37:27.20065+00:00
 -- url     : https://prove2.me/theorems/d307b258-c466-5265-b6de-d82dee0fa071

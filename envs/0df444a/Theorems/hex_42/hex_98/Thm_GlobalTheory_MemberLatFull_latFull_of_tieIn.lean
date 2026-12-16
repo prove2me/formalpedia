@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_98.Thm_GlobalTheory_MemberLatFull_latFull_of_tieIn
 -- name    : GlobalTheory.MemberLatFull.latFull_of_tieIn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T15:48:49.170159+00:00
 -- url     : https://prove2.me/theorems/42981b41-9edd-5773-b275-56045e16fca0

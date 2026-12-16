@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_ac.Thm_GlobalTheory_CompanionTheory_Ar_Cusp_PtHt_datum
 -- name    : GlobalTheory.CompanionTheory.Ar.Cusp.PtHt.datum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:45:40.260524+00:00
 -- url     : https://prove2.me/theorems/7bacea55-24cc-5a9c-91b5-7a7def7f054b

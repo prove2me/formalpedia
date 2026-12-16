@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_1a.Thm_GlobalTheory_Mum_GalConjLabels_tauHom_comp_eq_id
 -- name    : GlobalTheory.Mum.GalConjLabels.tauHom_comp_eq_id
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:04:35.616962+00:00
 -- url     : https://prove2.me/theorems/581ac2eb-1e64-58aa-8385-c63260b9966b

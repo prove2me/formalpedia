@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_45.Thm_GlobalTheory_Mum_ZeroFam_secB_zero_of_pullB
 -- name    : GlobalTheory.Mum.ZeroFam.secB_zero_of_pullB
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:37:57.79431+00:00
 -- url     : https://prove2.me/theorems/7c454a69-e445-545f-8367-ab125a02fe32

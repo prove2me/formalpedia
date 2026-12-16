@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_cc.Thm_GlobalTheory_VacTransNe_sum_heisO_conjHalf_ne_zero
 -- name    : GlobalTheory.VacTransNe.sum_heisO_conjHalf_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T16:08:50.932392+00:00
 -- url     : https://prove2.me/theorems/6acc9957-ee07-5737-9fb2-7e5d34d3a7f5

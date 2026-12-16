@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_a0.Thm_GlobalTheory_Obs_mul_lifts
 -- name    : GlobalTheory.Obs.mul_lifts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:29:11.866058+00:00
 -- url     : https://prove2.me/theorems/52a02d42-0de9-5f4d-a9af-53efa08ac930

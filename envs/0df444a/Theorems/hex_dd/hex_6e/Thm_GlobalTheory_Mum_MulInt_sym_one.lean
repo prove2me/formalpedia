@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_6e.Thm_GlobalTheory_Mum_MulInt_sym_one
 -- name    : GlobalTheory.Mum.MulInt.sym_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:21:00.588382+00:00
 -- url     : https://prove2.me/theorems/dd6ebedb-c9f9-5f8c-bfc7-b7243a2b7798

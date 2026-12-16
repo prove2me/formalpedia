@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_be.Thm_P2M_GlobalTheory_UnitaryCentreLoc_det_cT__7863405411e2
 -- name    : P2M_GlobalTheory_UnitaryCentreLoc_det_cT__7863405411e2
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T17:26:31.909185+00:00
 -- url     : https://prove2.me/theorems/fdbeffe7-98ef-5a05-9b85-67af06fd828e

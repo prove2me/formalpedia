@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_2e.Thm_GlobalTheory_PtExt_CocSec_exists_section
 -- name    : GlobalTheory.PtExt.CocSec.exists_section
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T16:21:16.040067+00:00
 -- url     : https://prove2.me/theorems/042ecec9-9215-53b3-bf31-1c59139a6b49

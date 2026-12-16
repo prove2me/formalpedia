@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_87.Thm_GlobalTheory_Mem_Col2_AdT_FrameMove_frame_near
 -- name    : GlobalTheory.Mem.Col2.AdT.FrameMove.frame_near
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T05:48:27.411006+00:00
 -- url     : https://prove2.me/theorems/ba875168-0a76-5686-ac5e-8e82dcd01798

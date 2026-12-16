@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_d6.Thm_GlobalTheory_CompanionTheory_BZPsiPG_FibOnto_exists_level
 -- name    : GlobalTheory.CompanionTheory.BZPsiPG.FibOnto.exists_level
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:44:34.675591+00:00
 -- url     : https://prove2.me/theorems/add6ad6a-b98c-53e9-9698-38d62e653320

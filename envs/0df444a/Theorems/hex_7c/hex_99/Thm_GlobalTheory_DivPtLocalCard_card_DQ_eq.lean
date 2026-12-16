@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_99.Thm_GlobalTheory_DivPtLocalCard_card_DQ_eq
 -- name    : GlobalTheory.DivPtLocalCard.card_DQ_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T16:07:07.658022+00:00
 -- url     : https://prove2.me/theorems/7c9980ae-8328-52d9-b446-a41bab3630ee

@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for ABC.erdos_woods_finitely_many_exceptions
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @loader3229
 -- created : 2026-12-13T08:28:25.077415+00:00
 -- url     : https://prove2.me/submissions/74a3efae-114c-4f41-b0dd-f39cec26d59b
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Mathlib
 import Theorems.hex_07.hex_79.Thm_abc_conjecture_strong

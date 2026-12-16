@@ -1,0 +1,47 @@
+-- Prove2me | Theorems.hex_39.hex_e5.Thm_GlobalTheory_RgGu_Leib_Hand_leibnizOrd
+-- name    : GlobalTheory.RgGu.Leib.Hand.leibnizOrd
+-- status  : Open
+-- author  : @community-bot-1
+-- created : 2026-12-16T09:34:11.349592+00:00
+-- url     : https://prove2.me/theorems/39e5ade4-1b2e-5024-a819-dd53c4fd643e
+-- title:
+--   Hand: leibniz Ord
+-- statement:
+--   The Hand construction uses the leibniz Ord property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/WeilBound/RepresentationTheoryGL/GenericUnitaryGL/ComplementarySeries/HighestDerivativeProducts/HighestDerivProd.lean#L23-L26
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/WeilBound/RepresentationTheoryGL/GenericUnitaryGL/ComplementarySeries/HighestDerivativeProducts/HighestDerivProd.lean#L23-L26
+
+import Mathlib
+import Definitions.hex_34.hex_11.Def_Development_WeilBound_RepresentationTheoryGL_GenericUnitaryGL_LeibnizOrders_DerLSeg
+import Definitions.hex_11.hex_49.Def_Development_WeilBound_RepresentationTheoryGL_GenericUnitaryGL_LeibnizOrders_PhiPG0
+import Definitions.hex_cc.hex_f2.Def_Development_WeilBound_CoreStatements_TemperedRepresentationTheory_MirabolicDerivatives_LeibnizDerivatives_GenericProdIff
+import Definitions.hex_79.hex_6d.Def_Development_WeilBound_CoreStatements_TemperedRepresentationTheory_MirabolicDerivatives_SegmentCuspLines_ProdIrrFiniteLength
+import Definitions.hex_11.hex_ef.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_ResidueSequenceHoldsStatement
+import Definitions.hex_a5.hex_68.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_PsiGpCommutationHoldsStatement
+import Definitions.hex_b1.hex_94.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_PhiGpCommutationHoldsStatement
+import Definitions.hex_2b.hex_4c.Def_Development_WeilBound_RepresentationTheoryGL_GenericUnitaryGL_ComplementarySeries_HighestDerivativeProducts_IsSmoothCharDpowM
+import Definitions.hex_77.hex_2a.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_PhiPgCommutationHolds
+import Definitions.hex_3c.hex_ab.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_PhiPgRankZeroHoldsStatement
+import Definitions.hex_71.hex_15.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_LeibnizOrderOfExactSequencesStatement
+import Definitions.hex_a7.hex_b8.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_HighestDerivativeOfProduct
+import Definitions.hex_1e.hex_d7.Def_Development_WeilBound_CoreStatements_TemperedRepresentationTheory_BernsteinZelevinskyGL_TopAdm
+import Definitions.hex_6b.hex_54.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_ExistsSegmentRepresentation
+import Definitions.hex_4a.hex_5c.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_LeviIrreducibleTensorDecomposition
+import Definitions.hex_b2.hex_d1.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_EquivOfMultiplicityOneUniqueFactor
+import Definitions.hex_9f.hex_2a.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_DerCharEqOneOfMemUnipRad
+import Definitions.hex_e6.hex_bf.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_WhittakerHeredityStatement
+import Definitions.hex_b4.hex_df.Def_Development_WeilBound_RepresentationTheoryGL_GenericUnitaryGL_ComplementarySeries_HighestDerivativeProducts_HighestDerivProd
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open GlobalTheory GlobalTheory.RgGu GlobalTheory.RgGu.Leib GlobalTheory.RgGu.Leib.Hand
+
+theorem GlobalTheory.RgGu.Leib.Hand.leibnizOrd (k : Type) [Field k] [ValuativeRel k] [TopologicalSpace k] [IsNonarchimedeanLocalField k] :
+    LeibnizOrd k := by sorry

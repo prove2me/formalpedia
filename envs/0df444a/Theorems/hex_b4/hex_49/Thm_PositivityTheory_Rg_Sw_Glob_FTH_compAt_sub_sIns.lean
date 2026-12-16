@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_49.Thm_PositivityTheory_Rg_Sw_Glob_FTH_compAt_sub_sIns
 -- name    : PositivityTheory.Rg.Sw.Glob.FTH.compAt_sub_sIns
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T17:21:24.606056+00:00
 -- url     : https://prove2.me/theorems/b44936b6-1548-5cc9-93fe-6feb2e5683cf

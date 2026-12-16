@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_f1.Thm_GlobalTheory_Mum_TwoFac_samePol_of_two_factors
 -- name    : GlobalTheory.Mum.TwoFac.samePol_of_two_factors
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:39:34.199381+00:00
 -- url     : https://prove2.me/theorems/76f15be1-7636-5912-b63e-75e358211aa0

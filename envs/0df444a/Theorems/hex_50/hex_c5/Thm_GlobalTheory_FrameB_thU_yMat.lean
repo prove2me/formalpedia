@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_c5.Thm_GlobalTheory_FrameB_thU_yMat
 -- name    : GlobalTheory.FrameB.thU_yMat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:44:07.950069+00:00
 -- url     : https://prove2.me/theorems/50c5ef06-8cf4-59db-9673-cd73dd2bcfc5

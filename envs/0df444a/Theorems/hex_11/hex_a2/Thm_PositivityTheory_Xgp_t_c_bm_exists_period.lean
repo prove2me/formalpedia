@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_a2.Thm_PositivityTheory_Xgp_t_c_bm_exists_period
 -- name    : PositivityTheory.Xgp.t_c_bm_exists_period
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T15:20:01.616011+00:00
 -- url     : https://prove2.me/theorems/11a21d72-38e0-5bff-92e6-bbd234e55045

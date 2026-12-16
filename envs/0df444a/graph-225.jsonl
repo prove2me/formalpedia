@@ -91383,9 +91383,9 @@
 {"parent": "CityPairing.rogue_key", "child": "CityPairing", "via": ["solution", "statement"]}
 {"parent": "WeilConjectures_CurveTrace_PerfectParallelIntegralFrameCharacters", "child": "WeilConjectures_CurveTrace_PerfectWeightedCharacter", "via": ["statement"]}
 {"parent": "WeilConjectures_CurveTrace_PerfectParallelIntegralFrameCharacters", "child": "WeilConjectures_CurveTrace_PerfectCommutator", "via": ["statement"]}
-{"parent": "P2M_ChowFormHeightComparison__CF_stVert_2ffde7ae4525", "child": "Development_WeilBound_CoreStatements_MinimalPrimeDimensions_DimClosureAddOneLe", "via": ["statement"]}
-{"parent": "P2M_ChowFormHeightComparison__CF_stVert_2ffde7ae4525", "child": "Development_AutomorphicSpectrum_Proofs_AlgebraProofs_ChartResidueDegreeAlgClosedClosed", "via": ["statement"]}
-{"parent": "P2M_ChowFormHeightComparison__CF_stVert_2ffde7ae4525", "child": "Development_WeilBound_CoreStatements_MinimalPrimeDimensions_ChowDegreeSection", "via": ["statement"]}
+{"parent": "P2M_ChowFormHeightComparison__CF_stVert_2ffde7ae4525", "child": "Development_WeilBound_CoreStatements_MinimalPrimeDimensions_DimClosureAddOneLe", "via": ["solution", "statement"]}
+{"parent": "P2M_ChowFormHeightComparison__CF_stVert_2ffde7ae4525", "child": "Development_AutomorphicSpectrum_Proofs_AlgebraProofs_ChartResidueDegreeAlgClosedClosed", "via": ["solution", "statement"]}
+{"parent": "P2M_ChowFormHeightComparison__CF_stVert_2ffde7ae4525", "child": "Development_WeilBound_CoreStatements_MinimalPrimeDimensions_ChowDegreeSection", "via": ["solution", "statement"]}
 {"parent": "WeilConjectures.TraceFormula.Glue.finishBase_frobRight_forget", "child": "AlgebraicGeometry_NeronModelPropertyBundleCarrier", "via": ["statement"]}
 {"parent": "WeilConjectures.TraceFormula.Glue.finishBase_frobRight_forget", "child": "AlgebraicGeometry_ModulesProjPresentation", "via": ["statement"]}
 {"parent": "WeilConjectures.TraceFormula.Glue.finishBase_frobRight_forget", "child": "WeilConjectures_zetaFunction", "via": ["solution", "statement"]}

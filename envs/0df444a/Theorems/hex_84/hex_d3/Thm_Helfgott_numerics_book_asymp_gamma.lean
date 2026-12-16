@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_d3.Thm_Helfgott_numerics_book_asymp_gamma
 -- name    : Helfgott.numerics_book_asymp_gamma
--- status  : Open
+-- status  : Proved
 -- author  : @Barry_Wu
 -- created : 2026-12-16T02:37:39.042637+00:00
 -- url     : https://prove2.me/theorems/84d334ae-b54a-51d4-9816-365c6cbebd52

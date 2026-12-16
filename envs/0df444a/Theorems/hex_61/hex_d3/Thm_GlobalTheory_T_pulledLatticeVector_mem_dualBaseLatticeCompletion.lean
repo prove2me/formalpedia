@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_d3.Thm_GlobalTheory_T_pulledLatticeVector_mem_dualBaseLatticeCompletion
 -- name    : GlobalTheory.T.pulledLatticeVector_mem_dualBaseLatticeCompletion
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:09:14.46826+00:00
 -- url     : https://prove2.me/theorems/61d38492-7009-5de7-90dc-eb58f99924db

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_9b.Thm_GlobalTheory_TwV_AwayLat_map_le_locP
 -- name    : GlobalTheory.TwV.AwayLat.map_le_locP
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T17:06:22.020891+00:00
 -- url     : https://prove2.me/theorems/949b3c03-d3cb-5a5d-bd69-f813ffe04ded

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_97.Thm_GlobalTheory_Mum_Conj_val_comp_stalkMap
 -- name    : GlobalTheory.Mum.Conj.val_comp_stalkMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:42:41.339295+00:00
 -- url     : https://prove2.me/theorems/4297b4e4-b808-513e-8c90-36df1ef0e374

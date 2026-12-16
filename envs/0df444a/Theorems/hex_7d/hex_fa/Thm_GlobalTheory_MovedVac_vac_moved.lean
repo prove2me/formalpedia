@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_fa.Thm_GlobalTheory_MovedVac_vac_moved
 -- name    : GlobalTheory.MovedVac.vac_moved
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T21:43:52.393336+00:00
 -- url     : https://prove2.me/theorems/7dfa2f83-78a4-5733-9911-3a16e08b90a5

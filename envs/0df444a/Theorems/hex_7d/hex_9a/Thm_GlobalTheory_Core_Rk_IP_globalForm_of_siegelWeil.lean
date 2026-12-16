@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_9a.Thm_GlobalTheory_Core_Rk_IP_globalForm_of_siegelWeil
 -- name    : GlobalTheory.Core.Rk.IP.globalForm_of_siegelWeil
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T13:30:00.208135+00:00
 -- url     : https://prove2.me/theorems/7d9ad64d-92b3-5deb-b789-7cd721db1141

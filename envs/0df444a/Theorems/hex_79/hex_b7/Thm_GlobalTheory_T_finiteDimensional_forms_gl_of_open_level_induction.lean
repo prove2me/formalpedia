@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_b7.Thm_GlobalTheory_T_finiteDimensional_forms_gl_of_open_level_induction
 -- name    : GlobalTheory.T.finiteDimensional_forms_gl_of_open_level_induction
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T13:37:27.398491+00:00
 -- url     : https://prove2.me/theorems/79b7ff33-04bc-5b19-85a6-b044d7d6b5fd

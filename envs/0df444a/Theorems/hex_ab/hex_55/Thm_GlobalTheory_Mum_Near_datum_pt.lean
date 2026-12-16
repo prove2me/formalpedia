@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_55.Thm_GlobalTheory_Mum_Near_datum_pt
 -- name    : GlobalTheory.Mum.Near.datum_pt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:19:44.202754+00:00
 -- url     : https://prove2.me/theorems/ab559a0f-9047-5c06-9dbf-c4348555c5bd

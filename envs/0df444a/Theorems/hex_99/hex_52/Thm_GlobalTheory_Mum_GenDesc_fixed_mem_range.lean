@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_52.Thm_GlobalTheory_Mum_GenDesc_fixed_mem_range
 -- name    : GlobalTheory.Mum.GenDesc.fixed_mem_range
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:56:49.016411+00:00
 -- url     : https://prove2.me/theorems/9952bf68-8839-5459-9c18-bba97179b58f

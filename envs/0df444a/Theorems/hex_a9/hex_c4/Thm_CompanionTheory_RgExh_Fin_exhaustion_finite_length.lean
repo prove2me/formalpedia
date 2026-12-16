@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_c4.Thm_CompanionTheory_RgExh_Fin_exhaustion_finite_length
 -- name    : CompanionTheory.RgExh.Fin.exhaustion_finite_length
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T05:24:59.045483+00:00
 -- url     : https://prove2.me/theorems/a9c41306-6c5b-5006-bb37-0d36edd20b94

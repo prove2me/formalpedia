@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_ca.Thm_GlobalTheory_Mum_PowData_CmpTwoProof_pull_cls_of_isPart
 -- name    : GlobalTheory.Mum.PowData.CmpTwoProof.pull_cls_of_isPart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:13:14.393205+00:00
 -- url     : https://prove2.me/theorems/dccab323-cdf9-5761-a15e-c5a822ae3990

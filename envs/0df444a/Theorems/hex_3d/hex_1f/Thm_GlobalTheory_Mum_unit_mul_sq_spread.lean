@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_1f.Thm_GlobalTheory_Mum_unit_mul_sq_spread
 -- name    : GlobalTheory.Mum.unit_mul_sq_spread
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:39:41.878099+00:00
 -- url     : https://prove2.me/theorems/3d1f48f9-48b4-5705-a12b-bdac2c5e20c1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_c1.Thm_GlobalTheory_AfPZero_natCast_eq_algebraMap
 -- name    : GlobalTheory.AfPZero.natCast_eq_algebraMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:44:48.279198+00:00
 -- url     : https://prove2.me/theorems/bcc14fcd-dd7b-57e6-9d11-a9b24b7fcb93

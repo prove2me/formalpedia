@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_57.Thm_GlobalTheory_MiTop_Scale_iso_step
 -- name    : GlobalTheory.MiTop.Scale.iso_step
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:07:09.538486+00:00
 -- url     : https://prove2.me/theorems/ee573a2c-119f-55f8-a669-555a00fb765e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_41.Thm_GlobalTheory_Mum_RatConst_main
 -- name    : GlobalTheory.Mum.RatConst.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T09:50:06.06786+00:00
 -- url     : https://prove2.me/theorems/aa41a881-b498-5039-b5c1-7c55d5250bfd

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_9a.Thm_GlobalTheory_Mum_FlatChartDeg_isIso_of_isAffineHom
 -- name    : GlobalTheory.Mum.FlatChartDeg.isIso_of_isAffineHom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:56:35.998764+00:00
 -- url     : https://prove2.me/theorems/f49a776a-dfd6-5f07-8ca4-5152e0419cf4

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_b8.Thm_GlobalTheory_JR_DenseMatch_match_of_frequently
 -- name    : GlobalTheory.JR.DenseMatch.match_of_frequently
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:01:48.932171+00:00
 -- url     : https://prove2.me/theorems/bdb8ca8c-c993-5fa6-8db4-7f5f96707953

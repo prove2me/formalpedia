@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_77.Thm_GlobalTheory_Mum_Two_exists_crossH
 -- name    : GlobalTheory.Mum.Two.exists_crossH
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:43:03.720244+00:00
 -- url     : https://prove2.me/theorems/40775f64-1e03-5990-b32d-562f434127bc

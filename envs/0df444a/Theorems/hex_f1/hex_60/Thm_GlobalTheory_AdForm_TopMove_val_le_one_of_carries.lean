@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_60.Thm_GlobalTheory_AdForm_TopMove_val_le_one_of_carries
 -- name    : GlobalTheory.AdForm.TopMove.val_le_one_of_carries
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:08:01.840793+00:00
 -- url     : https://prove2.me/theorems/f1606b5f-4d9a-59c0-8a33-f45400d49975

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_b5.Thm_GlobalTheory_Mum_Two_torusHomOf_unique
 -- name    : GlobalTheory.Mum.Two.torusHomOf_unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:39:27.405738+00:00
 -- url     : https://prove2.me/theorems/cdb5554c-c92b-5705-befb-66c64f72d35d

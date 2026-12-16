@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_ea.Thm_GlobalTheory_MinorCoef_prodForm_exp_wit
 -- name    : GlobalTheory.MinorCoef.prodForm_exp_wit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:10:40.22022+00:00
 -- url     : https://prove2.me/theorems/c2ea20a6-3c51-531b-a245-c8ecef604899

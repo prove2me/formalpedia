@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_93.Thm_KarpovKarabekyan2026_balance_lemma
 -- name    : KarpovKarabekyan2026.balance_lemma
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-15T16:16:07.148051+00:00
 -- url     : https://prove2.me/theorems/5593068f-62d3-5910-a1c9-f9fd9e490f80

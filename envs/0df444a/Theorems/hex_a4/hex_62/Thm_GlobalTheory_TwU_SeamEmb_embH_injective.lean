@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_62.Thm_GlobalTheory_TwU_SeamEmb_embH_injective
 -- name    : GlobalTheory.TwU.SeamEmb.embH_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T17:02:37.460115+00:00
 -- url     : https://prove2.me/theorems/a46215b5-b81d-5706-b9bf-ed3da79a5112

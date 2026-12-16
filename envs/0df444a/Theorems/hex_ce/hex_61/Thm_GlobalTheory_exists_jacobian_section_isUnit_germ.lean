@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_61.Thm_GlobalTheory_exists_jacobian_section_isUnit_germ
 -- name    : GlobalTheory.exists_jacobian_section_isUnit_germ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T12:21:22.367247+00:00
 -- url     : https://prove2.me/theorems/ce617979-41a4-5582-8afa-33e7ca75b8dd

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_2a.Thm_PositivityTheory_RdEc_quad_mem
 -- name    : PositivityTheory.RdEc.quad_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T09:24:27.451618+00:00
 -- url     : https://prove2.me/theorems/d72a1d69-4020-50ce-b618-9ad6732b8f92

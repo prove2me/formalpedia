@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_c4.Thm_P2M_GlobalTheory_ThetaIsoGood_mapA_smul__6ee95b24faee
 -- name    : P2M_GlobalTheory_ThetaIsoGood_mapA_smul__6ee95b24faee
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T17:22:13.410565+00:00
 -- url     : https://prove2.me/theorems/14c4c5d4-c036-558f-8c13-9a15c81da2be

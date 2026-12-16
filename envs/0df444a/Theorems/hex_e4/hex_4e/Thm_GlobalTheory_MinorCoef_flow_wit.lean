@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_4e.Thm_GlobalTheory_MinorCoef_flow_wit
 -- name    : GlobalTheory.MinorCoef.flow_wit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:11:03.063135+00:00
 -- url     : https://prove2.me/theorems/e44e6a88-ed52-58d5-a8a6-27f88368cb51

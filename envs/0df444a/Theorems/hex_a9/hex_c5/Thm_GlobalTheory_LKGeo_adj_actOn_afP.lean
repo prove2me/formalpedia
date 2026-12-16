@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_c5.Thm_GlobalTheory_LKGeo_adj_actOn_afP
 -- name    : GlobalTheory.LKGeo.adj_actOn_afP
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:43:42.143724+00:00
 -- url     : https://prove2.me/theorems/a9c53dd8-2633-5d57-9152-2c01647b22e2

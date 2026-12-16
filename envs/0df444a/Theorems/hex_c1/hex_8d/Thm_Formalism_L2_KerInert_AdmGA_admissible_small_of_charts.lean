@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_8d.Thm_Formalism_L2_KerInert_AdmGA_admissible_small_of_charts
 -- name    : Formalism.L2.KerInert.AdmGA.admissible_small_of_charts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:06:34.980658+00:00
 -- url     : https://prove2.me/theorems/c18d7950-ade4-541e-8cca-3c1e34f5def4

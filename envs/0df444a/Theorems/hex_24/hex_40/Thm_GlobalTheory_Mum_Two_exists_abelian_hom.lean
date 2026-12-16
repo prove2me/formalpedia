@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_40.Thm_GlobalTheory_Mum_Two_exists_abelian_hom
 -- name    : GlobalTheory.Mum.Two.exists_abelian_hom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T05:10:16.202353+00:00
 -- url     : https://prove2.me/theorems/24400a6a-a549-5ebb-9b93-6ce4996fd9d6

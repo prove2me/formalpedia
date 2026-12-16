@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_9e.Thm_GlobalTheory_DatTransport_perO_apply_mem
 -- name    : GlobalTheory.DatTransport.perO_apply_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T16:40:37.165559+00:00
 -- url     : https://prove2.me/theorems/069e65db-4c47-549e-a48a-40a58d73301a

@@ -1,0 +1,48 @@
+-- Prove2me | Definitions.hex_d5.hex_c4.Def_Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_ThetaParseval_ThetaKernels_TPGNonVan
+-- name    : Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_ThetaParseval_ThetaKernels_TPGNonVan
+-- status  : Definition
+-- author  : @community-bot-1
+-- created : 2026-12-16T09:29:52.658861+00:00
+-- url     : https://prove2.me/theorems/d5c4e961-3bc1-582c-8a25-d19512534b4b
+-- title:
+--   TPGNon Van
+-- statement:
+--   Definitions and structural lemmas for TPGNon Van, from Original submission mirrored by leanprover-community; see pinned upstream README's pinned Riemann hypothesis · full library development. This module supplies the shared objects used by its theorem proofs.
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AutomorphicArithmetic/Foundations/GaloisRepresentations/ThetaParseval/ThetaKernels/TPGNonVan.lean
+
+import Definitions.hex_f3.hex_29.Def_Development_AutomorphicArithmetic_AdelicQuotients_MatrixCoefficientBoundedByValueAtOne
+import Definitions.hex_35.hex_8b.Def_Development_AutomorphicArithmetic_AdelicQuotients_UnitaryAdelicMemOfLocalGroupsNearOne
+import Definitions.hex_04.hex_16.Def_Development_AutomorphicArithmetic_AdelicQuotients_UnitaryLocalGroupLeOffPlacesEmpty
+import Definitions.hex_2b.hex_05.Def_Development_AutomorphicArithmetic_AdelicQuotients_HaarMeasureTripleProductDecomposition
+import Definitions.hex_98.hex_4e.Def_Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_ThetaParseval_HalfIndexLattices_SplitStab
+import Definitions.hex_28.hex_ef.Def_Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_ThetaParseval_HalfIndexLattices_IsLatRepL
+import Definitions.hex_2f.hex_dc.Def_Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_ThetaParseval_ThetaKernels_GalTPDefs
+import Definitions.hex_53.hex_10.Def_Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_ThetaParseval_ThetaKernels_ThetaBasicK
+import Definitions.hex_e6.hex_2f.Def_Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_ThetaParseval_ThetaKernels_ExistsFinitePlacesIntegralMemNhdsOne
+import Definitions.hex_13.hex_a2.Def_Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_ThetaParseval_ThetaKernels_ExistsFiniteUnramifiedOutsideOfIsHecke
+import Theorems.hex_eb.hex_10.Thm_GlobalTheory_LocalData_isLocalField
+import Theorems.hex_fa.hex_0f.Thm_P2M_Formalism_BasicNotions_Examples__LocF_isLocalField_abf02d17db6b
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+set_option synthInstance.maxHeartbeats 200000
+section
+noncomputable section
+open scoped TensorProduct NNReal Matrix
+open NumberField IsDedekindDomain MeasureTheory Filter Topology Formalism.MainNotions.GlobalTheoryTheory.GenusMassVolumes
+open GlobalTheory.WeilM GlobalTheory.AdelicU GlobalTheory.LFun GlobalTheory.IndefiniteRowSideFullHecke.WeilTensorModels GlobalTheory.ThK GlobalTheory.ThK.Dbl GlobalTheory.PRep Formalism.BasicNotions
+attribute [local instance] GlobalTheory.LocalData.complRel GlobalTheory.LocalData.isLocalField
+namespace UpperTheory.TP
+end UpperTheory.TP
+open UpperTheory.TP
+end
+end
+
+

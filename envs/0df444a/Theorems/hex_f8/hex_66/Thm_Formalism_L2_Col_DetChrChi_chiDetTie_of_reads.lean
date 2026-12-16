@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_66.Thm_Formalism_L2_Col_DetChrChi_chiDetTie_of_reads
 -- name    : Formalism.L2.Col.DetChrChi.chiDetTie_of_reads
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:07:09.294351+00:00
 -- url     : https://prove2.me/theorems/f8665b46-259f-5347-a4df-e8dd0976dba2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_fa.Thm_GlobalTheory_TwV_coordRat_toLE_inv_apply
 -- name    : GlobalTheory.TwV.coordRat_toLE_inv_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T17:08:52.579391+00:00
 -- url     : https://prove2.me/theorems/4dfaa7a9-6af3-586b-89b6-b350406a15f5

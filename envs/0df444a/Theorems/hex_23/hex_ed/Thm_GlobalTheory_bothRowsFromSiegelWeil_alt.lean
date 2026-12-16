@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_ed.Thm_GlobalTheory_bothRowsFromSiegelWeil_alt
 -- name    : GlobalTheory.bothRowsFromSiegelWeil_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T13:36:42.598144+00:00
 -- url     : https://prove2.me/theorems/23ed6f6b-a4ba-5c46-ab71-320d67a0d53c

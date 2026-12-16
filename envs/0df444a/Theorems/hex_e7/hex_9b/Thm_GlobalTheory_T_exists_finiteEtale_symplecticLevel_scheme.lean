@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_9b.Thm_GlobalTheory_T_exists_finiteEtale_symplecticLevel_scheme
 -- name    : GlobalTheory.T.exists_finiteEtale_symplecticLevel_scheme
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:59:38.598843+00:00
 -- url     : https://prove2.me/theorems/e79be88c-256d-5e2d-9d7a-9a580f197eca

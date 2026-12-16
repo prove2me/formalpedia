@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_fd.Thm_GlobalTheory_VacTranslate_psi_four_eq_one
 -- name    : GlobalTheory.VacTranslate.psi_four_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T16:09:14.426817+00:00
 -- url     : https://prove2.me/theorems/7ffd5734-6e4d-56a4-bb5b-9e66d4d3678a

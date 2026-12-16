@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_41.Thm_GlobalTheory_powerSeries_dvd_of_sum_bounded
 -- name    : GlobalTheory.powerSeries_dvd_of_sum_bounded
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T16:12:38.674607+00:00
 -- url     : https://prove2.me/theorems/4e41a2e8-02ee-580c-b027-19b42e81e041

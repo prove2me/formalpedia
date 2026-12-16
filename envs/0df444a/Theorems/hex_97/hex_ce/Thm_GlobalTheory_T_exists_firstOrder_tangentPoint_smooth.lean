@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_ce.Thm_GlobalTheory_T_exists_firstOrder_tangentPoint_smooth
 -- name    : GlobalTheory.T.exists_firstOrder_tangentPoint_smooth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:59:32.614505+00:00
 -- url     : https://prove2.me/theorems/97ce69c2-1ce3-5531-a048-bc0b519b1676

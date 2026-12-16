@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_cf.Thm_GlobalTheory_Mum_Conj_mTw_comp_mTw_left
 -- name    : GlobalTheory.Mum.Conj.mTw_comp_mTw_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:38:52.552705+00:00
 -- url     : https://prove2.me/theorems/d5cfb2f0-12bf-5fe6-bbf8-bdb6d9732771

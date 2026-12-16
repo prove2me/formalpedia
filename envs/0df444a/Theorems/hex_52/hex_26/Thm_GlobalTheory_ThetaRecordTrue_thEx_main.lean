@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_26.Thm_GlobalTheory_ThetaRecordTrue_thEx_main
 -- name    : GlobalTheory.ThetaRecordTrue.thEx_main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T13:45:53.631853+00:00
 -- url     : https://prove2.me/theorems/5226a4b9-a3ad-5556-a512-51f0d6f1ff04

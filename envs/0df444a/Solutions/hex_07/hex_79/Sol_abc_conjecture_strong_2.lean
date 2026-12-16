@@ -1,10 +1,8 @@
 -- Prove2me | solution 2 for abc_conjecture_strong
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @domodus
 -- created : 2026-12-12T21:07:22.20072+00:00
 -- url     : https://prove2.me/submissions/e72196ff-693b-4558-b3a2-99f2172eb59e
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Theorems.hex_b6.hex_53.Thm_abc_conjecture
 

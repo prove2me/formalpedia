@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_39.Thm_GlobalTheory_ThetaShift_exists_morphism_affine_cover
 -- name    : GlobalTheory.ThetaShift.exists_morphism_affine_cover
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:36:03.283886+00:00
 -- url     : https://prove2.me/theorems/1d39f7a5-6a36-5e7e-8332-e3eb7fa2e8db

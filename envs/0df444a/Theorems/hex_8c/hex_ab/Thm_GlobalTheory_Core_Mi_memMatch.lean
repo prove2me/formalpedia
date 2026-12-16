@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_ab.Thm_GlobalTheory_Core_Mi_memMatch
 -- name    : GlobalTheory.Core.Mi.memMatch
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T15:26:54.625318+00:00
 -- url     : https://prove2.me/theorems/8cab32e0-59f3-5fdc-bb75-7399b9b5dfca

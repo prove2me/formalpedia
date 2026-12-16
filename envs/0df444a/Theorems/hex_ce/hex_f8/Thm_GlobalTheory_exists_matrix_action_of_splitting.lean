@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_f8.Thm_GlobalTheory_exists_matrix_action_of_splitting
 -- name    : GlobalTheory.exists_matrix_action_of_splitting
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T23:04:25.490034+00:00
 -- url     : https://prove2.me/theorems/cef8d575-0b63-552e-aee5-86fbf0cb740c

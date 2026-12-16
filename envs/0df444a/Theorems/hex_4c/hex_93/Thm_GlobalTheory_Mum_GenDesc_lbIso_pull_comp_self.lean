@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_93.Thm_GlobalTheory_Mum_GenDesc_lbIso_pull_comp_self
 -- name    : GlobalTheory.Mum.GenDesc.lbIso_pull_comp_self
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:56:04.141355+00:00
 -- url     : https://prove2.me/theorems/4c936fd9-caf4-5a52-93a1-b0b30212000f

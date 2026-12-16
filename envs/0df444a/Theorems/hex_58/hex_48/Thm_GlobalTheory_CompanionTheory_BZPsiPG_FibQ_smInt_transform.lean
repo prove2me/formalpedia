@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_48.Thm_GlobalTheory_CompanionTheory_BZPsiPG_FibQ_smInt_transform
 -- name    : GlobalTheory.CompanionTheory.BZPsiPG.FibQ.smInt_transform
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:33:49.203799+00:00
 -- url     : https://prove2.me/theorems/584891b3-6d3e-5f58-906e-62f12e28f2d9

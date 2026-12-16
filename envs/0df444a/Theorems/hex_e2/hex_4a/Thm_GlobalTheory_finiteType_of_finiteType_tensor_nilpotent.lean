@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_4a.Thm_GlobalTheory_finiteType_of_finiteType_tensor_nilpotent
 -- name    : GlobalTheory.finiteType_of_finiteType_tensor_nilpotent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:57:57.85462+00:00
 -- url     : https://prove2.me/theorems/e24a84e1-596b-5000-9025-c48bcf71a4f2

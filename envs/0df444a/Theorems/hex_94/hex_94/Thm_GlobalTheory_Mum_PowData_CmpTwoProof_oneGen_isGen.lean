@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_94.Thm_GlobalTheory_Mum_PowData_CmpTwoProof_oneGen_isGen
 -- name    : GlobalTheory.Mum.PowData.CmpTwoProof.oneGen_isGen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:13:41.436916+00:00
 -- url     : https://prove2.me/theorems/94941728-0657-5902-8ebb-266ba5ba4bab

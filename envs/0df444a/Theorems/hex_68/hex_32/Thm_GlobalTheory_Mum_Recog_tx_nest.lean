@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_32.Thm_GlobalTheory_Mum_Recog_tx_nest
 -- name    : GlobalTheory.Mum.Recog.tx_nest
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:26:32.204947+00:00
 -- url     : https://prove2.me/theorems/683204ec-524b-5765-a3eb-f7773bcbbef4

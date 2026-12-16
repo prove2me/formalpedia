@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_d6.Thm_WeakGoldbach_ternary_goldbach_primes_large_range
 -- name    : WeakGoldbach.ternary_goldbach_primes_large_range
--- status  : Open
+-- status  : Proved
 -- author  : @Eyal1990
 -- created : 2026-09-25T14:23:20.001312+00:00
 -- url     : https://prove2.me/theorems/5ed6ca66-6b6e-4509-a719-3ceb0a0d00d6

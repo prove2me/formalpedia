@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_fa.Thm_GlobalTheory_T_movedWeilVacuum_eq_vacuum_of_movedLattices
 -- name    : GlobalTheory.T.movedWeilVacuum_eq_vacuum_of_movedLattices
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T05:09:48.094272+00:00
 -- url     : https://prove2.me/theorems/71faa914-f06b-56c4-bd38-f7b145398dcb

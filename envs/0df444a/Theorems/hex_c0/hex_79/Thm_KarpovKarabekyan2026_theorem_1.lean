@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_79.Thm_KarpovKarabekyan2026_theorem_1
 -- name    : KarpovKarabekyan2026.theorem_1
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-15T15:42:13.54137+00:00
 -- url     : https://prove2.me/theorems/c079a878-7eca-5cf9-bbb2-b8e3f20279b0

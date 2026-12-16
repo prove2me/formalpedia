@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_28.Thm_GlobalTheory_Mum_cube_step
 -- name    : GlobalTheory.Mum.cube_step
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T09:33:18.337323+00:00
 -- url     : https://prove2.me/theorems/65286a47-37a9-5161-9c61-db58b14a7b25

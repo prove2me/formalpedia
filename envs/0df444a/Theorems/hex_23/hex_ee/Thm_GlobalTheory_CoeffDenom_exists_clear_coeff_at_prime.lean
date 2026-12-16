@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_ee.Thm_GlobalTheory_CoeffDenom_exists_clear_coeff_at_prime
 -- name    : GlobalTheory.CoeffDenom.exists_clear_coeff_at_prime
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:36:51.322952+00:00
 -- url     : https://prove2.me/theorems/23ee8e4b-3319-5d4e-866c-7dc1d2eeb2d7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_f3.Thm_GlobalTheory_MovedVac_latMove
 -- name    : GlobalTheory.MovedVac.latMove
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:26:46.951481+00:00
 -- url     : https://prove2.me/theorems/33f3829c-7e91-5152-bc23-9f308cfc126d

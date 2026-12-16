@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_e8.Thm_GlobalTheory_T_latticeLink_of_surviving_simple_subquotient
 -- name    : GlobalTheory.T.latticeLink_of_surviving_simple_subquotient
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T15:41:34.027696+00:00
 -- url     : https://prove2.me/theorems/4fe8f7eb-780c-546d-b504-1366402959c8

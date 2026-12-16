@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_27.Thm_GlobalTheory_Mum_Two_fsEval_add
 -- name    : GlobalTheory.Mum.Two.fsEval_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:36:53.975511+00:00
 -- url     : https://prove2.me/theorems/3c27ee1a-2dc8-5e77-a2f0-619cda34af84

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_c2.Thm_GlobalTheory_Mum_UnitValuedLeadingSection_gm_top_unit
 -- name    : GlobalTheory.Mum.UnitValuedLeadingSection.gm_top_unit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:39:07.143202+00:00
 -- url     : https://prove2.me/theorems/07c2b4a0-7441-59a4-a52e-9e25428c2d2f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_41.Thm_GlobalTheory_IntCuspLat_fullLat_of_lawsM
 -- name    : GlobalTheory.IntCuspLat.fullLat_of_lawsM
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T15:49:40.650729+00:00
 -- url     : https://prove2.me/theorems/4d4169fe-4e79-501e-a576-06beadd59c20

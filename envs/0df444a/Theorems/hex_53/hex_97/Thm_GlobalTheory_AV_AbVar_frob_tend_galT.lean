@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_97.Thm_GlobalTheory_AV_AbVar_frob_tend_galT
 -- name    : GlobalTheory.AV.AbVar.frob_tend_galT
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:43:55.830166+00:00
 -- url     : https://prove2.me/theorems/5397d499-7f86-53a3-b14f-4ce6c0b40122

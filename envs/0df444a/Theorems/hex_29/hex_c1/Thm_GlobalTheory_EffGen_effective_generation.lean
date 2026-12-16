@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_c1.Thm_GlobalTheory_EffGen_effective_generation
 -- name    : GlobalTheory.EffGen.effective_generation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T22:30:25.205095+00:00
 -- url     : https://prove2.me/theorems/29c1431d-d1e2-55e8-9303-065e500be8f4

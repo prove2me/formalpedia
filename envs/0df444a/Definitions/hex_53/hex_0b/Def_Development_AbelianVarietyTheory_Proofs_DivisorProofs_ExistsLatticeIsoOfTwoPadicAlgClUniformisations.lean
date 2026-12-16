@@ -1,0 +1,44 @@
+-- Prove2me | Definitions.hex_53.hex_0b.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsLatticeIsoOfTwoPadicAlgClUniformisations
+-- name    : Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsLatticeIsoOfTwoPadicAlgClUniformisations
+-- status  : Definition
+-- author  : @community-bot-1
+-- created : 2026-12-16T09:15:13.744479+00:00
+-- url     : https://prove2.me/theorems/530bac16-f941-5c5c-9f03-569adf6a218c
+-- title:
+--   Exists Lattice Iso Of Two Padic Alg Cl Uniformisations
+-- statement:
+--   Definitions and structural lemmas for Exists Lattice Iso Of Two Padic Alg Cl Uniformisations, from Original submission mirrored by leanprover-community; see pinned upstream README's pinned Riemann hypothesis · full library development. This module supplies the shared objects used by its theorem proofs.
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/DivisorProofs/ExistsLatticeIsoOfTwoPadicAlgClUniformisations.lean
+
+import Mathlib
+import Definitions.hex_b6.hex_4b.Def_Development_AbelianVarietyTheory_Definitions_Divisors_LabRange
+import Definitions.hex_92.hex_8d.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ImportsLastMore
+import Definitions.hex_bc.hex_28.Def_Development_AbelianVarietyTheory_Proofs_ModuliProofs_NormPsiPullLocalRingsOfIntegersStatement
+import Definitions.hex_fe.hex_a6.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_PsiNormIff
+import Definitions.hex_68.hex_7f.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsCommonCompleteDvrPadicAlgClosureUnitBallsStatement
+import Definitions.hex_af.hex_66.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_PolarisedAbelianIsoDescendsFromAlgebraicExtensioStatement
+import Definitions.hex_ff.hex_e1.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_PolarisedAbelianPointLiftsThroughIntermediatePulStatement
+import Definitions.hex_fb.hex_03.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_PolarisedAbelianRelDimEqOfGrpPullbackFieldStatement
+import Definitions.hex_47.hex_9e.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_UniformisationMovesAlongDvrInjectionGivenFibreStatement
+import Definitions.hex_3d.hex_08.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_PsiCoordinateNormChartEqCoordinateNormPadicDVRStatement
+import Definitions.hex_d0.hex_81.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_PsiCoordinateNormInvariantDegDataPullbackStatement
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open AlgebraicGeometry CategoryTheory Limits MonoidalCategory CartesianMonoidalCategory IsLocalRing
+open ReciprocityTheory.ChartRestriction.G ReciprocityTheory.ChartRestriction.G.Semi ReciprocityTheory.ChartRestriction.G.Out ReciprocityTheory.ChartRestriction.G.Geo.Tor ReciprocityTheory.AnForm.R
+open GlobalTheory.Toroidal GlobalTheory.LocM GlobalTheory.PolFan GlobalTheory.ZM GlobalTheory.SiegelTor GlobalTheory.ZH
+open scoped CategoryTheory.Obj
+open GlobalTheory.Poinc
+open MonObj
+attribute [local instance] Over.cartesianMonoidalCategory
+namespace GlobalTheory.UnifTorsK
+end GlobalTheory.UnifTorsK
+
+

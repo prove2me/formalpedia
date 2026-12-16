@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_1b.Thm_GlobalTheory_Unf_EvalInv_ker_jac
 -- name    : GlobalTheory.Unf.EvalInv.ker_jac
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T09:27:36.646979+00:00
 -- url     : https://prove2.me/theorems/ee1b541d-994d-5e4a-8c0f-bf6bc26c3180

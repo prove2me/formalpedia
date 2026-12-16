@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_10.Thm_GlobalTheory_T_bigRoute_kernel_integrableOn_unitary_quotient
 -- name    : GlobalTheory.T.bigRoute_kernel_integrableOn_unitary_quotient
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-11T05:10:52.863531+00:00
 -- url     : https://prove2.me/theorems/93103d09-b7a4-5d27-a509-b1a1d5929021

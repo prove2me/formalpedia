@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_a4.Thm_GlobalTheory_Mum_SymDesc_exists_sym_pull
 -- name    : GlobalTheory.Mum.SymDesc.exists_sym_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:23:49.99448+00:00
 -- url     : https://prove2.me/theorems/dba48c12-0063-51b3-95ab-b776c60fda40

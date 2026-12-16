@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_4c.Thm_GlobalTheory_Mum_FibreTheta_pow_homMk
 -- name    : GlobalTheory.Mum.FibreTheta.pow_homMk
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:59:43.313591+00:00
 -- url     : https://prove2.me/theorems/f24cdfc2-f278-5c09-a068-1f5571e846db

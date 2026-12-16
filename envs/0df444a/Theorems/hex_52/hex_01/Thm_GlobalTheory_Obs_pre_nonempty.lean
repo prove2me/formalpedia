@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_01.Thm_GlobalTheory_Obs_pre_nonempty
 -- name    : GlobalTheory.Obs.pre_nonempty
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:35:15.246937+00:00
 -- url     : https://prove2.me/theorems/52012b1e-e33e-51ec-8dc6-c94b09ec3f75

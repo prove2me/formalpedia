@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_91.Thm_GlobalTheory_Mem_Col2_AdLift_exists_lift
 -- name    : GlobalTheory.Mem.Col2.AdLift.exists_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T16:51:55.172468+00:00
 -- url     : https://prove2.me/theorems/e991f68b-d3db-591f-9703-715742f9cd91

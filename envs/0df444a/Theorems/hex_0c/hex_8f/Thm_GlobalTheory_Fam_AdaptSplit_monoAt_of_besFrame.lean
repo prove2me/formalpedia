@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_8f.Thm_GlobalTheory_Fam_AdaptSplit_monoAt_of_besFrame
 -- name    : GlobalTheory.Fam.AdaptSplit.monoAt_of_besFrame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:48:23.492614+00:00
 -- url     : https://prove2.me/theorems/0c8f2396-ebbd-5cec-8383-a5c796fddd09

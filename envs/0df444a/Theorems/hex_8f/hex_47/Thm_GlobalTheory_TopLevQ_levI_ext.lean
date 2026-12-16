@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_47.Thm_GlobalTheory_TopLevQ_levI_ext
 -- name    : GlobalTheory.TopLevQ.levI_ext
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T17:21:58.68266+00:00
 -- url     : https://prove2.me/theorems/8f472fec-eb15-51e1-badd-3b59bde830ad

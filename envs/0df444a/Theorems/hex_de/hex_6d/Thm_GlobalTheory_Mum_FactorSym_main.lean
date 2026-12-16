@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_6d.Thm_GlobalTheory_Mum_FactorSym_main
 -- name    : GlobalTheory.Mum.FactorSym.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T05:11:44.440332+00:00
 -- url     : https://prove2.me/theorems/de6d817b-75aa-5e64-a1a7-c49094662c87

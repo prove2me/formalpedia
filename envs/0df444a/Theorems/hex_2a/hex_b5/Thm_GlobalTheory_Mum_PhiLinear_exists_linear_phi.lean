@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_b5.Thm_GlobalTheory_Mum_PhiLinear_exists_linear_phi
 -- name    : GlobalTheory.Mum.PhiLinear.exists_linear_phi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:21:02.449592+00:00
 -- url     : https://prove2.me/theorems/2ab50d79-66cc-54f0-a4b1-04bf6fd69d3e

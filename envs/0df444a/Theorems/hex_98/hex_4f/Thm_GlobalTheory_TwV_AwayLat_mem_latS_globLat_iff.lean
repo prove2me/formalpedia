@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_4f.Thm_GlobalTheory_TwV_AwayLat_mem_latS_globLat_iff
 -- name    : GlobalTheory.TwV.AwayLat.mem_latS_globLat_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T17:08:06.31459+00:00
 -- url     : https://prove2.me/theorems/984ffcbb-44c8-508e-803f-4ac3095644f1

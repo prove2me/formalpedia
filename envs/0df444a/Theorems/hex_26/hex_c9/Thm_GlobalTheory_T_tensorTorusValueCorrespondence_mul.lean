@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_c9.Thm_GlobalTheory_T_tensorTorusValueCorrespondence_mul
 -- name    : GlobalTheory.T.tensorTorusValueCorrespondence_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:09:34.58781+00:00
 -- url     : https://prove2.me/theorems/26c9cc66-cb0e-5e24-ab75-f31d310af4c5

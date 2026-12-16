@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_e5.Thm_GlobalTheory_Mum_ClosedFibreInj_closedFibre_inj
 -- name    : GlobalTheory.Mum.ClosedFibreInj.closedFibre_inj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:31:48.550722+00:00
 -- url     : https://prove2.me/theorems/cde53685-dc18-5594-b34c-07e0292c234e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_e3.Thm_RootFieldNumerics_FV_stalk_model
 -- name    : RootFieldNumerics.FV.stalk_model
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T13:40:53.886145+00:00
 -- url     : https://prove2.me/theorems/24e35307-e5ca-5e5b-9d6c-5a625399f2be

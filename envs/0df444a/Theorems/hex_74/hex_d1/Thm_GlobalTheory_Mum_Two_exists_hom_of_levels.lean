@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_d1.Thm_GlobalTheory_Mum_Two_exists_hom_of_levels
 -- name    : GlobalTheory.Mum.Two.exists_hom_of_levels
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:38:38.755118+00:00
 -- url     : https://prove2.me/theorems/74d1b61a-ba47-52d0-9683-c01b0c9eb299

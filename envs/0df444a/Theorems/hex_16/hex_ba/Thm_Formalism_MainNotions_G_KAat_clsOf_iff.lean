@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_ba.Thm_Formalism_MainNotions_G_KAat_clsOf_iff
 -- name    : Formalism.MainNotions.G.KAat.clsOf_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:42:49.830992+00:00
 -- url     : https://prove2.me/theorems/16bae109-c7b9-50e5-aff6-e4bf580735a7

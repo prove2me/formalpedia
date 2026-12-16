@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_15.Thm_GlobalTheory_Mum_TensAct_act_ring
 -- name    : GlobalTheory.Mum.TensAct.act_ring
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:23:09.750611+00:00
 -- url     : https://prove2.me/theorems/8b15bfef-e8e5-5cb2-9e46-a04bdbb2952d

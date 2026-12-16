@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_c6.Thm_GlobalTheory_CompatLim_norm_sub_le_of_dvd
 -- name    : GlobalTheory.CompatLim.norm_sub_le_of_dvd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:45:23.16986+00:00
 -- url     : https://prove2.me/theorems/a9c672f6-6ddc-5cd8-9f88-a5ed656bc260

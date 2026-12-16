@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_12.Thm_GlobalTheory_LKGeo_LatDiv_extF_tmul
 -- name    : GlobalTheory.LKGeo.LatDiv.extF_tmul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:40:17.668217+00:00
 -- url     : https://prove2.me/theorems/2d12c231-f5f9-558e-9c70-4722c2a3aeb5

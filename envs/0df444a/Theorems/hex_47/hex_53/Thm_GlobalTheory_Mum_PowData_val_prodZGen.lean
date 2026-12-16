@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_53.Thm_GlobalTheory_Mum_PowData_val_prodZGen
 -- name    : GlobalTheory.Mum.PowData.val_prodZGen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:24:55.530875+00:00
 -- url     : https://prove2.me/theorems/47539071-5516-5124-87e8-c49b2660800d

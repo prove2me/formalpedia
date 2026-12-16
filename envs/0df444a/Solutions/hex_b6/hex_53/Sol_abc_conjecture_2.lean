@@ -1,10 +1,8 @@
 -- Prove2me | solution 2 for abc_conjecture
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @loader3229
 -- created : 2026-12-13T01:51:46.50632+00:00
 -- url     : https://prove2.me/submissions/aae96e7b-8508-4665-9573-51e3f8ad248b
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Mathlib
 import Theorems.hex_df.hex_cf.Thm_IutABC_abc_conjecture

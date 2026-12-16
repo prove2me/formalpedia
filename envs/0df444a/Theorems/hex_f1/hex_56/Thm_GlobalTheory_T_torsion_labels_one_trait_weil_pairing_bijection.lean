@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_56.Thm_GlobalTheory_T_torsion_labels_one_trait_weil_pairing_bijection
 -- name    : GlobalTheory.T.torsion_labels_one_trait_weil_pairing_bijection
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T03:15:28.648807+00:00
 -- url     : https://prove2.me/theorems/f15615ae-650b-5f33-a8f0-6b07b5b68fe3

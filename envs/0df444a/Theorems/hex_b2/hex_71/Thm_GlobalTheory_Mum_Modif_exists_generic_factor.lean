@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_71.Thm_GlobalTheory_Mum_Modif_exists_generic_factor
 -- name    : GlobalTheory.Mum.Modif.exists_generic_factor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:16:59.92049+00:00
 -- url     : https://prove2.me/theorems/b27183a3-5e9b-563f-b147-1da5498ba041

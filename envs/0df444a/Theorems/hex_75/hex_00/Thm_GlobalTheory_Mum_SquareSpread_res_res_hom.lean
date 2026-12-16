@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_00.Thm_GlobalTheory_Mum_SquareSpread_res_res_hom
 -- name    : GlobalTheory.Mum.SquareSpread.res_res_hom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:23:03.681211+00:00
 -- url     : https://prove2.me/theorems/7500b0cc-1b1a-57fe-bbcb-8f6b59238480

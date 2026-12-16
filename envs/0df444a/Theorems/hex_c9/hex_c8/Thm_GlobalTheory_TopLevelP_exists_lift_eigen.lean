@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_c8.Thm_GlobalTheory_TopLevelP_exists_lift_eigen
 -- name    : GlobalTheory.TopLevelP.exists_lift_eigen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T12:01:03.620916+00:00
 -- url     : https://prove2.me/theorems/c9c86e6e-7e72-5fa3-9556-609273371796

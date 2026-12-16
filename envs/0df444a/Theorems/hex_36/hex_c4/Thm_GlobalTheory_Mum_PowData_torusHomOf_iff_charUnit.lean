@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_c4.Thm_GlobalTheory_Mum_PowData_torusHomOf_iff_charUnit
 -- name    : GlobalTheory.Mum.PowData.torusHomOf_iff_charUnit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:15:35.411108+00:00
 -- url     : https://prove2.me/theorems/36c456ca-1fca-506a-8e44-79afa95c8d4b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_47.Thm_GlobalTheory_T_lie_metric_height_bound
 -- name    : GlobalTheory.T.lie_metric_height_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T13:13:21.965812+00:00
 -- url     : https://prove2.me/theorems/4447ed47-60ea-5c61-8de2-d8508b765f98

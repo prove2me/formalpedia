@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_0e.Thm_GlobalTheory_Mum_PushCub_face2
 -- name    : GlobalTheory.Mum.PushCub.face2
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:22:59.540867+00:00
 -- url     : https://prove2.me/theorems/460ec5cd-3909-5542-a4cb-f5394c57a9a3

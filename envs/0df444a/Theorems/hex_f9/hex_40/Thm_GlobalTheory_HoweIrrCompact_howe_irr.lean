@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_40.Thm_GlobalTheory_HoweIrrCompact_howe_irr
 -- name    : GlobalTheory.HoweIrrCompact.howe_irr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T10:17:17.188052+00:00
 -- url     : https://prove2.me/theorems/f940faa2-83f3-55e2-a917-c08917d1046a

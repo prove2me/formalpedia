@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_13.Thm_GlobalTheory_Mum_RatConst_gs_stalk
 -- name    : GlobalTheory.Mum.RatConst.gs_stalk
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:27:42.717605+00:00
 -- url     : https://prove2.me/theorems/9613ba09-0f35-522a-9fc3-05ab3aaf2866

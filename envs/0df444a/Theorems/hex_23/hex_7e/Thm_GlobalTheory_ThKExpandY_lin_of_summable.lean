@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_7e.Thm_GlobalTheory_ThKExpandY_lin_of_summable
 -- name    : GlobalTheory.ThKExpandY.lin_of_summable
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T17:09:45.825723+00:00
 -- url     : https://prove2.me/theorems/237ea5d8-ce45-550b-8ff0-e8b4339f1155

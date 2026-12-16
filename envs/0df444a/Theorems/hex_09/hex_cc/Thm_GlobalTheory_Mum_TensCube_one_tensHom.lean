@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_cc.Thm_GlobalTheory_Mum_TensCube_one_tensHom
 -- name    : GlobalTheory.Mum.TensCube.one_tensHom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:24:27.417553+00:00
 -- url     : https://prove2.me/theorems/09cc97c8-e8b8-529b-b3f5-6e820f6017f5

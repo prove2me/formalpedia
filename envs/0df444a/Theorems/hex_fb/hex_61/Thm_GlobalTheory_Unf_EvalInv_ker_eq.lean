@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_61.Thm_GlobalTheory_Unf_EvalInv_ker_eq
 -- name    : GlobalTheory.Unf.EvalInv.ker_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T09:26:13.378244+00:00
 -- url     : https://prove2.me/theorems/fb615e2d-dc18-5d98-bf50-6fe0733dacb8

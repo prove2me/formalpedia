@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_ed.Thm_GlobalTheory_MiTop_MoveZ_unif_ratio
 -- name    : GlobalTheory.MiTop.MoveZ.unif_ratio
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T17:37:14.23793+00:00
 -- url     : https://prove2.me/theorems/0fed011b-0a86-58db-ba37-e54e8743d694

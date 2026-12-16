@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_67.Thm_Formalism_L2_KerInert_SecondKernelHermitian_subst_lin
 -- name    : Formalism.L2.KerInert.SecondKernelHermitian.subst_lin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:45:20.95358+00:00
 -- url     : https://prove2.me/theorems/c367016b-bedb-5e89-b5d6-a98704cf55f3

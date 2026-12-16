@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_9f.Thm_GlobalTheory_WeilEisConv_weilEisensteinSiegelConvergence
 -- name    : GlobalTheory.WeilEisConv.weilEisensteinSiegelConvergence
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T09:22:36.485136+00:00
 -- url     : https://prove2.me/theorems/8e9fd4ed-b3d7-5354-afab-75487314548e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_c1.Thm_GlobalTheory_Mum_SecBZeroBpf_c_zero
 -- name    : GlobalTheory.Mum.SecBZeroBpf.c_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:23:45.37993+00:00
 -- url     : https://prove2.me/theorems/02c1a183-d25d-51a9-a29d-ae4e0f80a26e

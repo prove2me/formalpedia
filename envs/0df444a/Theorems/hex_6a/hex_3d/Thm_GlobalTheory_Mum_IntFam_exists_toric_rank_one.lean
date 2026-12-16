@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_3d.Thm_GlobalTheory_Mum_IntFam_exists_toric_rank_one
 -- name    : GlobalTheory.Mum.IntFam.exists_toric_rank_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:57:10.815665+00:00
 -- url     : https://prove2.me/theorems/6a3d82ed-3e7a-5dfe-b287-232d67eb93cd

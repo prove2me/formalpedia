@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_92.Thm_GlobalTheory_Mum_RatConst_mem_range_of_tmul_eq
 -- name    : GlobalTheory.Mum.RatConst.mem_range_of_tmul_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:19:22.431003+00:00
 -- url     : https://prove2.me/theorems/8a92c450-a4f1-540f-bae6-3badd9025e8a

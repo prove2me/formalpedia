@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_7c.Thm_GlobalTheory_Mum_Two_WeilCmp_AddFst_cmp_add_fst
 -- name    : GlobalTheory.Mum.Two.WeilCmp.AddFst.cmp_add_fst
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:40:20.186316+00:00
 -- url     : https://prove2.me/theorems/707c2273-0c92-53ba-ba38-ac7ae5bf62a0

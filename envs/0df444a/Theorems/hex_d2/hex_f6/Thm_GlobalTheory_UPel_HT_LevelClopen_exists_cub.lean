@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_f6.Thm_GlobalTheory_UPel_HT_LevelClopen_exists_cub
 -- name    : GlobalTheory.UPel.HT.LevelClopen.exists_cub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T23:04:09.631697+00:00
 -- url     : https://prove2.me/theorems/d2f6befa-4ca1-539c-b5e8-93540c21a602

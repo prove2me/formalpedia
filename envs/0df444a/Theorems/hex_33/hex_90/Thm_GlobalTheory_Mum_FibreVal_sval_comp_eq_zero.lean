@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_90.Thm_GlobalTheory_Mum_FibreVal_sval_comp_eq_zero
 -- name    : GlobalTheory.Mum.FibreVal.sval_comp_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:56:20.672285+00:00
 -- url     : https://prove2.me/theorems/33906d27-fbaa-5113-8745-00b2cc762ee6

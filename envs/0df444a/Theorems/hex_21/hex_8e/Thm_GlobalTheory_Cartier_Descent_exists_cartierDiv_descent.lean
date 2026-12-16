@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_8e.Thm_GlobalTheory_Cartier_Descent_exists_cartierDiv_descent
 -- name    : GlobalTheory.Cartier.Descent.exists_cartierDiv_descent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T16:43:06.488696+00:00
 -- url     : https://prove2.me/theorems/218e6d6e-1d4f-5e41-97df-845353cec686

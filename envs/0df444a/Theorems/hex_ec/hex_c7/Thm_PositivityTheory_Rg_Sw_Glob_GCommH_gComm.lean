@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_c7.Thm_PositivityTheory_Rg_Sw_Glob_GCommH_gComm
 -- name    : PositivityTheory.Rg.Sw.Glob.GCommH.gComm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T10:18:51.846921+00:00
 -- url     : https://prove2.me/theorems/ecc74d0d-5289-56d9-927a-c6f6adf8620a

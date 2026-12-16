@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_29.Thm_GlobalTheory_Mum_Two_ActPull_nrm_unique
 -- name    : GlobalTheory.Mum.Two.ActPull.nrm_unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:42:06.5941+00:00
 -- url     : https://prove2.me/theorems/9c299249-e1d5-59e0-9927-039de16efac0

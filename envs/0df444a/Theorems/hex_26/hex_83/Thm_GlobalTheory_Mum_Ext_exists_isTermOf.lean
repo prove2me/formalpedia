@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_83.Thm_GlobalTheory_Mum_Ext_exists_isTermOf
 -- name    : GlobalTheory.Mum.Ext.exists_isTermOf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:51:34.727706+00:00
 -- url     : https://prove2.me/theorems/26833caa-45bd-5a73-b2e7-b36f4d1ecc0d

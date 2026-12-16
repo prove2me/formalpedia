@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_de.Thm_GlobalTheory_Mum_TraitRescale_scal_one
 -- name    : GlobalTheory.Mum.TraitRescale.scal_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:39:27.579523+00:00
 -- url     : https://prove2.me/theorems/5ade3c54-f57f-5bed-bc2f-f15b44c714b4

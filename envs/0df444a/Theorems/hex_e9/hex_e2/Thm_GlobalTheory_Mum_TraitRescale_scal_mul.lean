@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_e2.Thm_GlobalTheory_Mum_TraitRescale_scal_mul
 -- name    : GlobalTheory.Mum.TraitRescale.scal_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:38:36.980696+00:00
 -- url     : https://prove2.me/theorems/e9e258c8-7552-5c00-8ec7-a57d5dfc4c38

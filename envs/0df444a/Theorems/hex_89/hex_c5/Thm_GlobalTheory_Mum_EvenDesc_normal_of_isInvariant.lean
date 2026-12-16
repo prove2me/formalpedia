@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_c5.Thm_GlobalTheory_Mum_EvenDesc_normal_of_isInvariant
 -- name    : GlobalTheory.Mum.EvenDesc.normal_of_isInvariant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:58:46.025481+00:00
 -- url     : https://prove2.me/theorems/89c5a5ba-a5c1-5cf8-9eb1-9bde3943e4c5

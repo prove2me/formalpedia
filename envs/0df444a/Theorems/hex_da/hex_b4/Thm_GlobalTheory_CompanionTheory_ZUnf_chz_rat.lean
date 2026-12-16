@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_b4.Thm_GlobalTheory_CompanionTheory_ZUnf_chz_rat
 -- name    : GlobalTheory.CompanionTheory.ZUnf.chz_rat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:56:32.291064+00:00
 -- url     : https://prove2.me/theorems/dab45b63-8a20-5a8a-a164-8d96524caed2

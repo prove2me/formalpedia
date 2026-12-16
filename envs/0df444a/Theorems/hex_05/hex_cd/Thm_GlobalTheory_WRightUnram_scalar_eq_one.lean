@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_cd.Thm_GlobalTheory_WRightUnram_scalar_eq_one
 -- name    : GlobalTheory.WRightUnram.scalar_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T10:21:03.058035+00:00
 -- url     : https://prove2.me/theorems/05cdd2ef-d967-5e0e-ae6b-fba455d528c3

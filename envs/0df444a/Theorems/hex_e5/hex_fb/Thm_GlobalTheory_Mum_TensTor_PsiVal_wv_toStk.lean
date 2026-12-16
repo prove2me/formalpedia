@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_fb.Thm_GlobalTheory_Mum_TensTor_PsiVal_wv_toStk
 -- name    : GlobalTheory.Mum.TensTor.PsiVal.wv_toStk
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:32:42.664558+00:00
 -- url     : https://prove2.me/theorems/e5fb2452-0121-5501-9f7c-d4e41588ed89

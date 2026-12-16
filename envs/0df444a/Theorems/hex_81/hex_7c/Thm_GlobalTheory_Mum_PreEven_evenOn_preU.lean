@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_7c.Thm_GlobalTheory_Mum_PreEven_evenOn_preU
 -- name    : GlobalTheory.Mum.PreEven.evenOn_preU
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:15:56.704912+00:00
 -- url     : https://prove2.me/theorems/817c52a1-5855-59a9-a976-bac4a8edd9b6

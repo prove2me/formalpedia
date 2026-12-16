@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_8b.Thm_GlobalTheory_Mum_Two_WeilCmp_AddFst_prod_pair
 -- name    : GlobalTheory.Mum.Two.WeilCmp.AddFst.prod_pair
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:43:21.890923+00:00
 -- url     : https://prove2.me/theorems/0f8b22c6-7e96-5e80-9943-617d85ccca28

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_f8.Thm_GlobalTheory_TorusRM_lbIso_lam_pull_of_selfAdjoint
 -- name    : GlobalTheory.TorusRM.lbIso_lam_pull_of_selfAdjoint
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:35:18.660902+00:00
 -- url     : https://prove2.me/theorems/37f80c90-5b01-5602-ba22-c63a61d11774

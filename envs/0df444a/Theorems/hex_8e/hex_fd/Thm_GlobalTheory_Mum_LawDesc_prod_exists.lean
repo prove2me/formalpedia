@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_fd.Thm_GlobalTheory_Mum_LawDesc_prod_exists
 -- name    : GlobalTheory.Mum.LawDesc.prod_exists
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:18:19.757008+00:00
 -- url     : https://prove2.me/theorems/8efdf48d-d2b7-5ddb-85c9-c9ec5809dfd1

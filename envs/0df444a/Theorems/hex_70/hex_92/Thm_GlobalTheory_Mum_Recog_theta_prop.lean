@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_92.Thm_GlobalTheory_Mum_Recog_theta_prop
 -- name    : GlobalTheory.Mum.Recog.theta_prop
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:18:07.359647+00:00
 -- url     : https://prove2.me/theorems/70927d43-cf35-5806-8698-9d0753df67cb

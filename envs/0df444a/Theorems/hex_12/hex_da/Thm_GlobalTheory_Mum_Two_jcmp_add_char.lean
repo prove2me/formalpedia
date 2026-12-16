@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_da.Thm_GlobalTheory_Mum_Two_jcmp_add_char
 -- name    : GlobalTheory.Mum.Two.jcmp_add_char
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:38:35.679403+00:00
 -- url     : https://prove2.me/theorems/12daefcc-f901-5948-b0e5-e06444763d35

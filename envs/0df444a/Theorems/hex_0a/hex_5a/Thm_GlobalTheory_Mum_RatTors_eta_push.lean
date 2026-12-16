@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_5a.Thm_GlobalTheory_Mum_RatTors_eta_push
 -- name    : GlobalTheory.Mum.RatTors.eta_push
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:23:56.02648+00:00
 -- url     : https://prove2.me/theorems/0a5a5023-df94-59da-825f-3dfd25e3df9c

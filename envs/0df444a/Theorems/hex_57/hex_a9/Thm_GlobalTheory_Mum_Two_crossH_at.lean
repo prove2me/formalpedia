@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_a9.Thm_GlobalTheory_Mum_Two_crossH_at
 -- name    : GlobalTheory.Mum.Two.crossH_at
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:38:30.448813+00:00
 -- url     : https://prove2.me/theorems/57a93f94-364a-5625-9399-5c8693736a33

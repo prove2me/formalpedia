@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_4a.Thm_GlobalTheory_Mum_LBDesc_descend
 -- name    : GlobalTheory.Mum.LBDesc.descend
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:57:03.90388+00:00
 -- url     : https://prove2.me/theorems/324a9eac-bc19-50d2-b823-3a6d24402899

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_e1.Thm_GlobalTheory_PDForm_homotopy_identity
 -- name    : GlobalTheory.PDForm.homotopy_identity
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T15:58:12.223997+00:00
 -- url     : https://prove2.me/theorems/20e1b501-2e11-55c2-b766-a369e5ac45bf

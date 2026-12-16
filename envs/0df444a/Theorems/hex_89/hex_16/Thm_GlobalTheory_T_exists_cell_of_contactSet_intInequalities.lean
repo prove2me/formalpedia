@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_16.Thm_GlobalTheory_T_exists_cell_of_contactSet_intInequalities
 -- name    : GlobalTheory.T.exists_cell_of_contactSet_intInequalities
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:58:38.925829+00:00
 -- url     : https://prove2.me/theorems/89162083-e654-5140-888f-00d52da661eb

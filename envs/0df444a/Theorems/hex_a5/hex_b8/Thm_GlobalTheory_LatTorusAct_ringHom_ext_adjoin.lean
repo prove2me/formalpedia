@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_b8.Thm_GlobalTheory_LatTorusAct_ringHom_ext_adjoin
 -- name    : GlobalTheory.LatTorusAct.ringHom_ext_adjoin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:09:36.849495+00:00
 -- url     : https://prove2.me/theorems/a5b82872-d1ec-5d6b-a509-af0b0412ce8e

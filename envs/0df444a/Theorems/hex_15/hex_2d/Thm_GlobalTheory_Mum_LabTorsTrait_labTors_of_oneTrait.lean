@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_2d.Thm_GlobalTheory_Mum_LabTorsTrait_labTors_of_oneTrait
 -- name    : GlobalTheory.Mum.LabTorsTrait.labTors_of_oneTrait
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:10:17.236686+00:00
 -- url     : https://prove2.me/theorems/152dc440-54df-52e8-bb2a-6cf34d7a5512

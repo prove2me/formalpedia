@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_95.Thm_PositivityTheory_Rg_Rsw_L_wMaj
 -- name    : PositivityTheory.Rg.Rsw.L.wMaj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T12:00:08.239324+00:00
 -- url     : https://prove2.me/theorems/959546ec-8876-5b59-98f1-2e26d897b20e

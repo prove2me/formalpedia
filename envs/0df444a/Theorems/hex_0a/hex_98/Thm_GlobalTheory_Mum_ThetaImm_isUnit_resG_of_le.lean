@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_98.Thm_GlobalTheory_Mum_ThetaImm_isUnit_resG_of_le
 -- name    : GlobalTheory.Mum.ThetaImm.isUnit_resG_of_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:37:27.722482+00:00
 -- url     : https://prove2.me/theorems/0a98d22d-68d4-54d3-8923-76c337868f6f

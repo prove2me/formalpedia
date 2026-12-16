@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_d2.Thm_GlobalTheory_Mum_AdicSum_exists_adic_sum
 -- name    : GlobalTheory.Mum.AdicSum.exists_adic_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:28:38.870172+00:00
 -- url     : https://prove2.me/theorems/87d282ef-3d07-5995-b626-1c754353fe63

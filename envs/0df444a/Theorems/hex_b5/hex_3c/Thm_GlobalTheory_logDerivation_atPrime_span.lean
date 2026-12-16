@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_3c.Thm_GlobalTheory_logDerivation_atPrime_span
 -- name    : GlobalTheory.logDerivation_atPrime_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T17:07:31.293333+00:00
 -- url     : https://prove2.me/theorems/b53cdff8-ab98-533a-bd57-d60bce3418a2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_ff.Thm_GlobalTheory_Mum_PowData_prodZGen_isGen
 -- name    : GlobalTheory.Mum.PowData.prodZGen_isGen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:14:14.274783+00:00
 -- url     : https://prove2.me/theorems/a9ff0ff5-d35d-5087-98e1-fbc3296b8161

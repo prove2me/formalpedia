@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_af.Thm_GlobalTheory_PlaceSplitPt_int_iff
 -- name    : GlobalTheory.PlaceSplitPt.int_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T15:48:49.395128+00:00
 -- url     : https://prove2.me/theorems/6bafeb19-8faf-5d05-8991-9cd8a8535a8e

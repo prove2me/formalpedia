@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_79.Thm_GlobalTheory_Mum_UpAct_secMap_eq
 -- name    : GlobalTheory.Mum.UpAct.secMap_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:43:25.950668+00:00
 -- url     : https://prove2.me/theorems/69796598-b423-5b0b-a41f-44e4d6e059b1

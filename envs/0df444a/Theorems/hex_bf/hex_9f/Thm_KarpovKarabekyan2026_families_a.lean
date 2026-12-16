@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_9f.Thm_KarpovKarabekyan2026_families_a
 -- name    : KarpovKarabekyan2026.families_a
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-15T16:15:40.856146+00:00
 -- url     : https://prove2.me/theorems/bf9f61a1-cd29-51ed-8cd3-6c77c1aa2be6

@@ -1,10 +1,8 @@
 -- Prove2me | solution 2 for non_wieferich_prime_conjecture
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @domodus
 -- created : 2026-12-12T21:07:23.550605+00:00
 -- url     : https://prove2.me/submissions/bf194917-14f3-4415-80b4-7207d1325878
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Mathlib
 import Theorems.hex_b6.hex_53.Thm_abc_conjecture

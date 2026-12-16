@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_35.Thm_GlobalTheory_compan_fg
 -- name    : GlobalTheory.compan_fg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T17:03:49.194366+00:00
 -- url     : https://prove2.me/theorems/a9356b69-ff66-51eb-8213-1591e7600742

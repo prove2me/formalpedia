@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_e7.Thm_GlobalTheory_Transport_Last_locTop_shift
 -- name    : GlobalTheory.Transport.Last.locTop_shift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T14:17:52.639278+00:00
 -- url     : https://prove2.me/theorems/f5e77253-cbb5-5391-9e4c-53839b958dcb

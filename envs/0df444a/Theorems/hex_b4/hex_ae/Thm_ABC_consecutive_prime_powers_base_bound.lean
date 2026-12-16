@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_ae.Thm_ABC_consecutive_prime_powers_base_bound
 -- name    : ABC.consecutive_prime_powers_base_bound
--- status  : Open
+-- status  : Proved
 -- author  : @loader3229
 -- created : 2026-12-13T08:28:19.175326+00:00
 -- url     : https://prove2.me/theorems/b4ae210a-afd7-5d5f-82db-bc6368547ef8

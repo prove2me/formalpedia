@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_67.Thm_GlobalTheory_TwV_inFr_inFr_eq_toLin
 -- name    : GlobalTheory.TwV.inFr_inFr_eq_toLin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T17:09:30.549457+00:00
 -- url     : https://prove2.me/theorems/4767a870-4ccb-52e6-bd43-5f35176557a1

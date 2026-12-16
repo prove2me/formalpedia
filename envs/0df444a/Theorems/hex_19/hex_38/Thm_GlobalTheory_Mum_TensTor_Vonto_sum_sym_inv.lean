@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_38.Thm_GlobalTheory_Mum_TensTor_Vonto_sum_sym_inv
 -- name    : GlobalTheory.Mum.TensTor.Vonto.sum_sym_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:27:06.17806+00:00
 -- url     : https://prove2.me/theorems/19381d8d-cffd-58f1-afa9-c6432542f83d

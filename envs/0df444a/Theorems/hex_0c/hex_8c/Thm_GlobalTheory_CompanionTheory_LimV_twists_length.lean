@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_8c.Thm_GlobalTheory_CompanionTheory_LimV_twists_length
 -- name    : GlobalTheory.CompanionTheory.LimV.twists_length
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:48:51.807428+00:00
 -- url     : https://prove2.me/theorems/0c8cba49-51a9-5c6b-8a54-0047ad901add

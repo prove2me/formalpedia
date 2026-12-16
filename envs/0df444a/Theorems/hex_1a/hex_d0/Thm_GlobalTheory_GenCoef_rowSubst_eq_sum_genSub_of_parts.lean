@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_d0.Thm_GlobalTheory_GenCoef_rowSubst_eq_sum_genSub_of_parts
 -- name    : GlobalTheory.GenCoef.rowSubst_eq_sum_genSub_of_parts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T22:40:56.862272+00:00
 -- url     : https://prove2.me/theorems/1ad0c803-5090-59bd-80db-c722da8252be

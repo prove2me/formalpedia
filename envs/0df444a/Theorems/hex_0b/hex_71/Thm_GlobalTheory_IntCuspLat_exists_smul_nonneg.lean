@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_71.Thm_GlobalTheory_IntCuspLat_exists_smul_nonneg
 -- name    : GlobalTheory.IntCuspLat.exists_smul_nonneg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T15:46:57.367381+00:00
 -- url     : https://prove2.me/theorems/0b71f4af-dc77-506c-9255-c4a42a50ffd6

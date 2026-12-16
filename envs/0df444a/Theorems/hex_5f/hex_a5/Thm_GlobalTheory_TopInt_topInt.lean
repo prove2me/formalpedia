@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_a5.Thm_GlobalTheory_TopInt_topInt
 -- name    : GlobalTheory.TopInt.topInt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T13:03:10.964232+00:00
 -- url     : https://prove2.me/theorems/5fa56123-1f83-53fb-842b-a8bda4f1ed21

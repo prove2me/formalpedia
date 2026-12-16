@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_86.Thm_GlobalTheory_KerVal_prTC_val
 -- name    : GlobalTheory.KerVal.prTC_val
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-11T06:39:19.166274+00:00
 -- url     : https://prove2.me/theorems/13860a48-7425-5d60-92c6-c729948309cf

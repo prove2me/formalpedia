@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_de.Thm_GlobalTheory_cusp_finite_of_comp
 -- name    : GlobalTheory.cusp_finite_of_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T11:59:52.48517+00:00
 -- url     : https://prove2.me/theorems/fbde63a7-d0f1-52e1-82aa-eb3736218ba5

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_c4.Thm_GlobalTheory_UnifGood_unif_good
 -- name    : GlobalTheory.UnifGood.unif_good
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T11:04:00.203307+00:00
 -- url     : https://prove2.me/theorems/cfc466a9-e25b-5b00-aaf3-6bad6cf3461f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_e4.Thm_GlobalTheory_nonempty_subClosure
 -- name    : GlobalTheory.nonempty_subClosure
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T09:22:34.864377+00:00
 -- url     : https://prove2.me/theorems/c1e42091-d688-5e4e-b833-5934ed48c4c9

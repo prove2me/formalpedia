@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_cf.Thm_GlobalTheory_T_exists_finite_group_level
 -- name    : GlobalTheory.T.exists_finite_group_level
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:20:07.841418+00:00
 -- url     : https://prove2.me/theorems/42cfa004-7f9f-5a03-af44-3340789b7988

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_25.Thm_GlobalTheory_Poinc_SumSqFunctional_sumsq_functional
 -- name    : GlobalTheory.Poinc.SumSqFunctional.sumsq_functional
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T15:21:13.826181+00:00
 -- url     : https://prove2.me/theorems/da254735-e936-50ff-8888-2685e4099b74

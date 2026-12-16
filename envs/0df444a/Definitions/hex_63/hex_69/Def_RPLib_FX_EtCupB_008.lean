@@ -1,0 +1,332 @@
+-- Prove2me | Definitions.hex_63.hex_69.Def_RPLib_FX_EtCupB_008
+-- name    : RPLib_FX_EtCupB_008
+-- status  : Definition
+-- author  : @Nickrobbins95
+-- created : 2026-12-16T09:13:14.17702+00:00
+-- url     : https://prove2.me/theorems/63691655-3069-55a1-a219-b75e5bf35064
+-- title:
+--   Duality for the cup pairing on the affine line, library file 008
+-- statement:
+--   File 008 of the library for the duality of the cup product pairing on the affine line: declarations re-hosted from the following library modules, in dependency order.
+--
+--   * `S4.Def_RP_EtH2C_Fin1`: S4-EtH2-C (F7, generic part): cocycles on cyclic-by-`K` groups and on pro-(unit) subgroups
+--   * `S4.Def_RP_EtH2C_ImC`: S4-EtH2-C (F8b, part B): the image of `Γ(X, j_* Q) → Γ(X, R¹ j_* G)` is `Ext¹(Λ_U, G) / range resPush`
+--   * `S4.Def_RP_EtCupB_Phi`: S4-EtCup-B, file 11 (step A): a class with zero cup products, as a map into the Leray row
+--   * `S4.Def_RP_EtCupB_Cfa`: S4-EtCup-B, file 26a (step E, geometric 2): `phiV v` through the base change morphism and the projection morphism
+--   * `S4.Def_RP_EtCupB_Cfm`: S4-EtCup-B, file 26 (step E, geometric 2): `phiV v` as a composite of two base change morphisms
+--
+--   **Formalization note.** One file of a library formalizing the duality of compactly supported cohomology on the affine line for étale sheaves of $\Lambda$-modules (`EtSh Λ X`, sheaves on `X.smallEtaleTopology` with values in `ModuleCat Λ`), where $K$ is an algebraic closure of a finite field of characteristic $p$ and $\Lambda$ is a finite self-injective local ring killed by a power of a prime $\ell \ne p$. The result is that for a lisse sheaf $M$ of projective $\Lambda$-modules on $\mathbb A^1_K$ that has no invariants under the wild inertia at infinity (`EtH2W.WInf`) and whose groups $H^1_c(M)$ and $H^1_c(M^\vee)$ are finite free, the cup product pairing $H^1_c(\mathbb A^1, M) \otimes H^1_c(\mathbb A^1, M^\vee) \to \Lambda(-1)$ (`cupAbs`) is perfect (`bijective_cPair_cupAbs`). It builds on the étale sheaf, compact support, proper base change, Künneth, Frobenius structure and relative cup pairing libraries (`RPLib_FX_EtPBC_*`, `RPLib_FX_EtPBCB_*`, `RPLib_FX_EtPBCC1_*` ... `RPLib_FX_EtPBCC4_*`, `RPLib_FX_EtArithA_*`, `RPLib_FX_Lisse2D_*`, `RPLib_FX_AuxSheaf_*`, `RPLib_FX_FourB_*`, `RPLib_FX_EtCupA_*`). The declarations of each library module are re-hosted verbatim (with that module's own `namespace` / `open` / `variable` lines) inside one `section` ... `end` per module, in dependency order; declarations no later result uses are left out. They are definitions together with proved lemmas (no `sorry`), so that later files and solution files can import them.
+-- source:
+--   P. Deligne, Cohomologie à supports propres, SGA 4, Exposé XVII; P. Deligne, La formule de dualité globale, SGA 4, Exposé XVIII; P. Deligne, La conjecture de Weil II, Publ. Math. IHES 52 (1980); N. M. Katz, Gauss Sums, Kloosterman Sums, and Monodromy Groups, Annals of Math. Studies 116 (1988)
+
+import Mathlib
+import Definitions.hex_8e.hex_d5.Def_RPLib_FX_EtCupA_032
+import Definitions.hex_0b.hex_17.Def_RPLib_FX_EtCupA_046
+
+/-!
+# Duality for the cup pairing on the affine line, library file 008
+
+Declarations of the formalization of the perfectness of the cup product pairing
+H^1_c(A^1, M) tensor H^1_c(A^1, M^dual) -> Lambda(-1) for a lisse sheaf M on the affine line that is totally
+wild at infinity (bijective_cPair_cupAbs), and of its relative form on A^1 x S (a4map, isIso_a4map): extension
+by zero and retraction arguments, the diagonal restriction, Kuenneth and Leray comparisons and the trace,
+re-hosted declaration by declaration from the library modules below, on top of the étale sheaf, compact
+support, proper base change, Kuenneth, Frobenius structure and cup pairing libraries RPLib_FX_EtPBC*,
+RPLib_FX_EtArith*, RPLib_FX_Lisse2D_*, RPLib_FX_FourB_* and RPLib_FX_EtCupA_*. Each module
+contributes the declarations assigned to this file, copied verbatim with the module's own `namespace` /
+`open` / `variable` lines, inside its own `section` ... `end`:
+
+* `S4.Def_RP_EtH2C_Fin1`: S4-EtH2-C (F7, generic part): cocycles on cyclic-by-`K` groups and on pro-(unit) subgroups
+* `S4.Def_RP_EtH2C_ImC`: S4-EtH2-C (F8b, part B): the image of `Γ(X, j_* Q) → Γ(X, R¹ j_* G)` is `Ext¹(Λ_U, G) / range resPush`
+* `S4.Def_RP_EtCupB_Phi`: S4-EtCup-B, file 11 (step A): a class with zero cup products, as a map into the Leray row
+* `S4.Def_RP_EtCupB_Cfa`: S4-EtCup-B, file 26a (step E, geometric 2): `phiV v` through the base change morphism and the projection morphism
+* `S4.Def_RP_EtCupB_Cfm`: S4-EtCup-B, file 26 (step E, geometric 2): `phiV v` as a composite of two base change morphisms
+-/
+
+set_option autoImplicit false
+
+-- ===== S4.Def_RP_EtH2C_Fin1 =====
+section
+
+/-!
+# S4-EtH2-C (F7, generic part): cocycles on cyclic-by-`K` groups and on pro-(unit) subgroups
+
+* `zeroSub`: the zero set of a cocycle `c ∈ Z1 ρ I` is a subgroup of `I`;
+* **`z1_eq_zero_of_gen`**: if `I ⧸ K` is generated by the class of `g`, a cocycle vanishing on `K` and at `g` is `0`;
+* **`exists_cobdry_pro`**: (`G` profinite) a locally constant cocycle on `I` is a coboundary on every pro-(unit in `Λ`)
+  subgroup `P ≤ I`.
+-/
+
+set_option autoImplicit false
+set_option linter.unusedSectionVars false
+
+noncomputable section
+
+namespace RamanujanPetersson.EtH2C
+
+open RamanujanPetersson.EtCompact RamanujanPetersson.EtH2W RamanujanPetersson.CurveCoh
+
+variable {Λ : Type} [CommRing Λ] {G : Type} [Group G] [TopologicalSpace G] {M : Type} [AddCommGroup M]
+  [Module Λ M] (ρ : Representation Λ G M)
+
+variable [IsTopologicalGroup G] [CompactSpace G] [TotallyDisconnectedSpace G]
+
+/-- **Pro-(unit) coboundary**: a cocycle on `I` is a coboundary on every pro-(unit in `Λ`) subgroup `P ≤ I`. -/
+theorem exists_cobdry_pro (I : Subgroup G) {c : I → M} (hc : c ∈ Z1 ρ I) (P : Subgroup G) (hPI : P ≤ I)
+    (hP : ProUnit Λ P) : ∃ m : M, ∀ (π : G) (hπ : π ∈ P), c ⟨π, hPI hπ⟩ = ρ π m - m := by
+  obtain ⟨hcl, hcc⟩ := hc
+  have hcoc : IsCocycle (ρ.comp I.subtype) c := hcc
+  obtain ⟨U, hU, hUe⟩ := isOpen_induced_iff.1 (hcl.isOpen_fiber 0)
+  have h1U : (1 : G) ∈ U := by
+    have h : (1 : I) ∈ (Subtype.val ⁻¹' U : Set I) := by
+      rw [hUe]
+      exact hcoc.map_one
+    exact h
+  obtain ⟨V, hV⟩ := ProfiniteGrp.exist_openNormalSubgroup_sub_open_nhds_of_one hU h1U
+  have hcV : ∀ x : I, (x : G) ∈ V → c x = 0 := fun x hx => by
+    have h : x ∈ (Subtype.val ⁻¹' U : Set I) := hV hx
+    rw [hUe] at h
+    exact h
+  have hcP : IsCocycle (ρ.comp P.subtype) (fun π : P => c ⟨π, hPI π.2⟩) :=
+    fun a b => hcoc ⟨a, hPI a.2⟩ ⟨b, hPI b.2⟩
+  have hd : IsUnit ((((V.toSubgroup.subgroupOf P).subgroupOf ⊤).index : ℕ) : Λ) := by
+    show IsUnit ((((V.toSubgroup.subgroupOf P).relIndex ⊤ : ℕ)) : Λ)
+    rw [Subgroup.relIndex_top_right]
+    exact hP V.toSubgroup V.isOpen' V.isNormal'
+  obtain ⟨m, hm⟩ := exists_cobdry_on ⊤ (V.toSubgroup.subgroupOf P) hd hcP
+    (fun n hn => hcV ⟨n, hPI n.2⟩ (Subgroup.mem_subgroupOf.1 hn))
+  exact ⟨m, fun π hπ => hm ⟨π, hπ⟩ (Subgroup.mem_top _)⟩
+
+end RamanujanPetersson.EtH2C
+
+end
+
+end
+
+-- ===== S4.Def_RP_EtH2C_ImC =====
+section
+
+/-!
+# S4-EtH2-C (F8b, part B): the image of `Γ(X, j_* Q) → Γ(X, R¹ j_* G)` is `Ext¹(Λ_U, G) / range resPush`
+
+* `rP` = `resPush` on `Ext`; `dUf ∘ ι = rP ∘ δ_X` (`dUf_iota`, from `resPush_deltaA`); `δ_X` is onto (`deltaX_surj`);
+* **`card_im_eq`**: `|range(Γ(X, j_* Q) → Γ(X, R¹))| = |Ext¹(Λ_U, G) / range rP|` (generic `card_range_eq_quot`).
+-/
+
+set_option autoImplicit false
+set_option linter.unusedSectionVars false
+
+open AlgebraicGeometry CategoryTheory Limits Abelian
+
+noncomputable section
+
+namespace RamanujanPetersson.EtH2C
+
+open RamanujanPetersson.EtSheaves RamanujanPetersson.EtCompact
+
+universe u
+
+variable {U X : Scheme.{u}} (j : U ⟶ X) [IsOpenImmersion j] {Λ : Type u} [CommRing Λ]
+
+/-- `resPush` on `Ext`. -/
+def rP (G : EtSh Λ U) : Ext (unitSh Λ X) ((push j Λ).obj G) 1 →+ Ext (unitSh Λ U) G 1 :=
+  ParInj.resPush j G
+
+end RamanujanPetersson.EtH2C
+
+end
+
+end
+
+-- ===== S4.Def_RP_EtCupB_Phi =====
+section
+
+/-!
+# S4-EtCup-B, file 11 (step A): a class with zero cup products, as a map into the Leray row
+
+For `v : L ⟶ R¹f_!F` (`L` on the base with free closed stalks):
+* `phiV v : G ⊗ f^*L ⟶ R¹pr2_!(F ⊠ G)`, `:= (G ◁ f^*v) ≫ swap ≫ kunRelIso⁻¹`;
+* `diagD e : (c.prod c).ext (F ⊠ G) ⟶ dP_* (c.ext Λ)`, the restriction to the diagonal followed by `e : F ⊗ G ⟶ Λ`;
+* **`cupGen_zero_row`**: if `(v ▷ _) ≫ cupGen … e = 0` (`tr` mono) then
+  `R¹fbar_*(c.ext (phiV v) ≫ keyIso⁻¹) ≫ relRowIso⁻¹ ≫ R²(π_* fbar_*)(diagD e) = 0`
+  (the hypothesis of step C, `row_strong`).
+-/
+
+set_option autoImplicit false
+set_option linter.unusedSectionVars false
+set_option backward.isDefEq.respectTransparency false
+
+open AlgebraicGeometry CategoryTheory Limits MonoidalCategory
+
+/-! KERNEL RULE s18 (S4-EtCup-A): the universe polymorphic library uses `UnivLE.self`, not `UnivLE.zero`. -/
+attribute [-instance] UnivLE.zero
+
+noncomputable section
+
+namespace RamanujanPetersson.EtCupB
+
+open RamanujanPetersson.EtSheaves RamanujanPetersson.EtPBC RamanujanPetersson.EtPBC.C1 RamanujanPetersson.EtPBC.C4
+  RamanujanPetersson.EtArithA RamanujanPetersson.EtCompact RamanujanPetersson.EtLeray RamanujanPetersson.EtCupA
+
+section Alg
+
+end Alg
+
+attribute [local instance 2000] etale_cj isProper_ccfbar
+attribute [local instance 2100] etale_ccj
+
+section Diag
+
+end Diag
+
+variable (K : Type) [Field K] [IsAlgClosed K] (Λ : Type) [CommRing Λ] [IsNoetherianRing Λ] [Finite Λ]
+  (p : ℕ) [ExpChar K p] [PerfectRing K p] (l : ℕ) [Fact l.Prime] (hl : (l : K) ≠ 0) (m : ℕ)
+  (hΛ : ∀ x : Λ, (l ^ m) • x = 0) {S : Scheme.{0}} [IsNoetherian S] (gS : S ⟶ Spec (CommRingCat.of K))
+  [LocallyOfFiniteType gS] {X : Scheme.{0}} {f : X ⟶ S} [IsNoetherian X] [LocallyOfFiniteType (f ≫ gS)]
+  (c : Cpt f) (hc : C2.IsTower K gS c.fbar) (F G : EtSh Λ X)
+  (hF : ∀ q : ℕ, q ≠ 1 → IsZero ((c.Rshriek Λ q).obj F))
+  (hM : FreeClosedStalks Λ ((c.Rshriek Λ 1).obj F)) (hG : FreeClosedStalks Λ G)
+
+/-- **The class `v` as a map into the row**: `G ⊗ f^*L ⟶ R¹pr2_!(F ⊠ G)`. -/
+def phiV {L : EtSh Λ S} (v : L ⟶ (c.Rshriek Λ 1).obj F) :
+    G ⊗ (pull f Λ).obj L ⟶ ((c.baseChange f).Rshriek Λ 1).obj (boxT Λ F G) :=
+  (G ◁ (pull f Λ).map v) ≫ (kunRelIso Λ K p l hl m hΛ gS c hc F G hG 1 ≪≫
+    tensSwap ((pull f Λ).obj ((c.Rshriek Λ 1).obj F)) G).inv
+
+end RamanujanPetersson.EtCupB
+
+end
+
+end
+
+-- ===== S4.Def_RP_EtCupB_Cfa =====
+section
+
+/-!
+# S4-EtCup-B, file 26a (step E, geometric 2): `phiV v` through the base change morphism and the projection morphism
+
+`phiV_eq`: `phiV v = swap⁻¹ ≫ ((f^*v ≫ bc) ▷ G) ≫ projMor`.
+-/
+
+set_option autoImplicit false
+set_option linter.unusedSectionVars false
+set_option backward.isDefEq.respectTransparency false
+
+open AlgebraicGeometry CategoryTheory Limits MonoidalCategory
+
+/-! KERNEL RULE s18 (S4-EtCup-A): the universe polymorphic library uses `UnivLE.self`, not `UnivLE.zero`. -/
+attribute [-instance] UnivLE.zero
+
+noncomputable section
+
+namespace RamanujanPetersson.EtCupB
+
+open RamanujanPetersson.EtSheaves RamanujanPetersson.EtPBC RamanujanPetersson.EtPBC.C1 RamanujanPetersson.EtPBC.C4
+  RamanujanPetersson.EtArithA RamanujanPetersson.EtCompact RamanujanPetersson.EtLeray RamanujanPetersson.EtCupA
+
+/-- Algebra of `phiV_eq`. -/
+theorem phiEq_alg {D : Type*} [Category D] [MonoidalCategory D] {Y A Bc G R : D} (x : Y ⟶ A) (bc : A ≅ Bc)
+    (pr : Bc ⊗ G ≅ R) (sw : A ⊗ G ≅ G ⊗ A) (sw0 : Y ⊗ G ≅ G ⊗ Y) (h : sw0.hom ≫ (G ◁ x) = (x ▷ G) ≫ sw.hom)
+    (kR : R ≅ A ⊗ G) (hk : kR = pr.symm ≪≫ whiskerRightIso bc.symm G) (b : A ⟶ Bc) (hb : bc.hom = b) :
+    (G ◁ x) ≫ (kR ≪≫ sw).inv = sw0.inv ≫ ((x ≫ b) ▷ G) ≫ pr.hom := by
+  subst hk hb
+  rw [← cancel_epi sw0.hom, reassoc_of% h]
+  simp
+
+variable (K : Type) [Field K] [IsAlgClosed K] (Λ : Type) [CommRing Λ] [IsNoetherianRing Λ] [Finite Λ]
+  (p : ℕ) [ExpChar K p] [PerfectRing K p] (l : ℕ) [Fact l.Prime] (hl : (l : K) ≠ 0) (m : ℕ)
+  (hΛ : ∀ x : Λ, (l ^ m) • x = 0) {S : Scheme.{0}} [IsNoetherian S] (gS : S ⟶ Spec (CommRingCat.of K))
+  [LocallyOfFiniteType gS] {X : Scheme.{0}} {f : X ⟶ S} [IsNoetherian X] [LocallyOfFiniteType (f ≫ gS)]
+  (c : Cpt f) (hc : C2.IsTower K gS c.fbar) (F G : EtSh Λ X) (hG : FreeClosedStalks Λ G)
+  [(tensorRight G).PreservesHomology] [(tensorRight ((pull (c.baseChange f).fbar Λ).obj G)).PreservesHomology]
+  [(tensorRight ((pull (c.baseChange f).fbar Λ).obj G)).PreservesMonomorphisms]
+
+theorem phiV_eq {L : EtSh Λ S} (v : L ⟶ (c.Rshriek Λ 1).obj F) :
+    phiV K Λ p l hl m hΛ gS c hc F G hG v =
+      (tensSwap ((pull f Λ).obj L) G).inv ≫ (((pull f Λ).map v ≫ ((CptSq.ofBC c f).bcS Λ 1).app F) ▷ G) ≫
+        projMor (c.baseChange f) ((c.baseChange f).fbar ≫ f ≫ gS) G 1 ((pull (pullback.fst f f) Λ).obj F) := by
+  have : IsProper (c.baseChange f).fbar := (C2.isTower_baseChange K c hc f).isProper
+  exact phiEq_alg ((pull f Λ).map v) (C3.bcIsoBC K Λ p l hl m hΛ gS f c hc 1 F)
+    (projIso K Λ p l hl m hΛ (f ≫ gS) (c.baseChange f) (C2.isTower_baseChange K c hc f) G hG 1
+      ((pull (pullback.fst f f) Λ).obj F)) (tensSwap ((pull f Λ).obj ((c.Rshriek Λ 1).obj F)) G)
+    (tensSwap ((pull f Λ).obj L) G) (tensSwap_nat_right Λ ((pull f Λ).map v) G) _ rfl _
+    (bcIsoBC_hom_eq K Λ p l hl m hΛ gS f c hc 1 F)
+
+end RamanujanPetersson.EtCupB
+
+end
+
+end
+
+-- ===== S4.Def_RP_EtCupB_Cfm =====
+section
+
+/-!
+# S4-EtCup-B, file 26 (step E, geometric 2): `phiV v` as a composite of two base change morphisms
+
+**`phiV_bcF`**: `phiV v ≫ R¹gW_*(w) = swap⁻¹ ≫ ((f^*v ≫ bcF 1 φ₁) ▷ G) ≫ bcF 1 (kappa ≫ w)`, `φ₁ = extT (ofBC c f) F 1`.
+-/
+
+set_option autoImplicit false
+set_option linter.unusedSectionVars false
+set_option backward.isDefEq.respectTransparency false
+
+open AlgebraicGeometry CategoryTheory Limits MonoidalCategory
+
+/-! KERNEL RULE s18 (S4-EtCup-A): the universe polymorphic library uses `UnivLE.self`, not `UnivLE.zero`. -/
+attribute [-instance] UnivLE.zero
+
+noncomputable section
+
+namespace RamanujanPetersson.EtCupB
+
+open RamanujanPetersson.EtSheaves RamanujanPetersson.EtPBC RamanujanPetersson.EtPBC.C1 RamanujanPetersson.EtPBC.C4
+  RamanujanPetersson.EtArithA RamanujanPetersson.EtCompact RamanujanPetersson.EtLeray RamanujanPetersson.EtCupA
+
+theorem idTail_alg {D : Type*} [Category D] {X Y : D} (b : X ⟶ Y) (i : Y ⟶ Y) (h : i = 𝟙 Y) : b = b ≫ i := by
+  rw [h, Category.comp_id]
+
+/-- Algebra of `phiV_bcF`. -/
+theorem cfm_alg {D : Type*} [Category D] [MonoidalCategory D] {N Y A Bc G R T : D} (ph : N ⟶ R) (s : N ⟶ Y ⊗ G) (x : Y ⟶ A)
+    (b : A ⟶ Bc) (pm : Bc ⊗ G ⟶ R) (h : ph = s ≫ ((x ≫ b) ▷ G) ≫ pm) (b' : A ⟶ Bc) (rw' : R ⟶ T) (hb : b = b')
+    (pm' : Bc ⊗ G ⟶ T) (h3 : pm ≫ rw' = pm') :
+    ph ≫ rw' = s ≫ (tensorRight G).map (x ≫ b') ≫ pm' := by
+  subst h hb h3
+  simp only [Category.assoc]
+  rfl
+
+variable (K : Type) [Field K] [IsAlgClosed K] (Λ : Type) [CommRing Λ] [IsNoetherianRing Λ] [Finite Λ]
+  (p : ℕ) [ExpChar K p] [PerfectRing K p] (l : ℕ) [Fact l.Prime] (hl : (l : K) ≠ 0) (m : ℕ)
+  (hΛ : ∀ x : Λ, (l ^ m) • x = 0) {S : Scheme.{0}} [IsNoetherian S] (gS : S ⟶ Spec (CommRingCat.of K))
+  [LocallyOfFiniteType gS] {X : Scheme.{0}} {f : X ⟶ S} [IsNoetherian X] [LocallyOfFiniteType (f ≫ gS)]
+  (c : Cpt f) (hc : C2.IsTower K gS c.fbar) (F G : EtSh Λ X) (hG : FreeClosedStalks Λ G)
+  [(tensorRight G).PreservesHomology] [(tensorRight ((pull (c.baseChange f).fbar Λ).obj G)).PreservesHomology]
+  [(tensorRight ((pull (c.baseChange f).fbar Λ).obj G)).PreservesMonomorphisms]
+
+/-- **`phiV v` through two base change morphisms.** -/
+theorem phiV_bcF {L : EtSh Λ S} (v : L ⟶ (c.Rshriek Λ 1).obj F) {T : EtSh Λ (c.baseChange f).P}
+    (w : ((c.baseChange f).ext Λ).obj (boxT Λ F G) ⟶ T) :
+    phiV K Λ p l hl m hΛ gS c hc F G hG v ≫ ((push (c.baseChange f).fbar Λ).rightDerived 1).map w =
+      (tensSwap ((pull f Λ).obj L) G).inv ≫
+        (tensorRight G).map ((pull f Λ).map v ≫ bcF (push c.fbar Λ) (push (c.baseChange f).fbar Λ)
+          (pull (CptSq.ofBC c f).gP Λ) (pull f Λ) (bcCell Λ (CptSq.ofBC c f).gP f c.fbar (c.baseChange f).fbar
+            (CptSq.ofBC c f).hf) 1 (extT (CptSq.ofBC c f) F (𝟙 ((pull (pullback.fst f f) Λ).obj F)))) ≫
+        bcF (push (c.baseChange f).fbar Λ) (push (c.baseChange f).fbar Λ)
+          (tensorRight ((pull (c.baseChange f).fbar Λ).obj G)) (tensorRight G) (projCell Λ (c.baseChange f).fbar G) 1
+          ((kappaIso (c.baseChange f) ((c.baseChange f).fbar ≫ f ≫ gS) ((pull (pullback.fst f f) Λ).obj F) G).hom ≫ w) := by
+  have e2 : ((c.baseChange f).Rshriek Λ 1).map (𝟙 ((pull (pullback.fst f f) Λ).obj F)) = 𝟙 _ :=
+    CategoryTheory.Functor.map_id _ _
+  have e1 := (idTail_alg (((CptSq.ofBC c f).bcS Λ 1).app F) _ e2).trans
+    (eq_of_heq (bcS_tail (CptSq.ofBC c f) 1 F (𝟙 ((pull (pullback.fst f f) Λ).obj F))))
+  have e3 := (bcF_right (push (c.baseChange f).fbar Λ) (push (c.baseChange f).fbar Λ)
+    (tensorRight ((pull (c.baseChange f).fbar Λ).obj G)) (tensorRight G) (projCell Λ (c.baseChange f).fbar G) 1
+    (kappaIso (c.baseChange f) ((c.baseChange f).fbar ≫ f ≫ gS) ((pull (pullback.fst f f) Λ).obj F) G).hom w).symm
+  exact cfm_alg _ _ _ _ _ (phiV_eq K Λ p l hl m hΛ gS c hc F G hG v) _ _ e1 _ e3
+
+end RamanujanPetersson.EtCupB
+
+end
+
+end
+
+

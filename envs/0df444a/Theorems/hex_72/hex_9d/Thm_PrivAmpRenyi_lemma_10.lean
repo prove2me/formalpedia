@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_9d.Thm_PrivAmpRenyi_lemma_10
 -- name    : PrivAmpRenyi.lemma_10
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T05:07:59.342907+00:00
 -- url     : https://prove2.me/theorems/729dfe43-44cb-52cd-87ba-0be232385bf1

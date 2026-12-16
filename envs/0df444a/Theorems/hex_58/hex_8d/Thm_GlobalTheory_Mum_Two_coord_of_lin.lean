@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_8d.Thm_GlobalTheory_Mum_Two_coord_of_lin
 -- name    : GlobalTheory.Mum.Two.coord_of_lin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T05:11:09.713183+00:00
 -- url     : https://prove2.me/theorems/588d6fcd-9603-5241-ad88-6340d25ba38b

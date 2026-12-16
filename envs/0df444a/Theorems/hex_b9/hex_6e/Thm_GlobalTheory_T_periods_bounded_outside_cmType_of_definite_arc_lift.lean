@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_6e.Thm_GlobalTheory_T_periods_bounded_outside_cmType_of_definite_arc_lift
 -- name    : GlobalTheory.T.periods_bounded_outside_cmType_of_definite_arc_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T10:11:37.726478+00:00
 -- url     : https://prove2.me/theorems/b96e0765-fbfc-5cff-b778-5b53b8327539

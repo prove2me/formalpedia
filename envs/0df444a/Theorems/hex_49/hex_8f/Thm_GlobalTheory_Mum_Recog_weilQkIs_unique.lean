@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_8f.Thm_GlobalTheory_Mum_Recog_weilQkIs_unique
 -- name    : GlobalTheory.Mum.Recog.weilQkIs_unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:17:56.67402+00:00
 -- url     : https://prove2.me/theorems/498f8d43-8d89-56e7-8efb-a9f96a842fb1

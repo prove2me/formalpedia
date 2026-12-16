@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_1f.Thm_GlobalTheory_Mum_EndThick_torus_of_isCoordEnd
 -- name    : GlobalTheory.Mum.EndThick.torus_of_isCoordEnd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:38:40.352399+00:00
 -- url     : https://prove2.me/theorems/281f45dd-1c74-5853-bc28-76b7cb015a49

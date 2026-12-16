@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_19.Thm_GlobalTheory_Mum_TranslateLevel_exists_section_pullback
 -- name    : GlobalTheory.Mum.TranslateLevel.exists_section_pullback
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:43:00.54842+00:00
 -- url     : https://prove2.me/theorems/4a191857-7402-560e-9366-2b3ecbea1479

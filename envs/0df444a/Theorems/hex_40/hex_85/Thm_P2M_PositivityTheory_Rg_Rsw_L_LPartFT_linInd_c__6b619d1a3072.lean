@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_85.Thm_P2M_PositivityTheory_Rg_Rsw_L_LPartFT_linInd_c__6b619d1a3072
 -- name    : P2M_PositivityTheory_Rg_Rsw_L_LPartFT_linInd_c__6b619d1a3072
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T17:14:56.232228+00:00
 -- url     : https://prove2.me/theorems/4085dfb6-8ccf-5f43-83ef-3ef0fac12e11

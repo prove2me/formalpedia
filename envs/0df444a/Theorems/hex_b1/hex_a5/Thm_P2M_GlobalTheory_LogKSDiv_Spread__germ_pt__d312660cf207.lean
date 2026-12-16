@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_a5.Thm_P2M_GlobalTheory_LogKSDiv_Spread__germ_pt__d312660cf207
 -- name    : P2M_GlobalTheory_LogKSDiv_Spread__germ_pt__d312660cf207
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T17:11:23.996466+00:00
 -- url     : https://prove2.me/theorems/b1a5cc88-7769-5c57-8ead-a9f2a44e88c3

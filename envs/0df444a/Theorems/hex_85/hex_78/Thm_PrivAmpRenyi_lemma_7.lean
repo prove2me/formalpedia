@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_78.Thm_PrivAmpRenyi_lemma_7
 -- name    : PrivAmpRenyi.lemma_7
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T05:09:11.971674+00:00
 -- url     : https://prove2.me/theorems/85781297-33f6-562c-b555-7ae2888276c0

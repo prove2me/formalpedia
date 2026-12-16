@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_b9.Thm_GlobalTheory_RedTh_exists_adapted_siegel_basis
 -- name    : GlobalTheory.RedTh.exists_adapted_siegel_basis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:50:12.721929+00:00
 -- url     : https://prove2.me/theorems/7db9599b-05e5-5125-ad58-159d79b6fdaa

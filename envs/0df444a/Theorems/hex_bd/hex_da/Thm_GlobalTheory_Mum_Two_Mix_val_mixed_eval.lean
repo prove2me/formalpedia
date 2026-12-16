@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_da.Thm_GlobalTheory_Mum_Two_Mix_val_mixed_eval
 -- name    : GlobalTheory.Mum.Two.Mix.val_mixed_eval
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:37:33.443665+00:00
 -- url     : https://prove2.me/theorems/bddaad11-d5c1-5715-bd01-10d3f0b1a0e9

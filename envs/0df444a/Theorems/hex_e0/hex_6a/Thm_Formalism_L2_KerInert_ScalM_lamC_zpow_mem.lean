@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_6a.Thm_Formalism_L2_KerInert_ScalM_lamC_zpow_mem
 -- name    : Formalism.L2.KerInert.ScalM.lamC_zpow_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:06:09.39366+00:00
 -- url     : https://prove2.me/theorems/e06a5c10-cc0b-5a85-89a0-643ca1cdc6cc

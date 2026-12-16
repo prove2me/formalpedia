@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_6a.Thm_PositivityTheory_Rg_Sw_Glob_LieCPfH_tens_comp
 -- name    : PositivityTheory.Rg.Sw.Glob.LieCPfH.tens_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T14:07:09.936677+00:00
 -- url     : https://prove2.me/theorems/d76a3e05-8e68-591f-a496-e7d575f1738f

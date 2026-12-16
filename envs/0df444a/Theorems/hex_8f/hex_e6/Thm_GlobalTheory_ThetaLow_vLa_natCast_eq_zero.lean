@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_e6.Thm_GlobalTheory_ThetaLow_vLa_natCast_eq_zero
 -- name    : GlobalTheory.ThetaLow.vLa_natCast_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T15:39:22.875691+00:00
 -- url     : https://prove2.me/theorems/8fe68c36-359b-53e6-8f96-b7a2b83302fb

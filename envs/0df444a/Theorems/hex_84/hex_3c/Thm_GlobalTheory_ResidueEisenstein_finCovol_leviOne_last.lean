@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_3c.Thm_GlobalTheory_ResidueEisenstein_finCovol_leviOne_last
 -- name    : GlobalTheory.ResidueEisenstein.finCovol_leviOne_last
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T14:49:34.290453+00:00
 -- url     : https://prove2.me/theorems/843c0d35-5c84-54b0-b067-7a7e465b21e7

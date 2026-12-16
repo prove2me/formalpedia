@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_4d.Thm_GlobalTheory_MiTop_Scale_int_of_keeps
 -- name    : GlobalTheory.MiTop.Scale.int_of_keeps
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:07:11.295071+00:00
 -- url     : https://prove2.me/theorems/054d882a-aaeb-5bf2-8952-fa87660c9730

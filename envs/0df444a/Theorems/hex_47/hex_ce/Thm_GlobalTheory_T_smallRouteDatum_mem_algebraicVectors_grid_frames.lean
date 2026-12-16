@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_ce.Thm_GlobalTheory_T_smallRouteDatum_mem_algebraicVectors_grid_frames
 -- name    : GlobalTheory.T.smallRouteDatum_mem_algebraicVectors_grid_frames
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T10:25:44.616485+00:00
 -- url     : https://prove2.me/theorems/47ced7ee-a593-564f-99f1-aff398bdac76

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_fc.Thm_PositivityTheory_Rg_Rsw_Em_eisMeas
 -- name    : PositivityTheory.Rg.Rsw.Em.eisMeas
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T14:47:53.611678+00:00
 -- url     : https://prove2.me/theorems/6bfcead6-069e-59f1-8109-021c269170cc

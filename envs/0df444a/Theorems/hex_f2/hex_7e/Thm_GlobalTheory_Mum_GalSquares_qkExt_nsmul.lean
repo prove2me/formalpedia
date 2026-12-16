@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_7e.Thm_GlobalTheory_Mum_GalSquares_qkExt_nsmul
 -- name    : GlobalTheory.Mum.GalSquares.qkExt_nsmul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:05:34.513301+00:00
 -- url     : https://prove2.me/theorems/f27e9ff4-4df6-5649-a8d3-2fabf9337be9

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_56.Thm_GlobalTheory_Mum_LeadZero_intGen_pow
 -- name    : GlobalTheory.Mum.LeadZero.intGen_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:15:21.977254+00:00
 -- url     : https://prove2.me/theorems/ec56d755-bca5-50e5-be2d-676fd2b8da84

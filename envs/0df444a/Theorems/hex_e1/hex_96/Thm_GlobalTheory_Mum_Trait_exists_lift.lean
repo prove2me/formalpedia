@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_96.Thm_GlobalTheory_Mum_Trait_exists_lift
 -- name    : GlobalTheory.Mum.Trait.exists_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:42:14.647819+00:00
 -- url     : https://prove2.me/theorems/e196e13c-5379-597f-953b-402e96569972

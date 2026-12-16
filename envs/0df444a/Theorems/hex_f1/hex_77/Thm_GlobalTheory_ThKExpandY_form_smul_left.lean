@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_77.Thm_GlobalTheory_ThKExpandY_form_smul_left
 -- name    : GlobalTheory.ThKExpandY.form_smul_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T17:11:13.686984+00:00
 -- url     : https://prove2.me/theorems/f177026f-e40f-5544-a715-e5595f1c799f

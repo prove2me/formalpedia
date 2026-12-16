@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for OpenProblems.QEDE138.claim
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @loader3229
 -- created : 2026-12-10T17:39:35.730808+00:00
 -- url     : https://prove2.me/submissions/06976306-fc1e-48fe-a4ea-48f005ea6c89
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Mathlib
 import Theorems.hex_49.hex_b9.Thm_ABC_Conjecture__49b98b

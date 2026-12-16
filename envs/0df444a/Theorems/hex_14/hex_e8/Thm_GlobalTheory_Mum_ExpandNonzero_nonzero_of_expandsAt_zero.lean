@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_e8.Thm_GlobalTheory_Mum_ExpandNonzero_nonzero_of_expandsAt_zero
 -- name    : GlobalTheory.Mum.ExpandNonzero.nonzero_of_expandsAt_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:30:24.633835+00:00
 -- url     : https://prove2.me/theorems/14e8ba3c-201c-5a2c-971f-b17bbe162ddb

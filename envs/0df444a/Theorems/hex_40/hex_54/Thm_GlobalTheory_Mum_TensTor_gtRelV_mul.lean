@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_54.Thm_GlobalTheory_Mum_TensTor_gtRelV_mul
 -- name    : GlobalTheory.Mum.TensTor.gtRelV_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:09:53.856098+00:00
 -- url     : https://prove2.me/theorems/40548c85-a110-573a-9c52-f33be83503c5

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_3a.Thm_GlobalTheory_Mum_Two_WeilCmp_exists_gen_nrm
 -- name    : GlobalTheory.Mum.Two.WeilCmp.exists_gen_nrm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:38:37.962121+00:00
 -- url     : https://prove2.me/theorems/913af474-e9a1-5efb-b040-37ce8e468bb8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_af.Thm_GlobalTheory_Mem_Col2_TwP_forms_tw
 -- name    : GlobalTheory.Mem.Col2.TwP.forms_tw
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T16:03:27.755673+00:00
 -- url     : https://prove2.me/theorems/d7af85a2-a39e-57c0-bf9c-15cb76a4c4be

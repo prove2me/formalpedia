@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_15.Thm_GlobalTheory_Mum_isUnit_mul_sq_of_faithfullyFlat
 -- name    : GlobalTheory.Mum.isUnit_mul_sq_of_faithfullyFlat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T17:46:18.827105+00:00
 -- url     : https://prove2.me/theorems/e215e922-7972-58c4-93da-c6a119ddb763

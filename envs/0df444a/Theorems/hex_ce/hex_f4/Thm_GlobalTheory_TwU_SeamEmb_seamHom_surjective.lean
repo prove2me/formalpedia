@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_f4.Thm_GlobalTheory_TwU_SeamEmb_seamHom_surjective
 -- name    : GlobalTheory.TwU.SeamEmb.seamHom_surjective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T17:04:07.30448+00:00
 -- url     : https://prove2.me/theorems/cef4c644-fd7d-5874-ac17-d1cd87874b06

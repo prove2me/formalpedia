@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_f6.Thm_PositivityTheory_Rg_Sw_Glob_AW_gens_inv
 -- name    : PositivityTheory.Rg.Sw.Glob.AW.gens_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T17:19:06.313063+00:00
 -- url     : https://prove2.me/theorems/b5f6149c-5761-5e56-86a7-e87e54cb6bb3

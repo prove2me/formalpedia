@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_95.Thm_GlobalTheory_ThKAutSmallKFin_I_smul
 -- name    : GlobalTheory.ThKAutSmallKFin.I_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:08:32.182973+00:00
 -- url     : https://prove2.me/theorems/a9954736-293f-5059-9e40-4fd9c60cdf82

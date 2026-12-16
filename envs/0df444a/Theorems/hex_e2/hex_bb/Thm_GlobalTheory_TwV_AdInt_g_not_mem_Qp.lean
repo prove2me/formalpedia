@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_bb.Thm_GlobalTheory_TwV_AdInt_g_not_mem_Qp
 -- name    : GlobalTheory.TwV.AdInt.g_not_mem_Qp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T17:06:32.786897+00:00
 -- url     : https://prove2.me/theorems/e2bb6487-1f32-5063-ab7a-2ec25e227658

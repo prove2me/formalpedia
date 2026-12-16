@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_e4.Thm_GlobalTheory_Mum_LocIso_isLocalization_tensor
 -- name    : GlobalTheory.Mum.LocIso.isLocalization_tensor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:11:34.302793+00:00
 -- url     : https://prove2.me/theorems/85e431ce-5c8d-5f2e-a433-383998e14604

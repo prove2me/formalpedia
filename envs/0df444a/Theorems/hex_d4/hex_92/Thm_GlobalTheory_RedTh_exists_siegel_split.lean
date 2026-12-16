@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_92.Thm_GlobalTheory_RedTh_exists_siegel_split
 -- name    : GlobalTheory.RedTh.exists_siegel_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:18:45.428522+00:00
 -- url     : https://prove2.me/theorems/d4921524-dd71-59a6-a931-2dc2e3d565c5

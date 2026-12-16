@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_ad.Thm_GlobalTheory_HTSympRep_lemOnto
 -- name    : GlobalTheory.HTSympRep.lemOnto
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T12:37:06.069927+00:00
 -- url     : https://prove2.me/theorems/b1ad9d8c-0e98-5d09-b289-0bc29ecfec9e

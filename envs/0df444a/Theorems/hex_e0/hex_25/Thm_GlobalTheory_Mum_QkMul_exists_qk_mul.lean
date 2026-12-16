@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_25.Thm_GlobalTheory_Mum_QkMul_exists_qk_mul
 -- name    : GlobalTheory.Mum.QkMul.exists_qk_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:18:43.860641+00:00
 -- url     : https://prove2.me/theorems/e0251ba1-e557-5dff-911c-46ae07371544

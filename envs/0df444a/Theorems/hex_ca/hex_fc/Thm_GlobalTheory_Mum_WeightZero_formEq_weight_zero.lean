@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_fc.Thm_GlobalTheory_Mum_WeightZero_formEq_weight_zero
 -- name    : GlobalTheory.Mum.WeightZero.formEq_weight_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:38:22.245282+00:00
 -- url     : https://prove2.me/theorems/cafc1782-d9be-5d8e-906d-5b828c5de0a1

@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for generalized_fermat_equation
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @loader3229
 -- created : 2026-12-10T12:54:59.014173+00:00
 -- url     : https://prove2.me/submissions/db6805fe-4963-4cb4-b4a9-d834df3fbc24
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Mathlib
 import Theorems.hex_49.hex_b9.Thm_ABC_Conjecture__49b98b

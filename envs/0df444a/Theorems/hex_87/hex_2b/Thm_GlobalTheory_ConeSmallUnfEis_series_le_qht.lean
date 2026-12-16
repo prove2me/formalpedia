@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_2b.Thm_GlobalTheory_ConeSmallUnfEis_series_le_qht
 -- name    : GlobalTheory.ConeSmallUnfEis.series_le_qht
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:56:20.762566+00:00
 -- url     : https://prove2.me/theorems/872b8088-104c-5cc5-8742-513f7b32ebe9

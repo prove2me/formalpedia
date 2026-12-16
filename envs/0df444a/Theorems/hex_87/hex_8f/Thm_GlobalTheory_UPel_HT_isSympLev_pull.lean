@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_8f.Thm_GlobalTheory_UPel_HT_isSympLev_pull
 -- name    : GlobalTheory.UPel.HT.isSympLev_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:57:38.353605+00:00
 -- url     : https://prove2.me/theorems/878fb0e3-d0bc-5f00-b26c-95e8766b3151

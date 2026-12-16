@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_3b.Thm_GlobalTheory_TwU_SeamExp_star_eq_conj
 -- name    : GlobalTheory.TwU.SeamExp.star_eq_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T16:22:46.039278+00:00
 -- url     : https://prove2.me/theorems/b53b4a4d-1722-502a-92bc-5852eb4a79c7

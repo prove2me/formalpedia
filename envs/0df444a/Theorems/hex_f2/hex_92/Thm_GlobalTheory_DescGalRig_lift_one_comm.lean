@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_92.Thm_GlobalTheory_DescGalRig_lift_one_comm
 -- name    : GlobalTheory.DescGalRig.lift_one_comm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:22:55.167381+00:00
 -- url     : https://prove2.me/theorems/f292eae8-ffe1-5354-95f8-62ee6c04a821

@@ -21024,17 +21024,17 @@
 {"parent": "Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_ThetaParseval_ThetaKernels_InertCompletionIsField", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_IsFieldCompletionTensorOfIsInertAtStatement", "via": ["statement"]}
 {"parent": "Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_ThetaParseval_ThetaKernels_InertCompletionIsField", "child": "Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_ThetaParseval_HalfIndexLattices_IsLatRepL", "via": ["statement"]}
 {"parent": "Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_ThetaParseval_ThetaKernels_InertCompletionIsField", "child": "Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_ThetaParseval_ThetaKernels_IsFieldTensorOfIsInertAtK", "via": ["statement"]}
-{"parent": "GlobalTheory.IntCuspLat.exists_smul_nonneg", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsSmulNonnegOfShortRule", "via": ["statement"]}
-{"parent": "GlobalTheory.IntCuspLat.exists_smul_nonneg", "child": "Formalism_LocalToGlobal_ProjectiveLattices_FreeBridge", "via": ["statement"]}
-{"parent": "GlobalTheory.IntCuspLat.exists_smul_nonneg", "child": "Formalism_LocalToGlobal_ProjectiveLattices_CuspMulOf", "via": ["statement"]}
-{"parent": "GlobalTheory.IntCuspLat.exists_smul_nonneg", "child": "Development_AbelianVarietyTheory_Proofs_SiegelThetaTransformation_CuspFormsVanishingOffFramesLeSpanShortTheta", "via": ["statement"]}
-{"parent": "GlobalTheory.IntCuspLat.exists_smul_nonneg", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_FgLatOfOfLowerBound", "via": ["statement"]}
-{"parent": "GlobalTheory.IntCuspLat.exists_smul_nonneg", "child": "Formalism_LocalToGlobal_IndefiniteReal_FWExist", "via": ["statement"]}
-{"parent": "GlobalTheory.IntCuspLat.exists_smul_nonneg", "child": "Development_AbelianVarietyTheory_Proofs_SiegelThetaTransformation_UnfoldingConstantTermsAgreeAtGoodEmbeddings", "via": ["statement"]}
-{"parent": "GlobalTheory.IntCuspLat.exists_smul_nonneg", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsSmulNonnegOfSpan", "via": ["statement"]}
-{"parent": "GlobalTheory.IntCuspLat.exists_smul_nonneg", "child": "Development_AbelianVarietyTheory_Proofs_SiegelThetaTransformation_CuspFormsLeSpanShortThetaSeries", "via": ["statement"]}
-{"parent": "GlobalTheory.IntCuspLat.exists_smul_nonneg", "child": "Formalism.MainNotions.Lnk.Mod.hf", "via": ["statement"]}
-{"parent": "GlobalTheory.IntCuspLat.exists_smul_nonneg", "child": "Development_AbelianVarietyTheory_Proofs_CuspFormEvaluations_EmbeddingsDifferOnInteger", "via": ["statement"]}
+{"parent": "GlobalTheory.IntCuspLat.exists_smul_nonneg", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsSmulNonnegOfShortRule", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.IntCuspLat.exists_smul_nonneg", "child": "Formalism_LocalToGlobal_ProjectiveLattices_FreeBridge", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.IntCuspLat.exists_smul_nonneg", "child": "Formalism_LocalToGlobal_ProjectiveLattices_CuspMulOf", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.IntCuspLat.exists_smul_nonneg", "child": "Development_AbelianVarietyTheory_Proofs_SiegelThetaTransformation_CuspFormsVanishingOffFramesLeSpanShortTheta", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.IntCuspLat.exists_smul_nonneg", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_FgLatOfOfLowerBound", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.IntCuspLat.exists_smul_nonneg", "child": "Formalism_LocalToGlobal_IndefiniteReal_FWExist", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.IntCuspLat.exists_smul_nonneg", "child": "Development_AbelianVarietyTheory_Proofs_SiegelThetaTransformation_UnfoldingConstantTermsAgreeAtGoodEmbeddings", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.IntCuspLat.exists_smul_nonneg", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsSmulNonnegOfSpan", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.IntCuspLat.exists_smul_nonneg", "child": "Development_AbelianVarietyTheory_Proofs_SiegelThetaTransformation_CuspFormsLeSpanShortThetaSeries", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.IntCuspLat.exists_smul_nonneg", "child": "Formalism.MainNotions.Lnk.Mod.hf", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.IntCuspLat.exists_smul_nonneg", "child": "Development_AbelianVarietyTheory_Proofs_CuspFormEvaluations_EmbeddingsDifferOnInteger", "via": ["solution", "statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_CompactOrbitSmoothVectorFiniteStatement", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_LeSocleOverOfSimple", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_CompactOrbitSmoothVectorFiniteStatement", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_CompactOrbitSmoothVectorFinite", "via": ["statement"]}
 {"parent": "GlobalTheory.CompanionTheory.HalfWeightKernel.poisson_kernel", "child": "PositivityTheory_AutomorphicForms_PublishedInputs_CuspidalContinuity_ArchimedeanCuspidal_StripEstimates_FaceMapCompSuccAboveCastSucc", "via": ["solution", "statement"]}
@@ -37460,16 +37460,16 @@
 {"parent": "GlobalTheory.Mem.Col2.TC.BlockMatrixCriteria.isBlock_of_entries", "child": "GlobalTheory.SepPoints.SameGerms.symm", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Mem.Col2.TC.BlockMatrixCriteria.isBlock_of_entries", "child": "Development_AbelianVarietyTheory_Proofs_GlobalInterpolation_SplitLastBlockActX", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Mem.Col2.TC.BlockMatrixCriteria.isBlock_of_entries", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_IsBlockOfEntries", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.IntCuspLat.latFull_of_ne_zero", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsSmulNonnegOfShortRule", "via": ["statement"]}
-{"parent": "GlobalTheory.IntCuspLat.latFull_of_ne_zero", "child": "Formalism_LocalToGlobal_ProjectiveLattices_FreeBridge", "via": ["statement"]}
-{"parent": "GlobalTheory.IntCuspLat.latFull_of_ne_zero", "child": "Formalism_LocalToGlobal_ProjectiveLattices_CuspMulOf", "via": ["statement"]}
-{"parent": "GlobalTheory.IntCuspLat.latFull_of_ne_zero", "child": "Development_AbelianVarietyTheory_Proofs_SiegelThetaTransformation_CuspFormsVanishingOffFramesLeSpanShortTheta", "via": ["statement"]}
-{"parent": "GlobalTheory.IntCuspLat.latFull_of_ne_zero", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_FgLatOfOfLowerBound", "via": ["statement"]}
-{"parent": "GlobalTheory.IntCuspLat.latFull_of_ne_zero", "child": "Formalism_LocalToGlobal_IndefiniteReal_FWExist", "via": ["statement"]}
-{"parent": "GlobalTheory.IntCuspLat.latFull_of_ne_zero", "child": "Development_AbelianVarietyTheory_Proofs_SiegelThetaTransformation_UnfoldingConstantTermsAgreeAtGoodEmbeddings", "via": ["statement"]}
-{"parent": "GlobalTheory.IntCuspLat.latFull_of_ne_zero", "child": "Development_AbelianVarietyTheory_Proofs_SiegelThetaTransformation_CuspFormsLeSpanShortThetaSeries", "via": ["statement"]}
-{"parent": "GlobalTheory.IntCuspLat.latFull_of_ne_zero", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsSmulNonnegOfSpan", "via": ["statement"]}
-{"parent": "GlobalTheory.IntCuspLat.latFull_of_ne_zero", "child": "Development_AbelianVarietyTheory_Proofs_CuspFormEvaluations_EmbeddingsDifferOnInteger", "via": ["statement"]}
+{"parent": "GlobalTheory.IntCuspLat.latFull_of_ne_zero", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsSmulNonnegOfShortRule", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.IntCuspLat.latFull_of_ne_zero", "child": "Formalism_LocalToGlobal_ProjectiveLattices_FreeBridge", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.IntCuspLat.latFull_of_ne_zero", "child": "Formalism_LocalToGlobal_ProjectiveLattices_CuspMulOf", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.IntCuspLat.latFull_of_ne_zero", "child": "Development_AbelianVarietyTheory_Proofs_SiegelThetaTransformation_CuspFormsVanishingOffFramesLeSpanShortTheta", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.IntCuspLat.latFull_of_ne_zero", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_FgLatOfOfLowerBound", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.IntCuspLat.latFull_of_ne_zero", "child": "Formalism_LocalToGlobal_IndefiniteReal_FWExist", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.IntCuspLat.latFull_of_ne_zero", "child": "Development_AbelianVarietyTheory_Proofs_SiegelThetaTransformation_UnfoldingConstantTermsAgreeAtGoodEmbeddings", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.IntCuspLat.latFull_of_ne_zero", "child": "Development_AbelianVarietyTheory_Proofs_SiegelThetaTransformation_CuspFormsLeSpanShortThetaSeries", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.IntCuspLat.latFull_of_ne_zero", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsSmulNonnegOfSpan", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.IntCuspLat.latFull_of_ne_zero", "child": "Development_AbelianVarietyTheory_Proofs_CuspFormEvaluations_EmbeddingsDifferOnInteger", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp15_k2534", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.KSp.NormIndex.mul_mem_range_norm", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_UnipVal", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.KSp.NormIndex.mul_mem_range_norm", "child": "ReciprocityTheory_ClassFieldTheory_LocalClassField_TransportC", "via": ["solution", "statement"]}
@@ -43612,18 +43612,18 @@
 {"parent": "GlobalTheory.CompHS.det_der_frBor", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_DetDerivativesBorelFrameChangeCanonicalWeight", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompHS.det_der_frBor", "child": "GlobalTheory.IsGradedMap.id", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompHS.det_der_frBor", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_Divisors__CrysToDRBijective_ca93d872d6a16924", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.IntCuspLat.fullLat_of_lawsM", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsSmulNonnegOfShortRule", "via": ["statement"]}
-{"parent": "GlobalTheory.IntCuspLat.fullLat_of_lawsM", "child": "Formalism_LocalToGlobal_ProjectiveLattices_FreeBridge", "via": ["statement"]}
-{"parent": "GlobalTheory.IntCuspLat.fullLat_of_lawsM", "child": "Formalism_LocalToGlobal_ProjectiveLattices_CuspMulOf", "via": ["statement"]}
-{"parent": "GlobalTheory.IntCuspLat.fullLat_of_lawsM", "child": "Development_AbelianVarietyTheory_Proofs_SiegelThetaTransformation_CuspFormsVanishingOffFramesLeSpanShortTheta", "via": ["statement"]}
-{"parent": "GlobalTheory.IntCuspLat.fullLat_of_lawsM", "child": "Formalism.L2.PjFree.isVal_valSet", "via": ["statement"]}
-{"parent": "GlobalTheory.IntCuspLat.fullLat_of_lawsM", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_FgLatOfOfLowerBound", "via": ["statement"]}
-{"parent": "GlobalTheory.IntCuspLat.fullLat_of_lawsM", "child": "Formalism_LocalToGlobal_IndefiniteReal_FWExist", "via": ["statement"]}
-{"parent": "GlobalTheory.IntCuspLat.fullLat_of_lawsM", "child": "Development_AbelianVarietyTheory_Proofs_SiegelThetaTransformation_UnfoldingConstantTermsAgreeAtGoodEmbeddings", "via": ["statement"]}
-{"parent": "GlobalTheory.IntCuspLat.fullLat_of_lawsM", "child": "Formalism.L2.Pj.isVal_valSet", "via": ["statement"]}
-{"parent": "GlobalTheory.IntCuspLat.fullLat_of_lawsM", "child": "Development_AbelianVarietyTheory_Proofs_SiegelThetaTransformation_CuspFormsLeSpanShortThetaSeries", "via": ["statement"]}
-{"parent": "GlobalTheory.IntCuspLat.fullLat_of_lawsM", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsSmulNonnegOfSpan", "via": ["statement"]}
-{"parent": "GlobalTheory.IntCuspLat.fullLat_of_lawsM", "child": "Development_AbelianVarietyTheory_Proofs_CuspFormEvaluations_EmbeddingsDifferOnInteger", "via": ["statement"]}
+{"parent": "GlobalTheory.IntCuspLat.fullLat_of_lawsM", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsSmulNonnegOfShortRule", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.IntCuspLat.fullLat_of_lawsM", "child": "Formalism_LocalToGlobal_ProjectiveLattices_FreeBridge", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.IntCuspLat.fullLat_of_lawsM", "child": "Formalism_LocalToGlobal_ProjectiveLattices_CuspMulOf", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.IntCuspLat.fullLat_of_lawsM", "child": "Development_AbelianVarietyTheory_Proofs_SiegelThetaTransformation_CuspFormsVanishingOffFramesLeSpanShortTheta", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.IntCuspLat.fullLat_of_lawsM", "child": "Formalism.L2.PjFree.isVal_valSet", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.IntCuspLat.fullLat_of_lawsM", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_FgLatOfOfLowerBound", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.IntCuspLat.fullLat_of_lawsM", "child": "Formalism_LocalToGlobal_IndefiniteReal_FWExist", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.IntCuspLat.fullLat_of_lawsM", "child": "Development_AbelianVarietyTheory_Proofs_SiegelThetaTransformation_UnfoldingConstantTermsAgreeAtGoodEmbeddings", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.IntCuspLat.fullLat_of_lawsM", "child": "Formalism.L2.Pj.isVal_valSet", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.IntCuspLat.fullLat_of_lawsM", "child": "Development_AbelianVarietyTheory_Proofs_SiegelThetaTransformation_CuspFormsLeSpanShortThetaSeries", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.IntCuspLat.fullLat_of_lawsM", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsSmulNonnegOfSpan", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.IntCuspLat.fullLat_of_lawsM", "child": "Development_AbelianVarietyTheory_Proofs_CuspFormEvaluations_EmbeddingsDifferOnInteger", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.theta_test_function_ray_asymptotic", "child": "Formalism.GradedWeylDivisibility.CoeffHom.algebraMap", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.theta_test_function_ray_asymptotic", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_ThetaTestFunctionRayAsymptoticStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.theta_test_function_ray_asymptotic", "child": "ReciprocityTheory.L2DbarEstimates.Ck.d", "via": ["solution", "statement"]}
@@ -84786,14 +84786,14 @@
 {"parent": "GlobalTheory.InertTensorField.isField_tensor_of_isInertAt_k", "child": "Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_ThetaParseval_HalfIndexLattices_IsLatRepL", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.InertTensorField.isField_tensor_of_isInertAt_k", "child": "Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_ThetaParseval_ThetaKernels_IsFieldTensorOfIsInertAtK", "via": ["solution", "statement"]}
 {"parent": "syracuse_descent_coprime_to_six_3770679296_to_3783262208", "child": "syracuseStep", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Sl.TopSlope.slopeBound", "child": "Development_AutomorphicSpectrum_Definitions_GlobalGeometry_IsThetaMeanSquareNorm", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Sl.TopSlope.slopeBound", "child": "Development_AutomorphicSpectrum_Statements_GeometryStatements_ZhangDimensionPushDownGrassmannianHeightBounds", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Sl.TopSlope.slopeBound", "child": "Development_AutomorphicSpectrum_Proofs_AdelicProofs_ShortVectorOfSubmodule", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Sl.TopSlope.slopeBound", "child": "Development_AutomorphicSpectrum_Proofs_GeometryProofs_SlopeBoundOfLargeDegreeLine", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Sl.TopSlope.slopeBound", "child": "Development_AutomorphicSpectrum_Proofs_GeometryProofs_LineOfKeyDegreeStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Sl.TopSlope.slopeBound", "child": "Development_AutomorphicSpectrum_Proofs_GeometryProofs_PolarizedDataFieldExtensionStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Sl.TopSlope.slopeBound", "child": "GroundTheory_HeightsAndTheta_Heights_KernelsLattice", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Sl.TopSlope.slopeBound", "child": "GroundTheory_HeightsAndTheta_Heights_LatticeLemmas_StatementsBundles", "via": ["statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Sl.TopSlope.slopeBound", "child": "Development_AutomorphicSpectrum_Definitions_GlobalGeometry_IsThetaMeanSquareNorm", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Sl.TopSlope.slopeBound", "child": "Development_AutomorphicSpectrum_Statements_GeometryStatements_ZhangDimensionPushDownGrassmannianHeightBounds", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Sl.TopSlope.slopeBound", "child": "Development_AutomorphicSpectrum_Proofs_AdelicProofs_ShortVectorOfSubmodule", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Sl.TopSlope.slopeBound", "child": "Development_AutomorphicSpectrum_Proofs_GeometryProofs_SlopeBoundOfLargeDegreeLine", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Sl.TopSlope.slopeBound", "child": "Development_AutomorphicSpectrum_Proofs_GeometryProofs_LineOfKeyDegreeStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Sl.TopSlope.slopeBound", "child": "Development_AutomorphicSpectrum_Proofs_GeometryProofs_PolarizedDataFieldExtensionStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Sl.TopSlope.slopeBound", "child": "GroundTheory_HeightsAndTheta_Heights_KernelsLattice", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Sl.TopSlope.slopeBound", "child": "GroundTheory_HeightsAndTheta_Heights_LatticeLemmas_StatementsBundles", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.Rg.BcB.F.FA.int_L", "child": "Development_WeilBound_RepresentationTheoryGL_ArchimedeanBaseChange_ArchimedeanBaseChangeProof_SatakeExponents_UniformizerValuations_FrameReading_LocalActionPowers_Pfmone", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.Rg.BcB.F.FA.int_L", "child": "Formalism.MainNotions.Lnk.Mod.hf", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.Rg.BcB.F.FA.int_L", "child": "Development_WeilBound_RepresentationTheoryGL_ArchimedeanBaseChange_ArchimedeanBaseChangeProof_SatakeExponents_UniformizerValuations_FrameReading_FmTools", "via": ["solution", "statement"]}

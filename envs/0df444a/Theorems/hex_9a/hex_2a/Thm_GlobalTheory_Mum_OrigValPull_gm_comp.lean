@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_2a.Thm_GlobalTheory_Mum_OrigValPull_gm_comp
 -- name    : GlobalTheory.Mum.OrigValPull.gm_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:22:11.031066+00:00
 -- url     : https://prove2.me/theorems/9a2ad593-eb7f-5420-9eff-cd947eaab925

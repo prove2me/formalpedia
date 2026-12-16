@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_38.Thm_P2M_GlobalTheory_TwU_SeamEmb_tau_nonempty__bae6231774bf
 -- name    : P2M_GlobalTheory_TwU_SeamEmb_tau_nonempty__bae6231774bf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T17:16:49.581916+00:00
 -- url     : https://prove2.me/theorems/2238e871-bb82-5360-8917-9564ffe91a2c

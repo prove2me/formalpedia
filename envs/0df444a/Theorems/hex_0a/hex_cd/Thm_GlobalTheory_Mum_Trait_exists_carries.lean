@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_cd.Thm_GlobalTheory_Mum_Trait_exists_carries
 -- name    : GlobalTheory.Mum.Trait.exists_carries
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:39:53.57317+00:00
 -- url     : https://prove2.me/theorems/0acd6532-a4d2-56d1-bfa6-c37318e8f5e8

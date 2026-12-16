@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_53.Thm_GlobalTheory_Mem_Col2_DnAdel_move_down_adelic
 -- name    : GlobalTheory.Mem.Col2.DnAdel.move_down_adelic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T06:46:20.095571+00:00
 -- url     : https://prove2.me/theorems/43533631-3bd3-5806-90c4-b422700446c7

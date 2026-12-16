@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_0e.Thm_GlobalTheory_Mum_Two_Mix_exists_frame_hom
 -- name    : GlobalTheory.Mum.Two.Mix.exists_frame_hom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:39:15.456623+00:00
 -- url     : https://prove2.me/theorems/d70e27a8-2afa-5067-b56d-83de0061f5f8

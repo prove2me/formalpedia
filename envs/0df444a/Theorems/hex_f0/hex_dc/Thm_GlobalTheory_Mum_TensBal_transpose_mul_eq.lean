@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_dc.Thm_GlobalTheory_Mum_TensBal_transpose_mul_eq
 -- name    : GlobalTheory.Mum.TensBal.transpose_mul_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:23:32.931458+00:00
 -- url     : https://prove2.me/theorems/f0dc4004-017a-5ba2-a432-2aac1149acc0

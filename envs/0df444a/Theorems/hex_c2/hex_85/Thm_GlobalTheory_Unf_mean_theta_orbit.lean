@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_85.Thm_GlobalTheory_Unf_mean_theta_orbit
 -- name    : GlobalTheory.Unf.mean_theta_orbit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T10:21:29.730626+00:00
 -- url     : https://prove2.me/theorems/c285555a-4a51-51be-96ef-36c9fb681974

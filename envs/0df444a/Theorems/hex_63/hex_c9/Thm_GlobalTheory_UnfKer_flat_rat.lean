@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_c9.Thm_GlobalTheory_UnfKer_flat_rat
 -- name    : GlobalTheory.UnfKer.flat_rat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T11:58:32.605173+00:00
 -- url     : https://prove2.me/theorems/63c91127-02b8-5587-950e-47e07fbcb886

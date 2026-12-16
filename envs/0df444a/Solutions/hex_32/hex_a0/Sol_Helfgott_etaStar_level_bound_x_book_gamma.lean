@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for Helfgott.etaStar_level_bound_x_book_gamma
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @Barry_Wu
 -- created : 2026-12-16T02:36:50.118061+00:00
 -- url     : https://prove2.me/submissions/c31bc435-fd2f-4748-8275-44f15fe94505
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Theorems.hex_23.hex_a7.Thm_Helfgott_etaStar_level_bound_x49_book_gamma
 import Theorems.hex_64.hex_9e.Thm_Helfgott_etaStar_base_gap_book

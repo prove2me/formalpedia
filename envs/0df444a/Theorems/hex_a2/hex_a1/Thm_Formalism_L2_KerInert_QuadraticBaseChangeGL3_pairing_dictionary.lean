@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_a1.Thm_Formalism_L2_KerInert_QuadraticBaseChangeGL3_pairing_dictionary
 -- name    : Formalism.L2.KerInert.QuadraticBaseChangeGL3.pairing_dictionary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:02:42.675131+00:00
 -- url     : https://prove2.me/theorems/a2a10b26-0b78-579f-9959-38f689f6303d

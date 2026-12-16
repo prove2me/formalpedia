@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_74.Thm_GlobalTheory_Corev_EmbAGfC_embA_mem_GfC_fin
 -- name    : GlobalTheory.Corev.EmbAGfC.embA_mem_GfC_fin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T16:30:10.448785+00:00
 -- url     : https://prove2.me/theorems/b8747586-76fd-5e6c-a453-03d0b37279bb

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_39.Thm_GlobalTheory_Mem_Col2_QChi_NearWd_val_eq_of_congE
 -- name    : GlobalTheory.Mem.Col2.QChi.NearWd.val_eq_of_congE
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T05:51:38.478995+00:00
 -- url     : https://prove2.me/theorems/db39ec70-2dbf-51f0-9c5f-496ed79db7f7

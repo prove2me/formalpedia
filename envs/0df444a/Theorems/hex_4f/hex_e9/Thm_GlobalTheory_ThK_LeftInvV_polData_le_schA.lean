@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_e9.Thm_GlobalTheory_ThK_LeftInvV_polData_le_schA
 -- name    : GlobalTheory.ThK.LeftInvV.polData_le_schA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:41:22.426147+00:00
 -- url     : https://prove2.me/theorems/4fe94a7e-a3cd-5db6-955e-9634ee2bb799

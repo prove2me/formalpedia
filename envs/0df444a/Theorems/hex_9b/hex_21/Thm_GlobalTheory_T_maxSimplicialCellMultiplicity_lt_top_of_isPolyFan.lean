@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_21.Thm_GlobalTheory_T_maxSimplicialCellMultiplicity_lt_top_of_isPolyFan
 -- name    : GlobalTheory.T.maxSimplicialCellMultiplicity_lt_top_of_isPolyFan
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T23:05:07.528176+00:00
 -- url     : https://prove2.me/theorems/9b21d69e-f7bf-5fe6-aa34-78fd7e698fc7

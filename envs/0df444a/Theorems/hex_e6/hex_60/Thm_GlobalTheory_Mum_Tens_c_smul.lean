@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_60.Thm_GlobalTheory_Mum_Tens_c_smul
 -- name    : GlobalTheory.Mum.Tens.c_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T09:00:06.636467+00:00
 -- url     : https://prove2.me/theorems/e660c407-0f33-5d26-a3be-b75e3c0ef574

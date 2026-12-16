@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_e3.Thm_PositivityTheory_Rg_BcB_SpectralAccumulation_Cz_BlockCapelli_cap_coeff
 -- name    : PositivityTheory.Rg.BcB.SpectralAccumulation.Cz.BlockCapelli.cap_coeff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T17:06:03.040727+00:00
 -- url     : https://prove2.me/theorems/26e3612a-80f5-5ffe-89da-3546145faa3b

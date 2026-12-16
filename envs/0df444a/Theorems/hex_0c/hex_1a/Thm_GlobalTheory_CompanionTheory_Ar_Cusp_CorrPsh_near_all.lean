@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_1a.Thm_GlobalTheory_CompanionTheory_Ar_Cusp_CorrPsh_near_all
 -- name    : GlobalTheory.CompanionTheory.Ar.Cusp.CorrPsh.near_all
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T13:25:31.240351+00:00
 -- url     : https://prove2.me/theorems/0c1affe5-c472-586f-b565-793dfc73d945

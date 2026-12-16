@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_15.Thm_GlobalTheory_Mum_FibClosed_closed_in_preimage
 -- name    : GlobalTheory.Mum.FibClosed.closed_in_preimage
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:52:41.253618+00:00
 -- url     : https://prove2.me/theorems/8215a708-419b-522e-ad6d-6de36d9d8161

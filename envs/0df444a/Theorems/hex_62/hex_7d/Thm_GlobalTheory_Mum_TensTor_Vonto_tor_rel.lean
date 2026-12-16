@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_7d.Thm_GlobalTheory_Mum_TensTor_Vonto_tor_rel
 -- name    : GlobalTheory.Mum.TensTor.Vonto.tor_rel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:27:08.733286+00:00
 -- url     : https://prove2.me/theorems/627d987a-522f-5975-911d-ac82839b2c61

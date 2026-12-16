@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_d2.Thm_GlobalTheory_Mum_LBDesc_eq_of_gm
 -- name    : GlobalTheory.Mum.LBDesc.eq_of_gm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:56:43.78112+00:00
 -- url     : https://prove2.me/theorems/81d200dd-826b-5d63-ac83-aa82f02e715d

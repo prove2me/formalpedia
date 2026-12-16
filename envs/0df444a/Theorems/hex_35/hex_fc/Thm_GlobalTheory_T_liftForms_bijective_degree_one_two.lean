@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_fc.Thm_GlobalTheory_T_liftForms_bijective_degree_one_two
 -- name    : GlobalTheory.T.liftForms_bijective_degree_one_two
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T15:32:52.189297+00:00
 -- url     : https://prove2.me/theorems/35fc28f4-1728-5d97-8d78-02ffbfa1bdb5

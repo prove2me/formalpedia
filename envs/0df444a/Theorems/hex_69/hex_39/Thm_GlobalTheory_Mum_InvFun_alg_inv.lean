@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_39.Thm_GlobalTheory_Mum_InvFun_alg_inv
 -- name    : GlobalTheory.Mum.InvFun.alg_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:56:09.081671+00:00
 -- url     : https://prove2.me/theorems/69394781-e822-59f0-9af9-06ca425b0583

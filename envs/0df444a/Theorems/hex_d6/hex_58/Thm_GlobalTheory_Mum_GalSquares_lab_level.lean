@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_58.Thm_GlobalTheory_Mum_GalSquares_lab_level
 -- name    : GlobalTheory.Mum.GalSquares.lab_level
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:05:15.080949+00:00
 -- url     : https://prove2.me/theorems/d6588e50-11d7-56d1-a595-db5bda52813d

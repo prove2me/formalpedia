@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_06.Thm_GlobalTheory_HTSympRep_exists_sympLevScheme
 -- name    : GlobalTheory.HTSympRep.exists_sympLevScheme
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T12:37:07.632223+00:00
 -- url     : https://prove2.me/theorems/7906df11-d329-5d35-bce5-eb5c28dda2eb

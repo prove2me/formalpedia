@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_3b.Thm_GlobalTheory_Mum_PowData_ExpandPf_prod_zpow_add
 -- name    : GlobalTheory.Mum.PowData.ExpandPf.prod_zpow_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:17:30.54756+00:00
 -- url     : https://prove2.me/theorems/4e3b329a-5c48-5ed7-81f1-6abd4dfecf15

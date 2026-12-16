@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_19.Thm_GlobalTheory_EtaAn_exists_form_four_clauses
 -- name    : GlobalTheory.EtaAn.exists_form_four_clauses
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:35:19.902838+00:00
 -- url     : https://prove2.me/theorems/05191141-cd6b-5f66-bf14-6145c7b7beff

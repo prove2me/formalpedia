@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_22.Thm_GlobalTheory_FockReal_ker_fockIn_real
 -- name    : GlobalTheory.FockReal.ker_fockIn_real
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T16:43:47.888562+00:00
 -- url     : https://prove2.me/theorems/4a22bef9-f910-5a89-987d-f583d2a33d06

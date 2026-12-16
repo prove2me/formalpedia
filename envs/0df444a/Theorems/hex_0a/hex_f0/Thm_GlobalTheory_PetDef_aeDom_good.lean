@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_f0.Thm_GlobalTheory_PetDef_aeDom_good
 -- name    : GlobalTheory.PetDef.aeDom_good
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T15:43:09.615053+00:00
 -- url     : https://prove2.me/theorems/0af079ed-10e4-54e9-ab9b-721dad241617

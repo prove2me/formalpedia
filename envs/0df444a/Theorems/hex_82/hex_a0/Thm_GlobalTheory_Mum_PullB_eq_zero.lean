@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_a0.Thm_GlobalTheory_Mum_PullB_eq_zero
 -- name    : GlobalTheory.Mum.PullB.eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:16:31.19103+00:00
 -- url     : https://prove2.me/theorems/82a04f14-7fe2-5c70-8cdb-da621081f914

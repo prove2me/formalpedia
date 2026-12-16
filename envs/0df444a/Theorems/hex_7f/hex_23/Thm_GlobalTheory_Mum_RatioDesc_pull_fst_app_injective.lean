@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_23.Thm_GlobalTheory_Mum_RatioDesc_pull_fst_app_injective
 -- name    : GlobalTheory.Mum.RatioDesc.pull_fst_app_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:19:17.138867+00:00
 -- url     : https://prove2.me/theorems/7f23ce64-e8ec-577d-8fda-d057b36b85df

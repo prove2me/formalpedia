@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_51.Thm_GlobalTheory_T_exists_generator_of_theoremOfCube_ten_points
 -- name    : GlobalTheory.T.exists_generator_of_theoremOfCube_ten_points
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:41:26.111145+00:00
 -- url     : https://prove2.me/theorems/6951992b-5e81-5cb5-b1fe-d1eeddf09158

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_d6.Thm_GlobalTheory_Mum_CarriedCubeGen_ctriv_of_sec
 -- name    : GlobalTheory.Mum.CarriedCubeGen.ctriv_of_sec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:30:18.433776+00:00
 -- url     : https://prove2.me/theorems/70d6fc90-1045-59ac-90c1-feba96ab33bd

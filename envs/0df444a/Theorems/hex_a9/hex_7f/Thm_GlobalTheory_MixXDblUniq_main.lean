@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_7f.Thm_GlobalTheory_MixXDblUniq_main
 -- name    : GlobalTheory.MixXDblUniq.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:08:35.973392+00:00
 -- url     : https://prove2.me/theorems/a97f55e6-f3fe-50d5-ba63-5482441e58cd

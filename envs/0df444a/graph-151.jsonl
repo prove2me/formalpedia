@@ -20953,12 +20953,12 @@
 {"parent": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_FullFlagBundleMorphismBearsFlagsOfGeneric", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_CoBear", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_FullFlagBundleMorphismBearsFlagsOfGeneric", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_PointsCarryCommonFlagSpectrumMapFieldExtStatement", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_FullFlagBundleMorphismBearsFlagsOfGeneric", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_FullFlagCommonClosedPointOfGenericStatement", "via": ["statement"]}
-{"parent": "P2M_ChowFormHeightComparison__CF_stArch_37d055f27fe5", "child": "Development_WeilBound_CoreStatements_MinimalPrimeDimensions_MemMinimalPrimesOfMemSupport", "via": ["statement"]}
-{"parent": "P2M_ChowFormHeightComparison__CF_stArch_37d055f27fe5", "child": "GroundTheory_HeightsAndTheta_Heights_ArithmeticBezout_PFsLogSmul", "via": ["statement"]}
-{"parent": "P2M_ChowFormHeightComparison__CF_stArch_37d055f27fe5", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_UnderEqGenericPoint", "via": ["statement"]}
-{"parent": "P2M_ChowFormHeightComparison__CF_stArch_37d055f27fe5", "child": "Development_WeilBound_CoreStatements_MinimalPrimeDimensions_DifferentiableOnSheet", "via": ["statement"]}
-{"parent": "P2M_ChowFormHeightComparison__CF_stArch_37d055f27fe5", "child": "Development_WeilBound_CoreStatements_MinimalPrimeDimensions_IntegralOfLintegral", "via": ["statement"]}
-{"parent": "P2M_ChowFormHeightComparison__CF_stArch_37d055f27fe5", "child": "P2M_GroundTheory_Heights__Heights_coordBall_mass_6af667653fce", "via": ["statement"]}
+{"parent": "P2M_ChowFormHeightComparison__CF_stArch_37d055f27fe5", "child": "Development_WeilBound_CoreStatements_MinimalPrimeDimensions_MemMinimalPrimesOfMemSupport", "via": ["solution", "statement"]}
+{"parent": "P2M_ChowFormHeightComparison__CF_stArch_37d055f27fe5", "child": "GroundTheory_HeightsAndTheta_Heights_ArithmeticBezout_PFsLogSmul", "via": ["solution", "statement"]}
+{"parent": "P2M_ChowFormHeightComparison__CF_stArch_37d055f27fe5", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_UnderEqGenericPoint", "via": ["solution", "statement"]}
+{"parent": "P2M_ChowFormHeightComparison__CF_stArch_37d055f27fe5", "child": "Development_WeilBound_CoreStatements_MinimalPrimeDimensions_DifferentiableOnSheet", "via": ["solution", "statement"]}
+{"parent": "P2M_ChowFormHeightComparison__CF_stArch_37d055f27fe5", "child": "Development_WeilBound_CoreStatements_MinimalPrimeDimensions_IntegralOfLintegral", "via": ["solution", "statement"]}
+{"parent": "P2M_ChowFormHeightComparison__CF_stArch_37d055f27fe5", "child": "P2M_GroundTheory_Heights__Heights_coordBall_mass_6af667653fce", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.split_prime_label_operators_eq_chart_hecke_operators", "child": "ReciprocityTheory.L2DbarEstimates.SmoothR.comp", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.split_prime_label_operators_eq_chart_hecke_operators", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_ExistsPairingSingleNe", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.split_prime_label_operators_eq_chart_hecke_operators", "child": "Development_AbelianVarietyTheory_Definitions_LatticeFrames_TransferOn", "via": ["solution", "statement"]}

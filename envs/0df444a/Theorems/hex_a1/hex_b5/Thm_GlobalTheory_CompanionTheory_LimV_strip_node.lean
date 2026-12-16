@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_b5.Thm_GlobalTheory_CompanionTheory_LimV_strip_node
 -- name    : GlobalTheory.CompanionTheory.LimV.strip_node
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:45:57.070197+00:00
 -- url     : https://prove2.me/theorems/a1b50609-04f7-5625-a63d-c62172b083b1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_8f.Thm_GlobalTheory_TieAlgValues_loc_pow_eq_one
 -- name    : GlobalTheory.TieAlgValues.loc_pow_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T17:09:54.413582+00:00
 -- url     : https://prove2.me/theorems/808f70d2-1538-5253-b267-df3f279145ec

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_84.Thm_GlobalTheory_ThetaIsoGood_pairPlace_zero
 -- name    : GlobalTheory.ThetaIsoGood.pairPlace_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T17:17:40.059483+00:00
 -- url     : https://prove2.me/theorems/54842882-0220-554d-a9f7-bb0cac124511

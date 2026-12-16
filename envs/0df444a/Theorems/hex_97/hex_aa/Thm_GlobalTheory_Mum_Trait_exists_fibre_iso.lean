@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_aa.Thm_GlobalTheory_Mum_Trait_exists_fibre_iso
 -- name    : GlobalTheory.Mum.Trait.exists_fibre_iso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:37:08.528617+00:00
 -- url     : https://prove2.me/theorems/97aa2fe7-973f-596c-944c-8cce9f1d2873

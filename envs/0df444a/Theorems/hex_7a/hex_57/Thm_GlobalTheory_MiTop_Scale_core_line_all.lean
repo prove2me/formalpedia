@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_57.Thm_GlobalTheory_MiTop_Scale_core_line_all
 -- name    : GlobalTheory.MiTop.Scale.core_line_all
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:07:30.988319+00:00
 -- url     : https://prove2.me/theorems/7a57a31d-5833-5031-8ebe-30ca34071603

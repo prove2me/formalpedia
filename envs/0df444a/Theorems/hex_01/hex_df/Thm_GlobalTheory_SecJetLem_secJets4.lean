@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_df.Thm_GlobalTheory_SecJetLem_secJets4
 -- name    : GlobalTheory.SecJetLem.secJets4
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T11:23:39.26095+00:00
 -- url     : https://prove2.me/theorems/01df8a2d-0229-5eb5-ad09-7069c31e4cea

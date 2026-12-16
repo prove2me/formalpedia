@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_52.Thm_GlobalTheory_Up_OrbitInterpSmall_orbit_interp_small
 -- name    : GlobalTheory.Up.OrbitInterpSmall.orbit_interp_small
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T11:12:57.095487+00:00
 -- url     : https://prove2.me/theorems/955223d8-9a2b-5266-bd56-4a18fbed5161

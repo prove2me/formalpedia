@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_8f.Thm_GlobalTheory_ModBarOff_idV_mul_modulBar_inv
 -- name    : GlobalTheory.ModBarOff.idV_mul_modulBar_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:06:13.709783+00:00
 -- url     : https://prove2.me/theorems/7c8f6605-c073-5379-97e7-d5e8687d1060

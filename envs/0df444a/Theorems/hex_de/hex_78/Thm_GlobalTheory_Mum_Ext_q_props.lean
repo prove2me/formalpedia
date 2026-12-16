@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_78.Thm_GlobalTheory_Mum_Ext_q_props
 -- name    : GlobalTheory.Mum.Ext.q_props
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T09:27:20.537101+00:00
 -- url     : https://prove2.me/theorems/de7862bf-776b-5607-a928-467e273eddd5

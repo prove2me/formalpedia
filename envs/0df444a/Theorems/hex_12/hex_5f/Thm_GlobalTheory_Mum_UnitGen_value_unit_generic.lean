@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_5f.Thm_GlobalTheory_Mum_UnitGen_value_unit_generic
 -- name    : GlobalTheory.Mum.UnitGen.value_unit_generic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:42:15.68178+00:00
 -- url     : https://prove2.me/theorems/125f5c7a-ae9d-508f-91ec-9d6c5dfcb1ee

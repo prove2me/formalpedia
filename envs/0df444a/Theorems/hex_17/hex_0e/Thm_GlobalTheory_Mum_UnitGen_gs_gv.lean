@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_0e.Thm_GlobalTheory_Mum_UnitGen_gs_gv
 -- name    : GlobalTheory.Mum.UnitGen.gs_gv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:38:24.899345+00:00
 -- url     : https://prove2.me/theorems/170e3cb6-2a3a-5da1-910d-f1e8f8be84bb

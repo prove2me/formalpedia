@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_22.Thm_GlobalTheory_PolFan_SmoothEnd_onModule
 -- name    : GlobalTheory.PolFan.SmoothEnd.onModule
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:52:21.114977+00:00
 -- url     : https://prove2.me/theorems/e7220cb1-c510-5039-abb7-c43685ea0b82

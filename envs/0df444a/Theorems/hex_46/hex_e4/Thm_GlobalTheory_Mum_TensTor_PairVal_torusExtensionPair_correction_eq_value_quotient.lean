@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_e4.Thm_GlobalTheory_Mum_TensTor_PairVal_torusExtensionPair_correction_eq_value_quotient
 -- name    : GlobalTheory.Mum.TensTor.PairVal.torusExtensionPair_correction_eq_value_quotient
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:33:57.745829+00:00
 -- url     : https://prove2.me/theorems/46e45d2e-7021-5ea9-b1a3-84c413c12107

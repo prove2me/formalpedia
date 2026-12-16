@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_4d.Thm_GlobalTheory_FunObj_routeBig_kerBig_integrableOn
 -- name    : GlobalTheory.FunObj.routeBig_kerBig_integrableOn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T22:47:45.101579+00:00
 -- url     : https://prove2.me/theorems/f94d6416-6aef-5f21-b100-d62349f80fcd

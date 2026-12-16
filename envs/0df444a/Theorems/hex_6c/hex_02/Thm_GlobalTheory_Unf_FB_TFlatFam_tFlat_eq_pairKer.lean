@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_02.Thm_GlobalTheory_Unf_FB_TFlatFam_tFlat_eq_pairKer
 -- name    : GlobalTheory.Unf.FB.TFlatFam.tFlat_eq_pairKer
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T09:20:47.655022+00:00
 -- url     : https://prove2.me/theorems/6c02f24b-4bbf-52dc-867a-f62ca61df83b

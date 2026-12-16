@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_06.Thm_GlobalTheory_Mum_TraitRescale_gs_scal_compat
 -- name    : GlobalTheory.Mum.TraitRescale.gs_scal_compat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:38:23.028068+00:00
 -- url     : https://prove2.me/theorems/a3067114-080c-5be9-941d-636040981912

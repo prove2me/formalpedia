@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_70.Thm_P2M_MainStatements_Tam_I_isKM_inv_mul__62177dc96502
 -- name    : P2M_MainStatements_Tam_I_isKM_inv_mul__62177dc96502
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T17:40:30.997873+00:00
 -- url     : https://prove2.me/theorems/9b703bc6-8911-58d4-9da1-c9ded92b2670

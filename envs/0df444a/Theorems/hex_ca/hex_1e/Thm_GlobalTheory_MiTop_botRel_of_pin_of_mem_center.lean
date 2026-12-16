@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_1e.Thm_GlobalTheory_MiTop_botRel_of_pin_of_mem_center
 -- name    : GlobalTheory.MiTop.botRel_of_pin_of_mem_center
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T13:21:08.259537+00:00
 -- url     : https://prove2.me/theorems/ca1e1078-6719-53a8-a9dd-bdd1057f93f5

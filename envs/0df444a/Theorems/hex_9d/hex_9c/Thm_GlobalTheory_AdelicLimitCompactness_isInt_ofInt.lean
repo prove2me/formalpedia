@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_9c.Thm_GlobalTheory_AdelicLimitCompactness_isInt_ofInt
 -- name    : GlobalTheory.AdelicLimitCompactness.isInt_ofInt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:44:41.312563+00:00
 -- url     : https://prove2.me/theorems/9d9c8574-1738-5c2f-95ea-58b7cee18fb8

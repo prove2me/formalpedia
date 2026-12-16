@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_05.Thm_GlobalTheory_LevPrimeMid_combAt_extT
 -- name    : GlobalTheory.LevPrimeMid.combAt_extT
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:27:06.592772+00:00
 -- url     : https://prove2.me/theorems/7d050a77-9612-5b35-be89-8d60aee6e16e

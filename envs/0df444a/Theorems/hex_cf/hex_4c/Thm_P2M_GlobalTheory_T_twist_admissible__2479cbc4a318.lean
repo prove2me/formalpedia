@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_4c.Thm_P2M_GlobalTheory_T_twist_admissible__2479cbc4a318
 -- name    : P2M_GlobalTheory_T_twist_admissible__2479cbc4a318
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T17:28:14.597843+00:00
 -- url     : https://prove2.me/theorems/cf4cecef-dd70-5340-b826-596a644584a7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_17.Thm_GlobalTheory_CompanionTheory_FirstCohomologyLowerBound_core
 -- name    : GlobalTheory.CompanionTheory.FirstCohomologyLowerBound.core
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T11:34:56.518945+00:00
 -- url     : https://prove2.me/theorems/1e170fdb-7f11-5ef0-bae5-1c1dde856c53

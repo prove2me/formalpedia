@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_45.Thm_GlobalTheory_Mum_TensTor_VExist_pair_mult
 -- name    : GlobalTheory.Mum.TensTor.VExist.pair_mult
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:29:47.936867+00:00
 -- url     : https://prove2.me/theorems/af45448b-dc58-58ae-8158-47ceac794a00

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_b2.Thm_GlobalTheory_Mum_Recog_exists_ptHom
 -- name    : GlobalTheory.Mum.Recog.exists_ptHom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:14:59.177979+00:00
 -- url     : https://prove2.me/theorems/17b2cb8c-2675-5ee5-a85c-69d7b1305873

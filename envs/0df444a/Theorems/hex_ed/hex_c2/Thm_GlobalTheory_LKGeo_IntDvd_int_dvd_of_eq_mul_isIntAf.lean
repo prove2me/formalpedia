@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_c2.Thm_GlobalTheory_LKGeo_IntDvd_int_dvd_of_eq_mul_isIntAf
 -- name    : GlobalTheory.LKGeo.IntDvd.int_dvd_of_eq_mul_isIntAf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:43:17.645338+00:00
 -- url     : https://prove2.me/theorems/edc28da1-b5e5-5457-a36d-dcc431676fa1

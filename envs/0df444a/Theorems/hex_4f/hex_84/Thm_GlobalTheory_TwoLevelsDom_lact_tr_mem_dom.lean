@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_84.Thm_GlobalTheory_TwoLevelsDom_lact_tr_mem_dom
 -- name    : GlobalTheory.TwoLevelsDom.lact_tr_mem_dom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T15:42:00.584019+00:00
 -- url     : https://prove2.me/theorems/4f84d2da-f544-59ae-9592-d0a11a0a4805

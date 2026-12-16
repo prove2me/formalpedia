@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_1d.Thm_P2M_GlobalTheory_Mum_TensRig_eSec_tens__7f45e6bea172
 -- name    : P2M_GlobalTheory_Mum_TensRig_eSec_tens__7f45e6bea172
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:32:12.525655+00:00
 -- url     : https://prove2.me/theorems/1b1d399e-0746-5730-85dd-f153f4200c0f

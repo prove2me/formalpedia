@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_33.Thm_GlobalTheory_Mum_SymDesc_exists_gen_of_invariant
 -- name    : GlobalTheory.Mum.SymDesc.exists_gen_of_invariant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:23:54.23588+00:00
 -- url     : https://prove2.me/theorems/c9337155-d9a3-59c7-ae4b-7cc907c160de

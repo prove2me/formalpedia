@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_1e.Thm_GlobalTheory_Mum_RigLinUnique_exists_ratio
 -- name    : GlobalTheory.Mum.RigLinUnique.exists_ratio
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:28:07.369966+00:00
 -- url     : https://prove2.me/theorems/0e1eb49d-e506-50fb-98c3-81dbe52202f6

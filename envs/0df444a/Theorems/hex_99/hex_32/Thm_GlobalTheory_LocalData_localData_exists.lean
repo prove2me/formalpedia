@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_32.Thm_GlobalTheory_LocalData_localData_exists
 -- name    : GlobalTheory.LocalData.localData_exists
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T20:47:43.683386+00:00
 -- url     : https://prove2.me/theorems/9932669e-2f80-5686-8f57-fcb56e08c75f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_fc.Thm_GlobalTheory_ExAtAssembly_exAt_holds
 -- name    : GlobalTheory.ExAtAssembly.exAt_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T01:28:03.865583+00:00
 -- url     : https://prove2.me/theorems/92fc1d3e-b4e5-532b-b5bb-e03b134048bc

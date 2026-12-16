@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_6a.Thm_GlobalTheory_T_sphericalWhittaker_diagonalShift_ramifiedCharacter
 -- name    : GlobalTheory.T.sphericalWhittaker_diagonalShift_ramifiedCharacter
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T05:49:49.201373+00:00
 -- url     : https://prove2.me/theorems/a66a69a8-20de-57cd-9854-9f1cd863cdcd

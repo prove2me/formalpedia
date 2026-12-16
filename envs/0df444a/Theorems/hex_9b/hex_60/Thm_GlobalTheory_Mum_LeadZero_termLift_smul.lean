@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_60.Thm_GlobalTheory_Mum_LeadZero_termLift_smul
 -- name    : GlobalTheory.Mum.LeadZero.termLift_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:18:47.281505+00:00
 -- url     : https://prove2.me/theorems/9b60d761-f989-5fb8-b64e-953145da68d4

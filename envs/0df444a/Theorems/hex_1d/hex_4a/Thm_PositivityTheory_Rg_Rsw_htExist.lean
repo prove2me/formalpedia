@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_4a.Thm_PositivityTheory_Rg_Rsw_htExist
 -- name    : PositivityTheory.Rg.Rsw.htExist
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:44:33.676217+00:00
 -- url     : https://prove2.me/theorems/1d4a9ccd-9b3a-50b9-84d6-388cb1ee7384

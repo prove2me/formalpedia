@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_bd.Thm_GlobalTheory_Mum_DescKP_agree_Wk
 -- name    : GlobalTheory.Mum.DescKP.agree_Wk
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:37:15.342944+00:00
 -- url     : https://prove2.me/theorems/65bd9beb-db0c-5d6e-aec2-bd9862b3550e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_b1.Thm_GlobalTheory_LocM_LieEig_spMap_dualMap_resG_self
 -- name    : GlobalTheory.LocM.LieEig.spMap_dualMap_resG_self
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:17:55.420711+00:00
 -- url     : https://prove2.me/theorems/58b1dd22-e3e8-5631-bc62-b419dbb77910

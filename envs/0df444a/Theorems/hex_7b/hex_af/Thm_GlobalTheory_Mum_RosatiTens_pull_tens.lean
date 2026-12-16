@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_af.Thm_GlobalTheory_Mum_RosatiTens_pull_tens
 -- name    : GlobalTheory.Mum.RosatiTens.pull_tens
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:27:53.305015+00:00
 -- url     : https://prove2.me/theorems/7baf9343-b2ab-5cb0-9ab4-20207a3c2719

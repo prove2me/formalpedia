@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_b4.Thm_GlobalTheory_TwV_Xc_oneExc_mem
 -- name    : GlobalTheory.TwV.Xc.oneExc_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T14:47:57.921896+00:00
 -- url     : https://prove2.me/theorems/d6b4354f-636f-5d3a-883a-dcadc5da7452

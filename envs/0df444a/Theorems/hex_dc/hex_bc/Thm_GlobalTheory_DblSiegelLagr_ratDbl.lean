@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_bc.Thm_GlobalTheory_DblSiegelLagr_ratDbl
 -- name    : GlobalTheory.DblSiegelLagr.ratDbl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T11:57:51.550281+00:00
 -- url     : https://prove2.me/theorems/dcbc21f0-8d6c-544b-b7cb-1cc65a6e77d1

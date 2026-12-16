@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_68.Thm_GlobalTheory_Mum_PowData_ExpandPf_formEq_add
 -- name    : GlobalTheory.Mum.PowData.ExpandPf.formEq_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T09:56:59.022491+00:00
 -- url     : https://prove2.me/theorems/5d6889c0-d37d-52b1-91ce-c725dc52bc7f

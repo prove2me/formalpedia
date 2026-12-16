@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_fa.Thm_GlobalTheory_Mum_RosComp_left_sum
 -- name    : GlobalTheory.Mum.RosComp.left_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:21:41.124574+00:00
 -- url     : https://prove2.me/theorems/fafa9c73-b49e-52e9-a368-2837550cf8fb

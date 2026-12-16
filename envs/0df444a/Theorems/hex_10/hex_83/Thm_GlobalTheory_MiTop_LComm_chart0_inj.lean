@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_83.Thm_GlobalTheory_MiTop_LComm_chart0_inj
 -- name    : GlobalTheory.MiTop.LComm.chart0_inj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:29:38.213983+00:00
 -- url     : https://prove2.me/theorems/108326b2-68d6-50bd-95af-1227e082ce43

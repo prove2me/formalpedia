@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_bb.Thm_GlobalTheory_MovedDat_moved_datum_eq_prod
 -- name    : GlobalTheory.MovedDat.moved_datum_eq_prod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:20:38.195709+00:00
 -- url     : https://prove2.me/theorems/5abbf72b-70bd-552d-b87a-451cbda99cc6

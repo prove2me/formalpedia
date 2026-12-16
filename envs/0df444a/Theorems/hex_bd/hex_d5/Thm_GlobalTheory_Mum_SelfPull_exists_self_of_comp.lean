@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_d5.Thm_GlobalTheory_Mum_SelfPull_exists_self_of_comp
 -- name    : GlobalTheory.Mum.SelfPull.exists_self_of_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:23:34.228234+00:00
 -- url     : https://prove2.me/theorems/bdd59490-8772-51b5-97df-529571a73a92

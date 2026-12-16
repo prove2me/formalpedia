@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_6a.Thm_GlobalTheory_Mum_Recog_weilIs_iff_pull
 -- name    : GlobalTheory.Mum.Recog.weilIs_iff_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:17:57.443488+00:00
 -- url     : https://prove2.me/theorems/2b6a105e-9633-51d6-9227-4d54634ca76b

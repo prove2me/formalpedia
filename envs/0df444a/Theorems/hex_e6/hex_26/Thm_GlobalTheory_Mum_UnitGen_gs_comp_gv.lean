@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_26.Thm_GlobalTheory_Mum_UnitGen_gs_comp_gv
 -- name    : GlobalTheory.Mum.UnitGen.gs_comp_gv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:40:12.623742+00:00
 -- url     : https://prove2.me/theorems/e626c4a3-d26a-5823-8946-cc290649ad58

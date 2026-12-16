@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_c8.Thm_GlobalTheory_LevOnto_onto
 -- name    : GlobalTheory.LevOnto.onto
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T03:36:31.367999+00:00
 -- url     : https://prove2.me/theorems/9fc87b1b-8445-519f-b45f-c2eb4fb180c3

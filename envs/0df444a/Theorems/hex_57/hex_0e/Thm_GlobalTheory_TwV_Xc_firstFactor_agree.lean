@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_0e.Thm_GlobalTheory_TwV_Xc_firstFactor_agree
 -- name    : GlobalTheory.TwV.Xc.firstFactor_agree
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T14:49:54.864547+00:00
 -- url     : https://prove2.me/theorems/570ef3d0-593f-5713-9376-8c0c3780e0d0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_53.Thm_GlobalTheory_Mum_UpExt_isPullback_secMap
 -- name    : GlobalTheory.Mum.UpExt.isPullback_secMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:43:01.525729+00:00
 -- url     : https://prove2.me/theorems/64530fd0-a6dd-5d1a-9239-9e553b1031a7

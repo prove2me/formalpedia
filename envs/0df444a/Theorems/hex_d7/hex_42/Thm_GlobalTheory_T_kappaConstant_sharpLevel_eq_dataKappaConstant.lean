@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_42.Thm_GlobalTheory_T_kappaConstant_sharpLevel_eq_dataKappaConstant
 -- name    : GlobalTheory.T.kappaConstant_sharpLevel_eq_dataKappaConstant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T04:24:30.920505+00:00
 -- url     : https://prove2.me/theorems/d742d87d-6743-5c91-95fe-dbe30a265b3d

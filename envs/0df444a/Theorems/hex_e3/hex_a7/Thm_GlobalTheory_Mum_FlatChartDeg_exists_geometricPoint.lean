@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_a7.Thm_GlobalTheory_Mum_FlatChartDeg_exists_geometricPoint
 -- name    : GlobalTheory.Mum.FlatChartDeg.exists_geometricPoint
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:56:27.805727+00:00
 -- url     : https://prove2.me/theorems/e3a7e9e4-93ba-5176-9745-0fedb3f75d82

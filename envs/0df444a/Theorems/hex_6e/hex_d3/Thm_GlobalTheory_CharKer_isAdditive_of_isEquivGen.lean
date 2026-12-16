@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_d3.Thm_GlobalTheory_CharKer_isAdditive_of_isEquivGen
 -- name    : GlobalTheory.CharKer.isAdditive_of_isEquivGen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T12:17:05.065014+00:00
 -- url     : https://prove2.me/theorems/6ed3a49b-bb29-51c9-baf5-aa5143507e26

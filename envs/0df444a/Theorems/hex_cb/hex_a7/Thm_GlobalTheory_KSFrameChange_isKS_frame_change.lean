@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_a7.Thm_GlobalTheory_KSFrameChange_isKS_frame_change
 -- name    : GlobalTheory.KSFrameChange.isKS_frame_change
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T05:14:00.464163+00:00
 -- url     : https://prove2.me/theorems/cba79434-e2ac-5c57-adb6-a5deb4611a67

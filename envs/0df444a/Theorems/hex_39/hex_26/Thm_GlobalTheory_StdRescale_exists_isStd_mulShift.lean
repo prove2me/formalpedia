@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_26.Thm_GlobalTheory_StdRescale_exists_isStd_mulShift
 -- name    : GlobalTheory.StdRescale.exists_isStd_mulShift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:40:29.132508+00:00
 -- url     : https://prove2.me/theorems/392607c5-68b8-5891-90d2-1ae2c7294833

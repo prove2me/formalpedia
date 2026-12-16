@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_e6.Thm_GlobalTheory_TwV_Model_mem_of_ybSet
 -- name    : GlobalTheory.TwV.Model.mem_of_ybSet
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T17:10:09.207003+00:00
 -- url     : https://prove2.me/theorems/e1e62e71-0f33-58e5-b1ee-edadcad1d7b0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_51.Thm_GlobalTheory_CompHS_exists_local
 -- name    : GlobalTheory.CompHS.exists_local
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T10:09:23.099523+00:00
 -- url     : https://prove2.me/theorems/3f51dbc0-2943-5d46-b89d-4dc33994cee8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_a6.Thm_GlobalTheory_Poinc_Sep_IntLabel_yy_sub
 -- name    : GlobalTheory.Poinc.Sep.IntLabel.yy_sub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:45:32.290179+00:00
 -- url     : https://prove2.me/theorems/a0a6e872-fc38-52e4-8577-7a1c247b3a97

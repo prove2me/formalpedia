@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_ef.Thm_GlobalTheory_Mum_TensRig_eta_eq_one
 -- name    : GlobalTheory.Mum.TensRig.eta_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:31:19.959659+00:00
 -- url     : https://prove2.me/theorems/a9efc949-5d33-5300-bba0-bbc30975ef14

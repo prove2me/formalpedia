@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_6e.Thm_GlobalTheory_Mum_RosatiTens_rosatiAdj_core
 -- name    : GlobalTheory.Mum.RosatiTens.rosatiAdj_core
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:28:10.888668+00:00
 -- url     : https://prove2.me/theorems/ea6e64d8-1e66-50f7-a15d-b37b7302e871

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_a0.Thm_GlobalTheory_VacFixTarget_exists_open_fix_vac_target
 -- name    : GlobalTheory.VacFixTarget.exists_open_fix_vac_target
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T16:15:55.670304+00:00
 -- url     : https://prove2.me/theorems/c9a0909c-c093-51b9-b1b4-3fc3871cf0de

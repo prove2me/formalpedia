@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_8c.Thm_GlobalTheory_MixXDblUniq_rho_vecMulVec_add_orth
 -- name    : GlobalTheory.MixXDblUniq.rho_vecMulVec_add_orth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:09:48.123649+00:00
 -- url     : https://prove2.me/theorems/868c2b0b-501e-5bb7-8057-f4e3e99016fc

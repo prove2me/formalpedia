@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_e3.Thm_GlobalTheory_UPel_HT_ES_PIsogExt_exists_isPIsog_extend
 -- name    : GlobalTheory.UPel.HT.ES.PIsogExt.exists_isPIsog_extend
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-14T06:03:47.82839+00:00
 -- url     : https://prove2.me/theorems/8ee3408a-4235-5153-8b00-d00c76a46950

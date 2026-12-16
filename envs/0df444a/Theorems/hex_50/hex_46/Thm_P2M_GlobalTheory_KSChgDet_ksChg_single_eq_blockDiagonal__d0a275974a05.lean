@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_46.Thm_P2M_GlobalTheory_KSChgDet_ksChg_single_eq_blockDiagonal__d0a275974a05
 -- name    : P2M_GlobalTheory_KSChgDet_ksChg_single_eq_blockDiagonal__d0a275974a05
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T17:10:14.345675+00:00
 -- url     : https://prove2.me/theorems/5046fb54-963f-5214-8177-55c3b7ef0ea5

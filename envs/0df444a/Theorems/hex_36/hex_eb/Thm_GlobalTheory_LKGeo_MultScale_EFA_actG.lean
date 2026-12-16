@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_eb.Thm_GlobalTheory_LKGeo_MultScale_EFA_actG
 -- name    : GlobalTheory.LKGeo.MultScale.EFA_actG
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:43:36.10171+00:00
 -- url     : https://prove2.me/theorems/36ebee1e-0027-53bd-ab8f-eb908cb94684

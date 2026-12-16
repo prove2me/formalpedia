@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_7f.Thm_GlobalTheory_FrameCoeffLoc_coeff_mul_prod_mem_det
 -- name    : GlobalTheory.FrameCoeffLoc.coeff_mul_prod_mem_det
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T22:39:49.571463+00:00
 -- url     : https://prove2.me/theorems/537f7c02-8c16-54b6-a5b7-eac8ed378d04

@@ -2007,15 +2007,15 @@
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_CohomologicalLocalComponentExponents", "child": "GlobalTheory.LocalData.isLocalField", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_CohomologicalLocalComponentExponents", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_IsLocallyConstantOrbit", "via": ["statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp11_k2040", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.EtaAn.exists_form_four_clauses", "child": "Development_AbelianVarietyTheory_Definitions_TorusSections_IsTorusOf", "via": ["statement"]}
-{"parent": "GlobalTheory.EtaAn.exists_form_four_clauses", "child": "Formalism_LocalToGlobal_ProjectiveLattices_FreeBridge", "via": ["statement"]}
-{"parent": "GlobalTheory.EtaAn.exists_form_four_clauses", "child": "Development_AbelianVarietyTheory_Proofs_TorusSplitting_ExistsCuspFormFourClausesExplicitConstant", "via": ["statement"]}
-{"parent": "GlobalTheory.EtaAn.exists_form_four_clauses", "child": "Formalism_LocalToGlobal_ProjectiveLattices_HostSize", "via": ["statement"]}
-{"parent": "GlobalTheory.EtaAn.exists_form_four_clauses", "child": "Formalism_LocalToGlobal_ProjectiveLattices_CompHt", "via": ["statement"]}
-{"parent": "GlobalTheory.EtaAn.exists_form_four_clauses", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_PullbackSections_SupBoundPageRows", "via": ["statement"]}
-{"parent": "GlobalTheory.EtaAn.exists_form_four_clauses", "child": "Formalism_LocalToGlobal_ProjectiveLattices_EtArch", "via": ["statement"]}
-{"parent": "GlobalTheory.EtaAn.exists_form_four_clauses", "child": "Development_AbelianVarietyTheory_Proofs_TorusSplitting_ExistsProductCuspFormNeZeroArchSupNormBoundsStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.EtaAn.exists_form_four_clauses", "child": "Development_AbelianVarietyTheory_Proofs_TorusSplitting_EtaProductFormValuationBoundStatement", "via": ["statement"]}
+{"parent": "GlobalTheory.EtaAn.exists_form_four_clauses", "child": "Development_AbelianVarietyTheory_Definitions_TorusSections_IsTorusOf", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.EtaAn.exists_form_four_clauses", "child": "Formalism_LocalToGlobal_ProjectiveLattices_FreeBridge", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.EtaAn.exists_form_four_clauses", "child": "Development_AbelianVarietyTheory_Proofs_TorusSplitting_ExistsCuspFormFourClausesExplicitConstant", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.EtaAn.exists_form_four_clauses", "child": "Formalism_LocalToGlobal_ProjectiveLattices_HostSize", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.EtaAn.exists_form_four_clauses", "child": "Formalism_LocalToGlobal_ProjectiveLattices_CompHt", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.EtaAn.exists_form_four_clauses", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_PullbackSections_SupBoundPageRows", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.EtaAn.exists_form_four_clauses", "child": "Formalism_LocalToGlobal_ProjectiveLattices_EtArch", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.EtaAn.exists_form_four_clauses", "child": "Development_AbelianVarietyTheory_Proofs_TorusSplitting_ExistsProductCuspFormNeZeroArchSupNormBoundsStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.EtaAn.exists_form_four_clauses", "child": "Development_AbelianVarietyTheory_Proofs_TorusSplitting_EtaProductFormValuationBoundStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Core.Rk.IP.hgtL_le_one", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_DoubledLatticeHeightFunProperties", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Core.Rk.IP.hgtL_le_one", "child": "Development_AbelianVarietyTheory_Definitions_LatticeFrames_IntegrandSZero", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Core.Rk.IP.hgtL_le_one", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_AdelicIwasawaDoubledGroupSelfDualLatticeStatement", "via": ["solution", "statement"]}
@@ -28794,36 +28794,36 @@
 {"parent": "GlobalTheory.ArchIntertw.evI_infAd", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ThetaSeriesFactorizableRestrictionFinite", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ArchIntertw.evI_infAd", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_EqOfComponentTensorAdelicFunctionEq", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ArchIntertw.evI_infAd", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_SiegelWeilAnisotropicHermitian", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.exists_proper_semiAbelian_family", "child": "P2M_GlobalTheory_exists_etale_lift_of_isSeparable__dcb8f7dde308", "via": ["statement"]}
-{"parent": "GlobalTheory.exists_proper_semiAbelian_family", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_AbelianSchemeLawsUnconditional", "via": ["statement"]}
-{"parent": "GlobalTheory.exists_proper_semiAbelian_family", "child": "P2M_GlobalTheory_augCot_properties__915c04dc6773", "via": ["statement"]}
-{"parent": "GlobalTheory.exists_proper_semiAbelian_family", "child": "P2M_GlobalTheory_exists_algEquiv_pi_henselianLocalRing__cbd881570b99", "via": ["statement"]}
-{"parent": "GlobalTheory.exists_proper_semiAbelian_family", "child": "P2M_GlobalTheory_generic_freeness__a4725f454720", "via": ["statement"]}
-{"parent": "GlobalTheory.exists_proper_semiAbelian_family", "child": "Development_AbelianVarietyTheory_Statements_SemistableTorsion_SemistableFin", "via": ["statement"]}
-{"parent": "GlobalTheory.exists_proper_semiAbelian_family", "child": "P2M_GlobalTheory_exists_pow_smul_mem_range_of_surjective_baseChange__8fa7102229f8", "via": ["statement"]}
-{"parent": "GlobalTheory.exists_proper_semiAbelian_family", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_ExistsBigThetaSysWithAction", "via": ["statement"]}
-{"parent": "GlobalTheory.exists_proper_semiAbelian_family", "child": "Development_AbelianVarietyTheory_Definitions_Degenerations_PlOrdSomeOfAssociated", "via": ["statement"]}
-{"parent": "GlobalTheory.exists_proper_semiAbelian_family", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_UniformisationConclusion", "via": ["statement"]}
-{"parent": "GlobalTheory.exists_proper_semiAbelian_family", "child": "P2M_GlobalTheory_invertible_sheaves_and_modules__69adcfd085e9", "via": ["statement"]}
-{"parent": "GlobalTheory.exists_proper_semiAbelian_family", "child": "Development_AbelianVarietyTheory_PublishedTheorems_RelativeAmpleness_RelAmpleAndKTrivIff", "via": ["statement"]}
-{"parent": "GlobalTheory.exists_proper_semiAbelian_family", "child": "GlobalTheory.SegreCoord.RankOne.map", "via": ["statement"]}
-{"parent": "GlobalTheory.exists_proper_semiAbelian_family", "child": "Development_AbelianVarietyTheory_Statements_SemistableTorsion_ImmersedBy", "via": ["statement"]}
-{"parent": "GlobalTheory.exists_proper_semiAbelian_family", "child": "P2M_GlobalTheory_exists_etale_lift_of_etale__a24e3223580a", "via": ["statement"]}
-{"parent": "GlobalTheory.exists_proper_semiAbelian_family", "child": "P2M_GlobalTheory_pic_groupAlgebra_of_isIntegrallyClosed__4f9bdb8fe068", "via": ["statement"]}
-{"parent": "GlobalTheory.exists_proper_semiAbelian_family", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_ZarhinNormalProjectiveModelExistsProofStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.exists_proper_semiAbelian_family", "child": "P2M_UpperTheory_Reformulated_B_Qk17_isPrecomplete_finite_module__f12f74bf6019", "via": ["statement"]}
-{"parent": "GlobalTheory.exists_proper_semiAbelian_family", "child": "P2M_GlobalTheory_exists_baseChange_surjective_of_dense__a932f7bbd364", "via": ["statement"]}
-{"parent": "GlobalTheory.exists_proper_semiAbelian_family", "child": "Development_AbelianVarietyTheory_Definitions_Degenerations_OfDerivationFnOn", "via": ["statement"]}
-{"parent": "GlobalTheory.exists_proper_semiAbelian_family", "child": "Development_AbelianVarietyTheory_Proofs_DegenerationProofs_IsFractionRingOfForallDiv", "via": ["statement"]}
-{"parent": "GlobalTheory.exists_proper_semiAbelian_family", "child": "GlobalTheory.Specialise.Specializes.map", "via": ["statement"]}
-{"parent": "GlobalTheory.exists_proper_semiAbelian_family", "child": "P2M_GlobalTheory_exists_baseChange_injective_of_dense__4624a04d1828", "via": ["statement"]}
-{"parent": "GlobalTheory.exists_proper_semiAbelian_family", "child": "P2M_GlobalTheory_normal_domain_height_one__5612c3bf64ed", "via": ["statement"]}
-{"parent": "GlobalTheory.exists_proper_semiAbelian_family", "child": "Development_AbelianVarietyTheory_Proofs_DegenerationProofs_ExistsProperSemiAbelianFamily", "via": ["statement"]}
-{"parent": "GlobalTheory.exists_proper_semiAbelian_family", "child": "GlobalTheory.SqZero.UnitInChart.map", "via": ["statement"]}
-{"parent": "GlobalTheory.exists_proper_semiAbelian_family", "child": "Development_AbelianVarietyTheory_Proofs_DegenerationProofs_ExistsThetaSystemOfPolarisedLevel", "via": ["statement"]}
-{"parent": "GlobalTheory.exists_proper_semiAbelian_family", "child": "P2M_GlobalTheory_exists_free_tensor_of_isUnit__5f2cbf569555", "via": ["statement"]}
-{"parent": "GlobalTheory.exists_proper_semiAbelian_family", "child": "ReciprocityTheory.ChartRestriction.G.Geo.Tor.IsCub.comm", "via": ["statement"]}
-{"parent": "GlobalTheory.exists_proper_semiAbelian_family", "child": "Development_AbelianVarietyTheory_Definitions_AbelianSchemeLaws_FirstCohomologyVanishesSpecOfIsLocalRing", "via": ["statement"]}
+{"parent": "GlobalTheory.exists_proper_semiAbelian_family", "child": "P2M_GlobalTheory_exists_etale_lift_of_isSeparable__dcb8f7dde308", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.exists_proper_semiAbelian_family", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_AbelianSchemeLawsUnconditional", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.exists_proper_semiAbelian_family", "child": "P2M_GlobalTheory_augCot_properties__915c04dc6773", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.exists_proper_semiAbelian_family", "child": "P2M_GlobalTheory_exists_algEquiv_pi_henselianLocalRing__cbd881570b99", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.exists_proper_semiAbelian_family", "child": "P2M_GlobalTheory_generic_freeness__a4725f454720", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.exists_proper_semiAbelian_family", "child": "Development_AbelianVarietyTheory_Statements_SemistableTorsion_SemistableFin", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.exists_proper_semiAbelian_family", "child": "P2M_GlobalTheory_exists_pow_smul_mem_range_of_surjective_baseChange__8fa7102229f8", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.exists_proper_semiAbelian_family", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_ExistsBigThetaSysWithAction", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.exists_proper_semiAbelian_family", "child": "Development_AbelianVarietyTheory_Definitions_Degenerations_PlOrdSomeOfAssociated", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.exists_proper_semiAbelian_family", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_UniformisationConclusion", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.exists_proper_semiAbelian_family", "child": "P2M_GlobalTheory_invertible_sheaves_and_modules__69adcfd085e9", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.exists_proper_semiAbelian_family", "child": "Development_AbelianVarietyTheory_PublishedTheorems_RelativeAmpleness_RelAmpleAndKTrivIff", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.exists_proper_semiAbelian_family", "child": "GlobalTheory.SegreCoord.RankOne.map", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.exists_proper_semiAbelian_family", "child": "Development_AbelianVarietyTheory_Statements_SemistableTorsion_ImmersedBy", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.exists_proper_semiAbelian_family", "child": "P2M_GlobalTheory_exists_etale_lift_of_etale__a24e3223580a", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.exists_proper_semiAbelian_family", "child": "P2M_GlobalTheory_pic_groupAlgebra_of_isIntegrallyClosed__4f9bdb8fe068", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.exists_proper_semiAbelian_family", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_ZarhinNormalProjectiveModelExistsProofStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.exists_proper_semiAbelian_family", "child": "P2M_UpperTheory_Reformulated_B_Qk17_isPrecomplete_finite_module__f12f74bf6019", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.exists_proper_semiAbelian_family", "child": "P2M_GlobalTheory_exists_baseChange_surjective_of_dense__a932f7bbd364", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.exists_proper_semiAbelian_family", "child": "Development_AbelianVarietyTheory_Definitions_Degenerations_OfDerivationFnOn", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.exists_proper_semiAbelian_family", "child": "Development_AbelianVarietyTheory_Proofs_DegenerationProofs_IsFractionRingOfForallDiv", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.exists_proper_semiAbelian_family", "child": "GlobalTheory.Specialise.Specializes.map", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.exists_proper_semiAbelian_family", "child": "P2M_GlobalTheory_exists_baseChange_injective_of_dense__4624a04d1828", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.exists_proper_semiAbelian_family", "child": "P2M_GlobalTheory_normal_domain_height_one__5612c3bf64ed", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.exists_proper_semiAbelian_family", "child": "Development_AbelianVarietyTheory_Proofs_DegenerationProofs_ExistsProperSemiAbelianFamily", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.exists_proper_semiAbelian_family", "child": "GlobalTheory.SqZero.UnitInChart.map", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.exists_proper_semiAbelian_family", "child": "Development_AbelianVarietyTheory_Proofs_DegenerationProofs_ExistsThetaSystemOfPolarisedLevel", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.exists_proper_semiAbelian_family", "child": "P2M_GlobalTheory_exists_free_tensor_of_isUnit__5f2cbf569555", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.exists_proper_semiAbelian_family", "child": "ReciprocityTheory.ChartRestriction.G.Geo.Tor.IsCub.comm", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.exists_proper_semiAbelian_family", "child": "Development_AbelianVarietyTheory_Definitions_AbelianSchemeLaws_FirstCohomologyVanishesSpecOfIsLocalRing", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.GeoTie.extLift_off", "child": "Development_AbelianVarietyTheory_Definitions_NonGaloisDescent_SmulMemRatForms", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.GeoTie.extLift_off", "child": "Development_AbelianVarietyTheory_Definitions_NonGaloisDescent_NonemptyPtsOfReading", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp11_k2355", "child": "GoldbachSieve", "via": ["solution", "statement"]}

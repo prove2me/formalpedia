@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_ab.Thm_GlobalTheory_CompanionTheory_Ar_Sl_TopSlope_slopeBound
 -- name    : GlobalTheory.CompanionTheory.Ar.Sl.TopSlope.slopeBound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T17:48:06.759358+00:00
 -- url     : https://prove2.me/theorems/90ab4f05-29e9-5da8-93cc-ba9f57f45fee

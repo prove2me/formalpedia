@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_ef.Thm_GlobalTheory_Mum_LabBC_isAlgebraic_kb
 -- name    : GlobalTheory.Mum.LabBC.isAlgebraic_kb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:18:59.144222+00:00
 -- url     : https://prove2.me/theorems/a8ef48ce-5591-50b7-96db-6c6b8e351a3a

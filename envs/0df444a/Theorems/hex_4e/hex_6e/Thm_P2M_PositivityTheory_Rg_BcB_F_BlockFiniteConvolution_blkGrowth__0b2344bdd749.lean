@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_6e.Thm_P2M_PositivityTheory_Rg_BcB_F_BlockFiniteConvolution_blkGrowth__0b2344bdd749
 -- name    : P2M_PositivityTheory_Rg_BcB_F_BlockFiniteConvolution_blkGrowth__0b2344bdd749
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T05:42:16.916521+00:00
 -- url     : https://prove2.me/theorems/4e6e9dc2-86ed-5593-8b53-c1e067a0334f

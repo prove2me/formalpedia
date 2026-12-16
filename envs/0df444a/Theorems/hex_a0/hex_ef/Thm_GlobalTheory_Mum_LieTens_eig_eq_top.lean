@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_ef.Thm_GlobalTheory_Mum_LieTens_eig_eq_top
 -- name    : GlobalTheory.Mum.LieTens.eig_eq_top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:19:28.70201+00:00
 -- url     : https://prove2.me/theorems/a0ef126e-0df2-551e-9e47-dae6f9e1220c

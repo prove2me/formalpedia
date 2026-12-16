@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_92.Thm_GlobalTheory_Mum_TraitDescent_scal_mul
 -- name    : GlobalTheory.Mum.TraitDescent.scal_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:43:28.790595+00:00
 -- url     : https://prove2.me/theorems/8292417b-2ef9-5714-bbc9-80b69b443276

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_f2.Thm_GlobalTheory_HilbFam_famGL_coe_redGL
 -- name    : GlobalTheory.HilbFam.famGL_coe_redGL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:55:37.815487+00:00
 -- url     : https://prove2.me/theorems/83f24e13-7a81-5a5a-a77e-de07ffc42f28

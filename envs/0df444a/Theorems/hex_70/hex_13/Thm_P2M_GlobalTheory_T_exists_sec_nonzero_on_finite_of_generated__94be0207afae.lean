@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_13.Thm_P2M_GlobalTheory_T_exists_sec_nonzero_on_finite_of_generated__94be0207afae
 -- name    : P2M_GlobalTheory_T_exists_sec_nonzero_on_finite_of_generated__94be0207afae
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T14:50:33.993482+00:00
 -- url     : https://prove2.me/theorems/7013852d-fd55-5f00-8b78-b649e64e8f1e

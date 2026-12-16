@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_4b.Thm_GlobalTheory_TopLevQ_level_congruence_eq_twisted_k1
 -- name    : GlobalTheory.TopLevQ.level_congruence_eq_twisted_k1
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T17:20:58.065571+00:00
 -- url     : https://prove2.me/theorems/2e4bad64-caae-5ec1-a528-d239e69474a1

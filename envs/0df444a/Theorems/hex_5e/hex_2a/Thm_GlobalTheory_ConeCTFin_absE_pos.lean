@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_2a.Thm_GlobalTheory_ConeCTFin_absE_pos
 -- name    : GlobalTheory.ConeCTFin.absE_pos
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:44:47.962087+00:00
 -- url     : https://prove2.me/theorems/5e2a29af-11b9-5793-8431-a70f4d397d1b

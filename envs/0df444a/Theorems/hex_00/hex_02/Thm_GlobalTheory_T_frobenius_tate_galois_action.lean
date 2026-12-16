@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_02.Thm_GlobalTheory_T_frobenius_tate_galois_action
 -- name    : GlobalTheory.T.frobenius_tate_galois_action
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T23:09:17.953521+00:00
 -- url     : https://prove2.me/theorems/00021504-0fff-5b34-ac39-8336811112ec

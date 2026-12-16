@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_d5.Thm_GlobalTheory_FrameRead_ExPhi_exists_phi
 -- name    : GlobalTheory.FrameRead.ExPhi.exists_phi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T22:40:03.681486+00:00
 -- url     : https://prove2.me/theorems/15d5609a-b82d-5d5c-8e04-e6be5ddb58cd

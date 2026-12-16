@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_03.Thm_GlobalTheory_MonoBes_mem_of_sec_iff
 -- name    : GlobalTheory.MonoBes.mem_of_sec_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:28:49.661154+00:00
 -- url     : https://prove2.me/theorems/ae0390b8-be34-5bd8-9a93-3818c0635d18

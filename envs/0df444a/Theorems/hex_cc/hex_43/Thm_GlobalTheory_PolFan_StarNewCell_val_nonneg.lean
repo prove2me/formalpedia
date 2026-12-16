@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_43.Thm_GlobalTheory_PolFan_StarNewCell_val_nonneg
 -- name    : GlobalTheory.PolFan.StarNewCell.val_nonneg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:06:52.07092+00:00
 -- url     : https://prove2.me/theorems/cc430b6e-3f97-522b-87e2-6298a199defc

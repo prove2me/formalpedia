@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_ad.Thm_GlobalTheory_GenCoef_expr_mul_of_parts
 -- name    : GlobalTheory.GenCoef.expr_mul_of_parts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T16:36:24.001033+00:00
 -- url     : https://prove2.me/theorems/16ad0f4b-e910-5b47-b0f4-d633d146d451

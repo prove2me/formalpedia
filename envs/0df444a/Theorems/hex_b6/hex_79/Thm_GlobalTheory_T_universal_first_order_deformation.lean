@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_79.Thm_GlobalTheory_T_universal_first_order_deformation
 -- name    : GlobalTheory.T.universal_first_order_deformation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T12:37:24.125005+00:00
 -- url     : https://prove2.me/theorems/b6796769-17be-5405-bb93-c73e85bd7b4a

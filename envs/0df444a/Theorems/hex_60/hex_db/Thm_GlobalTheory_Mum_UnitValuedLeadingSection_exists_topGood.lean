@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_db.Thm_GlobalTheory_Mum_UnitValuedLeadingSection_exists_topGood
 -- name    : GlobalTheory.Mum.UnitValuedLeadingSection.exists_topGood
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:39:40.935151+00:00
 -- url     : https://prove2.me/theorems/60dbed3d-d4ef-5e80-b226-17cf0b5f1843

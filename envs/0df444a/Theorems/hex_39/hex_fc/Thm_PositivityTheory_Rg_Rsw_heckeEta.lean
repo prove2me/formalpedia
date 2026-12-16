@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_fc.Thm_PositivityTheory_Rg_Rsw_heckeEta
 -- name    : PositivityTheory.Rg.Rsw.heckeEta
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:41:35.506821+00:00
 -- url     : https://prove2.me/theorems/39fcd6c4-9dba-545f-af78-c3c81f56f941

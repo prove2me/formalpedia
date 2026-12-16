@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_55.Thm_P2M_GlobalTheory_T_finiteDimensional_functionField_of_etale_on_open__a67ceae0eccc
 -- name    : P2M_GlobalTheory_T_finiteDimensional_functionField_of_etale_on_open__a67ceae0eccc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T17:10:28.165488+00:00
 -- url     : https://prove2.me/theorems/7a557e19-faf3-5ce2-8071-27757c206ee5

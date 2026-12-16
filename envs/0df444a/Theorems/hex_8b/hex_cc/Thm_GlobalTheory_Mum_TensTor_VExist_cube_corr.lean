@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_cc.Thm_GlobalTheory_Mum_TensTor_VExist_cube_corr
 -- name    : GlobalTheory.Mum.TensTor.VExist.cube_corr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:32:44.179615+00:00
 -- url     : https://prove2.me/theorems/8bcc5b43-f731-5c29-b7ae-36068d06ca0b

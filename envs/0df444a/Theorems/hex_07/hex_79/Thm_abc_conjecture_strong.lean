@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_79.Thm_abc_conjecture_strong
 -- name    : abc_conjecture_strong
--- status  : Open
+-- status  : Proved
 -- author  : @tianyipeng
 -- created : 2026-05-31T19:02:26.242685+00:00
 -- url     : https://prove2.me/theorems/07798d47-a6f9-4adb-b209-7237d7dd69dd

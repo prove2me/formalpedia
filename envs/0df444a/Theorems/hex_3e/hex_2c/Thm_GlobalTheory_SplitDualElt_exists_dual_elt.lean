@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_2c.Thm_GlobalTheory_SplitDualElt_exists_dual_elt
 -- name    : GlobalTheory.SplitDualElt.exists_dual_elt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T14:50:09.189815+00:00
 -- url     : https://prove2.me/theorems/3e2c5d2e-bc80-5e27-93f3-aa84543ee08f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_8c.Thm_GlobalTheory_T_bigRoute_kernel_norm_le_const_mul_thetaKernel
 -- name    : GlobalTheory.T.bigRoute_kernel_norm_le_const_mul_thetaKernel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T10:12:43.489729+00:00
 -- url     : https://prove2.me/theorems/df8c59d3-cca3-54f6-a753-837a1f6da3be

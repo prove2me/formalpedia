@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_8a.Thm_GlobalTheory_LevOnto_gl_mem_relax_of_supp_at_and_map_pr
 -- name    : GlobalTheory.LevOnto.gl_mem_relax_of_supp_at_and_map_pr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T05:45:31.51455+00:00
 -- url     : https://prove2.me/theorems/728a0c53-91e8-5a91-95e8-07c150a89dd2

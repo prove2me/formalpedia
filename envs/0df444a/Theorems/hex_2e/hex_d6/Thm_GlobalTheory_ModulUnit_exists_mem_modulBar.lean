@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_d6.Thm_GlobalTheory_ModulUnit_exists_mem_modulBar
 -- name    : GlobalTheory.ModulUnit.exists_mem_modulBar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T17:39:16.520944+00:00
 -- url     : https://prove2.me/theorems/2ed641e2-0168-52a1-9f12-95416b1b5980

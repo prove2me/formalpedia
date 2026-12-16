@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_99.Thm_GlobalTheory_ThLoc_inputs_of_algT
 -- name    : GlobalTheory.ThLoc.inputs_of_algT
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T16:10:44.373186+00:00
 -- url     : https://prove2.me/theorems/a999e486-e858-59ad-93f8-579432e28e27

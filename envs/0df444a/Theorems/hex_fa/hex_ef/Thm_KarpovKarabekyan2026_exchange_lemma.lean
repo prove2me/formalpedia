@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_ef.Thm_KarpovKarabekyan2026_exchange_lemma
 -- name    : KarpovKarabekyan2026.exchange_lemma
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-15T16:15:03.098791+00:00
 -- url     : https://prove2.me/theorems/faef1710-d563-5c64-8f34-46885aa68ad3

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_92.Thm_GlobalTheory_T_lastStepDatum_law_topLevelStabilizer
 -- name    : GlobalTheory.T.lastStepDatum_law_topLevelStabilizer
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T15:37:51.304561+00:00
 -- url     : https://prove2.me/theorems/4c92f2d9-b473-5ebc-bfdd-40cdb71889f1

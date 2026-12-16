@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_aa.Thm_GlobalTheory_LocM_LatGr_isLB_latLB_and_tr_add
 -- name    : GlobalTheory.LocM.LatGr.isLB_latLB_and_tr_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:15:33.763154+00:00
 -- url     : https://prove2.me/theorems/a8aac7a1-4e14-5df6-8f00-eb73a252773d

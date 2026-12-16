@@ -38078,8 +38078,8 @@
 {"parent": "ReciprocityTheory.ChartRestriction.DS.G2.tfCoef_orth", "child": "Formalism_SharpRestriction_CuspSpanNormBounds_BridgeCSchur", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.ChartRestriction.DS.G2.tfCoef_orth", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_ExceptionalGroupG2_ExistenceG2_DataGenSubIrred", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp02_k4024", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "HlawkaSchatten.DiagonalCutoff4.sharp_light_budget_outside_light_ratios_wider_head_and_lower_exponent", "child": "HlawkaSchatten_DiagonalConstruction_Cyclic", "via": ["statement"]}
-{"parent": "HlawkaSchatten.DiagonalCutoff4.sharp_light_budget_outside_light_ratios_wider_head_and_lower_exponent", "child": "HlawkaSchatten_DiagonalConstruction_Basic", "via": ["statement"]}
+{"parent": "HlawkaSchatten.DiagonalCutoff4.sharp_light_budget_outside_light_ratios_wider_head_and_lower_exponent", "child": "HlawkaSchatten_DiagonalConstruction_Cyclic", "via": ["solution", "statement"]}
+{"parent": "HlawkaSchatten.DiagonalCutoff4.sharp_light_budget_outside_light_ratios_wider_head_and_lower_exponent", "child": "HlawkaSchatten_DiagonalConstruction_Basic", "via": ["solution", "statement"]}
 {"parent": "DirectedMap.Dihomotopy.coveredPartwise_exists", "child": "Lean4_dihomotopy_cover", "via": ["solution", "statement"]}
 {"parent": "DirectedMap.Dihomotopy.coveredPartwise_exists", "child": "Lean4_path_cover", "via": ["solution", "statement"]}
 {"parent": "DirectedMap.Dihomotopy.coveredPartwise_exists", "child": "Lean4_split_dihomotopy", "via": ["solution", "statement"]}

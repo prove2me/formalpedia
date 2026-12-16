@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_7f.Thm_P2M_GlobalTheory_BalancedPointPf_card___1cfd0824dad8
 -- name    : P2M_GlobalTheory_BalancedPointPf_card___1cfd0824dad8
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T12:01:17.980182+00:00
 -- url     : https://prove2.me/theorems/2d7fa119-0dbd-56c1-be98-0e62d5e16e7b

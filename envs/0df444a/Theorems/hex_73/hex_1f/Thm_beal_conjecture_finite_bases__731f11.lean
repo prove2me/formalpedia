@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_1f.Thm_beal_conjecture_finite_bases__731f11
 -- name    : beal_conjecture_finite_bases
--- status  : Open
+-- status  : Proved
 -- author  : @loader3229
 -- created : 2026-12-10T17:32:00.318482+00:00
 -- url     : https://prove2.me/theorems/731f11cf-9640-5e9a-895f-04cc13376764

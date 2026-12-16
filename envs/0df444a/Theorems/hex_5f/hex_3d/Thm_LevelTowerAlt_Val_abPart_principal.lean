@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_3d.Thm_LevelTowerAlt_Val_abPart_principal
 -- name    : LevelTowerAlt.Val.abPart_principal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T14:05:05.616471+00:00
 -- url     : https://prove2.me/theorems/5f3dcb59-6b5d-5342-9bce-ca21f2758666

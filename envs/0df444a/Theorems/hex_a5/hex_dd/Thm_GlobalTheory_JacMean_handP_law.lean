@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_dd.Thm_GlobalTheory_JacMean_handP_law
 -- name    : GlobalTheory.JacMean.handP_law
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T12:58:45.692806+00:00
 -- url     : https://prove2.me/theorems/a5ddc654-e15f-5b6b-8f78-5b3e3c9a94c2

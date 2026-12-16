@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_4e.Thm_GlobalTheory_Mum_TensTor_PsiVal_tau_m
 -- name    : GlobalTheory.Mum.TensTor.PsiVal.tau_m
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:30:10.783365+00:00
 -- url     : https://prove2.me/theorems/bb4eb483-7ca3-5328-bd4b-ce2f16e47396

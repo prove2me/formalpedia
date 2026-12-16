@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_3c.Thm_GlobalTheory_T_axes_vanishing_degree_one_extension
 -- name    : GlobalTheory.T.axes_vanishing_degree_one_extension
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:34:48.459332+00:00
 -- url     : https://prove2.me/theorems/d63ce38e-daaa-56ed-99c2-00b44dcf731c

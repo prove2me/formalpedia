@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_11.Thm_GlobalTheory_Mum_TraitRescale_gs_top_one
 -- name    : GlobalTheory.Mum.TraitRescale.gs_top_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:40:25.577479+00:00
 -- url     : https://prove2.me/theorems/69115b47-6667-57e4-8bc0-d2e0348e3577

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_4b.Thm_GlobalTheory_FamPlaced_incA_mul_mem_intAt
 -- name    : GlobalTheory.FamPlaced.incA_mul_mem_intAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:11:40.913099+00:00
 -- url     : https://prove2.me/theorems/c14ba2be-a458-547c-b37e-e7a9375274d0

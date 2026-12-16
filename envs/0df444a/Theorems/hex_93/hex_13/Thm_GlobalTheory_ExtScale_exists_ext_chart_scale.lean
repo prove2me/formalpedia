@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_13.Thm_GlobalTheory_ExtScale_exists_ext_chart_scale
 -- name    : GlobalTheory.ExtScale.exists_ext_chart_scale
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-11T06:20:53.922705+00:00
 -- url     : https://prove2.me/theorems/93135203-c8ab-5793-8d07-8d3df2c656fd

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_d3.Thm_GlobalTheory_T_kodaira_spencer_tangent_difference
 -- name    : GlobalTheory.T.kodaira_spencer_tangent_difference
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T17:08:48.325989+00:00
 -- url     : https://prove2.me/theorems/b7d3b7ed-14ff-5f8e-8d71-48479105085f

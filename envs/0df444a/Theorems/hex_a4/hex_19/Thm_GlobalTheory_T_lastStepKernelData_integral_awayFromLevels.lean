@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_19.Thm_GlobalTheory_T_lastStepKernelData_integral_awayFromLevels
 -- name    : GlobalTheory.T.lastStepKernelData_integral_awayFromLevels
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T14:55:12.566353+00:00
 -- url     : https://prove2.me/theorems/a419dfbd-f171-5542-9d61-7fdbdab282ac

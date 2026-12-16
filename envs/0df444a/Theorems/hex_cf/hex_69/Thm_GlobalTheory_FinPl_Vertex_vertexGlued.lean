@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_69.Thm_GlobalTheory_FinPl_Vertex_vertexGlued
 -- name    : GlobalTheory.FinPl.Vertex.vertexGlued
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T13:19:51.377887+00:00
 -- url     : https://prove2.me/theorems/cf696fe3-0871-5c78-a1c6-b2ed9da1bfb5

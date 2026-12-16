@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_9b.Thm_GlobalTheory_LKGeo_isIntAf_add
 -- name    : GlobalTheory.LKGeo.isIntAf_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:44:50.227807+00:00
 -- url     : https://prove2.me/theorems/029b4f78-6ade-56df-8a24-ac5bb80e5e2e

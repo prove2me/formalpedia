@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_db.Thm_GlobalTheory_Mum_OrigVan_stalkMap_gs
 -- name    : GlobalTheory.Mum.OrigVan.stalkMap_gs
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:22:59.451702+00:00
 -- url     : https://prove2.me/theorems/70db40ee-10fb-523b-b7f2-bab0d7103e14

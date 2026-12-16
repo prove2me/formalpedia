@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_1a.Thm_GlobalTheory_Mum_GalFibre_exists_act_apply_eq
 -- name    : GlobalTheory.Mum.GalFibre.exists_act_apply_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:56:15.924532+00:00
 -- url     : https://prove2.me/theorems/491a2c4a-de8c-5297-a4f8-65d0cada7155

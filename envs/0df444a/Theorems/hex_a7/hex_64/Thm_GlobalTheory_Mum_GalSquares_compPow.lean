@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_64.Thm_GlobalTheory_Mum_GalSquares_compPow
 -- name    : GlobalTheory.Mum.GalSquares.compPow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:56:25.783176+00:00
 -- url     : https://prove2.me/theorems/a7645730-8d13-5f52-8f41-117d24b69791

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_66.Thm_GlobalTheory_Mum_SecEmb_ThetaPt_toProj_congr
 -- name    : GlobalTheory.Mum.SecEmb.ThetaPt.toProj_congr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:28:17.315016+00:00
 -- url     : https://prove2.me/theorems/1b66abc8-3750-5390-9345-3fc360fe76e9

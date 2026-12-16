@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_a5.Thm_GlobalTheory_Mum_OneTraitTheta_isThetaPt_of_series
 -- name    : GlobalTheory.Mum.OneTraitTheta.isThetaPt_of_series
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:14:00.55817+00:00
 -- url     : https://prove2.me/theorems/cba55988-cc90-5d66-ae39-19f2e1cf1b4f

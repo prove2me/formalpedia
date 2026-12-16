@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_4e.Thm_Formalism_L2_KerInert_ScalM_scalG_mem
 -- name    : Formalism.L2.KerInert.ScalM.scalG_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:03:44.124168+00:00
 -- url     : https://prove2.me/theorems/8e4eda63-9810-5b38-beef-0834890e0eb9

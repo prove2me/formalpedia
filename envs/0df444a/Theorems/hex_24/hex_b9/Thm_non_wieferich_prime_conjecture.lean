@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_b9.Thm_non_wieferich_prime_conjecture
 -- name    : non_wieferich_prime_conjecture
--- status  : Open
+-- status  : Proved
 -- author  : @tianyipeng
 -- created : 2026-05-31T19:38:51.650648+00:00
 -- url     : https://prove2.me/theorems/24b9cba0-1848-4a7e-bea4-1a41d9e0a71d

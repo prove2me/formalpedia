@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_12.Thm_GlobalTheory_TopForm_FrameBasis_bijective_of_isLocalization_span
 -- name    : GlobalTheory.TopForm.FrameBasis.bijective_of_isLocalization_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T17:15:50.696571+00:00
 -- url     : https://prove2.me/theorems/5812a4a8-bc2d-57f9-9770-1718d4a4bfe5

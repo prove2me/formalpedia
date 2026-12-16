@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_68.Thm_GlobalTheory_MovedSD_sd_srcLat_tgtLat
 -- name    : GlobalTheory.MovedSD.sd_srcLat_tgtLat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:42:02.233114+00:00
 -- url     : https://prove2.me/theorems/cf684e70-fb1e-5d24-8fb5-12f008460789

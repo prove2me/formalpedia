@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_4f.Thm_GlobalTheory_ThetaOrbit_pureA_smul
 -- name    : GlobalTheory.ThetaOrbit.pureA_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:07:24.533492+00:00
 -- url     : https://prove2.me/theorems/0a4fec85-4eda-5aa8-9fa4-1a7f41af02d9

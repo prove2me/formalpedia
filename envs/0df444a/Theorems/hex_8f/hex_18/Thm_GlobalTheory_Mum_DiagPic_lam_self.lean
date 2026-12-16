@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_18.Thm_GlobalTheory_Mum_DiagPic_lam_self
 -- name    : GlobalTheory.Mum.DiagPic.lam_self
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:38:19.016557+00:00
 -- url     : https://prove2.me/theorems/8f18c0ee-6e40-51f7-87cd-aec023445945

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_f5.Thm_GlobalTheory_Mum_EndThick_isMonHom_of_isCoordEnd
 -- name    : GlobalTheory.Mum.EndThick.isMonHom_of_isCoordEnd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:38:01.419946+00:00
 -- url     : https://prove2.me/theorems/6ef5bd8f-ee07-537f-9727-60c560119310

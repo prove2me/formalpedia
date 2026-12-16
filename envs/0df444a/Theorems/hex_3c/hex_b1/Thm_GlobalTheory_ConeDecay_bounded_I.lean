@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_b1.Thm_GlobalTheory_ConeDecay_bounded_I
 -- name    : GlobalTheory.ConeDecay.bounded_I
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:15:52.507522+00:00
 -- url     : https://prove2.me/theorems/3cb1a72b-49e7-5d76-a40a-bec18b4cece2

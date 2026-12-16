@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_ea.Thm_Formalism_MainNotions_TraceSpectra_stmtE
 -- name    : Formalism.MainNotions.TraceSpectra.stmtE
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T12:39:45.114418+00:00
 -- url     : https://prove2.me/theorems/daea386c-3bee-5637-b84e-e1980e8f08fa

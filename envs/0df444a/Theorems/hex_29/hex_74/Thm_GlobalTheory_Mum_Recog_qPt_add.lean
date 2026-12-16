@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_74.Thm_GlobalTheory_Mum_Recog_qPt_add
 -- name    : GlobalTheory.Mum.Recog.qPt_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:18:20.319188+00:00
 -- url     : https://prove2.me/theorems/29745df0-6c81-5c7b-97f1-1e646a02febc

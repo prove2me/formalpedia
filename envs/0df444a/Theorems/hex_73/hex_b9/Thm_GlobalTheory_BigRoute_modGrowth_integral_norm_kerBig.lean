@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_b9.Thm_GlobalTheory_BigRoute_modGrowth_integral_norm_kerBig
 -- name    : GlobalTheory.BigRoute.modGrowth_integral_norm_kerBig
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T11:35:35.3552+00:00
 -- url     : https://prove2.me/theorems/73b9df5e-8b96-5e05-8be3-ebc158f11174

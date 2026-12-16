@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_6b.Thm_GlobalTheory_Mum_UpAct_exists_frame_pull
 -- name    : GlobalTheory.Mum.UpAct.exists_frame_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:44:24.158756+00:00
 -- url     : https://prove2.me/theorems/bd6b6990-bae2-5972-97cf-f378ff1a2c5d

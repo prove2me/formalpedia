@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_ee.Thm_GlobalTheory_ThKExpand_thetaSum_eq_mixed
 -- name    : GlobalTheory.ThKExpand.thetaSum_eq_mixed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T17:08:35.87327+00:00
 -- url     : https://prove2.me/theorems/f4ee980e-ae3d-5562-a3a2-b63ff9311f38

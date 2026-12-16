@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_7b.Thm_GlobalTheory_T_framePolynomial_coeff_bounded_by_determinants
 -- name    : GlobalTheory.T.framePolynomial_coeff_bounded_by_determinants
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T05:37:59.497948+00:00
 -- url     : https://prove2.me/theorems/487b8c47-b7c8-5372-bca0-f3e31af4f6a2

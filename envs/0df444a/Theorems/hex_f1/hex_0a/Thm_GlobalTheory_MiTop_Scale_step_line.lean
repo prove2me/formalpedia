@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_0a.Thm_GlobalTheory_MiTop_Scale_step_line
 -- name    : GlobalTheory.MiTop.Scale.step_line
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:09:34.631577+00:00
 -- url     : https://prove2.me/theorems/f10a517a-3753-5634-bd82-d42858161bf6

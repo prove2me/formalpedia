@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_00.Thm_GlobalTheory_LKGeo_isIntAf_zero
 -- name    : GlobalTheory.LKGeo.isIntAf_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:43:54.503201+00:00
 -- url     : https://prove2.me/theorems/0700000a-e8b3-5f34-b203-a37548c50220

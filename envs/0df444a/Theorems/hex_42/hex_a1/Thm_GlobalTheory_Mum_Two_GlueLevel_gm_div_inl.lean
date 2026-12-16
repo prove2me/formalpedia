@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_a1.Thm_GlobalTheory_Mum_Two_GlueLevel_gm_div_inl
 -- name    : GlobalTheory.Mum.Two.GlueLevel.gm_div_inl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:40:43.574902+00:00
 -- url     : https://prove2.me/theorems/42a1cc29-f6c9-5b22-8da0-b078f5a3d66e

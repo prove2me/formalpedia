@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_40.Thm_GlobalTheory_T_intertwinersAndLifts_exist_at_choices
 -- name    : GlobalTheory.T.intertwinersAndLifts_exist_at_choices
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T01:51:41.723318+00:00
 -- url     : https://prove2.me/theorems/82405241-21e7-596f-bec4-8e06d97803cf

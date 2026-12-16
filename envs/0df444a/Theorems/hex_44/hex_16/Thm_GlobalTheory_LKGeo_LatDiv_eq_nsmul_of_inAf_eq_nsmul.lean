@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_16.Thm_GlobalTheory_LKGeo_LatDiv_eq_nsmul_of_inAf_eq_nsmul
 -- name    : GlobalTheory.LKGeo.LatDiv.eq_nsmul_of_inAf_eq_nsmul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:40:07.454205+00:00
 -- url     : https://prove2.me/theorems/4416ec7d-9d7f-5ee4-a39d-14d9fb7c17b5

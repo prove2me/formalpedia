@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_bc.Thm_GlobalTheory_bothRowsFromSiegelWeil
 -- name    : GlobalTheory.bothRowsFromSiegelWeil
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T11:58:40.569285+00:00
 -- url     : https://prove2.me/theorems/c2bcfdc1-78d9-5403-a318-6b64a0418b6e

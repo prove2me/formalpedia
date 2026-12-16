@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_75.Thm_GlobalTheory_Mum_GalUniq_abPart_eq
 -- name    : GlobalTheory.Mum.GalUniq.abPart_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:56:37.282231+00:00
 -- url     : https://prove2.me/theorems/ca752e69-9830-57db-875e-b2fa4e8ef17e

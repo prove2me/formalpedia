@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_62.Thm_KarpovKarabekyan2026_two_ladder_criterion
 -- name    : KarpovKarabekyan2026.two_ladder_criterion
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-15T16:15:15.358541+00:00
 -- url     : https://prove2.me/theorems/d362017d-6c06-5933-b80e-cfc9bedec3cf

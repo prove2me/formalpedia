@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_dd.Thm_GlobalTheory_ThetaOrbit_orbit
 -- name    : GlobalTheory.ThetaOrbit.orbit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:07:46.975978+00:00
 -- url     : https://prove2.me/theorems/31ddd064-51b6-53be-a249-eba6f0e8082a

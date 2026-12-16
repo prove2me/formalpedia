@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_d5.Thm_GlobalTheory_Mum_TensPos_exists_bilin_lift
 -- name    : GlobalTheory.Mum.TensPos.exists_bilin_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:25:31.142296+00:00
 -- url     : https://prove2.me/theorems/fdd538a9-b9b2-5b1f-8b27-7a414f904fdf

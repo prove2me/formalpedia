@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_8a.Thm_GlobalTheory_CompanionTheory_Ar_Fan_contact_inter_rcone_spanned
 -- name    : GlobalTheory.CompanionTheory.Ar.Fan.contact_inter_rcone_spanned
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T12:24:42.201871+00:00
 -- url     : https://prove2.me/theorems/528a889f-c1dd-5871-bdf8-14c452afec10

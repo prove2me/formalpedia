@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_14.Thm_GlobalTheory_Mum_MulInt_psi_zero
 -- name    : GlobalTheory.Mum.MulInt.psi_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:17:20.635456+00:00
 -- url     : https://prove2.me/theorems/571460b1-eb35-5d8d-b08a-16e45722a55f

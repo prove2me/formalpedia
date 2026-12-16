@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_80.Thm_GlobalTheory_Mum_BijDescent_exists_descend_bij
 -- name    : GlobalTheory.Mum.BijDescent.exists_descend_bij
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:28:55.597947+00:00
 -- url     : https://prove2.me/theorems/b7808236-af0d-520c-a767-a852e24f2466

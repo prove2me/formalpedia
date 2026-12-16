@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_8d.Thm_GlobalTheory_Mum_SelfPull_exists_isPullDeg_self_pullOver
 -- name    : GlobalTheory.Mum.SelfPull.exists_isPullDeg_self_pullOver
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:28:02.301721+00:00
 -- url     : https://prove2.me/theorems/b98d8003-1286-53e8-8fa0-ca9d9535729e

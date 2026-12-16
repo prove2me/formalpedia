@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_a8.Thm_GlobalTheory_FinPl_ExtAllPf_ext_all
 -- name    : GlobalTheory.FinPl.ExtAllPf.ext_all
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T06:46:16.309716+00:00
 -- url     : https://prove2.me/theorems/70a8c284-a5ac-53a9-8553-b9f5aeed4409

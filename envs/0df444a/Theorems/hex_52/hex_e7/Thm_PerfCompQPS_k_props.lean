@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_e7.Thm_PerfCompQPS_k_props
 -- name    : PerfCompQPS.k_props
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T05:38:06.190704+00:00
 -- url     : https://prove2.me/theorems/52e75fd2-8563-5fac-9ec8-1bf57fce2ef4

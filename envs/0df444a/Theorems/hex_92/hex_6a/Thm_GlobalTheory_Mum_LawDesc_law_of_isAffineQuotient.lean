@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_6a.Thm_GlobalTheory_Mum_LawDesc_law_of_isAffineQuotient
 -- name    : GlobalTheory.Mum.LawDesc.law_of_isAffineQuotient
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:19:35.672109+00:00
 -- url     : https://prove2.me/theorems/926add85-3420-5344-bf65-10f2f39ea0f6

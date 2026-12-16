@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_51.Thm_MainStatements_Tam_Z_massLev2_eq
 -- name    : MainStatements.Tam.Z.massLev2_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T17:33:57.699648+00:00
 -- url     : https://prove2.me/theorems/a15108af-5db9-5191-9e94-5c4304e402ef

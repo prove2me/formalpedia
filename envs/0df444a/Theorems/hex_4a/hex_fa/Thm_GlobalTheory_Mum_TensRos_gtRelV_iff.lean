@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_fa.Thm_GlobalTheory_Mum_TensRos_gtRelV_iff
 -- name    : GlobalTheory.Mum.TensRos.gtRelV_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:29:09.887776+00:00
 -- url     : https://prove2.me/theorems/4afa5442-0565-5e82-a9c5-73c1a5305e7b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_29.Thm_GlobalTheory_Mum_PowData_ExpandPf_val_tau_zero_right
 -- name    : GlobalTheory.Mum.PowData.ExpandPf.val_tau_zero_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:16:35.872656+00:00
 -- url     : https://prove2.me/theorems/0829daa4-ec76-55dd-aeac-d930e69ad842

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_e2.Thm_GlobalTheory_MemDual_mem_latS_dual_of_latCo
 -- name    : GlobalTheory.MemDual.mem_latS_dual_of_latCo
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:01:01.934634+00:00
 -- url     : https://prove2.me/theorems/b0e2842a-4507-50a0-9e13-c9239455800b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_d9.Thm_GlobalTheory_Mum_PowData_cmpTwo_of_adjCls
 -- name    : GlobalTheory.Mum.PowData.cmpTwo_of_adjCls
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:19:46.414555+00:00
 -- url     : https://prove2.me/theorems/f9d90b28-2c43-50e6-82ed-a30fff1e9fa5

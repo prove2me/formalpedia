@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_bb.Thm_GlobalTheory_Mum_Glue_app_map
 -- name    : GlobalTheory.Mum.Glue.app_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:02:54.378364+00:00
 -- url     : https://prove2.me/theorems/74bb17af-61a6-54b6-8d0f-1c2024f105aa

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_6c.Thm_GlobalTheory_T_polynomial_map_holds
 -- name    : GlobalTheory.T.polynomial_map_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-11T05:43:52.417129+00:00
 -- url     : https://prove2.me/theorems/d46cdc58-ee96-51c3-afc7-9075db4e8260

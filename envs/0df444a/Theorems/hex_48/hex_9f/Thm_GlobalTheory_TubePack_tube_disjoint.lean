@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_9f.Thm_GlobalTheory_TubePack_tube_disjoint
 -- name    : GlobalTheory.TubePack.tube_disjoint
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T15:42:07.59267+00:00
 -- url     : https://prove2.me/theorems/489f3ffc-0eeb-5f59-b44d-7aae7380ea89

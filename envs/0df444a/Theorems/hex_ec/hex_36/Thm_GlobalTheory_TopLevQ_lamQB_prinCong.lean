@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_36.Thm_GlobalTheory_TopLevQ_lamQB_prinCong
 -- name    : GlobalTheory.TopLevQ.lamQB_prinCong
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T17:21:27.838688+00:00
 -- url     : https://prove2.me/theorems/ec36770c-8eeb-5cd9-9344-08be6f5460ef

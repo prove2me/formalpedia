@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_84.Thm_GlobalTheory_UnifTrait_exists_ext_intFr_unif
 -- name    : GlobalTheory.UnifTrait.exists_ext_intFr_unif
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T15:01:42.515304+00:00
 -- url     : https://prove2.me/theorems/0f847cc2-5464-585d-b5f9-26845052dca4

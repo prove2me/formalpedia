@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_1a.Thm_GlobalTheory_T_botRel_of_botHyp_of_pin_central
 -- name    : GlobalTheory.T.botRel_of_botHyp_of_pin_central
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T15:07:29.735567+00:00
 -- url     : https://prove2.me/theorems/dd1a9db8-3c63-5de2-8438-63df2072a7eb

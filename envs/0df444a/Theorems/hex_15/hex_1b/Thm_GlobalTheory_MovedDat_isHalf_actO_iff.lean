@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_1b.Thm_GlobalTheory_MovedDat_isHalf_actO_iff
 -- name    : GlobalTheory.MovedDat.isHalf_actO_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T21:46:31.162192+00:00
 -- url     : https://prove2.me/theorems/151bb3ed-bb7b-588a-ad5e-ec635689eb5c

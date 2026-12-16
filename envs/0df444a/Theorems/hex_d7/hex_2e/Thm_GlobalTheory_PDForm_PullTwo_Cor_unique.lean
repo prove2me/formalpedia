@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_2e.Thm_GlobalTheory_PDForm_PullTwo_Cor_unique
 -- name    : GlobalTheory.PDForm.PullTwo.Cor.unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T21:12:48.285986+00:00
 -- url     : https://prove2.me/theorems/d72e2a23-da37-5513-898e-495cba91022b

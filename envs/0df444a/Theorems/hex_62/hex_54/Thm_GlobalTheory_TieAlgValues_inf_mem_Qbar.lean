@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_54.Thm_GlobalTheory_TieAlgValues_inf_mem_Qbar
 -- name    : GlobalTheory.TieAlgValues.inf_mem_Qbar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T17:17:10.411697+00:00
 -- url     : https://prove2.me/theorems/62543433-7827-5a74-adf5-90da77784572

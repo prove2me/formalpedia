@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_cc.Thm_GlobalTheory_Mum_TensTor_PairVal_comp_one
 -- name    : GlobalTheory.Mum.TensTor.PairVal.comp_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:26:18.746862+00:00
 -- url     : https://prove2.me/theorems/8fcc49bd-94cf-567b-a0a4-c07c23705ec7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_2d.Thm_GlobalTheory_Mum_RatTors_torsion_rational
 -- name    : GlobalTheory.Mum.RatTors.torsion_rational
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:27:38.061399+00:00
 -- url     : https://prove2.me/theorems/042dfe4a-f7b7-5311-b236-b2c72a1aac13

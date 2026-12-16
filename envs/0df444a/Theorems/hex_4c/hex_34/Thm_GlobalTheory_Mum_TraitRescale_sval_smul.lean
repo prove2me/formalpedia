@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_34.Thm_GlobalTheory_Mum_TraitRescale_sval_smul
 -- name    : GlobalTheory.Mum.TraitRescale.sval_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:38:01.075166+00:00
 -- url     : https://prove2.me/theorems/4c343f15-6826-5a56-b7df-fd34a548363f

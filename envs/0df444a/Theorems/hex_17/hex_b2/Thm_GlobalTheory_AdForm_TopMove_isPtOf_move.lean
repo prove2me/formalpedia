@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_b2.Thm_GlobalTheory_AdForm_TopMove_isPtOf_move
 -- name    : GlobalTheory.AdForm.TopMove.isPtOf_move
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:17:02.477085+00:00
 -- url     : https://prove2.me/theorems/17b2a846-9c69-5c12-a39a-f5665f55ec3a

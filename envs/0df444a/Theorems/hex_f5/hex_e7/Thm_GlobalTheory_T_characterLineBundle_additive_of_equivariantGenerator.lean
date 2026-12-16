@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_e7.Thm_GlobalTheory_T_characterLineBundle_additive_of_equivariantGenerator
 -- name    : GlobalTheory.T.characterLineBundle_additive_of_equivariantGenerator
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T14:53:35.324413+00:00
 -- url     : https://prove2.me/theorems/f5e70b4c-bb1e-5777-bd24-d4d70eaf9e61

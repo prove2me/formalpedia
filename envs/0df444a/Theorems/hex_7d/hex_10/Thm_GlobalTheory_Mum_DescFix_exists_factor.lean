@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_10.Thm_GlobalTheory_Mum_DescFix_exists_factor
 -- name    : GlobalTheory.Mum.DescFix.exists_factor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:39:09.444323+00:00
 -- url     : https://prove2.me/theorems/7d108a38-5f71-5322-878e-aaf84a99f565

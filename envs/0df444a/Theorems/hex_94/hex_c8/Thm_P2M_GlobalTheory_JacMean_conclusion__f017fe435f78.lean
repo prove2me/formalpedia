@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_c8.Thm_P2M_GlobalTheory_JacMean_conclusion__f017fe435f78
 -- name    : P2M_GlobalTheory_JacMean_conclusion__f017fe435f78
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T13:05:14.529468+00:00
 -- url     : https://prove2.me/theorems/94c8b960-49ce-5bef-9be9-e7b28f3e3eff

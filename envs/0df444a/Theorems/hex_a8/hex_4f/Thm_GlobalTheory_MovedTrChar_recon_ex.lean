@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_4f.Thm_GlobalTheory_MovedTrChar_recon_ex
 -- name    : GlobalTheory.MovedTrChar.recon_ex
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:22:06.803133+00:00
 -- url     : https://prove2.me/theorems/a84f3d15-0acd-52dc-a812-869e038661d4

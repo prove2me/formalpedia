@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_9f.Thm_GlobalTheory_T_character_eq_one_of_isDetRoot_of_even
 -- name    : GlobalTheory.T.character_eq_one_of_isDetRoot_of_even
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T14:23:36.906477+00:00
 -- url     : https://prove2.me/theorems/7e9f2329-5b61-55dc-8a3a-376f0c2c148f

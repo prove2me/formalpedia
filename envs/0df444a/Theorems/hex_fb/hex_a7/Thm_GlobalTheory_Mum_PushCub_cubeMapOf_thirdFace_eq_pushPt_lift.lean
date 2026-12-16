@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_a7.Thm_GlobalTheory_Mum_PushCub_cubeMapOf_thirdFace_eq_pushPt_lift
 -- name    : GlobalTheory.Mum.PushCub.cubeMapOf_thirdFace_eq_pushPt_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:27:26.106012+00:00
 -- url     : https://prove2.me/theorems/fba7468e-e64d-569a-a351-6b4eb3b3b33f

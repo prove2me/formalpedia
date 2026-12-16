@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_4c.Thm_GlobalTheory_Mum_LamTransl_foldr_eq
 -- name    : GlobalTheory.Mum.LamTransl.foldr_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:18:19.764868+00:00
 -- url     : https://prove2.me/theorems/974cff17-2310-554a-93c1-032827cc2981

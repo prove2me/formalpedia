@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_92.Thm_GlobalTheory_HTSympRep_lemKer
 -- name    : GlobalTheory.HTSympRep.lemKer
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T12:37:08.240449+00:00
 -- url     : https://prove2.me/theorems/cb92bc52-80e8-55a1-baef-8773a3a31495

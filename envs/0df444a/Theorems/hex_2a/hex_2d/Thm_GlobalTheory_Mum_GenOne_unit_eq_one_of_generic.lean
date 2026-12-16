@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_2d.Thm_GlobalTheory_Mum_GenOne_unit_eq_one_of_generic
 -- name    : GlobalTheory.Mum.GenOne.unit_eq_one_of_generic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:55:39.880841+00:00
 -- url     : https://prove2.me/theorems/2a2d67a1-1b91-528c-a62a-6f5ace6d8573

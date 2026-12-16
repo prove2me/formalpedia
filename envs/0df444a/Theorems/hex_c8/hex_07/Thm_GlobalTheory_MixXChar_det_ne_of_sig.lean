@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_07.Thm_GlobalTheory_MixXChar_det_ne_of_sig
 -- name    : GlobalTheory.MixXChar.det_ne_of_sig
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T03:11:53.083473+00:00
 -- url     : https://prove2.me/theorems/c8074050-5291-5186-b1b4-d4c865994742

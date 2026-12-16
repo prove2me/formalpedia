@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_33.Thm_GlobalTheory_DefEig_exists_finite_group_lev_char_slope
 -- name    : GlobalTheory.DefEig.exists_finite_group_lev_char_slope
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T11:59:42.975228+00:00
 -- url     : https://prove2.me/theorems/253357eb-196a-52b4-b184-1d48a5fc4283

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_a7.Thm_GlobalTheory_BigRouteIdent_kerBig_norm_le_thetaKO
 -- name    : GlobalTheory.BigRouteIdent.kerBig_norm_le_thetaKO
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T08:39:54.142168+00:00
 -- url     : https://prove2.me/theorems/86a757e7-4d1b-51a9-9c87-ff51d89c075e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_69.Thm_GlobalTheory_LieInjField_cmpForm_eq_zero_of_tangent
 -- name    : GlobalTheory.LieInjField.cmpForm_eq_zero_of_tangent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T22:48:28.721488+00:00
 -- url     : https://prove2.me/theorems/7f697e60-0b8c-50ec-895a-935ffa0cc071

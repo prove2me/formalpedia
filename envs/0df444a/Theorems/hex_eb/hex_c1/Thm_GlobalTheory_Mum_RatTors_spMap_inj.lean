@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_c1.Thm_GlobalTheory_Mum_RatTors_spMap_inj
 -- name    : GlobalTheory.Mum.RatTors.spMap_inj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:25:40.375638+00:00
 -- url     : https://prove2.me/theorems/ebc14706-8ab3-5e10-b562-7f3580937082

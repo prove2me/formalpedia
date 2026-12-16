@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_9f.Thm_GlobalTheory_exists_tangent_isLieBasis_atPrime
 -- name    : GlobalTheory.exists_tangent_isLieBasis_atPrime
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:59:34.876123+00:00
 -- url     : https://prove2.me/theorems/f59f592b-a7d9-51d2-a665-6345e1b74892

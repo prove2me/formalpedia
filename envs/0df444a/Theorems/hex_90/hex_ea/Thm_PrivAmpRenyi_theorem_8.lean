@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_ea.Thm_PrivAmpRenyi_theorem_8
 -- name    : PrivAmpRenyi.theorem_8
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T05:09:42.698479+00:00
 -- url     : https://prove2.me/theorems/90ea4c08-6159-5b05-8357-f2841f7dff89

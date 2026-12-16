@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_1e.Thm_GlobalTheory_CompanLatAd_locP_companion_latAd
 -- name    : GlobalTheory.CompanLatAd.locP_companion_latAd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:38:16.99083+00:00
 -- url     : https://prove2.me/theorems/501e7fe0-cfa1-5c75-92ff-e8e841729602

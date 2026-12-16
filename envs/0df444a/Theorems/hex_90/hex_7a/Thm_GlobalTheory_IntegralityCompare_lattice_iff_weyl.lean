@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_7a.Thm_GlobalTheory_IntegralityCompare_lattice_iff_weyl
 -- name    : GlobalTheory.IntegralityCompare.lattice_iff_weyl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T17:17:23.36372+00:00
 -- url     : https://prove2.me/theorems/907a0cc4-86f3-51c3-939a-ab90c1469261

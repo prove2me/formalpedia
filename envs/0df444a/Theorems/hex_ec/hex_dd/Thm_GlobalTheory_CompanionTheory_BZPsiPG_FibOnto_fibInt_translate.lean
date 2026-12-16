@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_dd.Thm_GlobalTheory_CompanionTheory_BZPsiPG_FibOnto_fibInt_translate
 -- name    : GlobalTheory.CompanionTheory.BZPsiPG.FibOnto.fibInt_translate
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:55:47.463798+00:00
 -- url     : https://prove2.me/theorems/ecddfc96-6e28-5fe2-8738-e54c193ce7ed

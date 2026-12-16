@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_da.Thm_GlobalTheory_Core_Deg_degenerate_and_collisions_uncond
 -- name    : GlobalTheory.Core.Deg.degenerate_and_collisions_uncond
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T22:26:08.553709+00:00
 -- url     : https://prove2.me/theorems/48dafee6-3227-5277-8f5a-6ca72ee3a2d7

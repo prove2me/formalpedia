@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_2a.Thm_GlobalTheory_nuLocOf_pert
 -- name    : GlobalTheory.nuLocOf_pert
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T14:59:50.100656+00:00
 -- url     : https://prove2.me/theorems/2d2af080-a391-5e2c-931b-5dc8ee18e8f5

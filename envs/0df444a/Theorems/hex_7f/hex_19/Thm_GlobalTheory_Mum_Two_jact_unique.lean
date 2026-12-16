@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_19.Thm_GlobalTheory_Mum_Two_jact_unique
 -- name    : GlobalTheory.Mum.Two.jact_unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:42:15.903698+00:00
 -- url     : https://prove2.me/theorems/7f19be75-c4e2-5a3e-9c47-40d866b28001

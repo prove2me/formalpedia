@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_9d.Thm_GlobalTheory_Mum_Rescale_txT_rescale
 -- name    : GlobalTheory.Mum.Rescale.txT_rescale
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:18:15.813647+00:00
 -- url     : https://prove2.me/theorems/b59de992-ee76-5359-9efb-60762c01168f

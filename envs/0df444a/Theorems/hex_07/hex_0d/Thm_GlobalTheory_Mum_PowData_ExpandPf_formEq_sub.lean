@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_0d.Thm_GlobalTheory_Mum_PowData_ExpandPf_formEq_sub
 -- name    : GlobalTheory.Mum.PowData.ExpandPf.formEq_sub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:20:39.096637+00:00
 -- url     : https://prove2.me/theorems/070dbe97-0c54-547e-acfb-8adf5597be47

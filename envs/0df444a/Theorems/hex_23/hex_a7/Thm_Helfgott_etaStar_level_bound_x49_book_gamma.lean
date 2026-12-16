@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_a7.Thm_Helfgott_etaStar_level_bound_x49_book_gamma
 -- name    : Helfgott.etaStar_level_bound_x49_book_gamma
--- status  : Open
+-- status  : Proved
 -- author  : @Barry_Wu
 -- created : 2026-12-16T02:24:20.807621+00:00
 -- url     : https://prove2.me/theorems/23a76d83-d8f5-5e83-ad29-7c393901d4e1

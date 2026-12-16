@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_98.Thm_GlobalTheory_MovedDat_mt_inv_mul
 -- name    : GlobalTheory.MovedDat.mt_inv_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T21:44:15.357542+00:00
 -- url     : https://prove2.me/theorems/bf98b542-ade7-5fca-9641-efbcfce2ea74

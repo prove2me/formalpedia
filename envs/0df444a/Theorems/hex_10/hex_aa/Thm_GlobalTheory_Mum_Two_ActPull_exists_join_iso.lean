@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_aa.Thm_GlobalTheory_Mum_Two_ActPull_exists_join_iso
 -- name    : GlobalTheory.Mum.Two.ActPull.exists_join_iso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:42:45.654326+00:00
 -- url     : https://prove2.me/theorems/10aab451-534b-55bd-805d-045d15bb358a

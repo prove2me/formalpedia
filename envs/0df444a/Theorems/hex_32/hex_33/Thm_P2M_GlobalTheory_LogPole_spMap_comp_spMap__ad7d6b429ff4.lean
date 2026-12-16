@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_33.Thm_P2M_GlobalTheory_LogPole_spMap_comp_spMap__ad7d6b429ff4
 -- name    : P2M_GlobalTheory_LogPole_spMap_comp_spMap__ad7d6b429ff4
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T17:12:15.324418+00:00
 -- url     : https://prove2.me/theorems/3233c0d8-e092-5d83-9aad-20394ce28ec5

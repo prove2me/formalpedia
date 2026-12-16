@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_e2.Thm_P2M_GlobalTheory_PeriodReps_altE_add_left__ebcca93589f5
 -- name    : P2M_GlobalTheory_PeriodReps_altE_add_left__ebcca93589f5
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T17:09:28.285511+00:00
 -- url     : https://prove2.me/theorems/f2e2585b-bbce-5bf0-884a-8f16a4705ddb

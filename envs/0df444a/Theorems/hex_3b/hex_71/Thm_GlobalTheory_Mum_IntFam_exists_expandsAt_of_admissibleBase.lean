@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_71.Thm_GlobalTheory_Mum_IntFam_exists_expandsAt_of_admissibleBase
 -- name    : GlobalTheory.Mum.IntFam.exists_expandsAt_of_admissibleBase
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:57:14.874872+00:00
 -- url     : https://prove2.me/theorems/3b71f47c-602e-5fd3-8bad-53a2f22646ca

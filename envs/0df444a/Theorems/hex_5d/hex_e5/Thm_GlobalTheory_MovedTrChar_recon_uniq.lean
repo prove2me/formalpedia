@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_e5.Thm_GlobalTheory_MovedTrChar_recon_uniq
 -- name    : GlobalTheory.MovedTrChar.recon_uniq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:22:05.913676+00:00
 -- url     : https://prove2.me/theorems/5de556c3-e62b-57e9-91b4-750fd5f1d7c6

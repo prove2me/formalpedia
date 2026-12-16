@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_2b.Thm_GlobalTheory_Mum_FibClosed_ap
 -- name    : GlobalTheory.Mum.FibClosed.ap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:52:39.328959+00:00
 -- url     : https://prove2.me/theorems/4f2b20f9-26f1-5b93-8b25-654221cc59c9

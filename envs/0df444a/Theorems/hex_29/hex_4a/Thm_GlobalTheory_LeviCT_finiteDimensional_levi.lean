@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_4a.Thm_GlobalTheory_LeviCT_finiteDimensional_levi
 -- name    : GlobalTheory.LeviCT.finiteDimensional_levi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T15:29:37.092691+00:00
 -- url     : https://prove2.me/theorems/294ae18b-d535-504f-99ea-9dce85a58bf0

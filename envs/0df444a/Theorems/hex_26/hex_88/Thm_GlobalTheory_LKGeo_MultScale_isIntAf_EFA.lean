@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_88.Thm_GlobalTheory_LKGeo_MultScale_isIntAf_EFA
 -- name    : GlobalTheory.LKGeo.MultScale.isIntAf_EFA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:39:28.412035+00:00
 -- url     : https://prove2.me/theorems/2688e9c4-c166-5c9e-9617-e937c129932a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_72.Thm_GlobalTheory_FrameB_mk_det_ne
 -- name    : GlobalTheory.FrameB.mk_det_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:43:22.339894+00:00
 -- url     : https://prove2.me/theorems/7772cda4-de40-57a0-bb03-9e0e3ce4d884

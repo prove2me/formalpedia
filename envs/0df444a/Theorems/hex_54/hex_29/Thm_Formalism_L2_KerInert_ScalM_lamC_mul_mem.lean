@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_29.Thm_Formalism_L2_KerInert_ScalM_lamC_mul_mem
 -- name    : Formalism.L2.KerInert.ScalM.lamC_mul_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:09:17.975993+00:00
 -- url     : https://prove2.me/theorems/54298e6c-378b-57c5-98ca-a6797ad9c595

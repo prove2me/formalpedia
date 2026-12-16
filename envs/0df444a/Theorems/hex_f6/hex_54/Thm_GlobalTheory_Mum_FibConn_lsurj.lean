@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_54.Thm_GlobalTheory_Mum_FibConn_lsurj
 -- name    : GlobalTheory.Mum.FibConn.lsurj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:52:56.064822+00:00
 -- url     : https://prove2.me/theorems/f654aeef-3d4b-5faf-a836-2299cf7f5a24

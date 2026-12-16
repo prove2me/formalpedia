@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_2d.Thm_GlobalTheory_ValSchur_avg_eq
 -- name    : GlobalTheory.ValSchur.avg_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T09:24:05.392139+00:00
 -- url     : https://prove2.me/theorems/0e2d0f6b-b13b-5e6c-ac7a-26d034e1f709

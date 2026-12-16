@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_a2.Thm_GlobalTheory_T_realCone_covered_by_star_at_point
 -- name    : GlobalTheory.T.realCone_covered_by_star_at_point
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:44:43.009479+00:00
 -- url     : https://prove2.me/theorems/b4a25ac0-ac0c-5f0c-89b9-bbf7f309dcab

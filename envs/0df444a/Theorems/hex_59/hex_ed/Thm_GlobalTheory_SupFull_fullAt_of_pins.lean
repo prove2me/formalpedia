@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_ed.Thm_GlobalTheory_SupFull_fullAt_of_pins
 -- name    : GlobalTheory.SupFull.fullAt_of_pins
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T03:44:57.085484+00:00
 -- url     : https://prove2.me/theorems/59eddb03-e959-5de2-bada-5c2961193766

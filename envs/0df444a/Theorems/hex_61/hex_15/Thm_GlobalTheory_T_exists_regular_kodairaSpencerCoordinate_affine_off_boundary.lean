@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_15.Thm_GlobalTheory_T_exists_regular_kodairaSpencerCoordinate_affine_off_boundary
 -- name    : GlobalTheory.T.exists_regular_kodairaSpencerCoordinate_affine_off_boundary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T11:58:14.934197+00:00
 -- url     : https://prove2.me/theorems/6115f3a6-b587-5869-b12e-8844f483e210

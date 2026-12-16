@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_7d.Thm_GlobalTheory_Mum_OrigValExists_unit_fam_three
 -- name    : GlobalTheory.Mum.OrigValExists.unit_fam_three
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:14:11.695785+00:00
 -- url     : https://prove2.me/theorems/797d2d1e-5d2b-5eb1-83cd-b5748abae6ab

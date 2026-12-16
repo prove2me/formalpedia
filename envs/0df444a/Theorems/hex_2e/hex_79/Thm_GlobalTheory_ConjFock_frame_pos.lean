@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_79.Thm_GlobalTheory_ConjFock_frame_pos
 -- name    : GlobalTheory.ConjFock.frame_pos
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T05:30:03.538274+00:00
 -- url     : https://prove2.me/theorems/2e79eeea-ecec-5911-a24a-d93d25229c42

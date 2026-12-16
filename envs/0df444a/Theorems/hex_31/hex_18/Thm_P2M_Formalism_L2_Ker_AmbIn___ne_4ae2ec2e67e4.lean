@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_18.Thm_P2M_Formalism_L2_Ker_AmbIn___ne_4ae2ec2e67e4
 -- name    : P2M_Formalism_L2_Ker_AmbIn___ne_4ae2ec2e67e4
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T09:25:59.388512+00:00
 -- url     : https://prove2.me/theorems/311861c4-f1da-5ba6-b173-713691f9b128

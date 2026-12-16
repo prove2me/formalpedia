@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_98.Thm_GlobalTheory_T_nonvanishing_thetaTower_bottom_rung
 -- name    : GlobalTheory.T.nonvanishing_thetaTower_bottom_rung
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T10:21:54.324654+00:00
 -- url     : https://prove2.me/theorems/ee987301-589c-5c94-bc2d-f4e54db62add

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_3f.Thm_GlobalTheory_ColFockPf_col_ind
 -- name    : GlobalTheory.ColFockPf.col_ind
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T11:11:18.844281+00:00
 -- url     : https://prove2.me/theorems/4b3f728c-8369-55fb-982e-5ab4a7b32851

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_65.Thm_GlobalTheory_Mum_LamTransl_sameSum
 -- name    : GlobalTheory.Mum.LamTransl.sameSum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:16:24.852852+00:00
 -- url     : https://prove2.me/theorems/fd65d5b9-7122-5c43-8e05-1293af41499f

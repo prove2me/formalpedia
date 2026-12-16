@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_35.Thm_GlobalTheory_Mum_TPos_lagrange_decomp
 -- name    : GlobalTheory.Mum.TPos.lagrange_decomp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:27:02.78059+00:00
 -- url     : https://prove2.me/theorems/6e35b459-43cc-5a1d-b73b-3dc9b949f167

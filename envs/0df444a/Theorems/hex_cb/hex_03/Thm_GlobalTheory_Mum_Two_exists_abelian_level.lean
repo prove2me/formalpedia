@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_03.Thm_GlobalTheory_Mum_Two_exists_abelian_level
 -- name    : GlobalTheory.Mum.Two.exists_abelian_level
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:43:37.092551+00:00
 -- url     : https://prove2.me/theorems/cb0373f3-9b75-59ce-9740-562c797c9a53

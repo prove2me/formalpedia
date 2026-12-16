@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_51.Thm_GlobalTheory_Mum_Trait_carries_mulPull
 -- name    : GlobalTheory.Mum.Trait.carries_mulPull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:36:57.641679+00:00
 -- url     : https://prove2.me/theorems/3751b3de-d3e4-5f26-8a52-a8bfd4e1e1b3

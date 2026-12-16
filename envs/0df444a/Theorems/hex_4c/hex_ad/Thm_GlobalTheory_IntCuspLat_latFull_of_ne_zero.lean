@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_ad.Thm_GlobalTheory_IntCuspLat_latFull_of_ne_zero
 -- name    : GlobalTheory.IntCuspLat.latFull_of_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T15:48:13.49793+00:00
 -- url     : https://prove2.me/theorems/4cadc161-e789-5742-b3cc-bc51311287ea

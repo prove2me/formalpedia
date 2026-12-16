@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_22.Thm_GlobalTheory_Mum_OneTraitTheta_isThetaPt_descend
 -- name    : GlobalTheory.Mum.OneTraitTheta.isThetaPt_descend
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:18:18.338538+00:00
 -- url     : https://prove2.me/theorems/c5221ca4-8c33-5ed7-b0e6-b83160293b8f

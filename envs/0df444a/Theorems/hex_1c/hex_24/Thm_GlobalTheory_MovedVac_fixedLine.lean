@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_24.Thm_GlobalTheory_MovedVac_fixedLine
 -- name    : GlobalTheory.MovedVac.fixedLine
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:25:29.305299+00:00
 -- url     : https://prove2.me/theorems/1c2420dc-fc01-54e4-b651-7a1a888b6323

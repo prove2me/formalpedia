@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_e4.Thm_GlobalTheory_Mum_CubeCarried_exists_gen_carried
 -- name    : GlobalTheory.Mum.CubeCarried.exists_gen_carried
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:39:34.406063+00:00
 -- url     : https://prove2.me/theorems/e3e44088-ca9a-5498-8ab5-fbf15aa7f26f

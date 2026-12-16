@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_1d.Thm_GlobalTheory_Mum_Two_GlueLevel_exists_iso_glue
 -- name    : GlobalTheory.Mum.Two.GlueLevel.exists_iso_glue
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:40:03.850333+00:00
 -- url     : https://prove2.me/theorems/021d6914-25e5-5a3a-91d1-05b8c0f3fe25

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_74.Thm_Helfgott_ghatYbook_r0_ge_gamma
 -- name    : Helfgott.ghatYbook_r0_ge_gamma
--- status  : Open
+-- status  : Proved
 -- author  : @Barry_Wu
 -- created : 2026-12-16T02:23:31.86041+00:00
 -- url     : https://prove2.me/theorems/307426b4-5910-5623-9624-27bdfe23848b

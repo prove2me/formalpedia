@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_11.Thm_GlobalTheory_Mum_PreUnifEven_isAdmissibleCompleteLocalDomainPrime_of_completeNormal
 -- name    : GlobalTheory.Mum.PreUnifEven.isAdmissibleCompleteLocalDomainPrime_of_completeNormal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:17:05.46076+00:00
 -- url     : https://prove2.me/theorems/c71107a5-8b66-5b77-8f33-54e1f29a28d3

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_fb.Thm_GlobalTheory_GenCoef_expr_one
 -- name    : GlobalTheory.GenCoef.expr_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T16:56:20.610766+00:00
 -- url     : https://prove2.me/theorems/b4fb29cc-7404-585f-8690-2afd4700e7c5

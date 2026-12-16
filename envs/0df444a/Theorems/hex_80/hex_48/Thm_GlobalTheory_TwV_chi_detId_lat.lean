@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_48.Thm_GlobalTheory_TwV_chi_detId_lat
 -- name    : GlobalTheory.TwV.chi_detId_lat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T17:08:29.8884+00:00
 -- url     : https://prove2.me/theorems/804847d6-9556-59cf-899d-9e2faf3aeb4e

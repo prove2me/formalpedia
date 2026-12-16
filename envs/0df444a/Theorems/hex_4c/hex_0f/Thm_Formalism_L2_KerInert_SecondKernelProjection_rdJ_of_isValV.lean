@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_0f.Thm_Formalism_L2_KerInert_SecondKernelProjection_rdJ_of_isValV
 -- name    : Formalism.L2.KerInert.SecondKernelProjection.rdJ_of_isValV
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:55:15.515143+00:00
 -- url     : https://prove2.me/theorems/4c0ff434-c2a0-54a7-b3fb-a0e5d51adc99

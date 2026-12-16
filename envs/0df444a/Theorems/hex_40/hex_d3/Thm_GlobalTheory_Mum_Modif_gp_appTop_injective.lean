@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_d3.Thm_GlobalTheory_Mum_Modif_gp_appTop_injective
 -- name    : GlobalTheory.Mum.Modif.gp_appTop_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:10:40.979476+00:00
 -- url     : https://prove2.me/theorems/40d315c4-3cfd-5ac7-b3f1-a516e688ce34

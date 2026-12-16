@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_a1.Thm_GlobalTheory_FamTrace_LastRow_entry_cong
 -- name    : GlobalTheory.FamTrace.LastRow.entry_cong
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:48:57.409794+00:00
 -- url     : https://prove2.me/theorems/c1a11bbb-61a1-5149-ade3-68c54b2cf355

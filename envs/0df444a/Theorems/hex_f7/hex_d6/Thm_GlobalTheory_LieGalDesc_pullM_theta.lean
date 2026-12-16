@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_d6.Thm_GlobalTheory_LieGalDesc_pullM_theta
 -- name    : GlobalTheory.LieGalDesc.pullM_theta
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:27:04.391198+00:00
 -- url     : https://prove2.me/theorems/f7d62356-81c9-50a9-83a8-821949152b0c

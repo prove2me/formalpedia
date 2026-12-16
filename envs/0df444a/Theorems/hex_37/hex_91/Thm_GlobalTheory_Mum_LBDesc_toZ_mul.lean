@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_91.Thm_GlobalTheory_Mum_LBDesc_toZ_mul
 -- name    : GlobalTheory.Mum.LBDesc.toZ_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:02:37.955072+00:00
 -- url     : https://prove2.me/theorems/3791a4e7-d359-50e1-93df-1394b98293a4

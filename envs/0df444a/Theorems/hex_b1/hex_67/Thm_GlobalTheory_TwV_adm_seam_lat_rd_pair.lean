@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_67.Thm_GlobalTheory_TwV_adm_seam_lat_rd_pair
 -- name    : GlobalTheory.TwV.adm_seam_lat_rd_pair
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T17:07:06.671737+00:00
 -- url     : https://prove2.me/theorems/b167cf14-f418-5fb2-89b1-9301f81f6af8

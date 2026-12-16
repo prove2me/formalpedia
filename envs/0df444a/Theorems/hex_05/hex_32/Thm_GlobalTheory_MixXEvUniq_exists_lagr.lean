@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_32.Thm_GlobalTheory_MixXEvUniq_exists_lagr
 -- name    : GlobalTheory.MixXEvUniq.exists_lagr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T17:13:27.615975+00:00
 -- url     : https://prove2.me/theorems/0532518d-871b-5b9b-80f3-e74b66d65cb0

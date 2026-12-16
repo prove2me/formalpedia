@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_3a.Thm_GlobalTheory_Mem_ColAd_Nbhd_congOne_nhds
 -- name    : GlobalTheory.Mem.ColAd.Nbhd.congOne_nhds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T05:56:56.814509+00:00
 -- url     : https://prove2.me/theorems/673a1659-f3c5-5339-bd81-3c86f45854d2

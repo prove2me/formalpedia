@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_72.Thm_GlobalTheory_Mum_AllEmb_induces_of_one_embedding
 -- name    : GlobalTheory.Mum.AllEmb.induces_of_one_embedding
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:28:31.709554+00:00
 -- url     : https://prove2.me/theorems/117222ad-a4eb-5333-b799-8b992f9deb8a

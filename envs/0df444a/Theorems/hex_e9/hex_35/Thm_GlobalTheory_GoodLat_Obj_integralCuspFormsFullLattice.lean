@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_35.Thm_GlobalTheory_GoodLat_Obj_integralCuspFormsFullLattice
 -- name    : GlobalTheory.GoodLat.Obj.integralCuspFormsFullLattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T03:56:57.787314+00:00
 -- url     : https://prove2.me/theorems/e935e806-02eb-57d1-98e8-c0872578a61c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_1c.Thm_GlobalTheory_Mum_FibEt_smooth_affineSpace_sp
 -- name    : GlobalTheory.Mum.FibEt.smooth_affineSpace_sp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:55:17.04103+00:00
 -- url     : https://prove2.me/theorems/c91c8a0b-795b-5420-ad21-7384fe024cfd

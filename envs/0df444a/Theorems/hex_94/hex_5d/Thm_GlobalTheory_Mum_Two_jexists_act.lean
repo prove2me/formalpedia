@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_5d.Thm_GlobalTheory_Mum_Two_jexists_act
 -- name    : GlobalTheory.Mum.Two.jexists_act
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:38:44.425384+00:00
 -- url     : https://prove2.me/theorems/945da4cb-2c53-5b9b-9e52-7f6f4b729ffd

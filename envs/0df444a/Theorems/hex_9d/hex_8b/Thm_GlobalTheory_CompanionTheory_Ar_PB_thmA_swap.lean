@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_8b.Thm_GlobalTheory_CompanionTheory_Ar_PB_thmA_swap
 -- name    : GlobalTheory.CompanionTheory.Ar.PB.thmA_swap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T20:15:03.301725+00:00
 -- url     : https://prove2.me/theorems/9d8b65cf-bc1a-597e-95fa-61d93c112bde

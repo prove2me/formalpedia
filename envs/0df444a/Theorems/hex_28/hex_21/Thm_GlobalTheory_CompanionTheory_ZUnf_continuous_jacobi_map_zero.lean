@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_21.Thm_GlobalTheory_CompanionTheory_ZUnf_continuous_jacobi_map_zero
 -- name    : GlobalTheory.CompanionTheory.ZUnf.continuous_jacobi_map_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:55:59.271928+00:00
 -- url     : https://prove2.me/theorems/2821431b-bdcc-5139-85d1-9630ee8a7e43

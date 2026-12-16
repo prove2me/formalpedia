@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_af.Thm_GlobalTheory_UnipModHalf_unip_mod_half
 -- name    : GlobalTheory.UnipModHalf.unip_mod_half
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T13:52:54.967109+00:00
 -- url     : https://prove2.me/theorems/64af511d-403b-5068-a97b-0d9e3a9cdd33

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_d6.Thm_GlobalTheory_T_hermitian_adapted_plane_seesaw
 -- name    : GlobalTheory.T.hermitian_adapted_plane_seesaw
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:27:15.394298+00:00
 -- url     : https://prove2.me/theorems/ead6bb96-8c4b-5c61-9c27-ce5be9cb62ba

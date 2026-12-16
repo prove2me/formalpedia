@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_82.Thm_GlobalTheory_SquareAgree_KerPCpt_cpt_mem_kerPD
 -- name    : GlobalTheory.SquareAgree.KerPCpt.cpt_mem_kerPD
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T13:45:30.511202+00:00
 -- url     : https://prove2.me/theorems/0082a470-3a10-5082-944e-1cd0acbc4f6e

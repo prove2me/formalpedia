@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_20.Thm_GlobalTheory_Mum_RatioDesc_scal_spMap
 -- name    : GlobalTheory.Mum.RatioDesc.scal_spMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:27:49.289115+00:00
 -- url     : https://prove2.me/theorems/332025e0-2485-5237-8150-d7cb08117d75

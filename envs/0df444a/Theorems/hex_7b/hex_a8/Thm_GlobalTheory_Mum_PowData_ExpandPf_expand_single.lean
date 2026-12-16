@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_a8.Thm_GlobalTheory_Mum_PowData_ExpandPf_expand_single
 -- name    : GlobalTheory.Mum.PowData.ExpandPf.expand_single
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:19:39.844291+00:00
 -- url     : https://prove2.me/theorems/7ba8dba3-1699-546f-8917-b474e6b05730

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_78.Thm_GlobalTheory_Mum_actsAs_id
 -- name    : GlobalTheory.Mum.actsAs_id
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:38:40.735887+00:00
 -- url     : https://prove2.me/theorems/9d78a2a6-35b4-575e-b7c1-cd684ce94a7b

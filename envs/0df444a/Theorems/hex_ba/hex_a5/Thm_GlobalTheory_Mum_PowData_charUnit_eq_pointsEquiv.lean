@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_a5.Thm_GlobalTheory_Mum_PowData_charUnit_eq_pointsEquiv
 -- name    : GlobalTheory.Mum.PowData.charUnit_eq_pointsEquiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:14:23.465087+00:00
 -- url     : https://prove2.me/theorems/baa5effc-5785-50ec-a959-bab652c05674

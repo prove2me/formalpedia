@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_8e.Thm_GlobalTheory_Mum_Two_GlueLevel_mem_pull_inl
 -- name    : GlobalTheory.Mum.Two.GlueLevel.mem_pull_inl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:42:26.699521+00:00
 -- url     : https://prove2.me/theorems/708e780a-63d7-59d7-a35f-b2956c19e701

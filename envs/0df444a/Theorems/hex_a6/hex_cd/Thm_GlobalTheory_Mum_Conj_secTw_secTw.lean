@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_cd.Thm_GlobalTheory_Mum_Conj_secTw_secTw
 -- name    : GlobalTheory.Mum.Conj.secTw_secTw
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:37:21.768844+00:00
 -- url     : https://prove2.me/theorems/a6cd1044-01c0-502e-8fe8-d06cfbccbff4

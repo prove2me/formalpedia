@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_9d.Thm_GlobalTheory_PolFan_StarNewCell_inRCone_trans
 -- name    : GlobalTheory.PolFan.StarNewCell.inRCone_trans
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:02:27.288964+00:00
 -- url     : https://prove2.me/theorems/af9d600b-7c12-58d1-94bd-a4196e9ce7c5

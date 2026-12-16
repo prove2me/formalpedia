@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_5c.Thm_PositivityTheory_Rg_Sw_Glob_SchDH_bound_comp
 -- name    : PositivityTheory.Rg.Sw.Glob.SchDH.bound_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T14:08:44.420481+00:00
 -- url     : https://prove2.me/theorems/6d5c58d9-35eb-5ecc-8caa-441ab526c5f6

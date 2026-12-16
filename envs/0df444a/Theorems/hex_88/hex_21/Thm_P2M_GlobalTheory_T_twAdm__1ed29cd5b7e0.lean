@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_21.Thm_P2M_GlobalTheory_T_twAdm__1ed29cd5b7e0
 -- name    : P2M_GlobalTheory_T_twAdm__1ed29cd5b7e0
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T09:30:43.033774+00:00
 -- url     : https://prove2.me/theorems/8821f97e-a4be-5cbb-bfd7-64fc35292815

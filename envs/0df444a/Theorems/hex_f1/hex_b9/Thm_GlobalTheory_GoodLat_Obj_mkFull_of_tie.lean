@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_b9.Thm_GlobalTheory_GoodLat_Obj_mkFull_of_tie
 -- name    : GlobalTheory.GoodLat.Obj.mkFull_of_tie
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T03:57:09.015236+00:00
 -- url     : https://prove2.me/theorems/f1b9c64c-936f-529c-878f-e8387e796b42

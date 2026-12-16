@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_ad.Thm_GlobalTheory_ThKConst_isPair_big
 -- name    : GlobalTheory.ThKConst.isPair_big
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:00:32.327397+00:00
 -- url     : https://prove2.me/theorems/0cada41b-6a9b-5baf-8379-b9eccc94d867

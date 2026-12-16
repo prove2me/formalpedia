@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_f4.Thm_GlobalTheory_T_fibre_integral_intertwines_unipotent
 -- name    : GlobalTheory.T.fibre_integral_intertwines_unipotent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T17:11:16.246182+00:00
 -- url     : https://prove2.me/theorems/62f4ecc6-7b10-55d8-a02b-b55f5ff3354e

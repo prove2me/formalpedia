@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_2d.Thm_GlobalTheory_Core_Mi_MemMatch_mem_iff
 -- name    : GlobalTheory.Core.Mi.MemMatch.mem_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T15:28:10.564123+00:00
 -- url     : https://prove2.me/theorems/6a2dff7a-23ff-5877-a138-7e979747a727

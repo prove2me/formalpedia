@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_41.Thm_Formalism_MainNotions_G_KAat_pt00
 -- name    : Formalism.MainNotions.G.KAat.pt00
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:48:51.194899+00:00
 -- url     : https://prove2.me/theorems/b341cdb8-dabf-5c55-b6a6-3ed65f460862

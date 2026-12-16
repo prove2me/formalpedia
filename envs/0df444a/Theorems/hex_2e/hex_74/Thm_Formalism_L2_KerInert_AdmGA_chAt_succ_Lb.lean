@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_74.Thm_Formalism_L2_KerInert_AdmGA_chAt_succ_Lb
 -- name    : Formalism.L2.KerInert.AdmGA.chAt_succ_Lb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:13:01.317817+00:00
 -- url     : https://prove2.me/theorems/2e741c1d-5154-5e6f-abec-6a69e730dc16

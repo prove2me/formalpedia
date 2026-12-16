@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_ff.Thm_GlobalTheory_SemiAbDenseExt_exists_extension
 -- name    : GlobalTheory.SemiAbDenseExt.exists_extension
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:45:07.281849+00:00
 -- url     : https://prove2.me/theorems/d1ffc7e8-e93f-508d-8106-8c425d0f3830

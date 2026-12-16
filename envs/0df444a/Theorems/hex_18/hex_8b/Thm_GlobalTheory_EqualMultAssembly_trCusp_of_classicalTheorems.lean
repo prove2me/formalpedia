@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_8b.Thm_GlobalTheory_EqualMultAssembly_trCusp_of_classicalTheorems
 -- name    : GlobalTheory.EqualMultAssembly.trCusp_of_classicalTheorems
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T11:43:28.218362+00:00
 -- url     : https://prove2.me/theorems/188b4e1c-5389-51a7-bcbd-3c4a31adeca5

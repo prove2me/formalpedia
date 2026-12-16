@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_b7.Thm_GlobalTheory_Mum_LabelRigid_eq_of_isAlgClosed
 -- name    : GlobalTheory.Mum.LabelRigid.eq_of_isAlgClosed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:10:22.810201+00:00
 -- url     : https://prove2.me/theorems/2cb7bf8d-fce5-50e1-b2fe-c8da8fef050c

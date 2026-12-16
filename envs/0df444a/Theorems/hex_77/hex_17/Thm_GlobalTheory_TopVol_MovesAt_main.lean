@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_17.Thm_GlobalTheory_TopVol_MovesAt_main
 -- name    : GlobalTheory.TopVol.MovesAt.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:21:24.411931+00:00
 -- url     : https://prove2.me/theorems/77170ee6-d57a-50f7-98b7-314cb8031dbf

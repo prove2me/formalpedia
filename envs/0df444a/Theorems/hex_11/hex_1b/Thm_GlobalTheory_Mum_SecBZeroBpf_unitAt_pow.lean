@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_1b.Thm_GlobalTheory_Mum_SecBZeroBpf_unitAt_pow
 -- name    : GlobalTheory.Mum.SecBZeroBpf.unitAt_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:28:10.591195+00:00
 -- url     : https://prove2.me/theorems/111bc188-2158-5e57-8128-227deb303e4a

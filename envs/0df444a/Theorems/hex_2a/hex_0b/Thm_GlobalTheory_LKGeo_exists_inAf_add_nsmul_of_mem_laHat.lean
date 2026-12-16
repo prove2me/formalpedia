@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_0b.Thm_GlobalTheory_LKGeo_exists_inAf_add_nsmul_of_mem_laHat
 -- name    : GlobalTheory.LKGeo.exists_inAf_add_nsmul_of_mem_laHat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:43:12.057164+00:00
 -- url     : https://prove2.me/theorems/2a0b52c3-e8d6-5ce9-a8b9-c223f29913a5

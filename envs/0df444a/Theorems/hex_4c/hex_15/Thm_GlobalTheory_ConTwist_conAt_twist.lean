@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_15.Thm_GlobalTheory_ConTwist_conAt_twist
 -- name    : GlobalTheory.ConTwist.conAt_twist
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T05:47:10.100192+00:00
 -- url     : https://prove2.me/theorems/4c15b021-9c1e-5a82-925a-df749883d355

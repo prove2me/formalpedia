@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_26.Thm_GlobalTheory_Mum_Rescale_valF_resTop_scal
 -- name    : GlobalTheory.Mum.Rescale.valF_resTop_scal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:24:36.487486+00:00
 -- url     : https://prove2.me/theorems/8e269156-2cfa-5176-9514-81d2794b5b07

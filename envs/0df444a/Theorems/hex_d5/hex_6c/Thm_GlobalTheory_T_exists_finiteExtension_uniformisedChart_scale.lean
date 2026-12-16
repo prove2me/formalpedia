@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_6c.Thm_GlobalTheory_T_exists_finiteExtension_uniformisedChart_scale
 -- name    : GlobalTheory.T.exists_finiteExtension_uniformisedChart_scale
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T17:43:23.122702+00:00
 -- url     : https://prove2.me/theorems/d56c184f-74bd-570e-b6e7-f68654b5d26c

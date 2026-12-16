@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_50.Thm_GlobalTheory_UPel_HT_SympAct_isSympLev_twist
 -- name    : GlobalTheory.UPel.HT.SympAct.isSympLev_twist
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:57:16.266113+00:00
 -- url     : https://prove2.me/theorems/90505929-fc6a-598c-9a06-ab934698a8c6

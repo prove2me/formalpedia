@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_ea.Thm_GlobalTheory_Mem_Col2_DnAdel_pointGen
 -- name    : GlobalTheory.Mem.Col2.DnAdel.pointGen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T06:51:56.649412+00:00
 -- url     : https://prove2.me/theorems/98eac9a6-19bd-5de9-b9ea-9db21d9d3789

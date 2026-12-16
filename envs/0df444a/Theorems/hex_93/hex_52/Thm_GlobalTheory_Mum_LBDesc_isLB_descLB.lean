@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_52.Thm_GlobalTheory_Mum_LBDesc_isLB_descLB
 -- name    : GlobalTheory.Mum.LBDesc.isLB_descLB
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:02:43.869757+00:00
 -- url     : https://prove2.me/theorems/93524949-fd43-5c7a-9938-98b2ee9d0496

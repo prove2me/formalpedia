@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_c2.Thm_GlobalTheory_MonoBes_intIn_splitL
 -- name    : GlobalTheory.MonoBes.intIn_splitL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:23:34.94705+00:00
 -- url     : https://prove2.me/theorems/e3c29d07-3d4c-59e5-ae66-4f6177bb565f

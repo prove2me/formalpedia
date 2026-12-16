@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_13.Thm_GlobalTheory_TwV_adelicDatum_at_translates
 -- name    : GlobalTheory.TwV.adelicDatum_at_translates
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T17:09:39.110557+00:00
 -- url     : https://prove2.me/theorems/6f1345af-19c6-59a5-892a-e781842ac2b5

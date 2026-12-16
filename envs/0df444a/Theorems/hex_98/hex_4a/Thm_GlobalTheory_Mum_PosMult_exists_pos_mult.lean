@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_4a.Thm_GlobalTheory_Mum_PosMult_exists_pos_mult
 -- name    : GlobalTheory.Mum.PosMult.exists_pos_mult
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:19:54.125883+00:00
 -- url     : https://prove2.me/theorems/984aa5f7-740c-585a-8e53-0b0ad2aaf71a

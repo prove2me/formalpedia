@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_1d.Thm_LevelTowerAlt_integral_point_extends_compact
 -- name    : LevelTowerAlt.integral_point_extends_compact
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T15:44:20.22249+00:00
 -- url     : https://prove2.me/theorems/3d1d9664-a5e4-5840-8848-a8e416a2cf84

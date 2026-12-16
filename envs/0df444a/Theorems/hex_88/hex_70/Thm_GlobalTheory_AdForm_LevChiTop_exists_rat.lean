@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_70.Thm_GlobalTheory_AdForm_LevChiTop_exists_rat
 -- name    : GlobalTheory.AdForm.LevChiTop.exists_rat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:31:07.366479+00:00
 -- url     : https://prove2.me/theorems/88702ab5-09ab-5be9-a33f-077c6eb67bac

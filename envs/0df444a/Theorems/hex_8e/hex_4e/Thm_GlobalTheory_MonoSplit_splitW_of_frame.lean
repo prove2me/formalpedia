@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_4e.Thm_GlobalTheory_MonoSplit_splitW_of_frame
 -- name    : GlobalTheory.MonoSplit.splitW_of_frame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:26:46.257891+00:00
 -- url     : https://prove2.me/theorems/8e4ed70f-f83a-5b99-a64b-9c9d97e26abb

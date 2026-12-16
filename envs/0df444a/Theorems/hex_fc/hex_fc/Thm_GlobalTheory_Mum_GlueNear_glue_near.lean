@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_fc.Thm_GlobalTheory_Mum_GlueNear_glue_near
 -- name    : GlobalTheory.Mum.GlueNear.glue_near
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:56:59.861688+00:00
 -- url     : https://prove2.me/theorems/fcfc00ad-d224-5b62-aca5-dab31571fb9a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_74.Thm_P2M_GlobalTheory_ThetaIsoGood_mapA_add__9be5a6f8d13e
 -- name    : P2M_GlobalTheory_ThetaIsoGood_mapA_add__9be5a6f8d13e
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T17:21:13.307303+00:00
 -- url     : https://prove2.me/theorems/db74d0d7-7058-535a-a410-889cd0b8ac8c

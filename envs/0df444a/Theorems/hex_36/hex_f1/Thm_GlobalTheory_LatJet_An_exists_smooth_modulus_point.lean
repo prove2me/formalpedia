@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_f1.Thm_GlobalTheory_LatJet_An_exists_smooth_modulus_point
 -- name    : GlobalTheory.LatJet.An.exists_smooth_modulus_point
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:57:00.096477+00:00
 -- url     : https://prove2.me/theorems/36f1e07a-e136-577c-8a18-72795b856ca3

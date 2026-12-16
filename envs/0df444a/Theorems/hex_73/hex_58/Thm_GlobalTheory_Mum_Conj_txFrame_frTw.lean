@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_58.Thm_GlobalTheory_Mum_Conj_txFrame_frTw
 -- name    : GlobalTheory.Mum.Conj.txFrame_frTw
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:38:02.182468+00:00
 -- url     : https://prove2.me/theorems/7358e4af-4a60-5ce8-9fb9-cfc49f1de972

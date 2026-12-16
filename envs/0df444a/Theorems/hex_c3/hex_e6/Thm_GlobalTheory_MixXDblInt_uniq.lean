@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_e6.Thm_GlobalTheory_MixXDblInt_uniq
 -- name    : GlobalTheory.MixXDblInt.uniq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:09:00.658514+00:00
 -- url     : https://prove2.me/theorems/c3e69bc9-467c-5ecf-8efa-5d2f4bf3fe3f

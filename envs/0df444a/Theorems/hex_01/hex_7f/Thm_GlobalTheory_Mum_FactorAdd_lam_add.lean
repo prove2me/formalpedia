@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_7f.Thm_GlobalTheory_Mum_FactorAdd_lam_add
 -- name    : GlobalTheory.Mum.FactorAdd.lam_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:51:20.17777+00:00
 -- url     : https://prove2.me/theorems/017f1f79-b079-52fb-ae3f-70a24a8fb0c0

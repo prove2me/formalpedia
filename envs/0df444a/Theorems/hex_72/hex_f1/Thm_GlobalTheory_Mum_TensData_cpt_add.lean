@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_f1.Thm_GlobalTheory_Mum_TensData_cpt_add
 -- name    : GlobalTheory.Mum.TensData.cpt_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:30:23.833077+00:00
 -- url     : https://prove2.me/theorems/72f1b380-e080-5084-8c1c-31ccfbddfc26

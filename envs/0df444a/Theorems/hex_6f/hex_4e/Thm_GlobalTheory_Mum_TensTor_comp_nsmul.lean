@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_4e.Thm_GlobalTheory_Mum_TensTor_comp_nsmul
 -- name    : GlobalTheory.Mum.TensTor.comp_nsmul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:26:18.639841+00:00
 -- url     : https://prove2.me/theorems/6f4e5576-0ab5-52fe-ae9c-4b6029adcfcd

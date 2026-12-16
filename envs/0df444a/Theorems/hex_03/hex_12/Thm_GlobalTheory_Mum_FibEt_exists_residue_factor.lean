@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_12.Thm_GlobalTheory_Mum_FibEt_exists_residue_factor
 -- name    : GlobalTheory.Mum.FibEt.exists_residue_factor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:00:02.522482+00:00
 -- url     : https://prove2.me/theorems/03122601-9f64-5a8d-8b19-f16e939e2c3d

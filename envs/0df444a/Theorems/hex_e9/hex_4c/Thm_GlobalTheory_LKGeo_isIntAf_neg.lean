@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_4c.Thm_GlobalTheory_LKGeo_isIntAf_neg
 -- name    : GlobalTheory.LKGeo.isIntAf_neg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:39:43.060053+00:00
 -- url     : https://prove2.me/theorems/e94c320f-4b6b-5ade-8bff-a4089c5adc57

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_fd.Thm_GlobalTheory_Mum_PreUnifEven_nonempty_towerR_of_even
 -- name    : GlobalTheory.Mum.PreUnifEven.nonempty_towerR_of_even
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:17:02.415526+00:00
 -- url     : https://prove2.me/theorems/d1fd9fe4-0e2c-56ac-8ed5-752b30541fb8

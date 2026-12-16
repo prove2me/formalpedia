@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_6d.Thm_GlobalTheory_LevProd_phi_mem_KO_of_not_twAt_alt
 -- name    : GlobalTheory.LevProd.phi_mem_KO_of_not_twAt_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:49:25.528865+00:00
 -- url     : https://prove2.me/theorems/616db34c-35de-5289-88c1-6396a6ee6773

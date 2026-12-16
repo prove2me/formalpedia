@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_61.Thm_GlobalTheory_T_second_jets_moret_bailly
 -- name    : GlobalTheory.T.second_jets_moret_bailly
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T13:06:16.740402+00:00
 -- url     : https://prove2.me/theorems/2a614724-0cef-5319-bde5-5426d80bbf91

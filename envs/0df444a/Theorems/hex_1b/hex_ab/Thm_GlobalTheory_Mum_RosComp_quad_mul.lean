@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_ab.Thm_GlobalTheory_Mum_RosComp_quad_mul
 -- name    : GlobalTheory.Mum.RosComp.quad_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:25:30.550512+00:00
 -- url     : https://prove2.me/theorems/1bab8693-e29f-58d4-abd1-3f8cf1b5cdfc

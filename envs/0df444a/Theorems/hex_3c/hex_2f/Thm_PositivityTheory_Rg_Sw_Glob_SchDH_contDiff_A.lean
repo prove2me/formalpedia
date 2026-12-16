@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_2f.Thm_PositivityTheory_Rg_Sw_Glob_SchDH_contDiff_A
 -- name    : PositivityTheory.Rg.Sw.Glob.SchDH.contDiff_A
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T16:15:41.4545+00:00
 -- url     : https://prove2.me/theorems/3c2f46fc-21c4-5765-9d34-9fad5f62e559

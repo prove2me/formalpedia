@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_f4.Thm_GlobalTheory_CompanionTheory_Ar_Fan_isCell_vorFun_of_contact
 -- name    : GlobalTheory.CompanionTheory.Ar.Fan.isCell_vorFun_of_contact
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T11:20:48.569454+00:00
 -- url     : https://prove2.me/theorems/3bf4c092-9754-5279-a36c-a20939758b81

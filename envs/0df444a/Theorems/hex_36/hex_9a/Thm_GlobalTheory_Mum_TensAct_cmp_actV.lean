@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_9a.Thm_GlobalTheory_Mum_TensAct_cmp_actV
 -- name    : GlobalTheory.Mum.TensAct.cmp_actV
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:28:32.383007+00:00
 -- url     : https://prove2.me/theorems/369ae607-8636-53af-8bea-85d27e40a0d7

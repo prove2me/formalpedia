@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_18.Thm_GlobalTheory_Mum_Two_HomConst_acts_down
 -- name    : GlobalTheory.Mum.Two.HomConst.acts_down
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:42:02.266688+00:00
 -- url     : https://prove2.me/theorems/e918cec8-9ff6-553f-afb9-10407d708cf7

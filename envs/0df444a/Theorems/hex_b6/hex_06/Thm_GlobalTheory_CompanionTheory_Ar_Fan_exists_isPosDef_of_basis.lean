@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_06.Thm_GlobalTheory_CompanionTheory_Ar_Fan_exists_isPosDef_of_basis
 -- name    : GlobalTheory.CompanionTheory.Ar.Fan.exists_isPosDef_of_basis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:43:54.393759+00:00
 -- url     : https://prove2.me/theorems/b606c29e-b8d9-5006-8bf8-71bdef1a270e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_f3.Thm_Helfgott_numerics_book_cell2_gamma
 -- name    : Helfgott.numerics_book_cell2_gamma
--- status  : Open
+-- status  : Proved
 -- author  : @Barry_Wu
 -- created : 2026-12-16T02:35:21.289079+00:00
 -- url     : https://prove2.me/theorems/93f3027d-d18a-517d-a05a-f2aa7cda42fc

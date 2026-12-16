@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_28.Thm_P2M_GlobalTheory_T_isOpenImmersion_of_mono_of_smoothOfRelativeDimension__9ca25e55c1d7
 -- name    : P2M_GlobalTheory_T_isOpenImmersion_of_mono_of_smoothOfRelativeDimension__9ca25e55c1d7
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T12:03:43.664479+00:00
 -- url     : https://prove2.me/theorems/41282c78-bfed-56a4-8121-1767445c10e6

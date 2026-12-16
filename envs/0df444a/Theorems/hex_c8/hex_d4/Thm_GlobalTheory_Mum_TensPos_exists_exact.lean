@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_d4.Thm_GlobalTheory_Mum_TensPos_exists_exact
 -- name    : GlobalTheory.Mum.TensPos.exists_exact
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:08:05.575476+00:00
 -- url     : https://prove2.me/theorems/c8d41c64-6a65-5002-8168-7cd670143a8b

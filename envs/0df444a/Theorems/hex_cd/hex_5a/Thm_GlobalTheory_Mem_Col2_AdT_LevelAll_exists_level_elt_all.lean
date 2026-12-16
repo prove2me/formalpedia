@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_5a.Thm_GlobalTheory_Mem_Col2_AdT_LevelAll_exists_level_elt_all
 -- name    : GlobalTheory.Mem.Col2.AdT.LevelAll.exists_level_elt_all
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T05:48:17.732222+00:00
 -- url     : https://prove2.me/theorems/cd5ad1de-f2cd-53bc-85b9-8d20b513a991

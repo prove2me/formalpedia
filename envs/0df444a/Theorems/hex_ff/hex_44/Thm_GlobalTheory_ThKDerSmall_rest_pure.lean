@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_44.Thm_GlobalTheory_ThKDerSmall_rest_pure
 -- name    : GlobalTheory.ThKDerSmall.rest_pure
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:08:02.484493+00:00
 -- url     : https://prove2.me/theorems/ff44f761-e58b-5f33-b9ce-983031b85c2d

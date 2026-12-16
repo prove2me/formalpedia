@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_3f.Thm_GlobalTheory_UkPart_core
 -- name    : GlobalTheory.UkPart.core
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T11:58:55.52722+00:00
 -- url     : https://prove2.me/theorems/e13f2e1b-986d-56f0-8267-299cc6dfbc07

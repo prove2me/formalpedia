@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_6d.Thm_GlobalTheory_T_lastDoubleThetaLift_integrable_linear
 -- name    : GlobalTheory.T.lastDoubleThetaLift_integrable_linear
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T17:12:26.247028+00:00
 -- url     : https://prove2.me/theorems/a86dd537-4d0a-55c3-9441-de37dbb289c1

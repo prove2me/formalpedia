@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_a5.Thm_GlobalTheory_HeckeCommFrame_comm_alt
 -- name    : GlobalTheory.HeckeCommFrame.comm_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T22:47:43.211282+00:00
 -- url     : https://prove2.me/theorems/18a5c6b7-3735-578c-bb8e-79710d2d3572

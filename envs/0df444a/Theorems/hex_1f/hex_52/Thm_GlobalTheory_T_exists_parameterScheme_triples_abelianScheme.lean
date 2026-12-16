@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_52.Thm_GlobalTheory_T_exists_parameterScheme_triples_abelianScheme
 -- name    : GlobalTheory.T.exists_parameterScheme_triples_abelianScheme
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T16:14:40.235276+00:00
 -- url     : https://prove2.me/theorems/1f529ba9-0aa7-50c7-9583-24812090d26d

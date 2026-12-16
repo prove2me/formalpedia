@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_41.Thm_GlobalTheory_Mum_GenPol_exists_polAV_generic
 -- name    : GlobalTheory.Mum.GenPol.exists_polAV_generic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:56:05.914721+00:00
 -- url     : https://prove2.me/theorems/674162b8-0899-5c78-b728-63c63177c6c0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_02.Thm_GlobalTheory_Mum_GalUniq_iso_eq_of_rig
 -- name    : GlobalTheory.Mum.GalUniq.iso_eq_of_rig
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:02:14.621665+00:00
 -- url     : https://prove2.me/theorems/8a02b9b5-2db9-554c-93a5-3a033971a891

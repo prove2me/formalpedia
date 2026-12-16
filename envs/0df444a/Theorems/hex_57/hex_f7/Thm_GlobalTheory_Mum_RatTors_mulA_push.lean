@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_f7.Thm_GlobalTheory_Mum_RatTors_mulA_push
 -- name    : GlobalTheory.Mum.RatTors.mulA_push
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:18:28.031078+00:00
 -- url     : https://prove2.me/theorems/57f7da40-7d53-5de8-8b19-b28fb4c02ac2

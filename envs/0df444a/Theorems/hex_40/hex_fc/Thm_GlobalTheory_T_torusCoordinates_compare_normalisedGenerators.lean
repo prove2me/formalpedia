@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_fc.Thm_GlobalTheory_T_torusCoordinates_compare_normalisedGenerators
 -- name    : GlobalTheory.T.torusCoordinates_compare_normalisedGenerators
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:40:02.246755+00:00
 -- url     : https://prove2.me/theorems/40fcaf48-9615-5a0d-bd53-cc2b82e25872

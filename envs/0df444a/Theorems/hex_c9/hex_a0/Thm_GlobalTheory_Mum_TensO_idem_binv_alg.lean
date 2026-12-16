@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_a0.Thm_GlobalTheory_Mum_TensO_idem_binv_alg
 -- name    : GlobalTheory.Mum.TensO.idem_binv_alg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:24:54.128189+00:00
 -- url     : https://prove2.me/theorems/c9a072b4-2223-5129-aa05-8de3a987954c

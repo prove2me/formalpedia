@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_3f.Thm_P2M_GlobalTheory_CompanionTheory_HopfLe_T_cup_L__147bafc5be0c
 -- name    : P2M_GlobalTheory_CompanionTheory_HopfLe_T_cup_L__147bafc5be0c
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T16:06:25.582503+00:00
 -- url     : https://prove2.me/theorems/ab3f0d93-16ff-56cf-8b8c-3940490c2ae4

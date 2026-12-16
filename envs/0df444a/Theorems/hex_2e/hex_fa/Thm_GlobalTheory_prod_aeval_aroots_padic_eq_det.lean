@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_fa.Thm_GlobalTheory_prod_aeval_aroots_padic_eq_det
 -- name    : GlobalTheory.prod_aeval_aroots_padic_eq_det
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T23:04:31.503554+00:00
 -- url     : https://prove2.me/theorems/2efa3e53-4633-5eff-b904-2412aa4eb8a4

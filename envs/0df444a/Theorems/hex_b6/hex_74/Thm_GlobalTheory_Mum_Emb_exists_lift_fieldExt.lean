@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_74.Thm_GlobalTheory_Mum_Emb_exists_lift_fieldExt
 -- name    : GlobalTheory.Mum.Emb.exists_lift_fieldExt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:42:49.25326+00:00
 -- url     : https://prove2.me/theorems/b6747774-d3a3-59c9-8b14-ade761c7195b

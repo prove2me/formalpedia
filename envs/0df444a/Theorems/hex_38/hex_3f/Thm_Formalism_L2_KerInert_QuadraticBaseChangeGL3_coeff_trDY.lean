@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_3f.Thm_Formalism_L2_KerInert_QuadraticBaseChangeGL3_coeff_trDY
 -- name    : Formalism.L2.KerInert.QuadraticBaseChangeGL3.coeff_trDY
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:13:20.762605+00:00
 -- url     : https://prove2.me/theorems/383f98e2-851a-5943-bf2c-df38a2abf6ec

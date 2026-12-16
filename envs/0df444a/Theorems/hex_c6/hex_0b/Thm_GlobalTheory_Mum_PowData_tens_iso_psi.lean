@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_0b.Thm_GlobalTheory_Mum_PowData_tens_iso_psi
 -- name    : GlobalTheory.Mum.PowData.tens_iso_psi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:17:25.992161+00:00
 -- url     : https://prove2.me/theorems/c60bc9d8-1ddd-5696-8efd-c3a5630a4d56

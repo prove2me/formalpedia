@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_a9.Thm_GlobalTheory_AdForm_TopMove_mvEl_spec
 -- name    : GlobalTheory.AdForm.TopMove.mvEl_spec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:10:25.824698+00:00
 -- url     : https://prove2.me/theorems/68a96b6b-2f5e-5e70-8e2b-ebc1bbcbfc7a

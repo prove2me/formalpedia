@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_b1.Thm_GlobalTheory_Mum_QuotEq_eq_of_ker_le_of_reduction
 -- name    : GlobalTheory.Mum.QuotEq.eq_of_ker_le_of_reduction
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:18:30.325629+00:00
 -- url     : https://prove2.me/theorems/0ab15dd6-9b59-55ab-9b82-33fcb324a759

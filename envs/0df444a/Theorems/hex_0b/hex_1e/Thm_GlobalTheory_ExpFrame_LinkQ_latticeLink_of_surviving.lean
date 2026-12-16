@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_1e.Thm_GlobalTheory_ExpFrame_LinkQ_latticeLink_of_surviving
 -- name    : GlobalTheory.ExpFrame.LinkQ.latticeLink_of_surviving
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T13:28:52.536334+00:00
 -- url     : https://prove2.me/theorems/0b1ecfbd-f46a-5dc9-b148-5154b9be2d0c

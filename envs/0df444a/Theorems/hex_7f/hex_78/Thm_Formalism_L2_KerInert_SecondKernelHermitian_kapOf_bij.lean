@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_78.Thm_Formalism_L2_KerInert_SecondKernelHermitian_kapOf_bij
 -- name    : Formalism.L2.KerInert.SecondKernelHermitian.kapOf_bij
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:40:35.327938+00:00
 -- url     : https://prove2.me/theorems/7f78c23c-9f70-5dcb-9519-7c1a6b3014b5

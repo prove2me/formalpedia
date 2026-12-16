@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_88.Thm_GlobalTheory_Mum_TensTor_PsiVal_goodK_of
 -- name    : GlobalTheory.Mum.TensTor.PsiVal.goodK_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:27:02.731581+00:00
 -- url     : https://prove2.me/theorems/bd88ab8b-89eb-54b0-b676-242ef8c48674

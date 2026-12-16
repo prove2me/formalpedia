@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_e4.Thm_GlobalTheory_CompanionTheory_BZPsiPG_FibQ_main
 -- name    : GlobalTheory.CompanionTheory.BZPsiPG.FibQ.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T16:50:52.979585+00:00
 -- url     : https://prove2.me/theorems/efe453d4-f730-5b8c-bb97-efdbe247ef80

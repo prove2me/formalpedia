@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_a4.Thm_GlobalTheory_DefEig_eig_slope_le
 -- name    : GlobalTheory.DefEig.eig_slope_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:04:16.556351+00:00
 -- url     : https://prove2.me/theorems/39a4dbc7-01e7-527b-b4d9-fa162bd527bb

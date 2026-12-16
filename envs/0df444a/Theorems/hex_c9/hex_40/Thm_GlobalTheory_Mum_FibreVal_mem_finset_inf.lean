@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_40.Thm_GlobalTheory_Mum_FibreVal_mem_finset_inf
 -- name    : GlobalTheory.Mum.FibreVal.mem_finset_inf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:57:54.884168+00:00
 -- url     : https://prove2.me/theorems/c940a49d-2f6f-55b7-a0ea-b1e2365ad9d9

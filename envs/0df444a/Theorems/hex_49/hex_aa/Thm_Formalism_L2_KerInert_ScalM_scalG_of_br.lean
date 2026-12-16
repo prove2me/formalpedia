@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_aa.Thm_Formalism_L2_KerInert_ScalM_scalG_of_br
 -- name    : Formalism.L2.KerInert.ScalM.scalG_of_br
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:15:32.287428+00:00
 -- url     : https://prove2.me/theorems/49aa8404-241c-545a-9203-78534479f9df

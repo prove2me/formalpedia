@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_a1.Thm_GlobalTheory_TwU_mem_latBack
 -- name    : GlobalTheory.TwU.mem_latBack
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T17:07:10.885915+00:00
 -- url     : https://prove2.me/theorems/7ea1fecd-b061-5af7-84ba-f06e9dae7db3

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_04.Thm_GlobalTheory_MiTop_MoveZ_sc_mul_mu
 -- name    : GlobalTheory.MiTop.MoveZ.sc_mul_mu
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T17:45:38.450688+00:00
 -- url     : https://prove2.me/theorems/8904561d-7858-5c15-acb9-5ff6494d26db

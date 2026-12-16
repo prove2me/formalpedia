@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_f8.Thm_P2M_GlobalTheory_LastSeeSawDatum_isThetaFunO_smul__5b09f2a79793
 -- name    : P2M_GlobalTheory_LastSeeSawDatum_isThetaFunO_smul__5b09f2a79793
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T15:39:50.042171+00:00
 -- url     : https://prove2.me/theorems/ebf80910-50d1-5c9f-99f1-bb3acaa22c24

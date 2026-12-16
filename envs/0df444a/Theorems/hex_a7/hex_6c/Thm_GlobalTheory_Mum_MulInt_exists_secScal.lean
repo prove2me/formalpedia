@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_6c.Thm_GlobalTheory_Mum_MulInt_exists_secScal
 -- name    : GlobalTheory.Mum.MulInt.exists_secScal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:17:01.051655+00:00
 -- url     : https://prove2.me/theorems/a76c65c9-e471-59c7-b587-c26804917c37

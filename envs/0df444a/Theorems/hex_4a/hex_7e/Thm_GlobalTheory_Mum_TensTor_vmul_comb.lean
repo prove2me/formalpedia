@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_7e.Thm_GlobalTheory_Mum_TensTor_vmul_comb
 -- name    : GlobalTheory.Mum.TensTor.vmul_comb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:29:56.580845+00:00
 -- url     : https://prove2.me/theorems/4a7e1b76-3123-5373-adf9-f448bad8300a

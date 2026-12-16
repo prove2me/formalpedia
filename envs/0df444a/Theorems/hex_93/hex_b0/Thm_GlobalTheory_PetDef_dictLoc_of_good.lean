@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_b0.Thm_GlobalTheory_PetDef_dictLoc_of_good
 -- name    : GlobalTheory.PetDef.dictLoc_of_good
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T15:43:59.632566+00:00
 -- url     : https://prove2.me/theorems/93b07744-268e-5736-95d0-990dc9079188

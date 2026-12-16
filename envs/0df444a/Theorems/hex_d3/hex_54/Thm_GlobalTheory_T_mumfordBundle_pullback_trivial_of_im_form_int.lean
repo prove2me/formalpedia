@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_54.Thm_GlobalTheory_T_mumfordBundle_pullback_trivial_of_im_form_int
 -- name    : GlobalTheory.T.mumfordBundle_pullback_trivial_of_im_form_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:35:34.391484+00:00
 -- url     : https://prove2.me/theorems/d354a714-2814-56e2-bc1d-cd13acf2db37

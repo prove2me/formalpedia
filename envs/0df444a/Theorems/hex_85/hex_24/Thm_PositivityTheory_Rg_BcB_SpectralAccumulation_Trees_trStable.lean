@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_24.Thm_PositivityTheory_Rg_BcB_SpectralAccumulation_Trees_trStable
 -- name    : PositivityTheory.Rg.BcB.SpectralAccumulation.Trees.trStable
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T09:16:52.055182+00:00
 -- url     : https://prove2.me/theorems/8524f402-8a4c-55b9-9a57-0b3f80d06ab6

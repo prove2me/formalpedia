@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_6b.Thm_GlobalTheory_Mum_NearSurj_surjective_of_open_closedFibre
 -- name    : GlobalTheory.Mum.NearSurj.surjective_of_open_closedFibre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:18:13.456651+00:00
 -- url     : https://prove2.me/theorems/006bcdc3-2c72-53dc-a277-c941842c6568

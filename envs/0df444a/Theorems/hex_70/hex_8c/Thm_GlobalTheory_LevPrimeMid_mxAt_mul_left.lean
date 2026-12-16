@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_8c.Thm_GlobalTheory_LevPrimeMid_mxAt_mul_left
 -- name    : GlobalTheory.LevPrimeMid.mxAt_mul_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:52:13.1981+00:00
 -- url     : https://prove2.me/theorems/708c9f61-8057-54f8-be86-176bdd053ed2

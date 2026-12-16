@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_9e.Thm_GlobalTheory_UkPart_term
 -- name    : GlobalTheory.UkPart.term
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T12:08:15.181482+00:00
 -- url     : https://prove2.me/theorems/389ead53-7c4d-5c10-8c3a-a573ffec927b

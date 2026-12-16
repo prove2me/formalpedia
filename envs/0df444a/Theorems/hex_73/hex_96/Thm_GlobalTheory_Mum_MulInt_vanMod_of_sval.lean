@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_96.Thm_GlobalTheory_Mum_MulInt_vanMod_of_sval
 -- name    : GlobalTheory.Mum.MulInt.vanMod_of_sval
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:13:27.307044+00:00
 -- url     : https://prove2.me/theorems/739664b0-8c9b-5267-b05b-b0ba5cc39e19

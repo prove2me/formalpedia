@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_8c.Thm_GlobalTheory_Mum_TensTor_gtRelV_io
 -- name    : GlobalTheory.Mum.TensTor.gtRelV_io
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:33:19.308872+00:00
 -- url     : https://prove2.me/theorems/3a8c7feb-e470-541c-9c0a-9aef39318cf0

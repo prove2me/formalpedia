@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_24.Thm_GlobalTheory_Mum_SymDesc_isSymmetric_of_exists_gen
 -- name    : GlobalTheory.Mum.SymDesc.isSymmetric_of_exists_gen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:30:14.747723+00:00
 -- url     : https://prove2.me/theorems/9524b04c-092a-504b-a163-cabadb44cb99

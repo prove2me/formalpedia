@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_53.Thm_GlobalTheory_PolFan_StarGens_transport
 -- name    : GlobalTheory.PolFan.StarGens.transport
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:39:29.127401+00:00
 -- url     : https://prove2.me/theorems/3c53655c-3281-56d6-ac7f-455b91671251

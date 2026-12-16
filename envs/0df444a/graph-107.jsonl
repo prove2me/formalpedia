@@ -25601,7 +25601,7 @@
 {"parent": "Formalism.L2.SG.Pf.Choice.haar_tr", "child": "Formalism_SharpRestriction_CuspSpanNormBounds_BridgeLemma3", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.Xgp.c_sqsys.mapsTo_twoFlagFramesOrthogonal_of_isometry", "child": "Development_WeilBound_CoreStatements_PluriharmonicCharts_MapsToTwoFlagFramesOrthogonalOfIsometry", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.Xgp.c_sqsys.mapsTo_twoFlagFramesOrthogonal_of_isometry", "child": "Development_AutomorphicSpectrum_Proofs_MetricProofs_IsMultiHomogIdealMap", "via": ["solution", "statement"]}
-{"parent": "PositivityTheory.Xgp.c_sqsys.mapsTo_twoFlagFramesOrthogonal_of_isometry", "child": "P2M_GroundTheory_Heights__Heights_HilbertSamuel_GenOnFibres_IsRep_lift_a77fb64b07a2", "via": ["statement"]}
+{"parent": "PositivityTheory.Xgp.c_sqsys.mapsTo_twoFlagFramesOrthogonal_of_isometry", "child": "P2M_GroundTheory_Heights__Heights_HilbertSamuel_GenOnFibres_IsRep_lift_a77fb64b07a2", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.Xgp.c_sqsys.mapsTo_twoFlagFramesOrthogonal_of_isometry", "child": "Development_WeilBound_CoreStatements_PluriharmonicCharts_BlockFnFieldCompLe", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.LevStab.map_mem_smul_top", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_IsOfFinOrderOfQuadratic", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.LevStab.map_mem_smul_top", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ExtensionDescent_SecBaseChangeAnySt", "via": ["solution", "statement"]}

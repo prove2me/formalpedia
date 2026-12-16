@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_b7.Thm_GlobalTheory_Mem_Col2_AdT_frNear_exists
 -- name    : GlobalTheory.Mem.Col2.AdT.frNear_exists
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T17:30:44.25442+00:00
 -- url     : https://prove2.me/theorems/5bb7d62e-f925-5dbc-b32d-a95cb46bb8ac

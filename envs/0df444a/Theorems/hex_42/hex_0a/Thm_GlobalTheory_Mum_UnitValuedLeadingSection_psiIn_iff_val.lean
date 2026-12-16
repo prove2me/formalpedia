@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_0a.Thm_GlobalTheory_Mum_UnitValuedLeadingSection_psiIn_iff_val
 -- name    : GlobalTheory.Mum.UnitValuedLeadingSection.psiIn_iff_val
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:42:47.158815+00:00
 -- url     : https://prove2.me/theorems/420a45ba-8a27-5941-b365-bf176e9900ea

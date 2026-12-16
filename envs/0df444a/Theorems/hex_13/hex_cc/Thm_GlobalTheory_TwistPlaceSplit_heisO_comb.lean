@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_cc.Thm_GlobalTheory_TwistPlaceSplit_heisO_comb
 -- name    : GlobalTheory.TwistPlaceSplit.heisO_comb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T17:40:22.197073+00:00
 -- url     : https://prove2.me/theorems/13cc2f12-045d-55f8-9e53-5b64c44d6921

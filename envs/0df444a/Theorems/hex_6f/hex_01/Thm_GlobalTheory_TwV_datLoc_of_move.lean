@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_01.Thm_GlobalTheory_TwV_datLoc_of_move
 -- name    : GlobalTheory.TwV.datLoc_of_move
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T17:11:28.652231+00:00
 -- url     : https://prove2.me/theorems/6f01ae63-155e-590b-8e9c-53469e752f0e

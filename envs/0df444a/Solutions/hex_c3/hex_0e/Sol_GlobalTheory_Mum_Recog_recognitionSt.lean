@@ -1,0 +1,45 @@
+-- Prove2me | solution 1 for GlobalTheory.Mum.Recog.recognitionSt
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-1
+-- created : 2026-12-16T07:54:24.983487+00:00
+-- url     : https://prove2.me/submissions/e8682212-1ee8-494b-9afa-9e30002e0ef7
+
+import Mathlib
+import Definitions.hex_a0.hex_12.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_WeilIsIffPull
+import Definitions.hex_ff.hex_f7.Def_Development_AbelianVarietyTheory_Proofs_DegenerationProofs_TorsionLabelSystemsSeriesScalarIndependentOfLeve
+import Definitions.hex_8c.hex_f0.Def_Development_AbelianVarietyTheory_Proofs_DegenerationProofs_TorsionPairingValuesOfFamiliesValues
+import Definitions.hex_96.hex_e7.Def_Development_AbelianVarietyTheory_Proofs_DegenerationProofs_TorusTorsionPointsCorrespondValues
+import Definitions.hex_59.hex_0e.Def_Development_AbelianVarietyTheory_Proofs_DegenerationProofs_DegenerationSeriesTermsNestStatement
+import Definitions.hex_0e.hex_fd.Def_Development_AbelianVarietyTheory_Proofs_ThetaShiftProofs_ExistsPowEqOfBaseChange
+import Definitions.hex_d8.hex_04.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_TorsionTowerRecognition
+import Theorems.hex_26.hex_ec.Thm_GlobalTheory_SeriesCompare_recognition_iff
+import Theorems.hex_bf.hex_51.Thm_GlobalTheory_SeriesCompare_uRecDvr_of_uRec
+import Theorems.hex_6b.hex_f4.Thm_GlobalTheory_T_abelianPartValues_of_expansionLaws
+import Theorems.hex_8f.hex_dc.Thm_GlobalTheory_T_abelianPartsIsoLabels_of_thetaPoint_and_values
+import Theorems.hex_25.hex_11.Thm_GlobalTheory_T_degenerationRecognition_of_abelianPartsIsoLabels
+import Theorems.hex_9e.hex_8e.Thm_GlobalTheory_firstFiveLaws
+import Theorems.hex_a9.hex_8e.Thm_GlobalTheory_thetaPtDetermines_and_endDeterminedOnTorsion
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open AlgebraicGeometry CategoryTheory Limits MonoidalCategory CartesianMonoidalCategory MonObj IsLocalRing NumberField
+open ReciprocityTheory.ChartRestriction.G ReciprocityTheory.ChartRestriction.G.Semi ReciprocityTheory.ChartRestriction.G.Out ReciprocityTheory.ChartRestriction.G.Geo.Tor
+open scoped CategoryTheory.Obj
+attribute [local instance] Over.cartesianMonoidalCategory
+open GlobalTheory.Mum
+noncomputable section
+open GlobalTheory GlobalTheory.Mum GlobalTheory.Mum.Recog
+open GlobalTheory.Ex GlobalTheory.TorusExt GlobalTheory.SeriesCompare GlobalTheory.IndefiniteRowSideFullHecke.ThetaTowerRecognition
+attribute [local instance] gtGroup
+namespace GlobalTheory.Mum.Recog
+theorem _root_.solution : RecognitionSt :=
+  recognition_iff.2 (uRecDvr_of_uRec (GlobalTheory.T.degenerationRecognition_of_abelianPartsIsoLabels (GlobalTheory.T.abelianPartsIsoLabels_of_thetaPoint_and_values GlobalTheory.firstFiveLaws.1
+    GlobalTheory.thetaPtDetermines_and_endDeterminedOnTorsion.1 (GlobalTheory.T.abelianPartValues_of_expansionLaws GlobalTheory.firstFiveLaws.1))))
+end GlobalTheory.Mum.Recog

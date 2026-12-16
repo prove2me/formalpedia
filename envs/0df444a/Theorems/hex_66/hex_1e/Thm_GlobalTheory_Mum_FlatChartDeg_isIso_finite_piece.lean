@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_1e.Thm_GlobalTheory_Mum_FlatChartDeg_isIso_finite_piece
 -- name    : GlobalTheory.Mum.FlatChartDeg.isIso_finite_piece
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:56:35.66908+00:00
 -- url     : https://prove2.me/theorems/661e716f-5141-592f-a6ec-2735974402a8

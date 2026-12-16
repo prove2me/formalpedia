@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_95.Thm_GlobalTheory_T_exists_rational_frames_near_adelic_at_bad_primes
 -- name    : GlobalTheory.T.exists_rational_frames_near_adelic_at_bad_primes
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:25:45.675207+00:00
 -- url     : https://prove2.me/theorems/1195ac28-c262-531d-812f-1c2c9b594aa2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_55.Thm_GlobalTheory_Pinch_Semiloc_exists_locGen_near_finite
 -- name    : GlobalTheory.Pinch.Semiloc.exists_locGen_near_finite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T15:47:47.837144+00:00
 -- url     : https://prove2.me/theorems/9655b6c6-3524-533d-9bc3-3c59711958ed

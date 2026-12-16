@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_e8.Thm_GlobalTheory_Mum_LeadZero_vanMod_smul
 -- name    : GlobalTheory.Mum.LeadZero.vanMod_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:10:30.273418+00:00
 -- url     : https://prove2.me/theorems/81e88a37-0dc7-56de-b7b3-4f36752c47c4

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_57.Thm_GlobalTheory_Mum_SecMove_trF_one
 -- name    : GlobalTheory.Mum.SecMove.trF_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:27:55.674777+00:00
 -- url     : https://prove2.me/theorems/cf57f598-9cb0-559d-abfa-6a7260e57695

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_f2.Thm_GlobalTheory_Mum_FibClosed_exists_redFibre
 -- name    : GlobalTheory.Mum.FibClosed.exists_redFibre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:56:06.222375+00:00
 -- url     : https://prove2.me/theorems/18f27bdd-96fe-5591-abae-f6b6882b6936

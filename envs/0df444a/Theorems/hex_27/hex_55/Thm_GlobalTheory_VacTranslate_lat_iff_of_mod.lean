@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_55.Thm_GlobalTheory_VacTranslate_lat_iff_of_mod
 -- name    : GlobalTheory.VacTranslate.lat_iff_of_mod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T16:12:19.460785+00:00
 -- url     : https://prove2.me/theorems/2755258d-1aeb-5ecc-b2af-b5e632c32f1d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_8d.Thm_GlobalTheory_Mum_FibBC_fibre_baseChange
 -- name    : GlobalTheory.Mum.FibBC.fibre_baseChange
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:00:04.140736+00:00
 -- url     : https://prove2.me/theorems/598d5379-5721-555c-8c5c-99654260ee11

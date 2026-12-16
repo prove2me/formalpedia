@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_28.Thm_GlobalTheory_ThKExpandY_form_swap
 -- name    : GlobalTheory.ThKExpandY.form_swap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T17:17:46.726463+00:00
 -- url     : https://prove2.me/theorems/f7289e88-9189-524a-8caf-27a5aa2cc7e5

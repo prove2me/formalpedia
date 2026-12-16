@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_a0.Thm_GlobalTheory_MovedDat_down_moved_actO
 -- name    : GlobalTheory.MovedDat.down_moved_actO
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T21:40:50.827479+00:00
 -- url     : https://prove2.me/theorems/72a02966-72e8-571a-8afa-31d55ea0bc48

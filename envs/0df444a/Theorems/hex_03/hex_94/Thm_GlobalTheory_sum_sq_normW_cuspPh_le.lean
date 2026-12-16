@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_94.Thm_GlobalTheory_sum_sq_normW_cuspPh_le
 -- name    : GlobalTheory.sum_sq_normW_cuspPh_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T17:23:46.284488+00:00
 -- url     : https://prove2.me/theorems/03942106-3988-5095-9cd1-5b3589277e27

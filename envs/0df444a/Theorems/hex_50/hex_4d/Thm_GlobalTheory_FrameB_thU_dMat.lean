@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_4d.Thm_GlobalTheory_FrameB_thU_dMat
 -- name    : GlobalTheory.FrameB.thU_dMat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:39:39.515045+00:00
 -- url     : https://prove2.me/theorems/504d998f-d856-5c89-9be7-6f6c39323030

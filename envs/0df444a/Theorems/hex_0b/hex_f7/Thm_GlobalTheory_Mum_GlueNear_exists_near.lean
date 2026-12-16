@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_f7.Thm_GlobalTheory_Mum_GlueNear_exists_near
 -- name    : GlobalTheory.Mum.GlueNear.exists_near
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:58:34.20083+00:00
 -- url     : https://prove2.me/theorems/0bf7466f-f19e-562b-83a9-edf8e16ec13f

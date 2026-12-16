@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_9e.Thm_GlobalTheory_Mum_LamBridge_lift_psum
 -- name    : GlobalTheory.Mum.LamBridge.lift_psum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:18:02.060682+00:00
 -- url     : https://prove2.me/theorems/dd9e9373-6bee-5582-b511-336390bc4efb

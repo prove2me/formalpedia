@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_1c.Thm_KarpovKarabekyan2026_thermostat_lemma
 -- name    : KarpovKarabekyan2026.thermostat_lemma
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-15T16:15:28.173061+00:00
 -- url     : https://prove2.me/theorems/231c842b-d408-5378-8c9d-aa92291db674

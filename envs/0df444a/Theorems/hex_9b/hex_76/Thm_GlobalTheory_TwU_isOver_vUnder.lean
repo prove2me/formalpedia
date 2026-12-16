@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_76.Thm_GlobalTheory_TwU_isOver_vUnder
 -- name    : GlobalTheory.TwU.isOver_vUnder
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T17:06:16.729294+00:00
 -- url     : https://prove2.me/theorems/9b767480-fbf8-5d10-aed2-1a6a661a855c

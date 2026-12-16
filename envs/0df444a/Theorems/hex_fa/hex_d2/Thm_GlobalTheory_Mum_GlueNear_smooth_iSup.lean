@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_d2.Thm_GlobalTheory_Mum_GlueNear_smooth_iSup
 -- name    : GlobalTheory.Mum.GlueNear.smooth_iSup
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:57:17.036516+00:00
 -- url     : https://prove2.me/theorems/fad2f020-129d-5d99-9ec8-d937ccd64b71

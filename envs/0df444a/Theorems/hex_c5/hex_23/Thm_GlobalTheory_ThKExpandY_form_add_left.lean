@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_23.Thm_GlobalTheory_ThKExpandY_form_add_left
 -- name    : GlobalTheory.ThKExpandY.form_add_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T17:09:14.351886+00:00
 -- url     : https://prove2.me/theorems/c52317de-c53a-5d43-bd5a-8bf0dcb703f3

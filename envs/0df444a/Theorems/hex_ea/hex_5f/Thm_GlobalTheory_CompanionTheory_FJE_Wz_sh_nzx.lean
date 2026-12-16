@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_5f.Thm_GlobalTheory_CompanionTheory_FJE_Wz_sh_nzx
 -- name    : GlobalTheory.CompanionTheory.FJE.Wz_sh_nzx
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T22:26:55.276313+00:00
 -- url     : https://prove2.me/theorems/ea5f0669-a418-5553-aaa4-8b0ac5773737

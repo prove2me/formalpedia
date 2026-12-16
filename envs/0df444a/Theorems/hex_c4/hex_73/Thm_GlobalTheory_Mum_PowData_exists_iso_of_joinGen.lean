@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_73.Thm_GlobalTheory_Mum_PowData_exists_iso_of_joinGen
 -- name    : GlobalTheory.Mum.PowData.exists_iso_of_joinGen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:19:49.741103+00:00
 -- url     : https://prove2.me/theorems/c4734597-ad75-5833-bb90-f22227148fb2

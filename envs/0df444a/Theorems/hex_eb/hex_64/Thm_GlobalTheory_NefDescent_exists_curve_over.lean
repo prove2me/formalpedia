@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_64.Thm_GlobalTheory_NefDescent_exists_curve_over
 -- name    : GlobalTheory.NefDescent.exists_curve_over
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T17:27:31.926533+00:00
 -- url     : https://prove2.me/theorems/eb64c929-f45f-5ee5-9c02-192adeedba08

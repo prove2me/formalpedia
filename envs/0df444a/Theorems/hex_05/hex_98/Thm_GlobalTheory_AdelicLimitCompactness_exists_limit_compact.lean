@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_98.Thm_GlobalTheory_AdelicLimitCompactness_exists_limit_compact
 -- name    : GlobalTheory.AdelicLimitCompactness.exists_limit_compact
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:44:33.608487+00:00
 -- url     : https://prove2.me/theorems/0598a406-60b0-5253-b0d5-d198d3c69e07

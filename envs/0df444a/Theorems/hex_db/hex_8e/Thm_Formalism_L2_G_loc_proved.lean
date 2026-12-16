@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_8e.Thm_Formalism_L2_G_loc_proved
 -- name    : Formalism.L2.G.loc_proved
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:16:56.19767+00:00
 -- url     : https://prove2.me/theorems/db8e3889-9b1a-55b3-b20c-529a3c35bfd7

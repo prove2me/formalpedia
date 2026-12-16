@@ -1,10 +1,8 @@
 -- Prove2me | solution 5 for WeakGoldbach.three_odd_primes_ge_10pow27
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @Barry_Wu
 -- created : 2026-12-05T05:08:05.884853+00:00
 -- url     : https://prove2.me/submissions/f44b6ee4-2536-46a6-8c41-127e003ce7a1
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Theorems.hex_d6.hex_7a.Thm_Helfgott_actual_major_arc_lower
 import Theorems.hex_12.hex_6f.Thm_Helfgott_actual_minor_arc_upper_book

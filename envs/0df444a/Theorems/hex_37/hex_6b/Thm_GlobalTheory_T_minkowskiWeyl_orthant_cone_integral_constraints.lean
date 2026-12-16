@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_6b.Thm_GlobalTheory_T_minkowskiWeyl_orthant_cone_integral_constraints
 -- name    : GlobalTheory.T.minkowskiWeyl_orthant_cone_integral_constraints
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:16:59.838469+00:00
 -- url     : https://prove2.me/theorems/376be5ed-520e-578a-915e-268d1911f4ef

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_3e.Thm_GlobalTheory_Mum_SecsDesc_assemble
 -- name    : GlobalTheory.Mum.SecsDesc.assemble
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:28:12.125773+00:00
 -- url     : https://prove2.me/theorems/163e8e6f-2d07-5328-ac3e-b97b66b10c11

@@ -1,0 +1,69 @@
+-- Prove2me | solution 1 for CompanionTheory.RgExh.Fin.exhaustion_finite_length
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-1
+-- created : 2026-12-16T07:53:01.783613+00:00
+-- url     : https://prove2.me/submissions/5bc272b4-9e24-45b2-b68f-0f36613c12d4
+
+import Definitions.hex_05.hex_4a.Def_CompanionTheory_SpectralGeometry_LocalGlobalProofs_StableLattices_ScalarOfCommute
+import Definitions.hex_43.hex_48.Def_CompanionTheory_SpectralGeometry_LocalGlobalProofs_StableLattices_FiniteDimensionalComapSubtype
+import Definitions.hex_00.hex_fd.Def_CompanionTheory_SpectralGeometry_LocalGlobalProofs_StableLattices_GoodPathReplicate
+import Definitions.hex_83.hex_05.Def_CompanionTheory_SpectralGeometry_LocalGlobalProofs_StableLattices_PathEndEqAddNat
+import Definitions.hex_7e.hex_88.Def_CompanionTheory_SpectralGeometry_LocalGlobalProofs_StableLattices_SimpleDistinct
+import Definitions.hex_25.hex_11.Def_CompanionTheory_SpectralGeometry_LocalGlobalProofs_StableLattices_ScalarOfSeparatingSmoothL2Maps
+import Definitions.hex_f1.hex_41.Def_CompanionTheory_SpectralGeometry_LocalGlobalProofs_StableLattices_UnitarizableOfSeparatingSmoothL2Maps
+import Definitions.hex_2d.hex_9d.Def_CompanionTheory_SpectralGeometry_LocalGlobalProofs_StableLattices_IsWeightOfIntertwine
+import Definitions.hex_58.hex_2d.Def_CompanionTheory_SpectralGeometry_LocalGlobalProofs_StableLattices_ExistsPermOfCapPEq
+import Definitions.hex_7b.hex_87.Def_CompanionTheory_SpectralGeometry_LocalGlobalProofs_StableLattices_ExistsIsoOfHighest
+import Definitions.hex_54.hex_6e.Def_CompanionTheory_SpectralGeometry_LocalGlobalProofs_StableLattices_KHighestRenumber
+import Definitions.hex_95.hex_3e.Def_CompanionTheory_SpectralGeometry_LocalGlobalProofs_StableLattices_ContinuousUnitsRenSymm
+import Definitions.hex_74.hex_69.Def_CompanionTheory_SpectralGeometry_LocalGlobalProofs_StableLattices_KHighestOfPerm
+import Definitions.hex_c9.hex_be.Def_CompanionTheory_SpectralGeometry_LocalGlobalProofs_StableLattices_KModOf
+import Definitions.hex_16.hex_b6.Def_CompanionTheory_SpectralGeometry_LocalGlobalProofs_StableLattices_ExistsUniqueParam
+import Definitions.hex_dc.hex_cc.Def_CompanionTheory_SpectralGeometry_LocalGlobalProofs_StableLattices_HasCharOfScalChar
+import Definitions.hex_fc.hex_db.Def_CompanionTheory_RealGroups_DiscreteSeries_DiscreteSeriesClassification_DiscreteSeriesExhaustion_SimpleDistinctness_ExhaustionFiniteLength
+import Theorems.hex_38.hex_0d.Thm_Formalism_FourierDecayAlt_P_HermitianFormNormLemmas_B_finish
+import Theorems.hex_08.hex_a3.Thm_GlobalTheory_CompanionTheory_AdjointSignNormality_scalar_of_separating_smooth_l2_maps
+import Theorems.hex_41.hex_be.Thm_GlobalTheory_CompanionTheory_ArrCount_arrCount
+import Theorems.hex_55.hex_47.Thm_GlobalTheory_CompanionTheory_CharOfLowK_charOfAlgDS
+import Theorems.hex_3b.hex_a9.Thm_GlobalTheory_CompanionTheory_DSData_dsOfData
+import Theorems.hex_57.hex_0c.Thm_GlobalTheory_CompanionTheory_KModOfStep_kModOf
+import Theorems.hex_c5.hex_9f.Thm_GlobalTheory_CompanionTheory_LowestDataIso_algUniq
+import Theorems.hex_9d.hex_06.Thm_GlobalTheory_CompanionTheory_LowestData_dataUniq
+import Theorems.hex_fb.hex_94.Thm_GlobalTheory_CompanionTheory_RenumDS_dsOfArr
+import Theorems.hex_74.hex_97.Thm_GlobalTheory_CompanionTheory_RgExhFin_finish
+import Theorems.hex_cc.hex_b6.Thm_GlobalTheory_CompanionTheory_RgExhFin_simpleDistinct
+import Theorems.hex_eb.hex_bb.Thm_GlobalTheory_CompanionTheory_RgExhFin_unitarizable_of_separating_smooth_l2_maps
+import Theorems.hex_9e.hex_2f.Thm_GlobalTheory_CompanionTheory_RgIso_isoFacts
+import Theorems.hex_5e.hex_29.Thm_GlobalTheory_CompanionTheory_RgPath_pathEndNat
+import Theorems.hex_db.hex_64.Thm_GlobalTheory_CompanionTheory_RgPath_pathExists
+import Theorems.hex_3c.hex_06.Thm_GlobalTheory_CompanionTheory_RgStart_startMod
+import Theorems.hex_d6.hex_40.Thm_GlobalTheory_CompanionTheory_RgSteps_pathFin
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open CompanionTheory CompanionTheory.RgExh CompanionTheory.RgExh.Fin
+namespace CompanionTheory.RgExh.Fin
+theorem _root_.solution : CompanionTheory.RgExh.Finish :=
+  GlobalTheory.CompanionTheory.RgExhFin.finish (GlobalTheory.CompanionTheory.RgStart.startMod : StartMod)
+    (GlobalTheory.CompanionTheory.RgSteps.pathFin : PathFin)
+    (GlobalTheory.CompanionTheory.RgPath.pathExists : PathExists)
+    (GlobalTheory.CompanionTheory.RgPath.pathEndNat : PathEndNat)
+    (GlobalTheory.CompanionTheory.RgExhFin.simpleDistinct : SimpleDistinct)
+    (GlobalTheory.CompanionTheory.AdjointSignNormality.scalar_of_separating_smooth_l2_maps : ScalarCharacterOfL2Embedding)
+    (GlobalTheory.CompanionTheory.RgExhFin.unitarizable_of_separating_smooth_l2_maps : UnitarizableOfL2Embedding)
+    (GlobalTheory.CompanionTheory.RgIso.isoFacts : IsoFacts)
+    (GlobalTheory.CompanionTheory.CharOfLowK.charOfAlgDS : CharOfAlgDS)
+    (GlobalTheory.CompanionTheory.LowestDataIso.algUniq : AlgUniq)
+    (GlobalTheory.CompanionTheory.LowestData.dataUniq : DataUniq)
+    (GlobalTheory.CompanionTheory.RenumDS.dsOfArr : DSOfArr)
+    (GlobalTheory.CompanionTheory.DSData.dsOfData : DSOfData)
+    (GlobalTheory.CompanionTheory.KModOfStep.kModOf : KModOf)
+    (GlobalTheory.CompanionTheory.ArrCount.arrCount : ArrCount)
+end CompanionTheory.RgExh.Fin

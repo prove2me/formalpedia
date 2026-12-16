@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_83.Thm_P2M_GlobalTheory_PtExt_CupA_epsHom_inl__0d49de80bedf
 -- name    : P2M_GlobalTheory_PtExt_CupA_epsHom_inl__0d49de80bedf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T13:39:22.83997+00:00
 -- url     : https://prove2.me/theorems/a08355d0-64fe-5c5d-8f86-7500518756a5

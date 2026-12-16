@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_7e.Thm_GlobalTheory_LKGeo_MultScale_isIntAf_intCast
 -- name    : GlobalTheory.LKGeo.MultScale.isIntAf_intCast
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:40:32.55897+00:00
 -- url     : https://prove2.me/theorems/e37e0969-e712-5ff4-a9a5-3f5d522721fe

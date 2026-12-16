@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_13.Thm_GlobalTheory_Mum_MulInt_feUnit_one
 -- name    : GlobalTheory.Mum.MulInt.feUnit_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:17:15.885563+00:00
 -- url     : https://prove2.me/theorems/1e131925-3631-582d-b13e-c0e6ef7dd7da

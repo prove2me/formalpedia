@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_5f.Thm_GlobalTheory_Mum_OrigValExists_trF_unit
 -- name    : GlobalTheory.Mum.OrigValExists.trF_unit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:19:13.062143+00:00
 -- url     : https://prove2.me/theorems/185f6984-213a-54e6-8f40-41445d680082

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_dd.Thm_GlobalTheory_Mum_Ext_formEq_term
 -- name    : GlobalTheory.Mum.Ext.formEq_term
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:55:37.260259+00:00
 -- url     : https://prove2.me/theorems/4bddf0d9-963d-5330-bcd0-cc3f3679d323

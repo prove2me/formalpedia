@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_64.Thm_GlobalTheory_Obs_axesE1_of_axesO1
 -- name    : GlobalTheory.Obs.axesE1_of_axesO1
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:39:18.723481+00:00
 -- url     : https://prove2.me/theorems/8a640bf7-50bf-5269-aa2f-965f03049530

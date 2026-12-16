@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_95.Thm_Formalism_L2_KerInert_AdmGA_admissible_of_charts
 -- name    : Formalism.L2.KerInert.AdmGA.admissible_of_charts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:13:56.062088+00:00
 -- url     : https://prove2.me/theorems/31954409-09f4-5b37-a099-af57ed05cdea

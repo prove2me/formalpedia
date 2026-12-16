@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_e8.Thm_GlobalTheory_AdForm_LevChiTop_emb_mem_chi
 -- name    : GlobalTheory.AdForm.LevChiTop.emb_mem_chi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:23:01.184062+00:00
 -- url     : https://prove2.me/theorems/19e83984-c148-5f84-a21a-6ed1f25c7a75

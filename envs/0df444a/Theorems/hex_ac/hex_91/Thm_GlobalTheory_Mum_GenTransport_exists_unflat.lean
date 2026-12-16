@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_91.Thm_GlobalTheory_Mum_GenTransport_exists_unflat
 -- name    : GlobalTheory.Mum.GenTransport.exists_unflat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:56:37.293669+00:00
 -- url     : https://prove2.me/theorems/ac9128b0-b93b-5409-bd88-1397680ed58e

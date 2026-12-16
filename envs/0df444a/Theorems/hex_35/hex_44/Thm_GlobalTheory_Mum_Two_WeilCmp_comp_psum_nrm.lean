@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_44.Thm_GlobalTheory_Mum_Two_WeilCmp_comp_psum_nrm
 -- name    : GlobalTheory.Mum.Two.WeilCmp.comp_psum_nrm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:43:07.363627+00:00
 -- url     : https://prove2.me/theorems/35449e1e-01af-5bdc-a71b-1d1098ac4150

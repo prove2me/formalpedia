@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_38.Thm_GlobalTheory_TwV_mulVec_mem_hatL_mvL
 -- name    : GlobalTheory.TwV.mulVec_mem_hatL_mvL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T17:03:42.428416+00:00
 -- url     : https://prove2.me/theorems/57387327-609f-54a6-a78d-e757eac8ec15

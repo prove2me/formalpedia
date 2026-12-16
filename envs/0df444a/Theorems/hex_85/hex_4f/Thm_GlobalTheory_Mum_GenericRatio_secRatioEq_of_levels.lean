@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_4f.Thm_GlobalTheory_Mum_GenericRatio_secRatioEq_of_levels
 -- name    : GlobalTheory.Mum.GenericRatio.secRatioEq_of_levels
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:05:58.331486+00:00
 -- url     : https://prove2.me/theorems/854f8924-ee44-5f13-988f-e2dc5a56a4c8

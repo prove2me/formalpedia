@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_8e.Thm_GlobalTheory_TwV_AwayLat_mem_locLat_iff_adelic
 -- name    : GlobalTheory.TwV.AwayLat.mem_locLat_iff_adelic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T17:06:48.989947+00:00
 -- url     : https://prove2.me/theorems/1c8e21c5-06ef-58cc-92d6-976ec69df087

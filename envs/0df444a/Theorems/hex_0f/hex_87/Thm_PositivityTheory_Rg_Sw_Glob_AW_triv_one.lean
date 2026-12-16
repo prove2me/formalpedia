@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_87.Thm_PositivityTheory_Rg_Sw_Glob_AW_triv_one
 -- name    : PositivityTheory.Rg.Sw.Glob.AW.triv_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T15:11:26.70631+00:00
 -- url     : https://prove2.me/theorems/0f878027-3c2f-528b-bb80-ab7c82a6409f

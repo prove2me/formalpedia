@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_49.Thm_GlobalTheory_Mum_OrigValPull_origVal_pull
 -- name    : GlobalTheory.Mum.OrigValPull.origVal_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:17:43.916477+00:00
 -- url     : https://prove2.me/theorems/4a493751-e5f0-57d8-a61a-ec8434de1bd1

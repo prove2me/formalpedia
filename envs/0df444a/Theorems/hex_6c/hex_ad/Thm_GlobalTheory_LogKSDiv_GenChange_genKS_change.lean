@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_ad.Thm_GlobalTheory_LogKSDiv_GenChange_genKS_change
 -- name    : GlobalTheory.LogKSDiv.GenChange.genKS_change
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:32:14.646969+00:00
 -- url     : https://prove2.me/theorems/6cadecee-9ff1-5f14-be1a-cce503a0ac41

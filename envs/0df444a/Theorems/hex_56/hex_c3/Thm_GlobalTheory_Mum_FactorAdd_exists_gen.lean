@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_c3.Thm_GlobalTheory_Mum_FactorAdd_exists_gen
 -- name    : GlobalTheory.Mum.FactorAdd.exists_gen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:54:02.988585+00:00
 -- url     : https://prove2.me/theorems/56c34819-a9b8-51f0-9c15-ceb0570aeacb

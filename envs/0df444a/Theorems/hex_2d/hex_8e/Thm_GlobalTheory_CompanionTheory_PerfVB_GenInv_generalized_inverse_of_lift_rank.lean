@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_8e.Thm_GlobalTheory_CompanionTheory_PerfVB_GenInv_generalized_inverse_of_lift_rank
 -- name    : GlobalTheory.CompanionTheory.PerfVB.GenInv.generalized_inverse_of_lift_rank
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T22:26:20.825706+00:00
 -- url     : https://prove2.me/theorems/2d8e63c3-de5e-5e8f-aad9-7e94950af9a4

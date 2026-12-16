@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_13.Thm_GlobalTheory_Mum_Two_HomConst_exists_torus_hom
 -- name    : GlobalTheory.Mum.Two.HomConst.exists_torus_hom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:38:44.408663+00:00
 -- url     : https://prove2.me/theorems/0a13dbb0-3211-59a2-b5b3-70644a903f3a

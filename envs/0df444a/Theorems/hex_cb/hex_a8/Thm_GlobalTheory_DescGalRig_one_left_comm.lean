@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_a8.Thm_GlobalTheory_DescGalRig_one_left_comm
 -- name    : GlobalTheory.DescGalRig.one_left_comm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:12:53.539409+00:00
 -- url     : https://prove2.me/theorems/cba82cdd-b031-5ae3-b08b-c8de6a406d8b

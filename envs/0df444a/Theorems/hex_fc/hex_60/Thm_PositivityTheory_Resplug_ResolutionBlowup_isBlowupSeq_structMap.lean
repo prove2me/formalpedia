@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_60.Thm_PositivityTheory_Resplug_ResolutionBlowup_isBlowupSeq_structMap
 -- name    : PositivityTheory.Resplug.ResolutionBlowup.isBlowupSeq_structMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T13:51:29.313107+00:00
 -- url     : https://prove2.me/theorems/fc605f47-e0e9-5e94-b6cd-0d010c3c0860

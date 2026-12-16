@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_b7.Thm_GlobalTheory_Mum_Glue_le_iSup_affine
 -- name    : GlobalTheory.Mum.Glue.le_iSup_affine
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:56:12.228666+00:00
 -- url     : https://prove2.me/theorems/24b74f87-d5a0-5f2d-850e-f1d5d01f8d45

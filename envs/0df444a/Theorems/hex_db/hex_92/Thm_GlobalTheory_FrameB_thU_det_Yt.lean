@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_92.Thm_GlobalTheory_FrameB_thU_det_Yt
 -- name    : GlobalTheory.FrameB.thU_det_Yt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:45:13.844215+00:00
 -- url     : https://prove2.me/theorems/db92f723-6bbb-53c3-aa8a-fb986420d79d

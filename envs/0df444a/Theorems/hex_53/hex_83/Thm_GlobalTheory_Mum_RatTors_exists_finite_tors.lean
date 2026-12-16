@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_83.Thm_GlobalTheory_Mum_RatTors_exists_finite_tors
 -- name    : GlobalTheory.Mum.RatTors.exists_finite_tors
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:18:47.531122+00:00
 -- url     : https://prove2.me/theorems/53838195-8f17-56ad-9975-44ca9640e5a2

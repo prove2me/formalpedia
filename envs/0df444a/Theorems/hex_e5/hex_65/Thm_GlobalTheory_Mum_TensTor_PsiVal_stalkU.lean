@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_65.Thm_GlobalTheory_Mum_TensTor_PsiVal_stalkU
 -- name    : GlobalTheory.Mum.TensTor.PsiVal.stalkU
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:30:01.66834+00:00
 -- url     : https://prove2.me/theorems/e5652b92-e40d-56dd-9605-e1b48bbfecba

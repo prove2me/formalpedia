@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_3f.Thm_GlobalTheory_Mum_Two_lam_eq_ros_mul_cmp
 -- name    : GlobalTheory.Mum.Two.lam_eq_ros_mul_cmp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:40:03.015386+00:00
 -- url     : https://prove2.me/theorems/e43fc204-9a95-50c9-a855-6784f7d546cb

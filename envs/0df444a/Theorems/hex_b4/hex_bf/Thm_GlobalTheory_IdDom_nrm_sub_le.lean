@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_bf.Thm_GlobalTheory_IdDom_nrm_sub_le
 -- name    : GlobalTheory.IdDom.nrm_sub_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:25:45.862343+00:00
 -- url     : https://prove2.me/theorems/b4bfd247-fd38-5812-96a6-dc1adb0f9997

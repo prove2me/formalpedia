@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_42.Thm_UpperTheory_Gal_W2_Seed_Arith_trd_spec
 -- name    : UpperTheory.Gal.W2.Seed.Arith.trd_spec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:43:22.107495+00:00
 -- url     : https://prove2.me/theorems/79429f1b-8ff9-563d-b483-cdd631887dfc

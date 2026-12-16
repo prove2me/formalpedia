@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_c8.Thm_KarpovKarabekyan2026_reduction
 -- name    : KarpovKarabekyan2026.reduction
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-15T16:16:19.934829+00:00
 -- url     : https://prove2.me/theorems/2ac83ff0-84ea-5222-a36f-104980c6cede

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_c5.Thm_GlobalTheory_IntDvdAdele_dvd_of_eq_mul_int
 -- name    : GlobalTheory.IntDvdAdele.dvd_of_eq_mul_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:43:38.508705+00:00
 -- url     : https://prove2.me/theorems/1fc5fa65-7822-5f35-8ac9-b72dc527e3ef

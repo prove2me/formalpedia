@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_f5.Thm_GlobalTheory_JR_DenseMatch_match_of_dense
 -- name    : GlobalTheory.JR.DenseMatch.match_of_dense
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:03:20.319922+00:00
 -- url     : https://prove2.me/theorems/49f52b22-8b2a-5327-b644-1e258a6f1bcb

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_b8.Thm_GlobalTheory_Mum_OrigVan_stalkMap_stalkOf
 -- name    : GlobalTheory.Mum.OrigVan.stalkMap_stalkOf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:14:26.78924+00:00
 -- url     : https://prove2.me/theorems/eeb867b1-7cf1-590c-adbc-61f61c077ab5

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_79.Thm_GlobalTheory_LieInjField_eq_of_tanVal_eq
 -- name    : GlobalTheory.LieInjField.eq_of_tanVal_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T22:49:28.946054+00:00
 -- url     : https://prove2.me/theorems/9879d322-ac40-5129-9ad8-c26bf791d00e

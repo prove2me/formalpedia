@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_f8.Thm_GlobalTheory_TwV_Xc_PrimeAt_exists_primeOf_place
 -- name    : GlobalTheory.TwV.Xc.PrimeAt.exists_primeOf_place
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T14:49:42.955482+00:00
 -- url     : https://prove2.me/theorems/5af8afc2-0df0-5422-95ad-9bf5fa6eb09e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_de.Thm_GlobalTheory_T_twistedOrbitalIntegral_product_eq_finprod
 -- name    : GlobalTheory.T.twistedOrbitalIntegral_product_eq_finprod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T05:40:07.026315+00:00
 -- url     : https://prove2.me/theorems/c3de2f95-e1c5-5b9f-b3c1-6ab0efcfa34b

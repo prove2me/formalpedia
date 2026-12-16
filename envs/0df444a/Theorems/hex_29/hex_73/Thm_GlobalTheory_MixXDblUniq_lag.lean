@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_73.Thm_GlobalTheory_MixXDblUniq_lag
 -- name    : GlobalTheory.MixXDblUniq.lag
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:09:40.715431+00:00
 -- url     : https://prove2.me/theorems/2973ee2e-c5f9-5045-ad71-4a6bc19b05b8

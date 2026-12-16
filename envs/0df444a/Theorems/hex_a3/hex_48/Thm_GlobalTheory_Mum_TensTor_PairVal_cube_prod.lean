@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_48.Thm_GlobalTheory_Mum_TensTor_PairVal_cube_prod
 -- name    : GlobalTheory.Mum.TensTor.PairVal.cube_prod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:26:55.048362+00:00
 -- url     : https://prove2.me/theorems/a348b24c-bc30-5a7a-ad4c-e20cfc2721de

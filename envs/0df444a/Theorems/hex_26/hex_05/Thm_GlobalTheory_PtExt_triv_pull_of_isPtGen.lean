@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_05.Thm_GlobalTheory_PtExt_triv_pull_of_isPtGen
 -- name    : GlobalTheory.PtExt.triv_pull_of_isPtGen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T15:40:25.077148+00:00
 -- url     : https://prove2.me/theorems/2605d169-550a-5415-a256-50e84a08c347

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_25.Thm_GlobalTheory_Mum_PowData_ExpandPf_expand_zero
 -- name    : GlobalTheory.Mum.PowData.ExpandPf.expand_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T09:56:36.638182+00:00
 -- url     : https://prove2.me/theorems/4825dd81-2283-5edf-b414-5e0efd7e2ae0

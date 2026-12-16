@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_32.Thm_GlobalTheory_Mum_FibreReg_isRadical_map_of_smooth
 -- name    : GlobalTheory.Mum.FibreReg.isRadical_map_of_smooth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:00:25.421518+00:00
 -- url     : https://prove2.me/theorems/b832f1f4-fb3f-5882-b0c8-b2ab94c122c8

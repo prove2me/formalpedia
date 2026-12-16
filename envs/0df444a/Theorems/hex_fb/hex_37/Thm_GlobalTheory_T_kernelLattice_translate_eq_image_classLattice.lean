@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_37.Thm_GlobalTheory_T_kernelLattice_translate_eq_image_classLattice
 -- name    : GlobalTheory.T.kernelLattice_translate_eq_image_classLattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T21:14:01.048702+00:00
 -- url     : https://prove2.me/theorems/fb379a26-739f-5b10-92f3-1fcb24c75f50

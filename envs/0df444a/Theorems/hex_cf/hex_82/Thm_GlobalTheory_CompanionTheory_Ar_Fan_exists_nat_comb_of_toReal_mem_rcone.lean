@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_82.Thm_GlobalTheory_CompanionTheory_Ar_Fan_exists_nat_comb_of_toReal_mem_rcone
 -- name    : GlobalTheory.CompanionTheory.Ar.Fan.exists_nat_comb_of_toReal_mem_rcone
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T11:27:51.926244+00:00
 -- url     : https://prove2.me/theorems/cf820921-7e26-5d15-978b-6803dc167593

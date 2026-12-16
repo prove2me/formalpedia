@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_e3.Thm_GlobalTheory_GenCoef_rowSubst_diagonal_of_parts
 -- name    : GlobalTheory.GenCoef.rowSubst_diagonal_of_parts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T17:06:17.344468+00:00
 -- url     : https://prove2.me/theorems/6ee374db-4038-5e98-a665-a79c11bed912

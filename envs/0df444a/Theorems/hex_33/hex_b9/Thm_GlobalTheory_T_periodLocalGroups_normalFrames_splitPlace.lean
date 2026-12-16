@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_b9.Thm_GlobalTheory_T_periodLocalGroups_normalFrames_splitPlace
 -- name    : GlobalTheory.T.periodLocalGroups_normalFrames_splitPlace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-11T05:09:06.883669+00:00
 -- url     : https://prove2.me/theorems/33b94ca6-b92a-5a28-8d4f-ff5c999442de

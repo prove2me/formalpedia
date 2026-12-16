@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_e4.Thm_GlobalTheory_Mum_Two_WeilCmp_exists_cmpGen_of_lbIso
 -- name    : GlobalTheory.Mum.Two.WeilCmp.exists_cmpGen_of_lbIso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:39:48.173699+00:00
 -- url     : https://prove2.me/theorems/eee429c9-f4cc-54c5-a28d-5856eacd444d

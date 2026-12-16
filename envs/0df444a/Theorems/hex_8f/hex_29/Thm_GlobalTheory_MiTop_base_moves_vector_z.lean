@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_29.Thm_GlobalTheory_MiTop_base_moves_vector_z
 -- name    : GlobalTheory.MiTop.base_moves_vector_z
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:06:49.006486+00:00
 -- url     : https://prove2.me/theorems/8f29e90a-398b-57a4-b5e1-eb21000ac12c

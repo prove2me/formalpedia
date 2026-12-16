@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_59.Thm_GlobalTheory_GenCoef_rowSubst_transvection_of_parts
 -- name    : GlobalTheory.GenCoef.rowSubst_transvection_of_parts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T17:05:57.220013+00:00
 -- url     : https://prove2.me/theorems/8859cbb2-3dd6-5987-9d50-a92798a69bd8

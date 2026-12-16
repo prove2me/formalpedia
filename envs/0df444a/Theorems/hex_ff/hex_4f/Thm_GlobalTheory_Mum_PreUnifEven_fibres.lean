@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_4f.Thm_GlobalTheory_Mum_PreUnifEven_fibres
 -- name    : GlobalTheory.Mum.PreUnifEven.fibres
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:16:47.087082+00:00
 -- url     : https://prove2.me/theorems/ff4ff118-b730-5532-87d8-772387ffe222

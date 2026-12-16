@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_37.Thm_GlobalTheory_TwV_cT_mul_self_of_hform
 -- name    : GlobalTheory.TwV.cT_mul_self_of_hform
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T17:08:02.292502+00:00
 -- url     : https://prove2.me/theorems/7037f33a-9666-5d80-894c-845770b45508

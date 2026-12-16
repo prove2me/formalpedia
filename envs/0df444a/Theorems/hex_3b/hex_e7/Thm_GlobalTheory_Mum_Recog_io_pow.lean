@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_e7.Thm_GlobalTheory_Mum_Recog_io_pow
 -- name    : GlobalTheory.Mum.Recog.io_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:17:55.870896+00:00
 -- url     : https://prove2.me/theorems/3be7f5a3-0760-51ba-b046-34082309f183

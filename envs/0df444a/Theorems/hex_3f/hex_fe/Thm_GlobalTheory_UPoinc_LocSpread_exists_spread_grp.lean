@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_fe.Thm_GlobalTheory_UPoinc_LocSpread_exists_spread_grp
 -- name    : GlobalTheory.UPoinc.LocSpread.exists_spread_grp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:58:27.826486+00:00
 -- url     : https://prove2.me/theorems/3ffee99e-e5ed-56b8-aa50-f68b41d12fb3

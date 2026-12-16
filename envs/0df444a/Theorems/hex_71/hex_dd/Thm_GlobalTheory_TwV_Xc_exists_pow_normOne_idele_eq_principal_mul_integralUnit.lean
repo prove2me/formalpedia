@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_dd.Thm_GlobalTheory_TwV_Xc_exists_pow_normOne_idele_eq_principal_mul_integralUnit
 -- name    : GlobalTheory.TwV.Xc.exists_pow_normOne_idele_eq_principal_mul_integralUnit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T14:47:17.777486+00:00
 -- url     : https://prove2.me/theorems/71dd33ab-56f9-5e7e-8c91-d96377d76eaf

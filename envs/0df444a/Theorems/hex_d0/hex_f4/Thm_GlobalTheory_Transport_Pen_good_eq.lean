@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_f4.Thm_GlobalTheory_Transport_Pen_good_eq
 -- name    : GlobalTheory.Transport.Pen.good_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T14:07:09.56967+00:00
 -- url     : https://prove2.me/theorems/d0f4acb8-70d4-5921-bb47-b6f1f8c54cd3

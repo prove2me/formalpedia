@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_80.Thm_GlobalTheory_GenCoef_expr_diagonal
 -- name    : GlobalTheory.GenCoef.expr_diagonal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T16:37:38.587322+00:00
 -- url     : https://prove2.me/theorems/498029eb-bcc6-574c-a8d5-1c046fe9d7f0

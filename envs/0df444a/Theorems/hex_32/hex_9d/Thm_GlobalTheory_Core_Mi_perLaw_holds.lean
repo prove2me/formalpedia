@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_9d.Thm_GlobalTheory_Core_Mi_perLaw_holds
 -- name    : GlobalTheory.Core.Mi.perLaw_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T08:42:24.644737+00:00
 -- url     : https://prove2.me/theorems/329dac6c-8874-5906-b938-f9b5e343c609

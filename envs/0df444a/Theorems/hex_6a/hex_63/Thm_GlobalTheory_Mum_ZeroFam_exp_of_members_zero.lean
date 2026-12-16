@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_63.Thm_GlobalTheory_Mum_ZeroFam_exp_of_members_zero
 -- name    : GlobalTheory.Mum.ZeroFam.exp_of_members_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:37:58.48502+00:00
 -- url     : https://prove2.me/theorems/6a631344-ff78-587a-a5f7-6b166a289561

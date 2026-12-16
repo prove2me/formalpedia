@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_9a.Thm_GlobalTheory_MixWCharP_dblEv_intertwine
 -- name    : GlobalTheory.MixWCharP.dblEv_intertwine
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:09:06.55982+00:00
 -- url     : https://prove2.me/theorems/f69a5590-3575-59fc-a27b-0684dcab7a71

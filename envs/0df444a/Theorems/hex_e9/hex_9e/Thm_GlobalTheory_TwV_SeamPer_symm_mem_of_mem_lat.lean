@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_9e.Thm_GlobalTheory_TwV_SeamPer_symm_mem_of_mem_lat
 -- name    : GlobalTheory.TwV.SeamPer.symm_mem_of_mem_lat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T17:09:31.193262+00:00
 -- url     : https://prove2.me/theorems/e99e0466-a631-50c3-be0e-8641ba55b1e1

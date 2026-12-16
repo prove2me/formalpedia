@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_4e.Thm_GlobalTheory_T_localisation_inverseHalfDifferent_eq_one_unramified
 -- name    : GlobalTheory.T.localisation_inverseHalfDifferent_eq_one_unramified
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T17:33:45.926578+00:00
 -- url     : https://prove2.me/theorems/4b4e3274-d04a-5cf7-97a9-0c0ec1a3dab9

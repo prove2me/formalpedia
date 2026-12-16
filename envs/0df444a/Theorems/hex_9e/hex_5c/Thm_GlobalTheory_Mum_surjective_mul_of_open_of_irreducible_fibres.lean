@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_5c.Thm_GlobalTheory_Mum_surjective_mul_of_open_of_irreducible_fibres
 -- name    : GlobalTheory.Mum.surjective_mul_of_open_of_irreducible_fibres
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:33:08.524568+00:00
 -- url     : https://prove2.me/theorems/9e5c8b69-7b25-51b7-8df8-92b975335784

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_6d.Thm_GlobalTheory_LKGeo_LaHatMod_valued_algebraMap
 -- name    : GlobalTheory.LKGeo.LaHatMod.valued_algebraMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:40:36.150712+00:00
 -- url     : https://prove2.me/theorems/1e6d5f28-1d9f-5a16-b6c0-48d1c23ba67a

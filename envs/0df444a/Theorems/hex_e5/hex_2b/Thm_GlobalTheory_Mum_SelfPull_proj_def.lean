@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_2b.Thm_GlobalTheory_Mum_SelfPull_proj_def
 -- name    : GlobalTheory.Mum.SelfPull.proj_def
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:28:14.289217+00:00
 -- url     : https://prove2.me/theorems/e52b7ad6-2e0e-5579-b19a-3303c320fac7

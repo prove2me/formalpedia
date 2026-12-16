@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_c7.Thm_GlobalTheory_Mum_TranslateLevel_exists_translate
 -- name    : GlobalTheory.Mum.TranslateLevel.exists_translate
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:39:42.669244+00:00
 -- url     : https://prove2.me/theorems/9ac70ea4-8e7c-5e6b-a577-c55c39087c92

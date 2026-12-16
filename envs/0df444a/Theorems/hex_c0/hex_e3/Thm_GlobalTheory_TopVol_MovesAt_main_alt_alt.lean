@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_e3.Thm_GlobalTheory_TopVol_MovesAt_main_alt_alt
 -- name    : GlobalTheory.TopVol.MovesAt.main_alt_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:35:45.26428+00:00
 -- url     : https://prove2.me/theorems/c0e38e11-5318-5889-8d81-e20a6dd976ca

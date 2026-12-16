@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_f3.Thm_GlobalTheory_Mum_Emb_eq_of_closedFibre
 -- name    : GlobalTheory.Mum.Emb.eq_of_closedFibre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:35:14.631469+00:00
 -- url     : https://prove2.me/theorems/68f32b02-a9bb-58a2-bedc-9bb739980a45

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_0e.Thm_GlobalTheory_Mum_Recog_recognitionSt
 -- name    : GlobalTheory.Mum.Recog.recognitionSt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:18:07.271738+00:00
 -- url     : https://prove2.me/theorems/c30e6f44-1907-5779-8ce8-91657bcf01f3

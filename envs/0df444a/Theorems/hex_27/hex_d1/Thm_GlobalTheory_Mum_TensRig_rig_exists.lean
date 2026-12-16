@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_d1.Thm_GlobalTheory_Mum_TensRig_rig_exists
 -- name    : GlobalTheory.Mum.TensRig.rig_exists
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T09:17:48.098326+00:00
 -- url     : https://prove2.me/theorems/27d199b8-d80a-542f-9b03-f9ca9a5ff740

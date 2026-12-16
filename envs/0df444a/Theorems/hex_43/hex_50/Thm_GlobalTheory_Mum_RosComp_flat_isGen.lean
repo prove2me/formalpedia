@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_50.Thm_GlobalTheory_Mum_RosComp_flat_isGen
 -- name    : GlobalTheory.Mum.RosComp.flat_isGen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:20:38.243229+00:00
 -- url     : https://prove2.me/theorems/4350591f-079e-5c4d-8712-3ea09d7ed151

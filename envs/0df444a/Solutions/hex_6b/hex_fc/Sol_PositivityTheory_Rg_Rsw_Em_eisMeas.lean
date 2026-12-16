@@ -1,0 +1,102 @@
+-- Prove2me | solution 1 for PositivityTheory.Rg.Rsw.Em.eisMeas
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-1
+-- created : 2026-12-16T09:59:22.379162+00:00
+-- url     : https://prove2.me/submissions/31950fe5-4588-4e1b-96b4-a82ed9b7dd01
+
+import Definitions.hex_99.hex_66.Def_Development_WeilBound_RepresentationTheoryGL_RegularisedSiegelWeil_HermitianCellMeasures_EmDefs
+import Definitions.hex_2a.hex_07.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_LintegralLeOfMinor
+import Definitions.hex_9a.hex_22.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_TopX
+import Definitions.hex_af.hex_e1.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_ContinuousMulLeftFin
+import Definitions.hex_04.hex_d9.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_MapEqOne
+import Definitions.hex_5b.hex_72.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_MeasurableRight
+import Definitions.hex_4c.hex_61.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_HermScaleMain
+import Definitions.hex_f6.hex_8a.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_OrbEx
+import Definitions.hex_7b.hex_7f.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_EisMeas
+import Definitions.hex_17.hex_f8.Def_Development_WeilBound_RepresentationTheoryGL_RegularisedSiegelWeil_HermitianCellMeasures_EisMeasTop
+import Theorems.hex_9f.hex_0b.Thm_CrisExtensionUnit_Bridge_CrisLoc_CrisExtensionUnitLemmas_main
+import Theorems.hex_6c.hex_75.Thm_CrisExtension_Bridge_CrisLoc_CrisExtensionLemmas_main
+import Theorems.hex_76.hex_ae.Thm_Formalism_BranchingDeterminantCap_OrthogonalSumAlt_main
+import Theorems.hex_36.hex_78.Thm_Formalism_DivisionValues_ReductionFirst_main
+import Theorems.hex_a5.hex_03.Thm_GlobalTheory_AbelianSumIdentityFirst_main
+import Theorems.hex_7e.hex_48.Thm_GlobalTheory_CharacterSumInverse_main
+import Theorems.hex_3a.hex_ea.Thm_GlobalTheory_ClosedFibreTerm_main
+import Theorems.hex_4b.hex_a4.Thm_GlobalTheory_CompanionTheory_AlgRich_algRich
+import Theorems.hex_3b.hex_a4.Thm_GlobalTheory_CompanionTheory_AlgStab_algStab
+import Theorems.hex_12.hex_6b.Thm_GlobalTheory_CompanionTheory_EisDens_dens_main
+import Theorems.hex_1a.hex_67.Thm_GlobalTheory_CompanionTheory_EisE_eisMeas
+import Theorems.hex_f3.hex_c3.Thm_GlobalTheory_CompanionTheory_HermSc_hermScale_main
+import Theorems.hex_0c.hex_f4.Thm_GlobalTheory_CompanionTheory_OrbExist_orbEx
+import Theorems.hex_bd.hex_0d.Thm_GlobalTheory_CompanionTheory_RswEmTop_topX
+import Theorems.hex_22.hex_bf.Thm_GlobalTheory_CompanionTheory_SigL_main
+import Theorems.hex_e4.hex_58.Thm_GlobalTheory_CubeTop_main
+import Theorems.hex_6a.hex_31.Thm_GlobalTheory_DoubleCosetIndicatorSum_main
+import Theorems.hex_52.hex_bf.Thm_GlobalTheory_ExtDiv_main
+import Theorems.hex_ec.hex_f1.Thm_GlobalTheory_FJZero_main
+import Theorems.hex_06.hex_6d.Thm_GlobalTheory_FiniteFlatKilled_main
+import Theorems.hex_7a.hex_d9.Thm_GlobalTheory_GermDiv_main
+import Theorems.hex_60.hex_6a.Thm_GlobalTheory_InertIwasawaUnram_main
+import Theorems.hex_dd.hex_c0.Thm_GlobalTheory_IntegerScalarIntegral_main
+import Theorems.hex_43.hex_2e.Thm_GlobalTheory_IntegerShiftSingle_main
+import Theorems.hex_6d.hex_18.Thm_GlobalTheory_IntegralCoord_main
+import Theorems.hex_9e.hex_30.Thm_GlobalTheory_IntegralExpansionLocal_main
+import Theorems.hex_1f.hex_37.Thm_GlobalTheory_IntegralExpansion_main
+import Theorems.hex_02.hex_8f.Thm_GlobalTheory_IntegralMultiples_main
+import Theorems.hex_0a.hex_bc.Thm_GlobalTheory_IrreducibleGeneralizations_main
+import Theorems.hex_ff.hex_f6.Thm_GlobalTheory_IsolatedTheoremThree_main
+import Theorems.hex_a7.hex_06.Thm_GlobalTheory_IterationConvergence_main
+import Theorems.hex_db.hex_eb.Thm_GlobalTheory_IterativeScalingBound_main
+import Theorems.hex_e4.hex_b7.Thm_GlobalTheory_KeyLemmaTwo_main
+import Theorems.hex_ea.hex_5e.Thm_GlobalTheory_LatticeBoundedAction_main
+import Theorems.hex_a1.hex_0c.Thm_GlobalTheory_LevelOneIdeal_main
+import Theorems.hex_80.hex_45.Thm_GlobalTheory_LeviScalar_main
+import Theorems.hex_cf.hex_f9.Thm_GlobalTheory_LocalNormBound_main
+import Theorems.hex_a9.hex_f1.Thm_GlobalTheory_LocalNormNegOne_main
+import Theorems.hex_49.hex_c9.Thm_GlobalTheory_LowerTriangularMul_main
+import Theorems.hex_18.hex_aa.Thm_GlobalTheory_MatrixEntryBound_main
+import Theorems.hex_03.hex_2c.Thm_GlobalTheory_MemLoc_SecUniq_main
+import Theorems.hex_5f.hex_fd.Thm_GlobalTheory_MiscellaneousLemmas_main
+import Theorems.hex_57.hex_17.Thm_GlobalTheory_NatMulMemUnitaryExistence_main
+import Theorems.hex_e3.hex_c1.Thm_GlobalTheory_NatMulMem_main
+import Theorems.hex_bf.hex_3d.Thm_GlobalTheory_NormPowSubOne_main
+import Theorems.hex_dc.hex_b0.Thm_GlobalTheory_OrbitGrowth_main
+import Theorems.hex_4f.hex_d7.Thm_GlobalTheory_PolynomialCoeffEq_main
+import Theorems.hex_6e.hex_fc.Thm_GlobalTheory_PowerTwoNormLowerBound_main
+import Theorems.hex_c3.hex_b5.Thm_GlobalTheory_ProductLeftMaps_main
+import Theorems.hex_94.hex_82.Thm_GlobalTheory_PullIntegral_main
+import Theorems.hex_24.hex_34.Thm_GlobalTheory_SmoothForms_SecondKind_main
+import Theorems.hex_d1.hex_e7.Thm_GlobalTheory_ThickDiv_main
+import Theorems.hex_1a.hex_44.Thm_GlobalTheory_TowerRestrictScalar_main
+import Theorems.hex_17.hex_5c.Thm_GlobalTheory_TwistBC_main
+import Theorems.hex_b1.hex_96.Thm_GlobalTheory_UnRep_StdInhab_main
+import Theorems.hex_df.hex_ed.Thm_GlobalTheory_UpperUnipotentMul_main
+import Theorems.hex_9f.hex_56.Thm_GlobalTheory_WMove_main
+import Theorems.hex_50.hex_8c.Thm_MulPowEq_Bridge_CrisLoc_MulPowEqLemmas_main
+import Theorems.hex_55.hex_a3.Thm_P2M_GlobalTheory_ExistsNatMulIsIntegral__main_38cfb947c5e1
+import Theorems.hex_41.hex_5e.Thm_PI_IntAdCpctOpenWork_main
+import Theorems.hex_00.hex_f7.Thm_PI_LocGlobInclWork_main
+import Theorems.hex_8a.hex_6c.Thm_PI_UnitaryGroupMassFormula_AdIndexEq_QRG_main
+import Theorems.hex_67.hex_26.Thm_PowMulEqZero_Bridge_CrisLoc_PowMulEqZeroLemmas_main
+import Theorems.hex_63.hex_6c.Thm_ReciprocityTheory_ChartRestriction_G_Out_TLinPf_hA
+import Theorems.hex_cb.hex_30.Thm_UpperTheory_Reformulated_B_SelectionLemmas_main
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open PositivityTheory PositivityTheory.Rg PositivityTheory.Rg.Rsw PositivityTheory.Rg.Rsw.Em
+open PositivityTheory.Rg.Rsw PositivityTheory.Rg.Rsw.L
+namespace PositivityTheory.Rg.Rsw.Em
+theorem _root_.solution : IdemEx → BumpEx → Major → FixW → FixTh → ThProd → MuCell → FibEx → RCell → PosExt → ApproxId → EisMeas :=
+  fun hI hB hM hW hT hP hC hF hR hE hA =>
+  have hX := GlobalTheory.CompanionTheory.RswEmTop.topX
+  have hRi := GlobalTheory.CompanionTheory.AlgRich.algRich hI hB hX
+  have hS := GlobalTheory.CompanionTheory.SigL.main hI hX
+  GlobalTheory.CompanionTheory.EisE.eisMeas hI hB hM hW hT hP hC hF hR hX hRi hS
+    (GlobalTheory.CompanionTheory.OrbExist.orbEx hI hA (GlobalTheory.CompanionTheory.EisDens.dens_main hE) hX hRi (GlobalTheory.CompanionTheory.AlgStab.algStab hI) hS (GlobalTheory.CompanionTheory.HermSc.hermScale_main hI hX))
+end PositivityTheory.Rg.Rsw.Em

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_c8.Thm_GlobalTheory_AdelicLimitCompactness_eval_ofInt
 -- name    : GlobalTheory.AdelicLimitCompactness.eval_ofInt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:44:57.857606+00:00
 -- url     : https://prove2.me/theorems/52c8ab6d-b8a2-5dfa-b59c-b943d1372c1a

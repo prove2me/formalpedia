@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_22.Thm_GlobalTheory_Mum_UnitGen_sp_field_eq
 -- name    : GlobalTheory.Mum.UnitGen.sp_field_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:37:57.057841+00:00
 -- url     : https://prove2.me/theorems/b522097e-df87-54e8-8faa-09a3dc6fb4e8

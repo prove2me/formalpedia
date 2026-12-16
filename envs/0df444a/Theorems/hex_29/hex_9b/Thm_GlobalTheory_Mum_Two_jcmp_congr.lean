@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_9b.Thm_GlobalTheory_Mum_Two_jcmp_congr
 -- name    : GlobalTheory.Mum.Two.jcmp_congr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:42:16.306145+00:00
 -- url     : https://prove2.me/theorems/299b09b5-9307-5974-b528-c569ed1ab62a

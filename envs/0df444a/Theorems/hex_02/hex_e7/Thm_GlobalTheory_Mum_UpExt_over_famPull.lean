@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_e7.Thm_GlobalTheory_Mum_UpExt_over_famPull
 -- name    : GlobalTheory.Mum.UpExt.over_famPull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:43:39.782117+00:00
 -- url     : https://prove2.me/theorems/02e7696f-5884-5471-a04a-9d28687effb9

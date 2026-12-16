@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_71.Thm_GlobalTheory_LineSummand_sum1_bar_line
 -- name    : GlobalTheory.LineSummand.sum1_bar_line
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:51:17.505487+00:00
 -- url     : https://prove2.me/theorems/50717804-e30a-5a7b-abba-93de33ffcd92

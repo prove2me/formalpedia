@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_38.Thm_Formalism_MainNotions_G_KAat_clsOf_surj
 -- name    : Formalism.MainNotions.G.KAat.clsOf_surj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:44:44.733357+00:00
 -- url     : https://prove2.me/theorems/c238ac39-df21-5451-bd6a-e6f003318ea2

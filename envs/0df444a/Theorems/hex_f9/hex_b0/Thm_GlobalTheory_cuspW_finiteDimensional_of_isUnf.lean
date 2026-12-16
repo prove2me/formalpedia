@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_b0.Thm_GlobalTheory_cuspW_finiteDimensional_of_isUnf
 -- name    : GlobalTheory.cuspW_finiteDimensional_of_isUnf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T11:07:50.804271+00:00
 -- url     : https://prove2.me/theorems/f9b0ae99-9b07-588a-91ad-23d0e7f1be4a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_e1.Thm_Formalism_L2_KerInert_SecondKernelProjection_rdS_cmpJ
 -- name    : Formalism.L2.KerInert.SecondKernelProjection.rdS_cmpJ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T05:06:01.47113+00:00
 -- url     : https://prove2.me/theorems/b3e1c04c-804b-59e5-8702-ac89c224cb5c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_12.Thm_GlobalTheory_Mem_Col2_AdT_chr_mul_prod_midAt
 -- name    : GlobalTheory.Mem.Col2.AdT.chr_mul_prod_midAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T05:51:39.956323+00:00
 -- url     : https://prove2.me/theorems/c2128d11-2da7-5185-beff-5e231d60f510

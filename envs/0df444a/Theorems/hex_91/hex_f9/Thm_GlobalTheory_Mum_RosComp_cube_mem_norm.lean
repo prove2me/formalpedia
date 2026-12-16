@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_f9.Thm_GlobalTheory_Mum_RosComp_cube_mem_norm
 -- name    : GlobalTheory.Mum.RosComp.cube_mem_norm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:21:26.073398+00:00
 -- url     : https://prove2.me/theorems/91f9b26f-c1ac-5111-ab62-ad05cbc3d0ef

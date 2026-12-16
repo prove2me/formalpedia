@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_e1.Thm_GlobalTheory_FlagPush_Dbl_interPoly_rename_swap
 -- name    : GlobalTheory.FlagPush.Dbl.interPoly_rename_swap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T22:32:48.655928+00:00
 -- url     : https://prove2.me/theorems/89e120bd-c2cc-5860-a4c0-bc62082c64ba

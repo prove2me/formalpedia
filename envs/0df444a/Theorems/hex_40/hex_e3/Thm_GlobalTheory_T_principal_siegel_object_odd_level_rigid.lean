@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_e3.Thm_GlobalTheory_T_principal_siegel_object_odd_level_rigid
 -- name    : GlobalTheory.T.principal_siegel_object_odd_level_rigid
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T05:46:42.578678+00:00
 -- url     : https://prove2.me/theorems/40e3a6bc-2652-5313-80d3-f8eb5335dc42

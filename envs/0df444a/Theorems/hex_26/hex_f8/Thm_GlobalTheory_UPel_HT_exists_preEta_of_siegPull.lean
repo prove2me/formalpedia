@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_f8.Thm_GlobalTheory_UPel_HT_exists_preEta_of_siegPull
 -- name    : GlobalTheory.UPel.HT.exists_preEta_of_siegPull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T23:03:59.664777+00:00
 -- url     : https://prove2.me/theorems/26f8c6b0-39c7-5f00-a06f-6bdd8716acd4

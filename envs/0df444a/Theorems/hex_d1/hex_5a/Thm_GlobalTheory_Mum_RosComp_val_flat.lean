@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_5a.Thm_GlobalTheory_Mum_RosComp_val_flat
 -- name    : GlobalTheory.Mum.RosComp.val_flat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:29:34.219224+00:00
 -- url     : https://prove2.me/theorems/d15a19d3-c4c2-55f2-b4a0-965e16f414dc

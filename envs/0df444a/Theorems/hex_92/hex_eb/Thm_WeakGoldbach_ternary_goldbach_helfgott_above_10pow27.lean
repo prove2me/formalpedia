@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_eb.Thm_WeakGoldbach_ternary_goldbach_helfgott_above_10pow27
 -- name    : WeakGoldbach.ternary_goldbach_helfgott_above_10pow27
--- status  : Open
+-- status  : Proved
 -- author  : @Eyal1990
 -- created : 2026-09-25T14:08:27.31805+00:00
 -- url     : https://prove2.me/theorems/92eb404b-da18-451f-b31d-f3637b1be79b

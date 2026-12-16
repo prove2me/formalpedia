@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_36.Thm_P2M_GlobalTheory_EtaleReducedEq_etale_eval_Hom_of_away_2005b45d3a32
 -- name    : P2M_GlobalTheory_EtaleReducedEq_etale_eval_Hom_of_away_2005b45d3a32
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T17:07:24.260738+00:00
 -- url     : https://prove2.me/theorems/9b36002f-3fa2-51dd-b632-8b13438e033b

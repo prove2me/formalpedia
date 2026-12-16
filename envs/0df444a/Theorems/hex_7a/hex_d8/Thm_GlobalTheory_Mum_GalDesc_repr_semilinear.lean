@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_d8.Thm_GlobalTheory_Mum_GalDesc_repr_semilinear
 -- name    : GlobalTheory.Mum.GalDesc.repr_semilinear
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:56:20.80063+00:00
 -- url     : https://prove2.me/theorems/7ad807f3-3a8b-5309-8708-a6beea3e2d78

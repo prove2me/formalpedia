@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_07.Thm_GlobalTheory_Mum_ThickChart_isPushout_quotMap
 -- name    : GlobalTheory.Mum.ThickChart.isPushout_quotMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:38:23.060939+00:00
 -- url     : https://prove2.me/theorems/fc0719ca-0b01-5c64-87f3-d850f3a8cfa9

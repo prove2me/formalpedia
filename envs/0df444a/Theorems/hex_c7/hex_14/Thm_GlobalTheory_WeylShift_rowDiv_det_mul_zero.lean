@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_14.Thm_GlobalTheory_WeylShift_rowDiv_det_mul_zero
 -- name    : GlobalTheory.WeylShift.rowDiv_det_mul_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T13:47:11.823318+00:00
 -- url     : https://prove2.me/theorems/c714b1a8-43bb-5d8d-ba88-a089c2fff11b

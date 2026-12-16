@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_e7.Thm_GlobalTheory_Mum_Recog_exists_tower
 -- name    : GlobalTheory.Mum.Recog.exists_tower
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:25:08.656143+00:00
 -- url     : https://prove2.me/theorems/3ae7dced-b650-5366-98c7-60d30f6497a3

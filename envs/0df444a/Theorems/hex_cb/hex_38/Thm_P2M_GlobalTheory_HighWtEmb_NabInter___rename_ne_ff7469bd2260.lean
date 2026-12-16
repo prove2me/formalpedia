@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_38.Thm_P2M_GlobalTheory_HighWtEmb_NabInter___rename_ne_ff7469bd2260
 -- name    : P2M_GlobalTheory_HighWtEmb_NabInter___rename_ne_ff7469bd2260
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T13:40:03.969925+00:00
 -- url     : https://prove2.me/theorems/cb38d323-7517-5361-a797-a680ff88d121

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_ac.Thm_GlobalTheory_Mum_Conj_isActOf_secTw
 -- name    : GlobalTheory.Mum.Conj.isActOf_secTw
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:30:34.449052+00:00
 -- url     : https://prove2.me/theorems/85ac97b0-c7ca-5492-a9ac-2b001d412ba1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_b6.Thm_GlobalTheory_T_fourierJacobiLattice_splits_at_normalFrame_place
 -- name    : GlobalTheory.T.fourierJacobiLattice_splits_at_normalFrame_place
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T11:35:47.757374+00:00
 -- url     : https://prove2.me/theorems/60b63fa5-1aa6-5ceb-9ae2-b675ac1ee414

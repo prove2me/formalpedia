@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_13.Thm_GlobalTheory_LocM_LatGr_tr_add
 -- name    : GlobalTheory.LocM.LatGr.tr_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:15:28.110595+00:00
 -- url     : https://prove2.me/theorems/b8130f3d-1fa0-59d3-8478-0f9aadee7561

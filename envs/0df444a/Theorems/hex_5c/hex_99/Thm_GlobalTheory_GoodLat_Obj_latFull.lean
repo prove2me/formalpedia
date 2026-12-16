@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_99.Thm_GlobalTheory_GoodLat_Obj_latFull
 -- name    : GlobalTheory.GoodLat.Obj.latFull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T03:56:20.599495+00:00
 -- url     : https://prove2.me/theorems/5c9905e0-5fcd-59dd-a386-ec00f6a017c7

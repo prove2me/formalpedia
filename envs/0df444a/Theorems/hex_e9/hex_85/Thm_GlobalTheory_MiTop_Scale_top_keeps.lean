@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_85.Thm_GlobalTheory_MiTop_Scale_top_keeps
 -- name    : GlobalTheory.MiTop.Scale.top_keeps
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:07:04.383436+00:00
 -- url     : https://prove2.me/theorems/e98530bb-07ab-5a60-9d8c-bcbf7c420d43

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_e8.Thm_GlobalTheory_CompanionTheory_PerfVB_exists_generalised_inverse_of_lift
 -- name    : GlobalTheory.CompanionTheory.PerfVB.exists_generalised_inverse_of_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T22:19:50.970765+00:00
 -- url     : https://prove2.me/theorems/85e87045-247c-5bdc-8471-35c84058dda6

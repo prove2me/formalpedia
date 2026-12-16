@@ -54935,7 +54935,7 @@
 {"parent": "GlobalTheory.LocalData.laws_of_factorsFin", "child": "Development_AbelianVarietyTheory_Proofs_UnitaryExistence_LocalDataAtConcretePointsExist", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.LocalData.laws_of_factorsFin", "child": "Formalism_LocalToGlobal_ProjectiveLattices_ParCanon", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.LocalData.laws_of_factorsFin", "child": "Development_AbelianVarietyTheory_Proofs_UnitaryExistence_ExistsLocalDataPrescribedPointsFlagStatement", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.LocalData.laws_of_factorsFin", "child": "Formalism.FrobeniusOrbits.Final.conj", "via": ["statement"]}
+{"parent": "GlobalTheory.LocalData.laws_of_factorsFin", "child": "Formalism.FrobeniusOrbits.Final.conj", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.LocalData.laws_of_factorsFin", "child": "Development_AbelianVarietyTheory_Proofs_UnitaryExistence_PeriodFormAdditiveBalancedPosDefBoundedRankStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.LocalData.laws_of_factorsFin", "child": "Formalism_SharpRestriction_Divisibility_GeneratorPowers_ThExprUniqOfChartIndep2", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.LocalData.laws_of_factorsFin", "child": "Formalism_LocalToGlobal_ProjectiveLattices_ExistsParameterConditions", "via": ["solution", "statement"]}
@@ -63186,15 +63186,15 @@
 {"parent": "GlobalTheory.DegCmp.mem_coneAlg_iff_coeff", "child": "Development_AbelianVarietyTheory_Proofs_FoundationProofs_ExistsFormDegreeLeHilbertDegreeEvalNeZero", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.DegCmp.mem_coneAlg_iff_coeff", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_MemLinearSystemConeAlgebraIffCoeff", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp14_k0791", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.partI_of_semistableReduction", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_PartOneOfSemistableReductionPadicPolarized", "via": ["statement"]}
-{"parent": "GlobalTheory.partI_of_semistableReduction", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_ThetaUnifAV", "via": ["statement"]}
-{"parent": "GlobalTheory.partI_of_semistableReduction", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_ExistsArcFamilyPointWithFramesProofStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.partI_of_semistableReduction", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_HeckeKer", "via": ["statement"]}
-{"parent": "GlobalTheory.partI_of_semistableReduction", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ExtensionDescent_UnifUniqSt", "via": ["statement"]}
-{"parent": "GlobalTheory.partI_of_semistableReduction", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_SemistableReduction__SemistableReductionSt_184d2c70c106979e", "via": ["statement"]}
-{"parent": "GlobalTheory.partI_of_semistableReduction", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_PartIOfSemistableReductionOfArcFam", "via": ["statement"]}
-{"parent": "GlobalTheory.partI_of_semistableReduction", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_IsHolPeriods", "via": ["statement"]}
-{"parent": "GlobalTheory.partI_of_semistableReduction", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_UniformisationConclusion", "via": ["statement"]}
+{"parent": "GlobalTheory.partI_of_semistableReduction", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_PartOneOfSemistableReductionPadicPolarized", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.partI_of_semistableReduction", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_ThetaUnifAV", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.partI_of_semistableReduction", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_ExistsArcFamilyPointWithFramesProofStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.partI_of_semistableReduction", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_HeckeKer", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.partI_of_semistableReduction", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ExtensionDescent_UnifUniqSt", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.partI_of_semistableReduction", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_SemistableReduction__SemistableReductionSt_184d2c70c106979e", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.partI_of_semistableReduction", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_PartIOfSemistableReductionOfArcFam", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.partI_of_semistableReduction", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_IsHolPeriods", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.partI_of_semistableReduction", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_UniformisationConclusion", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.BKReal.galOW_frobOW", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_TiltWittEqZeroOfPrimeMulEqZero", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.BKReal.galOW_frobOW", "child": "Development_AbelianVarietyTheory_Definitions_NonGaloisDescent_IsUltrametricDistFinExt", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.BKReal.galOW_frobOW", "child": "Development_AbelianVarietyTheory_Definitions_NonGaloisDescent_PowerSeriesVecReduceModUMulVec", "via": ["solution", "statement"]}

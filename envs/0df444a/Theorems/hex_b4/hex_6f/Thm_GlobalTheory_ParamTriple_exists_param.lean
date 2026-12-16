@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_6f.Thm_GlobalTheory_ParamTriple_exists_param
 -- name    : GlobalTheory.ParamTriple.exists_param
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T14:01:42.060595+00:00
 -- url     : https://prove2.me/theorems/b46fe703-2fcb-5920-8af7-4085db84ff14

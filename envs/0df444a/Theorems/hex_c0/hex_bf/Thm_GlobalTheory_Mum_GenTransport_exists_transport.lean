@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_bf.Thm_GlobalTheory_Mum_GenTransport_exists_transport
 -- name    : GlobalTheory.Mum.GenTransport.exists_transport
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:01:59.794031+00:00
 -- url     : https://prove2.me/theorems/c0bfdff7-15ec-5630-aaec-285127337670

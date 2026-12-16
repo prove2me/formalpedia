@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_5c.Thm_GlobalTheory_SeeSawLastValue_right_side
 -- name    : GlobalTheory.SeeSawLastValue.right_side
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T17:06:07.113489+00:00
 -- url     : https://prove2.me/theorems/1a5c5844-a1a5-56f4-952e-8625884d5833

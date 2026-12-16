@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_19.Thm_GlobalTheory_Mum_Modif_appTop_bijective_surjective
 -- name    : GlobalTheory.Mum.Modif.appTop_bijective_surjective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:00:10.255421+00:00
 -- url     : https://prove2.me/theorems/a219e752-b2ff-5c82-b6c7-3389d163dcb9

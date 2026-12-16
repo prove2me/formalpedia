@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_99.Thm_GlobalTheory_Mum_LBDesc_transport
 -- name    : GlobalTheory.Mum.LBDesc.transport
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:15:06.0817+00:00
 -- url     : https://prove2.me/theorems/e599deaa-6f03-56b8-bb4d-45c6d9d2b84a

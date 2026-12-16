@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_4f.Thm_PositivityTheory_Rg_Sw_Glob_K_split
 -- name    : PositivityTheory.Rg.Sw.Glob.K_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T14:51:45.703153+00:00
 -- url     : https://prove2.me/theorems/eb4fc01e-c097-56d5-86b4-50a591cc7717

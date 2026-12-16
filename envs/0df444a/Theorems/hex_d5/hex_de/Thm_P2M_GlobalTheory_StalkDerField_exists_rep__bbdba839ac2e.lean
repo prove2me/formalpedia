@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_de.Thm_P2M_GlobalTheory_StalkDerField_exists_rep__bbdba839ac2e
 -- name    : P2M_GlobalTheory_StalkDerField_exists_rep__bbdba839ac2e
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T17:17:50.975787+00:00
 -- url     : https://prove2.me/theorems/d5deb4f0-d1b2-5c05-be0d-0d726d36a576

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_42.Thm_GlobalTheory_Mum_LocIso_exists_smooth_basicOpen_iso
 -- name    : GlobalTheory.Mum.LocIso.exists_smooth_basicOpen_iso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:16:09.736278+00:00
 -- url     : https://prove2.me/theorems/1042e080-a376-5bee-bf8e-b531b6b96a7d

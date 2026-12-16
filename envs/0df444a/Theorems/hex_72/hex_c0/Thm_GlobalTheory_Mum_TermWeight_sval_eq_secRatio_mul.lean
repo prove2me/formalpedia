@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_c0.Thm_GlobalTheory_Mum_TermWeight_sval_eq_secRatio_mul
 -- name    : GlobalTheory.Mum.TermWeight.sval_eq_secRatio_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:39:56.601701+00:00
 -- url     : https://prove2.me/theorems/72c0be0a-84be-564c-be08-c8c580384588

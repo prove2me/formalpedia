@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_92.Thm_GlobalTheory_TwV_latK_lev_rat
 -- name    : GlobalTheory.TwV.latK_lev_rat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T17:07:41.774265+00:00
 -- url     : https://prove2.me/theorems/6f92b894-e933-54a8-8ff2-8b67e6f88100

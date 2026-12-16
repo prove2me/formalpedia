@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_7f.Thm_GlobalTheory_BotMatch_exists_isSkew_lat
 -- name    : GlobalTheory.BotMatch.exists_isSkew_lat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:09:21.785633+00:00
 -- url     : https://prove2.me/theorems/a07f38e5-171b-5c0c-80cc-e1faf477e80c

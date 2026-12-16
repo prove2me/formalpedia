@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_cc.Thm_GlobalTheory_Mum_UnifPull_exists_pull_of_deg
 -- name    : GlobalTheory.Mum.UnifPull.exists_pull_of_deg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:38:37.065459+00:00
 -- url     : https://prove2.me/theorems/11cc76a5-007b-5072-9bfd-cb438be49725

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_e5.Thm_GlobalTheory_LevProd_relax_phi_mem_KO_alt
 -- name    : GlobalTheory.LevProd.relax_phi_mem_KO_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:15:32.839282+00:00
 -- url     : https://prove2.me/theorems/f5e5c69e-602b-571f-8f4e-fe568c19cfa0

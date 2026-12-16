@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_66.Thm_GlobalTheory_Mum_CarriedCubeGen_exists_frame
 -- name    : GlobalTheory.Mum.CarriedCubeGen.exists_frame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:24:41.243898+00:00
 -- url     : https://prove2.me/theorems/6d66e9e9-c177-53f0-863e-fec3d19c780a

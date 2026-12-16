@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_5c.Thm_GlobalTheory_WeilSchrodinger_DblRestrict_omp_diag_boxFun
 -- name    : GlobalTheory.WeilSchrodinger.DblRestrict.omp_diag_boxFun
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T10:25:43.046586+00:00
 -- url     : https://prove2.me/theorems/545c7038-0ecf-5f3c-bf55-87c4e2c585af

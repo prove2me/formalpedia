@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_5c.Thm_GlobalTheory_ThetaIsoGood_pair_val
 -- name    : GlobalTheory.ThetaIsoGood.pair_val
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T17:09:13.898706+00:00
 -- url     : https://prove2.me/theorems/575c7968-6add-5752-b507-5b266d890782

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_76.Thm_GlobalTheory_Mum_FibreVal_sval_eq_unit_mul_term
 -- name    : GlobalTheory.Mum.FibreVal.sval_eq_unit_mul_term
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T09:33:07.662699+00:00
 -- url     : https://prove2.me/theorems/e776ea3b-4539-52b7-9f7e-6b1469241b03

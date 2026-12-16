@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_20.Thm_GlobalTheory_T_hodge_tate_shift_cm
 -- name    : GlobalTheory.T.hodge_tate_shift_cm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T09:19:35.096903+00:00
 -- url     : https://prove2.me/theorems/1a20c479-a657-5105-80bb-7a219deda701

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_05.Thm_GlobalTheory_UnipLog_eq_of_re_eq_zero
 -- name    : GlobalTheory.UnipLog.eq_of_re_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T16:16:04.583238+00:00
 -- url     : https://prove2.me/theorems/91056ed8-f698-5fc4-8b6d-808d39b82965

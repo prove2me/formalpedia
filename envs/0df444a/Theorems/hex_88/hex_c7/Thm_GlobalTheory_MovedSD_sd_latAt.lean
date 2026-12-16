@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_c7.Thm_GlobalTheory_MovedSD_sd_latAt
 -- name    : GlobalTheory.MovedSD.sd_latAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:42:22.480485+00:00
 -- url     : https://prove2.me/theorems/88c79ac5-4e2e-5352-9670-45ae0c0ce12c

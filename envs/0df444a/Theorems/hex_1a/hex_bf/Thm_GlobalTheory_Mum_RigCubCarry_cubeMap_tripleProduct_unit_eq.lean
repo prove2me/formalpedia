@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_bf.Thm_GlobalTheory_Mum_RigCubCarry_cubeMap_tripleProduct_unit_eq
 -- name    : GlobalTheory.Mum.RigCubCarry.cubeMap_tripleProduct_unit_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:25:46.241911+00:00
 -- url     : https://prove2.me/theorems/1abf4128-2537-53e3-b92c-84068d74150b

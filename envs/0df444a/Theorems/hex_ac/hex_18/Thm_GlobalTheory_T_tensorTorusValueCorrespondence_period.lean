@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_18.Thm_GlobalTheory_T_tensorTorusValueCorrespondence_period
 -- name    : GlobalTheory.T.tensorTorusValueCorrespondence_period
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-14T06:03:47.647219+00:00
 -- url     : https://prove2.me/theorems/ac18cd8e-4955-53e8-9dde-e13b0c872b2e

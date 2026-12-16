@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_07.Thm_GlobalTheory_Mum_OrigVan_eq_zero_of_stalkOf
 -- name    : GlobalTheory.Mum.OrigVan.eq_zero_of_stalkOf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:19:54.894384+00:00
 -- url     : https://prove2.me/theorems/5a075316-7afa-58b0-9eda-614e2e083211

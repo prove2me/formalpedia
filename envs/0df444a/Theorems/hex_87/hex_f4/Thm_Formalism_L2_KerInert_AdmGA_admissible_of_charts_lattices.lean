@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_f4.Thm_Formalism_L2_KerInert_AdmGA_admissible_of_charts_lattices
 -- name    : Formalism.L2.KerInert.AdmGA.admissible_of_charts_lattices
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:06:36.999833+00:00
 -- url     : https://prove2.me/theorems/87f47d56-16df-5c12-aa7a-38a613e21b95

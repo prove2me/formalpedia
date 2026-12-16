@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_2e.Thm_XYSort_sort_sums
 -- name    : XYSort.sort_sums
--- status  : Open
+-- status  : Proved
 -- author  : @orz
 -- created : 2026-12-15T19:39:30.36923+00:00
 -- url     : https://prove2.me/theorems/4f2e5941-1137-5563-bbbb-d327da6625b0

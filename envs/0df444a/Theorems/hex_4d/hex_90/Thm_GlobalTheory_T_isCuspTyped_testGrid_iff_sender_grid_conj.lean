@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_90.Thm_GlobalTheory_T_isCuspTyped_testGrid_iff_sender_grid_conj
 -- name    : GlobalTheory.T.isCuspTyped_testGrid_iff_sender_grid_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T05:41:12.153961+00:00
 -- url     : https://prove2.me/theorems/4d9028d7-75c8-51b1-aff0-3ad6c8fcd61d

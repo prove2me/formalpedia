@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_9d.Thm_GlobalTheory_ThK_ZonePolynomials_det_ne_zero_of_cartan
 -- name    : GlobalTheory.ThK.ZonePolynomials.det_ne_zero_of_cartan
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:44:09.92092+00:00
 -- url     : https://prove2.me/theorems/979d9586-2d72-54fb-b9f9-f3996e6d4f09

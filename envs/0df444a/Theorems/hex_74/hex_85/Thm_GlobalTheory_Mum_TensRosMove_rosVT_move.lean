@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_85.Thm_GlobalTheory_Mum_TensRosMove_rosVT_move
 -- name    : GlobalTheory.Mum.TensRosMove.rosVT_move
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:26:05.719363+00:00
 -- url     : https://prove2.me/theorems/7485473d-a763-5c46-bbfd-6496fec45beb

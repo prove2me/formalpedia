@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_33.Thm_GlobalTheory_Mum_CubeStep_pair_eq
 -- name    : GlobalTheory.Mum.CubeStep.pair_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:43:03.694902+00:00
 -- url     : https://prove2.me/theorems/6b33c338-3b03-51e0-b36b-a3526f484430

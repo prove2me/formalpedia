@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_e9.Thm_GlobalTheory_FockReal_ker_fock_moved_real
 -- name    : GlobalTheory.FockReal.ker_fock_moved_real
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T16:44:54.324274+00:00
 -- url     : https://prove2.me/theorems/c7e9d0c0-06dd-5659-a0e8-ef3bbea3afad

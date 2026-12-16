@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_f9.Thm_GlobalTheory_lagrangian_completion_sup_smul_eq
 -- name    : GlobalTheory.lagrangian_completion_sup_smul_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T23:12:39.418587+00:00
 -- url     : https://prove2.me/theorems/5cf98c39-0f91-5e45-8f4e-2e8dc50a1ee1

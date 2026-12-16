@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_ef.Thm_GlobalTheory_TwistPlaceSplit_comb_mul
 -- name    : GlobalTheory.TwistPlaceSplit.comb_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T17:35:39.132492+00:00
 -- url     : https://prove2.me/theorems/a5ef0f3d-a8bc-50bf-b371-7625cbec6b81

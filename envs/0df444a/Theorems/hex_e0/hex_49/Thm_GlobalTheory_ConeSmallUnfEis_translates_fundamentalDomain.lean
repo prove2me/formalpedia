@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_49.Thm_GlobalTheory_ConeSmallUnfEis_translates_fundamentalDomain
 -- name    : GlobalTheory.ConeSmallUnfEis.translates_fundamentalDomain
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:52:47.818483+00:00
 -- url     : https://prove2.me/theorems/e049de2b-7868-5f6b-ac22-5e7bf9dc3c71

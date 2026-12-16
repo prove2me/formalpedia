@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_fa.Thm_GlobalTheory_SiegPBDescent_comp_eq_of_comp_eq
 -- name    : GlobalTheory.SiegPBDescent.comp_eq_of_comp_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:13:20.696039+00:00
 -- url     : https://prove2.me/theorems/abfaba69-545d-5621-8b0e-ceff3519ee6e

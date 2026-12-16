@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_d0.Thm_GlobalTheory_MovedComb_movedVec_eq_comb
 -- name    : GlobalTheory.MovedComb.movedVec_eq_comb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:26:48.862331+00:00
 -- url     : https://prove2.me/theorems/06d00472-9e68-559f-b1a9-5cd0a160f6b5

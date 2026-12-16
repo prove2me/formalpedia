@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_db.Thm_PositivityTheory_Rg_Rsw_L_LPartFT_jn_add
 -- name    : PositivityTheory.Rg.Rsw.L.LPartFT.jn_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T17:17:41.403676+00:00
 -- url     : https://prove2.me/theorems/5bdb2c7a-1765-5446-8316-7bd3a6ce8ff0

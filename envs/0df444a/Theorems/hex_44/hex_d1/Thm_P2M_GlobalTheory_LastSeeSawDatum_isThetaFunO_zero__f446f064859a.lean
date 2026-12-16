@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_d1.Thm_P2M_GlobalTheory_LastSeeSawDatum_isThetaFunO_zero__f446f064859a
 -- name    : P2M_GlobalTheory_LastSeeSawDatum_isThetaFunO_zero__f446f064859a
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T15:40:09.675398+00:00
 -- url     : https://prove2.me/theorems/44d17a71-ee97-5440-8fb2-7f4f97363a08

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_bc.Thm_GlobalTheory_T_elementaryMatrixEndomorphism_groupPullback_transport
 -- name    : GlobalTheory.T.elementaryMatrixEndomorphism_groupPullback_transport
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:23:55.509814+00:00
 -- url     : https://prove2.me/theorems/12bc6a67-8e49-5108-b609-4a456d3a4412

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_40.Thm_GlobalTheory_T_nonempty_smoothLiftPresystem_squareZero
 -- name    : GlobalTheory.T.nonempty_smoothLiftPresystem_squareZero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:41:21.430933+00:00
 -- url     : https://prove2.me/theorems/af40d43e-e754-5821-b0bb-ad073d0352dc

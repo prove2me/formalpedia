@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_7d.Thm_GlobalTheory_T_natDegree_minpoly_eq_deg_centralSimple_commCentraliser
 -- name    : GlobalTheory.T.natDegree_minpoly_eq_deg_centralSimple_commCentraliser
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:36:13.13643+00:00
 -- url     : https://prove2.me/theorems/557d8f9f-7cf8-5aac-80ce-697056bbc0bd

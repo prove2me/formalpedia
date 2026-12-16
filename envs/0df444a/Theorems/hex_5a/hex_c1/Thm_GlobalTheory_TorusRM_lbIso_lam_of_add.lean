@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_c1.Thm_GlobalTheory_TorusRM_lbIso_lam_of_add
 -- name    : GlobalTheory.TorusRM.lbIso_lam_of_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:34:29.943711+00:00
 -- url     : https://prove2.me/theorems/5ac1ab8d-bcf3-567a-8f42-914df4dbb346

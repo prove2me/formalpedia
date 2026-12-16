@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_9c.Thm_GlobalTheory_Mum_MulExpand_prod_fam_unit
 -- name    : GlobalTheory.Mum.MulExpand.prod_fam_unit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:17:50.913115+00:00
 -- url     : https://prove2.me/theorems/a19c7d1f-5f0b-533a-87a9-37ee49fa6899

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_5c.Thm_GlobalTheory_TraceRatPf_traceRat
 -- name    : GlobalTheory.TraceRatPf.traceRat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T12:03:30.53078+00:00
 -- url     : https://prove2.me/theorems/6e5c7fae-54fd-58f8-a438-a54089b62ff4

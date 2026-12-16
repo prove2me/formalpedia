@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_bd.Thm_GlobalTheory_levelPrime_not_mem_places_alt
 -- name    : GlobalTheory.levelPrime_not_mem_places_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T16:04:08.12259+00:00
 -- url     : https://prove2.me/theorems/b0bd5920-670d-54f2-a112-1c82a9dfd853

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_66.Thm_GlobalTheory_AfPZero_eq_zero_of_dvd
 -- name    : GlobalTheory.AfPZero.eq_zero_of_dvd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:39:21.223739+00:00
 -- url     : https://prove2.me/theorems/906665d0-c655-52b1-97c7-d4a7addc4092

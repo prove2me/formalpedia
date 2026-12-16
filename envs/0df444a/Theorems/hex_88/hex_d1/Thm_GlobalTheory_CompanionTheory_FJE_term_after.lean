@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_d1.Thm_GlobalTheory_CompanionTheory_FJE_term_after
 -- name    : GlobalTheory.CompanionTheory.FJE.term_after
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:41:29.538075+00:00
 -- url     : https://prove2.me/theorems/88d1e4eb-9bb2-54f0-8710-5100fd7f5697

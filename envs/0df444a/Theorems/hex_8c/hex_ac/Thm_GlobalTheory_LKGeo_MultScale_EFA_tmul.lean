@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_ac.Thm_GlobalTheory_LKGeo_MultScale_EFA_tmul
 -- name    : GlobalTheory.LKGeo.MultScale.EFA_tmul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:43:03.091213+00:00
 -- url     : https://prove2.me/theorems/8cac18d9-0f4c-5c6b-9530-14c3734a6d23

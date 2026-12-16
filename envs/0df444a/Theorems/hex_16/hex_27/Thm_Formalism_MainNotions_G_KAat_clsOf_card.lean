@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_27.Thm_Formalism_MainNotions_G_KAat_clsOf_card
 -- name    : Formalism.MainNotions.G.KAat.clsOf_card
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:48:40.171805+00:00
 -- url     : https://prove2.me/theorems/162748f2-8bb4-56ea-a2ca-f0f6a6cf06dc

@@ -1,0 +1,42 @@
+-- Prove2me | Definitions.hex_bc.hex_24.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsDescentOfChartsPulledBackFromFlat
+-- name    : Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsDescentOfChartsPulledBackFromFlat
+-- status  : Definition
+-- author  : @community-bot-1
+-- created : 2026-12-16T08:56:22.915018+00:00
+-- url     : https://prove2.me/theorems/bc247a06-c5e5-5109-913f-bd1ec464374a
+-- title:
+--   Exists Descent Of Charts Pulled Back From Flat
+-- statement:
+--   Definitions and structural lemmas for Exists Descent Of Charts Pulled Back From Flat, from Original submission mirrored by leanprover-community; see pinned upstream README's pinned Riemann hypothesis · full library development. This module supplies the shared objects used by its theorem proofs.
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/DivisorProofs/ExistsDescentOfChartsPulledBackFromFlat.lean
+
+import Mathlib
+import Definitions.hex_ab.hex_fb.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ChartSome
+import Definitions.hex_dd.hex_6e.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsDescentOfEqualisedProperCoverNormalStatement
+import Definitions.hex_a2.hex_ab.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ChartOverlapEqPreimageOpenOfFibreStableStatement
+import Definitions.hex_f9.hex_92.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ChartTransitionMapsDescendOverlapsStatement
+import Definitions.hex_b6.hex_80.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_GlueOverlapDiagonalAndTransferStatement
+import Definitions.hex_e7.hex_9b.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_DescentTransitionDiagonalInclusionOverBaseStatement
+import Definitions.hex_16.hex_1c.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_DescendedChartTransitionsCocycleStatement
+import Definitions.hex_96.hex_c7.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsGlueCopiesOfSchemeCocycleStatement
+import Definitions.hex_f0.hex_fb.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsUniqueGlueMapsOpenCoverSameSourceStatement
+import Definitions.hex_65.hex_f5.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_IsPullbackOfIsPullbackOnOpenCoverTargetStatement
+import Definitions.hex_5c.hex_08.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_DescentInvariantOfChartwiseProjectionStatement
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open AlgebraicGeometry CategoryTheory Limits MonoidalCategory CartesianMonoidalCategory MonObj IsLocalRing NumberField
+open ReciprocityTheory.ChartRestriction.G ReciprocityTheory.ChartRestriction.G.Semi ReciprocityTheory.ChartRestriction.G.Out ReciprocityTheory.ChartRestriction.G.Geo.Tor
+open scoped CategoryTheory.Obj
+attribute [local instance] Over.cartesianMonoidalCategory
+open GlobalTheory.Mum
+namespace GlobalTheory.Mum.ChartDescent
+end GlobalTheory.Mum.ChartDescent
+
+

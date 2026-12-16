@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_39.Thm_GlobalTheory_TopForm_FrameBasis_bijective_of_isFreeGen
 -- name    : GlobalTheory.TopForm.FrameBasis.bijective_of_isFreeGen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T17:08:16.800304+00:00
 -- url     : https://prove2.me/theorems/273993cc-459a-5263-9452-e762dfee45eb

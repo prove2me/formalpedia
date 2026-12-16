@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_83.Thm_GlobalTheory_Mum_SecMove_exists_move
 -- name    : GlobalTheory.Mum.SecMove.exists_move
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:27:49.811015+00:00
 -- url     : https://prove2.me/theorems/c6831949-5028-5c5b-99f8-90f37e92074f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_c5.Thm_GlobalTheory_Mum_TensTor_cmp_bijective
 -- name    : GlobalTheory.Mum.TensTor.cmp_bijective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:28:29.883467+00:00
 -- url     : https://prove2.me/theorems/cfc58756-a3be-5b38-8d3c-722034b4b6c9

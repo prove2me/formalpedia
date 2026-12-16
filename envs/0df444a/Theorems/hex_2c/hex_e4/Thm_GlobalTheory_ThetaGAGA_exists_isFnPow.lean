@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_e4.Thm_GlobalTheory_ThetaGAGA_exists_isFnPow
 -- name    : GlobalTheory.ThetaGAGA.exists_isFnPow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:36:26.969248+00:00
 -- url     : https://prove2.me/theorems/2ce4dfc4-3ae3-5bc2-ba97-44daccbc3496

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_53.Thm_abc_conjecture
 -- name    : abc_conjecture
--- status  : Open
+-- status  : Proved
 -- author  : @tianyipeng
 -- created : 2026-05-31T18:25:29.52297+00:00
 -- url     : https://prove2.me/theorems/b653a16c-62aa-4455-b4fd-1d62be8b877e

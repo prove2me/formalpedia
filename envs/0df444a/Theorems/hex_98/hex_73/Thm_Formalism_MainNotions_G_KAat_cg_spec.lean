@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_73.Thm_Formalism_MainNotions_G_KAat_cg_spec
 -- name    : Formalism.MainNotions.G.KAat.cg_spec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:41:54.257858+00:00
 -- url     : https://prove2.me/theorems/98734b0f-6492-51bb-9171-1595f1954cd1

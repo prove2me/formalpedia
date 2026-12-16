@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_2c.Thm_GlobalTheory_AfUnit_exists_nat_mem
 -- name    : GlobalTheory.AfUnit.exists_nat_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:45:11.594082+00:00
 -- url     : https://prove2.me/theorems/9d2cc337-c55c-55a3-91d6-d97219a6c392

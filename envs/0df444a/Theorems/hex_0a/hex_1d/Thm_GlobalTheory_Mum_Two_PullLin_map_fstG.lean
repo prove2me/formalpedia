@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_1d.Thm_GlobalTheory_Mum_Two_PullLin_map_fstG
 -- name    : GlobalTheory.Mum.Two.PullLin.map_fstG
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:42:59.343712+00:00
 -- url     : https://prove2.me/theorems/0a1d2935-60f0-58d3-866d-9121f00f7a44

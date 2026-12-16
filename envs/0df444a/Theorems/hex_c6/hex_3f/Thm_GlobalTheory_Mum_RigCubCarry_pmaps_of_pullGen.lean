@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_3f.Thm_GlobalTheory_Mum_RigCubCarry_pmaps_of_pullGen
 -- name    : GlobalTheory.Mum.RigCubCarry.pmaps_of_pullGen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:19:13.311208+00:00
 -- url     : https://prove2.me/theorems/c63f64b6-a71a-5eef-9cde-7753ce9e8883

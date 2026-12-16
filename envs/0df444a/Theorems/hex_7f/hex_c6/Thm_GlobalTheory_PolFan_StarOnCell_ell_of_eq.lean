@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_c6.Thm_GlobalTheory_PolFan_StarOnCell_ell_of_eq
 -- name    : GlobalTheory.PolFan.StarOnCell.ell_of_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:44:20.249155+00:00
 -- url     : https://prove2.me/theorems/7fc67c7d-6904-5387-9f95-a85928ed522f

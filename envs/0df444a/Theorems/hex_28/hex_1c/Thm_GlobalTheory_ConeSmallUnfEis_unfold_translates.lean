@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_1c.Thm_GlobalTheory_ConeSmallUnfEis_unfold_translates
 -- name    : GlobalTheory.ConeSmallUnfEis.unfold_translates
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:55:22.102955+00:00
 -- url     : https://prove2.me/theorems/281c76ce-ea54-5215-bca7-e4485374133a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_39.Thm_GlobalTheory_Mum_Recog_exists_weilQkIs
 -- name    : GlobalTheory.Mum.Recog.exists_weilQkIs
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:24:00.193702+00:00
 -- url     : https://prove2.me/theorems/d339f703-1988-51cd-9a0c-50f0d0961458

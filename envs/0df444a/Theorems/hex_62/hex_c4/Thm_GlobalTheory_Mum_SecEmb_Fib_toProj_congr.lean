@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_c4.Thm_GlobalTheory_Mum_SecEmb_Fib_toProj_congr
 -- name    : GlobalTheory.Mum.SecEmb.Fib.toProj_congr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:23:15.515827+00:00
 -- url     : https://prove2.me/theorems/62c4c144-d022-536e-a274-3f08b70c1dd4

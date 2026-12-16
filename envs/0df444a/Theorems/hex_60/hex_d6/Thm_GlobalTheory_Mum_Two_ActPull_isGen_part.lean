@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_d6.Thm_GlobalTheory_Mum_Two_ActPull_isGen_part
 -- name    : GlobalTheory.Mum.Two.ActPull.isGen_part
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:42:32.977274+00:00
 -- url     : https://prove2.me/theorems/60d60979-c524-5631-8075-83e6018de732

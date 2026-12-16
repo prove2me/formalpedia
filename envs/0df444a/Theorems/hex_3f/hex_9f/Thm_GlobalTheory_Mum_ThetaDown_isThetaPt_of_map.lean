@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_9f.Thm_GlobalTheory_Mum_ThetaDown_isThetaPt_of_map
 -- name    : GlobalTheory.Mum.ThetaDown.isThetaPt_of_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:42:08.916953+00:00
 -- url     : https://prove2.me/theorems/3f9f71ce-83ed-56c6-a417-54e515a33995

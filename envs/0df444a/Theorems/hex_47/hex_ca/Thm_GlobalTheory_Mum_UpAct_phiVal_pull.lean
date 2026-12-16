@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_ca.Thm_GlobalTheory_Mum_UpAct_phiVal_pull
 -- name    : GlobalTheory.Mum.UpAct.phiVal_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:38:37.063522+00:00
 -- url     : https://prove2.me/theorems/47cab42d-d7c7-5098-9de1-6b6c5ac3b589

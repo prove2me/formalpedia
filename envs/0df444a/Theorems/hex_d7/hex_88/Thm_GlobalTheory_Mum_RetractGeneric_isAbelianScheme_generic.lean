@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_88.Thm_GlobalTheory_Mum_RetractGeneric_isAbelianScheme_generic
 -- name    : GlobalTheory.Mum.RetractGeneric.isAbelianScheme_generic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:19:12.286121+00:00
 -- url     : https://prove2.me/theorems/d788d0b2-1204-5d3e-8548-85962117e338

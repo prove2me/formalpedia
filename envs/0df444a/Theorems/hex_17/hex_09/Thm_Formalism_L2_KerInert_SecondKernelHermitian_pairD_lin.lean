@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_09.Thm_Formalism_L2_KerInert_SecondKernelHermitian_pairD_lin
 -- name    : Formalism.L2.KerInert.SecondKernelHermitian.pairD_lin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:45:10.384563+00:00
 -- url     : https://prove2.me/theorems/1709cdb7-3867-50f1-9218-3c3e460e84e2

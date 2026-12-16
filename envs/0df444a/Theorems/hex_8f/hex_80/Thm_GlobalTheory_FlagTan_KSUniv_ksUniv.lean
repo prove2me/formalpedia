@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_80.Thm_GlobalTheory_FlagTan_KSUniv_ksUniv
 -- name    : GlobalTheory.FlagTan.KSUniv.ksUniv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T10:54:07.748584+00:00
 -- url     : https://prove2.me/theorems/8f80f5b1-9b23-599a-b48c-36fe7fe368f5

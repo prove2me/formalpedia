@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_ce.Thm_PositivityTheory_Rg_Rsw_L_LPartFT_second_block_hermitian_idempotent
 -- name    : PositivityTheory.Rg.Rsw.L.LPartFT.second_block_hermitian_idempotent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T14:49:08.716915+00:00
 -- url     : https://prove2.me/theorems/9cce5386-a5df-5b2d-b312-94b05dfab00f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_ee.Thm_GlobalTheory_hypFree_of_top_int
 -- name    : GlobalTheory.hypFree_of_top_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T17:20:21.225102+00:00
 -- url     : https://prove2.me/theorems/abeea823-ef17-51fe-9a6b-2b9b48261867

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_3b.Thm_GlobalTheory_GenCoef_rowDiv_mem_dwAlg
 -- name    : GlobalTheory.GenCoef.rowDiv_mem_dwAlg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T12:51:21.426001+00:00
 -- url     : https://prove2.me/theorems/c63b4122-e5e3-58f2-b700-b3e21345df22

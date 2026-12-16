@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_cb.Thm_GlobalTheory_WeylShift_rowDiv_det_mul_succ
 -- name    : GlobalTheory.WeylShift.rowDiv_det_mul_succ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T13:55:11.436168+00:00
 -- url     : https://prove2.me/theorems/93cbe276-abd6-5324-b7ed-5001368353d6

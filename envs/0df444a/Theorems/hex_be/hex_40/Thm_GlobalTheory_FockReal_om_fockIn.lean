@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_40.Thm_GlobalTheory_FockReal_om_fockIn
 -- name    : GlobalTheory.FockReal.om_fockIn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T16:34:42.470047+00:00
 -- url     : https://prove2.me/theorems/be40bbb5-7cd5-552e-8f13-5a423a96663a

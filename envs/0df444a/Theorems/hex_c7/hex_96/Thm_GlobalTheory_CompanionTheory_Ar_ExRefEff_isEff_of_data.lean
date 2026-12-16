@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_96.Thm_GlobalTheory_CompanionTheory_Ar_ExRefEff_isEff_of_data
 -- name    : GlobalTheory.CompanionTheory.Ar.ExRefEff.isEff_of_data
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:46:06.270492+00:00
 -- url     : https://prove2.me/theorems/c796fad8-e4dc-5ade-86c1-910ef7693841

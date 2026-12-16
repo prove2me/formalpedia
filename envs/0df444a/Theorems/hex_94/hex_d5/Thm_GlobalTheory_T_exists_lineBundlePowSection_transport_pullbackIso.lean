@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_d5.Thm_GlobalTheory_T_exists_lineBundlePowSection_transport_pullbackIso
 -- name    : GlobalTheory.T.exists_lineBundlePowSection_transport_pullbackIso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T12:53:11.766097+00:00
 -- url     : https://prove2.me/theorems/94d53da2-880b-554c-90c5-188e4ee2c9c3

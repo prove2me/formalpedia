@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_c0.Thm_GlobalTheory_Mum_ExpandNonzero_sec_mem_basicOpen
 -- name    : GlobalTheory.Mum.ExpandNonzero.sec_mem_basicOpen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:53:53.842021+00:00
 -- url     : https://prove2.me/theorems/77c06a3a-2c1f-5ba6-8582-7050200a5fbb

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_a0.Thm_GlobalTheory_T_dividedPowerRowOperator_mem_dualWeylEndSubalgebra
 -- name    : GlobalTheory.T.dividedPowerRowOperator_mem_dualWeylEndSubalgebra
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T14:46:53.998468+00:00
 -- url     : https://prove2.me/theorems/6aa009e0-89a0-5a68-b583-5562ff656b9b

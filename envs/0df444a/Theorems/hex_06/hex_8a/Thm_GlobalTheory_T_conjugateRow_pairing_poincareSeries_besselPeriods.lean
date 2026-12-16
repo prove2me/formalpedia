@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_8a.Thm_GlobalTheory_T_conjugateRow_pairing_poincareSeries_besselPeriods
 -- name    : GlobalTheory.T.conjugateRow_pairing_poincareSeries_besselPeriods
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T09:49:21.933183+00:00
 -- url     : https://prove2.me/theorems/068a7c98-da01-5687-8b38-fb2ebc523e5d

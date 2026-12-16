@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_70.Thm_GlobalTheory_Mum_PullB_vanMod
 -- name    : GlobalTheory.Mum.PullB.vanMod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:24:55.667766+00:00
 -- url     : https://prove2.me/theorems/8e70e50e-8a69-5b99-bda2-a6ee6011bbcc

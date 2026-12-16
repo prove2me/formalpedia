@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_47.Thm_GlobalTheory_Mum_LBDesc_res_toZ_pullU
 -- name    : GlobalTheory.Mum.LBDesc.res_toZ_pullU
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:02:42.038798+00:00
 -- url     : https://prove2.me/theorems/1e472ceb-17a6-59cf-8392-3bc5e48505b7

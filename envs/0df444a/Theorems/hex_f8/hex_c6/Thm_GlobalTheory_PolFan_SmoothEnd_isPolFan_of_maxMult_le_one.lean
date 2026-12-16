@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_c6.Thm_GlobalTheory_PolFan_SmoothEnd_isPolFan_of_maxMult_le_one
 -- name    : GlobalTheory.PolFan.SmoothEnd.isPolFan_of_maxMult_le_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:08:51.58032+00:00
 -- url     : https://prove2.me/theorems/f8c6a4d8-456b-59f3-8179-e4d74a3901b7

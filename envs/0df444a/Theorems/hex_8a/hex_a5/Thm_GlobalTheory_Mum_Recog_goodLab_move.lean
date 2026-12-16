@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_a5.Thm_GlobalTheory_Mum_Recog_goodLab_move
 -- name    : GlobalTheory.Mum.Recog.goodLab_move
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:22:57.94395+00:00
 -- url     : https://prove2.me/theorems/8aa518fb-5a7b-530a-8c28-a548b2a29711

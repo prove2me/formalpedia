@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_79.Thm_ABC_erdos_woods_finitely_many_exceptions
 -- name    : ABC.erdos_woods_finitely_many_exceptions
--- status  : Open
+-- status  : Proved
 -- author  : @loader3229
 -- created : 2026-12-13T08:28:18.555738+00:00
 -- url     : https://prove2.me/theorems/b5797eba-3a0c-505c-9265-4b5cbcd10df8

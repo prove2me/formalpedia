@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_6e.Thm_GlobalTheory_TwistPlaceSplit_symplO_add_right
 -- name    : GlobalTheory.TwistPlaceSplit.symplO_add_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T17:36:28.742388+00:00
 -- url     : https://prove2.me/theorems/956ec8c1-2598-5d80-a329-7ddaef64a8a0

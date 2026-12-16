@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_45.Thm_GlobalTheory_Mum_CarriedCubeGen_secCarried_along
 -- name    : GlobalTheory.Mum.CarriedCubeGen.secCarried_along
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:25:04.707872+00:00
 -- url     : https://prove2.me/theorems/57459503-3d95-545b-87ae-93ddd4ee32d4

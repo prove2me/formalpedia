@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_ed.Thm_GlobalTheory_JacBridge_bridge
 -- name    : GlobalTheory.JacBridge.bridge
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T06:47:27.708025+00:00
 -- url     : https://prove2.me/theorems/31edb601-2325-5a32-885b-63110feb434d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_dd.Thm_GlobalTheory_Mum_TensData_cpt_zero
 -- name    : GlobalTheory.Mum.TensData.cpt_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:26:22.117553+00:00
 -- url     : https://prove2.me/theorems/eadd0963-244c-5fca-a449-0d37855cffab

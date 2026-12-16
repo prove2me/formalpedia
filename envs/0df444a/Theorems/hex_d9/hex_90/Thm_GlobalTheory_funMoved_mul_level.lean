@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_90.Thm_GlobalTheory_funMoved_mul_level
 -- name    : GlobalTheory.funMoved_mul_level
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T17:09:58.142764+00:00
 -- url     : https://prove2.me/theorems/d9908d41-3763-5259-b446-6ff9bf5ba8d0

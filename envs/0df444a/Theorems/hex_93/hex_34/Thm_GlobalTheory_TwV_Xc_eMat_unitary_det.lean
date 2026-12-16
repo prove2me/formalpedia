@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_34.Thm_GlobalTheory_TwV_Xc_eMat_unitary_det
 -- name    : GlobalTheory.TwV.Xc.eMat_unitary_det
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T14:23:31.274295+00:00
 -- url     : https://prove2.me/theorems/9334cc2b-bef8-57e2-bde5-7a644b5d8cba

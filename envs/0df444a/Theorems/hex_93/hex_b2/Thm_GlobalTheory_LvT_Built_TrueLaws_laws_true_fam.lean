@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_b2.Thm_GlobalTheory_LvT_Built_TrueLaws_laws_true_fam
 -- name    : GlobalTheory.LvT.Built.TrueLaws.laws_true_fam
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T08:48:21.693706+00:00
 -- url     : https://prove2.me/theorems/93b2a834-7282-5c82-ae25-22979e139ddb

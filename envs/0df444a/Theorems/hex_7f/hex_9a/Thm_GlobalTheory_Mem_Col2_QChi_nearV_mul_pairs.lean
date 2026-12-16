@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_9a.Thm_GlobalTheory_Mem_Col2_QChi_nearV_mul_pairs
 -- name    : GlobalTheory.Mem.Col2.QChi.nearV_mul_pairs
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T05:52:01.876958+00:00
 -- url     : https://prove2.me/theorems/7f9a7f7e-cad8-5527-bcb9-ada557fd54b1

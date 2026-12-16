@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_a2.Thm_GlobalTheory_Mum_GalSquares_exists_div
 -- name    : GlobalTheory.Mum.GalSquares.exists_div
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:56:18.095549+00:00
 -- url     : https://prove2.me/theorems/87a2be93-dd75-5249-b8d9-907f05eda3f8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_fe.Thm_P2M_GlobalTheory_QRed_sub__44ef9cd587a7
 -- name    : P2M_GlobalTheory_QRed_sub__44ef9cd587a7
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T17:52:34.291033+00:00
 -- url     : https://prove2.me/theorems/11fe09f1-93e7-56aa-97e6-e627d0df0c82

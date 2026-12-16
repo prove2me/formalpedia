@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_88.Thm_GlobalTheory_ConTwist_conAt_twist_big
 -- name    : GlobalTheory.ConTwist.conAt_twist_big
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T05:51:00.917641+00:00
 -- url     : https://prove2.me/theorems/ab884244-87fd-510c-86f8-878b3f0ceb86

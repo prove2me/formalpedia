@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_0b.Thm_GlobalTheory_DescNorm_descentDatum_of_additive
 -- name    : GlobalTheory.DescNorm.descentDatum_of_additive
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T11:26:42.225118+00:00
 -- url     : https://prove2.me/theorems/dd0bbba1-4f15-5584-9fbb-029e493beb1f

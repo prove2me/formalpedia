@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_8a.Thm_GlobalTheory_MovedSD_mem_globLat_move
 -- name    : GlobalTheory.MovedSD.mem_globLat_move
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:44:18.256038+00:00
 -- url     : https://prove2.me/theorems/ba8ae3cf-3cf4-5e13-b2f8-4c8801d71efa

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_81.Thm_GlobalTheory_ModelAbLocus_abLocus_eq_and_pol
 -- name    : GlobalTheory.ModelAbLocus.abLocus_eq_and_pol
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:07:07.030748+00:00
 -- url     : https://prove2.me/theorems/4d81c1a0-da84-55b1-8758-10fc234bdaf8

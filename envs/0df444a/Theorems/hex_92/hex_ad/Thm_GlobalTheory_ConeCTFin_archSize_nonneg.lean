@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_ad.Thm_GlobalTheory_ConeCTFin_archSize_nonneg
 -- name    : GlobalTheory.ConeCTFin.archSize_nonneg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:40:38.806611+00:00
 -- url     : https://prove2.me/theorems/92ad97d0-f53f-50f1-9360-fd501bc32665

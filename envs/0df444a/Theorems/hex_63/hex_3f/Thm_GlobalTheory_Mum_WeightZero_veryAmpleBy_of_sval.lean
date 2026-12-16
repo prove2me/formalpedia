@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_3f.Thm_GlobalTheory_Mum_WeightZero_veryAmpleBy_of_sval
 -- name    : GlobalTheory.Mum.WeightZero.veryAmpleBy_of_sval
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:42:38.172763+00:00
 -- url     : https://prove2.me/theorems/633f3713-b852-544c-87e2-e5be287dbf51

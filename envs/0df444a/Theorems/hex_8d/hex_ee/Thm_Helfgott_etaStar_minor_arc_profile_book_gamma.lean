@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_ee.Thm_Helfgott_etaStar_minor_arc_profile_book_gamma
 -- name    : Helfgott.etaStar_minor_arc_profile_book_gamma
--- status  : Open
+-- status  : Proved
 -- author  : @Barry_Wu
 -- created : 2026-12-16T02:24:50.045762+00:00
 -- url     : https://prove2.me/theorems/8deec47f-2a2d-52f5-9f0a-ef0bf8e342e6

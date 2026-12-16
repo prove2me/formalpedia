@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_f4.Thm_GlobalTheory_MonoBes_latV_eq_of_frame
 -- name    : GlobalTheory.MonoBes.latV_eq_of_frame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:26:35.629133+00:00
 -- url     : https://prove2.me/theorems/a3f4d51a-ae4d-59f6-bc5c-ec38f19f0010

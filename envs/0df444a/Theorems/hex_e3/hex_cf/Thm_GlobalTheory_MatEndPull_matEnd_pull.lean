@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_cf.Thm_GlobalTheory_MatEndPull_matEnd_pull
 -- name    : GlobalTheory.MatEndPull.matEnd_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:30:17.127478+00:00
 -- url     : https://prove2.me/theorems/e3cfbf95-2c73-5c74-ab9b-656d53200896

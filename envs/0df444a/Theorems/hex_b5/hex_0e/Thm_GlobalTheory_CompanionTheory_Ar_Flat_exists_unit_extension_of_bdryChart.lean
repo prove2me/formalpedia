@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_0e.Thm_GlobalTheory_CompanionTheory_Ar_Flat_exists_unit_extension_of_bdryChart
 -- name    : GlobalTheory.CompanionTheory.Ar.Flat.exists_unit_extension_of_bdryChart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T10:02:23.449093+00:00
 -- url     : https://prove2.me/theorems/b50ee6b3-bf52-5e1c-983a-e9deee1c504d

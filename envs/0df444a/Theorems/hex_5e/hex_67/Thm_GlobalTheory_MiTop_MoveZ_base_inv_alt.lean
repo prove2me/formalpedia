@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_67.Thm_GlobalTheory_MiTop_MoveZ_base_inv_alt
 -- name    : GlobalTheory.MiTop.MoveZ.base_inv_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:00:34.521495+00:00
 -- url     : https://prove2.me/theorems/5e67cbae-3803-559f-9133-3d1410f0b16e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_d7.Thm_GlobalTheory_Mum_PowData_ExpandPf_expand_sub
 -- name    : GlobalTheory.Mum.PowData.ExpandPf.expand_sub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:16:09.278384+00:00
 -- url     : https://prove2.me/theorems/54d7e411-a87c-52ed-b80c-fbb7ca021e7b

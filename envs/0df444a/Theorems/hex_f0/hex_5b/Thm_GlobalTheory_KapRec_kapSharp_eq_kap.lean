@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_5b.Thm_GlobalTheory_KapRec_kapSharp_eq_kap
 -- name    : GlobalTheory.KapRec.kapSharp_eq_kap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-08T03:11:19.690056+00:00
 -- url     : https://prove2.me/theorems/f05be738-a12e-5182-b867-58fdb8a959ba

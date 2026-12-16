@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_5a.Thm_GlobalTheory_TupChars_unitsHom_int
 -- name    : GlobalTheory.TupChars.unitsHom_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T17:14:22.216112+00:00
 -- url     : https://prove2.me/theorems/4e5ae72a-8bc0-5b06-a173-ac082914d798

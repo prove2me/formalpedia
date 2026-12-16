@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_b9.Thm_GlobalTheory_MemberLatFull_isLattice_latOf
 -- name    : GlobalTheory.MemberLatFull.isLattice_latOf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T15:48:12.309407+00:00
 -- url     : https://prove2.me/theorems/84b9c989-882a-5592-a665-b30e0fb72a50

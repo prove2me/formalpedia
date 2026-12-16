@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_86.Thm_GlobalTheory_MemDual_bc_prV_mem_UPts
 -- name    : GlobalTheory.MemDual.bc_prV_mem_UPts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T16:51:19.103341+00:00
 -- url     : https://prove2.me/theorems/1d86d570-05b8-5e2b-aec3-cd8e25cf44e4

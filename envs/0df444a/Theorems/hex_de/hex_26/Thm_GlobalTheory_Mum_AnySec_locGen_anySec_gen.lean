@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_26.Thm_GlobalTheory_Mum_AnySec_locGen_anySec_gen
 -- name    : GlobalTheory.Mum.AnySec.locGen_anySec_gen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:23:06.001002+00:00
 -- url     : https://prove2.me/theorems/de269f1c-af0b-5060-b11f-a1fec23b7f27

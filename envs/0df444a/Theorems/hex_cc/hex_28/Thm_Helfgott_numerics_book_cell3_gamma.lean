@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_28.Thm_Helfgott_numerics_book_cell3_gamma
 -- name    : Helfgott.numerics_book_cell3_gamma
--- status  : Open
+-- status  : Proved
 -- author  : @Barry_Wu
 -- created : 2026-12-16T02:35:34.524025+00:00
 -- url     : https://prove2.me/theorems/cc2822c3-e2f2-5007-9076-0ce4ff8b0cb1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_b6.Thm_GlobalTheory_T_galoisQuotient_affineOpen_spec_invariants
 -- name    : GlobalTheory.T.galoisQuotient_affineOpen_spec_invariants
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:20:04.439301+00:00
 -- url     : https://prove2.me/theorems/11b6d134-48c5-5ceb-99bc-ddd8da9605d0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_6d.Thm_Formalism_L2_KerInert_ScalM_mInv_fdOfCharts
 -- name    : Formalism.L2.KerInert.ScalM.mInv_fdOfCharts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:15:25.007039+00:00
 -- url     : https://prove2.me/theorems/ad6d5052-6d25-5ca3-a4bd-bc56f7f2c739

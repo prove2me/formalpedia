@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_16.Thm_GlobalTheory_RowTens_biThetaKernel_invariant_right
 -- name    : GlobalTheory.RowTens.biThetaKernel_invariant_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:49:32.730475+00:00
 -- url     : https://prove2.me/theorems/0e16e90c-cba0-5713-b356-0c368ae5ee56

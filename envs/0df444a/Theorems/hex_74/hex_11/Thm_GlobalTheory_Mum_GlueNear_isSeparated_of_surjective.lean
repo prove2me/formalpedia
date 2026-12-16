@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_11.Thm_GlobalTheory_Mum_GlueNear_isSeparated_of_surjective
 -- name    : GlobalTheory.Mum.GlueNear.isSeparated_of_surjective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:03:15.281507+00:00
 -- url     : https://prove2.me/theorems/74114549-934f-56ff-bfee-3755c2035691

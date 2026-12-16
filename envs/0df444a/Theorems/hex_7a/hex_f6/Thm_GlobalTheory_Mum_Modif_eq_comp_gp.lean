@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_f6.Thm_GlobalTheory_Mum_Modif_eq_comp_gp
 -- name    : GlobalTheory.Mum.Modif.eq_comp_gp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:11:15.908045+00:00
 -- url     : https://prove2.me/theorems/7af66b2c-0e55-51d9-89c4-d0515df5f52d

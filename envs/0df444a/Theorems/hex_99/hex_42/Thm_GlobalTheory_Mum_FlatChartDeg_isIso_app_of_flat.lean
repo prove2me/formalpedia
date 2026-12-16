@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_42.Thm_GlobalTheory_Mum_FlatChartDeg_isIso_app_of_flat
 -- name    : GlobalTheory.Mum.FlatChartDeg.isIso_app_of_flat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:02:01.058372+00:00
 -- url     : https://prove2.me/theorems/99428d80-c951-569f-adad-4635b9ed871c

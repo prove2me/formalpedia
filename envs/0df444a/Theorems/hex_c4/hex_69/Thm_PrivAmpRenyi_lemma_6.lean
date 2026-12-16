@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_69.Thm_PrivAmpRenyi_lemma_6
 -- name    : PrivAmpRenyi.lemma_6
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T05:09:42.897487+00:00
 -- url     : https://prove2.me/theorems/c469ab0b-a8d4-5a8a-b2f8-1f077b2b777e

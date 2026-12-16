@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_d5.Thm_GlobalTheory_BCT_twOrb_globFn_eq_finprod
 -- name    : GlobalTheory.BCT.twOrb_globFn_eq_finprod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T22:20:08.454457+00:00
 -- url     : https://prove2.me/theorems/2bd5e235-db05-5a7a-b4b4-abfd2424fb59

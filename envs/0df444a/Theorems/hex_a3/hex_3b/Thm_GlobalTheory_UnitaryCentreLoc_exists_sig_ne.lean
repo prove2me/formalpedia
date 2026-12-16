@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_3b.Thm_GlobalTheory_UnitaryCentreLoc_exists_sig_ne
 -- name    : GlobalTheory.UnitaryCentreLoc.exists_sig_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T17:25:31.180736+00:00
 -- url     : https://prove2.me/theorems/a33b4ae6-ed14-56eb-886a-b999b05e4977

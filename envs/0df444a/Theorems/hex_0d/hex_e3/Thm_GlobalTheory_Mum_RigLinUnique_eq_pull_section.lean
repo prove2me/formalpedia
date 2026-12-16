@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_e3.Thm_GlobalTheory_Mum_RigLinUnique_eq_pull_section
 -- name    : GlobalTheory.Mum.RigLinUnique.eq_pull_section
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:27:45.49755+00:00
 -- url     : https://prove2.me/theorems/0de39b1f-257d-58b5-b073-88013cba7471

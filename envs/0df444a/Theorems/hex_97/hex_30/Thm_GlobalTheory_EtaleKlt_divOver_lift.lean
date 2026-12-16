@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_30.Thm_GlobalTheory_EtaleKlt_divOver_lift
 -- name    : GlobalTheory.EtaleKlt.divOver_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T22:21:20.860539+00:00
 -- url     : https://prove2.me/theorems/9730f101-b00d-57d4-b152-7f233aa2a129

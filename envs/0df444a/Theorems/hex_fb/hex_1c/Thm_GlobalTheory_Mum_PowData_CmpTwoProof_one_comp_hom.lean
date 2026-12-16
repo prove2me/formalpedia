@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_1c.Thm_GlobalTheory_Mum_PowData_CmpTwoProof_one_comp_hom
 -- name    : GlobalTheory.Mum.PowData.CmpTwoProof.one_comp_hom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:13:47.648871+00:00
 -- url     : https://prove2.me/theorems/fb1c5aa6-d16a-5b92-a6fa-080165b7043b

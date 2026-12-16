@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_2c.Thm_GlobalTheory_Mum_RigCubCarry_surjective_appTop_tripleProduct_uniformisedGroup
 -- name    : GlobalTheory.Mum.RigCubCarry.surjective_appTop_tripleProduct_uniformisedGroup
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:19:12.35604+00:00
 -- url     : https://prove2.me/theorems/b22c34c7-491a-56fc-ad75-01d6d823156b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_46.Thm_GlobalTheory_Mum_TensTor_Vonto_exists_gt_over
 -- name    : GlobalTheory.Mum.TensTor.Vonto.exists_gt_over
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:30:24.085139+00:00
 -- url     : https://prove2.me/theorems/1f46fd14-6cb8-5887-8a05-e74e2f18b53f

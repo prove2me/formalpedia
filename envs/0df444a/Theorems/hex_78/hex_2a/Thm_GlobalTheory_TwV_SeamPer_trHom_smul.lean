@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_2a.Thm_GlobalTheory_TwV_SeamPer_trHom_smul
 -- name    : GlobalTheory.TwV.SeamPer.trHom_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T17:05:52.127044+00:00
 -- url     : https://prove2.me/theorems/782a2e05-be8f-5352-96f8-f03fb5921064

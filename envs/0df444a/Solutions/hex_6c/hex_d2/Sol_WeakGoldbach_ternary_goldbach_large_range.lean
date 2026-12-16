@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for WeakGoldbach.ternary_goldbach_large_range
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @Eyal1990
 -- created : 2026-09-25T14:25:31.898956+00:00
 -- url     : https://prove2.me/submissions/030a3c52-faa4-4e54-97d4-73e2e20d876b
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Theorems.hex_5e.hex_d6.Thm_WeakGoldbach_ternary_goldbach_primes_large_range
 import Mathlib

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_c0.Thm_GlobalTheory_TwV_levSrc_localData
 -- name    : GlobalTheory.TwV.levSrc_localData
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T17:04:07.625628+00:00
 -- url     : https://prove2.me/theorems/30c050c2-a667-5af1-88f0-805290bb5f07

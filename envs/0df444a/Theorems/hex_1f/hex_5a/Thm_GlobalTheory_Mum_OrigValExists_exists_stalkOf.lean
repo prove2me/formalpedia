@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_5a.Thm_GlobalTheory_Mum_OrigValExists_exists_stalkOf
 -- name    : GlobalTheory.Mum.OrigValExists.exists_stalkOf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:14:04.210485+00:00
 -- url     : https://prove2.me/theorems/1f5ac237-0472-5aff-a82a-ae8950e02a68

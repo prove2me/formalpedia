@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_83.Thm_GlobalTheory_Mum_Two_prod_unit_hom
 -- name    : GlobalTheory.Mum.Two.prod_unit_hom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:37:45.581489+00:00
 -- url     : https://prove2.me/theorems/47839592-a35c-58fb-b5ca-73d7a0aa8c00

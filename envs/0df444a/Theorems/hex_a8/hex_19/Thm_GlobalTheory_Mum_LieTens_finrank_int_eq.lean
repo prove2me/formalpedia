@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_19.Thm_GlobalTheory_Mum_LieTens_finrank_int_eq
 -- name    : GlobalTheory.Mum.LieTens.finrank_int_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:11:33.13274+00:00
 -- url     : https://prove2.me/theorems/a8195217-70b9-5b52-a1a2-99cd3a8cc6eb

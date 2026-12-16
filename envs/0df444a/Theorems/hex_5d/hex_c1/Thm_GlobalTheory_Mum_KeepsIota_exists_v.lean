@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_c1.Thm_GlobalTheory_Mum_KeepsIota_exists_v
 -- name    : GlobalTheory.Mum.KeepsIota.exists_v
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:03:15.466979+00:00
 -- url     : https://prove2.me/theorems/5dc165e0-bf48-5e8e-b30b-750dbee2b8e9

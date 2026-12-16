@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_4a.Thm_GlobalTheory_DescSymm_lbIso_swap
 -- name    : GlobalTheory.DescSymm.lbIso_swap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:10:38.00678+00:00
 -- url     : https://prove2.me/theorems/894a4de8-4a20-564a-afec-5fd24dc47f0c

@@ -63577,16 +63577,16 @@
 {"parent": "GlobalTheory.ThK.EulerUnr.integral_map_prod_snd_of_prob", "child": "GlobalTheory.RestrMeas.IsHaarProd.map", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ThK.EulerUnr.integral_map_prod_snd_of_prob", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_LocalUnitaryIntegralIdelesFactor", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ThK.EulerUnr.integral_map_prod_snd_of_prob", "child": "Formalism.GradedWeylDivisibility.CoeffHom.prod", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.IntCuspLat.latFull", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsSmulNonnegOfShortRule", "via": ["statement"]}
-{"parent": "GlobalTheory.IntCuspLat.latFull", "child": "Formalism_LocalToGlobal_ProjectiveLattices_FreeBridge", "via": ["statement"]}
-{"parent": "GlobalTheory.IntCuspLat.latFull", "child": "Formalism_LocalToGlobal_ProjectiveLattices_CuspMulOf", "via": ["statement"]}
-{"parent": "GlobalTheory.IntCuspLat.latFull", "child": "Development_AbelianVarietyTheory_Proofs_SiegelThetaTransformation_CuspFormsVanishingOffFramesLeSpanShortTheta", "via": ["statement"]}
-{"parent": "GlobalTheory.IntCuspLat.latFull", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_FgLatOfOfLowerBound", "via": ["statement"]}
-{"parent": "GlobalTheory.IntCuspLat.latFull", "child": "Formalism_LocalToGlobal_IndefiniteReal_FWExist", "via": ["statement"]}
-{"parent": "GlobalTheory.IntCuspLat.latFull", "child": "Development_AbelianVarietyTheory_Proofs_SiegelThetaTransformation_UnfoldingConstantTermsAgreeAtGoodEmbeddings", "via": ["statement"]}
-{"parent": "GlobalTheory.IntCuspLat.latFull", "child": "Development_AbelianVarietyTheory_Proofs_SiegelThetaTransformation_CuspFormsLeSpanShortThetaSeries", "via": ["statement"]}
-{"parent": "GlobalTheory.IntCuspLat.latFull", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsSmulNonnegOfSpan", "via": ["statement"]}
-{"parent": "GlobalTheory.IntCuspLat.latFull", "child": "Development_AbelianVarietyTheory_Proofs_CuspFormEvaluations_EmbeddingsDifferOnInteger", "via": ["statement"]}
+{"parent": "GlobalTheory.IntCuspLat.latFull", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsSmulNonnegOfShortRule", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.IntCuspLat.latFull", "child": "Formalism_LocalToGlobal_ProjectiveLattices_FreeBridge", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.IntCuspLat.latFull", "child": "Formalism_LocalToGlobal_ProjectiveLattices_CuspMulOf", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.IntCuspLat.latFull", "child": "Development_AbelianVarietyTheory_Proofs_SiegelThetaTransformation_CuspFormsVanishingOffFramesLeSpanShortTheta", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.IntCuspLat.latFull", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_FgLatOfOfLowerBound", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.IntCuspLat.latFull", "child": "Formalism_LocalToGlobal_IndefiniteReal_FWExist", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.IntCuspLat.latFull", "child": "Development_AbelianVarietyTheory_Proofs_SiegelThetaTransformation_UnfoldingConstantTermsAgreeAtGoodEmbeddings", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.IntCuspLat.latFull", "child": "Development_AbelianVarietyTheory_Proofs_SiegelThetaTransformation_CuspFormsLeSpanShortThetaSeries", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.IntCuspLat.latFull", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsSmulNonnegOfSpan", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.IntCuspLat.latFull", "child": "Development_AbelianVarietyTheory_Proofs_CuspFormEvaluations_EmbeddingsDifferOnInteger", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.BKGal.JumpConst.galOD_iHat_C", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_CoeffDeRhamPlusActionConstantsGaloisComm", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.BKGal.JumpConst.galOD_iHat_C", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_ZAEqAlgebraMapPt", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.BKGal.JumpConst.galOD_iHat_C", "child": "Development_AbelianVarietyTheory_CrystallinePeriods_RingBasics", "via": ["solution", "statement"]}

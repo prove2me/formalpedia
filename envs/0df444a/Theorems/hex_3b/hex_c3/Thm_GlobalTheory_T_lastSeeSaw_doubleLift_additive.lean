@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_c3.Thm_GlobalTheory_T_lastSeeSaw_doubleLift_additive
 -- name    : GlobalTheory.T.lastSeeSaw_doubleLift_additive
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T14:49:06.510139+00:00
 -- url     : https://prove2.me/theorems/3bc3e718-d3bb-59bc-9462-c7e112a85977

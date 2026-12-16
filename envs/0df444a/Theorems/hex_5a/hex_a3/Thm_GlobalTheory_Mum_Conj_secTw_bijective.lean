@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_a3.Thm_GlobalTheory_Mum_Conj_secTw_bijective
 -- name    : GlobalTheory.Mum.Conj.secTw_bijective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:37:39.357792+00:00
 -- url     : https://prove2.me/theorems/5aa304da-bf5a-5059-ae6f-ee2a08b90ee2

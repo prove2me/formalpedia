@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_83.Thm_GlobalTheory_ThetaFacCompl_eq_zero_of_ae_restrict_fd
 -- name    : GlobalTheory.ThetaFacCompl.eq_zero_of_ae_restrict_fd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:44:13.230485+00:00
 -- url     : https://prove2.me/theorems/2b834413-5b24-5c44-b6ee-d41cea63146c

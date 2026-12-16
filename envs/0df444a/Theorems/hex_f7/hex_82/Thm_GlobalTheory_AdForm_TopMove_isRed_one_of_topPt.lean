@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_82.Thm_GlobalTheory_AdForm_TopMove_isRed_one_of_topPt
 -- name    : GlobalTheory.AdForm.TopMove.isRed_one_of_topPt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:17:58.040266+00:00
 -- url     : https://prove2.me/theorems/f782f975-4bc1-5bb3-813f-d4f9f707fb5b

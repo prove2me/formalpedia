@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_0d.Thm_GlobalTheory_LKGeo_MultScale_isIntAf_mul
 -- name    : GlobalTheory.LKGeo.MultScale.isIntAf_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:43:32.918511+00:00
 -- url     : https://prove2.me/theorems/c40d5320-feed-51a2-aa92-d6b8867e46d0

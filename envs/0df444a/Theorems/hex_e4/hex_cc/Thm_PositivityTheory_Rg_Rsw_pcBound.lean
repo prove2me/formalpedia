@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_cc.Thm_PositivityTheory_Rg_Rsw_pcBound
 -- name    : PositivityTheory.Rg.Rsw.pcBound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:41:04.11192+00:00
 -- url     : https://prove2.me/theorems/e4cc1e18-ab0b-51a6-863f-1168811c0c2e

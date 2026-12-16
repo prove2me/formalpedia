@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_ce.Thm_GlobalTheory_Mum_SecEmb_ThetaPt_exists_closedFibre_pt
 -- name    : GlobalTheory.Mum.SecEmb.ThetaPt.exists_closedFibre_pt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:28:48.989146+00:00
 -- url     : https://prove2.me/theorems/0eced433-f627-57bc-980e-8d1e3035fc6e

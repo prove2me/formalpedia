@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_93.Thm_GlobalTheory_Mum_InvFun_affine_inv
 -- name    : GlobalTheory.Mum.InvFun.affine_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:27:48.003457+00:00
 -- url     : https://prove2.me/theorems/259382c1-2430-58fa-8cb6-9dd2856c2fb4

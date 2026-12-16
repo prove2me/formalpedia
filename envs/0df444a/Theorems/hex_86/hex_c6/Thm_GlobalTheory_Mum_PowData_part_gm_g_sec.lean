@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_c6.Thm_GlobalTheory_Mum_PowData_part_gm_g_sec
 -- name    : GlobalTheory.Mum.PowData.part_gm_g_sec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:14:27.440584+00:00
 -- url     : https://prove2.me/theorems/86c67f07-c158-5115-9645-c48021405787

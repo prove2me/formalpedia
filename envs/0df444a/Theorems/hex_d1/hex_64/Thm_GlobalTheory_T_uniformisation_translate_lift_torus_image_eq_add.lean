@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_64.Thm_GlobalTheory_T_uniformisation_translate_lift_torus_image_eq_add
 -- name    : GlobalTheory.T.uniformisation_translate_lift_torus_image_eq_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-14T06:05:21.829313+00:00
 -- url     : https://prove2.me/theorems/d164991d-f6c4-5e66-b1ac-844135e2867e

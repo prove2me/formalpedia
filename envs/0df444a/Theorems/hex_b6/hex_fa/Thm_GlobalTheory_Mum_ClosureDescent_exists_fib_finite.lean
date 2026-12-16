@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_fa.Thm_GlobalTheory_Mum_ClosureDescent_exists_fib_finite
 -- name    : GlobalTheory.Mum.ClosureDescent.exists_fib_finite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:30:59.613715+00:00
 -- url     : https://prove2.me/theorems/b6fa348c-f951-50ba-82d4-e140b780945f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_21.Thm_GlobalTheory_TwInputs_inputs_of_sides
 -- name    : GlobalTheory.TwInputs.inputs_of_sides
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T12:02:49.05103+00:00
 -- url     : https://prove2.me/theorems/8321abde-b3ac-5177-8ae0-2db6bc562934

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_5a.Thm_PositivityTheory_PfWsf_Hand_TupleUntupling_starN_hermE
 -- name    : PositivityTheory.PfWsf.Hand.TupleUntupling.starN_hermE
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T15:15:21.81415+00:00
 -- url     : https://prove2.me/theorems/5b5a439e-1779-5a3f-9300-d092b8e4643c

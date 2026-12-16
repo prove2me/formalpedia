@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_b4.Thm_GlobalTheory_LevPrimeMid_comb_zero
 -- name    : GlobalTheory.LevPrimeMid.comb_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:15:48.662366+00:00
 -- url     : https://prove2.me/theorems/2ab4d5cb-6bfb-5a6f-8a20-439a6b1b95a3

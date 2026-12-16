@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_42.Thm_GlobalTheory_Mum_GenericRatio_exists_complete_point
 -- name    : GlobalTheory.Mum.GenericRatio.exists_complete_point
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:05:15.383827+00:00
 -- url     : https://prove2.me/theorems/34420472-640c-55e9-a931-569310ae7da0

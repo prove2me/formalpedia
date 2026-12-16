@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_ad.Thm_PositivityTheory_Rg_Rsw_L_LPartFT_cT_PmT
 -- name    : PositivityTheory.Rg.Rsw.L.LPartFT.cT_PmT
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T14:58:47.817859+00:00
 -- url     : https://prove2.me/theorems/c6ad7bd0-a1d2-51fd-ae16-79c2db6d1a6f

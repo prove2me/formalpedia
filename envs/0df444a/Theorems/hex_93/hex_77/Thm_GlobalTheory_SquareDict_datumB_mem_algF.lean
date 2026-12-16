@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_77.Thm_GlobalTheory_SquareDict_datumB_mem_algF
 -- name    : GlobalTheory.SquareDict.datumB_mem_algF
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T09:21:46.216016+00:00
 -- url     : https://prove2.me/theorems/937762f7-ee82-5cf2-9ffa-5d7f1277c251

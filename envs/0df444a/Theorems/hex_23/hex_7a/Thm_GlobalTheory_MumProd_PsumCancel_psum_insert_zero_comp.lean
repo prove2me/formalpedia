@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_7a.Thm_GlobalTheory_MumProd_PsumCancel_psum_insert_zero_comp
 -- name    : GlobalTheory.MumProd.PsumCancel.psum_insert_zero_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:02:11.022746+00:00
 -- url     : https://prove2.me/theorems/237ac586-faa1-5c16-981c-54ae58eaed14

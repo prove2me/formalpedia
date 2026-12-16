@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_2b.Thm_GlobalTheory_T_appTop_bijective_and_surjective_normalDomain
 -- name    : GlobalTheory.T.appTop_bijective_and_surjective_normalDomain
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:42:54.991638+00:00
 -- url     : https://prove2.me/theorems/492b55f2-ed41-5711-b0ce-9bfb7c45298b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_85.Thm_GlobalTheory_Mum_SecEmb_ThetaPt_isLocalHom_of_finite
 -- name    : GlobalTheory.Mum.SecEmb.ThetaPt.isLocalHom_of_finite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:27:41.19348+00:00
 -- url     : https://prove2.me/theorems/1d85511c-b2b3-59f9-9c32-e95c5a065f0e

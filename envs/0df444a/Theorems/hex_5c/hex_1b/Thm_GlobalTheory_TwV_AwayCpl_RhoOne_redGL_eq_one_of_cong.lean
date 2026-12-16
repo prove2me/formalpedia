@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_1b.Thm_GlobalTheory_TwV_AwayCpl_RhoOne_redGL_eq_one_of_cong
 -- name    : GlobalTheory.TwV.AwayCpl.RhoOne.redGL_eq_one_of_cong
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T17:10:57.14994+00:00
 -- url     : https://prove2.me/theorems/5c1b5967-d760-5134-85e1-ebda0ba7d663

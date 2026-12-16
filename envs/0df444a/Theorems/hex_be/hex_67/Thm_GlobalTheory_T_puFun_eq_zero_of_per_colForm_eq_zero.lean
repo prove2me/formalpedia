@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_67.Thm_GlobalTheory_T_puFun_eq_zero_of_per_colForm_eq_zero
 -- name    : GlobalTheory.T.puFun_eq_zero_of_per_colForm_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T13:53:37.942419+00:00
 -- url     : https://prove2.me/theorems/be67e852-b7f2-567f-9546-677e322196db

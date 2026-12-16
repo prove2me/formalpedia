@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_d2.Thm_GlobalTheory_Mum_TwoFac_formEq_cancel
 -- name    : GlobalTheory.Mum.TwoFac.formEq_cancel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:40:16.710984+00:00
 -- url     : https://prove2.me/theorems/e6d25ec5-d286-5a6f-8290-280a8c5d6d3f

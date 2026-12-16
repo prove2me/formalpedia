@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_e4.Thm_Helfgott_ghatYbook_mono_level_book_gamma
 -- name    : Helfgott.ghatYbook_mono_level_book_gamma
--- status  : Open
+-- status  : Proved
 -- author  : @Barry_Wu
 -- created : 2026-12-16T02:23:03.789135+00:00
 -- url     : https://prove2.me/theorems/88e4b651-b32e-58c9-bdfc-64260686a808

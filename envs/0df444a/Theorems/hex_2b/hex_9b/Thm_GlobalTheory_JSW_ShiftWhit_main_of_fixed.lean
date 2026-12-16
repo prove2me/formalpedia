@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_9b.Thm_GlobalTheory_JSW_ShiftWhit_main_of_fixed
 -- name    : GlobalTheory.JSW.ShiftWhit.main_of_fixed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T05:48:13.318039+00:00
 -- url     : https://prove2.me/theorems/2b9bac0c-da3c-5914-b718-d7beb5e38efd

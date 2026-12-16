@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_dd.Thm_P2M_GlobalTheory_EtaleRestrict_etale_eval__res_eee69947396c
 -- name    : P2M_GlobalTheory_EtaleRestrict_etale_eval__res_eee69947396c
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T17:09:46.962601+00:00
 -- url     : https://prove2.me/theorems/b8dd7082-c548-56a0-bbd6-7a5f03ad8167

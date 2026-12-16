@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_f5.Thm_GlobalTheory_CovTop_MeasLow_one_le_abs_dimAt_mul
 -- name    : GlobalTheory.CovTop.MeasLow.one_le_abs_dimAt_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:13:06.752758+00:00
 -- url     : https://prove2.me/theorems/abf51460-b6c4-5832-b520-3ceec985a48a

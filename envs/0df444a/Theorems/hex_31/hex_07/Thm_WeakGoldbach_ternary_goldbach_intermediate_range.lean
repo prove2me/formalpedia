@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_07.Thm_WeakGoldbach_ternary_goldbach_intermediate_range
 -- name    : WeakGoldbach.ternary_goldbach_intermediate_range
--- status  : Open
+-- status  : Proved
 -- author  : @Eyal1990
 -- created : 2026-09-25T13:53:52.847674+00:00
 -- url     : https://prove2.me/theorems/310750a3-8383-4482-98da-c5c32cbb71a4

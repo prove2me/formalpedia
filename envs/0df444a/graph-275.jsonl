@@ -1600,9 +1600,9 @@
 {"parent": "GlobalTheory.FlatPlace.alg_e", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_BesselFrameOfGridLatticeLargeDepth", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.FlatPlace.alg_e", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ValuationLeOneOfMem", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.FlatPlace.alg_e", "child": "GlobalTheory.LocalData.isLocalField", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Fan.exists_nat_comb_of_toReal_mem_rcone", "child": "CompanionTheory_SpectralGeometry_CountingDefinitions_VoronoiMeans_VorFunEvalEqFineMean", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Fan.exists_nat_comb_of_toReal_mem_rcone", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_MinkowskiWeylOrthantConeIntegralConstraints", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Fan.exists_nat_comb_of_toReal_mem_rcone", "child": "CompanionTheory_SpectralGeometry_LocalGlobalProofs_ConvexCones_ExistsNatCombOfToRealMemRcone", "via": ["statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Fan.exists_nat_comb_of_toReal_mem_rcone", "child": "CompanionTheory_SpectralGeometry_CountingDefinitions_VoronoiMeans_VorFunEvalEqFineMean", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Fan.exists_nat_comb_of_toReal_mem_rcone", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_MinkowskiWeylOrthantConeIntegralConstraints", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Fan.exists_nat_comb_of_toReal_mem_rcone", "child": "CompanionTheory_SpectralGeometry_LocalGlobalProofs_ConvexCones_ExistsNatCombOfToRealMemRcone", "via": ["solution", "statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_SpreadRegularDivLocalEquationsProperFibreStatement", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_SpreadRegularDivLocalEquationsProperFibre", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_SpreadRegularDivLocalEquationsProperFibreStatement", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_NonUnitAt", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsBasicOpenBetweenFinsetAndOpenStatement", "child": "Development_AbelianVarietyTheory_Definitions_Degenerations_AdmissibleBaseOfCompleteDvr", "via": ["statement"]}

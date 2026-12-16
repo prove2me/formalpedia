@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_8e.Thm_GlobalTheory_CompanionTheory_BZPsiPG_FibOnto_exists_latt_nhds
 -- name    : GlobalTheory.CompanionTheory.BZPsiPG.FibOnto.exists_latt_nhds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:51:07.315203+00:00
 -- url     : https://prove2.me/theorems/208ef31f-6e13-5807-be07-ef416a552e80

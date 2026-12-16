@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_4a.Thm_P2M_GlobalTheory_LatExpand_toEAf_incA__49bf4b2b5bc6
 -- name    : P2M_GlobalTheory_LatExpand_toEAf_incA__49bf4b2b5bc6
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T17:11:40.503886+00:00
 -- url     : https://prove2.me/theorems/5a4ad3b8-f492-524c-877a-b68d5383ea3b

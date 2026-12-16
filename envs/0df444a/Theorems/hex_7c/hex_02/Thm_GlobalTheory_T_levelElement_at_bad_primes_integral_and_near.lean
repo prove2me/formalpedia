@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_02.Thm_GlobalTheory_T_levelElement_at_bad_primes_integral_and_near
 -- name    : GlobalTheory.T.levelElement_at_bad_primes_integral_and_near
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T17:56:54.821243+00:00
 -- url     : https://prove2.me/theorems/7c02267b-e132-5fde-a05f-b180b75b371e

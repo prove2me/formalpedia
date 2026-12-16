@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_af.Thm_GlobalTheory_AV_AbVar_frob_tate
 -- name    : GlobalTheory.AV.AbVar.frob_tate
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:42:51.016902+00:00
 -- url     : https://prove2.me/theorems/3aaf68f8-88a7-52de-89a1-36cd41dd03b1

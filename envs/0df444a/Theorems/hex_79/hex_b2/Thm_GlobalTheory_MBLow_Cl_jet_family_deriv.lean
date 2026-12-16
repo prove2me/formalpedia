@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_b2.Thm_GlobalTheory_MBLow_Cl_jet_family_deriv
 -- name    : GlobalTheory.MBLow.Cl.jet_family_deriv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T10:16:13.413086+00:00
 -- url     : https://prove2.me/theorems/79b24206-5105-5483-8378-a339108b4215

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_c6.Thm_GlobalTheory_Mum_ScaleEqv_eqv_scale
 -- name    : GlobalTheory.Mum.ScaleEqv.eqv_scale
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:28:34.146964+00:00
 -- url     : https://prove2.me/theorems/7bc6f078-af3d-58e1-83ca-ee080314cdc5

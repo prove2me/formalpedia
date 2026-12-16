@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_17.Thm_GlobalTheory_Mum_FactorAdd_cube
 -- name    : GlobalTheory.Mum.FactorAdd.cube
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:53:50.029489+00:00
 -- url     : https://prove2.me/theorems/1c1788be-10d3-522e-8aae-009f473cec94

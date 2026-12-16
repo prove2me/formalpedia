@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_58.Thm_GlobalTheory_BalancedPointPf_balancedPoint
 -- name    : GlobalTheory.BalancedPointPf.balancedPoint
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T11:38:13.213676+00:00
 -- url     : https://prove2.me/theorems/fb586f58-0678-5928-9106-4126ff280814

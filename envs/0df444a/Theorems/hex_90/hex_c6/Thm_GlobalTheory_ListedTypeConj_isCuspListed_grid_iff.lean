@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_c6.Thm_GlobalTheory_ListedTypeConj_isCuspListed_grid_iff
 -- name    : GlobalTheory.ListedTypeConj.isCuspListed_grid_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T05:43:24.43871+00:00
 -- url     : https://prove2.me/theorems/90c632d1-587c-53b9-b3e1-8e7dc2a9ec08

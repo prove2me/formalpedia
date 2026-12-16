@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_2c.Thm_GlobalTheory_Mum_TorusCubTriv_exists_cubTriv
 -- name    : GlobalTheory.Mum.TorusCubTriv.exists_cubTriv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:38:12.062283+00:00
 -- url     : https://prove2.me/theorems/392cd399-9277-5579-954a-77c6ed5fa473

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_42.Thm_GlobalTheory_Mum_SecBZeroBpf_mem_basicOpen_of_isUnit
 -- name    : GlobalTheory.Mum.SecBZeroBpf.mem_basicOpen_of_isUnit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:28:50.852931+00:00
 -- url     : https://prove2.me/theorems/f442498c-b6ff-5496-99a7-32fb50a8a618

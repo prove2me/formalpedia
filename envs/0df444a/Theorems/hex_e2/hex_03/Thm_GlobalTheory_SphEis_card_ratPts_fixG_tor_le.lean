@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_03.Thm_GlobalTheory_SphEis_card_ratPts_fixG_tor_le
 -- name    : GlobalTheory.SphEis.card_ratPts_fixG_tor_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T10:12:12.158514+00:00
 -- url     : https://prove2.me/theorems/e203424f-5de9-5c60-9a6e-87db93777eb2

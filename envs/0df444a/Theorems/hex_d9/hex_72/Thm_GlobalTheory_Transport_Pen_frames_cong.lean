@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_72.Thm_GlobalTheory_Transport_Pen_frames_cong
 -- name    : GlobalTheory.Transport.Pen.frames_cong
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T14:01:51.191485+00:00
 -- url     : https://prove2.me/theorems/d972e371-0d36-5cff-87e6-8f1e535693f2

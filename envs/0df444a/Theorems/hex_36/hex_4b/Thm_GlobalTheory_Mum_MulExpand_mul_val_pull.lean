@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_4b.Thm_GlobalTheory_Mum_MulExpand_mul_val_pull
 -- name    : GlobalTheory.Mum.MulExpand.mul_val_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:11:18.744565+00:00
 -- url     : https://prove2.me/theorems/364b8cdd-8fc8-5250-b767-ef12d6428392

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_4b.Thm_GlobalTheory_FrameAway_intAtA_of_prV
 -- name    : GlobalTheory.FrameAway.intAtA_of_prV
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T06:26:43.231+00:00
 -- url     : https://prove2.me/theorems/954bd265-6469-501c-b273-cde487b7e4fe

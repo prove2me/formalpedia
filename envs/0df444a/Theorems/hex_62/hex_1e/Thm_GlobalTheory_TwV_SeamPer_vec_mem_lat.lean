@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_1e.Thm_GlobalTheory_TwV_SeamPer_vec_mem_lat
 -- name    : GlobalTheory.TwV.SeamPer.vec_mem_lat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T17:06:52.613261+00:00
 -- url     : https://prove2.me/theorems/621ee64a-876b-5eb5-9b9c-1cb7fcbf3a82

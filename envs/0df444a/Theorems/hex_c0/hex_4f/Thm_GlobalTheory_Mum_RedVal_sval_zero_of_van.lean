@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_4f.Thm_GlobalTheory_Mum_RedVal_sval_zero_of_van
 -- name    : GlobalTheory.Mum.RedVal.sval_zero_of_van
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:17:45.283554+00:00
 -- url     : https://prove2.me/theorems/c04f4932-c9b0-5483-910c-ad5eea102178

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_fa.Thm_P2M_PositivityTheory_Rg_Rsw_L_LPartFT_compl_c__910ee39f6d53
 -- name    : P2M_PositivityTheory_Rg_Rsw_L_LPartFT_compl_c__910ee39f6d53
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T17:04:54.067251+00:00
 -- url     : https://prove2.me/theorems/e2fa352e-0fa7-5f50-996e-89e6472cdf11

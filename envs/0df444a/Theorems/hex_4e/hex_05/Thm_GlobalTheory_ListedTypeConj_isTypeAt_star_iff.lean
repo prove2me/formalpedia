@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_05.Thm_GlobalTheory_ListedTypeConj_isTypeAt_star_iff
 -- name    : GlobalTheory.ListedTypeConj.isTypeAt_star_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T05:38:01.124883+00:00
 -- url     : https://prove2.me/theorems/4e05ac6c-b6c8-5a44-8def-13e872df596c

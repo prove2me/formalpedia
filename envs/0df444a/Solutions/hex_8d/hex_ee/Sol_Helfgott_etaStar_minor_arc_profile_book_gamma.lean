@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for Helfgott.etaStar_minor_arc_profile_book_gamma
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @Barry_Wu
 -- created : 2026-12-16T02:37:51.643863+00:00
 -- url     : https://prove2.me/submissions/715dce82-51b1-49da-acf3-91986dd6613e
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Mathlib
 import Definitions.hex_d8.hex_f2.Def_Helfgott_ArcCounting

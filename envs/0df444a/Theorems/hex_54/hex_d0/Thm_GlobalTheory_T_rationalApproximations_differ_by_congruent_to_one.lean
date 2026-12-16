@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_d0.Thm_GlobalTheory_T_rationalApproximations_differ_by_congruent_to_one
 -- name    : GlobalTheory.T.rationalApproximations_differ_by_congruent_to_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T17:13:59.140597+00:00
 -- url     : https://prove2.me/theorems/54d053d0-5229-518b-8416-84a2f5932a0f

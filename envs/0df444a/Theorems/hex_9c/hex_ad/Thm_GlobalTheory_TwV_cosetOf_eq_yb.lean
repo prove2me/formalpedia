@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_ad.Thm_GlobalTheory_TwV_cosetOf_eq_yb
 -- name    : GlobalTheory.TwV.cosetOf_eq_yb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T17:09:18.257351+00:00
 -- url     : https://prove2.me/theorems/9cad39f8-f5e9-5107-9650-50badb82dc50

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_4b.Thm_GlobalTheory_WtCont_finite_continuous_wtOp
 -- name    : GlobalTheory.WtCont.finite_continuous_wtOp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T11:03:40.404902+00:00
 -- url     : https://prove2.me/theorems/eb4be7fe-65f3-566a-bd4c-e4076cdf78c5

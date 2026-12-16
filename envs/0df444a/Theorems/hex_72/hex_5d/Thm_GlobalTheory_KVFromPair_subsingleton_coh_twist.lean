@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_5d.Thm_GlobalTheory_KVFromPair_subsingleton_coh_twist
 -- name    : GlobalTheory.KVFromPair.subsingleton_coh_twist
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-11T06:52:40.632531+00:00
 -- url     : https://prove2.me/theorems/725df44a-e2df-58f8-9e63-38bfc2bb70be

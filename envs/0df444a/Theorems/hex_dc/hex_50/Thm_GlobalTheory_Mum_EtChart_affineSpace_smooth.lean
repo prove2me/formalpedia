@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_50.Thm_GlobalTheory_Mum_EtChart_affineSpace_smooth
 -- name    : GlobalTheory.Mum.EtChart.affineSpace_smooth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:39:45.415178+00:00
 -- url     : https://prove2.me/theorems/dc50b010-0ec3-544f-af26-bb347df15a6e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_18.Thm_GlobalTheory_Mum_FibBC_pullback_map_fst
 -- name    : GlobalTheory.Mum.FibBC.pullback_map_fst
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:54:44.692964+00:00
 -- url     : https://prove2.me/theorems/7718af22-2ec1-5574-b66d-da7968b62ff3

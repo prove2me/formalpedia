@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_c8.Thm_GlobalTheory_RSnmUnf_padNat_zero
 -- name    : GlobalTheory.RSnmUnf.padNat_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:44:30.946189+00:00
 -- url     : https://prove2.me/theorems/08c83b18-c52d-5f67-a778-2a6573a6b03f

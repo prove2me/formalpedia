@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_10.Thm_GlobalTheory_T_siegelDomain_lowerBlock_eq_zero_of_large_gap
 -- name    : GlobalTheory.T.siegelDomain_lowerBlock_eq_zero_of_large_gap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:59:13.43772+00:00
 -- url     : https://prove2.me/theorems/1f10d1a6-369c-5e83-b383-9091902e461e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_bb.Thm_GlobalTheory_Core_Mi_MemMatch_generator_mem_K_two
 -- name    : GlobalTheory.Core.Mi.MemMatch.generator_mem_K_two
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T15:30:56.729667+00:00
 -- url     : https://prove2.me/theorems/4fbbc12d-fb79-5473-8ff0-81f5463c8baf

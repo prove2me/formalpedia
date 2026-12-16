@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_6f.Thm_GlobalTheory_Mum_TensTor_PsiVal_psi_stk
 -- name    : GlobalTheory.Mum.TensTor.PsiVal.psi_stk
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:27:32.572143+00:00
 -- url     : https://prove2.me/theorems/a36f2650-5729-5099-ab5e-969e142c1813

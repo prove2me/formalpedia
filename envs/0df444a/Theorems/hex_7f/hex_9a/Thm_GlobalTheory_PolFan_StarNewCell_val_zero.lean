@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_9a.Thm_GlobalTheory_PolFan_StarNewCell_val_zero
 -- name    : GlobalTheory.PolFan.StarNewCell.val_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:03:57.799054+00:00
 -- url     : https://prove2.me/theorems/7f9a8be7-73b1-5680-978a-ae58e0528dbe

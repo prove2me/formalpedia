@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_7e.Thm_GlobalTheory_TwoPoint_separate_complex
 -- name    : GlobalTheory.TwoPoint.separate_complex
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T17:10:39.033091+00:00
 -- url     : https://prove2.me/theorems/e17e5360-3e92-5b34-a032-96d3f80129f4

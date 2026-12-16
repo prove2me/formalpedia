@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_f0.Thm_GlobalTheory_Mum_LamBridge_finFourEquivSubsetsFinTwo_symm_apply
 -- name    : GlobalTheory.Mum.LamBridge.finFourEquivSubsetsFinTwo_symm_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:16:54.946341+00:00
 -- url     : https://prove2.me/theorems/7ef046bb-5aed-5110-b957-ee3c09ea508e

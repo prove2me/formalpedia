@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_6b.Thm_GlobalTheory_FlagTan_ksIso_psiSet
 -- name    : GlobalTheory.FlagTan.ksIso_psiSet
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T21:47:06.153357+00:00
 -- url     : https://prove2.me/theorems/9f6b6ee8-64bb-5312-a9fd-8236ae18baf6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_0b.Thm_GlobalTheory_AdForm_TopMove_isRed_one_of_inv
 -- name    : GlobalTheory.AdForm.TopMove.isRed_one_of_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:08:23.027903+00:00
 -- url     : https://prove2.me/theorems/120bfe78-f4a9-5302-8e9f-cddf1675e449

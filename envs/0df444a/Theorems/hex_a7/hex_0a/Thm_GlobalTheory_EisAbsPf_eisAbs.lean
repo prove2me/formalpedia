@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_0a.Thm_GlobalTheory_EisAbsPf_eisAbs
 -- name    : GlobalTheory.EisAbsPf.eisAbs
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T08:58:27.318329+00:00
 -- url     : https://prove2.me/theorems/a70a42a4-a1e5-5e4a-a201-889340b0a455

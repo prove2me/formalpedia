@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_eb.Thm_GlobalTheory_VacFixOpen_exists_open_fix_vacO
 -- name    : GlobalTheory.VacFixOpen.exists_open_fix_vacO
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T16:12:08.897331+00:00
 -- url     : https://prove2.me/theorems/a7eb0dd1-fc3e-579e-af20-c5583cc3e4b4

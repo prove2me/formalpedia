@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_66.Thm_PositivityTheory_Pf1_CLGD_K_LocalParameterTwist_isSSRep_comp_subtype
 -- name    : PositivityTheory.Pf1.CLGD.K.LocalParameterTwist.isSSRep_comp_subtype
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:40:55.829792+00:00
 -- url     : https://prove2.me/theorems/8366d642-325a-5b4e-8e8c-18f864d2ae00

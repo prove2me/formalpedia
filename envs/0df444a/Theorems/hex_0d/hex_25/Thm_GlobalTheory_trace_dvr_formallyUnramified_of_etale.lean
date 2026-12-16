@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_25.Thm_GlobalTheory_trace_dvr_formallyUnramified_of_etale
 -- name    : GlobalTheory.trace_dvr_formallyUnramified_of_etale
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T14:52:18.915597+00:00
 -- url     : https://prove2.me/theorems/0d25b65f-7c28-5ac6-be1e-92c3b011bd02

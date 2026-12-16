@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_4d.Thm_P2M_GlobalTheory_T_exists_pointwiseCochain_coboundary_eq_chernCocycle__fee66e359987
 -- name    : P2M_GlobalTheory_T_exists_pointwiseCochain_coboundary_eq_chernCocycle__fee66e359987
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T13:08:23.983482+00:00
 -- url     : https://prove2.me/theorems/2f4d012c-b156-5b8a-8a82-bc4fa18060d5

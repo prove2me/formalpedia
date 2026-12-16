@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_cf.Thm_GlobalTheory_Mum_Wit_fac_alg
 -- name    : GlobalTheory.Mum.Wit.fac_alg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:42:17.084643+00:00
 -- url     : https://prove2.me/theorems/f9cf81e2-7825-56c0-87e7-f57b952e12cb

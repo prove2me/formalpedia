@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_03.Thm_PositivityTheory_Rg_Sw_Glob_iota_abs
 -- name    : PositivityTheory.Rg.Sw.Glob.iota_abs
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T14:52:52.837484+00:00
 -- url     : https://prove2.me/theorems/8d033d37-c6ac-5f02-98da-a47b0a4d437b

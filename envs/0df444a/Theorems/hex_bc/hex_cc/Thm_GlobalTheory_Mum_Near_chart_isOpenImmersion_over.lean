@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_cc.Thm_GlobalTheory_Mum_Near_chart_isOpenImmersion_over
 -- name    : GlobalTheory.Mum.Near.chart_isOpenImmersion_over
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:17:16.306883+00:00
 -- url     : https://prove2.me/theorems/bcccee81-e403-531f-870f-ccb62fbe6acf

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_7a.Thm_Helfgott_etaTwo_pointwise_level_book_gamma
 -- name    : Helfgott.etaTwo_pointwise_level_book_gamma
--- status  : Open
+-- status  : Proved
 -- author  : @Barry_Wu
 -- created : 2026-12-16T02:24:07.159846+00:00
 -- url     : https://prove2.me/theorems/e37a9e03-b8cc-5e10-92b9-f59fbfd61aa9

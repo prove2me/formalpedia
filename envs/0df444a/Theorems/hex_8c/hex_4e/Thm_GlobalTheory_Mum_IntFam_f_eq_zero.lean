@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_4e.Thm_GlobalTheory_Mum_IntFam_f_eq_zero
 -- name    : GlobalTheory.Mum.IntFam.f_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:56:54.382019+00:00
 -- url     : https://prove2.me/theorems/8c4ef36c-3458-503b-8e6e-616db2649404

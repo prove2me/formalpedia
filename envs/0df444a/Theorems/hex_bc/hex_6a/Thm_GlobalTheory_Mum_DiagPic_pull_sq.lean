@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_6a.Thm_GlobalTheory_Mum_DiagPic_pull_sq
 -- name    : GlobalTheory.Mum.DiagPic.pull_sq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:42:15.068376+00:00
 -- url     : https://prove2.me/theorems/bc6a6f81-ee2a-5a74-b38e-746d64090c15

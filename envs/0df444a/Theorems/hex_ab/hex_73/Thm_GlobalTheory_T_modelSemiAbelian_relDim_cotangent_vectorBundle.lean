@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_73.Thm_GlobalTheory_T_modelSemiAbelian_relDim_cotangent_vectorBundle
 -- name    : GlobalTheory.T.modelSemiAbelian_relDim_cotangent_vectorBundle
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-14T05:45:39.495017+00:00
 -- url     : https://prove2.me/theorems/ab73973a-5ada-5d7b-acae-ae0bbcd1c883

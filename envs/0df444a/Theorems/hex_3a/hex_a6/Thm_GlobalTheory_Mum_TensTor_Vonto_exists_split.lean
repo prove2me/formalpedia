@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_a6.Thm_GlobalTheory_Mum_TensTor_Vonto_exists_split
 -- name    : GlobalTheory.Mum.TensTor.Vonto.exists_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:30:26.534182+00:00
 -- url     : https://prove2.me/theorems/3aa6196d-fe58-5784-a5b0-1a7d4f0fd1a7

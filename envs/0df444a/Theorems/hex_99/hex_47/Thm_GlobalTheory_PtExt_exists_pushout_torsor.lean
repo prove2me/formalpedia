@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_47.Thm_GlobalTheory_PtExt_exists_pushout_torsor
 -- name    : GlobalTheory.PtExt.exists_pushout_torsor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:41:36.819753+00:00
 -- url     : https://prove2.me/theorems/9947a905-8b89-549c-a0bc-33023d8f7783

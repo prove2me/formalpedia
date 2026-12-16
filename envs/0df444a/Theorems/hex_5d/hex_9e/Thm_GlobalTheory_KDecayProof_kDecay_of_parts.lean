@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_9e.Thm_GlobalTheory_KDecayProof_kDecay_of_parts
 -- name    : GlobalTheory.KDecayProof.kDecay_of_parts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:51:26.67635+00:00
 -- url     : https://prove2.me/theorems/5d9ef81e-fdb3-52a0-a3cf-05dba7984bff

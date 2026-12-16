@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_43.Thm_OAI_NumberTheory_Vojta_Unbounded_relative_truncated_height_inequality
 -- name    : OAI.NumberTheory.Vojta.Unbounded.relative_truncated_height_inequality
--- status  : Open
+-- status  : Proved
 -- author  : @dbenbenn
 -- created : 2026-12-14T22:13:27.780492+00:00
 -- url     : https://prove2.me/theorems/a143a30e-eafc-5001-ba04-4589e39ded4b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_96.Thm_GlobalTheory_ConeSmallMero_topUA
 -- name    : GlobalTheory.ConeSmallMero.topUA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:58:41.854116+00:00
 -- url     : https://prove2.me/theorems/c596794c-042d-54ca-9cbe-f6151cd8192a

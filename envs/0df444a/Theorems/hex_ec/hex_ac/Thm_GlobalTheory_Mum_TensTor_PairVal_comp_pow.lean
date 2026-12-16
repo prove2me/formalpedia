@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_ac.Thm_GlobalTheory_Mum_TensTor_PairVal_comp_pow
 -- name    : GlobalTheory.Mum.TensTor.PairVal.comp_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:31:41.400378+00:00
 -- url     : https://prove2.me/theorems/ecac30a6-4575-59c1-87e9-023e318619c9

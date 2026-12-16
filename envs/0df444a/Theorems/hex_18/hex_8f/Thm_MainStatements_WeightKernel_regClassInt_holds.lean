@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_8f.Thm_MainStatements_WeightKernel_regClassInt_holds
 -- name    : MainStatements.WeightKernel.regClassInt_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T13:02:24.878191+00:00
 -- url     : https://prove2.me/theorems/188f00a6-126a-5882-a0f6-012977c0548a

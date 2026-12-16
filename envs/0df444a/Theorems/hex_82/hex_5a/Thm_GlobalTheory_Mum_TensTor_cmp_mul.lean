@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_5a.Thm_GlobalTheory_Mum_TensTor_cmp_mul
 -- name    : GlobalTheory.Mum.TensTor.cmp_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:29:43.199772+00:00
 -- url     : https://prove2.me/theorems/825a92a9-e165-5525-b8ba-3d67431c5468

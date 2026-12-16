@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_16.Thm_GlobalTheory_Mum_NormBC_exists_basis_Gamma
 -- name    : GlobalTheory.Mum.NormBC.exists_basis_Gamma
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:19:14.714032+00:00
 -- url     : https://prove2.me/theorems/2b166e76-20e0-5c17-ae7c-8dd4e73bd10c

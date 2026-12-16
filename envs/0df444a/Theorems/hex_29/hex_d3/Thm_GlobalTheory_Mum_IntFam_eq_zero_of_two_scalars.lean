@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_d3.Thm_GlobalTheory_Mum_IntFam_eq_zero_of_two_scalars
 -- name    : GlobalTheory.Mum.IntFam.eq_zero_of_two_scalars
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:57:15.222828+00:00
 -- url     : https://prove2.me/theorems/29d359ed-b627-5913-a415-3b7fd0844e74

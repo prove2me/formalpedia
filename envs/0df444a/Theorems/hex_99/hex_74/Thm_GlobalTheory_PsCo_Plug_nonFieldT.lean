@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_74.Thm_GlobalTheory_PsCo_Plug_nonFieldT
 -- name    : GlobalTheory.PsCo.Plug.nonFieldT
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T10:11:12.494259+00:00
 -- url     : https://prove2.me/theorems/9974d00a-4e0a-5ea6-b4b1-83c88efb2154

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_1b.Thm_GlobalTheory_UnipKill_char_eq_one_of_sq_eq_zero
 -- name    : GlobalTheory.UnipKill.char_eq_one_of_sq_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T12:06:08.389568+00:00
 -- url     : https://prove2.me/theorems/b41bde26-439d-596c-81d7-dd90f6aab8f1

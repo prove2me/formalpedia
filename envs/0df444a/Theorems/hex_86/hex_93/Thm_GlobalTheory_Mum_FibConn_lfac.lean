@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_93.Thm_GlobalTheory_Mum_FibConn_lfac
 -- name    : GlobalTheory.Mum.FibConn.lfac
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:56:20.915481+00:00
 -- url     : https://prove2.me/theorems/86932ce4-0f63-5958-9b7e-fcb0e45fa0ce

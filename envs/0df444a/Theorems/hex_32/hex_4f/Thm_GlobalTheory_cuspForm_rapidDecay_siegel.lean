@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_4f.Thm_GlobalTheory_cuspForm_rapidDecay_siegel
 -- name    : GlobalTheory.cuspForm_rapidDecay_siegel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T11:57:04.128204+00:00
 -- url     : https://prove2.me/theorems/324f275e-bde0-5c6b-9879-83114fac01b7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_7b.Thm_GlobalTheory_Mum_FibreVal_gs_zero
 -- name    : GlobalTheory.Mum.FibreVal.gs_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:53:50.313268+00:00
 -- url     : https://prove2.me/theorems/7f7beccb-33c1-567b-a9c4-bbe266c31526

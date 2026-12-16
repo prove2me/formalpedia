@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_c3.Thm_GlobalTheory_Mum_Conj_secTw_isTwist
 -- name    : GlobalTheory.Mum.Conj.secTw_isTwist
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:37:32.428718+00:00
 -- url     : https://prove2.me/theorems/b1c37618-b4d8-5eca-bfd8-18e82c80b754

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_ea.Thm_GlobalTheory_RawLift_Assembled_rallisConv_of_siegelWeil
 -- name    : GlobalTheory.RawLift.Assembled.rallisConv_of_siegelWeil
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T10:22:13.745718+00:00
 -- url     : https://prove2.me/theorems/4fea7512-cd24-50a1-8870-4f737f7a4b31

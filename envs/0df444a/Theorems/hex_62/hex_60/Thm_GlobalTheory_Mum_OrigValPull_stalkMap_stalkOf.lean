@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_60.Thm_GlobalTheory_Mum_OrigValPull_stalkMap_stalkOf
 -- name    : GlobalTheory.Mum.OrigValPull.stalkMap_stalkOf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:14:40.272889+00:00
 -- url     : https://prove2.me/theorems/6260754c-9e05-56e6-ab19-9cc81096a5da

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_c0.Thm_GlobalTheory_T_numerical_point_of_size
 -- name    : GlobalTheory.T.numerical_point_of_size
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:41:41.993473+00:00
 -- url     : https://prove2.me/theorems/0ec06111-1d55-57cb-8ecc-4b95bafd7fdb

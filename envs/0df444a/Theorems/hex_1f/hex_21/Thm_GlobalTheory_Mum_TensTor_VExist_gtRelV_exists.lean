@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_21.Thm_GlobalTheory_Mum_TensTor_VExist_gtRelV_exists
 -- name    : GlobalTheory.Mum.TensTor.VExist.gtRelV_exists
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:09:41.935803+00:00
 -- url     : https://prove2.me/theorems/1f21e31a-8bff-5240-8c95-5f40bf21ec55

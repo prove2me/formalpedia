@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_c7.Thm_GlobalTheory_Mum_LBDesc_isGen_descIso
 -- name    : GlobalTheory.Mum.LBDesc.isGen_descIso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T17:59:31.131991+00:00
 -- url     : https://prove2.me/theorems/2fc7d5dd-50f3-548b-99d5-70d35fd31a86

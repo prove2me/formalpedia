@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_61.Thm_GlobalTheory_T_real_mult_lift_divided_powers
 -- name    : GlobalTheory.T.real_mult_lift_divided_powers
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T23:02:19.231044+00:00
 -- url     : https://prove2.me/theorems/506177bc-448e-59d1-9509-0b7317b7395c

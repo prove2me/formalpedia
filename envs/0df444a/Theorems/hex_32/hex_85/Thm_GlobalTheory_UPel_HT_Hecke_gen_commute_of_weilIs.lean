@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_85.Thm_GlobalTheory_UPel_HT_Hecke_gen_commute_of_weilIs
 -- name    : GlobalTheory.UPel.HT.Hecke.gen_commute_of_weilIs
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:35:41.980043+00:00
 -- url     : https://prove2.me/theorems/328535d2-7772-5805-887f-fbab9d3be434

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_50.Thm_GlobalTheory_Mum_UnifPull_g_eq_of_isPullDeg
 -- name    : GlobalTheory.Mum.UnifPull.g_eq_of_isPullDeg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:42:47.82771+00:00
 -- url     : https://prove2.me/theorems/415050c9-ca93-5aa4-b095-06ff72854f80

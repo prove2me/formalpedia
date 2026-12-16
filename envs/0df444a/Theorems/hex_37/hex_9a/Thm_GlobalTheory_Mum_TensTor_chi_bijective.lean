@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_9a.Thm_GlobalTheory_Mum_TensTor_chi_bijective
 -- name    : GlobalTheory.Mum.TensTor.chi_bijective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:31:30.154966+00:00
 -- url     : https://prove2.me/theorems/379ac65d-70c7-5a02-9dc7-2ed0c21360db

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_93.Thm_GlobalTheory_ThKLevel_level
 -- name    : GlobalTheory.ThKLevel.level
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T12:00:50.421776+00:00
 -- url     : https://prove2.me/theorems/b293ec8d-866d-50c3-a353-7d2a769f201e

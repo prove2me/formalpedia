@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_4f.Thm_GlobalTheory_TwLatRat_lat_moved
 -- name    : GlobalTheory.TwLatRat.lat_moved
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T17:08:08.906606+00:00
 -- url     : https://prove2.me/theorems/6a4f51bd-fdfa-58c1-9bae-00bc2cacf047

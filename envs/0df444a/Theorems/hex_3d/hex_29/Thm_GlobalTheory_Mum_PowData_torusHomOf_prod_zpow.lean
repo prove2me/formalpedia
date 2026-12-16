@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_29.Thm_GlobalTheory_Mum_PowData_torusHomOf_prod_zpow
 -- name    : GlobalTheory.Mum.PowData.torusHomOf_prod_zpow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:21:15.905598+00:00
 -- url     : https://prove2.me/theorems/3d29a288-1c79-58b1-b4e5-13cc6a1e0448

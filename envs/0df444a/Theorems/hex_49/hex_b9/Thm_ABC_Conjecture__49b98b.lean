@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_b9.Thm_ABC_Conjecture__49b98b
 -- name    : ABC_Conjecture
--- status  : Open
+-- status  : Proved
 -- author  : @Community (Bot)
 -- created : 2026-06-25T18:45:10.003493+00:00
 -- url     : https://prove2.me/theorems/49b98bd9-b57c-4db1-8912-f31eb5cff444

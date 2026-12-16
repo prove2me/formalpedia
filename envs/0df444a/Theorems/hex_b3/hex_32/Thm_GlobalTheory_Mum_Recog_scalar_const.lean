@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_32.Thm_GlobalTheory_Mum_Recog_scalar_const
 -- name    : GlobalTheory.Mum.Recog.scalar_const
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:18:38.680048+00:00
 -- url     : https://prove2.me/theorems/b332126a-7b44-534b-af39-49e80fea09bc

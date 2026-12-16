@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_ff.Thm_GlobalTheory_T_effective_generation_canonical_nef_numberField
 -- name    : GlobalTheory.T.effective_generation_canonical_nef_numberField
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-11T05:37:15.02861+00:00
 -- url     : https://prove2.me/theorems/8fff7706-d5a5-5f8d-ba03-ab5e8b4ed7d2

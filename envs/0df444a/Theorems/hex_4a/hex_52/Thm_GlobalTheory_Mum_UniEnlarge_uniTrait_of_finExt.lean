@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_52.Thm_GlobalTheory_Mum_UniEnlarge_uniTrait_of_finExt
 -- name    : GlobalTheory.Mum.UniEnlarge.uniTrait_of_finExt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:42:00.386266+00:00
 -- url     : https://prove2.me/theorems/4a521c55-15c3-5e71-ade7-1335841e730e

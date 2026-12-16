@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_0e.Thm_GlobalTheory_CompHS_exists_regular_ksRel
 -- name    : GlobalTheory.CompHS.exists_regular_ksRel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T10:02:48.915353+00:00
 -- url     : https://prove2.me/theorems/cc0e2a10-6bfe-5993-8c94-5436e068becb

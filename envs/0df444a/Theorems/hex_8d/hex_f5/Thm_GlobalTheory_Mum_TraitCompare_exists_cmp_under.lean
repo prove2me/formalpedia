@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_f5.Thm_GlobalTheory_Mum_TraitCompare_exists_cmp_under
 -- name    : GlobalTheory.Mum.TraitCompare.exists_cmp_under
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:39:26.938404+00:00
 -- url     : https://prove2.me/theorems/8df55867-1fb3-59be-a686-8134a72bad30

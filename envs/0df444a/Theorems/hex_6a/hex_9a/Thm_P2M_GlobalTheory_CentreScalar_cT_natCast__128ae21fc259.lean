@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_9a.Thm_P2M_GlobalTheory_CentreScalar_cT_natCast__128ae21fc259
 -- name    : P2M_GlobalTheory_CentreScalar_cT_natCast__128ae21fc259
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T15:36:49.562482+00:00
 -- url     : https://prove2.me/theorems/6a9afd45-3a03-5df9-ab21-ee2ae45fe968

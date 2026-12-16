@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_b8.Thm_GlobalTheory_Mum_LocIso_isPullback_resLE_opensRange
 -- name    : GlobalTheory.Mum.LocIso.isPullback_resLE_opensRange
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:11:52.6047+00:00
 -- url     : https://prove2.me/theorems/a7b89d33-15d4-53cb-b87a-35d97de9f9b3

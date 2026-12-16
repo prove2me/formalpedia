@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_c1.Thm_GlobalTheory_TwistPlaceSplit_map_infPart_of_mxAt
 -- name    : GlobalTheory.TwistPlaceSplit.map_infPart_of_mxAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T17:41:37.102541+00:00
 -- url     : https://prove2.me/theorems/b8c1747d-bb54-541f-8089-78d611af8398

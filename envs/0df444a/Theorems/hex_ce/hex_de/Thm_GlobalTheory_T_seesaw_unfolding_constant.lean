@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_de.Thm_GlobalTheory_T_seesaw_unfolding_constant
 -- name    : GlobalTheory.T.seesaw_unfolding_constant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T15:39:56.142735+00:00
 -- url     : https://prove2.me/theorems/cede3fdc-3ae2-5eed-8749-afc93bcbe51f

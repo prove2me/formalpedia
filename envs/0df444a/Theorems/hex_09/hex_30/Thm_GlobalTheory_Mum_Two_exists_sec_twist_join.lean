@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_30.Thm_GlobalTheory_Mum_Two_exists_sec_twist_join
 -- name    : GlobalTheory.Mum.Two.exists_sec_twist_join
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:42:35.372551+00:00
 -- url     : https://prove2.me/theorems/09304c6b-00a9-518e-96b5-4091389f7030

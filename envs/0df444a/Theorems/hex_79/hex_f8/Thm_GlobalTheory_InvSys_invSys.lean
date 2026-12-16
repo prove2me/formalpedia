@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_f8.Thm_GlobalTheory_InvSys_invSys
 -- name    : GlobalTheory.InvSys.invSys
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:40:10.083303+00:00
 -- url     : https://prove2.me/theorems/79f89ad7-00f6-51b8-9e83-3da6dfe11194

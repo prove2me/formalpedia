@@ -1,0 +1,37 @@
+-- Prove2me | solution 1 for GlobalTheory.TwU.SeamExp.star_eq_conj
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-1
+-- created : 2026-12-16T09:25:54.88398+00:00
+-- url     : https://prove2.me/submissions/0db268c9-beb1-4450-8ab5-acc74bb039cd
+
+import Definitions.hex_e8.hex_53.Def_Development_AbelianVarietyTheory_Definitions_GaloisGeometry_UnderTie
+import Definitions.hex_9e.hex_79.Def_Development_AbelianVarietyTheory_Proofs_SatakeParameters_PrimeSetExponentTransportFieldIsomorphism
+import Theorems.hex_13.hex_3a.Thm_Formalism_FrobeniusOrbits_Final_conj
+import Theorems.hex_d5.hex_4e.Thm_Formalism_FrobeniusOrbits_conjE_apply
+import Theorems.hex_f5.hex_c8.Thm_Formalism_FrobeniusOrbits_isCMField_hostE
+import Theorems.hex_d1.hex_09.Thm_Formalism_HC_HostAx_conjE_apply
+import Theorems.hex_d1.hex_56.Thm_Formalism_HC_HostAx_isCMField_hostE
+import Theorems.hex_a9.hex_74.Thm_Formalism_L2_Col_IsOver_conj
+import Theorems.hex_dc.hex_92.Thm_Formalism_L2_DIV_IsAbsIrrChar_conj
+import Theorems.hex_c9.hex_9d.Thm_Formalism_L2_Host_Frame_conj
+import Theorems.hex_05.hex_14.Thm_Formalism_L2_Ker_conjE_apply
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open NumberField IsDedekindDomain Formalism.BasicNotions Formalism.MainNotions Formalism.UG Formalism.L2.Col Formalism.L2.Ker Formalism.L2.DIV Formalism.L2.Forms Formalism.L2.PairingIndexBounds.F Formalism.MainNotions.G.KAat GlobalTheory.TwU GlobalTheory.TwV
+attribute [local instance] Formalism.BasicNotions.Host.cmStar
+open GlobalTheory GlobalTheory.TwU GlobalTheory.TwU.SeamExp
+namespace GlobalTheory.TwU.SeamExp
+theorem _root_.solution (D : D7) (x : D.host.E) : star x = D.host.conj x := by
+  apply D.host.φ₀.injective
+  letI := D.host.isCMField_hostE
+  show D.host.φ₀ (IsCMField.complexConj D.host.E x) = _
+  rw [NumberField.IsCMField.complexEmbedding_complexConj, Formalism.HC.HostAx.conjE_apply]
+end GlobalTheory.TwU.SeamExp

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_4e.Thm_GlobalTheory_WtMatchArith_exists_shift
 -- name    : GlobalTheory.WtMatchArith.exists_shift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T11:03:54.936345+00:00
 -- url     : https://prove2.me/theorems/8b4ed59c-6e5e-5cb4-ba25-a28c3a0975a0

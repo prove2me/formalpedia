@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_fb.Thm_GlobalTheory_Mum_DataDescent_exists_descent
 -- name    : GlobalTheory.Mum.DataDescent.exists_descent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:41:58.285541+00:00
 -- url     : https://prove2.me/theorems/89fb6ce0-0a23-5f80-87c7-f3f9a3cca398

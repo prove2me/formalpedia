@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_3c.Thm_GlobalTheory_Mum_RosatiSymmetry_sw_padd
 -- name    : GlobalTheory.Mum.RosatiSymmetry.sw_padd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:22:14.790881+00:00
 -- url     : https://prove2.me/theorems/443ce0c6-d55f-5b2b-9339-20a3d42c8fb2

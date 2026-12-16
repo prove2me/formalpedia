@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_14.Thm_PositivityTheory_Rg_BcB_F_Rd_B_realise
 -- name    : PositivityTheory.Rg.BcB.F.Rd.B.realise
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T05:35:51.380577+00:00
 -- url     : https://prove2.me/theorems/cc14e1da-b57f-52e8-be8c-7388b4d2c983

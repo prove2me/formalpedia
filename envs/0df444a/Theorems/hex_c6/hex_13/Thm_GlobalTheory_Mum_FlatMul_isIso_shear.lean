@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_13.Thm_GlobalTheory_Mum_FlatMul_isIso_shear
 -- name    : GlobalTheory.Mum.FlatMul.isIso_shear
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:57:20.905274+00:00
 -- url     : https://prove2.me/theorems/c613b31a-adbf-5cf5-acb2-51992f2e1ae7

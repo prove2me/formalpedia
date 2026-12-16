@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_23.Thm_GlobalTheory_Mum_TraitRescale_scal_comp
 -- name    : GlobalTheory.Mum.TraitRescale.scal_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:38:10.039803+00:00
 -- url     : https://prove2.me/theorems/bd2396e4-d7fe-50d9-8f45-2dfe9316eea0

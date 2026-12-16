@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_ae.Thm_GlobalTheory_T_line_of_key_degree
 -- name    : GlobalTheory.T.line_of_key_degree
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T16:30:58.793945+00:00
 -- url     : https://prove2.me/theorems/93ae06b1-d6aa-5c4f-af14-252c260ae880

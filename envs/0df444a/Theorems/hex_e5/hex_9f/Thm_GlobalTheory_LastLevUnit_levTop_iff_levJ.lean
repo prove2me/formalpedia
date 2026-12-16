@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_9f.Thm_GlobalTheory_LastLevUnit_levTop_iff_levJ
 -- name    : GlobalTheory.LastLevUnit.levTop_iff_levJ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:34:49.222135+00:00
 -- url     : https://prove2.me/theorems/e59f185d-84ea-5602-b071-ec8d8c830c61

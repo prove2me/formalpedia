@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_4f.Thm_GlobalTheory_Mum_TensTor_PsiVal_toStk_vF
 -- name    : GlobalTheory.Mum.TensTor.PsiVal.toStk_vF
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:26:22.94169+00:00
 -- url     : https://prove2.me/theorems/644f62fe-3782-52dc-b3db-e0112f620c60

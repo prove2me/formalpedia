@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_fb.Thm_GlobalTheory_Mum_ThickChart_isPullback_quotMap
 -- name    : GlobalTheory.Mum.ThickChart.isPullback_quotMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:38:10.797067+00:00
 -- url     : https://prove2.me/theorems/4dfb74cb-7ede-5b9f-b566-5faedd9abf84

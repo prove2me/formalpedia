@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_ee.Thm_GlobalTheory_Mum_TensAct_qEq_iff_mk
 -- name    : GlobalTheory.Mum.TensAct.qEq_iff_mk
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:28:50.918018+00:00
 -- url     : https://prove2.me/theorems/4eee350d-18f2-568d-9c66-87c886fac33f

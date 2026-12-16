@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_62.Thm_GlobalTheory_Mum_OffClosed_nonempty_preimage
 -- name    : GlobalTheory.Mum.OffClosed.nonempty_preimage
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:14:43.084574+00:00
 -- url     : https://prove2.me/theorems/0b6269c8-b409-57af-854d-abf0b54b48ff

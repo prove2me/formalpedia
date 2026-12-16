@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_a0.Thm_GlobalTheory_Mum_Two_jcmp_zero
 -- name    : GlobalTheory.Mum.Two.jcmp_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:40:21.748961+00:00
 -- url     : https://prove2.me/theorems/0fa09bf7-7f7b-5122-9d50-59792e1085b7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_06.Thm_GlobalTheory_T_additive_homogeneous_functional_linear
 -- name    : GlobalTheory.T.additive_homogeneous_functional_linear
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T14:22:39.53902+00:00
 -- url     : https://prove2.me/theorems/7206dc26-6305-5fc5-94c0-14eaff5a945f

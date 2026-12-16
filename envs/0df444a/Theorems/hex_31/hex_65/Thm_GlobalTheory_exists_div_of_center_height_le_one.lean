@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_65.Thm_GlobalTheory_exists_div_of_center_height_le_one
 -- name    : GlobalTheory.exists_div_of_center_height_le_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T14:47:30.54749+00:00
 -- url     : https://prove2.me/theorems/3165a304-dc25-547a-8d15-455092bd2356

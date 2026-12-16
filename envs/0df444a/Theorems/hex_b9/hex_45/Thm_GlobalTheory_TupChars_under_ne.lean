@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_45.Thm_GlobalTheory_TupChars_under_ne
 -- name    : GlobalTheory.TupChars.under_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T17:07:47.181351+00:00
 -- url     : https://prove2.me/theorems/b945457f-9ea6-5852-b528-9d5d9a73c6ce

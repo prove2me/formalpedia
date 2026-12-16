@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_3a.Thm_GlobalTheory_SiegSpread_spread_point
 -- name    : GlobalTheory.SiegSpread.spread_point
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:58:33.45179+00:00
 -- url     : https://prove2.me/theorems/d33ac33c-4d89-555b-aab3-fd3c3e230e02

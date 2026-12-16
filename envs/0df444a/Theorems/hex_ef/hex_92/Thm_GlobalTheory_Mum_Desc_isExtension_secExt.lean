@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_92.Thm_GlobalTheory_Mum_Desc_isExtension_secExt
 -- name    : GlobalTheory.Mum.Desc.isExtension_secExt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:39:44.337268+00:00
 -- url     : https://prove2.me/theorems/ef92c414-1ebf-5789-ba25-9cc7ac23cf21

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_64.Thm_GlobalTheory_Core_Mi_memMatch_noLat
 -- name    : GlobalTheory.Core.Mi.memMatch_noLat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T15:27:39.976508+00:00
 -- url     : https://prove2.me/theorems/43649478-a560-53ee-be99-8be838670b4f

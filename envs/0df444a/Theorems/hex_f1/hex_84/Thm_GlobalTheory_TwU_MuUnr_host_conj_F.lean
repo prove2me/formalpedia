@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_84.Thm_GlobalTheory_TwU_MuUnr_host_conj_F
 -- name    : GlobalTheory.TwU.MuUnr.host_conj_F
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T17:08:37.104278+00:00
 -- url     : https://prove2.me/theorems/f1840f3e-bd44-5038-b276-881277e769c2

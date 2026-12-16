@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_1e.Thm_GlobalTheory_HalfAConj_mem_perO_inf_halfAO
 -- name    : GlobalTheory.HalfAConj.mem_perO_inf_halfAO
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T22:35:26.863842+00:00
 -- url     : https://prove2.me/theorems/bd1e9d93-f3ab-5bad-905f-932944259b1b

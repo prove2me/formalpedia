@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_f9.Thm_GlobalTheory_TorusRM_lbIso_lam_of_same_form
 -- name    : GlobalTheory.TorusRM.lbIso_lam_of_same_form
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:40:30.490782+00:00
 -- url     : https://prove2.me/theorems/bbf94e94-bee3-5a48-82b0-ebf046c05a14

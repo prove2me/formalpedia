@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_04.Thm_GlobalTheory_FrameB_mAt_inv
 -- name    : GlobalTheory.FrameB.mAt_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:45:05.593361+00:00
 -- url     : https://prove2.me/theorems/23045dc0-e060-5b1c-a817-2c2ab172dbde

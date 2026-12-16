@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_08.Thm_GlobalTheory_Mum_ZeroFam_section_eq_zero_of_expansion_zero_family
 -- name    : GlobalTheory.Mum.ZeroFam.section_eq_zero_of_expansion_zero_family
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:38:10.13013+00:00
 -- url     : https://prove2.me/theorems/5408e339-4fb7-576b-b4c4-e07c16826d5f

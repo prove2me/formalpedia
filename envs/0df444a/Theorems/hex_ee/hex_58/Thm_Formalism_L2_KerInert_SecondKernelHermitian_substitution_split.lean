@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_58.Thm_Formalism_L2_KerInert_SecondKernelHermitian_substitution_split
 -- name    : Formalism.L2.KerInert.SecondKernelHermitian.substitution_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:43:57.801487+00:00
 -- url     : https://prove2.me/theorems/ee588272-97c0-5b09-8480-df1808aee0a3

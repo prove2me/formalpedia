@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_d8.Thm_PositivityTheory_Rg_Rsw_mapsExist
 -- name    : PositivityTheory.Rg.Rsw.mapsExist
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:41:33.413936+00:00
 -- url     : https://prove2.me/theorems/63d846c4-2c9e-56f5-afd5-a939ccaa38bd

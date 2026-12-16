@@ -15531,7 +15531,7 @@
 {"parent": "P2M_PositivityTheory_Rg_Sw_HSt_Conv_hLoc_nonneg__151609a9f34c", "child": "Development_WeilBound_RepresentationTheoryGL_SiegelWeilProof_HolomorphicContinuation_CayleyCosetSums_Nonzero", "via": ["solution", "statement"]}
 {"parent": "P2M_PositivityTheory_Rg_Sw_HSt_Conv_hLoc_nonneg__151609a9f34c", "child": "Development_WeilBound_RepresentationTheoryGL_SiegelWeilProof_HolomorphicContinuation_CayleyCosetSums_IntegralRestrictC", "via": ["solution", "statement"]}
 {"parent": "RootFieldNumerics.Ref.exists_res_degree", "child": "Development_AutomorphicSpectrum_Proofs_MetricProofs_LogResolutionFunctorialHolomorphicStatement", "via": ["solution", "statement"]}
-{"parent": "RootFieldNumerics.Ref.exists_res_degree", "child": "P2M_GroundTheory_Heights__Heights_HilbertSamuel_GenOnFibres_IsRep_lift_a77fb64b07a2", "via": ["statement"]}
+{"parent": "RootFieldNumerics.Ref.exists_res_degree", "child": "P2M_GroundTheory_Heights__Heights_HilbertSamuel_GenOnFibres_IsRep_lift_a77fb64b07a2", "via": ["solution", "statement"]}
 {"parent": "RootFieldNumerics.Ref.exists_res_degree", "child": "Development_AutomorphicSpectrum_Definitions_MetricPeriods_MetricsProjectionFormulaNef", "via": ["solution", "statement"]}
 {"parent": "RootFieldNumerics.Ref.exists_res_degree", "child": "Development_WeilBound_CoreStatements_FlagImmersions_BirationalOfClosure", "via": ["solution", "statement"]}
 {"parent": "RootFieldNumerics.Ref.exists_res_degree", "child": "Development_WeilBound_CoreStatements_FlagImmersions_ExistsResDegree", "via": ["solution", "statement"]}

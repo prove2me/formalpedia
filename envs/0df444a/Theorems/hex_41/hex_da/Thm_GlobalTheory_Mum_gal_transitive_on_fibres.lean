@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_da.Thm_GlobalTheory_Mum_gal_transitive_on_fibres
 -- name    : GlobalTheory.Mum.gal_transitive_on_fibres
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T09:34:01.617305+00:00
 -- url     : https://prove2.me/theorems/41dac2d6-2a4d-5ac5-ae32-689e592a87aa

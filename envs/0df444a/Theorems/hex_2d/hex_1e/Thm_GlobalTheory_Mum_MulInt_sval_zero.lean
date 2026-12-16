@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_1e.Thm_GlobalTheory_Mum_MulInt_sval_zero
 -- name    : GlobalTheory.Mum.MulInt.sval_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:12:59.435388+00:00
 -- url     : https://prove2.me/theorems/2d1e14f7-4c3d-5849-adc7-fc35ceb8f5b9

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_64.Thm_GlobalTheory_MiTop_botRel_two
 -- name    : GlobalTheory.MiTop.botRel_two
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T11:44:59.206616+00:00
 -- url     : https://prove2.me/theorems/a7640afa-4d15-5205-b212-b360a711c336

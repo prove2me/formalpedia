@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_fd.Thm_GlobalTheory_Mum_DescKP_pairU_isPullback
 -- name    : GlobalTheory.Mum.DescKP.pairU_isPullback
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:37:17.774112+00:00
 -- url     : https://prove2.me/theorems/d1fd2afd-59f6-579b-82e2-32fd2d86c174

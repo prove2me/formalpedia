@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_05.Thm_CompanionTheory_RgExh_dsExhaust
 -- name    : CompanionTheory.RgExh.dsExhaust
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:13:08.485795+00:00
 -- url     : https://prove2.me/theorems/9905b5a5-39ef-5b52-affc-b97fc6d70cb4

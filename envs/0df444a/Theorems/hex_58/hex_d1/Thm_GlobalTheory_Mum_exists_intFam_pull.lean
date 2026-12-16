@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_d1.Thm_GlobalTheory_Mum_exists_intFam_pull
 -- name    : GlobalTheory.Mum.exists_intFam_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T09:20:19.614241+00:00
 -- url     : https://prove2.me/theorems/58d167c3-c1fc-50f1-bd09-50904d349273

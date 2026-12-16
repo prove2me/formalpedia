@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_14.Thm_P2M_GlobalTheory_Corev_EmbAGfC_orth_emb_mem_GfC__ab72e8635617
 -- name    : P2M_GlobalTheory_Corev_EmbAGfC_orth_emb_mem_GfC__ab72e8635617
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T17:08:49.532165+00:00
 -- url     : https://prove2.me/theorems/c8146425-6366-566c-a085-fecf493b2bd3

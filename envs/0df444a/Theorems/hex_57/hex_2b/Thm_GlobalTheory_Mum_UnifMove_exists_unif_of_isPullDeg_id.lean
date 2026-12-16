@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_2b.Thm_GlobalTheory_Mum_UnifMove_exists_unif_of_isPullDeg_id
 -- name    : GlobalTheory.Mum.UnifMove.exists_unif_of_isPullDeg_id
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:37:27.74648+00:00
 -- url     : https://prove2.me/theorems/572be2c9-3d6c-5377-b69b-b56d0e6bd0b6

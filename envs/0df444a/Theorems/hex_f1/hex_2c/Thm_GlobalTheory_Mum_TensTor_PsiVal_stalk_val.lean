@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_2c.Thm_GlobalTheory_Mum_TensTor_PsiVal_stalk_val
 -- name    : GlobalTheory.Mum.TensTor.PsiVal.stalk_val
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:27:36.177425+00:00
 -- url     : https://prove2.me/theorems/f12c328c-c54f-5a5e-872f-8b9b1f35460d

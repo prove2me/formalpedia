@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_06.Thm_PositivityTheory_Rg_Rsw_L_LThProd_oneTh
 -- name    : PositivityTheory.Rg.Rsw.L.LThProd.oneTh
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T09:25:33.403354+00:00
 -- url     : https://prove2.me/theorems/7306cd27-c2b8-5b83-b266-fad5f2424548

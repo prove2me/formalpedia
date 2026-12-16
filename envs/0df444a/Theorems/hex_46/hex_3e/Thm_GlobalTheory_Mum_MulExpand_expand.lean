@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_3e.Thm_GlobalTheory_Mum_MulExpand_expand
 -- name    : GlobalTheory.Mum.MulExpand.expand
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:19:24.272556+00:00
 -- url     : https://prove2.me/theorems/463e1483-623e-5c89-b76a-ebf8eb96cf13

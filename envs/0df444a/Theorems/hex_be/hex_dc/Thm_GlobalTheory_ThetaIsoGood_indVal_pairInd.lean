@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_dc.Thm_GlobalTheory_ThetaIsoGood_indVal_pairInd
 -- name    : GlobalTheory.ThetaIsoGood.indVal_pairInd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T17:07:05.954822+00:00
 -- url     : https://prove2.me/theorems/bedc02ba-2ee2-5cb1-87da-bb622f35f329

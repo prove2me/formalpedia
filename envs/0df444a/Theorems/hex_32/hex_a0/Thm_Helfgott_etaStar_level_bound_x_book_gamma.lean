@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_a0.Thm_Helfgott_etaStar_level_bound_x_book_gamma
 -- name    : Helfgott.etaStar_level_bound_x_book_gamma
--- status  : Open
+-- status  : Proved
 -- author  : @Barry_Wu
 -- created : 2026-12-16T02:24:36.57189+00:00
 -- url     : https://prove2.me/theorems/32a094df-9fc3-5648-8339-9ba62d6cee50

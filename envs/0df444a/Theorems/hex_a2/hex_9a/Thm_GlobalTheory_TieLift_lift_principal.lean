@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_9a.Thm_GlobalTheory_TieLift_lift_principal
 -- name    : GlobalTheory.TieLift.lift_principal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T17:14:23.677426+00:00
 -- url     : https://prove2.me/theorems/a29a0f03-996a-5527-913b-f80b0c7d9e1e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_45.Thm_GlobalTheory_Mum_RosatiTens_pairP_mul
 -- name    : GlobalTheory.Mum.RosatiTens.pairP_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:27:15.492514+00:00
 -- url     : https://prove2.me/theorems/d1456ce0-7085-5e82-8dae-e7c9f7f8e240

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_4f.Thm_GlobalTheory_LocM_nonempty_sum1
 -- name    : GlobalTheory.LocM.nonempty_sum1
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:51:29.360569+00:00
 -- url     : https://prove2.me/theorems/784f9bdf-4d29-5a69-8b96-c659e47fe6aa

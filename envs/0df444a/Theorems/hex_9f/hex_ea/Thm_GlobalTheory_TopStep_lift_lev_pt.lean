@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_ea.Thm_GlobalTheory_TopStep_lift_lev_pt
 -- name    : GlobalTheory.TopStep.lift_lev_pt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T17:23:19.444383+00:00
 -- url     : https://prove2.me/theorems/9fea64d4-3a90-5030-97f0-9c2f1291eadd

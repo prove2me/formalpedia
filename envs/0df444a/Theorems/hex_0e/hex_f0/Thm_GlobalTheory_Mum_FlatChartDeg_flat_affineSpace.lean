@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_f0.Thm_GlobalTheory_Mum_FlatChartDeg_flat_affineSpace
 -- name    : GlobalTheory.Mum.FlatChartDeg.flat_affineSpace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:01:41.209594+00:00
 -- url     : https://prove2.me/theorems/0ef0fb1c-9af1-5c7d-b8bf-ff6109e2aec8

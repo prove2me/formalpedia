@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_83.Thm_GlobalTheory_WeylShift_hw_add_one
 -- name    : GlobalTheory.WeylShift.hw_add_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T13:47:20.20369+00:00
 -- url     : https://prove2.me/theorems/0783e90d-e6b1-559a-804d-2a0f071ec1e9

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_b7.Thm_GlobalTheory_MixXEvUniq_iso_lagr
 -- name    : GlobalTheory.MixXEvUniq.iso_lagr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:11:32.38337+00:00
 -- url     : https://prove2.me/theorems/e8b7cc41-8ca1-57d7-8fc2-e9bb8af8cd56

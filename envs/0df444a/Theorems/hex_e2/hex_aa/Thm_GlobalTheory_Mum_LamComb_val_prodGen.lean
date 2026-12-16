@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_aa.Thm_GlobalTheory_Mum_LamComb_val_prodGen
 -- name    : GlobalTheory.Mum.LamComb.val_prodGen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:11:24.806467+00:00
 -- url     : https://prove2.me/theorems/e2aa7b62-4c60-58bf-90f0-43fa0aefb08f

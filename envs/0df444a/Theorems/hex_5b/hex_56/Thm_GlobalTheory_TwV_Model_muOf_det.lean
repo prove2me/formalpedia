@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_56.Thm_GlobalTheory_TwV_Model_muOf_det
 -- name    : GlobalTheory.TwV.Model.muOf_det
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T17:08:35.647887+00:00
 -- url     : https://prove2.me/theorems/5b567009-0b90-5b60-9288-ee2b2d7a4e68

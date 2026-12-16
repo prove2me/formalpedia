@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_69.Thm_GlobalTheory_CompanionTheory_ZUnf_chz_norm
 -- name    : GlobalTheory.CompanionTheory.ZUnf.chz_norm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:54:49.298473+00:00
 -- url     : https://prove2.me/theorems/ce69c0c9-e4e8-5578-960a-1416211f0020

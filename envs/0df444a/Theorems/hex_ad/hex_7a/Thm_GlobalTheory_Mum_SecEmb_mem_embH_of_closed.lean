@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_7a.Thm_GlobalTheory_Mum_SecEmb_mem_embH_of_closed
 -- name    : GlobalTheory.Mum.SecEmb.mem_embH_of_closed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:22:35.527965+00:00
 -- url     : https://prove2.me/theorems/ad7a4bf6-21e9-5723-93e7-79c01831f18a

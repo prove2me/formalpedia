@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_e0.Thm_GlobalTheory_Mum_FlatMul_whiskerRight_pb
 -- name    : GlobalTheory.Mum.FlatMul.whiskerRight_pb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:56:54.459718+00:00
 -- url     : https://prove2.me/theorems/dfe0040c-3c40-5f2a-b074-d8ac55d3c6a8

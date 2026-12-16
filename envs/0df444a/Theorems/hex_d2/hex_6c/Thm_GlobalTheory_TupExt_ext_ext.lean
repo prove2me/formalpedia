@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_6c.Thm_GlobalTheory_TupExt_ext_ext
 -- name    : GlobalTheory.TupExt.ext_ext
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T16:19:19.233621+00:00
 -- url     : https://prove2.me/theorems/d26ce70c-15d4-55cd-8553-41fd5ca3a51e

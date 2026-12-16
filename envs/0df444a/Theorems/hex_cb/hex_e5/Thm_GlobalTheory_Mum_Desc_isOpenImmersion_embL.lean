@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_e5.Thm_GlobalTheory_Mum_Desc_isOpenImmersion_embL
 -- name    : GlobalTheory.Mum.Desc.isOpenImmersion_embL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:37:25.087008+00:00
 -- url     : https://prove2.me/theorems/cbe54ef9-3a15-56ed-a927-b771e452caca

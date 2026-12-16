@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_08.Thm_GlobalTheory_Core_Rk_IP_globalFormAt_frameLat
 -- name    : GlobalTheory.Core.Rk.IP.globalFormAt_frameLat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T10:03:00.600821+00:00
 -- url     : https://prove2.me/theorems/3a08e826-7477-5414-bba3-1f682495d17c

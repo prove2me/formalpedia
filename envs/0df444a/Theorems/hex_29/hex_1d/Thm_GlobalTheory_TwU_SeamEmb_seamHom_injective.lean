@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_1d.Thm_GlobalTheory_TwU_SeamEmb_seamHom_injective
 -- name    : GlobalTheory.TwU.SeamEmb.seamHom_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T17:05:02.228208+00:00
 -- url     : https://prove2.me/theorems/291de5bc-16e3-543f-9e17-c77e421be213

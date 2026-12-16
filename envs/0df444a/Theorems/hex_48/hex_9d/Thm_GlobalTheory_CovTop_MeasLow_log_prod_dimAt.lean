@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_9d.Thm_GlobalTheory_CovTop_MeasLow_log_prod_dimAt
 -- name    : GlobalTheory.CovTop.MeasLow.log_prod_dimAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:07:06.017392+00:00
 -- url     : https://prove2.me/theorems/489d91f9-95c3-54fa-9c66-5b319a2a9695

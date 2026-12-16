@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_77.Thm_P2M_GlobalTheory_SBMove_actO_zero__afcf27c41043
 -- name    : P2M_GlobalTheory_SBMove_actO_zero__afcf27c41043
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T17:08:20.950409+00:00
 -- url     : https://prove2.me/theorems/9377437f-c11d-5717-9752-5e614c52d6d7

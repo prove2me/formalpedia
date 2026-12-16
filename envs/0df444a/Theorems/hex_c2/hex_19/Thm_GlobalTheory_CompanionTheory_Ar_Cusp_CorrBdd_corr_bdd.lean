@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_19.Thm_GlobalTheory_CompanionTheory_Ar_Cusp_CorrBdd_corr_bdd
 -- name    : GlobalTheory.CompanionTheory.Ar.Cusp.CorrBdd.corr_bdd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T22:20:21.266194+00:00
 -- url     : https://prove2.me/theorems/c219f44c-e9cd-54f6-8414-25f10e722c71

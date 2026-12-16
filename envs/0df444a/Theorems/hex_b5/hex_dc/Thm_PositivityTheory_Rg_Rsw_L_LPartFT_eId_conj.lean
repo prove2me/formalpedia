@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_dc.Thm_PositivityTheory_Rg_Rsw_L_LPartFT_eId_conj
 -- name    : PositivityTheory.Rg.Rsw.L.LPartFT.eId_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T13:03:45.094158+00:00
 -- url     : https://prove2.me/theorems/b5dc31ad-4e84-5ff8-966a-a1d1d2d0d9f0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_c2.Thm_GlobalTheory_HeckeCommFrame_comm
 -- name    : GlobalTheory.HeckeCommFrame.comm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T17:32:23.175575+00:00
 -- url     : https://prove2.me/theorems/8bc22f89-ae56-5f8a-bc4b-050ae72f6035

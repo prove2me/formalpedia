@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_20.Thm_GlobalTheory_ThetaIsoGood_indVal_injective
 -- name    : GlobalTheory.ThetaIsoGood.indVal_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T17:06:00.067132+00:00
 -- url     : https://prove2.me/theorems/86203c06-3e0c-5bbb-9803-8f36afcba452

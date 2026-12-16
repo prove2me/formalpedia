@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_0d.Thm_GlobalTheory_MiTop_miStar2_at_realisation
 -- name    : GlobalTheory.MiTop.miStar2_at_realisation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T15:04:11.546818+00:00
 -- url     : https://prove2.me/theorems/480de606-81a0-5309-b8f4-53370cadc272

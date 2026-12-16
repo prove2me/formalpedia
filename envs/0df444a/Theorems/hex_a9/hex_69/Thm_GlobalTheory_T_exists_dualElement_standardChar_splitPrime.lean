@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_69.Thm_GlobalTheory_T_exists_dualElement_standardChar_splitPrime
 -- name    : GlobalTheory.T.exists_dualElement_standardChar_splitPrime
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T17:19:56.383006+00:00
 -- url     : https://prove2.me/theorems/a969daff-1513-5d66-ac8e-dedb53c96ab7

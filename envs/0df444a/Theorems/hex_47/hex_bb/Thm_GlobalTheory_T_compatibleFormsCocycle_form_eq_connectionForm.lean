@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_bb.Thm_GlobalTheory_T_compatibleFormsCocycle_form_eq_connectionForm
 -- name    : GlobalTheory.T.compatibleFormsCocycle_form_eq_connectionForm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T17:12:20.992908+00:00
 -- url     : https://prove2.me/theorems/47bbb937-fa77-5bb6-8f9e-1a623c09329a

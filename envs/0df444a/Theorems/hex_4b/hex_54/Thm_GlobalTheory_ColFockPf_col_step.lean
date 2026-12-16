@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_54.Thm_GlobalTheory_ColFockPf_col_step
 -- name    : GlobalTheory.ColFockPf.col_step
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T11:08:38.427002+00:00
 -- url     : https://prove2.me/theorems/4b54d8b5-661f-5bda-8fa8-ff2ceeb18ac8

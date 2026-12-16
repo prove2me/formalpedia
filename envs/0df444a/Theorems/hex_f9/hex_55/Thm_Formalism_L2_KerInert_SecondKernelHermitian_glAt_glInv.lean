@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_55.Thm_Formalism_L2_KerInert_SecondKernelHermitian_glAt_glInv
 -- name    : Formalism.L2.KerInert.SecondKernelHermitian.glAt_glInv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:43:51.964841+00:00
 -- url     : https://prove2.me/theorems/f9555738-9328-5af6-8a59-cbcddc5985c7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_ea.Thm_GlobalTheory_KDecayProof_measure_dom_lt_top
 -- name    : GlobalTheory.KDecayProof.measure_dom_lt_top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:44:09.444144+00:00
 -- url     : https://prove2.me/theorems/a8eac7db-95b6-5b84-8c47-bb94401216d8

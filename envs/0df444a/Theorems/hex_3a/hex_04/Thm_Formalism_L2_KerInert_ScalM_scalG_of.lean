@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_04.Thm_Formalism_L2_KerInert_ScalM_scalG_of
 -- name    : Formalism.L2.KerInert.ScalM.scalG_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:09:06.681182+00:00
 -- url     : https://prove2.me/theorems/3a0410f4-4ad5-521d-94d5-02f548d29f51

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_ef.Thm_GlobalTheory_PetDef_adelAut_good
 -- name    : GlobalTheory.PetDef.adelAut_good
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T15:34:42.502978+00:00
 -- url     : https://prove2.me/theorems/eeef4c5a-c648-5f2f-abee-d88183cea2a1

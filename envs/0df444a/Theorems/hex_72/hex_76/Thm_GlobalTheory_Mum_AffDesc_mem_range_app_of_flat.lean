@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_76.Thm_GlobalTheory_Mum_AffDesc_mem_range_app_of_flat
 -- name    : GlobalTheory.Mum.AffDesc.mem_range_app_of_flat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:21:41.12011+00:00
 -- url     : https://prove2.me/theorems/7276916a-f2cb-536d-88af-86e4709c423e

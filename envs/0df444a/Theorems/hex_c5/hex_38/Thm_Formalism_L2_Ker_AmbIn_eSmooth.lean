@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_38.Thm_Formalism_L2_Ker_AmbIn_eSmooth
 -- name    : Formalism.L2.Ker.AmbIn.eSmooth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T08:18:35.762656+00:00
 -- url     : https://prove2.me/theorems/c53810db-4e71-5991-be81-aba39bd3e26a

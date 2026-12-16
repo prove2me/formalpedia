@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_bc.Thm_GlobalTheory_Mum_FibLevel_exists_level_of_pullback
 -- name    : GlobalTheory.Mum.FibLevel.exists_level_of_pullback
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:00:06.599796+00:00
 -- url     : https://prove2.me/theorems/c2bcf6d2-252f-59d5-b23f-4bbedbe968ba

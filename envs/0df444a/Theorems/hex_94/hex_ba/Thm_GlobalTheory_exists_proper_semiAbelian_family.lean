@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_ba.Thm_GlobalTheory_exists_proper_semiAbelian_family
 -- name    : GlobalTheory.exists_proper_semiAbelian_family
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T23:40:10.885462+00:00
 -- url     : https://prove2.me/theorems/94babbf1-d715-5dad-9b83-acda0650a2ed

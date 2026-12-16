@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_ed.Thm_GlobalTheory_CompanionTheory_Ar_QuotUnif_local_bound
 -- name    : GlobalTheory.CompanionTheory.Ar.QuotUnif.local_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T11:27:41.616209+00:00
 -- url     : https://prove2.me/theorems/c0ed6574-b045-5e1f-93f9-77cfc69e9f99

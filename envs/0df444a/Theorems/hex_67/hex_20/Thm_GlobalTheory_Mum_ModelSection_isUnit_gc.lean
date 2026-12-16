@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_20.Thm_GlobalTheory_Mum_ModelSection_isUnit_gc
 -- name    : GlobalTheory.Mum.ModelSection.isUnit_gc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:10:55.575494+00:00
 -- url     : https://prove2.me/theorems/67206a61-fc03-5247-bde5-9b95fe45db33

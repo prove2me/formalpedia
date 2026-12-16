@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_25.Thm_GlobalTheory_Mum_TraitWit_formula_trans
 -- name    : GlobalTheory.Mum.TraitWit.formula_trans
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T09:25:23.081098+00:00
 -- url     : https://prove2.me/theorems/5825cd84-dc9b-5dad-a773-88c4505615fd

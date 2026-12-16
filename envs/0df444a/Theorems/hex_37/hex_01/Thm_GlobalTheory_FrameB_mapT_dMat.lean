@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_01.Thm_GlobalTheory_FrameB_mapT_dMat
 -- name    : GlobalTheory.FrameB.mapT_dMat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:44:04.328387+00:00
 -- url     : https://prove2.me/theorems/3701e5d9-2739-578b-aaf7-7f28c108e703

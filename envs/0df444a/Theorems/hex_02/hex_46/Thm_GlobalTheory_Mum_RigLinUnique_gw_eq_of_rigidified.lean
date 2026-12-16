@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_46.Thm_GlobalTheory_Mum_RigLinUnique_gw_eq_of_rigidified
 -- name    : GlobalTheory.Mum.RigLinUnique.gw_eq_of_rigidified
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:28:19.966969+00:00
 -- url     : https://prove2.me/theorems/024675bb-0b29-5057-ad39-482c6020c1ca

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_a7.Thm_P2M_GlobalTheory_LastSeeSawDatum_isThetaFunO_add__1ed66030720d
 -- name    : P2M_GlobalTheory_LastSeeSawDatum_isThetaFunO_add__1ed66030720d
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T15:40:20.435097+00:00
 -- url     : https://prove2.me/theorems/11a75627-b3c4-52b6-ac7f-15f61d046e6b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_d9.Thm_GlobalTheory_Mum_Near_exists_mul_pt_pullback
 -- name    : GlobalTheory.Mum.Near.exists_mul_pt_pullback
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:19:57.589656+00:00
 -- url     : https://prove2.me/theorems/7ad94d59-821f-5059-8826-0e6ca67c4150

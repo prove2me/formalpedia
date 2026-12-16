@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_ec.Thm_GlobalTheory_Mum_TensTor_wv_ne_zero
 -- name    : GlobalTheory.Mum.TensTor.wv_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:29:37.683589+00:00
 -- url     : https://prove2.me/theorems/7fec46b1-8e1d-5b88-8990-935884815eca

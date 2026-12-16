@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_54.Thm_GlobalTheory_Mum_LieTens_act_eq
 -- name    : GlobalTheory.Mum.LieTens.act_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:10:33.7619+00:00
 -- url     : https://prove2.me/theorems/2254e109-61e9-5ac8-a842-de3730d27ee1

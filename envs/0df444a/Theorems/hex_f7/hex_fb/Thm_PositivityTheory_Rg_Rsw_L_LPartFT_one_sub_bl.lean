@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_fb.Thm_PositivityTheory_Rg_Rsw_L_LPartFT_one_sub_bl
 -- name    : PositivityTheory.Rg.Rsw.L.LPartFT.one_sub_bl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T12:56:54.226403+00:00
 -- url     : https://prove2.me/theorems/f7fb1567-4a20-581a-8e6d-d6bf2a14937a

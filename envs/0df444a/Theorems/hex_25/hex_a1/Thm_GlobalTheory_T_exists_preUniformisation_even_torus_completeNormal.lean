@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_a1.Thm_GlobalTheory_T_exists_preUniformisation_even_torus_completeNormal
 -- name    : GlobalTheory.T.exists_preUniformisation_even_torus_completeNormal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:28:37.444497+00:00
 -- url     : https://prove2.me/theorems/25a176a3-937f-57b2-b753-3fd016cda74d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_92.Thm_GlobalTheory_exists_cm_trace_tensor
 -- name    : GlobalTheory.exists_cm_trace_tensor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T13:12:17.295909+00:00
 -- url     : https://prove2.me/theorems/239266ed-a35e-567b-9993-29ffd6b896f0

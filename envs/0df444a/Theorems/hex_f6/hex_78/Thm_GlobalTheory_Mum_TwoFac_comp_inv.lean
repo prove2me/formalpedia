@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_78.Thm_GlobalTheory_Mum_TwoFac_comp_inv
 -- name    : GlobalTheory.Mum.TwoFac.comp_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:42:48.730618+00:00
 -- url     : https://prove2.me/theorems/f6787ab2-2646-527c-99b9-9dd2e29e644f

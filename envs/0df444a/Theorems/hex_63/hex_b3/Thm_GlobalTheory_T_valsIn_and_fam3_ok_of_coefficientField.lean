@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_b3.Thm_GlobalTheory_T_valsIn_and_fam3_ok_of_coefficientField
 -- name    : GlobalTheory.T.valsIn_and_fam3_ok_of_coefficientField
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T09:43:45.873913+00:00
 -- url     : https://prove2.me/theorems/63b31a24-cb3a-574b-b5ab-c4f027a677e1

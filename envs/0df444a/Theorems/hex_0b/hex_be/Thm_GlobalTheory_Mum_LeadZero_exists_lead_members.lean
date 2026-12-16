@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_be.Thm_GlobalTheory_Mum_LeadZero_exists_lead_members
 -- name    : GlobalTheory.Mum.LeadZero.exists_lead_members
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:15:28.42535+00:00
 -- url     : https://prove2.me/theorems/0bbe37db-9afd-5203-8656-9b7f871bc778

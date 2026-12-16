@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_16.Thm_GlobalTheory_T_exists_descentDatum_additive_lineBundle_isogeny
 -- name    : GlobalTheory.T.exists_descentDatum_additive_lineBundle_isogeny
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T13:03:23.866616+00:00
 -- url     : https://prove2.me/theorems/db16603b-82fe-5aab-8a0d-6422014e4ba7

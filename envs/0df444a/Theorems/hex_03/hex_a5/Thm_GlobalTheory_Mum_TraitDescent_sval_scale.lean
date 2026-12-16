@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_a5.Thm_GlobalTheory_Mum_TraitDescent_sval_scale
 -- name    : GlobalTheory.Mum.TraitDescent.sval_scale
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:38:06.331884+00:00
 -- url     : https://prove2.me/theorems/03a5a7c2-7a80-5127-b382-107a1a7de4b8

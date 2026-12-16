@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_6c.Thm_GlobalTheory_hasGen_pull_rig_of_isGrpPullback
 -- name    : GlobalTheory.hasGen_pull_rig_of_isGrpPullback
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:58:25.019091+00:00
 -- url     : https://prove2.me/theorems/676ca8b5-dedd-52e1-8d48-5f8bc97798d6

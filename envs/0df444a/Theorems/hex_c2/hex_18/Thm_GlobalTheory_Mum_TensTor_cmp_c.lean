@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_18.Thm_GlobalTheory_Mum_TensTor_cmp_c
 -- name    : GlobalTheory.Mum.TensTor.cmp_c
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:28:37.468506+00:00
 -- url     : https://prove2.me/theorems/c2184406-8fd9-5ccc-b65a-ac71525f0bda

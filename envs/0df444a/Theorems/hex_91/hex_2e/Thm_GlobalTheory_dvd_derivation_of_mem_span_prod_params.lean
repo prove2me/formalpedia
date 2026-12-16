@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_2e.Thm_GlobalTheory_dvd_derivation_of_mem_span_prod_params
 -- name    : GlobalTheory.dvd_derivation_of_mem_span_prod_params
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T17:15:23.771367+00:00
 -- url     : https://prove2.me/theorems/912e1089-1c84-5b47-82c9-6bb91fe0a60b

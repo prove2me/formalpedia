@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_1a.Thm_GlobalTheory_MorDesc_morphism_descends
 -- name    : GlobalTheory.MorDesc.morphism_descends
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:24:57.763193+00:00
 -- url     : https://prove2.me/theorems/bd1afd18-60f1-5f9f-b52b-bd4c138288cd

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_61.Thm_GlobalTheory_MovedDat_phi_down_eq_alt
 -- name    : GlobalTheory.MovedDat.phi_down_eq_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:30:50.770628+00:00
 -- url     : https://prove2.me/theorems/0861d13c-f68e-529d-a6eb-55a988e53d91

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_69.Thm_GlobalTheory_UnitaryEmbeddingColumns_gram_star
 -- name    : GlobalTheory.UnitaryEmbeddingColumns.gram_star
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T17:17:25.915552+00:00
 -- url     : https://prove2.me/theorems/2869f0a4-d942-5a1f-b2b6-7d1c7bea5370

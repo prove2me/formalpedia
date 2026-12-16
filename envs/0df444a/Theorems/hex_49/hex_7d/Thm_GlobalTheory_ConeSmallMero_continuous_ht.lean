@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_7d.Thm_GlobalTheory_ConeSmallMero_continuous_ht
 -- name    : GlobalTheory.ConeSmallMero.continuous_ht
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:59:29.810657+00:00
 -- url     : https://prove2.me/theorems/497d1d8f-efdc-502c-9b60-b7a206d71b22

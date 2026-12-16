@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_61.Thm_GlobalTheory_Mum_ExpandNonzero_mem_wchart
 -- name    : GlobalTheory.Mum.ExpandNonzero.mem_wchart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:56:28.692657+00:00
 -- url     : https://prove2.me/theorems/e061b135-f177-5abe-8bca-c6f1ab45bb89

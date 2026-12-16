@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_67.Thm_GlobalTheory_Mum_FrameCarried_ratio_fixed
 -- name    : GlobalTheory.Mum.FrameCarried.ratio_fixed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:56:47.093891+00:00
 -- url     : https://prove2.me/theorems/ef67c58e-7893-529c-b4c3-60facbba79df

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_37.Thm_GlobalTheory_LieDual_exists_tangent_residue
 -- name    : GlobalTheory.LieDual.exists_tangent_residue
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-11T06:44:09.519096+00:00
 -- url     : https://prove2.me/theorems/7737f240-53e1-5811-a0a5-2eb1e873c7dd

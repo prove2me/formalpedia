@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_63.Thm_GlobalTheory_KerDeform_ker_deform
 -- name    : GlobalTheory.KerDeform.ker_deform
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:51:37.058914+00:00
 -- url     : https://prove2.me/theorems/4763db8c-9f67-56bf-8a04-52020c55a51d

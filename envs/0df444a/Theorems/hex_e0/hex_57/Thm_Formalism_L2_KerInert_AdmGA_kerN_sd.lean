@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_57.Thm_Formalism_L2_KerInert_AdmGA_kerN_sd
 -- name    : Formalism.L2.KerInert.AdmGA.kerN_sd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:07:01.031191+00:00
 -- url     : https://prove2.me/theorems/e0570579-959d-57ad-afd0-fdbb692a26d7

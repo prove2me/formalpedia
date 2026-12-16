@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_08.Thm_GlobalTheory_T_localDataAtConcretePoints_exist
 -- name    : GlobalTheory.T.localDataAtConcretePoints_exist
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:08:04.098496+00:00
 -- url     : https://prove2.me/theorems/f5083152-4f40-5df4-9a20-4ec51e435252

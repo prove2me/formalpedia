@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_ea.Thm_GlobalTheory_LBObsUniq_obAt_eq_of_iso
 -- name    : GlobalTheory.LBObsUniq.obAt_eq_of_iso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T16:12:56.082561+00:00
 -- url     : https://prove2.me/theorems/4ceaefa8-1ddc-5067-963d-c0818f49498f

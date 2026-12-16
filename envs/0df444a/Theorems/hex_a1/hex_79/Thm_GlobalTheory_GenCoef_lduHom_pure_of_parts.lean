@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_79.Thm_GlobalTheory_GenCoef_lduHom_pure_of_parts
 -- name    : GlobalTheory.GenCoef.lduHom_pure_of_parts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T17:05:26.135356+00:00
 -- url     : https://prove2.me/theorems/a1794a8a-0c6b-55cc-8f37-41ee392e1e0a

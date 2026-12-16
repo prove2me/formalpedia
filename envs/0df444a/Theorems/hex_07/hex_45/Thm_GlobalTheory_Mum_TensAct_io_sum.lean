@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_45.Thm_GlobalTheory_Mum_TensAct_io_sum
 -- name    : GlobalTheory.Mum.TensAct.io_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:29:08.850508+00:00
 -- url     : https://prove2.me/theorems/074563bf-241f-5589-ab02-555e4e3f499e

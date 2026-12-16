@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_ac.Thm_P2M_PositivityTheory_SiegelWeilFormulaUnitary_siegelFormula_theta_of_schwartz__0ba302536fa6
 -- name    : P2M_PositivityTheory_SiegelWeilFormulaUnitary_siegelFormula_theta_of_schwartz__0ba302536fa6
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T12:07:12.742849+00:00
 -- url     : https://prove2.me/theorems/15acf27a-4e5b-5b62-927b-46ad83eddc45

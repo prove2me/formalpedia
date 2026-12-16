@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_1b.Thm_GlobalTheory_AdForm_MovedLaw_moved_law
 -- name    : GlobalTheory.AdForm.MovedLaw.moved_law
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T12:47:31.275383+00:00
 -- url     : https://prove2.me/theorems/471b50be-a7ab-5ddb-b273-ac32ffb3836c

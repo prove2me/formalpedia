@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_8a.Thm_GlobalTheory_BigKernel_resEtaPow_div
 -- name    : GlobalTheory.BigKernel.resEtaPow_div
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:10:15.942879+00:00
 -- url     : https://prove2.me/theorems/a08a08ab-4a5a-52af-a39d-8d94c6401269

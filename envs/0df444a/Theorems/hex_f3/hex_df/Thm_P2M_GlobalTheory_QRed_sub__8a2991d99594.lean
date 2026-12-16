@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_df.Thm_P2M_GlobalTheory_QRed_sub__8a2991d99594
 -- name    : P2M_GlobalTheory_QRed_sub__8a2991d99594
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T17:52:36.195877+00:00
 -- url     : https://prove2.me/theorems/f3df036b-92d4-5137-910a-7b2287c7048f

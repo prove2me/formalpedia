@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_41.Thm_PositivityTheory_Rg_Sw_Glob_comm_of_trivial
 -- name    : PositivityTheory.Rg.Sw.Glob.comm_of_trivial
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T14:46:08.925148+00:00
 -- url     : https://prove2.me/theorems/59417e44-b4eb-5941-9178-d76387bd4dd6

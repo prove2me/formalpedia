@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_a3.Thm_GlobalTheory_Mum_GalSquares_pow_left_of_comp
 -- name    : GlobalTheory.Mum.GalSquares.pow_left_of_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:04:06.565353+00:00
 -- url     : https://prove2.me/theorems/41a32cdd-d659-5761-b9c2-3a5319f4cee7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_62.Thm_GlobalTheory_T_coefficient_heisenberg_equivariance
 -- name    : GlobalTheory.T.coefficient_heisenberg_equivariance
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-11T05:37:48.597841+00:00
 -- url     : https://prove2.me/theorems/c96272a0-0997-5a9f-80ee-0ffe775cbbaa

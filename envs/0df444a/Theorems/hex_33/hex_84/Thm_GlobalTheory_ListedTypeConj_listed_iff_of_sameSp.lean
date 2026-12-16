@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_84.Thm_GlobalTheory_ListedTypeConj_listed_iff_of_sameSp
 -- name    : GlobalTheory.ListedTypeConj.listed_iff_of_sameSp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T05:38:36.333526+00:00
 -- url     : https://prove2.me/theorems/3384af38-7485-5182-a56e-f0bf744412cb

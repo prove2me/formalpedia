@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_30.Thm_GlobalTheory_WeilTwistF_exists_weilDatumOF_twist
 -- name    : GlobalTheory.WeilTwistF.exists_weilDatumOF_twist
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:33:54.244908+00:00
 -- url     : https://prove2.me/theorems/1e30ed06-85a1-51e6-a407-7d6a93cf3301

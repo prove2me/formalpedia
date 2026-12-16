@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_7e.Thm_GlobalTheory_KerTup_jetP_cast
 -- name    : GlobalTheory.KerTup.jetP_cast
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T03:40:47.513501+00:00
 -- url     : https://prove2.me/theorems/057ea090-4ea6-5045-a6c4-4f2000daebb4

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_70.Thm_GlobalTheory_Mum_SecEmb_ThetaPt_exists_trait_pt
 -- name    : GlobalTheory.Mum.SecEmb.ThetaPt.exists_trait_pt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:27:58.442198+00:00
 -- url     : https://prove2.me/theorems/97708730-614a-5f20-9b05-d1e5262b4b33

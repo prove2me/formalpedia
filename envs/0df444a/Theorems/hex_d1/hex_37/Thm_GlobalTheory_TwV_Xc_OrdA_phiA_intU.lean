@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_37.Thm_GlobalTheory_TwV_Xc_OrdA_phiA_intU
 -- name    : GlobalTheory.TwV.Xc.OrdA.phiA_intU
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T14:51:45.715419+00:00
 -- url     : https://prove2.me/theorems/d137a7fd-c5de-5b6a-a8e4-0d6a7cca9e51

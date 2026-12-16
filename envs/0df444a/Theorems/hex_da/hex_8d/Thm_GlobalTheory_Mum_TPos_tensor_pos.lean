@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_8d.Thm_GlobalTheory_Mum_TPos_tensor_pos
 -- name    : GlobalTheory.Mum.TPos.tensor_pos
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T09:30:18.461317+00:00
 -- url     : https://prove2.me/theorems/da8d335b-6059-5cb1-b598-155adbcbc644

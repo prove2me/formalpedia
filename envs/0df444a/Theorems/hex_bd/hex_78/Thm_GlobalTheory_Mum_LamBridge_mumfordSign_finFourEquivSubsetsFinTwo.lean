@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_78.Thm_GlobalTheory_Mum_LamBridge_mumfordSign_finFourEquivSubsetsFinTwo
 -- name    : GlobalTheory.Mum.LamBridge.mumfordSign_finFourEquivSubsetsFinTwo
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:17:58.160468+00:00
 -- url     : https://prove2.me/theorems/bd78fe7c-47bd-5ab2-9818-f0f775cb00ba

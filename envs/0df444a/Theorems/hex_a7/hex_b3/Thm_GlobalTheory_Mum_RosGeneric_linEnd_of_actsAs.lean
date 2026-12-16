@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_b3.Thm_GlobalTheory_Mum_RosGeneric_linEnd_of_actsAs
 -- name    : GlobalTheory.Mum.RosGeneric.linEnd_of_actsAs
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:23:15.584582+00:00
 -- url     : https://prove2.me/theorems/a7b37ecf-6b39-5e8e-8059-839c5e2703f9

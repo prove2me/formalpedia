@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_32.Thm_GlobalTheory_Transport_Last_locM_int
 -- name    : GlobalTheory.Transport.Last.locM_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T14:16:14.979655+00:00
 -- url     : https://prove2.me/theorems/743234ee-a655-573f-8e3c-41d958d2c5ae

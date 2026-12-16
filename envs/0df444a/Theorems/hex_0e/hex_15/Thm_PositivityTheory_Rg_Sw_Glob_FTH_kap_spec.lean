@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_15.Thm_PositivityTheory_Rg_Sw_Glob_FTH_kap_spec
 -- name    : PositivityTheory.Rg.Sw.Glob.FTH.kap_spec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T13:03:08.015848+00:00
 -- url     : https://prove2.me/theorems/0e15076c-147f-5684-a93f-c58588c38f44

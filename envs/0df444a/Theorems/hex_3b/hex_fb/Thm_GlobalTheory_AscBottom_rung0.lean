@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_fb.Thm_GlobalTheory_AscBottom_rung0
 -- name    : GlobalTheory.AscBottom.rung0
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T08:43:33.410941+00:00
 -- url     : https://prove2.me/theorems/3bfb2423-be86-508f-ba06-21f1e9a79a2b

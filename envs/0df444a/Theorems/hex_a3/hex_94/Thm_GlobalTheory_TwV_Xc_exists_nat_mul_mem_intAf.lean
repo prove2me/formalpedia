@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_94.Thm_GlobalTheory_TwV_Xc_exists_nat_mul_mem_intAf
 -- name    : GlobalTheory.TwV.Xc.exists_nat_mul_mem_intAf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T14:50:23.998628+00:00
 -- url     : https://prove2.me/theorems/a3942b5b-f199-5013-9904-840ab2a170f5

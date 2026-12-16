@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_5f.Thm_GlobalTheory_LKGeo_LatDvd_exists_eq_nsmul_of_inAf
 -- name    : GlobalTheory.LKGeo.LatDvd.exists_eq_nsmul_of_inAf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:40:42.24148+00:00
 -- url     : https://prove2.me/theorems/245fd399-e23a-5323-aa41-5295a56aefb2

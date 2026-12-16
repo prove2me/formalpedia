@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_df.Thm_GlobalTheory_Mum_TermLocus_nonzeroLocus_eq
 -- name    : GlobalTheory.Mum.TermLocus.nonzeroLocus_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:42:20.962515+00:00
 -- url     : https://prove2.me/theorems/eedff512-03c7-5ed9-8744-485c0e4ebba8

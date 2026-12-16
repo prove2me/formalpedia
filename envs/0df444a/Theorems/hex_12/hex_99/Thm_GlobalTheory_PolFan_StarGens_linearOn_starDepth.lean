@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_99.Thm_GlobalTheory_PolFan_StarGens_linearOn_starDepth
 -- name    : GlobalTheory.PolFan.StarGens.linearOn_starDepth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:43:23.813513+00:00
 -- url     : https://prove2.me/theorems/1299d125-8e27-5740-bf31-2f67ed12bd8b

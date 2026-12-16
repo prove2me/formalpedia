@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_72.Thm_GlobalTheory_LKGeo_formInt_laHat
 -- name    : GlobalTheory.LKGeo.formInt_laHat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:39:26.01284+00:00
 -- url     : https://prove2.me/theorems/3772bb63-5553-5e27-941a-b63d4cb64169

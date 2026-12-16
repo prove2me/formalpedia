@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_5b.Thm_GlobalTheory_Mum_MulInt_prod_delta
 -- name    : GlobalTheory.Mum.MulInt.prod_delta
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:17:05.821831+00:00
 -- url     : https://prove2.me/theorems/a75b5151-1c03-5f5b-a4c3-c27f4a418aaa

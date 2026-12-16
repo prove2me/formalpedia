@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_71.Thm_GlobalTheory_LevOnto_onto_alt
 -- name    : GlobalTheory.LevOnto.onto_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T05:37:14.801801+00:00
 -- url     : https://prove2.me/theorems/ce717fe6-ad8f-5eb0-ade8-eeb26cabaf41

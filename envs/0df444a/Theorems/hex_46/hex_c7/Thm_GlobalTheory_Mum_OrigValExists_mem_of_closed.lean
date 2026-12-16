@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_c7.Thm_GlobalTheory_Mum_OrigValExists_mem_of_closed
 -- name    : GlobalTheory.Mum.OrigValExists.mem_of_closed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:20:41.861793+00:00
 -- url     : https://prove2.me/theorems/46c723a6-e2a5-5c13-9831-ce7306472e8e

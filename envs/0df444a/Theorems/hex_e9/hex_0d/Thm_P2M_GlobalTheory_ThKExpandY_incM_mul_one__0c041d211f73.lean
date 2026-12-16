@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_0d.Thm_P2M_GlobalTheory_ThKExpandY_incM_mul_one__0c041d211f73
 -- name    : P2M_GlobalTheory_ThKExpandY_incM_mul_one__0c041d211f73
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T17:08:37.480959+00:00
 -- url     : https://prove2.me/theorems/e90de65b-2465-54aa-951a-a2f3ddc782a2

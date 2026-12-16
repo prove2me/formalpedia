@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_41.Thm_GlobalTheory_Mum_TwoFac_inv_comp
 -- name    : GlobalTheory.Mum.TwoFac.inv_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:43:42.72301+00:00
 -- url     : https://prove2.me/theorems/4b41f830-cf6a-5b30-befa-de89e291e692

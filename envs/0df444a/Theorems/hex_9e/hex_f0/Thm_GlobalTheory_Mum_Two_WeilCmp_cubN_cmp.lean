@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_f0.Thm_GlobalTheory_Mum_Two_WeilCmp_cubN_cmp
 -- name    : GlobalTheory.Mum.Two.WeilCmp.cubN_cmp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:37:56.667599+00:00
 -- url     : https://prove2.me/theorems/9ef01a2d-ca5e-5968-9dae-f9a32680e7d3

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_b1.Thm_GlobalTheory_MiTop_Scale_Glue_line_of_glued
 -- name    : GlobalTheory.MiTop.Scale.Glue.line_of_glued
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:02:51.516558+00:00
 -- url     : https://prove2.me/theorems/f3b12be9-75b9-5250-8aae-c3eb6a00fc16

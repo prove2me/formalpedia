@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_96.Thm_GlobalTheory_Mum_Two_HomConst_thickMap_comm
 -- name    : GlobalTheory.Mum.Two.HomConst.thickMap_comm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:39:25.225028+00:00
 -- url     : https://prove2.me/theorems/1196f1b4-134c-5a01-98bb-7c279ebe39ff

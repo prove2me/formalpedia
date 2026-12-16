@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_50.Thm_GlobalTheory_LatJet_An_jetRing_local_nil
 -- name    : GlobalTheory.LatJet.An.jetRing_local_nil
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:56:31.722473+00:00
 -- url     : https://prove2.me/theorems/8450778a-ea82-5bcf-8a06-7c884ebf69e8

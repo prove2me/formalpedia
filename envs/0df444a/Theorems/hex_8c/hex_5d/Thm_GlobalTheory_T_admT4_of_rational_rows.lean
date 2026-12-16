@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_5d.Thm_GlobalTheory_T_admT4_of_rational_rows
 -- name    : GlobalTheory.T.admT4_of_rational_rows
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T13:47:54.104752+00:00
 -- url     : https://prove2.me/theorems/8c5d490f-514a-5e60-a650-7ed4e8f20afd

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_00.Thm_GlobalTheory_Mum_PowData_part_gm_g_eq_one
 -- name    : GlobalTheory.Mum.PowData.part_gm_g_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:17:36.337134+00:00
 -- url     : https://prove2.me/theorems/1b009064-e387-50de-ad01-8ffdc16211e6

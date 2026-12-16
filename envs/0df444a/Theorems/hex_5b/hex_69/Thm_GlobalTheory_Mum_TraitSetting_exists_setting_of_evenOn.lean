@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_69.Thm_GlobalTheory_Mum_TraitSetting_exists_setting_of_evenOn
 -- name    : GlobalTheory.Mum.TraitSetting.exists_setting_of_evenOn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:38:31.367829+00:00
 -- url     : https://prove2.me/theorems/5b69d436-8546-5ccc-b71d-70ba7027ab85

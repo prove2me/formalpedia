@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_d0.Thm_GlobalTheory_T_hasSemiAbelianUniformisation_pullback_injective_local
 -- name    : GlobalTheory.T.hasSemiAbelianUniformisation_pullback_injective_local
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:29:56.276853+00:00
 -- url     : https://prove2.me/theorems/7fd0b68b-2521-5d70-ad7e-ecb1d47aeaf3

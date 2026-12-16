@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_42.Thm_GlobalTheory_MonoSplit_monoAt_of_splitW
 -- name    : GlobalTheory.MonoSplit.monoAt_of_splitW
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:24:28.794289+00:00
 -- url     : https://prove2.me/theorems/e3429950-e363-5932-b2a0-8c74404e1236

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_58.Thm_GlobalTheory_Mum_TraitDescent_gs_one
 -- name    : GlobalTheory.Mum.TraitDescent.gs_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:40:18.026619+00:00
 -- url     : https://prove2.me/theorems/20587d92-879f-55ff-9edf-da941bb631d9

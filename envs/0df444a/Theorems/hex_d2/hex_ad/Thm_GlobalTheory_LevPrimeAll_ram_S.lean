@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_ad.Thm_GlobalTheory_LevPrimeAll_ram_S
 -- name    : GlobalTheory.LevPrimeAll.ram_S
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:23:54.532192+00:00
 -- url     : https://prove2.me/theorems/d2ad3875-3e0c-5848-80bb-865ea4ea5846

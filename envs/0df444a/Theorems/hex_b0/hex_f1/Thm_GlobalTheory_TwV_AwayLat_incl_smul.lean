@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_f1.Thm_GlobalTheory_TwV_AwayLat_incl_smul
 -- name    : GlobalTheory.TwV.AwayLat.incl_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T17:04:57.533832+00:00
 -- url     : https://prove2.me/theorems/b0f1b5f6-d9fa-59a2-95dd-5c7c6bf0ee53

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_2d.Thm_ABC_erdos_woods_fixed_a_finite
 -- name    : ABC.erdos_woods_fixed_a_finite
--- status  : Open
+-- status  : Proved
 -- author  : @loader3229
 -- created : 2026-12-13T09:40:06.468597+00:00
 -- url     : https://prove2.me/theorems/f62d8af8-9eef-5dec-a7a9-ee60ac0cced6

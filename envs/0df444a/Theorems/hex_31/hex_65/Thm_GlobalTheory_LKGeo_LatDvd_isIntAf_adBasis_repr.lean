@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_65.Thm_GlobalTheory_LKGeo_LatDvd_isIntAf_adBasis_repr
 -- name    : GlobalTheory.LKGeo.LatDvd.isIntAf_adBasis_repr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:40:23.928545+00:00
 -- url     : https://prove2.me/theorems/31659620-77a7-5c44-bf0f-d23aeed4906f

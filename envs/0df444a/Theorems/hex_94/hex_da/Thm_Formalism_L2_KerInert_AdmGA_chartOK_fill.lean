@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_da.Thm_Formalism_L2_KerInert_AdmGA_chartOK_fill
 -- name    : Formalism.L2.KerInert.AdmGA.chartOK_fill
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:14:45.008731+00:00
 -- url     : https://prove2.me/theorems/94da8ac5-31c6-596b-981f-e820f5bc6f8d

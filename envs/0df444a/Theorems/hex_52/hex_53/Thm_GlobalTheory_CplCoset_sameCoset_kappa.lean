@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_53.Thm_GlobalTheory_CplCoset_sameCoset_kappa
 -- name    : GlobalTheory.CplCoset.sameCoset_kappa
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:51:14.381947+00:00
 -- url     : https://prove2.me/theorems/5253c1b0-04df-530e-b95f-05dcfcb06e3d

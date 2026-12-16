@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_32.Thm_PositivityTheory_PfWsf_Jab_WsInteg_integrable_of_addEquiv
 -- name    : PositivityTheory.PfWsf.Jab.WsInteg.integrable_of_addEquiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T15:50:34.419761+00:00
 -- url     : https://prove2.me/theorems/c6325c72-3ecc-5f88-bba9-70888f647979

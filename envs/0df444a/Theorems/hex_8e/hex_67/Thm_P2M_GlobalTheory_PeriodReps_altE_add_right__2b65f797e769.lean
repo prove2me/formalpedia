@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_67.Thm_P2M_GlobalTheory_PeriodReps_altE_add_right__2b65f797e769
 -- name    : P2M_GlobalTheory_PeriodReps_altE_add_right__2b65f797e769
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T17:09:49.109227+00:00
 -- url     : https://prove2.me/theorems/8e6751e3-625d-572b-955b-2f94324e2851

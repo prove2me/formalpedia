@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_20.Thm_GlobalTheory_Mum_Ext_cv_torI_mul
 -- name    : GlobalTheory.Mum.Ext.cv_torI_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:56:42.255169+00:00
 -- url     : https://prove2.me/theorems/e6203615-260f-53d0-89a8-93aa2a017d8e

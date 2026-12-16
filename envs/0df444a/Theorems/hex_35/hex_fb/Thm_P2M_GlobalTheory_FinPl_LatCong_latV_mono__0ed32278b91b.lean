@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_fb.Thm_P2M_GlobalTheory_FinPl_LatCong_latV_mono__0ed32278b91b
 -- name    : P2M_GlobalTheory_FinPl_LatCong_latV_mono__0ed32278b91b
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T15:40:11.727376+00:00
 -- url     : https://prove2.me/theorems/35fb9bc8-4cd5-5dbb-a46e-88c24e4f19df

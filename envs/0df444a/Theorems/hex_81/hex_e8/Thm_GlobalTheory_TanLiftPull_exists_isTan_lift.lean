@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_e8.Thm_GlobalTheory_TanLiftPull_exists_isTan_lift
 -- name    : GlobalTheory.TanLiftPull.exists_isTan_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T14:47:36.868016+00:00
 -- url     : https://prove2.me/theorems/81e81c67-45f8-53ef-8869-d6f28bb77500

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_f8.Thm_GlobalTheory_Mum_OrigValPull_unit_fam
 -- name    : GlobalTheory.Mum.OrigValPull.unit_fam
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:19:13.437251+00:00
 -- url     : https://prove2.me/theorems/ccf81f92-cffb-5b90-bb24-e98939e0aa77

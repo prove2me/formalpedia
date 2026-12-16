@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_1a.Thm_P2M_GlobalTheory_CovolNegFrame_gram_neg__58a1447faa75
 -- name    : P2M_GlobalTheory_CovolNegFrame_gram_neg__58a1447faa75
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T15:44:43.714572+00:00
 -- url     : https://prove2.me/theorems/f31a2a84-7494-5b11-b355-40ec7cafe349

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_81.Thm_P2M_GlobalTheory_CenterLocU_cT_cT__5b11ab303637
 -- name    : P2M_GlobalTheory_CenterLocU_cT_cT__5b11ab303637
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T15:49:49.052835+00:00
 -- url     : https://prove2.me/theorems/45814dc2-3412-52bc-ae84-0dd1cb4a7906

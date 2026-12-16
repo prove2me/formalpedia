@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_0e.Thm_Helfgott_gxbook_hfunbook_scale_le_book_gamma
 -- name    : Helfgott.gxbook_hfunbook_scale_le_book_gamma
--- status  : Open
+-- status  : Proved
 -- author  : @Barry_Wu
 -- created : 2026-12-16T02:23:46.212507+00:00
 -- url     : https://prove2.me/theorems/f50e1e82-194d-594b-bd82-7b14c9261d09

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_5c.Thm_GlobalTheory_MixXDblInt_intertwine
 -- name    : GlobalTheory.MixXDblInt.intertwine
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:09:34.580848+00:00
 -- url     : https://prove2.me/theorems/0c5cef23-3208-501b-bca0-a6cb81037849

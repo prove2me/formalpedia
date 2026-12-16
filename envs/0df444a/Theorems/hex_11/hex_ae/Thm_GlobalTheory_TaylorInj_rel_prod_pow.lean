@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_ae.Thm_GlobalTheory_TaylorInj_rel_prod_pow
 -- name    : GlobalTheory.TaylorInj.rel_prod_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:35:26.966287+00:00
 -- url     : https://prove2.me/theorems/11ae943e-8c9d-5c54-9356-7e06b213b4d6

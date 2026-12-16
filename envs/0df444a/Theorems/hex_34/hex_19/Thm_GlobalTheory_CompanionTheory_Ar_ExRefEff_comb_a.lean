@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_19.Thm_GlobalTheory_CompanionTheory_Ar_ExRefEff_comb_a
 -- name    : GlobalTheory.CompanionTheory.Ar.ExRefEff.comb_a
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:45:35.492485+00:00
 -- url     : https://prove2.me/theorems/3419741e-309b-587b-9b07-c4c20cfa77e1

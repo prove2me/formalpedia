@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_62.Thm_GlobalTheory_Mum_CubeCarried_pmaps_cub
 -- name    : GlobalTheory.Mum.CubeCarried.pmaps_cub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:37:20.462173+00:00
 -- url     : https://prove2.me/theorems/02623bed-f6b9-5edb-b8b5-6739276188d4

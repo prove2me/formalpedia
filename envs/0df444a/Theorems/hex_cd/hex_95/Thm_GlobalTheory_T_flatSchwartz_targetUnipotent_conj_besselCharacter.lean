@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_95.Thm_GlobalTheory_T_flatSchwartz_targetUnipotent_conj_besselCharacter
 -- name    : GlobalTheory.T.flatSchwartz_targetUnipotent_conj_besselCharacter
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T08:25:12.813131+00:00
 -- url     : https://prove2.me/theorems/cd95abf5-976a-5ca8-bcc3-57cf5c31b0a3

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_34.Thm_GlobalTheory_T_multiplicative_polynomialFunction_eq_normForm
 -- name    : GlobalTheory.T.multiplicative_polynomialFunction_eq_normForm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-14T06:10:38.285504+00:00
 -- url     : https://prove2.me/theorems/43345982-147f-5e3c-9200-32bde9801667

@@ -16160,14 +16160,14 @@
 {"parent": "GlobalTheory.Twist.exists_addEquiv_symplecticCoords_orientedModel.gram_det_ne_zero", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_DiscreteSeriesHermitianUnique", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Twist.exists_addEquiv_symplecticCoords_orientedModel.gram_det_ne_zero", "child": "GlobalTheory.VolHeckeCompare.gram_det_ne_zero", "via": ["statement"]}
 {"parent": "GlobalTheory.Twist.exists_addEquiv_symplecticCoords_orientedModel.gram_det_ne_zero", "child": "GlobalTheory.LocalQuad.HermClass.Congr.det", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.PkgConj.exists_rowFam", "child": "Formalism.BaseCaseIdentities.OrdGE.X", "via": ["statement"]}
+{"parent": "GlobalTheory.PkgConj.exists_rowFam", "child": "Formalism.BaseCaseIdentities.OrdGE.X", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.PkgConj.exists_rowFam", "child": "Development_AbelianVarietyTheory_Proofs_UnramifiedDepth_CmHostIdempotentTraceEqOne", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.PkgConj.exists_rowFam", "child": "Development_AbelianVarietyTheory_Definitions_Jets_IsSelfOf", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.PkgConj.exists_rowFam", "child": "Development_AbelianVarietyTheory_Proofs_JetHarmonics_NotInPsiConj", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.PkgConj.exists_rowFam", "child": "Development_AbelianVarietyTheory_Proofs_UnramifiedDepth_IsCanonGaugeMapFB", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.PkgConj.exists_rowFam", "child": "Development_AbelianVarietyTheory_Definitions_Jets_TwoPlaces", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.PkgConj.exists_rowFam", "child": "Development_AbelianVarietyTheory_Proofs_JetHarmonics_GapParts", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.PkgConj.exists_rowFam", "child": "GlobalTheory.QuadDeriv.hUp", "via": ["statement"]}
+{"parent": "GlobalTheory.PkgConj.exists_rowFam", "child": "GlobalTheory.QuadDeriv.hUp", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.PkgConj.exists_rowFam", "child": "Development_AbelianVarietyTheory_Proofs_JetHarmonics_RowDataSuppliedAtSelfConjugatePlacesStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.PkgConj.exists_rowFam", "child": "Development_AbelianVarietyTheory_Proofs_JetHarmonics_ExistsClosedCompleteFieldOverPlace", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.PkgConj.exists_rowFam", "child": "Development_AbelianVarietyTheory_Proofs_JetHarmonics_PackagesExistFrobeniusComplexConjugation", "via": ["solution", "statement"]}
@@ -61633,13 +61633,13 @@
 {"parent": "GlobalTheory.ThetaSumDescent.exists_cusp_thetaSum", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_ExistsCuspCoefficient", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ThetaSumDescent.exists_cusp_thetaSum", "child": "Formalism_LocalToGlobal_ProjectiveLattices_MulCMemSec", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ThetaSumDescent.exists_cusp_thetaSum", "child": "Formalism_LocalToGlobal_ProjectiveLattices_FreeBridge", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.ThetaSumDescent.exists_cusp_thetaSum", "child": "GlobalTheory.SegreCoord.RankOne.map", "via": ["statement"]}
+{"parent": "GlobalTheory.ThetaSumDescent.exists_cusp_thetaSum", "child": "GlobalTheory.SegreCoord.RankOne.map", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ThetaSumDescent.exists_cusp_thetaSum", "child": "Development_AbelianVarietyTheory_Proofs_HeightProofs_MarkedIsometryHalf", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ThetaSumDescent.exists_cusp_thetaSum", "child": "Formalism_LocalToGlobal_ProjectiveLattices_ThClassPins", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ThetaSumDescent.exists_cusp_thetaSum", "child": "Development_AbelianVarietyTheory_Proofs_SiegelThetaTransformation_DatEqOfPhiHat", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.ThetaSumDescent.exists_cusp_thetaSum", "child": "GlobalTheory.SqZero.UnitInChart.map", "via": ["statement"]}
-{"parent": "GlobalTheory.ThetaSumDescent.exists_cusp_thetaSum", "child": "Formalism.GradedWeylDivisibility.CoeffHom.algebraMap", "via": ["statement"]}
-{"parent": "GlobalTheory.ThetaSumDescent.exists_cusp_thetaSum", "child": "ReciprocityTheory.ChartRestriction.G.FD.MajorantConjugateTransfer.cs", "via": ["statement"]}
+{"parent": "GlobalTheory.ThetaSumDescent.exists_cusp_thetaSum", "child": "GlobalTheory.SqZero.UnitInChart.map", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ThetaSumDescent.exists_cusp_thetaSum", "child": "Formalism.GradedWeylDivisibility.CoeffHom.algebraMap", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ThetaSumDescent.exists_cusp_thetaSum", "child": "ReciprocityTheory.ChartRestriction.G.FD.MajorantConjugateTransfer.cs", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ThetaSumDescent.exists_cusp_thetaSum", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_MemCuspOfThetaSum", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ThetaSumDescent.exists_cusp_thetaSum", "child": "Development_AbelianVarietyTheory_Proofs_CuspFormEvaluations_EqOfForallAlgClosed", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.Sph.M2.GenB.mem_PW", "child": "Development_WeilBound_ThetaLifts_SphericalLattices_MemIntGL", "via": ["solution", "statement"]}

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_63.Thm_GlobalTheory_CompanionTheory_Ar_Fan_hasRedCover_int
 -- name    : GlobalTheory.CompanionTheory.Ar.Fan.hasRedCover_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:44:17.267652+00:00
 -- url     : https://prove2.me/theorems/f6632147-070a-5a40-ac18-4df6b5f58d56

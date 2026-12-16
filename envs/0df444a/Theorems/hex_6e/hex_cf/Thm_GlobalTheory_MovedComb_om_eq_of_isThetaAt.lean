@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_cf.Thm_GlobalTheory_MovedComb_om_eq_of_isThetaAt
 -- name    : GlobalTheory.MovedComb.om_eq_of_isThetaAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:22:30.746461+00:00
 -- url     : https://prove2.me/theorems/6ecf49ef-0c0a-5a10-b519-97aab49d9022

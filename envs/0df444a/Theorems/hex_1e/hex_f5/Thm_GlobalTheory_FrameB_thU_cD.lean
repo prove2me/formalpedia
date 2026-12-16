@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_f5.Thm_GlobalTheory_FrameB_thU_cD
 -- name    : GlobalTheory.FrameB.thU_cD
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:40:26.170789+00:00
 -- url     : https://prove2.me/theorems/1ef5d2a5-3e08-54c9-afdc-a563a8604d5b

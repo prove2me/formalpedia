@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_b4.Thm_GlobalTheory_TwV_chartBaseRepresentative_penultimate_step
 -- name    : GlobalTheory.TwV.chartBaseRepresentative_penultimate_step
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T17:15:56.529518+00:00
 -- url     : https://prove2.me/theorems/e7b41ef9-295f-50df-8673-dbe975737dae

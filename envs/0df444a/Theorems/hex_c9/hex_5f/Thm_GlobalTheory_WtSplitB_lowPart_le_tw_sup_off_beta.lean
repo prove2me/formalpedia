@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_5f.Thm_GlobalTheory_WtSplitB_lowPart_le_tw_sup_off_beta
 -- name    : GlobalTheory.WtSplitB.lowPart_le_tw_sup_off_beta
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T13:52:43.397821+00:00
 -- url     : https://prove2.me/theorems/c95febc0-6276-562e-b6a2-2ab4e9a2590e

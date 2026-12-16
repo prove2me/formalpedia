@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_8b.Thm_GlobalTheory_FlagTan_eq_of_kodaira_spencer_eq
 -- name    : GlobalTheory.FlagTan.eq_of_kodaira_spencer_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T22:42:19.70537+00:00
 -- url     : https://prove2.me/theorems/f68ba23b-b5f6-5763-bce0-dac688c5a339

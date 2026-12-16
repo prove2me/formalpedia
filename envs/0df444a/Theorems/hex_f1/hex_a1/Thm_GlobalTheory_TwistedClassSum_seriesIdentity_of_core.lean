@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_a1.Thm_GlobalTheory_TwistedClassSum_seriesIdentity_of_core
 -- name    : GlobalTheory.TwistedClassSum.seriesIdentity_of_core
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T18:29:50.70743+00:00
 -- url     : https://prove2.me/theorems/f1a1347d-0343-58b3-b5c1-da68bd397132

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_c7.Thm_GlobalTheory_LKGeo_MultScale_isIntAf_neg
 -- name    : GlobalTheory.LKGeo.MultScale.isIntAf_neg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:39:19.029147+00:00
 -- url     : https://prove2.me/theorems/02c7b452-b72e-5737-8bc7-1d3552d67e0b

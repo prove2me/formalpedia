@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_bf.Thm_GlobalTheory_Mum_TorsFixed_fixed_of_classes_fixed
 -- name    : GlobalTheory.Mum.TorsFixed.fixed_of_classes_fixed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:41:58.799712+00:00
 -- url     : https://prove2.me/theorems/99bfbb60-8082-5934-8aaf-842bb2bffafb

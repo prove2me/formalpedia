@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_14.Thm_GlobalTheory_TanPull_exists_tanM_of_isTan
 -- name    : GlobalTheory.TanPull.exists_tanM_of_isTan
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T15:00:30.627629+00:00
 -- url     : https://prove2.me/theorems/a014c62a-7c83-53cf-ad86-951b723841c0

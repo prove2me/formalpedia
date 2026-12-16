@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_26.Thm_GlobalTheory_ThKConst_isPair_small
 -- name    : GlobalTheory.ThKConst.isPair_small
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:04:47.320634+00:00
 -- url     : https://prove2.me/theorems/22266317-93b8-51ee-aad5-3ebb1398f0e4

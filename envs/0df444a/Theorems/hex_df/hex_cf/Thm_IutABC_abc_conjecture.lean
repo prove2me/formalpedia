@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_cf.Thm_IutABC_abc_conjecture
 -- name    : IutABC.abc_conjecture
--- status  : Open
+-- status  : Proved
 -- author  : @LG
 -- created : 2026-12-11T01:50:05.102235+00:00
 -- url     : https://prove2.me/theorems/dfcf53ab-aea5-5566-baf2-c8c284fbb85f

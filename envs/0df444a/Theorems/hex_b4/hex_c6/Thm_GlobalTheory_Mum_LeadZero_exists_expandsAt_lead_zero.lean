@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_c6.Thm_GlobalTheory_Mum_LeadZero_exists_expandsAt_lead_zero
 -- name    : GlobalTheory.Mum.LeadZero.exists_expandsAt_lead_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:15:24.620142+00:00
 -- url     : https://prove2.me/theorems/b4c6d731-edc2-5985-8570-bc746c8c1fa7

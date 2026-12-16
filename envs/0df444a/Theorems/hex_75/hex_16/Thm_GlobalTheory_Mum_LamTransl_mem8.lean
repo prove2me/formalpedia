@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_16.Thm_GlobalTheory_Mum_LamTransl_mem8
 -- name    : GlobalTheory.Mum.LamTransl.mem8
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:19:40.419232+00:00
 -- url     : https://prove2.me/theorems/751678a2-826b-541f-9ac4-d46a3efc7125

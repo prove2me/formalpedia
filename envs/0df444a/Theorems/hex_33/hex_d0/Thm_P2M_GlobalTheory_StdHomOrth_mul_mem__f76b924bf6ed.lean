@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_d0.Thm_P2M_GlobalTheory_StdHomOrth_mul_mem__f76b924bf6ed
 -- name    : P2M_GlobalTheory_StdHomOrth_mul_mem__f76b924bf6ed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T15:04:11.718665+00:00
 -- url     : https://prove2.me/theorems/33d00145-96a1-5e33-9655-bd462946d648

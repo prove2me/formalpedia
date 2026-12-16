@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_bb.Thm_Formalism_L2_KerInert_SecondKernelProjection_series_reading_entries
 -- name    : Formalism.L2.KerInert.SecondKernelProjection.series_reading_entries
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T05:03:48.664718+00:00
 -- url     : https://prove2.me/theorems/60bbe047-fa8f-5d83-9afc-bcf88ef3f76f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_7f.Thm_GlobalTheory_Mum_FlatMul_main
 -- name    : GlobalTheory.Mum.FlatMul.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:27:50.226649+00:00
 -- url     : https://prove2.me/theorems/4e7f3db5-5254-5ec0-af7b-cd5496272b9f

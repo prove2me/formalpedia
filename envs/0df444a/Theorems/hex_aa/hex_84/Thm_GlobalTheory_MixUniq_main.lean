@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_84.Thm_GlobalTheory_MixUniq_main
 -- name    : GlobalTheory.MixUniq.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T05:10:54.402301+00:00
 -- url     : https://prove2.me/theorems/aa84615a-f955-53dd-802e-74e060549f4e

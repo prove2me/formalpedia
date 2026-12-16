@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_c5.Thm_GlobalTheory_TwistField_oneMapOverL_of_clauses
 -- name    : GlobalTheory.TwistField.oneMapOverL_of_clauses
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T12:08:11.500188+00:00
 -- url     : https://prove2.me/theorems/84c52c37-b73d-56f1-a21f-9ec6633d21cc

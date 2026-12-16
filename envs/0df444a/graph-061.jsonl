@@ -95773,7 +95773,7 @@
 {"parent": "PinwheelDensity.ExactRange.Cover.certOK_m4D9_w5", "child": "PinwheelDensity_ExactRange_Schedulable", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Ex.UnitVal.val_sF", "child": "Development_AbelianVarietyTheory_Definitions_Degenerations_CharZeroOfIsPrimitiveRoot", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Ex.UnitVal.val_sF", "child": "Development_AbelianVarietyTheory_Proofs_DegenerationProofs_IntegralGaugeValuesAreValuationUnits", "via": ["solution", "statement"]}
-{"parent": "OpenProblems.QEDM044.claim", "child": "QED_M044", "via": ["statement"]}
+{"parent": "OpenProblems.QEDM044.claim", "child": "QED_M044", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.HubLoc.finrank_Ks_eq", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_FinrankKsEq", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.HubLoc.finrank_Ks_eq", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_FinrankCyclotomicExtAndCyclotomicCharSurjective", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.HubLoc.finrank_Ks_eq", "child": "Development_AbelianVarietyTheory_Definitions_NonGaloisDescent_FinrankMaxUnramifiedSubfieldPadicFinExtPos", "via": ["solution", "statement"]}

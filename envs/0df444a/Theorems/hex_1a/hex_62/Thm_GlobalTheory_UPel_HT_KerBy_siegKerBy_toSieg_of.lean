@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_62.Thm_GlobalTheory_UPel_HT_KerBy_siegKerBy_toSieg_of
 -- name    : GlobalTheory.UPel.HT.KerBy.siegKerBy_toSieg_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:58:51.161474+00:00
 -- url     : https://prove2.me/theorems/1a6276fa-e140-5f1e-8cc7-e4e920b9ca14

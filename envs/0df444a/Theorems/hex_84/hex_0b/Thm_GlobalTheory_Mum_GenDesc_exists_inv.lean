@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_0b.Thm_GlobalTheory_Mum_GenDesc_exists_inv
 -- name    : GlobalTheory.Mum.GenDesc.exists_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:05:12.574657+00:00
 -- url     : https://prove2.me/theorems/840b9c57-5bb4-5751-b237-c98f3e4cfa5d

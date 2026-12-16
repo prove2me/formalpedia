@@ -76969,12 +76969,12 @@
 {"parent": "GlobalTheory.LocOver.ZStep.eichG_hL", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_FrameDualUnipotentGroupActsUnitriangularOnto", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.LocOver.ZStep.eichG_hL", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_IsPrincipalIdealRingOfHenselian", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.LocOver.ZStep.eichG_hL", "child": "Development_AbelianVarietyTheory_Definitions_SemilocalFrames_AtBase", "via": ["solution", "statement"]}
-{"parent": "P2M_ChowFormHeightComparison__CF_C_cone_side_10e4b72dcf84", "child": "GroundTheory.Automorphic.SqNorm.map", "via": ["statement"]}
+{"parent": "P2M_ChowFormHeightComparison__CF_C_cone_side_10e4b72dcf84", "child": "GroundTheory.Automorphic.SqNorm.map", "via": ["solution", "statement"]}
 {"parent": "P2M_ChowFormHeightComparison__CF_C_cone_side_10e4b72dcf84", "child": "Development_WeilBound_CoreStatements_MinimalPrimeDimensions_MemMinimalPrimesOfMemSupport", "via": ["solution", "statement"]}
 {"parent": "P2M_ChowFormHeightComparison__CF_C_cone_side_10e4b72dcf84", "child": "GroundTheory_HeightsAndTheta_Heights_ArithmeticBezout_PConeMeetNull", "via": ["solution", "statement"]}
 {"parent": "P2M_ChowFormHeightComparison__CF_C_cone_side_10e4b72dcf84", "child": "GroundTheory_HeightsAndTheta_Heights_ArithmeticBezout_Assembly", "via": ["solution", "statement"]}
-{"parent": "P2M_ChowFormHeightComparison__CF_C_cone_side_10e4b72dcf84", "child": "GroundTheory.Automorphic.IsCongr.map", "via": ["statement"]}
-{"parent": "P2M_ChowFormHeightComparison__CF_C_cone_side_10e4b72dcf84", "child": "GroundTheory.Automorphic.IsHermitianFor.map", "via": ["statement"]}
+{"parent": "P2M_ChowFormHeightComparison__CF_C_cone_side_10e4b72dcf84", "child": "GroundTheory.Automorphic.IsCongr.map", "via": ["solution", "statement"]}
+{"parent": "P2M_ChowFormHeightComparison__CF_C_cone_side_10e4b72dcf84", "child": "GroundTheory.Automorphic.IsHermitianFor.map", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.AlgTower.triv_sym_of_levels", "child": "Development_AbelianVarietyTheory_Definitions_Uniformization_ExistsUniqueTorusCompat", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.AlgTower.triv_sym_of_levels", "child": "GlobalTheory.AmpleSpan.EmbedsBy.pull", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.AlgTower.triv_sym_of_levels", "child": "Development_AbelianVarietyTheory_Definitions_Uniformization_PointEqOfSubsingleton", "via": ["solution", "statement"]}

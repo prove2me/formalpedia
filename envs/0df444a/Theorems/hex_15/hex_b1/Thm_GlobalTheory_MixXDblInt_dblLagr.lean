@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_b1.Thm_GlobalTheory_MixXDblInt_dblLagr
 -- name    : GlobalTheory.MixXDblInt.dblLagr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:08:27.017842+00:00
 -- url     : https://prove2.me/theorems/15b198a2-ff95-5bd6-8c58-2e430157ef4d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_86.Thm_GlobalTheory_TwoPoint_sum_val_pull_eq_zero
 -- name    : GlobalTheory.TwoPoint.sum_val_pull_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T17:09:14.074561+00:00
 -- url     : https://prove2.me/theorems/c086c2e0-c063-5c7e-bdcb-fe4c5ef50044

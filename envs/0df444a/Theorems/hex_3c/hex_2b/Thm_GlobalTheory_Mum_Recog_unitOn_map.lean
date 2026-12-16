@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_2b.Thm_GlobalTheory_Mum_Recog_unitOn_map
 -- name    : GlobalTheory.Mum.Recog.unitOn_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:26:45.295452+00:00
 -- url     : https://prove2.me/theorems/3c2b9073-4fe9-5e31-8010-4df1f40e3a7b

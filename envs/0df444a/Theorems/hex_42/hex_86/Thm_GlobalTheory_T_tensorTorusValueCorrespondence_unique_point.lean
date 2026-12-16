@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_86.Thm_GlobalTheory_T_tensorTorusValueCorrespondence_unique_point
 -- name    : GlobalTheory.T.tensorTorusValueCorrespondence_unique_point
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-14T06:04:16.568893+00:00
 -- url     : https://prove2.me/theorems/42864b8f-dad1-59da-9b35-1d790e4c6349

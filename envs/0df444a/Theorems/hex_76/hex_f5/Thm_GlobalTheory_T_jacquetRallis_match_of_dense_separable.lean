@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_f5.Thm_GlobalTheory_T_jacquetRallis_match_of_dense_separable
 -- name    : GlobalTheory.T.jacquetRallis_match_of_dense_separable
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:45:11.785496+00:00
 -- url     : https://prove2.me/theorems/76f575bb-112e-5502-96d5-54a8ee85766c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_47.Thm_GlobalTheory_Mum_Rescale_cst_unit
 -- name    : GlobalTheory.Mum.Rescale.cst_unit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:18:25.471743+00:00
 -- url     : https://prove2.me/theorems/a6475576-f399-5603-8b6e-c067ae135320

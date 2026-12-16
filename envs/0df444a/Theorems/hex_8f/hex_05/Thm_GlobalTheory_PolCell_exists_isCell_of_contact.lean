@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_05.Thm_GlobalTheory_PolCell_exists_isCell_of_contact
 -- name    : GlobalTheory.PolCell.exists_isCell_of_contact
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:54:30.671636+00:00
 -- url     : https://prove2.me/theorems/8f051bff-e436-5413-b623-c649543bf8cb

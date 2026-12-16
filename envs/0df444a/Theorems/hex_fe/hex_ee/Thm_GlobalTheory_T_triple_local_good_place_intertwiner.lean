@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_ee.Thm_GlobalTheory_T_triple_local_good_place_intertwiner
 -- name    : GlobalTheory.T.triple_local_good_place_intertwiner
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T09:26:21.372201+00:00
 -- url     : https://prove2.me/theorems/feeece36-298a-59dd-b480-d7213384865c

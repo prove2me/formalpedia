@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_a9.Thm_GlobalTheory_CovTop_goodW_at
 -- name    : GlobalTheory.CovTop.goodW_at
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T14:18:14.916622+00:00
 -- url     : https://prove2.me/theorems/15a9e20e-78e9-58db-b55a-a18522f24acf

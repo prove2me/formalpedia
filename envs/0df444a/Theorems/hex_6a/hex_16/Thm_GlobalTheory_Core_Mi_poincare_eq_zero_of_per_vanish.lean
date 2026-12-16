@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_16.Thm_GlobalTheory_Core_Mi_poincare_eq_zero_of_per_vanish
 -- name    : GlobalTheory.Core.Mi.poincare_eq_zero_of_per_vanish
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T11:37:20.652645+00:00
 -- url     : https://prove2.me/theorems/6a161a61-0bc0-5b20-a10c-e1eec0705d75

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_fc.Thm_GlobalTheory_TopStep_lift_ioX_pt
 -- name    : GlobalTheory.TopStep.lift_ioX_pt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T17:16:14.096128+00:00
 -- url     : https://prove2.me/theorems/aafcdb30-5fce-54b3-8450-6ace5ef2dda1

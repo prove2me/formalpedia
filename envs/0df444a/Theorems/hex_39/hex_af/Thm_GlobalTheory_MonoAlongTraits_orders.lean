@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_af.Thm_GlobalTheory_MonoAlongTraits_orders
 -- name    : GlobalTheory.MonoAlongTraits.orders
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:20:10.677419+00:00
 -- url     : https://prove2.me/theorems/39af631b-4b01-512c-9c15-88ebcc47b915

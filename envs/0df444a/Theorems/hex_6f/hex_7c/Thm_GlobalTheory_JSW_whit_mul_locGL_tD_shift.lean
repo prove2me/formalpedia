@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_7c.Thm_GlobalTheory_JSW_whit_mul_locGL_tD_shift
 -- name    : GlobalTheory.JSW.whit_mul_locGL_tD_shift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T05:39:27.478483+00:00
 -- url     : https://prove2.me/theorems/6f7c6914-a8b7-5ff1-bfbf-d77ce8a13836

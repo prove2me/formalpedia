@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_bc.Thm_P2M_GlobalTheory_LastSeeSawDatum_heisO_add__c91f7acad564
 -- name    : P2M_GlobalTheory_LastSeeSawDatum_heisO_add__c91f7acad564
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T15:49:47.426583+00:00
 -- url     : https://prove2.me/theorems/50bc4a6c-5f69-51df-a74a-9903b70e9521

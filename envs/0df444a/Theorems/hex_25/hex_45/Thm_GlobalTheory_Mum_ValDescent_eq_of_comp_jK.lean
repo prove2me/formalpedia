@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_45.Thm_GlobalTheory_Mum_ValDescent_eq_of_comp_jK
 -- name    : GlobalTheory.Mum.ValDescent.eq_of_comp_jK
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:38:38.749216+00:00
 -- url     : https://prove2.me/theorems/2545fdca-0c7c-571c-966d-92c05fa93338

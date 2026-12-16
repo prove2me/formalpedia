@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_30.Thm_GlobalTheory_Mum_UpAct_txFrame_pull
 -- name    : GlobalTheory.Mum.UpAct.txFrame_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:39:50.350101+00:00
 -- url     : https://prove2.me/theorems/d9307fc5-9f04-52d8-a828-6ac49e3f3b75

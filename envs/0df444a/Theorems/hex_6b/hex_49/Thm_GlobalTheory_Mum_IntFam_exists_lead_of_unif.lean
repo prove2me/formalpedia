@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_49.Thm_GlobalTheory_Mum_IntFam_exists_lead_of_unif
 -- name    : GlobalTheory.Mum.IntFam.exists_lead_of_unif
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:55:53.975484+00:00
 -- url     : https://prove2.me/theorems/6b49988e-73bf-55b9-9c6a-3c67d2b4c27a

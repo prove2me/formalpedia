@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_b9.Thm_UpperTheory_Gal_crystallineComparison_Mod_pullIsog_of
 -- name    : UpperTheory.Gal.crystallineComparison.Mod.pullIsog_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:45:36.843473+00:00
 -- url     : https://prove2.me/theorems/1db9dc63-913a-53f7-b91b-01225dc21ab1

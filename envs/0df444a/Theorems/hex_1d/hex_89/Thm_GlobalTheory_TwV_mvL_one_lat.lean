@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_89.Thm_GlobalTheory_TwV_mvL_one_lat
 -- name    : GlobalTheory.TwV.mvL_one_lat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T17:04:10.648565+00:00
 -- url     : https://prove2.me/theorems/1d899969-3d1c-543a-bf3c-ef3985f05e27

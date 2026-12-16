@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_4f.Thm_GlobalTheory_Mum_RosComp_right_sum
 -- name    : GlobalTheory.Mum.RosComp.right_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:25:21.536646+00:00
 -- url     : https://prove2.me/theorems/c34fe25c-d2e3-598c-9bf4-60cf3ef94fc7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_4a.Thm_GlobalTheory_UnitaryEmbeddingColumns_tmul_mul_incA
 -- name    : GlobalTheory.UnitaryEmbeddingColumns.tmul_mul_incA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T17:17:57.866882+00:00
 -- url     : https://prove2.me/theorems/7b4acdee-4d92-59fd-9ae7-57463e8feec2

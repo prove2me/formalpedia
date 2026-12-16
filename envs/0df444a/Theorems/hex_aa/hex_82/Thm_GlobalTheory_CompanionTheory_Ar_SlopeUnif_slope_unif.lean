@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_82.Thm_GlobalTheory_CompanionTheory_Ar_SlopeUnif_slope_unif
 -- name    : GlobalTheory.CompanionTheory.Ar.SlopeUnif.slope_unif
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T15:48:17.009061+00:00
 -- url     : https://prove2.me/theorems/aa82f03d-66bc-5bf2-95fb-314b75f394e8

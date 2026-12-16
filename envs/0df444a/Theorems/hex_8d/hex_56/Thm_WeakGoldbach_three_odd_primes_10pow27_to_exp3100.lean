@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_56.Thm_WeakGoldbach_three_odd_primes_10pow27_to_exp3100
 -- name    : WeakGoldbach.three_odd_primes_10pow27_to_exp3100
--- status  : Open
+-- status  : Proved
 -- author  : @jjosh
 -- created : 2026-09-11T14:50:42.764814+00:00
 -- url     : https://prove2.me/theorems/8d56f917-3bf0-4782-bac2-f9435586fa41

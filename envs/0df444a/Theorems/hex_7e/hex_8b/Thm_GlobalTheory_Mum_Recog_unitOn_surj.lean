@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_8b.Thm_GlobalTheory_Mum_Recog_unitOn_surj
 -- name    : GlobalTheory.Mum.Recog.unitOn_surj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:24:26.038579+00:00
 -- url     : https://prove2.me/theorems/7e8b4496-b428-57b1-998d-67406980eee8

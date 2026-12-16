@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_5d.Thm_GlobalTheory_Mum_PowData_ExpandPf_cPoint_sum
 -- name    : GlobalTheory.Mum.PowData.ExpandPf.cPoint_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:16:14.555213+00:00
 -- url     : https://prove2.me/theorems/eb5dceca-0595-58d4-93e4-c0a0de27736b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_3d.Thm_GlobalTheory_PtExt_exists_lie_comp_psi_eq
 -- name    : GlobalTheory.PtExt.exists_lie_comp_psi_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:57:00.899209+00:00
 -- url     : https://prove2.me/theorems/873ded9b-1106-525a-a4d4-5caceae70591

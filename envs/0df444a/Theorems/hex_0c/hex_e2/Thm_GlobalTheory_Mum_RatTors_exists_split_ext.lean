@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_e2.Thm_GlobalTheory_Mum_RatTors_exists_split_ext
 -- name    : GlobalTheory.Mum.RatTors.exists_split_ext
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:19:08.933701+00:00
 -- url     : https://prove2.me/theorems/0ce2ffe1-e2e8-5522-90ae-406f8628bef6

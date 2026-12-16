@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_b9.Thm_GlobalTheory_TwoPoint_exists_val_eq_tens_pull
 -- name    : GlobalTheory.TwoPoint.exists_val_eq_tens_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T17:08:22.489151+00:00
 -- url     : https://prove2.me/theorems/b6b97b55-6aea-5549-88f6-96442d4346b0

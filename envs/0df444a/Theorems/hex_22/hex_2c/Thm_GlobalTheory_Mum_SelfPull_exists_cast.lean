@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_2c.Thm_GlobalTheory_Mum_SelfPull_exists_cast
 -- name    : GlobalTheory.Mum.SelfPull.exists_cast
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:27:58.218294+00:00
 -- url     : https://prove2.me/theorems/222cae6d-165b-5433-8ae3-2359f5cda4d7

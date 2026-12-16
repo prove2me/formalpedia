@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_f6.Thm_Formalism_MainNotions_G_CmpJ_PCard_cmpJHyp_of_ge
 -- name    : Formalism.MainNotions.G.CmpJ.PCard.cmpJHyp_of_ge
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:06:10.184673+00:00
 -- url     : https://prove2.me/theorems/00f68287-b7e7-5705-9e8f-9aa2362de228

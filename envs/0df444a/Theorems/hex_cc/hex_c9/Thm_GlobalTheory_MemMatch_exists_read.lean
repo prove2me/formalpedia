@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_c9.Thm_GlobalTheory_MemMatch_exists_read
 -- name    : GlobalTheory.MemMatch.exists_read
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:19:43.976975+00:00
 -- url     : https://prove2.me/theorems/ccc999c5-2a7e-5bad-8346-1b9eaf78fe0e

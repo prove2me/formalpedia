@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_6f.Thm_GlobalTheory_T_boundary_chart_frame_growth
 -- name    : GlobalTheory.T.boundary_chart_frame_growth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T12:10:31.529386+00:00
 -- url     : https://prove2.me/theorems/856f3a65-7026-5b54-a94f-7eb07547415c

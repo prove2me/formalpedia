@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_21.Thm_GlobalTheory_Mum_LawDesc_prod_unique
 -- name    : GlobalTheory.Mum.LawDesc.prod_unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:16:24.540961+00:00
 -- url     : https://prove2.me/theorems/7b212eb5-49eb-59d0-8769-8350cd9fa979

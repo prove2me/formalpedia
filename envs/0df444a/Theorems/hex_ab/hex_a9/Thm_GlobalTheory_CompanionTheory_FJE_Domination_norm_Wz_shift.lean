@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_a9.Thm_GlobalTheory_CompanionTheory_FJE_Domination_norm_Wz_shift
 -- name    : GlobalTheory.CompanionTheory.FJE.Domination.norm_Wz_shift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:50:08.289192+00:00
 -- url     : https://prove2.me/theorems/aba9555e-8a96-585b-b8c0-7d09d69571f0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_ce.Thm_GlobalTheory_FamPlaced_prim_std
 -- name    : GlobalTheory.FamPlaced.prim_std
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:08:39.565253+00:00
 -- url     : https://prove2.me/theorems/21ce4981-4fd8-5e58-a1b7-2c178b0fba2d

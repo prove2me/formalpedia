@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_b8.Thm_GlobalTheory_Mum_SecEmb_traitRed_cover
 -- name    : GlobalTheory.Mum.SecEmb.traitRed_cover
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:30:26.132846+00:00
 -- url     : https://prove2.me/theorems/2ab860fa-a5d1-535f-98b1-7866216cb371

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_94.Thm_GlobalTheory_Mum_FibBC_pullCompIso_hom_eq
 -- name    : GlobalTheory.Mum.FibBC.pullCompIso_hom_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:56:06.385363+00:00
 -- url     : https://prove2.me/theorems/1a944276-0fcf-572f-9e50-ef2a66903701

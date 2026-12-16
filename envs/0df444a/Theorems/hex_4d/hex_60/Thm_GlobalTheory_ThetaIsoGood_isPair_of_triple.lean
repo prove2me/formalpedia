@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_60.Thm_GlobalTheory_ThetaIsoGood_isPair_of_triple
 -- name    : GlobalTheory.ThetaIsoGood.isPair_of_triple
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T17:06:20.351437+00:00
 -- url     : https://prove2.me/theorems/4d600006-a2fb-5bc9-927f-9b12945a9e44

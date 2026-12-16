@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_55.Thm_Beal_Conjecture_finite_bases
 -- name    : Beal_Conjecture_finite_bases
--- status  : Open
+-- status  : Proved
 -- author  : @loader3229
 -- created : 2026-12-10T17:32:00.152136+00:00
 -- url     : https://prove2.me/theorems/f155a1c7-825f-5fb6-85a7-c3fea5d19406

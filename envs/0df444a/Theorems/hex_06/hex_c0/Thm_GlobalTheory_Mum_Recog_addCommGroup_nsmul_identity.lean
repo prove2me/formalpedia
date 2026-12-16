@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_c0.Thm_GlobalTheory_Mum_Recog_addCommGroup_nsmul_identity
 -- name    : GlobalTheory.Mum.Recog.addCommGroup_nsmul_identity
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:19:08.282667+00:00
 -- url     : https://prove2.me/theorems/06c058a7-2071-557b-9c1b-5b552146c8e3

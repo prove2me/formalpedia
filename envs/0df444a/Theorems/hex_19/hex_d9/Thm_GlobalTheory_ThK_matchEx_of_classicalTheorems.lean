@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_d9.Thm_GlobalTheory_ThK_matchEx_of_classicalTheorems
 -- name    : GlobalTheory.ThK.matchEx_of_classicalTheorems
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T05:18:13.62614+00:00
 -- url     : https://prove2.me/theorems/19d9365d-1533-5a6c-b478-57cff255b119

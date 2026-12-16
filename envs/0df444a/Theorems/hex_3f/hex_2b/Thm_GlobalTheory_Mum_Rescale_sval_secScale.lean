@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_2b.Thm_GlobalTheory_Mum_Rescale_sval_secScale
 -- name    : GlobalTheory.Mum.Rescale.sval_secScale
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:27:03.912474+00:00
 -- url     : https://prove2.me/theorems/3f2b1019-8a84-5e65-99a1-ed4e6bf6acd2

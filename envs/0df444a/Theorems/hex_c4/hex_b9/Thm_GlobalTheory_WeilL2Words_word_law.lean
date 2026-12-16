@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_b9.Thm_GlobalTheory_WeilL2Words_word_law
 -- name    : GlobalTheory.WeilL2Words.word_law
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T11:11:27.930269+00:00
 -- url     : https://prove2.me/theorems/c4b9c82c-0273-57e9-bfe7-cdefa8fa0268

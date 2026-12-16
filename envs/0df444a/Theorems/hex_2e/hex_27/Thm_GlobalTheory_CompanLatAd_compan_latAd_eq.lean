@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_27.Thm_GlobalTheory_CompanLatAd_compan_latAd_eq
 -- name    : GlobalTheory.CompanLatAd.compan_latAd_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:37:36.355797+00:00
 -- url     : https://prove2.me/theorems/2e275b2d-ada7-5ee6-84da-39b452825f96

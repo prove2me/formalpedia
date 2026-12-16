@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_16.Thm_GlobalTheory_Mum_LieTens_comapAct_intCast
 -- name    : GlobalTheory.Mum.LieTens.comapAct_intCast
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:18:26.503597+00:00
 -- url     : https://prove2.me/theorems/35167be5-d412-56ba-b442-d95d2581646f

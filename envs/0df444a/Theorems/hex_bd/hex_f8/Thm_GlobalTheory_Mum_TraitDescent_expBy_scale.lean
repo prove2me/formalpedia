@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_f8.Thm_GlobalTheory_Mum_TraitDescent_expBy_scale
 -- name    : GlobalTheory.Mum.TraitDescent.expBy_scale
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:39:24.821865+00:00
 -- url     : https://prove2.me/theorems/bdf8b8d4-4589-593d-9b8e-9eeebeefee70

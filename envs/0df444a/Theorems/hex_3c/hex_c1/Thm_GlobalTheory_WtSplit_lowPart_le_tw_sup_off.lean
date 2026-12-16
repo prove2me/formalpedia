@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_c1.Thm_GlobalTheory_WtSplit_lowPart_le_tw_sup_off
 -- name    : GlobalTheory.WtSplit.lowPart_le_tw_sup_off
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T11:58:00.889364+00:00
 -- url     : https://prove2.me/theorems/3cc1e27c-d9b4-50f4-8d9c-962aa61a158a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_a8.Thm_GlobalTheory_HoweNonsplitKer_det_ne_of_sig
 -- name    : GlobalTheory.HoweNonsplitKer.det_ne_of_sig
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:41:30.653174+00:00
 -- url     : https://prove2.me/theorems/eba8d23e-273a-591f-b07f-0e29dab14974

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_15.Thm_GlobalTheory_MinorCoef_onPos_mul_exp
 -- name    : GlobalTheory.MinorCoef.onPos_mul_exp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:07:52.981682+00:00
 -- url     : https://prove2.me/theorems/a1152b07-86de-5129-899b-fab1e0e7695a

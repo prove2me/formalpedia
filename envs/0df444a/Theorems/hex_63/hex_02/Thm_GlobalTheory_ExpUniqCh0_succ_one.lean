@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_02.Thm_GlobalTheory_ExpUniqCh0_succ_one
 -- name    : GlobalTheory.ExpUniqCh0.succ_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-11T06:15:53.407485+00:00
 -- url     : https://prove2.me/theorems/630262c6-d278-53b6-a5da-9a13964a4b3f

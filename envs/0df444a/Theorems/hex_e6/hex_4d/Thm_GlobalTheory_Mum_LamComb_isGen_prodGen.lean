@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_4d.Thm_GlobalTheory_Mum_LamComb_isGen_prodGen
 -- name    : GlobalTheory.Mum.LamComb.isGen_prodGen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:15:33.841796+00:00
 -- url     : https://prove2.me/theorems/e64d712e-9d2b-5c51-8b1a-42606cb1d945

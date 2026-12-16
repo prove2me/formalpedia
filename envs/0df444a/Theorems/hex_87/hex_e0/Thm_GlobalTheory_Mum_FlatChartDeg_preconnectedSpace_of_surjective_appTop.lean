@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_e0.Thm_GlobalTheory_Mum_FlatChartDeg_preconnectedSpace_of_surjective_appTop
 -- name    : GlobalTheory.Mum.FlatChartDeg.preconnectedSpace_of_surjective_appTop
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:56:37.385334+00:00
 -- url     : https://prove2.me/theorems/87e0c426-1e0a-53a8-9456-d15e7f8d1f7f

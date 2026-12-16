@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_52.Thm_PositivityTheory_Pf1_CLGD_K_CyclicComposition_tower_ne_top
 -- name    : PositivityTheory.Pf1.CLGD.K.CyclicComposition.tower_ne_top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:41:04.158947+00:00
 -- url     : https://prove2.me/theorems/3d528d02-a009-549e-a509-efd0d4c5f017

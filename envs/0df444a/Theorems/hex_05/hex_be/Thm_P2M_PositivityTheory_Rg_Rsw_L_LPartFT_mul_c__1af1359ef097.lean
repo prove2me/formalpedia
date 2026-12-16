@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_be.Thm_P2M_PositivityTheory_Rg_Rsw_L_LPartFT_mul_c__1af1359ef097
 -- name    : P2M_PositivityTheory_Rg_Rsw_L_LPartFT_mul_c__1af1359ef097
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T17:15:19.338334+00:00
 -- url     : https://prove2.me/theorems/05bebedb-4888-5708-87d8-9422f67a8ba4

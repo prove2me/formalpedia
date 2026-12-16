@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_6f.Thm_Helfgott_actual_minor_arc_upper_book
 -- name    : Helfgott.actual_minor_arc_upper_book
--- status  : Open
+-- status  : Proved
 -- author  : @Barry_Wu
 -- created : 2026-12-05T05:06:01.01097+00:00
 -- url     : https://prove2.me/theorems/126fc216-328c-56f7-add2-893e70bb6c29

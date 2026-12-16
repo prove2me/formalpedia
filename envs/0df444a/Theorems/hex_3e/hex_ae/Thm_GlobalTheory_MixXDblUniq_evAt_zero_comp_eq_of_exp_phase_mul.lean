@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_ae.Thm_GlobalTheory_MixXDblUniq_evAt_zero_comp_eq_of_exp_phase_mul
 -- name    : GlobalTheory.MixXDblUniq.evAt_zero_comp_eq_of_exp_phase_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:08:41.95979+00:00
 -- url     : https://prove2.me/theorems/3eaec070-7857-58eb-96b7-3d9cd318bd8b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_a7.Thm_GlobalTheory_Mum_UnifMove_nonempty_isPullDeg_id_symm
 -- name    : GlobalTheory.Mum.UnifMove.nonempty_isPullDeg_id_symm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:42:01.517209+00:00
 -- url     : https://prove2.me/theorems/84a70c81-c434-58a6-bacc-d4daceeb9ffe

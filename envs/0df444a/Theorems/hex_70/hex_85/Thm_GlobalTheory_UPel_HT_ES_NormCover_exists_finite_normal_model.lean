@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_85.Thm_GlobalTheory_UPel_HT_ES_NormCover_exists_finite_normal_model
 -- name    : GlobalTheory.UPel.HT.ES.NormCover.exists_finite_normal_model
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:35:42.688777+00:00
 -- url     : https://prove2.me/theorems/7085bd69-aa6d-590c-a448-c0aa8083412b

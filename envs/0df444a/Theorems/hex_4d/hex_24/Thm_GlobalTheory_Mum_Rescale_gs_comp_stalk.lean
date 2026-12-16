@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_24.Thm_GlobalTheory_Mum_Rescale_gs_comp_stalk
 -- name    : GlobalTheory.Mum.Rescale.gs_comp_stalk
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:19:07.474629+00:00
 -- url     : https://prove2.me/theorems/4d247675-b9b4-5b53-94aa-483f2ab9625d

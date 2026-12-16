@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_f5.Thm_GlobalTheory_Mum_RosGeneric_rosatiAdj_generic_of_cube
 -- name    : GlobalTheory.Mum.RosGeneric.rosatiAdj_generic_of_cube
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:27:34.562974+00:00
 -- url     : https://prove2.me/theorems/f2f531d9-0958-5f2c-98d9-ea4d00a03592

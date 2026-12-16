@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_2c.Thm_GlobalTheory_Core_Rk_Exh_LocalConst_integral_const
 -- name    : GlobalTheory.Core.Rk.Exh.LocalConst.integral_const
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T10:02:19.999862+00:00
 -- url     : https://prove2.me/theorems/192c4afd-ec71-5827-b34c-d1cea582c91b

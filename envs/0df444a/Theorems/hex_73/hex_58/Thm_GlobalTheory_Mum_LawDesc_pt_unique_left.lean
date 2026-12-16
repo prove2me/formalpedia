@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_58.Thm_GlobalTheory_Mum_LawDesc_pt_unique_left
 -- name    : GlobalTheory.Mum.LawDesc.pt_unique_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:15:23.00106+00:00
 -- url     : https://prove2.me/theorems/73585e3d-d6b3-59e6-b08a-a0350edf28b2

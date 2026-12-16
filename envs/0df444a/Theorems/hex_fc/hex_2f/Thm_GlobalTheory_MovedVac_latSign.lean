@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_2f.Thm_GlobalTheory_MovedVac_latSign
 -- name    : GlobalTheory.MovedVac.latSign
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:29:29.693673+00:00
 -- url     : https://prove2.me/theorems/fc2fcab7-3bbe-510b-8e1f-af1bb0eaaeb0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_56.Thm_GlobalTheory_CompanionTheory_FewEq_fewEq
 -- name    : GlobalTheory.CompanionTheory.FewEq.fewEq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T21:13:58.203923+00:00
 -- url     : https://prove2.me/theorems/a156c089-42be-5673-bba9-9c9e75d1085a

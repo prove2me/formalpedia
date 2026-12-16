@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_96.Thm_GlobalTheory_AfPZero_main
 -- name    : GlobalTheory.AfPZero.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:40:04.855477+00:00
 -- url     : https://prove2.me/theorems/f796093d-30f5-5e26-82ba-400a277bcdb3

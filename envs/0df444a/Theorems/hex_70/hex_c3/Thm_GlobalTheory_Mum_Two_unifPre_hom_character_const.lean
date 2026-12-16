@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_c3.Thm_GlobalTheory_Mum_Two_unifPre_hom_character_const
 -- name    : GlobalTheory.Mum.Two.unifPre_hom_character_const
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T05:12:03.700481+00:00
 -- url     : https://prove2.me/theorems/70c3c96c-f328-52e5-b3ab-4827c7e02e05

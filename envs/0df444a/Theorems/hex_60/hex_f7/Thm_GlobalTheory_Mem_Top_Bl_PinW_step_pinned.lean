@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_f7.Thm_GlobalTheory_Mem_Top_Bl_PinW_step_pinned
 -- name    : GlobalTheory.Mem.Top.Bl.PinW.step_pinned
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T15:02:01.899481+00:00
 -- url     : https://prove2.me/theorems/60f7de10-4c4f-53e0-9351-de22d939fce9

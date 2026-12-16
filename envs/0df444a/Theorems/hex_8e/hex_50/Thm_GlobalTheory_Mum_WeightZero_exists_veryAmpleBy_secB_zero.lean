@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_50.Thm_GlobalTheory_Mum_WeightZero_exists_veryAmpleBy_secB_zero
 -- name    : GlobalTheory.Mum.WeightZero.exists_veryAmpleBy_secB_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:39:35.550896+00:00
 -- url     : https://prove2.me/theorems/8e507510-c7d2-5dde-b3c9-5a2fdcfa0160

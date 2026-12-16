@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_54.Thm_GlobalTheory_T_howeDuality_compactPair_realPlaces_irreducible
 -- name    : GlobalTheory.T.howeDuality_compactPair_realPlaces_irreducible
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T12:13:20.924461+00:00
 -- url     : https://prove2.me/theorems/4854d591-e1fa-5c1d-9f5f-be0d88e0fe84

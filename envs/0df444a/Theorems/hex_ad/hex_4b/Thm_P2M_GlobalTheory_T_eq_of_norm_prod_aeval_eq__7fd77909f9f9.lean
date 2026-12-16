@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_4b.Thm_P2M_GlobalTheory_T_eq_of_norm_prod_aeval_eq__7fd77909f9f9
 -- name    : P2M_GlobalTheory_T_eq_of_norm_prod_aeval_eq__7fd77909f9f9
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:59:14.41539+00:00
 -- url     : https://prove2.me/theorems/ad4b7d3a-7a61-59ce-b32a-8405c2d3bbb7

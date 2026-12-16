@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_8d.Thm_GlobalTheory_Mum_LieTens_lieMult_int
 -- name    : GlobalTheory.Mum.LieTens.lieMult_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:20:52.124092+00:00
 -- url     : https://prove2.me/theorems/f48de4b7-910c-54b6-9b34-6cfbef90969a

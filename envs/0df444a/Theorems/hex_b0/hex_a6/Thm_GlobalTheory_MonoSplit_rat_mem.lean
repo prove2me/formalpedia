@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_a6.Thm_GlobalTheory_MonoSplit_rat_mem
 -- name    : GlobalTheory.MonoSplit.rat_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:25:52.988851+00:00
 -- url     : https://prove2.me/theorems/b0a6cf1e-f6b3-5100-af5b-a995e06869dd

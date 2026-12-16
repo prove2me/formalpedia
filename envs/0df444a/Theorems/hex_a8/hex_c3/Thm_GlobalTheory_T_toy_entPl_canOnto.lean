@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_c3.Thm_GlobalTheory_T_toy_entPl_canOnto
 -- name    : GlobalTheory.T.toy_entPl_canOnto
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T21:05:46.017482+00:00
 -- url     : https://prove2.me/theorems/a8c35077-ebe5-55fc-a89d-b56b57b9f1be

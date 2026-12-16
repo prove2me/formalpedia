@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_ea.Thm_GlobalTheory_Mum_GenDesc_abelian_of_field_of_pullback
 -- name    : GlobalTheory.Mum.GenDesc.abelian_of_field_of_pullback
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:56:37.390074+00:00
 -- url     : https://prove2.me/theorems/81eaed45-f970-5fc8-a19a-b3f6b9d44a5b

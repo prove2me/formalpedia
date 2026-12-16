@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_a1.Thm_GlobalTheory_T_exists_unit_multipliers_line_in_movedLattice_split
 -- name    : GlobalTheory.T.exists_unit_multipliers_line_in_movedLattice_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:43:12.119003+00:00
 -- url     : https://prove2.me/theorems/9da14ce3-f544-5e76-8530-c2a6b4f24d75

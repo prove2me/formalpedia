@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_58.Thm_GlobalTheory_TwV_AwayLat_hform_add_left
 -- name    : GlobalTheory.TwV.AwayLat.hform_add_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T17:16:21.912155+00:00
 -- url     : https://prove2.me/theorems/c5582334-78e5-51c1-a90e-cc4b254fe833

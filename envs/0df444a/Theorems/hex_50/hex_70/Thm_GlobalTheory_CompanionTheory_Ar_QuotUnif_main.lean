@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_70.Thm_GlobalTheory_CompanionTheory_Ar_QuotUnif_main
 -- name    : GlobalTheory.CompanionTheory.Ar.QuotUnif.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T11:26:24.371513+00:00
 -- url     : https://prove2.me/theorems/50700a59-be3a-5139-a9a7-0b9f265ab714

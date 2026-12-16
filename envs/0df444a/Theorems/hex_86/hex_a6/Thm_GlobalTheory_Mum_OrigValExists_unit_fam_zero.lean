@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_a6.Thm_GlobalTheory_Mum_OrigValExists_unit_fam_zero
 -- name    : GlobalTheory.Mum.OrigValExists.unit_fam_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:19:26.838101+00:00
 -- url     : https://prove2.me/theorems/86a68b83-aca9-58bd-94a9-c6ce2ff307d7

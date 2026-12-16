@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_91.Thm_GlobalTheory_Mum_GenericEnd_eq_of_generic
 -- name    : GlobalTheory.Mum.GenericEnd.eq_of_generic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:03:31.947569+00:00
 -- url     : https://prove2.me/theorems/9c91324d-7fd0-5025-8403-78034542f23a

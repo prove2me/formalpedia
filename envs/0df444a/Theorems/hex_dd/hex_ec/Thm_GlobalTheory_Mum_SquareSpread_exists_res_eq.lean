@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_ec.Thm_GlobalTheory_Mum_SquareSpread_exists_res_eq
 -- name    : GlobalTheory.Mum.SquareSpread.exists_res_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:29:52.435481+00:00
 -- url     : https://prove2.me/theorems/ddeccd25-f354-517d-b05d-33bc1e6650d4

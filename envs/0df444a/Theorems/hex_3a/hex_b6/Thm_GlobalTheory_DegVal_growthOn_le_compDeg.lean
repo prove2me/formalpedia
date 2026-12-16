@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_b6.Thm_GlobalTheory_DegVal_growthOn_le_compDeg
 -- name    : GlobalTheory.DegVal.growthOn_le_compDeg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T22:36:46.385514+00:00
 -- url     : https://prove2.me/theorems/3ab6c615-9b59-5120-8138-dc1544d9b815

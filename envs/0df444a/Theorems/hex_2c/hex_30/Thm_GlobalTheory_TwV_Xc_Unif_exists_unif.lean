@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_30.Thm_GlobalTheory_TwV_Xc_Unif_exists_unif
 -- name    : GlobalTheory.TwV.Xc.Unif.exists_unif
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T14:46:29.726299+00:00
 -- url     : https://prove2.me/theorems/2c301b6c-2561-5064-aa75-96528c6dbaf7

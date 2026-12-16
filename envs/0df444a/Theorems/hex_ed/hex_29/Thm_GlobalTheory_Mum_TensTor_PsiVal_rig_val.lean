@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_29.Thm_GlobalTheory_Mum_TensTor_PsiVal_rig_val
 -- name    : GlobalTheory.Mum.TensTor.PsiVal.rig_val
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:30:57.111472+00:00
 -- url     : https://prove2.me/theorems/ed299b14-9170-550d-bcd2-074aedb663e0

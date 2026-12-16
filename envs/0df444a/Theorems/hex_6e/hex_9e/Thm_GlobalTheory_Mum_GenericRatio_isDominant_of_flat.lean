@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_9e.Thm_GlobalTheory_Mum_GenericRatio_isDominant_of_flat
 -- name    : GlobalTheory.Mum.GenericRatio.isDominant_of_flat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:04:26.215865+00:00
 -- url     : https://prove2.me/theorems/6e9ef57d-3604-54a2-b1e0-fccef862b19b

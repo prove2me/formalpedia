@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_e5.Thm_GlobalTheory_Mum_Trait_exp_pair
 -- name    : GlobalTheory.Mum.Trait.exp_pair
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:39:21.72977+00:00
 -- url     : https://prove2.me/theorems/86e52406-2648-5a7d-8e2c-4808342a8808

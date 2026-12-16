@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_4f.Thm_GlobalTheory_Mum_FibreReg_regular_mod_fibre
 -- name    : GlobalTheory.Mum.FibreReg.regular_mod_fibre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:51:34.946841+00:00
 -- url     : https://prove2.me/theorems/964fd8cf-3f54-531b-a15a-a47c9f32e1e5

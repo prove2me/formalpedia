@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_ed.Thm_GlobalTheory_TwV_Model_exists_det_eq
 -- name    : GlobalTheory.TwV.Model.exists_det_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T17:07:27.661281+00:00
 -- url     : https://prove2.me/theorems/d5ed03f8-ecba-52d0-80a2-e82c150a1b76

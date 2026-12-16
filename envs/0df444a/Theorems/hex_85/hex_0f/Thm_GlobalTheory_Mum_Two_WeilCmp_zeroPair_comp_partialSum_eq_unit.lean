@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_0f.Thm_GlobalTheory_Mum_Two_WeilCmp_zeroPair_comp_partialSum_eq_unit
 -- name    : GlobalTheory.Mum.Two.WeilCmp.zeroPair_comp_partialSum_eq_unit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:44:43.069503+00:00
 -- url     : https://prove2.me/theorems/850f3adc-f6fe-57fb-95b6-a30cf86415b3

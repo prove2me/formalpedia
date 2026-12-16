@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_94.Thm_GlobalTheory_Mum_RosatiTens_pairP_act_right
 -- name    : GlobalTheory.Mum.RosatiTens.pairP_act_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:27:44.941293+00:00
 -- url     : https://prove2.me/theorems/3094bf9b-15a5-5ba3-988b-dc96c5c628eb

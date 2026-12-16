@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_5b.Thm_PositivityTheory_Rg_Rsw_L_ikEq2
 -- name    : PositivityTheory.Rg.Rsw.L.ikEq2
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T09:22:33.025974+00:00
 -- url     : https://prove2.me/theorems/1c5b34e2-23ee-527b-88d9-f54f9ed58066

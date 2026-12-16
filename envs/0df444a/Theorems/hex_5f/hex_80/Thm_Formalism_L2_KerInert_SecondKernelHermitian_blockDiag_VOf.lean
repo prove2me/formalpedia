@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_80.Thm_Formalism_L2_KerInert_SecondKernelHermitian_blockDiag_VOf
 -- name    : Formalism.L2.KerInert.SecondKernelHermitian.blockDiag_VOf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:43:42.483158+00:00
 -- url     : https://prove2.me/theorems/5f806b75-d9fc-51e1-9ce5-4526f2e7e7a9

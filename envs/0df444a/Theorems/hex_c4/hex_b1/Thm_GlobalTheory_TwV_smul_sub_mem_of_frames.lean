@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_b1.Thm_GlobalTheory_TwV_smul_sub_mem_of_frames
 -- name    : GlobalTheory.TwV.smul_sub_mem_of_frames
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T17:05:18.802483+00:00
 -- url     : https://prove2.me/theorems/c4b19a5b-d63d-55d3-bbee-b72bb97c80d4

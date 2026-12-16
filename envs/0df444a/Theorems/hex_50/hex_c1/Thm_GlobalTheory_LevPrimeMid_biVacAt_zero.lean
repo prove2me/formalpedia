@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_c1.Thm_GlobalTheory_LevPrimeMid_biVacAt_zero
 -- name    : GlobalTheory.LevPrimeMid.biVacAt_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:17:37.578478+00:00
 -- url     : https://prove2.me/theorems/50c19704-483e-53d5-9c4e-ceec45d0239b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_b8.Thm_Formalism_MainNotions_G_KAat_clsOf_eq
 -- name    : Formalism.MainNotions.G.KAat.clsOf_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:46:03.114714+00:00
 -- url     : https://prove2.me/theorems/47b8cc55-4a19-5a54-9502-20d3872d999d

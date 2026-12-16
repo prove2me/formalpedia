@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_71.Thm_GlobalTheory_Mum_LieTens_finrank_lat_int
 -- name    : GlobalTheory.Mum.LieTens.finrank_lat_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:20:14.56233+00:00
 -- url     : https://prove2.me/theorems/fa719fb8-2185-512a-8a79-c821961fc13e

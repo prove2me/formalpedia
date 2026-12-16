@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_cd.Thm_ResidueKilled_Tr_absA_pos
 -- name    : ResidueKilled.Tr.absA_pos
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T16:17:27.149109+00:00
 -- url     : https://prove2.me/theorems/02cd7364-2e58-5af0-b920-d321864e4f45

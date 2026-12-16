@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_24.Thm_GlobalTheory_AdelicLimitCompactness_exists_limit_adele
 -- name    : GlobalTheory.AdelicLimitCompactness.exists_limit_adele
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:44:42.704133+00:00
 -- url     : https://prove2.me/theorems/5b242151-ef6d-5bca-9d26-d2dd1f5c2c1b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_eb.Thm_GlobalTheory_Mum_Rescale_sF_scal
 -- name    : GlobalTheory.Mum.Rescale.sF_scal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:18:26.747011+00:00
 -- url     : https://prove2.me/theorems/45eb188b-500b-5245-8247-fbfc3c3ea25d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_76.Thm_P2M_GlobalTheory_FinPl_BasePoint_latV_iff_hat__ed6960059e48
 -- name    : P2M_GlobalTheory_FinPl_BasePoint_latV_iff_hat__ed6960059e48
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T17:08:14.948165+00:00
 -- url     : https://prove2.me/theorems/377659c6-7471-5d51-aa63-97f9e1283c5c

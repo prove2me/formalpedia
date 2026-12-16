@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_66.Thm_GlobalTheory_TwU_MuUnr_isOver_conjP
 -- name    : GlobalTheory.TwU.MuUnr.isOver_conjP
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T17:08:49.278143+00:00
 -- url     : https://prove2.me/theorems/b1665288-2f2d-5074-b4d1-822c1e596bd4

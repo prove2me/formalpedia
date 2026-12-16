@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_ee.Thm_P2M_ResidueKilled_Tr_ext_mul__c4ca2bd3744a
 -- name    : P2M_ResidueKilled_Tr_ext_mul__c4ca2bd3744a
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T16:08:18.17705+00:00
 -- url     : https://prove2.me/theorems/aaee5791-b61b-5ba7-b434-29a2985f8d59

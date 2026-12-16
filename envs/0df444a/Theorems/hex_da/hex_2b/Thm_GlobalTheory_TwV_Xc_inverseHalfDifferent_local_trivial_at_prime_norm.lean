@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_2b.Thm_GlobalTheory_TwV_Xc_inverseHalfDifferent_local_trivial_at_prime_norm
 -- name    : GlobalTheory.TwV.Xc.inverseHalfDifferent_local_trivial_at_prime_norm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T15:00:28.563152+00:00
 -- url     : https://prove2.me/theorems/da2bc008-f9e7-5307-800d-96372283b296

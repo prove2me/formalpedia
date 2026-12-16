@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_85.Thm_P2M_GlobalTheory_FrameB_thU_det_y__e83967a1b1ea
 -- name    : P2M_GlobalTheory_FrameB_thU_det_y__e83967a1b1ea
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:44:36.589022+00:00
 -- url     : https://prove2.me/theorems/9f85e661-7a12-57bc-a950-b8c6592ef3b0

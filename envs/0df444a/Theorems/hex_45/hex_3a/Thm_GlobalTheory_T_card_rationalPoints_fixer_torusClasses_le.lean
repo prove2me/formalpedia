@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_3a.Thm_GlobalTheory_T_card_rationalPoints_fixer_torusClasses_le
 -- name    : GlobalTheory.T.card_rationalPoints_fixer_torusClasses_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T12:00:31.896543+00:00
 -- url     : https://prove2.me/theorems/453ac747-0cb0-5aa4-9b53-2284a70fc5b4

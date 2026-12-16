@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_0d.Thm_GlobalTheory_Mum_TensTor_chi_add
 -- name    : GlobalTheory.Mum.TensTor.chi_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:33:00.471355+00:00
 -- url     : https://prove2.me/theorems/740d0671-9b54-52da-98ff-37bca9389893

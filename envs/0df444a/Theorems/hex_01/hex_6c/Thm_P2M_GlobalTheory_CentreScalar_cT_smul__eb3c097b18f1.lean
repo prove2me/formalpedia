@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_6c.Thm_P2M_GlobalTheory_CentreScalar_cT_smul__eb3c097b18f1
 -- name    : P2M_GlobalTheory_CentreScalar_cT_smul__eb3c097b18f1
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T15:44:23.999422+00:00
 -- url     : https://prove2.me/theorems/016cfded-825e-5a2a-8f4f-1728cb3f9dea

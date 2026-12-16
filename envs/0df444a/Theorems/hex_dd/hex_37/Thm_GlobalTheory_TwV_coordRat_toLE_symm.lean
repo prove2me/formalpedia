@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_37.Thm_GlobalTheory_TwV_coordRat_toLE_symm
 -- name    : GlobalTheory.TwV.coordRat_toLE_symm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T17:16:59.401912+00:00
 -- url     : https://prove2.me/theorems/dd37fe5f-94b8-53fd-8a4f-c24fea69e0c5

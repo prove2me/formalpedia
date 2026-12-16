@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_8a.Thm_GlobalTheory_Mum_FlatMul_whiskerLeft_pb
 -- name    : GlobalTheory.Mum.FlatMul.whiskerLeft_pb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:56:48.828893+00:00
 -- url     : https://prove2.me/theorems/e88ae1ae-0d2f-52ed-85f4-f227f93d7282

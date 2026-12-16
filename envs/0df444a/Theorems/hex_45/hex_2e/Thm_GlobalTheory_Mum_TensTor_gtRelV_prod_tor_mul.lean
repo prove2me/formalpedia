@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_2e.Thm_GlobalTheory_Mum_TensTor_gtRelV_prod_tor_mul
 -- name    : GlobalTheory.Mum.TensTor.gtRelV_prod_tor_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:33:21.376886+00:00
 -- url     : https://prove2.me/theorems/452e4509-f871-5580-ab25-76fba5c2a4a3

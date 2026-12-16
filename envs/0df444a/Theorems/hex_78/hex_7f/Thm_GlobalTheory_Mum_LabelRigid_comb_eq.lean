@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_7f.Thm_GlobalTheory_Mum_LabelRigid_comb_eq
 -- name    : GlobalTheory.Mum.LabelRigid.comb_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:10:17.87912+00:00
 -- url     : https://prove2.me/theorems/787ffa2b-97db-554e-96bf-fa8e86208062

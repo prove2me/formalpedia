@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_dc.Thm_GlobalTheory_Mum_RosUniq_pt_eq_of_cls
 -- name    : GlobalTheory.Mum.RosUniq.pt_eq_of_cls
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:22:14.897275+00:00
 -- url     : https://prove2.me/theorems/d6dc1a81-ac11-5bb9-93aa-e9d8c2827f6f

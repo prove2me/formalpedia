@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_4d.Thm_GlobalTheory_Mum_TensTor_PsiVal_w_stalk
 -- name    : GlobalTheory.Mum.TensTor.PsiVal.w_stalk
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:26:22.759919+00:00
 -- url     : https://prove2.me/theorems/3b4df731-ccb5-599d-9f8f-995f0c8df142

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_d3.Thm_GlobalTheory_Transport_Last_locTop_of_cong
 -- name    : GlobalTheory.Transport.Last.locTop_of_cong
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T14:15:43.899035+00:00
 -- url     : https://prove2.me/theorems/f6d35f9e-ee79-50c9-8b8c-f0f7d80ab840

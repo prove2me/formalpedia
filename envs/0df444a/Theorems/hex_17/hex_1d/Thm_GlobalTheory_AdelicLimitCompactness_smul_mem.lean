@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_1d.Thm_GlobalTheory_AdelicLimitCompactness_smul_mem
 -- name    : GlobalTheory.AdelicLimitCompactness.smul_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:41:02.291476+00:00
 -- url     : https://prove2.me/theorems/171dda6e-32ba-5ce6-9172-7a9bd53b5d26

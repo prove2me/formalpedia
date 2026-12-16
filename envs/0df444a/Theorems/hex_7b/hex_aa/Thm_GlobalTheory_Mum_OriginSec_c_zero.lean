@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_aa.Thm_GlobalTheory_Mum_OriginSec_c_zero
 -- name    : GlobalTheory.Mum.OriginSec.c_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:21:12.427208+00:00
 -- url     : https://prove2.me/theorems/7baa5939-ee8c-55cf-855b-09392dbc20ca

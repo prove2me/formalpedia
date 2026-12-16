@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_f8.Thm_GlobalTheory_KRamT_entry_dia
 -- name    : GlobalTheory.KRamT.entry_dia
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T03:39:31.93749+00:00
 -- url     : https://prove2.me/theorems/85f82814-ef39-5da7-a89d-23c13875a634

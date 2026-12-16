@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_ed.Thm_GlobalTheory_TameStab_tameSt_alt
 -- name    : GlobalTheory.TameStab.tameSt_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T13:07:49.763715+00:00
 -- url     : https://prove2.me/theorems/70ed1e9c-9464-5354-9d45-83b1da3daf9a

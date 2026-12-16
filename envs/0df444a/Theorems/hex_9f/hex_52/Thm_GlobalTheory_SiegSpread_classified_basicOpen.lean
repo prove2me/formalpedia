@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_52.Thm_GlobalTheory_SiegSpread_classified_basicOpen
 -- name    : GlobalTheory.SiegSpread.classified_basicOpen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:56:05.277357+00:00
 -- url     : https://prove2.me/theorems/9f52ea34-3214-537d-906b-1e8d5b0d9b28

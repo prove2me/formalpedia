@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_d7.Thm_GlobalTheory_Unf_FB_UnipAct_flatFB_flagN
 -- name    : GlobalTheory.Unf.FB.UnipAct.flatFB_flagN
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T09:20:54.700489+00:00
 -- url     : https://prove2.me/theorems/05d7b07b-6c20-5514-a731-54a34323f401

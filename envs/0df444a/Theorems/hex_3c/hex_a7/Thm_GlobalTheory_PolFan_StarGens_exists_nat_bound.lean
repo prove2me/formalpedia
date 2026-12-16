@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_a7.Thm_GlobalTheory_PolFan_StarGens_exists_nat_bound
 -- name    : GlobalTheory.PolFan.StarGens.exists_nat_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:43:39.993734+00:00
 -- url     : https://prove2.me/theorems/3ca74abb-ce99-5e41-a411-8bdd366556e4

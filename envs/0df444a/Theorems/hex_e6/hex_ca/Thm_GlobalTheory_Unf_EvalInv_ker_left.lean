@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_ca.Thm_GlobalTheory_Unf_EvalInv_ker_left
 -- name    : GlobalTheory.Unf.EvalInv.ker_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T09:20:52.765884+00:00
 -- url     : https://prove2.me/theorems/e6cac617-bc81-5f55-badd-a79658c032c7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_49.Thm_GlobalTheory_Mum_TensTor_cube_corr
 -- name    : GlobalTheory.Mum.TensTor.cube_corr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:29:24.00107+00:00
 -- url     : https://prove2.me/theorems/3049469a-b5b1-511d-9b12-4a2043b8c01c

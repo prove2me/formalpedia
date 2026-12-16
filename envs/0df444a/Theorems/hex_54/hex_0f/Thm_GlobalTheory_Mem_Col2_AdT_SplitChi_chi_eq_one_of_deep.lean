@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_0f.Thm_GlobalTheory_Mem_Col2_AdT_SplitChi_chi_eq_one_of_deep
 -- name    : GlobalTheory.Mem.Col2.AdT.SplitChi.chi_eq_one_of_deep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T05:48:39.28139+00:00
 -- url     : https://prove2.me/theorems/540f32d6-9034-53ed-90ec-534ba891e029

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_ea.Thm_P2M_GlobalTheory_DetPowContent_mem_support_iff__46a3daee797b
 -- name    : P2M_GlobalTheory_DetPowContent_mem_support_iff__46a3daee797b
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T16:07:11.629875+00:00
 -- url     : https://prove2.me/theorems/70ea246d-2df5-515d-8004-c1320e61e0f9

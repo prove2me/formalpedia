@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_32.Thm_GlobalTheory_T_doubleUnfoldingStep_at_glued_finite_place
 -- name    : GlobalTheory.T.doubleUnfoldingStep_at_glued_finite_place
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T15:39:17.81195+00:00
 -- url     : https://prove2.me/theorems/7c321753-194a-5eba-ab6a-9f83ede1ea00

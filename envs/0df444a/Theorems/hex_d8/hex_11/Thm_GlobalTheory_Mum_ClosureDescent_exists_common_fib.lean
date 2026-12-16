@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_11.Thm_GlobalTheory_Mum_ClosureDescent_exists_common_fib
 -- name    : GlobalTheory.Mum.ClosureDescent.exists_common_fib
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:30:48.62197+00:00
 -- url     : https://prove2.me/theorems/d811f322-fb74-5df0-824a-e026f7b450e2

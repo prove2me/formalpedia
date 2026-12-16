@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_0d.Thm_GlobalTheory_Mum_CubeStep_pairGen_isGen
 -- name    : GlobalTheory.Mum.CubeStep.pairGen_isGen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:36:27.049361+00:00
 -- url     : https://prove2.me/theorems/690d020b-7993-5f05-ab05-054a099c876f

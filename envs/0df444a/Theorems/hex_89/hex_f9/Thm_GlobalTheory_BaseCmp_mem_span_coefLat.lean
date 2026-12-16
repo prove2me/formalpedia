@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_f9.Thm_GlobalTheory_BaseCmp_mem_span_coefLat
 -- name    : GlobalTheory.BaseCmp.mem_span_coefLat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T09:27:51.892825+00:00
 -- url     : https://prove2.me/theorems/89f99c89-43d3-5f44-9a41-99fd6121d854

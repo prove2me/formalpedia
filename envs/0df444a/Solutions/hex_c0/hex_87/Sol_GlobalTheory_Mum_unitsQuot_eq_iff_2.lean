@@ -1,0 +1,53 @@
+-- Prove2me | solution 2 for GlobalTheory.Mum.unitsQuot_eq_iff
+-- status  : ACCEPTED   (prove)
+-- author  : @garyholm
+-- created : 2026-12-16T09:31:27.196605+00:00
+-- url     : https://prove2.me/submissions/843b9ce8-1159-438a-a4c5-750b15c4b0b4
+
+import Mathlib
+import Definitions.hex_d9.hex_08.Def_Development_AbelianVarietyTheory_Definitions_Divisors_TateProductRigidificationTrivial
+import Definitions.hex_09.hex_3f.Def_P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_AutomorphicForms__MumfordConstruction_21e99bcdbc2b8b99
+import Definitions.hex_3b.hex_18.Def_Development_AbelianVarietyTheory_Definitions_Degenerations_AdmissibleBaseOfCompleteDvr
+import Definitions.hex_97.hex_4e.Def_Development_AbelianVarietyTheory_Definitions_Degenerations_ExistsUniquePartner
+import Definitions.hex_87.hex_ae.Def_Development_AbelianVarietyTheory_Proofs_DegenerationProofs_SecCmp
+import Definitions.hex_b3.hex_20.Def_Development_AbelianVarietyTheory_Proofs_DegenerationProofs_ExistsUniformisationCompleteLocalNormalDomain
+import Definitions.hex_51.hex_2f.Def_ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_DiscreteValuationRings_ThetaGen
+import Definitions.hex_56.hex_b8.Def_Development_AbelianVarietyTheory_Proofs_UniformizationProofs_PsiScalarsRelationsUpToBaseUnits
+import Definitions.hex_f2.hex_a1.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_PsiScalarNsmulEqUnitMulPowSq
+import Theorems.hex_47.hex_50.Thm_Formalism_GradedWeylDivisibility_CoeffHom_algebraMap
+import Theorems.hex_f6.hex_ff.Thm_GlobalTheory_DiffVanish_map
+import Theorems.hex_5c.hex_ce.Thm_GlobalTheory_FormalIsogeny_FiniteReduction_map
+import Theorems.hex_37.hex_64.Thm_GlobalTheory_SegreCoord_RankOne_map
+import Theorems.hex_60.hex_32.Thm_GlobalTheory_Specialise_Specializes_map
+import Theorems.hex_9c.hex_3d.Thm_GlobalTheory_SqZero_UnitInChart_map
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open AlgebraicGeometry CategoryTheory Limits MonoidalCategory CartesianMonoidalCategory MonObj IsLocalRing NumberField
+open ReciprocityTheory.ChartRestriction.G ReciprocityTheory.ChartRestriction.G.Semi ReciprocityTheory.ChartRestriction.G.Out ReciprocityTheory.ChartRestriction.G.Geo.Tor
+open scoped CategoryTheory.Obj
+attribute [local instance] Over.cartesianMonoidalCategory
+open GlobalTheory.Mum
+open GlobalTheory GlobalTheory.Mum
+theorem _root_.solution {R K : Type*} [CommRing R] [CommRing K] [Algebra R K] (p q : Kˣ) :
+    QuotientGroup.mk' (Units.map (algebraMap R K).toMonoidHom).range p =
+      QuotientGroup.mk' (Units.map (algebraMap R K).toMonoidHom).range q ↔
+    ∃ u : Rˣ, (p : K) = algebraMap R K (u : R) * (q : K) := by
+  rw [QuotientGroup.mk'_apply, QuotientGroup.mk'_apply, QuotientGroup.eq]
+  constructor
+  · rintro ⟨u, hu⟩
+    refine ⟨u⁻¹, ?_⟩
+    have h' : p = Units.map (algebraMap R K).toMonoidHom u⁻¹ * q := by
+      rw [map_inv, hu, mul_inv_rev, inv_inv, _root_.mul_assoc, mul_comm p, inv_mul_cancel_left]
+    have := congrArg Units.val h'
+    simpa using this
+  · rintro ⟨u, hu⟩
+    refine ⟨u⁻¹, ?_⟩
+    have h' : p = Units.map (algebraMap R K).toMonoidHom u * q := Units.ext (by simpa using hu)
+    rw [h', map_inv, mul_inv_rev, mul_comm q⁻¹, _root_.mul_assoc, inv_mul_cancel, _root_.mul_one]

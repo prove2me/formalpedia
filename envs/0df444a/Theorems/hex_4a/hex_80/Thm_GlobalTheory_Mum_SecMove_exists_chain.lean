@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_80.Thm_GlobalTheory_Mum_SecMove_exists_chain
 -- name    : GlobalTheory.Mum.SecMove.exists_chain
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:23:39.790942+00:00
 -- url     : https://prove2.me/theorems/4a80e686-37c0-5aa4-89db-6a11cd72a819

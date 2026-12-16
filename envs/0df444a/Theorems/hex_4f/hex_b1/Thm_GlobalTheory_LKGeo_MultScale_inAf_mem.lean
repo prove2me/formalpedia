@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_b1.Thm_GlobalTheory_LKGeo_MultScale_inAf_mem
 -- name    : GlobalTheory.LKGeo.MultScale.inAf_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:40:03.25843+00:00
 -- url     : https://prove2.me/theorems/4fb10048-a883-5995-84e1-693529344754

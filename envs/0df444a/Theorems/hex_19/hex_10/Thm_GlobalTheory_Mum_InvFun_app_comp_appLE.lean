@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_10.Thm_GlobalTheory_Mum_InvFun_app_comp_appLE
 -- name    : GlobalTheory.Mum.InvFun.app_comp_appLE
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:01:46.484526+00:00
 -- url     : https://prove2.me/theorems/1910e752-3936-5d5d-8b72-870818f7360a

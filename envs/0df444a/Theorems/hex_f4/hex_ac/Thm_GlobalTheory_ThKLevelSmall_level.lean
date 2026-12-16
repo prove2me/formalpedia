@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_ac.Thm_GlobalTheory_ThKLevelSmall_level
 -- name    : GlobalTheory.ThKLevelSmall.level
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T12:11:22.755168+00:00
 -- url     : https://prove2.me/theorems/f4ac44c8-25fe-57d4-bef3-b51681df3090

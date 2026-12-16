@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_d6.Thm_GlobalTheory_T_etaProductForm_valuation_bound
 -- name    : GlobalTheory.T.etaProductForm_valuation_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:05:51.950435+00:00
 -- url     : https://prove2.me/theorems/23d69e98-ccad-5747-a866-8183da757052

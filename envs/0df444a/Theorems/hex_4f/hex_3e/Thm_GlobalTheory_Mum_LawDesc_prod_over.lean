@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_3e.Thm_GlobalTheory_Mum_LawDesc_prod_over
 -- name    : GlobalTheory.Mum.LawDesc.prod_over
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:20:32.560889+00:00
 -- url     : https://prove2.me/theorems/4f3ec52c-b805-5583-a15d-86f308e60e4c

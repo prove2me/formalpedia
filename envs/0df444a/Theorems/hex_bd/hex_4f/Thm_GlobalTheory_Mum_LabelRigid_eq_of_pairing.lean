@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_4f.Thm_GlobalTheory_Mum_LabelRigid_eq_of_pairing
 -- name    : GlobalTheory.Mum.LabelRigid.eq_of_pairing
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:16:48.235212+00:00
 -- url     : https://prove2.me/theorems/bd4fce11-25da-598b-bd76-de6c0e8e868e

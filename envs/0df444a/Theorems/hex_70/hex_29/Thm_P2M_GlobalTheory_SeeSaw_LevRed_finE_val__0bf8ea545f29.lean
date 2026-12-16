@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_29.Thm_P2M_GlobalTheory_SeeSaw_LevRed_finE_val__0bf8ea545f29
 -- name    : P2M_GlobalTheory_SeeSaw_LevRed_finE_val__0bf8ea545f29
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T17:14:54.053575+00:00
 -- url     : https://prove2.me/theorems/702943f9-9acc-5ebb-b256-afe17aa3edb1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_32.Thm_GlobalTheory_Mum_InvFun_injective_of_affine
 -- name    : GlobalTheory.Mum.InvFun.injective_of_affine
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:01:41.834361+00:00
 -- url     : https://prove2.me/theorems/1432b4fa-b855-5145-b1da-e187b17ab00c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_a9.Thm_GlobalTheory_AfPZero_valued_natCast
 -- name    : GlobalTheory.AfPZero.valued_natCast
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:44:41.837031+00:00
 -- url     : https://prove2.me/theorems/9aa914eb-bd5b-5f97-8e9b-38b24a823948

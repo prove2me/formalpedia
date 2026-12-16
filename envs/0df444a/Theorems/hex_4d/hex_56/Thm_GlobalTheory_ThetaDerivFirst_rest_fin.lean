@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_56.Thm_GlobalTheory_ThetaDerivFirst_rest_fin
 -- name    : GlobalTheory.ThetaDerivFirst.rest_fin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:04:34.795341+00:00
 -- url     : https://prove2.me/theorems/4d56669d-64d2-5564-9986-d44778ea8429

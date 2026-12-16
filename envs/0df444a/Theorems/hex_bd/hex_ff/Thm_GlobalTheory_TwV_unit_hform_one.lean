@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_ff.Thm_GlobalTheory_TwV_unit_hform_one
 -- name    : GlobalTheory.TwV.unit_hform_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T17:06:07.964352+00:00
 -- url     : https://prove2.me/theorems/bdff35d3-b996-5ae0-b24d-13937287475d

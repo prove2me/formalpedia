@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_96.Thm_GlobalTheory_UPoinc_exists_ratPoint
 -- name    : GlobalTheory.UPoinc.exists_ratPoint
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:58:06.678294+00:00
 -- url     : https://prove2.me/theorems/309691f9-3d92-55f3-8b32-14d47f6f142f

@@ -2615,15 +2615,15 @@
 {"parent": "GlobalTheory.LeviGenZFin.zfin_of_hc", "child": "ReciprocityTheory.ChartRestriction.G.Geo.Tor.LBIso.symm", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.LeviGenZFin.zfin_of_hc", "child": "Formalism.FrobeniusOrbits.Cond.emb", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.LeviGenZFin.zfin_of_hc", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_SiegelWeilAnisotropicHermitian", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.T.localDataAtConcretePoints_exist", "child": "Development_AbelianVarietyTheory_Proofs_UnitaryExistence_LocalDataAtConcretePointsExist", "via": ["statement"]}
-{"parent": "GlobalTheory.T.localDataAtConcretePoints_exist", "child": "Formalism_LocalToGlobal_ProjectiveLattices_ParCanon", "via": ["statement"]}
-{"parent": "GlobalTheory.T.localDataAtConcretePoints_exist", "child": "Formalism_LocalToGlobal_ProjectiveLattices_DepLaws", "via": ["statement"]}
-{"parent": "GlobalTheory.T.localDataAtConcretePoints_exist", "child": "Development_AbelianVarietyTheory_Proofs_UnitaryExistence_LocalDataAtConcretePointsExistStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.T.localDataAtConcretePoints_exist", "child": "Formalism_LocalToGlobal_ProjectiveLattices_HasDataCondition", "via": ["statement"]}
-{"parent": "GlobalTheory.T.localDataAtConcretePoints_exist", "child": "Formalism_LocalToGlobal_ProjectiveLattices_ExistsParameterConditions", "via": ["statement"]}
-{"parent": "GlobalTheory.T.localDataAtConcretePoints_exist", "child": "Formalism_SharpRestriction_Divisibility_GeneratorPowers_ThExprUniqOfChartIndep2", "via": ["statement"]}
-{"parent": "GlobalTheory.T.localDataAtConcretePoints_exist", "child": "Formalism_LocalToGlobal_ProjectiveLattices_LatPAddRight", "via": ["statement"]}
-{"parent": "GlobalTheory.T.localDataAtConcretePoints_exist", "child": "Formalism_LocalToGlobal_ProjectiveLattices_FamilyUniformisationBasePointOrthogonalBis", "via": ["statement"]}
+{"parent": "GlobalTheory.T.localDataAtConcretePoints_exist", "child": "Development_AbelianVarietyTheory_Proofs_UnitaryExistence_LocalDataAtConcretePointsExist", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.localDataAtConcretePoints_exist", "child": "Formalism_LocalToGlobal_ProjectiveLattices_ParCanon", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.localDataAtConcretePoints_exist", "child": "Formalism_LocalToGlobal_ProjectiveLattices_DepLaws", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.localDataAtConcretePoints_exist", "child": "Development_AbelianVarietyTheory_Proofs_UnitaryExistence_LocalDataAtConcretePointsExistStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.localDataAtConcretePoints_exist", "child": "Formalism_LocalToGlobal_ProjectiveLattices_HasDataCondition", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.localDataAtConcretePoints_exist", "child": "Formalism_LocalToGlobal_ProjectiveLattices_ExistsParameterConditions", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.localDataAtConcretePoints_exist", "child": "Formalism_SharpRestriction_Divisibility_GeneratorPowers_ThExprUniqOfChartIndep2", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.localDataAtConcretePoints_exist", "child": "Formalism_LocalToGlobal_ProjectiveLattices_LatPAddRight", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.localDataAtConcretePoints_exist", "child": "Formalism_LocalToGlobal_ProjectiveLattices_FamilyUniformisationBasePointOrthogonalBis", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp11_k4029", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.UnfoldCut.countable_GL", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_EqZeroOfAdelicFourierSeparatingCharsVanish", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.UnfoldCut.countable_GL", "child": "Development_WeilBound_RepresentationTheoryGL_ArchimedeanBaseChange_ArchimedeanBaseChangeProof_IsotropicMahlerBounds_OnlyIsotropic", "via": ["solution", "statement"]}
@@ -9377,10 +9377,10 @@
 {"parent": "GlobalTheory.T.isPrincipalIdealRing_wittPowerSeries_away_prime", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_IsPrincipalIdealRingWittPowerSeriesAwayPrimeStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.isPrincipalIdealRing_wittPowerSeries_away_prime", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_IsPrincipalIdealRingWittPowerSeriesAwayPrime", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp11_k3351", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.GoodLat.Obj.integralCuspFormsFullLattice", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsSmulNonnegOfPow", "via": ["statement"]}
-{"parent": "GlobalTheory.GoodLat.Obj.integralCuspFormsFullLattice", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_MLatAnyLevelOfFullLattice", "via": ["statement"]}
-{"parent": "GlobalTheory.GoodLat.Obj.integralCuspFormsFullLattice", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_IsCentralIdempotentOfGoodSeriesIdempotent", "via": ["statement"]}
-{"parent": "GlobalTheory.GoodLat.Obj.integralCuspFormsFullLattice", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_IntegralCuspFormsFullLattice", "via": ["statement"]}
+{"parent": "GlobalTheory.GoodLat.Obj.integralCuspFormsFullLattice", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsSmulNonnegOfPow", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GoodLat.Obj.integralCuspFormsFullLattice", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_MLatAnyLevelOfFullLattice", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GoodLat.Obj.integralCuspFormsFullLattice", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_IsCentralIdempotentOfGoodSeriesIdempotent", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GoodLat.Obj.integralCuspFormsFullLattice", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_IntegralCuspFormsFullLattice", "via": ["solution", "statement"]}
 {"parent": "CompanionTheory.Groth.GrothendieckPhiBijection.len_lt_of_msupp", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_SegmentProductWordInShuffleStatement", "via": ["solution", "statement"]}
 {"parent": "CompanionTheory.Groth.GrothendieckPhiBijection.len_lt_of_msupp", "child": "CompanionTheory_AutomorphicTheory_TemperedLocalSpectra_BernsteinZelevinsky_TopAdm", "via": ["solution", "statement"]}
 {"parent": "CompanionTheory.Groth.GrothendieckPhiBijection.len_lt_of_msupp", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_ProductIrreducibleFiniteLengthStatement", "via": ["solution", "statement"]}

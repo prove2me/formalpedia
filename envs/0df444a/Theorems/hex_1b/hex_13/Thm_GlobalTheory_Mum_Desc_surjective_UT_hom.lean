@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_13.Thm_GlobalTheory_Mum_Desc_surjective_UT_hom
 -- name    : GlobalTheory.Mum.Desc.surjective_UT_hom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:37:26.969242+00:00
 -- url     : https://prove2.me/theorems/1b1318c8-5d78-54a4-abd1-9b6dfda71276

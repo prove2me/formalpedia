@@ -2418,23 +2418,23 @@
 {"parent": "GlobalTheory.HalfGen.sum_splitIdem_eq", "child": "GlobalTheory.ThetaAlgebraic.Gen.sum", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.HalfGen.sum_splitIdem_eq", "child": "Formalism.FourierDecayAlt.P.MAx1.D7.IsPoly.sum", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.HalfGen.sum_splitIdem_eq", "child": "Formalism.FourierDecayAlt.P.LEx1.L2", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.KapRec.kapSharp_eq_kap", "child": "Formalism.FourierDecayAlt.P.Mx6.L3.Lam3", "via": ["statement"]}
-{"parent": "GlobalTheory.KapRec.kapSharp_eq_kap", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_AutomorphicForms__ExistsNormLeHeightPow_a73f111d375ada63", "via": ["statement"]}
-{"parent": "GlobalTheory.KapRec.kapSharp_eq_kap", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_AutomorphicForms__HasDRepIffHasDerivAt_dc9ea9b8b1bb4d2b", "via": ["statement"]}
-{"parent": "GlobalTheory.KapRec.kapSharp_eq_kap", "child": "Development_AbelianVarietyTheory_PublishedTheorems_TwistedTraceFormula_HarishChandraModulesOn", "via": ["statement"]}
-{"parent": "GlobalTheory.KapRec.kapSharp_eq_kap", "child": "Formalism.FourierDecayAlt.P.OneLevelCoefficients.X0", "via": ["statement"]}
-{"parent": "GlobalTheory.KapRec.kapSharp_eq_kap", "child": "Development_AbelianVarietyTheory_PublishedTheorems_TwistedTraceFormula_AdmissibleDiscreteSeriesOfHasParam", "via": ["statement"]}
-{"parent": "GlobalTheory.KapRec.kapSharp_eq_kap", "child": "Formalism.FourierDecayAlt.P.MAx1.ModelAlgebraRelations.L3.Lam3", "via": ["statement"]}
-{"parent": "GlobalTheory.KapRec.kapSharp_eq_kap", "child": "P2M_GlobalTheory_JointHarm_Minor_what__15a22b439849", "via": ["statement"]}
-{"parent": "GlobalTheory.KapRec.kapSharp_eq_kap", "child": "Development_AbelianVarietyTheory_Definitions_AutomorphicMembership_StableIffCarrierEq", "via": ["statement"]}
-{"parent": "GlobalTheory.KapRec.kapSharp_eq_kap", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_DrowsPos", "via": ["statement"]}
-{"parent": "GlobalTheory.KapRec.kapSharp_eq_kap", "child": "P2M_GlobalTheory_UnipotentInvariant_BiInvariant_what__0c48a7516dd9", "via": ["statement"]}
-{"parent": "GlobalTheory.KapRec.kapSharp_eq_kap", "child": "Formalism.FourierDecayAlt.P.LEx2.L2", "via": ["statement"]}
-{"parent": "GlobalTheory.KapRec.kapSharp_eq_kap", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_AutomorphicForms__HarishChandraFinite_65ac4ed5c44bce9e", "via": ["statement"]}
-{"parent": "GlobalTheory.KapRec.kapSharp_eq_kap", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_LambdaPrimeBasisRowTypePosAtReference", "via": ["statement"]}
-{"parent": "GlobalTheory.KapRec.kapSharp_eq_kap", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_IotaProjectionAdjointBasisRowEigenvalueStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.KapRec.kapSharp_eq_kap", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_KappaConstantSharpLevelEqDataKappaConstant", "via": ["statement"]}
-{"parent": "GlobalTheory.KapRec.kapSharp_eq_kap", "child": "Formalism.FourierDecayAlt.P.LEx1.L2", "via": ["statement"]}
+{"parent": "GlobalTheory.KapRec.kapSharp_eq_kap", "child": "Formalism.FourierDecayAlt.P.Mx6.L3.Lam3", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.KapRec.kapSharp_eq_kap", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_AutomorphicForms__ExistsNormLeHeightPow_a73f111d375ada63", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.KapRec.kapSharp_eq_kap", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_AutomorphicForms__HasDRepIffHasDerivAt_dc9ea9b8b1bb4d2b", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.KapRec.kapSharp_eq_kap", "child": "Development_AbelianVarietyTheory_PublishedTheorems_TwistedTraceFormula_HarishChandraModulesOn", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.KapRec.kapSharp_eq_kap", "child": "Formalism.FourierDecayAlt.P.OneLevelCoefficients.X0", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.KapRec.kapSharp_eq_kap", "child": "Development_AbelianVarietyTheory_PublishedTheorems_TwistedTraceFormula_AdmissibleDiscreteSeriesOfHasParam", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.KapRec.kapSharp_eq_kap", "child": "Formalism.FourierDecayAlt.P.MAx1.ModelAlgebraRelations.L3.Lam3", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.KapRec.kapSharp_eq_kap", "child": "P2M_GlobalTheory_JointHarm_Minor_what__15a22b439849", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.KapRec.kapSharp_eq_kap", "child": "Development_AbelianVarietyTheory_Definitions_AutomorphicMembership_StableIffCarrierEq", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.KapRec.kapSharp_eq_kap", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_DrowsPos", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.KapRec.kapSharp_eq_kap", "child": "P2M_GlobalTheory_UnipotentInvariant_BiInvariant_what__0c48a7516dd9", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.KapRec.kapSharp_eq_kap", "child": "Formalism.FourierDecayAlt.P.LEx2.L2", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.KapRec.kapSharp_eq_kap", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_AutomorphicForms__HarishChandraFinite_65ac4ed5c44bce9e", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.KapRec.kapSharp_eq_kap", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_LambdaPrimeBasisRowTypePosAtReference", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.KapRec.kapSharp_eq_kap", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_IotaProjectionAdjointBasisRowEigenvalueStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.KapRec.kapSharp_eq_kap", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_KappaConstantSharpLevelEqDataKappaConstant", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.KapRec.kapSharp_eq_kap", "child": "Formalism.FourierDecayAlt.P.LEx1.L2", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.ThetaPoisson.pairing_symm", "child": "Formalism.FrobeniusOrbits.Principal.pairing", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.ThetaPoisson.pairing_symm", "child": "Development_WeilBound_CoreStatements_TemperedRepresentationTheory_WeilSiegelTheta_EisCellsDefs", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.ThetaPoisson.pairing_symm", "child": "GlobalTheory.Published.HasseNorm.cm", "via": ["solution", "statement"]}
@@ -8730,21 +8730,21 @@
 {"parent": "GlobalTheory.QPl.Inhab.exists_qstep", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_ExchangeToPositionOneUniformInLevelStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.QPl.Inhab.exists_qstep", "child": "GlobalTheory.IsSiegel.mk", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.QPl.Inhab.exists_qstep", "child": "Formalism.FourierDecayAlt.P.LEx1.L2", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.T.kappaConstant_sharpLevel_eq_dataKappaConstant", "child": "Formalism.FourierDecayAlt.P.Mx6.L3.Lam3", "via": ["statement"]}
-{"parent": "GlobalTheory.T.kappaConstant_sharpLevel_eq_dataKappaConstant", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_AutomorphicForms__ExistsNormLeHeightPow_a73f111d375ada63", "via": ["statement"]}
-{"parent": "GlobalTheory.T.kappaConstant_sharpLevel_eq_dataKappaConstant", "child": "P2M_GlobalTheory_UnipotentInvariant_BiInvariant_what__0c48a7516dd9", "via": ["statement"]}
-{"parent": "GlobalTheory.T.kappaConstant_sharpLevel_eq_dataKappaConstant", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_AutomorphicForms__HasDRepIffHasDerivAt_dc9ea9b8b1bb4d2b", "via": ["statement"]}
-{"parent": "GlobalTheory.T.kappaConstant_sharpLevel_eq_dataKappaConstant", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_AutomorphicForms__HarishChandraFinite_65ac4ed5c44bce9e", "via": ["statement"]}
-{"parent": "GlobalTheory.T.kappaConstant_sharpLevel_eq_dataKappaConstant", "child": "Formalism.FourierDecayAlt.P.LEx2.L2", "via": ["statement"]}
-{"parent": "GlobalTheory.T.kappaConstant_sharpLevel_eq_dataKappaConstant", "child": "P2M_GlobalTheory_JointHarm_Minor_what__15a22b439849", "via": ["statement"]}
-{"parent": "GlobalTheory.T.kappaConstant_sharpLevel_eq_dataKappaConstant", "child": "Development_AbelianVarietyTheory_PublishedTheorems_TwistedTraceFormula_HarishChandraModulesOn", "via": ["statement"]}
-{"parent": "GlobalTheory.T.kappaConstant_sharpLevel_eq_dataKappaConstant", "child": "Formalism.FourierDecayAlt.P.OneLevelCoefficients.X0", "via": ["statement"]}
-{"parent": "GlobalTheory.T.kappaConstant_sharpLevel_eq_dataKappaConstant", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_KappaConstantSharpLevelEqDataKappaConstantStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.T.kappaConstant_sharpLevel_eq_dataKappaConstant", "child": "Development_AbelianVarietyTheory_Definitions_AutomorphicMembership_StableIffCarrierEq", "via": ["statement"]}
-{"parent": "GlobalTheory.T.kappaConstant_sharpLevel_eq_dataKappaConstant", "child": "Development_AbelianVarietyTheory_PublishedTheorems_TwistedTraceFormula_AdmissibleDiscreteSeriesOfHasParam", "via": ["statement"]}
-{"parent": "GlobalTheory.T.kappaConstant_sharpLevel_eq_dataKappaConstant", "child": "Formalism.FourierDecayAlt.P.MAx1.ModelAlgebraRelations.L3.Lam3", "via": ["statement"]}
-{"parent": "GlobalTheory.T.kappaConstant_sharpLevel_eq_dataKappaConstant", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_KappaConstantSharpLevelEqDataKappaConstant", "via": ["statement"]}
-{"parent": "GlobalTheory.T.kappaConstant_sharpLevel_eq_dataKappaConstant", "child": "Formalism.FourierDecayAlt.P.LEx1.L2", "via": ["statement"]}
+{"parent": "GlobalTheory.T.kappaConstant_sharpLevel_eq_dataKappaConstant", "child": "Formalism.FourierDecayAlt.P.Mx6.L3.Lam3", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.kappaConstant_sharpLevel_eq_dataKappaConstant", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_AutomorphicForms__ExistsNormLeHeightPow_a73f111d375ada63", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.kappaConstant_sharpLevel_eq_dataKappaConstant", "child": "P2M_GlobalTheory_UnipotentInvariant_BiInvariant_what__0c48a7516dd9", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.kappaConstant_sharpLevel_eq_dataKappaConstant", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_AutomorphicForms__HasDRepIffHasDerivAt_dc9ea9b8b1bb4d2b", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.kappaConstant_sharpLevel_eq_dataKappaConstant", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_AutomorphicForms__HarishChandraFinite_65ac4ed5c44bce9e", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.kappaConstant_sharpLevel_eq_dataKappaConstant", "child": "Formalism.FourierDecayAlt.P.LEx2.L2", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.kappaConstant_sharpLevel_eq_dataKappaConstant", "child": "P2M_GlobalTheory_JointHarm_Minor_what__15a22b439849", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.kappaConstant_sharpLevel_eq_dataKappaConstant", "child": "Development_AbelianVarietyTheory_PublishedTheorems_TwistedTraceFormula_HarishChandraModulesOn", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.kappaConstant_sharpLevel_eq_dataKappaConstant", "child": "Formalism.FourierDecayAlt.P.OneLevelCoefficients.X0", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.kappaConstant_sharpLevel_eq_dataKappaConstant", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_KappaConstantSharpLevelEqDataKappaConstantStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.kappaConstant_sharpLevel_eq_dataKappaConstant", "child": "Development_AbelianVarietyTheory_Definitions_AutomorphicMembership_StableIffCarrierEq", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.kappaConstant_sharpLevel_eq_dataKappaConstant", "child": "Development_AbelianVarietyTheory_PublishedTheorems_TwistedTraceFormula_AdmissibleDiscreteSeriesOfHasParam", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.kappaConstant_sharpLevel_eq_dataKappaConstant", "child": "Formalism.FourierDecayAlt.P.MAx1.ModelAlgebraRelations.L3.Lam3", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.kappaConstant_sharpLevel_eq_dataKappaConstant", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_KappaConstantSharpLevelEqDataKappaConstant", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.kappaConstant_sharpLevel_eq_dataKappaConstant", "child": "Formalism.FourierDecayAlt.P.LEx1.L2", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.extension_by_zero_maps_completed_hom_lattice", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_ExtensionByZeroMapsCompletedHomLatticeStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.extension_by_zero_maps_completed_hom_lattice", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_LatIndLastKerRow", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.extension_by_zero_maps_completed_hom_lattice", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_ExtensionByZeroMapsCompletedHomLattice", "via": ["solution", "statement"]}

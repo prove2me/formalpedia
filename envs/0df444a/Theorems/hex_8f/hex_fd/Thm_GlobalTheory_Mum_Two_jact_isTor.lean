@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_fd.Thm_GlobalTheory_Mum_Two_jact_isTor
 -- name    : GlobalTheory.Mum.Two.jact_isTor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:38:08.967208+00:00
 -- url     : https://prove2.me/theorems/8ffd7aa9-343f-529e-859e-d3821db15a9c

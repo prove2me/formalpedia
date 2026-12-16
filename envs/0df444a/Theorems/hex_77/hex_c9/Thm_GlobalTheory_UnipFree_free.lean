@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_c9.Thm_GlobalTheory_UnipFree_free
 -- name    : GlobalTheory.UnipFree.free
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T17:27:53.499756+00:00
 -- url     : https://prove2.me/theorems/77c9f479-c1f3-5f9d-8117-14418c587806

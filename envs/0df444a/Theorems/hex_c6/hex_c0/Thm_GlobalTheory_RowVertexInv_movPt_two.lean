@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_c0.Thm_GlobalTheory_RowVertexInv_movPt_two
 -- name    : GlobalTheory.RowVertexInv.movPt_two
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:06:20.418112+00:00
 -- url     : https://prove2.me/theorems/c6c08bf2-3fce-5dc7-bd8a-8f877ac89ca7

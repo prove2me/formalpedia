@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_35.Thm_GlobalTheory_FlagTan_eq_of_isKS_eq
 -- name    : GlobalTheory.FlagTan.eq_of_isKS_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T14:30:13.621088+00:00
 -- url     : https://prove2.me/theorems/9b3505bb-49dc-59fe-854d-2075ac9cb0be

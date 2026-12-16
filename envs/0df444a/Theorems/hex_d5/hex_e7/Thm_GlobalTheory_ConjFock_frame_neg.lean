@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_e7.Thm_GlobalTheory_ConjFock_frame_neg
 -- name    : GlobalTheory.ConjFock.frame_neg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T05:29:48.588135+00:00
 -- url     : https://prove2.me/theorems/d5e7e0e9-7968-5f27-982e-e39632396785

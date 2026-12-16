@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_68.Thm_P2M_ChowFormHeightComparison__CF_V_chowDegreeSection_7bc11583fae2
 -- name    : P2M_ChowFormHeightComparison__CF_V_chowDegreeSection_7bc11583fae2
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-07T18:50:50.789917+00:00
 -- url     : https://prove2.me/theorems/be688770-928f-5aef-8269-e04e3e87a004

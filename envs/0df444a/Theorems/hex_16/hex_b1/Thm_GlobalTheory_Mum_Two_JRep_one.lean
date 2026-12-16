@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_b1.Thm_GlobalTheory_Mum_Two_JRep_one
 -- name    : GlobalTheory.Mum.Two.JRep.one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:37:48.196836+00:00
 -- url     : https://prove2.me/theorems/16b1376e-7afc-5d10-ab18-3a580f1e66db

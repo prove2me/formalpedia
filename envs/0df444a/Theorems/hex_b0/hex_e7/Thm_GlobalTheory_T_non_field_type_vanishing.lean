@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_e7.Thm_GlobalTheory_T_non_field_type_vanishing
 -- name    : GlobalTheory.T.non_field_type_vanishing
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T09:16:12.966155+00:00
 -- url     : https://prove2.me/theorems/b0e764b7-50ea-5ffc-94e4-dbe21313c3aa

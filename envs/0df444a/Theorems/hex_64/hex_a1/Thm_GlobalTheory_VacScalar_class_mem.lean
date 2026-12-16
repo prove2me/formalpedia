@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_a1.Thm_GlobalTheory_VacScalar_class_mem
 -- name    : GlobalTheory.VacScalar.class_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T12:55:21.539518+00:00
 -- url     : https://prove2.me/theorems/64a11918-69f4-56ec-8f50-6f8199b1e0b3

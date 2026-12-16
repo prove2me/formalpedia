@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_74.Thm_GlobalTheory_Mum_GenDesc_isGrpPullback_genMap
 -- name    : GlobalTheory.Mum.GenDesc.isGrpPullback_genMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:55:49.455313+00:00
 -- url     : https://prove2.me/theorems/007429bd-3eb3-5b30-bd72-b96a61923f27

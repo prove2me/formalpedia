@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_fe.Thm_GlobalTheory_ThK_DiffLevel_exists_open_fix_sum
 -- name    : GlobalTheory.ThK.DiffLevel.exists_open_fix_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T11:58:55.544361+00:00
 -- url     : https://prove2.me/theorems/a3fecc7b-f57a-5c93-a192-f1d9f3915a15

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_2a.Thm_P2M_GlobalTheory_FinPl_BasePoint_finE_mulVec__2f8b0de7f022
 -- name    : P2M_GlobalTheory_FinPl_BasePoint_finE_mulVec__2f8b0de7f022
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T17:08:24.80491+00:00
 -- url     : https://prove2.me/theorems/fb2afa32-9675-57bf-ac9d-03b910d40e0b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_c8.Thm_PositivityTheory_Rg_BcB_SpectralAccumulation_Cz_BlockCapelli_zspan_fd
 -- name    : PositivityTheory.Rg.BcB.SpectralAccumulation.Cz.BlockCapelli.zspan_fd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T17:05:13.780973+00:00
 -- url     : https://prove2.me/theorems/16c8585b-389d-5541-afa4-4e16bc26ad85

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_1f.Thm_GlobalTheory_LKGeo_LaHatMod_exists_int_add_mul
 -- name    : GlobalTheory.LKGeo.LaHatMod.exists_int_add_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:40:09.64183+00:00
 -- url     : https://prove2.me/theorems/cd1f425f-e26c-5364-ba63-6e27902bd787

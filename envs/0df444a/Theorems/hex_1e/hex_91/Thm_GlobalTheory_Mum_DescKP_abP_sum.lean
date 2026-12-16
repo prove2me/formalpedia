@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_91.Thm_GlobalTheory_Mum_DescKP_abP_sum
 -- name    : GlobalTheory.Mum.DescKP.abP_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:36:18.272052+00:00
 -- url     : https://prove2.me/theorems/1e919290-db74-5968-b53c-601be7b34590

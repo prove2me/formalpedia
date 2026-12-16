@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_42.Thm_GlobalTheory_Mum_UnitValuedLeadingSection_gs_jK_toOpen_top
 -- name    : GlobalTheory.Mum.UnitValuedLeadingSection.gs_jK_toOpen_top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:42:46.264113+00:00
 -- url     : https://prove2.me/theorems/9b42155e-dfaf-552e-a192-636d6a2ca9cd

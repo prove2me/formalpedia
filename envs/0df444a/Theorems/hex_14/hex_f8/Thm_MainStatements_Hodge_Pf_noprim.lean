@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_f8.Thm_MainStatements_Hodge_Pf_noprim
 -- name    : MainStatements.Hodge.Pf.noprim
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T13:48:40.595818+00:00
 -- url     : https://prove2.me/theorems/14f85ce0-2f52-5d25-9f8b-8825eb6e04e3

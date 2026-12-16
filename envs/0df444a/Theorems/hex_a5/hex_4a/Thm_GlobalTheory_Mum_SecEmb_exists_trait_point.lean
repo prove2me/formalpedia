@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_4a.Thm_GlobalTheory_Mum_SecEmb_exists_trait_point
 -- name    : GlobalTheory.Mum.SecEmb.exists_trait_point
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:28:04.140505+00:00
 -- url     : https://prove2.me/theorems/a54ac606-4850-52f0-8bb0-0a9f69a0c125

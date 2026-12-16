@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_9f.Thm_GlobalTheory_PolArcExist_main
 -- name    : GlobalTheory.PolArcExist.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T17:55:40.861582+00:00
 -- url     : https://prove2.me/theorems/1b9f0e15-451e-542d-92bf-264f4bd25a4e

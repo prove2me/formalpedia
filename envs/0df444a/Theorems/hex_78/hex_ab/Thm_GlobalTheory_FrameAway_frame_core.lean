@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_ab.Thm_GlobalTheory_FrameAway_frame_core
 -- name    : GlobalTheory.FrameAway.frame_core
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-11T05:29:18.306764+00:00
 -- url     : https://prove2.me/theorems/78ab20d4-8a21-5925-a0d3-703163710d51

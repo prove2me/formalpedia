@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_4d.Thm_GlobalTheory_Mum_Two_exists_level_ratio
 -- name    : GlobalTheory.Mum.Two.exists_level_ratio
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:44:04.855648+00:00
 -- url     : https://prove2.me/theorems/a44d2101-14db-5d3f-9ec5-748af226efdf

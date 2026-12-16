@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_62.Thm_GlobalTheory_LocMod_SymChainAt_exists_symData_at
 -- name    : GlobalTheory.LocMod.SymChainAt.exists_symData_at
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T15:34:28.479967+00:00
 -- url     : https://prove2.me/theorems/8d62f04c-4d27-5bb8-a43c-ed36d3c393e3

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_da.Thm_Formalism_L2_PairingIndexBounds_F_movD_xiAt0_step
 -- name    : Formalism.L2.PairingIndexBounds.F.movD_xiAt0_step
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:08:30.730471+00:00
 -- url     : https://prove2.me/theorems/30da3fcd-0914-5b22-9eb3-7673718119ef

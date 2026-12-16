@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_1a.Thm_Formalism_MainNotions_G_KAat_clsOf_chart
 -- name    : Formalism.MainNotions.G.KAat.clsOf_chart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:39:00.067041+00:00
 -- url     : https://prove2.me/theorems/0d1ae143-0894-55f1-a583-f9907b539e4c

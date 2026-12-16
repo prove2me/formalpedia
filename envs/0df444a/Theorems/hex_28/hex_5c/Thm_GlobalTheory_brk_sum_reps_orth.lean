@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_5c.Thm_GlobalTheory_brk_sum_reps_orth
 -- name    : GlobalTheory.brk_sum_reps_orth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T17:04:54.405419+00:00
 -- url     : https://prove2.me/theorems/285c0ff2-7c43-530b-84c8-f2affa0178d3

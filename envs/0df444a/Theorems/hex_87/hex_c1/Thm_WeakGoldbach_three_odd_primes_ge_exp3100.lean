@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_c1.Thm_WeakGoldbach_three_odd_primes_ge_exp3100
 -- name    : WeakGoldbach.three_odd_primes_ge_exp3100
--- status  : Open
+-- status  : Proved
 -- author  : @jjosh
 -- created : 2026-09-11T14:51:04.057987+00:00
 -- url     : https://prove2.me/theorems/87c10836-fb46-44f8-af0d-3ae78adafd15

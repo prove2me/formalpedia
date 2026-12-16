@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_79.Thm_GlobalTheory_T_lastTwoSteps_doubleLiftPeriod_eq_integral
 -- name    : GlobalTheory.T.lastTwoSteps_doubleLiftPeriod_eq_integral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T14:49:38.223436+00:00
 -- url     : https://prove2.me/theorems/d679ec80-21cb-5ee5-89e7-b2cdc248e196

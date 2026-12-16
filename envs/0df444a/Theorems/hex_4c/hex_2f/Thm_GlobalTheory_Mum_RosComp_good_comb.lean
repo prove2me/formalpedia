@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_2f.Thm_GlobalTheory_Mum_RosComp_good_comb
 -- name    : GlobalTheory.Mum.RosComp.good_comb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:20:42.458868+00:00
 -- url     : https://prove2.me/theorems/4c2fdf06-66fd-5d77-a893-f0a106e0ce60

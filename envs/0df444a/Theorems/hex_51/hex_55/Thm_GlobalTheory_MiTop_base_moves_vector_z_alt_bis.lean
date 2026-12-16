@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_55.Thm_GlobalTheory_MiTop_base_moves_vector_z_alt_bis
 -- name    : GlobalTheory.MiTop.base_moves_vector_z_alt_bis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:12:37.94378+00:00
 -- url     : https://prove2.me/theorems/515511d9-ceb4-5317-87e2-f9fb7172c585

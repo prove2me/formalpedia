@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_b9.Thm_GlobalTheory_NChainChar_levChi_eq_psiBes
 -- name    : GlobalTheory.NChainChar.levChi_eq_psiBes
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T15:29:41.523935+00:00
 -- url     : https://prove2.me/theorems/3ab91d4a-1837-5235-964b-4703bdbb3b6d

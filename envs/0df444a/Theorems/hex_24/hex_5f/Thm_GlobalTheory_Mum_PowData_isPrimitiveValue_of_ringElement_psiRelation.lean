@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_5f.Thm_GlobalTheory_Mum_PowData_isPrimitiveValue_of_ringElement_psiRelation
 -- name    : GlobalTheory.Mum.PowData.isPrimitiveValue_of_ringElement_psiRelation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:13:26.233389+00:00
 -- url     : https://prove2.me/theorems/245f4748-2747-51f6-8b54-84aed580a618

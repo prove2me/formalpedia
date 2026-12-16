@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_df.Thm_GlobalTheory_TraceBrk_exp_trace_eq_brk
 -- name    : GlobalTheory.TraceBrk.exp_trace_eq_brk
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T16:12:48.252407+00:00
 -- url     : https://prove2.me/theorems/65df88be-53dc-553d-bad9-e16fb55dfba4

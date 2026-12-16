@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_b1.Thm_GlobalTheory_Mum_TensTor_PsiVal_pt_eq
 -- name    : GlobalTheory.Mum.TensTor.PsiVal.pt_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:25:44.790821+00:00
 -- url     : https://prove2.me/theorems/5ab1a1f2-ccef-51d9-af26-eb7cca777181

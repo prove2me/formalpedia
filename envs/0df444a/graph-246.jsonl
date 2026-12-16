@@ -28472,10 +28472,10 @@
 {"parent": "Formalism_LocalToGlobal_Columns_ChainTwTopQ", "child": "Formalism_LocalToGlobal_Columns_ChainInstY", "via": ["statement"]}
 {"parent": "Formalism_LocalToGlobal_Columns_ChainTwTopQ", "child": "Formalism_LocalToGlobal_Columns_ChainTwPsi", "via": ["statement"]}
 {"parent": "Formalism_LocalToGlobal_Columns_ChainTwTopQ", "child": "Formalism_LocalToGlobal_Columns_KOneCharacterTrivialNearOne", "via": ["statement"]}
-{"parent": "PositivityTheory.Rg.BcB.F.Rd.B.realise", "child": "Development_WeilBound_RepresentationTheoryGL_ArchimedeanBaseChange_ArchimedeanBaseChangeProof_SatakeExponents_UniformizerValuations_FrameReading_LimitbAlg", "via": ["statement"]}
-{"parent": "PositivityTheory.Rg.BcB.F.Rd.B.realise", "child": "Development_WeilBound_RepresentationTheoryGL_ArchimedeanBaseChange_ArchimedeanBaseChangeProof_EigenvalueSeparation_AlmostEverywhereEigen_ConvEqOfIsROp", "via": ["statement"]}
-{"parent": "PositivityTheory.Rg.BcB.F.Rd.B.realise", "child": "Development_WeilBound_RepresentationTheoryGL_ArchimedeanBaseChange_ArchimedeanBaseChangeProof_SatakeExponents_UniformizerValuations_FrameReading_LimPhi", "via": ["statement"]}
-{"parent": "PositivityTheory.Rg.BcB.F.Rd.B.realise", "child": "Development_WeilBound_RepresentationTheoryGL_ArchimedeanBaseChange_ArchimedeanBaseChangeProof_SatakeExponents_UniformizerValuations_FrameReading_LimitbDefs", "via": ["statement"]}
+{"parent": "PositivityTheory.Rg.BcB.F.Rd.B.realise", "child": "Development_WeilBound_RepresentationTheoryGL_ArchimedeanBaseChange_ArchimedeanBaseChangeProof_SatakeExponents_UniformizerValuations_FrameReading_LimitbAlg", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.Rg.BcB.F.Rd.B.realise", "child": "Development_WeilBound_RepresentationTheoryGL_ArchimedeanBaseChange_ArchimedeanBaseChangeProof_EigenvalueSeparation_AlmostEverywhereEigen_ConvEqOfIsROp", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.Rg.BcB.F.Rd.B.realise", "child": "Development_WeilBound_RepresentationTheoryGL_ArchimedeanBaseChange_ArchimedeanBaseChangeProof_SatakeExponents_UniformizerValuations_FrameReading_LimPhi", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.Rg.BcB.F.Rd.B.realise", "child": "Development_WeilBound_RepresentationTheoryGL_ArchimedeanBaseChange_ArchimedeanBaseChangeProof_SatakeExponents_UniformizerValuations_FrameReading_LimitbDefs", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Core.MiFold.iota_mul_assoc", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_FlagStabilizerTensors_KerJoinS", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Core.MiFold.iota_mul_assoc", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_CastGAMemGFset", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Core.MiFold.iota_mul_assoc", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_IntegralFoldViaLintegralFormulaStatement", "via": ["solution", "statement"]}

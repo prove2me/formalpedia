@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_81.Thm_PositivityTheory_Rg_Sw_Glob_SchDH_exists_gs
 -- name    : PositivityTheory.Rg.Sw.Glob.SchDH.exists_gs
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T16:07:43.13554+00:00
 -- url     : https://prove2.me/theorems/de8133fc-0f79-5b82-8845-be8e2b206f6f

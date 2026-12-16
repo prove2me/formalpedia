@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_f7.Thm_GlobalTheory_Obs_primitiveStructureSheafDegTwoVanish_of_cup_iso
 -- name    : GlobalTheory.Obs.primitiveStructureSheafDegTwoVanish_of_cup_iso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T13:20:35.205899+00:00
 -- url     : https://prove2.me/theorems/caf7394e-6ee4-5190-b5d4-d481c6d0e33a

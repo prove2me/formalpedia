@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_80.Thm_GlobalTheory_SUGenPairs_eq_prod_pairs
 -- name    : GlobalTheory.SUGenPairs.eq_prod_pairs
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:38:59.51238+00:00
 -- url     : https://prove2.me/theorems/168068dc-2bb3-5c05-b7e5-e42e9ac0720f

@@ -18487,9 +18487,9 @@
 {"parent": "GlobalTheory.CompanionTheory.HCRep.GrowthKernel.exists_kernel_of_finite", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_FiniteZSpanIntegralRepresentation", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.HCRep.GrowthKernel.exists_kernel_of_finite", "child": "Formalism.L2.Host.Frame.range", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.HCRep.GrowthKernel.exists_kernel_of_finite", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_AutomorphicForms__CuspDiscreteDecompositionGL_cc6f76c3b871ab14", "via": ["solution", "statement"]}
-{"parent": "P2M_ChowFormHeightComparison__CF_V_chowDegreeSection_7bc11583fae2", "child": "Development_WeilBound_CoreStatements_MinimalPrimeDimensions_DimClosureAddOneLe", "via": ["statement"]}
-{"parent": "P2M_ChowFormHeightComparison__CF_V_chowDegreeSection_7bc11583fae2", "child": "Development_AutomorphicSpectrum_Proofs_AlgebraProofs_ChartResidueDegreeAlgClosedClosed", "via": ["statement"]}
-{"parent": "P2M_ChowFormHeightComparison__CF_V_chowDegreeSection_7bc11583fae2", "child": "Development_WeilBound_CoreStatements_MinimalPrimeDimensions_ChowDegreeSection", "via": ["statement"]}
+{"parent": "P2M_ChowFormHeightComparison__CF_V_chowDegreeSection_7bc11583fae2", "child": "Development_WeilBound_CoreStatements_MinimalPrimeDimensions_DimClosureAddOneLe", "via": ["solution", "statement"]}
+{"parent": "P2M_ChowFormHeightComparison__CF_V_chowDegreeSection_7bc11583fae2", "child": "Development_AutomorphicSpectrum_Proofs_AlgebraProofs_ChartResidueDegreeAlgClosedClosed", "via": ["solution", "statement"]}
+{"parent": "P2M_ChowFormHeightComparison__CF_V_chowDegreeSection_7bc11583fae2", "child": "Development_WeilBound_CoreStatements_MinimalPrimeDimensions_ChowDegreeSection", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.ThTot.gram_at_place_rank_one", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_FockTranslateSchwartzMajorant", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.ThTot.gram_at_place_rank_one", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_FockTotalOfEuclidean", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.ThTot.gram_at_place_rank_one", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_GaussianIsSchwartzFunction", "via": ["solution", "statement"]}

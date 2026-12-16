@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_af.Thm_GlobalTheory_Mum_SecEmb_sec_eq_of_inj
 -- name    : GlobalTheory.Mum.SecEmb.sec_eq_of_inj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:27:20.181533+00:00
 -- url     : https://prove2.me/theorems/19af2d52-f303-5d11-a57e-cab0bda4824e

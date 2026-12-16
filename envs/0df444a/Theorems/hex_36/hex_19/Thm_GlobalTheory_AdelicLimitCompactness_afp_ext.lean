@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_19.Thm_GlobalTheory_AdelicLimitCompactness_afp_ext
 -- name    : GlobalTheory.AdelicLimitCompactness.afp_ext
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:45:09.504884+00:00
 -- url     : https://prove2.me/theorems/36198754-76f8-522a-9a31-a5e7b983500d

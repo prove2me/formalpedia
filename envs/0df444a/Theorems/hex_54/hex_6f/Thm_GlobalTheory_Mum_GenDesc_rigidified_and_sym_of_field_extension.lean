@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_6f.Thm_GlobalTheory_Mum_GenDesc_rigidified_and_sym_of_field_extension
 -- name    : GlobalTheory.Mum.GenDesc.rigidified_and_sym_of_field_extension
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:56:02.597326+00:00
 -- url     : https://prove2.me/theorems/546f4423-15b3-5e81-b0ff-55a69e905451

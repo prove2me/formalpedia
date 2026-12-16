@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_0a.Thm_GlobalTheory_Mum_LamBridge_finFourEquivSubsetsFinTwo_down_eq
 -- name    : GlobalTheory.Mum.LamBridge.finFourEquivSubsetsFinTwo_down_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:17:10.655628+00:00
 -- url     : https://prove2.me/theorems/8e0a3e2e-f03e-5696-a5ce-8ae95ef24cb1

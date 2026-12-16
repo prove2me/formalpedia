@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_e1.Thm_GlobalTheory_LocAsm_exists_idemSum_singleton
 -- name    : GlobalTheory.LocAsm.exists_idemSum_singleton
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:13:27.380244+00:00
 -- url     : https://prove2.me/theorems/82e1e1e9-684c-554d-9192-f87b20bc0571

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_10.Thm_GlobalTheory_ColKer_kerA_col_mul_real
 -- name    : GlobalTheory.ColKer.kerA_col_mul_real
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-11T06:12:26.957613+00:00
 -- url     : https://prove2.me/theorems/2910e817-3a9b-5e6b-ad44-ca7b135db843

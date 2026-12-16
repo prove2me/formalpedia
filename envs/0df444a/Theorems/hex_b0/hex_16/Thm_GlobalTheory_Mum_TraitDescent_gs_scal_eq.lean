@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_16.Thm_GlobalTheory_Mum_TraitDescent_gs_scal_eq
 -- name    : GlobalTheory.Mum.TraitDescent.gs_scal_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:39:56.679195+00:00
 -- url     : https://prove2.me/theorems/b01624c3-36c8-5c11-bf04-7c0c4ee24f2f

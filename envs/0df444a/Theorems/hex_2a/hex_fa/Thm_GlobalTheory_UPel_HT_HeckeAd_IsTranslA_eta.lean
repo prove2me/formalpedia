@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_fa.Thm_GlobalTheory_UPel_HT_HeckeAd_IsTranslA_eta
 -- name    : GlobalTheory.UPel.HT.HeckeAd.IsTranslA.eta
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:40:09.782202+00:00
 -- url     : https://prove2.me/theorems/2afa3241-154e-5a9e-9d77-74724ee67dd6

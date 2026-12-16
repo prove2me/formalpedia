@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_9f.Thm_GlobalTheory_TwV_mt_ratId
 -- name    : GlobalTheory.TwV.mt_ratId
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T17:04:44.275961+00:00
 -- url     : https://prove2.me/theorems/a69fc647-16fb-5189-b992-33662466518e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_3f.Thm_GlobalTheory_T_bottom_relation_of_pin
 -- name    : GlobalTheory.T.bottom_relation_of_pin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T13:40:03.901853+00:00
 -- url     : https://prove2.me/theorems/5a3f78e4-f7cb-5ff8-b3a8-1b41556624d1

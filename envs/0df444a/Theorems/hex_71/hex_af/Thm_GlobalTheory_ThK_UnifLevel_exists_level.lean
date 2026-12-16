@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_af.Thm_GlobalTheory_ThK_UnifLevel_exists_level
 -- name    : GlobalTheory.ThK.UnifLevel.exists_level
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T11:59:33.86711+00:00
 -- url     : https://prove2.me/theorems/71af7116-8be3-54b2-8d28-0ec9627c5487

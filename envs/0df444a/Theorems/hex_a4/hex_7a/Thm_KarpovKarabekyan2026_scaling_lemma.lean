@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_7a.Thm_KarpovKarabekyan2026_scaling_lemma
 -- name    : KarpovKarabekyan2026.scaling_lemma
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-15T16:14:29.262286+00:00
 -- url     : https://prove2.me/theorems/a47a7fdb-aee9-5f09-8f85-0b33475e1cf2

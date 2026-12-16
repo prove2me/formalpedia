@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_16.Thm_GlobalTheory_EtaVal_etVal_of_isEtaRule
 -- name    : GlobalTheory.EtaVal.etVal_of_isEtaRule
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T20:18:01.212181+00:00
 -- url     : https://prove2.me/theorems/b616b787-59bd-5456-87dd-72cb2efeeb82

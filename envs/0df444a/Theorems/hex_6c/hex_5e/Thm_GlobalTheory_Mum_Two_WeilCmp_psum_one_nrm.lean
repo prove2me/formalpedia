@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_5e.Thm_GlobalTheory_Mum_Two_WeilCmp_psum_one_nrm
 -- name    : GlobalTheory.Mum.Two.WeilCmp.psum_one_nrm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:43:36.533007+00:00
 -- url     : https://prove2.me/theorems/6c5ef482-4377-580c-989b-989b9ab54fb1

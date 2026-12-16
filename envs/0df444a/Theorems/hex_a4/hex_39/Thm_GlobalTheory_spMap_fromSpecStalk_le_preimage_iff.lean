@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_39.Thm_GlobalTheory_spMap_fromSpecStalk_le_preimage_iff
 -- name    : GlobalTheory.spMap_fromSpecStalk_le_preimage_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T17:15:40.755403+00:00
 -- url     : https://prove2.me/theorems/a4399293-b454-53cf-bf6a-c6a5efe8f245

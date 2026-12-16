@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_f3.Thm_GlobalTheory_Mum_ThetaSer_hasSum_map_of_sumF
 -- name    : GlobalTheory.Mum.ThetaSer.hasSum_map_of_sumF
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:37:44.326422+00:00
 -- url     : https://prove2.me/theorems/18f36ee7-a99e-5b30-bb42-d9320d738dcc

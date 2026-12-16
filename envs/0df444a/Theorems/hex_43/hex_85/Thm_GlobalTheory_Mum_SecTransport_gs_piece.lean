@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_85.Thm_GlobalTheory_Mum_SecTransport_gs_piece
 -- name    : GlobalTheory.Mum.SecTransport.gs_piece
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:27:35.115851+00:00
 -- url     : https://prove2.me/theorems/4385fbd2-0434-50ff-80fa-dee7c89e6f42

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_5b.Thm_GlobalTheory_UnitaryCentreLoc_mem_commSub_of_inv
 -- name    : GlobalTheory.UnitaryCentreLoc.mem_commSub_of_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T17:16:52.617521+00:00
 -- url     : https://prove2.me/theorems/cb5b0159-9764-5ea2-b292-580e1b59386b

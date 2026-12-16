@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_93.Thm_GlobalTheory_TwU_CongTwo_intAt_inv_mul_of_nearAt
 -- name    : GlobalTheory.TwU.CongTwo.intAt_inv_mul_of_nearAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T14:46:33.681273+00:00
 -- url     : https://prove2.me/theorems/7e93b4af-9bff-56c7-8aee-4734d1e2b7ae

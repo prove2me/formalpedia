@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_93.Thm_GlobalTheory_Mum_Two_ActPull_act_iff_of_nrm
 -- name    : GlobalTheory.Mum.Two.ActPull.act_iff_of_nrm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:42:02.232632+00:00
 -- url     : https://prove2.me/theorems/2193b17a-6f8a-5883-a6a6-78e69bfa6b2b

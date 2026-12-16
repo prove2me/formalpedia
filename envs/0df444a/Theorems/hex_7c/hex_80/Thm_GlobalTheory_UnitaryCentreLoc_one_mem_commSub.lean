@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_80.Thm_GlobalTheory_UnitaryCentreLoc_one_mem_commSub
 -- name    : GlobalTheory.UnitaryCentreLoc.one_mem_commSub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T17:24:14.605868+00:00
 -- url     : https://prove2.me/theorems/7c8065cf-7815-5fb1-943b-8b96b79f81fe

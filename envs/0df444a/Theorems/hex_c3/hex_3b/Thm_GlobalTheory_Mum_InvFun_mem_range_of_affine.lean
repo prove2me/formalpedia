@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_3b.Thm_GlobalTheory_Mum_InvFun_mem_range_of_affine
 -- name    : GlobalTheory.Mum.InvFun.mem_range_of_affine
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:56:35.479719+00:00
 -- url     : https://prove2.me/theorems/c33bcf0a-a218-5dfc-ab04-638719c62138

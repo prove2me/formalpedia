@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_c3.Thm_GlobalTheory_Mum_FibreReg_regular_of_finite
 -- name    : GlobalTheory.Mum.FibreReg.regular_of_finite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:54:57.992164+00:00
 -- url     : https://prove2.me/theorems/3ec3090a-fe54-56bc-90a4-98e8859312a2

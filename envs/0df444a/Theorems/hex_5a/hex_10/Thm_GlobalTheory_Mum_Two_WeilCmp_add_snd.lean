@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_10.Thm_GlobalTheory_Mum_Two_WeilCmp_add_snd
 -- name    : GlobalTheory.Mum.Two.WeilCmp.add_snd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:39:18.384397+00:00
 -- url     : https://prove2.me/theorems/5a104a1b-bb2a-5c5a-917b-791ae9098dc9

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_4f.Thm_GlobalTheory_MinorCoef_hasDerivAt_flow
 -- name    : GlobalTheory.MinorCoef.hasDerivAt_flow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:11:02.398333+00:00
 -- url     : https://prove2.me/theorems/ca4f7d56-bb05-5272-94e5-dac3db20e106

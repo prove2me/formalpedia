@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_26.Thm_GlobalTheory_Mum_PushCub_coc4
 -- name    : GlobalTheory.Mum.PushCub.coc4
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:24:05.424083+00:00
 -- url     : https://prove2.me/theorems/2f26460a-0619-522b-8998-8fd5b9901029

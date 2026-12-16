@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_93.Thm_GlobalTheory_Mum_RosComp_ros_flat
 -- name    : GlobalTheory.Mum.RosComp.ros_flat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:28:59.527894+00:00
 -- url     : https://prove2.me/theorems/fa93ba23-6e8a-53cd-9dda-af1f216bfad1

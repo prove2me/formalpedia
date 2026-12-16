@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_12.Thm_GlobalTheory_Mum_GenDesc_fracMap_finite
 -- name    : GlobalTheory.Mum.GenDesc.fracMap_finite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:03:44.571794+00:00
 -- url     : https://prove2.me/theorems/5312f33c-cc93-53f2-9575-ff3a47ec5880

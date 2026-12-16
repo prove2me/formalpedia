@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_5f.Thm_GlobalTheory_AdelicLimitCompactness_main
 -- name    : GlobalTheory.AdelicLimitCompactness.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:44:14.631429+00:00
 -- url     : https://prove2.me/theorems/b65f2143-5961-5a12-8230-75529f66402a

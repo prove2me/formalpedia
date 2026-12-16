@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_f5.Thm_GlobalTheory_Mum_InvFun_const_comp_appLE
 -- name    : GlobalTheory.Mum.InvFun.const_comp_appLE
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:55:57.715282+00:00
 -- url     : https://prove2.me/theorems/f1f5c8bd-2233-5b73-8868-f731be6e9be5

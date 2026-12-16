@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_5b.Thm_GlobalTheory_Mum_ModelSection_exists_ne_zero
 -- name    : GlobalTheory.Mum.ModelSection.exists_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:18:37.426346+00:00
 -- url     : https://prove2.me/theorems/ce5b4d0d-772d-5a8e-8a15-ee283c6cff58

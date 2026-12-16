@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_c6.Thm_KarpovKarabekyan2026_pile_lemma
 -- name    : KarpovKarabekyan2026.pile_lemma
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-15T16:14:40.278191+00:00
 -- url     : https://prove2.me/theorems/8ac65d9a-8d30-5345-93a9-b403788107db

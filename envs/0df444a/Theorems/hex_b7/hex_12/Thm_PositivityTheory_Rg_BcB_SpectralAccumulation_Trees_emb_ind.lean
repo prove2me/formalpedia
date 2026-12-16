@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_12.Thm_PositivityTheory_Rg_BcB_SpectralAccumulation_Trees_emb_ind
 -- name    : PositivityTheory.Rg.BcB.SpectralAccumulation.Trees.emb_ind
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T10:11:04.231252+00:00
 -- url     : https://prove2.me/theorems/b71263f5-7ff1-56db-ac0c-9427cdf36f73

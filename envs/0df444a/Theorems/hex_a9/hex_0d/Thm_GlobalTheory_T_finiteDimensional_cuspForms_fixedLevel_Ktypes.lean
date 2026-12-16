@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_0d.Thm_GlobalTheory_T_finiteDimensional_cuspForms_fixedLevel_Ktypes
 -- name    : GlobalTheory.T.finiteDimensional_cuspForms_fixedLevel_Ktypes
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T10:52:01.385312+00:00
 -- url     : https://prove2.me/theorems/a90d5600-d6da-5722-b729-1e52ee685aaa

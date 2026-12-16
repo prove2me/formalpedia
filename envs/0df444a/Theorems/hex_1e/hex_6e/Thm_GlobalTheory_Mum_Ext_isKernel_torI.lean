@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_6e.Thm_GlobalTheory_Mum_Ext_isKernel_torI
 -- name    : GlobalTheory.Mum.Ext.isKernel_torI
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:56:06.206955+00:00
 -- url     : https://prove2.me/theorems/1e6e035d-20ae-55ef-bd47-a605eb4a7a3c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_47.Thm_GlobalTheory_Mum_TensRosMove_rosati_alg
 -- name    : GlobalTheory.Mum.TensRosMove.rosati_alg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:33:10.985496+00:00
 -- url     : https://prove2.me/theorems/d24795e2-f2b1-59de-81ce-e449ccd3f174

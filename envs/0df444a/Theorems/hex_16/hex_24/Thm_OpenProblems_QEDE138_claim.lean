@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_24.Thm_OpenProblems_QEDE138_claim
 -- name    : OpenProblems.QEDE138.claim
--- status  : Open
+-- status  : Proved
 -- author  : @floration
 -- created : 2026-11-28T10:49:45.455176+00:00
 -- url     : https://prove2.me/theorems/1624d833-a6ee-4123-b5d3-24784f42ae8f

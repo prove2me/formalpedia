@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_4e.Thm_GlobalTheory_Mum_FibreReg_regular_of_torsion
 -- name    : GlobalTheory.Mum.FibreReg.regular_of_torsion
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:51:57.839229+00:00
 -- url     : https://prove2.me/theorems/5e4ea52c-def8-585f-9a8c-0a86f12aaac0

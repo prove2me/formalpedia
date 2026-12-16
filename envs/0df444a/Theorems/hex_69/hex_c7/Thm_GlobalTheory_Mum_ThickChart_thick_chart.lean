@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_c7.Thm_GlobalTheory_Mum_ThickChart_thick_chart
 -- name    : GlobalTheory.Mum.ThickChart.thick_chart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:42:17.882517+00:00
 -- url     : https://prove2.me/theorems/69c70721-eae0-5801-9b41-652fc049c16b

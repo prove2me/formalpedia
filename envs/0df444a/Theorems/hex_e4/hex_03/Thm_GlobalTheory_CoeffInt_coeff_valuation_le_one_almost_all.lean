@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_03.Thm_GlobalTheory_CoeffInt_coeff_valuation_le_one_almost_all
 -- name    : GlobalTheory.CoeffInt.coeff_valuation_le_one_almost_all
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:36:54.98027+00:00
 -- url     : https://prove2.me/theorems/e40399e7-7292-5375-a619-2d418eda5337

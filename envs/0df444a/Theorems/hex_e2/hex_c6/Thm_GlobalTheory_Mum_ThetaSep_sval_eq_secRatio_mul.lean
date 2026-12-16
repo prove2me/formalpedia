@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_c6.Thm_GlobalTheory_Mum_ThetaSep_sval_eq_secRatio_mul
 -- name    : GlobalTheory.Mum.ThetaSep.sval_eq_secRatio_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:39:17.67073+00:00
 -- url     : https://prove2.me/theorems/e2c646d4-9975-560a-8762-b6f34b55c1ba

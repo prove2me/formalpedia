@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_43.Thm_GlobalTheory_Mum_RigScale_exists_rig_rescale
 -- name    : GlobalTheory.Mum.RigScale.exists_rig_rescale
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:28:17.931436+00:00
 -- url     : https://prove2.me/theorems/7a43b27a-2077-5b60-b3a5-c8f277ff1ffe

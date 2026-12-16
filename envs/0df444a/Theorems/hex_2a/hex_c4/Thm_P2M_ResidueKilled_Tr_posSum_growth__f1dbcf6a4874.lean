@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_c4.Thm_P2M_ResidueKilled_Tr_posSum_growth__f1dbcf6a4874
 -- name    : P2M_ResidueKilled_Tr_posSum_growth__f1dbcf6a4874
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T14:13:11.091289+00:00
 -- url     : https://prove2.me/theorems/2ac4e231-5ea3-523a-8566-4cea8c62bd18

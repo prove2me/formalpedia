@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_86.Thm_GlobalTheory_HTShiftPf_htShift
 -- name    : GlobalTheory.HTShiftPf.htShift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T05:16:45.7905+00:00
 -- url     : https://prove2.me/theorems/1786fc12-3a15-5a90-8b18-8b6d5e1f96c4

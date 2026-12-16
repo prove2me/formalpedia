@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_cd.Thm_GlobalTheory_MonoBes_val_xi
 -- name    : GlobalTheory.MonoBes.val_xi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:24:18.981825+00:00
 -- url     : https://prove2.me/theorems/8fcd1208-5a0a-5f2c-891c-93f10a571ff2

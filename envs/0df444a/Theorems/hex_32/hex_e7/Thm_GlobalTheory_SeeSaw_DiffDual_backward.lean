@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_e7.Thm_GlobalTheory_SeeSaw_DiffDual_backward
 -- name    : GlobalTheory.SeeSaw.DiffDual.backward
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T17:10:29.757667+00:00
 -- url     : https://prove2.me/theorems/32e70bbf-1971-5297-a355-efe36b0a2ba7

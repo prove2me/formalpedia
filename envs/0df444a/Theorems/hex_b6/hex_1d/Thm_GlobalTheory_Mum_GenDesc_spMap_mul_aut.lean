@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_1d.Thm_GlobalTheory_Mum_GenDesc_spMap_mul_aut
 -- name    : GlobalTheory.Mum.GenDesc.spMap_mul_aut
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:59:39.17785+00:00
 -- url     : https://prove2.me/theorems/b61da3a4-7ccc-5891-b1d0-05c0d2214483

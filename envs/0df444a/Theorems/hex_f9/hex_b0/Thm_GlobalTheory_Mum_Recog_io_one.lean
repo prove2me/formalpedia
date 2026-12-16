@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_b0.Thm_GlobalTheory_Mum_Recog_io_one
 -- name    : GlobalTheory.Mum.Recog.io_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:24:59.499013+00:00
 -- url     : https://prove2.me/theorems/f9b09fa7-5eb4-5157-b765-e2eaa538dfec

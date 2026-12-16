@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_ff.Thm_GlobalTheory_Mem_Col2_AdT_OnePrime_exists_level_elt
 -- name    : GlobalTheory.Mem.Col2.AdT.OnePrime.exists_level_elt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T17:21:47.612822+00:00
 -- url     : https://prove2.me/theorems/43ff2236-f43a-5818-a3db-90711ee6ad28

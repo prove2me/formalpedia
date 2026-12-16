@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_62.Thm_GlobalTheory_MixXEvUniq_main
 -- name    : GlobalTheory.MixXEvUniq.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T05:09:30.842849+00:00
 -- url     : https://prove2.me/theorems/5f624965-e8fb-5832-82a9-eef84d5a5840

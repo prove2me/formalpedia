@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_28.Thm_GlobalTheory_Mum_GalDesc_extBasis_apply
 -- name    : GlobalTheory.Mum.GalDesc.extBasis_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:56:33.254107+00:00
 -- url     : https://prove2.me/theorems/482801e7-24f6-5920-aaff-00a7cf39092f

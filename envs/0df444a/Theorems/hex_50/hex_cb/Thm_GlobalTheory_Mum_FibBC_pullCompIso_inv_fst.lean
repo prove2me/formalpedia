@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_cb.Thm_GlobalTheory_Mum_FibBC_pullCompIso_inv_fst
 -- name    : GlobalTheory.Mum.FibBC.pullCompIso_inv_fst
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:51:41.570323+00:00
 -- url     : https://prove2.me/theorems/50cb0014-9775-5097-9233-8e190f8c5568

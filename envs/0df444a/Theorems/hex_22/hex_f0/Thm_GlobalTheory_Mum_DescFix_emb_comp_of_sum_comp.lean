@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_f0.Thm_GlobalTheory_Mum_DescFix_emb_comp_of_sum_comp
 -- name    : GlobalTheory.Mum.DescFix.emb_comp_of_sum_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:40:55.466456+00:00
 -- url     : https://prove2.me/theorems/22f0f934-ef53-5c92-bb96-5e12ceb4af19
