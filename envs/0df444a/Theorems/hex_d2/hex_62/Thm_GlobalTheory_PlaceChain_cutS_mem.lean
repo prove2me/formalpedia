@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_62.Thm_GlobalTheory_PlaceChain_cutS_mem
 -- name    : GlobalTheory.PlaceChain.cutS_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T09:35:18.993204+00:00
 -- url     : https://prove2.me/theorems/d262eaa2-29f8-5788-9525-de8bc64c4078

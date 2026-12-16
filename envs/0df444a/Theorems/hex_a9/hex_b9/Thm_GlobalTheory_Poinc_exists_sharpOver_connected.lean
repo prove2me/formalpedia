@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_b9.Thm_GlobalTheory_Poinc_exists_sharpOver_connected
 -- name    : GlobalTheory.Poinc.exists_sharpOver_connected
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:06:28.287909+00:00
 -- url     : https://prove2.me/theorems/a9b925de-a9f2-5694-b011-e4c7c71cc7fb

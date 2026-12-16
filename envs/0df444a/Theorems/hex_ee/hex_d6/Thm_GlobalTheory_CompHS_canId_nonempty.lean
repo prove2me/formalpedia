@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_d6.Thm_GlobalTheory_CompHS_canId_nonempty
 -- name    : GlobalTheory.CompHS.canId_nonempty
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T13:46:44.114482+00:00
 -- url     : https://prove2.me/theorems/eed65b93-22ae-5449-ae89-20a049f751ff

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_2a.Thm_GlobalTheory_Poinc_Sep_E8Fibration_AmpleBound_exists_kappa
 -- name    : GlobalTheory.Poinc.Sep.E8Fibration.AmpleBound.exists_kappa
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:32:12.52609+00:00
 -- url     : https://prove2.me/theorems/242ab7a6-d062-5700-9972-e2eec80f66e3

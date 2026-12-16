@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_3d.Thm_GlobalTheory_RSCell_CptMod_isCompact_intGL
 -- name    : GlobalTheory.RSCell.CptMod.isCompact_intGL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:38:08.494263+00:00
 -- url     : https://prove2.me/theorems/243d5fda-6878-5881-95bc-15ce217d4e57

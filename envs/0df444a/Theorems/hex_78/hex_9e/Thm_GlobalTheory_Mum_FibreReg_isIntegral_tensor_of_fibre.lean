@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_9e.Thm_GlobalTheory_Mum_FibreReg_isIntegral_tensor_of_fibre
 -- name    : GlobalTheory.Mum.FibreReg.isIntegral_tensor_of_fibre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:54:22.937284+00:00
 -- url     : https://prove2.me/theorems/789e77f1-f677-5362-b6d9-be2a9c42d622

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_2e.Thm_GlobalTheory_CharKer_exists_nontriv_family
 -- name    : GlobalTheory.CharKer.exists_nontriv_family
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T22:28:54.698244+00:00
 -- url     : https://prove2.me/theorems/c32e28f5-6037-505d-9d9e-2979bb3c15b4

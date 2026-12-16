@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_ca.Thm_GlobalTheory_T_compactifiedModuli_partOne
 -- name    : GlobalTheory.T.compactifiedModuli_partOne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T20:59:39.929646+00:00
 -- url     : https://prove2.me/theorems/3eca8a39-21b7-5148-9869-aaadc622e88a

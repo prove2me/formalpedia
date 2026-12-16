@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_a9.Thm_GlobalTheory_Mum_TensTor_Vonto_of_exist_mul
 -- name    : GlobalTheory.Mum.TensTor.Vonto.of_exist_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:29:55.411172+00:00
 -- url     : https://prove2.me/theorems/2ba9250d-8e0d-5999-99cd-8fee84db9a72

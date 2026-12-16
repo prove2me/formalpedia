@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_2d.Thm_GlobalTheory_Poinc_LabConst_mk_symm_eq_iff
 -- name    : GlobalTheory.Poinc.LabConst.mk_symm_eq_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:29:31.02648+00:00
 -- url     : https://prove2.me/theorems/292d6e99-4ae3-50c3-b884-bebb297ff243

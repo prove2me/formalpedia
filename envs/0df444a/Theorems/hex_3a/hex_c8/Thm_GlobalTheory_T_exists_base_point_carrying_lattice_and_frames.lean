@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_c8.Thm_GlobalTheory_T_exists_base_point_carrying_lattice_and_frames
 -- name    : GlobalTheory.T.exists_base_point_carrying_lattice_and_frames
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T21:45:48.781991+00:00
 -- url     : https://prove2.me/theorems/3ac829f9-0b0c-5e2f-b1de-fa73bc843646

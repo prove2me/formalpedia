@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_ce.Thm_GlobalTheory_ReBase_prM_fromBlocks
 -- name    : GlobalTheory.ReBase.prM_fromBlocks
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:43:23.629404+00:00
 -- url     : https://prove2.me/theorems/31ce8d3c-334e-5d39-89a8-d1eabe988cf7

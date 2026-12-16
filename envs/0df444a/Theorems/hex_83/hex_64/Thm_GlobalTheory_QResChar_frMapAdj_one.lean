@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_64.Thm_GlobalTheory_QResChar_frMapAdj_one
 -- name    : GlobalTheory.QResChar.frMapAdj_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:43:22.076507+00:00
 -- url     : https://prove2.me/theorems/83646260-3218-5086-8d20-6173f109d371

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_83.Thm_GlobalTheory_LevPullModel_fibConst_of_moveInv
 -- name    : GlobalTheory.LevPullModel.fibConst_of_moveInv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T17:53:11.86617+00:00
 -- url     : https://prove2.me/theorems/d683edec-bdf2-553d-ae0e-31b2be995806

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_d6.Thm_PositivityTheory_Rg_BcB_SpectralAccumulation_Cz_BlockCapelli_decomp_G
 -- name    : PositivityTheory.Rg.BcB.SpectralAccumulation.Cz.BlockCapelli.decomp_G
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T21:45:12.858171+00:00
 -- url     : https://prove2.me/theorems/8dd6a7a3-12d7-56ce-b181-02ac54d3c707

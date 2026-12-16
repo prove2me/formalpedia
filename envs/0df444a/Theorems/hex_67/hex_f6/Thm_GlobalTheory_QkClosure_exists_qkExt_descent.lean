@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_f6.Thm_GlobalTheory_QkClosure_exists_qkExt_descent
 -- name    : GlobalTheory.QkClosure.exists_qkExt_descent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T09:54:46.337746+00:00
 -- url     : https://prove2.me/theorems/67f629fa-f212-50d0-b90c-1042e13c608a

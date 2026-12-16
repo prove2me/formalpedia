@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_35.Thm_GlobalTheory_JSW_MatchedVec_exists_level
 -- name    : GlobalTheory.JSW.MatchedVec.exists_level
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T09:59:16.926965+00:00
 -- url     : https://prove2.me/theorems/1635edc6-74d6-50d5-8a32-af76cd3daad6

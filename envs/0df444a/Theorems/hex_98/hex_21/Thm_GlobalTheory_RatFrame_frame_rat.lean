@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_21.Thm_GlobalTheory_RatFrame_frame_rat
 -- name    : GlobalTheory.RatFrame.frame_rat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:42:15.766109+00:00
 -- url     : https://prove2.me/theorems/982189fc-23df-5ebc-b90e-38d19223cf5e

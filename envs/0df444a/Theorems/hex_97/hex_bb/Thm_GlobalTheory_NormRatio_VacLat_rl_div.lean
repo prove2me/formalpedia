@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_bb.Thm_GlobalTheory_NormRatio_VacLat_rl_div
 -- name    : GlobalTheory.NormRatio.VacLat.rl_div
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T09:31:21.229031+00:00
 -- url     : https://prove2.me/theorems/97bb7461-a590-57e6-bcfd-cc3871ebb361

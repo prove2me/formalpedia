@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_40.Thm_GlobalTheory_OneCosetGood_cond_red
 -- name    : GlobalTheory.OneCosetGood.cond_red
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T09:31:16.5802+00:00
 -- url     : https://prove2.me/theorems/da40053b-e291-580c-81e2-6eb9351e54cd

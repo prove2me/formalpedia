@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_89.Thm_GlobalTheory_PlaceModelComb_mxAt_of_idemSum
 -- name    : GlobalTheory.PlaceModelComb.mxAt_of_idemSum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:22:52.326194+00:00
 -- url     : https://prove2.me/theorems/bb894ceb-51a3-5814-865f-5a53e6985ccc

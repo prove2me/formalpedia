@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_01.Thm_Leopoldt_defect_le_rank_div_two
 -- name    : Leopoldt.defect_le_rank_div_two
--- status  : Open
+-- status  : Proved
 -- author  : @kbuzzard
 -- created : 2026-09-09T09:33:13.896745+00:00
 -- url     : https://prove2.me/theorems/0c0119bc-b349-43b8-a7e5-1d09e06a54ec

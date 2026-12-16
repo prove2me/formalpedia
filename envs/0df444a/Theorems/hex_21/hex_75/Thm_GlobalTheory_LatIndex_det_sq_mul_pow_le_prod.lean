@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_75.Thm_GlobalTheory_LatIndex_det_sq_mul_pow_le_prod
 -- name    : GlobalTheory.LatIndex.det_sq_mul_pow_le_prod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T17:06:45.860307+00:00
 -- url     : https://prove2.me/theorems/2175841b-275d-5c3e-bcab-46ee87de2f22

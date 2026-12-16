@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_71.Thm_GlobalTheory_PsiFourthCoord_val_rigK_of_top
 -- name    : GlobalTheory.PsiFourthCoord.val_rigK_of_top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:27:51.961643+00:00
 -- url     : https://prove2.me/theorems/4d71b590-f092-5058-ace5-aeb49ef06264

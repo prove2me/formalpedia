@@ -44324,7 +44324,7 @@
 {"parent": "DiazModulus.diaz_number_forces_transcendence", "child": "DiazModulus.geometric_triple_not_logs", "via": ["solution"]}
 {"parent": "DiazModulus.diaz_of_exp_eq_one", "child": "DiazModulus", "via": ["solution", "statement"]}
 {"parent": "DiazModulus.diaz_of_exp_eq_one", "child": "DiazModulus.pi_transcendental", "via": ["solution"]}
-{"parent": "DiazModulus.diaz_of_exp_ne_one", "child": "DiazModulus", "via": ["statement"]}
+{"parent": "DiazModulus.diaz_of_exp_ne_one", "child": "DiazModulus", "via": ["solution", "statement"]}
 {"parent": "DiazModulus.diaz_of_exp_ne_one", "child": "DiazModulus.candidate_exp_angularTriple_transcendental", "via": ["solution"]}
 {"parent": "DiazModulus.diaz_of_exp_ne_one", "child": "DiazModulus.diaz_of_exp_real_generic", "via": ["solution"]}
 {"parent": "DiazModulus.diaz_of_exp_ne_one", "child": "DiazModulus.diaz_of_exp_real_pure_imaginary", "via": ["solution"]}
@@ -44355,7 +44355,7 @@
 {"parent": "DiazModulus.diaz_of_exp_not_real_irrational_angle_period_free_pi_im_algebraic", "child": "DiazModulus.recip_pi_log_of_pi_im_algebraic", "via": ["solution"]}
 {"parent": "DiazModulus.diaz_of_exp_not_real_irrational_angle_period_free_pi_im_algebraic", "child": "DiazModulus.recip_pi_not_log", "via": ["solution"]}
 {"parent": "DiazModulus.diaz_of_exp_not_real_irrational_angle_period_free_pi_im_algebraic", "child": "DiazModulus.recip_pi_not_log_real_gamma", "via": ["solution"]}
-{"parent": "DiazModulus.diaz_of_exp_not_real_irrational_angle_period_free_pi_im_transcendental", "child": "DiazModulus", "via": ["statement"]}
+{"parent": "DiazModulus.diaz_of_exp_not_real_irrational_angle_period_free_pi_im_transcendental", "child": "DiazModulus", "via": ["solution", "statement"]}
 {"parent": "DiazModulus.diaz_of_exp_not_real_off_axes", "child": "DiazModulus", "via": ["solution", "statement"]}
 {"parent": "DiazModulus.diaz_of_exp_not_real_off_axes", "child": "DiazModulus.diaz_of_exp_not_real_irrational_angle", "via": ["solution"]}
 {"parent": "DiazModulus.diaz_of_exp_not_real_off_axes", "child": "DiazModulus.diaz_of_exp_real_generic", "via": ["solution"]}
@@ -44366,7 +44366,7 @@
 {"parent": "DiazModulus.diaz_of_exp_real", "child": "DiazModulus.candidate_one_self_conj_linearIndependent", "via": ["solution"]}
 {"parent": "DiazModulus.diaz_of_exp_real", "child": "DiazModulus.diaz_of_exp_real_self_not_real", "via": ["solution"]}
 {"parent": "DiazModulus.diaz_of_exp_real", "child": "DiazModulus.diaz_of_exp_real_self_real", "via": ["solution"]}
-{"parent": "DiazModulus.diaz_of_exp_real_generic", "child": "DiazModulus", "via": ["statement"]}
+{"parent": "DiazModulus.diaz_of_exp_real_generic", "child": "DiazModulus", "via": ["solution", "statement"]}
 {"parent": "DiazModulus.diaz_of_exp_real_pure_imaginary", "child": "DiazModulus", "via": ["statement"]}
 {"parent": "DiazModulus.diaz_of_exp_real_pure_imaginary", "child": "DiazModulus.diaz_on_axes_of_hermite_lindemann", "via": ["solution"]}
 {"parent": "DiazModulus.diaz_of_exp_real_pure_imaginary", "child": "DiazModulus.hermite_lindemann_holds", "via": ["solution"]}

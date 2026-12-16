@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_2d.Thm_GlobalTheory_PrimNormal_z_pair
 -- name    : GlobalTheory.PrimNormal.z_pair
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:29:01.020493+00:00
 -- url     : https://prove2.me/theorems/792d07f8-c546-56f1-865d-752e45bde9ee

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_e1.Thm_GlobalTheory_RowLatChi_smul_mem_latO_of_mem_hatMx
 -- name    : GlobalTheory.RowLatChi.smul_mem_latO_of_mem_hatMx
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:43:54.214619+00:00
 -- url     : https://prove2.me/theorems/f1e148fb-7363-5049-9a81-b616b326f920

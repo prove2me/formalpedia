@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_a0.Thm_GlobalTheory_LatticeMembershipValuation_exists_stairFrame
 -- name    : GlobalTheory.LatticeMembershipValuation.exists_stairFrame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-14T05:34:07.821266+00:00
 -- url     : https://prove2.me/theorems/86a0942c-3150-59bf-95df-a46fd735e2ac

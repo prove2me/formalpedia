@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_fb.Thm_GlobalTheory_QuadGenerator_integers_three
 -- name    : GlobalTheory.QuadGenerator.integers_three
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:37:07.240505+00:00
 -- url     : https://prove2.me/theorems/b4fb7149-3901-5c07-812a-d987cafe0041

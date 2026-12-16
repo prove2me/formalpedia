@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_66.Thm_GlobalTheory_Poinc_Tors_Translate_value_at_level
 -- name    : GlobalTheory.Poinc.Tors.Translate.value_at_level
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:03:55.423226+00:00
 -- url     : https://prove2.me/theorems/11664ea9-a098-5c91-9aca-ad0f4d91bba2

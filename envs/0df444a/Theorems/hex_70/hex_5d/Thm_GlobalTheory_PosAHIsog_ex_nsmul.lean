@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_5d.Thm_GlobalTheory_PosAHIsog_ex_nsmul
 -- name    : GlobalTheory.PosAHIsog.ex_nsmul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:13:08.327095+00:00
 -- url     : https://prove2.me/theorems/705d8060-7ed5-5372-91fb-335c74e7e42a

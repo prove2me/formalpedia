@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_bc.Thm_GlobalTheory_T_fourierTermSystem_four_of_galois_class_sums
 -- name    : GlobalTheory.T.fourierTermSystem_four_of_galois_class_sums
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:56:20.998476+00:00
 -- url     : https://prove2.me/theorems/78bccca8-4a5e-5a62-8471-a43b6aa6c55f

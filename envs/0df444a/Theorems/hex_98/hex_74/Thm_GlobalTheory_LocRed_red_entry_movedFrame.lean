@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_74.Thm_GlobalTheory_LocRed_red_entry_movedFrame
 -- name    : GlobalTheory.LocRed.red_entry_movedFrame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:28:20.582412+00:00
 -- url     : https://prove2.me/theorems/987431c0-05d2-5c21-b4d6-7038c6b81f42

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_0a.Thm_GlobalTheory_CompanionTheory_HopfLe_core_step
 -- name    : GlobalTheory.CompanionTheory.HopfLe.core_step
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T16:05:24.348165+00:00
 -- url     : https://prove2.me/theorems/b50a8d03-60f4-54e9-8982-7d0dd77e253c

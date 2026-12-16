@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_66.Thm_GlobalTheory_Mum_UnifMove_unif_move
 -- name    : GlobalTheory.Mum.UnifMove.unif_move
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:42:16.591577+00:00
 -- url     : https://prove2.me/theorems/fa66c5a1-9f16-5252-9d46-b533301d680f

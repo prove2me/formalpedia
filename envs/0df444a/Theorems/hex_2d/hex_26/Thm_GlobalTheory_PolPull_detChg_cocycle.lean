@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_26.Thm_GlobalTheory_PolPull_detChg_cocycle
 -- name    : GlobalTheory.PolPull.detChg_cocycle
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:11:48.532509+00:00
 -- url     : https://prove2.me/theorems/2d26e22f-dd79-59a8-ab75-a986ed30fb8f

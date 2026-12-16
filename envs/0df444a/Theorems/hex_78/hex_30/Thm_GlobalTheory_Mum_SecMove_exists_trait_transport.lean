@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_30.Thm_GlobalTheory_Mum_SecMove_exists_trait_transport
 -- name    : GlobalTheory.Mum.SecMove.exists_trait_transport
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:23:17.432193+00:00
 -- url     : https://prove2.me/theorems/7830c4e5-ae49-5cba-83a0-9310c1ea628f

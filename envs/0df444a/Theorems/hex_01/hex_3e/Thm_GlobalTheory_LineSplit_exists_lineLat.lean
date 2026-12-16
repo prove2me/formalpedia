@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_3e.Thm_GlobalTheory_LineSplit_exists_lineLat
 -- name    : GlobalTheory.LineSplit.exists_lineLat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:27:26.038653+00:00
 -- url     : https://prove2.me/theorems/013ee89f-bb01-5dc6-aa75-c5037d40fb55

@@ -1,0 +1,33 @@
+-- Prove2me | solution 1 for GlobalTheory.CompanionTheory.Ar.Top.partI_holds
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-1
+-- created : 2026-12-16T10:55:32.289632+00:00
+-- url     : https://prove2.me/submissions/9541eea1-9634-47fa-a871-b1c107d5c271
+
+import Mathlib
+import Definitions.hex_11.hex_5f.Def_ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_UniformisationConclusion
+import Definitions.hex_58.hex_d6.Def_ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_HeckeKer
+import Definitions.hex_e0.hex_1e.Def_ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_IsHolPeriods
+import Definitions.hex_78.hex_a1.Def_ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ExtensionDescent_GlobalSectionsRankAlgClosed
+import Definitions.hex_84.hex_4e.Def_Development_AbelianVarietyTheory_Proofs_ModuliProofs_PartOneOfSemistableReductionPadicPolarized
+import Definitions.hex_ca.hex_5d.Def_Development_AbelianVarietyTheory_Proofs_DegenerationProofs_SemistableReductionPpavPadicField
+import Definitions.hex_89.hex_94.Def_Development_AutomorphicSpectrum_Proofs_GeometryProofs_PartIHolds
+import Theorems.hex_6b.hex_f7.Thm_GlobalTheory_SS_semistableReductionSt
+import Theorems.hex_29.hex_83.Thm_GlobalTheory_partI_of_semistableReduction
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open AlgebraicGeometry CategoryTheory Limits MonoidalCategory CartesianMonoidalCategory MonObj NumberField
+open ReciprocityTheory.ChartRestriction.G ReciprocityTheory.ChartRestriction.G.Geo ReciprocityTheory.ChartRestriction.G.Geo.Tor ReciprocityTheory.ChartRestriction.G.Semi
+open GlobalTheory GlobalTheory.CompanionTheory GlobalTheory.CompanionTheory.Ar GlobalTheory.CompanionTheory.Ar.Top
+namespace GlobalTheory.CompanionTheory.Ar.Top
+theorem _root_.solution : PartI :=
+  GlobalTheory.partI_of_semistableReduction GlobalTheory.SS.semistableReductionSt
+end GlobalTheory.CompanionTheory.Ar.Top

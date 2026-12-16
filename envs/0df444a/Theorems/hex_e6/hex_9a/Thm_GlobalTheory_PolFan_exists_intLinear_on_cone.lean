@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_9a.Thm_GlobalTheory_PolFan_exists_intLinear_on_cone
 -- name    : GlobalTheory.PolFan.exists_intLinear_on_cone
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:10:43.202423+00:00
 -- url     : https://prove2.me/theorems/e69a441f-596a-55ab-8a1a-2aa2b58cad0e

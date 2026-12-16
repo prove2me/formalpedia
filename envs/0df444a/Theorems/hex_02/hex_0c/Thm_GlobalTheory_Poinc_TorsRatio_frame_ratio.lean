@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_0c.Thm_GlobalTheory_Poinc_TorsRatio_frame_ratio
 -- name    : GlobalTheory.Poinc.TorsRatio.frame_ratio
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T09:45:28.593999+00:00
 -- url     : https://prove2.me/theorems/020c2830-6357-5d17-8210-eee64742989c

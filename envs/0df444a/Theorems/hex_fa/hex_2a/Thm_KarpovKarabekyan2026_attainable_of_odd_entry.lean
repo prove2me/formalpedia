@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_2a.Thm_KarpovKarabekyan2026_attainable_of_odd_entry
 -- name    : KarpovKarabekyan2026.attainable_of_odd_entry
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-15T16:14:18.802525+00:00
 -- url     : https://prove2.me/theorems/fa2a2c4c-ec6a-551a-8ee1-0be5cb5a4a54

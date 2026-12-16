@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_08.Thm_GlobalTheory_PolRoot_defect_tri
 -- name    : GlobalTheory.PolRoot.defect_tri
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:15:13.455153+00:00
 -- url     : https://prove2.me/theorems/8508fd4f-ed97-5b80-aaa1-ca4237ab631b

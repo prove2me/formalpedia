@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_d9.Thm_GlobalTheory_PolDeg_QuadIff_bimult_at
 -- name    : GlobalTheory.PolDeg.QuadIff.bimult_at
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:07:22.627283+00:00
 -- url     : https://prove2.me/theorems/bcd9a29d-f7c0-58c8-bb48-e6b90762f0fa

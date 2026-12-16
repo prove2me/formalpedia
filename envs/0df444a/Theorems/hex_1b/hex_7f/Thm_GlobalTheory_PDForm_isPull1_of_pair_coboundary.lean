@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_7f.Thm_GlobalTheory_PDForm_isPull1_of_pair_coboundary
 -- name    : GlobalTheory.PDForm.isPull1_of_pair_coboundary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T09:38:26.70805+00:00
 -- url     : https://prove2.me/theorems/1b7fe628-0d70-5502-b599-b8f42890741c

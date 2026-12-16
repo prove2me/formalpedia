@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_05.Thm_GlobalTheory_PolFan_StrictData_toReal_add
 -- name    : GlobalTheory.PolFan.StrictData.toReal_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:07:40.114043+00:00
 -- url     : https://prove2.me/theorems/e1058052-0591-54ae-8cc8-c0e8d57f68f3

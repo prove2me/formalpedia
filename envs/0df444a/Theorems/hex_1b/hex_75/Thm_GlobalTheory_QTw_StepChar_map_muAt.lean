@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_75.Thm_GlobalTheory_QTw_StepChar_map_muAt
 -- name    : GlobalTheory.QTw.StepChar.map_muAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:40:08.201404+00:00
 -- url     : https://prove2.me/theorems/1b7518e6-8b35-5534-baf4-f7ccdaa1aadb

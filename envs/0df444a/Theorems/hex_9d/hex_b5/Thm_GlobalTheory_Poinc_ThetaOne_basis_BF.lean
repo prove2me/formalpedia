@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_b5.Thm_GlobalTheory_Poinc_ThetaOne_basis_BF
 -- name    : GlobalTheory.Poinc.ThetaOne.basis_BF
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:05:10.053593+00:00
 -- url     : https://prove2.me/theorems/9db58a1e-c91a-5d7d-86c9-79322eea4a9f

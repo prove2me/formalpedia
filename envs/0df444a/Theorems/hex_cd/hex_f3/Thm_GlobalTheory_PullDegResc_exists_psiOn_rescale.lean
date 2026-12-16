@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_f3.Thm_GlobalTheory_PullDegResc_exists_psiOn_rescale
 -- name    : GlobalTheory.PullDegResc.exists_psiOn_rescale
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:30:25.261055+00:00
 -- url     : https://prove2.me/theorems/cdf31899-0d7e-5748-8306-813ee46e0b57

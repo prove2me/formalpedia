@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_31.Thm_GlobalTheory_T_nonempty_kodairaSpencer_identification_offBoundary
 -- name    : GlobalTheory.T.nonempty_kodairaSpencer_identification_offBoundary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T15:51:15.276861+00:00
 -- url     : https://prove2.me/theorems/4031ff7f-53e9-530f-a361-0776ac1dc953

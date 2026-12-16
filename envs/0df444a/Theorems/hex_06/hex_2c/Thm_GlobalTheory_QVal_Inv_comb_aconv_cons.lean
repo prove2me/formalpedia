@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_2c.Thm_GlobalTheory_QVal_Inv_comb_aconv_cons
 -- name    : GlobalTheory.QVal.Inv.comb_aconv_cons
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:38:53.990994+00:00
 -- url     : https://prove2.me/theorems/062c7134-4dee-54a0-b02a-65fce14b640c

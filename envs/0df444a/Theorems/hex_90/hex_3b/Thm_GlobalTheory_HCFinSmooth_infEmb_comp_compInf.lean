@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_3b.Thm_GlobalTheory_HCFinSmooth_infEmb_comp_compInf
 -- name    : GlobalTheory.HCFinSmooth.infEmb_comp_compInf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:42:14.241638+00:00
 -- url     : https://prove2.me/theorems/903bd67b-ed5b-599a-bc2f-20dcf9b0fdbc

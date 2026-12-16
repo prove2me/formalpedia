@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_09.Thm_GlobalTheory_CenterLocU_comm_of_comm_skew
 -- name    : GlobalTheory.CenterLocU.comm_of_comm_skew
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T15:29:14.08342+00:00
 -- url     : https://prove2.me/theorems/c109f2c2-74ec-58ac-b40c-54d7b7d34d86

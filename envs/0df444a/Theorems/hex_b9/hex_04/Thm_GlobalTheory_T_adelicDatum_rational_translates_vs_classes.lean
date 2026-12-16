@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_04.Thm_GlobalTheory_T_adelicDatum_rational_translates_vs_classes
 -- name    : GlobalTheory.T.adelicDatum_rational_translates_vs_classes
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T21:44:59.416387+00:00
 -- url     : https://prove2.me/theorems/b904b8c0-2c04-5e31-a004-be47f66207b7

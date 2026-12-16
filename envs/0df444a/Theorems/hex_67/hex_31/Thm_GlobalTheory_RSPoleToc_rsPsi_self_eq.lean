@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_31.Thm_GlobalTheory_RSPoleToc_rsPsi_self_eq
 -- name    : GlobalTheory.RSPoleToc.rsPsi_self_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:39:24.240374+00:00
 -- url     : https://prove2.me/theorems/67319764-067e-5e4a-b66e-737c0c487da9

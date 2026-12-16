@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_27.Thm_GlobalTheory_PolFan_ConsMult_card_torsion_cons_mul
 -- name    : GlobalTheory.PolFan.ConsMult.card_torsion_cons_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:11:08.960597+00:00
 -- url     : https://prove2.me/theorems/9a275534-b246-5ac3-b49a-c4a2233e9939

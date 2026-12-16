@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_a0.Thm_GlobalTheory_PolFan_DepthBdd_inCone_of_strict
 -- name    : GlobalTheory.PolFan.DepthBdd.inCone_of_strict
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:08:54.078644+00:00
 -- url     : https://prove2.me/theorems/73a01817-5c17-5f89-8e63-0a22e3c70209

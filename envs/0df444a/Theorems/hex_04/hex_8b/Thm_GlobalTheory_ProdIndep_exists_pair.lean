@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_8b.Thm_GlobalTheory_ProdIndep_exists_pair
 -- name    : GlobalTheory.ProdIndep.exists_pair
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:25:14.509851+00:00
 -- url     : https://prove2.me/theorems/048b8083-4422-5172-9b18-ff6e3a8c4f74

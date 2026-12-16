@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_d2.Thm_GlobalTheory_PrincipalBaseChange_lift_comp_sq
 -- name    : GlobalTheory.PrincipalBaseChange.lift_comp_sq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:20:16.033388+00:00
 -- url     : https://prove2.me/theorems/6dd2e514-b557-5d93-ad38-4683048b6ef3

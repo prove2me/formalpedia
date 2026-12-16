@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_51.Thm_GlobalTheory_PlaceChain_cutS_univ
 -- name    : GlobalTheory.PlaceChain.cutS_univ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T09:34:19.954718+00:00
 -- url     : https://prove2.me/theorems/46514acd-fb23-5883-9483-39f3e5186e50

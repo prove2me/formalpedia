@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_94.Thm_GlobalTheory_CentreScalar_commute_all
 -- name    : GlobalTheory.CentreScalar.commute_all
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T15:40:58.450952+00:00
 -- url     : https://prove2.me/theorems/cd946ffa-bd1a-51d9-ada5-acf922a81573

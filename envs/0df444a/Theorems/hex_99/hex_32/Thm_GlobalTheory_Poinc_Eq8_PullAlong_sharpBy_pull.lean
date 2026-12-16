@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_32.Thm_GlobalTheory_Poinc_Eq8_PullAlong_sharpBy_pull
 -- name    : GlobalTheory.Poinc.Eq8.PullAlong.sharpBy_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T09:49:50.885012+00:00
 -- url     : https://prove2.me/theorems/9932c539-6eae-52a1-ac42-28cba990a0ab

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_bc.Thm_GlobalTheory_PolTensBimult_alg
 -- name    : GlobalTheory.PolTensBimult.alg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:28:54.366903+00:00
 -- url     : https://prove2.me/theorems/5abccf55-d22f-54e8-92c6-53154969ec06

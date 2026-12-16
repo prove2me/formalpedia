@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_80.Thm_GlobalTheory_QResChar_psiE_ne
 -- name    : GlobalTheory.QResChar.psiE_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:39:22.552484+00:00
 -- url     : https://prove2.me/theorems/3780b441-e5c5-538a-9a7a-b3c3730ff7f2

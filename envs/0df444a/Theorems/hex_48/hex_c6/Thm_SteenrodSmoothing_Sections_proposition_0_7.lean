@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_c6.Thm_SteenrodSmoothing_Sections_proposition_0_7
 -- name    : SteenrodSmoothing.Sections.proposition_0_7
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-22T02:34:22.442726+00:00
 -- url     : https://prove2.me/theorems/48c6febf-71d1-4d72-834c-cdd0184f0247

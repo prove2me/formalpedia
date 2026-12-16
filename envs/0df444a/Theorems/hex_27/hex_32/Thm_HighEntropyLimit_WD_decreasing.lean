@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_32.Thm_HighEntropyLimit_WD_decreasing
 -- name    : HighEntropyLimit.WD_decreasing
--- status  : Open
+-- status  : Disproved
 -- author  : @LG
 -- created : 2026-12-15T19:09:04.83762+00:00
 -- url     : https://prove2.me/theorems/273203e9-3c61-5000-a77e-5bd04a5a695b

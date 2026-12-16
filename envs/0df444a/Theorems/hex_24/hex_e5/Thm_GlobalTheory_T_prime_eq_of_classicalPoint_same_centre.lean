@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_e5.Thm_GlobalTheory_T_prime_eq_of_classicalPoint_same_centre
 -- name    : GlobalTheory.T.prime_eq_of_classicalPoint_same_centre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:16:16.313119+00:00
 -- url     : https://prove2.me/theorems/24e5bd60-c66c-5313-9ded-ab4170348bf2

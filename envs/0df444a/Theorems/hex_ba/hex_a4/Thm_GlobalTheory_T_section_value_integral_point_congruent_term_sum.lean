@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_a4.Thm_GlobalTheory_T_section_value_integral_point_congruent_term_sum
 -- name    : GlobalTheory.T.section_value_integral_point_congruent_term_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-14T05:57:08.218556+00:00
 -- url     : https://prove2.me/theorems/baa476c9-6ba0-59ee-8689-b6e6449b8229

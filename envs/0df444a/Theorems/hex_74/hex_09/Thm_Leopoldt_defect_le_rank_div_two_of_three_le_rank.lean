@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_09.Thm_Leopoldt_defect_le_rank_div_two_of_three_le_rank
 -- name    : Leopoldt.defect_le_rank_div_two_of_three_le_rank
--- status  : Open
+-- status  : Proved
 -- author  : @xuanji
 -- created : 2026-09-27T02:07:14.195989+00:00
 -- url     : https://prove2.me/theorems/7409d2ac-6450-4ad5-aca1-7231e7466152

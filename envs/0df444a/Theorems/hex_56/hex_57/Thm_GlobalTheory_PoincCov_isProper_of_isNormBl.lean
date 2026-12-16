@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_57.Thm_GlobalTheory_PoincCov_isProper_of_isNormBl
 -- name    : GlobalTheory.PoincCov.isProper_of_isNormBl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:03:47.253689+00:00
 -- url     : https://prove2.me/theorems/5657f239-06a8-57ef-9833-9ec729543481

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_a7.Thm_GlobalTheory_LieImagePoly_exists_isLieImage_aeval
 -- name    : GlobalTheory.LieImagePoly.exists_isLieImage_aeval
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:10:16.424394+00:00
 -- url     : https://prove2.me/theorems/22a7e330-8141-5ddb-a958-5f49e13a28f4

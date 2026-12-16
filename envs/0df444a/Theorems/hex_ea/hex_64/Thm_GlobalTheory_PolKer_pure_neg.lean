@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_64.Thm_GlobalTheory_PolKer_pure_neg
 -- name    : GlobalTheory.PolKer.pure_neg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:26:34.399089+00:00
 -- url     : https://prove2.me/theorems/ea641f70-22e7-563c-88c0-9b7f907ae39c

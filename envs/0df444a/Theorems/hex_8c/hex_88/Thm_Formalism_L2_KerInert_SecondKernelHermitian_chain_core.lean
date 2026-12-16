@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_88.Thm_Formalism_L2_KerInert_SecondKernelHermitian_chain_core
 -- name    : Formalism.L2.KerInert.SecondKernelHermitian.chain_core
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:45:21.764333+00:00
 -- url     : https://prove2.me/theorems/8c883e19-23a1-5703-91af-e9c244192071

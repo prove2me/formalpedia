@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_0d.Thm_GlobalTheory_JSW_MatchedVec_mem_mspanR_of_mem
 -- name    : GlobalTheory.JSW.MatchedVec.mem_mspanR_of_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:33:45.674939+00:00
 -- url     : https://prove2.me/theorems/cf0d0606-e939-53a3-977a-c244c6acad6c

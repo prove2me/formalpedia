@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_ea.Thm_GlobalTheory_Poinc_Sep_MemberZeta_valR_through_stalk
 -- name    : GlobalTheory.Poinc.Sep.MemberZeta.valR_through_stalk
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:24:40.209796+00:00
 -- url     : https://prove2.me/theorems/67eafc23-85e2-51fb-b304-92c918147e9b

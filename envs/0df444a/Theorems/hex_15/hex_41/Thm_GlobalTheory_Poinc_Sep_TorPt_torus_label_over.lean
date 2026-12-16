@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_41.Thm_GlobalTheory_Poinc_Sep_TorPt_torus_label_over
 -- name    : GlobalTheory.Poinc.Sep.TorPt.torus_label_over
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T09:56:09.192573+00:00
 -- url     : https://prove2.me/theorems/154130f3-b9bf-5452-a740-8fdb6008b2f3

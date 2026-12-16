@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_2b.Thm_GlobalTheory_CenterLocU_scalar_of_comm_UJ
 -- name    : GlobalTheory.CenterLocU.scalar_of_comm_UJ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T15:36:56.963426+00:00
 -- url     : https://prove2.me/theorems/112b1b89-ecbe-5c50-87dc-f9187732de39

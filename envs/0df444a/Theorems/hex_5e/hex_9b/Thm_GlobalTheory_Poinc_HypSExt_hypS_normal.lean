@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_9b.Thm_GlobalTheory_Poinc_HypSExt_hypS_normal
 -- name    : GlobalTheory.Poinc.HypSExt.hypS_normal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T09:45:50.318486+00:00
 -- url     : https://prove2.me/theorems/5e9b931f-e7aa-507a-b5aa-bddcae25674e

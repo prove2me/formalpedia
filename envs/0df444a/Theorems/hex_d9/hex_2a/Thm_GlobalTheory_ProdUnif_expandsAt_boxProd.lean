@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_2a.Thm_GlobalTheory_ProdUnif_expandsAt_boxProd
 -- name    : GlobalTheory.ProdUnif.expandsAt_boxProd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:23:21.441514+00:00
 -- url     : https://prove2.me/theorems/d92adc06-01b0-5020-84b9-27bf747f4325

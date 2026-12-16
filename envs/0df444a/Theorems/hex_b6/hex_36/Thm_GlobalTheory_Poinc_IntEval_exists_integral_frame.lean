@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_36.Thm_GlobalTheory_Poinc_IntEval_exists_integral_frame
 -- name    : GlobalTheory.Poinc.IntEval.exists_integral_frame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:05:20.67089+00:00
 -- url     : https://prove2.me/theorems/b636b038-04c2-5c37-a605-4cbe4f7c0216

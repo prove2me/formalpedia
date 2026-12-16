@@ -64942,7 +64942,7 @@
 {"parent": "AlonTarsiLib_PlanarSparse", "child": "LeanPool_K5MinorFreeChoosability_Planar_Nonplanar", "via": ["statement"]}
 {"parent": "AlpoGe.cyclic_character_logDeriv_locally_bounded_below_record_of_row", "child": "AlpoGe.cyclic_character_logDeriv_real_bounded_frequently_from_right_of_row", "via": ["solution"]}
 {"parent": "AlpoGe.cyclic_character_logDeriv_locally_bounded_below_record_of_row", "child": "AlpoGeB008", "via": ["solution", "statement"]}
-{"parent": "AlpoGe.cyclic_character_logDeriv_real_bounded_frequently_from_right_of_row", "child": "AlpoGeB008", "via": ["statement"]}
+{"parent": "AlpoGe.cyclic_character_logDeriv_real_bounded_frequently_from_right_of_row", "child": "AlpoGeB008", "via": ["solution", "statement"]}
 {"parent": "AlpoGe.everyCharacter_of_row", "child": "AlpoGe.primitive_nonvanishing_below_record_of_row", "via": ["solution"]}
 {"parent": "AlpoGe.everyCharacter_of_row", "child": "AlpoGeB008", "via": ["solution", "statement"]}
 {"parent": "AlpoGe.everyCharacter_of_row", "child": "TowardsGRH_LW56e2_b83dbbd.dirichlet_zero_free_bound", "via": ["solution"]}
@@ -78168,8 +78168,8 @@
 {"parent": "AssumptionsOfPhysics.theoretical_iInter_mem", "child": "AoP_ExperimentalDomains", "via": ["solution", "statement"]}
 {"parent": "AstromPOMDP.Bounds.equation_5_12", "child": "AstromPOMDP_Bounds_Model", "via": ["solution", "statement"]}
 {"parent": "AstromPOMDP.Bounds.theorem_2", "child": "AstromPOMDP_Bounds_Model", "via": ["statement"]}
-{"parent": "AstromPOMDP.Bounds.theorem_4", "child": "AstromPOMDP_Bounds_Model", "via": ["statement"]}
-{"parent": "AstromPOMDP.Bounds.theorem_5", "child": "AstromPOMDP_Bounds_Model", "via": ["statement"]}
+{"parent": "AstromPOMDP.Bounds.theorem_4", "child": "AstromPOMDP_Bounds_Model", "via": ["solution", "statement"]}
+{"parent": "AstromPOMDP.Bounds.theorem_5", "child": "AstromPOMDP_Bounds_Model", "via": ["solution", "statement"]}
 {"parent": "AstromPOMDP.Reduction.bayes_recursion", "child": "AstromPOMDP_Reduction_Belief", "via": ["statement"]}
 {"parent": "AstromPOMDP.Reduction.kernel_grouping", "child": "AstromPOMDP_Reduction_BeliefProcess", "via": ["solution", "statement"]}
 {"parent": "AstromPOMDP.Reduction.lemma_1", "child": "AstromPOMDP_Reduction_BeliefProcess", "via": ["statement"]}

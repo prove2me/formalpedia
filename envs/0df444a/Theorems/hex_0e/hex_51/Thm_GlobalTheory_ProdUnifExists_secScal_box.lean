@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_51.Thm_GlobalTheory_ProdUnifExists_secScal_box
 -- name    : GlobalTheory.ProdUnifExists.secScal_box
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:24:06.395885+00:00
 -- url     : https://prove2.me/theorems/0e51a00b-5e87-5045-a28c-c48060f543a4

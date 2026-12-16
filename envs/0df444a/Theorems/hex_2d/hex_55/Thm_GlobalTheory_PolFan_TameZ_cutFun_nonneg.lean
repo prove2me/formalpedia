@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_55.Thm_GlobalTheory_PolFan_TameZ_cutFun_nonneg
 -- name    : GlobalTheory.PolFan.TameZ.cutFun_nonneg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:07:21.238613+00:00
 -- url     : https://prove2.me/theorems/2d55b972-f6bc-541b-8060-1fd57e252e04

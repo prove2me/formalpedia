@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_0c.Thm_GlobalTheory_LocExt_exists_isCN_integralClosure_of_isUnit_finrank
 -- name    : GlobalTheory.LocExt.exists_isCN_integralClosure_of_isUnit_finrank
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T12:10:35.037581+00:00
 -- url     : https://prove2.me/theorems/380c9ce8-4935-5089-98a9-6fbffcd30825

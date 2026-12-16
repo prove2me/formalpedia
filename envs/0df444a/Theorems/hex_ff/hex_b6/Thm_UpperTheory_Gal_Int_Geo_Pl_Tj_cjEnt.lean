@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_b6.Thm_UpperTheory_Gal_Int_Geo_Pl_Tj_cjEnt
 -- name    : UpperTheory.Gal.Int.Geo.Pl.Tj.cjEnt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:32:05.983498+00:00
 -- url     : https://prove2.me/theorems/ffb6f86d-a71b-5ca6-8b17-2707af01b343

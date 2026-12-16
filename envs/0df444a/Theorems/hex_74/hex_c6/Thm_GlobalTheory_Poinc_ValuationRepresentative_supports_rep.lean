@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_c6.Thm_GlobalTheory_Poinc_ValuationRepresentative_supports_rep
 -- name    : GlobalTheory.Poinc.ValuationRepresentative.supports_rep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:01:12.054468+00:00
 -- url     : https://prove2.me/theorems/74c6faeb-cfb0-5e05-a6cd-9135c8060970

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_49.Thm_GlobalTheory_ProdUnifWeight_val_weight
 -- name    : GlobalTheory.ProdUnifWeight.val_weight
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:23:45.27694+00:00
 -- url     : https://prove2.me/theorems/9449da02-b13d-5f96-84df-c8462193e327

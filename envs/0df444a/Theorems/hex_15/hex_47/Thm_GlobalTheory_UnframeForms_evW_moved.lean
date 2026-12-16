@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_47.Thm_GlobalTheory_UnframeForms_evW_moved
 -- name    : GlobalTheory.UnframeForms.evW_moved
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:42:42.481751+00:00
 -- url     : https://prove2.me/theorems/15474311-6331-5408-92d8-7a6aadf1ccd3

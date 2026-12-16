@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_38.Thm_GlobalTheory_T_rigidified_symmetric_lineBundle_groupPullback
 -- name    : GlobalTheory.T.rigidified_symmetric_lineBundle_groupPullback
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:39:23.414232+00:00
 -- url     : https://prove2.me/theorems/95382204-f98b-55a0-a585-980b4f8b961b

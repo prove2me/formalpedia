@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_9f.Thm_GlobalTheory_PolCell_exists_contact_baseFun_lamW
 -- name    : GlobalTheory.PolCell.exists_contact_baseFun_lamW
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:09:23.13002+00:00
 -- url     : https://prove2.me/theorems/129f5704-d11b-5063-8d4f-f2622f241e30

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_80.Thm_GlobalTheory_RSnm_continuous_invT
 -- name    : GlobalTheory.RSnm.continuous_invT
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:38:19.861089+00:00
 -- url     : https://prove2.me/theorems/a480220a-876f-5e12-a7b3-65bbc646d1d4

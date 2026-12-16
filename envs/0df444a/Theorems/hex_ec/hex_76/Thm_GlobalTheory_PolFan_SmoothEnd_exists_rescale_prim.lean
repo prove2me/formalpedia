@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_76.Thm_GlobalTheory_PolFan_SmoothEnd_exists_rescale_prim
 -- name    : GlobalTheory.PolFan.SmoothEnd.exists_rescale_prim
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:14:01.831273+00:00
 -- url     : https://prove2.me/theorems/ec765e98-4108-5b09-bab4-aece924c8a68

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_c3.Thm_GlobalTheory_T_inv_haarVolume_toReal_eq_relIndex_integral
 -- name    : GlobalTheory.T.inv_haarVolume_toReal_eq_relIndex_integral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:18:40.957421+00:00
 -- url     : https://prove2.me/theorems/7dc39098-cbba-5827-a8a7-7d8b97e02e07

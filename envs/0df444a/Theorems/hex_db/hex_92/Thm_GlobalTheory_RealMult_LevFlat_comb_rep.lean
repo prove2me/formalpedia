@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_92.Thm_GlobalTheory_RealMult_LevFlat_comb_rep
 -- name    : GlobalTheory.RealMult.LevFlat.comb_rep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:56:49.584129+00:00
 -- url     : https://prove2.me/theorems/db9253a9-ba3f-507e-b45e-9cc486023517

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_ac.Thm_GlobalTheory_Poinc_symm_bilin_pow_dvd_of_lifts
 -- name    : GlobalTheory.Poinc.symm_bilin_pow_dvd_of_lifts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:06:55.64832+00:00
 -- url     : https://prove2.me/theorems/76ac0a72-12a0-5c1d-a27b-3473c34cd2a9

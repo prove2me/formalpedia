@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_ec.Thm_GlobalTheory_Poinc_Sep_ConjPt_psi_transport
 -- name    : GlobalTheory.Poinc.Sep.ConjPt.psi_transport
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T09:57:19.697906+00:00
 -- url     : https://prove2.me/theorems/8cec902e-e958-56bf-858f-ebe651eb6fbd

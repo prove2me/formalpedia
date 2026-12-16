@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_64.Thm_GlobalTheory_ProdUnif_famDim_of_expBij
 -- name    : GlobalTheory.ProdUnif.famDim_of_expBij
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:22:51.26775+00:00
 -- url     : https://prove2.me/theorems/af64c0e1-1a04-5129-b692-5a4e3e433fcf

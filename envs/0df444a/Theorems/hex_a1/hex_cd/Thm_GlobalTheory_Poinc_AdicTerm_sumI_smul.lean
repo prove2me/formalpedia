@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_cd.Thm_GlobalTheory_Poinc_AdicTerm_sumI_smul
 -- name    : GlobalTheory.Poinc.AdicTerm.sumI_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:08:08.633628+00:00
 -- url     : https://prove2.me/theorems/a1cd6faa-6368-54d1-be44-3d613f76ab37

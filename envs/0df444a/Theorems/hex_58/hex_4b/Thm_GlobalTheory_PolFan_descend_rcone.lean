@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_4b.Thm_GlobalTheory_PolFan_descend_rcone
 -- name    : GlobalTheory.PolFan.descend_rcone
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:10:00.070487+00:00
 -- url     : https://prove2.me/theorems/584bc9e1-3fcc-59d0-8cf7-ca9135a39a7a

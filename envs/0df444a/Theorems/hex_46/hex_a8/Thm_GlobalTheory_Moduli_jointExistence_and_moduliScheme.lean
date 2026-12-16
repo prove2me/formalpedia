@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_a8.Thm_GlobalTheory_Moduli_jointExistence_and_moduliScheme
 -- name    : GlobalTheory.Moduli.jointExistence_and_moduliScheme
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T19:55:42.889942+00:00
 -- url     : https://prove2.me/theorems/46a89135-0b76-5a20-814f-f93d118f3960

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_cf.Thm_GlobalTheory_PolFan_StrictData_pull_pull_symm
 -- name    : GlobalTheory.PolFan.StrictData.pull_pull_symm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:13:33.793956+00:00
 -- url     : https://prove2.me/theorems/88cf6a80-de45-591d-9501-75bbbc316913

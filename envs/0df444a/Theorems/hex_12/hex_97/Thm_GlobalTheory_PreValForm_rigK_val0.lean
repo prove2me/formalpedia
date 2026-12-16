@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_97.Thm_GlobalTheory_PreValForm_rigK_val0
 -- name    : GlobalTheory.PreValForm.rigK_val0
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:27:23.934439+00:00
 -- url     : https://prove2.me/theorems/129764ea-0f8f-56ba-a16b-0ded244883c7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_22.Thm_GlobalTheory_RamShift_whittaker_torusShift_add_factorisation_induction
 -- name    : GlobalTheory.RamShift.whittaker_torusShift_add_factorisation_induction
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:45:24.320812+00:00
 -- url     : https://prove2.me/theorems/4f22aa68-70ab-5bdc-ad70-cea2c65ff11b

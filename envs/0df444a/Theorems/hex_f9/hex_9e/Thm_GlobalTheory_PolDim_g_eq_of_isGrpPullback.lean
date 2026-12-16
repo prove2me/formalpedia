@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_9e.Thm_GlobalTheory_PolDim_g_eq_of_isGrpPullback
 -- name    : GlobalTheory.PolDim.g_eq_of_isGrpPullback
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:10:42.675572+00:00
 -- url     : https://prove2.me/theorems/f99e0f21-97b3-5513-a6ba-828be7f87119

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_c7.Thm_GlobalTheory_Poinc_DeepLab_exists_lab_same
 -- name    : GlobalTheory.Poinc.DeepLab.exists_lab_same
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T09:56:48.40096+00:00
 -- url     : https://prove2.me/theorems/82c7beb5-5892-5ed3-a351-fd0288b8fcb9

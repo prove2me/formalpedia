@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_75.Thm_GlobalTheory_PenLev_rd_mem_KO_iff
 -- name    : GlobalTheory.PenLev.rd_mem_KO_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T09:39:39.990953+00:00
 -- url     : https://prove2.me/theorems/1d757680-f36d-5ac2-b1c6-e2ab0a8339fc

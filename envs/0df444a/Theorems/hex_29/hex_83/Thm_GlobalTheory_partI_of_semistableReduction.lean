@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_83.Thm_GlobalTheory_partI_of_semistableReduction
 -- name    : GlobalTheory.partI_of_semistableReduction
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T18:47:24.96621+00:00
 -- url     : https://prove2.me/theorems/29832a44-9c05-563e-8a71-b5c220836904

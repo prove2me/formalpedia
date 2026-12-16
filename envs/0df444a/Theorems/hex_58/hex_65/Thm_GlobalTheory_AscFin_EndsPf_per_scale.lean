@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_65.Thm_GlobalTheory_AscFin_EndsPf_per_scale
 -- name    : GlobalTheory.AscFin.EndsPf.per_scale
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:51:53.744193+00:00
 -- url     : https://prove2.me/theorems/58655ed7-64f4-5ed3-a1ce-d0a95b297698

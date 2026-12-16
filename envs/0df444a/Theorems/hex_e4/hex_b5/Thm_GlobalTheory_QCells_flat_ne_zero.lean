@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_b5.Thm_GlobalTheory_QCells_flat_ne_zero
 -- name    : GlobalTheory.QCells.flat_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:29:44.370539+00:00
 -- url     : https://prove2.me/theorems/e4b59d22-0264-52d6-800e-d12cd29691ed

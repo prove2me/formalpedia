@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_fb.Thm_GlobalTheory_SeeSawLastValue_valLast
 -- name    : GlobalTheory.SeeSawLastValue.valLast
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T17:14:36.578431+00:00
 -- url     : https://prove2.me/theorems/10fb9ad3-3158-5357-9e3b-30397f43ccbe

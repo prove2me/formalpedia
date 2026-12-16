@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_09.Thm_GlobalTheory_Poinc_exists_div_integralClosure_of_mem_O
 -- name    : GlobalTheory.Poinc.exists_div_integralClosure_of_mem_O
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T02:53:12.513481+00:00
 -- url     : https://prove2.me/theorems/3a096693-281c-5d8a-bdc6-b377688db101

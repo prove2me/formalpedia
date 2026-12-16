@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_e3.Thm_GlobalTheory_IntCuspLat_latFull_of_tie
 -- name    : GlobalTheory.IntCuspLat.latFull_of_tie
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T15:49:48.46835+00:00
 -- url     : https://prove2.me/theorems/bde3ef45-2864-58ed-b5a5-9d8f44ca0530

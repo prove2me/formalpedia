@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_2b.Thm_GlobalTheory_RSThetaLow_contDiffOn_rowCoef
 -- name    : GlobalTheory.RSThetaLow.contDiffOn_rowCoef
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:40:05.723293+00:00
 -- url     : https://prove2.me/theorems/342bdbd9-d443-59c9-8fee-dec18d5e4929

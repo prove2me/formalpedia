@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_64.Thm_GlobalTheory_LastSeeSawDatum_vac_smul
 -- name    : GlobalTheory.LastSeeSawDatum.vac_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T15:43:41.402672+00:00
 -- url     : https://prove2.me/theorems/a064237f-4f00-5542-84ff-a88386e0a262

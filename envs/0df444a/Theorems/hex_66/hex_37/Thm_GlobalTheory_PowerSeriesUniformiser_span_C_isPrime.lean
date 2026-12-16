@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_37.Thm_GlobalTheory_PowerSeriesUniformiser_span_C_isPrime
 -- name    : GlobalTheory.PowerSeriesUniformiser.span_C_isPrime
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:18:50.197345+00:00
 -- url     : https://prove2.me/theorems/663754ad-c34a-5698-a535-eb1cf8ea8c25

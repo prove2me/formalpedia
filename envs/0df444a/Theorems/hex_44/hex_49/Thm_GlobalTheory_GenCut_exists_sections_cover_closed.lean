@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_49.Thm_GlobalTheory_GenCut_exists_sections_cover_closed
 -- name    : GlobalTheory.GenCut.exists_sections_cover_closed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T17:07:12.748041+00:00
 -- url     : https://prove2.me/theorems/44491658-8520-5e6f-b251-8f620ca653a0

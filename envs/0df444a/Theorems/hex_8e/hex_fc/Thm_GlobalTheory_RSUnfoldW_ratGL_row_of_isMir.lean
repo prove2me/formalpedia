@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_fc.Thm_GlobalTheory_RSUnfoldW_ratGL_row_of_isMir
 -- name    : GlobalTheory.RSUnfoldW.ratGL_row_of_isMir
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:41:00.767565+00:00
 -- url     : https://prove2.me/theorems/8efcfd40-f27f-5bae-a37b-b8fe94891dba

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_35.Thm_GlobalTheory_ConjHalfHeis_off_part_mem
 -- name    : GlobalTheory.ConjHalfHeis.off_part_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-11T06:13:41.597186+00:00
 -- url     : https://prove2.me/theorems/f835f659-546f-539d-99cb-997f6e409752

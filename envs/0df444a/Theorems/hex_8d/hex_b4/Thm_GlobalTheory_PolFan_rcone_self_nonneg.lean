@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_b4.Thm_GlobalTheory_PolFan_rcone_self_nonneg
 -- name    : GlobalTheory.PolFan.rcone_self_nonneg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:13:38.788037+00:00
 -- url     : https://prove2.me/theorems/8db46601-c7aa-5f19-80ae-884eacc6564e

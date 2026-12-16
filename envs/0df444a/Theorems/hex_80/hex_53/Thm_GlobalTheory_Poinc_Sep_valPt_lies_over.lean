@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_53.Thm_GlobalTheory_Poinc_Sep_valPt_lies_over
 -- name    : GlobalTheory.Poinc.Sep.valPt_lies_over
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:31:18.362023+00:00
 -- url     : https://prove2.me/theorems/8053e13e-897b-52f4-8e08-e1172f909f8c

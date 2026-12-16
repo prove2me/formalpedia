@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_70.Thm_GlobalTheory_QFinLaw_om_twist
 -- name    : GlobalTheory.QFinLaw.om_twist
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:24:52.402861+00:00
 -- url     : https://prove2.me/theorems/0070c415-6014-5455-8528-de298c92a31c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_d7.Thm_GlobalTheory_FlatLine_Spread_spreads
 -- name    : GlobalTheory.FlatLine.Spread.spreads
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T23:47:57.686485+00:00
 -- url     : https://prove2.me/theorems/10d7ac9a-3dd6-5472-86ac-bf18da7b4446

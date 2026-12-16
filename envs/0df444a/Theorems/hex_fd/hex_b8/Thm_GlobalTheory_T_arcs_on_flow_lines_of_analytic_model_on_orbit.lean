@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_b8.Thm_GlobalTheory_T_arcs_on_flow_lines_of_analytic_model_on_orbit
 -- name    : GlobalTheory.T.arcs_on_flow_lines_of_analytic_model_on_orbit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T00:34:26.242371+00:00
 -- url     : https://prove2.me/theorems/fdb8256e-30c7-5ca2-b30f-925daf5c898b

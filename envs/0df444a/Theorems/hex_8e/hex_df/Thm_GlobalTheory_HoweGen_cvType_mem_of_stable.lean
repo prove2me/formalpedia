@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_df.Thm_GlobalTheory_HoweGen_cvType_mem_of_stable
 -- name    : GlobalTheory.HoweGen.cvType_mem_of_stable
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T14:25:23.556513+00:00
 -- url     : https://prove2.me/theorems/8edf4d79-05fe-542d-8515-fa88a8c13e78

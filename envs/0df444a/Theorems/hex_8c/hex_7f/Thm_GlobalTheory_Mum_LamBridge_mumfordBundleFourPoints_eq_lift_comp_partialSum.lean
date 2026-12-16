@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_7f.Thm_GlobalTheory_Mum_LamBridge_mumfordBundleFourPoints_eq_lift_comp_partialSum
 -- name    : GlobalTheory.Mum.LamBridge.mumfordBundleFourPoints_eq_lift_comp_partialSum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:18:04.175612+00:00
 -- url     : https://prove2.me/theorems/8c7f55a9-ae73-523b-b01f-8ffcfcf9be42

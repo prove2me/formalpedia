@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_be.Thm_GlobalTheory_LvT_Built_TrueCols_trueColumns_chain_last_step_sharp_bound
 -- name    : GlobalTheory.LvT.Built.TrueCols.trueColumns_chain_last_step_sharp_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T11:50:48.494848+00:00
 -- url     : https://prove2.me/theorems/f6bee7f7-7452-53ed-b734-d629ed1329d8

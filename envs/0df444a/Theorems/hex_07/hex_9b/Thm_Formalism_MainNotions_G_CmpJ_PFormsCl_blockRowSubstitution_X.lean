@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_9b.Thm_Formalism_MainNotions_G_CmpJ_PFormsCl_blockRowSubstitution_X
 -- name    : Formalism.MainNotions.G.CmpJ.PFormsCl.blockRowSubstitution_X
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:24:41.284584+00:00
 -- url     : https://prove2.me/theorems/079b3d74-3a7a-5da8-8e6e-baea7798c618

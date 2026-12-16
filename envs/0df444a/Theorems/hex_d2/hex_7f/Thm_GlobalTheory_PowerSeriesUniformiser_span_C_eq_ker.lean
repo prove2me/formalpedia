@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_7f.Thm_GlobalTheory_PowerSeriesUniformiser_span_C_eq_ker
 -- name    : GlobalTheory.PowerSeriesUniformiser.span_C_eq_ker
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:22:35.055223+00:00
 -- url     : https://prove2.me/theorems/d27f7964-4fec-5a8f-8077-42bd9c9ee1aa

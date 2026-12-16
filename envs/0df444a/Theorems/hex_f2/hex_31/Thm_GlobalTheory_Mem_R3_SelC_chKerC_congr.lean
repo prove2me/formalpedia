@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_31.Thm_GlobalTheory_Mem_R3_SelC_chKerC_congr
 -- name    : GlobalTheory.Mem.R3.SelC.chKerC_congr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T09:17:57.676486+00:00
 -- url     : https://prove2.me/theorems/f231e093-101d-5584-8323-ae69238caafd

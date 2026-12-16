@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_f3.Thm_Formalism_MainNotions_G_ChF_formsOnClassOf
 -- name    : Formalism.MainNotions.G.ChF.formsOnClassOf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T09:16:06.643261+00:00
 -- url     : https://prove2.me/theorems/a1f3c0a1-1a69-5e57-908f-4019d7e71dc9

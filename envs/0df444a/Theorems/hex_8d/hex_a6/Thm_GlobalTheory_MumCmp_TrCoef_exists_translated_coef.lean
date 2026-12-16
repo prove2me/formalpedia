@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_a6.Thm_GlobalTheory_MumCmp_TrCoef_exists_translated_coef
 -- name    : GlobalTheory.MumCmp.TrCoef.exists_translated_coef
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T08:47:06.499367+00:00
 -- url     : https://prove2.me/theorems/8da6e7f5-d42c-54c7-9994-dc8239f5100f

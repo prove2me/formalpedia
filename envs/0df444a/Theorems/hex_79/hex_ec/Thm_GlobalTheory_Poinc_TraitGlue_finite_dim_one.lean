@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_ec.Thm_GlobalTheory_Poinc_TraitGlue_finite_dim_one
 -- name    : GlobalTheory.Poinc.TraitGlue.finite_dim_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:06:13.491276+00:00
 -- url     : https://prove2.me/theorems/79ec4b38-e514-5a09-812c-eda84182de73

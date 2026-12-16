@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_55.Thm_GlobalTheory_TwV_AwayCpl_RhoOne_rhoS_det_one
 -- name    : GlobalTheory.TwV.AwayCpl.RhoOne.rhoS_det_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T16:33:23.83553+00:00
 -- url     : https://prove2.me/theorems/895533f5-9aeb-536f-b04b-2bc843de9e68

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_6c.Thm_GlobalTheory_SeeSaw_StdOff_sec_mem_idAt
 -- name    : GlobalTheory.SeeSaw.StdOff.sec_mem_idAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-11T05:11:41.763868+00:00
 -- url     : https://prove2.me/theorems/636ce03e-43cb-5ef9-acab-2b63797dd2c4

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_b3.Thm_GlobalTheory_AdForm_SplitMove_moveAt_split
 -- name    : GlobalTheory.AdForm.SplitMove.moveAt_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:26:34.874429+00:00
 -- url     : https://prove2.me/theorems/53b3ef6c-3462-54ec-8108-032916ac28d2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_de.Thm_GlobalTheory_RosatiAH_herm_append
 -- name    : GlobalTheory.RosatiAH.herm_append
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T09:55:29.038487+00:00
 -- url     : https://prove2.me/theorems/e6de333f-16e3-5c0f-a478-adce2429d495

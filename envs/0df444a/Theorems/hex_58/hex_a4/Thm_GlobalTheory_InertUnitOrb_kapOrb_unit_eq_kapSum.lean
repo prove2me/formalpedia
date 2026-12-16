@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_a4.Thm_GlobalTheory_InertUnitOrb_kapOrb_unit_eq_kapSum
 -- name    : GlobalTheory.InertUnitOrb.kapOrb_unit_eq_kapSum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:29:00.497141+00:00
 -- url     : https://prove2.me/theorems/58a47229-a473-56f8-861c-0ccc7537e087

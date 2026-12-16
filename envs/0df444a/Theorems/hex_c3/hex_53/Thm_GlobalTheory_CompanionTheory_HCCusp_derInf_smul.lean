@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_53.Thm_GlobalTheory_CompanionTheory_HCCusp_derInf_smul
 -- name    : GlobalTheory.CompanionTheory.HCCusp.derInf_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T09:13:43.922902+00:00
 -- url     : https://prove2.me/theorems/c3530a9f-a187-52cf-8c2f-5029c9b16c8f

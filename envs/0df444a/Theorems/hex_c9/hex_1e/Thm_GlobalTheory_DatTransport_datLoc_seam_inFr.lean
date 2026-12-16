@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_1e.Thm_GlobalTheory_DatTransport_datLoc_seam_inFr
 -- name    : GlobalTheory.DatTransport.datLoc_seam_inFr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T16:50:19.497248+00:00
 -- url     : https://prove2.me/theorems/c91e65ac-5686-54c8-b0f4-9489165fbff4

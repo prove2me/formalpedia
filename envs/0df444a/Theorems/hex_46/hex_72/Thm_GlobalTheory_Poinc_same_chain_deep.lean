@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_72.Thm_GlobalTheory_Poinc_same_chain_deep
 -- name    : GlobalTheory.Poinc.same_chain_deep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:05:20.955489+00:00
 -- url     : https://prove2.me/theorems/4672b0be-8925-50f5-83c5-0e845bc33edd

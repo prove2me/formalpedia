@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_39.Thm_GlobalTheory_Poinc_FieldConj_eq_of_val_eq_fibre
 -- name    : GlobalTheory.Poinc.FieldConj.eq_of_val_eq_fibre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T09:45:06.621482+00:00
 -- url     : https://prove2.me/theorems/ce39dafb-40b2-5736-bfd5-58ed451f6f4e

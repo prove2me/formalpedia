@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_a6.Thm_GlobalTheory_Poinc_ValuationRepresentative_prod_mono
 -- name    : GlobalTheory.Poinc.ValuationRepresentative.prod_mono
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:25:15.074483+00:00
 -- url     : https://prove2.me/theorems/e7a6aed5-f527-539f-be14-c15a775dd89c

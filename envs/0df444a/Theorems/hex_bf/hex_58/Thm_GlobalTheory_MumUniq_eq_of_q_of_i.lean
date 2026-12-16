@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_58.Thm_GlobalTheory_MumUniq_eq_of_q_of_i
 -- name    : GlobalTheory.MumUniq.eq_of_q_of_i
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T09:02:29.204578+00:00
 -- url     : https://prove2.me/theorems/bf5832f3-5cac-5cb4-8da1-6840b8b1c683

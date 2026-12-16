@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_f3.Thm_GlobalTheory_PhiTLat_phiT_lat
 -- name    : GlobalTheory.PhiTLat.phiT_lat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T16:23:33.922651+00:00
 -- url     : https://prove2.me/theorems/7af30127-9a36-5ea0-ad42-19486bf18cfc

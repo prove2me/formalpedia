@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_5a.Thm_GlobalTheory_T_adjacent_swap_height_polynomial_relation
 -- name    : GlobalTheory.T.adjacent_swap_height_polynomial_relation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:03:22.224149+00:00
 -- url     : https://prove2.me/theorems/e45ac9d7-737f-5e9c-b099-0a1cad61d6fd

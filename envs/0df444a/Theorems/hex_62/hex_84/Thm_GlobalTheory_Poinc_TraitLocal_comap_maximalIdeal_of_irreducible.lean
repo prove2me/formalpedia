@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_84.Thm_GlobalTheory_Poinc_TraitLocal_comap_maximalIdeal_of_irreducible
 -- name    : GlobalTheory.Poinc.TraitLocal.comap_maximalIdeal_of_irreducible
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:05:07.292524+00:00
 -- url     : https://prove2.me/theorems/628408cf-112e-58a8-b1d3-5af2cd782f7d

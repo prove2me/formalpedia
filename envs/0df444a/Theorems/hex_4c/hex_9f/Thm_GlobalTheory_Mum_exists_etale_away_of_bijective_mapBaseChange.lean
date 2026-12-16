@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_9f.Thm_GlobalTheory_Mum_exists_etale_away_of_bijective_mapBaseChange
 -- name    : GlobalTheory.Mum.exists_etale_away_of_bijective_mapBaseChange
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:59:39.532487+00:00
 -- url     : https://prove2.me/theorems/4c9fa0e9-2ee6-512b-9ea3-4fe3f08e63e0

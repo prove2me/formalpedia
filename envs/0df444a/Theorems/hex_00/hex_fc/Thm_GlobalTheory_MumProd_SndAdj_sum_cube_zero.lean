@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_fc.Thm_GlobalTheory_MumProd_SndAdj_sum_cube_zero
 -- name    : GlobalTheory.MumProd.SndAdj.sum_cube_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T09:24:07.320817+00:00
 -- url     : https://prove2.me/theorems/00fc75d4-7e8c-5b5b-8563-4cfb1516c4a7

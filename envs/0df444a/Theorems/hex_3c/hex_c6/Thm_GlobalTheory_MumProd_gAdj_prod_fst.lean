@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_c6.Thm_GlobalTheory_MumProd_gAdj_prod_fst
 -- name    : GlobalTheory.MumProd.gAdj_prod_fst
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T09:11:59.4256+00:00
 -- url     : https://prove2.me/theorems/3cc67ea9-69d2-5fa7-8137-29c8103efe72

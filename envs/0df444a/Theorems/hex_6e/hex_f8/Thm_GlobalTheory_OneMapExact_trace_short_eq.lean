@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_f8.Thm_GlobalTheory_OneMapExact_trace_short_eq
 -- name    : GlobalTheory.OneMapExact.trace_short_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T09:40:35.509482+00:00
 -- url     : https://prove2.me/theorems/6ef8c3eb-1cfa-5c44-b0bc-6be4c95f2a12

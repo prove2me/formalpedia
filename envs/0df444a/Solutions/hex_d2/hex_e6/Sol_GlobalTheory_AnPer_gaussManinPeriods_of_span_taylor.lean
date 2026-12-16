@@ -1,0 +1,42 @@
+-- Prove2me | solution 1 for GlobalTheory.AnPer.gaussManinPeriods_of_span_taylor
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-1
+-- created : 2026-12-16T11:45:02.342889+00:00
+-- url     : https://prove2.me/submissions/64d0ab8c-45a3-48a8-85a4-bbc4c76ea67a
+
+import Mathlib
+import Definitions.hex_55.hex_91.Def_Development_AbelianVarietyTheory_Definitions_Divisors_IsPeriodHom
+import Definitions.hex_f9.hex_81.Def_Development_AbelianVarietyTheory_Statements_PlaceShiftStatements_FamUnif
+import Definitions.hex_e3.hex_ab.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_GaussManinPeriodsOfParts
+import Definitions.hex_c9.hex_9c.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_FamUnifHolds
+import Definitions.hex_1b.hex_ab.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_PeriodsExistAffineZeroSectionStatement
+import Definitions.hex_3e.hex_3c.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsIntegrationOverCyclesHomStatement
+import Definitions.hex_3a.hex_97.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_PchernOfStatement
+import Definitions.hex_9d.hex_5e.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_PeriodHomPushEndStatement
+import Definitions.hex_7a.hex_4e.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_FibrePeriodEqFamilyPeriodValueStatement
+import Definitions.hex_ff.hex_ab.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_IntegrationOverCyclesLiftsLieLatticeStatement
+import Definitions.hex_05.hex_d8.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_GaussManinPeriodsOfSpanAndTaylorClauses
+import Theorems.hex_4c.hex_86.Thm_GlobalTheory_AnPer_gaussManinPeriods_of_parts
+import Theorems.hex_da.hex_97.Thm_GlobalTheory_PeriodFamily_famUnif_holds
+import Theorems.hex_85.hex_40.Thm_GlobalTheory_T_exists_integrationOverCyclesHom
+import Theorems.hex_f6.hex_18.Thm_GlobalTheory_T_fibrePeriod_eq_familyPeriod_value
+import Theorems.hex_5d.hex_09.Thm_GlobalTheory_T_integrationOverCycles_lifts_lieLattice
+import Theorems.hex_5f.hex_13.Thm_GlobalTheory_T_pChern_neg_one
+import Theorems.hex_93.hex_98.Thm_GlobalTheory_T_periods_exist_affine_zero_section
+import Theorems.hex_f9.hex_6d.Thm_P2M_GlobalTheory_T_periodHom_push_end__97f62293ed6b
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open GlobalTheory GlobalTheory.AnPer
+namespace GlobalTheory.AnPer
+theorem _root_.solution : PSpan → PTaylor → GlobalTheory.Published.GaussManinPeriods :=
+  fun HS HT ↦ gaussManinPeriods_of_parts (-1) GlobalTheory.PeriodFamily.famUnif_holds GlobalTheory.T.periods_exist_affine_zero_section GlobalTheory.T.exists_integrationOverCyclesHom HS
+    GlobalTheory.T.integrationOverCycles_lifts_lieLattice GlobalTheory.T.periodHom_push_end' GlobalTheory.T.pChern_neg_one GlobalTheory.T.fibrePeriod_eq_familyPeriod_value HT
+end GlobalTheory.AnPer

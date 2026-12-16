@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_16.Thm_GlobalTheory_PolArc_jK_asIdeal
 -- name    : GlobalTheory.PolArc.jK_asIdeal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:03:34.439942+00:00
 -- url     : https://prove2.me/theorems/f616e821-bfd8-518b-b3f6-5659311af46d

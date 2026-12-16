@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_1d.Thm_GlobalTheory_DStepCell_LeftSecond_integ_left_second
 -- name    : GlobalTheory.DStepCell.LeftSecond.integ_left_second
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T14:17:15.634582+00:00
 -- url     : https://prove2.me/theorems/e71dd485-52e6-56f2-bc9f-e9c0d84995df

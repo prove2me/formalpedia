@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_a3.Thm_GlobalTheory_CuspFrom_exists_pat_isExp_of_isPeriod
 -- name    : GlobalTheory.CuspFrom.exists_pat_isExp_of_isPeriod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T17:37:00.912208+00:00
 -- url     : https://prove2.me/theorems/b5a3bb6a-53b4-56bd-9266-7b1bab92c13e

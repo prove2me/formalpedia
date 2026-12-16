@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_62.Thm_GlobalTheory_SeeSaw_LevRed_red_of_movedTo
 -- name    : GlobalTheory.SeeSaw.LevRed.red_of_movedTo
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T16:33:09.790404+00:00
 -- url     : https://prove2.me/theorems/e662672e-c13a-59dc-8854-a01c19b130f2

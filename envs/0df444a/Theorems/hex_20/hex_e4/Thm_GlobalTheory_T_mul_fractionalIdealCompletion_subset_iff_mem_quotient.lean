@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_e4.Thm_GlobalTheory_T_mul_fractionalIdealCompletion_subset_iff_mem_quotient
 -- name    : GlobalTheory.T.mul_fractionalIdealCompletion_subset_iff_mem_quotient
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T16:53:01.170656+00:00
 -- url     : https://prove2.me/theorems/20e428af-fb9f-5751-9f48-520bc41129f2

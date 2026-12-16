@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_b6.Thm_GlobalTheory_PolFieldDescent_exists_polAV
 -- name    : GlobalTheory.PolFieldDescent.exists_polAV
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:13:21.468372+00:00
 -- url     : https://prove2.me/theorems/4bb666fb-1a73-5a93-93a6-cc08da74b839

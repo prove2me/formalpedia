@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_2c.Thm_GlobalTheory_Poinc_Sep_Tower_stalkHom_stalkMap
 -- name    : GlobalTheory.Poinc.Sep.Tower.stalkHom_stalkMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:29:27.614832+00:00
 -- url     : https://prove2.me/theorems/fc2c1171-770f-5df1-a001-5a12b1b3a136

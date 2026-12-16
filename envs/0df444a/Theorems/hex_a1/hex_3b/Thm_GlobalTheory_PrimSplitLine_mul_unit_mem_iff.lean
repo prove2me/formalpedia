@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_3b.Thm_GlobalTheory_PrimSplitLine_mul_unit_mem_iff
 -- name    : GlobalTheory.PrimSplitLine.mul_unit_mem_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:18:29.997076+00:00
 -- url     : https://prove2.me/theorems/a13b976f-3304-5f66-a7f4-feec711b8e22

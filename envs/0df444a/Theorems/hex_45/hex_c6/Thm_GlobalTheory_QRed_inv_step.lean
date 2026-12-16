@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_c6.Thm_GlobalTheory_QRed_inv_step
 -- name    : GlobalTheory.QRed.inv_step
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:39:20.41813+00:00
 -- url     : https://prove2.me/theorems/45c62a16-96b8-51b1-a8c8-13e15698ac0e

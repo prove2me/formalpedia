@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_1b.Thm_GlobalTheory_Poinc_Sep_exists_uMem
 -- name    : GlobalTheory.Poinc.Sep.exists_uMem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T08:00:07.838235+00:00
 -- url     : https://prove2.me/theorems/e91b629c-b2ce-5f2d-8f49-2d787ccd37be

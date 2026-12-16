@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_21.Thm_GlobalTheory_RSCell_CptMod_row_last_unip_mul
 -- name    : GlobalTheory.RSCell.CptMod.row_last_unip_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:39:11.704101+00:00
 -- url     : https://prove2.me/theorems/a1217356-9eb5-5ec4-b773-7ff5717ae3e0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_c0.Thm_PrimeLocal_accepted_primes_eq_corrected_LSeries
 -- name    : PrimeLocal.accepted_primes_eq_corrected_LSeries
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-14T12:38:38.217185+00:00
 -- url     : https://prove2.me/theorems/5ac09965-c91e-5083-9b60-2b7810e95012

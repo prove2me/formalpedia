@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_22.Thm_GlobalTheory_Poinc_Sep_UnitZero_mono_nsmul
 -- name    : GlobalTheory.Poinc.Sep.UnitZero.mono_nsmul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:25:22.018552+00:00
 -- url     : https://prove2.me/theorems/1a22bd65-5d83-509d-9839-2fb87b642e75

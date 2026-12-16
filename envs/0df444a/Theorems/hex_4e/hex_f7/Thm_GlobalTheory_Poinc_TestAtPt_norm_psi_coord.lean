@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_f7.Thm_GlobalTheory_Poinc_TestAtPt_norm_psi_coord
 -- name    : GlobalTheory.Poinc.TestAtPt.norm_psi_coord
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:26:04.372432+00:00
 -- url     : https://prove2.me/theorems/4ef76b5e-7862-5f76-9b46-8e653d7090e0

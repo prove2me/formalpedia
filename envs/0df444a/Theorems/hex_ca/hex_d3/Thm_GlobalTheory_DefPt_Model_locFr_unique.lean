@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_d3.Thm_GlobalTheory_DefPt_Model_locFr_unique
 -- name    : GlobalTheory.DefPt.Model.locFr_unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:53:48.466703+00:00
 -- url     : https://prove2.me/theorems/cad312ad-fd4f-5cf9-9d3c-2a6b8a6eb0d3

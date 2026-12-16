@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_1c.Thm_GlobalTheory_Poinc_ChartAt_exists_affine_chart_lift
 -- name    : GlobalTheory.Poinc.ChartAt.exists_affine_chart_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:37:09.97506+00:00
 -- url     : https://prove2.me/theorems/ab1c17bb-3d2f-5564-9871-f56753b3969a

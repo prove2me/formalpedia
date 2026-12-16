@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_4d.Thm_GlobalTheory_ProdUnifExists_corr_box
 -- name    : GlobalTheory.ProdUnifExists.corr_box
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:23:57.637874+00:00
 -- url     : https://prove2.me/theorems/174dc324-0c03-5c89-bac2-774b7954b86e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_d2.Thm_GlobalTheory_ShareOn_OneFrame_exists_scale
 -- name    : GlobalTheory.ShareOn.OneFrame.exists_scale
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-11T05:43:13.469869+00:00
 -- url     : https://prove2.me/theorems/e4d22db0-78a0-5a59-a677-c6ce44a74732

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_8e.Thm_GlobalTheory_QVec_om_comb
 -- name    : GlobalTheory.QVec.om_comb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:37:42.73103+00:00
 -- url     : https://prove2.me/theorems/d88efaf0-7636-5a66-b60f-0ef554aef82e

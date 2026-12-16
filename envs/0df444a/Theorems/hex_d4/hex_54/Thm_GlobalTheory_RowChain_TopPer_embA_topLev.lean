@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_54.Thm_GlobalTheory_RowChain_TopPer_embA_topLev
 -- name    : GlobalTheory.RowChain.TopPer.embA_topLev
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:02:26.578484+00:00
 -- url     : https://prove2.me/theorems/d454b793-b3d8-5706-accb-68b0e640365e

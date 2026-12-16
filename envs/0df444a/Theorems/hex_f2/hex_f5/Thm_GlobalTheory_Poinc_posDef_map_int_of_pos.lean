@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_f5.Thm_GlobalTheory_Poinc_posDef_map_int_of_pos
 -- name    : GlobalTheory.Poinc.posDef_map_int_of_pos
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:06:12.057849+00:00
 -- url     : https://prove2.me/theorems/f2f50bac-e087-5629-8ede-0d6f877f9180

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_86.Thm_GlobalTheory_QCells_exists_con
 -- name    : GlobalTheory.QCells.exists_con
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T17:48:21.821854+00:00
 -- url     : https://prove2.me/theorems/7a862072-d007-5439-a644-5f9be25853aa

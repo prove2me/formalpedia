@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_fe.Thm_GlobalTheory_PrimePart_natCast_mem_under
 -- name    : GlobalTheory.PrimePart.natCast_mem_under
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:34:14.2084+00:00
 -- url     : https://prove2.me/theorems/27fe01af-03ad-5f3e-a505-1ee3a5130b7f

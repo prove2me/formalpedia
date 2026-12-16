@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_51.Thm_GlobalTheory_PlaceRingCurve_descend
 -- name    : GlobalTheory.PlaceRingCurve.descend
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T09:37:13.38787+00:00
 -- url     : https://prove2.me/theorems/125107a1-4154-5a22-bd04-7ee15524436b

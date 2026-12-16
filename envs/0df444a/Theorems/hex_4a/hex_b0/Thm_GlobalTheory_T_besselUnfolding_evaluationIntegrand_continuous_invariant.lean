@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_b0.Thm_GlobalTheory_T_besselUnfolding_evaluationIntegrand_continuous_invariant
 -- name    : GlobalTheory.T.besselUnfolding_evaluationIntegrand_continuous_invariant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T09:17:39.645031+00:00
 -- url     : https://prove2.me/theorems/4ab0a72c-d2de-5432-91e0-a8a97b0d12ca

@@ -29808,15 +29808,15 @@
 {"parent": "GlobalTheory.DefiniteBCGood.good_of_isSpehQuot", "child": "ReciprocityTheory.L2DbarEstimates.Ck.d", "via": ["statement"]}
 {"parent": "GlobalTheory.DefiniteBCGood.good_of_isSpehQuot", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_WeilDeligneCharpolyTwistSpecial", "via": ["statement"]}
 {"parent": "GlobalTheory.DefiniteBCGood.good_of_isSpehQuot", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_SpehShapeIffOfDiscreteSpectrum", "via": ["statement"]}
-{"parent": "GlobalTheory.Poinc.FinPts.isIntegral_of_mem_ringOn", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_LabRange", "via": ["statement"]}
-{"parent": "GlobalTheory.Poinc.FinPts.isIntegral_of_mem_ringOn", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_RingOnPreimageIntegralOfFiniteModelMapStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.Poinc.FinPts.isIntegral_of_mem_ringOn", "child": "Formalism.GradedWeylDivisibility.CoeffHom.algebraMap", "via": ["statement"]}
-{"parent": "GlobalTheory.Poinc.FinPts.isIntegral_of_mem_ringOn", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_PrimeOfRingOnEqNonunitsAtPointStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.Poinc.FinPts.isIntegral_of_mem_ringOn", "child": "GlobalTheory.UnifPullRig.RigAlong.stalk", "via": ["statement"]}
-{"parent": "GlobalTheory.Poinc.FinPts.isIntegral_of_mem_ringOn", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ModelAffinePointEqOfInverseMemIffStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.Poinc.FinPts.isIntegral_of_mem_ringOn", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsFractionRingOnOfMemModelLocalRingStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.Poinc.FinPts.isIntegral_of_mem_ringOn", "child": "GlobalTheory.UnifPullRig.CompatAlong.stalk", "via": ["statement"]}
-{"parent": "GlobalTheory.Poinc.FinPts.isIntegral_of_mem_ringOn", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_IntegralClosureStalkFibre", "via": ["statement"]}
+{"parent": "GlobalTheory.Poinc.FinPts.isIntegral_of_mem_ringOn", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_LabRange", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Poinc.FinPts.isIntegral_of_mem_ringOn", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_RingOnPreimageIntegralOfFiniteModelMapStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Poinc.FinPts.isIntegral_of_mem_ringOn", "child": "Formalism.GradedWeylDivisibility.CoeffHom.algebraMap", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Poinc.FinPts.isIntegral_of_mem_ringOn", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_PrimeOfRingOnEqNonunitsAtPointStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Poinc.FinPts.isIntegral_of_mem_ringOn", "child": "GlobalTheory.UnifPullRig.RigAlong.stalk", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Poinc.FinPts.isIntegral_of_mem_ringOn", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ModelAffinePointEqOfInverseMemIffStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Poinc.FinPts.isIntegral_of_mem_ringOn", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsFractionRingOnOfMemModelLocalRingStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Poinc.FinPts.isIntegral_of_mem_ringOn", "child": "GlobalTheory.UnifPullRig.CompatAlong.stalk", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Poinc.FinPts.isIntegral_of_mem_ringOn", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_IntegralClosureStalkFibre", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp19_k1965", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp19_k2957", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp15_k3840", "child": "GoldbachSieve", "via": ["solution", "statement"]}
@@ -29910,11 +29910,11 @@
 {"parent": "FourCubes.Minimum.associated_norm_of_relPrime_fraction", "child": "FourCubesMinimum_FourCubes_Forward", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp15_k3837", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp15_k3199", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.T.ringOn_preimage_integral_of_finite_model_map", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_RingOnPreimageIntegralOfFiniteModelMap", "via": ["statement"]}
-{"parent": "GlobalTheory.T.ringOn_preimage_integral_of_finite_model_map", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_RingOnPreimageIntegralOfFiniteModelMapStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.T.ringOn_preimage_integral_of_finite_model_map", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_LabRange", "via": ["statement"]}
-{"parent": "GlobalTheory.T.ringOn_preimage_integral_of_finite_model_map", "child": "Formalism.GradedWeylDivisibility.CoeffHom.algebraMap", "via": ["statement"]}
-{"parent": "GlobalTheory.T.ringOn_preimage_integral_of_finite_model_map", "child": "ReciprocityTheory.L2DbarEstimates.Y.b", "via": ["statement"]}
+{"parent": "GlobalTheory.T.ringOn_preimage_integral_of_finite_model_map", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_RingOnPreimageIntegralOfFiniteModelMap", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.ringOn_preimage_integral_of_finite_model_map", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_RingOnPreimageIntegralOfFiniteModelMapStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.ringOn_preimage_integral_of_finite_model_map", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_LabRange", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.ringOn_preimage_integral_of_finite_model_map", "child": "Formalism.GradedWeylDivisibility.CoeffHom.algebraMap", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.ringOn_preimage_integral_of_finite_model_map", "child": "ReciprocityTheory.L2DbarEstimates.Y.b", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp19_k1954", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp19_k2627", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "AirrOpenTuzaFrontier.tuza_airr_81_29", "child": "AirrOpenTuzaFrontier", "via": ["statement"]}
@@ -36117,16 +36117,16 @@
 {"parent": "P2M_GroundTheory_Heights__Heights_Inter_RankAdjoinFrac_full_f52990b8bcef", "child": "P2M_GroundTheory_Heights__Heights_LinesGramPosDef_full_e43342dbfc82", "via": ["statement"]}
 {"parent": "P2M_GroundTheory_Heights__Heights_Inter_RankAdjoinFrac_full_f52990b8bcef", "child": "P2M_GroundTheory_Heights__Heights_NumbersDVR_GenericFibProps_full_66d217133ee1", "via": ["statement"]}
 {"parent": "P2M_GroundTheory_Heights__Heights_Inter_RankAdjoinFrac_full_f52990b8bcef", "child": "P2M_GroundTheory_Heights__Heights_HilbertSamuel_ChartSupBound_full_e6b0aa700776", "via": ["statement"]}
-{"parent": "GlobalTheory.Poinc.FinPts.isIntegral_of_mem_O", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_LabRange", "via": ["statement"]}
-{"parent": "GlobalTheory.Poinc.FinPts.isIntegral_of_mem_O", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_RingOnPreimageIntegralOfFiniteModelMapStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.Poinc.FinPts.isIntegral_of_mem_O", "child": "Formalism.GradedWeylDivisibility.CoeffHom.algebraMap", "via": ["statement"]}
-{"parent": "GlobalTheory.Poinc.FinPts.isIntegral_of_mem_O", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_IntegralClosureStalkFibre", "via": ["statement"]}
-{"parent": "GlobalTheory.Poinc.FinPts.isIntegral_of_mem_O", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_PrimeOfRingOnEqNonunitsAtPointStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.Poinc.FinPts.isIntegral_of_mem_O", "child": "GlobalTheory.UnifPullRig.RigAlong.stalk", "via": ["statement"]}
-{"parent": "GlobalTheory.Poinc.FinPts.isIntegral_of_mem_O", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ModelAffinePointEqOfInverseMemIffStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.Poinc.FinPts.isIntegral_of_mem_O", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsFractionRingOnOfMemModelLocalRingStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.Poinc.FinPts.isIntegral_of_mem_O", "child": "GlobalTheory.UnifPullRig.CompatAlong.stalk", "via": ["statement"]}
-{"parent": "GlobalTheory.Poinc.FinPts.isIntegral_of_mem_O", "child": "ReciprocityTheory.L2DbarEstimates.Y.b", "via": ["statement"]}
+{"parent": "GlobalTheory.Poinc.FinPts.isIntegral_of_mem_O", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_LabRange", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Poinc.FinPts.isIntegral_of_mem_O", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_RingOnPreimageIntegralOfFiniteModelMapStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Poinc.FinPts.isIntegral_of_mem_O", "child": "Formalism.GradedWeylDivisibility.CoeffHom.algebraMap", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Poinc.FinPts.isIntegral_of_mem_O", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_IntegralClosureStalkFibre", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Poinc.FinPts.isIntegral_of_mem_O", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_PrimeOfRingOnEqNonunitsAtPointStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Poinc.FinPts.isIntegral_of_mem_O", "child": "GlobalTheory.UnifPullRig.RigAlong.stalk", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Poinc.FinPts.isIntegral_of_mem_O", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ModelAffinePointEqOfInverseMemIffStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Poinc.FinPts.isIntegral_of_mem_O", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsFractionRingOnOfMemModelLocalRingStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Poinc.FinPts.isIntegral_of_mem_O", "child": "GlobalTheory.UnifPullRig.CompatAlong.stalk", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Poinc.FinPts.isIntegral_of_mem_O", "child": "ReciprocityTheory.L2DbarEstimates.Y.b", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp19_k1785", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp19_k3385", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp19_k2050", "child": "GoldbachSieve", "via": ["solution", "statement"]}
@@ -37353,10 +37353,6 @@
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsCubicalStructureSemiAbelianExtensionStatement", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_ExistsAbelianSchemeAway", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsCubicalStructureSemiAbelianExtensionStatement", "child": "Development_AbelianVarietyTheory_Statements_SemistableTorsion_ImmersedBy", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsCubicalStructureSemiAbelianExtensionStatement", "child": "Development_AbelianVarietyTheory_Proofs_CubicalLineBundles_RangeSubsetAbLocusOfIsProper", "via": ["statement"]}
-{"parent": "TernaryGoldbach.MinorArcs.typeII_a2_book_clean", "child": "Helfgott_WeightedCounting", "via": ["statement"]}
-{"parent": "TernaryGoldbach.MinorArcs.typeII_a2_book_clean", "child": "TG16_SecondNumerics", "via": ["statement"]}
-{"parent": "TernaryGoldbach.MinorArcs.typeII_a2_book_clean", "child": "Helfgott_MinorTotalNumerics", "via": ["statement"]}
-{"parent": "TernaryGoldbach.MinorArcs.typeII_a2_book_clean", "child": "Helfgott_ArcCounting", "via": ["statement"]}
 {"parent": "WSubmissionThreeSumLightReportingAffine", "child": "WSubmissionThreeSumLightArray", "via": ["statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp19_k1883", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_RealConeCoordsIntegralOfPartOfIntBasis", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ExistsEqAddOfRedVEq", "via": ["statement"]}
@@ -42840,16 +42836,16 @@
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp19_k2456", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp19_k2610", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp19_k3130", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.Poinc.FinPts.maximal_point", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_LabRange", "via": ["statement"]}
-{"parent": "GlobalTheory.Poinc.FinPts.maximal_point", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_RingOnPreimageIntegralOfFiniteModelMapStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.Poinc.FinPts.maximal_point", "child": "Formalism.GradedWeylDivisibility.CoeffHom.algebraMap", "via": ["statement"]}
-{"parent": "GlobalTheory.Poinc.FinPts.maximal_point", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_IntegralClosureStalkFibre", "via": ["statement"]}
-{"parent": "GlobalTheory.Poinc.FinPts.maximal_point", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_PrimeOfRingOnEqNonunitsAtPointStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.Poinc.FinPts.maximal_point", "child": "GlobalTheory.UnifPullRig.RigAlong.stalk", "via": ["statement"]}
-{"parent": "GlobalTheory.Poinc.FinPts.maximal_point", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ModelAffinePointEqOfInverseMemIffStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.Poinc.FinPts.maximal_point", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsFractionRingOnOfMemModelLocalRingStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.Poinc.FinPts.maximal_point", "child": "GlobalTheory.UnifPullRig.CompatAlong.stalk", "via": ["statement"]}
-{"parent": "GlobalTheory.Poinc.FinPts.maximal_point", "child": "ReciprocityTheory.L2DbarEstimates.Y.b", "via": ["statement"]}
+{"parent": "GlobalTheory.Poinc.FinPts.maximal_point", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_LabRange", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Poinc.FinPts.maximal_point", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_RingOnPreimageIntegralOfFiniteModelMapStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Poinc.FinPts.maximal_point", "child": "Formalism.GradedWeylDivisibility.CoeffHom.algebraMap", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Poinc.FinPts.maximal_point", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_IntegralClosureStalkFibre", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Poinc.FinPts.maximal_point", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_PrimeOfRingOnEqNonunitsAtPointStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Poinc.FinPts.maximal_point", "child": "GlobalTheory.UnifPullRig.RigAlong.stalk", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Poinc.FinPts.maximal_point", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ModelAffinePointEqOfInverseMemIffStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Poinc.FinPts.maximal_point", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsFractionRingOnOfMemModelLocalRingStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Poinc.FinPts.maximal_point", "child": "GlobalTheory.UnifPullRig.CompatAlong.stalk", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Poinc.FinPts.maximal_point", "child": "ReciprocityTheory.L2DbarEstimates.Y.b", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp15_k3219", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp15_k2951", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp15_k3563", "child": "GoldbachSieve", "via": ["solution", "statement"]}

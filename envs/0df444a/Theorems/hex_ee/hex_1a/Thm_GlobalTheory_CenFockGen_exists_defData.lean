@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_1a.Thm_GlobalTheory_CenFockGen_exists_defData
 -- name    : GlobalTheory.CenFockGen.exists_defData
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:33:44.648267+00:00
 -- url     : https://prove2.me/theorems/ee1ae695-3154-5532-a38a-4c9f94098e3a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_41.Thm_GlobalTheory_Poinc_Sep_DivInt_ratio
 -- name    : GlobalTheory.Poinc.Sep.DivInt.ratio
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:36:30.832174+00:00
 -- url     : https://prove2.me/theorems/0f41f769-0534-5b78-adc6-0d8c5deca225

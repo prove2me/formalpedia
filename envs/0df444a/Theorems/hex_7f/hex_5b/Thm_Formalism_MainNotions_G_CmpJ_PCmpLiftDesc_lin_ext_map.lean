@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_5b.Thm_Formalism_MainNotions_G_CmpJ_PCmpLiftDesc_lin_ext_map
 -- name    : Formalism.MainNotions.G.CmpJ.PCmpLiftDesc.lin_ext_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:44:59.975733+00:00
 -- url     : https://prove2.me/theorems/7f5be032-3fd0-5ba0-957e-5767c81b0b15

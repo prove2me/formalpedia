@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_a2.Thm_GlobalTheory_Poinc_DiagPull_exists_pull_field
 -- name    : GlobalTheory.Poinc.DiagPull.exists_pull_field
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T09:49:03.008029+00:00
 -- url     : https://prove2.me/theorems/90a27595-7429-5b70-a0e7-56ead6fada07

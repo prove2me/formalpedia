@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_e4.Thm_GlobalTheory_QResChar_sum_divisible_eq_sum_mul
 -- name    : GlobalTheory.QResChar.sum_divisible_eq_sum_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:37:32.100353+00:00
 -- url     : https://prove2.me/theorems/6fe46c0d-325d-58c2-b38f-d46af1f50567

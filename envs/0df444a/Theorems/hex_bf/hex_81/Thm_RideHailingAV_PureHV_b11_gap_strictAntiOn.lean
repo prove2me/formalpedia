@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_81.Thm_RideHailingAV_PureHV_b11_gap_strictAntiOn
 -- name    : RideHailingAV.PureHV.b11_gap_strictAntiOn
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-29T23:24:45.614177+00:00
 -- url     : https://prove2.me/theorems/bf811388-84b3-407a-b3c4-5ea4f55aa024

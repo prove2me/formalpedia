@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_e7.Thm_Formalism_MainNotions_G_CmpJ_PInvLe_invLeOf_of_lift
 -- name    : Formalism.MainNotions.G.CmpJ.PInvLe.invLeOf_of_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T08:49:57.733736+00:00
 -- url     : https://prove2.me/theorems/ece7179a-6237-50ce-a8dd-34e7d09f3c2f

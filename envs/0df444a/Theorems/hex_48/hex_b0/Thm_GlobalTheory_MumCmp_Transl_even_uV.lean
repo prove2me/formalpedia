@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_b0.Thm_GlobalTheory_MumCmp_Transl_even_uV
 -- name    : GlobalTheory.MumCmp.Transl.even_uV
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T08:48:18.548304+00:00
 -- url     : https://prove2.me/theorems/48b0a7ac-4f8a-5c3a-af18-eb6c2b0454c1

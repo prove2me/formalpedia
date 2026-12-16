@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_98.Thm_GlobalTheory_RatUnipTheta_mulVec_x_of_mem_unip
 -- name    : GlobalTheory.RatUnipTheta.mulVec_x_of_mem_unip
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:44:31.324424+00:00
 -- url     : https://prove2.me/theorems/f4985d9d-19f0-5d4c-9326-6f6412b122f7

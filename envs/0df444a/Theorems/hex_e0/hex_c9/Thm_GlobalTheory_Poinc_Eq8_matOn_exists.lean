@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_c9.Thm_GlobalTheory_Poinc_Eq8_matOn_exists
 -- name    : GlobalTheory.Poinc.Eq8.matOn_exists
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:35:34.799382+00:00
 -- url     : https://prove2.me/theorems/e0c9dc9b-f453-517b-8e63-30eddddd9a9f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_58.Thm_GlobalTheory_PolFan_exists_enum_fin
 -- name    : GlobalTheory.PolFan.exists_enum_fin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:08:46.67797+00:00
 -- url     : https://prove2.me/theorems/96588890-b110-570b-a49f-4b489b504e7a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_1b.Thm_GlobalTheory_QuotDesc_lam_mul_right_sub
 -- name    : GlobalTheory.QuotDesc.lam_mul_right_sub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:38:19.770486+00:00
 -- url     : https://prove2.me/theorems/301b57e2-6a93-546a-92a0-fd0d158bbd63

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_62.Thm_GlobalTheory_Mum_TensTower_rel_pow
 -- name    : GlobalTheory.Mum.TensTower.rel_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:37:21.523049+00:00
 -- url     : https://prove2.me/theorems/20629d18-997e-5fb8-8263-75f06b1b0149

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_9e.Thm_GlobalTheory_RSUnfoldW_good_fW
 -- name    : GlobalTheory.RSUnfoldW.good_fW
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:44:18.898488+00:00
 -- url     : https://prove2.me/theorems/a69ee5bd-9c52-54b8-b53c-1a1042c3d16f

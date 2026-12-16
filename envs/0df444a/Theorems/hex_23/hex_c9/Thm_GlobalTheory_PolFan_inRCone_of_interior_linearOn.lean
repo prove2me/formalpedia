@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_c9.Thm_GlobalTheory_PolFan_inRCone_of_interior_linearOn
 -- name    : GlobalTheory.PolFan.inRCone_of_interior_linearOn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:15:05.172423+00:00
 -- url     : https://prove2.me/theorems/23c92578-ddcb-5d20-8b46-998d9c24e2dd

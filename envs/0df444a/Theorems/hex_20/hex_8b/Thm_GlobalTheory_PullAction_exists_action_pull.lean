@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_8b.Thm_GlobalTheory_PullAction_exists_action_pull
 -- name    : GlobalTheory.PullAction.exists_action_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:26:18.298065+00:00
 -- url     : https://prove2.me/theorems/208b9649-a224-5e7a-a8e8-f2b87191c485

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_72.Thm_GlobalTheory_DblStepLoc_contr_flat_expand
 -- name    : GlobalTheory.DblStepLoc.contr_flat_expand
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:39:30.285788+00:00
 -- url     : https://prove2.me/theorems/0b7209db-89a6-5a76-86d7-bc272fe4fdd3

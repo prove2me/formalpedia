@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_54.Thm_GlobalTheory_Mum_comp_eq_of_near
 -- name    : GlobalTheory.Mum.comp_eq_of_near
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:54:10.351047+00:00
 -- url     : https://prove2.me/theorems/7a54281e-5f42-546c-b4e6-626c0d5b2529

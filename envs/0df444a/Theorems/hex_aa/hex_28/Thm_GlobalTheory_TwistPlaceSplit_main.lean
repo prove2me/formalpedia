@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_28.Thm_GlobalTheory_TwistPlaceSplit_main
 -- name    : GlobalTheory.TwistPlaceSplit.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T17:36:40.895574+00:00
 -- url     : https://prove2.me/theorems/aa28c806-507a-576e-b196-892aa7b3970e

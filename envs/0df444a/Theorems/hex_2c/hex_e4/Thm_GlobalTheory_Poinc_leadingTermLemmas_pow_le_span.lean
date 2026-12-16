@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_e4.Thm_GlobalTheory_Poinc_leadingTermLemmas_pow_le_span
 -- name    : GlobalTheory.Poinc.leadingTermLemmas.pow_le_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:06:28.374486+00:00
 -- url     : https://prove2.me/theorems/2ce41874-645d-507e-a470-e475c0b9edf9

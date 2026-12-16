@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_0a.Thm_GlobalTheory_Poinc_GoodRed_subsingleton_lattice_of_extends
 -- name    : GlobalTheory.Poinc.GoodRed.subsingleton_lattice_of_extends
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:32:36.379939+00:00
 -- url     : https://prove2.me/theorems/7a0ace3a-e9f3-5c7e-8bb8-6d8828b3a70d

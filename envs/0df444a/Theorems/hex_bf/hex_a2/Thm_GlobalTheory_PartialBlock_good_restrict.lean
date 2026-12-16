@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_a2.Thm_GlobalTheory_PartialBlock_good_restrict
 -- name    : GlobalTheory.PartialBlock.good_restrict
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T09:32:13.866259+00:00
 -- url     : https://prove2.me/theorems/bfa29de5-0489-545f-ad97-77640ba42443

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_e6.Thm_GlobalTheory_PowE8_exists_cp_e8LB
 -- name    : GlobalTheory.PowE8.exists_cp_e8LB
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:16:43.448564+00:00
 -- url     : https://prove2.me/theorems/bce64743-685b-5407-8e21-d017c05d958d

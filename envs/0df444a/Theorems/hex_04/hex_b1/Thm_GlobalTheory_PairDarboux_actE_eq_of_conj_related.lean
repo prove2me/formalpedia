@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_b1.Thm_GlobalTheory_PairDarboux_actE_eq_of_conj_related
 -- name    : GlobalTheory.PairDarboux.actE_eq_of_conj_related
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T09:36:21.569203+00:00
 -- url     : https://prove2.me/theorems/04b118d7-1d76-5876-babb-e11626693582

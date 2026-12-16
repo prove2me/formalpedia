@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_8f.Thm_GlobalTheory_EqCharCusp_integral_of_eqChar
 -- name    : GlobalTheory.EqCharCusp.integral_of_eqChar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T18:02:13.984607+00:00
 -- url     : https://prove2.me/theorems/fa8f11fb-d6d3-5b56-94f3-c9efebce137a

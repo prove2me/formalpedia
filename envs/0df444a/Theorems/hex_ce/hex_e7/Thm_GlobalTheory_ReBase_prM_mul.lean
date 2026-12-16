@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_e7.Thm_GlobalTheory_ReBase_prM_mul
 -- name    : GlobalTheory.ReBase.prM_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:45:11.76961+00:00
 -- url     : https://prove2.me/theorems/cee754db-5c45-58a0-bac8-bca1847ad00b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_6d.Thm_GlobalTheory_DefPt_Model_exists_integral
 -- name    : GlobalTheory.DefPt.Model.exists_integral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:53:41.583316+00:00
 -- url     : https://prove2.me/theorems/446dbf99-f3cb-5cab-8332-a418bb1bdc5e

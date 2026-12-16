@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_00.Thm_GlobalTheory_PrimePart_idem_orth
 -- name    : GlobalTheory.PrimePart.idem_orth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:20:52.908149+00:00
 -- url     : https://prove2.me/theorems/8300acb5-c43f-5a57-bf8f-d817013ad6b7

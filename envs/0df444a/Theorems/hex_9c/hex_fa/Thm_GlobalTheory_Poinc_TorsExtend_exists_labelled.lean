@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_fa.Thm_GlobalTheory_Poinc_TorsExtend_exists_labelled
 -- name    : GlobalTheory.Poinc.TorsExtend.exists_labelled
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T09:21:35.225772+00:00
 -- url     : https://prove2.me/theorems/9cfa3a35-1786-586b-b687-04f05be3a5d8

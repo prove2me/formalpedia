@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_94.Thm_GlobalTheory_MumProd_GAdjFst_cubeCls_add
 -- name    : GlobalTheory.MumProd.GAdjFst.cubeCls_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T09:04:14.569718+00:00
 -- url     : https://prove2.me/theorems/7d9429b4-014f-531a-aab5-43c2571efed5

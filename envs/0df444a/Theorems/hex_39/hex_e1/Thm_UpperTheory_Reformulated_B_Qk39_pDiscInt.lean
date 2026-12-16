@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_e1.Thm_UpperTheory_Reformulated_B_Qk39_pDiscInt
 -- name    : UpperTheory.Reformulated.B.Qk39.pDiscInt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:41:23.962319+00:00
 -- url     : https://prove2.me/theorems/39e14f2e-8795-58eb-bf03-72a92b809dfb

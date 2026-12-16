@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_f0.Thm_GlobalTheory_QResChar_addChar_sum
 -- name    : GlobalTheory.QResChar.addChar_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:39:23.110639+00:00
 -- url     : https://prove2.me/theorems/c2f005b6-6a06-521c-be0f-179c6a1a0ced

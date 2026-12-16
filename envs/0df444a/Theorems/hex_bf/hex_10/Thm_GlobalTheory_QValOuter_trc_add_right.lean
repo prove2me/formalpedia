@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_10.Thm_GlobalTheory_QValOuter_trc_add_right
 -- name    : GlobalTheory.QValOuter.trc_add_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:36:43.344535+00:00
 -- url     : https://prove2.me/theorems/bf108348-97af-5ebb-83fa-15dc0248b87f

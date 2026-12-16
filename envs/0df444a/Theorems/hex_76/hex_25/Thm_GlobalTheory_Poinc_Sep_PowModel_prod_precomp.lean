@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_25.Thm_GlobalTheory_Poinc_Sep_PowModel_prod_precomp
 -- name    : GlobalTheory.Poinc.Sep.PowModel.prod_precomp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:24:51.4142+00:00
 -- url     : https://prove2.me/theorems/7625b1fb-095f-5e0c-bef7-e3911574b2ca

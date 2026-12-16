@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_9c.Thm_GlobalTheory_HighWtEmb_mem_nabK_of_toBlock
 -- name    : GlobalTheory.HighWtEmb.mem_nabK_of_toBlock
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T13:37:08.613432+00:00
 -- url     : https://prove2.me/theorems/389c6d89-297b-52f0-a3b3-f6590b1dd6ef

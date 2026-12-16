@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_51.Thm_GlobalTheory_CoverExp_phi_eq_of_point_eq
 -- name    : GlobalTheory.CoverExp.phi_eq_of_point_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:30:26.155575+00:00
 -- url     : https://prove2.me/theorems/ac51ef0f-7650-5bd2-a5cf-af89dc9af9ae

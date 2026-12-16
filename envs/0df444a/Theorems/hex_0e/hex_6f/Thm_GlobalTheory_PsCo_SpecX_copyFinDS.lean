@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_6f.Thm_GlobalTheory_PsCo_SpecX_copyFinDS
 -- name    : GlobalTheory.PsCo.SpecX.copyFinDS
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:32:08.954951+00:00
 -- url     : https://prove2.me/theorems/0e6fd709-71a6-5bd9-afa6-f7136f279cd3

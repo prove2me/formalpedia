@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_82.Thm_GlobalTheory_PowerDiagonal_hom_ext_sections
 -- name    : GlobalTheory.PowerDiagonal.hom_ext_sections
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:17:04.824557+00:00
 -- url     : https://prove2.me/theorems/8c820c40-17af-5058-b3d9-60634864e901

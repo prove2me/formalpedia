@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_df.Thm_GlobalTheory_Poinc_Sep_TorTrans_exists_translate_mem_supI
 -- name    : GlobalTheory.Poinc.Sep.TorTrans.exists_translate_mem_supI
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:02:45.477557+00:00
 -- url     : https://prove2.me/theorems/c1df5891-ebea-5fe6-ae31-9a8ff942411d

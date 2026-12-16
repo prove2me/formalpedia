@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_23.Thm_GlobalTheory_PenBridge_supp_mem_level
 -- name    : GlobalTheory.PenBridge.supp_mem_level
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T09:37:32.646729+00:00
 -- url     : https://prove2.me/theorems/612308de-cd8a-559c-ad31-4738b0cd7d01

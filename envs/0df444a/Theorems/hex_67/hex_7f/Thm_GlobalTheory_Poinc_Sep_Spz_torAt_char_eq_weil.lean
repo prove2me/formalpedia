@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_7f.Thm_GlobalTheory_Poinc_Sep_Spz_torAt_char_eq_weil
 -- name    : GlobalTheory.Poinc.Sep.Spz.torAt_char_eq_weil
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:04:56.689608+00:00
 -- url     : https://prove2.me/theorems/677f6681-1911-5b43-9a40-88c1296f0432

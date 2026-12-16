@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_bd.Thm_GlobalTheory_PenLoc_transfer
 -- name    : GlobalTheory.PenLoc.transfer
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T09:37:51.189634+00:00
 -- url     : https://prove2.me/theorems/8dbda0bf-30a9-5ce9-9531-0194e7883722

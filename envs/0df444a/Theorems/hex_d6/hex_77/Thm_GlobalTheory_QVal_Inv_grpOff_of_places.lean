@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_77.Thm_GlobalTheory_QVal_Inv_grpOff_of_places
 -- name    : GlobalTheory.QVal.Inv.grpOff_of_places
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:43:01.747132+00:00
 -- url     : https://prove2.me/theorems/d677aef4-ee43-5368-a3e4-e2be2c1d5eee

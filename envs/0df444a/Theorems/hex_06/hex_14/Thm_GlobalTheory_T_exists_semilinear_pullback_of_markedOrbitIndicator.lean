@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_14.Thm_GlobalTheory_T_exists_semilinear_pullback_of_markedOrbitIndicator
 -- name    : GlobalTheory.T.exists_semilinear_pullback_of_markedOrbitIndicator
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:54:39.550399+00:00
 -- url     : https://prove2.me/theorems/0614bc39-bbc5-55bb-9b4b-24697962e62c

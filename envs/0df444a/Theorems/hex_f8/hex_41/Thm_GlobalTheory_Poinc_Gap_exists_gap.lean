@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_41.Thm_GlobalTheory_Poinc_Gap_exists_gap
 -- name    : GlobalTheory.Poinc.Gap.exists_gap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T09:47:56.15843+00:00
 -- url     : https://prove2.me/theorems/f841addb-1ee9-57d5-8cff-3d20fd0beab3

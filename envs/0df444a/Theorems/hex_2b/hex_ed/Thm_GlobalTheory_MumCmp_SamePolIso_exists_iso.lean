@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_ed.Thm_GlobalTheory_MumCmp_SamePolIso_exists_iso
 -- name    : GlobalTheory.MumCmp.SamePolIso.exists_iso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T08:27:55.304752+00:00
 -- url     : https://prove2.me/theorems/2bed7292-6770-5cbd-ad45-7a6981fec984

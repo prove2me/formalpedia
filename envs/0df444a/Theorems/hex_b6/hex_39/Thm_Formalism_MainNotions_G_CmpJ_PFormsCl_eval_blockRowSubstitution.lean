@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_39.Thm_Formalism_MainNotions_G_CmpJ_PFormsCl_eval_blockRowSubstitution
 -- name    : Formalism.MainNotions.G.CmpJ.PFormsCl.eval_blockRowSubstitution
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T09:30:49.830403+00:00
 -- url     : https://prove2.me/theorems/b6390ff8-9c1b-5ebd-b466-3fa9ad6599bb

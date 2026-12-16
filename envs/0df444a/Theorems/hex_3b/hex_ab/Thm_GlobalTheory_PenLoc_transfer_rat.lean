@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_ab.Thm_GlobalTheory_PenLoc_transfer_rat
 -- name    : GlobalTheory.PenLoc.transfer_rat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T09:36:13.508091+00:00
 -- url     : https://prove2.me/theorems/3bab16bd-78de-5139-8246-7a1c9f91d642

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_90.Thm_GlobalTheory_Poinc_TorEnd_exists_lift_valuationSubring
 -- name    : GlobalTheory.Poinc.TorEnd.exists_lift_valuationSubring
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:05:14.562556+00:00
 -- url     : https://prove2.me/theorems/a0907573-aee1-5433-8b53-ebc10132657e

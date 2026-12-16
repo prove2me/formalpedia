@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_a8.Thm_GlobalTheory_HCFinSmooth_archMat_bridge
 -- name    : GlobalTheory.HCFinSmooth.archMat_bridge
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:39:42.992488+00:00
 -- url     : https://prove2.me/theorems/21a87d7a-81b0-5a83-bed4-c95d9bd62a99

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_c4.Thm_GlobalTheory_ProdUnifUnit_prod_unit
 -- name    : GlobalTheory.ProdUnifUnit.prod_unit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:26:05.876714+00:00
 -- url     : https://prove2.me/theorems/57c45423-fed9-5ef2-875c-831cc1801712

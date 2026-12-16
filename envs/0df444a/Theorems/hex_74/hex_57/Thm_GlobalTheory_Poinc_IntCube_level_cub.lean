@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_57.Thm_GlobalTheory_Poinc_IntCube_level_cub
 -- name    : GlobalTheory.Poinc.IntCube.level_cub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:30:40.431521+00:00
 -- url     : https://prove2.me/theorems/7457267f-ca42-52d0-9ac4-21eab0144e99

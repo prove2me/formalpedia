@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_31.Thm_GlobalTheory_PolFan_StarUpper_inCone_cell
 -- name    : GlobalTheory.PolFan.StarUpper.inCone_cell
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:14:21.088138+00:00
 -- url     : https://prove2.me/theorems/ee3100b0-5d14-5c1b-89de-f1f7254adf75

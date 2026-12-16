@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_6b.Thm_GlobalTheory_EvenOntoRealZeta_realZeta
 -- name    : GlobalTheory.EvenOntoRealZeta.realZeta
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T16:11:20.993136+00:00
 -- url     : https://prove2.me/theorems/3b6b9e60-aeb0-5ecb-967f-9f88ec5a9b4a

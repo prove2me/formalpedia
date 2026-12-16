@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_1a.Thm_GlobalTheory_PowE8_formPair_one
 -- name    : GlobalTheory.PowE8.formPair_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:21:11.688361+00:00
 -- url     : https://prove2.me/theorems/3e1a2c57-4110-5804-a4c8-149b4f8dd277

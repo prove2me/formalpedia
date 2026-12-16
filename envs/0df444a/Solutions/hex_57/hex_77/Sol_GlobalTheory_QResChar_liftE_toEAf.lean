@@ -1,0 +1,94 @@
+-- Prove2me | solution 1 for GlobalTheory.QResChar.liftE_toEAf
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-1
+-- created : 2026-12-16T10:56:11.944761+00:00
+-- url     : https://prove2.me/submissions/af52a623-6f6d-4d6f-ac67-b92c7e29c012
+
+import Mathlib
+import Definitions.hex_df.hex_6b.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_NabBaseChange
+import Definitions.hex_18.hex_ea.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_MemCompletedPairLatticeIffAdjointFrameMatrixInte
+import Definitions.hex_24.hex_6e.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_MemCompletedPairLatticeIffFrameMatrixIntegralOnH
+import Definitions.hex_e4.hex_c7.Def_Development_AbelianVarietyTheory_Proofs_TwistedOperators_ExistsDualHalfLatticeDetectingCharacter
+import Definitions.hex_c1.hex_56.Def_Development_AbelianVarietyTheory_Proofs_TwistedOperators_MemHatIffOfSelfDual
+import Definitions.hex_c6.hex_8a.Def_Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_FinPartMulIncAMem
+import Definitions.hex_8d.hex_b5.Def_Formalism_LocalToGlobal_IndefiniteReal_FinitePlaces_InfPartOfSplitIdem
+import Definitions.hex_d5.hex_2e.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsUniformizerSectionAtPrimeSet
+import Theorems.hex_c5.hex_70.Thm_Formalism_CyclotomicNorms_PrismSpan_comm
+import Theorems.hex_22.hex_62.Thm_Formalism_FG_FormalGroupCoefficients_comm
+import Theorems.hex_ea.hex_4f.Thm_Formalism_FourierDecayAlt_P_B2x5_lift_add
+import Theorems.hex_ee.hex_41.Thm_Formalism_FourierDecayAlt_P_B2x5_lift_zero
+import Theorems.hex_28.hex_7e.Thm_Formalism_FourierDecayAlt_P_EtaleIntegralityFacts_DB_congr
+import Theorems.hex_99.hex_d3.Thm_Formalism_FourierDecayAlt_P_LEx1_L2
+import Theorems.hex_45.hex_b3.Thm_Formalism_FourierDecayAlt_P_LEx2_L2
+import Theorems.hex_06.hex_28.Thm_Formalism_FourierDecayAlt_P_MAx1_D7_IsPoly_congr
+import Theorems.hex_28.hex_d5.Thm_Formalism_FourierDecayAlt_P_Mx5_Lead_congr
+import Theorems.hex_74.hex_d0.Thm_Formalism_FourierDecayAlt_P_Mx7_IsPoly_congr
+import Theorems.hex_60.hex_0d.Thm_Formalism_FourierDecayAlt_P_Qx2_PolyAt_congr
+import Theorems.hex_e6.hex_05.Thm_Formalism_FourierDecayAlt_P_Qx2_PolyFam_congr
+import Theorems.hex_d9.hex_23.Thm_Formalism_FourierDecayAlt_P_Qx7_WD_congr
+import Theorems.hex_76.hex_a2.Thm_Formalism_FourierDecayAlt_P_Qx8_Sm_comm
+import Theorems.hex_b5.hex_1f.Thm_Formalism_GM_GammaExpansion_IsPD_congr
+import Theorems.hex_8b.hex_b2.Thm_Formalism_GM_gammaIntegralityLemmas_AllMono_congr
+import Theorems.hex_e8.hex_f5.Thm_Formalism_GM_gammaIntegralityLemmas_IVP_congr
+import Theorems.hex_84.hex_8d.Thm_Formalism_IndefR_Fin_LevelGroupLemmas_Lat_eq_lift_of_infPart
+import Theorems.hex_75.hex_32.Thm_Formalism_IndefR_Fin_LevelGroupLemmas_Lat_toEAf_liftE
+import Theorems.hex_8b.hex_0d.Thm_Formalism_L2_Th1_A_CubeR_lift
+import Theorems.hex_a5.hex_09.Thm_Formalism_L2_Th1_F_EndoZ_T_congr
+import Theorems.hex_8e.hex_00.Thm_Formalism_MainNotions_LowestKTypeMultiplicity_Smooth2_congr
+import Theorems.hex_bc.hex_75.Thm_Formalism_MainNotions_PlaneGram_Slope_congr
+import Theorems.hex_6b.hex_09.Thm_GlobalTheory_AdelicU_IsRestrProd_congr
+import Theorems.hex_16.hex_14.Thm_GlobalTheory_FinWeilO_IsLatRep_comm
+import Theorems.hex_26.hex_08.Thm_GlobalTheory_FinWeil_IsHeis_comm
+import Theorems.hex_fa.hex_fc.Thm_GlobalTheory_GLq_LabelModel_lift
+import Theorems.hex_04.hex_8f.Thm_GlobalTheory_HasQExpansion_congr
+import Theorems.hex_0c.hex_1b.Thm_GlobalTheory_IndefiniteRowSideFullHecke_LevelPairAction_LevAct_congr
+import Theorems.hex_18.hex_86.Thm_GlobalTheory_JetConj_JetRel_congr
+import Theorems.hex_92.hex_01.Thm_GlobalTheory_LFun_Converges_congr
+import Theorems.hex_92.hex_eb.Thm_GlobalTheory_LevCover_ClopenCond_congr
+import Theorems.hex_3d.hex_69.Thm_GlobalTheory_LocLift_HasLifts_lift
+import Theorems.hex_8b.hex_04.Thm_GlobalTheory_Mem_PosDirichlet_congr
+import Theorems.hex_5a.hex_d8.Thm_GlobalTheory_PairingLevels_Rep_congr
+import Theorems.hex_a5.hex_aa.Thm_GlobalTheory_RelExp_HolAt_congr
+import Theorems.hex_30.hex_ee.Thm_GlobalTheory_SW_DblPer_comm
+import Theorems.hex_2b.hex_19.Thm_GlobalTheory_SignedHC_InCoset_lift
+import Theorems.hex_cb.hex_a5.Thm_GlobalTheory_SplitDualElt_lift_add
+import Theorems.hex_2a.hex_40.Thm_GlobalTheory_SplitLinear_Law_congr
+import Theorems.hex_20.hex_3d.Thm_GlobalTheory_SqZero_IsAway_lift
+import Theorems.hex_a2.hex_e9.Thm_GlobalTheory_StdFrames_LeAt_congr
+import Theorems.hex_5c.hex_68.Thm_GlobalTheory_WeilMul_CommV_congr
+import Theorems.hex_24.hex_4b.Thm_P2M_Formalism_BasicNotions_Examples__Tame_Near_congr_94ffc6fcca87
+import Theorems.hex_5a.hex_e7.Thm_PI_StabSplit_Alg_comm
+import Theorems.hex_78.hex_c8.Thm_ReciprocityTheory_ChartRestriction_DS_Xi_FormulaFAux_lift_zero
+import Theorems.hex_69.hex_3a.Thm_ReciprocityTheory_ChartRestriction_G_Geo_Tor_IsCub_comm
+import Theorems.hex_ba.hex_22.Thm_ReciprocityTheory_ChartRestriction_G_Geo_Tor_IsGrpPullback_congr
+import Theorems.hex_96.hex_23.Thm_ReciprocityTheory_ChartRestriction_G_H1_SquareUnits_UnitAt_congr
+import Theorems.hex_d4.hex_72.Thm_ReciprocityTheory_L2DbarEstimates_E_comm
+import Theorems.hex_61.hex_6c.Thm_ReciprocityTheory_L2DbarEstimates_LogPshAt_congr
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open Formalism.BasicNotions Formalism.MainNotions Formalism.BasicNotions.TH Formalism.MainNotions.GlobalTheoryTheory.GenusMassVolumes Formalism.MainNotions.StandardLattice IsDedekindDomain NumberField Formalism.L2.Theta Formalism.L2.DIV Formalism.IndefR
+open Formalism.IndefR.Links Formalism.IndefR.Datum Formalism.IndefR.FWT Formalism.L2.Pj
+open GlobalTheory.ConjTwist GlobalTheory.ExportSeries GlobalTheory.SeriesTie GlobalTheory.OnTies GlobalTheory.OnCmp GlobalTheory.BaseCmp
+open scoped TensorProduct
+attribute [local instance] Formalism.BasicNotions.Host.cmStar
+open Classical
+set_option synthInstance.maxHeartbeats 400000
+set_option maxHeartbeats 1600000
+noncomputable section
+open GlobalTheory GlobalTheory.QResChar
+open Formalism.IndefR.Fin.LevelGroupLemmas.Lat (liftE lift lift_add lift_zero toEAf_liftE eq_lift_of_infPart)
+namespace GlobalTheory.QResChar
+theorem _root_.solution {D : D7} {z : AE D} (hz : infPart D z = 0) : liftE (toEAf D z) = z := by
+  conv_rhs => rw [eq_lift_of_infPart z hz]
+  unfold liftE
+  congr 1
+  exact (Algebra.TensorProduct.comm D.host.F (Af D.host.F) D.host.E).symm_apply_apply (finPart D z)
+end GlobalTheory.QResChar

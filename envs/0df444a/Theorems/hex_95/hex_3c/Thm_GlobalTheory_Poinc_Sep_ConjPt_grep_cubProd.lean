@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_3c.Thm_GlobalTheory_Poinc_Sep_ConjPt_grep_cubProd
 -- name    : GlobalTheory.Poinc.Sep.ConjPt.grep_cubProd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:34:31.32043+00:00
 -- url     : https://prove2.me/theorems/953c4d3c-a6b5-5c65-b643-5eb712c41ff1

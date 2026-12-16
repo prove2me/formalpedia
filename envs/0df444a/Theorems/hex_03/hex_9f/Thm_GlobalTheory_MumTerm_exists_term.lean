@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_9f.Thm_GlobalTheory_MumTerm_exists_term
 -- name    : GlobalTheory.MumTerm.exists_term
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T09:13:47.021626+00:00
 -- url     : https://prove2.me/theorems/039f22e2-4f87-58d0-829d-ec530e7c77a2

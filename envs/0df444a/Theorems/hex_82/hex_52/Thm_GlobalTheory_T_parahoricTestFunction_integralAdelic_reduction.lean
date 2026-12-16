@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_52.Thm_GlobalTheory_T_parahoricTestFunction_integralAdelic_reduction
 -- name    : GlobalTheory.T.parahoricTestFunction_integralAdelic_reduction
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:23:47.187672+00:00
 -- url     : https://prove2.me/theorems/825285fe-0c3c-5ba4-8acb-fb4d33dc2452

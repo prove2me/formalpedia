@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_66.Thm_GlobalTheory_RapidKernelDecay_norm_vecMul_infGL_le
 -- name    : GlobalTheory.RapidKernelDecay.norm_vecMul_infGL_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:43:04.791089+00:00
 -- url     : https://prove2.me/theorems/c866bbba-e947-54ce-8d85-8b3c57a2f554

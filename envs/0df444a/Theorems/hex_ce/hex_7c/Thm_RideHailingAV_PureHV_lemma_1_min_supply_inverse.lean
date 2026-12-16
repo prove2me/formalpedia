@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_7c.Thm_RideHailingAV_PureHV_lemma_1_min_supply_inverse
 -- name    : RideHailingAV.PureHV.lemma_1_min_supply_inverse
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-29T23:24:08.363686+00:00
 -- url     : https://prove2.me/theorems/ce7c6c3d-b5fb-41a4-90fa-70447cbc1e10

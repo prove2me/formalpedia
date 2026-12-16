@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_b3.Thm_GlobalTheory_Mum_TensTor_tensFacts_psi
 -- name    : GlobalTheory.Mum.TensTor.tensFacts_psi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:30:06.29413+00:00
 -- url     : https://prove2.me/theorems/b3b316b0-827b-54e1-92c4-b776a61ac9c0

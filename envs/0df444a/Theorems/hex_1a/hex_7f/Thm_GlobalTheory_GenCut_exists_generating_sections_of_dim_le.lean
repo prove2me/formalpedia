@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_7f.Thm_GlobalTheory_GenCut_exists_generating_sections_of_dim_le
 -- name    : GlobalTheory.GenCut.exists_generating_sections_of_dim_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T16:58:09.000775+00:00
 -- url     : https://prove2.me/theorems/1a7f3a3e-1ef5-5a92-b340-61bbbf65f58f

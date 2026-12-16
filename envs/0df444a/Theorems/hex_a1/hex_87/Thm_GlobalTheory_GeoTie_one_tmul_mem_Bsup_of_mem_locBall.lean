@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_87.Thm_GlobalTheory_GeoTie_one_tmul_mem_Bsup_of_mem_locBall
 -- name    : GlobalTheory.GeoTie.one_tmul_mem_Bsup_of_mem_locBall
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:09:56.936871+00:00
 -- url     : https://prove2.me/theorems/a1878aef-9347-54ca-b216-feea39c68a2f

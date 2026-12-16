@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_d3.Thm_GlobalTheory_PrLevel_KO_of_mul
 -- name    : GlobalTheory.PrLevel.KO_of_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:15:01.508181+00:00
 -- url     : https://prove2.me/theorems/73d350b2-917e-5135-9d7a-ae1e29f95fab

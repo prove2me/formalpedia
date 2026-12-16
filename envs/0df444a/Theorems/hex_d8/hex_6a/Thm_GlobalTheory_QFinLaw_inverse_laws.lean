@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_6a.Thm_GlobalTheory_QFinLaw_inverse_laws
 -- name    : GlobalTheory.QFinLaw.inverse_laws
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:21:19.368346+00:00
 -- url     : https://prove2.me/theorems/d86a4fb8-8e71-52b2-9d02-6e3eb15b1dd9

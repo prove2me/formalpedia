@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_15.Thm_GlobalTheory_T_balancedFormCellMultiplicity_pos
 -- name    : GlobalTheory.T.balancedFormCellMultiplicity_pos
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:47:03.074413+00:00
 -- url     : https://prove2.me/theorems/7b1582a2-8561-5b6b-8a7a-b61c80fca338

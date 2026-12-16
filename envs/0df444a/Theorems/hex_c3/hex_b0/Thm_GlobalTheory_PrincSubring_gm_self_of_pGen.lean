@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_b0.Thm_GlobalTheory_PrincSubring_gm_self_of_pGen
 -- name    : GlobalTheory.PrincSubring.gm_self_of_pGen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:34:18.065031+00:00
 -- url     : https://prove2.me/theorems/c3b09917-b079-5c59-bbf5-f333bd0ee097

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_46.Thm_GlobalTheory_T_principalPolarization_of_mumfordBundle_siegelFibre
 -- name    : GlobalTheory.T.principalPolarization_of_mumfordBundle_siegelFibre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-14T06:05:29.340013+00:00
 -- url     : https://prove2.me/theorems/404604fd-03ab-54b9-bbf3-0d5be5d0fa7d

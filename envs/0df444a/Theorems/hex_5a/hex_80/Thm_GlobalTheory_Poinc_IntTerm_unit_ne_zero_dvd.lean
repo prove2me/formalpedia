@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_80.Thm_GlobalTheory_Poinc_IntTerm_unit_ne_zero_dvd
 -- name    : GlobalTheory.Poinc.IntTerm.unit_ne_zero_dvd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:33:29.022483+00:00
 -- url     : https://prove2.me/theorems/5a802b9d-d43e-523b-904e-b4aa7686dabd

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_39.Thm_GlobalTheory_InertTwUnit_cast_finsum_rat
 -- name    : GlobalTheory.InertTwUnit.cast_finsum_rat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:37:44.059939+00:00
 -- url     : https://prove2.me/theorems/51397cdf-18d6-5212-93ea-90718b79fc19

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_f8.Thm_GlobalTheory_PrincipalOfPairing_lbIso_sq_diag
 -- name    : GlobalTheory.PrincipalOfPairing.lbIso_sq_diag
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:23:16.54933+00:00
 -- url     : https://prove2.me/theorems/33f8a20e-e2e3-5b2d-9304-d93bedb064e1

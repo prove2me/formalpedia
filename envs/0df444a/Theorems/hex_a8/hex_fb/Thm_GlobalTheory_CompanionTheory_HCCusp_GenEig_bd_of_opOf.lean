@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_fb.Thm_GlobalTheory_CompanionTheory_HCCusp_GenEig_bd_of_opOf
 -- name    : GlobalTheory.CompanionTheory.HCCusp.GenEig.bd_of_opOf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T09:30:52.322709+00:00
 -- url     : https://prove2.me/theorems/a8fbe9af-c71e-55ef-9d77-d7ba31f5f9c6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_52.Thm_GlobalTheory_PolFan_StarOnCell_ell_of_sub_mem
 -- name    : GlobalTheory.PolFan.StarOnCell.ell_of_sub_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:07:45.53715+00:00
 -- url     : https://prove2.me/theorems/d55210a7-c7f9-5afd-9eed-19e99d5aa852

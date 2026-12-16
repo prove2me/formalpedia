@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_24.Thm_GlobalTheory_PolFan_mem_depthSet_of_rcone
 -- name    : GlobalTheory.PolFan.mem_depthSet_of_rcone
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:14:56.053478+00:00
 -- url     : https://prove2.me/theorems/9924cff7-c3ca-5044-8cbe-b16d4887a2a3

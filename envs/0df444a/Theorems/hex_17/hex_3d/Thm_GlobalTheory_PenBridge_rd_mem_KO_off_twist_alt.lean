@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_3d.Thm_GlobalTheory_PenBridge_rd_mem_KO_off_twist_alt
 -- name    : GlobalTheory.PenBridge.rd_mem_KO_off_twist_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T09:33:12.965767+00:00
 -- url     : https://prove2.me/theorems/173d95ba-43da-5ec6-9ab1-d5295095c520

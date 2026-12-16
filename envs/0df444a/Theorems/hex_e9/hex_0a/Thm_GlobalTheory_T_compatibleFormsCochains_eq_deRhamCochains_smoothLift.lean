@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_0a.Thm_GlobalTheory_T_compatibleFormsCochains_eq_deRhamCochains_smoothLift
 -- name    : GlobalTheory.T.compatibleFormsCochains_eq_deRhamCochains_smoothLift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T13:06:27.62272+00:00
 -- url     : https://prove2.me/theorems/e90a70c1-d8bb-53ea-92a0-de989b4f668e

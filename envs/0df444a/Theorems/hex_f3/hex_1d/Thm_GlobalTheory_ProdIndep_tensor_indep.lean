@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_1d.Thm_GlobalTheory_ProdIndep_tensor_indep
 -- name    : GlobalTheory.ProdIndep.tensor_indep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:22:50.983229+00:00
 -- url     : https://prove2.me/theorems/f31de677-c65e-55c2-b328-f2ac1741588e

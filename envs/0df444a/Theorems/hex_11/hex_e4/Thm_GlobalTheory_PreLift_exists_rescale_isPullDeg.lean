@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_e4.Thm_GlobalTheory_PreLift_exists_rescale_isPullDeg
 -- name    : GlobalTheory.PreLift.exists_rescale_isPullDeg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:27:01.293846+00:00
 -- url     : https://prove2.me/theorems/11e4b852-0bf8-5603-913f-d757c59e345d

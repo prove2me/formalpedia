@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_2e.Thm_Formalism_MainNotions_G_CmpJ_PFormsCl_foNat_anti
 -- name    : Formalism.MainNotions.G.CmpJ.PFormsCl.foNat_anti
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:25:00.550706+00:00
 -- url     : https://prove2.me/theorems/482e0b55-299b-52f7-b684-c2c196d57823

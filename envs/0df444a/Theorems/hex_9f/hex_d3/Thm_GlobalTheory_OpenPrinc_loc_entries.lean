@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_d3.Thm_GlobalTheory_OpenPrinc_loc_entries
 -- name    : GlobalTheory.OpenPrinc.loc_entries
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T09:33:32.388485+00:00
 -- url     : https://prove2.me/theorems/9fd392df-8d1c-56dc-9329-ad292180a7c2

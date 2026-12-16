@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_ee.Thm_GlobalTheory_PsiCoefMk_exists_sec_coef
 -- name    : GlobalTheory.PsiCoefMk.exists_sec_coef
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:23:57.425968+00:00
 -- url     : https://prove2.me/theorems/3cee4302-3aca-586a-b7f6-9dfffff8c940

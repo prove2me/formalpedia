@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_3f.Thm_GlobalTheory_T_exists_primitiveBalancedForm_fracCoords_of_cellMult
 -- name    : GlobalTheory.T.exists_primitiveBalancedForm_fracCoords_of_cellMult
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T05:24:36.676585+00:00
 -- url     : https://prove2.me/theorems/fc3fb852-db0c-5018-bcef-2cfa6100d982

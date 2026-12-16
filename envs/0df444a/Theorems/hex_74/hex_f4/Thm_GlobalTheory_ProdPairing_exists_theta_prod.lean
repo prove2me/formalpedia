@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_f4.Thm_GlobalTheory_ProdPairing_exists_theta_prod
 -- name    : GlobalTheory.ProdPairing.exists_theta_prod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:25:14.437389+00:00
 -- url     : https://prove2.me/theorems/74f4b1ed-1d32-5ff2-a2aa-6bc7024e203b

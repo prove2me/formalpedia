@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_f4.Thm_GlobalTheory_PolKer_tprod_ne_zero_of_ne
 -- name    : GlobalTheory.PolKer.tprod_ne_zero_of_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:33:45.386382+00:00
 -- url     : https://prove2.me/theorems/2ef4b599-9bff-5204-8b62-96c36797ebf6

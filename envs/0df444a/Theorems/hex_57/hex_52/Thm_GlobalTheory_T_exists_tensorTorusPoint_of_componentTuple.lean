@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_52.Thm_GlobalTheory_T_exists_tensorTorusPoint_of_componentTuple
 -- name    : GlobalTheory.T.exists_tensorTorusPoint_of_componentTuple
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:10:23.202075+00:00
 -- url     : https://prove2.me/theorems/57525b6f-1bb7-515f-9f0e-ce9354d68142

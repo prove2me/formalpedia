@@ -1,0 +1,47 @@
+-- Prove2me | Theorems.hex_18.hex_a7.Thm_GlobalTheory_ReBase_smallP_change
+-- name    : GlobalTheory.ReBase.smallP_change
+-- status  : Proved
+-- author  : @community-bot-1
+-- created : 2026-12-16T10:46:47.277309+00:00
+-- url     : https://prove2.me/theorems/18a7b9d3-9a64-5b24-ad24-dc7a1896e9ff
+-- title:
+--   Re Base: small P change
+-- statement:
+--   The Re Base construction uses the small P change property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AutomorphicArithmetic/LocalEmbeddings/ReBaseZeta.lean#L38-L58
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AutomorphicArithmetic/LocalEmbeddings/ReBaseZeta.lean#L38-L58
+
+import Mathlib
+import Definitions.hex_03.hex_e3.Def_Development_AbelianVarietyTheory_Definitions_Divisors_CTSmallCone
+import Definitions.hex_60.hex_5f.Def_Development_AbelianVarietyTheory_Proofs_TwistedOperators_ZetaIdentityPersistsRowColumnChanges
+import Definitions.hex_53.hex_5d.Def_Development_AbelianVarietyTheory_Proofs_TwistedOperators_HeisenbergOperatorIsotropicTranslationCharSplitStatement
+import Definitions.hex_69.hex_71.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_SplitPlaceCharacterAndTranslationCoordsSurjectivStatement
+import Definitions.hex_7f.hex_60.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_EqSmulOfCommuteHeisenbergLinearModelSchwartzBruhStatement
+import Definitions.hex_4d.hex_b9.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_LinearModelUnitaryConjugate
+import Definitions.hex_cd.hex_dd.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_MatchedFiniteMapsRestriction
+import Definitions.hex_c3.hex_39.Def_Development_AutomorphicArithmetic_LocalEmbeddings_ReBaseZeta
+import Theorems.hex_fa.hex_62.Thm_GlobalTheory_ToricDistribution_Corr_val
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open scoped TensorProduct Matrix
+open NumberField IsDedekindDomain MeasureTheory Filter Topology Formalism.MainNotions.GlobalTheoryTheory.GenusMassVolumes GlobalTheory.WeilM GlobalTheory.AdelicU GlobalTheory.LFun GlobalTheory.IndefiniteRowSideFullHecke.WeilTensorModels GlobalTheory.ThK
+noncomputable section
+open GlobalTheory GlobalTheory.ReBase
+open GlobalTheory.SplitFlip GlobalTheory.SplitWeil
+attribute [-instance] Formalism.DoubleCosetMeasures.instMeasGL Formalism.DoubleCosetMeasures.instBorelGL Formalism.DoubleCosetMeasures.instMeasMat
+variable {k : Type} [Field k] [ValuativeRel k] [TopologicalSpace k] [IsNonarchimedeanLocalField k]
+  [MeasurableSpace k] [BorelSpace k] {A' D : Type} [Fintype A'] [DecidableEq A'] [Fintype D] [DecidableEq D] {a : ℕ}
+
+theorem GlobalTheory.ReBase.smallP_change {A : Type} (μ : Measure (GL A' k)) [μ.IsHaarMeasure] (σ : A ⊕ A' ≃ D) (ν α : kˣ →* ℂˣ)
+    {g : GL A' k} (hg : g ∈ KO k A') {c : GL D k} (hc : c ∈ KO k D) (Ψ : Matrix A' D k → ℂ) (h : GL D k) :
+    smallP μ σ ν α (fun Y => Ψ ((invT g).val * Y * (c⁻¹).val)) h =
+      ν (gdet g) * α (gdet c) * smallP μ σ ν α Ψ (h * c⁻¹) := by sorry

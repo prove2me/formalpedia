@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_b7.Thm_GlobalTheory_LKTrip_HTGroup_LocPBij_finrank_eq
 -- name    : GlobalTheory.LKTrip.HTGroup.LocPBij.finrank_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T08:56:21.26386+00:00
 -- url     : https://prove2.me/theorems/90b7fca2-d482-5358-8233-f0e369939e88

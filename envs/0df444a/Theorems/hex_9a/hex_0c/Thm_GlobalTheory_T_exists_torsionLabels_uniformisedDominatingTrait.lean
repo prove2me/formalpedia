@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_0c.Thm_GlobalTheory_T_exists_torsionLabels_uniformisedDominatingTrait
 -- name    : GlobalTheory.T.exists_torsionLabels_uniformisedDominatingTrait
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:56:05.014418+00:00
 -- url     : https://prove2.me/theorems/9a0cdf8e-e30e-50fc-a13b-80c223a160c2

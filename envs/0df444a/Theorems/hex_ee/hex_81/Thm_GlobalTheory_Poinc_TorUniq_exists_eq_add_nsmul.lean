@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_81.Thm_GlobalTheory_Poinc_TorUniq_exists_eq_add_nsmul
 -- name    : GlobalTheory.Poinc.TorUniq.exists_eq_add_nsmul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:38:26.371488+00:00
 -- url     : https://prove2.me/theorems/ee813522-19f8-54bb-8780-d171ffbe0280

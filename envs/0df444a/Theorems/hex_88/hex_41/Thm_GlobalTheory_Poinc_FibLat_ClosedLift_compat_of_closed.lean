@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_41.Thm_GlobalTheory_Poinc_FibLat_ClosedLift_compat_of_closed
 -- name    : GlobalTheory.Poinc.FibLat.ClosedLift.compat_of_closed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T09:44:36.726484+00:00
 -- url     : https://prove2.me/theorems/884165ca-5da6-5789-98c4-6b0f68299b6e

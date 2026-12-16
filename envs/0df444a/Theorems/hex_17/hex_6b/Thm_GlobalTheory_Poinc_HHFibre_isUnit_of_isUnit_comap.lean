@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_6b.Thm_GlobalTheory_Poinc_HHFibre_isUnit_of_isUnit_comap
 -- name    : GlobalTheory.Poinc.HHFibre.isUnit_of_isUnit_comap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:23:59.440403+00:00
 -- url     : https://prove2.me/theorems/176b9ea7-f4ca-5203-98de-30b42365a4aa

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_f2.Thm_GlobalTheory_PrLevel_mem_of_phi
 -- name    : GlobalTheory.PrLevel.mem_of_phi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:30:48.396426+00:00
 -- url     : https://prove2.me/theorems/2af2524f-63a8-5d39-8122-ae5967fe977e

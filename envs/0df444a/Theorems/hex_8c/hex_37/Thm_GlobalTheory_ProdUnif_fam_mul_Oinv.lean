@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_37.Thm_GlobalTheory_ProdUnif_fam_mul_Oinv
 -- name    : GlobalTheory.ProdUnif.fam_mul_Oinv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:22:55.448382+00:00
 -- url     : https://prove2.me/theorems/8c37da5b-6998-5736-af97-0d0cb8d45d26

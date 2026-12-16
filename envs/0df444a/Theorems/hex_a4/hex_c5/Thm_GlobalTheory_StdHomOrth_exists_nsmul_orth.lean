@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_c5.Thm_GlobalTheory_StdHomOrth_exists_nsmul_orth
 -- name    : GlobalTheory.StdHomOrth.exists_nsmul_orth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T15:06:43.30065+00:00
 -- url     : https://prove2.me/theorems/a4c5c1f3-1737-5df4-90cf-f44bdc5b4ac1

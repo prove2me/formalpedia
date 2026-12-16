@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_ed.Thm_UpperTheory_Gal_Int_Geo_Pl_actG_act_inv
 -- name    : UpperTheory.Gal.Int.Geo.Pl.actG_act_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T09:10:55.103743+00:00
 -- url     : https://prove2.me/theorems/70ed2a81-4dfa-517e-86a6-2cd71e83cad3

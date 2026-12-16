@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_79.Thm_GlobalTheory_Poinc_IntTerm_coef_eq_theta_value
 -- name    : GlobalTheory.Poinc.IntTerm.coef_eq_theta_value
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T09:47:07.846488+00:00
 -- url     : https://prove2.me/theorems/db79698f-888d-5a24-9c4e-d3baee09f73a

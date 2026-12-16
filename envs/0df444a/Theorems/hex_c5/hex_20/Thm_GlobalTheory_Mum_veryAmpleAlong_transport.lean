@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_20.Thm_GlobalTheory_Mum_veryAmpleAlong_transport
 -- name    : GlobalTheory.Mum.veryAmpleAlong_transport
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T08:28:39.445338+00:00
 -- url     : https://prove2.me/theorems/c52035fb-2962-5bd8-8825-7fe954e01693

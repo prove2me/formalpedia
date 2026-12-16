@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_18.Thm_GlobalTheory_Poinc_IntCube_cube_of_tRel
 -- name    : GlobalTheory.Poinc.IntCube.cube_of_tRel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:01:26.153726+00:00
 -- url     : https://prove2.me/theorems/2118975b-50d7-5032-909a-a17e66f4d874

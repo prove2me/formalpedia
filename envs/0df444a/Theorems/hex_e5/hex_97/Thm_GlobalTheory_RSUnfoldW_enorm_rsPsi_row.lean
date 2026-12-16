@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_97.Thm_GlobalTheory_RSUnfoldW_enorm_rsPsi_row
 -- name    : GlobalTheory.RSUnfoldW.enorm_rsPsi_row
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:44:21.590317+00:00
 -- url     : https://prove2.me/theorems/e597ee08-9df7-5b65-bcec-8d801d0a2940

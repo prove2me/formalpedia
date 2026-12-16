@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_b6.Thm_GlobalTheory_KappaCut_exists_kappa
 -- name    : GlobalTheory.KappaCut.exists_kappa
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T08:56:52.707229+00:00
 -- url     : https://prove2.me/theorems/cab67e8e-ce4f-5279-aa6d-dc80aeed36d6

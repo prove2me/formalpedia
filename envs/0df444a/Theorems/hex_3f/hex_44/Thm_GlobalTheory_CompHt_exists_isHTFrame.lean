@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_44.Thm_GlobalTheory_CompHt_exists_isHTFrame
 -- name    : GlobalTheory.CompHt.exists_isHTFrame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T08:56:39.438326+00:00
 -- url     : https://prove2.me/theorems/3f4493eb-cfbe-53f0-b903-f9948de7179c

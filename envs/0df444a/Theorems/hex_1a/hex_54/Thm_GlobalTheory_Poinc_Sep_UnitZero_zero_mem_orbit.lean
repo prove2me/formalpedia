@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_54.Thm_GlobalTheory_Poinc_Sep_UnitZero_zero_mem_orbit
 -- name    : GlobalTheory.Poinc.Sep.UnitZero.zero_mem_orbit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:05:53.780154+00:00
 -- url     : https://prove2.me/theorems/1a54f3d0-1900-563a-9eb0-68ee99a61b46

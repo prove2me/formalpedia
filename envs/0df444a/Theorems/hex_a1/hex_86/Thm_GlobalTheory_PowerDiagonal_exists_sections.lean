@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_86.Thm_GlobalTheory_PowerDiagonal_exists_sections
 -- name    : GlobalTheory.PowerDiagonal.exists_sections
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:18:00.280739+00:00
 -- url     : https://prove2.me/theorems/a1863956-791c-5ed7-80f8-ad6004d46c0d

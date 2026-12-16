@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_bd.Thm_GlobalTheory_ProdDim_smoothDim_tensor
 -- name    : GlobalTheory.ProdDim.smoothDim_tensor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:23:57.343125+00:00
 -- url     : https://prove2.me/theorems/73bd19dd-4029-5e16-a652-02da73936660

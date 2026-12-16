@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_20.Thm_GlobalTheory_PrLevel_shape_jac
 -- name    : GlobalTheory.PrLevel.shape_jac
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:15:39.54205+00:00
 -- url     : https://prove2.me/theorems/1720174d-29d7-5d2b-baa6-c1dabf48af1f

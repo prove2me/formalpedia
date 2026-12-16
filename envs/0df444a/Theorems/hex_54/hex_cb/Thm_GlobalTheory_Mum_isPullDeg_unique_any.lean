@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_cb.Thm_GlobalTheory_Mum_isPullDeg_unique_any
 -- name    : GlobalTheory.Mum.isPullDeg_unique_any
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:24:10.648593+00:00
 -- url     : https://prove2.me/theorems/54cb579d-b2e9-5f2f-b1bb-99c79d01cb7f

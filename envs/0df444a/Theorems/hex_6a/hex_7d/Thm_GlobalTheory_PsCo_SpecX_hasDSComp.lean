@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_7d.Thm_GlobalTheory_PsCo_SpecX_hasDSComp
 -- name    : GlobalTheory.PsCo.SpecX.hasDSComp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:31:51.934919+00:00
 -- url     : https://prove2.me/theorems/6a7d69fd-01f4-5fde-8415-784cc65b676d

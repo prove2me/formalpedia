@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_d4.Thm_GlobalTheory_PsiCompare_feq_of_expandsAt
 -- name    : GlobalTheory.PsiCompare.feq_of_expandsAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:24:39.754314+00:00
 -- url     : https://prove2.me/theorems/1dd40e36-780c-5e80-b897-3949c6a8930d

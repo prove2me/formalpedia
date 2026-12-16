@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_83.Thm_GlobalTheory_PenBridge_SuppLev_exists_mem_level_set
 -- name    : GlobalTheory.PenBridge.SuppLev.exists_mem_level_set
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T09:30:14.854062+00:00
 -- url     : https://prove2.me/theorems/50831d38-6a86-5d86-928f-2ca48df19c14

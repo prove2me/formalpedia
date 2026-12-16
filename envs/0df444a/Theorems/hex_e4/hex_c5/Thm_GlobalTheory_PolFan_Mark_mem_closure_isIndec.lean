@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_c5.Thm_GlobalTheory_PolFan_Mark_mem_closure_isIndec
 -- name    : GlobalTheory.PolFan.Mark.mem_closure_isIndec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:10:22.046597+00:00
 -- url     : https://prove2.me/theorems/e4c52db1-ab91-516c-a210-27ac8ab0cef6

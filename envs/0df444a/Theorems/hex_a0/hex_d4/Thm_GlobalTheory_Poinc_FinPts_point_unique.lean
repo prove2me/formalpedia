@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_d4.Thm_GlobalTheory_Poinc_FinPts_point_unique
 -- name    : GlobalTheory.Poinc.FinPts.point_unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T09:51:33.32087+00:00
 -- url     : https://prove2.me/theorems/a0d4a149-1c9d-5043-a86b-865b6ffff81a

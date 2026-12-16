@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_b9.Thm_GlobalTheory_Mum_TraitWit_exists_psi
 -- name    : GlobalTheory.Mum.TraitWit.exists_psi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T09:19:47.519243+00:00
 -- url     : https://prove2.me/theorems/e2b9b3bf-cc33-52d8-944e-d88e341bf388

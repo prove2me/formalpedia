@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_ec.Thm_GlobalTheory_BlockMirabolic_blockGL_mem_mirS
 -- name    : GlobalTheory.BlockMirabolic.blockGL_mem_mirS
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T09:31:40.026324+00:00
 -- url     : https://prove2.me/theorems/d4ec94f8-b204-5186-a8a9-2a9070169d54

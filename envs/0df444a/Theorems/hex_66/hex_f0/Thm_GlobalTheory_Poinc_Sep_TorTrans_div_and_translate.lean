@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_f0.Thm_GlobalTheory_Poinc_Sep_TorTrans_div_and_translate
 -- name    : GlobalTheory.Poinc.Sep.TorTrans.div_and_translate
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:31:35.263626+00:00
 -- url     : https://prove2.me/theorems/66f09d10-6537-5c2a-b61b-294b1f43656e

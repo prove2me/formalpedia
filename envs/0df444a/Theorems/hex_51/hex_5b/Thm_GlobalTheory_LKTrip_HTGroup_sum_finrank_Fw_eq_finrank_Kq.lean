@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_5b.Thm_GlobalTheory_LKTrip_HTGroup_sum_finrank_Fw_eq_finrank_Kq
 -- name    : GlobalTheory.LKTrip.HTGroup.sum_finrank_Fw_eq_finrank_Kq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T08:42:01.412777+00:00
 -- url     : https://prove2.me/theorems/515b49e1-73af-5453-aa09-2a9ee0d918f1

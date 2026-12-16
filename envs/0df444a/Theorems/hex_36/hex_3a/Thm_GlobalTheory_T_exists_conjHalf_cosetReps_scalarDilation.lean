@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_3a.Thm_GlobalTheory_T_exists_conjHalf_cosetReps_scalarDilation
 -- name    : GlobalTheory.T.exists_conjHalf_cosetReps_scalarDilation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T10:47:53.461128+00:00
 -- url     : https://prove2.me/theorems/363ac252-6c4e-508a-9c80-67e04efa5613

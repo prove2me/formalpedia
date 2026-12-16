@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_fc.Thm_GlobalTheory_ProjBlowup_exists_normal_model_ringOfIntegers
 -- name    : GlobalTheory.ProjBlowup.exists_normal_model_ringOfIntegers
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:26:10.973491+00:00
 -- url     : https://prove2.me/theorems/9bfcbe68-abce-5307-8d31-38573fe78b84

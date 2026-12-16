@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_c1.Thm_GlobalTheory_Poinc_Sep_eq_yK_zeta_pow_of_pow_eq_one
 -- name    : GlobalTheory.Poinc.Sep.eq_yK_zeta_pow_of_pow_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:23:20.580667+00:00
 -- url     : https://prove2.me/theorems/13c1bff5-316e-5a17-8d95-2060a620a759

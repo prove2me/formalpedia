@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_74.Thm_GlobalTheory_T_rayClassFieldsInCoefficientField_constructedPoint
 -- name    : GlobalTheory.T.rayClassFieldsInCoefficientField_constructedPoint
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-11T05:44:23.779821+00:00
 -- url     : https://prove2.me/theorems/ff74592c-3d2c-518a-b7fe-3e27df3023a4

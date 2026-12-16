@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_d4.Thm_GlobalTheory_RSPole_EulerPole_summable_log
 -- name    : GlobalTheory.RSPole.EulerPole.summable_log
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T03:15:52.974433+00:00
 -- url     : https://prove2.me/theorems/fbd45f29-8953-5fba-beb4-0441d4c9261e

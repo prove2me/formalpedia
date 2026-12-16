@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_44.Thm_GlobalTheory_Poinc_Spread_isOpen_good
 -- name    : GlobalTheory.Poinc.Spread.isOpen_good
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:32:18.940593+00:00
 -- url     : https://prove2.me/theorems/3744b893-28c0-5ea1-ac88-9abf6a1cb803

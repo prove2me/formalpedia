@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_0e.Thm_Formalism_MainNotions_G_CmpJ_PCmpLiftDesc_desc_span
 -- name    : Formalism.MainNotions.G.CmpJ.PCmpLiftDesc.desc_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:39:56.877481+00:00
 -- url     : https://prove2.me/theorems/830ee2ae-7709-5732-80a7-dd30db21dbe6

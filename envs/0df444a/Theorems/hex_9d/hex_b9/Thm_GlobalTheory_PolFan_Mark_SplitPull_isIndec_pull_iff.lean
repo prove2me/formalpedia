@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_b9.Thm_GlobalTheory_PolFan_Mark_SplitPull_isIndec_pull_iff
 -- name    : GlobalTheory.PolFan.Mark.SplitPull.isIndec_pull_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:09:21.529966+00:00
 -- url     : https://prove2.me/theorems/9db95bb3-73c3-54d8-992a-a1f3dd04a273

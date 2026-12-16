@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_f4.Thm_GlobalTheory_QuotModel_exists_field_of_finite
 -- name    : GlobalTheory.QuotModel.exists_field_of_finite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:38:29.307085+00:00
 -- url     : https://prove2.me/theorems/6df4f0cf-f8c8-58e1-89c6-8669439db85a

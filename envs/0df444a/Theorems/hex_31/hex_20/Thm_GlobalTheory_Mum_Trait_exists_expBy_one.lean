@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_20.Thm_GlobalTheory_Mum_Trait_exists_expBy_one
 -- name    : GlobalTheory.Mum.Trait.exists_expBy_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:39:48.076823+00:00
 -- url     : https://prove2.me/theorems/312027cb-f351-57b8-a730-b3caac3911d3

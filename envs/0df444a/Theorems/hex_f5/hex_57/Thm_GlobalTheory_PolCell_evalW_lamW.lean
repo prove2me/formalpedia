@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_57.Thm_GlobalTheory_PolCell_evalW_lamW
 -- name    : GlobalTheory.PolCell.evalW_lamW
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:07:30.544475+00:00
 -- url     : https://prove2.me/theorems/f557f7b7-06a9-5583-800c-47da198c3a7e

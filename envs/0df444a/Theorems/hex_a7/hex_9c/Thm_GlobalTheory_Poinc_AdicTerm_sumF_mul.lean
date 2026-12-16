@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_9c.Thm_GlobalTheory_Poinc_AdicTerm_sumF_mul
 -- name    : GlobalTheory.Poinc.AdicTerm.sumF_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T09:41:57.836519+00:00
 -- url     : https://prove2.me/theorems/a79c9e72-9b17-5773-a73f-9eb76eae3e10

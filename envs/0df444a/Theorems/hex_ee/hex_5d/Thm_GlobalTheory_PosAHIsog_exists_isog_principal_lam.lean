@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_5d.Thm_GlobalTheory_PosAHIsog_exists_isog_principal_lam
 -- name    : GlobalTheory.PosAHIsog.exists_isog_principal_lam
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:10:34.128294+00:00
 -- url     : https://prove2.me/theorems/ee5dca70-4cf2-5a4c-83ae-1e7b42d04320

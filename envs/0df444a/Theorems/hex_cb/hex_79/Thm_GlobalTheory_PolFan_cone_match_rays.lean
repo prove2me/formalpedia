@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_79.Thm_GlobalTheory_PolFan_cone_match_rays
 -- name    : GlobalTheory.PolFan.cone_match_rays
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:08:59.397207+00:00
 -- url     : https://prove2.me/theorems/cb79f354-36be-53e9-af8d-3b2bdce20d2e

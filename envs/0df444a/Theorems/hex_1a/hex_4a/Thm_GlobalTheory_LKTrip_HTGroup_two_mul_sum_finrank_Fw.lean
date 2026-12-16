@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_4a.Thm_GlobalTheory_LKTrip_HTGroup_two_mul_sum_finrank_Fw
 -- name    : GlobalTheory.LKTrip.HTGroup.two_mul_sum_finrank_Fw
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T08:38:42.123977+00:00
 -- url     : https://prove2.me/theorems/1a4a0c30-4680-5fe9-bfb1-0af98fc44088

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_33.Thm_GlobalTheory_PerRoot_existsUnique_coeff
 -- name    : GlobalTheory.PerRoot.existsUnique_coeff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T09:34:55.317909+00:00
 -- url     : https://prove2.me/theorems/67332734-5ae4-58bf-bf80-e3dd03f3a41b

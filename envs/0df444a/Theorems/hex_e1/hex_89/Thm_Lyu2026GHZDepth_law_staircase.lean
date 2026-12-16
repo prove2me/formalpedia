@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_89.Thm_Lyu2026GHZDepth_law_staircase
 -- name    : Lyu2026GHZDepth.law_staircase
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-13T15:00:58.956596+00:00
 -- url     : https://prove2.me/theorems/e189f41c-fa25-57f9-915e-5770bf6293fe

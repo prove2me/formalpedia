@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_18.Thm_GlobalTheory_Poinc_TorsExtend_exists_torsion_section
 -- name    : GlobalTheory.Poinc.TorsExtend.exists_torsion_section
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:04:44.848507+00:00
 -- url     : https://prove2.me/theorems/bc18d2bb-8976-5e16-bcff-53d50bae55c9

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_b7.Thm_GlobalTheory_T_cubical_structure_e8_power
 -- name    : GlobalTheory.T.cubical_structure_e8_power
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T12:06:13.883846+00:00
 -- url     : https://prove2.me/theorems/15b77b25-6983-5bb3-a00e-35db6ee2e17f

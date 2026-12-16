@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_ad.Thm_GlobalTheory_PairDarboux_gram_neg_sgn
 -- name    : GlobalTheory.PairDarboux.gram_neg_sgn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:48:01.231555+00:00
 -- url     : https://prove2.me/theorems/faad53a2-70e2-5f93-aba9-ebb3bd14f527

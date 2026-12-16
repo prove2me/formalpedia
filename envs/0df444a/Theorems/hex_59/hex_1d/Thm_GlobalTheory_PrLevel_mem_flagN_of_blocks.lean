@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_1d.Thm_GlobalTheory_PrLevel_mem_flagN_of_blocks
 -- name    : GlobalTheory.PrLevel.mem_flagN_of_blocks
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:25:00.550149+00:00
 -- url     : https://prove2.me/theorems/591df44c-14a9-513b-93b4-a33872f0c266

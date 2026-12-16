@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_f3.Thm_GlobalTheory_PointDesc_hasGen_of_comp
 -- name    : GlobalTheory.PointDesc.hasGen_of_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:01:07.848226+00:00
 -- url     : https://prove2.me/theorems/81f3cd63-e940-5560-9f01-ef9f17fe5e4b

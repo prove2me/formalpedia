@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_a4.Thm_GlobalTheory_Poinc_Sep_Spz_exists_common_residue
 -- name    : GlobalTheory.Poinc.Sep.Spz.exists_common_residue
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:28:47.373289+00:00
 -- url     : https://prove2.me/theorems/f7a47a5b-10e1-5181-b768-481b49edfcaf

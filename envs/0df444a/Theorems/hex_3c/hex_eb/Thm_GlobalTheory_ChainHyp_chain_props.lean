@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_eb.Thm_GlobalTheory_ChainHyp_chain_props
 -- name    : GlobalTheory.ChainHyp.chain_props
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T08:46:06.983783+00:00
 -- url     : https://prove2.me/theorems/3ceb27b8-fe41-5d2f-808c-6c7c7b89f115

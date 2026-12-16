@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_df.Thm_GlobalTheory_ProductIdeleModulus_exists_under_eq
 -- name    : GlobalTheory.ProductIdeleModulus.exists_under_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:22:51.116043+00:00
 -- url     : https://prove2.me/theorems/5bdf74fd-4065-5f4e-b6f4-09499997d493

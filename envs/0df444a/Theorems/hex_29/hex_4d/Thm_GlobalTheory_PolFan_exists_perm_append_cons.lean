@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_4d.Thm_GlobalTheory_PolFan_exists_perm_append_cons
 -- name    : GlobalTheory.PolFan.exists_perm_append_cons
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:15:36.122303+00:00
 -- url     : https://prove2.me/theorems/294dabec-5d48-5122-b073-5860e5ac56ed

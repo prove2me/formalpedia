@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_4a.Thm_GlobalTheory_T_integrableOn_absDet_rpow_le_one_fundamentalDomain
 -- name    : GlobalTheory.T.integrableOn_absDet_rpow_le_one_fundamentalDomain
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T03:39:01.152631+00:00
 -- url     : https://prove2.me/theorems/fe4aef1f-f296-5df1-9a66-879e43af1f1d

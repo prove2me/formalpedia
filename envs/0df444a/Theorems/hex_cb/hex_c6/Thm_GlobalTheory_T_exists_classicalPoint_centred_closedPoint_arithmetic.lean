@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_c6.Thm_GlobalTheory_T_exists_classicalPoint_centred_closedPoint_arithmetic
 -- name    : GlobalTheory.T.exists_classicalPoint_centred_closedPoint_arithmetic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:08:27.905635+00:00
 -- url     : https://prove2.me/theorems/cbc683e3-043c-5c2f-b18d-c031a5c5680e

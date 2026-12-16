@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_94.Thm_GlobalTheory_QTw_StepChar_locK_unif
 -- name    : GlobalTheory.QTw.StepChar.locK_unif
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:37:18.786563+00:00
 -- url     : https://prove2.me/theorems/e694b7f4-1c9f-5dfe-b40e-ef05620c061e

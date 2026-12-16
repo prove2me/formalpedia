@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_20.Thm_GlobalTheory_QValOuter_away_pair
 -- name    : GlobalTheory.QValOuter.away_pair
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:38:33.976325+00:00
 -- url     : https://prove2.me/theorems/7a204426-2994-540d-9243-63794c321a92

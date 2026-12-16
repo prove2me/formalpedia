@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_d2.Thm_GlobalTheory_HalfDuality_local_dual_unit
 -- name    : GlobalTheory.HalfDuality.local_dual_unit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T22:38:19.107378+00:00
 -- url     : https://prove2.me/theorems/44d2b9a9-e582-5418-9353-49cbaf5eba35

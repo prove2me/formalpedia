@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_e3.Thm_PositivityTheory_Xgp_t_c_bm_exists_immersion
 -- name    : PositivityTheory.Xgp.t_c_bm_exists_immersion
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T15:48:05.047376+00:00
 -- url     : https://prove2.me/theorems/0fe30b9d-4d41-5b18-acaf-266889bb15b1

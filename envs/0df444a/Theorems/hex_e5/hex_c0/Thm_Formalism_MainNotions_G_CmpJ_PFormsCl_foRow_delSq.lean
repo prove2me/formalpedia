@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_c0.Thm_Formalism_MainNotions_G_CmpJ_PFormsCl_foRow_delSq
 -- name    : Formalism.MainNotions.G.CmpJ.PFormsCl.foRow_delSq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T09:26:07.043096+00:00
 -- url     : https://prove2.me/theorems/e5c03830-5be5-58e8-b4aa-7bbe32ebfa25

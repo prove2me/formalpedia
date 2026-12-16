@@ -87880,14 +87880,14 @@
 {"parent": "GlobalTheory.BigOn.Exp.span_mono_subring", "child": "Formalism.FourierDecayAlt.P.LEx2.L2", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.BigOn.Exp.span_mono_subring", "child": "PI.TCS.TrE.span", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.BigOn.Exp.span_mono_subring", "child": "Formalism.MainNotions.BridgeLemma.LocGen.span", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.T.pairedFlatMap_family_continuous_invariant_integral", "child": "Development_AbelianVarietyTheory_BlockTheory_TwistedDiscreteSeries_ThetaAbsoluteSum", "via": ["statement"]}
-{"parent": "GlobalTheory.T.pairedFlatMap_family_continuous_invariant_integral", "child": "Development_AbelianVarietyTheory_Definitions_LatticeFrames_ExistsIsFundU", "via": ["statement"]}
-{"parent": "GlobalTheory.T.pairedFlatMap_family_continuous_invariant_integral", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_PairedFlatMapFamilyContinuousInvariantIntegralStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.T.pairedFlatMap_family_continuous_invariant_integral", "child": "ReciprocityTheory.L2DbarEstimates.Ck.d", "via": ["statement"]}
-{"parent": "GlobalTheory.T.pairedFlatMap_family_continuous_invariant_integral", "child": "Development_AbelianVarietyTheory_Definitions_LatticeFrames_KerBF", "via": ["statement"]}
-{"parent": "GlobalTheory.T.pairedFlatMap_family_continuous_invariant_integral", "child": "Development_AbelianVarietyTheory_BlockTheory_TwistedDiscreteSeries_TransvectionAction", "via": ["statement"]}
-{"parent": "GlobalTheory.T.pairedFlatMap_family_continuous_invariant_integral", "child": "Development_AbelianVarietyTheory_BlockTheory_TwistedDiscreteSeries_WeilDatumExistence", "via": ["statement"]}
-{"parent": "GlobalTheory.T.pairedFlatMap_family_continuous_invariant_integral", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_PairedFlatMapFamilyContinuousInvariantIntegral", "via": ["statement"]}
+{"parent": "GlobalTheory.T.pairedFlatMap_family_continuous_invariant_integral", "child": "Development_AbelianVarietyTheory_BlockTheory_TwistedDiscreteSeries_ThetaAbsoluteSum", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.pairedFlatMap_family_continuous_invariant_integral", "child": "Development_AbelianVarietyTheory_Definitions_LatticeFrames_ExistsIsFundU", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.pairedFlatMap_family_continuous_invariant_integral", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_PairedFlatMapFamilyContinuousInvariantIntegralStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.pairedFlatMap_family_continuous_invariant_integral", "child": "ReciprocityTheory.L2DbarEstimates.Ck.d", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.pairedFlatMap_family_continuous_invariant_integral", "child": "Development_AbelianVarietyTheory_Definitions_LatticeFrames_KerBF", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.pairedFlatMap_family_continuous_invariant_integral", "child": "Development_AbelianVarietyTheory_BlockTheory_TwistedDiscreteSeries_TransvectionAction", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.pairedFlatMap_family_continuous_invariant_integral", "child": "Development_AbelianVarietyTheory_BlockTheory_TwistedDiscreteSeries_WeilDatumExistence", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.pairedFlatMap_family_continuous_invariant_integral", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_PairedFlatMapFamilyContinuousInvariantIntegral", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.FormsOnAb.par", "child": "P2M_GlobalTheory_exists_baseChange_surjective_of_dense__a932f7bbd364", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.FormsOnAb.par", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_AbelianSchemeGlobalFormsPrimitiveOfFrames", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.FormsOnAb.par", "child": "P2M_UpperTheory_Reformulated_B_SelectionLemmas_laurent_T_neg_one_mul_T_one__cb89f582ff5e", "via": ["solution", "statement"]}
@@ -88125,19 +88125,19 @@
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ClosedImmersionBaseChangeKerMemMapAffine", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_Divisors__ExistsCrystalPairing_2ad229ba9dec169c", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ClosedImmersionBaseChangeKerMemMapAffine", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_SameIdIff", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ClosedImmersionBaseChangeKerMemMapAffine", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_UnitsPatch", "via": ["statement"]}
-{"parent": "GlobalTheory.Unf.Contr.contrLaw", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_WeilDatumThetaJointlyContinuousStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.Unf.Contr.contrLaw", "child": "Development_AbelianVarietyTheory_BlockTheory_TwistedDiscreteSeries_ThetaAbsoluteSum", "via": ["statement"]}
-{"parent": "GlobalTheory.Unf.Contr.contrLaw", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ContinuousMovPair", "via": ["statement"]}
-{"parent": "GlobalTheory.Unf.Contr.contrLaw", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_AdelicUnitaryTopology", "via": ["statement"]}
-{"parent": "GlobalTheory.Unf.Contr.contrLaw", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_DoubleStepEqTwoThetaColumnLifts", "via": ["statement"]}
-{"parent": "GlobalTheory.Unf.Contr.contrLaw", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_WeilDatumProductCompatibilityStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.Unf.Contr.contrLaw", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_MeasureFundamentalDomainLtTop", "via": ["statement"]}
-{"parent": "GlobalTheory.Unf.Contr.contrLaw", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_WeilRepresentationRationalTranslateSubstitutionStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.Unf.Contr.contrLaw", "child": "Development_AbelianVarietyTheory_Proofs_AdelicLatticeProofs_EqZeroOfLintegralEqZero", "via": ["statement"]}
-{"parent": "GlobalTheory.Unf.Contr.contrLaw", "child": "Development_AbelianVarietyTheory_Definitions_LatticeFrames_IsQuasiFam", "via": ["statement"]}
-{"parent": "GlobalTheory.Unf.Contr.contrLaw", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_BesselFourierJacobiContractedIsThetaFunEachVariaStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.Unf.Contr.contrLaw", "child": "Development_AbelianVarietyTheory_BlockTheory_TwistedDiscreteSeries_WeilDatumExistence", "via": ["statement"]}
-{"parent": "GlobalTheory.Unf.Contr.contrLaw", "child": "Development_AbelianVarietyTheory_BlockTheory_TwistedDiscreteSeries_TransvectionAction", "via": ["statement"]}
+{"parent": "GlobalTheory.Unf.Contr.contrLaw", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_WeilDatumThetaJointlyContinuousStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Unf.Contr.contrLaw", "child": "Development_AbelianVarietyTheory_BlockTheory_TwistedDiscreteSeries_ThetaAbsoluteSum", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Unf.Contr.contrLaw", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ContinuousMovPair", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Unf.Contr.contrLaw", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_AdelicUnitaryTopology", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Unf.Contr.contrLaw", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_DoubleStepEqTwoThetaColumnLifts", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Unf.Contr.contrLaw", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_WeilDatumProductCompatibilityStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Unf.Contr.contrLaw", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_MeasureFundamentalDomainLtTop", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Unf.Contr.contrLaw", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_WeilRepresentationRationalTranslateSubstitutionStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Unf.Contr.contrLaw", "child": "Development_AbelianVarietyTheory_Proofs_AdelicLatticeProofs_EqZeroOfLintegralEqZero", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Unf.Contr.contrLaw", "child": "Development_AbelianVarietyTheory_Definitions_LatticeFrames_IsQuasiFam", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Unf.Contr.contrLaw", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_BesselFourierJacobiContractedIsThetaFunEachVariaStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Unf.Contr.contrLaw", "child": "Development_AbelianVarietyTheory_BlockTheory_TwistedDiscreteSeries_WeilDatumExistence", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Unf.Contr.contrLaw", "child": "Development_AbelianVarietyTheory_BlockTheory_TwistedDiscreteSeries_TransvectionAction", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ProjBlowup.exists_blowup_graph", "child": "P2M_GlobalTheory_exists_baseChange_surjective_of_dense__a932f7bbd364", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ProjBlowup.exists_blowup_graph", "child": "P2M_UpperTheory_Reformulated_B_JumpSetsAlt_sign_action_map_comm__d7dbb2638972", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ProjBlowup.exists_blowup_graph", "child": "P2M_ReciprocityTheory_L2DbarEstimates_Y_grow__0127ce8a0150", "via": ["solution", "statement"]}
@@ -94661,14 +94661,14 @@
 {"parent": "GlobalTheory.Obs.PairExt.triple_point", "child": "P2M_GlobalTheory_exists_algEquiv_pi_henselianLocalRing__cbd881570b99", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Obs.PairExt.triple_point", "child": "P2M_UpperTheory_Reformulated_B_SelectionLemmas_aux1__46bcffb5dcdc", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Obs.PairExt.triple_point", "child": "P2M_UpperTheory_Reformulated_B_JumpSetsAlt_complex_normed_instance_compat__9bf716f68154", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.T.besselUnfolding_evaluationIntegrand_continuous_invariant", "child": "Formalism.L2.Host.Frame.range", "via": ["statement"]}
-{"parent": "GlobalTheory.T.besselUnfolding_evaluationIntegrand_continuous_invariant", "child": "Development_AbelianVarietyTheory_BlockTheory_TwistedDiscreteSeries_ThetaAbsoluteSum", "via": ["statement"]}
-{"parent": "GlobalTheory.T.besselUnfolding_evaluationIntegrand_continuous_invariant", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_BesselUnfoldingEvaluationIntegrandContinuousInva", "via": ["statement"]}
-{"parent": "GlobalTheory.T.besselUnfolding_evaluationIntegrand_continuous_invariant", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_BesselUnfoldingEvaluationIntegrandContinuousInvaStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.T.besselUnfolding_evaluationIntegrand_continuous_invariant", "child": "ReciprocityTheory.L2DbarEstimates.Ck.d", "via": ["statement"]}
-{"parent": "GlobalTheory.T.besselUnfolding_evaluationIntegrand_continuous_invariant", "child": "Development_AbelianVarietyTheory_Definitions_LatticeFrames_KerBF", "via": ["statement"]}
-{"parent": "GlobalTheory.T.besselUnfolding_evaluationIntegrand_continuous_invariant", "child": "Development_AbelianVarietyTheory_BlockTheory_TwistedDiscreteSeries_TransvectionAction", "via": ["statement"]}
-{"parent": "GlobalTheory.T.besselUnfolding_evaluationIntegrand_continuous_invariant", "child": "Development_AbelianVarietyTheory_BlockTheory_TwistedDiscreteSeries_WeilDatumExistence", "via": ["statement"]}
+{"parent": "GlobalTheory.T.besselUnfolding_evaluationIntegrand_continuous_invariant", "child": "Formalism.L2.Host.Frame.range", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.besselUnfolding_evaluationIntegrand_continuous_invariant", "child": "Development_AbelianVarietyTheory_BlockTheory_TwistedDiscreteSeries_ThetaAbsoluteSum", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.besselUnfolding_evaluationIntegrand_continuous_invariant", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_BesselUnfoldingEvaluationIntegrandContinuousInva", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.besselUnfolding_evaluationIntegrand_continuous_invariant", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_BesselUnfoldingEvaluationIntegrandContinuousInvaStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.besselUnfolding_evaluationIntegrand_continuous_invariant", "child": "ReciprocityTheory.L2DbarEstimates.Ck.d", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.besselUnfolding_evaluationIntegrand_continuous_invariant", "child": "Development_AbelianVarietyTheory_Definitions_LatticeFrames_KerBF", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.besselUnfolding_evaluationIntegrand_continuous_invariant", "child": "Development_AbelianVarietyTheory_BlockTheory_TwistedDiscreteSeries_TransvectionAction", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.besselUnfolding_evaluationIntegrand_continuous_invariant", "child": "Development_AbelianVarietyTheory_BlockTheory_TwistedDiscreteSeries_WeilDatumExistence", "via": ["solution", "statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_DegreeTwoObstructionClassNatural", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_Divisors__AbelianUnobstructed_55743af30dda75ff", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_DegreeTwoObstructionClassNatural", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_Divisors__BijectiveCechDeRhamComparisonDegreeOne_e66aab1df6bb4c3a", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_DegreeTwoObstructionClassNatural", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsLiftHomOfReductionSquareZeroSmooth", "via": ["statement"]}

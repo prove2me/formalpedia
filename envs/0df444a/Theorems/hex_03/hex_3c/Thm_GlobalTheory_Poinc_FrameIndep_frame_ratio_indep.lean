@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_3c.Thm_GlobalTheory_Poinc_FrameIndep_frame_ratio_indep
 -- name    : GlobalTheory.Poinc.FrameIndep.frame_ratio_indep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:13:35.401222+00:00
 -- url     : https://prove2.me/theorems/033c30aa-4cba-5fce-aa86-dfc886e1864e

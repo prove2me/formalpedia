@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_95.Thm_GlobalTheory_PolTensBimult_interchange
 -- name    : GlobalTheory.PolTensBimult.interchange
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:16:13.860581+00:00
 -- url     : https://prove2.me/theorems/08959c89-9e9d-55f3-9540-97ec59db8cb1

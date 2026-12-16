@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_80.Thm_GlobalTheory_T_local_matching_exists
 -- name    : GlobalTheory.T.local_matching_exists
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T05:54:06.717229+00:00
 -- url     : https://prove2.me/theorems/43800647-9c9c-5017-808a-38e17582e975

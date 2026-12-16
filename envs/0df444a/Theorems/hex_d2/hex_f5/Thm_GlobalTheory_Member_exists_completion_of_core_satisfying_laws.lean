@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_f5.Thm_GlobalTheory_Member_exists_completion_of_core_satisfying_laws
 -- name    : GlobalTheory.Member.exists_completion_of_core_satisfying_laws
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:51:20.826584+00:00
 -- url     : https://prove2.me/theorems/d2f590ae-0910-5f04-9080-2d9ae6090bca

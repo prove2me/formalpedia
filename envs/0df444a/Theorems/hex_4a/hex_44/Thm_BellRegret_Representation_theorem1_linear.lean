@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_44.Thm_BellRegret_Representation_theorem1_linear
 -- name    : BellRegret.Representation.theorem1_linear
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-06T01:21:14.001274+00:00
 -- url     : https://prove2.me/theorems/4a44c874-3401-4cf4-9f9b-42bfd8050745

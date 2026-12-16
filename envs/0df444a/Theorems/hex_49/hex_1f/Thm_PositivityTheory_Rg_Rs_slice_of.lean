@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_1f.Thm_PositivityTheory_Rg_Rs_slice_of
 -- name    : PositivityTheory.Rg.Rs.slice_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T21:04:46.778143+00:00
 -- url     : https://prove2.me/theorems/491f6084-07bf-5373-856b-906e812886bf

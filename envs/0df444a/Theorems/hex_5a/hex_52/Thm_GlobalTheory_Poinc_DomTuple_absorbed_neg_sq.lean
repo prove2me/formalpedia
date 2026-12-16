@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_52.Thm_GlobalTheory_Poinc_DomTuple_absorbed_neg_sq
 -- name    : GlobalTheory.Poinc.DomTuple.absorbed_neg_sq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T09:42:50.379527+00:00
 -- url     : https://prove2.me/theorems/5a52eb86-4807-51a5-af17-7fbfa22a706d

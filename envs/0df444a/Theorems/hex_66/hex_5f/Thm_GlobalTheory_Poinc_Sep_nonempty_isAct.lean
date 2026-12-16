@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_5f.Thm_GlobalTheory_Poinc_Sep_nonempty_isAct
 -- name    : GlobalTheory.Poinc.Sep.nonempty_isAct
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:03:48.695843+00:00
 -- url     : https://prove2.me/theorems/665f866b-30bf-51d7-9216-1f4fccb9f98f

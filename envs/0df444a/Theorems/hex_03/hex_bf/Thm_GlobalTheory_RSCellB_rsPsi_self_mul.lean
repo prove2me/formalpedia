@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_bf.Thm_GlobalTheory_RSCellB_rsPsi_self_mul
 -- name    : GlobalTheory.RSCellB.rsPsi_self_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:42:47.490307+00:00
 -- url     : https://prove2.me/theorems/03bf3253-ba25-54e7-a0cf-7ffd91b45e6f

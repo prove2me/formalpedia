@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_ad.Thm_GlobalTheory_RSCell_CptMod_compV_tl_eq_one
 -- name    : GlobalTheory.RSCell.CptMod.compV_tl_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:35:59.15022+00:00
 -- url     : https://prove2.me/theorems/04ad5dd8-0065-5a2a-b0a2-0d84db7dd7c8

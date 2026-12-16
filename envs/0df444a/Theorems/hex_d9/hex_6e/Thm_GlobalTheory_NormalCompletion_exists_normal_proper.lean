@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_6e.Thm_GlobalTheory_NormalCompletion_exists_normal_proper
 -- name    : GlobalTheory.NormalCompletion.exists_normal_proper
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T09:55:57.777589+00:00
 -- url     : https://prove2.me/theorems/d96ed005-9feb-52e6-9201-7d0fb8b9bcc5

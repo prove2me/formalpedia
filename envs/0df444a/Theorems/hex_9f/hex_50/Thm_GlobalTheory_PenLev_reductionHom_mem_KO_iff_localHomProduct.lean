@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_50.Thm_GlobalTheory_PenLev_reductionHom_mem_KO_iff_localHomProduct
 -- name    : GlobalTheory.PenLev.reductionHom_mem_KO_iff_localHomProduct
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T09:38:25.722589+00:00
 -- url     : https://prove2.me/theorems/9f50bcab-3824-5287-b765-6b51418a0b54

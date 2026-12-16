@@ -41955,7 +41955,7 @@
 {"parent": "SpikedWishart.LastPassage.eq_310", "child": "SpikedWishart_LastPassage_LPP", "via": ["statement"]}
 {"parent": "SpikedWishart.LastPassage.eq_310", "child": "SpikedWishart_LastPassage_Schur", "via": ["statement"]}
 {"parent": "SpikedWishart.LastPassage.eq_311", "child": "SpikedWishart_LastPassage_Schur", "via": ["statement"]}
-{"parent": "SpikedWishart.LastPassage.eq_313", "child": "SpikedWishart_LastPassage_LPP", "via": ["statement"]}
+{"parent": "SpikedWishart.LastPassage.eq_313", "child": "SpikedWishart_LastPassage_LPP", "via": ["solution", "statement"]}
 {"parent": "SpikedWishart.LastPassage.proposition_6_1", "child": "SpikedWishart_FixedDim_GUE", "via": ["solution"]}
 {"parent": "SpikedWishart.LastPassage.proposition_6_1", "child": "SpikedWishart_FixedDim_Laguerre", "via": ["solution"]}
 {"parent": "SpikedWishart.LastPassage.proposition_6_1", "child": "SpikedWishart_FixedDim_Model", "via": ["solution"]}
@@ -74744,7 +74744,7 @@
 {"parent": "TailRiskSharing.VaRConv.display15_16_partition", "child": "TailRiskSharing_VaRConv_Setting", "via": ["statement"]}
 {"parent": "TailRiskSharing.VaRConv.display7_varL_varL", "child": "TailRiskSharing_VaRConv_Setting", "via": ["statement"]}
 {"parent": "TailRiskSharing.VaRConv.display8_mixed_pairs", "child": "TailRiskSharing_VaRConv_Setting", "via": ["statement"]}
-{"parent": "TailRiskSharing.VaRConv.nfold_reduction", "child": "TailRiskSharing_VaRConv_Setting", "via": ["statement"]}
+{"parent": "TailRiskSharing.VaRConv.nfold_reduction", "child": "TailRiskSharing_VaRConv_Setting", "via": ["solution", "statement"]}
 {"parent": "TailRiskSharing.VaRConv.theorem1_var_inf_convolution", "child": "TailRiskSharing_VaRConv_Setting", "via": ["solution", "statement"]}
 {"parent": "TailRiskSharing.VaRTail.display17_distFn_cut", "child": "TailRiskSharing_VaRTail_Setting", "via": ["solution", "statement"]}
 {"parent": "TailRiskSharing.VaRTail.display18_varR_cut", "child": "TailRiskSharing_VaRTail_Setting", "via": ["solution", "statement"]}

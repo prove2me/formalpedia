@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_2f.Thm_Formalism_MainNotions_G_CmpJ_PFormsCl_foForm_self
 -- name    : Formalism.MainNotions.G.CmpJ.PFormsCl.foForm_self
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T09:15:44.51636+00:00
 -- url     : https://prove2.me/theorems/ab2fc535-2bfb-5ae7-9020-58bb8f39c776

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_c0.Thm_GlobalTheory_RSThetaRes_tendsto_mul_lowSum
 -- name    : GlobalTheory.RSThetaRes.tendsto_mul_lowSum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:45:09.432214+00:00
 -- url     : https://prove2.me/theorems/0bc07336-fa76-5698-95de-bac1a41b9c57

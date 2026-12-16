@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_ac.Thm_GlobalTheory_PolFan_Mark_Exist_inFace_iff
 -- name    : GlobalTheory.PolFan.Mark.Exist.inFace_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T05:25:14.691912+00:00
 -- url     : https://prove2.me/theorems/1eac4379-2ca1-5d3a-ad9b-4339f061a30f

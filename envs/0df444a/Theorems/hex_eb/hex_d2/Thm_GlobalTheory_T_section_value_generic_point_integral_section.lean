@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_d2.Thm_GlobalTheory_T_section_value_generic_point_integral_section
 -- name    : GlobalTheory.T.section_value_generic_point_integral_section
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:27:44.90335+00:00
 -- url     : https://prove2.me/theorems/ebd2cbbc-e29b-5327-b8e6-576c7922c7df

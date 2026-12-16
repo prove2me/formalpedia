@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_c6.Thm_GlobalTheory_Poinc_SameComb_sp_endo_eq_id
 -- name    : GlobalTheory.Poinc.SameComb.sp_endo_eq_id
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:22:41.263289+00:00
 -- url     : https://prove2.me/theorems/a3c68b03-fa02-50e0-83ff-db2e2a03a1a5

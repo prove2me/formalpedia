@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_91.Thm_GlobalTheory_PsiCompare_famMult_sq_corr
 -- name    : GlobalTheory.PsiCompare.famMult_sq_corr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:24:39.81762+00:00
 -- url     : https://prove2.me/theorems/c9917b7b-9dd1-5ddb-b3f8-3d3ea06d2c11

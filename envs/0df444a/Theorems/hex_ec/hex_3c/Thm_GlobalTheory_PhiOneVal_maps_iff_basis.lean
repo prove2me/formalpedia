@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_3c.Thm_GlobalTheory_PhiOneVal_maps_iff_basis
 -- name    : GlobalTheory.PhiOneVal.maps_iff_basis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T09:37:19.976217+00:00
 -- url     : https://prove2.me/theorems/ec3c32a9-0d80-5aaa-abda-4eaad28e43c9

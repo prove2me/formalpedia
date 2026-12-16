@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_87.Thm_GlobalTheory_RowChain_TopPer_pX_diag_jX
 -- name    : GlobalTheory.RowChain.TopPer.pX_diag_jX
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T17:57:41.160047+00:00
 -- url     : https://prove2.me/theorems/a7877466-fde2-5aa4-94db-5f37b63966a1

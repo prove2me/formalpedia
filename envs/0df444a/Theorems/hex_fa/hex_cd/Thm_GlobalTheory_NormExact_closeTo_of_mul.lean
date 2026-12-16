@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_cd.Thm_GlobalTheory_NormExact_closeTo_of_mul
 -- name    : GlobalTheory.NormExact.closeTo_of_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T09:19:32.616482+00:00
 -- url     : https://prove2.me/theorems/facd0e41-240b-56b4-b76c-f34ee7900131

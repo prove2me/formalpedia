@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_3c.Thm_GlobalTheory_PolPull_germCoc_linComb
 -- name    : GlobalTheory.PolPull.germCoc_linComb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:14:37.056066+00:00
 -- url     : https://prove2.me/theorems/c83c9093-c9cd-5ef3-bf41-7f5d27b3e66a

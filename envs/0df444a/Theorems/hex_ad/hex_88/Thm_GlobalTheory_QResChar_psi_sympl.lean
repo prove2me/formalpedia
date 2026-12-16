@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_88.Thm_GlobalTheory_QResChar_psi_sympl
 -- name    : GlobalTheory.QResChar.psi_sympl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-11T05:17:09.529581+00:00
 -- url     : https://prove2.me/theorems/ad882d9a-d263-5c8c-9c11-2a9d9af70edb

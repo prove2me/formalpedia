@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_1e.Thm_GlobalTheory_RSPoleToc_thetaZ_eq_toReal
 -- name    : GlobalTheory.RSPoleToc.thetaZ_eq_toReal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:45:15.944908+00:00
 -- url     : https://prove2.me/theorems/c61e8788-3d6f-545b-b3cf-683dbda05564

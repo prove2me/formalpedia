@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_dd.Thm_GlobalTheory_PrimePart_mt_prod
 -- name    : GlobalTheory.PrimePart.mt_prod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:30:07.278859+00:00
 -- url     : https://prove2.me/theorems/aadd1e15-4f09-5505-84bf-f4bbe0d2f90b

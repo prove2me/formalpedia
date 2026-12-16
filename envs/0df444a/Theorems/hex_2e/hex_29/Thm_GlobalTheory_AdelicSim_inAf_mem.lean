@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_29.Thm_GlobalTheory_AdelicSim_inAf_mem
 -- name    : GlobalTheory.AdelicSim.inAf_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:33:44.558302+00:00
 -- url     : https://prove2.me/theorems/2e29721f-4aa4-5a21-a4f1-d0ed252453ed

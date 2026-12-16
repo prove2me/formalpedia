@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_d9.Thm_GlobalTheory_PrincipalHartogs_mem_stalkId_of_forall_ringKrullDim_le_one
 -- name    : GlobalTheory.PrincipalHartogs.mem_stalkId_of_forall_ringKrullDim_le_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:23:19.014607+00:00
 -- url     : https://prove2.me/theorems/3ad97c44-5af1-5e14-ae6e-bde48b4064f5

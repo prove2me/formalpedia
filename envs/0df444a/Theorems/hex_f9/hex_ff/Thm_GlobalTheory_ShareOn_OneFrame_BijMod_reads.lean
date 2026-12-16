@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_ff.Thm_GlobalTheory_ShareOn_OneFrame_BijMod_reads
 -- name    : GlobalTheory.ShareOn.OneFrame.BijMod.reads
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-11T05:41:16.648675+00:00
 -- url     : https://prove2.me/theorems/f9ff5c63-d4f5-599b-9741-1abfa8f2a35a

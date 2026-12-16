@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_62.Thm_GlobalTheory_LocM_At_finrank_eigBar
 -- name    : GlobalTheory.LocM.At.finrank_eigBar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:50:39.161758+00:00
 -- url     : https://prove2.me/theorems/aa62c9e1-6af6-5731-95a4-3c77a9b33230

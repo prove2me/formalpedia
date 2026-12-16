@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_82.Thm_GlobalTheory_Poinc_Tors_AnyField_prodConv_field
 -- name    : GlobalTheory.Poinc.Tors.AnyField.prodConv_field
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:25:32.258266+00:00
 -- url     : https://prove2.me/theorems/368226ac-a732-5115-9a5e-1725526bf7ff

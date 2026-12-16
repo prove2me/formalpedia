@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_28.Thm_GlobalTheory_GeoTie_supLattice_fg
 -- name    : GlobalTheory.GeoTie.supLattice_fg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:32:27.22177+00:00
 -- url     : https://prove2.me/theorems/1b282680-2692-5a7e-a366-288f4be94591

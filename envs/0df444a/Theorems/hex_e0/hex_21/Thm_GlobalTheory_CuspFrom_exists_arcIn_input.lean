@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_21.Thm_GlobalTheory_CuspFrom_exists_arcIn_input
 -- name    : GlobalTheory.CuspFrom.exists_arcIn_input
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T17:41:43.343556+00:00
 -- url     : https://prove2.me/theorems/e021fea3-eea1-5252-9014-eaee96db0ec8

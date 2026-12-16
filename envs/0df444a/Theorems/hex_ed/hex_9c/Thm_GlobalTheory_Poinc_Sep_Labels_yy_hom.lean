@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_9c.Thm_GlobalTheory_Poinc_Sep_Labels_yy_hom
 -- name    : GlobalTheory.Poinc.Sep.Labels.yy_hom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T09:16:32.200708+00:00
 -- url     : https://prove2.me/theorems/ed9c6cd0-3592-5be0-8059-83fd2e1c1371

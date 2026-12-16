@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_cb.Thm_GlobalTheory_PolClass_lbIso_blowPol
 -- name    : GlobalTheory.PolClass.lbIso_blowPol
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:06:22.400951+00:00
 -- url     : https://prove2.me/theorems/29cbb666-d835-5796-8f36-376add48fae0

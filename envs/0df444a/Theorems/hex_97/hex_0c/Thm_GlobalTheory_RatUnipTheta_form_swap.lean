@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_0c.Thm_GlobalTheory_RatUnipTheta_form_swap
 -- name    : GlobalTheory.RatUnipTheta.form_swap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:44:14.711484+00:00
 -- url     : https://prove2.me/theorems/970ccd23-7367-5add-8dbd-5cde89d22687

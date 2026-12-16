@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_8f.Thm_GlobalTheory_Poinc_Tors_AnyField_exists_sumI_smul
 -- name    : GlobalTheory.Poinc.Tors.AnyField.exists_sumI_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:06:06.863988+00:00
 -- url     : https://prove2.me/theorems/d98f6fdb-9293-5e48-846a-e985bb88a226

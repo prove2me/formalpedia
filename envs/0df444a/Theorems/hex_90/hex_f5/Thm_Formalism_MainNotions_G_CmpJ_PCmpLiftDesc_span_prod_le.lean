@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_f5.Thm_Formalism_MainNotions_G_CmpJ_PCmpLiftDesc_span_prod_le
 -- name    : Formalism.MainNotions.G.CmpJ.PCmpLiftDesc.span_prod_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:40:08.513908+00:00
 -- url     : https://prove2.me/theorems/90f5aee8-4881-5000-aa48-20cb5d60475d

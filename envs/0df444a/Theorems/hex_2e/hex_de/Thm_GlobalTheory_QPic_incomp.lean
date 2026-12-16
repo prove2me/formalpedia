@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_de.Thm_GlobalTheory_QPic_incomp
 -- name    : GlobalTheory.QPic.incomp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:35:47.938232+00:00
 -- url     : https://prove2.me/theorems/2ede21e3-d6e5-5ed9-9509-5d6e36cdef5e

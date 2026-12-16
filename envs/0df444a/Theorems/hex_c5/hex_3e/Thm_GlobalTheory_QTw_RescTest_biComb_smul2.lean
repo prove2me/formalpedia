@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_3e.Thm_GlobalTheory_QTw_RescTest_biComb_smul2
 -- name    : GlobalTheory.QTw.RescTest.biComb_smul2
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:42:00.42598+00:00
 -- url     : https://prove2.me/theorems/c53e357f-7b72-5445-94bc-b4409558715d

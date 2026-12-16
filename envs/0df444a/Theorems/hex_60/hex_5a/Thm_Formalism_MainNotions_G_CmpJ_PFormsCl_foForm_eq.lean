@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_5a.Thm_Formalism_MainNotions_G_CmpJ_PFormsCl_foForm_eq
 -- name    : Formalism.MainNotions.G.CmpJ.PFormsCl.foForm_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T09:11:56.894694+00:00
 -- url     : https://prove2.me/theorems/605a7afb-64b7-5674-83d1-3fd7f9e73517

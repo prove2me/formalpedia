@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_61.Thm_GlobalTheory_T_exists_rigidification_matchingFrames_torsionFrames
 -- name    : GlobalTheory.T.exists_rigidification_matchingFrames_torsionFrames
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:15:01.047312+00:00
 -- url     : https://prove2.me/theorems/34613f75-0604-55a5-bfdd-167e7a7a41bd

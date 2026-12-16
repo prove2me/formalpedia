@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_69.Thm_GlobalTheory_UnifFamily_exists_unf_family
 -- name    : GlobalTheory.UnifFamily.exists_unf_family
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T22:56:36.588661+00:00
 -- url     : https://prove2.me/theorems/f3693f95-1012-5e9d-92e0-93bd55f4f11d

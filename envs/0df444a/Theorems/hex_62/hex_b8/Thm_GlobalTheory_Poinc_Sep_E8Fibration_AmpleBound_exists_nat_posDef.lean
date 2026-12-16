@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_b8.Thm_GlobalTheory_Poinc_Sep_E8Fibration_AmpleBound_exists_nat_posDef
 -- name    : GlobalTheory.Poinc.Sep.E8Fibration.AmpleBound.exists_nat_posDef
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:34:13.481132+00:00
 -- url     : https://prove2.me/theorems/62b8a6fa-c92b-55d6-85e2-22b3437e867b

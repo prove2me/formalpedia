@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_a1.Thm_GlobalTheory_ShFam_BdArc_tendsto_cusp
 -- name    : GlobalTheory.ShFam.BdArc.tendsto_cusp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T21:15:27.348772+00:00
 -- url     : https://prove2.me/theorems/b5a149bd-6a9d-59d5-b0c2-b0f839b043ff

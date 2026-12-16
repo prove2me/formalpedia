@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_76.Thm_GlobalTheory_PartialFourierFin_pf_zero
 -- name    : GlobalTheory.PartialFourierFin.pf_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T17:34:04.32426+00:00
 -- url     : https://prove2.me/theorems/9a768449-dcab-5f40-899a-a43c89c9aa6a

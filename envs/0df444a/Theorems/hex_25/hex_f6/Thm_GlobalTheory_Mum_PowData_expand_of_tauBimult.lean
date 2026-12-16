@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_f6.Thm_GlobalTheory_Mum_PowData_expand_of_tauBimult
 -- name    : GlobalTheory.Mum.PowData.expand_of_tauBimult
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:17:18.413978+00:00
 -- url     : https://prove2.me/theorems/25f6e39e-fc46-550e-b0bc-08c7d24e90e2

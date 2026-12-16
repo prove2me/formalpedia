@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_c0.Thm_GlobalTheory_PowerDiagonal_exists_diagonal
 -- name    : GlobalTheory.PowerDiagonal.exists_diagonal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:16:38.91669+00:00
 -- url     : https://prove2.me/theorems/b3c0d098-55d6-5133-9aad-98a69e296727

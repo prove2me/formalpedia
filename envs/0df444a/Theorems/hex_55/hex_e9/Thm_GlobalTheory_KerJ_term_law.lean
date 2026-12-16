@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_e9.Thm_GlobalTheory_KerJ_term_law
 -- name    : GlobalTheory.KerJ.term_law
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T22:50:13.233208+00:00
 -- url     : https://prove2.me/theorems/55e932bc-dd62-5bf5-b327-247906698069

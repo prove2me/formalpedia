@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_d4.Thm_GlobalTheory_Poinc_DomTuple_absorbed_zero
 -- name    : GlobalTheory.Poinc.DomTuple.absorbed_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T17:34:17.449548+00:00
 -- url     : https://prove2.me/theorems/2cd48e47-2bee-54d9-9e2f-1190604bc33d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_b3.Thm_GlobalTheory_Poinc_Sep_PowModel_prod_of_isLimit
 -- name    : GlobalTheory.Poinc.Sep.PowModel.prod_of_isLimit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:24:25.163057+00:00
 -- url     : https://prove2.me/theorems/2fb325d3-dcc1-5113-8662-a73653aa2a52

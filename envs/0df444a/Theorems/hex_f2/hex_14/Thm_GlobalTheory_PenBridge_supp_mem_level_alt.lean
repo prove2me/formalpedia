@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_14.Thm_GlobalTheory_PenBridge_supp_mem_level_alt
 -- name    : GlobalTheory.PenBridge.supp_mem_level_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T09:40:10.616456+00:00
 -- url     : https://prove2.me/theorems/f2148473-e8b3-55ba-94ed-56358c2f33b5

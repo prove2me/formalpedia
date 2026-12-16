@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_f2.Thm_GlobalTheory_Reg_modelAt_and_nonempty_global_model
 -- name    : GlobalTheory.Reg.modelAt_and_nonempty_global_model
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T20:57:45.690937+00:00
 -- url     : https://prove2.me/theorems/9ff24b5f-7e6b-5597-9800-e2e3004e999a

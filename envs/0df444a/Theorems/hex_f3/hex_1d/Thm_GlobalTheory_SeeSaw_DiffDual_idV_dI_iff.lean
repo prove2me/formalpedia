@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_1d.Thm_GlobalTheory_SeeSaw_DiffDual_idV_dI_iff
 -- name    : GlobalTheory.SeeSaw.DiffDual.idV_dI_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T16:29:00.035411+00:00
 -- url     : https://prove2.me/theorems/f31d6460-3e68-5c87-9aa0-1b3287674dd2

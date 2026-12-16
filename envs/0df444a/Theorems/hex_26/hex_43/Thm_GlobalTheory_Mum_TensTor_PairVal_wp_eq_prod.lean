@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_43.Thm_GlobalTheory_Mum_TensTor_PairVal_wp_eq_prod
 -- name    : GlobalTheory.Mum.TensTor.PairVal.wp_eq_prod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:33:38.737091+00:00
 -- url     : https://prove2.me/theorems/26437d66-438f-5380-aa85-2e2ddb1a87a6

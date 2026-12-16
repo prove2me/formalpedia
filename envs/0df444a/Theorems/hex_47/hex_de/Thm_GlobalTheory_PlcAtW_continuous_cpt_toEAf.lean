@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_de.Thm_GlobalTheory_PlcAtW_continuous_cpt_toEAf
 -- name    : GlobalTheory.PlcAtW.continuous_cpt_toEAf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T09:41:39.33807+00:00
 -- url     : https://prove2.me/theorems/47dec7dd-79fe-55d1-b097-33f89c79ae7a

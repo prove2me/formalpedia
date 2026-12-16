@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_15.Thm_GlobalTheory_ScaleSelfDual_keeps_iff_rel
 -- name    : GlobalTheory.ScaleSelfDual.keeps_iff_rel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T21:48:02.372181+00:00
 -- url     : https://prove2.me/theorems/7b15a845-c102-568d-8bea-11fd2cd04ef5

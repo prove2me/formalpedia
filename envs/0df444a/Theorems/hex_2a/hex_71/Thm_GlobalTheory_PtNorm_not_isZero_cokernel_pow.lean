@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_71.Thm_GlobalTheory_PtNorm_not_isZero_cokernel_pow
 -- name    : GlobalTheory.PtNorm.not_isZero_cokernel_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:27:06.580137+00:00
 -- url     : https://prove2.me/theorems/2a711457-a625-5719-96b7-5f68fd6617b4

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_da.Thm_GlobalTheory_PrLevel_blocks_of_phi
 -- name    : GlobalTheory.PrLevel.blocks_of_phi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:16:31.801063+00:00
 -- url     : https://prove2.me/theorems/e7da0fea-af66-55bf-979f-f8fee9081f14

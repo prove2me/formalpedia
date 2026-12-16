@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_06.Thm_GlobalTheory_Poinc_symm_bilin_eq_zero_of_lifts
 -- name    : GlobalTheory.Poinc.symm_bilin_eq_zero_of_lifts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:06:12.602328+00:00
 -- url     : https://prove2.me/theorems/79066484-1113-5bf2-b9c2-5b27a74615cc

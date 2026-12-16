@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_aa.Thm_GlobalTheory_PDForm_PullTwo_pairFirstOpenTwoForms_exterior_derivative
 -- name    : GlobalTheory.PDForm.PullTwo.pairFirstOpenTwoForms_exterior_derivative
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T09:33:43.588667+00:00
 -- url     : https://prove2.me/theorems/c6aaa0e7-1c7f-5c04-8058-8f3d55f9e700

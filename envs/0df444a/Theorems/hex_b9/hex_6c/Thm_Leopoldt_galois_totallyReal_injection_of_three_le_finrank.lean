@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_6c.Thm_Leopoldt_galois_totallyReal_injection_of_three_le_finrank
 -- name    : Leopoldt.galois_totallyReal_injection_of_three_le_finrank
--- status  : Open
+-- status  : Proved
 -- author  : @xuanji
 -- created : 2026-09-27T02:17:40.104164+00:00
 -- url     : https://prove2.me/theorems/b96cd1bf-d41d-4fbb-9fa8-b93ee548dca8

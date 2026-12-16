@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_bf.Thm_GlobalTheory_Poinc_Sep_BaseTerms_pts_match
 -- name    : GlobalTheory.Poinc.Sep.BaseTerms.pts_match
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T09:56:51.533589+00:00
 -- url     : https://prove2.me/theorems/adbf9b49-6d7c-5ca2-bb09-b19766ca1249

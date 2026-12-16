@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_09.Thm_GlobalTheory_GeoTie_exists_smul_mem_locBall
 -- name    : GlobalTheory.GeoTie.exists_smul_mem_locBall
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T04:07:42.661171+00:00
 -- url     : https://prove2.me/theorems/3e09d7a5-9c92-5f21-ba4a-515956482243

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_d5.Thm_GlobalTheory_PlaneCoordAt_levi_mid
 -- name    : GlobalTheory.PlaneCoordAt.levi_mid
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T09:41:17.664484+00:00
 -- url     : https://prove2.me/theorems/47d579c8-cf91-586d-a690-9ebd6f21cb9c

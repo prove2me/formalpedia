@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_26.Thm_GlobalTheory_T_rootOfUnity_fractionField_member_eq_zeta_pow
 -- name    : GlobalTheory.T.rootOfUnity_fractionField_member_eq_zeta_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-14T05:59:43.113339+00:00
 -- url     : https://prove2.me/theorems/412622a4-1b7b-5c63-a990-16f24a9b3f7f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_a8.Thm_Formalism_MainNotions_G_CmpJ_PFormsCl_foForm_adFun
 -- name    : Formalism.MainNotions.G.CmpJ.PFormsCl.foForm_adFun
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T09:15:41.372482+00:00
 -- url     : https://prove2.me/theorems/69a8d857-ac21-57ba-bc09-715f45cd11af

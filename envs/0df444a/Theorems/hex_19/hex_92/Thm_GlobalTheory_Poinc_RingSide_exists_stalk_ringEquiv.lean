@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_92.Thm_GlobalTheory_Poinc_RingSide_exists_stalk_ringEquiv
 -- name    : GlobalTheory.Poinc.RingSide.exists_stalk_ringEquiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T03:14:59.98624+00:00
 -- url     : https://prove2.me/theorems/19924e77-5456-51b4-b91d-91ad992ec325

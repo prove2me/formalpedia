@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_9e.Thm_GlobalTheory_ReBase_linW_change
 -- name    : GlobalTheory.ReBase.linW_change
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:45:03.219775+00:00
 -- url     : https://prove2.me/theorems/099ec64c-8278-5a9c-a670-45bef2548f95

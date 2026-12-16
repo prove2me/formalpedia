@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_28.Thm_GlobalTheory_QTw_LocFn_tame_congr
 -- name    : GlobalTheory.QTw.LocFn.tame_congr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:37:44.527964+00:00
 -- url     : https://prove2.me/theorems/0028cbe1-6b5a-520f-9970-7780d0d2d0d6

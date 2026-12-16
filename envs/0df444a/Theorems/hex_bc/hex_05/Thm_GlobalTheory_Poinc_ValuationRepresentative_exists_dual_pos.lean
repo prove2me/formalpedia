@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_05.Thm_GlobalTheory_Poinc_ValuationRepresentative_exists_dual_pos
 -- name    : GlobalTheory.Poinc.ValuationRepresentative.exists_dual_pos
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:34:30.182519+00:00
 -- url     : https://prove2.me/theorems/bc05a143-c574-59fb-8d46-be95c7ca745b

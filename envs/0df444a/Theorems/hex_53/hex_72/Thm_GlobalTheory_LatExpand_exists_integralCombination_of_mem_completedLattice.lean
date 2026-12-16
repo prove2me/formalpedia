@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_72.Thm_GlobalTheory_LatExpand_exists_integralCombination_of_mem_completedLattice
 -- name    : GlobalTheory.LatExpand.exists_integralCombination_of_mem_completedLattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T17:10:27.222998+00:00
 -- url     : https://prove2.me/theorems/5372f589-1745-5cb6-a698-5fb1b65a9b4c

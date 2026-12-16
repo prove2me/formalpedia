@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_0c.Thm_GlobalTheory_Poinc_dvd_of_forall_mem_span_sup_pow
 -- name    : GlobalTheory.Poinc.dvd_of_forall_mem_span_sup_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:03:52.469308+00:00
 -- url     : https://prove2.me/theorems/1a0cc649-52b0-5788-9032-7c45279eba27

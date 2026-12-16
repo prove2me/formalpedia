@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_a2.Thm_GlobalTheory_FinPl_LatCong_latO_congr
 -- name    : GlobalTheory.FinPl.LatCong.latO_congr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T15:26:50.250186+00:00
 -- url     : https://prove2.me/theorems/c1a24bda-8138-53cc-b939-4aed7203e352

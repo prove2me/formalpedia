@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_db.Thm_GlobalTheory_OActFinEtNorm_finite_etale_act_of_norm
 -- name    : GlobalTheory.OActFinEtNorm.finite_etale_act_of_norm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T09:31:34.805666+00:00
 -- url     : https://prove2.me/theorems/d4dbedaf-47ff-57af-ae3b-fc55bf217bab

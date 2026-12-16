@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_8c.Thm_GlobalTheory_PrimitiveNonSym_exists_point_translate_of_ample
 -- name    : GlobalTheory.PrimitiveNonSym.exists_point_translate_of_ample
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:23:53.477987+00:00
 -- url     : https://prove2.me/theorems/5e8c9d29-3abf-5562-9b1a-41ce1209547e

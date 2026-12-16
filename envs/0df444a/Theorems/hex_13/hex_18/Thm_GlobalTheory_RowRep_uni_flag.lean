@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_18.Thm_GlobalTheory_RowRep_uni_flag
 -- name    : GlobalTheory.RowRep.uni_flag
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T09:00:00.638025+00:00
 -- url     : https://prove2.me/theorems/131881be-218c-5471-8d70-60f601b7b5d5

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_b3.Thm_GlobalTheory_Poinc_Sep_E8Fibration_PrimPic_bil_right
 -- name    : GlobalTheory.Poinc.Sep.E8Fibration.PrimPic.bil_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:04:57.80727+00:00
 -- url     : https://prove2.me/theorems/b9b32eb0-1684-5950-ab82-0523b344d472

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_4d.Thm_GlobalTheory_PolCell_evalW_zsmul_left
 -- name    : GlobalTheory.PolCell.evalW_zsmul_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:06:04.462702+00:00
 -- url     : https://prove2.me/theorems/6c4d5d96-b8ba-59ef-85e7-6000fed95e7c

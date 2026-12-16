@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_15.Thm_Formalism_L2_KerInert_AdmLoc2_admissible_entries_of_kernel_law
 -- name    : Formalism.L2.KerInert.AdmLoc2.admissible_entries_of_kernel_law
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T08:06:36.417338+00:00
 -- url     : https://prove2.me/theorems/2515c89c-479a-560d-8ffa-62fff4332a16

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_11.Thm_GlobalTheory_PenLoc_phi_stab_iff
 -- name    : GlobalTheory.PenLoc.phi_stab_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T09:36:17.544478+00:00
 -- url     : https://prove2.me/theorems/4511da93-f972-5b86-9761-62adc468b155

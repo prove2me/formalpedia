@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_ce.Thm_GlobalTheory_Poinc_isE8_apply_zero_zero_pos
 -- name    : GlobalTheory.Poinc.isE8_apply_zero_zero_pos
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:03:43.058703+00:00
 -- url     : https://prove2.me/theorems/1bced03d-34f3-59bf-8115-fc1b59021561

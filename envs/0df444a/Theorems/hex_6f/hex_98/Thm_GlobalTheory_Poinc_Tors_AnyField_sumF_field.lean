@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_98.Thm_GlobalTheory_Poinc_Tors_AnyField_sumF_field
 -- name    : GlobalTheory.Poinc.Tors.AnyField.sumF_field
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:31:20.652515+00:00
 -- url     : https://prove2.me/theorems/6f9832cf-5cde-5b93-83d6-2a06763dbfe0

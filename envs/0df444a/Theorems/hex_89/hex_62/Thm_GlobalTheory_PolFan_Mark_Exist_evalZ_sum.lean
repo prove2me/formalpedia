@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_62.Thm_GlobalTheory_PolFan_Mark_Exist_evalZ_sum
 -- name    : GlobalTheory.PolFan.Mark.Exist.evalZ_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:13:57.702488+00:00
 -- url     : https://prove2.me/theorems/89628c51-2f5b-5a83-972e-80d80adc28e8

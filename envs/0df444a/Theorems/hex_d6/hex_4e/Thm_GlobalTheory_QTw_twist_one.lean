@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_4e.Thm_GlobalTheory_QTw_twist_one
 -- name    : GlobalTheory.QTw.twist_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:38:24.047489+00:00
 -- url     : https://prove2.me/theorems/d64e87b9-b6f7-5d19-9329-a33e22814aa3

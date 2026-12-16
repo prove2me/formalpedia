@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for Leopoldt.leopoldt_totallyReal
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @shivm
 -- created : 2026-09-09T20:09:52.867586+00:00
 -- url     : https://prove2.me/submissions/50254e15-85f6-4416-b6d5-56f6230ad458
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Theorems.hex_10.hex_f4.Thm_Leopoldt_leopoldt_totallyReal_galois
 import Theorems.hex_e4.hex_8e.Thm_Leopoldt_defect_pos_of_defect_pos

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_32.Thm_GlobalTheory_PrLevel_tilt_cols
 -- name    : GlobalTheory.PrLevel.tilt_cols
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:28:24.176982+00:00
 -- url     : https://prove2.me/theorems/9c32a560-21e5-52e4-a4e8-7c1425a09100

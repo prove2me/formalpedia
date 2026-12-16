@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_7f.Thm_Formalism_MainNotions_G_CmpJ_PFormsCl_blockRowSubstitution_tensor
 -- name    : Formalism.MainNotions.G.CmpJ.PFormsCl.blockRowSubstitution_tensor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T09:28:50.807482+00:00
 -- url     : https://prove2.me/theorems/4a7f5b56-28a1-5edf-a7f3-fbafc6572ae9

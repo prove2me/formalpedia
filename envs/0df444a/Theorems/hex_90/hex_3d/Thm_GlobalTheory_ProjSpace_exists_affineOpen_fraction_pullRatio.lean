@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_3d.Thm_GlobalTheory_ProjSpace_exists_affineOpen_fraction_pullRatio
 -- name    : GlobalTheory.ProjSpace.exists_affineOpen_fraction_pullRatio
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:24:41.32279+00:00
 -- url     : https://prove2.me/theorems/903d50ae-cd19-51e5-ae62-1598976944ff

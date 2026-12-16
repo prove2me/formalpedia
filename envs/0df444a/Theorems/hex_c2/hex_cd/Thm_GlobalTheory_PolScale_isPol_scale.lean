@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_cd.Thm_GlobalTheory_PolScale_isPol_scale
 -- name    : GlobalTheory.PolScale.isPol_scale
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:32:48.574902+00:00
 -- url     : https://prove2.me/theorems/c2cdb4db-1b39-5093-ae15-f148dfcb2b71

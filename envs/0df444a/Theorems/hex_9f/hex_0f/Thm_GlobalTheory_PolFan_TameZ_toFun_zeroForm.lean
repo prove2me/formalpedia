@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_0f.Thm_GlobalTheory_PolFan_TameZ_toFun_zeroForm
 -- name    : GlobalTheory.PolFan.TameZ.toFun_zeroForm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:14:48.026462+00:00
 -- url     : https://prove2.me/theorems/9f0fd155-b5f4-50fa-9cff-9ab593f0de1e

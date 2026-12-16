@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_28.Thm_Formalism_MainNotions_G_CmpJ_PInvLe_vsp_desc
 -- name    : Formalism.MainNotions.G.CmpJ.PInvLe.vsp_desc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T08:50:20.765796+00:00
 -- url     : https://prove2.me/theorems/7d284155-99a8-5c77-a3fa-a96c20a38593

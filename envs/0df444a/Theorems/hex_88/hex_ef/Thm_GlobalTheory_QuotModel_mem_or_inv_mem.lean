@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_ef.Thm_GlobalTheory_QuotModel_mem_or_inv_mem
 -- name    : GlobalTheory.QuotModel.mem_or_inv_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:40:47.88493+00:00
 -- url     : https://prove2.me/theorems/88ef8cd8-96d5-5bef-8874-c02ba18d8591

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_17.Thm_GlobalTheory_QVal_quotient_integral_of_subsingleton
 -- name    : GlobalTheory.QVal.quotient_integral_of_subsingleton
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:41:58.701697+00:00
 -- url     : https://prove2.me/theorems/aa17e03d-13ee-5ec7-b293-3d6ec3551ba0

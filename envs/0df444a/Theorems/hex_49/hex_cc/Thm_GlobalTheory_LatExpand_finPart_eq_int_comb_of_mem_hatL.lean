@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_cc.Thm_GlobalTheory_LatExpand_finPart_eq_int_comb_of_mem_hatL
 -- name    : GlobalTheory.LatExpand.finPart_eq_int_comb_of_mem_hatL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T17:03:26.455904+00:00
 -- url     : https://prove2.me/theorems/49cc8be2-b6d0-5e16-8351-41a5fb162487

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_b7.Thm_GlobalTheory_GeoTie_locBall_basis_exists
 -- name    : GlobalTheory.GeoTie.locBall_basis_exists
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T04:33:04.410109+00:00
 -- url     : https://prove2.me/theorems/b9b7b3f2-720d-582a-9689-3a7e6809d652

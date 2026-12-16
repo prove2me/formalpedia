@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_10.Thm_GlobalTheory_BigNZ_LocalPlaceUnderMembership_under_locPl_mem
 -- name    : GlobalTheory.BigNZ.LocalPlaceUnderMembership.under_locPl_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:11:11.339542+00:00
 -- url     : https://prove2.me/theorems/e7106d1d-b07a-5197-b907-42521cc25f18

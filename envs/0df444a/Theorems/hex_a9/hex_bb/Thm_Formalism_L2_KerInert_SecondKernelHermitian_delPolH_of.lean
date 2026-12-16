@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_bb.Thm_Formalism_L2_KerInert_SecondKernelHermitian_delPolH_of
 -- name    : Formalism.L2.KerInert.SecondKernelHermitian.delPolH_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:46:19.93314+00:00
 -- url     : https://prove2.me/theorems/a9bbb5f5-f1fd-5f6a-8e2a-48ac536c5aad

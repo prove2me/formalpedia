@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_c8.Thm_GlobalTheory_QuadTend_kappa_add
 -- name    : GlobalTheory.QuadTend.kappa_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:39:24.947137+00:00
 -- url     : https://prove2.me/theorems/29c828c1-0080-5965-be9d-8c1d8e2bc359

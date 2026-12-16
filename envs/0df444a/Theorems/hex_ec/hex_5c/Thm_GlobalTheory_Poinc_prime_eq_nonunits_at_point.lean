@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_5c.Thm_GlobalTheory_Poinc_prime_eq_nonunits_at_point
 -- name    : GlobalTheory.Poinc.prime_eq_nonunits_at_point
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:03:30.461001+00:00
 -- url     : https://prove2.me/theorems/ec5c1047-7db5-5b02-842c-35cfbf01cfd1

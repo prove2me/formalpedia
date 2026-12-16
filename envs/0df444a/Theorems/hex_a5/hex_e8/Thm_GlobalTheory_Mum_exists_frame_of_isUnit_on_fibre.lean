@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_e8.Thm_GlobalTheory_Mum_exists_frame_of_isUnit_on_fibre
 -- name    : GlobalTheory.Mum.exists_frame_of_isUnit_on_fibre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T09:27:39.79111+00:00
 -- url     : https://prove2.me/theorems/a5e82ac9-3f5c-58fb-8f92-428d75000c7f

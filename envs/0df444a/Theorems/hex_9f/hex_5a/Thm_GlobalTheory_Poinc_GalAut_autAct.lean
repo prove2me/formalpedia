@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_5a.Thm_GlobalTheory_Poinc_GalAut_autAct
 -- name    : GlobalTheory.Poinc.GalAut.autAct
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T17:53:55.668314+00:00
 -- url     : https://prove2.me/theorems/9f5a4dba-4a1c-5afe-8b59-60f881b79d80

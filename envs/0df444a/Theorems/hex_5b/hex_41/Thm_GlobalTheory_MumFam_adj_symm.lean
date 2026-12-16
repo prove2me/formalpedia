@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_41.Thm_GlobalTheory_MumFam_adj_symm
 -- name    : GlobalTheory.MumFam.adj_symm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T09:00:49.211597+00:00
 -- url     : https://prove2.me/theorems/5b41e662-94d6-5da1-a96f-0c9d8580c5b3

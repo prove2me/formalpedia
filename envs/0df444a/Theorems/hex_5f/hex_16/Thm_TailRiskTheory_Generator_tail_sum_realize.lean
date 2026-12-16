@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_16.Thm_TailRiskTheory_Generator_tail_sum_realize
 -- name    : TailRiskTheory.Generator.tail_sum_realize
--- status  : Open
+-- status  : Disproved
 -- author  : @opfromthestart
 -- created : 2026-12-13T04:34:59.72112+00:00
 -- url     : https://prove2.me/theorems/5f1609db-ab25-5f3e-a129-634a4a63e2d3

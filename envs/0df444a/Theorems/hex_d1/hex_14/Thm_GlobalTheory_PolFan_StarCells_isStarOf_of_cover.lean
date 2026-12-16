@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_14.Thm_GlobalTheory_PolFan_StarCells_isStarOf_of_cover
 -- name    : GlobalTheory.PolFan.StarCells.isStarOf_of_cover
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:07:35.26306+00:00
 -- url     : https://prove2.me/theorems/d11432f0-f453-55e7-a974-610b87222799

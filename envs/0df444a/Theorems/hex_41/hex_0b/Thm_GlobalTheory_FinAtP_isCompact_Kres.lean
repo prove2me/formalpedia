@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_0b.Thm_GlobalTheory_FinAtP_isCompact_Kres
 -- name    : GlobalTheory.FinAtP.isCompact_Kres
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T08:46:03.700988+00:00
 -- url     : https://prove2.me/theorems/410b2630-11d1-5738-bf72-37650a6fb17e

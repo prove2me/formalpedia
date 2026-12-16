@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_fa.Thm_GlobalTheory_T_row_good_weight_dictionary
 -- name    : GlobalTheory.T.row_good_weight_dictionary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T16:33:38.687479+00:00
 -- url     : https://prove2.me/theorems/93fa990c-d27a-5ef0-9c02-7b8cdbe03f1a

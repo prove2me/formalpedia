@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_82.Thm_GlobalTheory_PrLevel_diag_mul
 -- name    : GlobalTheory.PrLevel.diag_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:25:23.932577+00:00
 -- url     : https://prove2.me/theorems/a5828ea1-3ef4-5ece-b4d5-fc364eae0e07

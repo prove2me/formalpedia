@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_a1.Thm_PositivityTheory_SiegelWeilFormula_Kdil_gIdil_full_k
 -- name    : PositivityTheory.SiegelWeilFormula.Kdil.gIdil_full_k
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:59:31.497462+00:00
 -- url     : https://prove2.me/theorems/baa1faf7-2010-5c4d-88ba-d7443ed42fe4

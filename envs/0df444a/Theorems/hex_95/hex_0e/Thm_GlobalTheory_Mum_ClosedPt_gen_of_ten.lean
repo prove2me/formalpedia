@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_0e.Thm_GlobalTheory_Mum_ClosedPt_gen_of_ten
 -- name    : GlobalTheory.Mum.ClosedPt.gen_of_ten
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:30:30.237358+00:00
 -- url     : https://prove2.me/theorems/950e046d-6b37-55df-968b-3205fa03f61f

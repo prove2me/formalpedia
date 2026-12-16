@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_f5.Thm_GlobalTheory_T_finite_minimiser_systems_smooth_cone
 -- name    : GlobalTheory.T.finite_minimiser_systems_smooth_cone
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:47:45.170904+00:00
 -- url     : https://prove2.me/theorems/9df59a3f-a87d-5b8a-b4ec-d5427a208c87

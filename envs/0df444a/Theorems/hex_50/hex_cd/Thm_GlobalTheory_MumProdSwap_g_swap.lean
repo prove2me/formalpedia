@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_cd.Thm_GlobalTheory_MumProdSwap_g_swap
 -- name    : GlobalTheory.MumProdSwap.g_swap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T09:02:25.616186+00:00
 -- url     : https://prove2.me/theorems/50cda3f1-9cc8-5caa-9d45-98e1a9d45ef5

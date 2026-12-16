@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_71.Thm_GlobalTheory_EtaleReducedEq_reducedEq_pullback_etale
 -- name    : GlobalTheory.EtaleReducedEq.reducedEq_pullback_etale
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T17:02:52.136114+00:00
 -- url     : https://prove2.me/theorems/567156ba-eeba-5d2c-9e10-e7792970fcdc

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_e3.Thm_GlobalTheory_PointDesc_hasGen_pull_pull
 -- name    : GlobalTheory.PointDesc.hasGen_pull_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:06:05.670961+00:00
 -- url     : https://prove2.me/theorems/01e359ed-b446-5f97-87e9-472d72b80563

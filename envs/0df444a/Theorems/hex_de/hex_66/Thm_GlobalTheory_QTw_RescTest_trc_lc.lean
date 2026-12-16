@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_66.Thm_GlobalTheory_QTw_RescTest_trc_lc
 -- name    : GlobalTheory.QTw.RescTest.trc_lc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:43:19.916022+00:00
 -- url     : https://prove2.me/theorems/de66100d-1bc8-54b9-bad8-56314f7f0fa7

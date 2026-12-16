@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_35.Thm_GlobalTheory_PowSecNonzero_exists_pw_sec_nonzero
 -- name    : GlobalTheory.PowSecNonzero.exists_pw_sec_nonzero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:17:01.249015+00:00
 -- url     : https://prove2.me/theorems/c4354345-acb2-5ebf-9c6e-41796d845e3d

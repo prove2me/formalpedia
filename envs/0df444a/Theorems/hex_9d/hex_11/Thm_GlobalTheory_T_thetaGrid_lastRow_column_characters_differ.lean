@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_11.Thm_GlobalTheory_T_thetaGrid_lastRow_column_characters_differ
 -- name    : GlobalTheory.T.thetaGrid_lastRow_column_characters_differ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:36:05.834042+00:00
 -- url     : https://prove2.me/theorems/9d1196b4-7fa4-58d3-92b5-f236f3d3b47d

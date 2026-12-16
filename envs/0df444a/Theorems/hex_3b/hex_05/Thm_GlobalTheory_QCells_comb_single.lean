@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_05.Thm_GlobalTheory_QCells_comb_single
 -- name    : GlobalTheory.QCells.comb_single
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:29:44.256405+00:00
 -- url     : https://prove2.me/theorems/3b05576b-5c91-5cf7-8956-15120bbb7342

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_f9.Thm_GlobalTheory_T_isMonHom_rescaled_realisation_same_genericFibre
 -- name    : GlobalTheory.T.isMonHom_rescaled_realisation_same_genericFibre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:38:15.665309+00:00
 -- url     : https://prove2.me/theorems/43f9500f-8028-5eac-9c9f-1fcc93a2b0b2

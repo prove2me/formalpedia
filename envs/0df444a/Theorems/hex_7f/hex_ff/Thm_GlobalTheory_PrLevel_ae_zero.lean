@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_ff.Thm_GlobalTheory_PrLevel_ae_zero
 -- name    : GlobalTheory.PrLevel.ae_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:28:02.489615+00:00
 -- url     : https://prove2.me/theorems/7fff2453-b18c-5bc5-93a4-85d48edf2c87

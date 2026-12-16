@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_19.Thm_GlobalTheory_PtExt_exists_dat_chi_eq
 -- name    : GlobalTheory.PtExt.exists_dat_chi_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:42:36.962586+00:00
 -- url     : https://prove2.me/theorems/7319b984-8dab-5931-9fb2-5eb119cdc86d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_7e.Thm_GlobalTheory_QuadTend_dickson_fin
 -- name    : GlobalTheory.QuadTend.dickson_fin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:37:04.954189+00:00
 -- url     : https://prove2.me/theorems/bf7e8f8c-3608-50e3-854c-6054f1ae42e6

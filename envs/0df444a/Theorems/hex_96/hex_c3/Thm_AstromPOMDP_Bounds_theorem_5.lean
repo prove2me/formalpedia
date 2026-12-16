@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_c3.Thm_AstromPOMDP_Bounds_theorem_5
 -- name    : AstromPOMDP.Bounds.theorem_5
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-05T10:17:13.696822+00:00
 -- url     : https://prove2.me/theorems/96c33511-0507-4e10-b394-35d876b93f16

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_c5.Thm_GlobalTheory_NormSum_VacInt_PartFin_part_finset
 -- name    : GlobalTheory.NormSum.VacInt.PartFin.part_finset
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T09:31:28.346541+00:00
 -- url     : https://prove2.me/theorems/2cc5a9ee-4321-535b-9144-c8da552277f8

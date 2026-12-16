@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_c8.Thm_GlobalTheory_MumCmp_Transl_exists_iso_translate
 -- name    : GlobalTheory.MumCmp.Transl.exists_iso_translate
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T08:52:51.162256+00:00
 -- url     : https://prove2.me/theorems/6cc89f97-ccc3-504a-8e56-5eefeaf5f519

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_b8.Thm_GlobalTheory_QCells_conv_support
 -- name    : GlobalTheory.QCells.conv_support
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:29:48.612554+00:00
 -- url     : https://prove2.me/theorems/3ab8a1e7-41cf-57c9-ad1b-b247bfa303d7

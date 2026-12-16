@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_3f.Thm_GlobalTheory_T_integral_combination_terms_rational_point_frame
 -- name    : GlobalTheory.T.integral_combination_terms_rational_point_frame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:27:19.782663+00:00
 -- url     : https://prove2.me/theorems/363f4690-a59c-55d0-8ed3-6aba0473fdac

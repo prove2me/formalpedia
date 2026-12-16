@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_ee.Thm_GlobalTheory_PolArcSpec_exists_generic_map
 -- name    : GlobalTheory.PolArcSpec.exists_generic_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:07:20.712179+00:00
 -- url     : https://prove2.me/theorems/33eecd60-3193-5e28-bbc1-f996d55b1356

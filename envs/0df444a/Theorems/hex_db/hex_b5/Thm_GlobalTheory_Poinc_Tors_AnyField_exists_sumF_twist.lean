@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_b5.Thm_GlobalTheory_Poinc_Tors_AnyField_exists_sumF_twist
 -- name    : GlobalTheory.Poinc.Tors.AnyField.exists_sumF_twist
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T09:56:47.112108+00:00
 -- url     : https://prove2.me/theorems/dbb54d63-b101-554b-a83b-5d35e3def2b9

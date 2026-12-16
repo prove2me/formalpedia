@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_23.Thm_GlobalTheory_RSnm_detAbs_blockGL
 -- name    : GlobalTheory.RSnm.detAbs_blockGL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:44:56.12951+00:00
 -- url     : https://prove2.me/theorems/04230850-bade-504b-aa58-eaf7b4e389a4

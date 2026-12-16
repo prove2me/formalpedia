@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_8c.Thm_GlobalTheory_PlaceRingCurve_exists_curve
 -- name    : GlobalTheory.PlaceRingCurve.exists_curve
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T09:50:32.395484+00:00
 -- url     : https://prove2.me/theorems/098c3b29-6450-5c3e-89db-891f5c08dc76

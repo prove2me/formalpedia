@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_e6.Thm_Formalism_MainNotions_G_ChF_finClasses_of
 -- name    : Formalism.MainNotions.G.ChF.finClasses_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:08:58.639074+00:00
 -- url     : https://prove2.me/theorems/cde62f7a-5850-5acd-946c-231482a03aa2

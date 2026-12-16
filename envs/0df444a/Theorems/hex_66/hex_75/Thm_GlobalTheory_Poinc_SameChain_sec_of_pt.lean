@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_75.Thm_GlobalTheory_Poinc_SameChain_sec_of_pt
 -- name    : GlobalTheory.Poinc.SameChain.sec_of_pt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:40:21.797731+00:00
 -- url     : https://prove2.me/theorems/6675a279-4470-5d8d-8f08-fbaf30ced269

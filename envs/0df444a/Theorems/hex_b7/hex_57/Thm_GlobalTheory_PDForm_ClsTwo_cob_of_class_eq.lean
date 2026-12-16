@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_57.Thm_GlobalTheory_PDForm_ClsTwo_cob_of_class_eq
 -- name    : GlobalTheory.PDForm.ClsTwo.cob_of_class_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T09:37:15.612636+00:00
 -- url     : https://prove2.me/theorems/b7575e9a-8c92-5d2d-aa1b-6cca19f80ff4

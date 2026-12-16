@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_ec.Thm_GlobalTheory_PsiDoubleCoord_val_cub
 -- name    : GlobalTheory.PsiDoubleCoord.val_cub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:24:39.817589+00:00
 -- url     : https://prove2.me/theorems/47ecde3f-87bc-51d1-8bc8-c7eccdf00c28

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_d9.Thm_UpperTheory_Gal_Int_Geo_Pl_pr_eq
 -- name    : UpperTheory.Gal.Int.Geo.Pl.pr_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T09:06:06.585053+00:00
 -- url     : https://prove2.me/theorems/fcd9f191-f8c9-5fc2-a80e-01ed93cf126b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_e6.Thm_GlobalTheory_QuotModel_exists_field_of_isFinite
 -- name    : GlobalTheory.QuotModel.exists_field_of_isFinite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:37:53.14425+00:00
 -- url     : https://prove2.me/theorems/b3e64b07-4072-52fb-9854-2ce28a8dd50a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_50.Thm_GlobalTheory_T_kodaira_spencer_iso_flag_tangent
 -- name    : GlobalTheory.T.kodaira_spencer_iso_flag_tangent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T05:13:55.045492+00:00
 -- url     : https://prove2.me/theorems/b050acce-898e-5b6d-bdca-7fcfdf5e39d1

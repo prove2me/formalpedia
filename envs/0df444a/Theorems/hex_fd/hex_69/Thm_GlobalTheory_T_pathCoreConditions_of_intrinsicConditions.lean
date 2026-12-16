@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_69.Thm_GlobalTheory_T_pathCoreConditions_of_intrinsicConditions
 -- name    : GlobalTheory.T.pathCoreConditions_of_intrinsicConditions
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T05:14:30.22286+00:00
 -- url     : https://prove2.me/theorems/fd69771d-3d32-5085-93a2-0bd0cf6190e4

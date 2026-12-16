@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_1e.Thm_GlobalTheory_RatUnipTheta_exists_decomp
 -- name    : GlobalTheory.RatUnipTheta.exists_decomp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:44:21.024981+00:00
 -- url     : https://prove2.me/theorems/301e48be-83cd-5273-b65e-c05dc20d8dcb

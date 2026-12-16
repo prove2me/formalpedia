@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_3c.Thm_GlobalTheory_ChiGrid_Places_idV_mul_modul
 -- name    : GlobalTheory.ChiGrid.Places.idV_mul_modul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:41:18.308754+00:00
 -- url     : https://prove2.me/theorems/8e3c9e0c-2350-57ae-b730-66e7eb2281ea

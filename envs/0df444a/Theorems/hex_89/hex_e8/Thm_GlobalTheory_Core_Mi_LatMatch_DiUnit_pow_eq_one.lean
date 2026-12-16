@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_e8.Thm_GlobalTheory_Core_Mi_LatMatch_DiUnit_pow_eq_one
 -- name    : GlobalTheory.Core.Mi.LatMatch.DiUnit.pow_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-11T06:22:29.129807+00:00
 -- url     : https://prove2.me/theorems/89e84966-2de2-5627-b232-a0f0c9512f0e

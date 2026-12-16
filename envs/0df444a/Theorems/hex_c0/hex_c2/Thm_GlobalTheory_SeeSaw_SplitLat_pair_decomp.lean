@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_c2.Thm_GlobalTheory_SeeSaw_SplitLat_pair_decomp
 -- name    : GlobalTheory.SeeSaw.SplitLat.pair_decomp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T21:11:16.282805+00:00
 -- url     : https://prove2.me/theorems/c0c216c5-8050-523f-a340-b4359eb6ea83

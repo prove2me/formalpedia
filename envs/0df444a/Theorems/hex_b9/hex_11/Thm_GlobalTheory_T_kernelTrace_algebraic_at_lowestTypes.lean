@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_11.Thm_GlobalTheory_T_kernelTrace_algebraic_at_lowestTypes
 -- name    : GlobalTheory.T.kernelTrace_algebraic_at_lowestTypes
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T13:19:11.665706+00:00
 -- url     : https://prove2.me/theorems/b9113311-9e26-5c86-a79b-4e87be93cb6c

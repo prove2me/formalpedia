@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_7c.Thm_GlobalTheory_PlaneCoordAt_levi_mulVec_last_basis
 -- name    : GlobalTheory.PlaneCoordAt.levi_mulVec_last_basis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T09:41:53.541323+00:00
 -- url     : https://prove2.me/theorems/187cadb5-3c05-5c5f-98ae-da259cdacd16

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_49.Thm_GlobalTheory_T_offIdempotent_mem_ideal_two_integers
 -- name    : GlobalTheory.T.offIdempotent_mem_ideal_two_integers
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-11T05:36:42.156496+00:00
 -- url     : https://prove2.me/theorems/6a494d46-4d29-5bb7-89e8-3b06cb400f1e

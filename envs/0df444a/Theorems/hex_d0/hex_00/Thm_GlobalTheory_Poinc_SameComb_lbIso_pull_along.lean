@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_00.Thm_GlobalTheory_Poinc_SameComb_lbIso_pull_along
 -- name    : GlobalTheory.Poinc.SameComb.lbIso_pull_along
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T09:57:00.530592+00:00
 -- url     : https://prove2.me/theorems/d000964c-72d4-563f-8527-6107e3b9f18d

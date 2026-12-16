@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_1f.Thm_GlobalTheory_QTw_RescTest_qfin_resc
 -- name    : GlobalTheory.QTw.RescTest.qfin_resc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:37:22.504162+00:00
 -- url     : https://prove2.me/theorems/a01f75b1-fe6d-582b-96b0-bb8f9e9bd68d

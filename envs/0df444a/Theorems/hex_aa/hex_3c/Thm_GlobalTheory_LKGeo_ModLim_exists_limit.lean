@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_3c.Thm_GlobalTheory_LKGeo_ModLim_exists_limit
 -- name    : GlobalTheory.LKGeo.ModLim.exists_limit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T08:40:48.599061+00:00
 -- url     : https://prove2.me/theorems/aa3cae79-576b-51fd-9459-60f3934bccf9

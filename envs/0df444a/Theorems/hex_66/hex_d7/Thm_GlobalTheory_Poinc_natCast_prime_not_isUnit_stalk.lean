@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_d7.Thm_GlobalTheory_Poinc_natCast_prime_not_isUnit_stalk
 -- name    : GlobalTheory.Poinc.natCast_prime_not_isUnit_stalk
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:05:35.638207+00:00
 -- url     : https://prove2.me/theorems/66d73db3-f997-5e15-a5dc-da0649676f8a

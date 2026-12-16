@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_55.Thm_GlobalTheory_QuadTend_mem_closure_of_gen
 -- name    : GlobalTheory.QuadTend.mem_closure_of_gen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:38:40.371745+00:00
 -- url     : https://prove2.me/theorems/3355f36c-ce5a-5457-9016-b042a680efd2

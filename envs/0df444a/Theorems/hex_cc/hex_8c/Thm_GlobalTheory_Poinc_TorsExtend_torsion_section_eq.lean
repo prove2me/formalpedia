@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_8c.Thm_GlobalTheory_Poinc_TorsExtend_torsion_section_eq
 -- name    : GlobalTheory.Poinc.TorsExtend.torsion_section_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:04:44.327606+00:00
 -- url     : https://prove2.me/theorems/cc8c2eb1-7d4d-5679-b32b-8602f2d2abc8

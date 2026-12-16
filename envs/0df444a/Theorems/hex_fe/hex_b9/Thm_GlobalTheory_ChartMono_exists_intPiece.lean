@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_b9.Thm_GlobalTheory_ChartMono_exists_intPiece
 -- name    : GlobalTheory.ChartMono.exists_intPiece
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T11:10:13.27548+00:00
 -- url     : https://prove2.me/theorems/feb91ece-1190-5050-a892-59bdd7650015

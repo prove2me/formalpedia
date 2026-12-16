@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_df.Thm_GlobalTheory_PolFan_CoverSuper_add_mem_psdCone
 -- name    : GlobalTheory.PolFan.CoverSuper.add_mem_psdCone
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:08:16.763265+00:00
 -- url     : https://prove2.me/theorems/f4dfa2ca-7af9-54f9-abab-3a78fb7372c7

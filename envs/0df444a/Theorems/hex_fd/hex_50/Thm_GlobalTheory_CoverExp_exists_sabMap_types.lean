@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_50.Thm_GlobalTheory_CoverExp_exists_sabMap_types
 -- name    : GlobalTheory.CoverExp.exists_sabMap_types
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:29:42.886275+00:00
 -- url     : https://prove2.me/theorems/fd5094f0-1e9a-5ae5-9f37-f8314caf80e7

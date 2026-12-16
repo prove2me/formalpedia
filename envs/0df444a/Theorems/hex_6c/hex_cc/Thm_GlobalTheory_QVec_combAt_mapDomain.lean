@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_cc.Thm_GlobalTheory_QVec_combAt_mapDomain
 -- name    : GlobalTheory.QVec.combAt_mapDomain
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:37:46.420749+00:00
 -- url     : https://prove2.me/theorems/6ccc0050-94c2-550d-81af-9c91c0fcff33

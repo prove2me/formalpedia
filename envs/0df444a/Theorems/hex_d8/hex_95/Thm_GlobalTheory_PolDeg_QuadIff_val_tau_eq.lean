@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_95.Thm_GlobalTheory_PolDeg_QuadIff_val_tau_eq
 -- name    : GlobalTheory.PolDeg.QuadIff.val_tau_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:09:58.660271+00:00
 -- url     : https://prove2.me/theorems/d8959c7b-7c6d-59a6-9b5d-6ad68e7a662f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_9e.Thm_GlobalTheory_Unf_FB_TFlatFam_main
 -- name    : GlobalTheory.Unf.FB.TFlatFam.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T08:20:47.324405+00:00
 -- url     : https://prove2.me/theorems/a59ec9b5-943b-5552-b051-7c90deb98a8d

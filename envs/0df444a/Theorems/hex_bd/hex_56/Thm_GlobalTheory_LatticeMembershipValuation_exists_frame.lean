@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_56.Thm_GlobalTheory_LatticeMembershipValuation_exists_frame
 -- name    : GlobalTheory.LatticeMembershipValuation.exists_frame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T17:06:41.835923+00:00
 -- url     : https://prove2.me/theorems/bd5676f3-8e66-5e1d-8f39-dc37507e91e3

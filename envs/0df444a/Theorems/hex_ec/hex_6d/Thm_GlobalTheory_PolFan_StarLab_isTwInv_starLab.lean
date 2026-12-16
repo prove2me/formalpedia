@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_6d.Thm_GlobalTheory_PolFan_StarLab_isTwInv_starLab
 -- name    : GlobalTheory.PolFan.StarLab.isTwInv_starLab
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:08:58.683734+00:00
 -- url     : https://prove2.me/theorems/ec6dbc13-351e-55c2-8f5a-f8f1596ab4d9

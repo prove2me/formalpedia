@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_57.Thm_GlobalTheory_Poinc_Sep_E8Fibration_PrimPic_mat_sum
 -- name    : GlobalTheory.Poinc.Sep.E8Fibration.PrimPic.mat_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:01:55.099918+00:00
 -- url     : https://prove2.me/theorems/ea572a9d-a4fc-573f-8a95-e5a4d37be324

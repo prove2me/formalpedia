@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for Leopoldt.galois_totallyReal_injection_of_three_le_finrank
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @xuanji
 -- created : 2026-09-27T20:23:25.690026+00:00
 -- url     : https://prove2.me/submissions/4229bf50-7587-4b6c-b7e1-b58b5233aa7f
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Theorems.hex_2f.hex_62.Thm_Leopoldt_galois_totallyReal_injection_of_not_exponent_two
 import Theorems.hex_a8.hex_1a.Thm_Leopoldt_leopoldt_totallyReal_multiquadratic

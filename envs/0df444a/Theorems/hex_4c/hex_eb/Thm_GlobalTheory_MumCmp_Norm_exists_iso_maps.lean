@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_eb.Thm_GlobalTheory_MumCmp_Norm_exists_iso_maps
 -- name    : GlobalTheory.MumCmp.Norm.exists_iso_maps
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T08:28:03.629038+00:00
 -- url     : https://prove2.me/theorems/4cebb753-53e6-512f-a75f-48ae1736c2c1

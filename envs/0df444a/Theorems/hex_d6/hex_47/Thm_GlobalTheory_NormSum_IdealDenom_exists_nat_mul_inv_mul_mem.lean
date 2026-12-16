@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_47.Thm_GlobalTheory_NormSum_IdealDenom_exists_nat_mul_inv_mul_mem
 -- name    : GlobalTheory.NormSum.IdealDenom.exists_nat_mul_inv_mul_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T09:18:56.811713+00:00
 -- url     : https://prove2.me/theorems/d647b731-69be-5d34-989f-ea845802d0d8

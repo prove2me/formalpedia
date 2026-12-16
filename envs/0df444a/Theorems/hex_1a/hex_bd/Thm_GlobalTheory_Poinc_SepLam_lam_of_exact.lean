@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_bd.Thm_GlobalTheory_Poinc_SepLam_lam_of_exact
 -- name    : GlobalTheory.Poinc.SepLam.lam_of_exact
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:24:52.737498+00:00
 -- url     : https://prove2.me/theorems/1abdad97-094d-59ed-8adf-29f9afce9719

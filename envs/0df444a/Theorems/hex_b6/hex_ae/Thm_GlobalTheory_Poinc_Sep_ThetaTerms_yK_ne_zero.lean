@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_ae.Thm_GlobalTheory_Poinc_Sep_ThetaTerms_yK_ne_zero
 -- name    : GlobalTheory.Poinc.Sep.ThetaTerms.yK_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:25:08.101184+00:00
 -- url     : https://prove2.me/theorems/b6ae2abf-8b5a-5e78-83d0-56ac55f0505e

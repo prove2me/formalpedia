@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_29.Thm_GlobalTheory_T_cechLineBundle_pull_trivial_of_pointwiseGenerator
 -- name    : GlobalTheory.T.cechLineBundle_pull_trivial_of_pointwiseGenerator
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T21:56:13.982334+00:00
 -- url     : https://prove2.me/theorems/132978a6-fec9-51d5-8a04-b5e575ad8dee

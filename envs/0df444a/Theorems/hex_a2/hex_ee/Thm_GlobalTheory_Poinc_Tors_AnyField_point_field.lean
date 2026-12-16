@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_ee.Thm_GlobalTheory_Poinc_Tors_AnyField_point_field
 -- name    : GlobalTheory.Poinc.Tors.AnyField.point_field
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:28:11.415704+00:00
 -- url     : https://prove2.me/theorems/a2ee2702-134c-51b2-a2e1-b3ec77153dc4

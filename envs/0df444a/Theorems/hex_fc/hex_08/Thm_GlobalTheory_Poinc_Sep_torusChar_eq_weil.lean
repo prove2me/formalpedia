@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_08.Thm_GlobalTheory_Poinc_Sep_torusChar_eq_weil
 -- name    : GlobalTheory.Poinc.Sep.torusChar_eq_weil
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T09:59:18.705526+00:00
 -- url     : https://prove2.me/theorems/fc08df2e-073b-5934-9d37-9cf87e8af855

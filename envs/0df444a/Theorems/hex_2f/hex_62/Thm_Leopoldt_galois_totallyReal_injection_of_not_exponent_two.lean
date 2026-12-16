@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_62.Thm_Leopoldt_galois_totallyReal_injection_of_not_exponent_two
 -- name    : Leopoldt.galois_totallyReal_injection_of_not_exponent_two
--- status  : Open
+-- status  : Proved
 -- author  : @xuanji
 -- created : 2026-09-27T20:23:13.667392+00:00
 -- url     : https://prove2.me/theorems/2f6264a6-6b6a-4cc6-9567-899387e26d6d

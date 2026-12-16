@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_6f.Thm_GlobalTheory_QResChar_not_mem_conj
 -- name    : GlobalTheory.QResChar.not_mem_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:39:57.898998+00:00
 -- url     : https://prove2.me/theorems/bd6f11cc-035c-5d46-9fd8-eb05ea385275

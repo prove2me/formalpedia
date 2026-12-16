@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_67.Thm_GlobalTheory_PrimePart_cut_mul_cut
 -- name    : GlobalTheory.PrimePart.cut_mul_cut
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:24:00.590407+00:00
 -- url     : https://prove2.me/theorems/8b6701d6-2939-58ee-b875-489db843346a

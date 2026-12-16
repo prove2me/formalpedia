@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_cf.Thm_GlobalTheory_QValOuter_trc_mul
 -- name    : GlobalTheory.QValOuter.trc_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:36:47.118613+00:00
 -- url     : https://prove2.me/theorems/36cfc2c3-50b3-545d-ad50-4d47596c1ccd

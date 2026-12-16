@@ -38423,13 +38423,13 @@
 {"parent": "Richstein2001.segmented_sieve_interval_witness_chunk_2_part_3_upper_blocks", "child": "GoldbachSieve", "via": ["statement"]}
 {"parent": "Richstein2001.segmented_sieve_interval_witness_chunk_2_part_4", "child": "GoldbachSieve", "via": ["statement"]}
 {"parent": "RiddledBasins_Uncertainty", "child": "RiddledBasins_Dynamics", "via": ["statement"]}
-{"parent": "RideHailingAV.PureHV.assumption_2_positive_demand", "child": "RideHailingAV_PureHV_IsLooseMarket", "via": ["statement"]}
-{"parent": "RideHailingAV.PureHV.assumption_2_positive_demand", "child": "RideHailingAV_PureHV_Market", "via": ["statement"]}
-{"parent": "RideHailingAV.PureHV.b11_existence_uniqueness_under_33", "child": "RideHailingAV_PureHV_IsMaxStableHVEquilibrium", "via": ["statement"]}
-{"parent": "RideHailingAV.PureHV.b11_existence_uniqueness_under_33", "child": "RideHailingAV_PureHV_Market", "via": ["statement"]}
-{"parent": "RideHailingAV.PureHV.b11_gap_strictAntiOn", "child": "RideHailingAV_PureHV_Market", "via": ["statement"]}
-{"parent": "RideHailingAV.PureHV.b11_gap_strictAntiOn", "child": "RideHailingAV_PureHV_laborCost", "via": ["statement"]}
-{"parent": "RideHailingAV.PureHV.b11_gap_strictAntiOn", "child": "RideHailingAV_PureHV_revenue", "via": ["statement"]}
+{"parent": "RideHailingAV.PureHV.assumption_2_positive_demand", "child": "RideHailingAV_PureHV_IsLooseMarket", "via": ["solution", "statement"]}
+{"parent": "RideHailingAV.PureHV.assumption_2_positive_demand", "child": "RideHailingAV_PureHV_Market", "via": ["solution", "statement"]}
+{"parent": "RideHailingAV.PureHV.b11_existence_uniqueness_under_33", "child": "RideHailingAV_PureHV_IsMaxStableHVEquilibrium", "via": ["solution", "statement"]}
+{"parent": "RideHailingAV.PureHV.b11_existence_uniqueness_under_33", "child": "RideHailingAV_PureHV_Market", "via": ["solution", "statement"]}
+{"parent": "RideHailingAV.PureHV.b11_gap_strictAntiOn", "child": "RideHailingAV_PureHV_Market", "via": ["solution", "statement"]}
+{"parent": "RideHailingAV.PureHV.b11_gap_strictAntiOn", "child": "RideHailingAV_PureHV_laborCost", "via": ["solution", "statement"]}
+{"parent": "RideHailingAV.PureHV.b11_gap_strictAntiOn", "child": "RideHailingAV_PureHV_revenue", "via": ["solution", "statement"]}
 {"parent": "RideHailingAV.PureHV.eq_14_price_util_wage", "child": "RideHailingAV_PureHV_Market", "via": ["solution", "statement"]}
 {"parent": "RideHailingAV.PureHV.eq_14_price_util_wage", "child": "RideHailingAV_PureHV_laborCost", "via": ["solution", "statement"]}
 {"parent": "RideHailingAV.PureHV.eq_14_price_util_wage", "child": "RideHailingAV_PureHV_revenue", "via": ["solution", "statement"]}
@@ -38437,14 +38437,14 @@
 {"parent": "RideHailingAV.PureHV.eq_39_revenue_exceeds_cost", "child": "RideHailingAV_PureHV_Market", "via": ["solution", "statement"]}
 {"parent": "RideHailingAV.PureHV.eq_39_revenue_exceeds_cost", "child": "RideHailingAV_PureHV_laborCost", "via": ["solution", "statement"]}
 {"parent": "RideHailingAV.PureHV.eq_39_revenue_exceeds_cost", "child": "RideHailingAV_PureHV_revenue", "via": ["solution", "statement"]}
-{"parent": "RideHailingAV.PureHV.eq_42_util_formula", "child": "RideHailingAV_PureHV_Market", "via": ["statement"]}
-{"parent": "RideHailingAV.PureHV.eq_42_util_formula", "child": "RideHailingAV_PureHV_aTilde", "via": ["statement"]}
-{"parent": "RideHailingAV.PureHV.eq_42_util_formula", "child": "RideHailingAV_PureHV_util", "via": ["statement"]}
-{"parent": "RideHailingAV.PureHV.lemma_1_min_supply_closed_form", "child": "RideHailingAV_PureHV_Market", "via": ["statement"]}
-{"parent": "RideHailingAV.PureHV.lemma_1_min_supply_closed_form", "child": "RideHailingAV_PureHV_aTilde", "via": ["statement"]}
-{"parent": "RideHailingAV.PureHV.lemma_1_min_supply_closed_form", "child": "RideHailingAV_PureHV_minSupply", "via": ["statement"]}
-{"parent": "RideHailingAV.PureHV.lemma_1_min_supply_inverse", "child": "RideHailingAV_PureHV_Market", "via": ["statement"]}
-{"parent": "RideHailingAV.PureHV.lemma_1_min_supply_inverse", "child": "RideHailingAV_PureHV_minSupply", "via": ["statement"]}
+{"parent": "RideHailingAV.PureHV.eq_42_util_formula", "child": "RideHailingAV_PureHV_Market", "via": ["solution", "statement"]}
+{"parent": "RideHailingAV.PureHV.eq_42_util_formula", "child": "RideHailingAV_PureHV_aTilde", "via": ["solution", "statement"]}
+{"parent": "RideHailingAV.PureHV.eq_42_util_formula", "child": "RideHailingAV_PureHV_util", "via": ["solution", "statement"]}
+{"parent": "RideHailingAV.PureHV.lemma_1_min_supply_closed_form", "child": "RideHailingAV_PureHV_Market", "via": ["solution", "statement"]}
+{"parent": "RideHailingAV.PureHV.lemma_1_min_supply_closed_form", "child": "RideHailingAV_PureHV_aTilde", "via": ["solution", "statement"]}
+{"parent": "RideHailingAV.PureHV.lemma_1_min_supply_closed_form", "child": "RideHailingAV_PureHV_minSupply", "via": ["solution", "statement"]}
+{"parent": "RideHailingAV.PureHV.lemma_1_min_supply_inverse", "child": "RideHailingAV_PureHV_Market", "via": ["solution", "statement"]}
+{"parent": "RideHailingAV.PureHV.lemma_1_min_supply_inverse", "child": "RideHailingAV_PureHV_minSupply", "via": ["solution", "statement"]}
 {"parent": "RideHailingAV.PureHV.proposition_1_pure_hv_equilibrium", "child": "RideHailingAV_PureHV_IsLooseMarket", "via": ["solution", "statement"]}
 {"parent": "RideHailingAV.PureHV.proposition_1_pure_hv_equilibrium", "child": "RideHailingAV_PureHV_Market", "via": ["solution", "statement"]}
 {"parent": "RideHailingAV.PureHV.proposition_1_pure_hv_equilibrium", "child": "RideHailingAV_PureHV_aTilde", "via": ["solution", "statement"]}

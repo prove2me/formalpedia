@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_57.Thm_GlobalTheory_Poinc_RadQ_addVal_mem
 -- name    : GlobalTheory.Poinc.RadQ.addVal_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T09:55:34.924396+00:00
 -- url     : https://prove2.me/theorems/0357db47-0f9f-5c7d-aa2c-5cf576f1dc53

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_a4.Thm_GlobalTheory_ProdDim_g_eq_add
 -- name    : GlobalTheory.ProdDim.g_eq_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:21:29.002563+00:00
 -- url     : https://prove2.me/theorems/3fa4b906-551f-5606-b92d-338cf862ae0c

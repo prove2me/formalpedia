@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_de.Thm_GlobalTheory_T_level_unit_thetaConstant_ne_zero_divides_all
 -- name    : GlobalTheory.T.level_unit_thetaConstant_ne_zero_divides_all
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-14T05:48:18.852489+00:00
 -- url     : https://prove2.me/theorems/88def180-4d40-5f70-bf7f-9f360ad08bb5

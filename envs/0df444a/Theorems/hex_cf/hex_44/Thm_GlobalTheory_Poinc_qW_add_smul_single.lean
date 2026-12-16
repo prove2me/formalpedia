@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_44.Thm_GlobalTheory_Poinc_qW_add_smul_single
 -- name    : GlobalTheory.Poinc.qW_add_smul_single
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:07:16.847092+00:00
 -- url     : https://prove2.me/theorems/cf442154-f5bc-5bbf-af4f-75a4e1546374

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_e8.Thm_GlobalTheory_PolModelIso_exists_iso_of_isPol
 -- name    : GlobalTheory.PolModelIso.exists_iso_of_isPol
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:13:21.03478+00:00
 -- url     : https://prove2.me/theorems/3fe8c660-a0a1-5079-afd7-12fa586af2d3

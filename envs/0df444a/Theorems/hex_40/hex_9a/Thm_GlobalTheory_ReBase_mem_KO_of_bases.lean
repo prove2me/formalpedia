@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_9a.Thm_GlobalTheory_ReBase_mem_KO_of_bases
 -- name    : GlobalTheory.ReBase.mem_KO_of_bases
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T03:14:24.540909+00:00
 -- url     : https://prove2.me/theorems/409a8d26-bfe0-5fcd-90e4-ed8aac7cda16

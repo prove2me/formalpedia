@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_ff.Thm_GlobalTheory_Poinc_Sep_ConjPt_grep_zpow
 -- name    : GlobalTheory.Poinc.Sep.ConjPt.grep_zpow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T09:55:11.429999+00:00
 -- url     : https://prove2.me/theorems/21ff31b3-76bf-58da-872c-273e0a9e1528

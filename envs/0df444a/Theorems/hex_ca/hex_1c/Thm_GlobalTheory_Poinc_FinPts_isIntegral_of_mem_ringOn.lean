@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_1c.Thm_GlobalTheory_Poinc_FinPts_isIntegral_of_mem_ringOn
 -- name    : GlobalTheory.Poinc.FinPts.isIntegral_of_mem_ringOn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-14T06:03:30.950224+00:00
 -- url     : https://prove2.me/theorems/ca1c7979-e7a2-5b08-b121-2ee342896b0c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_dc.Thm_GlobalTheory_RosatiAH_hermForm_eq_of_lbIso_pull
 -- name    : GlobalTheory.RosatiAH.hermForm_eq_of_lbIso_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:03:32.439672+00:00
 -- url     : https://prove2.me/theorems/d2dc1495-7142-52b1-b7ae-3448624bd577

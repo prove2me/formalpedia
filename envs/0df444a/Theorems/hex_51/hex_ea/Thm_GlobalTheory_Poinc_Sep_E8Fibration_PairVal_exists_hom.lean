@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_ea.Thm_GlobalTheory_Poinc_Sep_E8Fibration_PairVal_exists_hom
 -- name    : GlobalTheory.Poinc.Sep.E8Fibration.PairVal.exists_hom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:23:53.513247+00:00
 -- url     : https://prove2.me/theorems/51ea9112-301a-56b9-909f-8c8afcf241f5

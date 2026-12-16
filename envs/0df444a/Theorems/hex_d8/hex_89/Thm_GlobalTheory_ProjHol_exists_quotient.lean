@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_89.Thm_GlobalTheory_ProjHol_exists_quotient
 -- name    : GlobalTheory.ProjHol.exists_quotient
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:26:32.536241+00:00
 -- url     : https://prove2.me/theorems/d889f315-ed18-58f7-b64e-6077cbf50d19

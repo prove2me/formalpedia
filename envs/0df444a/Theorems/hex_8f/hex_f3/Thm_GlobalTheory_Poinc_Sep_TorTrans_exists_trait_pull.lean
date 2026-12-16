@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_f3.Thm_GlobalTheory_Poinc_Sep_TorTrans_exists_trait_pull
 -- name    : GlobalTheory.Poinc.Sep.TorTrans.exists_trait_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:04:23.758918+00:00
 -- url     : https://prove2.me/theorems/8ff37900-6280-5d34-8ca6-f0d87a72ec42

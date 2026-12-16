@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_70.Thm_GlobalTheory_MumProd_exists_cubeIso
 -- name    : GlobalTheory.MumProd.exists_cubeIso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:07:40.254013+00:00
 -- url     : https://prove2.me/theorems/58707a0b-6065-5e29-a4f0-91ed2aef0125

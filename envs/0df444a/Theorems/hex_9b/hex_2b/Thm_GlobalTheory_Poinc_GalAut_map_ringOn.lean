@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_2b.Thm_GlobalTheory_Poinc_GalAut_map_ringOn
 -- name    : GlobalTheory.Poinc.GalAut.map_ringOn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:03:48.268882+00:00
 -- url     : https://prove2.me/theorems/9b2b038d-aa19-52d9-9a6c-7feea4b9b124

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_70.Thm_GlobalTheory_PolDeg_NegPrim_lam_inv_left
 -- name    : GlobalTheory.PolDeg.NegPrim.lam_inv_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:04:24.592509+00:00
 -- url     : https://prove2.me/theorems/4670964b-1800-54f0-925f-4e106c6754bd

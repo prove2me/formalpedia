@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_61.Thm_GlobalTheory_PolFan_self_eq_zero_of_sum
 -- name    : GlobalTheory.PolFan.self_eq_zero_of_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:12:42.045199+00:00
 -- url     : https://prove2.me/theorems/5561ec48-5eec-5b5c-9a26-2f91b4570293

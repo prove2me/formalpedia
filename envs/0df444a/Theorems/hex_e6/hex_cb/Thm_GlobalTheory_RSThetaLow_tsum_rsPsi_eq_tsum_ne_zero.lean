@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_cb.Thm_GlobalTheory_RSThetaLow_tsum_rsPsi_eq_tsum_ne_zero
 -- name    : GlobalTheory.RSThetaLow.tsum_rsPsi_eq_tsum_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:28:49.895741+00:00
 -- url     : https://prove2.me/theorems/e6cb0e84-c1e2-5373-940c-cf5cd6388b7e

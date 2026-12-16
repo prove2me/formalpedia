@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_e6.Thm_GlobalTheory_ProdBoxIso_exists_unit
 -- name    : GlobalTheory.ProdBoxIso.exists_unit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:24:56.453653+00:00
 -- url     : https://prove2.me/theorems/c3e68646-41fc-5120-97c7-5dbc678e3210

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_9a.Thm_GlobalTheory_NormRatio_VacLat_sd_scaleLat
 -- name    : GlobalTheory.NormRatio.VacLat.sd_scaleLat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:08:10.328724+00:00
 -- url     : https://prove2.me/theorems/149a4502-cbbe-57fc-8124-014a34921eed

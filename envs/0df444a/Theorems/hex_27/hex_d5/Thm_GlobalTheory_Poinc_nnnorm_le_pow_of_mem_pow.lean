@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_d5.Thm_GlobalTheory_Poinc_nnnorm_le_pow_of_mem_pow
 -- name    : GlobalTheory.Poinc.nnnorm_le_pow_of_mem_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:04:02.84089+00:00
 -- url     : https://prove2.me/theorems/27d51a65-e7fe-52b1-bd3f-13f886c0c06a

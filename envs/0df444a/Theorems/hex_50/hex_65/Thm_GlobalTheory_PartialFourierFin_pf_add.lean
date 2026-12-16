@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_65.Thm_GlobalTheory_PartialFourierFin_pf_add
 -- name    : GlobalTheory.PartialFourierFin.pf_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T16:58:08.517482+00:00
 -- url     : https://prove2.me/theorems/50653b51-de0d-54fc-99c4-132214e43f30

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_d4.Thm_GlobalTheory_Poinc_Sep_SupISymm_exists_unit_of_pow_eq_one
 -- name    : GlobalTheory.Poinc.Sep.SupISymm.exists_unit_of_pow_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:26:55.731565+00:00
 -- url     : https://prove2.me/theorems/03d4832f-af60-55f8-9a89-b2a5c18c5d17

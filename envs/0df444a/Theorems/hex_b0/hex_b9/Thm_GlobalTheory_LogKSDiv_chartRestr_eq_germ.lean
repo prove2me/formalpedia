@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_b9.Thm_GlobalTheory_LogKSDiv_chartRestr_eq_germ
 -- name    : GlobalTheory.LogKSDiv.chartRestr_eq_germ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T17:10:30.836453+00:00
 -- url     : https://prove2.me/theorems/b0b95044-0c7f-59e1-8e16-79edde8bc4db

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_0f.Thm_GlobalTheory_DictMove_exp_of_levMove
 -- name    : GlobalTheory.DictMove.exp_of_levMove
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T23:00:30.34312+00:00
 -- url     : https://prove2.me/theorems/550fbeee-8f1b-5d6e-acfc-9fad8da96f57

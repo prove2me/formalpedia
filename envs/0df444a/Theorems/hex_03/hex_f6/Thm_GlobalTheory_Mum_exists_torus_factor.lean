@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_f6.Thm_GlobalTheory_Mum_exists_torus_factor
 -- name    : GlobalTheory.Mum.exists_torus_factor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T08:17:05.046049+00:00
 -- url     : https://prove2.me/theorems/03f6af1e-7d28-52d5-a27b-f0214b8e9d8d

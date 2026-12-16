@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_3e.Thm_GlobalTheory_PrLevel_sgn_diag
 -- name    : GlobalTheory.PrLevel.sgn_diag
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:19:58.245477+00:00
 -- url     : https://prove2.me/theorems/263eef98-453b-51cb-b252-b71b246a42a1

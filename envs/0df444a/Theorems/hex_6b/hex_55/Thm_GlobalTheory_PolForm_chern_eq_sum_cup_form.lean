@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_55.Thm_GlobalTheory_PolForm_chern_eq_sum_cup_form
 -- name    : GlobalTheory.PolForm.chern_eq_sum_cup_form
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:13:51.51179+00:00
 -- url     : https://prove2.me/theorems/6b553f11-5dac-57a9-92fa-37af4f979383

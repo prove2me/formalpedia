@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_3a.Thm_GlobalTheory_GenCoef_expr_transvection
 -- name    : GlobalTheory.GenCoef.expr_transvection
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T16:55:36.288586+00:00
 -- url     : https://prove2.me/theorems/b53afba1-cff7-59bf-8345-ddcaad4c5e42

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_96.Thm_GlobalTheory_PDForm_compatibleForms_cocycles_differ_by_coboundary
 -- name    : GlobalTheory.PDForm.compatibleForms_cocycles_differ_by_coboundary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T09:32:08.441485+00:00
 -- url     : https://prove2.me/theorems/da963033-f403-5c7b-b432-19d312c04316

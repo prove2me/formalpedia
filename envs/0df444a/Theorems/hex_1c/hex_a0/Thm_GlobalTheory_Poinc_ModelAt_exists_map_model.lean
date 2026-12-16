@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_a0.Thm_GlobalTheory_Poinc_ModelAt_exists_map_model
 -- name    : GlobalTheory.Poinc.ModelAt.exists_map_model
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T09:55:19.563313+00:00
 -- url     : https://prove2.me/theorems/1ca03566-dae6-5d09-bcef-30b97f0f706a

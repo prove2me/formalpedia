@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_58.Thm_GlobalTheory_Mum_TensTor_PsiVal_psi_main
 -- name    : GlobalTheory.Mum.TensTor.PsiVal.psi_main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:27:17.244875+00:00
 -- url     : https://prove2.me/theorems/4f58bd44-bb9c-5e1c-b1b3-0e33aac0490b

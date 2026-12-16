@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_e4.Thm_GlobalTheory_T_lineBundleIso_eighthPower_groupPullback
 -- name    : GlobalTheory.T.lineBundleIso_eighthPower_groupPullback
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:33:57.542089+00:00
 -- url     : https://prove2.me/theorems/73e4b2b6-023f-53cd-a8fe-ce326e74774a

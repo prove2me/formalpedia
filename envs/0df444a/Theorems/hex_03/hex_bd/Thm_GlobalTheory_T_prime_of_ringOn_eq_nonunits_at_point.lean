@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_bd.Thm_GlobalTheory_T_prime_of_ringOn_eq_nonunits_at_point
 -- name    : GlobalTheory.T.prime_of_ringOn_eq_nonunits_at_point
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-14T06:04:02.180341+00:00
 -- url     : https://prove2.me/theorems/03bd71dd-5189-563e-9b4d-f5ae62de182c

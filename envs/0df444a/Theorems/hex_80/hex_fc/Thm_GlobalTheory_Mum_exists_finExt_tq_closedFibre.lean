@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_fc.Thm_GlobalTheory_Mum_exists_finExt_tq_closedFibre
 -- name    : GlobalTheory.Mum.exists_finExt_tq_closedFibre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T09:50:08.697215+00:00
 -- url     : https://prove2.me/theorems/80fc6f96-ee4a-584d-a33e-b8517a3a89e5

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_14.Thm_BellRegret_Representation_lemma1
 -- name    : BellRegret.Representation.lemma1
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-06T01:20:48.022118+00:00
 -- url     : https://prove2.me/theorems/fe149408-1f81-4e95-ab7a-acbb9131ffa6

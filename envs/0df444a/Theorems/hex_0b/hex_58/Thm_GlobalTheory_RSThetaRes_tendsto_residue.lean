@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_58.Thm_GlobalTheory_RSThetaRes_tendsto_residue
 -- name    : GlobalTheory.RSThetaRes.tendsto_residue
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:43:12.492626+00:00
 -- url     : https://prove2.me/theorems/0b5837ad-2136-5188-aadb-01e9fb88eda4

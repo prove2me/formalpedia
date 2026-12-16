@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_9f.Thm_GlobalTheory_RSCellB_bInt_continuous_invariant_finite
 -- name    : GlobalTheory.RSCellB.bInt_continuous_invariant_finite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:41:38.954426+00:00
 -- url     : https://prove2.me/theorems/549ffe5f-ef36-5db5-9894-5db7535d7cf4

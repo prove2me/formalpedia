@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_2a.Thm_GlobalTheory_T_invFun_evalZ_add_of_linearOn_realCone
 -- name    : GlobalTheory.T.invFun_evalZ_add_of_linearOn_realCone
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:50:14.40649+00:00
 -- url     : https://prove2.me/theorems/942ae674-59c0-599b-a20f-892b22ac96e3

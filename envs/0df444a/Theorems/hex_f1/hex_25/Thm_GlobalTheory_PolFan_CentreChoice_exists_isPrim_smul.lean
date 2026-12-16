@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_25.Thm_GlobalTheory_PolFan_CentreChoice_exists_isPrim_smul
 -- name    : GlobalTheory.PolFan.CentreChoice.exists_isPrim_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:06:12.055903+00:00
 -- url     : https://prove2.me/theorems/f125b9a6-bc3f-5f6d-9828-0569cf8653b9

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_e0.Thm_GlobalTheory_QVal_Inv_half_add
 -- name    : GlobalTheory.QVal.Inv.half_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:43:08.560711+00:00
 -- url     : https://prove2.me/theorems/07e07309-bde2-578d-8809-0fb3753b0066

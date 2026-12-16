@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_b6.Thm_PositivityTheory_Rg_Rsw_L_fixW
 -- name    : PositivityTheory.Rg.Rsw.L.fixW
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T09:19:00.881681+00:00
 -- url     : https://prove2.me/theorems/0eb6bd1a-8a7b-5961-a563-4cd01a3362f1

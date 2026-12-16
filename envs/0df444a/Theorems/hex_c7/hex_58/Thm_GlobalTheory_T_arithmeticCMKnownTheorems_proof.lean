@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_58.Thm_GlobalTheory_T_arithmeticCMKnownTheorems_proof
 -- name    : GlobalTheory.T.arithmeticCMKnownTheorems_proof
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T22:54:57.803066+00:00
 -- url     : https://prove2.me/theorems/c758fbb2-528c-549c-8c73-8d2c6f349636

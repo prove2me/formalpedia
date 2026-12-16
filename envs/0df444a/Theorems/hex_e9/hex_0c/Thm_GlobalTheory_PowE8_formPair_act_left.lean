@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_0c.Thm_GlobalTheory_PowE8_formPair_act_left
 -- name    : GlobalTheory.PowE8.formPair_act_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:17:09.489219+00:00
 -- url     : https://prove2.me/theorems/e90cd5d6-bcad-51db-9de4-27a3ba52384b

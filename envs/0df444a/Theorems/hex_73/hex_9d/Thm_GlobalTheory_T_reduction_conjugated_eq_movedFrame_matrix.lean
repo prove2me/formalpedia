@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_9d.Thm_GlobalTheory_T_reduction_conjugated_eq_movedFrame_matrix
 -- name    : GlobalTheory.T.reduction_conjugated_eq_movedFrame_matrix
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T12:16:52.259559+00:00
 -- url     : https://prove2.me/theorems/739d1c5e-ff00-5c9b-b011-8b709278a254

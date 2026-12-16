@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_e8.Thm_GlobalTheory_Poinc_dvd_of_forall_complete_dvr
 -- name    : GlobalTheory.Poinc.dvd_of_forall_complete_dvr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T21:32:40.631843+00:00
 -- url     : https://prove2.me/theorems/9ae8bd28-e030-5f36-a05f-a6887f0be00f

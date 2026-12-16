@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_e1.Thm_GlobalTheory_RSThetaLow_isTest_rowCoef_mul
 -- name    : GlobalTheory.RSThetaLow.isTest_rowCoef_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:38:45.878558+00:00
 -- url     : https://prove2.me/theorems/78e1cdeb-055b-53c3-8117-837375b5f232

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_04.Thm_GlobalTheory_QValInner_pcomb_mapDomain
 -- name    : GlobalTheory.QValInner.pcomb_mapDomain
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:41:28.48352+00:00
 -- url     : https://prove2.me/theorems/9e041041-7ab1-522c-a8f7-a5b35608dd18

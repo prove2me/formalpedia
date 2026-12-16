@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_ae.Thm_GlobalTheory_RefTauCoord_main
 -- name    : GlobalTheory.RefTauCoord.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T11:37:44.874387+00:00
 -- url     : https://prove2.me/theorems/d3ae5ace-da3d-5f44-89ac-7e3755f578b5

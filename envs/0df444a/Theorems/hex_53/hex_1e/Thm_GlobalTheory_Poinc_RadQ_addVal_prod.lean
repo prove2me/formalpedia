@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_1e.Thm_GlobalTheory_Poinc_RadQ_addVal_prod
 -- name    : GlobalTheory.Poinc.RadQ.addVal_prod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T09:56:27.105606+00:00
 -- url     : https://prove2.me/theorems/531e2d58-266e-5474-a8bd-a1e1bab8b44a

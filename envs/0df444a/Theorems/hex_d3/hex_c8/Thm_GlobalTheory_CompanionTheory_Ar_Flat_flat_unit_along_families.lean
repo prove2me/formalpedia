@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_c8.Thm_GlobalTheory_CompanionTheory_Ar_Flat_flat_unit_along_families
 -- name    : GlobalTheory.CompanionTheory.Ar.Flat.flat_unit_along_families
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T13:55:04.74453+00:00
 -- url     : https://prove2.me/theorems/d3c841bc-4123-5351-8981-1165338aae4e

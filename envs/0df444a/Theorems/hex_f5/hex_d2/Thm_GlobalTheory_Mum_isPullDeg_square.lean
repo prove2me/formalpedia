@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_d2.Thm_GlobalTheory_Mum_isPullDeg_square
 -- name    : GlobalTheory.Mum.isPullDeg_square
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T08:19:15.791477+00:00
 -- url     : https://prove2.me/theorems/f5d20106-3c7f-59f0-9ad7-5754fe638f17

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_a1.Thm_GlobalTheory_PenPsiInv_joinCol_inFr
 -- name    : GlobalTheory.PenPsiInv.joinCol_inFr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T09:34:59.01782+00:00
 -- url     : https://prove2.me/theorems/e4a1d47f-d90a-5649-8927-672b3f5b81fa

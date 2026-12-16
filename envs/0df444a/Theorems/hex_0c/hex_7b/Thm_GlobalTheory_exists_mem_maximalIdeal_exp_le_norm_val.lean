@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_7b.Thm_GlobalTheory_exists_mem_maximalIdeal_exp_le_norm_val
 -- name    : GlobalTheory.exists_mem_maximalIdeal_exp_le_norm_val
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:00:20.820725+00:00
 -- url     : https://prove2.me/theorems/0c7b802e-2d86-5b84-a265-3616ac247fb5

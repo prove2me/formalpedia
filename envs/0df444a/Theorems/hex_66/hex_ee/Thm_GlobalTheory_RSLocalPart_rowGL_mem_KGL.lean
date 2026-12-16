@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_ee.Thm_GlobalTheory_RSLocalPart_rowGL_mem_KGL
 -- name    : GlobalTheory.RSLocalPart.rowGL_mem_KGL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:42:06.880143+00:00
 -- url     : https://prove2.me/theorems/66ee9692-83f3-5e56-852d-e0f4f9e2b8ce

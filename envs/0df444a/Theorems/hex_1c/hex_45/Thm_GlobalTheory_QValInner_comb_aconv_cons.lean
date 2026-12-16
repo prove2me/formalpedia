@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_45.Thm_GlobalTheory_QValInner_comb_aconv_cons
 -- name    : GlobalTheory.QValInner.comb_aconv_cons
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:43:58.640719+00:00
 -- url     : https://prove2.me/theorems/1c45573e-8f2b-5fec-9b03-cef6bab1f586

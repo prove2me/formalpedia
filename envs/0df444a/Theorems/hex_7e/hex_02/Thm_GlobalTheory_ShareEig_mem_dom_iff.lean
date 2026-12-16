@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_02.Thm_GlobalTheory_ShareEig_mem_dom_iff
 -- name    : GlobalTheory.ShareEig.mem_dom_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T05:21:00.641459+00:00
 -- url     : https://prove2.me/theorems/7e02136a-c5b5-509a-a1d4-222b65d69e8e

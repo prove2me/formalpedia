@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_00.Thm_GlobalTheory_RMDeform_exists_deform
 -- name    : GlobalTheory.RMDeform.exists_deform
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:54:39.396386+00:00
 -- url     : https://prove2.me/theorems/77006c56-65a5-5e73-b696-a72df98cc7b0

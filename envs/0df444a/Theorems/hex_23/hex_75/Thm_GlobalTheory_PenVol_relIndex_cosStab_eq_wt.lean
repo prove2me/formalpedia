@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_75.Thm_GlobalTheory_PenVol_relIndex_cosStab_eq_wt
 -- name    : GlobalTheory.PenVol.relIndex_cosStab_eq_wt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T09:34:12.507732+00:00
 -- url     : https://prove2.me/theorems/2375c872-f4cf-5cab-ae93-f277f6f837a6

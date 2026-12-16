@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_eb.Thm_GlobalTheory_T_starSubdivision_barycentre_cell_next_stage
 -- name    : GlobalTheory.T.starSubdivision_barycentre_cell_next_stage
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:56:06.855588+00:00
 -- url     : https://prove2.me/theorems/92ebf6ea-e29f-52f1-aba6-d91aa5c3519a

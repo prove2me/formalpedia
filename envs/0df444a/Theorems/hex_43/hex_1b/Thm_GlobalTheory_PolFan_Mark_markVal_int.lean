@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_1b.Thm_GlobalTheory_PolFan_Mark_markVal_int
 -- name    : GlobalTheory.PolFan.Mark.markVal_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:14:29.074483+00:00
 -- url     : https://prove2.me/theorems/431b64e6-8835-5482-bdae-bcc4dccb2ea8

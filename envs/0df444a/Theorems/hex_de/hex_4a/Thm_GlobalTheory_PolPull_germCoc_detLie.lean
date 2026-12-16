@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_4a.Thm_GlobalTheory_PolPull_germCoc_detLie
 -- name    : GlobalTheory.PolPull.germCoc_detLie
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:13:20.451604+00:00
 -- url     : https://prove2.me/theorems/de4a4b02-431d-5b20-8505-0dc3deaa4186

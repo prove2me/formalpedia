@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_d9.Thm_AlpoGe_primitive_nonvanishing_below_record_of_row
 -- name    : AlpoGe.primitive_nonvanishing_below_record_of_row
--- status  : Open
+-- status  : Proved
 -- author  : @GeorgeCoote
 -- created : 2026-11-21T21:05:59.441442+00:00
 -- url     : https://prove2.me/theorems/fed98188-9fd8-4c13-b49d-5f90b48e16ba

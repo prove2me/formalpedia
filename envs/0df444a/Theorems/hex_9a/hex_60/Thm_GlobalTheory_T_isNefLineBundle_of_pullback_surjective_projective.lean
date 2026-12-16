@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_60.Thm_GlobalTheory_T_isNefLineBundle_of_pullback_surjective_projective
 -- name    : GlobalTheory.T.isNefLineBundle_of_pullback_surjective_projective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T21:35:46.497351+00:00
 -- url     : https://prove2.me/theorems/9a60ef21-3281-5562-9307-02db45d2f9ce

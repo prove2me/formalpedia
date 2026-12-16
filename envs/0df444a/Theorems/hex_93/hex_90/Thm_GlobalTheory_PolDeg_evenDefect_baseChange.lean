@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_90.Thm_GlobalTheory_PolDeg_evenDefect_baseChange
 -- name    : GlobalTheory.PolDeg.evenDefect_baseChange
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:06:47.468694+00:00
 -- url     : https://prove2.me/theorems/93902bea-a27d-5fed-a3a2-f101be2e7607

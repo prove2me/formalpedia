@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_71.Thm_GlobalTheory_Obs_exists_smooth_lift_of_abelian
 -- name    : GlobalTheory.Obs.exists_smooth_lift_of_abelian
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:31:39.359794+00:00
 -- url     : https://prove2.me/theorems/0871806f-33f9-5be3-b1b7-3157975ec55f

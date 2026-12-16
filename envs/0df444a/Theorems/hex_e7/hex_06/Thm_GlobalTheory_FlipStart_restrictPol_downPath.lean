@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_06.Thm_GlobalTheory_FlipStart_restrictPol_downPath
 -- name    : GlobalTheory.FlipStart.restrictPol_downPath
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T09:21:04.717847+00:00
 -- url     : https://prove2.me/theorems/e7068f0d-d549-5716-9a93-d30eacd29fac

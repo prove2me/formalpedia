@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_02.Thm_GlobalTheory_PolFan_Mark_genRank_le_of_label_le
 -- name    : GlobalTheory.PolFan.Mark.genRank_le_of_label_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T05:21:54.989637+00:00
 -- url     : https://prove2.me/theorems/a8023d32-f5ef-5384-bd46-38805f08058b

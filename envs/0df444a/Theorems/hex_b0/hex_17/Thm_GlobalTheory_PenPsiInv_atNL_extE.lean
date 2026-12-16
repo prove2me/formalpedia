@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_17.Thm_GlobalTheory_PenPsiInv_atNL_extE
 -- name    : GlobalTheory.PenPsiInv.atNL_extE
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T09:35:02.033907+00:00
 -- url     : https://prove2.me/theorems/b01736aa-743e-55cf-8554-b7664bd63e42

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_0c.Thm_GlobalTheory_NormDictEx_Jets_fock_minorPol_zero
 -- name    : GlobalTheory.NormDictEx.Jets.fock_minorPol_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T14:19:38.352971+00:00
 -- url     : https://prove2.me/theorems/4c0c2247-ecb5-51dc-bc8f-af209b37a7be

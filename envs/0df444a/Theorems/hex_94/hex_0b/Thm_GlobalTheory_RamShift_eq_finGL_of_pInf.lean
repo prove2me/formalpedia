@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_0b.Thm_GlobalTheory_RamShift_eq_finGL_of_pInf
 -- name    : GlobalTheory.RamShift.eq_finGL_of_pInf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:44:09.688236+00:00
 -- url     : https://prove2.me/theorems/940b0093-354d-5428-bae4-c0c330ad6924

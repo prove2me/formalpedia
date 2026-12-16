@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_ae.Thm_GlobalTheory_ReBase_weil_arch_eq
 -- name    : GlobalTheory.ReBase.weil_arch_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T17:41:58.460357+00:00
 -- url     : https://prove2.me/theorems/23ae147f-df55-51ae-b134-3d8963c40731

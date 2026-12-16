@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_60.Thm_GlobalTheory_T_exists_linForm_cut_face_of_face_of_cone
 -- name    : GlobalTheory.T.exists_linForm_cut_face_of_face_of_cone
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:54:16.306885+00:00
 -- url     : https://prove2.me/theorems/c260e613-693c-519e-9ba2-b2ee35e5f750

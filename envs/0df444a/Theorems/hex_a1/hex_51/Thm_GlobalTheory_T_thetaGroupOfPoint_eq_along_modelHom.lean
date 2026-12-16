@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_51.Thm_GlobalTheory_T_thetaGroupOfPoint_eq_along_modelHom
 -- name    : GlobalTheory.T.thetaGroupOfPoint_eq_along_modelHom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:36:54.139399+00:00
 -- url     : https://prove2.me/theorems/a1511b16-b26b-57d5-b549-29cc061adebe

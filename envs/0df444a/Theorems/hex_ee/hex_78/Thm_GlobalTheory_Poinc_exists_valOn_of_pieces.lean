@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_78.Thm_GlobalTheory_Poinc_exists_valOn_of_pieces
 -- name    : GlobalTheory.Poinc.exists_valOn_of_pieces
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:06:28.706364+00:00
 -- url     : https://prove2.me/theorems/ee780fad-1468-541e-8079-1058109395e4

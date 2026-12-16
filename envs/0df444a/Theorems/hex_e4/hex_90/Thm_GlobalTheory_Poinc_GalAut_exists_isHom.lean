@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_90.Thm_GlobalTheory_Poinc_GalAut_exists_isHom
 -- name    : GlobalTheory.Poinc.GalAut.exists_isHom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T09:52:03.993323+00:00
 -- url     : https://prove2.me/theorems/e49035c9-d929-5c4a-99b0-190273fe98a6

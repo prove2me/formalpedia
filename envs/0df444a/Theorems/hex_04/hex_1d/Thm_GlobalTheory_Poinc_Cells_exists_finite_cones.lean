@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_1d.Thm_GlobalTheory_Poinc_Cells_exists_finite_cones
 -- name    : GlobalTheory.Poinc.Cells.exists_finite_cones
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T09:07:02.976427+00:00
 -- url     : https://prove2.me/theorems/041ded2d-3691-518c-be64-2f34702e4231

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_0d.Thm_GlobalTheory_Poinc_TraitGlue_exists_effCartier_of_orders
 -- name    : GlobalTheory.Poinc.TraitGlue.exists_effCartier_of_orders
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:04:17.064235+00:00
 -- url     : https://prove2.me/theorems/c80d1406-dde0-5491-ba01-dac3587fcec9

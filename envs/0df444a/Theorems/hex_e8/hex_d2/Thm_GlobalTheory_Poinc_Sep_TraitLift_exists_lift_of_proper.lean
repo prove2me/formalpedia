@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_d2.Thm_GlobalTheory_Poinc_Sep_TraitLift_exists_lift_of_proper
 -- name    : GlobalTheory.Poinc.Sep.TraitLift.exists_lift_of_proper
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:11:51.364269+00:00
 -- url     : https://prove2.me/theorems/e8d21d76-d2cd-5611-b4e1-faf755545772

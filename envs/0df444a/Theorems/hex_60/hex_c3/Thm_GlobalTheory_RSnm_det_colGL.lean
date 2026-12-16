@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_c3.Thm_GlobalTheory_RSnm_det_colGL
 -- name    : GlobalTheory.RSnm.det_colGL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:44:59.605008+00:00
 -- url     : https://prove2.me/theorems/60c3248a-cb0b-50c5-9647-b08b80536509

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_d8.Thm_GlobalTheory_QuotModel_kill
 -- name    : GlobalTheory.QuotModel.kill
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:38:44.572339+00:00
 -- url     : https://prove2.me/theorems/d4d88b06-1e2d-5241-8ce6-e673f176d8c3

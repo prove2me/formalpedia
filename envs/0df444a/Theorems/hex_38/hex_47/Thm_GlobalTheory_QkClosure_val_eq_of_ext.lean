@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_47.Thm_GlobalTheory_QkClosure_val_eq_of_ext
 -- name    : GlobalTheory.QkClosure.val_eq_of_ext
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:40:28.024507+00:00
 -- url     : https://prove2.me/theorems/384712c1-3dc1-5835-b093-ade6a89e2bc6

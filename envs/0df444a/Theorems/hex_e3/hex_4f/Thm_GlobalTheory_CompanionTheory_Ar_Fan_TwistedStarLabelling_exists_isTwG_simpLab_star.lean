@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_4f.Thm_GlobalTheory_CompanionTheory_Ar_Fan_TwistedStarLabelling_exists_isTwG_simpLab_star
 -- name    : GlobalTheory.CompanionTheory.Ar.Fan.TwistedStarLabelling.exists_isTwG_simpLab_star
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:43:10.972573+00:00
 -- url     : https://prove2.me/theorems/e34f7e3c-ed69-525c-8a17-862580d0ac56

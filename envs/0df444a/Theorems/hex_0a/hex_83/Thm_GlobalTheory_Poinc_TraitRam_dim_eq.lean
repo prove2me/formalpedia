@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_83.Thm_GlobalTheory_Poinc_TraitRam_dim_eq
 -- name    : GlobalTheory.Poinc.TraitRam.dim_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:24:58.877757+00:00
 -- url     : https://prove2.me/theorems/0a8371c8-7c2b-58bc-a5be-bc433ec203f8

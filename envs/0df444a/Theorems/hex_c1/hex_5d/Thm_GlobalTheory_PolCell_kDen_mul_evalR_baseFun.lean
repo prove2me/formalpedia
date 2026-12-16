@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_5d.Thm_GlobalTheory_PolCell_kDen_mul_evalR_baseFun
 -- name    : GlobalTheory.PolCell.kDen_mul_evalR_baseFun
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:06:26.199207+00:00
 -- url     : https://prove2.me/theorems/c15dd9a2-5681-5dbc-8266-dc447a9d4e2f

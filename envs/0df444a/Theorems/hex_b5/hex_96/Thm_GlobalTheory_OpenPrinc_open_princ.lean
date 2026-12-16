@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_96.Thm_GlobalTheory_OpenPrinc_open_princ
 -- name    : GlobalTheory.OpenPrinc.open_princ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T09:23:03.923674+00:00
 -- url     : https://prove2.me/theorems/b596ce94-9d0c-55e5-84aa-9cabb45b31e6

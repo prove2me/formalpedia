@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_2b.Thm_GlobalTheory_PDForm_crystalline_forget_forms_bijective_site_and_pairs
 -- name    : GlobalTheory.PDForm.crystalline_forget_forms_bijective_site_and_pairs
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T09:33:08.109408+00:00
 -- url     : https://prove2.me/theorems/fa2b8357-e700-5a57-a11a-f1c5185eee94

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_cc.Thm_GlobalTheory_MumProd_GAdjFst_cubeCls_pull_hom
 -- name    : GlobalTheory.MumProd.GAdjFst.cubeCls_pull_hom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:12:17.082723+00:00
 -- url     : https://prove2.me/theorems/79ccb67f-1a23-5f22-9907-58773466ed5f

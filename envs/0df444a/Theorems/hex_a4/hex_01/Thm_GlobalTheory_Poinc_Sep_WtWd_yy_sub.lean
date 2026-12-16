@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_01.Thm_GlobalTheory_Poinc_Sep_WtWd_yy_sub
 -- name    : GlobalTheory.Poinc.Sep.WtWd.yy_sub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T09:56:46.025063+00:00
 -- url     : https://prove2.me/theorems/a401c1f1-9293-53fb-918d-73609dee0e7b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_70.Thm_GlobalTheory_PolFan_CoverSuper_mul_evalR_le
 -- name    : GlobalTheory.PolFan.CoverSuper.mul_evalR_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:06:16.6323+00:00
 -- url     : https://prove2.me/theorems/eb7019e2-b133-5428-a088-8b73563c0ed1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_88.Thm_GlobalTheory_RSnm_inS_blockGL
 -- name    : GlobalTheory.RSnm.inS_blockGL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:44:59.600419+00:00
 -- url     : https://prove2.me/theorems/8f886227-777c-537c-bf02-cb599efd4dda

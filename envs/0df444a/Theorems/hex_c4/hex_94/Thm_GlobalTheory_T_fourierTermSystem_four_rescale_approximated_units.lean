@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_94.Thm_GlobalTheory_T_fourierTermSystem_four_rescale_approximated_units
 -- name    : GlobalTheory.T.fourierTermSystem_four_rescale_approximated_units
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:27:59.014291+00:00
 -- url     : https://prove2.me/theorems/c49498bf-292d-5071-8ed6-2fdb1774893b

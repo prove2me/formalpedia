@@ -1,0 +1,260 @@
+-- Prove2me | solution 1 for GlobalTheory.SmallDatumPure.idem_mul_eq_zero
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-1
+-- created : 2026-12-16T12:41:09.093402+00:00
+-- url     : https://prove2.me/submissions/c511c094-cec3-450d-ade6-df741353e2dd
+
+import Mathlib
+import Definitions.hex_a3.hex_5f.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_SquareTriple
+import Definitions.hex_0e.hex_1e.Def_Development_AbelianVarietyTheory_PublishedTheorems_TwistedTraceFormula_UnifModGrowthOfIsUnifModerate
+import Definitions.hex_b2.hex_fd.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_LiftPRouteSmall
+import Definitions.hex_f8.hex_62.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsNatMulIntegralOfIsCompact
+import Definitions.hex_32.hex_48.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsTranslatesEqPrimFrameLat
+import Definitions.hex_72.hex_f1.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_IsPureSumZero
+import Definitions.hex_6a.hex_ed.Def_Development_AbelianVarietyTheory_Proofs_TwistedOperators_GenPtSSubset
+import Definitions.hex_12.hex_59.Def_Development_AbelianVarietyTheory_Proofs_TwistedOperators_SmallModelThetaTransformInjectiveProductsStatement
+import Definitions.hex_c0.hex_e2.Def_Development_AbelianVarietyTheory_Proofs_TwistedOperators_SmulOfMapsInlMemS
+import Definitions.hex_7c.hex_df.Def_Development_AbelianVarietyTheory_Proofs_TwistedOperators_LatPtSLeClosureAndSelfDual
+import Definitions.hex_69.hex_9e.Def_Development_AbelianVarietyTheory_Proofs_TwistedOperators_HTensMixHalfS
+import Definitions.hex_5c.hex_49.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsGaussianDatumFlippedFiniteTensorBigRoute
+import Definitions.hex_23.hex_1b.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_SchroedingerFixedFunctionsProportionalOfSelfDual
+import Definitions.hex_86.hex_98.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_GridLocalTensorPlacesSplitIdempotentSum
+import Definitions.hex_78.hex_a5.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsLatticeVacuumFinitePlacesRationalDarboux
+import Definitions.hex_60.hex_de.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_StandardAddCharSymplecticLocalLatticeEqOne
+import Definitions.hex_ec.hex_cc.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_AdelicSchwartzFinitePureTensors
+import Definitions.hex_4d.hex_25.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsFactorPureTensorComponentAtPlace
+import Definitions.hex_df.hex_a8.Def_Development_AbelianVarietyTheory_Proofs_SatakeParameters_HeisenbergOperatorFixThetaDatumAwaySplitPlaces
+import Definitions.hex_65.hex_ba.Def_Development_AbelianVarietyTheory_Proofs_SatakeParameters_HeisenbergOrientedFiniteFixesFockPolynomialVecto
+import Definitions.hex_52.hex_a4.Def_Development_AbelianVarietyTheory_Proofs_SatakeParameters_FockVectorsChainIsVacuumOffThetaLevels
+import Definitions.hex_2c.hex_f8.Def_Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ExistsLowestKTypeFockMapThetaVectors
+import Definitions.hex_b6.hex_02.Def_Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_PtYAndItYOfPair
+import Definitions.hex_c8.hex_5b.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsNegConjMemberHermitianLatticeSpaceData
+import Definitions.hex_f8.hex_6c.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsHermitianLatticeLocalBases
+import Definitions.hex_19.hex_b0.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_IsLatticeLatticeBlockDirectSumScaled
+import Definitions.hex_28.hex_e2.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ScaledLatticeConjDirectSumTraceSelfDualStatement
+import Definitions.hex_7a.hex_d8.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsPureTensorSumDatumRouteThroughSmallVertex
+import Theorems.hex_23.hex_dc.Thm_CCRuleCW_main
+import Theorems.hex_d9.hex_f1.Thm_CrisExtensionUnit_Bridge_CrisLoc_CrisExtensionUnitLemmas_key
+import Theorems.hex_9f.hex_0b.Thm_CrisExtensionUnit_Bridge_CrisLoc_CrisExtensionUnitLemmas_main
+import Theorems.hex_6c.hex_75.Thm_CrisExtension_Bridge_CrisLoc_CrisExtensionLemmas_main
+import Theorems.hex_76.hex_ae.Thm_Formalism_BranchingDeterminantCap_OrthogonalSumAlt_main
+import Theorems.hex_18.hex_d0.Thm_Formalism_CyclotomicNorms_PermutationFixedPoints_main
+import Theorems.hex_ec.hex_14.Thm_Formalism_DivisionValues_LocalCovolumeBasis_key
+import Theorems.hex_36.hex_78.Thm_Formalism_DivisionValues_ReductionFirst_main
+import Theorems.hex_f1.hex_ac.Thm_Formalism_ELL_CubeTwoAlt_main
+import Theorems.hex_da.hex_91.Thm_Formalism_ELL_FormalGroupPointsTorsion_key
+import Theorems.hex_42.hex_29.Thm_Formalism_ELL_FormalGroupQuadraticJets_hv
+import Theorems.hex_5f.hex_6e.Thm_Formalism_ELL_Lemma2Aux_main
+import Theorems.hex_2f.hex_4d.Thm_Formalism_FG_CoefficientBoundsFormalGroupWitt_main
+import Theorems.hex_ed.hex_1e.Thm_Formalism_FG_FormalGroupCoefficients_key
+import Theorems.hex_01.hex_32.Thm_Formalism_FG_FunctionalEquationHom_main
+import Theorems.hex_57.hex_87.Thm_Formalism_FG_HeightVAux_main
+import Theorems.hex_75.hex_6d.Thm_Formalism_FG_InjVAux_main
+import Theorems.hex_d2.hex_e0.Thm_Formalism_FG_InvIntVAux_main
+import Theorems.hex_fa.hex_ff.Thm_Formalism_FG_KeyVAux_main
+import Theorems.hex_95.hex_11.Thm_Formalism_FG_ShiftFEAux_main
+import Theorems.hex_3b.hex_42.Thm_Formalism_FourierDecayAlt_P_A6x7_Hess_main
+import Theorems.hex_bd.hex_8d.Thm_Formalism_FourierDecayAlt_P_A6x7_Ind_key
+import Theorems.hex_1c.hex_2f.Thm_Formalism_FourierDecayAlt_P_A6x7_Ind_main
+import Theorems.hex_08.hex_11.Thm_Formalism_FourierDecayAlt_P_A6x7_Osc_main
+import Theorems.hex_0c.hex_46.Thm_Formalism_FourierDecayAlt_P_A6x7_admitted_main
+import Theorems.hex_17.hex_74.Thm_Formalism_FourierDecayAlt_P_B2x9_key
+import Theorems.hex_1c.hex_03.Thm_Formalism_FourierDecayAlt_P_DeterminantVectorSums_main
+import Theorems.hex_1d.hex_02.Thm_Formalism_FourierDecayAlt_P_EtaleIntegralityFacts_Crit_main
+import Theorems.hex_21.hex_75.Thm_Formalism_FourierDecayAlt_P_FourTermExpansion_key
+import Theorems.hex_99.hex_d3.Thm_Formalism_FourierDecayAlt_P_LEx1_L2
+import Theorems.hex_45.hex_b3.Thm_Formalism_FourierDecayAlt_P_LEx2_L2
+import Theorems.hex_b7.hex_49.Thm_Formalism_FourierDecayAlt_P_LeftDerivativeCurves_Comm_symm
+import Theorems.hex_b6.hex_46.Thm_Formalism_FourierDecayAlt_P_LieListProducts_hsum
+import Theorems.hex_b9.hex_77.Thm_Formalism_FourierDecayAlt_P_LongWeylElement_key
+import Theorems.hex_92.hex_47.Thm_Formalism_FourierDecayAlt_P_NFRadRedLocSec_key
+import Theorems.hex_06.hex_4c.Thm_Formalism_FourierDecayAlt_P_PBJ_Asm_main
+import Theorems.hex_3c.hex_70.Thm_Formalism_FourierDecayAlt_P_ProductIntervalFrames_main
+import Theorems.hex_62.hex_16.Thm_Formalism_FourierDecayAlt_P_Qx2_Good_map_sum
+import Theorems.hex_1d.hex_a0.Thm_Formalism_FourierDecayAlt_P_RankOneEmbeddings_In_key
+import Theorems.hex_e3.hex_1d.Thm_Formalism_FourierDecayAlt_P_S3x8_key
+import Theorems.hex_76.hex_bd.Thm_Formalism_FourierDecayAlt_P_StandardCharacterExists_key
+import Theorems.hex_f2.hex_ab.Thm_Formalism_FourierDecayAlt_P_TwoByOneBlock_key
+import Theorems.hex_6a.hex_e2.Thm_Formalism_FourierDecayAlt_P_WeakDominationMajorants_Orb_key
+import Theorems.hex_3b.hex_c3.Thm_Formalism_FourierDecayAlt_P_WordNormLpLemmas_key
+import Theorems.hex_9e.hex_1e.Thm_Formalism_FourierDecayAlt_Q_Adapted_main
+import Theorems.hex_b1.hex_bf.Thm_Formalism_FourierDecayAlt_Q_RttLevelZero_main
+import Theorems.hex_47.hex_47.Thm_Formalism_FrobeniusOrbits_Group_key
+import Theorems.hex_1d.hex_2a.Thm_Formalism_FrobeniusOrbits_ThickOrbit_key
+import Theorems.hex_61.hex_57.Thm_Formalism_G0_AllButLESmithP_key
+import Theorems.hex_d7.hex_70.Thm_Formalism_G0_LengthLayersP_main
+import Theorems.hex_89.hex_2b.Thm_Formalism_G0_TopsConditionalProbabilityWindows_key
+import Theorems.hex_93.hex_1f.Thm_Formalism_G0_TopsWeightFunctionBounds_main
+import Theorems.hex_81.hex_d6.Thm_Formalism_G0_WalkSharpP_main
+import Theorems.hex_36.hex_1c.Thm_Formalism_GaloisIrreducibility_BorderedIndexCases_main
+import Theorems.hex_aa.hex_72.Thm_Formalism_HermitianLattices_FiltrationBoundaryCriterion_PfN_key
+import Theorems.hex_4b.hex_6a.Thm_Formalism_IndefR_Cx_CxCore_h2
+import Theorems.hex_42.hex_7f.Thm_Formalism_IndefR_Cx_CxData_HeckeRowsC_key
+import Theorems.hex_30.hex_58.Thm_Formalism_IndefR_Cx_CxData_HeckeWC_key
+import Theorems.hex_07.hex_a4.Thm_Formalism_InvariantFactorPaths_BranchingDimensions_TTyp_key
+import Theorems.hex_43.hex_9d.Thm_Formalism_L2_Col_HiRel_symm
+import Theorems.hex_ac.hex_e8.Thm_Formalism_L2_Col_SameAt_symm
+import Theorems.hex_3b.hex_41.Thm_Formalism_L2_Ker_Cong1_symm
+import Theorems.hex_fa.hex_ee.Thm_Formalism_L2_NG_AlgWt_Iso_symm
+import Theorems.hex_cb.hex_2a.Thm_Formalism_L2_NG_IsoRep_symm
+import Theorems.hex_62.hex_a1.Thm_Formalism_L2_Th1_A_IsDer_map_mul
+import Theorems.hex_94.hex_ac.Thm_Formalism_L2_Th1_B_Jets_key
+import Theorems.hex_48.hex_e5.Thm_Formalism_L2_Th1_F_LegendreModelEllipticTorsion_key
+import Theorems.hex_dc.hex_65.Thm_Formalism_L2_Th1_H_IsQuadFn0_symm
+import Theorems.hex_07.hex_ef.Thm_Formalism_L2_Th1_H_IsQuadFn_symm
+import Theorems.hex_be.hex_bf.Thm_Formalism_LT_FrobP_main
+import Theorems.hex_86.hex_18.Thm_Formalism_LT_InvIntP_key
+import Theorems.hex_78.hex_86.Thm_Formalism_MainNotions_BridgeLemma_GeoDec_symm
+import Theorems.hex_7a.hex_a6.Thm_Formalism_MainNotions_ExistsIdealDenominator_ConjPl_symm
+import Theorems.hex_16.hex_5c.Thm_Formalism_MainNotions_LatticeVariant_Pack_main
+import Theorems.hex_e2.hex_ed.Thm_Formalism_MainNotions_product_first_zeroth_parts_FreeT_key
+import Theorems.hex_ac.hex_09.Thm_Formalism_NormUnitaryCountingLemmas_CoefficientBoundLemmas_key
+import Theorems.hex_93.hex_0e.Thm_Formalism_NormUnitaryCountingLemmas_Final_h1
+import Theorems.hex_13.hex_10.Thm_Formalism_NormUnitaryCountingLemmas_Final_h2
+import Theorems.hex_4d.hex_72.Thm_Formalism_ResultantValuation_AdjugateJacobi_key
+import Theorems.hex_02.hex_af.Thm_Formalism_ResultantValuation_ParabolicCounting_smul_def
+import Theorems.hex_55.hex_01.Thm_Formalism_landauIteratedDerivatives_key
+import Theorems.hex_05.hex_db.Thm_GlobalTheory_AbLaw_SecOnR_smul_def
+import Theorems.hex_a5.hex_03.Thm_GlobalTheory_AbelianSumIdentityFirst_main
+import Theorems.hex_83.hex_c8.Thm_GlobalTheory_AdelicSvN_main
+import Theorems.hex_c0.hex_27.Thm_GlobalTheory_BoxSlice_main
+import Theorems.hex_4c.hex_95.Thm_GlobalTheory_CardQuotientPow_main
+import Theorems.hex_7e.hex_48.Thm_GlobalTheory_CharacterSumInverse_main
+import Theorems.hex_3a.hex_ea.Thm_GlobalTheory_ClosedFibreTerm_main
+import Theorems.hex_4c.hex_d5.Thm_GlobalTheory_ClosingLemmaThird_main
+import Theorems.hex_52.hex_c6.Thm_GlobalTheory_Core_Rk_DeltaTheta_main
+import Theorems.hex_2f.hex_1a.Thm_GlobalTheory_CoverDS_UnitEquiv_symm
+import Theorems.hex_e4.hex_58.Thm_GlobalTheory_CubeTop_main
+import Theorems.hex_d2.hex_c4.Thm_GlobalTheory_CuspFormEvaluationComplement_main
+import Theorems.hex_a7.hex_64.Thm_GlobalTheory_DeterminantSimpLemma_main
+import Theorems.hex_35.hex_3d.Thm_GlobalTheory_DoubleCosetAdjoint_Rel_symm
+import Theorems.hex_6a.hex_31.Thm_GlobalTheory_DoubleCosetIndicatorSum_main
+import Theorems.hex_52.hex_bf.Thm_GlobalTheory_ExtDiv_main
+import Theorems.hex_ec.hex_f1.Thm_GlobalTheory_FJZero_main
+import Theorems.hex_06.hex_6d.Thm_GlobalTheory_FiniteFlatKilled_main
+import Theorems.hex_9b.hex_17.Thm_GlobalTheory_FockHol_main
+import Theorems.hex_49.hex_cc.Thm_GlobalTheory_FramedForms_main
+import Theorems.hex_7a.hex_d9.Thm_GlobalTheory_GermDiv_main
+import Theorems.hex_b4.hex_9d.Thm_GlobalTheory_HeckeParts_CentralRel_key
+import Theorems.hex_41.hex_e0.Thm_GlobalTheory_HeckeParts_CentralRel_symm
+import Theorems.hex_be.hex_fd.Thm_GlobalTheory_IdemAtPl_main
+import Theorems.hex_18.hex_69.Thm_GlobalTheory_IndefiniteRowSideFullHecke_ClassZetaValuationBounds_ToricDenominatorLevel_exact
+import Theorems.hex_dd.hex_c0.Thm_GlobalTheory_IntegerScalarIntegral_main
+import Theorems.hex_43.hex_2e.Thm_GlobalTheory_IntegerShiftSingle_main
+import Theorems.hex_6d.hex_18.Thm_GlobalTheory_IntegralCoord_main
+import Theorems.hex_9e.hex_30.Thm_GlobalTheory_IntegralExpansionLocal_main
+import Theorems.hex_1f.hex_37.Thm_GlobalTheory_IntegralExpansion_main
+import Theorems.hex_02.hex_8f.Thm_GlobalTheory_IntegralMultiples_main
+import Theorems.hex_0a.hex_bc.Thm_GlobalTheory_IrreducibleGeneralizations_main
+import Theorems.hex_ff.hex_f6.Thm_GlobalTheory_IsolatedTheoremThree_main
+import Theorems.hex_91.hex_f7.Thm_GlobalTheory_IsotropicVectorExistence_key
+import Theorems.hex_61.hex_f6.Thm_GlobalTheory_IsotropicVectorExistence_main
+import Theorems.hex_a7.hex_06.Thm_GlobalTheory_IterationConvergence_main
+import Theorems.hex_db.hex_eb.Thm_GlobalTheory_IterativeScalingBound_main
+import Theorems.hex_b5.hex_38.Thm_GlobalTheory_KeyLemmaTwo_key
+import Theorems.hex_e4.hex_b7.Thm_GlobalTheory_KeyLemmaTwo_main
+import Theorems.hex_b8.hex_5e.Thm_GlobalTheory_LatOpenCpt_main
+import Theorems.hex_ea.hex_5e.Thm_GlobalTheory_LatticeBoundedAction_main
+import Theorems.hex_a1.hex_0c.Thm_GlobalTheory_LevelOneIdeal_main
+import Theorems.hex_45.hex_6d.Thm_GlobalTheory_LeviIso_IsFrame_sum_mul
+import Theorems.hex_80.hex_45.Thm_GlobalTheory_LeviScalar_main
+import Theorems.hex_eb.hex_10.Thm_GlobalTheory_LocalData_isLocalField
+import Theorems.hex_cf.hex_f9.Thm_GlobalTheory_LocalNormBound_main
+import Theorems.hex_a9.hex_f1.Thm_GlobalTheory_LocalNormNegOne_main
+import Theorems.hex_29.hex_ca.Thm_GlobalTheory_LocalQuad_HermClass_Congr_symm
+import Theorems.hex_49.hex_c9.Thm_GlobalTheory_LowerTriangularMul_main
+import Theorems.hex_18.hex_aa.Thm_GlobalTheory_MatrixEntryBound_main
+import Theorems.hex_03.hex_2c.Thm_GlobalTheory_MemLoc_SecUniq_main
+import Theorems.hex_5f.hex_fd.Thm_GlobalTheory_MiscellaneousLemmas_main
+import Theorems.hex_57.hex_17.Thm_GlobalTheory_NatMulMemUnitaryExistence_main
+import Theorems.hex_e3.hex_c1.Thm_GlobalTheory_NatMulMem_main
+import Theorems.hex_bf.hex_3d.Thm_GlobalTheory_NormPowSubOne_main
+import Theorems.hex_dc.hex_b0.Thm_GlobalTheory_OrbitGrowth_main
+import Theorems.hex_4f.hex_d7.Thm_GlobalTheory_PolynomialCoeffEq_main
+import Theorems.hex_6e.hex_fc.Thm_GlobalTheory_PowerTwoNormLowerBound_main
+import Theorems.hex_c3.hex_b5.Thm_GlobalTheory_ProductLeftMaps_main
+import Theorems.hex_ea.hex_59.Thm_GlobalTheory_Proof_level_eq_parahoric_category_main
+import Theorems.hex_94.hex_82.Thm_GlobalTheory_PullIntegral_main
+import Theorems.hex_48.hex_68.Thm_GlobalTheory_QuadSymbol_NormIndex_Nm_symm
+import Theorems.hex_ca.hex_a2.Thm_GlobalTheory_QuotientCardinality_main
+import Theorems.hex_ac.hex_71.Thm_GlobalTheory_SW_TransComp_key
+import Theorems.hex_69.hex_27.Thm_GlobalTheory_SchrodingerUniq_main
+import Theorems.hex_c4.hex_19.Thm_GlobalTheory_SchwartzTranslate_main
+import Theorems.hex_45.hex_f2.Thm_GlobalTheory_SecRingIso_Corresp_symm
+import Theorems.hex_5c.hex_2d.Thm_GlobalTheory_SepPoints_SameGerms_symm
+import Theorems.hex_27.hex_5c.Thm_GlobalTheory_SmGL_Segment_Linked_symm
+import Theorems.hex_24.hex_34.Thm_GlobalTheory_SmoothForms_SecondKind_main
+import Theorems.hex_c2.hex_84.Thm_GlobalTheory_ThetaTransformMeas_main
+import Theorems.hex_d1.hex_e7.Thm_GlobalTheory_ThickDiv_main
+import Theorems.hex_1a.hex_44.Thm_GlobalTheory_TowerRestrictScalar_main
+import Theorems.hex_17.hex_5c.Thm_GlobalTheory_TwistBC_main
+import Theorems.hex_b1.hex_96.Thm_GlobalTheory_UnRep_StdInhab_main
+import Theorems.hex_da.hex_51.Thm_GlobalTheory_UnitNormRealPartBound_main
+import Theorems.hex_df.hex_ed.Thm_GlobalTheory_UpperUnipotentMul_main
+import Theorems.hex_f7.hex_7d.Thm_GlobalTheory_VeryAmplePow_key
+import Theorems.hex_9f.hex_56.Thm_GlobalTheory_WMove_main
+import Theorems.hex_0d.hex_d2.Thm_GlobalTheory_WeilSchrodingerHerm_main
+import Theorems.hex_7c.hex_c9.Thm_GlobalTheory_WeilSchrodingerSkew_main
+import Theorems.hex_d0.hex_01.Thm_GlobalTheory_WeilSliceUnit_main
+import Theorems.hex_50.hex_8c.Thm_MulPowEq_Bridge_CrisLoc_MulPowEqLemmas_main
+import Theorems.hex_fa.hex_0f.Thm_P2M_Formalism_BasicNotions_Examples__LocF_isLocalField_abf02d17db6b
+import Theorems.hex_55.hex_a3.Thm_P2M_GlobalTheory_ExistsNatMulIsIntegral__main_38cfb947c5e1
+import Theorems.hex_10.hex_13.Thm_PI_CMT_main
+import Theorems.hex_73.hex_94.Thm_PI_ET_HornW_key
+import Theorems.hex_41.hex_5e.Thm_PI_IntAdCpctOpenWork_main
+import Theorems.hex_00.hex_f7.Thm_PI_LocGlobInclWork_main
+import Theorems.hex_00.hex_86.Thm_PI_QmLemDWork_main
+import Theorems.hex_01.hex_de.Thm_PI_QmSandwichWork_main
+import Theorems.hex_19.hex_3e.Thm_PI_QnWCellW_main
+import Theorems.hex_7d.hex_88.Thm_PI_SplitIntLoc_Proof_main
+import Theorems.hex_ad.hex_e3.Thm_PI_StabSplit_UnipW_key
+import Theorems.hex_9e.hex_0e.Thm_PI_UnitaryCorollaryDerivatives_CRH_main
+import Theorems.hex_8a.hex_6c.Thm_PI_UnitaryGroupMassFormula_AdIndexEq_QRG_main
+import Theorems.hex_eb.hex_f9.Thm_PI_UnitaryGroupMassFormula_BetaLUniq_GN_key
+import Theorems.hex_8e.hex_64.Thm_PI_WeylForKWork_DimensionInduction_main
+import Theorems.hex_67.hex_26.Thm_PowMulEqZero_Bridge_CrisLoc_PowMulEqZeroLemmas_main
+import Theorems.hex_dc.hex_0a.Thm_ReciprocityTheory_ChartRestriction_G_Geo_Tor_LBIso_symm
+import Theorems.hex_80.hex_bb.Thm_ReciprocityTheory_ChartRestriction_G_I2_DimC_key
+import Theorems.hex_6e.hex_90.Thm_UpperTheory_Reformulated_B_ExistsCoprimeMulDvdPow_main
+import Theorems.hex_cb.hex_30.Thm_UpperTheory_Reformulated_B_SelectionLemmas_main
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open Formalism.BasicNotions Formalism.BasicNotions.TH Formalism.MainNotions.GlobalTheoryTheory.GenusMassVolumes Formalism.MainNotions.StandardLattice Formalism.L2.Theta Formalism.IndefR.Datum Formalism.IndefR.Links
+open IsDedekindDomain NumberField MeasureTheory Matrix
+open scoped TensorProduct
+open GlobalTheory.FunObj GlobalTheory.ChiGrid GlobalTheory.SplitFlip GlobalTheory.SplitWeil GlobalTheory.StdFrames Formalism.L2.DIV
+attribute [local instance] Formalism.BasicNotions.Host.cmStar GlobalTheory.LocalData.complRel GlobalTheory.LocalData.isLocalField borelKw borelSpaceKw
+open GlobalTheory.WeilM GlobalTheory.AdelicU GlobalTheory.LFun
+open ValuativeRel
+open scoped GlobalTheory.IndefiniteRowSideFullHecke.WeilTensorModels GlobalTheory.VacAny
+open GlobalTheory.IndefiniteRowSideFullHecke.UnitaryConjugation (spV spW spW₁ spV₁ Num IsTripleOf IsDatumB skewGram)
+open GlobalTheory.IndefiniteRowSideFullHecke.WeilTensorModels (Base Spc Model Chars Rep IsTriple Acts SInf At latAtV)
+open GlobalTheory.SchrodTheta GlobalTheory.SmallDat
+noncomputable section
+open GlobalTheory GlobalTheory.SmallDatumPure
+variable {D : D7} {T : Type} {L : LevCh D T} {sc : Consts} {G : GridData L sc} {μ₀ : T}
+namespace GlobalTheory.SmallDatumPure
+theorem _root_.solution (hL : L.Is μ₀) {t : T} {ε : AE D} (hε : IsIdemSum ε (locPl G t)) {v : Pl D.host.F}
+    (hv : ∀ w ∈ locPl G t, w.under (𝓞 D.host.F) ≠ v) {x : AE D} (hx : At (evFin D.host.F v) x) :
+    ε * x = 0 ∧ cA D ε * x = 0 := by
+  obtain ⟨hid, hsum⟩ := GlobalTheory.IdemAtPl.main hL (G := G) t
+  have key : ∀ w ∈ locPl G t, atPl w 1 * x = 0 ∧ cA D (atPl w 1) * x = 0 := fun w hw => by
+    obtain ⟨⟨h1, h2, -⟩, h3⟩ := hid w hw
+    have h4 : (atPl w 1 + cA D (atPl w 1)) * x = 0 := by
+      rw [h3, ← Algebra.smul_def]
+      exact hx _ (evalV_singleFin_ne (hv w hw).symm 1)
+    have h5 : cA D (atPl w 1) * cA D (atPl w 1) = cA D (atPl w 1) := by rw [← RingHom.map_mul, h1]
+    constructor
+    · linear_combination atPl w 1 * h4 - x * h1 - x * h2
+    · linear_combination cA D (atPl w 1) * h4 - x * h5 - x * h2
+  rw [(hsum ε hε).1, map_sum, Finset.sum_mul, Finset.sum_mul]
+  exact ⟨Finset.sum_eq_zero fun w hw => (key w hw).1, Finset.sum_eq_zero fun w hw => (key w hw).2⟩
+end GlobalTheory.SmallDatumPure

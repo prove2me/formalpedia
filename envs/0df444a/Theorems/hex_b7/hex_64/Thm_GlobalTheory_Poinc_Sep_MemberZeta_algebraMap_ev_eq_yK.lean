@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_64.Thm_GlobalTheory_Poinc_Sep_MemberZeta_algebraMap_ev_eq_yK
 -- name    : GlobalTheory.Poinc.Sep.MemberZeta.algebraMap_ev_eq_yK
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:24:15.715112+00:00
 -- url     : https://prove2.me/theorems/b7642962-a6e5-55ca-b29c-28f91fdf786d

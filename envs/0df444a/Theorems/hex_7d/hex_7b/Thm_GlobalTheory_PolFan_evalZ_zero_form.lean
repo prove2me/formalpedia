@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_7b.Thm_GlobalTheory_PolFan_evalZ_zero_form
 -- name    : GlobalTheory.PolFan.evalZ_zero_form
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:14:30.156478+00:00
 -- url     : https://prove2.me/theorems/7d7b0c40-7b1f-5052-807c-2423153cf02c

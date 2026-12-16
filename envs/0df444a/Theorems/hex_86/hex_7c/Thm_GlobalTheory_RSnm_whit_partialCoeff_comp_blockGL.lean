@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_7c.Thm_GlobalTheory_RSnm_whit_partialCoeff_comp_blockGL
 -- name    : GlobalTheory.RSnm.whit_partialCoeff_comp_blockGL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:40:20.678636+00:00
 -- url     : https://prove2.me/theorems/867ca9f9-bf73-5356-8718-ad4c9ee92a00

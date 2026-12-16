@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_7c.Thm_GlobalTheory_PolCell_classMin_le_of_nonneg
 -- name    : GlobalTheory.PolCell.classMin_le_of_nonneg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:07:16.772243+00:00
 -- url     : https://prove2.me/theorems/2e7c4084-6fda-5285-a964-e65c4724956a

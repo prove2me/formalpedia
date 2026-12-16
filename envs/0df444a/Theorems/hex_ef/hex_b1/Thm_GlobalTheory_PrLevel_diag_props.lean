@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_b1.Thm_GlobalTheory_PrLevel_diag_props
 -- name    : GlobalTheory.PrLevel.diag_props
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:14:46.18805+00:00
 -- url     : https://prove2.me/theorems/efb1ffbf-86ce-5348-8eca-8abc612b636d

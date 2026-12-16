@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_5f.Thm_GlobalTheory_RealAvg_substMat_one
 -- name    : GlobalTheory.RealAvg.substMat_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-11T05:27:48.274608+00:00
 -- url     : https://prove2.me/theorems/ce5f0e96-b298-501f-bd28-ff53709a0ed9

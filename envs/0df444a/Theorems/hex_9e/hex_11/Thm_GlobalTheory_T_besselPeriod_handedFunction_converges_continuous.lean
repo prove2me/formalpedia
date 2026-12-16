@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_11.Thm_GlobalTheory_T_besselPeriod_handedFunction_converges_continuous
 -- name    : GlobalTheory.T.besselPeriod_handedFunction_converges_continuous
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T14:52:04.663769+00:00
 -- url     : https://prove2.me/theorems/9e1156c8-1e0d-5ad2-9a81-b155314c195b

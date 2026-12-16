@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_29.Thm_GlobalTheory_TopLevelP_mem_CXP_of_good
 -- name    : GlobalTheory.TopLevelP.mem_CXP_of_good
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T11:31:47.029404+00:00
 -- url     : https://prove2.me/theorems/3729bf7e-7db1-5e5a-99f6-8616778ef98b

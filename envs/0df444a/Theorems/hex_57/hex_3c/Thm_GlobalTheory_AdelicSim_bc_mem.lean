@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_3c.Thm_GlobalTheory_AdelicSim_bc_mem
 -- name    : GlobalTheory.AdelicSim.bc_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T09:14:45.453224+00:00
 -- url     : https://prove2.me/theorems/573c8cef-2c25-5318-ba16-6b44b849e6dd

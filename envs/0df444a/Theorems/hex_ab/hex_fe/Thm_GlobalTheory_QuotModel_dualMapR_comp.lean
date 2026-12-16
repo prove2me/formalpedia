@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_fe.Thm_GlobalTheory_QuotModel_dualMapR_comp
 -- name    : GlobalTheory.QuotModel.dualMapR_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:38:14.731954+00:00
 -- url     : https://prove2.me/theorems/abfe8b02-733e-578a-9a24-1cd437b9af59

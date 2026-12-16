@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_da.Thm_GlobalTheory_PolDeg_QuadIff_val_tau_rescale
 -- name    : GlobalTheory.PolDeg.QuadIff.val_tau_rescale
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:07:46.755858+00:00
 -- url     : https://prove2.me/theorems/c4da5c0e-4120-5317-8cf8-c3bff32a73ad

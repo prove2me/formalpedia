@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_75.Thm_GlobalTheory_QVal_Inv_isModel_comb
 -- name    : GlobalTheory.QVal.Inv.isModel_comb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:40:30.659948+00:00
 -- url     : https://prove2.me/theorems/35752c79-c44c-5515-b3fd-9d8f33cfa189

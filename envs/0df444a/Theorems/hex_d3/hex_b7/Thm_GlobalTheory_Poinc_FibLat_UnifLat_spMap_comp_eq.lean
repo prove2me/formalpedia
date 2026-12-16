@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_b7.Thm_GlobalTheory_Poinc_FibLat_UnifLat_spMap_comp_eq
 -- name    : GlobalTheory.Poinc.FibLat.UnifLat.spMap_comp_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:23:19.900494+00:00
 -- url     : https://prove2.me/theorems/d3b7e894-8b90-5415-9226-c07ab923e683

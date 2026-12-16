@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_23.Thm_GlobalTheory_Poinc_TraitGlue_dvd_of_generisations
 -- name    : GlobalTheory.Poinc.TraitGlue.dvd_of_generisations
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:06:11.185481+00:00
 -- url     : https://prove2.me/theorems/aa23fa90-cf2c-5900-9600-63c1fa641b4c

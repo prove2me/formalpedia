@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_da.Thm_GlobalTheory_LieInj_tangent_eq_of_tanVal_eq
 -- name    : GlobalTheory.LieInj.tangent_eq_of_tanVal_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:36:12.35166+00:00
 -- url     : https://prove2.me/theorems/88da090f-3869-5ab5-ac31-f08ac6f09b71

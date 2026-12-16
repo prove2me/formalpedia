@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_0a.Thm_GlobalTheory_LocTypeStep_conj_mem_unip
 -- name    : GlobalTheory.LocTypeStep.conj_mem_unip
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:42:30.862018+00:00
 -- url     : https://prove2.me/theorems/c40a1c22-c34e-576a-a699-4715544e186c

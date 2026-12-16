@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_3d.Thm_GlobalTheory_Poinc_generates_of_close
 -- name    : GlobalTheory.Poinc.generates_of_close
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:06:49.453489+00:00
 -- url     : https://prove2.me/theorems/7e3d4cb2-83ed-5c34-8821-3ece3180b486

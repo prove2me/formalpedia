@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_27.Thm_GlobalTheory_Poinc_SegreModel_hasDiv_of_prod
 -- name    : GlobalTheory.Poinc.SegreModel.hasDiv_of_prod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T09:56:09.246803+00:00
 -- url     : https://prove2.me/theorems/4527a660-50b2-529c-a902-fc400ef0a374

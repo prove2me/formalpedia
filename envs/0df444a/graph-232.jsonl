@@ -50564,8 +50564,6 @@
 {"parent": "GlobalTheory.LocGl.hermAt_eq", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_HomLatticeIndicatorOnSplitHalfEqHalfIndicator", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.LocGl.hermAt_eq", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_AdelicPointComponentsAtPlacesLatticesVacua", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.LocGl.hermAt_eq", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_IsSelfDualLatticeAtPlaceLatticeCompletion", "via": ["solution", "statement"]}
-{"parent": "Helfgott.etaStar_level_bound_x49_book", "child": "Helfgott_ArcCounting", "via": ["solution", "statement"]}
-{"parent": "Helfgott.etaStar_level_bound_x49_book", "child": "Helfgott_MinorTotalNumerics", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.FixLev.frame_conj", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_AutomorphicForms__ExistsNormLeHeightPow_a73f111d375ada63", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.FixLev.frame_conj", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_UnitarySupportedSplitPlacesEqProdLocalPartsStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.FixLev.frame_conj", "child": "Formalism.FourierDecayAlt.P.LEx2.L2", "via": ["solution", "statement"]}
@@ -60618,8 +60616,6 @@
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_WordEqSmoothingOfReproduced", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_AutomorphicForms__CuspRapidDecaySiegelGL_ef5aadc944433f57", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_WordEqSmoothingOfReproduced", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_LieDerivativeRealLieSmoothingEqDensity", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_WordEqSmoothingOfReproduced", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_SelfMemSpanK", "via": ["statement"]}
-{"parent": "Helfgott.etaStar_level_bound_x_book", "child": "Helfgott_ArcCounting", "via": ["solution", "statement"]}
-{"parent": "Helfgott.etaStar_level_bound_x_book", "child": "Helfgott_MinorTotalNumerics", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.Rg.BcB.CG.continuous_ofParts", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ContinuousGLAdelicProjectionsInclusionsStatement", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.Rg.BcB.CG.continuous_ofParts", "child": "Development_WeilBound_RepresentationTheoryGL_ArchimedeanBaseChange_ArchimedeanBaseChangeProof_HeckeFubiniCompatibility_MultHasCompactSupport", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.Rg.BcB.CG.continuous_ofParts", "child": "Development_WeilBound_RepresentationTheoryGL_ArchimedeanBaseChange_ArchimedeanBaseChangeProof_HeckeFubiniCompatibility_HasCompactSupportOfSection", "via": ["solution", "statement"]}

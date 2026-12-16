@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_86.Thm_GlobalTheory_RSnm_norm_le_of_inS
 -- name    : GlobalTheory.RSnm.norm_le_of_inS
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:44:59.711243+00:00
 -- url     : https://prove2.me/theorems/e28678ed-5672-5150-b03f-6c286b9334f4

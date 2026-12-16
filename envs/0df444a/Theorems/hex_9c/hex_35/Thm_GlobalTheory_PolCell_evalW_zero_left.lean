@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_35.Thm_GlobalTheory_PolCell_evalW_zero_left
 -- name    : GlobalTheory.PolCell.evalW_zero_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:10:15.070262+00:00
 -- url     : https://prove2.me/theorems/9c357f20-319f-5048-af08-6b6a1470e3f7

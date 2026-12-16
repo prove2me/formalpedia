@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_43.Thm_GlobalTheory_QFinLaw_isComp_inv
 -- name    : GlobalTheory.QFinLaw.isComp_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:24:52.604323+00:00
 -- url     : https://prove2.me/theorems/bc437d3a-e8db-5855-9cf3-4cbe94a0343c

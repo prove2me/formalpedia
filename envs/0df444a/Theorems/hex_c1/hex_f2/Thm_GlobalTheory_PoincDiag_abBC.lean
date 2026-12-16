@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_f2.Thm_GlobalTheory_PoincDiag_abBC
 -- name    : GlobalTheory.PoincDiag.abBC
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:06:38.538086+00:00
 -- url     : https://prove2.me/theorems/c1f28bfb-acc1-5ad9-97b7-01194341b45c

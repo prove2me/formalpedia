@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_14.Thm_GlobalTheory_PolFan_TameZ_isPolFanOn_of_agree
 -- name    : GlobalTheory.PolFan.TameZ.isPolFanOn_of_agree
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:09:46.806779+00:00
 -- url     : https://prove2.me/theorems/5c14abbc-b2eb-5310-8bec-7430ded7ee18

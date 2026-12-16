@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_a7.Thm_GlobalTheory_PolDeg_NormIso_gm_const
 -- name    : GlobalTheory.PolDeg.NormIso.gm_const
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T17:47:15.222758+00:00
 -- url     : https://prove2.me/theorems/2ba70f5a-f6da-5938-b2db-ceacb5814d7c

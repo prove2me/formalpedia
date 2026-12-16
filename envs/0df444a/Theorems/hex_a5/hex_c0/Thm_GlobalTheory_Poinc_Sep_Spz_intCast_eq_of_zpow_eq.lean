@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_c0.Thm_GlobalTheory_Poinc_Sep_Spz_intCast_eq_of_zpow_eq
 -- name    : GlobalTheory.Poinc.Sep.Spz.intCast_eq_of_zpow_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:01:44.756399+00:00
 -- url     : https://prove2.me/theorems/a5c038b0-f6aa-5d4e-91c8-74fc2129bf9b

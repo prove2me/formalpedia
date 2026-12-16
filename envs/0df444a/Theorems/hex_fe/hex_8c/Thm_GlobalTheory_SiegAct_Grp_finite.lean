@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_8c.Thm_GlobalTheory_SiegAct_Grp_finite
 -- name    : GlobalTheory.SiegAct.Grp.finite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T05:38:37.639568+00:00
 -- url     : https://prove2.me/theorems/fe8c9297-4c41-5adb-afc2-174a3efed67b

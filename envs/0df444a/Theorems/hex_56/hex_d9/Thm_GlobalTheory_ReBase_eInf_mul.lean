@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_d9.Thm_GlobalTheory_ReBase_eInf_mul
 -- name    : GlobalTheory.ReBase.eInf_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:44:51.47258+00:00
 -- url     : https://prove2.me/theorems/56d962cc-9c44-59c7-bb15-b1f0dcdeb38e

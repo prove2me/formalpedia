@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_51.Thm_GlobalTheory_Poinc_HHFibre_exists_pt
 -- name    : GlobalTheory.Poinc.HHFibre.exists_pt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:27:02.687937+00:00
 -- url     : https://prove2.me/theorems/3151b714-8e9a-510e-842e-32ad1df7403a

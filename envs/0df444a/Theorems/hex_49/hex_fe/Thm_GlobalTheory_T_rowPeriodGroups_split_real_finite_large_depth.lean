@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_fe.Thm_GlobalTheory_T_rowPeriodGroups_split_real_finite_large_depth
 -- name    : GlobalTheory.T.rowPeriodGroups_split_real_finite_large_depth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:34:57.186522+00:00
 -- url     : https://prove2.me/theorems/49fee6b2-0ba9-5161-9ee0-b82d55aa3985

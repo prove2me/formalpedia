@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_3e.Thm_GlobalTheory_PolDeg_half_symm_cocycle
 -- name    : GlobalTheory.PolDeg.half_symm_cocycle
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:10:19.753599+00:00
 -- url     : https://prove2.me/theorems/823eaae3-d153-5db6-971a-8cb5d6a80fa1

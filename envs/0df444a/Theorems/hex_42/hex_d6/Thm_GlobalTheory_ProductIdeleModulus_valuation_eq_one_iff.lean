@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_d6.Thm_GlobalTheory_ProductIdeleModulus_valuation_eq_one_iff
 -- name    : GlobalTheory.ProductIdeleModulus.valuation_eq_one_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:22:01.03477+00:00
 -- url     : https://prove2.me/theorems/42d628dc-261f-52d3-adb6-8fca8888982a

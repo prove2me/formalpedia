@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_a4.Thm_GlobalTheory_Unframe_ratRow_move
 -- name    : GlobalTheory.Unframe.ratRow_move
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:03:13.500164+00:00
 -- url     : https://prove2.me/theorems/dca4aa18-ecba-572f-ad8c-41b032d11175

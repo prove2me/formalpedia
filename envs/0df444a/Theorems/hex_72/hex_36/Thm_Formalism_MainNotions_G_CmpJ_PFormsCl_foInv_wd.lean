@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_36.Thm_Formalism_MainNotions_G_CmpJ_PFormsCl_foInv_wd
 -- name    : Formalism.MainNotions.G.CmpJ.PFormsCl.foInv_wd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T09:29:27.682218+00:00
 -- url     : https://prove2.me/theorems/7236ba28-4034-5ea1-a973-405abb725c92

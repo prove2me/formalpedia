@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_db.Thm_GlobalTheory_QFinLaw_eQ_comb_at_place
 -- name    : GlobalTheory.QFinLaw.eQ_comb_at_place
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:25:49.121178+00:00
 -- url     : https://prove2.me/theorems/dbdbf496-1963-5547-b146-b78e15bbe71a

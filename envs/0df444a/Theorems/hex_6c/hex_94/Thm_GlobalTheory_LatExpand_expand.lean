@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_94.Thm_GlobalTheory_LatExpand_expand
 -- name    : GlobalTheory.LatExpand.expand
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T17:02:19.281543+00:00
 -- url     : https://prove2.me/theorems/6c943be9-e96c-5afb-a9e2-3dcf93416cd8

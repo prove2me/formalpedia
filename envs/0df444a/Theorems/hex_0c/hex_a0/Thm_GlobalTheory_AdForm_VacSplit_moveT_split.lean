@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_a0.Thm_GlobalTheory_AdForm_VacSplit_moveT_split
 -- name    : GlobalTheory.AdForm.VacSplit.moveT_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:32:55.690778+00:00
 -- url     : https://prove2.me/theorems/0ca0d89b-a805-53aa-84ef-e71d45281a87

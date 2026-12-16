@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_91.Thm_AstromPOMDP_Bounds_theorem_4
 -- name    : AstromPOMDP.Bounds.theorem_4
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-05T10:17:03.246951+00:00
 -- url     : https://prove2.me/theorems/d991c76b-04eb-4822-b1f3-fff985f0a65b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_b6.Thm_GlobalTheory_ArcCM_kill_comb_over
 -- name    : GlobalTheory.ArcCM.kill_comb_over
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T23:30:03.199568+00:00
 -- url     : https://prove2.me/theorems/66b69b23-9a2c-538a-ae70-53278ce0be25

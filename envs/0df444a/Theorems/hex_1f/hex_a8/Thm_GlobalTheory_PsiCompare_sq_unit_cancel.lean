@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_a8.Thm_GlobalTheory_PsiCompare_sq_unit_cancel
 -- name    : GlobalTheory.PsiCompare.sq_unit_cancel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:24:32.316084+00:00
 -- url     : https://prove2.me/theorems/1fa82637-73aa-5a90-ab95-9290f5921dec

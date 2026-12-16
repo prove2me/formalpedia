@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_24.Thm_GlobalTheory_PolRoot_triCocycle_of_defect
 -- name    : GlobalTheory.PolRoot.triCocycle_of_defect
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:15:26.917528+00:00
 -- url     : https://prove2.me/theorems/e124cdf1-59be-5fcd-9716-ac9a036e8705

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_54.Thm_GlobalTheory_Mum_Near_datum_chart
 -- name    : GlobalTheory.Mum.Near.datum_chart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:20:25.126474+00:00
 -- url     : https://prove2.me/theorems/6e54a2f4-2a48-5097-af16-8f59bbc70a56

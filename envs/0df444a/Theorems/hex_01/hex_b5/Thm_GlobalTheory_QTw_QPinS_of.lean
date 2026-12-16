@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_b5.Thm_GlobalTheory_QTw_QPinS_of
 -- name    : GlobalTheory.QTw.QPinS.of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T21:12:56.073688+00:00
 -- url     : https://prove2.me/theorems/01b57eef-80d9-5619-8c0c-ad17522f43d1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_47.Thm_GlobalTheory_PrimeReach_prime_contraction_or_dvr
 -- name    : GlobalTheory.PrimeReach.prime_contraction_or_dvr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:19:33.780729+00:00
 -- url     : https://prove2.me/theorems/dc477684-ccad-5b7a-9487-a1f23b0a77e9

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_05.Thm_GlobalTheory_FlipStart_zip_given
 -- name    : GlobalTheory.FlipStart.zip_given
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T09:24:30.199528+00:00
 -- url     : https://prove2.me/theorems/8705941a-7f50-5198-aa74-92a683d4e71a

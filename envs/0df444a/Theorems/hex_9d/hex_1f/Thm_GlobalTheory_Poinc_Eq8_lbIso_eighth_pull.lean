@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_1f.Thm_GlobalTheory_Poinc_Eq8_lbIso_eighth_pull
 -- name    : GlobalTheory.Poinc.Eq8.lbIso_eighth_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T09:51:10.59037+00:00
 -- url     : https://prove2.me/theorems/9d1f3284-964b-5e32-b967-94593e97f9e2

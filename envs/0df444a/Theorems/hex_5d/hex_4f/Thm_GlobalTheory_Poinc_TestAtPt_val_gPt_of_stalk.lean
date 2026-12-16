@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_4f.Thm_GlobalTheory_Poinc_TestAtPt_val_gPt_of_stalk
 -- name    : GlobalTheory.Poinc.TestAtPt.val_gPt_of_stalk
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:30:52.781211+00:00
 -- url     : https://prove2.me/theorems/5d4fa0f6-6b15-59a6-b457-1cb3a2f9457d

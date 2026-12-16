@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_b6.Thm_GlobalTheory_Mum_exists_sumF_of_coeff
 -- name    : GlobalTheory.Mum.exists_sumF_of_coeff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T08:14:07.343401+00:00
 -- url     : https://prove2.me/theorems/f9b6a6ae-9fa9-5bbe-b07d-25450d87aa9f

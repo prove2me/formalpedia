@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_67.Thm_Formalism_MainNotions_G_CmpJ_PInvLe_actRatOf_holds
 -- name    : Formalism.MainNotions.G.CmpJ.PInvLe.actRatOf_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T08:50:22.612777+00:00
 -- url     : https://prove2.me/theorems/22672312-b6b4-5635-901a-f0590d0a4f1e

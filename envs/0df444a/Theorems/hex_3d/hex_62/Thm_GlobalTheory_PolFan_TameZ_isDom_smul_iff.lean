@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_62.Thm_GlobalTheory_PolFan_TameZ_isDom_smul_iff
 -- name    : GlobalTheory.PolFan.TameZ.isDom_smul_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:08:21.42656+00:00
 -- url     : https://prove2.me/theorems/3d623748-dd1c-569f-82e1-80f3e81f9c2b

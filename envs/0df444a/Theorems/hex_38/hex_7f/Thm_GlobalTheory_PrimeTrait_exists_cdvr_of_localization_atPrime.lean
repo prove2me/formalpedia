@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_7f.Thm_GlobalTheory_PrimeTrait_exists_cdvr_of_localization_atPrime
 -- name    : GlobalTheory.PrimeTrait.exists_cdvr_of_localization_atPrime
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:19:58.367249+00:00
 -- url     : https://prove2.me/theorems/387f06d6-2fa6-58f9-8950-df1d23f93e2c

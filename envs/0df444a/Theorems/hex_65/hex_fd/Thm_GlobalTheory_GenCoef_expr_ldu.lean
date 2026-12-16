@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_fd.Thm_GlobalTheory_GenCoef_expr_ldu
 -- name    : GlobalTheory.GenCoef.expr_ldu
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T17:04:47.642002+00:00
 -- url     : https://prove2.me/theorems/65fdd578-a75e-59c3-acd8-c11785fdc83d

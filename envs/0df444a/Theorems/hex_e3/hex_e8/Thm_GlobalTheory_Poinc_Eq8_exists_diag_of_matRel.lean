@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_e8.Thm_GlobalTheory_Poinc_Eq8_exists_diag_of_matRel
 -- name    : GlobalTheory.Poinc.Eq8.exists_diag_of_matRel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:37:51.549735+00:00
 -- url     : https://prove2.me/theorems/e3e87e34-62cf-5d7d-9706-9d2c37074215

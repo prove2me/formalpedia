@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_91.Thm_GlobalTheory_Fam_chi_zero_std
 -- name    : GlobalTheory.Fam.chi_zero_std
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:13:56.477852+00:00
 -- url     : https://prove2.me/theorems/05911f7d-412d-50fa-b29a-538b57252153

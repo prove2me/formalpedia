@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_7c.Thm_GlobalTheory_MumCmp_TranslLev_exists_iso_translate_levels
 -- name    : GlobalTheory.MumCmp.TranslLev.exists_iso_translate_levels
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T08:53:17.350351+00:00
 -- url     : https://prove2.me/theorems/0b7c10a4-a000-5226-ac40-555b8fb23f60

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_1d.Thm_GlobalTheory_CompanionTheory_Ar_Fan_TwistedCarrierFunction_isTwG_carFun
 -- name    : GlobalTheory.CompanionTheory.Ar.Fan.TwistedCarrierFunction.isTwG_carFun
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:41:32.118364+00:00
 -- url     : https://prove2.me/theorems/511d81f9-2373-5800-968b-de6bee39ea32

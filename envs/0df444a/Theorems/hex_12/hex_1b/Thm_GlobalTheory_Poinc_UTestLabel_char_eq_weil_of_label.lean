@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_1b.Thm_GlobalTheory_Poinc_UTestLabel_char_eq_weil_of_label
 -- name    : GlobalTheory.Poinc.UTestLabel.char_eq_weil_of_label
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:33:08.807578+00:00
 -- url     : https://prove2.me/theorems/121ba1ff-1c31-57a5-8957-e63da4b9ff53

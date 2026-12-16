@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_2d.Thm_GlobalTheory_RSThetaLow_rsPsi_zero
 -- name    : GlobalTheory.RSThetaLow.rsPsi_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:44:31.784856+00:00
 -- url     : https://prove2.me/theorems/9c2dec9d-bfaa-5ecb-ad4a-812346232a4b

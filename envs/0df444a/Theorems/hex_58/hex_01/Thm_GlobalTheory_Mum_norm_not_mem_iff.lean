@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_01.Thm_GlobalTheory_Mum_norm_not_mem_iff
 -- name    : GlobalTheory.Mum.norm_not_mem_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T08:20:57.738481+00:00
 -- url     : https://prove2.me/theorems/5801cafc-77a2-56ad-ac58-f43dc3d56c10

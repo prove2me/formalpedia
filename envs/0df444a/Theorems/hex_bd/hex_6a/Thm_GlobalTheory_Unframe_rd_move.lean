@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_6a.Thm_GlobalTheory_Unframe_rd_move
 -- name    : GlobalTheory.Unframe.rd_move
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:29:00.398481+00:00
 -- url     : https://prove2.me/theorems/bd6a53ed-ac42-5c43-8b56-5c6fa87ba3e9

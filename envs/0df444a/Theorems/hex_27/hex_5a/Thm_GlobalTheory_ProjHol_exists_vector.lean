@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_5a.Thm_GlobalTheory_ProjHol_exists_vector
 -- name    : GlobalTheory.ProjHol.exists_vector
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:24:13.232234+00:00
 -- url     : https://prove2.me/theorems/275a9cad-93c0-5e92-8dea-c7e33fadac4b

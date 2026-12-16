@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_f6.Thm_GlobalTheory_PolArcSpec_hasArcData_moveV_of_triple
 -- name    : GlobalTheory.PolArcSpec.hasArcData_moveV_of_triple
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:05:41.279753+00:00
 -- url     : https://prove2.me/theorems/bcf6cb11-d789-5876-acd7-0db37ea689bf

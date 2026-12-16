@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_0a.Thm_GlobalTheory_QPl_EpsSupp_eps_mem_grpAt
 -- name    : GlobalTheory.QPl.EpsSupp.eps_mem_grpAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:29:58.224186+00:00
 -- url     : https://prove2.me/theorems/bb0a4af4-dee2-59d7-8220-127a3b9aaefe

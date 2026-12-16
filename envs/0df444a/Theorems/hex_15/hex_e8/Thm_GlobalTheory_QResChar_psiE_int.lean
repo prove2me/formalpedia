@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_e8.Thm_GlobalTheory_QResChar_psiE_int
 -- name    : GlobalTheory.QResChar.psiE_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:43:07.94672+00:00
 -- url     : https://prove2.me/theorems/15e88d05-9f08-514f-8337-b441d8bd809d

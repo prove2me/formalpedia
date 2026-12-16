@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_51.Thm_GlobalTheory_PhiOneVal_phit_local
 -- name    : GlobalTheory.PhiOneVal.phit_local
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T09:36:03.985129+00:00
 -- url     : https://prove2.me/theorems/73519859-833b-57cd-9ff0-231179b3ab5c

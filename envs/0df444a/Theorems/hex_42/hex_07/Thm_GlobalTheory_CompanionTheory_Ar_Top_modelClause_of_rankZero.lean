@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_07.Thm_GlobalTheory_CompanionTheory_Ar_Top_modelClause_of_rankZero
 -- name    : GlobalTheory.CompanionTheory.Ar.Top.modelClause_of_rankZero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T21:20:37.346062+00:00
 -- url     : https://prove2.me/theorems/420738ef-8c04-5f67-8758-20b13ea20ae9

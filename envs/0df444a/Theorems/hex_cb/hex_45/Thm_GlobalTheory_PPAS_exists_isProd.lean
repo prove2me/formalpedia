@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_45.Thm_GlobalTheory_PPAS_exists_isProd
 -- name    : GlobalTheory.PPAS.exists_isProd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T09:37:20.302769+00:00
 -- url     : https://prove2.me/theorems/cb45302f-4456-5479-926c-02531df0d29d

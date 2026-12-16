@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_3b.Thm_GlobalTheory_Poinc_TorsRatio_cstK_surj
 -- name    : GlobalTheory.Poinc.TorsRatio.cstK_surj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:05:15.00761+00:00
 -- url     : https://prove2.me/theorems/7b3b1fd4-06a5-598a-beaa-15f4921aa928

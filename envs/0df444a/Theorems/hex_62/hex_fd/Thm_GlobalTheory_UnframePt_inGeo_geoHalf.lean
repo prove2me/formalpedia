@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_fd.Thm_GlobalTheory_UnframePt_inGeo_geoHalf
 -- name    : GlobalTheory.UnframePt.inGeo_geoHalf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:41:43.897182+00:00
 -- url     : https://prove2.me/theorems/62fdb2c8-bb63-54c4-abc6-0a036d45c722

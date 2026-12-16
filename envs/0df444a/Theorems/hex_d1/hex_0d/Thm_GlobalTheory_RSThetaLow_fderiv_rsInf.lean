@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_0d.Thm_GlobalTheory_RSThetaLow_fderiv_rsInf
 -- name    : GlobalTheory.RSThetaLow.fderiv_rsInf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:42:44.185531+00:00
 -- url     : https://prove2.me/theorems/d10d0f7d-a14c-5894-89e6-5fa742c0257d

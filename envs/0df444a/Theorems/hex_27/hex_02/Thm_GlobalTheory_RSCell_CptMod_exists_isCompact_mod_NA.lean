@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_02.Thm_GlobalTheory_RSCell_CptMod_exists_isCompact_mod_NA
 -- name    : GlobalTheory.RSCell.CptMod.exists_isCompact_mod_NA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:39:18.007949+00:00
 -- url     : https://prove2.me/theorems/27021885-7de0-563b-bbf9-6b8a3f56bf53

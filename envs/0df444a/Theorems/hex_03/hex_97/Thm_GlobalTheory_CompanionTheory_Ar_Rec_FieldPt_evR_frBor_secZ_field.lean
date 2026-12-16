@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_97.Thm_GlobalTheory_CompanionTheory_Ar_Rec_FieldPt_evR_frBor_secZ_field
 -- name    : GlobalTheory.CompanionTheory.Ar.Rec.FieldPt.evR_frBor_secZ_field
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T20:46:30.913798+00:00
 -- url     : https://prove2.me/theorems/03976117-385f-5e90-9260-0632ac115f23

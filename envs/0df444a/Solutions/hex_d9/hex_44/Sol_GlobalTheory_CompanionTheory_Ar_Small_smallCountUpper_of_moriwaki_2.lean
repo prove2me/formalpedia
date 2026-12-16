@@ -1,0 +1,34 @@
+-- Prove2me | solution 2 for GlobalTheory.CompanionTheory.Ar.Small.smallCountUpper_of_moriwaki
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-1
+-- created : 2026-12-16T11:16:21.998427+00:00
+-- url     : https://prove2.me/submissions/c4504775-a482-4022-8512-78bd52008d02
+
+import Mathlib
+import Definitions.hex_6f.hex_bb.Def_Development_AutomorphicSpectrum_Definitions_MetricPeriods_HasMultiplier
+import Definitions.hex_3b.hex_84.Def_ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArithmeticIntersection_MixedFieldContraction_ContractMixedFieldStatement
+import Definitions.hex_4a.hex_3a.Def_ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovGeometry_MoriwakiSt
+import Definitions.hex_a3.hex_3d.Def_ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovGeometry_KleimanNefness_TargetSt
+import Definitions.hex_a9.hex_83.Def_GroundTheory_HeightsAndTheta_Heights_HilbertSamuel_StatementsEmbeddingPieces
+import Definitions.hex_2b.hex_56.Def_GroundTheory_HeightsAndTheta_Heights_HilbertSamuel_StatementsGenDegGeomDeg
+import Definitions.hex_a0.hex_71.Def_GroundTheory_HeightsAndTheta_Heights_SemipositiveHeights_OfMoriwakiFibreNormPullback
+import Definitions.hex_be.hex_57.Def_Development_AutomorphicSpectrum_Proofs_MetricProofs_PackingStatement
+import Definitions.hex_8c.hex_b0.Def_Development_AutomorphicSpectrum_Proofs_MetricProofs_HodgeIndexImpliesHeightBound
+import Theorems.hex_fb.hex_3f.Thm_P2M_GlobalTheory_T_packing__7035a89c5d2c
+import Theorems.hex_e4.hex_bc.Thm_P2M_GroundTheory_Heights__Heights_ForSecondHalf_NefBundleMoriwaki_of_moriwaki_5ca7941cd4ec
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open MvPolynomial ReciprocityTheory.ChartRestriction.G.Geo ReciprocityTheory.ChartRestriction.G.ArakelovGeometry ReciprocityTheory.ChartRestriction.G.AI.I1 ReciprocityTheory.ChartRestriction.G.AI.I4 GlobalTheory.CompanionTheory.Ar.Small Filter Topology
+open GlobalTheory GlobalTheory.CompanionTheory GlobalTheory.CompanionTheory.Ar GlobalTheory.CompanionTheory.Ar.Small
+namespace GlobalTheory.CompanionTheory.Ar.Small
+theorem _root_.solution : MoriwakiHSStatement → ArithmeticHilbertSamuelUpperBound := fun hM =>
+  GroundTheory.Heights₂.Heights.ForSecondHalf.NefBundleMoriwaki.of_moriwaki hM GlobalTheory.T.packing'
+end GlobalTheory.CompanionTheory.Ar.Small

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_33.Thm_GlobalTheory_T_exists_hodgeFiltration_to_pDivOmega_linearMap
 -- name    : GlobalTheory.T.exists_hodgeFiltration_to_pDivOmega_linearMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T08:06:26.862122+00:00
 -- url     : https://prove2.me/theorems/f833859f-5185-5ff0-bff2-89fd2097baef

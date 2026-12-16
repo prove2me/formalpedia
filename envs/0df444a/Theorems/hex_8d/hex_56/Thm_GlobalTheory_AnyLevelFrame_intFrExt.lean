@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_56.Thm_GlobalTheory_AnyLevelFrame_intFrExt
 -- name    : GlobalTheory.AnyLevelFrame.intFrExt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T20:11:30.945541+00:00
 -- url     : https://prove2.me/theorems/8d566de4-f341-5222-aaeb-a4e0f3cfb55c

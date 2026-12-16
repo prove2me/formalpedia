@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_83.Thm_GlobalTheory_PolFan_CarDim_Tw_cdimSet_subset
 -- name    : GlobalTheory.PolFan.CarDim.Tw.cdimSet_subset
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:00:14.589983+00:00
 -- url     : https://prove2.me/theorems/7b8341bb-d8e2-51cb-944b-866b256aebb8

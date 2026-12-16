@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_f6.Thm_GlobalTheory_PolFan_CarDim_Tw_isCell_pullA
 -- name    : GlobalTheory.PolFan.CarDim.Tw.isCell_pullA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:06:26.222692+00:00
 -- url     : https://prove2.me/theorems/def6cb67-79dd-529f-a187-fe79ce320bd2

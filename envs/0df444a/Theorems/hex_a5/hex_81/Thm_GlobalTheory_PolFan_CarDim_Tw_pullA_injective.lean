@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_81.Thm_GlobalTheory_PolFan_CarDim_Tw_pullA_injective
 -- name    : GlobalTheory.PolFan.CarDim.Tw.pullA_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:06:43.775351+00:00
 -- url     : https://prove2.me/theorems/a581d373-21de-5ec8-9c5d-305c9c619527

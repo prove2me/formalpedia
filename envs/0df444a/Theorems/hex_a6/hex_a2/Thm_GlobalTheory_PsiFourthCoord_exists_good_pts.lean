@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_a2.Thm_GlobalTheory_PsiFourthCoord_exists_good_pts
 -- name    : GlobalTheory.PsiFourthCoord.exists_good_pts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:21:51.51169+00:00
 -- url     : https://prove2.me/theorems/a6a2d496-def1-5edd-97b5-ab38c0d0e578

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_39.Thm_GlobalTheory_PrincSubring_exists_down_of_pGen
 -- name    : GlobalTheory.PrincSubring.exists_down_of_pGen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:21:34.962345+00:00
 -- url     : https://prove2.me/theorems/ef396ccc-136f-51e7-bd36-75a826896017

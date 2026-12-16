@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_9b.Thm_Formalism_L2_G_EvLe_vsp_le
 -- name    : Formalism.L2.G.EvLe.vsp_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T09:37:22.958564+00:00
 -- url     : https://prove2.me/theorems/429b1e9b-6599-5fa9-b25b-22e208a07890

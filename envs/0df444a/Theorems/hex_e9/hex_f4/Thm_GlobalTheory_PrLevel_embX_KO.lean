@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_f4.Thm_GlobalTheory_PrLevel_embX_KO
 -- name    : GlobalTheory.PrLevel.embX_KO
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:14:57.11185+00:00
 -- url     : https://prove2.me/theorems/e9f42939-63bb-5830-bc32-ee56f1cc7e5f

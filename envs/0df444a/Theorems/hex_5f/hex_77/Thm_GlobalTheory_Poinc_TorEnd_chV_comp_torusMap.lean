@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_77.Thm_GlobalTheory_Poinc_TorEnd_chV_comp_torusMap
 -- name    : GlobalTheory.Poinc.TorEnd.chV_comp_torusMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:04:55.088892+00:00
 -- url     : https://prove2.me/theorems/5f775b6e-da2f-5950-b0cd-bd75424cace1

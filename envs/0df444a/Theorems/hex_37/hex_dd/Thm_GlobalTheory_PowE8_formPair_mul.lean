@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_dd.Thm_GlobalTheory_PowE8_formPair_mul
 -- name    : GlobalTheory.PowE8.formPair_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:21:12.387113+00:00
 -- url     : https://prove2.me/theorems/37ddabe2-91c5-5656-916d-1cdecc9c97a4

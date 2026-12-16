@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_7e.Thm_GlobalTheory_FactorPull_factor_baseChange
 -- name    : GlobalTheory.FactorPull.factor_baseChange
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:46:52.873796+00:00
 -- url     : https://prove2.me/theorems/e17ea36b-f92a-5152-b0d5-6d78fcd622d9

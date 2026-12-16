@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_41.Thm_GlobalTheory_PolFanReal_bilin_eq_sum
 -- name    : GlobalTheory.PolFanReal.bilin_eq_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:29:01.529564+00:00
 -- url     : https://prove2.me/theorems/734140f3-414b-51c9-a936-0031152be655

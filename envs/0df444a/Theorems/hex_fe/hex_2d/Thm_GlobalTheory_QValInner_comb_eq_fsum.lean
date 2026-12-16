@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_2d.Thm_GlobalTheory_QValInner_comb_eq_fsum
 -- name    : GlobalTheory.QValInner.comb_eq_fsum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:44:39.17001+00:00
 -- url     : https://prove2.me/theorems/fe2d3100-503e-5679-aaea-6f63a688a026

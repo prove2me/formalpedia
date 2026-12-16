@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_d9.Thm_GlobalTheory_RSCell_CptMod_tl_mul_comm
 -- name    : GlobalTheory.RSCell.CptMod.tl_mul_comm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:39:18.02949+00:00
 -- url     : https://prove2.me/theorems/b5d92d39-2515-5b45-82f2-064f68a32213

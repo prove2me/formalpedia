@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_8f.Thm_GlobalTheory_MumCmp_Transl_exists_level
 -- name    : GlobalTheory.MumCmp.Transl.exists_level
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:58:03.96788+00:00
 -- url     : https://prove2.me/theorems/9e8fbf1c-70c4-56fb-96dc-15ed1c96c17b

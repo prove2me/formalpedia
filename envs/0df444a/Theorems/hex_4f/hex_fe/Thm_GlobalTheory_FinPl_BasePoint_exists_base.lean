@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_fe.Thm_GlobalTheory_FinPl_BasePoint_exists_base
 -- name    : GlobalTheory.FinPl.BasePoint.exists_base
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T16:44:25.020601+00:00
 -- url     : https://prove2.me/theorems/4ffe746c-fe4b-5cf7-adc3-4e4c7b072391

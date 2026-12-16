@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_40.Thm_GlobalTheory_Poinc_ThetaOne_existsUnique_scalar
 -- name    : GlobalTheory.Poinc.ThetaOne.existsUnique_scalar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T17:56:50.733525+00:00
 -- url     : https://prove2.me/theorems/19406631-2072-5516-8ad6-89f6137e25d9

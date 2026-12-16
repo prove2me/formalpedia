@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_e8.Thm_GlobalTheory_CplLev_levAt_cpl
 -- name    : GlobalTheory.CplLev.levAt_cpl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-11T06:18:14.637937+00:00
 -- url     : https://prove2.me/theorems/3ee8cf94-8d68-55fe-9a57-74b8dbc5e0a8

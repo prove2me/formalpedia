@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_e3.Thm_GlobalTheory_ProdPairing_exists_weilIs_prod_root
 -- name    : GlobalTheory.ProdPairing.exists_weilIs_prod_root
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-11T05:27:21.066874+00:00
 -- url     : https://prove2.me/theorems/c9e39ad2-0e05-5e76-ba85-77b3cc95fe7d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_94.Thm_GlobalTheory_PeriodLattice_exists_ext
 -- name    : GlobalTheory.PeriodLattice.exists_ext
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T09:36:04.20449+00:00
 -- url     : https://prove2.me/theorems/17943ee6-67b9-58dc-b6c8-153963f3efe3

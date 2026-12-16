@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_7e.Thm_GlobalTheory_PDForm_PullTwo_pairFirstOpenOneForms_kaehler_differential
 -- name    : GlobalTheory.PDForm.PullTwo.pairFirstOpenOneForms_kaehler_differential
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T09:33:19.316772+00:00
 -- url     : https://prove2.me/theorems/7d7ede5d-261a-5e88-8f04-777b215062d8

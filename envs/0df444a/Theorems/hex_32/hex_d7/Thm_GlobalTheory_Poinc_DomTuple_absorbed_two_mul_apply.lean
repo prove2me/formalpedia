@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_d7.Thm_GlobalTheory_Poinc_DomTuple_absorbed_two_mul_apply
 -- name    : GlobalTheory.Poinc.DomTuple.absorbed_two_mul_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T17:34:03.882164+00:00
 -- url     : https://prove2.me/theorems/32d7b8ec-0651-5d63-b400-59a3fdc873c4

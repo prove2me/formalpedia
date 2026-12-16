@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_75.Thm_GlobalTheory_T_exists_action_pullback_universalUnitary
 -- name    : GlobalTheory.T.exists_action_pullback_universalUnitary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:23:47.113502+00:00
 -- url     : https://prove2.me/theorems/177590a3-d1f8-583f-9464-bfffa38bd78b

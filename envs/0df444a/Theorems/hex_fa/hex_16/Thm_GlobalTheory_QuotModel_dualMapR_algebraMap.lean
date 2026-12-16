@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_16.Thm_GlobalTheory_QuotModel_dualMapR_algebraMap
 -- name    : GlobalTheory.QuotModel.dualMapR_algebraMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:38:51.924314+00:00
 -- url     : https://prove2.me/theorems/fa16a189-2964-5672-9ffb-60d5f65c1f84

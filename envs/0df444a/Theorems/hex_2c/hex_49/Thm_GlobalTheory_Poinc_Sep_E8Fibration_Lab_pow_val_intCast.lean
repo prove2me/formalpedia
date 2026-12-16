@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_49.Thm_GlobalTheory_Poinc_Sep_E8Fibration_Lab_pow_val_intCast
 -- name    : GlobalTheory.Poinc.Sep.E8Fibration.Lab.pow_val_intCast
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:28:47.754584+00:00
 -- url     : https://prove2.me/theorems/2c49b011-59b6-5c1c-b3df-594a6462cc1b

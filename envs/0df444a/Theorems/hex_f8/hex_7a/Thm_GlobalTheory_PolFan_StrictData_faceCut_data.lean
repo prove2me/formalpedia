@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_7a.Thm_GlobalTheory_PolFan_StrictData_faceCut_data
 -- name    : GlobalTheory.PolFan.StrictData.faceCut_data
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:30:22.079258+00:00
 -- url     : https://prove2.me/theorems/f87a695d-11f6-5979-bcf3-189773008eec

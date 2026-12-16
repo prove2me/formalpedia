@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_2c.Thm_GlobalTheory_Poinc_exists_admissible_projective_theta_model
 -- name    : GlobalTheory.Poinc.exists_admissible_projective_theta_model
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:30:20.793681+00:00
 -- url     : https://prove2.me/theorems/932c1f8f-f776-5f3e-8cea-fc5d67074f05

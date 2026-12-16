@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_a2.Thm_UpperTheory_Gal_W2_Seed_th_eq
 -- name    : UpperTheory.Gal.W2.Seed.th_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:31:58.799674+00:00
 -- url     : https://prove2.me/theorems/bfa2445d-76a7-58bf-a2eb-3d9cce59fa0c

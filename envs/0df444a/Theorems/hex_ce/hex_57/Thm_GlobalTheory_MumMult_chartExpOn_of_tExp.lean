@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_57.Thm_GlobalTheory_MumMult_chartExpOn_of_tExp
 -- name    : GlobalTheory.MumMult.chartExpOn_of_tExp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T09:33:08.462088+00:00
 -- url     : https://prove2.me/theorems/ce57a624-6c1f-5aed-9a1d-faec5d5014e7

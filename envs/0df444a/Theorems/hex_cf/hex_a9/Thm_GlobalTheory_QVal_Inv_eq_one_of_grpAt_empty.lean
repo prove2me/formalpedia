@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_a9.Thm_GlobalTheory_QVal_Inv_eq_one_of_grpAt_empty
 -- name    : GlobalTheory.QVal.Inv.eq_one_of_grpAt_empty
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:38:49.740123+00:00
 -- url     : https://prove2.me/theorems/cfa979b7-6105-53cb-9906-5024c0d31a60

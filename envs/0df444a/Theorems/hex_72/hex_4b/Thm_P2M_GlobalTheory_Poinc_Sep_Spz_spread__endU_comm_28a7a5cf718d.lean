@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_4b.Thm_P2M_GlobalTheory_Poinc_Sep_Spz_spread__endU_comm_28a7a5cf718d
 -- name    : P2M_GlobalTheory_Poinc_Sep_Spz_spread__endU_comm_28a7a5cf718d
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:41:39.590478+00:00
 -- url     : https://prove2.me/theorems/724b4f5a-6936-5ccc-b6e7-5598b69f5c04

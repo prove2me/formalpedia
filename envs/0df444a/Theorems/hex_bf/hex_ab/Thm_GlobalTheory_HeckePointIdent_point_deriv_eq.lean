@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_ab.Thm_GlobalTheory_HeckePointIdent_point_deriv_eq
 -- name    : GlobalTheory.HeckePointIdent.point_deriv_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T09:31:02.803526+00:00
 -- url     : https://prove2.me/theorems/bfabb5ba-fc74-59f2-bc21-b966bedb3b2a

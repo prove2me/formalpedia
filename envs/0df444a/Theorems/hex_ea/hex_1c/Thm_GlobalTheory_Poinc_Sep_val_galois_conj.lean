@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_1c.Thm_GlobalTheory_Poinc_Sep_val_galois_conj
 -- name    : GlobalTheory.Poinc.Sep.val_galois_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T09:24:37.664767+00:00
 -- url     : https://prove2.me/theorems/ea1c2996-ec70-51c6-9876-98267d3d37f6

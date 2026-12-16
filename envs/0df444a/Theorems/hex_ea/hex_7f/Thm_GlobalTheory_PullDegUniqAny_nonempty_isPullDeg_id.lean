@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_7f.Thm_GlobalTheory_PullDegUniqAny_nonempty_isPullDeg_id
 -- name    : GlobalTheory.PullDegUniqAny.nonempty_isPullDeg_id
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:30:19.532241+00:00
 -- url     : https://prove2.me/theorems/ea7fd34f-7fad-5d90-b340-17283be9d4a5

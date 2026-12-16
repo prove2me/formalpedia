@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_a1.Thm_GlobalTheory_Poinc_CubeConst_exists_frame_cube_const
 -- name    : GlobalTheory.Poinc.CubeConst.exists_frame_cube_const
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T09:46:09.514183+00:00
 -- url     : https://prove2.me/theorems/f0a1b6f9-8521-5118-9708-506c71d1b43a

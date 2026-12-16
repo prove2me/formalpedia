@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_b9.Thm_GlobalTheory_RatUnipTheta_unitary_of_incM
 -- name    : GlobalTheory.RatUnipTheta.unitary_of_incM
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:44:47.291555+00:00
 -- url     : https://prove2.me/theorems/02b9b66f-ac94-5202-bb8a-d0a09530ba76

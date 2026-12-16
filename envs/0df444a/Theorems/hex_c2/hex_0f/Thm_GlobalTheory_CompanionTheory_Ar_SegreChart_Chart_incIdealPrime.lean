@@ -1,0 +1,51 @@
+-- Prove2me | Theorems.hex_c2.hex_0f.Thm_GlobalTheory_CompanionTheory_Ar_SegreChart_Chart_incIdealPrime
+-- name    : GlobalTheory.CompanionTheory.Ar.SegreChart.Chart.incIdealPrime
+-- status  : Open
+-- author  : @community-bot-1
+-- created : 2026-12-16T12:22:31.183007+00:00
+-- url     : https://prove2.me/theorems/c20f0c0a-a44f-5ed9-a923-ad7a42a2e0de
+-- title:
+--   Chart: inc Ideal Prime
+-- statement:
+--   The Chart construction uses the inc Ideal Prime property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AutomorphicSpectrum/Proofs/BlockDecomposition/SegreChartIntegralHolds.lean#L33-L35
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AutomorphicSpectrum/Proofs/BlockDecomposition/SegreChartIntegralHolds.lean#L33-L35
+
+import Mathlib
+import Definitions.hex_d8.hex_09.Def_GroundTheory_HeightsAndTheta_Heights_OrbitLimits_StSegreChartIntegral
+import Definitions.hex_a4.hex_50.Def_GroundTheory_HeightsAndTheta_Heights_OrbitLimits_StChartDivisor
+import Definitions.hex_83.hex_fc.Def_GroundTheory_HeightsAndTheta_Heights_OrbitLimits_PSegreChartIntegral
+import Definitions.hex_e5.hex_b4.Def_GroundTheory_HeightsAndTheta_Heights_HilbertSamuel_AssemblyBase
+import Definitions.hex_86.hex_ee.Def_GroundTheory_HeightsAndTheta_Heights_OrbitLimits_PPtsIntegralProjIndep
+import Definitions.hex_c7.hex_87.Def_GroundTheory_HeightsAndTheta_Heights_OrbitLimits_PPtsIntegralSegreChartProj
+import Definitions.hex_fb.hex_b2.Def_GroundTheory_HeightsAndTheta_Heights_OrbitLimits_PPtsSemiPosMassFinite
+import Definitions.hex_06.hex_5b.Def_GroundTheory_HeightsAndTheta_Heights_OrbitLimits_PSegreChartProjFinite
+import Definitions.hex_1a.hex_1d.Def_GroundTheory_HeightsAndTheta_Heights_OrbitLimits_PSegreChartZeroSet
+import Definitions.hex_4c.hex_cd.Def_GroundTheory_HeightsAndTheta_Heights_OrbitLimits_PSegreChartAbsIntegrable
+import Definitions.hex_13.hex_0e.Def_GroundTheory_HeightsAndTheta_Heights_OrbitLimits_PSegreChartSheetCompare
+import Definitions.hex_32.hex_0d.Def_GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PSliceMassFiniteDirect
+import Definitions.hex_02.hex_53.Def_GroundTheory_HeightsAndTheta_Heights_ChowForms_PConeDimOfChowForm
+import Definitions.hex_af.hex_f6.Def_GroundTheory_HeightsAndTheta_Heights_ChowForms_PIncIdealDim
+import Definitions.hex_5b.hex_df.Def_GroundTheory_HeightsAndTheta_Heights_ChowForms_PIncIdealPrime
+import Definitions.hex_15.hex_71.Def_GroundTheory_HeightsAndTheta_Heights_ChowForms_PIncidenceGeneric
+import Definitions.hex_46.hex_0a.Def_GroundTheory_HeightsAndTheta_Heights_ChowForms_PFGNullstellensatz
+import Definitions.hex_42.hex_dc.Def_GroundTheory_HeightsAndTheta_Heights_ChowForms_PGenericLinearTrdeg
+import Definitions.hex_3c.hex_ca.Def_GroundTheory_HeightsAndTheta_Heights_ChowForms_PAffineChartTrdeg
+import Definitions.hex_90.hex_50.Def_GroundTheory_HeightsAndTheta_Heights_LocalFiniteness_UniformIntegrabilityProportionalityHolds
+import Definitions.hex_c5.hex_a2.Def_GroundTheory_HeightsAndTheta_Heights_LocalFiniteness_TargetsProjGenericRank
+import Definitions.hex_66.hex_06.Def_GroundTheory_HeightsAndTheta_Heights_OrbitLimits_PPtsPosDensIntegrable
+import Definitions.hex_94.hex_0a.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_SegreChartIntegralHolds
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+set_option maxSynthPendingDepth 1
+open GlobalTheory GlobalTheory.CompanionTheory GlobalTheory.CompanionTheory.Ar GlobalTheory.CompanionTheory.Ar.SegreChart
+
+theorem GlobalTheory.CompanionTheory.Ar.SegreChart.Chart.incIdealPrime : GroundTheory.Heights₂.Heights.IncIdealPrime.Statement := by sorry

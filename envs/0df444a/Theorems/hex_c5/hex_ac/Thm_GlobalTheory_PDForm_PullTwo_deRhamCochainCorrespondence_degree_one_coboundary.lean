@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_ac.Thm_GlobalTheory_PDForm_PullTwo_deRhamCochainCorrespondence_degree_one_coboundary
 -- name    : GlobalTheory.PDForm.PullTwo.deRhamCochainCorrespondence_degree_one_coboundary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T09:36:57.413491+00:00
 -- url     : https://prove2.me/theorems/c5ace464-0f80-57db-98f3-9146595d77cc

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_d7.Thm_GlobalTheory_T_evenThetaStep_realZeta_nonvanishing
 -- name    : GlobalTheory.T.evenThetaStep_realZeta_nonvanishing
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T21:55:30.636868+00:00
 -- url     : https://prove2.me/theorems/13d7394c-aed5-5fbb-a7ec-5f871a23f78c

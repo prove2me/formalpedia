@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_2c.Thm_GlobalTheory_QuadGenerator_even_of_one
 -- name    : GlobalTheory.QuadGenerator.even_of_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:39:19.727953+00:00
 -- url     : https://prove2.me/theorems/b32c122d-b310-53b9-8e1d-e92c02df61a1

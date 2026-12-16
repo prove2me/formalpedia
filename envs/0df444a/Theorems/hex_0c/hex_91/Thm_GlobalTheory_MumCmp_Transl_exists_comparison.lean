@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_91.Thm_GlobalTheory_MumCmp_Transl_exists_comparison
 -- name    : GlobalTheory.MumCmp.Transl.exists_comparison
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T08:49:25.892949+00:00
 -- url     : https://prove2.me/theorems/0c916e09-67d7-5461-bae6-cd85a6a10e35

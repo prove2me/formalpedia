@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_9e.Thm_GlobalTheory_PolPull_germCoc_of_isLB
 -- name    : GlobalTheory.PolPull.germCoc_of_isLB
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:18:08.849891+00:00
 -- url     : https://prove2.me/theorems/d69e80fb-a667-5692-8619-62d115e8bda9

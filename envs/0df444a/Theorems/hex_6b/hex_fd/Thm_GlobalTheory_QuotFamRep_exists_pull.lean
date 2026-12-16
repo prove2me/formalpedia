@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_fd.Thm_GlobalTheory_QuotFamRep_exists_pull
 -- name    : GlobalTheory.QuotFamRep.exists_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:37:44.528516+00:00
 -- url     : https://prove2.me/theorems/6bfd3984-20dc-53c1-9111-91607357ebd8

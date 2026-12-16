@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_11.Thm_GlobalTheory_RSCell_locFac_zero
 -- name    : GlobalTheory.RSCell.locFac_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:39:35.909289+00:00
 -- url     : https://prove2.me/theorems/7a11622f-1295-5f1c-b450-36c9ed7e998c

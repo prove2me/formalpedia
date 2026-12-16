@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_31.Thm_GlobalTheory_QCells_off_of_half
 -- name    : GlobalTheory.QCells.off_of_half
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:29:47.816483+00:00
 -- url     : https://prove2.me/theorems/5e31477b-f7c9-5fb5-a62a-28afe2784351

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_c3.Thm_RideHailingAV_PureHV_b11_existence_uniqueness_under_33
 -- name    : RideHailingAV.PureHV.b11_existence_uniqueness_under_33
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-29T23:25:43.381488+00:00
 -- url     : https://prove2.me/theorems/69c36ead-e367-4c3b-a6ea-cc419db91d12

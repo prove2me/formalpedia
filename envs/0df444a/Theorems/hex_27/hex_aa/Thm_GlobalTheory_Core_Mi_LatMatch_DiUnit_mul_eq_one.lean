@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_aa.Thm_GlobalTheory_Core_Mi_LatMatch_DiUnit_mul_eq_one
 -- name    : GlobalTheory.Core.Mi.LatMatch.DiUnit.mul_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-11T05:09:49.566298+00:00
 -- url     : https://prove2.me/theorems/27aadd98-2353-5587-bea7-ec58b4b7943c

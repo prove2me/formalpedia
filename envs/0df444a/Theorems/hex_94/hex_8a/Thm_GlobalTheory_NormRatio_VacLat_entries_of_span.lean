@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_8a.Thm_GlobalTheory_NormRatio_VacLat_entries_of_span
 -- name    : GlobalTheory.NormRatio.VacLat.entries_of_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:07:31.524482+00:00
 -- url     : https://prove2.me/theorems/948a1046-910e-583f-a30b-afce28c0d0d7

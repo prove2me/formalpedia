@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_7d.Thm_GlobalTheory_PolPull_germCoc_dual
 -- name    : GlobalTheory.PolPull.germCoc_dual
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:12:32.908747+00:00
 -- url     : https://prove2.me/theorems/b77df8cb-7c79-5197-9625-9f4e7613774b

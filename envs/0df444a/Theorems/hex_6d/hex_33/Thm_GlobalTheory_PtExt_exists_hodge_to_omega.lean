@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_33.Thm_GlobalTheory_PtExt_exists_hodge_to_omega
 -- name    : GlobalTheory.PtExt.exists_hodge_to_omega
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:30:53.736479+00:00
 -- url     : https://prove2.me/theorems/6d332b75-d2cd-537a-ab30-025f95aadde6

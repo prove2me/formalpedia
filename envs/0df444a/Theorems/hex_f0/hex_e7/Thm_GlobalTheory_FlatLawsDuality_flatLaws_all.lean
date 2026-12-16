@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_e7.Thm_GlobalTheory_FlatLawsDuality_flatLaws_all
 -- name    : GlobalTheory.FlatLawsDuality.flatLaws_all
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T10:42:15.815878+00:00
 -- url     : https://prove2.me/theorems/f0e7bf86-f304-527a-bb31-5c4671f9f6be

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_78.Thm_GlobalTheory_Poinc_CubeConst_cube_torsFrame_pow
 -- name    : GlobalTheory.Poinc.CubeConst.cube_torsFrame_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:15:48.660639+00:00
 -- url     : https://prove2.me/theorems/e5788154-508c-59af-a1a2-dda94d24890c

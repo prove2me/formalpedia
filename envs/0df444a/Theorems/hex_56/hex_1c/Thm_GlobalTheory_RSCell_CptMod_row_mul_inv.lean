@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_1c.Thm_GlobalTheory_RSCell_CptMod_row_mul_inv
 -- name    : GlobalTheory.RSCell.CptMod.row_mul_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:40:39.970923+00:00
 -- url     : https://prove2.me/theorems/561c5db1-7062-59c7-8bc4-2a01618b54ea

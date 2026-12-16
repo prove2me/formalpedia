@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_a5.Thm_GlobalTheory_QFinSupp_locK_congr
 -- name    : GlobalTheory.QFinSupp.locK_congr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:30:59.517889+00:00
 -- url     : https://prove2.me/theorems/08a5f8e3-6ae4-544f-a1ad-9ad9e82b4cf9

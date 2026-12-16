@@ -52740,22 +52740,22 @@
 {"parent": "GlobalTheory.FinPl.RatioStep.transv_mem_UX", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_SpecialLinearGeneratedByTransvections", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.FinPl.RatioStep.transv_mem_UX", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_TorusEntryRatioIntegralAtUnramifiedPlace", "via": ["solution", "statement"]}
 {"parent": "Prove2MeDivisorSumPreimages.other_explicit_families", "child": "Prove2MeDivisorSumPreimages", "via": ["statement"]}
-{"parent": "GlobalTheory.T.divisorEmbedding_kappa_eq_rowsKappa_at_infinitePlace", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_AutomorphicForms__ExistsNormLeHeightPow_a73f111d375ada63", "via": ["statement"]}
-{"parent": "GlobalTheory.T.divisorEmbedding_kappa_eq_rowsKappa_at_infinitePlace", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_DivisorEmbeddingKappaEqRowsKappaAtInfinitePlace", "via": ["statement"]}
-{"parent": "GlobalTheory.T.divisorEmbedding_kappa_eq_rowsKappa_at_infinitePlace", "child": "Development_AbelianVarietyTheory_Definitions_AutomorphicMembership_StableIffCarrierEq", "via": ["statement"]}
-{"parent": "GlobalTheory.T.divisorEmbedding_kappa_eq_rowsKappa_at_infinitePlace", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_AutomorphicForms__HasDRepIffHasDerivAt_dc9ea9b8b1bb4d2b", "via": ["statement"]}
-{"parent": "GlobalTheory.T.divisorEmbedding_kappa_eq_rowsKappa_at_infinitePlace", "child": "Development_AbelianVarietyTheory_PublishedTheorems_TwistedTraceFormula_HarishChandraModulesOn", "via": ["statement"]}
-{"parent": "GlobalTheory.T.divisorEmbedding_kappa_eq_rowsKappa_at_infinitePlace", "child": "Formalism.FourierDecayAlt.P.LEx2.L2", "via": ["statement"]}
-{"parent": "GlobalTheory.T.divisorEmbedding_kappa_eq_rowsKappa_at_infinitePlace", "child": "Development_AbelianVarietyTheory_PublishedTheorems_TwistedTraceFormula_AdmissibleDiscreteSeriesOfHasParam", "via": ["statement"]}
-{"parent": "GlobalTheory.T.divisorEmbedding_kappa_eq_rowsKappa_at_infinitePlace", "child": "P2M_GlobalTheory_UnipotentInvariant_BiInvariant_what__0c48a7516dd9", "via": ["statement"]}
-{"parent": "GlobalTheory.T.divisorEmbedding_kappa_eq_rowsKappa_at_infinitePlace", "child": "Formalism.FourierDecayAlt.P.Mx6.L3.Lam3", "via": ["statement"]}
-{"parent": "GlobalTheory.T.divisorEmbedding_kappa_eq_rowsKappa_at_infinitePlace", "child": "P2M_GlobalTheory_JointHarm_Minor_what__15a22b439849", "via": ["statement"]}
-{"parent": "GlobalTheory.T.divisorEmbedding_kappa_eq_rowsKappa_at_infinitePlace", "child": "GlobalTheory.IsSiegel.mk", "via": ["statement"]}
-{"parent": "GlobalTheory.T.divisorEmbedding_kappa_eq_rowsKappa_at_infinitePlace", "child": "Formalism.FourierDecayAlt.P.MAx1.ModelAlgebraRelations.L3.Lam3", "via": ["statement"]}
-{"parent": "GlobalTheory.T.divisorEmbedding_kappa_eq_rowsKappa_at_infinitePlace", "child": "Formalism.FourierDecayAlt.P.OneLevelCoefficients.X0", "via": ["statement"]}
-{"parent": "GlobalTheory.T.divisorEmbedding_kappa_eq_rowsKappa_at_infinitePlace", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_DivisorEmbeddingKappaEqRowsKappaAtInfinitePlaceStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.T.divisorEmbedding_kappa_eq_rowsKappa_at_infinitePlace", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_AutomorphicForms__HarishChandraFinite_65ac4ed5c44bce9e", "via": ["statement"]}
-{"parent": "GlobalTheory.T.divisorEmbedding_kappa_eq_rowsKappa_at_infinitePlace", "child": "Formalism.FourierDecayAlt.P.LEx1.L2", "via": ["statement"]}
+{"parent": "GlobalTheory.T.divisorEmbedding_kappa_eq_rowsKappa_at_infinitePlace", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_AutomorphicForms__ExistsNormLeHeightPow_a73f111d375ada63", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.divisorEmbedding_kappa_eq_rowsKappa_at_infinitePlace", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_DivisorEmbeddingKappaEqRowsKappaAtInfinitePlace", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.divisorEmbedding_kappa_eq_rowsKappa_at_infinitePlace", "child": "Development_AbelianVarietyTheory_Definitions_AutomorphicMembership_StableIffCarrierEq", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.divisorEmbedding_kappa_eq_rowsKappa_at_infinitePlace", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_AutomorphicForms__HasDRepIffHasDerivAt_dc9ea9b8b1bb4d2b", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.divisorEmbedding_kappa_eq_rowsKappa_at_infinitePlace", "child": "Development_AbelianVarietyTheory_PublishedTheorems_TwistedTraceFormula_HarishChandraModulesOn", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.divisorEmbedding_kappa_eq_rowsKappa_at_infinitePlace", "child": "Formalism.FourierDecayAlt.P.LEx2.L2", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.divisorEmbedding_kappa_eq_rowsKappa_at_infinitePlace", "child": "Development_AbelianVarietyTheory_PublishedTheorems_TwistedTraceFormula_AdmissibleDiscreteSeriesOfHasParam", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.divisorEmbedding_kappa_eq_rowsKappa_at_infinitePlace", "child": "P2M_GlobalTheory_UnipotentInvariant_BiInvariant_what__0c48a7516dd9", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.divisorEmbedding_kappa_eq_rowsKappa_at_infinitePlace", "child": "Formalism.FourierDecayAlt.P.Mx6.L3.Lam3", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.divisorEmbedding_kappa_eq_rowsKappa_at_infinitePlace", "child": "P2M_GlobalTheory_JointHarm_Minor_what__15a22b439849", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.divisorEmbedding_kappa_eq_rowsKappa_at_infinitePlace", "child": "GlobalTheory.IsSiegel.mk", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.divisorEmbedding_kappa_eq_rowsKappa_at_infinitePlace", "child": "Formalism.FourierDecayAlt.P.MAx1.ModelAlgebraRelations.L3.Lam3", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.divisorEmbedding_kappa_eq_rowsKappa_at_infinitePlace", "child": "Formalism.FourierDecayAlt.P.OneLevelCoefficients.X0", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.divisorEmbedding_kappa_eq_rowsKappa_at_infinitePlace", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_DivisorEmbeddingKappaEqRowsKappaAtInfinitePlaceStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.divisorEmbedding_kappa_eq_rowsKappa_at_infinitePlace", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_AutomorphicForms__HarishChandraFinite_65ac4ed5c44bce9e", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.divisorEmbedding_kappa_eq_rowsKappa_at_infinitePlace", "child": "Formalism.FourierDecayAlt.P.LEx1.L2", "via": ["solution", "statement"]}
 {"parent": "FullyConnectedAreaLaw.mps_approximation_eq_11", "child": "FullyConnectedAreaLaw_MPS", "via": ["statement"]}
 {"parent": "FullyConnectedAreaLaw.mps_approximation_eq_11", "child": "FullyConnectedAreaLaw_Deviation", "via": ["statement"]}
 {"parent": "FullyConnectedAreaLaw.mps_approximation_eq_11", "child": "FullyConnectedAreaLaw_Model", "via": ["statement"]}
@@ -77739,22 +77739,22 @@
 {"parent": "GlobalTheory.T.isCompact_level_height_scales_isotropicFrame", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_IsCompactLevelHeightScalesIsotropicFrameStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.isCompact_level_height_scales_isotropicFrame", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_ScalesBy", "via": ["solution", "statement"]}
 {"parent": "NoLowDegTest_Learning", "child": "NoLowDegTest_Basic", "via": ["statement"]}
-{"parent": "GlobalTheory.KapRow.kapR_eq_rows_kappa", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_AutomorphicForms__ExistsNormLeHeightPow_a73f111d375ada63", "via": ["statement"]}
-{"parent": "GlobalTheory.KapRow.kapR_eq_rows_kappa", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_DivisorEmbeddingKappaEqRowsKappaAtInfinitePlace", "via": ["statement"]}
-{"parent": "GlobalTheory.KapRow.kapR_eq_rows_kappa", "child": "Development_AbelianVarietyTheory_Definitions_AutomorphicMembership_StableIffCarrierEq", "via": ["statement"]}
-{"parent": "GlobalTheory.KapRow.kapR_eq_rows_kappa", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_AutomorphicForms__HasDRepIffHasDerivAt_dc9ea9b8b1bb4d2b", "via": ["statement"]}
-{"parent": "GlobalTheory.KapRow.kapR_eq_rows_kappa", "child": "Development_AbelianVarietyTheory_PublishedTheorems_TwistedTraceFormula_HarishChandraModulesOn", "via": ["statement"]}
-{"parent": "GlobalTheory.KapRow.kapR_eq_rows_kappa", "child": "Formalism.FourierDecayAlt.P.LEx2.L2", "via": ["statement"]}
-{"parent": "GlobalTheory.KapRow.kapR_eq_rows_kappa", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_AutomorphicForms__HarishChandraFinite_65ac4ed5c44bce9e", "via": ["statement"]}
-{"parent": "GlobalTheory.KapRow.kapR_eq_rows_kappa", "child": "Development_AbelianVarietyTheory_PublishedTheorems_TwistedTraceFormula_AdmissibleDiscreteSeriesOfHasParam", "via": ["statement"]}
-{"parent": "GlobalTheory.KapRow.kapR_eq_rows_kappa", "child": "P2M_GlobalTheory_UnipotentInvariant_BiInvariant_what__0c48a7516dd9", "via": ["statement"]}
-{"parent": "GlobalTheory.KapRow.kapR_eq_rows_kappa", "child": "Formalism.FourierDecayAlt.P.Mx6.L3.Lam3", "via": ["statement"]}
-{"parent": "GlobalTheory.KapRow.kapR_eq_rows_kappa", "child": "P2M_GlobalTheory_JointHarm_Minor_what__15a22b439849", "via": ["statement"]}
-{"parent": "GlobalTheory.KapRow.kapR_eq_rows_kappa", "child": "GlobalTheory.IsSiegel.mk", "via": ["statement"]}
-{"parent": "GlobalTheory.KapRow.kapR_eq_rows_kappa", "child": "Formalism.FourierDecayAlt.P.MAx1.ModelAlgebraRelations.L3.Lam3", "via": ["statement"]}
-{"parent": "GlobalTheory.KapRow.kapR_eq_rows_kappa", "child": "Formalism.FourierDecayAlt.P.OneLevelCoefficients.X0", "via": ["statement"]}
-{"parent": "GlobalTheory.KapRow.kapR_eq_rows_kappa", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_KappaConstantSharpLevelEqDataKappaConstantStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.KapRow.kapR_eq_rows_kappa", "child": "Formalism.FourierDecayAlt.P.LEx1.L2", "via": ["statement"]}
+{"parent": "GlobalTheory.KapRow.kapR_eq_rows_kappa", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_AutomorphicForms__ExistsNormLeHeightPow_a73f111d375ada63", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.KapRow.kapR_eq_rows_kappa", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_DivisorEmbeddingKappaEqRowsKappaAtInfinitePlace", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.KapRow.kapR_eq_rows_kappa", "child": "Development_AbelianVarietyTheory_Definitions_AutomorphicMembership_StableIffCarrierEq", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.KapRow.kapR_eq_rows_kappa", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_AutomorphicForms__HasDRepIffHasDerivAt_dc9ea9b8b1bb4d2b", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.KapRow.kapR_eq_rows_kappa", "child": "Development_AbelianVarietyTheory_PublishedTheorems_TwistedTraceFormula_HarishChandraModulesOn", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.KapRow.kapR_eq_rows_kappa", "child": "Formalism.FourierDecayAlt.P.LEx2.L2", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.KapRow.kapR_eq_rows_kappa", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_AutomorphicForms__HarishChandraFinite_65ac4ed5c44bce9e", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.KapRow.kapR_eq_rows_kappa", "child": "Development_AbelianVarietyTheory_PublishedTheorems_TwistedTraceFormula_AdmissibleDiscreteSeriesOfHasParam", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.KapRow.kapR_eq_rows_kappa", "child": "P2M_GlobalTheory_UnipotentInvariant_BiInvariant_what__0c48a7516dd9", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.KapRow.kapR_eq_rows_kappa", "child": "Formalism.FourierDecayAlt.P.Mx6.L3.Lam3", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.KapRow.kapR_eq_rows_kappa", "child": "P2M_GlobalTheory_JointHarm_Minor_what__15a22b439849", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.KapRow.kapR_eq_rows_kappa", "child": "GlobalTheory.IsSiegel.mk", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.KapRow.kapR_eq_rows_kappa", "child": "Formalism.FourierDecayAlt.P.MAx1.ModelAlgebraRelations.L3.Lam3", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.KapRow.kapR_eq_rows_kappa", "child": "Formalism.FourierDecayAlt.P.OneLevelCoefficients.X0", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.KapRow.kapR_eq_rows_kappa", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_KappaConstantSharpLevelEqDataKappaConstantStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.KapRow.kapR_eq_rows_kappa", "child": "Formalism.FourierDecayAlt.P.LEx1.L2", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.FinPl.AllBij.isContAut_act", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_RamifiedOperatorsBijectiveAtPlaces", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.FinPl.AllBij.isContAut_act", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_RamifiedOperatorBijectiveFiniteTranslationCombinStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.FinPl.AllBij.isContAut_act", "child": "Development_AbelianVarietyTheory_Definitions_LatticeFrames_ValueDoubleExact", "via": ["solution", "statement"]}
@@ -83273,19 +83273,19 @@
 {"parent": "GlobalTheory.ShFam.OpenReg.comb_iff", "child": "P2M_UpperTheory_Reformulated_B_JumpSetsAlt_algebra_smulCommClass_complex__5a4bc5fe7431", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ShFam.OpenReg.comb_iff", "child": "P2M_GlobalTheory_normal_domain_height_one__5612c3bf64ed", "via": ["solution", "statement"]}
 {"parent": "WellCondMPF.eq_5", "child": "WellCondMPF_Multiproduct", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.GlobalAllLevels.exists_sys_global_models", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_CoefficientFieldIntegersDedekindFractionField", "via": ["statement"]}
-{"parent": "GlobalTheory.GlobalAllLevels.exists_sys_global_models", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_ExistsTransitionMapRaisedModels", "via": ["statement"]}
-{"parent": "GlobalTheory.GlobalAllLevels.exists_sys_global_models", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_ExistsGlobalModelOfLocalModels", "via": ["statement"]}
-{"parent": "GlobalTheory.GlobalAllLevels.exists_sys_global_models", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_ModelDominatedOfMapToBaseModel", "via": ["statement"]}
-{"parent": "GlobalTheory.GlobalAllLevels.exists_sys_global_models", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_ExistsNormalModelAboveFiniteCover", "via": ["statement"]}
-{"parent": "GlobalTheory.GlobalAllLevels.exists_sys_global_models", "child": "Formalism.GradedWeylDivisibility.CoeffHom.algebraMap", "via": ["statement"]}
-{"parent": "GlobalTheory.GlobalAllLevels.exists_sys_global_models", "child": "Development_AbelianVarietyTheory_Definitions_AutomorphicMembership_CmHostRootComplexEqPmSqrt", "via": ["statement"]}
-{"parent": "GlobalTheory.GlobalAllLevels.exists_sys_global_models", "child": "ReciprocityTheory.L2DbarEstimates.Y.b", "via": ["statement"]}
-{"parent": "GlobalTheory.GlobalAllLevels.exists_sys_global_models", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_LevelDescentCoefficientField", "via": ["statement"]}
-{"parent": "GlobalTheory.GlobalAllLevels.exists_sys_global_models", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_ModuliSchemeLevelMapsHeckePoints", "via": ["statement"]}
-{"parent": "GlobalTheory.GlobalAllLevels.exists_sys_global_models", "child": "Development_AbelianVarietyTheory_Proofs_UniformizationProofs_AllSixAbelianSchemeLawsHold", "via": ["statement"]}
-{"parent": "GlobalTheory.GlobalAllLevels.exists_sys_global_models", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ExistsSysGlobalModels", "via": ["statement"]}
-{"parent": "GlobalTheory.GlobalAllLevels.exists_sys_global_models", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_ExistsModelBaseChangeOverring", "via": ["statement"]}
+{"parent": "GlobalTheory.GlobalAllLevels.exists_sys_global_models", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_CoefficientFieldIntegersDedekindFractionField", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GlobalAllLevels.exists_sys_global_models", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_ExistsTransitionMapRaisedModels", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GlobalAllLevels.exists_sys_global_models", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_ExistsGlobalModelOfLocalModels", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GlobalAllLevels.exists_sys_global_models", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_ModelDominatedOfMapToBaseModel", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GlobalAllLevels.exists_sys_global_models", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_ExistsNormalModelAboveFiniteCover", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GlobalAllLevels.exists_sys_global_models", "child": "Formalism.GradedWeylDivisibility.CoeffHom.algebraMap", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GlobalAllLevels.exists_sys_global_models", "child": "Development_AbelianVarietyTheory_Definitions_AutomorphicMembership_CmHostRootComplexEqPmSqrt", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GlobalAllLevels.exists_sys_global_models", "child": "ReciprocityTheory.L2DbarEstimates.Y.b", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GlobalAllLevels.exists_sys_global_models", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_LevelDescentCoefficientField", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GlobalAllLevels.exists_sys_global_models", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_ModuliSchemeLevelMapsHeckePoints", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GlobalAllLevels.exists_sys_global_models", "child": "Development_AbelianVarietyTheory_Proofs_UniformizationProofs_AllSixAbelianSchemeLawsHold", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GlobalAllLevels.exists_sys_global_models", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ExistsSysGlobalModels", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.GlobalAllLevels.exists_sys_global_models", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_ExistsModelBaseChangeOverring", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.GlobalTheoryTheory.FamCol.famC_closed", "child": "Formalism_SizeWindowBrackets_TranslateWordBoundHypotheses", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.GlobalTheoryTheory.FamCol.famC_closed", "child": "Formalism_SizeWindowBrackets_SlopesFromSizeAndCount", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.GlobalTheoryTheory.FamCol.famC_closed", "child": "Formalism_LocalToGlobal_Columns_ReferenceActionRationalLevels", "via": ["solution", "statement"]}

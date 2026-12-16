@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_fc.Thm_GlobalTheory_CentreScalar_eq_smul_one
 -- name    : GlobalTheory.CentreScalar.eq_smul_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T15:32:42.70152+00:00
 -- url     : https://prove2.me/theorems/1ffc38c7-9328-5385-b725-36531add63da

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_88.Thm_GlobalTheory_Poinc_exists_sharpOver_domain
 -- name    : GlobalTheory.Poinc.exists_sharpOver_domain
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:05:26.727923+00:00
 -- url     : https://prove2.me/theorems/1a88bb82-8828-577f-9f3c-44a55ef4222b

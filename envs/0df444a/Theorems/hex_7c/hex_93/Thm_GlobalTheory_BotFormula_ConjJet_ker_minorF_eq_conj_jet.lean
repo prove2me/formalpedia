@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_93.Thm_GlobalTheory_BotFormula_ConjJet_ker_minorF_eq_conj_jet
 -- name    : GlobalTheory.BotFormula.ConjJet.ker_minorF_eq_conj_jet
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T16:10:38.307496+00:00
 -- url     : https://prove2.me/theorems/7c93d4fe-f092-51da-8f4a-fd88a6add221

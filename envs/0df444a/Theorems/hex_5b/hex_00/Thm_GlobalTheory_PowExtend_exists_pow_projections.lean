@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_00.Thm_GlobalTheory_PowExtend_exists_pow_projections
 -- name    : GlobalTheory.PowExtend.exists_pow_projections
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:32:32.994494+00:00
 -- url     : https://prove2.me/theorems/5b0002ae-da8f-5946-a2ca-0a7b6d0953f7

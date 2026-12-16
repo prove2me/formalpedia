@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_b1.Thm_GlobalTheory_CuspFromBasis_main
 -- name    : GlobalTheory.CuspFromBasis.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-08T17:15:11.491918+00:00
 -- url     : https://prove2.me/theorems/71b1bf47-771c-5df5-8f34-3585451ea2fb

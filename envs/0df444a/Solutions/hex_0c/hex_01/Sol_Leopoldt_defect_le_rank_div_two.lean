@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for Leopoldt.defect_le_rank_div_two
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @xuanji
 -- created : 2026-09-27T02:09:22.735077+00:00
 -- url     : https://prove2.me/submissions/3cb8eb69-f689-4ea9-9e76-2b71d1b95dce
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Theorems.hex_02.hex_54.Thm_Leopoldt_defect_le_units_rank_sub_one
 import Theorems.hex_74.hex_09.Thm_Leopoldt_defect_le_rank_div_two_of_three_le_rank

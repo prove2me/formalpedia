@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_60.Thm_GlobalTheory_RealMult_PolScale_isPolForm_diag
 -- name    : GlobalTheory.RealMult.PolScale.isPolForm_diag
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:16:10.458334+00:00
 -- url     : https://prove2.me/theorems/4f60163d-bcf3-56c7-92bb-a1409cbaba0f

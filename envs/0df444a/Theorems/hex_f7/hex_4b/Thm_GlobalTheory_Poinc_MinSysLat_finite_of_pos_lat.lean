@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_4b.Thm_GlobalTheory_Poinc_MinSysLat_finite_of_pos_lat
 -- name    : GlobalTheory.Poinc.MinSysLat.finite_of_pos_lat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:29:07.777603+00:00
 -- url     : https://prove2.me/theorems/f74b8d65-633f-5286-8a78-4a0491d956f3

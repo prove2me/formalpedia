@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_70.Thm_GlobalTheory_Poinc_MinSysLat_finite_minimiser_systems_lat
 -- name    : GlobalTheory.Poinc.MinSysLat.finite_minimiser_systems_lat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T09:57:59.45351+00:00
 -- url     : https://prove2.me/theorems/be70ee89-9a6e-5f05-95eb-ddddf5dad894

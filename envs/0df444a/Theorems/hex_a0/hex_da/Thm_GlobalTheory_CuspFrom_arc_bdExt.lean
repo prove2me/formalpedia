@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_da.Thm_GlobalTheory_CuspFrom_arc_bdExt
 -- name    : GlobalTheory.CuspFrom.arc_bdExt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T18:07:02.605086+00:00
 -- url     : https://prove2.me/theorems/a0da9e18-5dcf-5545-b2c2-be2f018d8b36

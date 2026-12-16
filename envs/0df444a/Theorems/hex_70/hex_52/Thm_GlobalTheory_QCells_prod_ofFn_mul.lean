@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_52.Thm_GlobalTheory_QCells_prod_ofFn_mul
 -- name    : GlobalTheory.QCells.prod_ofFn_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:29:47.990947+00:00
 -- url     : https://prove2.me/theorems/7052acdc-d79c-5b8c-a822-8ba65d5c3378

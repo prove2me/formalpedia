@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_e7.Thm_GlobalTheory_AdelicSim_ext_inAf
 -- name    : GlobalTheory.AdelicSim.ext_inAf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T09:15:32.142555+00:00
 -- url     : https://prove2.me/theorems/a6e779a8-22ac-516e-bc92-38f53d0ae2c1

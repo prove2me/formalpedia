@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_b3.Thm_GlobalTheory_PtDeg_FrameExact_comb_comp_eq_of_isDiffOf
 -- name    : GlobalTheory.PtDeg.FrameExact.comb_comp_eq_of_isDiffOf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:28:12.781074+00:00
 -- url     : https://prove2.me/theorems/5db3d3cf-c80a-5b34-af87-bbe7393e0d44

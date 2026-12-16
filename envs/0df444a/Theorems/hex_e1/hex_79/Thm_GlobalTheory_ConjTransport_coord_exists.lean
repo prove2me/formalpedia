@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_79.Thm_GlobalTheory_ConjTransport_coord_exists
 -- name    : GlobalTheory.ConjTransport.coord_exists
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T05:06:17.871135+00:00
 -- url     : https://prove2.me/theorems/e17901e2-ec5a-5d9c-b23c-eaefba39205b

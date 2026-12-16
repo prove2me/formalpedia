@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_50.Thm_GlobalTheory_PreUTheta_exists_mem_nonzeroLocus
 -- name    : GlobalTheory.PreUTheta.exists_mem_nonzeroLocus
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:17:12.278041+00:00
 -- url     : https://prove2.me/theorems/fa50bba8-1f61-5500-ade8-768b3956732a

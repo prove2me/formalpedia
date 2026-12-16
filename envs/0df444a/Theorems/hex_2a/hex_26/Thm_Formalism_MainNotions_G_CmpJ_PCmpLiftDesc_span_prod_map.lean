@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_26.Thm_Formalism_MainNotions_G_CmpJ_PCmpLiftDesc_span_prod_map
 -- name    : Formalism.MainNotions.G.CmpJ.PCmpLiftDesc.span_prod_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:44:36.588481+00:00
 -- url     : https://prove2.me/theorems/2a26b6ec-f2a9-5a72-9d75-d778699e0dee

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_37.Thm_GlobalTheory_Poinc_approxAt_mul_of_one_le
 -- name    : GlobalTheory.Poinc.approxAt_mul_of_one_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:02:31.762613+00:00
 -- url     : https://prove2.me/theorems/ac3736ec-f812-5b14-a565-34c1927cfbd7

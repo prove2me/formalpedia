@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_4e.Thm_GlobalTheory_Poinc_psd_of_min
 -- name    : GlobalTheory.Poinc.psd_of_min
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:06:30.985583+00:00
 -- url     : https://prove2.me/theorems/284e54b2-1922-5d7b-885a-d445ae46012c

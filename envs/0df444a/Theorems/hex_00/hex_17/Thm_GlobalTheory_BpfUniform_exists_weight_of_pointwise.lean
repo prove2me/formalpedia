@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_17.Thm_GlobalTheory_BpfUniform_exists_weight_of_pointwise
 -- name    : GlobalTheory.BpfUniform.exists_weight_of_pointwise
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T23:30:40.280396+00:00
 -- url     : https://prove2.me/theorems/001787cd-7602-5382-a43c-c5a6cf93c952

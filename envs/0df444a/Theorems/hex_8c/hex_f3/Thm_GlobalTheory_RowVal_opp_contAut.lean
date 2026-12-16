@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_f3.Thm_GlobalTheory_RowVal_opp_contAut
 -- name    : GlobalTheory.RowVal.opp_contAut
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T09:56:44.444646+00:00
 -- url     : https://prove2.me/theorems/8cf3015a-7c0b-59b4-87dd-8ad225fe26da

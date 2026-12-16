@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_ec.Thm_GlobalTheory_ProdUnif_exp_alg
 -- name    : GlobalTheory.ProdUnif.exp_alg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:22:55.259555+00:00
 -- url     : https://prove2.me/theorems/11ec4303-47c7-5b57-adce-1dad876a32f4

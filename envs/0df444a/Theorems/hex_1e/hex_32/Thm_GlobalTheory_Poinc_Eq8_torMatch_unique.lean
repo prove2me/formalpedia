@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_32.Thm_GlobalTheory_Poinc_Eq8_torMatch_unique
 -- name    : GlobalTheory.Poinc.Eq8.torMatch_unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:18:54.53301+00:00
 -- url     : https://prove2.me/theorems/1e32ba14-59e6-5ca3-8e51-36b36d8c1ae8

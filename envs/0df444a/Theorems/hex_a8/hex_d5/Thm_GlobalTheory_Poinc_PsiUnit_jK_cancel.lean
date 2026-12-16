@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_d5.Thm_GlobalTheory_Poinc_PsiUnit_jK_cancel
 -- name    : GlobalTheory.Poinc.PsiUnit.jK_cancel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T09:57:19.855587+00:00
 -- url     : https://prove2.me/theorems/a8d50812-b29f-5ee1-8af8-71ec688ef044

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_c5.Thm_GlobalTheory_Poinc_Sep_E8Fibration_FactorBasis_omegaStd_eq_sum
 -- name    : GlobalTheory.Poinc.Sep.E8Fibration.FactorBasis.omegaStd_eq_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:36:46.140488+00:00
 -- url     : https://prove2.me/theorems/edc536ce-134c-556f-ae26-a75584ea0a7c

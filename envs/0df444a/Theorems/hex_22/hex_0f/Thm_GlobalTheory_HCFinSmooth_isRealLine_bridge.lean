@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_0f.Thm_GlobalTheory_HCFinSmooth_isRealLine_bridge
 -- name    : GlobalTheory.HCFinSmooth.isRealLine_bridge
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:44:46.593359+00:00
 -- url     : https://prove2.me/theorems/220f7869-a3ad-54a9-9bd4-8714e3faa5c5

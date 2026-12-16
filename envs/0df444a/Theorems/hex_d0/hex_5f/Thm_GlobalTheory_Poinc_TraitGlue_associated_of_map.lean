@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_5f.Thm_GlobalTheory_Poinc_TraitGlue_associated_of_map
 -- name    : GlobalTheory.Poinc.TraitGlue.associated_of_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:26:14.663505+00:00
 -- url     : https://prove2.me/theorems/d05fb6d4-85dc-51e5-b120-70609a613fbd

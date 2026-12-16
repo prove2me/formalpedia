@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_f6.Thm_GlobalTheory_Poinc_TraitGlue_exists_spread
 -- name    : GlobalTheory.Poinc.TraitGlue.exists_spread
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:32:22.781187+00:00
 -- url     : https://prove2.me/theorems/74f67618-77d6-51d0-ac95-2fbc28b84eb8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_84.Thm_GlobalTheory_FinPl_LatCong_latV_le_of_local
 -- name    : GlobalTheory.FinPl.LatCong.latV_le_of_local
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T15:32:18.774722+00:00
 -- url     : https://prove2.me/theorems/b484d3c9-da0c-5552-a929-56da9662fe6b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_7a.Thm_GlobalTheory_PoincDiag_torsPull
 -- name    : GlobalTheory.PoincDiag.torsPull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:07:34.775225+00:00
 -- url     : https://prove2.me/theorems/f77acf46-0b6c-5822-8a91-2b329d7d823b

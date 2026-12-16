@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_06.Thm_GlobalTheory_T_reducedEquation_pullback_unitLocus_divides_vanishing
 -- name    : GlobalTheory.T.reducedEquation_pullback_unitLocus_divides_vanishing
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T21:46:38.388708+00:00
 -- url     : https://prove2.me/theorems/1a063d59-7db4-5109-ad18-701ecea919d7

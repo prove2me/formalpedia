@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_71.Thm_GlobalTheory_SphEis_Summ_summable_absDet
 -- name    : GlobalTheory.SphEis.Summ.summable_absDet
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T13:47:48.571484+00:00
 -- url     : https://prove2.me/theorems/ca71a37b-0649-548c-b4dd-77e515fb7510

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_e3.Thm_GlobalTheory_Poinc_leadingTermLemmas_unimod_comp
 -- name    : GlobalTheory.Poinc.leadingTermLemmas.unimod_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:03:34.141835+00:00
 -- url     : https://prove2.me/theorems/b9e3e13b-08d0-5536-902c-646bf53b4d34

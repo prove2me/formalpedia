@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_0a.Thm_GlobalTheory_CompanionTheory_HCCusp_derInf_sum
 -- name    : GlobalTheory.CompanionTheory.HCCusp.derInf_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T09:21:32.741502+00:00
 -- url     : https://prove2.me/theorems/c00a6373-3ea6-515f-ab3a-1f5d0f64414a

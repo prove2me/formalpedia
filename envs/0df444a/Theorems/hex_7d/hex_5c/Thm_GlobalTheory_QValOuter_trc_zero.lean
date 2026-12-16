@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_5c.Thm_GlobalTheory_QValOuter_trc_zero
 -- name    : GlobalTheory.QValOuter.trc_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:37:20.541242+00:00
 -- url     : https://prove2.me/theorems/7d5c6576-e52f-5cb7-9e59-81439cfa2183

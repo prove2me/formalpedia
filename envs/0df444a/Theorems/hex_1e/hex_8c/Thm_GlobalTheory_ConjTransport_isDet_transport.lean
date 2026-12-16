@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_8c.Thm_GlobalTheory_ConjTransport_isDet_transport
 -- name    : GlobalTheory.ConjTransport.isDet_transport
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T05:28:19.698388+00:00
 -- url     : https://prove2.me/theorems/1e8c1d14-6a4f-5b1b-b9a3-3c0d725385d8

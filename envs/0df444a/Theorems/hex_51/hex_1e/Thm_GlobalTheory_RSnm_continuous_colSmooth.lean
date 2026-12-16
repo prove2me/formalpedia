@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_1e.Thm_GlobalTheory_RSnm_continuous_colSmooth
 -- name    : GlobalTheory.RSnm.continuous_colSmooth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:44:25.418972+00:00
 -- url     : https://prove2.me/theorems/511ebc22-85bf-5e4a-b5d4-5c2f190b21d8

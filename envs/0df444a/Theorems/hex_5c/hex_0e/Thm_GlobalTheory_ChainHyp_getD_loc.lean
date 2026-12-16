@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_0e.Thm_GlobalTheory_ChainHyp_getD_loc
 -- name    : GlobalTheory.ChainHyp.getD_loc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T08:39:27.070405+00:00
 -- url     : https://prove2.me/theorems/5c0ec653-2e16-5fb7-be6b-515c13b2822f

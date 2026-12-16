@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_51.Thm_GlobalTheory_T_relIndex_couplingCosetStabilizer_eq_chartWeight
 -- name    : GlobalTheory.T.relIndex_couplingCosetStabilizer_eq_chartWeight
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:35:15.181854+00:00
 -- url     : https://prove2.me/theorems/f05150e3-9235-5de5-928a-910fab33d7e0

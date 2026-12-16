@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_02.Thm_GlobalTheory_PolFan_mem_balForms_of_pull
 -- name    : GlobalTheory.PolFan.mem_balForms_of_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:17:56.169091+00:00
 -- url     : https://prove2.me/theorems/0102824a-d54e-5eb7-bffd-88ceaa5b4146

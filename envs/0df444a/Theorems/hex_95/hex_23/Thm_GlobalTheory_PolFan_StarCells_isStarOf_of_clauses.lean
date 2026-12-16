@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_23.Thm_GlobalTheory_PolFan_StarCells_isStarOf_of_clauses
 -- name    : GlobalTheory.PolFan.StarCells.isStarOf_of_clauses
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T08:04:43.93758+00:00
 -- url     : https://prove2.me/theorems/95230583-f9db-5b29-97a9-125caf1d6cc8

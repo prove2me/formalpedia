@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_d4.Thm_GlobalTheory_FinPl_vertexGlued_vanish_lastLat
 -- name    : GlobalTheory.FinPl.vertexGlued_vanish_lastLat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T22:25:24.962877+00:00
 -- url     : https://prove2.me/theorems/35d4f8d7-e585-55d0-b38d-4cb7aba35b07

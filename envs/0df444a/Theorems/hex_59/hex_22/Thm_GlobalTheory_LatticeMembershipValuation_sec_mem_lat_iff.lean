@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_22.Thm_GlobalTheory_LatticeMembershipValuation_sec_mem_lat_iff
 -- name    : GlobalTheory.LatticeMembershipValuation.sec_mem_lat_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T17:30:42.273437+00:00
 -- url     : https://prove2.me/theorems/59228e7f-b5f2-50e9-b5f9-2eabef484286

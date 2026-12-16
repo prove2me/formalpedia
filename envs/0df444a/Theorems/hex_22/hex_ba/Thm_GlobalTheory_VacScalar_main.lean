@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_ba.Thm_GlobalTheory_VacScalar_main
 -- name    : GlobalTheory.VacScalar.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T12:29:58.930464+00:00
 -- url     : https://prove2.me/theorems/22baf3ce-1e1a-5e47-898b-cd368d267ea7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_ff.Thm_GlobalTheory_OpenPrinc_exists_den
 -- name    : GlobalTheory.OpenPrinc.exists_den
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T09:30:15.60626+00:00
 -- url     : https://prove2.me/theorems/4cff1853-8ee3-5040-a700-fb9bcb1820bf

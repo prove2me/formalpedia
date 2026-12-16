@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_a9.Thm_GlobalTheory_CompanionTheory_Relay_exists_local_holo_isPeriodGram_blockG_baseGram
 -- name    : GlobalTheory.CompanionTheory.Relay.exists_local_holo_isPeriodGram_blockG_baseGram
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T21:14:35.95242+00:00
 -- url     : https://prove2.me/theorems/bea971a6-e855-5d2c-9fa9-8c7ab029cad0

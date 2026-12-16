@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_11.Thm_GlobalTheory_Mum_formalEnd_secCoNonzero_lift
 -- name    : GlobalTheory.Mum.formalEnd_secCoNonzero_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T08:14:15.396504+00:00
 -- url     : https://prove2.me/theorems/1e110eb1-bd83-57e7-93a2-134b43b7e283

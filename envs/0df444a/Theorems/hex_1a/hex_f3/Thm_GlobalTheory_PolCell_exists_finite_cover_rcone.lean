@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_f3.Thm_GlobalTheory_PolCell_exists_finite_cover_rcone
 -- name    : GlobalTheory.PolCell.exists_finite_cover_rcone
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:07:24.823595+00:00
 -- url     : https://prove2.me/theorems/1af3d15c-cbcc-5599-821f-a2d6012f8f53

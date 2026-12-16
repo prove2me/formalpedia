@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_e2.Thm_GlobalTheory_Poinc_Sep_IntLabel_mem_closure_iff
 -- name    : GlobalTheory.Poinc.Sep.IntLabel.mem_closure_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:04:44.383057+00:00
 -- url     : https://prove2.me/theorems/09e24c86-9a9e-5cb9-9d78-83934ebe9c23

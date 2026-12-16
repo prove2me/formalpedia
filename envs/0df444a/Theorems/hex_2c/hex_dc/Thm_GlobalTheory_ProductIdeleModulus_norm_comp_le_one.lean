@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_dc.Thm_GlobalTheory_ProductIdeleModulus_norm_comp_le_one
 -- name    : GlobalTheory.ProductIdeleModulus.norm_comp_le_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:22:59.434652+00:00
 -- url     : https://prove2.me/theorems/2cdcbf38-cde3-5c25-b4a4-d448d3f3c33b

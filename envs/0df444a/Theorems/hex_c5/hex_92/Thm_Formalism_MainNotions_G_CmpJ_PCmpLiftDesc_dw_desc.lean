@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_92.Thm_Formalism_MainNotions_G_CmpJ_PCmpLiftDesc_dw_desc
 -- name    : Formalism.MainNotions.G.CmpJ.PCmpLiftDesc.dw_desc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:43:15.526484+00:00
 -- url     : https://prove2.me/theorems/c5926389-e231-5f4b-b54b-75d749ae3715

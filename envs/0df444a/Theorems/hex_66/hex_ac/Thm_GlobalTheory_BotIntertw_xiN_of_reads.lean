@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_ac.Thm_GlobalTheory_BotIntertw_xiN_of_reads
 -- name    : GlobalTheory.BotIntertw.xiN_of_reads
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T02:58:06.656697+00:00
 -- url     : https://prove2.me/theorems/66ac5f5a-3202-5ed5-92e0-1a76db0bad52

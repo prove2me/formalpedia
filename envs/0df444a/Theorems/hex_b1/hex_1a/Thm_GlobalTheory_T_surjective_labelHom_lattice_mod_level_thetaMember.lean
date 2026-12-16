@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_1a.Thm_GlobalTheory_T_surjective_labelHom_lattice_mod_level_thetaMember
 -- name    : GlobalTheory.T.surjective_labelHom_lattice_mod_level_thetaMember
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T09:50:11.913606+00:00
 -- url     : https://prove2.me/theorems/b11ab89f-1f79-5d57-bb58-a9d459c0f3c1

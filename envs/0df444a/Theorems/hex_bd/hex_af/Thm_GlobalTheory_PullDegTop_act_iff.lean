@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_af.Thm_GlobalTheory_PullDegTop_act_iff
 -- name    : GlobalTheory.PullDegTop.act_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:30:19.386483+00:00
 -- url     : https://prove2.me/theorems/bdafe07c-949b-5590-b3ca-7ab9bb64fc46

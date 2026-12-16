@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_6b.Thm_GlobalTheory_Poinc_ValuationRepresentative_lin_smul
 -- name    : GlobalTheory.Poinc.ValuationRepresentative.lin_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:26:15.56212+00:00
 -- url     : https://prove2.me/theorems/e46b20db-9ab3-5c75-9e72-e2987a6afc0b

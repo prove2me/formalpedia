@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_b6.Thm_GlobalTheory_ThetaLow_thetaRule_bounded_below
 -- name    : GlobalTheory.ThetaLow.thetaRule_bounded_below
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T15:34:39.247886+00:00
 -- url     : https://prove2.me/theorems/4db6e761-d1fd-51f4-9beb-a23a22b6ac3f

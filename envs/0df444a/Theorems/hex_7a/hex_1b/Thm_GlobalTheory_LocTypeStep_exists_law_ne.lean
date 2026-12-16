@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_1b.Thm_GlobalTheory_LocTypeStep_exists_law_ne
 -- name    : GlobalTheory.LocTypeStep.exists_law_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:43:00.662486+00:00
 -- url     : https://prove2.me/theorems/7a1bc062-354b-57d1-af40-51bfa04363e3

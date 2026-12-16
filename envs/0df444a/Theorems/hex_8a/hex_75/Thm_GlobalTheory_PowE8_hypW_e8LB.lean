@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_75.Thm_GlobalTheory_PowE8_hypW_e8LB
 -- name    : GlobalTheory.PowE8.hypW_e8LB
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T09:49:31.388415+00:00
 -- url     : https://prove2.me/theorems/8a7583ea-b4ee-535a-ad87-c0baef6dba30

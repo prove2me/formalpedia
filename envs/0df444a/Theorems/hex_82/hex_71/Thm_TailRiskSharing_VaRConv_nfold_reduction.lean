@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_71.Thm_TailRiskSharing_VaRConv_nfold_reduction
 -- name    : TailRiskSharing.VaRConv.nfold_reduction
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-09T18:19:50.353702+00:00
 -- url     : https://prove2.me/theorems/827129b7-cbb2-4ce1-80ff-47ea37110217

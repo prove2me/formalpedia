@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_89.Thm_GlobalTheory_SBMove_isSBHalf_actO_lev
 -- name    : GlobalTheory.SBMove.isSBHalf_actO_lev
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T17:13:29.846376+00:00
 -- url     : https://prove2.me/theorems/06893832-4337-5ab1-a3c2-f86b2789cf25

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_ac.Thm_GlobalTheory_Mum_Trait_exp_unique
 -- name    : GlobalTheory.Mum.Trait.exp_unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:38:00.348929+00:00
 -- url     : https://prove2.me/theorems/1bac08e0-7381-57d0-969c-5b9ec1f477e4

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_f7.Thm_GlobalTheory_CompanionTheory_Relay_small_points_over_number_field
 -- name    : GlobalTheory.CompanionTheory.Relay.small_points_over_number_field
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T21:15:24.324487+00:00
 -- url     : https://prove2.me/theorems/41f7cb68-582c-5f9d-894b-e104aa13f1f7

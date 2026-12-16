@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_6e.Thm_GlobalTheory_MumProd_SumPol_relAmple_prod
 -- name    : GlobalTheory.MumProd.SumPol.relAmple_prod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:07:43.403301+00:00
 -- url     : https://prove2.me/theorems/396eb755-4550-5453-8e24-8638be31b8da

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_b9.Thm_GlobalTheory_Poinc_Eq8_PullUnif_main
 -- name    : GlobalTheory.Poinc.Eq8.PullUnif.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T11:08:24.436967+00:00
 -- url     : https://prove2.me/theorems/d1b9e1cd-22b0-5cf7-9363-0cbbcc49c914

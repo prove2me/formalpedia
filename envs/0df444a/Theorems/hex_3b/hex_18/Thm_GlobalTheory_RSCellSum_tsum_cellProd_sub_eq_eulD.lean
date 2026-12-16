@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_18.Thm_GlobalTheory_RSCellSum_tsum_cellProd_sub_eq_eulD
 -- name    : GlobalTheory.RSCellSum.tsum_cellProd_sub_eq_eulD
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:39:19.224705+00:00
 -- url     : https://prove2.me/theorems/3b189234-36b4-55a4-8a41-34a8d6b21bc2

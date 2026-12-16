@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_bc.Thm_GlobalTheory_PrincSubring_trF_self_of_pGen
 -- name    : GlobalTheory.PrincSubring.trF_self_of_pGen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:21:32.963928+00:00
 -- url     : https://prove2.me/theorems/52bcd9b7-ca61-5b5b-890f-6e9f4ccafee2

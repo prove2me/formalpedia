@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_ae.Thm_GlobalTheory_QuotModel_spMap_comp
 -- name    : GlobalTheory.QuotModel.spMap_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:40:29.353576+00:00
 -- url     : https://prove2.me/theorems/97ae2cc5-f742-538e-8a52-73963dc6e36f

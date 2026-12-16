@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_82.Thm_GlobalTheory_PhiOneVal_phiT_eq_one_iff_colCond
 -- name    : GlobalTheory.PhiOneVal.phiT_eq_one_iff_colCond
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T09:37:49.241165+00:00
 -- url     : https://prove2.me/theorems/1c82ce0f-7433-55e8-8896-ef452ba56b09

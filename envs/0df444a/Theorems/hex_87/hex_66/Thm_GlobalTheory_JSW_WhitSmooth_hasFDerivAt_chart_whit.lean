@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_66.Thm_GlobalTheory_JSW_WhitSmooth_hasFDerivAt_chart_whit
 -- name    : GlobalTheory.JSW.WhitSmooth.hasFDerivAt_chart_whit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T08:59:16.939815+00:00
 -- url     : https://prove2.me/theorems/8766aac6-4c67-53a0-ab71-179700158fa2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_12.Thm_GlobalTheory_Poinc_SameComb_combine
 -- name    : GlobalTheory.Poinc.SameComb.combine
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:08:13.10998+00:00
 -- url     : https://prove2.me/theorems/b712915a-ec20-5f9e-b817-bd6bce234847

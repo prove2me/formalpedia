@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_f7.Thm_GlobalTheory_Poinc_IntEval_value_at_section
 -- name    : GlobalTheory.Poinc.IntEval.value_at_section
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T09:56:52.865194+00:00
 -- url     : https://prove2.me/theorems/cbf7f1c9-07bd-5555-b303-95028adeaa04

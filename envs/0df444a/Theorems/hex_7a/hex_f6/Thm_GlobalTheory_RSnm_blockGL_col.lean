@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_f6.Thm_GlobalTheory_RSnm_blockGL_col
 -- name    : GlobalTheory.RSnm.blockGL_col
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:38:39.056633+00:00
 -- url     : https://prove2.me/theorems/7af60abb-2a3c-594d-9bb6-dcc88374b636

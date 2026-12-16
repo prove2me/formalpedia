@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_bb.Thm_Formalism_L2_KerInert_SecondKernelMoveDegree_difference_polynomial_degree
 -- name    : Formalism.L2.KerInert.SecondKernelMoveDegree.difference_polynomial_degree
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T08:05:57.106483+00:00
 -- url     : https://prove2.me/theorems/57bb0d51-d470-539d-bee0-f74b66399443

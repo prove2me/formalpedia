@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_5b.Thm_GlobalTheory_T_exists_pushout_torsor_nTorsion_character
 -- name    : GlobalTheory.T.exists_pushout_torsor_nTorsion_character
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:42:11.834533+00:00
 -- url     : https://prove2.me/theorems/135bb8f6-62fe-5f8e-aa58-94416fd7e0cd

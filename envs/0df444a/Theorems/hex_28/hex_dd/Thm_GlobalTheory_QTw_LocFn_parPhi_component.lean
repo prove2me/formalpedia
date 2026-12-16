@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_dd.Thm_GlobalTheory_QTw_LocFn_parPhi_component
 -- name    : GlobalTheory.QTw.LocFn.parPhi_component
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:40:01.821394+00:00
 -- url     : https://prove2.me/theorems/28dd5429-8fa3-550f-a654-73db27d42a53

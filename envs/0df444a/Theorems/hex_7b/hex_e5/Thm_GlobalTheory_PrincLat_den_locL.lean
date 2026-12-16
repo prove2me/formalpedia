@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_e5.Thm_GlobalTheory_PrincLat_den_locL
 -- name    : GlobalTheory.PrincLat.den_locL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:18:14.516483+00:00
 -- url     : https://prove2.me/theorems/7be581ca-0987-56a1-8506-5816ff043ce5

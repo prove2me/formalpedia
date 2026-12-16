@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_21.Thm_GlobalTheory_AdForm_VacBase_vacuum_reads_base
 -- name    : GlobalTheory.AdForm.VacBase.vacuum_reads_base
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:35:12.450595+00:00
 -- url     : https://prove2.me/theorems/84217d3e-eed5-58f4-b21b-d35e35d7fe74

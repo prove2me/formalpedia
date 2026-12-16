@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_6a.Thm_GlobalTheory_SWOpFin_tens_eq_zero_of_comp
 -- name    : GlobalTheory.SWOpFin.tens_eq_zero_of_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:59:26.940509+00:00
 -- url     : https://prove2.me/theorems/af6ab87d-30b4-5ab9-9b45-b16fcaff6dc1

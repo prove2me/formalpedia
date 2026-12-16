@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_5c.Thm_GlobalTheory_Poinc_TraitLocal_isLocalHom_of_square
 -- name    : GlobalTheory.Poinc.TraitLocal.isLocalHom_of_square
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:30:31.898256+00:00
 -- url     : https://prove2.me/theorems/a85c575c-108a-58ef-a748-7f1558e57c78

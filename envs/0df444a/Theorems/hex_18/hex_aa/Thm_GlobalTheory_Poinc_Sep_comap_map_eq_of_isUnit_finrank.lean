@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_aa.Thm_GlobalTheory_Poinc_Sep_comap_map_eq_of_isUnit_finrank
 -- name    : GlobalTheory.Poinc.Sep.comap_map_eq_of_isUnit_finrank
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:35:15.816305+00:00
 -- url     : https://prove2.me/theorems/18aaf1a4-dd34-5d21-8896-7da2058a3b50

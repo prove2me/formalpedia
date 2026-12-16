@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_d2.Thm_GlobalTheory_ProdIndep_exists_pt
 -- name    : GlobalTheory.ProdIndep.exists_pt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:20:37.576659+00:00
 -- url     : https://prove2.me/theorems/ded2249c-c118-5110-9116-39756ae2b831

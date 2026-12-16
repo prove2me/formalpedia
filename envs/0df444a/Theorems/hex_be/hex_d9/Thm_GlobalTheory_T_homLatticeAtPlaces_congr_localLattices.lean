@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_d9.Thm_GlobalTheory_T_homLatticeAtPlaces_congr_localLattices
 -- name    : GlobalTheory.T.homLatticeAtPlaces_congr_localLattices
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T21:14:59.814884+00:00
 -- url     : https://prove2.me/theorems/bed9bf44-1283-5a70-8dac-5f94fe25ec7c

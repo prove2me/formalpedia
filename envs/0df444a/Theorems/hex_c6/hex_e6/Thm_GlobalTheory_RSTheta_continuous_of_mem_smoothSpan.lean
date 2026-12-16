@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_e6.Thm_GlobalTheory_RSTheta_continuous_of_mem_smoothSpan
 -- name    : GlobalTheory.RSTheta.continuous_of_mem_smoothSpan
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:41:52.566631+00:00
 -- url     : https://prove2.me/theorems/c6e60532-9091-586c-9ca6-ac99efd370f0

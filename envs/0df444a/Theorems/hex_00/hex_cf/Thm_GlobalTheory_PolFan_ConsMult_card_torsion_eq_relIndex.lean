@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_cf.Thm_GlobalTheory_PolFan_ConsMult_card_torsion_eq_relIndex
 -- name    : GlobalTheory.PolFan.ConsMult.card_torsion_eq_relIndex
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:05:08.420385+00:00
 -- url     : https://prove2.me/theorems/00cf3a1a-9b21-55d5-805d-d868c72dbbb4

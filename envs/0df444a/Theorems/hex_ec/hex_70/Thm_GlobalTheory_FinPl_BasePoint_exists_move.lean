@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_70.Thm_GlobalTheory_FinPl_BasePoint_exists_move
 -- name    : GlobalTheory.FinPl.BasePoint.exists_move
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T17:00:19.486393+00:00
 -- url     : https://prove2.me/theorems/ec707e64-6b14-5f70-897e-39d5af7340b4

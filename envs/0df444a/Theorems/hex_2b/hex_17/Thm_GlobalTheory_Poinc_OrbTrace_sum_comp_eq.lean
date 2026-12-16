@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_17.Thm_GlobalTheory_Poinc_OrbTrace_sum_comp_eq
 -- name    : GlobalTheory.Poinc.OrbTrace.sum_comp_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T09:44:48.647238+00:00
 -- url     : https://prove2.me/theorems/2b17cbc6-354d-5826-ad6a-a0a610a93657

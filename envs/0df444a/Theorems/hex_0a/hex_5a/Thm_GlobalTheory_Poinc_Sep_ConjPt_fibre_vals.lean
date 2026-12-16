@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_5a.Thm_GlobalTheory_Poinc_Sep_ConjPt_fibre_vals
 -- name    : GlobalTheory.Poinc.Sep.ConjPt.fibre_vals
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T09:54:57.881506+00:00
 -- url     : https://prove2.me/theorems/0a5a28f0-1aae-53cb-b15f-8f7de7d42ee2

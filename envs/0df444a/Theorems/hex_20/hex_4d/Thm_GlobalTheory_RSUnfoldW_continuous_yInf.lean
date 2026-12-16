@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_4d.Thm_GlobalTheory_RSUnfoldW_continuous_yInf
 -- name    : GlobalTheory.RSUnfoldW.continuous_yInf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:44:27.032604+00:00
 -- url     : https://prove2.me/theorems/204d2375-c3cb-53a3-9872-3a1eb6893e0c

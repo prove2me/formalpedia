@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_8a.Thm_Formalism_MainNotions_G_CmpJ_PCmpLiftDesc_dw_span
 -- name    : Formalism.MainNotions.G.CmpJ.PCmpLiftDesc.dw_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:39:57.150306+00:00
 -- url     : https://prove2.me/theorems/dd8a5c02-c079-5a39-93be-d925bc6e24e2

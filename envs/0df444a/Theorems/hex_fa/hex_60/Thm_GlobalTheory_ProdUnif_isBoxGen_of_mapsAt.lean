@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_60.Thm_GlobalTheory_ProdUnif_isBoxGen_of_mapsAt
 -- name    : GlobalTheory.ProdUnif.isBoxGen_of_mapsAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:22:51.249339+00:00
 -- url     : https://prove2.me/theorems/fa608aee-cd1a-57db-9832-820468a159d2

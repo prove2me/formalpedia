@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_8b.Thm_GlobalTheory_PsiCoefMk_exists_twist
 -- name    : GlobalTheory.PsiCoefMk.exists_twist
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:21:27.5877+00:00
 -- url     : https://prove2.me/theorems/218b4ef2-45a8-59ba-b903-4916f2507a59

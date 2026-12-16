@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_f7.Thm_GlobalTheory_TopLevQ_red_eq_zero_iff
 -- name    : GlobalTheory.TopLevQ.red_eq_zero_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T11:12:59.548033+00:00
 -- url     : https://prove2.me/theorems/40f760b6-53b4-5bca-bb86-ea8bf082607d

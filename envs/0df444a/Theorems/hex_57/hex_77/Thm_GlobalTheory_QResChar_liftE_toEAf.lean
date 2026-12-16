@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_77.Thm_GlobalTheory_QResChar_liftE_toEAf
 -- name    : GlobalTheory.QResChar.liftE_toEAf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:38:53.672477+00:00
 -- url     : https://prove2.me/theorems/5777cc13-08c6-50d6-a775-6e8ebcbf5aed

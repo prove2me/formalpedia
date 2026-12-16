@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_cf.Thm_GlobalTheory_PartialFourierFin_pf_surj
 -- name    : GlobalTheory.PartialFourierFin.pf_surj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T09:35:56.328905+00:00
 -- url     : https://prove2.me/theorems/5dcfb876-4556-5113-81de-683f8742eebe

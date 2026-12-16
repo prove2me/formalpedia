@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_7f.Thm_GlobalTheory_RSResidue_rsHat_zero
 -- name    : GlobalTheory.RSResidue.rsHat_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:39:29.957664+00:00
 -- url     : https://prove2.me/theorems/f87fa97f-4dd6-53ab-9c59-002a5098003b

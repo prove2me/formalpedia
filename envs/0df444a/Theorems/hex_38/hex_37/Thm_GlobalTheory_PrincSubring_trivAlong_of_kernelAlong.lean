@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_37.Thm_GlobalTheory_PrincSubring_trivAlong_of_kernelAlong
 -- name    : GlobalTheory.PrincSubring.trivAlong_of_kernelAlong
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:24:50.068094+00:00
 -- url     : https://prove2.me/theorems/3837d571-7d3b-5658-bbf6-0b4a91c67f69

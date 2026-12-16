@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_d5.Thm_GlobalTheory_Poinc_Tors_ext_mul
 -- name    : GlobalTheory.Poinc.Tors.ext_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:23:33.441424+00:00
 -- url     : https://prove2.me/theorems/fdd5ec26-b003-5b5a-a2a0-032470730832

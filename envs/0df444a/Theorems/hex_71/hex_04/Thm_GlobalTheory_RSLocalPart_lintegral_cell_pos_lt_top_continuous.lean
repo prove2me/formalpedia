@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_04.Thm_GlobalTheory_RSLocalPart_lintegral_cell_pos_lt_top_continuous
 -- name    : GlobalTheory.RSLocalPart.lintegral_cell_pos_lt_top_continuous
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T03:12:45.656249+00:00
 -- url     : https://prove2.me/theorems/71043b66-ecc6-5c83-95d2-1d3e70516f73

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_37.Thm_GlobalTheory_Poinc_Special_spc
 -- name    : GlobalTheory.Poinc.Special.spc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:27:20.451552+00:00
 -- url     : https://prove2.me/theorems/1b378219-f5b6-5864-a237-e5f0c13f32cc

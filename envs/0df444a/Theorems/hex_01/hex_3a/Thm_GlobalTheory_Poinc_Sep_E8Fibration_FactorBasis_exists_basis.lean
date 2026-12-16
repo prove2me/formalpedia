@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_3a.Thm_GlobalTheory_Poinc_Sep_E8Fibration_FactorBasis_exists_basis
 -- name    : GlobalTheory.Poinc.Sep.E8Fibration.FactorBasis.exists_basis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:36:48.078593+00:00
 -- url     : https://prove2.me/theorems/013afc40-7cc4-583e-9a4c-705f870e22e4

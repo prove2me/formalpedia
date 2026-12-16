@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_6a.Thm_GlobalTheory_Poinc_dichDetCongr
 -- name    : GlobalTheory.Poinc.dichDetCongr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:07:53.333487+00:00
 -- url     : https://prove2.me/theorems/8f6ad44d-fff8-5575-992f-18b284f28476

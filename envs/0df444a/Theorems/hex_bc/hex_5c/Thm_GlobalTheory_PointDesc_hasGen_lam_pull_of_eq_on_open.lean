@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_5c.Thm_GlobalTheory_PointDesc_hasGen_lam_pull_of_eq_on_open
 -- name    : GlobalTheory.PointDesc.hasGen_lam_pull_of_eq_on_open
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:07:01.83416+00:00
 -- url     : https://prove2.me/theorems/bc5c4004-8ca2-5c8e-9fbb-d01a243e308a

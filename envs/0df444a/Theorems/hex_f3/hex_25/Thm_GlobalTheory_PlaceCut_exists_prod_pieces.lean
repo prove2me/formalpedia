@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_25.Thm_GlobalTheory_PlaceCut_exists_prod_pieces
 -- name    : GlobalTheory.PlaceCut.exists_prod_pieces
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T09:38:25.897833+00:00
 -- url     : https://prove2.me/theorems/f325a803-adc5-5e52-84ce-5ee62edbdba9

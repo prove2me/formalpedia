@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_ce.Thm_GlobalTheory_Poinc_Tors_AnyField_qkToAkU_level_field
 -- name    : GlobalTheory.Poinc.Tors.AnyField.qkToAkU_level_field
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:39:49.438489+00:00
 -- url     : https://prove2.me/theorems/5dceadf1-299a-5525-946b-97dd7f8acaf4

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_af.Thm_GlobalTheory_Mem_Top_Bl_TieModel_rank_inR
 -- name    : GlobalTheory.Mem.Top.Bl.TieModel.rank_inR
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T14:47:17.347083+00:00
 -- url     : https://prove2.me/theorems/ceaf3ac2-11bb-52f1-8f1e-7bb21cedba81

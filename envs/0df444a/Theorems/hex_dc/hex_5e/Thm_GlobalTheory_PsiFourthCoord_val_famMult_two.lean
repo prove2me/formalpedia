@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_5e.Thm_GlobalTheory_PsiFourthCoord_val_famMult_two
 -- name    : GlobalTheory.PsiFourthCoord.val_famMult_two
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:21:47.538069+00:00
 -- url     : https://prove2.me/theorems/dc5e1041-b396-5002-87f5-0051681aaf8f

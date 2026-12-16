@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_43.Thm_GlobalTheory_Poinc_eq_of_cPt_eq
 -- name    : GlobalTheory.Poinc.eq_of_cPt_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:03:16.90265+00:00
 -- url     : https://prove2.me/theorems/c04326aa-9c6b-5ffb-8e72-c101175dd84b

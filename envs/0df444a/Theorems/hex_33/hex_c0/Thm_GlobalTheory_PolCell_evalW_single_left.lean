@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_c0.Thm_GlobalTheory_PolCell_evalW_single_left
 -- name    : GlobalTheory.PolCell.evalW_single_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:07:52.028103+00:00
 -- url     : https://prove2.me/theorems/33c04dba-f172-5a95-85d6-e4a13b25c8b2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_b3.Thm_GlobalTheory_Poinc_toReal_mem_psdCone_of_pos_int
 -- name    : GlobalTheory.Poinc.toReal_mem_psdCone_of_pos_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:01:33.385802+00:00
 -- url     : https://prove2.me/theorems/69b3cf64-0b33-545e-a5f8-5e7c295b61c7

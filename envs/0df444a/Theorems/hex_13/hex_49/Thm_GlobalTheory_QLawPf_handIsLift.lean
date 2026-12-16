@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_49.Thm_GlobalTheory_QLawPf_handIsLift
 -- name    : GlobalTheory.QLawPf.handIsLift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T03:19:37.200539+00:00
 -- url     : https://prove2.me/theorems/1349bbc9-3762-52f9-bc1a-530e9dac2064

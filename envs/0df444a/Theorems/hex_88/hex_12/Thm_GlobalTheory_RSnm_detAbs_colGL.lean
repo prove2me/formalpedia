@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_12.Thm_GlobalTheory_RSnm_detAbs_colGL
 -- name    : GlobalTheory.RSnm.detAbs_colGL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:05:22.046637+00:00
 -- url     : https://prove2.me/theorems/88124ffe-9975-5ec2-9bb0-5e0ba7166793

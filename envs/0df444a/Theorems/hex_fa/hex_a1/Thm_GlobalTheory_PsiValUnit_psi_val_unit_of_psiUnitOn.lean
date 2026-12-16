@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_a1.Thm_GlobalTheory_PsiValUnit_psi_val_unit_of_psiUnitOn
 -- name    : GlobalTheory.PsiValUnit.psi_val_unit_of_psiUnitOn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:30:20.606483+00:00
 -- url     : https://prove2.me/theorems/faa18478-cd27-580c-bb21-f90616eb16bd

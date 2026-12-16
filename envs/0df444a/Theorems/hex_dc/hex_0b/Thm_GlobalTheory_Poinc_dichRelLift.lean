@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_0b.Thm_GlobalTheory_Poinc_dichRelLift
 -- name    : GlobalTheory.Poinc.dichRelLift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:03:13.370196+00:00
 -- url     : https://prove2.me/theorems/dc0b92ae-ed7a-5971-8635-ad1d1489cb87

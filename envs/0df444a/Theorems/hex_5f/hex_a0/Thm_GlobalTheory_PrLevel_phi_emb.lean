@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_a0.Thm_GlobalTheory_PrLevel_phi_emb
 -- name    : GlobalTheory.PrLevel.phi_emb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:25:13.524735+00:00
 -- url     : https://prove2.me/theorems/5fa00348-70a5-53fc-9716-f662a460382b

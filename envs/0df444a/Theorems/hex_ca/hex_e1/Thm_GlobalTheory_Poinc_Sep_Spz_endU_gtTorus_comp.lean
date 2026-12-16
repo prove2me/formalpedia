@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_e1.Thm_GlobalTheory_Poinc_Sep_Spz_endU_gtTorus_comp
 -- name    : GlobalTheory.Poinc.Sep.Spz.endU_gtTorus_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:04:27.292488+00:00
 -- url     : https://prove2.me/theorems/cae1f2ae-50e2-5e5a-8110-97c283ae8a5b

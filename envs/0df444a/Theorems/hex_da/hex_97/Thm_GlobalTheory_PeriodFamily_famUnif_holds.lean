@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_97.Thm_GlobalTheory_PeriodFamily_famUnif_holds
 -- name    : GlobalTheory.PeriodFamily.famUnif_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T09:40:09.227615+00:00
 -- url     : https://prove2.me/theorems/da975e6b-79b0-5ffd-b084-054ed5be01bc

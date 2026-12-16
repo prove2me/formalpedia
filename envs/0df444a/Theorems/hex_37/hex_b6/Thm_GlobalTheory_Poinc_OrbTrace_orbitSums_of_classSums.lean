@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_b6.Thm_GlobalTheory_Poinc_OrbTrace_orbitSums_of_classSums
 -- name    : GlobalTheory.Poinc.OrbTrace.orbitSums_of_classSums
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T09:53:17.230323+00:00
 -- url     : https://prove2.me/theorems/37b6b94e-681d-5493-97eb-c0712f887236

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_6a.Thm_GlobalTheory_QLevelRescale_exists_qkPt_rescale
 -- name    : GlobalTheory.QLevelRescale.exists_qkPt_rescale
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T09:46:24.099937+00:00
 -- url     : https://prove2.me/theorems/ab6ab830-1a4c-5885-8b45-35d1f4c5d130

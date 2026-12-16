@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_e1.Thm_GlobalTheory_Poinc_IntTerm_FrameInt_unit_origin
 -- name    : GlobalTheory.Poinc.IntTerm.FrameInt.unit_origin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T09:53:11.446142+00:00
 -- url     : https://prove2.me/theorems/2fe11c64-718f-51f2-a3c5-491791b59616

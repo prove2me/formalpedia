@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_69.Thm_GlobalTheory_LieDual_exists_tangent_of_functional
 -- name    : GlobalTheory.LieDual.exists_tangent_of_functional
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-11T05:12:44.864015+00:00
 -- url     : https://prove2.me/theorems/b3695ddb-fba0-561d-8196-ed2997a6e3d7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_c4.Thm_GlobalTheory_Poinc_TestAtPt_val_eq_of_spMap
 -- name    : GlobalTheory.Poinc.TestAtPt.val_eq_of_spMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:30:11.932078+00:00
 -- url     : https://prove2.me/theorems/80c418a8-f6b7-54a9-a90a-49b10cada03a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_1b.Thm_GlobalTheory_Poinc_DivDeep_same_ratio
 -- name    : GlobalTheory.Poinc.DivDeep.same_ratio
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T17:15:54.938123+00:00
 -- url     : https://prove2.me/theorems/131b45b6-ad2a-5020-9be0-7fb9051c039b

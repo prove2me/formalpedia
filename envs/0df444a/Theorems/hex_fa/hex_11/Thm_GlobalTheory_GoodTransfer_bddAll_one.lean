@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_11.Thm_GlobalTheory_GoodTransfer_bddAll_one
 -- name    : GlobalTheory.GoodTransfer.bddAll_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:35:05.398562+00:00
 -- url     : https://prove2.me/theorems/fa11cf0f-f2c3-567b-8793-793e141fe1eb

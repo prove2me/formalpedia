@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_f5.Thm_GlobalTheory_StalkDerField_exists_stalk_derivation
 -- name    : GlobalTheory.StalkDerField.exists_stalk_derivation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T17:08:01.506405+00:00
 -- url     : https://prove2.me/theorems/b4f58bdf-52a4-5703-8a9b-16e85d17bc03

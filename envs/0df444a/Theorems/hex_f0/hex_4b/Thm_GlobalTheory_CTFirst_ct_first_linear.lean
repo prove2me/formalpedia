@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_4b.Thm_GlobalTheory_CTFirst_ct_first_linear
 -- name    : GlobalTheory.CTFirst.ct_first_linear
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T09:35:38.528379+00:00
 -- url     : https://prove2.me/theorems/f04b20da-397a-56f4-9bc5-668544912c6e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_cf.Thm_GlobalTheory_CentreScalar_finE_center_scalar
 -- name    : GlobalTheory.CentreScalar.finE_center_scalar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T15:33:05.011471+00:00
 -- url     : https://prove2.me/theorems/edcfdbb1-3587-5d28-b8af-3f320e3c0c43

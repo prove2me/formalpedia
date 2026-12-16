@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_f8.Thm_GlobalTheory_Poinc_RadQ_map_mono_eq_zero
 -- name    : GlobalTheory.Poinc.RadQ.map_mono_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T09:56:19.447597+00:00
 -- url     : https://prove2.me/theorems/c2f888ee-12fd-5b65-9ef5-75343372fe3a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_6d.Thm_GlobalTheory_Poinc_Sep_IntLabel_zmod_tors
 -- name    : GlobalTheory.Poinc.Sep.IntLabel.zmod_tors
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:04:30.753863+00:00
 -- url     : https://prove2.me/theorems/336d1d06-fd36-5da2-8275-06ab8344aa99

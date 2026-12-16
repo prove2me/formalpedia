@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_bf.Thm_GlobalTheory_Poinc_hypS_of_generic_ringOn
 -- name    : GlobalTheory.Poinc.hypS_of_generic_ringOn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T17:54:50.517767+00:00
 -- url     : https://prove2.me/theorems/36bf5f95-045d-5f46-8c19-3b5e5c2a0b18

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_00.Thm_GlobalTheory_PolDeg_QuadIff_exists_good_pt
 -- name    : GlobalTheory.PolDeg.QuadIff.exists_good_pt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:10:15.674333+00:00
 -- url     : https://prove2.me/theorems/5e006184-ad24-5802-93ca-47941b7925dd

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_99.Thm_GlobalTheory_PeriodsAnyChar_qkToAkU_level
 -- name    : GlobalTheory.PeriodsAnyChar.qkToAkU_level
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T09:37:24.967809+00:00
 -- url     : https://prove2.me/theorems/d1992583-821f-5058-8805-77645375cc8b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_f7.Thm_GlobalTheory_ReBase_member_arch_eq
 -- name    : GlobalTheory.ReBase.member_arch_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:45:18.36907+00:00
 -- url     : https://prove2.me/theorems/e8f75e7b-dd1b-5780-90b9-36ef5b00897c

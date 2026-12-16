@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_32.Thm_GlobalTheory_PolFanReal_linearForm_of_toReal_eq
 -- name    : GlobalTheory.PolFanReal.linearForm_of_toReal_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T21:41:49.392481+00:00
 -- url     : https://prove2.me/theorems/7532aa94-70d0-57cd-8a7c-b7750dc39dce

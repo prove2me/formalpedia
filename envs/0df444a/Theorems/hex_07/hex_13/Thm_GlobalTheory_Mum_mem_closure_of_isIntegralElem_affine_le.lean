@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_13.Thm_GlobalTheory_Mum_mem_closure_of_isIntegralElem_affine_le
 -- name    : GlobalTheory.Mum.mem_closure_of_isIntegralElem_affine_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T08:22:19.698321+00:00
 -- url     : https://prove2.me/theorems/0713bd08-5ae6-57c0-911a-e6dbc092558f

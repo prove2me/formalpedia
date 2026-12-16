@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_01.Thm_GlobalTheory_Poinc_SquareIso_iso_pull_of_square
 -- name    : GlobalTheory.Poinc.SquareIso.iso_pull_of_square
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T09:55:59.358493+00:00
 -- url     : https://prove2.me/theorems/37013e59-251c-58d7-acc9-4da45543b35e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_b4.Thm_GlobalTheory_SupFinite_exists_intFr
 -- name    : GlobalTheory.SupFinite.exists_intFr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T15:07:03.339295+00:00
 -- url     : https://prove2.me/theorems/43b4a845-bb08-542a-99a2-f4b274df8291

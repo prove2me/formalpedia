@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_11.Thm_GlobalTheory_Mum_Two_act_two_hom
 -- name    : GlobalTheory.Mum.Two.act_two_hom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T05:14:54.573537+00:00
 -- url     : https://prove2.me/theorems/b3112e44-b4cd-5ec8-96ee-54ab7da44e1b

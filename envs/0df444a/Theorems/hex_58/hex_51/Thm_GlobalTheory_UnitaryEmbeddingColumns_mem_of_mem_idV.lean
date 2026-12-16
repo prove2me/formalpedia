@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_51.Thm_GlobalTheory_UnitaryEmbeddingColumns_mem_of_mem_idV
 -- name    : GlobalTheory.UnitaryEmbeddingColumns.mem_of_mem_idV
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T16:32:58.357124+00:00
 -- url     : https://prove2.me/theorems/5851abdc-0b77-5055-93b9-1d0f8680a8d2

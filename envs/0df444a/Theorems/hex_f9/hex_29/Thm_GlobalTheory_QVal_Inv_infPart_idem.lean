@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_29.Thm_GlobalTheory_QVal_Inv_infPart_idem
 -- name    : GlobalTheory.QVal.Inv.infPart_idem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:43:31.280319+00:00
 -- url     : https://prove2.me/theorems/f92902cb-f9fd-55a9-8a1e-7ab1e30b676e

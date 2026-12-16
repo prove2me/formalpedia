@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_ae.Thm_GlobalTheory_QuadGenerator_even_of_three
 -- name    : GlobalTheory.QuadGenerator.even_of_three
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:36:58.719906+00:00
 -- url     : https://prove2.me/theorems/9faefb1c-c9bb-569b-9846-bef045874839

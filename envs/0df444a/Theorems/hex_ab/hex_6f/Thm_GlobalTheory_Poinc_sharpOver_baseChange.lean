@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_6f.Thm_GlobalTheory_Poinc_sharpOver_baseChange
 -- name    : GlobalTheory.Poinc.sharpOver_baseChange
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:03:18.977905+00:00
 -- url     : https://prove2.me/theorems/ab6fe8cd-c301-5691-ac90-ce0a56d20375

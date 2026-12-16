@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_47.Thm_GlobalTheory_T_transportedLattices_two_classes_admissible
 -- name    : GlobalTheory.T.transportedLattices_two_classes_admissible
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T21:44:34.751308+00:00
 -- url     : https://prove2.me/theorems/444712ca-2512-5977-8c8c-544544bd1419

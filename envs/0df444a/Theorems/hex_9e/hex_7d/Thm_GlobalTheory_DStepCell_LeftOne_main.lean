@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_7d.Thm_GlobalTheory_DStepCell_LeftOne_main
 -- name    : GlobalTheory.DStepCell.LeftOne.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T14:16:52.020012+00:00
 -- url     : https://prove2.me/theorems/9e7d0ba2-9e71-53d5-b162-ac751782fe37

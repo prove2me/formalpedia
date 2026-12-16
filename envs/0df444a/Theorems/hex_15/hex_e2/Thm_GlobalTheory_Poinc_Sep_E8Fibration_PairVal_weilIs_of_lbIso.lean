@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_e2.Thm_GlobalTheory_Poinc_Sep_E8Fibration_PairVal_weilIs_of_lbIso
 -- name    : GlobalTheory.Poinc.Sep.E8Fibration.PairVal.weilIs_of_lbIso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:26:29.489223+00:00
 -- url     : https://prove2.me/theorems/15e22df6-bd08-57e5-8522-f3b6594785ec

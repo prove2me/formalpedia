@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_d5.Thm_GlobalTheory_PolFan_ConsMult_sat_eq
 -- name    : GlobalTheory.PolFan.ConsMult.sat_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:12:48.031487+00:00
 -- url     : https://prove2.me/theorems/e0d5b4ce-3b3a-5549-8d07-77082842be47

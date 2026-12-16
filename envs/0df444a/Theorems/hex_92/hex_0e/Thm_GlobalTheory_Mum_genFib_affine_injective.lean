@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_0e.Thm_GlobalTheory_Mum_genFib_affine_injective
 -- name    : GlobalTheory.Mum.genFib_affine_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T08:10:48.835127+00:00
 -- url     : https://prove2.me/theorems/920e0a2e-984f-5e76-8933-ab83ed30d6a0

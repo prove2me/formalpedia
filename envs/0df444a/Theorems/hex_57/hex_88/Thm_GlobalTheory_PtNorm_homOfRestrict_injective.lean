@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_88.Thm_GlobalTheory_PtNorm_homOfRestrict_injective
 -- name    : GlobalTheory.PtNorm.homOfRestrict_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:27:06.54017+00:00
 -- url     : https://prove2.me/theorems/5788671f-83e9-54a6-861d-e8595c7ca2bd

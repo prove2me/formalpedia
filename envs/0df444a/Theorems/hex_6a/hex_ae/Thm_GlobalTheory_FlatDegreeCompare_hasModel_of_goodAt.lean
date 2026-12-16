@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_ae.Thm_GlobalTheory_FlatDegreeCompare_hasModel_of_goodAt
 -- name    : GlobalTheory.FlatDegreeCompare.hasModel_of_goodAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T23:46:14.788562+00:00
 -- url     : https://prove2.me/theorems/6aaecd5c-43da-5cb0-9b82-1527683b7911

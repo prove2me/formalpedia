@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_ea.Thm_GlobalTheory_PolFan_DepthBdd_add_mem_rcone
 -- name    : GlobalTheory.PolFan.DepthBdd.add_mem_rcone
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:12:57.515478+00:00
 -- url     : https://prove2.me/theorems/1aea1c06-15fc-5dd0-bd9b-2f028cb2be0f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_9d.Thm_GlobalTheory_Poinc_leadingTerm_unique
 -- name    : GlobalTheory.Poinc.leadingTerm_unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:03:15.742639+00:00
 -- url     : https://prove2.me/theorems/629d04c9-a6b3-5f52-bc23-5411cd23a841

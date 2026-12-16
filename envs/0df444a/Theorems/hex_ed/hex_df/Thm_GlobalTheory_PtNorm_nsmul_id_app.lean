@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_df.Thm_GlobalTheory_PtNorm_nsmul_id_app
 -- name    : GlobalTheory.PtNorm.nsmul_id_app
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:27:08.390047+00:00
 -- url     : https://prove2.me/theorems/eddfe629-0071-5144-a277-53ccfd31d131

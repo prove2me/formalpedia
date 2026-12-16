@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_1a.Thm_GlobalTheory_QTw_JoinFrames_movedAt_alt
 -- name    : GlobalTheory.QTw.JoinFrames.movedAt_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:37:07.935956+00:00
 -- url     : https://prove2.me/theorems/721ab66c-6212-544e-8ab0-266037581d90

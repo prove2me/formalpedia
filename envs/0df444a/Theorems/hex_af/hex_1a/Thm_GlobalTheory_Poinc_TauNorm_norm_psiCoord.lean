@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_1a.Thm_GlobalTheory_Poinc_TauNorm_norm_psiCoord
 -- name    : GlobalTheory.Poinc.TauNorm.norm_psiCoord
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:02:14.049655+00:00
 -- url     : https://prove2.me/theorems/af1a706b-21ab-5f3a-9062-644928b35dbc

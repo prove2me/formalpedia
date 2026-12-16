@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_13.Thm_GlobalTheory_PullDegTop_psi_val_on
 -- name    : GlobalTheory.PullDegTop.psi_val_on
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:27:23.252366+00:00
 -- url     : https://prove2.me/theorems/57130110-eb94-5b97-bd7d-b1f5c2531d75

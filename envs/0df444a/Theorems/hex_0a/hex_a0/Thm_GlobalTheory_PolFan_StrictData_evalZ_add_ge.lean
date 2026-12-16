@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_a0.Thm_GlobalTheory_PolFan_StrictData_evalZ_add_ge
 -- name    : GlobalTheory.PolFan.StrictData.evalZ_add_ge
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:13:14.476154+00:00
 -- url     : https://prove2.me/theorems/0aa00d9e-5a90-54e1-b19f-0ca0d83093cc

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_7b.Thm_GlobalTheory_Poinc_leadingTermLemmas_prod_mono
 -- name    : GlobalTheory.Poinc.leadingTermLemmas.prod_mono
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:03:23.698099+00:00
 -- url     : https://prove2.me/theorems/387b3685-b74d-547b-8352-c5ca6cccec85

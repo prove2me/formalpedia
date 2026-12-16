@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_a7.Thm_GlobalTheory_Poinc_leadingTermLemmas_prod_pow_mem
 -- name    : GlobalTheory.Poinc.leadingTermLemmas.prod_pow_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:33:16.491797+00:00
 -- url     : https://prove2.me/theorems/e3a7074e-87db-5faf-a323-c6eb5c3dee64

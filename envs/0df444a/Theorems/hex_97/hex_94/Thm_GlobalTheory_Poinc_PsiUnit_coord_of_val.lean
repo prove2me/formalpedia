@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_94.Thm_GlobalTheory_Poinc_PsiUnit_coord_of_val
 -- name    : GlobalTheory.Poinc.PsiUnit.coord_of_val
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T09:50:15.74864+00:00
 -- url     : https://prove2.me/theorems/97941d07-f788-577f-80fc-35fa2c8f7b59

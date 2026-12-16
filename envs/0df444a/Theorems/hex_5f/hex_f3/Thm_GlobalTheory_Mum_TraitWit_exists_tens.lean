@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_f3.Thm_GlobalTheory_Mum_TraitWit_exists_tens
 -- name    : GlobalTheory.Mum.TraitWit.exists_tens
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T09:35:46.534972+00:00
 -- url     : https://prove2.me/theorems/5ff380d8-5ad8-5a97-b43f-e380dd0fc341

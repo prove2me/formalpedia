@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_88.Thm_GlobalTheory_PolDeg_QuadIff_even_at
 -- name    : GlobalTheory.PolDeg.QuadIff.even_at
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:07:30.448363+00:00
 -- url     : https://prove2.me/theorems/6b88d10b-b1a4-5478-86a9-cddcdc013b47

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_81.Thm_GlobalTheory_Poinc_Tors_AnyField_coefPhi_field
 -- name    : GlobalTheory.Poinc.Tors.AnyField.coefPhi_field
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:25:24.986793+00:00
 -- url     : https://prove2.me/theorems/a981cf40-b00b-5541-ab9b-2aed5b27b26b

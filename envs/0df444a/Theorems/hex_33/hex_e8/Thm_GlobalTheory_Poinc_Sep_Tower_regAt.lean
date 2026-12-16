@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_e8.Thm_GlobalTheory_Poinc_Sep_Tower_regAt
 -- name    : GlobalTheory.Poinc.Sep.Tower.regAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:06:03.959996+00:00
 -- url     : https://prove2.me/theorems/33e8b56a-afb7-566d-a70c-ea85527a9754

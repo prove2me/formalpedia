@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_b1.Thm_GlobalTheory_FlipStart_zip_downFam
 -- name    : GlobalTheory.FlipStart.zip_downFam
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T09:28:19.669646+00:00
 -- url     : https://prove2.me/theorems/4cb1578a-a84f-5f6a-9726-e65cb4c1b5a1

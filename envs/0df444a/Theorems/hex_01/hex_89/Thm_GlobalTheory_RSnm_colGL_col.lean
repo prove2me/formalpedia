@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_89.Thm_GlobalTheory_RSnm_colGL_col
 -- name    : GlobalTheory.RSnm.colGL_col
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:44:25.64495+00:00
 -- url     : https://prove2.me/theorems/01896a50-17ee-5fe1-893d-bb0beb30d908

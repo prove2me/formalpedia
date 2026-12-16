@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_dc.Thm_GlobalTheory_PlaceSupp_comp_idem
 -- name    : GlobalTheory.PlaceSupp.comp_idem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T09:38:33.93334+00:00
 -- url     : https://prove2.me/theorems/29dce2a4-3905-50d4-9735-7ec48a20d64c

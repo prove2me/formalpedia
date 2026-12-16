@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_82.Thm_GlobalTheory_Poinc_IntTerm_FrameInt_key_alg
 -- name    : GlobalTheory.Poinc.IntTerm.FrameInt.key_alg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:06:28.740659+00:00
 -- url     : https://prove2.me/theorems/a98246ef-6a22-519b-b17c-14aeea74fd84

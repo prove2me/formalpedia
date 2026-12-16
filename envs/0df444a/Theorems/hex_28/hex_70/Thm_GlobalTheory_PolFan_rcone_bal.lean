@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_70.Thm_GlobalTheory_PolFan_rcone_bal
 -- name    : GlobalTheory.PolFan.rcone_bal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:12:06.073727+00:00
 -- url     : https://prove2.me/theorems/28708c76-a55e-5ce5-95b0-f680c5c2ac85

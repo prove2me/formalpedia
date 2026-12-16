@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_b5.Thm_GlobalTheory_PullDegTop_exists_cancel
 -- name    : GlobalTheory.PullDegTop.exists_cancel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:30:19.81027+00:00
 -- url     : https://prove2.me/theorems/2db51161-a1d0-5994-8c26-937fec8bb0ca

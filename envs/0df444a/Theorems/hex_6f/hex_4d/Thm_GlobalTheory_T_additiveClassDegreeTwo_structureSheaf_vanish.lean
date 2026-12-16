@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_4d.Thm_GlobalTheory_T_additiveClassDegreeTwo_structureSheaf_vanish
 -- name    : GlobalTheory.T.additiveClassDegreeTwo_structureSheaf_vanish
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T15:27:14.282229+00:00
 -- url     : https://prove2.me/theorems/6f4dbde2-bcd7-56c3-994d-e4ce1bad6c1a

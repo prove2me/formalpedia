@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_62.Thm_GlobalTheory_PeriodsAnyChar_torsion_map
 -- name    : GlobalTheory.PeriodsAnyChar.torsion_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T09:37:17.118973+00:00
 -- url     : https://prove2.me/theorems/4f621b84-37d0-5070-9150-02ef415fcdd3

@@ -30240,26 +30240,26 @@
 {"parent": "GlobalTheory.LastSeesaw.eq_one_of_mem_flagN", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_ExistsWeilDatumHermitianPair", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.LastSeesaw.eq_one_of_mem_flagN", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_IsWeilDatumConjNegHermitianSpaces", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.LastSeesaw.eq_one_of_mem_flagN", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_UnitaryQuotientHeightOrthogonalSumComparableStatement", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.Unf.evalIntegrand_continuous_invariant", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_DoubleMixedModelBaseValueEquivariantStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.Unf.evalIntegrand_continuous_invariant", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_UnfoldingBasePointFourierJacobiGroupStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.Unf.evalIntegrand_continuous_invariant", "child": "Development_AbelianVarietyTheory_Definitions_LatticeFrames_KerBF", "via": ["statement"]}
-{"parent": "GlobalTheory.Unf.evalIntegrand_continuous_invariant", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_FlagUnipotentBesselCharacterLaws", "via": ["statement"]}
-{"parent": "GlobalTheory.Unf.evalIntegrand_continuous_invariant", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_ContinuousIntegralCompactAutomorphicQuotientParaStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.Unf.evalIntegrand_continuous_invariant", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_BesselUnfoldingEvaluationIntegrandContinuousInva", "via": ["statement"]}
-{"parent": "GlobalTheory.Unf.evalIntegrand_continuous_invariant", "child": "Development_AbelianVarietyTheory_BlockTheory_TwistedDiscreteSeries_TransvectionAction", "via": ["statement"]}
-{"parent": "GlobalTheory.Unf.evalIntegrand_continuous_invariant", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_IsotropicUnipotentRadicalsRationalCocompact", "via": ["statement"]}
-{"parent": "GlobalTheory.Unf.evalIntegrand_continuous_invariant", "child": "ReciprocityTheory.L2DbarEstimates.Ck.d", "via": ["statement"]}
-{"parent": "GlobalTheory.Unf.evalIntegrand_continuous_invariant", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_FourierJacobiBesselGroupsClosedHaarProductStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.Unf.evalIntegrand_continuous_invariant", "child": "Development_AbelianVarietyTheory_BlockTheory_TwistedDiscreteSeries_ThetaAbsoluteSum", "via": ["statement"]}
-{"parent": "GlobalTheory.Unf.evalIntegrand_continuous_invariant", "child": "Formalism.L2.Host.Frame.range", "via": ["statement"]}
-{"parent": "GlobalTheory.Unf.evalIntegrand_continuous_invariant", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_SemidirectHaarMeasureFundamentalDomainStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.Unf.evalIntegrand_continuous_invariant", "child": "Development_AbelianVarietyTheory_Proofs_AdelicLatticeProofs_HomSymplecticHalfFormAlgebraicLawsContinuous", "via": ["statement"]}
-{"parent": "GlobalTheory.Unf.evalIntegrand_continuous_invariant", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_FlagSubgroupsClosedNormalCocompactStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.Unf.evalIntegrand_continuous_invariant", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_FlagUnipotentFourierJacobiGroupStructure", "via": ["statement"]}
-{"parent": "GlobalTheory.Unf.evalIntegrand_continuous_invariant", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_AdelicUnitaryTopology", "via": ["statement"]}
-{"parent": "GlobalTheory.Unf.evalIntegrand_continuous_invariant", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_MixedCoordinatesOfThetaFunctionAreThetaFunctionsStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.Unf.evalIntegrand_continuous_invariant", "child": "Development_AbelianVarietyTheory_BlockTheory_TwistedDiscreteSeries_WeilDatumExistence", "via": ["statement"]}
-{"parent": "GlobalTheory.Unf.evalIntegrand_continuous_invariant", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_WeilMixedCoordinatesContinuousBoundedSupNormStatement", "via": ["statement"]}
+{"parent": "GlobalTheory.Unf.evalIntegrand_continuous_invariant", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_DoubleMixedModelBaseValueEquivariantStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Unf.evalIntegrand_continuous_invariant", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_UnfoldingBasePointFourierJacobiGroupStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Unf.evalIntegrand_continuous_invariant", "child": "Development_AbelianVarietyTheory_Definitions_LatticeFrames_KerBF", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Unf.evalIntegrand_continuous_invariant", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_FlagUnipotentBesselCharacterLaws", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Unf.evalIntegrand_continuous_invariant", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_ContinuousIntegralCompactAutomorphicQuotientParaStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Unf.evalIntegrand_continuous_invariant", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_BesselUnfoldingEvaluationIntegrandContinuousInva", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Unf.evalIntegrand_continuous_invariant", "child": "Development_AbelianVarietyTheory_BlockTheory_TwistedDiscreteSeries_TransvectionAction", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Unf.evalIntegrand_continuous_invariant", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_IsotropicUnipotentRadicalsRationalCocompact", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Unf.evalIntegrand_continuous_invariant", "child": "ReciprocityTheory.L2DbarEstimates.Ck.d", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Unf.evalIntegrand_continuous_invariant", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_FourierJacobiBesselGroupsClosedHaarProductStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Unf.evalIntegrand_continuous_invariant", "child": "Development_AbelianVarietyTheory_BlockTheory_TwistedDiscreteSeries_ThetaAbsoluteSum", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Unf.evalIntegrand_continuous_invariant", "child": "Formalism.L2.Host.Frame.range", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Unf.evalIntegrand_continuous_invariant", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_SemidirectHaarMeasureFundamentalDomainStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Unf.evalIntegrand_continuous_invariant", "child": "Development_AbelianVarietyTheory_Proofs_AdelicLatticeProofs_HomSymplecticHalfFormAlgebraicLawsContinuous", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Unf.evalIntegrand_continuous_invariant", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_FlagSubgroupsClosedNormalCocompactStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Unf.evalIntegrand_continuous_invariant", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_FlagUnipotentFourierJacobiGroupStructure", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Unf.evalIntegrand_continuous_invariant", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_AdelicUnitaryTopology", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Unf.evalIntegrand_continuous_invariant", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_MixedCoordinatesOfThetaFunctionAreThetaFunctionsStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Unf.evalIntegrand_continuous_invariant", "child": "Development_AbelianVarietyTheory_BlockTheory_TwistedDiscreteSeries_WeilDatumExistence", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Unf.evalIntegrand_continuous_invariant", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_WeilMixedCoordinatesContinuousBoundedSupNormStatement", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp03_k3341", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp03_k2579", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "RNotes_P2M_PartI_entry_9_4_3", "child": "RamanujanLostNotebook_PartI_ch09_ch09G", "via": ["statement"]}

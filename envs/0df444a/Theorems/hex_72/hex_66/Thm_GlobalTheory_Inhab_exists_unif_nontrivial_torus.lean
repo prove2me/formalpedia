@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_66.Thm_GlobalTheory_Inhab_exists_unif_nontrivial_torus
 -- name    : GlobalTheory.Inhab.exists_unif_nontrivial_torus
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:44:48.796494+00:00
 -- url     : https://prove2.me/theorems/7266b7e4-8f6c-5021-9379-bd37795169f7

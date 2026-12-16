@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_5a.Thm_GlobalTheory_Poinc_LeastVec_least_lt_add_smul
 -- name    : GlobalTheory.Poinc.LeastVec.least_lt_add_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:22:55.022117+00:00
 -- url     : https://prove2.me/theorems/7e5aeaf4-b034-5f89-90f7-9e5e93ff2821

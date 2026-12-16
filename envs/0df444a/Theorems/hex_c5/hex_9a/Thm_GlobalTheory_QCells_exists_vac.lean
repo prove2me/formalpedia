@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_9a.Thm_GlobalTheory_QCells_exists_vac
 -- name    : GlobalTheory.QCells.exists_vac
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T17:52:34.232205+00:00
 -- url     : https://prove2.me/theorems/c59a21f2-0ded-52a4-a93e-4ae0b700c30e

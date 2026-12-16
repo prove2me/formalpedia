@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_56.Thm_GlobalTheory_Poinc_TauNorm_valF_id
 -- name    : GlobalTheory.Poinc.TauNorm.valF_id
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:02:50.420074+00:00
 -- url     : https://prove2.me/theorems/d15682a1-4b03-5242-911c-f9ecfbd0ab02

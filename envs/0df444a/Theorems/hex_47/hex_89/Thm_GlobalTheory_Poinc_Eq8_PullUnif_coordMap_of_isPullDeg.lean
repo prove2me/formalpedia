@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_89.Thm_GlobalTheory_Poinc_Eq8_PullUnif_coordMap_of_isPullDeg
 -- name    : GlobalTheory.Poinc.Eq8.PullUnif.coordMap_of_isPullDeg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:01:46.260075+00:00
 -- url     : https://prove2.me/theorems/478922b4-3015-5605-a363-95a205605b54

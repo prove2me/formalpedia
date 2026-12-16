@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_c2.Thm_GlobalTheory_ProdBoxIso_germ_change
 -- name    : GlobalTheory.ProdBoxIso.germ_change
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T11:09:15.185421+00:00
 -- url     : https://prove2.me/theorems/26c28e22-c6ec-5838-af56-29f52aa5506f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_14.Thm_GlobalTheory_PolFan_StarLab_exists_isTwInv_simpLab_star
 -- name    : GlobalTheory.PolFan.StarLab.exists_isTwInv_simpLab_star
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:07:53.713018+00:00
 -- url     : https://prove2.me/theorems/4414c3b6-c332-551a-97bc-6ae506020a0d

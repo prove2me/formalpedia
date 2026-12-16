@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_4b.Thm_GlobalTheory_T_exists_product_principallyPolarised_abelianScheme
 -- name    : GlobalTheory.T.exists_product_principallyPolarised_abelianScheme
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:18:17.893679+00:00
 -- url     : https://prove2.me/theorems/c74bd59b-94f1-554f-a4c0-6ed6188eca14

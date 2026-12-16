@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_eb.Thm_GlobalTheory_Mum_genFib_app_injective
 -- name    : GlobalTheory.Mum.genFib_app_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T08:14:22.530018+00:00
 -- url     : https://prove2.me/theorems/bcebb0cd-3d03-5317-8715-3b3e51817f7d

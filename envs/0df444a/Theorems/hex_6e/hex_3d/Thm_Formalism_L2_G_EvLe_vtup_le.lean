@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_3d.Thm_Formalism_L2_G_EvLe_vtup_le
 -- name    : Formalism.L2.G.EvLe.vtup_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T09:22:55.287102+00:00
 -- url     : https://prove2.me/theorems/6e3d9873-4f49-5d27-8f8d-8ff3dac15ae6

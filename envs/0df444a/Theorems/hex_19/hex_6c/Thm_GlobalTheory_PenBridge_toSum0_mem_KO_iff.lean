@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_6c.Thm_GlobalTheory_PenBridge_toSum0_mem_KO_iff
 -- name    : GlobalTheory.PenBridge.toSum0_mem_KO_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T17:12:29.212115+00:00
 -- url     : https://prove2.me/theorems/196c56c0-2a45-5acd-92ab-b57d1c012d48

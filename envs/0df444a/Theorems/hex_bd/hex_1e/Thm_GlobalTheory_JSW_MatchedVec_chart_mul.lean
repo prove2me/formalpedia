@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_1e.Thm_GlobalTheory_JSW_MatchedVec_chart_mul
 -- name    : GlobalTheory.JSW.MatchedVec.chart_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:03:32.433601+00:00
 -- url     : https://prove2.me/theorems/bd1e43c1-e954-540c-b04c-e4a86449b3b8

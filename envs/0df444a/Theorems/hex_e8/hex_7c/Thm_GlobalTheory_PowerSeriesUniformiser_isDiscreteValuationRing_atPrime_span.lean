@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_7c.Thm_GlobalTheory_PowerSeriesUniformiser_isDiscreteValuationRing_atPrime_span
 -- name    : GlobalTheory.PowerSeriesUniformiser.isDiscreteValuationRing_atPrime_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:18:01.821665+00:00
 -- url     : https://prove2.me/theorems/e87c1250-9bb1-590b-9ba5-8ea70b86f2c7

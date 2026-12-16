@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_7c.Thm_GlobalTheory_CplLev_cong_of_nearAt
 -- name    : GlobalTheory.CplLev.cong_of_nearAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-11T06:12:06.374487+00:00
 -- url     : https://prove2.me/theorems/077c1b7a-bc54-5d6a-9773-013fa1b7a2e7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_c5.Thm_GlobalTheory_Poinc_resG_f_mem_comap_map_ideal
 -- name    : GlobalTheory.Poinc.resG_f_mem_comap_map_ideal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:04:06.393086+00:00
 -- url     : https://prove2.me/theorems/66c57e2f-2546-5d81-a4e6-9c6ec886ee05

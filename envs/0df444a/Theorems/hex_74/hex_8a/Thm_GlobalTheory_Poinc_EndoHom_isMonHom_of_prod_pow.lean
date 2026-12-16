@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_8a.Thm_GlobalTheory_Poinc_EndoHom_isMonHom_of_prod_pow
 -- name    : GlobalTheory.Poinc.EndoHom.isMonHom_of_prod_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:24:44.716577+00:00
 -- url     : https://prove2.me/theorems/748a5e35-090a-5527-b9bd-b362e8f616e2

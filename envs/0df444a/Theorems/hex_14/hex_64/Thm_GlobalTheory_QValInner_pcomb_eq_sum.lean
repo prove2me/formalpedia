@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_64.Thm_GlobalTheory_QValInner_pcomb_eq_sum
 -- name    : GlobalTheory.QValInner.pcomb_eq_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:42:14.357839+00:00
 -- url     : https://prove2.me/theorems/14644e96-ae35-5dec-9135-6585cd04651f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_8b.Thm_GlobalTheory_Poinc_Sep_TermsLabel_yy_zero_of_terms
 -- name    : GlobalTheory.Poinc.Sep.TermsLabel.yy_zero_of_terms
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:20:20.494836+00:00
 -- url     : https://prove2.me/theorems/bb8bb303-b00d-5bd7-b665-657905b7a020

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_c2.Thm_GlobalTheory_Poinc_ThetaOne_main
 -- name    : GlobalTheory.Poinc.ThetaOne.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T17:49:18.58143+00:00
 -- url     : https://prove2.me/theorems/2fc2cdd2-b321-50ac-a989-c783b9787279

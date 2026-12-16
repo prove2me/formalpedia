@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_e3.Thm_GlobalTheory_FinAtP_prod_fin
 -- name    : GlobalTheory.FinAtP.prod_fin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T08:40:33.668697+00:00
 -- url     : https://prove2.me/theorems/a1e3ea88-1971-526d-b0ee-0628b32e0894

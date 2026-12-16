@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_cb.Thm_GlobalTheory_MumSide_xe_four
 -- name    : GlobalTheory.MumSide.xe_four
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T09:02:00.930049+00:00
 -- url     : https://prove2.me/theorems/9fcbb00b-ea5a-510e-8f29-8344f4685a4b

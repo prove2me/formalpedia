@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_5e.Thm_GlobalTheory_RamZero_levelZero_classTransport_values
 -- name    : GlobalTheory.RamZero.levelZero_classTransport_values
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:45:20.048965+00:00
 -- url     : https://prove2.me/theorems/855e4cdc-752c-53fe-84ab-44d29c888df7

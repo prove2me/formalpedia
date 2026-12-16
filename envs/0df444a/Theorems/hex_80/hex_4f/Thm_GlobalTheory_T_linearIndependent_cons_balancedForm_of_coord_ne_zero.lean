@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_4f.Thm_GlobalTheory_T_linearIndependent_cons_balancedForm_of_coord_ne_zero
 -- name    : GlobalTheory.T.linearIndependent_cons_balancedForm_of_coord_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:57:08.000487+00:00
 -- url     : https://prove2.me/theorems/804f4a0b-080d-54f6-8c58-225bda7f99ac

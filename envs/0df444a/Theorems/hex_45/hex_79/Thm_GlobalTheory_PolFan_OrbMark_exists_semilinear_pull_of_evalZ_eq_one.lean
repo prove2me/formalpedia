@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_79.Thm_GlobalTheory_PolFan_OrbMark_exists_semilinear_pull_of_evalZ_eq_one
 -- name    : GlobalTheory.PolFan.OrbMark.exists_semilinear_pull_of_evalZ_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:07:34.124436+00:00
 -- url     : https://prove2.me/theorems/45793d81-5235-52f9-a3cc-2915dbba604c

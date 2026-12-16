@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_97.Thm_GlobalTheory_MovedKappaNorm_normSq_scalar
 -- name    : GlobalTheory.MovedKappaNorm.normSq_scalar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T08:53:14.880768+00:00
 -- url     : https://prove2.me/theorems/2f97ede2-fccf-51a3-bea2-cd685fa2896d

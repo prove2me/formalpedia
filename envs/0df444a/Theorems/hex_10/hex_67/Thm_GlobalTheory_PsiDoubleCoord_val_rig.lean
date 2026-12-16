@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_67.Thm_GlobalTheory_PsiDoubleCoord_val_rig
 -- name    : GlobalTheory.PsiDoubleCoord.val_rig
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:24:41.556602+00:00
 -- url     : https://prove2.me/theorems/106750fd-7dd8-51ca-aebf-71e232611c13

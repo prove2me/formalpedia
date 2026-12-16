@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_b9.Thm_GlobalTheory_ProdGen_cls_extLB
 -- name    : GlobalTheory.ProdGen.cls_extLB
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:24:05.278483+00:00
 -- url     : https://prove2.me/theorems/47b9e3c7-daef-5418-939e-e4b6ace94565

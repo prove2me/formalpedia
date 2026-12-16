@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_5d.Thm_GlobalTheory_Mem_R3_SelC_exists_cpl
 -- name    : GlobalTheory.Mem.R3.SelC.exists_cpl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T09:16:03.42164+00:00
 -- url     : https://prove2.me/theorems/875d50c9-dd6e-5fbe-bdfa-6e5134a96825

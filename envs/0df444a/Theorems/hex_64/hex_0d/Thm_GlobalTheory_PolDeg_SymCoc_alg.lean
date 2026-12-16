@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_0d.Thm_GlobalTheory_PolDeg_SymCoc_alg
 -- name    : GlobalTheory.PolDeg.SymCoc.alg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:09:26.100415+00:00
 -- url     : https://prove2.me/theorems/640d38b6-8260-5d07-85e9-72a3156506fb

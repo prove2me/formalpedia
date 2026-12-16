@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_3b.Thm_GlobalTheory_Poinc_norm_lift_le_one_iff_mem_range
 -- name    : GlobalTheory.Poinc.norm_lift_le_one_iff_mem_range
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:03:52.571701+00:00
 -- url     : https://prove2.me/theorems/583b90d0-8cf6-525a-8b45-712a87651648

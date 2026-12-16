@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_2a.Thm_GlobalTheory_QResChar_resS_surj
 -- name    : GlobalTheory.QResChar.resS_surj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:41:15.827769+00:00
 -- url     : https://prove2.me/theorems/9b2a689b-6a00-501a-aaec-df656cbdc95c

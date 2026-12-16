@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_df.Thm_GlobalTheory_QValInner_pcomb_fsum
 -- name    : GlobalTheory.QValInner.pcomb_fsum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:41:37.278373+00:00
 -- url     : https://prove2.me/theorems/88df7f52-c1fa-54d0-aea9-faae5cf9867a

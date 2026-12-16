@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_c3.Thm_GlobalTheory_PlaneCoordAt_unip_mid
 -- name    : GlobalTheory.PlaneCoordAt.unip_mid
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T09:42:14.237766+00:00
 -- url     : https://prove2.me/theorems/e2c3f246-28cd-5fc7-a504-0e337bf9667a

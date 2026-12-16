@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_35.Thm_GlobalTheory_MumCmp_Norm_exists_rigidified
 -- name    : GlobalTheory.MumCmp.Norm.exists_rigidified
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T08:28:19.085666+00:00
 -- url     : https://prove2.me/theorems/7f350f52-ca82-5a4a-9722-48f304a1261d

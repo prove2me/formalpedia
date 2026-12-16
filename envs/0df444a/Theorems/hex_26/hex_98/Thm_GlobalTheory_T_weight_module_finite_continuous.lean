@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_98.Thm_GlobalTheory_T_weight_module_finite_continuous
 -- name    : GlobalTheory.T.weight_module_finite_continuous
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T12:51:19.383726+00:00
 -- url     : https://prove2.me/theorems/26985bf3-9631-5e77-bfa5-2a5eeb7fc324

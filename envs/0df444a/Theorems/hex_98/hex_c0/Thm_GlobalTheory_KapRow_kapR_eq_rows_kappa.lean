@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_c0.Thm_GlobalTheory_KapRow_kapR_eq_rows_kappa
 -- name    : GlobalTheory.KapRow.kapR_eq_rows_kappa
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T06:08:15.184971+00:00
 -- url     : https://prove2.me/theorems/98c02d9e-e01a-5941-aae1-572411972b74

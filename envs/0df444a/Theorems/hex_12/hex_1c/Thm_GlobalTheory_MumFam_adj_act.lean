@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_1c.Thm_GlobalTheory_MumFam_adj_act
 -- name    : GlobalTheory.MumFam.adj_act
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T08:55:49.105594+00:00
 -- url     : https://prove2.me/theorems/121c4b19-4720-55e9-9ba4-0d7adde52893

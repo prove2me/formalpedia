@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_51.Thm_GlobalTheory_PolFan_StarLab_starLab_evalZ_smul
 -- name    : GlobalTheory.PolFan.StarLab.starLab_evalZ_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T05:44:26.950595+00:00
 -- url     : https://prove2.me/theorems/b4510d9a-3cd7-5720-b883-f583f0f0a51c

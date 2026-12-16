@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_f3.Thm_GlobalTheory_PolFan_ConsMult_le_sat
 -- name    : GlobalTheory.PolFan.ConsMult.le_sat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:08:23.702345+00:00
 -- url     : https://prove2.me/theorems/3df33fa9-be1d-5e41-869c-f5c48bfd2b40

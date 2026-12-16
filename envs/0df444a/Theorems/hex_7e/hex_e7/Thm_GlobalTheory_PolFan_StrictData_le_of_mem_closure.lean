@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_e7.Thm_GlobalTheory_PolFan_StrictData_le_of_mem_closure
 -- name    : GlobalTheory.PolFan.StrictData.le_of_mem_closure
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:06:42.928487+00:00
 -- url     : https://prove2.me/theorems/7ee7e655-315d-551a-9350-6007daf90046

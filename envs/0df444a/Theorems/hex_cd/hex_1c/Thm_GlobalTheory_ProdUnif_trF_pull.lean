@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_1c.Thm_GlobalTheory_ProdUnif_trF_pull
 -- name    : GlobalTheory.ProdUnif.trF_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:21:41.943784+00:00
 -- url     : https://prove2.me/theorems/cd1c568b-eb88-5bfe-a853-e552b68bfd55

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_a7.Thm_GlobalTheory_PrincDvr_isPrime_powInf
 -- name    : GlobalTheory.PrincDvr.isPrime_powInf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:32:10.491874+00:00
 -- url     : https://prove2.me/theorems/9fa73572-3aa9-5af9-8bf8-bcdcb42dced9

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_70.Thm_GlobalTheory_PsiFourthCoord_cst_inj
 -- name    : GlobalTheory.PsiFourthCoord.cst_inj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:21:40.597958+00:00
 -- url     : https://prove2.me/theorems/9c704d88-cd43-52db-9c16-d803504866b9

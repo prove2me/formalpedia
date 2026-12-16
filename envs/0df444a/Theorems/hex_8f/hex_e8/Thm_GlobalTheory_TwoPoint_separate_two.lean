@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_e8.Thm_GlobalTheory_TwoPoint_separate_two
 -- name    : GlobalTheory.TwoPoint.separate_two
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T16:43:57.459028+00:00
 -- url     : https://prove2.me/theorems/8fe82982-49ca-5b51-92db-481308fc7bdd

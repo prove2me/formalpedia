@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_39.Thm_GlobalTheory_ProdUnif_exists_extSec
 -- name    : GlobalTheory.ProdUnif.exists_extSec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:22:41.028366+00:00
 -- url     : https://prove2.me/theorems/b63908f7-347e-5007-8d0a-13c75e7262de

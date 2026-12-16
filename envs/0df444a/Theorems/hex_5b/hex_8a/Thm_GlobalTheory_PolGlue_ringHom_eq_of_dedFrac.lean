@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_8a.Thm_GlobalTheory_PolGlue_ringHom_eq_of_dedFrac
 -- name    : GlobalTheory.PolGlue.ringHom_eq_of_dedFrac
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:13:47.732646+00:00
 -- url     : https://prove2.me/theorems/5b8a0506-cc7b-5ac3-97d5-c12753a0c558

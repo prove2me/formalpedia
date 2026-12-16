@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_06.Thm_GlobalTheory_Poinc_Sep_Spz_pullEnd_left
 -- name    : GlobalTheory.Poinc.Sep.Spz.pullEnd_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:29:35.275149+00:00
 -- url     : https://prove2.me/theorems/d4060baf-57cc-52c8-89ef-bc3cd462286a

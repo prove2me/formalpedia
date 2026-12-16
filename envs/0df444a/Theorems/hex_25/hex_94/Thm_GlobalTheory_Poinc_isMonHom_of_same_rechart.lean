@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_94.Thm_GlobalTheory_Poinc_isMonHom_of_same_rechart
 -- name    : GlobalTheory.Poinc.isMonHom_of_same_rechart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:02:18.988973+00:00
 -- url     : https://prove2.me/theorems/25946848-952c-5336-919b-e7457617c394

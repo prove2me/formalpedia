@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_21.Thm_GlobalTheory_Mum_FibreReg_regular_tensor
 -- name    : GlobalTheory.Mum.FibreReg.regular_tensor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:00:27.217954+00:00
 -- url     : https://prove2.me/theorems/1b2158a5-6fba-534c-a75f-bf66b18fcf79

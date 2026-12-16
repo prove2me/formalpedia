@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_1b.Thm_GlobalTheory_Poinc_Tors_Translate_exists_act_value
 -- name    : GlobalTheory.Poinc.Tors.Translate.exists_act_value
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:01:57.411486+00:00
 -- url     : https://prove2.me/theorems/491b199b-d681-5dbd-99e0-fb2d78cf43f3

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_de.Thm_GlobalTheory_Mum_injective_and_exists_frac_genericChart
 -- name    : GlobalTheory.Mum.injective_and_exists_frac_genericChart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T08:17:53.86015+00:00
 -- url     : https://prove2.me/theorems/18de0625-1120-5257-8905-5cc3bc2e6a5f

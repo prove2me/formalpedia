@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_6b.Thm_GlobalTheory_Poinc_Sep_MemberZeta_val_germ
 -- name    : GlobalTheory.Poinc.Sep.MemberZeta.val_germ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:29:49.007323+00:00
 -- url     : https://prove2.me/theorems/2d6bc35e-bba4-591a-ad0d-39c5c1e4d70b

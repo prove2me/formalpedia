@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_7c.Thm_GlobalTheory_CompanionTheory_Ar_Top_modelClause_holds
 -- name    : GlobalTheory.CompanionTheory.Ar.Top.modelClause_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T23:01:03.165028+00:00
 -- url     : https://prove2.me/theorems/027c12d8-f312-5667-b866-c79a43aa8233

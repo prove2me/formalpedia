@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_af.Thm_GlobalTheory_TwoPoint_separatesOnSmooth_of_pair
 -- name    : GlobalTheory.TwoPoint.separatesOnSmooth_of_pair
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T16:33:37.0319+00:00
 -- url     : https://prove2.me/theorems/d6afa106-2a74-5dca-a564-8268636fad61

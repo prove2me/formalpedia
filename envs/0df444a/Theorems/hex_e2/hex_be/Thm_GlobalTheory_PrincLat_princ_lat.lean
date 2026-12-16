@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_be.Thm_GlobalTheory_PrincLat_princ_lat
 -- name    : GlobalTheory.PrincLat.princ_lat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:18:26.909392+00:00
 -- url     : https://prove2.me/theorems/e2be99ae-cce8-52d0-a494-dac3385d2c02

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_da.Thm_GlobalTheory_ProdUnif_tMul_of_box
 -- name    : GlobalTheory.ProdUnif.tMul_of_box
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:21:38.665557+00:00
 -- url     : https://prove2.me/theorems/b1da1485-4af5-5dcb-8969-ab81adf0ac45

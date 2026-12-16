@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_01.Thm_Formalism_MainNotions_G_CmpJ_PCmpLiftDesc_vsp_span
 -- name    : Formalism.MainNotions.G.CmpJ.PCmpLiftDesc.vsp_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:40:18.058016+00:00
 -- url     : https://prove2.me/theorems/0501427a-99f2-557c-85dc-795f91a6ea08

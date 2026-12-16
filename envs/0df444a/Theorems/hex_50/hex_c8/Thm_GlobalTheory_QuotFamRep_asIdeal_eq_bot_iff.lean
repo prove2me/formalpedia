@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_c8.Thm_GlobalTheory_QuotFamRep_asIdeal_eq_bot_iff
 -- name    : GlobalTheory.QuotFamRep.asIdeal_eq_bot_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:40:07.388495+00:00
 -- url     : https://prove2.me/theorems/50c88ea8-edb4-5c15-8ce2-a6d443ed7e25

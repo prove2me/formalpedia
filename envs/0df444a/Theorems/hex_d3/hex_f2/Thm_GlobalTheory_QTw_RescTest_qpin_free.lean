@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_f2.Thm_GlobalTheory_QTw_RescTest_qpin_free
 -- name    : GlobalTheory.QTw.RescTest.qpin_free
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:38:40.889574+00:00
 -- url     : https://prove2.me/theorems/d3f2be1e-4d62-56fe-ada3-d3a8631fecf4

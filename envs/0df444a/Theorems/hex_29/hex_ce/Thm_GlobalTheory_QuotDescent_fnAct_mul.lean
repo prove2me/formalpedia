@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_ce.Thm_GlobalTheory_QuotDescent_fnAct_mul
 -- name    : GlobalTheory.QuotDescent.fnAct_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:39:21.064415+00:00
 -- url     : https://prove2.me/theorems/29ce9974-6567-5f56-b907-35c6803bef0d

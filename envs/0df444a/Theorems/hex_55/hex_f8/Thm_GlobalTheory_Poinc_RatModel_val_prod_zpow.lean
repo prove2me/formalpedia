@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_f8.Thm_GlobalTheory_Poinc_RatModel_val_prod_zpow
 -- name    : GlobalTheory.Poinc.RatModel.val_prod_zpow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T09:57:00.25256+00:00
 -- url     : https://prove2.me/theorems/55f8ee12-b0cf-5e81-b52b-c0d3c62b9b9d

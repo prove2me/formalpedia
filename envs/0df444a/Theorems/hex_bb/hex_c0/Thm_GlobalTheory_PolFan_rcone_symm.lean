@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_c0.Thm_GlobalTheory_PolFan_rcone_symm
 -- name    : GlobalTheory.PolFan.rcone_symm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:13:07.220182+00:00
 -- url     : https://prove2.me/theorems/bbc03d93-50ea-5e7d-862a-fef84a9ccb5a

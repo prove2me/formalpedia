@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_53.Thm_GlobalTheory_Poinc_TorsExtend_exists_labelled_on_chart
 -- name    : GlobalTheory.Poinc.TorsExtend.exists_labelled_on_chart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:04:28.487075+00:00
 -- url     : https://prove2.me/theorems/2f53af9a-5671-550f-b8c4-a382764b2f69

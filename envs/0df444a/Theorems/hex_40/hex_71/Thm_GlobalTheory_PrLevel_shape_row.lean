@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_71.Thm_GlobalTheory_PrLevel_shape_row
 -- name    : GlobalTheory.PrLevel.shape_row
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:20:09.337925+00:00
 -- url     : https://prove2.me/theorems/40710742-13cb-5b07-8336-a86aeb9a10ae

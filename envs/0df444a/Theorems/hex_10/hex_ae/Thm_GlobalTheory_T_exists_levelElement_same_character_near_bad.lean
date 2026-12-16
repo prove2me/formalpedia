@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_ae.Thm_GlobalTheory_T_exists_levelElement_same_character_near_bad
 -- name    : GlobalTheory.T.exists_levelElement_same_character_near_bad
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:35:40.926595+00:00
 -- url     : https://prove2.me/theorems/10aeeada-3e3f-5c83-af04-1e6ab134c056

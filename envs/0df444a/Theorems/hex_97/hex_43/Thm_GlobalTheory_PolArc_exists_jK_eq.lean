@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_43.Thm_GlobalTheory_PolArc_exists_jK_eq
 -- name    : GlobalTheory.PolArc.exists_jK_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:03:26.054399+00:00
 -- url     : https://prove2.me/theorems/9743a2e7-d539-51be-a283-98173e426d3b

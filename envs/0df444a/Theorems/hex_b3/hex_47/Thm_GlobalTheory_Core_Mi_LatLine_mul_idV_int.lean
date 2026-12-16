@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_47.Thm_GlobalTheory_Core_Mi_LatLine_mul_idV_int
 -- name    : GlobalTheory.Core.Mi.LatLine.mul_idV_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-11T06:13:27.305724+00:00
 -- url     : https://prove2.me/theorems/b3474b84-eec6-5579-9e3b-2b4cefbb77e3

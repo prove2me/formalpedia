@@ -63488,7 +63488,7 @@
 {"parent": "Formalism.L2.SG.Pf.DensCongPf.act_act", "child": "Formalism_SharpRestriction_CuspSpanNormBounds_LocalModelPeriodLattices", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.SG.Pf.DensCongPf.act_act", "child": "Formalism_SharpRestriction_CuspSpanNormBounds_LinQRawRange", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.SG.Pf.DensCongPf.act_act", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_RankPointCounts_DensCongPf", "via": ["solution", "statement"]}
-{"parent": "OpenProblems.QEDM082.claim", "child": "QED_M082", "via": ["statement"]}
+{"parent": "OpenProblems.QEDM082.claim", "child": "QED_M082", "via": ["solution", "statement"]}
 {"parent": "Auto.aux_phiJ_q_iteratedDeriv_eq_outer", "child": "LeanNct_Auto_Reduction_TwistedAverages", "via": ["solution", "statement"]}
 {"parent": "Auto.aux_phiJ_q_iteratedDeriv_eq_outer", "child": "LeanNct_Auto_Reduction_WindowsAndPairs", "via": ["solution", "statement"]}
 {"parent": "Auto.aux_phiJ_q_iteratedDeriv_eq_outer", "child": "LeanNct_Auto_Preliminaries_MKernels", "via": ["solution", "statement"]}

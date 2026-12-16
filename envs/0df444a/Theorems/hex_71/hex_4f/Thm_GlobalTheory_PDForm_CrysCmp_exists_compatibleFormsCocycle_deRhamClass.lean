@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_4f.Thm_GlobalTheory_PDForm_CrysCmp_exists_compatibleFormsCocycle_deRhamClass
 -- name    : GlobalTheory.PDForm.CrysCmp.exists_compatibleFormsCocycle_deRhamClass
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T09:37:04.549483+00:00
 -- url     : https://prove2.me/theorems/714f5ea1-3b0e-5526-9c4c-a198f5fddd31

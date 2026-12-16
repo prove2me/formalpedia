@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_fe.Thm_GlobalTheory_MumProd_SumPol_exists_sum_polAV
 -- name    : GlobalTheory.MumProd.SumPol.exists_sum_polAV
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T09:03:42.06873+00:00
 -- url     : https://prove2.me/theorems/8afebc28-0c8a-5a2e-81ec-52616d4814ad

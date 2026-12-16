@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_23.Thm_GlobalTheory_AdelicSim_span_inAf
 -- name    : GlobalTheory.AdelicSim.span_inAf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T09:08:14.973201+00:00
 -- url     : https://prove2.me/theorems/9023405e-19ff-50e2-90b7-4a94a14ff65f

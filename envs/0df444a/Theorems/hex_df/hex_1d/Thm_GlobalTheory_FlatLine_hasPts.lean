@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_1d.Thm_GlobalTheory_FlatLine_hasPts
 -- name    : GlobalTheory.FlatLine.hasPts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T22:35:15.257153+00:00
 -- url     : https://prove2.me/theorems/df1d9232-285b-5859-a845-fe2084ddb4dc

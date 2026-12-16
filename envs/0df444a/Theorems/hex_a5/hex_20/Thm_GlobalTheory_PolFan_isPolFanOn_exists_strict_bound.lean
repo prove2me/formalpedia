@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_20.Thm_GlobalTheory_PolFan_isPolFanOn_exists_strict_bound
 -- name    : GlobalTheory.PolFan.isPolFanOn_exists_strict_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:13:47.192632+00:00
 -- url     : https://prove2.me/theorems/a520722c-1870-5a82-8aaa-166cadcb3e7f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_6b.Thm_GlobalTheory_PowE8_formPair_act_right
 -- name    : GlobalTheory.PowE8.formPair_act_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:33:11.280887+00:00
 -- url     : https://prove2.me/theorems/bd6b164e-57a0-511c-a2d4-bec6873f5b33

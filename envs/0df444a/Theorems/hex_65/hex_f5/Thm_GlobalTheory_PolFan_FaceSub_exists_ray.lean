@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_f5.Thm_GlobalTheory_PolFan_FaceSub_exists_ray
 -- name    : GlobalTheory.PolFan.FaceSub.exists_ray
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:14:16.333678+00:00
 -- url     : https://prove2.me/theorems/65f52580-2f62-5d7d-a9a7-5c3a4732ad97

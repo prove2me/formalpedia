@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_61.Thm_GlobalTheory_ReBase_valuation_kap
 -- name    : GlobalTheory.ReBase.valuation_kap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T03:08:22.932082+00:00
 -- url     : https://prove2.me/theorems/0c61a66a-9fe2-5f15-9848-f555f225a293

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_8b.Thm_GlobalTheory_Mum_LabelRigid_labels_eq
 -- name    : GlobalTheory.Mum.LabelRigid.labels_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:15:35.635637+00:00
 -- url     : https://prove2.me/theorems/e08b1a09-6610-54e6-8a88-2cd7d2acb863

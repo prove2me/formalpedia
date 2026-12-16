@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_51.Thm_RideHailingAV_PureHV_lemma_1_min_supply_closed_form
 -- name    : RideHailingAV.PureHV.lemma_1_min_supply_closed_form
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-29T23:23:41.020456+00:00
 -- url     : https://prove2.me/theorems/1a515b85-ba5b-4413-9ad3-2a28953b73ea

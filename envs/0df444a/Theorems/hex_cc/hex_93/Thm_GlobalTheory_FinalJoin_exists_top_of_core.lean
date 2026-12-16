@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_93.Thm_GlobalTheory_FinalJoin_exists_top_of_core
 -- name    : GlobalTheory.FinalJoin.exists_top_of_core
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:09:11.249702+00:00
 -- url     : https://prove2.me/theorems/cc9319ba-ed04-5d05-9d6d-446e208167d6

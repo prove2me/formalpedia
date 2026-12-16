@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_ae.Thm_GlobalTheory_LieInj_valMap_surjective
 -- name    : GlobalTheory.LieInj.valMap_surjective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:14:34.856093+00:00
 -- url     : https://prove2.me/theorems/2aae75f8-28b7-5b78-98ee-62fe79dedcc6

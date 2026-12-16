@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_db.Thm_GlobalTheory_MumPull_exists_pull
 -- name    : GlobalTheory.MumPull.exists_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T17:50:48.422564+00:00
 -- url     : https://prove2.me/theorems/aadb4dee-6e47-5ec4-b199-4eefdf66bb33

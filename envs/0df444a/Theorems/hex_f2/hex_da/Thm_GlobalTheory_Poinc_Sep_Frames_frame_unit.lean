@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_da.Thm_GlobalTheory_Poinc_Sep_Frames_frame_unit
 -- name    : GlobalTheory.Poinc.Sep.Frames.frame_unit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T17:50:55.186888+00:00
 -- url     : https://prove2.me/theorems/f2da4e99-43bf-58bc-80da-baace5fc2773

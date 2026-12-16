@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_b0.Thm_GlobalTheory_QValInner_rest_grp
 -- name    : GlobalTheory.QValInner.rest_grp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:44:29.728363+00:00
 -- url     : https://prove2.me/theorems/bbb0ffb0-9542-50bf-9a89-517c6d9dcdb8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_f1.Thm_Formalism_L2_KerInert_AdmLoc2_admissible_entries_small_chain
 -- name    : Formalism.L2.KerInert.AdmLoc2.admissible_entries_small_chain
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T08:02:42.216035+00:00
 -- url     : https://prove2.me/theorems/3cf19b1e-cae2-575b-8638-8081eb295309

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_81.Thm_GlobalTheory_Poinc_ScaleAtModel_scale_at_model
 -- name    : GlobalTheory.Poinc.ScaleAtModel.scale_at_model
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:33:26.095054+00:00
 -- url     : https://prove2.me/theorems/7b817fd9-da09-5579-8275-3079b4b7a293

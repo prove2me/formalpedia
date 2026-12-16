@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_36.Thm_GlobalTheory_T_scaledLattice_conj_directSum_trace_selfDual
 -- name    : GlobalTheory.T.scaledLattice_conj_directSum_trace_selfDual
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:42:06.324363+00:00
 -- url     : https://prove2.me/theorems/9936e871-f563-5a23-a0d5-1e1d1c5d9df8

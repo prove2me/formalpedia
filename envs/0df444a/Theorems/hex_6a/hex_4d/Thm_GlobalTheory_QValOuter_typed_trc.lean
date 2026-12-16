@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_4d.Thm_GlobalTheory_QValOuter_typed_trc
 -- name    : GlobalTheory.QValOuter.typed_trc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:39:07.562299+00:00
 -- url     : https://prove2.me/theorems/6a4d9d13-f4a2-5fa6-82a7-b794a8090613

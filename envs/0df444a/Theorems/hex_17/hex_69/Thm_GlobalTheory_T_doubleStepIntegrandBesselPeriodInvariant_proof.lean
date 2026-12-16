@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_69.Thm_GlobalTheory_T_doubleStepIntegrandBesselPeriodInvariant_proof
 -- name    : GlobalTheory.T.doubleStepIntegrandBesselPeriodInvariant_proof
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T12:46:40.799483+00:00
 -- url     : https://prove2.me/theorems/1769e234-36b8-5544-9fd2-d3e9a8d3e9fc

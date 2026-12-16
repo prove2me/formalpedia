@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_fd.Thm_GlobalTheory_PartialFourierFin_finitePartialFourier_mem_finiteSchwartzBruhatPi
 -- name    : GlobalTheory.PartialFourierFin.finitePartialFourier_mem_finiteSchwartzBruhatPi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T09:32:58.210572+00:00
 -- url     : https://prove2.me/theorems/89fdcb8f-4136-5187-9dc1-338ce921bff1

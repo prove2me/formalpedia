@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_41.Thm_GlobalTheory_Poinc_Sep_E8Fibration_PrimPic_cube_class_e8Bundle_eighth_power
 -- name    : GlobalTheory.Poinc.Sep.E8Fibration.PrimPic.cube_class_e8Bundle_eighth_power
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:14:00.863114+00:00
 -- url     : https://prove2.me/theorems/2341f399-20bb-5d07-8abb-3e525f664dee

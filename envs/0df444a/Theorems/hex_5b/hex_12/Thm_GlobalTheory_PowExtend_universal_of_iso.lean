@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_12.Thm_GlobalTheory_PowExtend_universal_of_iso
 -- name    : GlobalTheory.PowExtend.universal_of_iso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:20:45.617463+00:00
 -- url     : https://prove2.me/theorems/5b127526-a3d1-5841-ab90-a5186e2decd0

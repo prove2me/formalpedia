@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_dd.Thm_GlobalTheory_OneMapExact_one_term
 -- name    : GlobalTheory.OneMapExact.one_term
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T09:35:40.010553+00:00
 -- url     : https://prove2.me/theorems/c9dd13b7-fd05-5908-977e-0a38a58f8a35

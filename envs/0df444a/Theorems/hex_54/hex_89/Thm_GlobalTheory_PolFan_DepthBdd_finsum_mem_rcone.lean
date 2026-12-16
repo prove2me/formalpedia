@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_89.Thm_GlobalTheory_PolFan_DepthBdd_finsum_mem_rcone
 -- name    : GlobalTheory.PolFan.DepthBdd.finsum_mem_rcone
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:13:08.465332+00:00
 -- url     : https://prove2.me/theorems/5489fcd9-6aeb-597d-b92d-6079c250bd97

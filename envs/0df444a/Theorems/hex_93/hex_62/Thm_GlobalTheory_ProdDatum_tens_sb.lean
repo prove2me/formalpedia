@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_62.Thm_GlobalTheory_ProdDatum_tens_sb
 -- name    : GlobalTheory.ProdDatum.tens_sb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T09:44:51.245475+00:00
 -- url     : https://prove2.me/theorems/9362b200-48ce-57b1-8cf1-b9722c3c0d10

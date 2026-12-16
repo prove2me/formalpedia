@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_62.Thm_GlobalTheory_Poinc_Sep_MemberTest_existsUnique_adjoint
 -- name    : GlobalTheory.Poinc.Sep.MemberTest.existsUnique_adjoint
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:24:05.009498+00:00
 -- url     : https://prove2.me/theorems/8a62ce44-043a-54ab-bc22-6ff6dafa6c9b

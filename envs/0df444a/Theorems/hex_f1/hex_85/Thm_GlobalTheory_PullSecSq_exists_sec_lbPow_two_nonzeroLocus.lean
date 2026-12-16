@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_85.Thm_GlobalTheory_PullSecSq_exists_sec_lbPow_two_nonzeroLocus
 -- name    : GlobalTheory.PullSecSq.exists_sec_lbPow_two_nonzeroLocus
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:30:16.95178+00:00
 -- url     : https://prove2.me/theorems/f18518ef-d944-5962-bc7b-967fa7ee964e

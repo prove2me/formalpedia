@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_70.Thm_GlobalTheory_PolFan_inRCone_of_apply_eq_zero
 -- name    : GlobalTheory.PolFan.inRCone_of_apply_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:11:36.788331+00:00
 -- url     : https://prove2.me/theorems/e370ea90-7975-5ade-afd1-94bcfa04c824

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_2f.Thm_UpperTheory_Gal_Spc_words
 -- name    : UpperTheory.Gal.Spc.words
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:28:28.590923+00:00
 -- url     : https://prove2.me/theorems/1a2f716a-83c2-52bf-b72e-3bd66063cd56

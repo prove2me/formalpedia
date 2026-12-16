@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_c5.Thm_Formalism_MainNotions_G_CmpJ_PFormsCl_blockRowSubstitution_preserves_complexSpan
 -- name    : Formalism.MainNotions.G.CmpJ.PFormsCl.blockRowSubstitution_preserves_complexSpan
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T09:24:39.55604+00:00
 -- url     : https://prove2.me/theorems/eec5f028-36b4-5406-a888-9df05c71d69b

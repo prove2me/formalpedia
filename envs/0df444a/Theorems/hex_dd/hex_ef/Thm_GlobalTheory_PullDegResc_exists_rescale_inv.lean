@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_ef.Thm_GlobalTheory_PullDegResc_exists_rescale_inv
 -- name    : GlobalTheory.PullDegResc.exists_rescale_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:27:34.098735+00:00
 -- url     : https://prove2.me/theorems/ddef7562-9a89-53cf-a269-b2795d7b4915

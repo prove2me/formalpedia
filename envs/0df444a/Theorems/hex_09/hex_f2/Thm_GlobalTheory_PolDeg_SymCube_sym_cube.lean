@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_f2.Thm_GlobalTheory_PolDeg_SymCube_sym_cube
 -- name    : GlobalTheory.PolDeg.SymCube.sym_cube
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:08:12.684147+00:00
 -- url     : https://prove2.me/theorems/09f21fe6-1df9-52c8-ad7c-134ecbad2a2a

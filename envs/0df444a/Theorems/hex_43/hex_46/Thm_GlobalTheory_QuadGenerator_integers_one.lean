@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_46.Thm_GlobalTheory_QuadGenerator_integers_one
 -- name    : GlobalTheory.QuadGenerator.integers_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:38:51.822517+00:00
 -- url     : https://prove2.me/theorems/4346caff-c6a2-570d-84be-47364de88110

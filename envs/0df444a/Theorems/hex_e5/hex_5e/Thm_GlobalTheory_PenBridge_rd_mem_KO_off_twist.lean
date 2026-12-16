@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_5e.Thm_GlobalTheory_PenBridge_rd_mem_KO_off_twist
 -- name    : GlobalTheory.PenBridge.rd_mem_KO_off_twist
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T09:36:05.666972+00:00
 -- url     : https://prove2.me/theorems/e55ea8a9-9f5c-579f-8a77-33fcc5e2d476

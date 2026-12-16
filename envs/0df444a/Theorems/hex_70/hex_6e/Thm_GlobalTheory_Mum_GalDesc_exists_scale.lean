@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_6e.Thm_GlobalTheory_Mum_GalDesc_exists_scale
 -- name    : GlobalTheory.Mum.GalDesc.exists_scale
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:57:43.039931+00:00
 -- url     : https://prove2.me/theorems/706e0370-7bdc-514c-acdf-2e7c27cc4a6d

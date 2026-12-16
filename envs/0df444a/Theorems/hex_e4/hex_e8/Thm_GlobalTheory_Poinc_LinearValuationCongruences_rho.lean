@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_e8.Thm_GlobalTheory_Poinc_LinearValuationCongruences_rho
 -- name    : GlobalTheory.Poinc.LinearValuationCongruences.rho
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:35:55.874964+00:00
 -- url     : https://prove2.me/theorems/e4e85165-4068-55ff-a0d5-ac5097c7f849

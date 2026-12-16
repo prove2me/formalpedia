@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_f2.Thm_GlobalTheory_AutPairing_exists_invariant_pairing
 -- name    : GlobalTheory.AutPairing.exists_invariant_pairing
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T16:11:58.739197+00:00
 -- url     : https://prove2.me/theorems/2bf21ec9-cac6-5ca3-8ce7-988afa14cd1d

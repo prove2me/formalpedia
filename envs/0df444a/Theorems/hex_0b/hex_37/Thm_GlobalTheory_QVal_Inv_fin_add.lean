@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_37.Thm_GlobalTheory_QVal_Inv_fin_add
 -- name    : GlobalTheory.QVal.Inv.fin_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:42:00.807656+00:00
 -- url     : https://prove2.me/theorems/0b37644b-a0ad-5cb9-a7b3-a7ef9dfe6c81

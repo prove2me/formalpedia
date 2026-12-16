@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_ee.Thm_GlobalTheory_HCFinSmooth_isCMExt_inst
 -- name    : GlobalTheory.HCFinSmooth.isCMExt_inst
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:38:33.78755+00:00
 -- url     : https://prove2.me/theorems/ecee5dfa-398a-51a1-97db-79af830a8a40

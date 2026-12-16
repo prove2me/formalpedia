@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_4c.Thm_GlobalTheory_PolFan_Mark_evalZ_add_of_linearOn_inRCone
 -- name    : GlobalTheory.PolFan.Mark.evalZ_add_of_linearOn_inRCone
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:32:22.765218+00:00
 -- url     : https://prove2.me/theorems/194c9418-f805-5bc0-9009-593c2cec54cb

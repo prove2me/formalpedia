@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_db.Thm_GlobalTheory_Poinc_Sep_BaseChangeLabels_qkToAkU_pullback_common_field
 -- name    : GlobalTheory.Poinc.Sep.BaseChangeLabels.qkToAkU_pullback_common_field
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:04:41.157433+00:00
 -- url     : https://prove2.me/theorems/c2dbdc2f-4246-5a97-9f25-55709510a1e9

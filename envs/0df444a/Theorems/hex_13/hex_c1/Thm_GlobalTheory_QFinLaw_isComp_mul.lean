@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_c1.Thm_GlobalTheory_QFinLaw_isComp_mul
 -- name    : GlobalTheory.QFinLaw.isComp_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:24:52.536397+00:00
 -- url     : https://prove2.me/theorems/13c10b03-4d9a-56ee-815d-b5ef0a322ae9

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_3a.Thm_GlobalTheory_PoincCov_exists_normalisation_cover
 -- name    : GlobalTheory.PoincCov.exists_normalisation_cover
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:06:53.832484+00:00
 -- url     : https://prove2.me/theorems/4a3a6717-0b1c-5d12-af5c-2d1f3a17367b

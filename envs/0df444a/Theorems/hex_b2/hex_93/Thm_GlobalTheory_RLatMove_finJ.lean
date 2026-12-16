@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_93.Thm_GlobalTheory_RLatMove_finJ
 -- name    : GlobalTheory.RLatMove.finJ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:37:37.999739+00:00
 -- url     : https://prove2.me/theorems/b293cba1-845d-5697-85c4-dcdab13c1b3a

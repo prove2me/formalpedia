@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_0f.Thm_GlobalTheory_CompanionTheory_HCCusp_QuadGelf_yv_kLie
 -- name    : GlobalTheory.CompanionTheory.HCCusp.QuadGelf.yv_kLie
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T08:39:18.206373+00:00
 -- url     : https://prove2.me/theorems/e70f0a45-3f24-54d1-a798-f82e707c9155

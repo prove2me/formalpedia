@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_ab.Thm_GlobalTheory_Poinc_Sep_E8Fibration_PrimPic_cls_cube2
 -- name    : GlobalTheory.Poinc.Sep.E8Fibration.PrimPic.cls_cube2
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:04:57.853992+00:00
 -- url     : https://prove2.me/theorems/d6ab3822-ff6b-5ded-88cc-c48a08010931

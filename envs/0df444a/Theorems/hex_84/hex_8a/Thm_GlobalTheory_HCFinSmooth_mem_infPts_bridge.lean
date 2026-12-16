@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_8a.Thm_GlobalTheory_HCFinSmooth_mem_infPts_bridge
 -- name    : GlobalTheory.HCFinSmooth.mem_infPts_bridge
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:44:30.278113+00:00
 -- url     : https://prove2.me/theorems/848a24a7-b317-50c1-90c9-4a28bf43f8d5

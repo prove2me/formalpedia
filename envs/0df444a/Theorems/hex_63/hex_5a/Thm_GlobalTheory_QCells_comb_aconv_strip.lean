@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_5a.Thm_GlobalTheory_QCells_comb_aconv_strip
 -- name    : GlobalTheory.QCells.comb_aconv_strip
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:29:47.80565+00:00
 -- url     : https://prove2.me/theorems/635a7fc5-1b1f-5aa5-a72b-07667d8d4940

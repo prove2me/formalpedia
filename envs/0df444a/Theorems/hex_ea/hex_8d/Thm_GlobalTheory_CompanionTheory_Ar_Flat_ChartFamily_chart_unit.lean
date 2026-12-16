@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_8d.Thm_GlobalTheory_CompanionTheory_Ar_Flat_ChartFamily_chart_unit
 -- name    : GlobalTheory.CompanionTheory.Ar.Flat.ChartFamily.chart_unit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T13:54:30.544942+00:00
 -- url     : https://prove2.me/theorems/ea8d310a-e2ae-5a31-8947-8bddf4d9bde7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_7b.Thm_GlobalTheory_ProdBoxIso_gm_ext_change
 -- name    : GlobalTheory.ProdBoxIso.gm_ext_change
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:23:16.11001+00:00
 -- url     : https://prove2.me/theorems/bf7bb34b-036f-57b9-9cd0-92e516639282

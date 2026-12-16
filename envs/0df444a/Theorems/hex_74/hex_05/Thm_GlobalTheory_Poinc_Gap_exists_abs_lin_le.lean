@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_05.Thm_GlobalTheory_Poinc_Gap_exists_abs_lin_le
 -- name    : GlobalTheory.Poinc.Gap.exists_abs_lin_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:04:31.194566+00:00
 -- url     : https://prove2.me/theorems/7405c190-d43b-5f37-8c76-a15f14231d31

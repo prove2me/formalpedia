@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_94.Thm_GlobalTheory_Poinc_OrbTrace_comp_mem_orbit
 -- name    : GlobalTheory.Poinc.OrbTrace.comp_mem_orbit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T09:54:51.955611+00:00
 -- url     : https://prove2.me/theorems/dd94fdc6-43a3-5756-bbfe-1ea24d3cd37a

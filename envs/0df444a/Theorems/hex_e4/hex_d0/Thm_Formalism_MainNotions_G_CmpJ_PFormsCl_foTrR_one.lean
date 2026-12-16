@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_d0.Thm_Formalism_MainNotions_G_CmpJ_PFormsCl_foTrR_one
 -- name    : Formalism.MainNotions.G.CmpJ.PFormsCl.foTrR_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T09:14:54.65748+00:00
 -- url     : https://prove2.me/theorems/e4d0b860-abb5-50ac-8c2a-29e24e56abf4

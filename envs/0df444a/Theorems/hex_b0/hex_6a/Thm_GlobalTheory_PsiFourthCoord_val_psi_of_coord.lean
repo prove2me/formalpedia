@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_6a.Thm_GlobalTheory_PsiFourthCoord_val_psi_of_coord
 -- name    : GlobalTheory.PsiFourthCoord.val_psi_of_coord
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:28:02.992573+00:00
 -- url     : https://prove2.me/theorems/b06a10bc-c198-5065-a6e4-62958947ac71

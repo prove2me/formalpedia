@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_52.Thm_GlobalTheory_PolDeg_SymCoc_exists_genPtMap
 -- name    : GlobalTheory.PolDeg.SymCoc.exists_genPtMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:09:13.681788+00:00
 -- url     : https://prove2.me/theorems/c352d9b6-e340-5e96-b07e-74db2fdd0267

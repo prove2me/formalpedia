@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_a5.Thm_GlobalTheory_IdealQuot_mul_subset_iff
 -- name    : GlobalTheory.IdealQuot.mul_subset_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T05:10:29.492089+00:00
 -- url     : https://prove2.me/theorems/49a5d05d-d38b-5981-ae35-31c91370587a

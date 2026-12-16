@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_f3.Thm_GlobalTheory_Exist_frame_laws_of_moduli
 -- name    : GlobalTheory.Exist.frame_laws_of_moduli
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T20:58:09.08961+00:00
 -- url     : https://prove2.me/theorems/24f3f94a-3366-5cdd-8187-c8e50815a03d

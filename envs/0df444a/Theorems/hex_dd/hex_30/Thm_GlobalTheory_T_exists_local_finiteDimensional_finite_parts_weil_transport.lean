@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_30.Thm_GlobalTheory_T_exists_local_finiteDimensional_finite_parts_weil_transport
 -- name    : GlobalTheory.T.exists_local_finiteDimensional_finite_parts_weil_transport
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T08:22:38.652414+00:00
 -- url     : https://prove2.me/theorems/dd305786-6601-556e-931a-f05549604a8a

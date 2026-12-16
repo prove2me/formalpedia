@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_f4.Thm_Leopoldt_leopoldt_totallyReal_galois
 -- name    : Leopoldt.leopoldt_totallyReal_galois
--- status  : Open
+-- status  : Proved
 -- author  : @shivm
 -- created : 2026-09-09T20:08:40.94136+00:00
 -- url     : https://prove2.me/theorems/10f4b99e-617a-451a-abc3-e541eaee6cbe

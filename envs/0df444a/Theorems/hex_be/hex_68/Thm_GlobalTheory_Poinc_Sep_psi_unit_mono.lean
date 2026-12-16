@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_68.Thm_GlobalTheory_Poinc_Sep_psi_unit_mono
 -- name    : GlobalTheory.Poinc.Sep.psi_unit_mono
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:24:40.583036+00:00
 -- url     : https://prove2.me/theorems/be68903d-2d05-5bc5-b311-72abe44d8a6f

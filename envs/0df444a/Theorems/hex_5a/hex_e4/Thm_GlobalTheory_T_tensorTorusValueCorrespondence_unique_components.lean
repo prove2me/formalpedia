@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_e4.Thm_GlobalTheory_T_tensorTorusValueCorrespondence_unique_components
 -- name    : GlobalTheory.T.tensorTorusValueCorrespondence_unique_components
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:24:39.712246+00:00
 -- url     : https://prove2.me/theorems/5ae4fd0c-3285-562e-a299-80233e5187ed

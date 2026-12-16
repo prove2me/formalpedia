@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_3d.Thm_GlobalTheory_RSResidue_rsHat_zero_props
 -- name    : GlobalTheory.RSResidue.rsHat_zero_props
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:39:23.518195+00:00
 -- url     : https://prove2.me/theorems/483d1029-d60a-51ad-ba2b-725a4bb25422

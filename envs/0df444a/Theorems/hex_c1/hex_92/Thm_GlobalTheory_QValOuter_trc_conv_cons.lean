@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_92.Thm_GlobalTheory_QValOuter_trc_conv_cons
 -- name    : GlobalTheory.QValOuter.trc_conv_cons
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:38:35.246484+00:00
 -- url     : https://prove2.me/theorems/c192536e-4aeb-5efb-a83e-7b4fc291ecfd

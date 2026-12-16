@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_0d.Thm_GlobalTheory_NormRatio_VacLat_mem_YYl
 -- name    : GlobalTheory.NormRatio.VacLat.mem_YYl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T09:27:54.698759+00:00
 -- url     : https://prove2.me/theorems/b00d5076-e8dd-518e-b2b9-00f653322df8

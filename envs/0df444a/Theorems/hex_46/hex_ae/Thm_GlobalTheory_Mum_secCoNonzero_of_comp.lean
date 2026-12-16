@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_ae.Thm_GlobalTheory_Mum_secCoNonzero_of_comp
 -- name    : GlobalTheory.Mum.secCoNonzero_of_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T08:19:42.080251+00:00
 -- url     : https://prove2.me/theorems/46aedfba-eb37-501d-b388-f89eec47b3bc

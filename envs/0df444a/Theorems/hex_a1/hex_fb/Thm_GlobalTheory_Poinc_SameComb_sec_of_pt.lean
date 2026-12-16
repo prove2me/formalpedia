@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_fb.Thm_GlobalTheory_Poinc_SameComb_sec_of_pt
 -- name    : GlobalTheory.Poinc.SameComb.sec_of_pt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T09:57:01.221867+00:00
 -- url     : https://prove2.me/theorems/a1fb1af0-50b7-5d4a-8873-b1548bcf49fd

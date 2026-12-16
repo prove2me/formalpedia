@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_27.Thm_GlobalTheory_RunJoin_qAt_run
 -- name    : GlobalTheory.RunJoin.qAt_run
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T05:57:07.847692+00:00
 -- url     : https://prove2.me/theorems/de27cab8-7f9f-54f0-853c-295aeac4f002

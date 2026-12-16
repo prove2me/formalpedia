@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_42.Thm_GlobalTheory_OscSplit_sumBig_le
 -- name    : GlobalTheory.OscSplit.sumBig_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T09:58:17.566466+00:00
 -- url     : https://prove2.me/theorems/4442a81e-c769-56ed-a971-73164a082e9a

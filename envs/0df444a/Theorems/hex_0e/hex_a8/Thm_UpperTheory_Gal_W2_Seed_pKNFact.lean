@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_a8.Thm_UpperTheory_Gal_W2_Seed_pKNFact
 -- name    : UpperTheory.Gal.W2.Seed.pKNFact
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:37:56.366097+00:00
 -- url     : https://prove2.me/theorems/0ea81ca7-f306-5ed3-a2e9-507c5198811f

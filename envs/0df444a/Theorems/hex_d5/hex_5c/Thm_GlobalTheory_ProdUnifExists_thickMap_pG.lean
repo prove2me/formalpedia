@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_5c.Thm_GlobalTheory_ProdUnifExists_thickMap_pG
 -- name    : GlobalTheory.ProdUnifExists.thickMap_pG
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:23:15.842587+00:00
 -- url     : https://prove2.me/theorems/d55c9ab3-052f-52ba-a7bc-8cfe77f99e5d

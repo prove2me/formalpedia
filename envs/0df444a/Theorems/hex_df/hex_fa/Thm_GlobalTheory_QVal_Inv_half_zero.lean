@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_fa.Thm_GlobalTheory_QVal_Inv_half_zero
 -- name    : GlobalTheory.QVal.Inv.half_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:43:17.805175+00:00
 -- url     : https://prove2.me/theorems/dffac821-7480-5bbc-bd70-a034143ac2c3

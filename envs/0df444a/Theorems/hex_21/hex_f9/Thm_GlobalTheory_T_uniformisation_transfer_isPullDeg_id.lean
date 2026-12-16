@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_f9.Thm_GlobalTheory_T_uniformisation_transfer_isPullDeg_id
 -- name    : GlobalTheory.T.uniformisation_transfer_isPullDeg_id
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:44:46.468942+00:00
 -- url     : https://prove2.me/theorems/21f9b873-1751-534f-9482-5c15c6b761f4

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_d9.Thm_GlobalTheory_T_superadditive_of_cells_cover_cone
 -- name    : GlobalTheory.T.superadditive_of_cells_cover_cone
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:50:43.814586+00:00
 -- url     : https://prove2.me/theorems/aad90dc6-7952-533f-95ba-ff7dab0d522d

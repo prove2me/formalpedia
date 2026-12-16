@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_de.Thm_GlobalTheory_PDForm_PullTwo_pairFirstOpenOneForms_natural
 -- name    : GlobalTheory.PDForm.PullTwo.pairFirstOpenOneForms_natural
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T09:32:29.6244+00:00
 -- url     : https://prove2.me/theorems/69de46e6-2b46-5efe-86b7-c14b79e32e72

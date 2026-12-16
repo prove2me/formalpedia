@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_ae.Thm_GlobalTheory_Poinc_TraitUniq_isCN
 -- name    : GlobalTheory.Poinc.TraitUniq.isCN
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T09:57:06.76573+00:00
 -- url     : https://prove2.me/theorems/8faea9ce-ef73-5dcb-9dc2-e226c9e4ee75

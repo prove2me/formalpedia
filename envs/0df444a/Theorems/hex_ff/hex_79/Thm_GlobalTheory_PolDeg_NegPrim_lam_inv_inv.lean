@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_79.Thm_GlobalTheory_PolDeg_NegPrim_lam_inv_inv
 -- name    : GlobalTheory.PolDeg.NegPrim.lam_inv_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:08:40.131483+00:00
 -- url     : https://prove2.me/theorems/ff79237f-0fdf-5dd1-9050-74dfb19d931d

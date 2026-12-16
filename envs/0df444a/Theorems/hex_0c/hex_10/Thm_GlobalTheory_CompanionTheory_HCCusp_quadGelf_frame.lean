@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_10.Thm_GlobalTheory_CompanionTheory_HCCusp_quadGelf_frame
 -- name    : GlobalTheory.CompanionTheory.HCCusp.quadGelf_frame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T08:32:00.169373+00:00
 -- url     : https://prove2.me/theorems/0c10ec3a-8383-5a0b-bf81-df0afca15fe8

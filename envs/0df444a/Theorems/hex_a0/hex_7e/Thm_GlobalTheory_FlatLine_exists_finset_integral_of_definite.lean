@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_7e.Thm_GlobalTheory_FlatLine_exists_finset_integral_of_definite
 -- name    : GlobalTheory.FlatLine.exists_finset_integral_of_definite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T22:47:36.445614+00:00
 -- url     : https://prove2.me/theorems/a07e0674-1f89-5768-8ab5-d4e9ad143841

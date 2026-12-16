@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_f0.Thm_GlobalTheory_Poinc_Sep_Cmp_exists_zhAbove
 -- name    : GlobalTheory.Poinc.Sep.Cmp.exists_zhAbove
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:27:23.775921+00:00
 -- url     : https://prove2.me/theorems/87f09597-ac5f-5b77-8e12-bd2b4aafa9e8

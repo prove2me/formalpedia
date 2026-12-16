@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_4c.Thm_GlobalTheory_NormRatio_VacLat_th_div_scale
 -- name    : GlobalTheory.NormRatio.VacLat.th_div_scale
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T09:33:05.823032+00:00
 -- url     : https://prove2.me/theorems/6f4c91a4-efec-5382-ae6e-037c4f7341ca

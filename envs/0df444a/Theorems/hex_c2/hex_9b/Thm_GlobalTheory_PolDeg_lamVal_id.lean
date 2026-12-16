@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_9b.Thm_GlobalTheory_PolDeg_lamVal_id
 -- name    : GlobalTheory.PolDeg.lamVal_id
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:07:58.457124+00:00
 -- url     : https://prove2.me/theorems/c29bf0f0-2c4d-5b58-a0d5-c4ee724d0cd4

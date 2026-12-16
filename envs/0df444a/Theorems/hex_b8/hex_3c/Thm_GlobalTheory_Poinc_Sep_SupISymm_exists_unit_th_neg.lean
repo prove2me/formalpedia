@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_3c.Thm_GlobalTheory_Poinc_Sep_SupISymm_exists_unit_th_neg
 -- name    : GlobalTheory.Poinc.Sep.SupISymm.exists_unit_th_neg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:25:32.589887+00:00
 -- url     : https://prove2.me/theorems/b83c861d-f7e7-5b9f-99db-b9fc28570307

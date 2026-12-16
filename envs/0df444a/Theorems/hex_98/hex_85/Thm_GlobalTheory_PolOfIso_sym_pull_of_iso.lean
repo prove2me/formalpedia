@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_85.Thm_GlobalTheory_PolOfIso_sym_pull_of_iso
 -- name    : GlobalTheory.PolOfIso.sym_pull_of_iso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:13:16.810481+00:00
 -- url     : https://prove2.me/theorems/98859cff-3588-5d6e-89be-54b22c608651

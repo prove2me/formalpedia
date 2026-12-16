@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_90.Thm_GlobalTheory_Poinc_SepLam_mem_of_forall_mem_sup_pow
 -- name    : GlobalTheory.Poinc.SepLam.mem_of_forall_mem_sup_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:24:53.518601+00:00
 -- url     : https://prove2.me/theorems/ff90477f-fb44-5e55-ae41-318b4ec5f19b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_e4.Thm_GlobalTheory_Poinc_exists_supports_int
 -- name    : GlobalTheory.Poinc.exists_supports_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T21:48:09.443288+00:00
 -- url     : https://prove2.me/theorems/70e4d4da-6a1a-5dd7-b92c-e312b59cd55b

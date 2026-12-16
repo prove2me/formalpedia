@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_ec.Thm_GlobalTheory_PrimePart_exists_prod_eq_part
 -- name    : GlobalTheory.PrimePart.exists_prod_eq_part
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:33:48.594742+00:00
 -- url     : https://prove2.me/theorems/62ec1997-61d5-5c89-a974-e6a583585a80

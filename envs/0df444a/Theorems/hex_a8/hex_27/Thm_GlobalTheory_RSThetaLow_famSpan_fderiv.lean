@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_27.Thm_GlobalTheory_RSThetaLow_famSpan_fderiv
 -- name    : GlobalTheory.RSThetaLow.famSpan_fderiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:40:35.902272+00:00
 -- url     : https://prove2.me/theorems/a827f5d7-ce21-5abb-9751-1b02f3de3455

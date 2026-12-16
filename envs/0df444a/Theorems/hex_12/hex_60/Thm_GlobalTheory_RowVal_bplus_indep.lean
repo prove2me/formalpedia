@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_60.Thm_GlobalTheory_RowVal_bplus_indep
 -- name    : GlobalTheory.RowVal.bplus_indep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T09:06:36.978027+00:00
 -- url     : https://prove2.me/theorems/12604d9b-be9d-526a-bf33-0fcf7e866f62

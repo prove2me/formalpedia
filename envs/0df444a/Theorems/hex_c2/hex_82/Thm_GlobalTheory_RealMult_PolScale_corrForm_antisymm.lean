@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_82.Thm_GlobalTheory_RealMult_PolScale_corrForm_antisymm
 -- name    : GlobalTheory.RealMult.PolScale.corrForm_antisymm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:17:56.082826+00:00
 -- url     : https://prove2.me/theorems/c282bd3d-5c71-53b7-bd3e-f6a7859bfdd9

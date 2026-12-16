@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_7a.Thm_GlobalTheory_PlaneCoordAt_basis_matrix_apply_last_vector
 -- name    : GlobalTheory.PlaneCoordAt.basis_matrix_apply_last_vector
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:23:26.773431+00:00
 -- url     : https://prove2.me/theorems/c67aa1b1-525a-5f5a-a033-5bdebcae0946

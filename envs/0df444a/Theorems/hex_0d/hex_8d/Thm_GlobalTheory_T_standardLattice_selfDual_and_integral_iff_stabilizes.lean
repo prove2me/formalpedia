@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_8d.Thm_GlobalTheory_T_standardLattice_selfDual_and_integral_iff_stabilizes
 -- name    : GlobalTheory.T.standardLattice_selfDual_and_integral_iff_stabilizes
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-11T05:14:25.577353+00:00
 -- url     : https://prove2.me/theorems/0d8dedcb-9ace-510b-b91d-2de4b838dd62

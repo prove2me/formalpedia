@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_d2.Thm_GlobalTheory_PrincDvr_exists_cDvr_localHom
 -- name    : GlobalTheory.PrincDvr.exists_cDvr_localHom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:32:09.669971+00:00
 -- url     : https://prove2.me/theorems/0cd2790c-77ce-5749-803d-b060a5909f61

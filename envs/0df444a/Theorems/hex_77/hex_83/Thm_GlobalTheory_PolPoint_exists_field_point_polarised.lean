@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_83.Thm_GlobalTheory_PolPoint_exists_field_point_polarised
 -- name    : GlobalTheory.PolPoint.exists_field_point_polarised
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:15:02.360085+00:00
 -- url     : https://prove2.me/theorems/77839e0c-f5d8-5bec-8945-c243670f29d0

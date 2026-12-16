@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_6d.Thm_FiniteEnergyPlane_exists_continuousOn_rep_cylW2p
 -- name    : FiniteEnergyPlane.exists_continuousOn_rep_cylW2p
--- status  : Open
+-- status  : Proved
 -- author  : @Mazecto
 -- created : 2026-12-15T23:23:51.413912+00:00
 -- url     : https://prove2.me/theorems/466d5e1e-1acb-544d-8e0c-df4eb698d202

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_8e.Thm_GlobalTheory_MiTop_Scale_iso_line_all
 -- name    : GlobalTheory.MiTop.Scale.iso_line_all
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:17:48.195744+00:00
 -- url     : https://prove2.me/theorems/808e7f9c-7196-5008-8bdf-6db418d5b7f9

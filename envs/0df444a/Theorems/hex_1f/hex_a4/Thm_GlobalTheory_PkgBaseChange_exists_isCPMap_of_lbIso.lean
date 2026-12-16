@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_a4.Thm_GlobalTheory_PkgBaseChange_exists_isCPMap_of_lbIso
 -- name    : GlobalTheory.PkgBaseChange.exists_isCPMap_of_lbIso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T09:37:16.383967+00:00
 -- url     : https://prove2.me/theorems/1fa4b623-4735-5b48-a0f3-121122dc0b2b

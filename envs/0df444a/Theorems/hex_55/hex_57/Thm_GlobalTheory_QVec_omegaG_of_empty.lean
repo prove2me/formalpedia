@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_57.Thm_GlobalTheory_QVec_omegaG_of_empty
 -- name    : GlobalTheory.QVec.omegaG_of_empty
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:37:15.683724+00:00
 -- url     : https://prove2.me/theorems/55579b66-1a46-5c06-9e2c-dc3c0b15b63d

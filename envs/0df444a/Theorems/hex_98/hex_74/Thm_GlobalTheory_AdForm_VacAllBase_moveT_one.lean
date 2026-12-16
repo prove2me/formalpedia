@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_74.Thm_GlobalTheory_AdForm_VacAllBase_moveT_one
 -- name    : GlobalTheory.AdForm.VacAllBase.moveT_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:26:53.975551+00:00
 -- url     : https://prove2.me/theorems/9874a62b-09ad-58b9-894c-a22afdf7b2de

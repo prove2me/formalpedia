@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_c2.Thm_GlobalTheory_Mum_pullMul_trait_generic
 -- name    : GlobalTheory.Mum.pullMul_trait_generic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T08:18:12.48399+00:00
 -- url     : https://prove2.me/theorems/dec253fa-6cae-5094-afa0-dac9840e4510

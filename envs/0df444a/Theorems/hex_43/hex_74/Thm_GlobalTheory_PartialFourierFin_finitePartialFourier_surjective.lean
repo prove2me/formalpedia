@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_74.Thm_GlobalTheory_PartialFourierFin_finitePartialFourier_surjective
 -- name    : GlobalTheory.PartialFourierFin.finitePartialFourier_surjective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T09:32:58.195903+00:00
 -- url     : https://prove2.me/theorems/43746429-0551-5779-900b-96c169f1f128

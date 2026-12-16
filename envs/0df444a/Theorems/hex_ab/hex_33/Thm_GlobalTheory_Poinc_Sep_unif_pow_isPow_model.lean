@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_33.Thm_GlobalTheory_Poinc_Sep_unif_pow_isPow_model
 -- name    : GlobalTheory.Poinc.Sep.unif_pow_isPow_model
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:05:52.83247+00:00
 -- url     : https://prove2.me/theorems/ab3333b8-f9d6-555b-9e6b-c5e0e7bc7130

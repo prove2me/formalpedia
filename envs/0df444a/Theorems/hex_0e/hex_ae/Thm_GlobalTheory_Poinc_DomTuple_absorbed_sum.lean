@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_ae.Thm_GlobalTheory_Poinc_DomTuple_absorbed_sum
 -- name    : GlobalTheory.Poinc.DomTuple.absorbed_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T17:43:50.799746+00:00
 -- url     : https://prove2.me/theorems/0eae9ae9-0d89-57ba-81ff-798b509f22c0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_ba.Thm_GlobalTheory_Poinc_approxAt_mul
 -- name    : GlobalTheory.Poinc.approxAt_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:04:02.520809+00:00
 -- url     : https://prove2.me/theorems/91ba29e4-cecc-592e-a358-2bfb930805b4

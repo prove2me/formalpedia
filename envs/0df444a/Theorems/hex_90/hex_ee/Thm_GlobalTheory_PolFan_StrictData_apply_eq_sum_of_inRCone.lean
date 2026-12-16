@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_ee.Thm_GlobalTheory_PolFan_StrictData_apply_eq_sum_of_inRCone
 -- name    : GlobalTheory.PolFan.StrictData.apply_eq_sum_of_inRCone
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:13:13.766698+00:00
 -- url     : https://prove2.me/theorems/90ee6252-a3fc-5c2b-a298-f7dcbf432477

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_68.Thm_GlobalTheory_PlaneCoordAt_levi_mulVec_first_basis
 -- name    : GlobalTheory.PlaneCoordAt.levi_mulVec_first_basis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T09:42:31.84765+00:00
 -- url     : https://prove2.me/theorems/a768f079-222b-5689-aeb8-da2c0446762a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_1c.Thm_GlobalTheory_ProperOfAbelianFibres_isProper_dvr
 -- name    : GlobalTheory.ProperOfAbelianFibres.isProper_dvr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:26:40.470635+00:00
 -- url     : https://prove2.me/theorems/381cd401-add6-5efa-ab03-6e9fd7920121

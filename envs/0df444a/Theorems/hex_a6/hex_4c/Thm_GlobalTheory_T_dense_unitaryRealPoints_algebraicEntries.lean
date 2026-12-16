@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_4c.Thm_GlobalTheory_T_dense_unitaryRealPoints_algebraicEntries
 -- name    : GlobalTheory.T.dense_unitaryRealPoints_algebraicEntries
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T17:46:47.821454+00:00
 -- url     : https://prove2.me/theorems/a64cf33c-2fd7-52a3-b03d-89f6517a5c9b

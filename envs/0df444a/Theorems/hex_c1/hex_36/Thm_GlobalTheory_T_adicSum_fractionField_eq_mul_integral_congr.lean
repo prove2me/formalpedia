@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_36.Thm_GlobalTheory_T_adicSum_fractionField_eq_mul_integral_congr
 -- name    : GlobalTheory.T.adicSum_fractionField_eq_mul_integral_congr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:33:17.8085+00:00
 -- url     : https://prove2.me/theorems/c13679db-b76f-5af5-8784-f464d8ac947b

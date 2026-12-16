@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_ca.Thm_GlobalTheory_PullPowGen_exists_isGenerated_and_isAmpleLB
 -- name    : GlobalTheory.PullPowGen.exists_isGenerated_and_isAmpleLB
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:30:23.960816+00:00
 -- url     : https://prove2.me/theorems/00ca7eb7-7749-5f8b-8232-210ed5edc1f6

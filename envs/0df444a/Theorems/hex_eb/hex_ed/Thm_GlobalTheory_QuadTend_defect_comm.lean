@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_ed.Thm_GlobalTheory_QuadTend_defect_comm
 -- name    : GlobalTheory.QuadTend.defect_comm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:40:22.864669+00:00
 -- url     : https://prove2.me/theorems/ebeddb00-7b4f-5c15-a1b2-4d974eddcaf3

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_c4.Thm_GlobalTheory_Poinc_Sep_E8Fibration_PairVal_bil_zpow
 -- name    : GlobalTheory.Poinc.Sep.E8Fibration.PairVal.bil_zpow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:04:31.225917+00:00
 -- url     : https://prove2.me/theorems/bec4a6fe-f153-5081-b52b-e20aa8c16c19

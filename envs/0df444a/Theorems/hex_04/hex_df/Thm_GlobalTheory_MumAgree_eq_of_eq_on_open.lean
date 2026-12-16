@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_df.Thm_GlobalTheory_MumAgree_eq_of_eq_on_open
 -- name    : GlobalTheory.MumAgree.eq_of_eq_on_open
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T08:33:20.663787+00:00
 -- url     : https://prove2.me/theorems/04df6236-a2db-571e-a62d-030cced2f9cc

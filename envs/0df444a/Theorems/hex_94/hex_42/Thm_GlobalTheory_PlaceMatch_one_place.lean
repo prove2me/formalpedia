@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_42.Thm_GlobalTheory_PlaceMatch_one_place
 -- name    : GlobalTheory.PlaceMatch.one_place
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T21:11:41.479801+00:00
 -- url     : https://prove2.me/theorems/944234af-9696-5926-b855-bfd1b148b856

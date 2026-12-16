@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_91.Thm_GlobalTheory_T_spanRank_le_of_inRealCone_polyhedralCell
 -- name    : GlobalTheory.T.spanRank_le_of_inRealCone_polyhedralCell
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:56:21.519549+00:00
 -- url     : https://prove2.me/theorems/a591fb9f-6737-53f5-8371-1ac9d9ac2c1b

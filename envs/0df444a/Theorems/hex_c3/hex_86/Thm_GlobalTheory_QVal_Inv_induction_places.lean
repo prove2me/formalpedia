@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_86.Thm_GlobalTheory_QVal_Inv_induction_places
 -- name    : GlobalTheory.QVal.Inv.induction_places
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:13:51.693038+00:00
 -- url     : https://prove2.me/theorems/c3860344-c044-58fa-865f-56f9e68560ca

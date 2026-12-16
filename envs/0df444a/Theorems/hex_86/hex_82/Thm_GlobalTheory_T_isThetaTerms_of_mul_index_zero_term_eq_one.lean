@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_82.Thm_GlobalTheory_T_isThetaTerms_of_mul_index_zero_term_eq_one
 -- name    : GlobalTheory.T.isThetaTerms_of_mul_index_zero_term_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:33:50.784929+00:00
 -- url     : https://prove2.me/theorems/86825f23-3ebb-5479-97d4-c2047f3acd6a

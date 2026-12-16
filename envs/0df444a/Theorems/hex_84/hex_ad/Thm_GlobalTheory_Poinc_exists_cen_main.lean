@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_ad.Thm_GlobalTheory_Poinc_exists_cen_main
 -- name    : GlobalTheory.Poinc.exists_cen_main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T16:51:30.177502+00:00
 -- url     : https://prove2.me/theorems/84ad1892-3961-52a7-b44a-7cc9d5df95a1

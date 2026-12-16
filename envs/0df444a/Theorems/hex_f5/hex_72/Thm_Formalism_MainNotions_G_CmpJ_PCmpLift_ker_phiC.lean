@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_72.Thm_Formalism_MainNotions_G_CmpJ_PCmpLift_ker_phiC
 -- name    : Formalism.MainNotions.G.CmpJ.PCmpLift.ker_phiC
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:27:15.690015+00:00
 -- url     : https://prove2.me/theorems/f572ea51-278d-5dc7-b8bf-d9da768b2251

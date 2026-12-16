@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_39.Thm_GlobalTheory_PrLevel_exists_frame
 -- name    : GlobalTheory.PrLevel.exists_frame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:25:20.800893+00:00
 -- url     : https://prove2.me/theorems/00397fcf-7566-56b5-8bf0-1fb9a78ba699

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_cb.Thm_GlobalTheory_Poinc_Sep_Model_exists_tauIn
 -- name    : GlobalTheory.Poinc.Sep.Model.exists_tauIn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:23:46.431383+00:00
 -- url     : https://prove2.me/theorems/00cb0794-7d4a-5676-b931-6ea63dc0fe8a

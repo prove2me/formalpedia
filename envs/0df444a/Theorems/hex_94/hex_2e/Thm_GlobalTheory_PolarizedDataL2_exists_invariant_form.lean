@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_2e.Thm_GlobalTheory_PolarizedDataL2_exists_invariant_form
 -- name    : GlobalTheory.PolarizedDataL2.exists_invariant_form
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:16:52.383279+00:00
 -- url     : https://prove2.me/theorems/942e73f9-174b-51cc-be8c-d5f6097a819e

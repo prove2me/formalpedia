@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_21.Thm_GlobalTheory_ProdPairing_pc_one_left
 -- name    : GlobalTheory.ProdPairing.pc_one_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:25:12.209484+00:00
 -- url     : https://prove2.me/theorems/c22125d1-2da4-5365-a60a-96682489a004

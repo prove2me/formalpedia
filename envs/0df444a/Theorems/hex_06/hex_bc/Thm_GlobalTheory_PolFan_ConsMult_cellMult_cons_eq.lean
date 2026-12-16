@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_bc.Thm_GlobalTheory_PolFan_ConsMult_cellMult_cons_eq
 -- name    : GlobalTheory.PolFan.ConsMult.cellMult_cons_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:06:52.986549+00:00
 -- url     : https://prove2.me/theorems/06bc8773-96a5-5d88-861e-5a307ed5cb6d

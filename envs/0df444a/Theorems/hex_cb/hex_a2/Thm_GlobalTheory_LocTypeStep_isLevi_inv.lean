@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_a2.Thm_GlobalTheory_LocTypeStep_isLevi_inv
 -- name    : GlobalTheory.LocTypeStep.isLevi_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:41:26.775578+00:00
 -- url     : https://prove2.me/theorems/cba26b18-f078-51be-b6f0-3ec752a69c86

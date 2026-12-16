@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_99.Thm_GlobalTheory_FlatLawsDuality_flatFB_equiv
 -- name    : GlobalTheory.FlatLawsDuality.flatFB_equiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T10:46:34.904798+00:00
 -- url     : https://prove2.me/theorems/eb99d31e-3679-589f-9644-0bd371edb8b3

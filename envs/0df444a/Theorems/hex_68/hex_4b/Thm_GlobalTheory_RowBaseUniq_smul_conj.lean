@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_4b.Thm_GlobalTheory_RowBaseUniq_smul_conj
 -- name    : GlobalTheory.RowBaseUniq.smul_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T09:19:18.271308+00:00
 -- url     : https://prove2.me/theorems/684b45bf-b0f3-5c16-baeb-320f8aacbc96

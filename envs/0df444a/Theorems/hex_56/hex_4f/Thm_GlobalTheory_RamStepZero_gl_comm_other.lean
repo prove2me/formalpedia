@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_4f.Thm_GlobalTheory_RamStepZero_gl_comm_other
 -- name    : GlobalTheory.RamStepZero.gl_comm_other
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:44:46.064737+00:00
 -- url     : https://prove2.me/theorems/564f93bc-d614-5aee-9db3-02da55281e86

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_ca.Thm_GlobalTheory_PolFan_CentreChoice_exists_isPrim_frac
 -- name    : GlobalTheory.PolFan.CentreChoice.exists_isPrim_frac
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:09:51.358256+00:00
 -- url     : https://prove2.me/theorems/50ca276f-1f24-5047-bd2e-38ee0b29a634

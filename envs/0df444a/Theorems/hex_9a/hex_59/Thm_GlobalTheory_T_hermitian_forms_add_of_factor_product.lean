@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_59.Thm_GlobalTheory_T_hermitian_forms_add_of_factor_product
 -- name    : GlobalTheory.T.hermitian_forms_add_of_factor_product
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:24:34.194488+00:00
 -- url     : https://prove2.me/theorems/9a5932e5-e5d7-5b04-8012-1b27e536bbf2

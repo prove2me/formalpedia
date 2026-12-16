@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_be.Thm_GlobalTheory_RSCell_CptMod_exists_pLoc_ite
 -- name    : GlobalTheory.RSCell.CptMod.exists_pLoc_ite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:38:07.873031+00:00
 -- url     : https://prove2.me/theorems/37be2f4d-3af7-5c2b-9dda-78e796f62ae2

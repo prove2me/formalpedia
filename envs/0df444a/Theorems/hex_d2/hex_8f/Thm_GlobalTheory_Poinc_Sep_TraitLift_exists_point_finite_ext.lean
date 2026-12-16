@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_8f.Thm_GlobalTheory_Poinc_Sep_TraitLift_exists_point_finite_ext
 -- name    : GlobalTheory.Poinc.Sep.TraitLift.exists_point_finite_ext
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:23:58.945627+00:00
 -- url     : https://prove2.me/theorems/d28f92a8-44f4-54f5-88e0-5235737da181

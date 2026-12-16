@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_f1.Thm_GlobalTheory_PolFan_inRCone_of_range_subset
 -- name    : GlobalTheory.PolFan.inRCone_of_range_subset
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:09:03.162493+00:00
 -- url     : https://prove2.me/theorems/f6f12166-2ac3-5e88-ac40-6649ce033e84

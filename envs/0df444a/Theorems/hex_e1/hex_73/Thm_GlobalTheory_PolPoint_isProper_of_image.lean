@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_73.Thm_GlobalTheory_PolPoint_isProper_of_image
 -- name    : GlobalTheory.PolPoint.isProper_of_image
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:12:50.37307+00:00
 -- url     : https://prove2.me/theorems/e1738905-9846-5469-b2ca-e9d274b49b6c

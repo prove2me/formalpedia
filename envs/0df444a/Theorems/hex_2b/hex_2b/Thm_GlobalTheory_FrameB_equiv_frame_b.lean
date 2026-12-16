@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_2b.Thm_GlobalTheory_FrameB_equiv_frame_b
 -- name    : GlobalTheory.FrameB.equiv_frame_b
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:55:43.019472+00:00
 -- url     : https://prove2.me/theorems/2b2be58a-13b4-5d6a-9905-4bccfd265dd6

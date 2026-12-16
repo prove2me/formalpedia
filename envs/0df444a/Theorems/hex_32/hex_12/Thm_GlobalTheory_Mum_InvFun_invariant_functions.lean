@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_12.Thm_GlobalTheory_Mum_InvFun_invariant_functions
 -- name    : GlobalTheory.Mum.InvFun.invariant_functions
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:25:03.757102+00:00
 -- url     : https://prove2.me/theorems/321255ce-77a6-5841-b57c-fd9c388e4b69

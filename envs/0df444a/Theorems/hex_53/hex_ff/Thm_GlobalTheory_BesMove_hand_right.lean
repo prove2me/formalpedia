@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_ff.Thm_GlobalTheory_BesMove_hand_right
 -- name    : GlobalTheory.BesMove.hand_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T12:50:56.653232+00:00
 -- url     : https://prove2.me/theorems/53ffdeff-95d9-5d42-a3c4-717ec25f883f

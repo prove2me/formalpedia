@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_b6.Thm_GlobalTheory_PolFan_SmoothEnd_eq_of_isPrim_of_toReal_eq_smul
 -- name    : GlobalTheory.PolFan.SmoothEnd.eq_of_isPrim_of_toReal_eq_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:09:29.401658+00:00
 -- url     : https://prove2.me/theorems/bcb6558a-e1b0-57bb-ae74-1ad63242861d

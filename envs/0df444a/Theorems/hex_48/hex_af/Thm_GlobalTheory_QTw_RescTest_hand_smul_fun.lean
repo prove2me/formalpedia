@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_af.Thm_GlobalTheory_QTw_RescTest_hand_smul_fun
 -- name    : GlobalTheory.QTw.RescTest.hand_smul_fun
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:41:07.657172+00:00
 -- url     : https://prove2.me/theorems/48af25ea-132b-58f8-9837-a5aee3a8506d

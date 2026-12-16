@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_57.Thm_GlobalTheory_PullSquare_exists_of_eq
 -- name    : GlobalTheory.PullSquare.exists_of_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:27:08.282362+00:00
 -- url     : https://prove2.me/theorems/0c57f2dd-9558-57cb-9528-b119f4c52a48

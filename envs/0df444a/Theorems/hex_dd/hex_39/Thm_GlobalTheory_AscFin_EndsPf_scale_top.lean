@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_39.Thm_GlobalTheory_AscFin_EndsPf_scale_top
 -- name    : GlobalTheory.AscFin.EndsPf.scale_top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:50:44.794779+00:00
 -- url     : https://prove2.me/theorems/dd39bfd3-f4bf-5755-a08b-e2121484a22a

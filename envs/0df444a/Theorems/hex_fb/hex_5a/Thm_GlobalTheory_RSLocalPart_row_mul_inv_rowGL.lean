@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_5a.Thm_GlobalTheory_RSLocalPart_row_mul_inv_rowGL
 -- name    : GlobalTheory.RSLocalPart.row_mul_inv_rowGL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:38:29.239486+00:00
 -- url     : https://prove2.me/theorems/fb5a9c3c-18d5-53dd-a552-6c37f4a53e95

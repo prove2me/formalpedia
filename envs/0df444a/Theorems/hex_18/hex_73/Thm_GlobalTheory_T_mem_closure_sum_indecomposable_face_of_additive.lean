@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_73.Thm_GlobalTheory_T_mem_closure_sum_indecomposable_face_of_additive
 -- name    : GlobalTheory.T.mem_closure_sum_indecomposable_face_of_additive
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:55:31.582773+00:00
 -- url     : https://prove2.me/theorems/18735c28-00a5-5fb0-bded-b45fb2156a73

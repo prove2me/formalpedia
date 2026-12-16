@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_47.Thm_GlobalTheory_Poinc_Sep_E8Fibration_isPPFib_baseChange
 -- name    : GlobalTheory.Poinc.Sep.E8Fibration.isPPFib_baseChange
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:03:39.634005+00:00
 -- url     : https://prove2.me/theorems/e947ccb5-ef32-5f7d-8790-24a801b6bee2

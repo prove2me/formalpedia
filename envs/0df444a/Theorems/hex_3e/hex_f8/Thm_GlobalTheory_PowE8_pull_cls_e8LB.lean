@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_f8.Thm_GlobalTheory_PowE8_pull_cls_e8LB
 -- name    : GlobalTheory.PowE8.pull_cls_e8LB
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:26:26.80916+00:00
 -- url     : https://prove2.me/theorems/3ef85457-9357-5399-9b10-623c8ac7bb35

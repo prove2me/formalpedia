@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_dc.Thm_GlobalTheory_Poinc_dvd_of_not_isUnit_stalk
 -- name    : GlobalTheory.Poinc.dvd_of_not_isUnit_stalk
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:01:05.251483+00:00
 -- url     : https://prove2.me/theorems/f5dc3b8a-beeb-58d7-b616-b326355846d0

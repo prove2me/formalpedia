@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_f6.Thm_GlobalTheory_Poinc_mem_O_of_norm_val_le_one
 -- name    : GlobalTheory.Poinc.mem_O_of_norm_val_le_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:05:21.743496+00:00
 -- url     : https://prove2.me/theorems/01f6454d-3ce8-54b2-9112-dbb589e2c743

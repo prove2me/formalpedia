@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_09.Thm_GlobalTheory_PolFan_Mark_finite_indec_inRCone
 -- name    : GlobalTheory.PolFan.Mark.finite_indec_inRCone
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:31:05.736404+00:00
 -- url     : https://prove2.me/theorems/de09f5f8-e1c0-52e3-bc88-1263f639530a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_6f.Thm_GlobalTheory_T_skew_operator_bounded_by_polynomial_roots
 -- name    : GlobalTheory.T.skew_operator_bounded_by_polynomial_roots
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T08:55:45.290478+00:00
 -- url     : https://prove2.me/theorems/806fdc58-e9da-5ecb-86a5-b1aa70211994

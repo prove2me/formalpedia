@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_f1.Thm_GlobalTheory_Mum_TensTor_PairVal_tk_tens
 -- name    : GlobalTheory.Mum.TensTor.PairVal.tk_tens
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:27:00.496824+00:00
 -- url     : https://prove2.me/theorems/d4f1d8d3-6dd9-5d90-8328-983d8e21fdc7

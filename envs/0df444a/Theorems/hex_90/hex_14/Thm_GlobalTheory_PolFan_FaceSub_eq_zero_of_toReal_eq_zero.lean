@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_14.Thm_GlobalTheory_PolFan_FaceSub_eq_zero_of_toReal_eq_zero
 -- name    : GlobalTheory.PolFan.FaceSub.eq_zero_of_toReal_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:13:12.563673+00:00
 -- url     : https://prove2.me/theorems/90142b04-d41b-5aad-bba2-75934122ebbe

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_1b.Thm_GlobalTheory_AnisoStdModel_data
 -- name    : GlobalTheory.AnisoStdModel.data
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:50:32.694555+00:00
 -- url     : https://prove2.me/theorems/831bdf55-614e-5d56-9ef4-a4b65a77f383

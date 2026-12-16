@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_fe.Thm_Formalism_MainNotions_G_CmpJ_PCmpLift_trN_inj
 -- name    : Formalism.MainNotions.G.CmpJ.PCmpLift.trN_inj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:27:16.274423+00:00
 -- url     : https://prove2.me/theorems/e1fea7b7-683c-5a91-b839-5cc447ca009d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_70.Thm_UpperTheory_Gal_Int_Geo_Pl_nsmul_integ_iff
 -- name    : UpperTheory.Gal.Int.Geo.Pl.nsmul_integ_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T09:36:01.531413+00:00
 -- url     : https://prove2.me/theorems/7970e8b1-ccd9-513f-93cc-9b21ba5d9d99

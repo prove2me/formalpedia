@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_ef.Thm_RootFieldNumerics_Bh_analyticAt_aeval
 -- name    : RootFieldNumerics.Bh.analyticAt_aeval
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T17:29:31.944698+00:00
 -- url     : https://prove2.me/theorems/44ef654a-0c0b-5274-93b3-50a00b4aea86

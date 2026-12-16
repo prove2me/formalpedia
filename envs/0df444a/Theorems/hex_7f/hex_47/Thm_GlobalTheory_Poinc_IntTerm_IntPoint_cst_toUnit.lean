@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_47.Thm_GlobalTheory_Poinc_IntTerm_IntPoint_cst_toUnit
 -- name    : GlobalTheory.Poinc.IntTerm.IntPoint.cst_toUnit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T09:56:54.434277+00:00
 -- url     : https://prove2.me/theorems/7f4775e9-7ff7-5a71-8517-3e507ace217b

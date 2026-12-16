@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_7f.Thm_GlobalTheory_Poinc_SFour_four_of_classSums
 -- name    : GlobalTheory.Poinc.SFour.four_of_classSums
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T09:56:56.716169+00:00
 -- url     : https://prove2.me/theorems/b57f7832-3a14-5f0f-9b79-70fb2037e7f7

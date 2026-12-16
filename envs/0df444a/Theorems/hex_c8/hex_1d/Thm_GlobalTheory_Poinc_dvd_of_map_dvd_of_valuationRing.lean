@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_1d.Thm_GlobalTheory_Poinc_dvd_of_map_dvd_of_valuationRing
 -- name    : GlobalTheory.Poinc.dvd_of_map_dvd_of_valuationRing
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:00:51.104471+00:00
 -- url     : https://prove2.me/theorems/c81d9c75-46c9-5573-bf80-7177c211a960

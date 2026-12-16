@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_55.Thm_GlobalTheory_Mum_Trait_carries_unit
 -- name    : GlobalTheory.Mum.Trait.carries_unit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:38:31.508962+00:00
 -- url     : https://prove2.me/theorems/5d55078f-c5d4-5fa7-b81a-39324e06053f

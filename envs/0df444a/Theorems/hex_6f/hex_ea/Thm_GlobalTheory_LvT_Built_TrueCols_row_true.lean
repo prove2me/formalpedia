@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_ea.Thm_GlobalTheory_LvT_Built_TrueCols_row_true
 -- name    : GlobalTheory.LvT.Built.TrueCols.row_true
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T11:50:39.060714+00:00
 -- url     : https://prove2.me/theorems/6fea7d25-5da9-5a4d-a9e7-f4fad2fa8332

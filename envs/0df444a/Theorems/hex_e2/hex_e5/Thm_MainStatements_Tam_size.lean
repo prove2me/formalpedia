@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_e5.Thm_MainStatements_Tam_size
 -- name    : MainStatements.Tam.size
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T17:42:19.69268+00:00
 -- url     : https://prove2.me/theorems/e2e55782-9ca9-519d-b9b7-9000f0a5826c

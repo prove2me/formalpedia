@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_15.Thm_Formalism_MainNotions_G_CmpJ_PInvLe_invLeOf_of
 -- name    : Formalism.MainNotions.G.CmpJ.PInvLe.invLeOf_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T08:57:00.352878+00:00
 -- url     : https://prove2.me/theorems/19159603-43ec-5bb9-af2b-45362925289e

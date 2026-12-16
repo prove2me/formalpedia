@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_61.Thm_Leopoldt_leopoldt_totallyReal
 -- name    : Leopoldt.leopoldt_totallyReal
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-09-09T14:45:16.766223+00:00
 -- url     : https://prove2.me/theorems/9261a497-a37c-4687-ba0c-f54a8e8b553c

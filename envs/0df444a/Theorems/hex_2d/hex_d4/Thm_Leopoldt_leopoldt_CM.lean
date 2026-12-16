@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_d4.Thm_Leopoldt_leopoldt_CM
 -- name    : Leopoldt.leopoldt_CM
--- status  : Open
+-- status  : Proved
 -- author  : @kbuzzard
 -- created : 2026-09-09T09:32:17.299822+00:00
 -- url     : https://prove2.me/theorems/2dd40267-fa5b-4b77-961a-e68942a6103f

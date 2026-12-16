@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_73.Thm_GlobalTheory_PDForm_CrysCmp_lift_rel1_pull1_cmp1
 -- name    : GlobalTheory.PDForm.CrysCmp.lift_rel1_pull1_cmp1
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T09:38:04.914772+00:00
 -- url     : https://prove2.me/theorems/9f736b23-8012-55ad-a41b-c9b9951f316b

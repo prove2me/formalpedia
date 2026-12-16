@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_07.Thm_GlobalTheory_Mum_smooth_of_charts_cover
 -- name    : GlobalTheory.Mum.smooth_of_charts_cover
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:08:40.747602+00:00
 -- url     : https://prove2.me/theorems/b8072743-be9d-57fc-a5a2-426dc0d53449

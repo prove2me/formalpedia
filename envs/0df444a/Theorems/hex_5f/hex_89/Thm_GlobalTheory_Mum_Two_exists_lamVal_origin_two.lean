@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_89.Thm_GlobalTheory_Mum_Two_exists_lamVal_origin_two
 -- name    : GlobalTheory.Mum.Two.exists_lamVal_origin_two
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:40:49.839466+00:00
 -- url     : https://prove2.me/theorems/5f89fd2a-085a-5cc4-82ae-512d77895226

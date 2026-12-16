@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_35.Thm_GlobalTheory_QVec_model
 -- name    : GlobalTheory.QVec.model
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:40:45.221378+00:00
 -- url     : https://prove2.me/theorems/b035c12f-3eaa-5001-ab5e-e85e9e30b10c

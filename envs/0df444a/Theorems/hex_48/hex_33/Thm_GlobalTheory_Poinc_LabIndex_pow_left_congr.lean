@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_33.Thm_GlobalTheory_Poinc_LabIndex_pow_left_congr
 -- name    : GlobalTheory.Poinc.LabIndex.pow_left_congr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:24:45.946093+00:00
 -- url     : https://prove2.me/theorems/4833c74a-a30d-5a63-9fcb-39d0e5828c53

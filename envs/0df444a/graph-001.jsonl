@@ -99318,14 +99318,14 @@
 {"parent": "BellRegret.Paradoxes.ratio_strictMono_of_deriv2", "child": "BellRegret_Paradoxes_Model", "via": ["solution", "statement"]}
 {"parent": "BellRegret.Paradoxes.reflection_effect", "child": "BellRegret_Paradoxes_Model", "via": ["solution", "statement"]}
 {"parent": "BellRegret.Representation.assumption1_of_assumption3", "child": "BellRegret_Representation_Model", "via": ["solution", "statement"]}
-{"parent": "BellRegret.Representation.lemma1", "child": "BellRegret_Representation_Model", "via": ["statement"]}
-{"parent": "BellRegret.Representation.lemma1_linear", "child": "BellRegret_Representation_Model", "via": ["statement"]}
+{"parent": "BellRegret.Representation.lemma1", "child": "BellRegret_Representation_Model", "via": ["solution", "statement"]}
+{"parent": "BellRegret.Representation.lemma1_linear", "child": "BellRegret_Representation_Model", "via": ["solution", "statement"]}
 {"parent": "BellRegret.Representation.lemma1_shift_factor", "child": "BellRegret_Representation_Model", "via": ["solution", "statement"]}
-{"parent": "BellRegret.Representation.lemma2", "child": "BellRegret_Representation_Model", "via": ["statement"]}
-{"parent": "BellRegret.Representation.lemma2_linear", "child": "BellRegret_Representation_Model", "via": ["statement"]}
-{"parent": "BellRegret.Representation.theorem1_linear", "child": "BellRegret_Representation_Model", "via": ["statement"]}
+{"parent": "BellRegret.Representation.lemma2", "child": "BellRegret_Representation_Model", "via": ["solution", "statement"]}
+{"parent": "BellRegret.Representation.lemma2_linear", "child": "BellRegret_Representation_Model", "via": ["solution", "statement"]}
+{"parent": "BellRegret.Representation.theorem1_linear", "child": "BellRegret_Representation_Model", "via": ["solution", "statement"]}
 {"parent": "BellRegret.Representation.theorem1_regret_form", "child": "BellRegret_Representation_Model", "via": ["solution", "statement"]}
-{"parent": "BellRegret.Representation.theorem1_shift_increment", "child": "BellRegret_Representation_Model", "via": ["statement"]}
+{"parent": "BellRegret.Representation.theorem1_shift_increment", "child": "BellRegret_Representation_Model", "via": ["solution", "statement"]}
 {"parent": "BellSampling.Learn.bellProb_sum_eq_one", "child": "BellSampling.Learn.lemma_2", "via": ["solution"]}
 {"parent": "BellSampling.Learn.bellProb_sum_eq_one", "child": "BellSampling_Learn_Setting", "via": ["solution", "statement"]}
 {"parent": "BellSampling.Learn.bellProb_sum_eq_one", "child": "StabilizerRank", "via": ["solution", "statement"]}

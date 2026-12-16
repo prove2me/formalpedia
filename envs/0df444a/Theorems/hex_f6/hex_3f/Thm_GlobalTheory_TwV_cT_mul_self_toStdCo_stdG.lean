@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_3f.Thm_GlobalTheory_TwV_cT_mul_self_toStdCo_stdG
 -- name    : GlobalTheory.TwV.cT_mul_self_toStdCo_stdG
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T16:34:41.586426+00:00
 -- url     : https://prove2.me/theorems/f63f98f6-8b58-5761-b12b-b4c09a5bd4a2

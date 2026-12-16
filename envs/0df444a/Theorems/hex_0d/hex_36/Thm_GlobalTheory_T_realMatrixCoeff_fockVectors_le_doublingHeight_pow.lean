@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_36.Thm_GlobalTheory_T_realMatrixCoeff_fockVectors_le_doublingHeight_pow
 -- name    : GlobalTheory.T.realMatrixCoeff_fockVectors_le_doublingHeight_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T09:41:15.881238+00:00
 -- url     : https://prove2.me/theorems/0d36f7c8-910a-5991-8e3d-20c96c9963a1

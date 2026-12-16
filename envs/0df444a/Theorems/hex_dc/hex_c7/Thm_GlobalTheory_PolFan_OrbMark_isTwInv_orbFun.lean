@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_c7.Thm_GlobalTheory_PolFan_OrbMark_isTwInv_orbFun
 -- name    : GlobalTheory.PolFan.OrbMark.isTwInv_orbFun
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:13:47.369774+00:00
 -- url     : https://prove2.me/theorems/dcc7b8ad-d18b-5eac-8858-5a56643226d4

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_f1.Thm_GlobalTheory_Mum_exists_common_scale_descends
 -- name    : GlobalTheory.Mum.exists_common_scale_descends
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T08:04:57.19727+00:00
 -- url     : https://prove2.me/theorems/20f1f3be-a6bb-5724-ba82-bc1d3e382fed

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_52.Thm_GlobalTheory_PrincStalk_stalkId_comap_pow_isPrincipal
 -- name    : GlobalTheory.PrincStalk.stalkId_comap_pow_isPrincipal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:24:43.92823+00:00
 -- url     : https://prove2.me/theorems/99524390-126a-5efa-83c7-2ca2db8b4264

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_a2.Thm_GlobalTheory_PsiNormCoord_norm_unit
 -- name    : GlobalTheory.PsiNormCoord.norm_unit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:26:06.664502+00:00
 -- url     : https://prove2.me/theorems/73a26a58-e2a6-57e2-b142-c8c80e15e204

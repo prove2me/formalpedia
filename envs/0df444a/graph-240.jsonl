@@ -28868,26 +28868,26 @@
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsInvariantFormDoubledSpaceSplitPlaceStatement", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_DeltaTApply", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsInvariantFormDoubledSpaceSplitPlaceStatement", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsInvariantFormDoubledSpaceSplitPlace", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsInvariantFormDoubledSpaceSplitPlaceStatement", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ReindexDblIncM", "via": ["statement"]}
-{"parent": "GlobalTheory.T.arcs_on_flow_lines_of_analytic_model_on_orbit", "child": "ReciprocityTheory.Gal.LocalTateDuality.restrict", "via": ["statement"]}
-{"parent": "GlobalTheory.T.arcs_on_flow_lines_of_analytic_model_on_orbit", "child": "ReciprocityTheory.Gal.LocalEulerCharAt.restrict", "via": ["statement"]}
-{"parent": "GlobalTheory.T.arcs_on_flow_lines_of_analytic_model_on_orbit", "child": "GlobalTheory.Serre.IsLinearPullback.id", "via": ["statement"]}
-{"parent": "GlobalTheory.T.arcs_on_flow_lines_of_analytic_model_on_orbit", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_OrbitThickSt", "via": ["statement"]}
-{"parent": "GlobalTheory.T.arcs_on_flow_lines_of_analytic_model_on_orbit", "child": "GlobalTheory.IsGradedMap.id", "via": ["statement"]}
-{"parent": "GlobalTheory.T.arcs_on_flow_lines_of_analytic_model_on_orbit", "child": "ReciprocityTheory.Gal.UnramifiedOrthogonality.restrict", "via": ["statement"]}
-{"parent": "GlobalTheory.T.arcs_on_flow_lines_of_analytic_model_on_orbit", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ArcsOnFlowLinesOfAnalyticModelOnOrbitStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.T.arcs_on_flow_lines_of_analytic_model_on_orbit", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ArcsOnFlowLinesOfAnalyticModelOnOrbit", "via": ["statement"]}
-{"parent": "GlobalTheory.T.arcs_on_flow_lines_of_analytic_model_on_orbit", "child": "GlobalTheory.TripleGlue.DensePart.restrict", "via": ["statement"]}
-{"parent": "GlobalTheory.T.arcs_on_flow_lines_of_analytic_model_on_orbit", "child": "ReciprocityTheory.Gal.LocalEulerChar.restrict", "via": ["statement"]}
-{"parent": "GlobalTheory.T.arcs_on_flow_lines_of_analytic_model_on_orbit", "child": "ReciprocityTheory.Gal.LocalFinitenessAt.restrict", "via": ["statement"]}
-{"parent": "GlobalTheory.T.arcs_on_flow_lines_of_analytic_model_on_orbit", "child": "ReciprocityTheory.Gal.UnramifiedOrthogonalityAt.restrict", "via": ["statement"]}
-{"parent": "GlobalTheory.T.arcs_on_flow_lines_of_analytic_model_on_orbit", "child": "GlobalTheory.WeilMul.CommV.restrict", "via": ["statement"]}
-{"parent": "GlobalTheory.T.arcs_on_flow_lines_of_analytic_model_on_orbit", "child": "GlobalTheory.SS.FrobLB.Fix.id", "via": ["statement"]}
-{"parent": "GlobalTheory.T.arcs_on_flow_lines_of_analytic_model_on_orbit", "child": "ReciprocityTheory.Gal.LocalFiniteness.restrict", "via": ["statement"]}
-{"parent": "GlobalTheory.T.arcs_on_flow_lines_of_analytic_model_on_orbit", "child": "GlobalTheory.FlatNorm.Generates.restrict", "via": ["statement"]}
-{"parent": "GlobalTheory.T.arcs_on_flow_lines_of_analytic_model_on_orbit", "child": "ReciprocityTheory.Gal.LocalTateDualityAt.restrict", "via": ["statement"]}
-{"parent": "GlobalTheory.T.arcs_on_flow_lines_of_analytic_model_on_orbit", "child": "GlobalTheory.QCoh.IsFlatOver.restrict", "via": ["statement"]}
-{"parent": "GlobalTheory.T.arcs_on_flow_lines_of_analytic_model_on_orbit", "child": "GlobalTheory.ThetaAffineGlue.IsMap.id", "via": ["statement"]}
-{"parent": "GlobalTheory.T.arcs_on_flow_lines_of_analytic_model_on_orbit", "child": "ReciprocityTheory.MultiplicativeHeights.BlockPoly.restrict", "via": ["statement"]}
+{"parent": "GlobalTheory.T.arcs_on_flow_lines_of_analytic_model_on_orbit", "child": "ReciprocityTheory.Gal.LocalTateDuality.restrict", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.arcs_on_flow_lines_of_analytic_model_on_orbit", "child": "ReciprocityTheory.Gal.LocalEulerCharAt.restrict", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.arcs_on_flow_lines_of_analytic_model_on_orbit", "child": "GlobalTheory.Serre.IsLinearPullback.id", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.arcs_on_flow_lines_of_analytic_model_on_orbit", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_OrbitThickSt", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.arcs_on_flow_lines_of_analytic_model_on_orbit", "child": "GlobalTheory.IsGradedMap.id", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.arcs_on_flow_lines_of_analytic_model_on_orbit", "child": "ReciprocityTheory.Gal.UnramifiedOrthogonality.restrict", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.arcs_on_flow_lines_of_analytic_model_on_orbit", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ArcsOnFlowLinesOfAnalyticModelOnOrbitStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.arcs_on_flow_lines_of_analytic_model_on_orbit", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ArcsOnFlowLinesOfAnalyticModelOnOrbit", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.arcs_on_flow_lines_of_analytic_model_on_orbit", "child": "GlobalTheory.TripleGlue.DensePart.restrict", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.arcs_on_flow_lines_of_analytic_model_on_orbit", "child": "ReciprocityTheory.Gal.LocalEulerChar.restrict", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.arcs_on_flow_lines_of_analytic_model_on_orbit", "child": "ReciprocityTheory.Gal.LocalFinitenessAt.restrict", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.arcs_on_flow_lines_of_analytic_model_on_orbit", "child": "ReciprocityTheory.Gal.UnramifiedOrthogonalityAt.restrict", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.arcs_on_flow_lines_of_analytic_model_on_orbit", "child": "GlobalTheory.WeilMul.CommV.restrict", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.arcs_on_flow_lines_of_analytic_model_on_orbit", "child": "GlobalTheory.SS.FrobLB.Fix.id", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.arcs_on_flow_lines_of_analytic_model_on_orbit", "child": "ReciprocityTheory.Gal.LocalFiniteness.restrict", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.arcs_on_flow_lines_of_analytic_model_on_orbit", "child": "GlobalTheory.FlatNorm.Generates.restrict", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.arcs_on_flow_lines_of_analytic_model_on_orbit", "child": "ReciprocityTheory.Gal.LocalTateDualityAt.restrict", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.arcs_on_flow_lines_of_analytic_model_on_orbit", "child": "GlobalTheory.QCoh.IsFlatOver.restrict", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.arcs_on_flow_lines_of_analytic_model_on_orbit", "child": "GlobalTheory.ThetaAffineGlue.IsMap.id", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.arcs_on_flow_lines_of_analytic_model_on_orbit", "child": "ReciprocityTheory.MultiplicativeHeights.BlockPoly.restrict", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.Xgy.PetTie.transfer", "child": "GlobalTheory.UU.BoxSec.Rep.out", "via": ["statement"]}
 {"parent": "PositivityTheory.Xgy.PetTie.transfer", "child": "GlobalTheory.SecRingIso.PresMul.transfer", "via": ["statement"]}
 {"parent": "PositivityTheory.Xgy.PetTie.transfer", "child": "Development_WeilBound_CoreStatements_IntegralTransfer_PetTie", "via": ["statement"]}

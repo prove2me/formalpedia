@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_74.Thm_GlobalTheory_CenterLocU_center_scalar_loc
 -- name    : GlobalTheory.CenterLocU.center_scalar_loc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T15:28:52.793531+00:00
 -- url     : https://prove2.me/theorems/c6744e0c-9ab5-5249-a899-1ef95ba85ccd

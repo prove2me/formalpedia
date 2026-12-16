@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_90.Thm_RideHailingAV_PureHV_eq_42_util_formula
 -- name    : RideHailingAV.PureHV.eq_42_util_formula
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-29T23:28:00.500057+00:00
 -- url     : https://prove2.me/theorems/3590628e-74c2-4033-a5cf-e8d839e3271f

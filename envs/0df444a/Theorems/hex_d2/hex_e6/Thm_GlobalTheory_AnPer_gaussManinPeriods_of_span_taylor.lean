@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_e6.Thm_GlobalTheory_AnPer_gaussManinPeriods_of_span_taylor
 -- name    : GlobalTheory.AnPer.gaussManinPeriods_of_span_taylor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:29:32.274999+00:00
 -- url     : https://prove2.me/theorems/d2e649c5-5946-53ac-b52a-b1d97c1edc86

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_e1.Thm_GlobalTheory_T_config_a_theta_unramified
 -- name    : GlobalTheory.T.config_a_theta_unramified
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T13:49:04.026515+00:00
 -- url     : https://prove2.me/theorems/16e13bd4-f324-5507-96ba-524f28db47f7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_8f.Thm_GlobalTheory_PrimePart_finQ_sum_idem
 -- name    : GlobalTheory.PrimePart.finQ_sum_idem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:22:43.61587+00:00
 -- url     : https://prove2.me/theorems/5b8f7bf9-9810-5f02-b4a3-41e29926176c

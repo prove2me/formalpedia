@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_cd.Thm_GlobalTheory_PenLoc_bc_prV_eq_one
 -- name    : GlobalTheory.PenLoc.bc_prV_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T08:53:25.121743+00:00
 -- url     : https://prove2.me/theorems/68cdba8b-1baa-5863-a657-87442055652e

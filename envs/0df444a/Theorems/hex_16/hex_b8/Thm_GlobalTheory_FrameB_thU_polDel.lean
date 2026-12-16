@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_b8.Thm_GlobalTheory_FrameB_thU_polDel
 -- name    : GlobalTheory.FrameB.thU_polDel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:56:29.61594+00:00
 -- url     : https://prove2.me/theorems/16b84043-088d-5ed3-80b9-3db6648912ad

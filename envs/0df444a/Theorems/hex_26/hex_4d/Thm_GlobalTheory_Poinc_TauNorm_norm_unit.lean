@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_4d.Thm_GlobalTheory_Poinc_TauNorm_norm_unit
 -- name    : GlobalTheory.Poinc.TauNorm.norm_unit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:03:55.173485+00:00
 -- url     : https://prove2.me/theorems/264d20b9-7db9-5c86-adf8-31b5dd0bf739

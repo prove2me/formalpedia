@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_4b.Thm_GlobalTheory_PosAHIsog_trivUnif_factor
 -- name    : GlobalTheory.PosAHIsog.trivUnif_factor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:13:03.953033+00:00
 -- url     : https://prove2.me/theorems/744b3a14-3777-5fef-9d00-1a9f8f15eb4c

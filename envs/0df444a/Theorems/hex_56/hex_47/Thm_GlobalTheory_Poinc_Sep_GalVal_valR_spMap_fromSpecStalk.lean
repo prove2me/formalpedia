@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_47.Thm_GlobalTheory_Poinc_Sep_GalVal_valR_spMap_fromSpecStalk
 -- name    : GlobalTheory.Poinc.Sep.GalVal.valR_spMap_fromSpecStalk
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:02:43.624876+00:00
 -- url     : https://prove2.me/theorems/5647aae7-58b6-5925-bb99-c72d8c626cc9

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_7b.Thm_GlobalTheory_MumFam_AdjEnd_endData_of_adj
 -- name    : GlobalTheory.MumFam.AdjEnd.endData_of_adj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T09:33:55.974032+00:00
 -- url     : https://prove2.me/theorems/ae7baed0-ab3b-582a-9b23-1b9ee0893879

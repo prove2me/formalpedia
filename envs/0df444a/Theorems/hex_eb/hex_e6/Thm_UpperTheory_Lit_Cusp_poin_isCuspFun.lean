@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_e6.Thm_UpperTheory_Lit_Cusp_poin_isCuspFun
 -- name    : UpperTheory.Lit.Cusp.poin_isCuspFun
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T17:11:27.872782+00:00
 -- url     : https://prove2.me/theorems/ebe6b401-2259-52a2-a2ac-aaf15d0c61f8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_5a.Thm_GlobalTheory_TopForm_FrameBasis_exists_basis_of_isFrame
 -- name    : GlobalTheory.TopForm.FrameBasis.exists_basis_of_isFrame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T16:35:56.671771+00:00
 -- url     : https://prove2.me/theorems/ec5a4187-1e62-5df0-bcd8-e21793d9690f

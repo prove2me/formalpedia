@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_8b.Thm_GlobalTheory_PolFan_mem_depthSet_of_quot
 -- name    : GlobalTheory.PolFan.mem_depthSet_of_quot
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:13:59.30788+00:00
 -- url     : https://prove2.me/theorems/bb8b2137-9647-570d-b9ee-07ec369476bd

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_8f.Thm_GlobalTheory_CellMass_rowGrp_finite_semidirect
 -- name    : GlobalTheory.CellMass.rowGrp_finite_semidirect
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T11:10:56.548275+00:00
 -- url     : https://prove2.me/theorems/948f0f9d-a887-5849-8f7b-e7eb19504ac7

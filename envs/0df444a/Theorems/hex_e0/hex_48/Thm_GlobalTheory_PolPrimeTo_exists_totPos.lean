@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_48.Thm_GlobalTheory_PolPrimeTo_exists_totPos
 -- name    : GlobalTheory.PolPrimeTo.exists_totPos
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:12:06.23234+00:00
 -- url     : https://prove2.me/theorems/e048aea0-e3c1-5f50-8604-c10c45bf24a0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_57.Thm_GlobalTheory_RefSum_DivWt_wtAt_of_wtNum
 -- name    : GlobalTheory.RefSum.DivWt.wtAt_of_wtNum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:37:51.938889+00:00
 -- url     : https://prove2.me/theorems/c257a3a8-b04d-50ea-95f1-3e2018db48f8

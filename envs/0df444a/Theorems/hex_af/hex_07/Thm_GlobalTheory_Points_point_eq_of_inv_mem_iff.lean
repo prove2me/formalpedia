@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_07.Thm_GlobalTheory_Points_point_eq_of_inv_mem_iff
 -- name    : GlobalTheory.Points.point_eq_of_inv_mem_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:25:55.55911+00:00
 -- url     : https://prove2.me/theorems/af07fd90-85ba-511b-a5c0-fecf06a70fda

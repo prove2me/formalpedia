@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_c1.Thm_GlobalTheory_GenCoef_rowDiv_mem_of_parts
 -- name    : GlobalTheory.GenCoef.rowDiv_mem_of_parts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T17:07:06.146389+00:00
 -- url     : https://prove2.me/theorems/b2c1a49f-eb62-5120-9a3c-6cea9e434e75

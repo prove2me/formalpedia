@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_f1.Thm_GlobalTheory_Mum_TensTor_gtRelV_npow_of_tensFacts
 -- name    : GlobalTheory.Mum.TensTor.gtRelV_npow_of_tensFacts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:30:25.889393+00:00
 -- url     : https://prove2.me/theorems/3ef12421-619b-5baa-bb12-fa52d4612824

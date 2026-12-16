@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_51.Thm_GlobalTheory_RSPole_EulerPole_continuousOn_toReal_schurDir
 -- name    : GlobalTheory.RSPole.EulerPole.continuousOn_toReal_schurDir
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:45:15.201318+00:00
 -- url     : https://prove2.me/theorems/cb515f76-365b-55b4-ae70-cc7c56a487b5

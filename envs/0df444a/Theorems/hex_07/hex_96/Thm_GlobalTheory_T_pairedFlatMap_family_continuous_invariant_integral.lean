@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_96.Thm_GlobalTheory_T_pairedFlatMap_family_continuous_invariant_integral
 -- name    : GlobalTheory.T.pairedFlatMap_family_continuous_invariant_integral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T09:47:29.136214+00:00
 -- url     : https://prove2.me/theorems/079634b1-d4da-5acd-b983-f5894040d1c6

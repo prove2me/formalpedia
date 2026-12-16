@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_74.Thm_GlobalTheory_Poinc_Sep_E8Fibration_exists_monHom_actsBy
 -- name    : GlobalTheory.Poinc.Sep.E8Fibration.exists_monHom_actsBy
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:06:13.489586+00:00
 -- url     : https://prove2.me/theorems/cf7495a7-1feb-56e4-a8e1-cdcd665bd34d

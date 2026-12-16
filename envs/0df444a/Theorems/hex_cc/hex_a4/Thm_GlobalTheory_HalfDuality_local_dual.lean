@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_a4.Thm_GlobalTheory_HalfDuality_local_dual
 -- name    : GlobalTheory.HalfDuality.local_dual
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T22:45:45.867743+00:00
 -- url     : https://prove2.me/theorems/cca43844-4eef-510b-989e-3f74c4e486d4

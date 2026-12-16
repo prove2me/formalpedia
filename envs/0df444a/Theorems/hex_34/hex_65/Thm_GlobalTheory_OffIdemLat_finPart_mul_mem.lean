@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_65.Thm_GlobalTheory_OffIdemLat_finPart_mul_mem
 -- name    : GlobalTheory.OffIdemLat.finPart_mul_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T09:24:43.527666+00:00
 -- url     : https://prove2.me/theorems/34657778-cb1c-52ab-abb3-55ab48b12b1e

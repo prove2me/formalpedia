@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_43.Thm_GlobalTheory_Poinc_VPre_four_rescale
 -- name    : GlobalTheory.Poinc.VPre.four_rescale
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T09:57:44.133797+00:00
 -- url     : https://prove2.me/theorems/3d437af2-433a-50a6-b94d-340e22332b7f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_d5.Thm_GlobalTheory_PhiOneVal_LatChar_latV_int
 -- name    : GlobalTheory.PhiOneVal.LatChar.latV_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T09:35:35.454147+00:00
 -- url     : https://prove2.me/theorems/68d5185b-87d4-55f8-91fe-1271a4fcd638

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_56.Thm_GlobalTheory_QTw_LocFn_isIx_of_isOrd
 -- name    : GlobalTheory.QTw.LocFn.isIx_of_isOrd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:36:47.216338+00:00
 -- url     : https://prove2.me/theorems/a4563cb4-37d9-5de4-a07b-f9f54ce2171f

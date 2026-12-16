@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_a8.Thm_GlobalTheory_ReBase_continuous_prU
 -- name    : GlobalTheory.ReBase.continuous_prU
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:42:45.267425+00:00
 -- url     : https://prove2.me/theorems/86a8e7eb-3629-532d-bae3-b495201492d7

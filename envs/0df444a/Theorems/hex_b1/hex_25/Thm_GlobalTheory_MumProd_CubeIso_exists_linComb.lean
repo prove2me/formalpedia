@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_25.Thm_GlobalTheory_MumProd_CubeIso_exists_linComb
 -- name    : GlobalTheory.MumProd.CubeIso.exists_linComb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T08:55:15.630479+00:00
 -- url     : https://prove2.me/theorems/b125cf7e-5af4-5014-922d-a6b03a1f352e

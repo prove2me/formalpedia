@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_c4.Thm_GlobalTheory_PartialFourierFin_pf_mul_char
 -- name    : GlobalTheory.PartialFourierFin.pf_mul_char
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T09:32:15.897399+00:00
 -- url     : https://prove2.me/theorems/3ec46ca4-1045-5116-9ba7-5a9152c4e617

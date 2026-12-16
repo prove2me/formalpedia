@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_a1.Thm_GlobalTheory_PsiTauCoordRel_kst_algebraMap
 -- name    : GlobalTheory.PsiTauCoordRel.kst_algebraMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:26:46.100915+00:00
 -- url     : https://prove2.me/theorems/2aa13c49-fbb7-5a72-b56c-fd6016972d76

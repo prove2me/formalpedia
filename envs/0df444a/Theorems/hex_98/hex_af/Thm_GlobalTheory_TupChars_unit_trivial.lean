@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_af.Thm_GlobalTheory_TupChars_unit_trivial
 -- name    : GlobalTheory.TupChars.unit_trivial
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T16:35:40.063646+00:00
 -- url     : https://prove2.me/theorems/98af9af3-47dd-571c-b524-829d5b307dd3

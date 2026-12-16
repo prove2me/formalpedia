@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_d8.Thm_UpperTheory_Gal_W2_Seed_pCongConj
 -- name    : UpperTheory.Gal.W2.Seed.pCongConj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:39:17.685477+00:00
 -- url     : https://prove2.me/theorems/8ad8a802-f213-5abb-be5c-215be64fa3ee

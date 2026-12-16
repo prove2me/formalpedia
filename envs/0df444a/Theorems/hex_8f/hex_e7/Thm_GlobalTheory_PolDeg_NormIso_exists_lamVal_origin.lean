@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_e7.Thm_GlobalTheory_PolDeg_NormIso_exists_lamVal_origin
 -- name    : GlobalTheory.PolDeg.NormIso.exists_lamVal_origin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:04:20.869588+00:00
 -- url     : https://prove2.me/theorems/8fe7523b-1c4e-57a9-8034-057af196e6a9

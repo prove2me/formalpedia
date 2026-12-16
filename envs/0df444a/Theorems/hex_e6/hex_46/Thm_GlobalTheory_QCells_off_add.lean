@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_46.Thm_GlobalTheory_QCells_off_add
 -- name    : GlobalTheory.QCells.off_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:29:47.183996+00:00
 -- url     : https://prove2.me/theorems/e646d943-f3f7-5ff3-a49a-7a6b81460f33

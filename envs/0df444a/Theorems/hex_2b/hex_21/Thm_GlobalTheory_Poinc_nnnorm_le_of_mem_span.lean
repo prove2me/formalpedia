@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_21.Thm_GlobalTheory_Poinc_nnnorm_le_of_mem_span
 -- name    : GlobalTheory.Poinc.nnnorm_le_of_mem_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:06:28.707888+00:00
 -- url     : https://prove2.me/theorems/2b2156d5-ee50-54f0-8b97-a952af9ed35f

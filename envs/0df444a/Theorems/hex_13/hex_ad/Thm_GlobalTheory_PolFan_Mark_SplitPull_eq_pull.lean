@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_ad.Thm_GlobalTheory_PolFan_Mark_SplitPull_eq_pull
 -- name    : GlobalTheory.PolFan.Mark.SplitPull.eq_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:09:53.746616+00:00
 -- url     : https://prove2.me/theorems/13ad45a6-1f66-512c-a84c-d9ee4294bde6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_7f.Thm_GlobalTheory_RSnm_inS_colGL_mul
 -- name    : GlobalTheory.RSnm.inS_colGL_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:44:59.791484+00:00
 -- url     : https://prove2.me/theorems/407f09d9-f12d-5528-923e-f1432b51259b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_bc.Thm_GlobalTheory_Mum_TensTor_gtRelV_onto
 -- name    : GlobalTheory.Mum.TensTor.gtRelV_onto
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:27:01.576616+00:00
 -- url     : https://prove2.me/theorems/b6bc1a2a-d7e9-5c38-9341-08d69e76c41f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_de.Thm_GlobalTheory_OffIdemLat_partAt_off_mem
 -- name    : GlobalTheory.OffIdemLat.partAt_off_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T09:23:03.935487+00:00
 -- url     : https://prove2.me/theorems/91de5875-00b6-5b44-9600-83fc106f4263

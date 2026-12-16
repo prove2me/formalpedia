@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_a6.Thm_GlobalTheory_Mum_Recog_rec_trait
 -- name    : GlobalTheory.Mum.Recog.rec_trait
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:25:29.843124+00:00
 -- url     : https://prove2.me/theorems/eaa6b36c-e459-52b2-997b-40a67fa30d4a

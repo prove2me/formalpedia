@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_76.Thm_GlobalTheory_QValInner_quotient_integral_fsum
 -- name    : GlobalTheory.QValInner.quotient_integral_fsum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:44:24.22189+00:00
 -- url     : https://prove2.me/theorems/7476318c-597a-55f7-8631-b1dbfba17156

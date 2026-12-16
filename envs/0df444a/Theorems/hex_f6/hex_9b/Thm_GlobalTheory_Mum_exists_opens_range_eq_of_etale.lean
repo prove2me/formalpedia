@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_9b.Thm_GlobalTheory_Mum_exists_opens_range_eq_of_etale
 -- name    : GlobalTheory.Mum.exists_opens_range_eq_of_etale
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T08:10:07.158001+00:00
 -- url     : https://prove2.me/theorems/f69bcf34-c99f-578d-bc42-a2982750b4e4

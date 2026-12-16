@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_99.Thm_GlobalTheory_T_weil_pair_commuting_actions
 -- name    : GlobalTheory.T.weil_pair_commuting_actions
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T09:47:09.229882+00:00
 -- url     : https://prove2.me/theorems/94993205-21cd-5464-9c4c-13776239b2b1

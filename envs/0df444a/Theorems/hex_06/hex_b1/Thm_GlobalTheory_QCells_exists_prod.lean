@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_b1.Thm_GlobalTheory_QCells_exists_prod
 -- name    : GlobalTheory.QCells.exists_prod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:29:48.911213+00:00
 -- url     : https://prove2.me/theorems/06b15791-e2b1-5a6c-84c0-1fd130ab2760

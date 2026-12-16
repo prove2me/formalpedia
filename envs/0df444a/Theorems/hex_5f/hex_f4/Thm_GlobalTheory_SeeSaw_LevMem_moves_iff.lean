@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_f4.Thm_GlobalTheory_SeeSaw_LevMem_moves_iff
 -- name    : GlobalTheory.SeeSaw.LevMem.moves_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-11T05:39:42.263286+00:00
 -- url     : https://prove2.me/theorems/5ff49a3c-9e49-5f90-b80a-1aa86dfd33c6

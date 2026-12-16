@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_d1.Thm_GlobalTheory_Member_algebraic_laws_of_good_level
 -- name    : GlobalTheory.Member.algebraic_laws_of_good_level
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:48:39.5834+00:00
 -- url     : https://prove2.me/theorems/58d1f430-256c-5767-99b5-3d5281a18782

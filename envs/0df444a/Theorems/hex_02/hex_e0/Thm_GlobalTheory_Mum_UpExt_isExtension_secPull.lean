@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_e0.Thm_GlobalTheory_Mum_UpExt_isExtension_secPull
 -- name    : GlobalTheory.Mum.UpExt.isExtension_secPull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:46:58.781897+00:00
 -- url     : https://prove2.me/theorems/02e0670d-0a81-5b7a-998a-eb74aea3a161

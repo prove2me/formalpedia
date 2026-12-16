@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_60.Thm_GlobalTheory_Poinc_MinSys_finite_minimiser_systems
 -- name    : GlobalTheory.Poinc.MinSys.finite_minimiser_systems
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T09:55:07.984526+00:00
 -- url     : https://prove2.me/theorems/f2600b1c-2827-55ee-b54a-f153737eabe0

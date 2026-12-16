@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_94.Thm_GlobalTheory_AdForm_DatumFour_char_brk
 -- name    : GlobalTheory.AdForm.DatumFour.char_brk
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-11T05:52:36.952667+00:00
 -- url     : https://prove2.me/theorems/75944252-b98b-5f3a-8864-bb8618fb66e6

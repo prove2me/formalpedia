@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_61.Thm_GlobalTheory_Poinc_Sep_E8Fibration_AmpleBound_quad_smul
 -- name    : GlobalTheory.Poinc.Sep.E8Fibration.AmpleBound.quad_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:33:17.145745+00:00
 -- url     : https://prove2.me/theorems/fd617259-4a8c-5fce-a0e9-3f41b549fcb4

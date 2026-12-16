@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_54.Thm_GlobalTheory_RSThetaLow_rsPsi_mem
 -- name    : GlobalTheory.RSThetaLow.rsPsi_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:40:47.242746+00:00
 -- url     : https://prove2.me/theorems/36546f44-d338-5a77-b0d8-2611494dc7fe

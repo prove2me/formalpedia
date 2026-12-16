@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_1b.Thm_GlobalTheory_Poinc_Eq8_PowChar_exists_incl
 -- name    : GlobalTheory.Poinc.Eq8.PowChar.exists_incl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T09:49:33.113868+00:00
 -- url     : https://prove2.me/theorems/9d1b21f5-7305-5368-b5d6-78d44b339f5b

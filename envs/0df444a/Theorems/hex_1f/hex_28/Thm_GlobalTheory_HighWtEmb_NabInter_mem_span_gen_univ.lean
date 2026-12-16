@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_28.Thm_GlobalTheory_HighWtEmb_NabInter_mem_span_gen_univ
 -- name    : GlobalTheory.HighWtEmb.NabInter.mem_span_gen_univ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T13:26:25.251132+00:00
 -- url     : https://prove2.me/theorems/1f28c85d-678a-5f09-8df0-66bef3b43d79

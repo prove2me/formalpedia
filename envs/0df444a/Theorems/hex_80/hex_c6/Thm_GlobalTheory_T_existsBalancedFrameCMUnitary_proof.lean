@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_c6.Thm_GlobalTheory_T_existsBalancedFrameCMUnitary_proof
 -- name    : GlobalTheory.T.existsBalancedFrameCMUnitary_proof
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T13:17:40.564952+00:00
 -- url     : https://prove2.me/theorems/80c6f4ae-8379-5ff4-be28-62c2873fa076

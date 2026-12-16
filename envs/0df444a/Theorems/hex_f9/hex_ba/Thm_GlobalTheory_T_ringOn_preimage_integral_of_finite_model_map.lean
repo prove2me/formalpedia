@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_ba.Thm_GlobalTheory_T_ringOn_preimage_integral_of_finite_model_map
 -- name    : GlobalTheory.T.ringOn_preimage_integral_of_finite_model_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-14T05:45:03.340301+00:00
 -- url     : https://prove2.me/theorems/f9ba2581-96bc-521e-867a-b55c9f5aa505

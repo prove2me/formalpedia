@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_b9.Thm_PositivityTheory_Rg_BcB_SpectralAccumulation_LV_pair_typ
 -- name    : PositivityTheory.Rg.BcB.SpectralAccumulation.LV.pair_typ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T23:06:36.66162+00:00
 -- url     : https://prove2.me/theorems/78b98780-b795-5a38-a449-99ffe67e5dc6

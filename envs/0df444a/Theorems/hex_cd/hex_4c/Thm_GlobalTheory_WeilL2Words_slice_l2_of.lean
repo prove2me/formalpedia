@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_4c.Thm_GlobalTheory_WeilL2Words_slice_l2_of
 -- name    : GlobalTheory.WeilL2Words.slice_l2_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T10:48:46.193381+00:00
 -- url     : https://prove2.me/theorems/cd4c5908-7a76-5f40-8a92-bc11adbd6913

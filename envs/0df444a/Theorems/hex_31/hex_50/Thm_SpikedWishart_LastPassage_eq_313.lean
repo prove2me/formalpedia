@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_50.Thm_SpikedWishart_LastPassage_eq_313
 -- name    : SpikedWishart.LastPassage.eq_313
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-07T06:36:38.505987+00:00
 -- url     : https://prove2.me/theorems/315011a8-ef0d-4758-a68c-532c430ac8e9

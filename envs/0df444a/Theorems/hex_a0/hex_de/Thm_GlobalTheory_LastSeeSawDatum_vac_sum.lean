@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_de.Thm_GlobalTheory_LastSeeSawDatum_vac_sum
 -- name    : GlobalTheory.LastSeeSawDatum.vac_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T15:33:37.931975+00:00
 -- url     : https://prove2.me/theorems/a0de011c-f18e-5bb9-bf2b-f6eee7d3b153

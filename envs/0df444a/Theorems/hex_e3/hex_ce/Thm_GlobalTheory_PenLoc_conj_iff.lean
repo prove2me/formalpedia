@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_ce.Thm_GlobalTheory_PenLoc_conj_iff
 -- name    : GlobalTheory.PenLoc.conj_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T09:34:07.460355+00:00
 -- url     : https://prove2.me/theorems/e3ce4fc5-ec97-56f5-bd59-c3ae6ec9d41b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_08.Thm_GlobalTheory_QTw_Join_xiAt_eq_prod
 -- name    : GlobalTheory.QTw.Join.xiAt_eq_prod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:42:32.247763+00:00
 -- url     : https://prove2.me/theorems/54089bd8-a9e4-51e4-96d7-d30c4b60ce55

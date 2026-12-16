@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_ae.Thm_GlobalTheory_RSCell_locFac_of_neg
 -- name    : GlobalTheory.RSCell.locFac_of_neg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:39:31.370385+00:00
 -- url     : https://prove2.me/theorems/dcaeac8c-4ea1-5e82-ab00-0299c32e80a6

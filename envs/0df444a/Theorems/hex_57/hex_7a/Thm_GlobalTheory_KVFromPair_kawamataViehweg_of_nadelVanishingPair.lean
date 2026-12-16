@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_7a.Thm_GlobalTheory_KVFromPair_kawamataViehweg_of_nadelVanishingPair
 -- name    : GlobalTheory.KVFromPair.kawamataViehweg_of_nadelVanishingPair
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T23:05:14.066403+00:00
 -- url     : https://prove2.me/theorems/577a1e31-6228-5eba-8739-4022608b27d5

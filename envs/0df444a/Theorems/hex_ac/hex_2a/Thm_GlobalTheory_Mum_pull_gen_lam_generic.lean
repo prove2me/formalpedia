@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_2a.Thm_GlobalTheory_Mum_pull_gen_lam_generic
 -- name    : GlobalTheory.Mum.pull_gen_lam_generic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T08:18:12.704611+00:00
 -- url     : https://prove2.me/theorems/ac2ab164-70a6-560d-b9b2-c86e82528889

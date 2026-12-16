@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_33.Thm_GlobalTheory_ProdUnif_rigAlong_box
 -- name    : GlobalTheory.ProdUnif.rigAlong_box
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:21:47.833669+00:00
 -- url     : https://prove2.me/theorems/a733728f-ceb8-57c2-8d2e-513d4a3c867e

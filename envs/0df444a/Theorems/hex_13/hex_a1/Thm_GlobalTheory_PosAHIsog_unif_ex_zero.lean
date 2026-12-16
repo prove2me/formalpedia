@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_a1.Thm_GlobalTheory_PosAHIsog_unif_ex_zero
 -- name    : GlobalTheory.PosAHIsog.unif_ex_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:14:51.162485+00:00
 -- url     : https://prove2.me/theorems/13a10270-7958-5e5d-9fbe-e695215b5ecc

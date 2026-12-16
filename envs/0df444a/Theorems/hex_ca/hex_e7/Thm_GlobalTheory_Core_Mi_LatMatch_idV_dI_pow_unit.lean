@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_e7.Thm_GlobalTheory_Core_Mi_LatMatch_idV_dI_pow_unit
 -- name    : GlobalTheory.Core.Mi.LatMatch.idV_dI_pow_unit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-11T05:06:45.778473+00:00
 -- url     : https://prove2.me/theorems/cae76227-db03-56ab-89e8-3dfc74949391

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_44.Thm_GlobalTheory_ProdUnif_expBij_of_basis_card
 -- name    : GlobalTheory.ProdUnif.expBij_of_basis_card
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:23:11.684483+00:00
 -- url     : https://prove2.me/theorems/6b44bea5-e124-5547-af1e-3a8ce1cfdbb3

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_c3.Thm_GlobalTheory_Poinc_Sep_E8Fibration_isProd_pullback_iso
 -- name    : GlobalTheory.Poinc.Sep.E8Fibration.isProd_pullback_iso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T09:54:37.156098+00:00
 -- url     : https://prove2.me/theorems/e2c338d3-b8f8-550f-a79c-9cd49ed5553b

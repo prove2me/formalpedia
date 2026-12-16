@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_06.Thm_GlobalTheory_RSnm_blockGL_row_last
 -- name    : GlobalTheory.RSnm.blockGL_row_last
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:38:39.126622+00:00
 -- url     : https://prove2.me/theorems/48065dc6-4e27-5cda-b31b-923a606eff79

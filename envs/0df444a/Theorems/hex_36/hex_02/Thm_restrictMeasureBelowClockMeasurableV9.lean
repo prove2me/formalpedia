@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_02.Thm_restrictMeasureBelowClockMeasurableV9
 -- name    : restrictMeasureBelowClockMeasurableV9
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-03T12:19:21.47947+00:00
 -- url     : https://prove2.me/theorems/360268a8-05cc-5e7b-8f9a-788aa07b08a7

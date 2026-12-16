@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_09.Thm_GlobalTheory_QVal_Inv_comb_single_one
 -- name    : GlobalTheory.QVal.Inv.comb_single_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:41:54.857525+00:00
 -- url     : https://prove2.me/theorems/6f096e78-bb9b-5e8a-959e-542e9e3c349f

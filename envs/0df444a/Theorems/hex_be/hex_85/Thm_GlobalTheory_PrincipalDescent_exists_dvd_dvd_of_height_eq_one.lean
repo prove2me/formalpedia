@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_85.Thm_GlobalTheory_PrincipalDescent_exists_dvd_dvd_of_height_eq_one
 -- name    : GlobalTheory.PrincipalDescent.exists_dvd_dvd_of_height_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:29:46.324114+00:00
 -- url     : https://prove2.me/theorems/be85e71f-e1f0-5b87-b72a-d03035fbbe77

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_66.Thm_GlobalTheory_MumBil_exists_powZ
 -- name    : GlobalTheory.MumBil.exists_powZ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T08:27:27.039556+00:00
 -- url     : https://prove2.me/theorems/36667991-7852-5dac-a439-a514d235edf5

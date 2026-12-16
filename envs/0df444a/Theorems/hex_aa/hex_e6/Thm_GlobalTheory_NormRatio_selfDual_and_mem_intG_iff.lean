@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_e6.Thm_GlobalTheory_NormRatio_selfDual_and_mem_intG_iff
 -- name    : GlobalTheory.NormRatio.selfDual_and_mem_intG_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T09:19:47.721924+00:00
 -- url     : https://prove2.me/theorems/aae67ed3-62d5-5bf3-8ce8-04ad8817a21b

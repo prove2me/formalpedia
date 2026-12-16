@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_68.Thm_GlobalTheory_T_halfA_components_mem_completedLattice_offPrimes
 -- name    : GlobalTheory.T.halfA_components_mem_completedLattice_offPrimes
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:15:51.267503+00:00
 -- url     : https://prove2.me/theorems/5d688054-56a3-5688-b37a-4a426192a0e9

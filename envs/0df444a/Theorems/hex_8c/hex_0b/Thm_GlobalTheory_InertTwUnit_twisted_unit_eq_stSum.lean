@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_0b.Thm_GlobalTheory_InertTwUnit_twisted_unit_eq_stSum
 -- name    : GlobalTheory.InertTwUnit.twisted_unit_eq_stSum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:37:10.678862+00:00
 -- url     : https://prove2.me/theorems/8c0bc447-30bb-57e6-bb16-889f12bce86f

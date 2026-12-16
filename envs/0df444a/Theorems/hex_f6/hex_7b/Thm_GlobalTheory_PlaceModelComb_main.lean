@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_7b.Thm_GlobalTheory_PlaceModelComb_main
 -- name    : GlobalTheory.PlaceModelComb.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:34:08.281037+00:00
 -- url     : https://prove2.me/theorems/f67b5a3d-0357-5812-abfb-5a224c0669e4

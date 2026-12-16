@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_e8.Thm_GlobalTheory_T_eq_of_same_generic_projective_coords
 -- name    : GlobalTheory.T.eq_of_same_generic_projective_coords
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T05:45:19.227789+00:00
 -- url     : https://prove2.me/theorems/bee81bd2-3875-5ff4-a837-d42063cf6e9f

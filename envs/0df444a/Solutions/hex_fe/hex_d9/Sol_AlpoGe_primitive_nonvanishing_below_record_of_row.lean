@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for AlpoGe.primitive_nonvanishing_below_record_of_row
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @RSoulat
 -- created : 2026-11-22T17:27:43.653072+00:00
 -- url     : https://prove2.me/submissions/73302fd7-3cea-4054-9b58-b34ca6a1838c
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Definitions.hex_78.hex_7c.Def_AlpoGeB008
 import Mathlib.Analysis.Meromorphic.NormalForm

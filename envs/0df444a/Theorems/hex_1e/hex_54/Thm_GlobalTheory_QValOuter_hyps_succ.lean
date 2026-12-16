@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_54.Thm_GlobalTheory_QValOuter_hyps_succ
 -- name    : GlobalTheory.QValOuter.hyps_succ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:39:06.503236+00:00
 -- url     : https://prove2.me/theorems/1e54e92c-328c-5f72-a84e-5860eb96da7e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_b4.Thm_GlobalTheory_FinPl_flatLaws_all
 -- name    : GlobalTheory.FinPl.flatLaws_all
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T10:46:33.351477+00:00
 -- url     : https://prove2.me/theorems/a4b4a761-1cc8-52c6-b824-3689daba111a

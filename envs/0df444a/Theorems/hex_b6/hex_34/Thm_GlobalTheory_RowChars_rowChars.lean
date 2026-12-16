@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_34.Thm_GlobalTheory_RowChars_rowChars
 -- name    : GlobalTheory.RowChars.rowChars
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:35:29.319487+00:00
 -- url     : https://prove2.me/theorems/b634d379-e66e-5763-94c4-6846c7fa51e3

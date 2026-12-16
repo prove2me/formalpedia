@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_3f.Thm_GlobalTheory_PolArcSpec_comp_m_of_comp_m
 -- name    : GlobalTheory.PolArcSpec.comp_m_of_comp_m
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:02:48.559488+00:00
 -- url     : https://prove2.me/theorems/af3f8f85-9ee1-543f-b7e4-b1d65a012068

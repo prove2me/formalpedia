@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_0d.Thm_UpperTheory_Gal_W2_Seed_TyLev_mem_kerK
 -- name    : UpperTheory.Gal.W2.Seed.TyLev.mem_kerK
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:32:35.667657+00:00
 -- url     : https://prove2.me/theorems/620d6398-13c3-5d97-801d-ca32dbf3eb76

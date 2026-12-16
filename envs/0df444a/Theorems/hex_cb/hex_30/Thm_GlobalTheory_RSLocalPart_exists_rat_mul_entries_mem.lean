@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_30.Thm_GlobalTheory_RSLocalPart_exists_rat_mul_entries_mem
 -- name    : GlobalTheory.RSLocalPart.exists_rat_mul_entries_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:40:38.705052+00:00
 -- url     : https://prove2.me/theorems/cb30ce99-b653-5df0-a41f-6cbc5be93c16

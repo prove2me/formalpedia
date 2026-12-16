@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_41.Thm_GlobalTheory_PolDeg_NegPrim_lam_pull_inv
 -- name    : GlobalTheory.PolDeg.NegPrim.lam_pull_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:09:11.552322+00:00
 -- url     : https://prove2.me/theorems/09412795-4dc3-511c-9ce4-c496baf58a22

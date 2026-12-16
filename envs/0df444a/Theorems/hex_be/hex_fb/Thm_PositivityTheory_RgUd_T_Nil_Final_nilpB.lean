@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_fb.Thm_PositivityTheory_RgUd_T_Nil_Final_nilpB
 -- name    : PositivityTheory.RgUd.T.Nil.Final.nilpB
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T17:19:14.755313+00:00
 -- url     : https://prove2.me/theorems/befba9f0-1364-57b3-9618-450185c1da62

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_be.Thm_GlobalTheory_PolDeg_NegPrim_lam_negPull_sub_isTrivial
 -- name    : GlobalTheory.PolDeg.NegPrim.lam_negPull_sub_isTrivial
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:08:38.690826+00:00
 -- url     : https://prove2.me/theorems/cabe8860-ad28-50c5-9a66-ea3c885dc25f

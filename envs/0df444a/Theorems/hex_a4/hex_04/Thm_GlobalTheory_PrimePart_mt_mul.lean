@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_04.Thm_GlobalTheory_PrimePart_mt_mul
 -- name    : GlobalTheory.PrimePart.mt_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:23:05.243466+00:00
 -- url     : https://prove2.me/theorems/a404896f-d5c5-5b84-9d13-990772eaa1b9

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_60.Thm_GlobalTheory_Mum_FibreGerm_secGerm_eq_secRatio_mul
 -- name    : GlobalTheory.Mum.FibreGerm.secGerm_eq_secRatio_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:57:40.38433+00:00
 -- url     : https://prove2.me/theorems/f760dd5a-3427-55b9-9bbd-a9f1177c12ec

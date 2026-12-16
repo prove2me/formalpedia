@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_b7.Thm_GlobalTheory_PreValForm_qVal_unique
 -- name    : GlobalTheory.PreValForm.qVal_unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:33:25.008499+00:00
 -- url     : https://prove2.me/theorems/8cb7578b-78f7-574f-8b06-234014f84079

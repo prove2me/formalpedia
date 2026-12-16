@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_4e.Thm_GlobalTheory_RSnm_detAbs_invT
 -- name    : GlobalTheory.RSnm.detAbs_invT
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:44:58.102591+00:00
 -- url     : https://prove2.me/theorems/414e6209-f016-5d55-9483-a0c1e1e170a3

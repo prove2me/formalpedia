@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_35.Thm_GlobalTheory_GenCoef_expr_of_mem_closure
 -- name    : GlobalTheory.GenCoef.expr_of_mem_closure
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T16:56:09.735718+00:00
 -- url     : https://prove2.me/theorems/3735d937-2f09-524f-8d72-744cf52c8079

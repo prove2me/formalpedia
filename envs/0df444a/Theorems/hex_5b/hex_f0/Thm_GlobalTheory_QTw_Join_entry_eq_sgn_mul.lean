@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_f0.Thm_GlobalTheory_QTw_Join_entry_eq_sgn_mul
 -- name    : GlobalTheory.QTw.Join.entry_eq_sgn_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:36:34.068028+00:00
 -- url     : https://prove2.me/theorems/5bf02dcf-37f6-5aa6-82d0-1aefd62078d6

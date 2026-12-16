@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_7c.Thm_GlobalTheory_PolDeg_half_ofDeg
 -- name    : GlobalTheory.PolDeg.half_ofDeg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T17:53:35.856663+00:00
 -- url     : https://prove2.me/theorems/9d7c3791-89c8-5bfe-8a64-18ec2a4a4d63

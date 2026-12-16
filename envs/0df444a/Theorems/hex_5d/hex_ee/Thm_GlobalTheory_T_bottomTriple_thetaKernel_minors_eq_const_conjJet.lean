@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_ee.Thm_GlobalTheory_T_bottomTriple_thetaKernel_minors_eq_const_conjJet
 -- name    : GlobalTheory.T.bottomTriple_thetaKernel_minors_eq_const_conjJet
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T21:47:08.877832+00:00
 -- url     : https://prove2.me/theorems/5dee8b04-2cc2-5e8a-be03-a211e782beeb

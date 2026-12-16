@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_60.Thm_GlobalTheory_AdelicSim_zero
 -- name    : GlobalTheory.AdelicSim.zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T09:30:43.427921+00:00
 -- url     : https://prove2.me/theorems/91600b42-701b-5a35-a3e3-a4e72d9a52e2

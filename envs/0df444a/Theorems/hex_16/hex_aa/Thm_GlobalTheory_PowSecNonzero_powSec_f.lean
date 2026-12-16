@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_aa.Thm_GlobalTheory_PowSecNonzero_powSec_f
 -- name    : GlobalTheory.PowSecNonzero.powSec_f
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:17:02.220358+00:00
 -- url     : https://prove2.me/theorems/16aa27d5-a3c3-5296-adc7-3f9852564217

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_dc.Thm_PositivityTheory_PfWsf_Jab_WsInteg_integrable_of_hermE
 -- name    : PositivityTheory.PfWsf.Jab.WsInteg.integrable_of_hermE
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T15:30:39.869793+00:00
 -- url     : https://prove2.me/theorems/20dca156-a9b6-53c1-a315-8d5aa9fb84a0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_ca.Thm_GlobalTheory_ProdBoxIso_gm_ext_g
 -- name    : GlobalTheory.ProdBoxIso.gm_ext_g
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:23:12.492546+00:00
 -- url     : https://prove2.me/theorems/72ca2494-6090-5753-932b-0add35856b6d

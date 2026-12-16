@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_a5.Thm_GlobalTheory_Poinc_PsiUnit_exists_good_local
 -- name    : GlobalTheory.Poinc.PsiUnit.exists_good_local
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T09:50:16.042332+00:00
 -- url     : https://prove2.me/theorems/17a5aaeb-95b8-53b4-b9d4-0ba420699e03

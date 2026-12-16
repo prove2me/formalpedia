@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_7c.Thm_GlobalTheory_PlaneCoordAt_cases3
 -- name    : GlobalTheory.PlaneCoordAt.cases3
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:13:36.939541+00:00
 -- url     : https://prove2.me/theorems/c77ccd2d-ff87-5828-a371-430a20291c1d

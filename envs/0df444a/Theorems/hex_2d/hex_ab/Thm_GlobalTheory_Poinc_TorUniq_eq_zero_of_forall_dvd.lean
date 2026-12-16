@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_ab.Thm_GlobalTheory_Poinc_TorUniq_eq_zero_of_forall_dvd
 -- name    : GlobalTheory.Poinc.TorUniq.eq_zero_of_forall_dvd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:05:13.045726+00:00
 -- url     : https://prove2.me/theorems/2dab6a31-cf7f-5ac8-ac9e-93e0a4bbb628

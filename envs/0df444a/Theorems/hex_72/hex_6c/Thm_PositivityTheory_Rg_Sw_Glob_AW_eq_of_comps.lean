@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_6c.Thm_PositivityTheory_Rg_Sw_Glob_AW_eq_of_comps
 -- name    : PositivityTheory.Rg.Sw.Glob.AW.eq_of_comps
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T15:12:59.571516+00:00
 -- url     : https://prove2.me/theorems/726c9438-3bee-53c3-90ae-27183b69a434

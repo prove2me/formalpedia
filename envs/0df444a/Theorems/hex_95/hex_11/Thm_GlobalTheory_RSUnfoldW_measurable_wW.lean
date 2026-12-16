@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_11.Thm_GlobalTheory_RSUnfoldW_measurable_wW
 -- name    : GlobalTheory.RSUnfoldW.measurable_wW
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:41:54.630749+00:00
 -- url     : https://prove2.me/theorems/951161d3-4819-5e08-95d3-787e3a01975c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_03.Thm_GlobalTheory_ProjSpace_surjective_appLE_of_eq
 -- name    : GlobalTheory.ProjSpace.surjective_appLE_of_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:24:39.782596+00:00
 -- url     : https://prove2.me/theorems/6003ebaa-18cf-5ff9-8a1b-80ec95353b26

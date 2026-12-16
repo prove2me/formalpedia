@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_f5.Thm_GlobalTheory_PolArcSpec_exists_sabMap_congr
 -- name    : GlobalTheory.PolArcSpec.exists_sabMap_congr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:07:20.76657+00:00
 -- url     : https://prove2.me/theorems/a4f5fdcb-52db-5865-bdcc-edf4b0b8d79a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_20.Thm_GlobalTheory_Poinc_Sep_Spz_isPrimitiveRoot_map_of_isUnit_order
 -- name    : GlobalTheory.Poinc.Sep.Spz.isPrimitiveRoot_map_of_isUnit_order
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:02:24.07003+00:00
 -- url     : https://prove2.me/theorems/9620a035-a184-5454-9f24-5020d7267efd

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_ba.Thm_GlobalTheory_PsiDoubleCoord_main
 -- name    : GlobalTheory.PsiDoubleCoord.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:13:58.511987+00:00
 -- url     : https://prove2.me/theorems/70ba320d-fbda-5651-9dd0-458146e078d9

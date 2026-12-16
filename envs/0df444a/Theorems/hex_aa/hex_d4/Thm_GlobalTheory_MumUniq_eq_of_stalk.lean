@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_d4.Thm_GlobalTheory_MumUniq_eq_of_stalk
 -- name    : GlobalTheory.MumUniq.eq_of_stalk
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T09:12:18.992343+00:00
 -- url     : https://prove2.me/theorems/aad48c55-3a19-529e-bdba-2048e910a1e2

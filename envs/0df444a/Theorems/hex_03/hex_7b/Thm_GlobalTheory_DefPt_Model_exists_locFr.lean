@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_7b.Thm_GlobalTheory_DefPt_Model_exists_locFr
 -- name    : GlobalTheory.DefPt.Model.exists_locFr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:55:53.234596+00:00
 -- url     : https://prove2.me/theorems/037bd371-05f5-54ee-9a02-9cf27c74cff8

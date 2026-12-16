@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_90.Thm_GlobalTheory_QValOuter_sum_pi_succ
 -- name    : GlobalTheory.QValOuter.sum_pi_succ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:37:37.501504+00:00
 -- url     : https://prove2.me/theorems/c69029db-c88e-59b4-8cf1-034c8a842141

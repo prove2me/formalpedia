@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_9e.Thm_GlobalTheory_Poinc_ModelAt_isIntegral_valMap
 -- name    : GlobalTheory.Poinc.ModelAt.isIntegral_valMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:00:00.954474+00:00
 -- url     : https://prove2.me/theorems/b59e8b39-b3b8-540c-8f26-3bb064e1eff8

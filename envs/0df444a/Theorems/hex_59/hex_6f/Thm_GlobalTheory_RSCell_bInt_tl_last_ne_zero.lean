@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_6f.Thm_GlobalTheory_RSCell_bInt_tl_last_ne_zero
 -- name    : GlobalTheory.RSCell.bInt_tl_last_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:38:24.857628+00:00
 -- url     : https://prove2.me/theorems/596f61db-c453-5d29-afcf-89fbe46161e7

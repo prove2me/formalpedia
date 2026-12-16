@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_ce.Thm_GlobalTheory_T_latticeCompletion_eq_latticeVector_add_nsmul
 -- name    : GlobalTheory.T.latticeCompletion_eq_latticeVector_add_nsmul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:58:37.940935+00:00
 -- url     : https://prove2.me/theorems/7fcea6e7-b79a-511c-b6cb-1c13564b03d6

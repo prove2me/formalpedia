@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_94.Thm_GlobalTheory_HalfBComp_ybmem
 -- name    : GlobalTheory.HalfBComp.ybmem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:25:24.474206+00:00
 -- url     : https://prove2.me/theorems/cd944eea-6824-56bf-b53a-87007f2c3a06

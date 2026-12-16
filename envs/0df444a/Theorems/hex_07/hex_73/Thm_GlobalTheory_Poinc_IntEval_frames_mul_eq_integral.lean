@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_73.Thm_GlobalTheory_Poinc_IntEval_frames_mul_eq_integral
 -- name    : GlobalTheory.Poinc.IntEval.frames_mul_eq_integral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T09:47:58.876968+00:00
 -- url     : https://prove2.me/theorems/077367a9-a0d5-5f05-a367-f1c56a20d4e5

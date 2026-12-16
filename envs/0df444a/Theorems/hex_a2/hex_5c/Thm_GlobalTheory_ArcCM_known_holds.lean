@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_5c.Thm_GlobalTheory_ArcCM_known_holds
 -- name    : GlobalTheory.ArcCM.known_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T20:56:22.313481+00:00
 -- url     : https://prove2.me/theorems/a25c64b0-6ac6-52d9-80d0-f52e5d49aabc

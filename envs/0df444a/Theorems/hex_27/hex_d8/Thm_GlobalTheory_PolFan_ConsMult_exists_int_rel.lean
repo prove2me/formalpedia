@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_d8.Thm_GlobalTheory_PolFan_ConsMult_exists_int_rel
 -- name    : GlobalTheory.PolFan.ConsMult.exists_int_rel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:05:33.2601+00:00
 -- url     : https://prove2.me/theorems/27d8ca45-44bc-5c99-919d-d633497794cd

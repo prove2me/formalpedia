@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_8a.Thm_GlobalTheory_MumProdSwap_swapIso_isGen
 -- name    : GlobalTheory.MumProdSwap.swapIso_isGen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T09:02:32.930502+00:00
 -- url     : https://prove2.me/theorems/108ab5d9-f6f6-58d6-a927-a256ed9c4b0b

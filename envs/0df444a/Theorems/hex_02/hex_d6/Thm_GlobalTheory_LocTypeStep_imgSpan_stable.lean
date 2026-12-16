@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_d6.Thm_GlobalTheory_LocTypeStep_imgSpan_stable
 -- name    : GlobalTheory.LocTypeStep.imgSpan_stable
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:43:21.388343+00:00
 -- url     : https://prove2.me/theorems/02d6756f-6c7c-5690-b360-df32ef7beb6b

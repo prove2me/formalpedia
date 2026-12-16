@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_ac.Thm_GlobalTheory_T_exists_thetaData_trueRowsColumns_allCompatible
 -- name    : GlobalTheory.T.exists_thetaData_trueRowsColumns_allCompatible
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T15:41:04.302001+00:00
 -- url     : https://prove2.me/theorems/ccacf513-0bbf-5ff2-966b-95675d74d299

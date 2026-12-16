@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_2c.Thm_GlobalTheory_Poinc_FinPts_isIntegral_ringOn
 -- name    : GlobalTheory.Poinc.FinPts.isIntegral_ringOn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T09:48:00.957773+00:00
 -- url     : https://prove2.me/theorems/af2c23f5-d736-5fbd-9336-25d8aa593162

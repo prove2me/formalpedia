@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_14.Thm_GlobalTheory_PrLevel_Adapted_blocks
 -- name    : GlobalTheory.PrLevel.Adapted.blocks
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:16:33.663722+00:00
 -- url     : https://prove2.me/theorems/4d1483a7-6678-50e1-aa27-226746a7f089

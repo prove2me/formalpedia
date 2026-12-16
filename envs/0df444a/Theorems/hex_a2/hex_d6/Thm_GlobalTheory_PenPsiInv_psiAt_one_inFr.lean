@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_d6.Thm_GlobalTheory_PenPsiInv_psiAt_one_inFr
 -- name    : GlobalTheory.PenPsiInv.psiAt_one_inFr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T09:35:07.561403+00:00
 -- url     : https://prove2.me/theorems/a2d639fd-f675-5f5d-989b-7c2cb9514944

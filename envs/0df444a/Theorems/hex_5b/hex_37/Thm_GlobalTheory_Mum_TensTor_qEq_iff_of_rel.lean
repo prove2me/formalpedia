@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_37.Thm_GlobalTheory_Mum_TensTor_qEq_iff_of_rel
 -- name    : GlobalTheory.Mum.TensTor.qEq_iff_of_rel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:26:03.483178+00:00
 -- url     : https://prove2.me/theorems/5b37c26f-988a-50cb-bd17-11a033a42bc0

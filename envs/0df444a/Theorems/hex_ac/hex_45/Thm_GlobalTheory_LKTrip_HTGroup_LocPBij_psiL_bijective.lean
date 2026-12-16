@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_45.Thm_GlobalTheory_LKTrip_HTGroup_LocPBij_psiL_bijective
 -- name    : GlobalTheory.LKTrip.HTGroup.LocPBij.psiL_bijective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T08:59:36.306399+00:00
 -- url     : https://prove2.me/theorems/ac45fed0-d8b7-5b64-81db-296bab8f3a1a

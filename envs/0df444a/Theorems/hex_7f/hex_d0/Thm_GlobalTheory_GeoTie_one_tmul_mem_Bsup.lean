@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_d0.Thm_GlobalTheory_GeoTie_one_tmul_mem_Bsup
 -- name    : GlobalTheory.GeoTie.one_tmul_mem_Bsup
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:09:58.200324+00:00
 -- url     : https://prove2.me/theorems/7fd0a918-4239-53ce-a6b3-dcbd04fb9a9c

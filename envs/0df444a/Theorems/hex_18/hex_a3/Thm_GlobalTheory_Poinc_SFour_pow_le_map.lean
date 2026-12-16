@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_a3.Thm_GlobalTheory_Poinc_SFour_pow_le_map
 -- name    : GlobalTheory.Poinc.SFour.pow_le_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T09:56:57.542786+00:00
 -- url     : https://prove2.me/theorems/18a3a6e6-6184-52a7-9b00-a825ef4afd1c

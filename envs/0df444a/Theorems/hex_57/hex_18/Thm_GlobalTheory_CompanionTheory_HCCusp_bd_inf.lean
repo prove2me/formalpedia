@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_18.Thm_GlobalTheory_CompanionTheory_HCCusp_bd_inf
 -- name    : GlobalTheory.CompanionTheory.HCCusp.bd_inf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T09:13:50.565562+00:00
 -- url     : https://prove2.me/theorems/57185f0c-4c8e-5dad-90d0-d6a4b45e31f1

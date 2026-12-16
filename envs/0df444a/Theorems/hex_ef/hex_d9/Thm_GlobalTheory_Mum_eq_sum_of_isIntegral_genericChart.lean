@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_d9.Thm_GlobalTheory_Mum_eq_sum_of_isIntegral_genericChart
 -- name    : GlobalTheory.Mum.eq_sum_of_isIntegral_genericChart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:54:15.279781+00:00
 -- url     : https://prove2.me/theorems/efd94d0e-0898-50b4-8e23-ceb40b95d9d0

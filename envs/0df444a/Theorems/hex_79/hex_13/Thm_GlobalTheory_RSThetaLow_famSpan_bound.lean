@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_13.Thm_GlobalTheory_RSThetaLow_famSpan_bound
 -- name    : GlobalTheory.RSThetaLow.famSpan_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:45:16.685483+00:00
 -- url     : https://prove2.me/theorems/7913b116-c5c8-502c-83d2-c3a5d62e1f51

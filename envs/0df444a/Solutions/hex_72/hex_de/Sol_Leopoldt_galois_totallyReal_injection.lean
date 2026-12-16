@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for Leopoldt.galois_totallyReal_injection
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @xuanji
 -- created : 2026-09-27T02:19:47.598869+00:00
 -- url     : https://prove2.me/submissions/629f4d29-fdb8-4837-b696-ea273de6cb22
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Theorems.hex_a1.hex_4c.Thm_Leopoldt_leopoldtConjecture_of_units_rank_le_one
 import Theorems.hex_df.hex_e9.Thm_Leopoldt_leopoldtConjecture_iff_exists_continuous_injection

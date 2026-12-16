@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_21.Thm_GlobalTheory_Mem_Col2_AdT_LevQ_princ_in_chart_gen
 -- name    : GlobalTheory.Mem.Col2.AdT.LevQ.princ_in_chart_gen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T05:49:02.028314+00:00
 -- url     : https://prove2.me/theorems/0f21ac06-3859-5652-9f4e-4b83f998c8d2

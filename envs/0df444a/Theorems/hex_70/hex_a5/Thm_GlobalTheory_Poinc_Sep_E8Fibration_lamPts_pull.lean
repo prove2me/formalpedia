@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_a5.Thm_GlobalTheory_Poinc_Sep_E8Fibration_lamPts_pull
 -- name    : GlobalTheory.Poinc.Sep.E8Fibration.lamPts_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:02:07.488019+00:00
 -- url     : https://prove2.me/theorems/70a53134-a23e-5cf8-b277-9edb0f07ae21

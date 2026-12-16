@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_b3.Thm_Formalism_MainNotions_G_CmpJ_PInvLe_spanRat_holds
 -- name    : Formalism.MainNotions.G.CmpJ.PInvLe.spanRat_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T08:50:19.887159+00:00
 -- url     : https://prove2.me/theorems/75b3adc5-129d-58e8-81d6-fdadbe571792

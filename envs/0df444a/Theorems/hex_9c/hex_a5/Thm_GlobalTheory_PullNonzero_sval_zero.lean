@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_a5.Thm_GlobalTheory_PullNonzero_sval_zero
 -- name    : GlobalTheory.PullNonzero.sval_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:30:17.286435+00:00
 -- url     : https://prove2.me/theorems/9ca5576b-71e4-5d98-91af-68431b382982

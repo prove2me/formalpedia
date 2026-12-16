@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_50.Thm_GlobalTheory_RealZetaTw_realZetaTw
 -- name    : GlobalTheory.RealZetaTw.realZetaTw
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T16:18:56.330019+00:00
 -- url     : https://prove2.me/theorems/f65032c5-b2d4-5762-991e-d3c60638458d

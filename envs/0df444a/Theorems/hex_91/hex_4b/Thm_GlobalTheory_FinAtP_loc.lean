@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_4b.Thm_GlobalTheory_FinAtP_loc
 -- name    : GlobalTheory.FinAtP.loc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T08:41:47.787261+00:00
 -- url     : https://prove2.me/theorems/914b18af-b770-55f8-822a-b9d619ddc141

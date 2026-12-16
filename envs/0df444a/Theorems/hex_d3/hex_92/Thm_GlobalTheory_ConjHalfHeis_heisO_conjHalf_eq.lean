@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_92.Thm_GlobalTheory_ConjHalfHeis_heisO_conjHalf_eq
 -- name    : GlobalTheory.ConjHalfHeis.heisO_conjHalf_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-11T06:20:53.803021+00:00
 -- url     : https://prove2.me/theorems/d3920d52-8436-5c2c-bd42-b76462722667

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_f7.Thm_GlobalTheory_QVec_puts
 -- name    : GlobalTheory.QVec.puts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T05:12:58.418045+00:00
 -- url     : https://prove2.me/theorems/86f7ce20-e4a3-5bfa-a362-e4ab96588511

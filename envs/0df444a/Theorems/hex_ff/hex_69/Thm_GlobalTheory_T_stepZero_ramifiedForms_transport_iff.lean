@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_69.Thm_GlobalTheory_T_stepZero_ramifiedForms_transport_iff
 -- name    : GlobalTheory.T.stepZero_ramifiedForms_transport_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T11:14:24.60071+00:00
 -- url     : https://prove2.me/theorems/ff695633-f771-580d-b2fd-092a3081c636

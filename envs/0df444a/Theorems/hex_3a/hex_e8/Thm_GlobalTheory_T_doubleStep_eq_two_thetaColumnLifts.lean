@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_e8.Thm_GlobalTheory_T_doubleStep_eq_two_thetaColumnLifts
 -- name    : GlobalTheory.T.doubleStep_eq_two_thetaColumnLifts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T10:50:57.136119+00:00
 -- url     : https://prove2.me/theorems/3ae87ca1-f366-5426-818c-61410483810e

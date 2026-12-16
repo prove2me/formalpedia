@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_ea.Thm_GlobalTheory_OrthOff_orthOff
 -- name    : GlobalTheory.OrthOff.orthOff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T09:36:35.766186+00:00
 -- url     : https://prove2.me/theorems/80ea6169-4124-5104-84f9-0d1fe2f84b7c

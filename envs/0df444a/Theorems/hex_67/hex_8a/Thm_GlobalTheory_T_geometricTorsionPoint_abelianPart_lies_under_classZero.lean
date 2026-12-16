@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_8a.Thm_GlobalTheory_T_geometricTorsionPoint_abelianPart_lies_under_classZero
 -- name    : GlobalTheory.T.geometricTorsionPoint_abelianPart_lies_under_classZero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:24:13.673766+00:00
 -- url     : https://prove2.me/theorems/678a5793-7c2d-5169-8755-ac27a88e1e73

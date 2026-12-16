@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_9d.Thm_GlobalTheory_Mum_ClosureDescent_exists_uniTrait
 -- name    : GlobalTheory.Mum.ClosureDescent.exists_uniTrait
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:25:14.305523+00:00
 -- url     : https://prove2.me/theorems/a19d560f-5ee3-572b-a90b-9a64621e6316

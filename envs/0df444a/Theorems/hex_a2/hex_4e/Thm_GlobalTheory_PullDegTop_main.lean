@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_4e.Thm_GlobalTheory_PullDegTop_main
 -- name    : GlobalTheory.PullDegTop.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T09:46:43.579655+00:00
 -- url     : https://prove2.me/theorems/a24e0d3a-578f-59f0-aa27-24a99b54d71e

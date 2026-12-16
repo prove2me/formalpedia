@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_8d.Thm_GlobalTheory_Mum_TensAct_rel_pow
 -- name    : GlobalTheory.Mum.TensAct.rel_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:28:01.329964+00:00
 -- url     : https://prove2.me/theorems/7f8d7194-4a5d-5e7b-b401-fe494b63f77b

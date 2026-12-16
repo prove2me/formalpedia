@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_3a.Thm_GlobalTheory_QTw_QExt_m_inv_toReal_eq_relIndex
 -- name    : GlobalTheory.QTw.QExt.m_inv_toReal_eq_relIndex
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:39:30.558425+00:00
 -- url     : https://prove2.me/theorems/933a8ade-c0d3-5104-b931-b0371b172c2c

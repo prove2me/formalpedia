@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_69.Thm_GlobalTheory_PolFan_ConsMult_relIndex_cons_smul
 -- name    : GlobalTheory.PolFan.ConsMult.relIndex_cons_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:07:03.416691+00:00
 -- url     : https://prove2.me/theorems/8b69a43b-0662-59d3-8deb-426466fe31a6

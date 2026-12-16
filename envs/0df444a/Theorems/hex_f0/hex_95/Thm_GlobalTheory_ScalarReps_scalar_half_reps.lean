@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_95.Thm_GlobalTheory_ScalarReps_scalar_half_reps
 -- name    : GlobalTheory.ScalarReps.scalar_half_reps
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T10:15:36.532167+00:00
 -- url     : https://prove2.me/theorems/f0952082-d142-5743-8907-0697021293c0

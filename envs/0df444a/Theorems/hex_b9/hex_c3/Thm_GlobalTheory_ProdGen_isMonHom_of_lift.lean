@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_c3.Thm_GlobalTheory_ProdGen_isMonHom_of_lift
 -- name    : GlobalTheory.ProdGen.isMonHom_of_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:25:15.017557+00:00
 -- url     : https://prove2.me/theorems/b9c37d26-807e-5f1e-92a7-4f6fb904de6e

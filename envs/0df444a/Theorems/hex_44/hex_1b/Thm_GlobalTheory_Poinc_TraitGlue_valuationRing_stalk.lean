@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_1b.Thm_GlobalTheory_Poinc_TraitGlue_valuationRing_stalk
 -- name    : GlobalTheory.Poinc.TraitGlue.valuationRing_stalk
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:35:56.715292+00:00
 -- url     : https://prove2.me/theorems/441b3ea8-1fb0-5d84-8067-4271a89a66e4

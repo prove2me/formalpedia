@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_0e.Thm_GlobalTheory_RSPole_EulerPole_schurDir_ne_top
 -- name    : GlobalTheory.RSPole.EulerPole.schurDir_ne_top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T03:14:51.598122+00:00
 -- url     : https://prove2.me/theorems/950ea337-b10c-52ea-86fc-e833d2fcfcb8

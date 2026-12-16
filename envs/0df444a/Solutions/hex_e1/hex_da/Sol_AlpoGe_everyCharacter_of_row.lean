@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for AlpoGe.everyCharacter_of_row
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @GeorgeCoote
 -- created : 2026-11-21T21:06:05.204912+00:00
 -- url     : https://prove2.me/submissions/31d41a03-d384-4ca7-bbd8-2108a815c853
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Theorems.hex_fe.hex_d9.Thm_AlpoGe_primitive_nonvanishing_below_record_of_row
 import Theorems.hex_3a.hex_8f.Thm_TowardsGRH_LW56e2_b83dbbd_dirichlet_zero_free_bound

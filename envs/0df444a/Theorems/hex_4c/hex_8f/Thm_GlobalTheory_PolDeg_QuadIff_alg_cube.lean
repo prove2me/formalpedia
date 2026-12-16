@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_8f.Thm_GlobalTheory_PolDeg_QuadIff_alg_cube
 -- name    : GlobalTheory.PolDeg.QuadIff.alg_cube
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:06:26.195396+00:00
 -- url     : https://prove2.me/theorems/4c8f8c58-bf14-577a-8c13-45e5b9d949b1

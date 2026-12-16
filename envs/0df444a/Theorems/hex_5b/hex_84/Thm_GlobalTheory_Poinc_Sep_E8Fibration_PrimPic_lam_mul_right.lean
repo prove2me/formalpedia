@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_84.Thm_GlobalTheory_Poinc_Sep_E8Fibration_PrimPic_lam_mul_right
 -- name    : GlobalTheory.Poinc.Sep.E8Fibration.PrimPic.lam_mul_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:05:07.410322+00:00
 -- url     : https://prove2.me/theorems/5b8456a0-c870-5388-88c9-58f165fe2400

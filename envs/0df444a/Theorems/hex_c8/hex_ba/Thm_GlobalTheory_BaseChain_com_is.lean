@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_ba.Thm_GlobalTheory_BaseChain_com_is
 -- name    : GlobalTheory.BaseChain.com_is
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-11T05:12:44.877477+00:00
 -- url     : https://prove2.me/theorems/c8ba84ee-eabe-595c-955b-374827b0ac00

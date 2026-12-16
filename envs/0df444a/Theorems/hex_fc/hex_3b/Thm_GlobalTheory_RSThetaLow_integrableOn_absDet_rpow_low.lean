@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_3b.Thm_GlobalTheory_RSThetaLow_integrableOn_absDet_rpow_low
 -- name    : GlobalTheory.RSThetaLow.integrableOn_absDet_rpow_low
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T03:14:04.547527+00:00
 -- url     : https://prove2.me/theorems/fc3b61d6-1a5f-5dd0-9344-7aa67b1f54ef

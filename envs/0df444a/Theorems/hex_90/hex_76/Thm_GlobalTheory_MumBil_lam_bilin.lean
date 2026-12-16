@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_76.Thm_GlobalTheory_MumBil_lam_bilin
 -- name    : GlobalTheory.MumBil.lam_bilin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T08:28:01.833713+00:00
 -- url     : https://prove2.me/theorems/9076120b-2b65-5c03-a7c6-f60d74b6067b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_ea.Thm_GlobalTheory_ProdDatum_aux2
 -- name    : GlobalTheory.ProdDatum.aux2
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:25:49.872039+00:00
 -- url     : https://prove2.me/theorems/2fea88e0-dcff-55d2-83f3-8c93c7ba543a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_d7.Thm_GlobalTheory_PolFan_cellMult_pos
 -- name    : GlobalTheory.PolFan.cellMult_pos
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:15:15.524112+00:00
 -- url     : https://prove2.me/theorems/bfd7da9c-c28e-5113-bd71-455c7b38fa64

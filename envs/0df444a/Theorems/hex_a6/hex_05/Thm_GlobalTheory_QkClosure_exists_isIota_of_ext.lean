@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_05.Thm_GlobalTheory_QkClosure_exists_isIota_of_ext
 -- name    : GlobalTheory.QkClosure.exists_isIota_of_ext
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:40:26.806573+00:00
 -- url     : https://prove2.me/theorems/a605e407-17f9-5d12-946f-3a0667032b5e

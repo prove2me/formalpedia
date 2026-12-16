@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_a3.Thm_GlobalTheory_RSLocalPart_levelAt_subset
 -- name    : GlobalTheory.RSLocalPart.levelAt_subset
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:38:28.744686+00:00
 -- url     : https://prove2.me/theorems/dca37f31-fd89-5d26-827f-3b68c5dd2294

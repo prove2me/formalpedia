@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_e0.Thm_GlobalTheory_PsiCompare_prod_famB_wtTwo
 -- name    : GlobalTheory.PsiCompare.prod_famB_wtTwo
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:24:11.537969+00:00
 -- url     : https://prove2.me/theorems/2ce026e3-b54d-5b64-aac9-78b87cba9bdd

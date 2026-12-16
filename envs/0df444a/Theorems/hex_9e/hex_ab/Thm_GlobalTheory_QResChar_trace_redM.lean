@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_ab.Thm_GlobalTheory_QResChar_trace_redM
 -- name    : GlobalTheory.QResChar.trace_redM
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:38:45.019741+00:00
 -- url     : https://prove2.me/theorems/9eab463d-c5a1-5335-9b03-8b90d3aae164

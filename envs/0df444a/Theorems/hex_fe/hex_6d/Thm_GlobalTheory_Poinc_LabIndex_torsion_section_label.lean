@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_6d.Thm_GlobalTheory_Poinc_LabIndex_torsion_section_label
 -- name    : GlobalTheory.Poinc.LabIndex.torsion_section_label
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:24:29.132603+00:00
 -- url     : https://prove2.me/theorems/fe6d4dd7-653b-5507-9a77-5e5e763dacf0

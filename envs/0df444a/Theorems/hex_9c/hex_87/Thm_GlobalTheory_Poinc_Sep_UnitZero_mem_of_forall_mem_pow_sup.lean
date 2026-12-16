@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_87.Thm_GlobalTheory_Poinc_Sep_UnitZero_mem_of_forall_mem_pow_sup
 -- name    : GlobalTheory.Poinc.Sep.UnitZero.mem_of_forall_mem_pow_sup
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:25:27.484024+00:00
 -- url     : https://prove2.me/theorems/9c872bea-8182-5f4a-8e06-7caa4cb0f186

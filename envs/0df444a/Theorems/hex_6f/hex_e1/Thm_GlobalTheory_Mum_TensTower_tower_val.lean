@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_e1.Thm_GlobalTheory_Mum_TensTower_tower_val
 -- name    : GlobalTheory.Mum.TensTower.tower_val
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:42:33.590976+00:00
 -- url     : https://prove2.me/theorems/6fe1242e-4d0d-506a-bde4-91c7da814ee3

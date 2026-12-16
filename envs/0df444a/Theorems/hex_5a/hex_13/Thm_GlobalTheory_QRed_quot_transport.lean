@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_13.Thm_GlobalTheory_QRed_quot_transport
 -- name    : GlobalTheory.QRed.quot_transport
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:40:22.903426+00:00
 -- url     : https://prove2.me/theorems/5a13b9f9-31d2-538c-bc16-84a76c069489

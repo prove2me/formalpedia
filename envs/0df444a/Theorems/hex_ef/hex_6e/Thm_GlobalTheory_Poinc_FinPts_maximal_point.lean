@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_6e.Thm_GlobalTheory_Poinc_FinPts_maximal_point
 -- name    : GlobalTheory.Poinc.FinPts.maximal_point
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-14T06:06:23.152158+00:00
 -- url     : https://prove2.me/theorems/ef6ea288-efaa-5e9b-8db2-d081abdfca1c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_c4.Thm_GlobalTheory_Poinc_Sep_BaseTerms_tower_frames
 -- name    : GlobalTheory.Poinc.Sep.BaseTerms.tower_frames
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T09:56:52.619917+00:00
 -- url     : https://prove2.me/theorems/6fc46b04-58a3-52af-a72e-8506aef41c17

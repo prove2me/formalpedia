@@ -39358,7 +39358,7 @@
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp02_k3384", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp03_k0109", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp02_k3261", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "Antihydra.tail_dyadic_avoidance_after_2996805", "child": "AntihydraTwoOrder", "via": ["statement"]}
+{"parent": "Antihydra.tail_dyadic_avoidance_after_2996805", "child": "AntihydraTwoOrder", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.RayEv.smooth_gtCoord_q", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_SmoothRayQuotient", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.RayEv.smooth_gtCoord_q", "child": "Development_AbelianVarietyTheory_Proofs_ThetaShiftProofs_ThickenedPointToTorusExtensionGenerator", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.RayEv.smooth_gtCoord_q", "child": "Development_AbelianVarietyTheory_Proofs_JetHarmonics_CharBundlePrimitive", "via": ["solution", "statement"]}
@@ -69815,10 +69815,10 @@
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_KodairaSpencerMatrixExistsStatement", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_P22", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_KodairaSpencerMatrixExistsStatement", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_KodairaSpencerMatrixExists", "via": ["statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp03_k2705", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.T.local_matching_exists", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_SiegelWeilAnisotropicHermitian", "via": ["statement"]}
-{"parent": "GlobalTheory.T.local_matching_exists", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_CTSmallCone", "via": ["statement"]}
-{"parent": "GlobalTheory.T.local_matching_exists", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_LocalMatchingExists", "via": ["statement"]}
-{"parent": "GlobalTheory.T.local_matching_exists", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_LocalMatchingExistsStatement", "via": ["statement"]}
+{"parent": "GlobalTheory.T.local_matching_exists", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_SiegelWeilAnisotropicHermitian", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.local_matching_exists", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_CTSmallCone", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.local_matching_exists", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_LocalMatchingExists", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.local_matching_exists", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_LocalMatchingExistsStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.DualCon.abelianScheme_locally_relDim", "child": "P2M_UpperTheory_Reformulated_B_Qk17_isPrecomplete_finite_module__f12f74bf6019", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.DualCon.abelianScheme_locally_relDim", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_SameIdIff", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.DualCon.abelianScheme_locally_relDim", "child": "P2M_GlobalTheory_exists_baseChange_injective_of_dense__4624a04d1828", "via": ["solution", "statement"]}

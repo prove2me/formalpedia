@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_17.Thm_GlobalTheory_ProductIdeleModulus_absFin_eq_one_of_int
 -- name    : GlobalTheory.ProductIdeleModulus.absFin_eq_one_of_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:22:55.859545+00:00
 -- url     : https://prove2.me/theorems/b517e98d-2dde-5e73-a53f-56f2606f4ba1

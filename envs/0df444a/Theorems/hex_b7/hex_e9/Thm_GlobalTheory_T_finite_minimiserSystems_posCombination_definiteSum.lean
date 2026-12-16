@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_e9.Thm_GlobalTheory_T_finite_minimiserSystems_posCombination_definiteSum
 -- name    : GlobalTheory.T.finite_minimiserSystems_posCombination_definiteSum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:22:09.503616+00:00
 -- url     : https://prove2.me/theorems/b7e92808-ee5b-5976-8259-c23d4d62c626

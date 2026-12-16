@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_ad.Thm_GlobalTheory_LocTypeStep_isLevi_mul
 -- name    : GlobalTheory.LocTypeStep.isLevi_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:44:46.122711+00:00
 -- url     : https://prove2.me/theorems/ccad6acb-b850-55bb-a295-c5ec0b7a4da9

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_d1.Thm_GlobalTheory_Poinc_LabIndex_spMap_generic
 -- name    : GlobalTheory.Poinc.LabIndex.spMap_generic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T09:57:17.276713+00:00
 -- url     : https://prove2.me/theorems/91d1dca0-d85c-5146-beb6-80c1bec6ef25

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_67.Thm_GlobalTheory_PolFan_starDepth_zeroFun
 -- name    : GlobalTheory.PolFan.starDepth_zeroFun
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:18:23.823612+00:00
 -- url     : https://prove2.me/theorems/8b67690e-6a0d-5cd1-bf97-5c026134c0ca

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_9a.Thm_GlobalTheory_RSnm_single_vecMul_eq
 -- name    : GlobalTheory.RSnm.single_vecMul_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:42:19.191484+00:00
 -- url     : https://prove2.me/theorems/489a2fef-47d7-5548-b5f4-6c0dfa218d39

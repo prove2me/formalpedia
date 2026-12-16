@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_06.Thm_GlobalTheory_Poinc_Sep_PowModel_prod_pullback
 -- name    : GlobalTheory.Poinc.Sep.PowModel.prod_pullback
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:06:33.65943+00:00
 -- url     : https://prove2.me/theorems/9a065200-3899-55a9-ab04-197e9a1c38dc

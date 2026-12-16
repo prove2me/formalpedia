@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_d8.Thm_GlobalTheory_AdelicSim_bilinear_ext_adelic_inclusion
 -- name    : GlobalTheory.AdelicSim.bilinear_ext_adelic_inclusion
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T09:17:04.21997+00:00
 -- url     : https://prove2.me/theorems/60d8c73b-a4f4-5faf-a3bc-ff6f7e62e900

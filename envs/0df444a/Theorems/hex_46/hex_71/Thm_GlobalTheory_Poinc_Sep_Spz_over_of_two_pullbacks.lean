@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_71.Thm_GlobalTheory_Poinc_Sep_Spz_over_of_two_pullbacks
 -- name    : GlobalTheory.Poinc.Sep.Spz.over_of_two_pullbacks
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:03:49.021555+00:00
 -- url     : https://prove2.me/theorems/4671fd89-1131-54d9-8fb2-5fd1ca42626a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_91.Thm_GlobalTheory_RSLocalPart_exists_decomp
 -- name    : GlobalTheory.RSLocalPart.exists_decomp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T03:14:55.564572+00:00
 -- url     : https://prove2.me/theorems/e7918b26-13b8-58e4-8f73-95e9f1e0884b

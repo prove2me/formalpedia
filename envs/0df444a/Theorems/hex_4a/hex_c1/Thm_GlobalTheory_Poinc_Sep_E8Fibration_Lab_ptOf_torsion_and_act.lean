@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_c1.Thm_GlobalTheory_Poinc_Sep_E8Fibration_Lab_ptOf_torsion_and_act
 -- name    : GlobalTheory.Poinc.Sep.E8Fibration.Lab.ptOf_torsion_and_act
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:03:49.820381+00:00
 -- url     : https://prove2.me/theorems/4ac13086-11c1-5abe-80db-4cd99bac758e

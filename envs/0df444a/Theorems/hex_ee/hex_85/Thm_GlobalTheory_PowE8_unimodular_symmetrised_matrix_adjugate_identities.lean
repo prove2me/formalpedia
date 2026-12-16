@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_85.Thm_GlobalTheory_PowE8_unimodular_symmetrised_matrix_adjugate_identities
 -- name    : GlobalTheory.PowE8.unimodular_symmetrised_matrix_adjugate_identities
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:21:20.524817+00:00
 -- url     : https://prove2.me/theorems/ee854ad1-6e35-5d6a-ab98-d366355e094a

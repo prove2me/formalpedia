@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_df.Thm_GlobalTheory_QTw_RescTest_comb_lc
 -- name    : GlobalTheory.QTw.RescTest.comb_lc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:37:44.74861+00:00
 -- url     : https://prove2.me/theorems/35dfd97a-afe4-54d4-8bd9-9e61a5e113e7

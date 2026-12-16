@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_37.Thm_GlobalTheory_QTw_Join_xi_eq_xiOff_mul
 -- name    : GlobalTheory.QTw.Join.xi_eq_xiOff_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:38:15.831487+00:00
 -- url     : https://prove2.me/theorems/df37db6f-1db5-538e-808f-8872d15b59ec

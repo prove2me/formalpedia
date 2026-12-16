@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_f1.Thm_GlobalTheory_PDForm_PullTwo_exists_deRhamCochainCorrespondence_degree_one
 -- name    : GlobalTheory.PDForm.PullTwo.exists_deRhamCochainCorrespondence_degree_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T09:32:05.570478+00:00
 -- url     : https://prove2.me/theorems/34f12311-79d9-5866-80f2-5ade0949e004

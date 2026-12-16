@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_2d.Thm_GlobalTheory_PolFan_Mark_evalZ_eq_sum_of_toReal_eq_addcone
 -- name    : GlobalTheory.PolFan.Mark.evalZ_eq_sum_of_toReal_eq_addcone
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:08:13.60061+00:00
 -- url     : https://prove2.me/theorems/d82dfc67-deb7-5e38-b5fc-3cf1828c713f

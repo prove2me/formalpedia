@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_75.Thm_GlobalTheory_Poinc_OrbTrace_exists_classes
 -- name    : GlobalTheory.Poinc.OrbTrace.exists_classes
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T09:45:09.161353+00:00
 -- url     : https://prove2.me/theorems/36751584-cd51-5e0f-a062-d4f1aab6199e

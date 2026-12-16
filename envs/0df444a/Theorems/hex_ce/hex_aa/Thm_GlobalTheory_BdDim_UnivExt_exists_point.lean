@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_aa.Thm_GlobalTheory_BdDim_UnivExt_exists_point
 -- name    : GlobalTheory.BdDim.UnivExt.exists_point
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T09:30:02.25637+00:00
 -- url     : https://prove2.me/theorems/ceaaec3f-3a1e-5bd5-8243-0a58fadbb2df

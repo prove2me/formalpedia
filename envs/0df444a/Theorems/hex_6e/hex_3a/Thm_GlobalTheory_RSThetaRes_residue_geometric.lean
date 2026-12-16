@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_3a.Thm_GlobalTheory_RSThetaRes_residue_geometric
 -- name    : GlobalTheory.RSThetaRes.residue_geometric
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:45:10.615294+00:00
 -- url     : https://prove2.me/theorems/6e3ac983-9b8d-5828-8ec6-b1161ffbc07c

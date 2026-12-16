@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_ef.Thm_GlobalTheory_Poinc_Sep_E8Fibration_PairVal_weilIs_of_form_eq
 -- name    : GlobalTheory.Poinc.Sep.E8Fibration.PairVal.weilIs_of_form_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:04:44.431342+00:00
 -- url     : https://prove2.me/theorems/a8efe8e3-6fa7-541a-a270-5cfcdd74f927

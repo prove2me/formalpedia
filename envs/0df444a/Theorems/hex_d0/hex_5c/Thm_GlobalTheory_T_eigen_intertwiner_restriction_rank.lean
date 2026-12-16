@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_5c.Thm_GlobalTheory_T_eigen_intertwiner_restriction_rank
 -- name    : GlobalTheory.T.eigen_intertwiner_restriction_rank
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T21:16:01.359633+00:00
 -- url     : https://prove2.me/theorems/d05c284c-2340-5f94-9645-6facd1b8d7f1

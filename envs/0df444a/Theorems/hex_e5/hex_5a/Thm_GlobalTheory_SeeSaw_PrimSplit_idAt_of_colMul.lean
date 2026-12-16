@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_5a.Thm_GlobalTheory_SeeSaw_PrimSplit_idAt_of_colMul
 -- name    : GlobalTheory.SeeSaw.PrimSplit.idAt_of_colMul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T12:30:27.851072+00:00
 -- url     : https://prove2.me/theorems/e55a701f-039f-5310-95f0-95f20bb1588a

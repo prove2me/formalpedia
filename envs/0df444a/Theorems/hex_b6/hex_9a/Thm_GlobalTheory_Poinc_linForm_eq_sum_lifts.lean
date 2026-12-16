@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_9a.Thm_GlobalTheory_Poinc_linForm_eq_sum_lifts
 -- name    : GlobalTheory.Poinc.linForm_eq_sum_lifts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:04:53.015151+00:00
 -- url     : https://prove2.me/theorems/b69a76aa-f9c6-5b93-88eb-5aca9fadc3de

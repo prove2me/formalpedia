@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_3f.Thm_GlobalTheory_PullDegTop_exists_comp
 -- name    : GlobalTheory.PullDegTop.exists_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:27:25.557704+00:00
 -- url     : https://prove2.me/theorems/b63fcf99-0586-5514-9dea-869040d4782f

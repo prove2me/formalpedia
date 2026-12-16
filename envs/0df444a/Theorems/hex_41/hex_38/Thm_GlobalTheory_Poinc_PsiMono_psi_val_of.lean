@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_38.Thm_GlobalTheory_Poinc_PsiMono_psi_val_of
 -- name    : GlobalTheory.Poinc.PsiMono.psi_val_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T09:56:08.637776+00:00
 -- url     : https://prove2.me/theorems/41385d04-fe2d-5f59-9fc4-7debb11fbeee

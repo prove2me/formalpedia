@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_07.Thm_GlobalTheory_Unf_Contr_contrLaw
 -- name    : GlobalTheory.Unf.Contr.contrLaw
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T09:43:16.022938+00:00
 -- url     : https://prove2.me/theorems/28075d31-d15f-5c39-8e16-41cfd0913c0d

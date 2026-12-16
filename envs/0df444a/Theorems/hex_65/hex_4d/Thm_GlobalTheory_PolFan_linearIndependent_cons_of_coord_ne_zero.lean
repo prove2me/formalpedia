@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_4d.Thm_GlobalTheory_PolFan_linearIndependent_cons_of_coord_ne_zero
 -- name    : GlobalTheory.PolFan.linearIndependent_cons_of_coord_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:14:10.197614+00:00
 -- url     : https://prove2.me/theorems/654d4316-c6e5-53d3-b81e-6939ad727c6d

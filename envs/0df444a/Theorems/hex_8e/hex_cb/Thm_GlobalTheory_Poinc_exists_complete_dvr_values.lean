@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_cb.Thm_GlobalTheory_Poinc_exists_complete_dvr_values
 -- name    : GlobalTheory.Poinc.exists_complete_dvr_values
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:03:17.200456+00:00
 -- url     : https://prove2.me/theorems/8ecb10d0-4465-5dd3-b03d-5a061e20f29f

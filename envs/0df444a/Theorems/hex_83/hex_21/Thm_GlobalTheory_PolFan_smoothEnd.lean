@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_21.Thm_GlobalTheory_PolFan_smoothEnd
 -- name    : GlobalTheory.PolFan.smoothEnd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T09:56:33.349638+00:00
 -- url     : https://prove2.me/theorems/8321bd9f-cd0a-5744-b047-7ece8e424170

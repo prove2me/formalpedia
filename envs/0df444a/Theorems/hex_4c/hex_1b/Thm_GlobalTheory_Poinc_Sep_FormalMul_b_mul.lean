@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_1b.Thm_GlobalTheory_Poinc_Sep_FormalMul_b_mul
 -- name    : GlobalTheory.Poinc.Sep.FormalMul.b_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:06:20.002304+00:00
 -- url     : https://prove2.me/theorems/4c1b893f-fae6-5f82-8300-478eec8884fb

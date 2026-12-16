@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_ff.Thm_GlobalTheory_PeriodLattice_periods_unif
 -- name    : GlobalTheory.PeriodLattice.periods_unif
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T09:36:38.17613+00:00
 -- url     : https://prove2.me/theorems/e6ff71de-83b0-5eec-b414-a9c11fa25c99

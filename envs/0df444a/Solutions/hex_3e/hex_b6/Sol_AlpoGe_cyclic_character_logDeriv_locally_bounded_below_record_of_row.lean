@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for AlpoGe.cyclic_character_logDeriv_locally_bounded_below_record_of_row
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @RSoulat
 -- created : 2026-11-22T18:18:52.464947+00:00
 -- url     : https://prove2.me/submissions/ec3fed44-ec86-4fa3-af42-39ffc91ec007
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Definitions.hex_78.hex_7c.Def_AlpoGeB008
 import Mathlib.Analysis.Meromorphic.NormalForm

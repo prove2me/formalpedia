@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_88.Thm_GlobalTheory_Poinc_Sep_Model_isMonomialTau_of_tauIn
 -- name    : GlobalTheory.Poinc.Sep.Model.isMonomialTau_of_tauIn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:25:28.056426+00:00
 -- url     : https://prove2.me/theorems/8988b202-9df7-5e08-b20c-de091480d023

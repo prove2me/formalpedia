@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_d7.Thm_GlobalTheory_PolFan_genRank_le_of_inRCone_cell
 -- name    : GlobalTheory.PolFan.genRank_le_of_inRCone_cell
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:15:44.685928+00:00
 -- url     : https://prove2.me/theorems/16d74cea-26d9-5320-88bf-8de226ea2321

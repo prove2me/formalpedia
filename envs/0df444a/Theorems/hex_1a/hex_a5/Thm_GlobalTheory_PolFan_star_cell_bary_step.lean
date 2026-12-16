@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_a5.Thm_GlobalTheory_PolFan_star_cell_bary_step
 -- name    : GlobalTheory.PolFan.star_cell_bary_step
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:15:31.468482+00:00
 -- url     : https://prove2.me/theorems/1aa5f6a7-49e6-5c95-8149-a2b9aa525742

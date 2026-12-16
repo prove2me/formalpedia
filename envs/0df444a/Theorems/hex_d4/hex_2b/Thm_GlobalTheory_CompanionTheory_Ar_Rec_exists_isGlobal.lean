@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_2b.Thm_GlobalTheory_CompanionTheory_Ar_Rec_exists_isGlobal
 -- name    : GlobalTheory.CompanionTheory.Ar.Rec.exists_isGlobal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T18:11:45.577423+00:00
 -- url     : https://prove2.me/theorems/d42b896b-630e-5a0b-8bbf-77f0e3efcc86

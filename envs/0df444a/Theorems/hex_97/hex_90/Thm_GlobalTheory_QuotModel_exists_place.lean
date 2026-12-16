@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_90.Thm_GlobalTheory_QuotModel_exists_place
 -- name    : GlobalTheory.QuotModel.exists_place
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:37:55.654489+00:00
 -- url     : https://prove2.me/theorems/9790aabb-b874-56e8-929e-035594d7151b

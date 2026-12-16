@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_00.Thm_GlobalTheory_PrincipalDescent_algebraMap_dvd_of_mem_map_span
 -- name    : GlobalTheory.PrincipalDescent.algebraMap_dvd_of_mem_map_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:36:46.283884+00:00
 -- url     : https://prove2.me/theorems/6800e88f-ecea-5db7-bbfe-ec87f1bcb8c3

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_ba.Thm_GlobalTheory_Poinc_Sep_UnitZero_pow_mem_of_radical
 -- name    : GlobalTheory.Poinc.Sep.UnitZero.pow_mem_of_radical
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:31:34.154965+00:00
 -- url     : https://prove2.me/theorems/2fba108a-4c0f-5d0e-a7c4-a7b2bd2d6864

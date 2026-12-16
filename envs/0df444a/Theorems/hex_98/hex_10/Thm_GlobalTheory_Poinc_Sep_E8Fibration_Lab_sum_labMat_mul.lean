@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_10.Thm_GlobalTheory_Poinc_Sep_E8Fibration_Lab_sum_labMat_mul
 -- name    : GlobalTheory.Poinc.Sep.E8Fibration.Lab.sum_labMat_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:23:29.420913+00:00
 -- url     : https://prove2.me/theorems/98105689-3b21-54df-9766-22a96b935699

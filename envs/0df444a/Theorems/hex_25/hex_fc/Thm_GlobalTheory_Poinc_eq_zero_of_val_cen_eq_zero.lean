@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_fc.Thm_GlobalTheory_Poinc_eq_zero_of_val_cen_eq_zero
 -- name    : GlobalTheory.Poinc.eq_zero_of_val_cen_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T17:54:25.688701+00:00
 -- url     : https://prove2.me/theorems/25fcc8c5-9ba8-5935-8dae-11aea8824951

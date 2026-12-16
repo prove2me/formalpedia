@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_b9.Thm_GlobalTheory_T_model_affine_point_eq_of_inverse_mem_iff
 -- name    : GlobalTheory.T.model_affine_point_eq_of_inverse_mem_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T05:19:22.759557+00:00
 -- url     : https://prove2.me/theorems/dcb96756-34ff-5fca-b842-a68803ab6d83

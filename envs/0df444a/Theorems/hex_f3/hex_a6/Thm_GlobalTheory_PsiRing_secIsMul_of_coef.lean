@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_a6.Thm_GlobalTheory_PsiRing_secIsMul_of_coef
 -- name    : GlobalTheory.PsiRing.secIsMul_of_coef
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:26:01.168075+00:00
 -- url     : https://prove2.me/theorems/f3a674fb-ef28-5bf1-adcd-ec64794331c5

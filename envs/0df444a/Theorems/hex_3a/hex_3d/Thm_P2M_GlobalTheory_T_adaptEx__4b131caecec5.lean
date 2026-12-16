@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_3d.Thm_P2M_GlobalTheory_T_adaptEx__4b131caecec5
 -- name    : P2M_GlobalTheory_T_adaptEx__4b131caecec5
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T17:27:56.099038+00:00
 -- url     : https://prove2.me/theorems/3a3dbdd6-18ca-5634-9005-16fe39696f17

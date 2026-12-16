@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_0b.Thm_GlobalTheory_PolFan_exists_linForm_cut_face_of_face
 -- name    : GlobalTheory.PolFan.exists_linForm_cut_face_of_face
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:08:39.294431+00:00
 -- url     : https://prove2.me/theorems/3b0b16cd-3bc8-524a-8199-7fd1227b9f3d

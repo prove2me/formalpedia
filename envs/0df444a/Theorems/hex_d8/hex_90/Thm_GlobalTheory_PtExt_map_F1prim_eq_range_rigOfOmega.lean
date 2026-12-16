@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_90.Thm_GlobalTheory_PtExt_map_F1prim_eq_range_rigOfOmega
 -- name    : GlobalTheory.PtExt.map_F1prim_eq_range_rigOfOmega
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:31:14.775669+00:00
 -- url     : https://prove2.me/theorems/d8900b3a-b094-54b4-a3e6-b8bf28db9728

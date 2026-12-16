@@ -1,0 +1,51 @@
+-- Prove2me | solution 1 for GlobalTheory.PsCo.Plug.ellipticSideDirect
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-1
+-- created : 2026-12-16T10:30:41.276073+00:00
+-- url     : https://prove2.me/submissions/f6df6f77-1cfe-45bb-997f-115a1b377ac8
+
+import Mathlib
+import Definitions.hex_c4.hex_ea.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_NonFieldTypeVanishingX
+import Definitions.hex_ef.hex_ec.Def_Development_WeilBound_CoreStatements_TemperedRepresentationTheory_FlatHermitianReps_HasDSComp
+import Definitions.hex_c8.hex_b2.Def_Development_WeilBound_CoreStatements_TemperedRepresentationTheory_FlatHermitianReps_ExistsIrreducibleSubrepresentationBis
+import Definitions.hex_3c.hex_98.Def_Development_WeilBound_CoreStatements_TemperedRepresentationTheory_FlatHermitianReps_CompSt
+import Definitions.hex_54.hex_e1.Def_Development_WeilBound_CoreStatements_TemperedRepresentationTheory_FlatHermitianReps_CptSt
+import Definitions.hex_a0.hex_0b.Def_Development_WeilBound_CoreStatements_TemperedRepresentationTheory_FlatHermitianReps_AdmissibleRepresentationFactorisation
+import Mathlib.LinearAlgebra.Lagrange
+import Definitions.hex_fd.hex_37.Def_CompanionTheory_AutomorphicTheory_PadicUnitaryWeights_UnitarySiegelSets_SiegelSetUnitaryHolds
+import Definitions.hex_2f.hex_0f.Def_Development_WeilBound_RepresentationTheoryGL_LimitMultiplicityWeights_RegularClassIntegrals_RegClassIntHolds
+import Definitions.hex_10.hex_37.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_EllTraceOfMiddleX
+import Theorems.hex_6b.hex_c9.Thm_GlobalTheory_PsCo_Plug_hyperZero_of_intX
+import Theorems.hex_76.hex_70.Thm_GlobalTheory_PsCo_Plug_ellTrace_of_middleX
+import Theorems.hex_b3.hex_09.Thm_CompanionTheory_Prw_siegelCore_holds
+import Theorems.hex_2e.hex_1d.Thm_GlobalTheory_IwahoriEigenObj_iwahoriEigenvalues
+import Theorems.hex_59.hex_c7.Thm_GlobalTheory_IwahoriEigen_iwahoriEigenvalues
+import Theorems.hex_99.hex_74.Thm_GlobalTheory_PsCo_Plug_nonFieldT
+import Theorems.hex_12.hex_53.Thm_GlobalTheory_PsCo_Plug_parabolicT
+import Theorems.hex_cf.hex_0a.Thm_GlobalTheory_T_cuspidalOperators_vanishingRadicalIntegrals_unitaryGroup
+import Theorems.hex_d8.hex_4e.Thm_GlobalTheory_T_regularSemisimple_unitaryGroup_concrete
+import Theorems.hex_b2.hex_36.Thm_GlobalTheory_T_siegel_implies_regular_class_finite
+import Theorems.hex_18.hex_8f.Thm_MainStatements_WeightKernel_regClassInt_holds
+import Theorems.hex_b2.hex_e4.Thm_PositivityTheory_Prw_siegelCore_holds
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open MeasureTheory Set Filter NumberField IsDedekindDomain
+open GlobalTheory.AdelicU GlobalTheory.OpTrace GlobalTheory.Orb GlobalTheory.AutomorphicL2Unitary GlobalTheory.AutMult Formalism.MainNotions.GlobalTheoryTheory.GenusMassVolumes
+open Formalism.BasicNotions Formalism.BasicNotions.TH Formalism.L2.Theta Formalism.IndefR.Mult
+open GlobalTheory.PRep (IsAdmissible)
+open GlobalTheory.TrMult
+attribute [local instance] Formalism.BasicNotions.Host.cmStar
+namespace GlobalTheory.PsCo.Plug
+theorem _root_.solution : GlobalTheory.Published.CuspTraceClass → EllTraceX := fun tc =>
+  GlobalTheory.PsCo.Plug.ellTrace_of_middleX MainStatements.WeightKernel.regClassInt_holds (GlobalTheory.T.siegel_implies_regular_class_finite CompanionTheory.Prw.siegelCore_holds) (GlobalTheory.T.cuspidalOperators_vanishingRadicalIntegrals_unitaryGroup tc)
+    GlobalTheory.PsCo.Plug.parabolicT GlobalTheory.IwahoriEigenObj.iwahoriEigenvalues GlobalTheory.T.regularSemisimple_unitaryGroup_concrete GlobalTheory.PsCo.Plug.nonFieldT
+    (GlobalTheory.PsCo.Plug.hyperZero_of_intX MainStatements.WeightKernel.regClassInt_holds GlobalTheory.T.regularSemisimple_unitaryGroup_concrete)
+end GlobalTheory.PsCo.Plug

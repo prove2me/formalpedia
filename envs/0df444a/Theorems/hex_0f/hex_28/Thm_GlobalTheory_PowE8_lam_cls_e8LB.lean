@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_28.Thm_GlobalTheory_PowE8_lam_cls_e8LB
 -- name    : GlobalTheory.PowE8.lam_cls_e8LB
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:16:37.563418+00:00
 -- url     : https://prove2.me/theorems/0f289729-00c2-56d4-9b3a-413254eaea59

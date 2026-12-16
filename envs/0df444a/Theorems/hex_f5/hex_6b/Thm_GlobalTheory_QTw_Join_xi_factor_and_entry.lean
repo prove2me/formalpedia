@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_6b.Thm_GlobalTheory_QTw_Join_xi_factor_and_entry
 -- name    : GlobalTheory.QTw.Join.xi_factor_and_entry
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:39:40.278816+00:00
 -- url     : https://prove2.me/theorems/f56b451d-2fd4-582d-84bc-3a0d1a3195ec

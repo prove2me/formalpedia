@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_fa.Thm_GlobalTheory_OpenPrinc_loc_lower
 -- name    : GlobalTheory.OpenPrinc.loc_lower
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T09:28:58.477749+00:00
 -- url     : https://prove2.me/theorems/01fa17c1-62b7-58ba-bd08-6a9f4ea72c42

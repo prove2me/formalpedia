@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_cb.Thm_GlobalTheory_Poinc_leadingTermLemmas_lin_sum
 -- name    : GlobalTheory.Poinc.leadingTermLemmas.lin_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:07:12.801784+00:00
 -- url     : https://prove2.me/theorems/62cb5ed1-47da-5dd9-a1e7-df071a7bc434

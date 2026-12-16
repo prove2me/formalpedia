@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_05.Thm_Formalism_MainNotions_G_ChF_exists_form_of_law
 -- name    : Formalism.MainNotions.G.ChF.exists_form_of_law
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T09:15:34.078485+00:00
 -- url     : https://prove2.me/theorems/a9051673-8128-58f0-98d3-6f036bed45d1

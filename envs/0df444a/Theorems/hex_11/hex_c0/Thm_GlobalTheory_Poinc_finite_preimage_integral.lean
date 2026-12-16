@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_c0.Thm_GlobalTheory_Poinc_finite_preimage_integral
 -- name    : GlobalTheory.Poinc.finite_preimage_integral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:00:51.602741+00:00
 -- url     : https://prove2.me/theorems/11c0032e-e2f8-5e2d-9103-16fcb12f6251

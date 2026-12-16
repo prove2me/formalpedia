@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_72.Thm_GlobalTheory_MumFam_gAdj_swap_comp
 -- name    : GlobalTheory.MumFam.gAdj_swap_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T08:55:15.917044+00:00
 -- url     : https://prove2.me/theorems/b1721c93-f3c8-57d6-8377-e3aa4155ad70

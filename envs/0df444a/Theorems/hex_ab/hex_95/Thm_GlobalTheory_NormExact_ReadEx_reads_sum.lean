@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_95.Thm_GlobalTheory_NormExact_ReadEx_reads_sum
 -- name    : GlobalTheory.NormExact.ReadEx.reads_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T05:12:27.528339+00:00
 -- url     : https://prove2.me/theorems/ab959c05-6d3f-5427-84c2-379ee2702d59

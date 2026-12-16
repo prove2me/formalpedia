@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_37.Thm_GlobalTheory_AdelicSim_congOne_of
 -- name    : GlobalTheory.AdelicSim.congOne_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T09:10:50.193413+00:00
 -- url     : https://prove2.me/theorems/1337a8e5-2b9e-553d-a75c-f2b676f89b59

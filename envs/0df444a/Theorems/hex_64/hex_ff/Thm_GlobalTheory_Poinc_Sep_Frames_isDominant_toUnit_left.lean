@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_ff.Thm_GlobalTheory_Poinc_Sep_Frames_isDominant_toUnit_left
 -- name    : GlobalTheory.Poinc.Sep.Frames.isDominant_toUnit_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:04:10.317172+00:00
 -- url     : https://prove2.me/theorems/64ff6913-9e97-575d-a7e5-cc515ebfa41a

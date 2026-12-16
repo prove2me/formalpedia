@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_65.Thm_GlobalTheory_ProdDatum_orth_of_idemSum
 -- name    : GlobalTheory.ProdDatum.orth_of_idemSum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:25:23.885637+00:00
 -- url     : https://prove2.me/theorems/8f65486a-eefe-50bf-b9df-5738588a017e

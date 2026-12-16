@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_8e.Thm_GlobalTheory_RSPole_EulerPole_locL_eq
 -- name    : GlobalTheory.RSPole.EulerPole.locL_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T03:14:28.183477+00:00
 -- url     : https://prove2.me/theorems/8f8e6f6c-a555-5f9e-8cdb-c3d67acd3b5b

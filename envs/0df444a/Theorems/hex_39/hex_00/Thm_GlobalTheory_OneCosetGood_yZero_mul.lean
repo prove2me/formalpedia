@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_00.Thm_GlobalTheory_OneCosetGood_yZero_mul
 -- name    : GlobalTheory.OneCosetGood.yZero_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T09:37:39.105208+00:00
 -- url     : https://prove2.me/theorems/390018d8-b5b5-53f4-85b2-38336ae52ae2

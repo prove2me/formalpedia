@@ -94279,21 +94279,21 @@
 {"parent": "UpperTheory.Gal.ClosedPhiFromClosedTrace.fixOf_holds", "child": "Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_ClosedPhiFunctoriality_FixOfHolds", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.CrisBaseChange.red_wn", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_WittComparisonReductionCompat", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.CrisBaseChange.red_wn", "child": "Development_WeilBound_CoreStatements_PadicHodgeComparison_EtaleCohomologyComparison_PerfectoidPullbacks_FrobeniusFactorisation_PullT", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.FlatLine.Spread.spreads", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_LevelMapsClosed", "via": ["statement"]}
-{"parent": "GlobalTheory.FlatLine.Spread.spreads", "child": "Development_AbelianVarietyTheory_Proofs_GenericRegularity_ExistsGlobalModelGoodLevelAllPrimes", "via": ["statement"]}
-{"parent": "GlobalTheory.FlatLine.Spread.spreads", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_AbelianSchemeLawsUnconditional", "via": ["statement"]}
-{"parent": "GlobalTheory.FlatLine.Spread.spreads", "child": "Development_AbelianVarietyTheory_Proofs_UnitaryExistence_ExistsFramedPointBaseChangeAlgebraMap", "via": ["statement"]}
-{"parent": "GlobalTheory.FlatLine.Spread.spreads", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_ExistsModuliSchemePolarizedAbelianLevel", "via": ["statement"]}
-{"parent": "GlobalTheory.FlatLine.Spread.spreads", "child": "Development_AbelianVarietyTheory_Definitions_Foundations_ExistsFlatSecRankZero", "via": ["statement"]}
-{"parent": "GlobalTheory.FlatLine.Spread.spreads", "child": "Development_AbelianVarietyTheory_Proofs_GenericRegularity_GenericFrameIntegralOffFinitelyManyFunctions", "via": ["statement"]}
-{"parent": "GlobalTheory.FlatLine.Spread.spreads", "child": "Development_AbelianVarietyTheory_Proofs_UnitaryExistence_FramedPointReducedFromTestRing", "via": ["statement"]}
-{"parent": "GlobalTheory.FlatLine.Spread.spreads", "child": "Development_AbelianVarietyTheory_Proofs_RingsOfIntegers_IntegralOfFramedPointOverIntegral", "via": ["statement"]}
-{"parent": "GlobalTheory.FlatLine.Spread.spreads", "child": "Development_AbelianVarietyTheory_Proofs_CuspFormEvaluations_FramedPointsLiftToLevelCover", "via": ["statement"]}
-{"parent": "GlobalTheory.FlatLine.Spread.spreads", "child": "Development_AbelianVarietyTheory_Proofs_FoundationProofs_ExistsFinsetIntegralOfDefinite", "via": ["statement"]}
-{"parent": "GlobalTheory.FlatLine.Spread.spreads", "child": "Development_AbelianVarietyTheory_Proofs_HomogeneousIdeals_FormallyUnramifiedOfTangentMapInjective", "via": ["statement"]}
-{"parent": "GlobalTheory.FlatLine.Spread.spreads", "child": "Development_AbelianVarietyTheory_Proofs_GenericRegularity_ExistsModelChartGenericPointComponent", "via": ["statement"]}
-{"parent": "GlobalTheory.FlatLine.Spread.spreads", "child": "Formalism_LocalToGlobal_ProjectiveLattices_LocFrLoc", "via": ["statement"]}
-{"parent": "GlobalTheory.FlatLine.Spread.spreads", "child": "Development_AbelianVarietyTheory_Definitions_ExistenceOfLattices_UnivFrame", "via": ["statement"]}
+{"parent": "GlobalTheory.FlatLine.Spread.spreads", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_LevelMapsClosed", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FlatLine.Spread.spreads", "child": "Development_AbelianVarietyTheory_Proofs_GenericRegularity_ExistsGlobalModelGoodLevelAllPrimes", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FlatLine.Spread.spreads", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_AbelianSchemeLawsUnconditional", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FlatLine.Spread.spreads", "child": "Development_AbelianVarietyTheory_Proofs_UnitaryExistence_ExistsFramedPointBaseChangeAlgebraMap", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FlatLine.Spread.spreads", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_ExistsModuliSchemePolarizedAbelianLevel", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FlatLine.Spread.spreads", "child": "Development_AbelianVarietyTheory_Definitions_Foundations_ExistsFlatSecRankZero", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FlatLine.Spread.spreads", "child": "Development_AbelianVarietyTheory_Proofs_GenericRegularity_GenericFrameIntegralOffFinitelyManyFunctions", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FlatLine.Spread.spreads", "child": "Development_AbelianVarietyTheory_Proofs_UnitaryExistence_FramedPointReducedFromTestRing", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FlatLine.Spread.spreads", "child": "Development_AbelianVarietyTheory_Proofs_RingsOfIntegers_IntegralOfFramedPointOverIntegral", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FlatLine.Spread.spreads", "child": "Development_AbelianVarietyTheory_Proofs_CuspFormEvaluations_FramedPointsLiftToLevelCover", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FlatLine.Spread.spreads", "child": "Development_AbelianVarietyTheory_Proofs_FoundationProofs_ExistsFinsetIntegralOfDefinite", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FlatLine.Spread.spreads", "child": "Development_AbelianVarietyTheory_Proofs_HomogeneousIdeals_FormallyUnramifiedOfTangentMapInjective", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FlatLine.Spread.spreads", "child": "Development_AbelianVarietyTheory_Proofs_GenericRegularity_ExistsModelChartGenericPointComponent", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FlatLine.Spread.spreads", "child": "Formalism_LocalToGlobal_ProjectiveLattices_LocFrLoc", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FlatLine.Spread.spreads", "child": "Development_AbelianVarietyTheory_Definitions_ExistenceOfLattices_UnivFrame", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp11_k2748", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.HeckeLocStep.hat_mono", "child": "Development_AbelianVarietyTheory_Proofs_UnitaryExistence_AdelicUnitaryLatticeSelfDualTraceForm", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.HeckeLocStep.hat_mono", "child": "Development_AbelianVarietyTheory_Proofs_SatakeParameters_InvolutionSphericalHeckeAnti", "via": ["solution", "statement"]}

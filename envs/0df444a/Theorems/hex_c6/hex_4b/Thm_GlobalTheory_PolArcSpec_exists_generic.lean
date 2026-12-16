@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_4b.Thm_GlobalTheory_PolArcSpec_exists_generic
 -- name    : GlobalTheory.PolArcSpec.exists_generic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:03:02.102509+00:00
 -- url     : https://prove2.me/theorems/c64be55b-81f6-5efa-80c8-a95bed723985

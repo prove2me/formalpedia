@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_f1.Thm_GlobalTheory_Unframe_j_moveYS
 -- name    : GlobalTheory.Unframe.j_moveYS
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:27:22.637828+00:00
 -- url     : https://prove2.me/theorems/12f18870-157d-57eb-a9b7-a92691538e31

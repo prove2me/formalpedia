@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_75.Thm_GlobalTheory_PullNonzero_eq_zero_of_dominant
 -- name    : GlobalTheory.PullNonzero.eq_zero_of_dominant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:27:24.647364+00:00
 -- url     : https://prove2.me/theorems/6675db79-4d7a-542e-94a9-3d3151b9cde6

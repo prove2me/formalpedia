@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_68.Thm_GlobalTheory_QuotModel_exists_iso
 -- name    : GlobalTheory.QuotModel.exists_iso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:40:45.703766+00:00
 -- url     : https://prove2.me/theorems/fc680461-ff5a-5d62-a97b-2175056d204a

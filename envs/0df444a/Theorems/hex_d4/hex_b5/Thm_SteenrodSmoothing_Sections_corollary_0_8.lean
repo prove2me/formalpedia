@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_b5.Thm_SteenrodSmoothing_Sections_corollary_0_8
 -- name    : SteenrodSmoothing.Sections.corollary_0_8
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-22T02:34:24.24399+00:00
 -- url     : https://prove2.me/theorems/d4b5b2d8-3584-42f5-aaa0-3adc1d124ff8

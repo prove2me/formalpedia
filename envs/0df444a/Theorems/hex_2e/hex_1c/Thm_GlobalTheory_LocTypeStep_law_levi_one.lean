@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_1c.Thm_GlobalTheory_LocTypeStep_law_levi_one
 -- name    : GlobalTheory.LocTypeStep.law_levi_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:44:37.252868+00:00
 -- url     : https://prove2.me/theorems/2e1c70a9-a40b-5dfd-9574-9e5b50b4c3f7

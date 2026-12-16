@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_5f.Thm_GlobalTheory_Poinc_spread_regular_div
 -- name    : GlobalTheory.Poinc.spread_regular_div
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:06:30.966821+00:00
 -- url     : https://prove2.me/theorems/d85f5066-fe0f-567e-9518-c836a7e0865b

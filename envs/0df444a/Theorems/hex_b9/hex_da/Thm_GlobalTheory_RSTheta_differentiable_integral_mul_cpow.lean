@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_da.Thm_GlobalTheory_RSTheta_differentiable_integral_mul_cpow
 -- name    : GlobalTheory.RSTheta.differentiable_integral_mul_cpow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:41:30.669462+00:00
 -- url     : https://prove2.me/theorems/b9da328d-e437-58e0-8a77-84820a34ef92

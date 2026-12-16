@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_ee.Thm_GlobalTheory_T_isThetaPoint_of_algebraic_series_one_trait
 -- name    : GlobalTheory.T.isThetaPoint_of_algebraic_series_one_trait
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:09:21.876381+00:00
 -- url     : https://prove2.me/theorems/02ee47df-7c69-5476-9876-059d79e60f7f

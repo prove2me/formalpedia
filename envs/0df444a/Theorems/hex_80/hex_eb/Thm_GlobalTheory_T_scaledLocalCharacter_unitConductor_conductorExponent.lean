@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_eb.Thm_GlobalTheory_T_scaledLocalCharacter_unitConductor_conductorExponent
 -- name    : GlobalTheory.T.scaledLocalCharacter_unitConductor_conductorExponent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T05:45:54.692489+00:00
 -- url     : https://prove2.me/theorems/80eb8355-f526-57d2-997c-56853aad67b0

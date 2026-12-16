@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_d0.Thm_GlobalTheory_PsiDoubleCoord_val_sym
 -- name    : GlobalTheory.PsiDoubleCoord.val_sym
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:24:39.758892+00:00
 -- url     : https://prove2.me/theorems/58d0a6a4-8298-5a7d-9399-ef4badea4303

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_47.Thm_GlobalTheory_RealMult_PolScale_exists_nat_mul_polForm_eq
 -- name    : GlobalTheory.RealMult.PolScale.exists_nat_mul_polForm_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T09:03:52.58989+00:00
 -- url     : https://prove2.me/theorems/40476e95-b827-56ff-afbd-d580e5e5a08f

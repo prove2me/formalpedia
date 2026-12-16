@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_36.Thm_GlobalTheory_T_divisorEmbedding_kappa_eq_rowsKappa_at_infinitePlace
 -- name    : GlobalTheory.T.divisorEmbedding_kappa_eq_rowsKappa_at_infinitePlace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T06:50:22.27973+00:00
 -- url     : https://prove2.me/theorems/0036ebd2-addd-549c-8bf9-6e29537e5482

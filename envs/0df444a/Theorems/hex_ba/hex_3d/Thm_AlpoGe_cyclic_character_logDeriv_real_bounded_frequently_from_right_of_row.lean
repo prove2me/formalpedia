@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_3d.Thm_AlpoGe_cyclic_character_logDeriv_real_bounded_frequently_from_right_of_row
 -- name    : AlpoGe.cyclic_character_logDeriv_real_bounded_frequently_from_right_of_row
--- status  : Open
+-- status  : Proved
 -- author  : @RSoulat
 -- created : 2026-11-22T18:18:45.468348+00:00
 -- url     : https://prove2.me/theorems/ba3dae59-b6d3-42fb-a874-81cf517da956

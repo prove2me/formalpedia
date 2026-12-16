@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_33.Thm_GlobalTheory_MumCmp_psi_maps_twist
 -- name    : GlobalTheory.MumCmp.psi_maps_twist
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T08:51:58.492786+00:00
 -- url     : https://prove2.me/theorems/713393a8-2a7f-5d02-94dc-4bc0195cc34d

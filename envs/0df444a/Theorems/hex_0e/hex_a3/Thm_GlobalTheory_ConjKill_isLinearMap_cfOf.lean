@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_a3.Thm_GlobalTheory_ConjKill_isLinearMap_cfOf
 -- name    : GlobalTheory.ConjKill.isLinearMap_cfOf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T09:25:08.781967+00:00
 -- url     : https://prove2.me/theorems/0ea35e5f-adfd-54f0-8513-0a522d72e070

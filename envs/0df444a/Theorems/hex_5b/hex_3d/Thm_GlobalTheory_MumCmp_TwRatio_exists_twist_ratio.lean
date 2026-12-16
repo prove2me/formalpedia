@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_3d.Thm_GlobalTheory_MumCmp_TwRatio_exists_twist_ratio
 -- name    : GlobalTheory.MumCmp.TwRatio.exists_twist_ratio
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T08:57:33.444384+00:00
 -- url     : https://prove2.me/theorems/5b3db55a-22d4-5bdf-97c5-5244dbef3269

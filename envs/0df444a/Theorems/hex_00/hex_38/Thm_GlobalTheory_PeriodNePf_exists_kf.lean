@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_38.Thm_GlobalTheory_PeriodNePf_exists_kf
 -- name    : GlobalTheory.PeriodNePf.exists_kf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:05:14.29916+00:00
 -- url     : https://prove2.me/theorems/00387ba3-9390-51d7-a01f-825d6715b786

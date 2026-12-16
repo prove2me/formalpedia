@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_a1.Thm_GlobalTheory_T_center_localUnitaryGroup_finitePlace_scalar
 -- name    : GlobalTheory.T.center_localUnitaryGroup_finitePlace_scalar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T21:51:08.984156+00:00
 -- url     : https://prove2.me/theorems/5ba1b258-3f77-515a-8434-922233d8abcf

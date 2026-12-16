@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_37.Thm_GlobalTheory_PolFan_ConeMatch_match_vec
 -- name    : GlobalTheory.PolFan.ConeMatch.match_vec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:08:01.124604+00:00
 -- url     : https://prove2.me/theorems/af3767e9-19a4-569a-8f20-c30dc4f4f789

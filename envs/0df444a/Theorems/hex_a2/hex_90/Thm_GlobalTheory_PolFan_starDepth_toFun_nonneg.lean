@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_90.Thm_GlobalTheory_PolFan_starDepth_toFun_nonneg
 -- name    : GlobalTheory.PolFan.starDepth_toFun_nonneg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:14:57.642496+00:00
 -- url     : https://prove2.me/theorems/a2904feb-4a75-529b-bf47-3c9d427c4620

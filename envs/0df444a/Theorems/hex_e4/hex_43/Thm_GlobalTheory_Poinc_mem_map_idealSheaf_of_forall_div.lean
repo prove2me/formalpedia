@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_43.Thm_GlobalTheory_Poinc_mem_map_idealSheaf_of_forall_div
 -- name    : GlobalTheory.Poinc.mem_map_idealSheaf_of_forall_div
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:04:03.151058+00:00
 -- url     : https://prove2.me/theorems/e443c53b-099a-50bd-81eb-56f659087a6a

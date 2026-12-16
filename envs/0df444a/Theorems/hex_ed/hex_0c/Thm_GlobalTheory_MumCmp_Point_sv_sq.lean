@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_0c.Thm_GlobalTheory_MumCmp_Point_sv_sq
 -- name    : GlobalTheory.MumCmp.Point.sv_sq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T08:32:10.814199+00:00
 -- url     : https://prove2.me/theorems/ed0ca16f-cb44-5a65-b37c-45698af52d10

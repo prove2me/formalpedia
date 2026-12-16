@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_2b.Thm_GlobalTheory_Poinc_EqNormAt_norm_val_eqAt
 -- name    : GlobalTheory.Poinc.EqNormAt.norm_val_eqAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:22:29.790486+00:00
 -- url     : https://prove2.me/theorems/842b783c-a06c-5518-86ae-9c557065e058

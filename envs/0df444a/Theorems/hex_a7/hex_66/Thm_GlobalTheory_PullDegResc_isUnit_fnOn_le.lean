@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_66.Thm_GlobalTheory_PullDegResc_isUnit_fnOn_le
 -- name    : GlobalTheory.PullDegResc.isUnit_fnOn_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:28:09.908307+00:00
 -- url     : https://prove2.me/theorems/a7661e0b-1731-583b-a504-08d38ba16092

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_b5.Thm_GlobalTheory_FinPl_HandInvPf_handInv
 -- name    : GlobalTheory.FinPl.HandInvPf.handInv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T10:49:35.902487+00:00
 -- url     : https://prove2.me/theorems/d6b5051c-a91c-5faf-9ef8-bd3e9e1be464

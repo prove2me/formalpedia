@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_1b.Thm_GlobalTheory_InertUnitOrb_ul_mem_iff
 -- name    : GlobalTheory.InertUnitOrb.ul_mem_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:30:32.873573+00:00
 -- url     : https://prove2.me/theorems/4f1b3b71-f8be-5c6d-8ad1-f66d16ed7882

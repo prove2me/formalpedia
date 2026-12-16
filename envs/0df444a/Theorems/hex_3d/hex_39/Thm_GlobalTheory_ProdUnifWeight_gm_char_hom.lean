@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_39.Thm_GlobalTheory_ProdUnifWeight_gm_char_hom
 -- name    : GlobalTheory.ProdUnifWeight.gm_char_hom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:23:43.068202+00:00
 -- url     : https://prove2.me/theorems/3d39f774-8310-5ca1-922b-e0663a3a4c10

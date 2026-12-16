@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_de.Thm_GlobalTheory_KSChgDet_det_ksChg_eq_one
 -- name    : GlobalTheory.KSChgDet.det_ksChg_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T17:01:36.524809+00:00
 -- url     : https://prove2.me/theorems/0adea809-4ff6-5e21-94c0-e4cdcccccb88

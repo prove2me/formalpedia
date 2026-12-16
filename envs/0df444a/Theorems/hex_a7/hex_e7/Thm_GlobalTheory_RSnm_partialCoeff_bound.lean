@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_e7.Thm_GlobalTheory_RSnm_partialCoeff_bound
 -- name    : GlobalTheory.RSnm.partialCoeff_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:45:00.044922+00:00
 -- url     : https://prove2.me/theorems/a7e72422-7400-50ba-9b38-7bb1262c4fac

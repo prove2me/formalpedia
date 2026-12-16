@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_bb.Thm_GlobalTheory_PrLevel_shape_bes
 -- name    : GlobalTheory.PrLevel.shape_bes
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:28:25.685297+00:00
 -- url     : https://prove2.me/theorems/9bbba41c-7ccb-58b9-b44f-268d8445d586

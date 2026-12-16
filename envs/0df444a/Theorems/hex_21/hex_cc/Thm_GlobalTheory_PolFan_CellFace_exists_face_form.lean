@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_cc.Thm_GlobalTheory_PolFan_CellFace_exists_face_form
 -- name    : GlobalTheory.PolFan.CellFace.exists_face_form
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:07:28.629346+00:00
 -- url     : https://prove2.me/theorems/21ccab59-622a-5ff5-984d-57b5cbd04c56

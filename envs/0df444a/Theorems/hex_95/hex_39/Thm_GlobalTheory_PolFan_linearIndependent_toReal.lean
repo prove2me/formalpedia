@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_39.Thm_GlobalTheory_PolFan_linearIndependent_toReal
 -- name    : GlobalTheory.PolFan.linearIndependent_toReal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:16:59.457215+00:00
 -- url     : https://prove2.me/theorems/9539bd03-2d94-5835-a302-415d2e8d8064

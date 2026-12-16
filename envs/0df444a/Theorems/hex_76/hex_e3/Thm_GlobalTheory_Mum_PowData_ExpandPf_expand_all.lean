@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_e3.Thm_GlobalTheory_Mum_PowData_ExpandPf_expand_all
 -- name    : GlobalTheory.Mum.PowData.ExpandPf.expand_all
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:13:08.317054+00:00
 -- url     : https://prove2.me/theorems/76e33505-91c3-524e-885a-32d5badd5138

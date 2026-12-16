@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_67.Thm_GlobalTheory_PolFan_StarOnCell_mul_starDepth_le
 -- name    : GlobalTheory.PolFan.StarOnCell.mul_starDepth_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:43:22.509576+00:00
 -- url     : https://prove2.me/theorems/4567568e-ba02-5bb3-8673-e46d93f5440e

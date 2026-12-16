@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_57.Thm_GlobalTheory_T_fnMap_pullbackBijective12_kk_and_res
 -- name    : GlobalTheory.T.fnMap_pullbackBijective12_kk_and_res
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-11T05:10:07.536657+00:00
 -- url     : https://prove2.me/theorems/4f577d9b-16e3-59d2-9eb7-44bdcfe353c2

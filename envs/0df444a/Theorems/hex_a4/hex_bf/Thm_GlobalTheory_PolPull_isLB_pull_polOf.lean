@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_bf.Thm_GlobalTheory_PolPull_isLB_pull_polOf
 -- name    : GlobalTheory.PolPull.isLB_pull_polOf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:14:51.658304+00:00
 -- url     : https://prove2.me/theorems/a4bfefd4-7544-59c2-bdc7-11509f3f445e

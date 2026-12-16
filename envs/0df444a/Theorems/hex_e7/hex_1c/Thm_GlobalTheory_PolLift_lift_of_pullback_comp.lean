@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_1c.Thm_GlobalTheory_PolLift_lift_of_pullback_comp
 -- name    : GlobalTheory.PolLift.lift_of_pullback_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:19:21.788453+00:00
 -- url     : https://prove2.me/theorems/e71ccf80-7512-58cf-a507-07230033962d

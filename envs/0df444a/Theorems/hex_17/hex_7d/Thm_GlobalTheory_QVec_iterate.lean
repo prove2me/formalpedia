@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_7d.Thm_GlobalTheory_QVec_iterate
 -- name    : GlobalTheory.QVec.iterate
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:42:26.638204+00:00
 -- url     : https://prove2.me/theorems/177d15be-ce31-556d-b051-d898753349d1

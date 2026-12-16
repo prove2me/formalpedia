@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_88.Thm_GlobalTheory_Poinc_TraitGlue_exists_of_germs
 -- name    : GlobalTheory.Poinc.TraitGlue.exists_of_germs
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:33:22.612272+00:00
 -- url     : https://prove2.me/theorems/bb885e83-7074-5e86-9695-9a9138b90caf

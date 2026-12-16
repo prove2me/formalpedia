@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_cd.Thm_GlobalTheory_PsiTopUnit_exists_psiOn_top_rescale
 -- name    : GlobalTheory.PsiTopUnit.exists_psiOn_top_rescale
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:30:17.882865+00:00
 -- url     : https://prove2.me/theorems/98cdb0bb-3c8e-50fb-92c0-441c2629fdde

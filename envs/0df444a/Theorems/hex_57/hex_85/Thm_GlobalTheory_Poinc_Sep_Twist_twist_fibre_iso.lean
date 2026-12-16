@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_85.Thm_GlobalTheory_Poinc_Sep_Twist_twist_fibre_iso
 -- name    : GlobalTheory.Poinc.Sep.Twist.twist_fibre_iso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:24:52.596773+00:00
 -- url     : https://prove2.me/theorems/57851457-e6ab-5857-9716-a7ee856021a7

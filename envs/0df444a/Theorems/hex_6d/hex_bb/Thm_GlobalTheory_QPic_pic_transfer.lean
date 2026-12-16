@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_bb.Thm_GlobalTheory_QPic_pic_transfer
 -- name    : GlobalTheory.QPic.pic_transfer
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:35:41.433485+00:00
 -- url     : https://prove2.me/theorems/6dbbca67-b944-54e8-9e35-87913ebb51a1

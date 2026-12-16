@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_56.Thm_GlobalTheory_MumBil_formKey
 -- name    : GlobalTheory.MumBil.formKey
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T08:27:23.018486+00:00
 -- url     : https://prove2.me/theorems/2f56fcb4-f6ef-597e-88fb-865166283e30

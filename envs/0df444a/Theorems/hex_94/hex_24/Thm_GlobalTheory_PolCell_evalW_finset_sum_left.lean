@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_24.Thm_GlobalTheory_PolCell_evalW_finset_sum_left
 -- name    : GlobalTheory.PolCell.evalW_finset_sum_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:09:50.75123+00:00
 -- url     : https://prove2.me/theorems/94240b33-89a4-596d-9516-e9f891faea40

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_48.Thm_GlobalTheory_RowRep_conj_rowR
 -- name    : GlobalTheory.RowRep.conj_rowR
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:11:26.84148+00:00
 -- url     : https://prove2.me/theorems/bd48c555-4cc9-5fd5-ae14-8340cacc0a79

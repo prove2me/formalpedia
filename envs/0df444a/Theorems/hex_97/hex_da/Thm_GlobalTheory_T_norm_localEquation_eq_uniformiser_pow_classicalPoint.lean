@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_da.Thm_GlobalTheory_T_norm_localEquation_eq_uniformiser_pow_classicalPoint
 -- name    : GlobalTheory.T.norm_localEquation_eq_uniformiser_pow_classicalPoint
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:08:11.481431+00:00
 -- url     : https://prove2.me/theorems/97da5e93-1288-5217-bf27-44c560e82038

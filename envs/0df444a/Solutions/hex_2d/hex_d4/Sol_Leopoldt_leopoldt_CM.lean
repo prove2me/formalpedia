@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for Leopoldt.leopoldt_CM
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @Shuze Chen
 -- created : 2026-09-09T14:45:40.886986+00:00
 -- url     : https://prove2.me/submissions/a4b610b1-f4de-43cc-b596-6471b6d210ec
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Theorems.hex_bc.hex_12.Thm_Leopoldt_defect_maximalRealSubfield_pos_of_defect_pos
 import Theorems.hex_92.hex_61.Thm_Leopoldt_leopoldt_totallyReal

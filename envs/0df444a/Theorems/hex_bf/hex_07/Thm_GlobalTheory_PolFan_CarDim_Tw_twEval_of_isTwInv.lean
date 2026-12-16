@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_07.Thm_GlobalTheory_PolFan_CarDim_Tw_twEval_of_isTwInv
 -- name    : GlobalTheory.PolFan.CarDim.Tw.twEval_of_isTwInv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:06:49.410808+00:00
 -- url     : https://prove2.me/theorems/bf079070-75fb-553e-b7f5-44549a70471b

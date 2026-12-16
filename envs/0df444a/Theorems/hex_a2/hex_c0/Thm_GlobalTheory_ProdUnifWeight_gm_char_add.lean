@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_c0.Thm_GlobalTheory_ProdUnifWeight_gm_char_add
 -- name    : GlobalTheory.ProdUnifWeight.gm_char_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:23:42.362372+00:00
 -- url     : https://prove2.me/theorems/a2c06782-f461-57f2-8d23-fccb3c176815

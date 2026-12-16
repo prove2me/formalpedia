@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_31.Thm_GlobalTheory_Poinc_PsiUnit_data_sep
 -- name    : GlobalTheory.Poinc.PsiUnit.data_sep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T09:55:03.702846+00:00
 -- url     : https://prove2.me/theorems/ed318d02-7a19-5538-8822-1c510397dc13

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_52.Thm_GlobalTheory_Poinc_Sep_isThetaTerms_of_mul_eq_one
 -- name    : GlobalTheory.Poinc.Sep.isThetaTerms_of_mul_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:24:52.642096+00:00
 -- url     : https://prove2.me/theorems/35526742-1f9e-5b5c-8d8c-eeaec9f021a9

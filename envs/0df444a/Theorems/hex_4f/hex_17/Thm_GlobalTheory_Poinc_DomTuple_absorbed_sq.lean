@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_17.Thm_GlobalTheory_Poinc_DomTuple_absorbed_sq
 -- name    : GlobalTheory.Poinc.DomTuple.absorbed_sq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T17:07:12.656834+00:00
 -- url     : https://prove2.me/theorems/4f1762ce-ab15-54c6-b258-3cc4f2577a66

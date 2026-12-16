@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_9e.Thm_GlobalTheory_MumSide_four_eq
 -- name    : GlobalTheory.MumSide.four_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T09:11:58.711174+00:00
 -- url     : https://prove2.me/theorems/d49e38d4-08c7-5dfe-b110-93fc8cd82ded

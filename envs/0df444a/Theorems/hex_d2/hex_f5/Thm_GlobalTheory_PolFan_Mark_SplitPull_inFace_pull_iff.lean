@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_f5.Thm_GlobalTheory_PolFan_Mark_SplitPull_inFace_pull_iff
 -- name    : GlobalTheory.PolFan.Mark.SplitPull.inFace_pull_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:09:15.327511+00:00
 -- url     : https://prove2.me/theorems/d2f5d4b5-b76a-591f-b3cc-c975ea517f31

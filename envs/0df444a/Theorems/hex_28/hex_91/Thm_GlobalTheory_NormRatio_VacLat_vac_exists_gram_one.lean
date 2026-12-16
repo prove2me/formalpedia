@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_91.Thm_GlobalTheory_NormRatio_VacLat_vac_exists_gram_one
 -- name    : GlobalTheory.NormRatio.VacLat.vac_exists_gram_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T09:32:33.531623+00:00
 -- url     : https://prove2.me/theorems/2891c23d-0811-5f17-a959-9e2ee464194d

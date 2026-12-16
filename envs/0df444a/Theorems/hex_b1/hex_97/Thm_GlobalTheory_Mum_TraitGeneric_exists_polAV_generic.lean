@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_97.Thm_GlobalTheory_Mum_TraitGeneric_exists_polAV_generic
 -- name    : GlobalTheory.Mum.TraitGeneric.exists_polAV_generic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:37:15.839709+00:00
 -- url     : https://prove2.me/theorems/b1977948-06ac-50b0-b8e6-1513fe73c343

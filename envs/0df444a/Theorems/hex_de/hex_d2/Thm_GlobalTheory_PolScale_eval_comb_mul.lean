@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_d2.Thm_GlobalTheory_PolScale_eval_comb_mul
 -- name    : GlobalTheory.PolScale.eval_comb_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:16:03.419887+00:00
 -- url     : https://prove2.me/theorems/ded225ea-eaa8-5a6f-943f-89092dd742ca

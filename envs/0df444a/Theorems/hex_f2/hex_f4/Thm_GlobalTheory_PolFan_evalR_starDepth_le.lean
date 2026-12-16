@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_f4.Thm_GlobalTheory_PolFan_evalR_starDepth_le
 -- name    : GlobalTheory.PolFan.evalR_starDepth_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T03:57:34.775755+00:00
 -- url     : https://prove2.me/theorems/f2f4b6f3-f414-5eb6-940b-e3bb39131538

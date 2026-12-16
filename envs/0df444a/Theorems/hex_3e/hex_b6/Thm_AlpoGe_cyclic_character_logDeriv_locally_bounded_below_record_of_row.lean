@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_b6.Thm_AlpoGe_cyclic_character_logDeriv_locally_bounded_below_record_of_row
 -- name    : AlpoGe.cyclic_character_logDeriv_locally_bounded_below_record_of_row
--- status  : Open
+-- status  : Proved
 -- author  : @RSoulat
 -- created : 2026-11-22T17:27:27.839078+00:00
 -- url     : https://prove2.me/theorems/3eb65d38-ff09-4446-80bd-dc26c1d8b0c0

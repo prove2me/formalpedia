@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_9f.Thm_GlobalTheory_QTw_StepChar_comp_eq_muAt_and_tame
 -- name    : GlobalTheory.QTw.StepChar.comp_eq_muAt_and_tame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:44:41.146798+00:00
 -- url     : https://prove2.me/theorems/019fe735-6b4d-5899-9188-38461c9ef323

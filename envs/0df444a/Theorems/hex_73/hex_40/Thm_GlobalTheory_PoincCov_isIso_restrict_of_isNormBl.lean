@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_40.Thm_GlobalTheory_PoincCov_isIso_restrict_of_isNormBl
 -- name    : GlobalTheory.PoincCov.isIso_restrict_of_isNormBl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:06:04.397879+00:00
 -- url     : https://prove2.me/theorems/7340aa67-9927-523e-88c3-b099453bb503

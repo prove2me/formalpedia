@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_10.Thm_GlobalTheory_PolDeg_exists_nontrivial
 -- name    : GlobalTheory.PolDeg.exists_nontrivial
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:07:53.063311+00:00
 -- url     : https://prove2.me/theorems/e410d19b-e066-524c-8d6c-8bf54cb2ddb5

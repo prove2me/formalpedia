@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_40.Thm_GlobalTheory_PrLevel_phi_diag
 -- name    : GlobalTheory.PrLevel.phi_diag
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:30:58.129583+00:00
 -- url     : https://prove2.me/theorems/c34071d1-1f59-5390-8968-ce6bab1b682b

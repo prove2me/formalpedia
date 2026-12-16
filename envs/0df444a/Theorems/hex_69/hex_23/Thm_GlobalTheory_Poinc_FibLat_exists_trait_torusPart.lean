@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_23.Thm_GlobalTheory_Poinc_FibLat_exists_trait_torusPart
 -- name    : GlobalTheory.Poinc.FibLat.exists_trait_torusPart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T09:44:48.833282+00:00
 -- url     : https://prove2.me/theorems/6923a410-3b79-5d7a-b872-abd827d85bee

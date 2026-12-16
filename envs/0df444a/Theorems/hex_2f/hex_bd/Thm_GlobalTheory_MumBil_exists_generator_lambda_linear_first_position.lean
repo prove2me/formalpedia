@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_bd.Thm_GlobalTheory_MumBil_exists_generator_lambda_linear_first_position
 -- name    : GlobalTheory.MumBil.exists_generator_lambda_linear_first_position
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T08:28:31.162511+00:00
 -- url     : https://prove2.me/theorems/2fbd15de-7a6e-5196-90b4-c0b93865b196

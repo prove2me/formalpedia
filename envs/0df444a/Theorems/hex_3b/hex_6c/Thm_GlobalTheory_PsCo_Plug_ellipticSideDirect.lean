@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_6c.Thm_GlobalTheory_PsCo_Plug_ellipticSideDirect
 -- name    : GlobalTheory.PsCo.Plug.ellipticSideDirect
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T16:19:15.571762+00:00
 -- url     : https://prove2.me/theorems/3b6cc3ef-c4e3-59b1-bf0f-fc95a4c5bbdc

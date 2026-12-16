@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_41.Thm_GlobalTheory_QuotDescent_functionFieldMap_comp
 -- name    : GlobalTheory.QuotDescent.functionFieldMap_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:44:23.53049+00:00
 -- url     : https://prove2.me/theorems/b241dcf8-de85-5788-9a2e-476efb256f2a

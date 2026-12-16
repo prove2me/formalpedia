@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_3c.Thm_GlobalTheory_EtaleReducedEq_isRadical_span_of_away
 -- name    : GlobalTheory.EtaleReducedEq.isRadical_span_of_away
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T17:02:34.382236+00:00
 -- url     : https://prove2.me/theorems/343c5f02-c674-5f55-9d05-a5ed5caa4fd9

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_cf.Thm_GlobalTheory_T_exists_section_transport_along_generating_iso
 -- name    : GlobalTheory.T.exists_section_transport_along_generating_iso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T12:54:20.708826+00:00
 -- url     : https://prove2.me/theorems/93cf92d8-f003-5dca-a1d4-420cd09e1ee5

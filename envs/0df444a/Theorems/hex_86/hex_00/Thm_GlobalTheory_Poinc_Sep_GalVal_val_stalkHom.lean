@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_00.Thm_GlobalTheory_Poinc_Sep_GalVal_val_stalkHom
 -- name    : GlobalTheory.Poinc.Sep.GalVal.val_stalkHom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T09:18:18.912962+00:00
 -- url     : https://prove2.me/theorems/8600baf7-6277-5168-a76d-6d4ed793097a

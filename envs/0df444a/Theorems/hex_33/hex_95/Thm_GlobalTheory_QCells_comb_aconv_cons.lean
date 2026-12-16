@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_95.Thm_GlobalTheory_QCells_comb_aconv_cons
 -- name    : GlobalTheory.QCells.comb_aconv_cons
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:29:48.612756+00:00
 -- url     : https://prove2.me/theorems/339543ce-60e8-5d74-8b42-e0d5e208db4a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_d3.Thm_GlobalTheory_PolFan_depthSet_bddAbove_of_unique_centre
 -- name    : GlobalTheory.PolFan.depthSet_bddAbove_of_unique_centre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:08:43.354625+00:00
 -- url     : https://prove2.me/theorems/d6d36f58-e217-5fdf-8970-bc9e78b05fd2

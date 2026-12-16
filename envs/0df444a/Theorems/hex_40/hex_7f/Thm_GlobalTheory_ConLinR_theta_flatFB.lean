@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_7f.Thm_GlobalTheory_ConLinR_theta_flatFB
 -- name    : GlobalTheory.ConLinR.theta_flatFB
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T11:50:38.169498+00:00
 -- url     : https://prove2.me/theorems/407f8afa-6689-51a2-921d-275fe23dc9c8

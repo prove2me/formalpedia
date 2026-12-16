@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_ef.Thm_GlobalTheory_Poinc_ThetaOne_eq_of_term_zero
 -- name    : GlobalTheory.Poinc.ThetaOne.eq_of_term_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:05:00.750721+00:00
 -- url     : https://prove2.me/theorems/3cef65db-b46f-5804-bb4c-a226d7910df8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_df.Thm_GlobalTheory_PenLev_tuple_free_level_le_compact
 -- name    : GlobalTheory.PenLev.tuple_free_level_le_compact
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T09:36:19.204492+00:00
 -- url     : https://prove2.me/theorems/71dfb2ff-8765-554a-95b4-fcd24b1f1dd7

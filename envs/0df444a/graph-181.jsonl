@@ -30092,25 +30092,25 @@
 {"parent": "GlobalTheory.BKGal.FrobCoord.iB_of_A", "child": "GlobalTheory.BK.Rot.invL", "via": ["solution", "statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_BoundaryPotentialSectionBoundStatement", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_AnalyticLogResolution", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_BoundaryPotentialSectionBoundStatement", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_BoundaryPotentialSectionBound", "via": ["statement"]}
-{"parent": "GlobalTheory.SupFinite.exists_intFr", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_CompactifiedModuliPartOne", "via": ["statement"]}
-{"parent": "GlobalTheory.SupFinite.exists_intFr", "child": "Development_AbelianVarietyTheory_Proofs_GenericRegularity_EvaluationLawsGenericFramesAtlasHold", "via": ["statement"]}
-{"parent": "GlobalTheory.SupFinite.exists_intFr", "child": "Development_AbelianVarietyTheory_Proofs_GenericRegularity_NoCommonZeroOfFiniteValues", "via": ["statement"]}
-{"parent": "GlobalTheory.SupFinite.exists_intFr", "child": "Formalism_LocalToGlobal_ProjectiveLattices_ThGerm", "via": ["statement"]}
-{"parent": "GlobalTheory.SupFinite.exists_intFr", "child": "Development_AbelianVarietyTheory_Proofs_GenericRegularity_NaturalRuleValueBaseChangeOfIsReduced", "via": ["statement"]}
-{"parent": "GlobalTheory.SupFinite.exists_intFr", "child": "Development_AbelianVarietyTheory_Proofs_UnitaryExistence_NumberFieldFinitePlaceCompletionEmbedding", "via": ["statement"]}
-{"parent": "GlobalTheory.SupFinite.exists_intFr", "child": "Formalism_LocalToGlobal_ProjectiveLattices_RealPtGeo", "via": ["statement"]}
-{"parent": "GlobalTheory.SupFinite.exists_intFr", "child": "Development_AbelianVarietyTheory_Proofs_GenericRegularity_ExistsAlgebraMapEqOfValVLeOne", "via": ["statement"]}
-{"parent": "GlobalTheory.SupFinite.exists_intFr", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_FullObjOfSecondTyping", "via": ["statement"]}
-{"parent": "GlobalTheory.SupFinite.exists_intFr", "child": "Development_AbelianVarietyTheory_Definitions_NonGaloisDescent_BddGood", "via": ["statement"]}
-{"parent": "GlobalTheory.SupFinite.exists_intFr", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_ExistsModuliSchemePolarizedAbelianLevel", "via": ["statement"]}
-{"parent": "GlobalTheory.SupFinite.exists_intFr", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_ExistsTopBaseModel", "via": ["statement"]}
-{"parent": "GlobalTheory.SupFinite.exists_intFr", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_SupSetFinitelyGenerated", "via": ["statement"]}
-{"parent": "GlobalTheory.SupFinite.exists_intFr", "child": "Development_AbelianVarietyTheory_Proofs_UnitaryExistence_ExistsIntegralFramesModelInvertiblePushforward", "via": ["statement"]}
-{"parent": "GlobalTheory.SupFinite.exists_intFr", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_AbelianSchemeLawsUnconditional", "via": ["statement"]}
-{"parent": "GlobalTheory.SupFinite.exists_intFr", "child": "Development_AbelianVarietyTheory_Proofs_UnitaryExistence_ExistsModelPushInvertibleOverCompleteDVR", "via": ["statement"]}
-{"parent": "GlobalTheory.SupFinite.exists_intFr", "child": "Development_AbelianVarietyTheory_Counterexamples_ModuliSurvey_CubeMapTripleProductUnique", "via": ["statement"]}
-{"parent": "GlobalTheory.SupFinite.exists_intFr", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_IsIsoOfNoTwoTorsion", "via": ["statement"]}
-{"parent": "GlobalTheory.SupFinite.exists_intFr", "child": "Formalism_LocalToGlobal_ProjectiveLattices_MulCMemSec", "via": ["statement"]}
+{"parent": "GlobalTheory.SupFinite.exists_intFr", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_CompactifiedModuliPartOne", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.SupFinite.exists_intFr", "child": "Development_AbelianVarietyTheory_Proofs_GenericRegularity_EvaluationLawsGenericFramesAtlasHold", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.SupFinite.exists_intFr", "child": "Development_AbelianVarietyTheory_Proofs_GenericRegularity_NoCommonZeroOfFiniteValues", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.SupFinite.exists_intFr", "child": "Formalism_LocalToGlobal_ProjectiveLattices_ThGerm", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.SupFinite.exists_intFr", "child": "Development_AbelianVarietyTheory_Proofs_GenericRegularity_NaturalRuleValueBaseChangeOfIsReduced", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.SupFinite.exists_intFr", "child": "Development_AbelianVarietyTheory_Proofs_UnitaryExistence_NumberFieldFinitePlaceCompletionEmbedding", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.SupFinite.exists_intFr", "child": "Formalism_LocalToGlobal_ProjectiveLattices_RealPtGeo", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.SupFinite.exists_intFr", "child": "Development_AbelianVarietyTheory_Proofs_GenericRegularity_ExistsAlgebraMapEqOfValVLeOne", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.SupFinite.exists_intFr", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_FullObjOfSecondTyping", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.SupFinite.exists_intFr", "child": "Development_AbelianVarietyTheory_Definitions_NonGaloisDescent_BddGood", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.SupFinite.exists_intFr", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_ExistsModuliSchemePolarizedAbelianLevel", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.SupFinite.exists_intFr", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_ExistsTopBaseModel", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.SupFinite.exists_intFr", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_SupSetFinitelyGenerated", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.SupFinite.exists_intFr", "child": "Development_AbelianVarietyTheory_Proofs_UnitaryExistence_ExistsIntegralFramesModelInvertiblePushforward", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.SupFinite.exists_intFr", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_AbelianSchemeLawsUnconditional", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.SupFinite.exists_intFr", "child": "Development_AbelianVarietyTheory_Proofs_UnitaryExistence_ExistsModelPushInvertibleOverCompleteDVR", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.SupFinite.exists_intFr", "child": "Development_AbelianVarietyTheory_Counterexamples_ModuliSurvey_CubeMapTripleProductUnique", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.SupFinite.exists_intFr", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_IsIsoOfNoTwoTorsion", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.SupFinite.exists_intFr", "child": "Formalism_LocalToGlobal_ProjectiveLattices_MulCMemSec", "via": ["solution", "statement"]}
 {"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_double_cech_complex_holds_3d492307bac4", "child": "GroundTheory_HeightsAndTheta_Heights_ArithmeticBezout_PPolyLocalGenerators", "via": ["solution", "statement"]}
 {"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_double_cech_complex_holds_3d492307bac4", "child": "GroundTheory_HeightsAndTheta_Heights_ArithmeticBezout_PMinimalPrimeComap", "via": ["solution", "statement"]}
 {"parent": "P2M_GroundTheory_Heights__Heights_AutoClose_double_cech_complex_holds_3d492307bac4", "child": "GroundTheory_HeightsAndTheta_Heights_HilbertSamuel_PBlockImageDatum", "via": ["solution", "statement"]}

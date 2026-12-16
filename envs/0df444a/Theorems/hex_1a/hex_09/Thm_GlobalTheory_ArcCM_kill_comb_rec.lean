@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_09.Thm_GlobalTheory_ArcCM_kill_comb_rec
 -- name    : GlobalTheory.ArcCM.kill_comb_rec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T23:30:18.678735+00:00
 -- url     : https://prove2.me/theorems/1a096de2-bbd3-5dff-9162-23fb4e080373

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_4f.Thm_GlobalTheory_partI_closed
 -- name    : GlobalTheory.partI_closed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T19:44:24.827016+00:00
 -- url     : https://prove2.me/theorems/a24f4758-6865-5894-8632-10ae90bf8ede

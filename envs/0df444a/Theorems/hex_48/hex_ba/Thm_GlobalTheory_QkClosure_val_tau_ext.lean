@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_ba.Thm_GlobalTheory_QkClosure_val_tau_ext
 -- name    : GlobalTheory.QkClosure.val_tau_ext
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:41:36.407906+00:00
 -- url     : https://prove2.me/theorems/48ba6350-62a6-5e76-94ab-f8bf3b82c82a

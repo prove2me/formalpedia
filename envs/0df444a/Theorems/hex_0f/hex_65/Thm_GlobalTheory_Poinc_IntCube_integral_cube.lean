@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_65.Thm_GlobalTheory_Poinc_IntCube_integral_cube
 -- name    : GlobalTheory.Poinc.IntCube.integral_cube
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T09:53:16.777525+00:00
 -- url     : https://prove2.me/theorems/0f651a70-3da5-547d-beb5-89f9e851a4bf

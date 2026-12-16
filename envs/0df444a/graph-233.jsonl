@@ -32231,10 +32231,6 @@
 {"parent": "GlobalTheory.Chain.KFinOnto.itW_onto_kFin", "child": "GlobalTheory.PairingTensor.contrL_tmul", "via": ["solution"]}
 {"parent": "GlobalTheory.Chain.KFinOnto.itW_onto_kFin", "child": "GlobalTheory.Harm.letterEquiv_symm_yVar", "via": ["solution"]}
 {"parent": "GlobalTheory.Chain.KFinOnto.itW_onto_kFin", "child": "GlobalTheory.pairingMatrix_apply", "via": ["solution"]}
-{"parent": "Helfgott.etaStar_minor_arc_profile_book", "child": "Helfgott.etaStar_level_bound_x49_book", "via": ["solution"]}
-{"parent": "Helfgott.etaStar_minor_arc_profile_book", "child": "Helfgott.ghatYbook_mono_level_book", "via": ["solution"]}
-{"parent": "Helfgott.etaStar_minor_arc_profile_book", "child": "Helfgott.ghatYbook_nonneg_level_book", "via": ["solution"]}
-{"parent": "Helfgott.etaStar_minor_arc_profile_book", "child": "Helfgott.etaStar_level_bound_x_book", "via": ["solution"]}
 {"parent": "GlobalTheory.Chain.IoLift.ioPair_of_rapid", "child": "GlobalTheory.MixModel.giA_gA_cancel", "via": ["solution"]}
 {"parent": "GlobalTheory.Chain.IoLift.ioPair_of_rapid", "child": "GlobalTheory.AdelicU.ModerateGrowth.add", "via": ["solution"]}
 {"parent": "GlobalTheory.Chain.IoLift.ioPair_of_rapid", "child": "GlobalTheory.Chain.IoLift.mem_span_of_average", "via": ["solution"]}

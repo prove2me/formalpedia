@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_12.Thm_GlobalTheory_PolDeg_PreChart_hasPolChart
 -- name    : GlobalTheory.PolDeg.PreChart.hasPolChart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:04:11.616285+00:00
 -- url     : https://prove2.me/theorems/d3120b66-1bf7-5409-af21-d99f3bbb8599

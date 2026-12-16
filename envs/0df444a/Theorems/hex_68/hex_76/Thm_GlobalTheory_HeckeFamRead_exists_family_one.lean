@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_76.Thm_GlobalTheory_HeckeFamRead_exists_family_one
 -- name    : GlobalTheory.HeckeFamRead.exists_family_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T09:18:22.766305+00:00
 -- url     : https://prove2.me/theorems/6876f8c7-5e79-50e2-ad32-0316fd609c6e

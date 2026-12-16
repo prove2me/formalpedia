@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_7d.Thm_GlobalTheory_ProdDatum_tens_model
 -- name    : GlobalTheory.ProdDatum.tens_model
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:20:01.648412+00:00
 -- url     : https://prove2.me/theorems/337d5d3c-f00b-57eb-b80a-f4b53d0e76cb

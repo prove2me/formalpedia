@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_7c.Thm_Formalism_MainNotions_G_CmpJ_PFormsCl_foTrR_mul
 -- name    : Formalism.MainNotions.G.CmpJ.PFormsCl.foTrR_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T09:12:12.074237+00:00
 -- url     : https://prove2.me/theorems/617ce2d1-9625-5eda-a523-f4cb47f38082

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_47.Thm_GlobalTheory_PrincipalDescent_exists_not_mem_dvd_of_algebraMap_dvd
 -- name    : GlobalTheory.PrincipalDescent.exists_not_mem_dvd_of_algebraMap_dvd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:24:59.037615+00:00
 -- url     : https://prove2.me/theorems/2b479108-eac5-5692-99c7-03466c3818da

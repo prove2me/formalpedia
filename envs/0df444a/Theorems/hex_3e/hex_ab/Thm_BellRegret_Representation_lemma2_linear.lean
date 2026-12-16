@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_ab.Thm_BellRegret_Representation_lemma2_linear
 -- name    : BellRegret.Representation.lemma2_linear
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-06T01:20:54.076106+00:00
 -- url     : https://prove2.me/theorems/3eab6dcc-cbd6-4085-86ad-6c66ce677f3d

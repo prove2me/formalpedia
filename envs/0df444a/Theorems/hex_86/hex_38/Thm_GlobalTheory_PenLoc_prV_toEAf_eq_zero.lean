@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_38.Thm_GlobalTheory_PenLoc_prV_toEAf_eq_zero
 -- name    : GlobalTheory.PenLoc.prV_toEAf_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T09:37:59.070061+00:00
 -- url     : https://prove2.me/theorems/86382510-a096-5112-bf4d-d7b2d5451713

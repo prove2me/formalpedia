@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_3f.Thm_GlobalTheory_CompanionTheory_Ar_Top_partI_holds
 -- name    : GlobalTheory.CompanionTheory.Ar.Top.partI_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T19:58:07.101188+00:00
 -- url     : https://prove2.me/theorems/693fb177-25b3-501b-b131-b5eb121f57b6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_03.Thm_GlobalTheory_Poinc_TraitLocal_maximalIdeal_le_map
 -- name    : GlobalTheory.Poinc.TraitLocal.maximalIdeal_le_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:05:52.87496+00:00
 -- url     : https://prove2.me/theorems/82039757-37b2-5154-b584-5f70f4284e59

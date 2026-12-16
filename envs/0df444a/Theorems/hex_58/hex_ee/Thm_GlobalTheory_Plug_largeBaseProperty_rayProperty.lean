@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_ee.Thm_GlobalTheory_Plug_largeBaseProperty_rayProperty
 -- name    : GlobalTheory.Plug.largeBaseProperty_rayProperty
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T21:42:07.910013+00:00
 -- url     : https://prove2.me/theorems/58eecfba-9fd2-52f3-a79d-400ff5e18eeb

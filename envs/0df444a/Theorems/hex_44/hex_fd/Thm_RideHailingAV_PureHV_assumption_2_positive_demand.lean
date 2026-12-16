@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_fd.Thm_RideHailingAV_PureHV_assumption_2_positive_demand
 -- name    : RideHailingAV.PureHV.assumption_2_positive_demand
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-29T23:26:30.815415+00:00
 -- url     : https://prove2.me/theorems/44fde439-0c83-49e9-b4f4-09df5bf98afd

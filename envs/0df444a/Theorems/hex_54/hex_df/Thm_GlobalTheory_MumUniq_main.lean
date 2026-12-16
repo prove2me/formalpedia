@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_df.Thm_GlobalTheory_MumUniq_main
 -- name    : GlobalTheory.MumUniq.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:40:02.417012+00:00
 -- url     : https://prove2.me/theorems/54df4ad0-4268-5d78-8712-1ab58d53f636

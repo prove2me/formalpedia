@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_a3.Thm_P2M_GlobalTheory_HighWtEmb_NabInter___eq_toBlock_5a15a54ca8e8
 -- name    : P2M_GlobalTheory_HighWtEmb_NabInter___eq_toBlock_5a15a54ca8e8
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T13:39:51.138519+00:00
 -- url     : https://prove2.me/theorems/f5a3312b-fdfe-5016-892f-f11d6fa65db9

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_45.Thm_GlobalTheory_T_inRealCone_generators_of_linForm_eq_zero
 -- name    : GlobalTheory.T.inRealCone_generators_of_linForm_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:54:52.87702+00:00
 -- url     : https://prove2.me/theorems/39455af2-b351-52b1-9f42-6c02f98f61de

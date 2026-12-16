@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_48.Thm_GlobalTheory_PrLevel_KO_frame
 -- name    : GlobalTheory.PrLevel.KO_frame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:19:36.072859+00:00
 -- url     : https://prove2.me/theorems/b3485218-3245-5d8c-8e43-02959563d209

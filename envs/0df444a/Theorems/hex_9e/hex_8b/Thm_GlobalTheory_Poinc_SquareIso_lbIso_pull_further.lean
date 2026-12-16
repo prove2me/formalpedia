@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_8b.Thm_GlobalTheory_Poinc_SquareIso_lbIso_pull_further
 -- name    : GlobalTheory.Poinc.SquareIso.lbIso_pull_further
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:06:29.636481+00:00
 -- url     : https://prove2.me/theorems/9e8bfdbc-ead0-510a-bad4-ce3ff90e2778

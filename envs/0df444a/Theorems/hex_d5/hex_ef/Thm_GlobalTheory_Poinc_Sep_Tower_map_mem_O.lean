@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_ef.Thm_GlobalTheory_Poinc_Sep_Tower_map_mem_O
 -- name    : GlobalTheory.Poinc.Sep.Tower.map_mem_O
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:23:45.924709+00:00
 -- url     : https://prove2.me/theorems/d5ef7ee0-ee45-5653-9d01-b0cda76abdf9

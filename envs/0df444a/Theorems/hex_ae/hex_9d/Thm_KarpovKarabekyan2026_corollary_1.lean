@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_9d.Thm_KarpovKarabekyan2026_corollary_1
 -- name    : KarpovKarabekyan2026.corollary_1
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-15T15:42:33.179116+00:00
 -- url     : https://prove2.me/theorems/ae9d5065-f39a-5bd7-93aa-af66306c3846

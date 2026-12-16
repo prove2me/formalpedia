@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_36.Thm_GlobalTheory_Poinc_TraitRam_finrank_le
 -- name    : GlobalTheory.Poinc.TraitRam.finrank_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:25:40.371572+00:00
 -- url     : https://prove2.me/theorems/a2366bdd-1acc-559e-80b0-3ec090a083dd

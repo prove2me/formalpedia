@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_f7.Thm_GlobalTheory_T_cuspForm_rapidDecay_siegelCone_realPoints
 -- name    : GlobalTheory.T.cuspForm_rapidDecay_siegelCone_realPoints
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T13:43:20.142254+00:00
 -- url     : https://prove2.me/theorems/47f75373-6566-5f82-8c9d-9bdd26f3411b

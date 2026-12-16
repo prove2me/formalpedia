@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_2c.Thm_GlobalTheory_ModulUnit_idV_mul_of_eq_one
 -- name    : GlobalTheory.ModulUnit.idV_mul_of_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:21:14.898296+00:00
 -- url     : https://prove2.me/theorems/6c2cc463-bba2-5a07-814f-39dad9c9b99c

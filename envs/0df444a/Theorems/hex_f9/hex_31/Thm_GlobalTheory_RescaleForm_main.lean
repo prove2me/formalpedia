@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_31.Thm_GlobalTheory_RescaleForm_main
 -- name    : GlobalTheory.RescaleForm.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:49:21.804845+00:00
 -- url     : https://prove2.me/theorems/f9317ce1-efdd-5c5d-9789-772e0aa17785

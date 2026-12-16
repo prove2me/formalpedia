@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for KarpovKarabekyan2026.corollary_2
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @ichxorya
 -- created : 2026-12-16T09:17:32.577309+00:00
 -- url     : https://prove2.me/submissions/14ce577f-6b6b-48c3-8808-bdf3cc52d094
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Theorems.hex_ae.hex_9d.Thm_KarpovKarabekyan2026_corollary_1
 import Theorems.hex_2d.hex_e3.Thm_KarpovKarabekyan2026_gcd_dvd_of_even

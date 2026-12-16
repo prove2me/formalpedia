@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_ce.Thm_GlobalTheory_PrLevel_mem_conj_KO
 -- name    : GlobalTheory.PrLevel.mem_conj_KO
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:31:12.261524+00:00
 -- url     : https://prove2.me/theorems/8bce87f2-7ce9-5543-8c11-5e20f42f5b34

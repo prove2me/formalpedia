@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_46.Thm_GlobalTheory_PlaceChain_points
 -- name    : GlobalTheory.PlaceChain.points
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T09:33:49.747773+00:00
 -- url     : https://prove2.me/theorems/0646d55c-8618-53ff-b6b0-42307ff91c1d

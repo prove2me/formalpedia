@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_5c.Thm_GlobalTheory_PullUnifId_pullIdIso_fst
 -- name    : GlobalTheory.PullUnifId.pullIdIso_fst
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:30:18.482706+00:00
 -- url     : https://prove2.me/theorems/eb5c3702-2e22-5732-a75d-754ba4872f5e

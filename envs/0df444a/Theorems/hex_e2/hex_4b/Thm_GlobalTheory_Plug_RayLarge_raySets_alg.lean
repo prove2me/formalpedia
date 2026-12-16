@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_4b.Thm_GlobalTheory_Plug_RayLarge_raySets_alg
 -- name    : GlobalTheory.Plug.RayLarge.raySets_alg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T09:47:49.377844+00:00
 -- url     : https://prove2.me/theorems/e24bf5ce-3983-5977-a568-bd9b571c6504

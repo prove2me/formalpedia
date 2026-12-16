@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_ff.Thm_GlobalTheory_TwV_Xc_OrdA_ordA_props
 -- name    : GlobalTheory.TwV.Xc.OrdA.ordA_props
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T14:22:33.165013+00:00
 -- url     : https://prove2.me/theorems/b3ff70ac-35be-53da-908c-a00e354edf1b

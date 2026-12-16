@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_cf.Thm_GlobalTheory_QValOuter_mul_comm_of_support
 -- name    : GlobalTheory.QValOuter.mul_comm_of_support
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:36:41.533406+00:00
 -- url     : https://prove2.me/theorems/35cfdaae-6fc3-5b67-a388-454121bac363

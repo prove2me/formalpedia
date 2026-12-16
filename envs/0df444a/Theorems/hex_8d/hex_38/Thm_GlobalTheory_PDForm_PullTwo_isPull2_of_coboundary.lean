@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_38.Thm_GlobalTheory_PDForm_PullTwo_isPull2_of_coboundary
 -- name    : GlobalTheory.PDForm.PullTwo.isPull2_of_coboundary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T09:37:01.644237+00:00
 -- url     : https://prove2.me/theorems/8d380f06-b4a6-5d69-86cb-6bd1c92cd7c6

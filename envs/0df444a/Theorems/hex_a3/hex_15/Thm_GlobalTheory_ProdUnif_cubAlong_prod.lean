@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_15.Thm_GlobalTheory_ProdUnif_cubAlong_prod
 -- name    : GlobalTheory.ProdUnif.cubAlong_prod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:23:20.2301+00:00
 -- url     : https://prove2.me/theorems/a315df48-232f-53cd-875a-3a8ea9a6d3fd

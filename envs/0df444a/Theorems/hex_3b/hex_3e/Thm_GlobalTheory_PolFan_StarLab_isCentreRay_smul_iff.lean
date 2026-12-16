@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_3e.Thm_GlobalTheory_PolFan_StarLab_isCentreRay_smul_iff
 -- name    : GlobalTheory.PolFan.StarLab.isCentreRay_smul_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:14:17.470479+00:00
 -- url     : https://prove2.me/theorems/3b3e4a1f-00e5-5baf-9d2e-5079a8fdacca

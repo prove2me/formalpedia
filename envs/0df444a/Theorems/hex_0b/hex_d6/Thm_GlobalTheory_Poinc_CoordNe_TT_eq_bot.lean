@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_d6.Thm_GlobalTheory_Poinc_CoordNe_TT_eq_bot
 -- name    : GlobalTheory.Poinc.CoordNe.TT_eq_bot
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T09:47:04.779486+00:00
 -- url     : https://prove2.me/theorems/0bd603e9-9dc1-589f-a95e-f156230181fa

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_85.Thm_PositivityTheory_Rg_Sw_Glob_FTH_inner_away
 -- name    : PositivityTheory.Rg.Sw.Glob.FTH.inner_away
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T17:11:08.516243+00:00
 -- url     : https://prove2.me/theorems/528520a5-8485-5e12-af95-d25d7327b5ac

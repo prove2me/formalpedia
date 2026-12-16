@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_3c.Thm_GlobalTheory_PolDeg_QuadIff_rescale_even_bimult_iff
 -- name    : GlobalTheory.PolDeg.QuadIff.rescale_even_bimult_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:07:30.260033+00:00
 -- url     : https://prove2.me/theorems/e73c6002-2cf7-591a-aad3-19a9c8935ac7

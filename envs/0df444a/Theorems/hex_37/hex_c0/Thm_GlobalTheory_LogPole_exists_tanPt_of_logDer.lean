@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_c0.Thm_GlobalTheory_LogPole_exists_tanPt_of_logDer
 -- name    : GlobalTheory.LogPole.exists_tanPt_of_logDer
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T17:11:48.480291+00:00
 -- url     : https://prove2.me/theorems/37c00bdd-ab6b-5f13-a9d7-f5b0448bea60

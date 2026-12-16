@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_3e.Thm_GlobalTheory_PDForm_PullTwo_cor_pull
 -- name    : GlobalTheory.PDForm.PullTwo.cor_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T09:35:44.382152+00:00
 -- url     : https://prove2.me/theorems/dd3eeaef-efa7-56f2-9c69-6658c364ea91

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_d6.Thm_GlobalTheory_PolFan_Mark_abs_le_of_indec
 -- name    : GlobalTheory.PolFan.Mark.abs_le_of_indec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:14:33.270285+00:00
 -- url     : https://prove2.me/theorems/30d61833-0111-5dae-90f0-9eb0ddc249db

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_c9.Thm_GlobalTheory_Poinc_Tors_torsion_extend
 -- name    : GlobalTheory.Poinc.Tors.torsion_extend
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:05:57.001321+00:00
 -- url     : https://prove2.me/theorems/fbc91ee0-4f80-57e5-a7ca-154cd46f9e3e

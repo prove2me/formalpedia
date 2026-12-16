@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_0e.Thm_GlobalTheory_PrLevel_symN_block
 -- name    : GlobalTheory.PrLevel.symN_block
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:30:40.76466+00:00
 -- url     : https://prove2.me/theorems/8b0e9524-c4e4-5108-90eb-8ff81992e5c5

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_42.Thm_GlobalTheory_PlaceRingFacts_place_ring_facts
 -- name    : GlobalTheory.PlaceRingFacts.place_ring_facts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T09:47:53.749421+00:00
 -- url     : https://prove2.me/theorems/a2429ed2-f55c-57a1-93a8-e6a96d5f3807

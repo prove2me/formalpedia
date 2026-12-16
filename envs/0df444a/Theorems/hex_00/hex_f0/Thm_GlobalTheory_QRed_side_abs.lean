@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_f0.Thm_GlobalTheory_QRed_side_abs
 -- name    : GlobalTheory.QRed.side_abs
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:37:58.566562+00:00
 -- url     : https://prove2.me/theorems/00f089b0-19d4-5f9f-acbb-f57de92f22c5

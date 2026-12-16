@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_f0.Thm_GlobalTheory_Unf_evalIntegrand_continuous_invariant
 -- name    : GlobalTheory.Unf.evalIntegrand_continuous_invariant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T06:13:31.83867+00:00
 -- url     : https://prove2.me/theorems/cdf0d859-502d-5a27-9632-086f4c24da2a

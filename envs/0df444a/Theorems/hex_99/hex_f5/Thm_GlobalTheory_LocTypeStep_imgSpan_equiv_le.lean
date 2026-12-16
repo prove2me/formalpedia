@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_f5.Thm_GlobalTheory_LocTypeStep_imgSpan_equiv_le
 -- name    : GlobalTheory.LocTypeStep.imgSpan_equiv_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:44:37.69357+00:00
 -- url     : https://prove2.me/theorems/99f57672-aa90-5262-a059-6635fc11e4b4

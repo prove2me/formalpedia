@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_9d.Thm_BellRegret_Representation_theorem1_shift_increment
 -- name    : BellRegret.Representation.theorem1_shift_increment
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-06T01:21:13.286985+00:00
 -- url     : https://prove2.me/theorems/529d5c30-8bc9-4426-a748-772b45d5e2d3

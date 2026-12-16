@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_79.Thm_GlobalTheory_CompanionTheory_HopfLe_hopfLeSt
 -- name    : GlobalTheory.CompanionTheory.HopfLe.hopfLeSt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T16:04:38.397485+00:00
 -- url     : https://prove2.me/theorems/c4792d2a-17f7-5b06-bf72-ca86bd700ae7

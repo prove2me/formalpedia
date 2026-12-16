@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_cf.Thm_GlobalTheory_PsiTopUnit_unit_factor
 -- name    : GlobalTheory.PsiTopUnit.unit_factor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:30:21.332112+00:00
 -- url     : https://prove2.me/theorems/dbcfe1eb-9a26-56d0-8a93-d34e6f753ca7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_1c.Thm_GlobalTheory_PtExt_cohom_contr_cupA
 -- name    : GlobalTheory.PtExt.cohom_contr_cupA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T13:48:11.102715+00:00
 -- url     : https://prove2.me/theorems/1d1ccfe1-9524-5842-a069-b1509e68b0b6

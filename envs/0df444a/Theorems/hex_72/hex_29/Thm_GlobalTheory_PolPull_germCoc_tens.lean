@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_29.Thm_GlobalTheory_PolPull_germCoc_tens
 -- name    : GlobalTheory.PolPull.germCoc_tens
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:18:17.668932+00:00
 -- url     : https://prove2.me/theorems/7229ddfa-ecd2-550e-b7f5-d023932072f2

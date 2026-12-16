@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_77.Thm_GlobalTheory_RSPoleToc_tsum_eq_toReal
 -- name    : GlobalTheory.RSPoleToc.tsum_eq_toReal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:45:15.48565+00:00
 -- url     : https://prove2.me/theorems/6d7727c4-d3fb-539d-9a9a-6b92f744bc4b

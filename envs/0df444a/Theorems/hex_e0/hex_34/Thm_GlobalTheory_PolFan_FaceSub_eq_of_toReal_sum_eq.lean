@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_34.Thm_GlobalTheory_PolFan_FaceSub_eq_of_toReal_sum_eq
 -- name    : GlobalTheory.PolFan.FaceSub.eq_of_toReal_sum_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:13:25.889856+00:00
 -- url     : https://prove2.me/theorems/e0348fe8-8cec-564f-ad6b-012ae7a039d5

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_d8.Thm_GlobalTheory_Poinc_Eq8_StalkPow_exists_genfib_of_zhOut
 -- name    : GlobalTheory.Poinc.Eq8.StalkPow.exists_genfib_of_zhOut
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:23:06.693676+00:00
 -- url     : https://prove2.me/theorems/7cd842b1-af66-5e79-993a-97973860f40a

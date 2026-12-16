@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_09.Thm_GlobalTheory_RSPole_EulerPole_hasProd_eulD
 -- name    : GlobalTheory.RSPole.EulerPole.hasProd_eulD
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T03:10:47.367857+00:00
 -- url     : https://prove2.me/theorems/fa099b35-1369-59ee-99bb-9c66f3c6ac0c

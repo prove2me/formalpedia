@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_fb.Thm_GlobalTheory_Poinc_Sep_ConjPt_transport_gen
 -- name    : GlobalTheory.Poinc.Sep.ConjPt.transport_gen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T09:57:33.802275+00:00
 -- url     : https://prove2.me/theorems/7efb5aba-093c-5a0e-b9d5-5da3359c92fe

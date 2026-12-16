@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_e2.Thm_GlobalTheory_QTw_RescTest_trc_smul_left
 -- name    : GlobalTheory.QTw.RescTest.trc_smul_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T17:37:18.422228+00:00
 -- url     : https://prove2.me/theorems/69e231b9-c113-5bd2-aca0-6b26ea41220f

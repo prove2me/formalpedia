@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_be.Thm_GlobalTheory_PlugPt_ties_core_of_tiesB
 -- name    : GlobalTheory.PlugPt.ties_core_of_tiesB
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:25:03.585487+00:00
 -- url     : https://prove2.me/theorems/e8be08ea-7e11-5ce3-bf20-e80a9db2c763

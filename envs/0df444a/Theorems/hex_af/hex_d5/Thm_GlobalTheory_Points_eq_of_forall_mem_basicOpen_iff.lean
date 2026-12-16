@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_d5.Thm_GlobalTheory_Points_eq_of_forall_mem_basicOpen_iff
 -- name    : GlobalTheory.Points.eq_of_forall_mem_basicOpen_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:03:00.788696+00:00
 -- url     : https://prove2.me/theorems/afd5d20f-8989-5d10-8838-e47ce8b6779a

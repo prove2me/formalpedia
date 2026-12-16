@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_7c.Thm_GlobalTheory_Poinc_leadingTermLemmas_lin_smul
 -- name    : GlobalTheory.Poinc.leadingTermLemmas.lin_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:03:00.567575+00:00
 -- url     : https://prove2.me/theorems/f27c1e42-021d-50be-8183-f87bba03c77d

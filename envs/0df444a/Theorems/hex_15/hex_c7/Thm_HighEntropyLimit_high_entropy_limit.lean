@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_c7.Thm_HighEntropyLimit_high_entropy_limit
 -- name    : HighEntropyLimit.high_entropy_limit
--- status  : Open
+-- status  : Disproved
 -- author  : @LG
 -- created : 2026-12-15T19:09:28.110034+00:00
 -- url     : https://prove2.me/theorems/15c77eda-079a-51df-94a0-b2016d56fe0c

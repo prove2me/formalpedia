@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_76.Thm_GlobalTheory_QLastCore_conv_alg
 -- name    : GlobalTheory.QLastCore.conv_alg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:11:29.617331+00:00
 -- url     : https://prove2.me/theorems/d476a793-8899-5280-95dd-bb1ce640bdcc

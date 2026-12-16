@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_b4.Thm_GlobalTheory_PolDeg_rescale_psiEven
 -- name    : GlobalTheory.PolDeg.rescale_psiEven
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:09:13.562365+00:00
 -- url     : https://prove2.me/theorems/0bb40be1-255d-56cb-9e65-c0af9fbc111d

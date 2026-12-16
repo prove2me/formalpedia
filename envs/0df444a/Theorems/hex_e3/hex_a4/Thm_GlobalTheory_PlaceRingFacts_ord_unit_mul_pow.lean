@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_a4.Thm_GlobalTheory_PlaceRingFacts_ord_unit_mul_pow
 -- name    : GlobalTheory.PlaceRingFacts.ord_unit_mul_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:23:53.250763+00:00
 -- url     : https://prove2.me/theorems/e3a4e998-6f5d-5610-b27d-1bfb55fd09f1

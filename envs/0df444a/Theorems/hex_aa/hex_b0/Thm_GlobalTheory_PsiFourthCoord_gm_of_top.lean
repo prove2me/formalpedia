@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_b0.Thm_GlobalTheory_PsiFourthCoord_gm_of_top
 -- name    : GlobalTheory.PsiFourthCoord.gm_of_top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:22:34.592425+00:00
 -- url     : https://prove2.me/theorems/aab03cea-12fa-59d6-b3a9-b06710084e59

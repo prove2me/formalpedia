@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_82.Thm_GlobalTheory_CuspFrom_flowTie_of_onOrbit
 -- name    : GlobalTheory.CuspFrom.flowTie_of_onOrbit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-08T17:37:05.818285+00:00
 -- url     : https://prove2.me/theorems/f9824dff-c3a2-540f-910d-837ba60467ea

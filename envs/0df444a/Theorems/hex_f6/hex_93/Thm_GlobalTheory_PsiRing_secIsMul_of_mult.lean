@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_93.Thm_GlobalTheory_PsiRing_secIsMul_of_mult
 -- name    : GlobalTheory.PsiRing.secIsMul_of_mult
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:27:07.655603+00:00
 -- url     : https://prove2.me/theorems/f693f852-1b5f-5794-acdf-d8782bff4b59

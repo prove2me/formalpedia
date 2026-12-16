@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_2a.Thm_GlobalTheory_RSThetaLow_poisson_rsPsi
 -- name    : GlobalTheory.RSThetaLow.poisson_rsPsi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:31:08.940055+00:00
 -- url     : https://prove2.me/theorems/922a2d05-2c27-5351-84b1-a2196b24c345

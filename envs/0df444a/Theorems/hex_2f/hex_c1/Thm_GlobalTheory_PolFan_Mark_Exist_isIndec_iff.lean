@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_c1.Thm_GlobalTheory_PolFan_Mark_Exist_isIndec_iff
 -- name    : GlobalTheory.PolFan.Mark.Exist.isIndec_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T05:24:34.55789+00:00
 -- url     : https://prove2.me/theorems/2fc108ac-aef1-5597-82f9-6c78598580ac

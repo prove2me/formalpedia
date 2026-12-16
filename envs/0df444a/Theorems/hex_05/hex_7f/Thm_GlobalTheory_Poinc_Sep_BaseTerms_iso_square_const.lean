@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_7f.Thm_GlobalTheory_Poinc_Sep_BaseTerms_iso_square_const
 -- name    : GlobalTheory.Poinc.Sep.BaseTerms.iso_square_const
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T09:58:55.416491+00:00
 -- url     : https://prove2.me/theorems/057f8303-9dc6-5ef8-950f-8c1987199a39

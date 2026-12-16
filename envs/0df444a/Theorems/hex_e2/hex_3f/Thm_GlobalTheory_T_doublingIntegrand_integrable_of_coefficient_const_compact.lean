@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_3f.Thm_GlobalTheory_T_doublingIntegrand_integrable_of_coefficient_const_compact
 -- name    : GlobalTheory.T.doublingIntegrand_integrable_of_coefficient_const_compact
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:10:55.16076+00:00
 -- url     : https://prove2.me/theorems/e23fe516-5368-5b54-9674-98584757e873

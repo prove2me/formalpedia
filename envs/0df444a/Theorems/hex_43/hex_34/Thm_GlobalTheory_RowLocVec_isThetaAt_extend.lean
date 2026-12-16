@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_34.Thm_GlobalTheory_RowLocVec_isThetaAt_extend
 -- name    : GlobalTheory.RowLocVec.isThetaAt_extend
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:27:18.300288+00:00
 -- url     : https://prove2.me/theorems/433435c7-75d6-5844-a8f4-8ba9ec96e159

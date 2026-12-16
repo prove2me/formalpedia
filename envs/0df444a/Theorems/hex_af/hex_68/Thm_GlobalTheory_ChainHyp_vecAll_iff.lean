@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_68.Thm_GlobalTheory_ChainHyp_vecAll_iff
 -- name    : GlobalTheory.ChainHyp.vecAll_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T08:49:32.909021+00:00
 -- url     : https://prove2.me/theorems/af680099-3b8e-5475-9b12-ff14e6727130

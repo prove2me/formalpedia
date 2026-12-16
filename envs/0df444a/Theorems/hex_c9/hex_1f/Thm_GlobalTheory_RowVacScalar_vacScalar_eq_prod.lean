@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_1f.Thm_GlobalTheory_RowVacScalar_vacScalar_eq_prod
 -- name    : GlobalTheory.RowVacScalar.vacScalar_eq_prod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T21:16:11.195109+00:00
 -- url     : https://prove2.me/theorems/c91f894c-9142-5368-adea-d076b322f346

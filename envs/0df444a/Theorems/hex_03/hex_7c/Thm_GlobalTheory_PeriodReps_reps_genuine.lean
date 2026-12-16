@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_7c.Thm_GlobalTheory_PeriodReps_reps_genuine
 -- name    : GlobalTheory.PeriodReps.reps_genuine
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T17:04:42.809265+00:00
 -- url     : https://prove2.me/theorems/037c89f5-4ed9-55fe-a517-68c13609b594

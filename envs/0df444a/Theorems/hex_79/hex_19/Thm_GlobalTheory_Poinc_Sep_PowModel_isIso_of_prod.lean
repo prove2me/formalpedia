@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_19.Thm_GlobalTheory_Poinc_Sep_PowModel_isIso_of_prod
 -- name    : GlobalTheory.Poinc.Sep.PowModel.isIso_of_prod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:30:52.640087+00:00
 -- url     : https://prove2.me/theorems/791947a1-f603-5dcc-a7fd-730b3b1ea3ce

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_08.Thm_GlobalTheory_T_exists_global_model_goodLevel_all_primes
 -- name    : GlobalTheory.T.exists_global_model_goodLevel_all_primes
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T22:56:55.130548+00:00
 -- url     : https://prove2.me/theorems/6008fa6a-e0d3-5466-ae04-d5aba666f474

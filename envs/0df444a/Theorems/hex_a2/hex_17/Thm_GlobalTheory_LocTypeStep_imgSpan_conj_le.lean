@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_17.Thm_GlobalTheory_LocTypeStep_imgSpan_conj_le
 -- name    : GlobalTheory.LocTypeStep.imgSpan_conj_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:44:47.657809+00:00
 -- url     : https://prove2.me/theorems/a2176e85-ac89-5bad-87ce-72a461e1326b

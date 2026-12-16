@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_fc.Thm_GlobalTheory_PolFan_carries_exists_marked
 -- name    : GlobalTheory.PolFan.carries_exists_marked
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:14:19.034018+00:00
 -- url     : https://prove2.me/theorems/29fce2d7-17d5-5809-8faf-bca7566bce13

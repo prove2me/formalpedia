@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_14.Thm_GlobalTheory_Poinc_leadingTermLemmas_congMod_of_span
 -- name    : GlobalTheory.Poinc.leadingTermLemmas.congMod_of_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:05:31.097485+00:00
 -- url     : https://prove2.me/theorems/171453f0-7504-5922-ae2b-072561c5fb67

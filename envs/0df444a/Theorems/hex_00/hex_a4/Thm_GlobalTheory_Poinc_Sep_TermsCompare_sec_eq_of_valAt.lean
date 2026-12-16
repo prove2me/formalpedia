@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_a4.Thm_GlobalTheory_Poinc_Sep_TermsCompare_sec_eq_of_valAt
 -- name    : GlobalTheory.Poinc.Sep.TermsCompare.sec_eq_of_valAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:03:39.627484+00:00
 -- url     : https://prove2.me/theorems/00a44bf1-2dbc-5a4f-afa6-1a6cab16f54b

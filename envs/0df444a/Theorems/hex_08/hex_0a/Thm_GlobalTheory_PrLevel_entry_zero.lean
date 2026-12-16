@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_0a.Thm_GlobalTheory_PrLevel_entry_zero
 -- name    : GlobalTheory.PrLevel.entry_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:25:02.883817+00:00
 -- url     : https://prove2.me/theorems/080a97ea-b961-5755-bd9b-fce54a8b054b

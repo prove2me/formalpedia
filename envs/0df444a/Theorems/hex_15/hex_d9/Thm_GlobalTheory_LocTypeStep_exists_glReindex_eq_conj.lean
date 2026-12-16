@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_d9.Thm_GlobalTheory_LocTypeStep_exists_glReindex_eq_conj
 -- name    : GlobalTheory.LocTypeStep.exists_glReindex_eq_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:40:41.318149+00:00
 -- url     : https://prove2.me/theorems/15d9f345-9699-553f-82ec-46955611ac32

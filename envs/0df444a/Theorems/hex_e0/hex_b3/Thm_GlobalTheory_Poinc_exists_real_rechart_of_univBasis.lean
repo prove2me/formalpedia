@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_b3.Thm_GlobalTheory_Poinc_exists_real_rechart_of_univBasis
 -- name    : GlobalTheory.Poinc.exists_real_rechart_of_univBasis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:05:36.778231+00:00
 -- url     : https://prove2.me/theorems/e0b3725a-640f-5e5a-bd79-e76e111c166b

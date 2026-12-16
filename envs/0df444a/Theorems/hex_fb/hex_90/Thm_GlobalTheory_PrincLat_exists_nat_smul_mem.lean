@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_90.Thm_GlobalTheory_PrincLat_exists_nat_smul_mem
 -- name    : GlobalTheory.PrincLat.exists_nat_smul_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:16:47.300346+00:00
 -- url     : https://prove2.me/theorems/fb90f4bf-5448-5032-972c-43655518cab0

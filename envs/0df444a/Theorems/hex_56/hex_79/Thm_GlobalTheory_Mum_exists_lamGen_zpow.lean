@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_79.Thm_GlobalTheory_Mum_exists_lamGen_zpow
 -- name    : GlobalTheory.Mum.exists_lamGen_zpow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:56:54.166039+00:00
 -- url     : https://prove2.me/theorems/56796148-cf7c-5091-9b9a-2a6bb147cef5

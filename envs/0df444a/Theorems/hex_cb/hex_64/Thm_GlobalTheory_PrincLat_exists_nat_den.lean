@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_64.Thm_GlobalTheory_PrincLat_exists_nat_den
 -- name    : GlobalTheory.PrincLat.exists_nat_den
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:16:14.717488+00:00
 -- url     : https://prove2.me/theorems/cb646d7f-4896-59d9-bad0-cfd30dc50181

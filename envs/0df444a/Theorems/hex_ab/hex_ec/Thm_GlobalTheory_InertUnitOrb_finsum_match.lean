@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_ec.Thm_GlobalTheory_InertUnitOrb_finsum_match
 -- name    : GlobalTheory.InertUnitOrb.finsum_match
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:29:02.794614+00:00
 -- url     : https://prove2.me/theorems/abec3606-54c7-5e6f-9772-a016c246aa00

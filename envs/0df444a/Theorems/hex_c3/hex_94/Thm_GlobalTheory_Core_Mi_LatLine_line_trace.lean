@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_94.Thm_GlobalTheory_Core_Mi_LatLine_line_trace
 -- name    : GlobalTheory.Core.Mi.LatLine.line_trace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-11T05:11:41.299689+00:00
 -- url     : https://prove2.me/theorems/c39438f1-0fd5-5036-8345-8d4dade8cd3e

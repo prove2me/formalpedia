@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_6f.Thm_GlobalTheory_PolDeg_exists_fracSpec
 -- name    : GlobalTheory.PolDeg.exists_fracSpec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:05:04.468524+00:00
 -- url     : https://prove2.me/theorems/096fdd6f-4a9e-5bcb-8dcd-d6f552118c97

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_4f.Thm_GlobalTheory_KSplit_vac_act_torus
 -- name    : GlobalTheory.KSplit.vac_act_torus
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T17:02:42.706672+00:00
 -- url     : https://prove2.me/theorems/e44fb470-57e1-5057-859b-0b3b45a40d9d

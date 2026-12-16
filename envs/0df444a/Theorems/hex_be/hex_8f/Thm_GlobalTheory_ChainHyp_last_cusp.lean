@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_8f.Thm_GlobalTheory_ChainHyp_last_cusp
 -- name    : GlobalTheory.ChainHyp.last_cusp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T08:56:21.389934+00:00
 -- url     : https://prove2.me/theorems/be8f07e0-c604-53a6-bf28-3c62d33b84c4

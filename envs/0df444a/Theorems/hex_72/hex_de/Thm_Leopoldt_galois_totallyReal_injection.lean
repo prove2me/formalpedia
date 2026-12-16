@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_de.Thm_Leopoldt_galois_totallyReal_injection
 -- name    : Leopoldt.galois_totallyReal_injection
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-09-09T22:37:20.076097+00:00
 -- url     : https://prove2.me/theorems/72de39a4-8e5e-4773-a667-ef6a0d4f431c

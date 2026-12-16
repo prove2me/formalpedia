@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_7e.Thm_GlobalTheory_CompanionTheory_HCCusp_bd_span
 -- name    : GlobalTheory.CompanionTheory.HCCusp.bd_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T09:08:29.803782+00:00
 -- url     : https://prove2.me/theorems/c17e5664-487c-565e-aebe-74f931cfd491

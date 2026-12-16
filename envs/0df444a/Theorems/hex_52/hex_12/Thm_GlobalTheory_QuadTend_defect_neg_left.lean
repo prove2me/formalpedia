@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_12.Thm_GlobalTheory_QuadTend_defect_neg_left
 -- name    : GlobalTheory.QuadTend.defect_neg_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:37:16.393489+00:00
 -- url     : https://prove2.me/theorems/5212a112-6ae2-5651-895c-5e62a172ffd7

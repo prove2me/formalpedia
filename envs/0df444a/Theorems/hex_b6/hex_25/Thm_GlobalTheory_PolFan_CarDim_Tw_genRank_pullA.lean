@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_25.Thm_GlobalTheory_PolFan_CarDim_Tw_genRank_pullA
 -- name    : GlobalTheory.PolFan.CarDim.Tw.genRank_pullA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:05:28.775484+00:00
 -- url     : https://prove2.me/theorems/b6255753-ff45-544b-9e43-12abfc3cfa48

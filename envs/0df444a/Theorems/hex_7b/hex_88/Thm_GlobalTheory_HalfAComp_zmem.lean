@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_88.Thm_GlobalTheory_HalfAComp_zmem
 -- name    : GlobalTheory.HalfAComp.zmem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:31:51.788018+00:00
 -- url     : https://prove2.me/theorems/7b886cfe-7b07-5acf-821a-c114c00656e8

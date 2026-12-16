@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_65.Thm_GlobalTheory_Poinc_natCast_residueField_cPt
 -- name    : GlobalTheory.Poinc.natCast_residueField_cPt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:06:14.036055+00:00
 -- url     : https://prove2.me/theorems/c765474b-290b-5ded-9cd8-b2e8e8475d05

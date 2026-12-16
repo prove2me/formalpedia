@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_4e.Thm_GlobalTheory_PolScale_isPhiDiv_nsmul
 -- name    : GlobalTheory.PolScale.isPhiDiv_nsmul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:13:48.169585+00:00
 -- url     : https://prove2.me/theorems/a74ec03c-afea-55a7-ae64-a19bddf81c2e

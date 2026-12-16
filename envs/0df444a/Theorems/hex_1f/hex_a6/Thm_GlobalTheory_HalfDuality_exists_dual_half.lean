@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_a6.Thm_GlobalTheory_HalfDuality_exists_dual_half
 -- name    : GlobalTheory.HalfDuality.exists_dual_half
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T22:45:59.38039+00:00
 -- url     : https://prove2.me/theorems/1fa6fd42-644c-5184-b2a0-f5c6dcd094ae

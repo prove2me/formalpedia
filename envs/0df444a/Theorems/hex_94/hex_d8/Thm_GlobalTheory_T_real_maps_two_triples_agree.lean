@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_d8.Thm_GlobalTheory_T_real_maps_two_triples_agree
 -- name    : GlobalTheory.T.real_maps_two_triples_agree
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:37:05.132601+00:00
 -- url     : https://prove2.me/theorems/94d8ffb4-4a53-531b-a4d0-ab449e9ea83c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_ae.Thm_GlobalTheory_RSCellB_det_of_mem_NA
 -- name    : GlobalTheory.RSCellB.det_of_mem_NA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:40:33.099468+00:00
 -- url     : https://prove2.me/theorems/e3aeab2a-1508-54ae-93f6-05f46943c70b

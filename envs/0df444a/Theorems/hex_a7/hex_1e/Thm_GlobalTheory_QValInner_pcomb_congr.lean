@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_1e.Thm_GlobalTheory_QValInner_pcomb_congr
 -- name    : GlobalTheory.QValInner.pcomb_congr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:41:27.247867+00:00
 -- url     : https://prove2.me/theorems/a71e7035-8511-5e30-8727-3f9301090772

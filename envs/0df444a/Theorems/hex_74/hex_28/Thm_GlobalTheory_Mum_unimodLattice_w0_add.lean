@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_28.Thm_GlobalTheory_Mum_unimodLattice_w0_add
 -- name    : GlobalTheory.Mum.unimodLattice_w0_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T08:27:30.26492+00:00
 -- url     : https://prove2.me/theorems/7428d131-7933-5b62-a1fa-3a81f197be62

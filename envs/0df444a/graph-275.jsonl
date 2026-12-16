@@ -1661,17 +1661,17 @@
 {"parent": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_DescentTopStepVector", "child": "Development_AbelianVarietyTheory_Definitions_LatticeFrames_ProdDat", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_DescentTopStepVector", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_ExistsLocPlOff", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_DescentTopStepVector", "child": "Development_AbelianVarietyTheory_Definitions_LatticeFrames_ExistsFoldr", "via": ["statement"]}
-{"parent": "GlobalTheory.ConLinR.theta_flatBF", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_FlatMapsSatisfyFlatLawsFinitePlaces", "via": ["statement"]}
-{"parent": "GlobalTheory.ConLinR.theta_flatBF", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_JacobiToBesselFlatSchwartzAddSmul", "via": ["statement"]}
-{"parent": "GlobalTheory.ConLinR.theta_flatBF", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_OmPureTensorOOfFinite", "via": ["statement"]}
-{"parent": "GlobalTheory.ConLinR.theta_flatBF", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_ContinuousKappa", "via": ["statement"]}
-{"parent": "GlobalTheory.ConLinR.theta_flatBF", "child": "Formalism.FourierDecayAlt.P.LEx1.L2", "via": ["statement"]}
-{"parent": "GlobalTheory.ConLinR.theta_flatBF", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ThetaPureTensorO", "via": ["statement"]}
-{"parent": "GlobalTheory.ConLinR.theta_flatBF", "child": "Formalism.FourierDecayAlt.P.LEx2.L2", "via": ["statement"]}
-{"parent": "GlobalTheory.ConLinR.theta_flatBF", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_FlatThetaMapsConvergeThetaFunctions", "via": ["statement"]}
-{"parent": "GlobalTheory.ConLinR.theta_flatBF", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_SumEqZeroOfMultilin", "via": ["statement"]}
-{"parent": "GlobalTheory.ConLinR.theta_flatBF", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_ThetaContractionLinearRightLargeDepth", "via": ["statement"]}
-{"parent": "GlobalTheory.ConLinR.theta_flatBF", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_SpecialisedUniversalSeriesEqTwistedThetaSeries", "via": ["statement"]}
+{"parent": "GlobalTheory.ConLinR.theta_flatBF", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_FlatMapsSatisfyFlatLawsFinitePlaces", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ConLinR.theta_flatBF", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_JacobiToBesselFlatSchwartzAddSmul", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ConLinR.theta_flatBF", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_OmPureTensorOOfFinite", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ConLinR.theta_flatBF", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_ContinuousKappa", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ConLinR.theta_flatBF", "child": "Formalism.FourierDecayAlt.P.LEx1.L2", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ConLinR.theta_flatBF", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ThetaPureTensorO", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ConLinR.theta_flatBF", "child": "Formalism.FourierDecayAlt.P.LEx2.L2", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ConLinR.theta_flatBF", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_FlatThetaMapsConvergeThetaFunctions", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ConLinR.theta_flatBF", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_SumEqZeroOfMultilin", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ConLinR.theta_flatBF", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_ThetaContractionLinearRightLargeDepth", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ConLinR.theta_flatBF", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_SpecialisedUniversalSeriesEqTwistedThetaSeries", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.HomMum.exists_gen_mul_level", "child": "P2M_GlobalTheory_generic_freeness__a4725f454720", "via": ["statement"]}
 {"parent": "GlobalTheory.HomMum.exists_gen_mul_level", "child": "GlobalTheory.SS.FrobSub.Raises.pull", "via": ["statement"]}
 {"parent": "GlobalTheory.HomMum.exists_gen_mul_level", "child": "GlobalTheory.KS.InvHom.thick", "via": ["statement"]}
@@ -2701,8 +2701,8 @@
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsAdaptedLieBasisTorusExtensionModelStatement", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_TanRel", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsAdaptedLieBasisTorusExtensionModelStatement", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_CoeffTopMonEqZero", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsAdaptedLieBasisTorusExtensionModelStatement", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsAdaptedLieBasisTorusExtensionModel", "via": ["statement"]}
-{"parent": "GlobalTheory.ChartMono.exists_intPiece", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_InRealConeSelf", "via": ["statement"]}
-{"parent": "GlobalTheory.ChartMono.exists_intPiece", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ConeMultipleRationalSpan", "via": ["statement"]}
+{"parent": "GlobalTheory.ChartMono.exists_intPiece", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_InRealConeSelf", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ChartMono.exists_intPiece", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ConeMultipleRationalSpan", "via": ["solution", "statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_ChainTwistPlacesIntegralPeelOfDoubling", "child": "Development_AbelianVarietyTheory_Definitions_LatticeFrames_TransferOn", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_ChainTwistPlacesIntegralPeelOfDoubling", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_AutomorphicForms__HarishChandraFinite_65ac4ed5c44bce9e", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_ChainTwistPlacesIntegralPeelOfDoubling", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_AutomorphicForms__ExistsNormLeHeightPow_a73f111d375ada63", "via": ["statement"]}
@@ -2948,22 +2948,22 @@
 {"parent": "GlobalTheory.T.primitiveBalancedForm_eq_of_same_ray", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_PrimitiveBalancedFormEqOfSameRay", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.primitiveBalancedForm_eq_of_same_ray", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_NotIsPrimZero", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.primitiveBalancedForm_eq_of_same_ray", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_PrimitiveBalancedFormEqOfSameRayStatement", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.T.stepZero_ramifiedForms_transport_iff", "child": "Formalism.ELL.VeluCoordinateMaps.mem", "via": ["statement"]}
-{"parent": "GlobalTheory.T.stepZero_ramifiedForms_transport_iff", "child": "Development_AbelianVarietyTheory_Definitions_LatticeFrames_Live", "via": ["statement"]}
-{"parent": "GlobalTheory.T.stepZero_ramifiedForms_transport_iff", "child": "GlobalTheory.Orb.IsTestArchG.mem", "via": ["statement"]}
-{"parent": "GlobalTheory.T.stepZero_ramifiedForms_transport_iff", "child": "Formalism.FourierDecayAlt.P.Qx4.Dec.mem", "via": ["statement"]}
-{"parent": "GlobalTheory.T.stepZero_ramifiedForms_transport_iff", "child": "Formalism.FourierDecayAlt.P.OrbitalIntegralReduction.Sm.mem", "via": ["statement"]}
-{"parent": "GlobalTheory.T.stepZero_ramifiedForms_transport_iff", "child": "Development_AbelianVarietyTheory_Definitions_LatticeFrames_LevTrue", "via": ["statement"]}
-{"parent": "GlobalTheory.T.stepZero_ramifiedForms_transport_iff", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_StepZeroRamifiedFormsTransportIffStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.T.stepZero_ramifiedForms_transport_iff", "child": "Development_AbelianVarietyTheory_PublishedTheorems_TwistedTraceFormula_HarishChandraModulesOn", "via": ["statement"]}
-{"parent": "GlobalTheory.T.stepZero_ramifiedForms_transport_iff", "child": "Formalism.FourierDecayAlt.P.LEx2.L2", "via": ["statement"]}
-{"parent": "GlobalTheory.T.stepZero_ramifiedForms_transport_iff", "child": "Formalism.MainNotions.G.KapIDef.mem", "via": ["statement"]}
-{"parent": "GlobalTheory.T.stepZero_ramifiedForms_transport_iff", "child": "GlobalTheory.IdemModTwo.SplitAt.mem", "via": ["statement"]}
-{"parent": "GlobalTheory.T.stepZero_ramifiedForms_transport_iff", "child": "Development_AbelianVarietyTheory_PublishedTheorems_TwistedTraceFormula_AdmissibleDiscreteSeriesOfHasParam", "via": ["statement"]}
-{"parent": "GlobalTheory.T.stepZero_ramifiedForms_transport_iff", "child": "Formalism.L2.Col.BasePi.mem", "via": ["statement"]}
-{"parent": "GlobalTheory.T.stepZero_ramifiedForms_transport_iff", "child": "Formalism.FourierDecayAlt.P.LEx1.L2", "via": ["statement"]}
-{"parent": "GlobalTheory.T.stepZero_ramifiedForms_transport_iff", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_StepZeroRamifiedFormsTransportIff", "via": ["statement"]}
-{"parent": "GlobalTheory.T.stepZero_ramifiedForms_transport_iff", "child": "Formalism.ThetaLiftIndependence.ChainScalarLemmas.mem", "via": ["statement"]}
+{"parent": "GlobalTheory.T.stepZero_ramifiedForms_transport_iff", "child": "Formalism.ELL.VeluCoordinateMaps.mem", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.stepZero_ramifiedForms_transport_iff", "child": "Development_AbelianVarietyTheory_Definitions_LatticeFrames_Live", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.stepZero_ramifiedForms_transport_iff", "child": "GlobalTheory.Orb.IsTestArchG.mem", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.stepZero_ramifiedForms_transport_iff", "child": "Formalism.FourierDecayAlt.P.Qx4.Dec.mem", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.stepZero_ramifiedForms_transport_iff", "child": "Formalism.FourierDecayAlt.P.OrbitalIntegralReduction.Sm.mem", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.stepZero_ramifiedForms_transport_iff", "child": "Development_AbelianVarietyTheory_Definitions_LatticeFrames_LevTrue", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.stepZero_ramifiedForms_transport_iff", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_StepZeroRamifiedFormsTransportIffStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.stepZero_ramifiedForms_transport_iff", "child": "Development_AbelianVarietyTheory_PublishedTheorems_TwistedTraceFormula_HarishChandraModulesOn", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.stepZero_ramifiedForms_transport_iff", "child": "Formalism.FourierDecayAlt.P.LEx2.L2", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.stepZero_ramifiedForms_transport_iff", "child": "Formalism.MainNotions.G.KapIDef.mem", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.stepZero_ramifiedForms_transport_iff", "child": "GlobalTheory.IdemModTwo.SplitAt.mem", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.stepZero_ramifiedForms_transport_iff", "child": "Development_AbelianVarietyTheory_PublishedTheorems_TwistedTraceFormula_AdmissibleDiscreteSeriesOfHasParam", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.stepZero_ramifiedForms_transport_iff", "child": "Formalism.L2.Col.BasePi.mem", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.stepZero_ramifiedForms_transport_iff", "child": "Formalism.FourierDecayAlt.P.LEx1.L2", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.stepZero_ramifiedForms_transport_iff", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_StepZeroRamifiedFormsTransportIff", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.stepZero_ramifiedForms_transport_iff", "child": "Formalism.ThetaLiftIndependence.ChainScalarLemmas.mem", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.FirstCohomologyLowerBound.triv_lam_one", "child": "P2M_GlobalTheory_generic_freeness__a4725f454720", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.FirstCohomologyLowerBound.triv_lam_one", "child": "P2M_GlobalTheory_exists_etale_lift_of_etale__a24e3223580a", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.FirstCohomologyLowerBound.triv_lam_one", "child": "P2M_GlobalTheory_flat_spanBaseChange_inf_subspace__a8d93c9fa254", "via": ["solution", "statement"]}

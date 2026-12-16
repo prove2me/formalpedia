@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_ec.Thm_GlobalTheory_PowerSeriesUniformiser_main
 -- name    : GlobalTheory.PowerSeriesUniformiser.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T21:12:19.375742+00:00
 -- url     : https://prove2.me/theorems/22ec146e-b9b1-5663-82b5-75b8101227ed

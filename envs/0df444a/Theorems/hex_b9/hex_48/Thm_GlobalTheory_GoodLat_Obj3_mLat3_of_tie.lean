@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_48.Thm_GlobalTheory_GoodLat_Obj3_mLat3_of_tie
 -- name    : GlobalTheory.GoodLat.Obj3.mLat3_of_tie
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:08:42.197481+00:00
 -- url     : https://prove2.me/theorems/b948b24b-9b6d-5ec7-bf45-57e43b1ad311

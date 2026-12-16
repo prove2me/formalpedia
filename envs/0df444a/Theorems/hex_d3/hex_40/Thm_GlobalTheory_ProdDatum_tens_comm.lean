@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_40.Thm_GlobalTheory_ProdDatum_tens_comm
 -- name    : GlobalTheory.ProdDatum.tens_comm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:24:14.375044+00:00
 -- url     : https://prove2.me/theorems/d340b4b6-6610-580b-a342-c1d6f604dd83

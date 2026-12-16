@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_c4.Thm_GlobalTheory_GlobalAllLevels_exists_sys_global_models
 -- name    : GlobalTheory.GlobalAllLevels.exists_sys_global_models
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T06:06:28.393575+00:00
 -- url     : https://prove2.me/theorems/bcc43d63-f880-5170-ac83-cf9812740ec4

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_22.Thm_GlobalTheory_QCells_off_zero
 -- name    : GlobalTheory.QCells.off_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:29:48.508139+00:00
 -- url     : https://prove2.me/theorems/fd22b06e-b029-54d2-9324-c9e515287b24

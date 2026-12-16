@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_b7.Thm_GlobalTheory_NormaliserGLint_conj_eq_glint_mul_mul
 -- name    : GlobalTheory.NormaliserGLint.conj_eq_glint_mul_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T09:35:44.502413+00:00
 -- url     : https://prove2.me/theorems/8bb7c8c1-a064-5cd3-abfd-596ecfc85459

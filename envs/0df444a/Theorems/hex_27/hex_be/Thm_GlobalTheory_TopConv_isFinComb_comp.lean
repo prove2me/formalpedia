@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_be.Thm_GlobalTheory_TopConv_isFinComb_comp
 -- name    : GlobalTheory.TopConv.isFinComb_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T02:53:10.163479+00:00
 -- url     : https://prove2.me/theorems/27be607a-dad3-59e4-9e49-c0902f447729

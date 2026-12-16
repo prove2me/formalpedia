@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_59.Thm_GlobalTheory_QFinLaw_place_law
 -- name    : GlobalTheory.QFinLaw.place_law
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:21:33.614487+00:00
 -- url     : https://prove2.me/theorems/12597aad-f0e2-5d88-b46c-b06d20095a26

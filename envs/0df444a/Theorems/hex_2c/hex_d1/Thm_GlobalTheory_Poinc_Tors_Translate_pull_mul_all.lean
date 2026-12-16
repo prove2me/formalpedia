@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_d1.Thm_GlobalTheory_Poinc_Tors_Translate_pull_mul_all
 -- name    : GlobalTheory.Poinc.Tors.Translate.pull_mul_all
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:04:11.84595+00:00
 -- url     : https://prove2.me/theorems/2cd1f370-acbc-53f9-ad32-3638f1f8e043

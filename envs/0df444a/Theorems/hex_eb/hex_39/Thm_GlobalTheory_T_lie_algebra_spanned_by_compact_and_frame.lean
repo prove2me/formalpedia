@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_39.Thm_GlobalTheory_T_lie_algebra_spanned_by_compact_and_frame
 -- name    : GlobalTheory.T.lie_algebra_spanned_by_compact_and_frame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T08:50:01.483556+00:00
 -- url     : https://prove2.me/theorems/eb3960ee-c96a-5fde-8db3-c4db4a6e904e

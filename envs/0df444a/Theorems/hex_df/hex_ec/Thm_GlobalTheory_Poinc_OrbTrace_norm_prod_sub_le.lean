@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_ec.Thm_GlobalTheory_Poinc_OrbTrace_norm_prod_sub_le
 -- name    : GlobalTheory.Poinc.OrbTrace.norm_prod_sub_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T09:56:56.377293+00:00
 -- url     : https://prove2.me/theorems/dfec4c3e-f166-5f57-8c9c-035f7a0b253d

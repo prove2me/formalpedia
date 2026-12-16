@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_57.Thm_GlobalTheory_PeriodReps_fg_of_selfDual
 -- name    : GlobalTheory.PeriodReps.fg_of_selfDual
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T17:09:46.718586+00:00
 -- url     : https://prove2.me/theorems/d557fe3d-dc04-5b25-8305-155f84dc4fc3

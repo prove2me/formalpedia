@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_77.Thm_GlobalTheory_HighWtEmb_NabInter_E_gen
 -- name    : GlobalTheory.HighWtEmb.NabInter.E_gen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T13:23:47.987816+00:00
 -- url     : https://prove2.me/theorems/34778e69-7f89-540e-8b24-34e8f77e54e8

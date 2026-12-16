@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_ee.Thm_GlobalTheory_QTw_LocFn_parPhi_eq_of_equiv
 -- name    : GlobalTheory.QTw.LocFn.parPhi_eq_of_equiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:38:32.978689+00:00
 -- url     : https://prove2.me/theorems/55ee7973-c09b-5ba4-8a77-84d74f740f2f

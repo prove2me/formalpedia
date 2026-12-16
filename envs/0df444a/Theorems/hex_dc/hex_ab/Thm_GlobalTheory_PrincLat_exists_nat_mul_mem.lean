@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_ab.Thm_GlobalTheory_PrincLat_exists_nat_mul_mem
 -- name    : GlobalTheory.PrincLat.exists_nat_mul_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:18:20.753516+00:00
 -- url     : https://prove2.me/theorems/dcab3ba1-4c43-5c00-b69c-df07ea9ff00a

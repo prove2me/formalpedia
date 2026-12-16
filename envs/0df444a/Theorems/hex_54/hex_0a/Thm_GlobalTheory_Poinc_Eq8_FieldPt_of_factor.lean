@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_0a.Thm_GlobalTheory_Poinc_Eq8_FieldPt_of_factor
 -- name    : GlobalTheory.Poinc.Eq8.FieldPt.of_factor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T09:43:48.259371+00:00
 -- url     : https://prove2.me/theorems/540a029a-20b1-5266-b7f2-25024f62f581

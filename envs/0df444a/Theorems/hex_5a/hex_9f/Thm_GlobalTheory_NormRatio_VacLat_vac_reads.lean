@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_9f.Thm_GlobalTheory_NormRatio_VacLat_vac_reads
 -- name    : GlobalTheory.NormRatio.VacLat.vac_reads
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T09:36:54.976843+00:00
 -- url     : https://prove2.me/theorems/5a9f8214-2b21-55a8-88eb-0d6b28490876

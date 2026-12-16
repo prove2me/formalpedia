@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_f5.Thm_GlobalTheory_QTw_RescTest_twist_eq
 -- name    : GlobalTheory.QTw.RescTest.twist_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:41:04.29284+00:00
 -- url     : https://prove2.me/theorems/9bf5ada1-cd1d-5ff5-b163-8284b2c8dd75

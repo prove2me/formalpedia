@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_64.Thm_GlobalTheory_QuotModel_exists_polPull
 -- name    : GlobalTheory.QuotModel.exists_polPull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:42:19.983008+00:00
 -- url     : https://prove2.me/theorems/cb64ee60-4d0d-5837-a6ba-d1b4487abca9

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_27.Thm_GlobalTheory_Mum_PowData_ExpandPf_expand_single_int
 -- name    : GlobalTheory.Mum.PowData.ExpandPf.expand_single_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:13:41.851664+00:00
 -- url     : https://prove2.me/theorems/9c273774-c130-5374-a7f4-98404a28fd76

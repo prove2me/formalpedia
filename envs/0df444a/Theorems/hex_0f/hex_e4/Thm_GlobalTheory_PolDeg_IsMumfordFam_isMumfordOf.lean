@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_e4.Thm_GlobalTheory_PolDeg_IsMumfordFam_isMumfordOf
 -- name    : GlobalTheory.PolDeg.IsMumfordFam.isMumfordOf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:05:37.675481+00:00
 -- url     : https://prove2.me/theorems/0fe4f0e6-80ef-59a9-99e7-421b153aa0f7

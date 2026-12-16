@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_4c.Thm_GlobalTheory_Poinc_Sep_Frames_pow_eq_one_of_generic
 -- name    : GlobalTheory.Poinc.Sep.Frames.pow_eq_one_of_generic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:04:14.239149+00:00
 -- url     : https://prove2.me/theorems/db4cba2a-fb80-57c8-87d0-7dfdc1434e7f

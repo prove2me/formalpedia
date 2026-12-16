@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_c7.Thm_GlobalTheory_PosAHIsog_pullUnif_factor
 -- name    : GlobalTheory.PosAHIsog.pullUnif_factor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:19:09.515572+00:00
 -- url     : https://prove2.me/theorems/26c71978-dbc3-5282-898f-a74ba76cfa32

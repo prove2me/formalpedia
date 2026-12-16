@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_59.Thm_GlobalTheory_Poinc_Sep_Frames_torsion_of_nsmul
 -- name    : GlobalTheory.Poinc.Sep.Frames.torsion_of_nsmul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:00:13.504861+00:00
 -- url     : https://prove2.me/theorems/4d59059c-09c7-51c1-819a-b4d1e56f6b8c

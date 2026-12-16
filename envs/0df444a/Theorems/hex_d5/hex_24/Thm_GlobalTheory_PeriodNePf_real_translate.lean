@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_24.Thm_GlobalTheory_PeriodNePf_real_translate
 -- name    : GlobalTheory.PeriodNePf.real_translate
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:35:44.757338+00:00
 -- url     : https://prove2.me/theorems/d524a30c-9cd8-50a4-b41a-4e26b76441f9

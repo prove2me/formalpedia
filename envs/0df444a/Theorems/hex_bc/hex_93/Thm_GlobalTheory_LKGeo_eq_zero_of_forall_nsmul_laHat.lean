@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_93.Thm_GlobalTheory_LKGeo_eq_zero_of_forall_nsmul_laHat
 -- name    : GlobalTheory.LKGeo.eq_zero_of_forall_nsmul_laHat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T08:41:25.040248+00:00
 -- url     : https://prove2.me/theorems/bc93916d-c541-5994-aadf-d77a85d42ed9

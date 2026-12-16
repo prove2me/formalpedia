@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_af.Thm_GlobalTheory_Poinc_Tors_Translate_isTorsFrame_of_liesOver
 -- name    : GlobalTheory.Poinc.Tors.Translate.isTorsFrame_of_liesOver
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T09:45:20.236795+00:00
 -- url     : https://prove2.me/theorems/87af9db0-6a80-579b-bad4-41592bc4ce55

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_14.Thm_UpperTheory_Gal_G1_pCjMem
 -- name    : UpperTheory.Gal.G1.pCjMem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:36:19.304047+00:00
 -- url     : https://prove2.me/theorems/1e14fe9f-0f19-5633-9bb0-84bad5f50af9

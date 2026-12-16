@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_4c.Thm_GlobalTheory_PenLev_base_level_subgroup_le_gfc
 -- name    : GlobalTheory.PenLev.base_level_subgroup_le_gfc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T09:34:39.367664+00:00
 -- url     : https://prove2.me/theorems/7a4c33eb-408c-5609-8fad-38e97d286753

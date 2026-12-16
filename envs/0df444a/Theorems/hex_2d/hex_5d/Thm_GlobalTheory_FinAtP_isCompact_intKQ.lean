@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_5d.Thm_GlobalTheory_FinAtP_isCompact_intKQ
 -- name    : GlobalTheory.FinAtP.isCompact_intKQ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T08:39:03.203838+00:00
 -- url     : https://prove2.me/theorems/2d5d9244-7030-501b-83c8-9a49a726f15c

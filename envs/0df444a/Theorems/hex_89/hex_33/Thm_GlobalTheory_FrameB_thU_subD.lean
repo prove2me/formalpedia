@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_33.Thm_GlobalTheory_FrameB_thU_subD
 -- name    : GlobalTheory.FrameB.thU_subD
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:49:46.956056+00:00
 -- url     : https://prove2.me/theorems/893385fa-b4d1-5efa-ad99-05ed7bf3e5f5

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_5a.Thm_GlobalTheory_Poinc_valOn_pow
 -- name    : GlobalTheory.Poinc.valOn_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:02:20.304285+00:00
 -- url     : https://prove2.me/theorems/485a8b77-e831-58da-879e-d6346bda8b87

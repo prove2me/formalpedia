@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_bc.Thm_GlobalTheory_Poinc_leadingTermLemmas_prod_pow_mem_mul
 -- name    : GlobalTheory.Poinc.leadingTermLemmas.prod_pow_mem_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:02:58.880038+00:00
 -- url     : https://prove2.me/theorems/30bc6062-72db-5618-b0a7-fe435729f5f0

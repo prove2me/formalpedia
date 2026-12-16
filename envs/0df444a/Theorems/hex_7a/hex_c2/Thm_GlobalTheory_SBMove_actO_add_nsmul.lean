@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_c2.Thm_GlobalTheory_SBMove_actO_add_nsmul
 -- name    : GlobalTheory.SBMove.actO_add_nsmul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T17:09:48.440186+00:00
 -- url     : https://prove2.me/theorems/7ac25955-13da-5af0-9d91-6bab27766630
