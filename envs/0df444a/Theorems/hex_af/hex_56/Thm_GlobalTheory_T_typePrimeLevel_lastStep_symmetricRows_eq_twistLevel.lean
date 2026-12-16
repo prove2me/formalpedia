@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_56.Thm_GlobalTheory_T_typePrimeLevel_lastStep_symmetricRows_eq_twistLevel
 -- name    : GlobalTheory.T.typePrimeLevel_lastStep_symmetricRows_eq_twistLevel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T14:48:10.289858+00:00
 -- url     : https://prove2.me/theorems/af5680aa-f026-548f-b91d-e83273a8a5ee

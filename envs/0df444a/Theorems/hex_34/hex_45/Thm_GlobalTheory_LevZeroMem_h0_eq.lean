@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_45.Thm_GlobalTheory_LevZeroMem_h0_eq
 -- name    : GlobalTheory.LevZeroMem.h0_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T03:54:54.62617+00:00
 -- url     : https://prove2.me/theorems/34452b46-7223-5a0c-a8a7-5dccac073feb

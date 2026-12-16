@@ -7,7 +7,7 @@
 -- title:
 --   Stationary admissible policies for FIFO perishable inventory on a two-sided demand sequence
 -- statement:
---   This file defines the stationary admissible policies to which Lemma 2 of the source paper applies, on top of `perishable_inventory_costs` and the dynamics in `perishable_inventory_dynamics`.
+--   This file defines the stationary admissible policies to which Lemma B.1 of the source paper applies, on top of `perishable_inventory_costs` and the dynamics in `perishable_inventory_dynamics`.
 --
 --   A **stationary admissible policy** for a demand law $\mu$ and shelf life $m$ consists of a probability space $(\Omega,\mathcal F,P)$ and, for every period $t\in\mathbb Z$,
 --
@@ -22,7 +22,7 @@
 --
 --   **Formalization Note** The structure is `StationaryPolicy μ m` with fields `𝓕` (a filtration indexed by $\mathbb Z$), `D`, `x`, `y`, the measurability and independence conditions, the dynamics `dyn`, and shift invariance `stationary`; the derived quantities are `StationaryPolicy.stock`, `StationaryPolicy.expiryAt` and `StationaryPolicy.meanExpiry`. The sample space lies in `Type`.
 -- source:
---   M. Hu (2026), A 1.543 Guarantee for Base-Stock Policies in Perishable Inventory Systems, working paper, SSRN 7826008 (https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7826008), Section 3.2 (stationary policies and Lemma 1, pp. 8-9) and Lemma B.1, Online Appendix B.1, p. ec6.
+--   M. Hu (2026), A 1.543 Guarantee for Base-Stock Policies in Perishable Inventory Systems, working paper, arXiv:2612.23335 (https://arxiv.org/abs/2612.23335), Section 3.2 (stationary policies and Lemma 1, pp. 8-9) and Lemma B.1, Online Appendix B.1, p. ec6.
 
 import Mathlib
 import Definitions.hex_44.hex_d0.Def_perishable_inventory_costs

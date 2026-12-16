@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_80.Thm_GlobalTheory_ResW_zc_eq_sum_Eop
 -- name    : GlobalTheory.ResW.zc_eq_sum_Eop
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:33:36.728712+00:00
 -- url     : https://prove2.me/theorems/3f80a482-7ec5-5c5d-9a68-7cdc39cfa2f7

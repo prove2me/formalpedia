@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_f9.Thm_GlobalTheory_T_twist_character_of_artin
 -- name    : GlobalTheory.T.twist_character_of_artin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T10:18:43.064595+00:00
 -- url     : https://prove2.me/theorems/bdf9ec0a-8ee6-566b-b22a-b558f08057c8

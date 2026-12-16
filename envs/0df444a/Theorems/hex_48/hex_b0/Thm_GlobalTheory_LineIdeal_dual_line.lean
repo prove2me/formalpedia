@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_b0.Thm_GlobalTheory_LineIdeal_dual_line
 -- name    : GlobalTheory.LineIdeal.dual_line
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:14:45.110348+00:00
 -- url     : https://prove2.me/theorems/48b01332-b3c4-5aa0-8dd6-d42c39edbcde

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_c8.Thm_GlobalTheory_Mem_IntSpanDelW_mem_vlIntSpan_iff
 -- name    : GlobalTheory.Mem.IntSpanDelW.mem_vlIntSpan_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T06:47:49.784311+00:00
 -- url     : https://prove2.me/theorems/82c85ad0-f7f7-5600-a82c-e3ecfdff40f7

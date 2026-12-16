@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_81.Thm_GlobalTheory_T_principalLevel_mul_archimedean_mem_nhds
 -- name    : GlobalTheory.T.principalLevel_mul_archimedean_mem_nhds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T13:39:27.856655+00:00
 -- url     : https://prove2.me/theorems/1b81f54c-9f6c-5f88-90af-2b73312df656

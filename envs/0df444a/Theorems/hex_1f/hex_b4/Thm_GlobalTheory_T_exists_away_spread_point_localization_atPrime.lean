@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_b4.Thm_GlobalTheory_T_exists_away_spread_point_localization_atPrime
 -- name    : GlobalTheory.T.exists_away_spread_point_localization_atPrime
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:59:08.886485+00:00
 -- url     : https://prove2.me/theorems/1fb49b5f-29bb-5077-97cf-d9663871dc9b

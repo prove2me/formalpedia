@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_a4.Thm_Formalism_MainNotions_G_CmpJ_PCard_card_of
 -- name    : Formalism.MainNotions.G.CmpJ.PCard.card_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:14:55.061783+00:00
 -- url     : https://prove2.me/theorems/7fa431a7-ad99-5517-b0f4-719df68f1b80

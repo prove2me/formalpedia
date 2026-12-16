@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_6b.Thm_GlobalTheory_LastRed_main
 -- name    : GlobalTheory.LastRed.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T12:27:01.76214+00:00
 -- url     : https://prove2.me/theorems/986bfd53-39a4-5967-9323-8440b60dc04a

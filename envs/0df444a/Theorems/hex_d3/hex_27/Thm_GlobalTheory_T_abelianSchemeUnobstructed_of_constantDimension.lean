@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_27.Thm_GlobalTheory_T_abelianSchemeUnobstructed_of_constantDimension
 -- name    : GlobalTheory.T.abelianSchemeUnobstructed_of_constantDimension
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T14:01:22.184577+00:00
 -- url     : https://prove2.me/theorems/d3271321-a13e-5b84-8f89-50a873fc59a2

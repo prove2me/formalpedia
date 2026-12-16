@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_8b.Thm_GlobalTheory_AdForm_RdTrans_eq_of_mul_eq_one
 -- name    : GlobalTheory.AdForm.RdTrans.eq_of_mul_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:35:58.87849+00:00
 -- url     : https://prove2.me/theorems/b98bf760-a5fc-5c26-be1f-84ee92b9cb29

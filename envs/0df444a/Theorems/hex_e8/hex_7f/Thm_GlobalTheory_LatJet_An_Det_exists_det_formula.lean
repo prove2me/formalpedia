@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_7f.Thm_GlobalTheory_LatJet_An_Det_exists_det_formula
 -- name    : GlobalTheory.LatJet.An.Det.exists_det_formula
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T03:38:32.539033+00:00
 -- url     : https://prove2.me/theorems/e87fa19b-a1e8-5939-a830-82578d8fc2bc

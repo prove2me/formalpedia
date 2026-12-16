@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_2c.Thm_GlobalTheory_LineSplit_rat_mulVec_sec
 -- name    : GlobalTheory.LineSplit.rat_mulVec_sec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:30:06.990034+00:00
 -- url     : https://prove2.me/theorems/7c2c8176-8e17-5e24-ab1d-4507db6d1ed1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_9d.Thm_GlobalTheory_LocMod_StdTheta_isSB_congr
 -- name    : GlobalTheory.LocMod.StdTheta.isSB_congr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:27:40.728486+00:00
 -- url     : https://prove2.me/theorems/019dfc33-849e-50ae-a0d6-8b6cabc422a5

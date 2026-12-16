@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_47.Thm_GlobalTheory_LatConjOne_latConj
 -- name    : GlobalTheory.LatConjOne.latConj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:23:20.98396+00:00
 -- url     : https://prove2.me/theorems/bc4795cb-fd11-5227-9e51-df8336a1b744

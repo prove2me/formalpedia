@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_dd.Thm_GlobalTheory_T_tangentPullback_primitiveCrystallineClass_epsPart_isCob
 -- name    : GlobalTheory.T.tangentPullback_primitiveCrystallineClass_epsPart_isCob
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T16:06:33.621765+00:00
 -- url     : https://prove2.me/theorems/26dd67a4-5693-5122-a264-2148a4e4b144

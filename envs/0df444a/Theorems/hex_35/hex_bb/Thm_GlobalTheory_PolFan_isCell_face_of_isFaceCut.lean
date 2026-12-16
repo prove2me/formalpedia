@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_bb.Thm_GlobalTheory_PolFan_isCell_face_of_isFaceCut
 -- name    : GlobalTheory.PolFan.isCell_face_of_isFaceCut
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:03:51.842944+00:00
 -- url     : https://prove2.me/theorems/35bb4795-54f6-5773-a783-2ec791c20970

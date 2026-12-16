@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_c2.Thm_GlobalTheory_T_lie_pairing_canonical_rigidified_extension_tangent
 -- name    : GlobalTheory.T.lie_pairing_canonical_rigidified_extension_tangent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:59:57.638894+00:00
 -- url     : https://prove2.me/theorems/99c28a85-42ae-57fa-99d2-c645dcab49d5

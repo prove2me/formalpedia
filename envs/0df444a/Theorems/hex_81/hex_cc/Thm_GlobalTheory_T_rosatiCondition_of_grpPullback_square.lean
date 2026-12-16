@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_cc.Thm_GlobalTheory_T_rosatiCondition_of_grpPullback_square
 -- name    : GlobalTheory.T.rosatiCondition_of_grpPullback_square
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:59:10.103549+00:00
 -- url     : https://prove2.me/theorems/81ccbeea-bc0f-58c2-a60a-6fade1fd3291

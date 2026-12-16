@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_f7.Thm_GlobalTheory_FormalCorr_closed_of_closed
 -- name    : GlobalTheory.FormalCorr.closed_of_closed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:06:59.169892+00:00
 -- url     : https://prove2.me/theorems/25f756bd-6fd7-5592-9182-8daa5d8c5a9f

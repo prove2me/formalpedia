@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_67.Thm_Formalism_L2_KerInert_SecondKernelCoupled_bodyC_of_span
 -- name    : Formalism.L2.KerInert.SecondKernelCoupled.bodyC_of_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:33:45.078488+00:00
 -- url     : https://prove2.me/theorems/0d67ddce-30b5-5e28-af27-ba8b4f646f14

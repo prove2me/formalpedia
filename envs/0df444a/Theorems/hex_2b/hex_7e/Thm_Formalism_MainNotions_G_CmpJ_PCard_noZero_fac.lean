@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_7e.Thm_Formalism_MainNotions_G_CmpJ_PCard_noZero_fac
 -- name    : Formalism.MainNotions.G.CmpJ.PCard.noZero_fac
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:07:05.667615+00:00
 -- url     : https://prove2.me/theorems/2b7e147b-64e0-5573-b1c0-65fbd947e502

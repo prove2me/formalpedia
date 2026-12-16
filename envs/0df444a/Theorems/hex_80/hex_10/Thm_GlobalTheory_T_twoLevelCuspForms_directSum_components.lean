@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_10.Thm_GlobalTheory_T_twoLevelCuspForms_directSum_components
 -- name    : GlobalTheory.T.twoLevelCuspForms_directSum_components
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T13:05:19.403799+00:00
 -- url     : https://prove2.me/theorems/801072f0-e159-55a3-9cf4-65904b052651

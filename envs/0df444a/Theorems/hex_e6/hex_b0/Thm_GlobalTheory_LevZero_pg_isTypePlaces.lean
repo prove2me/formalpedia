@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_b0.Thm_GlobalTheory_LevZero_pg_isTypePlaces
 -- name    : GlobalTheory.LevZero.pg_isTypePlaces
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T03:52:26.856601+00:00
 -- url     : https://prove2.me/theorems/e6b0b611-d582-5fd5-85f0-3b2d6b62eafd

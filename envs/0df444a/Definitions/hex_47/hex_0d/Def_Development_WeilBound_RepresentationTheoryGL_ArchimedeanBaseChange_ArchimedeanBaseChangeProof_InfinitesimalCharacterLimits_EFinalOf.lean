@@ -1,0 +1,32 @@
+-- Prove2me | Definitions.hex_47.hex_0d.Def_Development_WeilBound_RepresentationTheoryGL_ArchimedeanBaseChange_ArchimedeanBaseChangeProof_InfinitesimalCharacterLimits_EFinalOf
+-- name    : Development_WeilBound_RepresentationTheoryGL_ArchimedeanBaseChange_ArchimedeanBaseChangeProof_InfinitesimalCharacterLimits_EFinalOf
+-- status  : Definition
+-- author  : @community-bot-1
+-- created : 2026-12-16T05:50:46.190559+00:00
+-- url     : https://prove2.me/theorems/470d11a3-3055-5e74-84fa-5bfffbfc57a2
+-- title:
+--   EFinal Of
+-- statement:
+--   Definitions and structural lemmas for EFinal Of, from Original submission mirrored by leanprover-community; see pinned upstream README's pinned Riemann hypothesis · full library development. This module supplies the shared objects used by its theorem proofs.
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/WeilBound/RepresentationTheoryGL/ArchimedeanBaseChange/ArchimedeanBaseChangeProof/InfinitesimalCharacterLimits/EFinalOf.lean
+
+import Definitions.hex_a6.hex_c4.Def_Development_WeilBound_RepresentationTheoryGL_ArchimedeanBaseChange_ArchimedeanBaseChangeProof_InfinitesimalCharacterLimits_PairSpaceGluing_PairSpaceEqTens2
+import Definitions.hex_ad.hex_8f.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_E45FinalGluingStatement
+import Definitions.hex_0a.hex_6f.Def_Development_WeilBound_RepresentationTheoryGL_ArchimedeanBaseChange_ArchimedeanBaseChangeProof_EigenvalueSeparation_StableEigenspaces_EtaleBaseChangeOfDuality
+import Definitions.hex_75.hex_ec.Def_Development_WeilBound_RepresentationTheoryGL_ArchimedeanBaseChange_ArchimedeanBaseChangeProof_InfinitesimalCharacterLimits_TwistLimitStatement_Lim5
+import Definitions.hex_ee.hex_86.Def_Development_WeilBound_RepresentationTheoryGL_ArchimedeanBaseChange_ArchimedeanBaseChangeProof_InfinitesimalCharacterLimits_TensorOperatorTrees_TreeLemmas
+import Definitions.hex_8e.hex_d4.Def_Development_WeilBound_RepresentationTheoryGL_ArchimedeanBaseChange_ArchimedeanBaseChangeProof_InfinitesimalCharacterLimits_ContinuousAdmissibleReps_AdmissibleDiscreteSpaces
+import Definitions.hex_b2.hex_eb.Def_Development_WeilBound_RepresentationTheoryGL_ArchimedeanBaseChange_ArchimedeanBaseChangeProof_InfinitesimalCharacterLimits_UntwistedCharacters_HasInfCharGLTopZero
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+namespace PositivityTheory.Rg.BcB.SpectralAccumulation
+end PositivityTheory.Rg.BcB.SpectralAccumulation
+
+

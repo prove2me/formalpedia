@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_c3.Thm_GlobalTheory_LocM_Tower_isFibre_lower
 -- name    : GlobalTheory.LocM.Tower.isFibre_lower
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T22:48:44.05851+00:00
 -- url     : https://prove2.me/theorems/d8c3bfb5-914d-580a-a36d-c8383ae504ea

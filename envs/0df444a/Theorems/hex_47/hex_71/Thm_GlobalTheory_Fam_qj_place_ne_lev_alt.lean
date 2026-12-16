@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_71.Thm_GlobalTheory_Fam_qj_place_ne_lev_alt
 -- name    : GlobalTheory.Fam.qj_place_ne_lev_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:42:46.306292+00:00
 -- url     : https://prove2.me/theorems/4771a1c9-febd-58b3-a49b-e49b3e302930

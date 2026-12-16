@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_4b.Thm_GlobalTheory_PDForm_LiftRes_smoothLift_degreeOneRes_right_unique
 -- name    : GlobalTheory.PDForm.LiftRes.smoothLift_degreeOneRes_right_unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T11:56:22.293914+00:00
 -- url     : https://prove2.me/theorems/6d4b6d5f-a156-5fd2-a0b9-130a04c9d4cf

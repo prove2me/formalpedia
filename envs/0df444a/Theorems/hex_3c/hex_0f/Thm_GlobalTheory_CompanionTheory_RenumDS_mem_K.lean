@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_0f.Thm_GlobalTheory_CompanionTheory_RenumDS_mem_K
 -- name    : GlobalTheory.CompanionTheory.RenumDS.mem_K
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:15:10.647391+00:00
 -- url     : https://prove2.me/theorems/3c0f8680-2b93-5240-9d1b-4a6c983ee991

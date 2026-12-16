@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_56.Thm_GlobalTheory_LevZeroChar_psi_red_at
 -- name    : GlobalTheory.LevZeroChar.psi_red_at
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T03:49:33.064477+00:00
 -- url     : https://prove2.me/theorems/1956716e-da06-582c-ab80-62d84b4c3026

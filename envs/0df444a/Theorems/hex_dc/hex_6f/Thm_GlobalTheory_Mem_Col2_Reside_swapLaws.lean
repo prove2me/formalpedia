@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_6f.Thm_GlobalTheory_Mem_Col2_Reside_swapLaws
 -- name    : GlobalTheory.Mem.Col2.Reside.swapLaws
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T11:18:09.851121+00:00
 -- url     : https://prove2.me/theorems/dc6f2882-febd-5592-93cc-0628d6e2b7f1

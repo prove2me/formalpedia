@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_30.Thm_GlobalTheory_AdForm_TupEx_liftKA
 -- name    : GlobalTheory.AdForm.TupEx.liftKA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:38:45.908814+00:00
 -- url     : https://prove2.me/theorems/4f303540-0a2a-553a-87b4-7617d9b86c6b

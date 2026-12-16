@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_5c.Thm_GlobalTheory_T_kawamataViehweg_vanishing_complexEmbeddedField
 -- name    : GlobalTheory.T.kawamataViehweg_vanishing_complexEmbeddedField
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:59:33.95248+00:00
 -- url     : https://prove2.me/theorems/5c5c2464-bb7e-55b0-b9aa-c328c0e45019

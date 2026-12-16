@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_62.Thm_GlobalTheory_T_kernelJets_levelPlace_integralMoments
 -- name    : GlobalTheory.T.kernelJets_levelPlace_integralMoments
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T09:20:05.443335+00:00
 -- url     : https://prove2.me/theorems/996241ab-ca4b-5e68-9267-2c6eb2dd1aed

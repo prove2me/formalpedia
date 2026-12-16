@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_c6.Thm_GlobalTheory_T_kernelStable_iff_pulledBack_identity
 -- name    : GlobalTheory.T.kernelStable_iff_pulledBack_identity
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:35:42.112642+00:00
 -- url     : https://prove2.me/theorems/02c6f30f-7a1d-5299-b171-fa70e5363042

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_7b.Thm_GlobalTheory_T_levelStructure_genericFibre_spreads_fg_subalgebra
 -- name    : GlobalTheory.T.levelStructure_genericFibre_spreads_fg_subalgebra
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:38:19.665939+00:00
 -- url     : https://prove2.me/theorems/bc7bd36f-c20f-521a-816f-2e77c3eca389

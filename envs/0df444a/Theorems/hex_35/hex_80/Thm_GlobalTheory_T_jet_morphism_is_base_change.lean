@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_80.Thm_GlobalTheory_T_jet_morphism_is_base_change
 -- name    : GlobalTheory.T.jet_morphism_is_base_change
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:27:35.614747+00:00
 -- url     : https://prove2.me/theorems/35804f18-3d50-5c9a-b95e-677f24278fcd

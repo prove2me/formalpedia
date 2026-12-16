@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_60.Thm_GlobalTheory_T_section_invariant_heisenberg_weyl
 -- name    : GlobalTheory.T.section_invariant_heisenberg_weyl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T15:14:49.417672+00:00
 -- url     : https://prove2.me/theorems/f060ba75-fb73-5a73-b8e9-edea56191c6a

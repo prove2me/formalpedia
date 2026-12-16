@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_a9.Thm_GlobalTheory_T_diagonalTheorem_of_fourPointBounds
 -- name    : GlobalTheory.T.diagonalTheorem_of_fourPointBounds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T17:35:30.094245+00:00
 -- url     : https://prove2.me/theorems/4fa97eef-99e5-5487-bc73-3b88b4b92d6d

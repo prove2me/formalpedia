@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_d6.Thm_GlobalTheory_LvCover_reM_reM
 -- name    : GlobalTheory.LvCover.reM_reM
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-11T06:53:56.570719+00:00
 -- url     : https://prove2.me/theorems/39d65e23-bfe2-5c03-ab0a-0dc07f4e12dc

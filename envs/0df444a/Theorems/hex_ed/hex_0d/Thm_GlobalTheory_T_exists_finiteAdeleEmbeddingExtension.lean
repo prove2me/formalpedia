@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_0d.Thm_GlobalTheory_T_exists_finiteAdeleEmbeddingExtension
 -- name    : GlobalTheory.T.exists_finiteAdeleEmbeddingExtension
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T13:41:30.763867+00:00
 -- url     : https://prove2.me/theorems/ed0d46a3-abea-5492-b502-695d404d989f

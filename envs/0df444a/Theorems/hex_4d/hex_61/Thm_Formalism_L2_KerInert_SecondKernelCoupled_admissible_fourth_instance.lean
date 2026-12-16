@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_61.Thm_Formalism_L2_KerInert_SecondKernelCoupled_admissible_fourth_instance
 -- name    : Formalism.L2.KerInert.SecondKernelCoupled.admissible_fourth_instance
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:33:33.058855+00:00
 -- url     : https://prove2.me/theorems/4d6167f7-7511-5330-b78e-23a6f232cb72

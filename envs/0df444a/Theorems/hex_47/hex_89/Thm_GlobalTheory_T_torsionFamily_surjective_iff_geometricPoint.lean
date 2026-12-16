@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_89.Thm_GlobalTheory_T_torsionFamily_surjective_iff_geometricPoint
 -- name    : GlobalTheory.T.torsionFamily_surjective_iff_geometricPoint
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:56:51.100728+00:00
 -- url     : https://prove2.me/theorems/4789633c-856c-5980-b5cb-a6366785046e

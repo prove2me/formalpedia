@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_12.Thm_GlobalTheory_T_positive_scalars_without_congruence_lengths
 -- name    : GlobalTheory.T.positive_scalars_without_congruence_lengths
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-07T18:36:59.099573+00:00
 -- url     : https://prove2.me/theorems/cd1263ba-ce38-5077-9944-ba5d8be45f84

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_f5.Thm_GlobalTheory_T_hyperbolic_terms_vanish
 -- name    : GlobalTheory.T.hyperbolic_terms_vanish
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T10:14:21.983886+00:00
 -- url     : https://prove2.me/theorems/e9f513d1-3492-5812-8f58-fa6dd6b5d3ef

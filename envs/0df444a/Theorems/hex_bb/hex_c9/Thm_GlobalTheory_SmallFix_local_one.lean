@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_c9.Thm_GlobalTheory_SmallFix_local_one
 -- name    : GlobalTheory.SmallFix.local_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T15:25:10.857344+00:00
 -- url     : https://prove2.me/theorems/bbc9bba0-b010-56c8-a335-e37abb441c43

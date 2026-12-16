@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_a9.Thm_GlobalTheory_AdjPullFrame_lbIso_cubeLB_of_adjoint
 -- name    : GlobalTheory.AdjPullFrame.lbIso_cubeLB_of_adjoint
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:39:28.337968+00:00
 -- url     : https://prove2.me/theorems/46a9dc13-84be-5d07-a516-81dac9519932

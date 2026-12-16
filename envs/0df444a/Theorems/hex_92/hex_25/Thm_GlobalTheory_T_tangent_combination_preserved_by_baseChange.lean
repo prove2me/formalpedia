@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_25.Thm_GlobalTheory_T_tangent_combination_preserved_by_baseChange
 -- name    : GlobalTheory.T.tangent_combination_preserved_by_baseChange
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:38:24.476802+00:00
 -- url     : https://prove2.me/theorems/9225eee1-b414-55eb-963f-aa9c663d1859

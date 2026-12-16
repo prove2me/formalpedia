@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_ed.Thm_GlobalTheory_T_exists_arcLift_periods_tendsto_span
 -- name    : GlobalTheory.T.exists_arcLift_periods_tendsto_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T08:23:01.53981+00:00
 -- url     : https://prove2.me/theorems/eded11f6-6d95-58f3-8497-087579b6fce0

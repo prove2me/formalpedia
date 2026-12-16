@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_ae.Thm_GlobalTheory_T_exists_glued_commGroupScheme_artinFibreProduct
 -- name    : GlobalTheory.T.exists_glued_commGroupScheme_artinFibreProduct
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:53:23.13987+00:00
 -- url     : https://prove2.me/theorems/abaeed8b-38ed-5e38-9f22-da4e4e6a20a5

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_40.Thm_GlobalTheory_T_pdPolynomial_compatibleForms_generated_induction
 -- name    : GlobalTheory.T.pdPolynomial_compatibleForms_generated_induction
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T10:19:54.609813+00:00
 -- url     : https://prove2.me/theorems/3340a73f-5105-57da-ad4c-df63dde4faac

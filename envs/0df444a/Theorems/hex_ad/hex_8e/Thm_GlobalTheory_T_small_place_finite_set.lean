@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_8e.Thm_GlobalTheory_T_small_place_finite_set
 -- name    : GlobalTheory.T.small_place_finite_set
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T13:41:40.530489+00:00
 -- url     : https://prove2.me/theorems/ad8e48a1-a1b3-549b-8e51-561240b07beb

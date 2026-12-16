@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_c8.Thm_GlobalTheory_T_exists_continuous_lattice_vectors_along_arc
 -- name    : GlobalTheory.T.exists_continuous_lattice_vectors_along_arc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T05:18:27.121182+00:00
 -- url     : https://prove2.me/theorems/03c87280-a373-55d5-96bd-c7e08b0e71ce

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_8f.Thm_Formalism_L2_KerInert_SecondKernelInstances_admissible_third_chain
 -- name    : Formalism.L2.KerInert.SecondKernelInstances.admissible_third_chain
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T03:47:23.58682+00:00
 -- url     : https://prove2.me/theorems/188fba94-331e-5e3b-905a-acf2b86ea129

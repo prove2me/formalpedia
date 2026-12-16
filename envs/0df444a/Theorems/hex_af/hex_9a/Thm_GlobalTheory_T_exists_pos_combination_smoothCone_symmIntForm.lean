@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_9a.Thm_GlobalTheory_T_exists_pos_combination_smoothCone_symmIntForm
 -- name    : GlobalTheory.T.exists_pos_combination_smoothCone_symmIntForm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T14:56:22.577939+00:00
 -- url     : https://prove2.me/theorems/af9aa22b-8690-559c-b904-b21231ad5e58

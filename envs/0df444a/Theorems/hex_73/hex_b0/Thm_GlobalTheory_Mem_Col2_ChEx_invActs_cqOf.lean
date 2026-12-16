@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_b0.Thm_GlobalTheory_Mem_Col2_ChEx_invActs_cqOf
 -- name    : GlobalTheory.Mem.Col2.ChEx.invActs_cqOf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-11T05:21:46.685719+00:00
 -- url     : https://prove2.me/theorems/73b01dc1-2dd8-5b53-a0b4-a1c7569ead3e

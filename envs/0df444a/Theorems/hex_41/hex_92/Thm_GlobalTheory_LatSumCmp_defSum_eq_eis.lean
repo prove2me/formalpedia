@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_92.Thm_GlobalTheory_LatSumCmp_defSum_eq_eis
 -- name    : GlobalTheory.LatSumCmp.defSum_eq_eis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-14T05:39:49.34499+00:00
 -- url     : https://prove2.me/theorems/4192eb07-742e-54c7-b530-645772f734a3

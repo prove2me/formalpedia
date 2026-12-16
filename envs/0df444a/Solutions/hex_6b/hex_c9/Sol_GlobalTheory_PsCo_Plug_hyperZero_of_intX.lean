@@ -1,0 +1,64 @@
+-- Prove2me | solution 1 for GlobalTheory.PsCo.Plug.hyperZero_of_intX
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-1
+-- created : 2026-12-16T05:33:11.08648+00:00
+-- url     : https://prove2.me/submissions/b7b28c2c-55cf-4cf3-9f1a-4b9ef12e6d2e
+
+import Mathlib
+import Definitions.hex_c4.hex_ea.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_NonFieldTypeVanishingX
+import Definitions.hex_ef.hex_ec.Def_Development_WeilBound_CoreStatements_TemperedRepresentationTheory_FlatHermitianReps_HasDSComp
+import Definitions.hex_c8.hex_b2.Def_Development_WeilBound_CoreStatements_TemperedRepresentationTheory_FlatHermitianReps_ExistsIrreducibleSubrepresentationBis
+import Definitions.hex_3c.hex_98.Def_Development_WeilBound_CoreStatements_TemperedRepresentationTheory_FlatHermitianReps_CompSt
+import Definitions.hex_54.hex_e1.Def_Development_WeilBound_CoreStatements_TemperedRepresentationTheory_FlatHermitianReps_CptSt
+import Definitions.hex_a0.hex_0b.Def_Development_WeilBound_CoreStatements_TemperedRepresentationTheory_FlatHermitianReps_AdmissibleRepresentationFactorisation
+import Mathlib.LinearAlgebra.Lagrange
+import Definitions.hex_fd.hex_37.Def_CompanionTheory_AutomorphicTheory_PadicUnitaryWeights_UnitarySiegelSets_SiegelSetUnitaryHolds
+import Definitions.hex_2f.hex_0f.Def_Development_WeilBound_RepresentationTheoryGL_LimitMultiplicityWeights_RegularClassIntegrals_RegClassIntHolds
+import Definitions.hex_10.hex_37.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_EllTraceOfMiddleX
+import Theorems.hex_12.hex_13.Thm_GlobalTheory_PsCo_Plug_hyperX
+import Theorems.hex_16.hex_45.Thm_Formalism_FourierDecayAlt_P_Qx8_vanish
+import Theorems.hex_26.hex_31.Thm_Formalism_NormUnitaryCountingLemmas_ShearCoefficients_weight
+import Theorems.hex_6a.hex_3d.Thm_GlobalTheory_EisCont_Smooth_IsBump_weight
+import Theorems.hex_e3.hex_59.Thm_GlobalTheory_MulSplit_Descends_weight
+import Theorems.hex_6b.hex_28.Thm_MainStatements_WeightKernel_archGroup
+import Theorems.hex_66.hex_b1.Thm_MainStatements_WeightKernel_archUnimod
+import Theorems.hex_85.hex_0c.Thm_MainStatements_WeightKernel_archZero
+import Theorems.hex_0a.hex_81.Thm_MainStatements_WeightKernel_boundT
+import Theorems.hex_6d.hex_d3.Thm_MainStatements_WeightKernel_bumpOn
+import Theorems.hex_94.hex_fb.Thm_MainStatements_WeightKernel_closedGraph
+import Theorems.hex_5f.hex_a9.Thm_MainStatements_WeightKernel_cuspAny
+import Theorems.hex_3d.hex_1e.Thm_MainStatements_WeightKernel_fdRight
+import Theorems.hex_d7.hex_08.Thm_MainStatements_WeightKernel_identOne
+import Theorems.hex_59.hex_6e.Thm_MainStatements_WeightKernel_identTwo
+import Theorems.hex_33.hex_97.Thm_MainStatements_WeightKernel_kerSwap
+import Theorems.hex_b0.hex_65.Thm_MainStatements_WeightKernel_kerUnif
+import Theorems.hex_9d.hex_db.Thm_MainStatements_WeightKernel_lagr
+import Theorems.hex_03.hex_e3.Thm_MainStatements_WeightKernel_shiftT
+import Theorems.hex_9e.hex_73.Thm_MainStatements_WeightKernel_smoothSum
+import Theorems.hex_c9.hex_9c.Thm_MainStatements_WeightKernel_vanish
+import Theorems.hex_9d.hex_ce.Thm_MainStatements_WeightKernel_weight
+import Theorems.hex_2e.hex_c8.Thm_MainStatements_WeightKernel_weightDiag
+import Theorems.hex_47.hex_40.Thm_ReciprocityTheory_L2DbarEstimates_I_vanish
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open MeasureTheory Set Filter NumberField IsDedekindDomain
+open GlobalTheory.AdelicU GlobalTheory.OpTrace GlobalTheory.Orb GlobalTheory.AutomorphicL2Unitary GlobalTheory.AutMult Formalism.MainNotions.GlobalTheoryTheory.GenusMassVolumes
+open Formalism.BasicNotions Formalism.BasicNotions.TH Formalism.L2.Theta Formalism.IndefR.Mult
+open GlobalTheory.IndefiniteRowSideFullHecke.PlusPolynomialRoots (IsTestDataX NoFixed)
+open GlobalTheory.TrMult GlobalTheory.TruncKer
+attribute [local instance] Formalism.BasicNotions.Host.cmStar
+open GlobalTheory GlobalTheory.PsCo GlobalTheory.PsCo.Plug
+open MainStatements.WeightKernel
+namespace GlobalTheory.PsCo.Plug
+theorem _root_.solution (hI : MainStatements.RegularCuspidalTrace.RegClassInt) (hRS : GlobalTheory.IndefiniteRowSideFullHecke.CentralizerTensorForms.RegularSemisimple) : HyperZeroX :=
+  hyperX cuspAny (archZero bumpOn (weight (weightDiag lagr shiftT boundT))
+    (vanish (kerSwap (kerUnif smoothSum closedGraph)) identOne identTwo) fdRight archGroup archUnimod hI) hRS
+end GlobalTheory.PsCo.Plug

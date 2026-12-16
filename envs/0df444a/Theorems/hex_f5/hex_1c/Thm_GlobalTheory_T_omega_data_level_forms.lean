@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_1c.Thm_GlobalTheory_T_omega_data_level_forms
 -- name    : GlobalTheory.T.omega_data_level_forms
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T16:27:46.77615+00:00
 -- url     : https://prove2.me/theorems/f51c3016-e22e-57dc-b283-7b033e3da9bb

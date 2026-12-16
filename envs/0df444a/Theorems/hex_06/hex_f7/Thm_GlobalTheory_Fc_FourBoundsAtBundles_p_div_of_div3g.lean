@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_f7.Thm_GlobalTheory_Fc_FourBoundsAtBundles_p_div_of_div3g
 -- name    : GlobalTheory.Fc.FourBoundsAtBundles.p_div_of_div3g
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T03:46:47.668488+00:00
 -- url     : https://prove2.me/theorems/06f76171-07c8-5e59-a95d-e5525ee9ab05

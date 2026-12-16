@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_16.Thm_GlobalTheory_PolFan_Mark_FaceIn_inRCone_of_nsmul_eq
 -- name    : GlobalTheory.PolFan.Mark.FaceIn.inRCone_of_nsmul_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:34:55.867577+00:00
 -- url     : https://prove2.me/theorems/f416ab7c-e10e-5309-8a55-86e26a78c05e

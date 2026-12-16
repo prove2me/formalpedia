@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_8f.Thm_GlobalTheory_PtExt_cupZ_pull_apply_fv
 -- name    : GlobalTheory.PtExt.cupZ_pull_apply_fv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T15:04:48.105307+00:00
 -- url     : https://prove2.me/theorems/018f2670-dca3-555b-beb2-94b3e4ae4b0d

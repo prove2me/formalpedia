@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_1c.Thm_GlobalTheory_T_forcedContent_eq_scale_at_residueChar
 -- name    : GlobalTheory.T.forcedContent_eq_scale_at_residueChar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T15:04:46.47703+00:00
 -- url     : https://prove2.me/theorems/781c4aeb-4f27-57cf-b1d5-af6fb73ef775

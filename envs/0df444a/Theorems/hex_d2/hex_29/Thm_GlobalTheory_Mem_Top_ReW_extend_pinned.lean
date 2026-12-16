@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_29.Thm_GlobalTheory_Mem_Top_ReW_extend_pinned
 -- name    : GlobalTheory.Mem.Top.ReW.extend_pinned
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T11:49:03.794505+00:00
 -- url     : https://prove2.me/theorems/d22995e0-aa16-5878-b5e2-c484845608d7

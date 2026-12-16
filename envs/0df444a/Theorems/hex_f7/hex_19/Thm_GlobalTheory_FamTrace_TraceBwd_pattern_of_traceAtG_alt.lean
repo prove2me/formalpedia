@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_19.Thm_GlobalTheory_FamTrace_TraceBwd_pattern_of_traceAtG_alt
 -- name    : GlobalTheory.FamTrace.TraceBwd.pattern_of_traceAtG_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:43:34.200277+00:00
 -- url     : https://prove2.me/theorems/f719ea00-46bb-5ef1-8000-0f6433339f72

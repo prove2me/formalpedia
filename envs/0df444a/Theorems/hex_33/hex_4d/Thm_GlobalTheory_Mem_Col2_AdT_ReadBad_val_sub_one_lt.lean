@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_4d.Thm_GlobalTheory_Mem_Col2_AdT_ReadBad_val_sub_one_lt
 -- name    : GlobalTheory.Mem.Col2.AdT.ReadBad.val_sub_one_lt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-11T06:53:03.120154+00:00
 -- url     : https://prove2.me/theorems/334d1adc-74dd-5866-b58d-61d437fbff87

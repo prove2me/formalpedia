@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_1f.Thm_GlobalTheory_LatModel_surj_lattice
 -- name    : GlobalTheory.LatModel.surj_lattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T03:45:44.719529+00:00
 -- url     : https://prove2.me/theorems/041fcafc-c9bb-5fda-912d-6145d201834d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_e7.Thm_GlobalTheory_T_pdiv_point_valuation_property
 -- name    : GlobalTheory.T.pdiv_point_valuation_property
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T21:09:01.870195+00:00
 -- url     : https://prove2.me/theorems/eee72a68-489d-52a4-add6-1d6d8d1f62a7

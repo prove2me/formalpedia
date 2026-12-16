@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_4c.Thm_GlobalTheory_PtExt_PushSec_exists_isSec
 -- name    : GlobalTheory.PtExt.PushSec.exists_isSec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:41:57.108157+00:00
 -- url     : https://prove2.me/theorems/c64c7bfe-291f-5490-9071-79b6121c8c92

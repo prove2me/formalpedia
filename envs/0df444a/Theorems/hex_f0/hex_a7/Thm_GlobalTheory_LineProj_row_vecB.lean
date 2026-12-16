@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_a7.Thm_GlobalTheory_LineProj_row_vecB
 -- name    : GlobalTheory.LineProj.row_vecB
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:27:08.046893+00:00
 -- url     : https://prove2.me/theorems/f0a79de6-e6fb-5451-8b1b-a9b14f751c0a

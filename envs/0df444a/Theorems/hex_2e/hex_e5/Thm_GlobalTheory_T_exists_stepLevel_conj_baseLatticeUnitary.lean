@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_e5.Thm_GlobalTheory_T_exists_stepLevel_conj_baseLatticeUnitary
 -- name    : GlobalTheory.T.exists_stepLevel_conj_baseLatticeUnitary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T17:35:18.082299+00:00
 -- url     : https://prove2.me/theorems/2ee561e7-edad-59c1-86f2-ea32cb14447d

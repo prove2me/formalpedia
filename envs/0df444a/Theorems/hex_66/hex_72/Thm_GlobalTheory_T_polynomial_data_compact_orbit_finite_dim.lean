@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_72.Thm_GlobalTheory_T_polynomial_data_compact_orbit_finite_dim
 -- name    : GlobalTheory.T.polynomial_data_compact_orbit_finite_dim
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T13:11:10.757496+00:00
 -- url     : https://prove2.me/theorems/6672c733-871e-5441-9c5a-537b08563f04

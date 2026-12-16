@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_69.Thm_GlobalTheory_KeyVals_DualBasis_exists_isDual
 -- name    : GlobalTheory.KeyVals.DualBasis.exists_isDual
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:22:47.483885+00:00
 -- url     : https://prove2.me/theorems/cc696f0e-2099-5210-862f-110cca0b3c75

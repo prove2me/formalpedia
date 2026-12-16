@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_22.Thm_GlobalTheory_T_exists_half_selection_split_places_base
 -- name    : GlobalTheory.T.exists_half_selection_split_places_base
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T13:39:47.994205+00:00
 -- url     : https://prove2.me/theorems/9e220175-9f20-5c20-bb75-da3b2b2b5286

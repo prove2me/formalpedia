@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_a0.Thm_GlobalTheory_T_picardClass_eq_zero_affineMilnorSquare
 -- name    : GlobalTheory.T.picardClass_eq_zero_affineMilnorSquare
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T11:11:59.856619+00:00
 -- url     : https://prove2.me/theorems/50a05ff0-e3e9-5b33-8210-73902dacce74

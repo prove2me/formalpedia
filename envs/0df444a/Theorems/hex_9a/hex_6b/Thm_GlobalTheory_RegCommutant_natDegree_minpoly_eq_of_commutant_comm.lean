@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_6b.Thm_GlobalTheory_RegCommutant_natDegree_minpoly_eq_of_commutant_comm
 -- name    : GlobalTheory.RegCommutant.natDegree_minpoly_eq_of_commutant_comm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:36:20.324942+00:00
 -- url     : https://prove2.me/theorems/9a6b5e22-e055-5780-9a20-e365e2003634

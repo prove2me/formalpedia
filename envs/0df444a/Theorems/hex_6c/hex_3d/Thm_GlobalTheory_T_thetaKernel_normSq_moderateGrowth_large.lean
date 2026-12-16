@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_3d.Thm_GlobalTheory_T_thetaKernel_normSq_moderateGrowth_large
 -- name    : GlobalTheory.T.thetaKernel_normSq_moderateGrowth_large
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T13:44:02.838776+00:00
 -- url     : https://prove2.me/theorems/6c3dec89-f098-5826-aca4-5280c31b4852

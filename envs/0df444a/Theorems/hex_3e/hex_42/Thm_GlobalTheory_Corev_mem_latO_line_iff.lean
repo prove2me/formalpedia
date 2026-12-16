@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_42.Thm_GlobalTheory_Corev_mem_latO_line_iff
 -- name    : GlobalTheory.Corev.mem_latO_line_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T11:57:07.076791+00:00
 -- url     : https://prove2.me/theorems/3e427cda-0786-59fd-bbb3-184a658452ce

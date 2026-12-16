@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_2d.Thm_GlobalTheory_T_lastColumnStepDatum_eq_twistTopDatum
 -- name    : GlobalTheory.T.lastColumnStepDatum_eq_twistTopDatum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T14:54:55.380088+00:00
 -- url     : https://prove2.me/theorems/212dd5ca-aac7-5b94-958e-a74260882391

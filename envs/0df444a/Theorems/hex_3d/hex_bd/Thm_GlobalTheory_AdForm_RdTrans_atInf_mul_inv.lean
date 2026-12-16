@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_bd.Thm_GlobalTheory_AdForm_RdTrans_atInf_mul_inv
 -- name    : GlobalTheory.AdForm.RdTrans.atInf_mul_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:33:30.343063+00:00
 -- url     : https://prove2.me/theorems/3dbd6dc8-4de2-51d0-876e-8be66c1a8fb7

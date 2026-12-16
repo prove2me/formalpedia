@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_3a.Thm_GlobalTheory_BaseChainTop_isItW_of_comb
 -- name    : GlobalTheory.BaseChainTop.isItW_of_comb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T03:44:29.528882+00:00
 -- url     : https://prove2.me/theorems/0c3a5323-5afa-5b9e-8ef7-781003143191

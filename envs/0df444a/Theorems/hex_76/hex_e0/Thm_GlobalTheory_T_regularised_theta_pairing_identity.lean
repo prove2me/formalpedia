@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_e0.Thm_GlobalTheory_T_regularised_theta_pairing_identity
 -- name    : GlobalTheory.T.regularised_theta_pairing_identity
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T10:16:33.209428+00:00
 -- url     : https://prove2.me/theorems/76e08d2d-9891-50d5-8654-1dfb81537a40

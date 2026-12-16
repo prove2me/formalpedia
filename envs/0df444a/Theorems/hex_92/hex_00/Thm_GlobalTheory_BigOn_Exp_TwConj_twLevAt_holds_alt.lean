@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_00.Thm_GlobalTheory_BigOn_Exp_TwConj_twLevAt_holds_alt
 -- name    : GlobalTheory.BigOn.Exp.TwConj.twLevAt_holds_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:36:23.938832+00:00
 -- url     : https://prove2.me/theorems/92002e73-7147-534a-8e4c-6b5605b27d72

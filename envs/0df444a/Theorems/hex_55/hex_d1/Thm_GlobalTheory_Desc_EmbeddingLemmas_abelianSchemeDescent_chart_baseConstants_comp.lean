@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_d1.Thm_GlobalTheory_Desc_EmbeddingLemmas_abelianSchemeDescent_chart_baseConstants_comp
 -- name    : GlobalTheory.Desc.EmbeddingLemmas.abelianSchemeDescent_chart_baseConstants_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T03:56:50.603332+00:00
 -- url     : https://prove2.me/theorems/55d1418a-1a74-5017-b804-e945f70a98c6

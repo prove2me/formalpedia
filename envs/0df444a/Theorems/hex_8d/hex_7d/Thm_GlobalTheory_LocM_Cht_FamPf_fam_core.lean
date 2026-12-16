@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_7d.Thm_GlobalTheory_LocM_Cht_FamPf_fam_core
 -- name    : GlobalTheory.LocM.Cht.FamPf.fam_core
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-11T06:49:50.565541+00:00
 -- url     : https://prove2.me/theorems/8d7d1b34-5382-5280-9045-eb4da1e7ea1a

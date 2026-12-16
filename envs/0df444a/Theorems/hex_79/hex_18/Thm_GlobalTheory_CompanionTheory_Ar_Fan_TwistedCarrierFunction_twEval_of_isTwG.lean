@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_18.Thm_GlobalTheory_CompanionTheory_Ar_Fan_TwistedCarrierFunction_twEval_of_isTwG
 -- name    : GlobalTheory.CompanionTheory.Ar.Fan.TwistedCarrierFunction.twEval_of_isTwG
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:37:24.908245+00:00
 -- url     : https://prove2.me/theorems/79188fc8-ff37-5c5f-885d-e20b695f4a21

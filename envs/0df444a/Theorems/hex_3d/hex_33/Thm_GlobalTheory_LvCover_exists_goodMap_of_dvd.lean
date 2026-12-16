@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_33.Thm_GlobalTheory_LvCover_exists_goodMap_of_dvd
 -- name    : GlobalTheory.LvCover.exists_goodMap_of_dvd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-11T06:45:56.035182+00:00
 -- url     : https://prove2.me/theorems/3d33a8ae-2471-5c30-8ee8-ddb7cff01fde

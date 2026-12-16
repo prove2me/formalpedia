@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_9a.Thm_GlobalTheory_LastPositionLin_conAt_last_lin
 -- name    : GlobalTheory.LastPositionLin.conAt_last_lin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:35:09.076809+00:00
 -- url     : https://prove2.me/theorems/209ad15b-c41a-55e0-8207-7099cd7e4b13

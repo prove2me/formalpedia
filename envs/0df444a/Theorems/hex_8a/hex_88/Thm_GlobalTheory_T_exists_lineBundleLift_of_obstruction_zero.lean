@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_88.Thm_GlobalTheory_T_exists_lineBundleLift_of_obstruction_zero
 -- name    : GlobalTheory.T.exists_lineBundleLift_of_obstruction_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T14:12:44.12477+00:00
 -- url     : https://prove2.me/theorems/8a88b667-d239-5354-bf35-32651f3d6e1f

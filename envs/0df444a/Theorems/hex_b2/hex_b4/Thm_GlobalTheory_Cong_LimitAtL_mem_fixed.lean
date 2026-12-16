@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_b4.Thm_GlobalTheory_Cong_LimitAtL_mem_fixed
 -- name    : GlobalTheory.Cong.LimitAtL.mem_fixed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:37:41.668203+00:00
 -- url     : https://prove2.me/theorems/b2b42b06-fc6a-51b8-9080-edfbbc019a71

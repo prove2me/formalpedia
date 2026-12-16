@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_e9.Thm_GlobalTheory_T_vector_extension_surjective_field
 -- name    : GlobalTheory.T.vector_extension_surjective_field
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T12:10:14.926878+00:00
 -- url     : https://prove2.me/theorems/aae9472f-57c6-5d64-bf4b-6e967c21827d

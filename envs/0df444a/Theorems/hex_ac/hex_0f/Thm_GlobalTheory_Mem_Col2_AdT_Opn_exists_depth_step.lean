@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_0f.Thm_GlobalTheory_Mem_Col2_AdT_Opn_exists_depth_step
 -- name    : GlobalTheory.Mem.Col2.AdT.Opn.exists_depth_step
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T21:04:57.805587+00:00
 -- url     : https://prove2.me/theorems/ac0f572e-e9bf-5ca2-93d7-f7761c82960b

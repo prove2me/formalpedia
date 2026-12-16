@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_95.Thm_GlobalTheory_T_exists_common_denominator_strictness_smooth_fan
 -- name    : GlobalTheory.T.exists_common_denominator_strictness_smooth_fan
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T23:00:42.116486+00:00
 -- url     : https://prove2.me/theorems/6e95f86c-ecd2-50a1-b99a-676ef40c42c0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_b1.Thm_GlobalTheory_LastVertexLoc_datum_moved
 -- name    : GlobalTheory.LastVertexLoc.datum_moved
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:43:55.632748+00:00
 -- url     : https://prove2.me/theorems/fab1f9a2-83e6-5635-b435-c2324ba06213

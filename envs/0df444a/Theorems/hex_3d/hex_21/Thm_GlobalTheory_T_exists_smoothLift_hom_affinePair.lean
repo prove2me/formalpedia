@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_21.Thm_GlobalTheory_T_exists_smoothLift_hom_affinePair
 -- name    : GlobalTheory.T.exists_smoothLift_hom_affinePair
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T15:48:57.254551+00:00
 -- url     : https://prove2.me/theorems/3d212d47-200f-5b89-b576-9dd271999489

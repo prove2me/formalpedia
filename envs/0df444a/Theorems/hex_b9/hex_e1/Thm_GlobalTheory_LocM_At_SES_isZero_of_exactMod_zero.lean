@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_e1.Thm_GlobalTheory_LocM_At_SES_isZero_of_exactMod_zero
 -- name    : GlobalTheory.LocM.At.SES.isZero_of_exactMod_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-11T06:48:27.334141+00:00
 -- url     : https://prove2.me/theorems/b9e1ce3c-ed28-5002-9a5a-96e554fdc549

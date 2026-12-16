@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_8e.Thm_GlobalTheory_T_comparison_maps_bijective_finite
 -- name    : GlobalTheory.T.comparison_maps_bijective_finite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T15:43:01.255811+00:00
 -- url     : https://prove2.me/theorems/1b8e75a4-18f5-5f8f-8daa-8395c44acfca

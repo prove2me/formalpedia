@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_b2.Thm_GlobalTheory_T_sameLineBundleFamily_descends_flat_surjective_quasiCompact
 -- name    : GlobalTheory.T.sameLineBundleFamily_descends_flat_surjective_quasiCompact
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T12:09:59.551339+00:00
 -- url     : https://prove2.me/theorems/57b231c2-d35b-5895-bc28-d854977227b5

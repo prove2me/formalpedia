@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_6c.Thm_GlobalTheory_T_smoothLift_comparisonRelations_add_smul
 -- name    : GlobalTheory.T.smoothLift_comparisonRelations_add_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T09:36:26.299927+00:00
 -- url     : https://prove2.me/theorems/2f6cb219-0c1f-5681-82a4-d7ea60885ae9

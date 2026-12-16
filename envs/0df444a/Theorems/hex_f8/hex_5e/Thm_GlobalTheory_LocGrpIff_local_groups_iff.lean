@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_5e.Thm_GlobalTheory_LocGrpIff_local_groups_iff
 -- name    : GlobalTheory.LocGrpIff.local_groups_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T22:48:51.799305+00:00
 -- url     : https://prove2.me/theorems/f85e0745-1e1b-54a2-b17d-d96cbcb84092

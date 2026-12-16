@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_7e.Thm_GlobalTheory_T_eq_zero_of_forall_apply_hodgePrimitive_eq_zero
 -- name    : GlobalTheory.T.eq_zero_of_forall_apply_hodgePrimitive_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T23:03:29.706171+00:00
 -- url     : https://prove2.me/theorems/347ee5fe-aae8-5a37-bedc-807970a41b91

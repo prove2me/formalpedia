@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_7a.Thm_GlobalTheory_Mem_Col2_TC_k_pins_tie
 -- name    : GlobalTheory.Mem.Col2.TC.k_pins_tie
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T14:29:12.856616+00:00
 -- url     : https://prove2.me/theorems/007abff3-73e5-5b04-bbdf-a28603010660

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_21.Thm_GlobalTheory_T_level_places_disjoint_idempotents_alt
 -- name    : GlobalTheory.T.level_places_disjoint_idempotents_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T15:46:45.626865+00:00
 -- url     : https://prove2.me/theorems/7c218056-7a38-53b9-9924-d37f52f976f1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_31.Thm_Gambini2026_lem_dominance
 -- name    : Gambini2026.lem_dominance
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-16T02:26:10.579771+00:00
 -- url     : https://prove2.me/theorems/d631fbc6-c015-5d25-bbdc-ffa3277a6efd

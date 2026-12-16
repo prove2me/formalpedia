@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_e6.Thm_GlobalTheory_T_localConditions_conj_unitary_keepsStdLattice
 -- name    : GlobalTheory.T.localConditions_conj_unitary_keepsStdLattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T14:51:35.761551+00:00
 -- url     : https://prove2.me/theorems/61e6803f-8662-5fc1-baa7-1c74693dc817

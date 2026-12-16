@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_94.Thm_Formalism_L2_KerInert_KernelStabilizer_stabilizer_base_agrees
 -- name    : Formalism.L2.KerInert.KernelStabilizer.stabilizer_base_agrees
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T03:40:43.141541+00:00
 -- url     : https://prove2.me/theorems/f7945fbc-931e-582a-89ba-54509c24a73f

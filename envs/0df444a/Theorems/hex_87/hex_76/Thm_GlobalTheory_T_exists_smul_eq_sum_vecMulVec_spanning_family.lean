@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_76.Thm_GlobalTheory_T_exists_smul_eq_sum_vecMulVec_spanning_family
 -- name    : GlobalTheory.T.exists_smul_eq_sum_vecMulVec_spanning_family
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T15:51:39.125882+00:00
 -- url     : https://prove2.me/theorems/8776cf8b-8972-5492-98bd-ec749a67610c

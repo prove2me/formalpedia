@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_69.Thm_GlobalTheory_T_sum_expansion_statement
 -- name    : GlobalTheory.T.sum_expansion_statement
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T10:25:45.43389+00:00
 -- url     : https://prove2.me/theorems/7e69213c-6e97-5671-a9c0-9b8aa4dd075b

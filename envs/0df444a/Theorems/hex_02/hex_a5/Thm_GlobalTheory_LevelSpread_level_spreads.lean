@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_a5.Thm_GlobalTheory_LevelSpread_level_spreads
 -- name    : GlobalTheory.LevelSpread.level_spreads
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:11:08.545483+00:00
 -- url     : https://prove2.me/theorems/02a5a29b-2aa0-5d75-b7a9-2e4e74682473

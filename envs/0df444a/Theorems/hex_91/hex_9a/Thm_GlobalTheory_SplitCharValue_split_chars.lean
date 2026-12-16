@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_9a.Thm_GlobalTheory_SplitCharValue_split_chars
 -- name    : GlobalTheory.SplitCharValue.split_chars
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T16:04:36.391461+00:00
 -- url     : https://prove2.me/theorems/919a0262-b7ae-5d7a-9f4d-d4f1fb16d151

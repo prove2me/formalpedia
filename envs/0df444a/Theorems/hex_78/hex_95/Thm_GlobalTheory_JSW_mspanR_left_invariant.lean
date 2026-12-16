@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_95.Thm_GlobalTheory_JSW_mspanR_left_invariant
 -- name    : GlobalTheory.JSW.mspanR_left_invariant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T03:51:22.188573+00:00
 -- url     : https://prove2.me/theorems/7895d441-52bd-5e17-b5f4-abf1f1e93bf9

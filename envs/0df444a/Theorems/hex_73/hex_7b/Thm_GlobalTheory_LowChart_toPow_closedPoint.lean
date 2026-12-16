@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_7b.Thm_GlobalTheory_LowChart_toPow_closedPoint
 -- name    : GlobalTheory.LowChart.toPow_closedPoint
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:28:23.500596+00:00
 -- url     : https://prove2.me/theorems/737bd956-99d8-523d-b6bb-da8d2c814176

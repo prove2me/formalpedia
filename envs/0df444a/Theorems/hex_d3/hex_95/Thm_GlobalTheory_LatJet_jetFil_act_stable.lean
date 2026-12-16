@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_95.Thm_GlobalTheory_LatJet_jetFil_act_stable
 -- name    : GlobalTheory.LatJet.jetFil_act_stable
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:45:59.4314+00:00
 -- url     : https://prove2.me/theorems/d3951d51-e632-52a2-ab87-b60817895945

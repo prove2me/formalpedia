@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_97.Thm_GlobalTheory_Mem_CanonicalSurjection_canOnto_all
 -- name    : GlobalTheory.Mem.CanonicalSurjection.canOnto_all
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T17:15:21.798644+00:00
 -- url     : https://prove2.me/theorems/a4971804-f13a-5b18-b602-83ddad44a23d

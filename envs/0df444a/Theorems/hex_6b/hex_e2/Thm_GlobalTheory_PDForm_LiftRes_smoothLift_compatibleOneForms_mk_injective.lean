@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_e2.Thm_GlobalTheory_PDForm_LiftRes_smoothLift_compatibleOneForms_mk_injective
 -- name    : GlobalTheory.PDForm.LiftRes.smoothLift_compatibleOneForms_mk_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T11:53:28.579258+00:00
 -- url     : https://prove2.me/theorems/6be27859-4d58-5699-bf05-57d9f58091c5

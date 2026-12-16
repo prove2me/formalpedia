@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_c7.Thm_GlobalTheory_T_norm_sq_emb_block_eq_q_pow_of_small_at
 -- name    : GlobalTheory.T.norm_sq_emb_block_eq_q_pow_of_small_at
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T16:15:15.092694+00:00
 -- url     : https://prove2.me/theorems/b6c74442-a776-594e-b45a-7d5106e07570

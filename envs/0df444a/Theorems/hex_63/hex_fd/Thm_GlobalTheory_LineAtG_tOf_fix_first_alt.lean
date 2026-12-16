@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_fd.Thm_GlobalTheory_LineAtG_tOf_fix_first_alt
 -- name    : GlobalTheory.LineAtG.tOf_fix_first_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:21:00.780495+00:00
 -- url     : https://prove2.me/theorems/63fde79d-04c7-5999-bf0e-152500d8e5ea

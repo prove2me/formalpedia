@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_f5.Thm_GlobalTheory_LabelTorsion_pow_eq_one_of_over_label
 -- name    : GlobalTheory.LabelTorsion.pow_eq_one_of_over_label
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T17:20:32.833348+00:00
 -- url     : https://prove2.me/theorems/cff515fa-f59e-5c6f-b68f-6b30f4882435

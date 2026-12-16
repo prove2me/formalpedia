@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_69.Thm_GlobalTheory_T_reduction_at_level_place
 -- name    : GlobalTheory.T.reduction_at_level_place
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T17:04:19.05526+00:00
 -- url     : https://prove2.me/theorems/ff691428-bf34-52de-9538-d7397ff8cf8b

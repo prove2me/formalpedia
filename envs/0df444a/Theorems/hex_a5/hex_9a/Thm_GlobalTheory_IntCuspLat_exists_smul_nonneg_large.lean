@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_9a.Thm_GlobalTheory_IntCuspLat_exists_smul_nonneg_large
 -- name    : GlobalTheory.IntCuspLat.exists_smul_nonneg_large
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T15:48:16.811356+00:00
 -- url     : https://prove2.me/theorems/a59a9cda-e5c2-556b-a333-e97688b9c1ac

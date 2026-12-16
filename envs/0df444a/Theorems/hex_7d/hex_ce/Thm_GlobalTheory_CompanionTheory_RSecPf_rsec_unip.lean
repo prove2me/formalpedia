@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_ce.Thm_GlobalTheory_CompanionTheory_RSecPf_rsec_unip
 -- name    : GlobalTheory.CompanionTheory.RSecPf.rsec_unip
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-11T06:19:00.112725+00:00
 -- url     : https://prove2.me/theorems/7dce5000-a457-579f-931e-e652c752701d

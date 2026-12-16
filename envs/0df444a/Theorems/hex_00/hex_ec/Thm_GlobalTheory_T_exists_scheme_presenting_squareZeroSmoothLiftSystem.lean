@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_ec.Thm_GlobalTheory_T_exists_scheme_presenting_squareZeroSmoothLiftSystem
 -- name    : GlobalTheory.T.exists_scheme_presenting_squareZeroSmoothLiftSystem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T10:16:18.344427+00:00
 -- url     : https://prove2.me/theorems/00ecf10b-3fc7-5be6-8393-5943ca08db4f

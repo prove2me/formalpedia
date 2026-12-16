@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_4a.Thm_GlobalTheory_LatJet_BaseChangeFil_map_t
 -- name    : GlobalTheory.LatJet.BaseChangeFil.map_t
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T03:45:50.252502+00:00
 -- url     : https://prove2.me/theorems/084ae353-bfef-5ffb-84d8-16380a0c533d

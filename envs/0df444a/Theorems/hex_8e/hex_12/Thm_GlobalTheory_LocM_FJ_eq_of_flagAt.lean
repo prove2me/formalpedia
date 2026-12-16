@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_12.Thm_GlobalTheory_LocM_FJ_eq_of_flagAt
 -- name    : GlobalTheory.LocM.FJ.eq_of_flagAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-11T06:46:54.806625+00:00
 -- url     : https://prove2.me/theorems/8e122068-1737-5a8e-a356-60ddbceb6b94

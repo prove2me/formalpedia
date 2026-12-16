@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_24.Thm_GlobalTheory_LatValUnr_latIntUnr
 -- name    : GlobalTheory.LatValUnr.latIntUnr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-14T05:36:24.71036+00:00
 -- url     : https://prove2.me/theorems/53249d62-b289-520e-869a-6eceeb338b86

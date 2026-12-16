@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_ed.Thm_GlobalTheory_Mem_Col2_AdT_AdelicValuationDictionary_main
 -- name    : GlobalTheory.Mem.Col2.AdT.AdelicValuationDictionary.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T21:06:12.972157+00:00
 -- url     : https://prove2.me/theorems/adeda529-b67d-5aa4-a64d-de8bd8c50a6a

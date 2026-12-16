@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_78.Thm_GlobalTheory_T_definiteBottom_tower_constants_differ_by_factor
 -- name    : GlobalTheory.T.definiteBottom_tower_constants_differ_by_factor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T16:41:01.866961+00:00
 -- url     : https://prove2.me/theorems/f078ced1-97d0-53b2-8a5d-e3ef50c8e38a

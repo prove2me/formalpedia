@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_16.Thm_GlobalTheory_Mem_Col2_AdT_exists_topLev_liftsInv
 -- name    : GlobalTheory.Mem.Col2.AdT.exists_topLev_liftsInv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-11T06:45:49.464804+00:00
 -- url     : https://prove2.me/theorems/6516800f-feae-54c0-adef-5870cbe9b552

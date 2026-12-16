@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_00.Thm_GlobalTheory_PolFan_linearOn_and_isFine_of_linearOn_baseFun
 -- name    : GlobalTheory.PolFan.linearOn_and_isFine_of_linearOn_baseFun
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:49:11.806486+00:00
 -- url     : https://prove2.me/theorems/1a002e2f-e0a9-53ae-a6d8-b9460db0f7df

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_1d.Thm_GlobalTheory_T_hodge_correspondence_surjective
 -- name    : GlobalTheory.T.hodge_correspondence_surjective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T16:18:44.323506+00:00
 -- url     : https://prove2.me/theorems/7a1db373-44c0-5f83-ad16-78d1dee5c1a5

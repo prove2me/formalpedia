@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_b0.Thm_GlobalTheory_LevelTr_finQ_actO_sub
 -- name    : GlobalTheory.LevelTr.finQ_actO_sub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T22:47:00.86653+00:00
 -- url     : https://prove2.me/theorems/7db0e625-40c6-5b66-b739-c040be473a2c

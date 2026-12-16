@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_61.Thm_GlobalTheory_LevZeroPlace_red_at
 -- name    : GlobalTheory.LevZeroPlace.red_at
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T03:51:35.403225+00:00
 -- url     : https://prove2.me/theorems/1e612a0e-39f3-5cdf-a210-c43068ccb981

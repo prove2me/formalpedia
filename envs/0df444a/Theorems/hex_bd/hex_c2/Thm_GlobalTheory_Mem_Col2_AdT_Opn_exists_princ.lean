@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_c2.Thm_GlobalTheory_Mem_Col2_AdT_Opn_exists_princ
 -- name    : GlobalTheory.Mem.Col2.AdT.Opn.exists_princ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T21:45:01.319096+00:00
 -- url     : https://prove2.me/theorems/bdc23908-200b-5d2b-ab7b-9f7d760259a9

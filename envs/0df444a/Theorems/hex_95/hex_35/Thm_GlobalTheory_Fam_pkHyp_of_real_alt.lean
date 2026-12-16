@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_35.Thm_GlobalTheory_Fam_pkHyp_of_real_alt
 -- name    : GlobalTheory.Fam.pkHyp_of_real_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:45:02.641626+00:00
 -- url     : https://prove2.me/theorems/9535882f-6475-5263-aec4-3d0db879669f

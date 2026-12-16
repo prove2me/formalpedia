@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_d8.Thm_GlobalTheory_T_lattice_chain_standard_pair
 -- name    : GlobalTheory.T.lattice_chain_standard_pair
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T14:45:18.759596+00:00
 -- url     : https://prove2.me/theorems/12d8658e-f6fa-5f69-a7ac-0f0c8c07dd4a

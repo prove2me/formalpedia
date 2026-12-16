@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_ff.Thm_GlobalTheory_KeyVals_DualBasis_exists_dual_of_isFrame
 -- name    : GlobalTheory.KeyVals.DualBasis.exists_dual_of_isFrame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:23:38.621013+00:00
 -- url     : https://prove2.me/theorems/0bff5853-b3b8-54f0-8710-38e91c8b0d59

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_f2.Thm_GlobalTheory_T_span_thetaTranslates_torsion_eq_top
 -- name    : GlobalTheory.T.span_thetaTranslates_torsion_eq_top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T12:12:41.389486+00:00
 -- url     : https://prove2.me/theorems/4bf211cf-f288-5d5b-9c9a-e8d87fddc78c

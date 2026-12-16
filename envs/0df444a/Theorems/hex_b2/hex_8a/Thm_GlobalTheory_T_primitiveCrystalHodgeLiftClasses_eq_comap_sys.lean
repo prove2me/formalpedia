@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_8a.Thm_GlobalTheory_T_primitiveCrystalHodgeLiftClasses_eq_comap_sys
 -- name    : GlobalTheory.T.primitiveCrystalHodgeLiftClasses_eq_comap_sys
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T12:06:16.807143+00:00
 -- url     : https://prove2.me/theorems/b28a9bca-6de6-593a-bc50-2e85db841ac7

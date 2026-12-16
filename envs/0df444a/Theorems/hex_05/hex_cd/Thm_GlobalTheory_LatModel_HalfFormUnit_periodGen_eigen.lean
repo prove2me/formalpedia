@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_cd.Thm_GlobalTheory_LatModel_HalfFormUnit_periodGen_eigen
 -- name    : GlobalTheory.LatModel.HalfFormUnit.periodGen_eigen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:43:57.85593+00:00
 -- url     : https://prove2.me/theorems/05cd132c-31b3-5114-b21c-41f08bcfc3d5

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_ee.Thm_GlobalTheory_BaseChain_stepY_thetaFun_isItW_alt
 -- name    : GlobalTheory.BaseChain.stepY_thetaFun_isItW_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:45:16.797887+00:00
 -- url     : https://prove2.me/theorems/b6eed2fa-dd0c-5c6d-9e43-7d7de16eefa0

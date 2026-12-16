@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_7f.Thm_GlobalTheory_Pdv_unUnit_stdKer
 -- name    : GlobalTheory.Pdv.unUnit_stdKer
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T16:05:01.5596+00:00
 -- url     : https://prove2.me/theorems/c37fbd7f-64a3-52bb-b282-3f0d2e9b7765

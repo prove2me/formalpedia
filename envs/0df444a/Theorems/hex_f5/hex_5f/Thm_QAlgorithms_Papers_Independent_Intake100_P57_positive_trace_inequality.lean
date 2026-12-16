@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_5f.Thm_QAlgorithms_Papers_Independent_Intake100_P57_positive_trace_inequality
 -- name    : QAlgorithms.Papers.Independent.Intake100.P57.positive_trace_inequality
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-10-30T14:01:21.623891+00:00
 -- url     : https://prove2.me/theorems/f55f7ca7-d9fe-4bcd-9766-aeca87333834

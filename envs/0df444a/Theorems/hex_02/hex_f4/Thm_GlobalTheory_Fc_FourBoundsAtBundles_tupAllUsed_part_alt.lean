@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_f4.Thm_GlobalTheory_Fc_FourBoundsAtBundles_tupAllUsed_part_alt
 -- name    : GlobalTheory.Fc.FourBoundsAtBundles.tupAllUsed_part_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T03:59:33.82383+00:00
 -- url     : https://prove2.me/theorems/02f48e96-1d43-5487-8ccf-4db8e68c6bcf

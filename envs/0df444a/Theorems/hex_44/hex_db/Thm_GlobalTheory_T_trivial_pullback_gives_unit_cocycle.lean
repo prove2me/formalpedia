@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_db.Thm_GlobalTheory_T_trivial_pullback_gives_unit_cocycle
 -- name    : GlobalTheory.T.trivial_pullback_gives_unit_cocycle
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T15:48:31.885082+00:00
 -- url     : https://prove2.me/theorems/44dbbcb5-9b37-5348-9f5b-8db79fe0076c

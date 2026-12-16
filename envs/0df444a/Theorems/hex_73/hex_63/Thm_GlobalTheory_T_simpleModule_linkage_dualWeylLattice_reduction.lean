@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_63.Thm_GlobalTheory_T_simpleModule_linkage_dualWeylLattice_reduction
 -- name    : GlobalTheory.T.simpleModule_linkage_dualWeylLattice_reduction
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T11:23:28.524278+00:00
 -- url     : https://prove2.me/theorems/736370c0-bf43-534d-91bc-75d449cbee98

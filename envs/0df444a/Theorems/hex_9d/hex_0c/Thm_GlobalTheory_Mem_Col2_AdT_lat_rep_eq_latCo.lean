@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_0c.Thm_GlobalTheory_Mem_Col2_AdT_lat_rep_eq_latCo
 -- name    : GlobalTheory.Mem.Col2.AdT.lat_rep_eq_latCo
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-11T06:46:15.818575+00:00
 -- url     : https://prove2.me/theorems/9d0c5dcb-700a-5e36-9df5-a883f1ec1f19

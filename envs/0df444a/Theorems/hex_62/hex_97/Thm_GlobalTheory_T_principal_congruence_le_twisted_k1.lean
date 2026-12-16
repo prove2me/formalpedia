@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_97.Thm_GlobalTheory_T_principal_congruence_le_twisted_k1
 -- name    : GlobalTheory.T.principal_congruence_le_twisted_k1
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T14:48:10.615711+00:00
 -- url     : https://prove2.me/theorems/6297500e-4b1a-5362-bee4-04134f6d5bee

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_5a.Thm_GlobalTheory_LieDual_lieVal_apply
 -- name    : GlobalTheory.LieDual.lieVal_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:09:57.398849+00:00
 -- url     : https://prove2.me/theorems/9f5a23d1-8d65-5f57-baf6-e4263197c75b

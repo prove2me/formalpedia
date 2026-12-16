@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_6a.Thm_GlobalTheory_Mem_IntSpanDelW_mem_delW_iff
 -- name    : GlobalTheory.Mem.IntSpanDelW.mem_delW_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T06:47:42.908091+00:00
 -- url     : https://prove2.me/theorems/9d6aacce-b3de-5d7a-99e7-5afb959b759c

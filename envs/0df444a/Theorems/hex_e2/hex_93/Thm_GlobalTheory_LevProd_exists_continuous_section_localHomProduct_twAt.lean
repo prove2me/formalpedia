@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_93.Thm_GlobalTheory_LevProd_exists_continuous_section_localHomProduct_twAt
 -- name    : GlobalTheory.LevProd.exists_continuous_section_localHomProduct_twAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T03:55:11.883702+00:00
 -- url     : https://prove2.me/theorems/e293444b-103c-553a-9796-f7b9f4ab7326

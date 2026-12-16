@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_f6.Thm_GlobalTheory_RSTheta_continuous_rsPsi
 -- name    : GlobalTheory.RSTheta.continuous_rsPsi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-14T06:02:11.892487+00:00
 -- url     : https://prove2.me/theorems/5bf6f4f4-9a2d-540b-9134-d4fb3f8095ce

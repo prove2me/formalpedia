@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_fb.Thm_GlobalTheory_LatModel_HalfFormUnit_halfForm_eq_unit_mul
 -- name    : GlobalTheory.LatModel.HalfFormUnit.halfForm_eq_unit_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:43:26.901474+00:00
 -- url     : https://prove2.me/theorems/f6fb0e00-6be9-526e-8bd9-c4d06b8a7e5f

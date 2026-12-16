@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_91.Thm_GlobalTheory_T_matching_translates_bottom
 -- name    : GlobalTheory.T.matching_translates_bottom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T21:51:24.031517+00:00
 -- url     : https://prove2.me/theorems/bf916c71-49bd-522c-abb4-a1cb0ce5bb95

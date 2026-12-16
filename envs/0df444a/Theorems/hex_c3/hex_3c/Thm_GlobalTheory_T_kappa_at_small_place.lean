@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_3c.Thm_GlobalTheory_T_kappa_at_small_place
 -- name    : GlobalTheory.T.kappa_at_small_place
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T13:57:32.4549+00:00
 -- url     : https://prove2.me/theorems/c33c6e0b-39ac-5831-935e-423ce8c0f152

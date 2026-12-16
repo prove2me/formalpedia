@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_9b.Thm_GlobalTheory_Mem_Col2_AdT_AdelicValuationDictionary_intAtA_iff
 -- name    : GlobalTheory.Mem.Col2.AdT.AdelicValuationDictionary.intAtA_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T21:45:35.794829+00:00
 -- url     : https://prove2.me/theorems/009b13be-3668-516b-8268-6b51233e733c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_22.Thm_GlobalTheory_T_e_zero_theta_descent_eval_alt_alt
 -- name    : GlobalTheory.T.e_zero_theta_descent_eval_alt_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T15:07:49.733094+00:00
 -- url     : https://prove2.me/theorems/1922e605-8931-5908-a754-ade9ce3c2d0e

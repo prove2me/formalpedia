@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_23.Thm_GlobalTheory_T_exists_weightForm_on_simple_subquotient
 -- name    : GlobalTheory.T.exists_weightForm_on_simple_subquotient
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T15:43:20.859338+00:00
 -- url     : https://prove2.me/theorems/84236a7f-212a-5ae3-9c5b-40149d484351

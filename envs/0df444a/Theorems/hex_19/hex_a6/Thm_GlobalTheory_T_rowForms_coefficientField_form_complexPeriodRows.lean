@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_a6.Thm_GlobalTheory_T_rowForms_coefficientField_form_complexPeriodRows
 -- name    : GlobalTheory.T.rowForms_coefficientField_form_complexPeriodRows
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T15:45:09.485482+00:00
 -- url     : https://prove2.me/theorems/19a6e1a4-5b14-5b2b-9c6f-1494ca5e74fd

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_ce.Thm_GlobalTheory_Fam_TopFrame_baseFr_top_eq_alt
 -- name    : GlobalTheory.Fam.TopFrame.baseFr_top_eq_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:45:02.727735+00:00
 -- url     : https://prove2.me/theorems/acce43df-f612-5799-aef9-682bd819f8b4

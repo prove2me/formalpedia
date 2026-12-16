@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_d3.Thm_GlobalTheory_T_exists_section_separating_closed_point
 -- name    : GlobalTheory.T.exists_section_separating_closed_point
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T14:47:45.496362+00:00
 -- url     : https://prove2.me/theorems/97d35a40-b5e6-5641-8ecb-1293df41fe3e

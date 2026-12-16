@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_fd.Thm_GlobalTheory_T_exists_adelicUnitaryLift_of_chartBasePoint
 -- name    : GlobalTheory.T.exists_adelicUnitaryLift_of_chartBasePoint
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:01:39.084564+00:00
 -- url     : https://prove2.me/theorems/0bfdb2d5-9fea-5868-8056-f0ac722919a7

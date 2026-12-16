@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_85.Thm_GlobalTheory_T_h1_structure_base_change_extension
 -- name    : GlobalTheory.T.h1_structure_base_change_extension
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:35:26.482119+00:00
 -- url     : https://prove2.me/theorems/9985a7c8-8d60-5ee3-acc6-49d42bc69de5

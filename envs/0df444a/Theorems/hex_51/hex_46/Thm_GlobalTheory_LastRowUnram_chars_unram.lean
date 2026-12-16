@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_46.Thm_GlobalTheory_LastRowUnram_chars_unram
 -- name    : GlobalTheory.LastRowUnram.chars_unram
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T03:52:58.445037+00:00
 -- url     : https://prove2.me/theorems/51468014-a8a9-5c32-8aea-de296a3b5ae3

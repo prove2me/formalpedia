@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_fc.Thm_GlobalTheory_LocExt_exists_finite_normal_cover_of_finiteDimensional
 -- name    : GlobalTheory.LocExt.exists_finite_normal_cover_of_finiteDimensional
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:29:57.580124+00:00
 -- url     : https://prove2.me/theorems/1dfce221-03b9-5091-80bc-ab0eb9b7bcf3

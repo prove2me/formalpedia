@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_bd.Thm_GlobalTheory_T_pullbackBijective12_resMap_of_affine_inter
 -- name    : GlobalTheory.T.pullbackBijective12_resMap_of_affine_inter
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T13:47:21.617805+00:00
 -- url     : https://prove2.me/theorems/71bd0b40-97eb-5745-91b6-4d74337ffd81

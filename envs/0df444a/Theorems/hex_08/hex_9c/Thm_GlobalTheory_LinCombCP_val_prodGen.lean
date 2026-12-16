@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_9c.Thm_GlobalTheory_LinCombCP_val_prodGen
 -- name    : GlobalTheory.LinCombCP.val_prodGen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:12:28.171297+00:00
 -- url     : https://prove2.me/theorems/089c0e97-d24c-59c5-9c34-962d8d006246

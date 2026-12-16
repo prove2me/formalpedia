@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_40.Thm_GlobalTheory_LatJet_jetFil_summand_reduces
 -- name    : GlobalTheory.LatJet.jetFil_summand_reduces
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:43:54.37413+00:00
 -- url     : https://prove2.me/theorems/0140b858-c72a-5b04-bbbd-e8cd1eb8df48

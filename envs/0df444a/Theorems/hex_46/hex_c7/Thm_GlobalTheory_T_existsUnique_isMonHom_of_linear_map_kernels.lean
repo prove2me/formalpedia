@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_c7.Thm_GlobalTheory_T_existsUnique_isMonHom_of_linear_map_kernels
 -- name    : GlobalTheory.T.existsUnique_isMonHom_of_linear_map_kernels
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:37:40.403879+00:00
 -- url     : https://prove2.me/theorems/46c7890f-cf1b-5c19-8bfc-a5bccefd9e07

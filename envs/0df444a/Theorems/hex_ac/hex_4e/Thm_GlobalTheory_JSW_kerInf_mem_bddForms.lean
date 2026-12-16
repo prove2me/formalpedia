@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_4e.Thm_GlobalTheory_JSW_kerInf_mem_bddForms
 -- name    : GlobalTheory.JSW.kerInf_mem_bddForms
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-14T06:06:29.773761+00:00
 -- url     : https://prove2.me/theorems/ac4e5952-d354-5303-95d5-524b665c042f

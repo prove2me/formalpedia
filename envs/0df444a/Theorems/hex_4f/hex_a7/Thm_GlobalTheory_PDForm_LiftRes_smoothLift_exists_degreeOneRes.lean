@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_a7.Thm_GlobalTheory_PDForm_LiftRes_smoothLift_exists_degreeOneRes
 -- name    : GlobalTheory.PDForm.LiftRes.smoothLift_exists_degreeOneRes
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T11:28:54.565232+00:00
 -- url     : https://prove2.me/theorems/4fa7ef41-aabe-59da-a2f4-12c96534a607

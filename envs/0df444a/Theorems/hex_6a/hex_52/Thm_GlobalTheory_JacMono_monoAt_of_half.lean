@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_52.Thm_GlobalTheory_JacMono_monoAt_of_half
 -- name    : GlobalTheory.JacMono.monoAt_of_half
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:08:33.705485+00:00
 -- url     : https://prove2.me/theorems/6a5243ed-4ad1-5293-b265-4fb2140b3da1

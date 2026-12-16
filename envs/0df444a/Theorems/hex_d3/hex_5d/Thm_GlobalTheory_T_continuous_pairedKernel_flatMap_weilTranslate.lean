@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_5d.Thm_GlobalTheory_T_continuous_pairedKernel_flatMap_weilTranslate
 -- name    : GlobalTheory.T.continuous_pairedKernel_flatMap_weilTranslate
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T10:53:56.436925+00:00
 -- url     : https://prove2.me/theorems/d35debc4-1cb1-553b-9b20-173470e6f3a9

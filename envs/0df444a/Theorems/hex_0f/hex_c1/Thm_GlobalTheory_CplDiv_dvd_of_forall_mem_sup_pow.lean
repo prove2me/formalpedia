@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_c1.Thm_GlobalTheory_CplDiv_dvd_of_forall_mem_sup_pow
 -- name    : GlobalTheory.CplDiv.dvd_of_forall_mem_sup_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:43:07.45949+00:00
 -- url     : https://prove2.me/theorems/0fc1b8a8-7a4c-5a1c-aa08-d459facd9a9e

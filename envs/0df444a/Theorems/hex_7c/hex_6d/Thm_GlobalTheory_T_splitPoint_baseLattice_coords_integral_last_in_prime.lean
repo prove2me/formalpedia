@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_6d.Thm_GlobalTheory_T_splitPoint_baseLattice_coords_integral_last_in_prime
 -- name    : GlobalTheory.T.splitPoint_baseLattice_coords_integral_last_in_prime
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:43:16.875345+00:00
 -- url     : https://prove2.me/theorems/7c6d8877-f94a-5d9b-b07a-a4c950d4878a

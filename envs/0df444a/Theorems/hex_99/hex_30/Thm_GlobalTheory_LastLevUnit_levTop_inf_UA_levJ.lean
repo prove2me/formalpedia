@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_30.Thm_GlobalTheory_LastLevUnit_levTop_inf_UA_levJ
 -- name    : GlobalTheory.LastLevUnit.levTop_inf_UA_levJ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:35:12.514804+00:00
 -- url     : https://prove2.me/theorems/9930644f-6c31-552c-80e3-ebec566dcf5c

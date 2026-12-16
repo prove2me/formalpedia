@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_d5.Thm_GlobalTheory_LineProj_latV_le_of
 -- name    : GlobalTheory.LineProj.latV_le_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:20:00.478652+00:00
 -- url     : https://prove2.me/theorems/f3d5f940-3f25-5112-b1e9-993574309966

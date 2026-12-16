@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_f9.Thm_GlobalTheory_T_isStrict_face_of_smoothCone_polyhedralFan
 -- name    : GlobalTheory.T.isStrict_face_of_smoothCone_polyhedralFan
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T23:03:52.151714+00:00
 -- url     : https://prove2.me/theorems/bcf9722d-1855-5f42-abd8-2884ccb1972a

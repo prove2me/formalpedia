@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_92.Thm_GlobalTheory_LevelDescent_isLevel_of_subring
 -- name    : GlobalTheory.LevelDescent.isLevel_of_subring
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T03:50:36.203487+00:00
 -- url     : https://prove2.me/theorems/8092c153-e1bc-561a-b355-b877946f74ce

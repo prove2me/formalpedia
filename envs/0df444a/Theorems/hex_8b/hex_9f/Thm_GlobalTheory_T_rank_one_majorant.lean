@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_9f.Thm_GlobalTheory_T_rank_one_majorant
 -- name    : GlobalTheory.T.rank_one_majorant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T15:42:41.848733+00:00
 -- url     : https://prove2.me/theorems/8b9f86de-97cd-5b2c-b132-4487c902619c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_a7.Thm_GlobalTheory_LocTateConv_lintegral_lt_top_of_module
 -- name    : GlobalTheory.LocTateConv.lintegral_lt_top_of_module
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:28:22.57764+00:00
 -- url     : https://prove2.me/theorems/bca7cb8b-732f-55bb-a36b-bbef14c948c0

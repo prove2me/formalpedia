@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_65.Thm_GlobalTheory_T_weilAction_eq_smul_of_keeps_lattice
 -- name    : GlobalTheory.T.weilAction_eq_smul_of_keeps_lattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T16:09:22.296615+00:00
 -- url     : https://prove2.me/theorems/3265774f-6409-5e69-84f0-e5bba606a5b5

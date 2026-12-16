@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_0d.Thm_GlobalTheory_Mem_Col2_ChEx_cosetIn_eq_iff_bar_cq
 -- name    : GlobalTheory.Mem.Col2.ChEx.cosetIn_eq_iff_bar_cq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-11T05:21:12.566284+00:00
 -- url     : https://prove2.me/theorems/fa0d23b4-41a7-580c-95e4-f064a48d9e6e

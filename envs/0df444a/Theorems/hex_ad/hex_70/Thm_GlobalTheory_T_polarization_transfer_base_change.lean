@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_70.Thm_GlobalTheory_T_polarization_transfer_base_change
 -- name    : GlobalTheory.T.polarization_transfer_base_change
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T17:20:41.685926+00:00
 -- url     : https://prove2.me/theorems/ad70b74d-b6ee-559d-ba19-edd2b4ea5360

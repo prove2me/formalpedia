@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_41.Thm_GlobalTheory_LevelUnif_prod_single
 -- name    : GlobalTheory.LevelUnif.prod_single
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:14:01.266696+00:00
 -- url     : https://prove2.me/theorems/25416f9e-cfad-549e-b67a-93078b56a525

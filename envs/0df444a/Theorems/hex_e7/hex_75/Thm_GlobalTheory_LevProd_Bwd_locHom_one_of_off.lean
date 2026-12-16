@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_75.Thm_GlobalTheory_LevProd_Bwd_locHom_one_of_off
 -- name    : GlobalTheory.LevProd.Bwd.locHom_one_of_off
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:36:24.710971+00:00
 -- url     : https://prove2.me/theorems/e7754607-672b-5e07-a942-13aa01643286

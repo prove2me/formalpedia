@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_fa.Thm_GlobalTheory_ChartQuot_chr_quot_chart_free_alt
 -- name    : GlobalTheory.ChartQuot.chr_quot_chart_free_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:43:33.124114+00:00
 -- url     : https://prove2.me/theorems/f8faf0eb-7e03-563a-93b6-d3aec4686bec

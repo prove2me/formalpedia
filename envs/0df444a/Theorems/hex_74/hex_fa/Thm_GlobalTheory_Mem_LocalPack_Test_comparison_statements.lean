@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_fa.Thm_GlobalTheory_Mem_LocalPack_Test_comparison_statements
 -- name    : GlobalTheory.Mem.LocalPack.Test.comparison_statements
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T03:11:55.631486+00:00
 -- url     : https://prove2.me/theorems/74fafd01-df31-55e2-aed3-f2630a36175b

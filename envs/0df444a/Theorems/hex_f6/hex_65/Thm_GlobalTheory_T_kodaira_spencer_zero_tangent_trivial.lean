@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_65.Thm_GlobalTheory_T_kodaira_spencer_zero_tangent_trivial
 -- name    : GlobalTheory.T.kodaira_spencer_zero_tangent_trivial
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T09:24:13.357161+00:00
 -- url     : https://prove2.me/theorems/f665d27f-d2f9-5469-8c60-fc00d2e3f87c

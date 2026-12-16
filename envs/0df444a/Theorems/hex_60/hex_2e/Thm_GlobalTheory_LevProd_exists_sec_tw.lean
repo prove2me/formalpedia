@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_2e.Thm_GlobalTheory_LevProd_exists_sec_tw
 -- name    : GlobalTheory.LevProd.exists_sec_tw
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T03:53:08.71173+00:00
 -- url     : https://prove2.me/theorems/602ecc60-1a21-52e0-8e87-fcc70d25eefc

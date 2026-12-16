@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_ea.Thm_GlobalTheory_T_polyFan_face_cut_by_intLinearForm_isCell
 -- name    : GlobalTheory.T.polyFan_face_cut_by_intLinearForm_isCell
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:34:46.513583+00:00
 -- url     : https://prove2.me/theorems/5aeab141-db79-5572-93f9-eae38dd2fd6e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_d9.Thm_GlobalTheory_SeesawSumTarget_seesaw_sum
 -- name    : GlobalTheory.SeesawSumTarget.seesaw_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T05:18:14.202361+00:00
 -- url     : https://prove2.me/theorems/a3d9a240-e1fe-53ac-8038-31a90e29e4bf

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_e9.Thm_GlobalTheory_PolFan_OrbMark_eval_pull_semilinear_of_isTwInv
 -- name    : GlobalTheory.PolFan.OrbMark.eval_pull_semilinear_of_isTwInv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:28:06.871037+00:00
 -- url     : https://prove2.me/theorems/55e901c5-9b98-5ae1-879b-228609c2fd4d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_3f.Thm_GlobalTheory_LevelLine_cond_iff
 -- name    : GlobalTheory.LevelLine.cond_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:12:30.971497+00:00
 -- url     : https://prove2.me/theorems/4e3f4f8a-3060-5a55-963a-ed995917cb7a

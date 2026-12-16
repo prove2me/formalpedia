@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_03.Thm_GlobalTheory_SWPairProof_terms
 -- name    : GlobalTheory.SWPairProof.terms
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T09:17:58.397506+00:00
 -- url     : https://prove2.me/theorems/d603d546-235b-5011-97bc-0103c7ce88b3

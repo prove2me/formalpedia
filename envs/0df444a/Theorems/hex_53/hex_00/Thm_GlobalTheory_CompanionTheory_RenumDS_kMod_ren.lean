@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_00.Thm_GlobalTheory_CompanionTheory_RenumDS_kMod_ren
 -- name    : GlobalTheory.CompanionTheory.RenumDS.kMod_ren
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:09:10.050608+00:00
 -- url     : https://prove2.me/theorems/53008188-3979-5808-9cb3-868d83f4f0cd

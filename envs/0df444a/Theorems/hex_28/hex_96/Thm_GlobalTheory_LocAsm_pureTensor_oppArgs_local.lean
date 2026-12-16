@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_96.Thm_GlobalTheory_LocAsm_pureTensor_oppArgs_local
 -- name    : GlobalTheory.LocAsm.pureTensor_oppArgs_local
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:33:38.826807+00:00
 -- url     : https://prove2.me/theorems/2896b396-7d6d-5cfc-981c-84ece84177bd

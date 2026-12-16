@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_ae.Thm_GlobalTheory_Mem_Top_Bl_step_colW_pinned
 -- name    : GlobalTheory.Mem.Top.Bl.step_colW_pinned
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T13:19:41.637693+00:00
 -- url     : https://prove2.me/theorems/60aee23b-9512-54a6-ac32-0804c66d909a

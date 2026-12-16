@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_e1.Thm_GlobalTheory_T_starSubdivision_subordinate_to_fan
 -- name    : GlobalTheory.T.starSubdivision_subordinate_to_fan
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:37:27.336547+00:00
 -- url     : https://prove2.me/theorems/c1e1267e-6d2e-586f-ae42-31b978fcef29

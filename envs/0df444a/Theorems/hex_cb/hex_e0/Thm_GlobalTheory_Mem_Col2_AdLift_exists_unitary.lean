@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_e0.Thm_GlobalTheory_Mem_Col2_AdLift_exists_unitary
 -- name    : GlobalTheory.Mem.Col2.AdLift.exists_unitary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T16:58:14.428524+00:00
 -- url     : https://prove2.me/theorems/cbe08490-6d86-5679-818c-9ce0f5ff60aa

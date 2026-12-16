@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_b9.Thm_GlobalTheory_T_twistedSourceValue_read_in_changed_bases
 -- name    : GlobalTheory.T.twistedSourceValue_read_in_changed_bases
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T14:52:17.88073+00:00
 -- url     : https://prove2.me/theorems/1cb91566-ac4f-51a1-9112-99d736a1ddd0

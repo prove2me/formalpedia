@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_a9.Thm_GlobalTheory_LevelLine_sc_mul
 -- name    : GlobalTheory.LevelLine.sc_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:09:04.691883+00:00
 -- url     : https://prove2.me/theorems/d0a9f6a4-bb82-51ad-b3f4-6338ebb3d8fb

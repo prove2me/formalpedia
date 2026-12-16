@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_c0.Thm_GlobalTheory_InvFieldComm_invField_comm
 -- name    : GlobalTheory.InvFieldComm.invField_comm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-11T06:35:18.931369+00:00
 -- url     : https://prove2.me/theorems/85c0858f-36a7-5ca6-b2ea-2fe1aa115f4a

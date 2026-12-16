@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_37.Thm_GlobalTheory_LocM_Tower_tower
 -- name    : GlobalTheory.LocM.Tower.tower
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T22:53:49.448758+00:00
 -- url     : https://prove2.me/theorems/3437d689-a762-5991-a514-12d8817d6b49

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_31.Thm_GlobalTheory_ShareOn_Reading_rdFun_mem_SS
 -- name    : GlobalTheory.ShareOn.Reading.rdFun_mem_SS
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T15:50:48.79399+00:00
 -- url     : https://prove2.me/theorems/3931bd32-3ea1-542a-84a1-81520972dbb2

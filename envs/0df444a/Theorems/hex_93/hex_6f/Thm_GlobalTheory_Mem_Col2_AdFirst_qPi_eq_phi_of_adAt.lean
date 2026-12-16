@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_6f.Thm_GlobalTheory_Mem_Col2_AdFirst_qPi_eq_phi_of_adAt
 -- name    : GlobalTheory.Mem.Col2.AdFirst.qPi_eq_phi_of_adAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-11T06:47:10.39215+00:00
 -- url     : https://prove2.me/theorems/936ff925-f625-5983-9e65-eb0dd97bf70f

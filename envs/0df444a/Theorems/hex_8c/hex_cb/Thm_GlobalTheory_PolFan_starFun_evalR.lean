@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_cb.Thm_GlobalTheory_PolFan_starFun_evalR
 -- name    : GlobalTheory.PolFan.starFun_evalR
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T03:40:14.436664+00:00
 -- url     : https://prove2.me/theorems/8ccb5552-fe7a-5f72-ad8b-7f7ce6bb32d4

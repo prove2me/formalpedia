@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_56.Thm_GlobalTheory_LocAsm_Reps_elt_row
 -- name    : GlobalTheory.LocAsm.Reps.elt_row
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:33:16.523264+00:00
 -- url     : https://prove2.me/theorems/cf567358-3254-5cc9-add6-c50393a9b6cb

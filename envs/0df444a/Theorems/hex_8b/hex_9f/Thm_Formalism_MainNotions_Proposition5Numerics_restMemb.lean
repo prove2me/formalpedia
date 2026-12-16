@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_9f.Thm_Formalism_MainNotions_Proposition5Numerics_restMemb
 -- name    : Formalism.MainNotions.Proposition5Numerics.restMemb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T11:36:03.142397+00:00
 -- url     : https://prove2.me/theorems/8b9fe1af-df64-520d-aa9a-9de95a496719

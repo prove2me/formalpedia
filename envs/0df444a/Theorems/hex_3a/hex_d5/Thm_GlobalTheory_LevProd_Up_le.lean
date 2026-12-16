@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_d5.Thm_GlobalTheory_LevProd_Up_le
 -- name    : GlobalTheory.LevProd.Up_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T03:49:30.824072+00:00
 -- url     : https://prove2.me/theorems/3ad50c7f-4a7e-5d82-b722-571646d27a79

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_a4.Thm_GlobalTheory_SplitOrth_split_mul_split
 -- name    : GlobalTheory.SplitOrth.split_mul_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T15:37:44.166042+00:00
 -- url     : https://prove2.me/theorems/63a4307d-7f15-591a-92ec-a1a2b30634cd

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_e6.Thm_GlobalTheory_LocMod_SplitCoord_coord_int_last
 -- name    : GlobalTheory.LocMod.SplitCoord.coord_int_last
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:26:47.093581+00:00
 -- url     : https://prove2.me/theorems/93e6d5c0-1402-5fe7-a3ed-de8534f74866

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_6b.Thm_GlobalTheory_T_frobenius_endomorphism_unique
 -- name    : GlobalTheory.T.frobenius_endomorphism_unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:41:13.494946+00:00
 -- url     : https://prove2.me/theorems/396bd7fa-cb78-5e61-879b-c6d4c4cbb847

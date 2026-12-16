@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_60.Thm_GlobalTheory_PairStep_Centre_exists_isNkltCentre
 -- name    : GlobalTheory.PairStep.Centre.exists_isNkltCentre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T17:10:26.070209+00:00
 -- url     : https://prove2.me/theorems/106051a8-8c97-56ea-a07b-98e062809e2d

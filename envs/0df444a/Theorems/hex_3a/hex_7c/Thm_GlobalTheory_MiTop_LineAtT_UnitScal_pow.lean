@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_7c.Thm_GlobalTheory_MiTop_LineAtT_UnitScal_pow
 -- name    : GlobalTheory.MiTop.LineAtT.UnitScal.pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T09:27:25.57383+00:00
 -- url     : https://prove2.me/theorems/3a7cacde-8a46-53db-82d1-53f926b21606

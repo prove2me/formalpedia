@@ -1,0 +1,44 @@
+-- Prove2me | solution 1 for GlobalTheory.SiegRigid.serreAmple
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-1
+-- created : 2026-12-16T05:31:04.889756+00:00
+-- url     : https://prove2.me/submissions/b10cb334-5522-408e-9186-caff23b3205b
+
+import Mathlib
+import Definitions.hex_3f.hex_a1.Def_Development_AbelianVarietyTheory_Definitions_Divisors_SRelOneOneIff
+import Definitions.hex_bc.hex_1b.Def_Development_AbelianVarietyTheory_Definitions_ModuliSpaces_IsGaloisCover
+import Definitions.hex_5b.hex_d7.Def_P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_AutomorphicForms__SiegelToroidalIntegral_e42d91fa8fb07a06
+import Definitions.hex_c5.hex_88.Def_ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_AmplePt
+import Definitions.hex_d6.hex_87.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_AmpleRigidConstant
+import Definitions.hex_45.hex_8e.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_AmpleRigidCube
+import Definitions.hex_86.hex_62.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_AmpleRigidFiniteOrder
+import Definitions.hex_80.hex_42.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_AmpleRigidSeparated
+import Definitions.hex_d5.hex_02.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_AmpleRigidSerreAmple
+import Definitions.hex_30.hex_27.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_AmpleRigidLevelRigid
+import Definitions.hex_aa.hex_49.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_PrincipalSiegelObjectOddLevelRigid
+import Theorems.hex_0e.hex_43.Thm_GlobalTheory_AmpleCube_cubeSt
+import Theorems.hex_da.hex_ae.Thm_GlobalTheory_AmpleFiniteOrder_finiteOrder_of_const_of_cube
+import Theorems.hex_2d.hex_7b.Thm_GlobalTheory_AmpleRigid_constSt
+import Theorems.hex_2f.hex_f4.Thm_GlobalTheory_AmpleRigid_separatedSt_of_const_cube
+import Theorems.hex_12.hex_19.Thm_GlobalTheory_AmpleRigid_serreAmple_of_finiteOrder_of_separated
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open AlgebraicGeometry CategoryTheory Limits MonoidalCategory CartesianMonoidalCategory MonObj
+open ReciprocityTheory.ChartRestriction.G ReciprocityTheory.ChartRestriction.G.Semi ReciprocityTheory.ChartRestriction.G.Geo.Tor
+open GlobalTheory.ZM GlobalTheory.SiegLev GlobalTheory.SiegelTor
+open scoped CategoryTheory.Obj
+open GlobalTheory GlobalTheory.SiegRigid
+open GlobalTheory.CechPic GlobalTheory.AmpleRigid
+namespace GlobalTheory.SiegRigid
+theorem _root_.solution : SerreAmpleSt :=
+  serreAmple_of_finiteOrder_of_separated (GlobalTheory.AmpleFiniteOrder.finiteOrder_of_const_of_cube constSt GlobalTheory.AmpleCube.cubeSt)
+    (separatedSt_of_const_cube constSt GlobalTheory.AmpleCube.cubeSt)
+end GlobalTheory.SiegRigid

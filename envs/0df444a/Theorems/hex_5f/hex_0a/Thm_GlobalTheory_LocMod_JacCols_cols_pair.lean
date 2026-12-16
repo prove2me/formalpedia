@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_0a.Thm_GlobalTheory_LocMod_JacCols_cols_pair
 -- name    : GlobalTheory.LocMod.JacCols.cols_pair
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:26:48.467165+00:00
 -- url     : https://prove2.me/theorems/5f0ac070-73b5-5ff7-bb62-c9bf1119a8ce

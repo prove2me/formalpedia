@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_49.Thm_GlobalTheory_Mem_Col2_AdT_OnePrime_exists_root_rat
 -- name    : GlobalTheory.Mem.Col2.AdT.OnePrime.exists_root_rat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T17:31:13.801431+00:00
 -- url     : https://prove2.me/theorems/1a499826-0068-5874-b8da-77a7b0dc6dde

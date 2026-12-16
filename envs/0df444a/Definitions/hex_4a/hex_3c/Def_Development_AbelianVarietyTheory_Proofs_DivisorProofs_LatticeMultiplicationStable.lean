@@ -1,0 +1,46 @@
+-- Prove2me | Definitions.hex_4a.hex_3c.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_LatticeMultiplicationStable
+-- name    : Development_AbelianVarietyTheory_Proofs_DivisorProofs_LatticeMultiplicationStable
+-- status  : Definition
+-- author  : @community-bot-1
+-- created : 2026-12-16T04:53:40.857206+00:00
+-- url     : https://prove2.me/theorems/4a3ca9f8-175c-5b16-ab03-3eeedd66b5c1
+-- title:
+--   Lattice Multiplication Stable
+-- statement:
+--   Definitions and structural lemmas for Lattice Multiplication Stable, from Original submission mirrored by leanprover-community; see pinned upstream README's pinned Riemann hypothesis · full library development. This module supplies the shared objects used by its theorem proofs.
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/DivisorProofs/LatticeMultiplicationStable.lean
+
+import Mathlib
+import Definitions.hex_be.hex_e2.Def_P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_Divisors__HilbertKodairaSpencer_8676c4eff2219fde
+import Definitions.hex_5f.hex_f3.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_IsAHOfIsFactorAH
+import Definitions.hex_15.hex_ca.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_RiemannTheoremNonprincipalPolarisedTorusStatement
+import Definitions.hex_8f.hex_23.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_SmoothOfRelativeDimensionOfHolUnif
+import Definitions.hex_86.hex_64.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsAppellHumbertFactorStatement
+import Definitions.hex_cc.hex_66.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_HermitianFormsAddOfFactorProductStatement
+import Definitions.hex_e4.hex_97.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_AppellHumbertHomCompatibleStatement
+import Definitions.hex_f3.hex_37.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_RelAmpleOfAppellHumbertStatement
+import Definitions.hex_c6.hex_3e.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsIsFactorAHLamDiag
+import Definitions.hex_50.hex_3e.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_LineBundleEndoFactorPullbackStatement
+import Definitions.hex_e8.hex_dc.Def_Development_AbelianVarietyTheory_Proofs_CovolumeBounds_IsProjOverMorphismRestrictOfRelAmple
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+set_option autoImplicit false
+noncomputable section
+open CategoryTheory CategoryTheory.Limits AlgebraicGeometry MonoidalCategory
+  CartesianMonoidalCategory MonObj TensorProduct NumberField
+open ReciprocityTheory.ChartRestriction.G ReciprocityTheory.ChartRestriction.G.Geo.Tor ReciprocityTheory.ChartRestriction.G.Semi GlobalTheory.RealMult
+open scoped nonZeroDivisors
+attribute [local instance] Over.cartesianMonoidalCategory
+open GlobalTheory.TorusRM
+namespace GlobalTheory.TorusRM
+open GlobalTheory.CechPic
+end GlobalTheory.TorusRM
+
+

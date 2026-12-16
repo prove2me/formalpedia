@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_a0.Thm_GlobalTheory_T_finiteDimensional_forms_gl_of_open_level
 -- name    : GlobalTheory.T.finiteDimensional_forms_gl_of_open_level
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T09:15:01.856279+00:00
 -- url     : https://prove2.me/theorems/0ba0b2bf-ac3c-5936-8018-176269bcacf6

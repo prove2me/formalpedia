@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_ad.Thm_GlobalTheory_T_finite_section_over_ordinary_locus
 -- name    : GlobalTheory.T.finite_section_over_ordinary_locus
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:35:34.387299+00:00
 -- url     : https://prove2.me/theorems/f9ad5e57-e0d5-5886-b6a4-5d9145507930

@@ -17,7 +17,7 @@
 --
 --   In the current version of the paper, Proposition 3 (Expiry Cost and Shelf Life) gives the smaller factor $(mh+w)/(mh+(1-x_\star)w)$, together with a bound that uses the shelf-life term of Theorem 2; see the item `expiry_cost_shelf_life_bound`. This item keeps the earlier factor, which equals $(mh+w)/(mh+(1-e^{-1})w)$ and follows from the current one because $x_\star<1/e$.
 -- source:
---   M. Hu (2026), A 1.543 Guarantee for Base-Stock Policies in Perishable Inventory Systems, working paper, SSRN 7826008 (https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7826008), Section 4.3, Proposition 3 (Expiry Cost and Shelf Life), eq. (13), p. 14, of which this is the earlier form with 1/e in place of x_star.
+--   M. Hu (2026), A 1.543 Guarantee for Base-Stock Policies in Perishable Inventory Systems, working paper, arXiv:2612.23335 (https://arxiv.org/abs/2612.23335), Section 4.3, Proposition 3 (Expiry Cost and Shelf Life), eq. (13), p. 14, of which this is the earlier form with 1/e in place of x_star.
 
 import Mathlib
 import Definitions.hex_44.hex_d0.Def_perishable_inventory_costs

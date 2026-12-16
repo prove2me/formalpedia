@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_e5.Thm_GlobalTheory_T_mem_smul_top_of_dualWeylTensorReduction_eq_zero
 -- name    : GlobalTheory.T.mem_smul_top_of_dualWeylTensorReduction_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T16:05:31.542784+00:00
 -- url     : https://prove2.me/theorems/8ae5a30e-2cd9-541c-a737-85fb64edbea6

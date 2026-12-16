@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_62.Thm_GlobalTheory_PolFan_ConeSpan_exists_rat_span
 -- name    : GlobalTheory.PolFan.ConeSpan.exists_rat_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T15:38:43.200461+00:00
 -- url     : https://prove2.me/theorems/f1627050-daef-51ed-9ac0-c947f63d9f12

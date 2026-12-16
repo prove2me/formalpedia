@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_8b.Thm_GlobalTheory_T_orbit_majorant
 -- name    : GlobalTheory.T.orbit_majorant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T09:22:53.039478+00:00
 -- url     : https://prove2.me/theorems/7c8b0097-3c53-553c-9269-b2155521ed5d

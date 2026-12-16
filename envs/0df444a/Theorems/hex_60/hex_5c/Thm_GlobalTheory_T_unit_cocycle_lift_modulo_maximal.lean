@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_5c.Thm_GlobalTheory_T_unit_cocycle_lift_modulo_maximal
 -- name    : GlobalTheory.T.unit_cocycle_lift_modulo_maximal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T15:38:59.923489+00:00
 -- url     : https://prove2.me/theorems/605c76b7-8171-507e-b208-f273054ba4c6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_cf.Thm_GlobalTheory_LogKSDiv_PairEntry_symPair_horizontal_single
 -- name    : GlobalTheory.LogKSDiv.PairEntry.symPair_horizontal_single
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T06:44:10.399137+00:00
 -- url     : https://prove2.me/theorems/70cfb7f7-261c-5f86-a9c6-2baab1bd7fb0

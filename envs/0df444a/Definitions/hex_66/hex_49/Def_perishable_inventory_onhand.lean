@@ -9,7 +9,7 @@
 -- statement:
 --   This file defines the objects of Section 4.5 and Proposition 5 of the source paper, on top of `perishable_inventory_costs`: a score that compares targets at a given on-hand count, equally spaced preset targets, the count-based rule $\pi_K$, the rule $\pi_\infty$, and the stock of a store whose target is a function of the on-hand count.
 --
---   **Score (eq. (15)).** For i.i.d. daily demands $D_1,D_2,\dots$ with law $\mu$, an on-hand count $x$ and a target $r$, `onHandScore S m h p w x r` is
+--   **Score (eq. (16)).** For i.i.d. daily demands $D_1,D_2,\dots$ with law $\mu$, an on-hand count $x$ and a target $r$, `onHandScore S m h p w x r` is
 --
 --   $$L_x(r)=g(r)+w\,\mathbb E(r-T_x)^+,\qquad T_x=D_m+\max\{x,D_{1:m-1}\},$$
 --
@@ -27,7 +27,7 @@
 --
 --   **Formalization Note** Periods and demands are numbered from $0$, so $D_{1:m-1}$ is $D_0+\dots+D_{m-2}$ and $D_m$ is $D_{m-1}$ in the Lean code. Expectations are Bochner integrals, which are finite when demand has a finite mean.
 -- source:
---   M. Hu (2026), A 1.543 Guarantee for Base-Stock Policies in Perishable Inventory Systems, working paper (manuscript of Dec 2026, not yet posted), Section 4.5 (Choosing Among Targets Using On-Hand Inventory): eq. (15), the preset targets r_j, the cutoffs t_j and the count-based rule pi_K, and the rule pi_infinity of Proposition 5 (Savings from Using the On-Hand Count); Online Appendix B.7.
+--   M. Hu (2026), A 1.543 Guarantee for Base-Stock Policies in Perishable Inventory Systems, working paper, arXiv:2612.23335 (https://arxiv.org/abs/2612.23335), Section 4.5 (Choosing Among Targets Using On-Hand Inventory): eq. (16), the preset targets r_j, the inventory cutoffs and the count-based rule pi_K, and the rule pi_infinity of Proposition 5 (Savings from Using the On-Hand Count), p. 20; Online Appendix B.7, pp. ec23-ec27.
 
 import Mathlib
 import Definitions.hex_44.hex_d0.Def_perishable_inventory_costs

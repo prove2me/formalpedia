@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_ea.Thm_GlobalTheory_T_perfect_pairing_torsion_module
 -- name    : GlobalTheory.T.perfect_pairing_torsion_module
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:40:13.922532+00:00
 -- url     : https://prove2.me/theorems/f8ea7e19-b50b-59fc-b0b1-639d4b068107

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_e0.Thm_GlobalTheory_SplitLin_OppLagr_act_linBar
 -- name    : GlobalTheory.SplitLin.OppLagr.act_linBar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T05:20:07.421331+00:00
 -- url     : https://prove2.me/theorems/c9e0235b-8cc9-5367-8e8d-a3389b22158e

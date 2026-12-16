@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_3f.Thm_GlobalTheory_T_hyper_cohomology_flat_base_change
 -- name    : GlobalTheory.T.hyper_cohomology_flat_base_change
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:42:11.071317+00:00
 -- url     : https://prove2.me/theorems/8c3ffecf-7a25-5797-96fb-d2df3bf5a994

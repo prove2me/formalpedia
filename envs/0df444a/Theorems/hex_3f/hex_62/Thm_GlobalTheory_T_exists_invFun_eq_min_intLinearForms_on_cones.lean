@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_62.Thm_GlobalTheory_T_exists_invFun_eq_min_intLinearForms_on_cones
 -- name    : GlobalTheory.T.exists_invFun_eq_min_intLinearForms_on_cones
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T14:01:40.078052+00:00
 -- url     : https://prove2.me/theorems/3f62f811-33cc-5504-9d91-22e97bac867f

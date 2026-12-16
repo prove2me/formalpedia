@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_3c.Thm_GlobalTheory_LineSelfDual_frameCoords_mem_selfDualLatticeCoords_iff
 -- name    : GlobalTheory.LineSelfDual.frameCoords_mem_selfDualLatticeCoords_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:26:39.228875+00:00
 -- url     : https://prove2.me/theorems/6d3c520d-9b9a-5181-a26c-44583c10c424

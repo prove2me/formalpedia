@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_27.Thm_GlobalTheory_AdForm_TupEx_stepCh_above
 -- name    : GlobalTheory.AdForm.TupEx.stepCh_above
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:33:56.647393+00:00
 -- url     : https://prove2.me/theorems/e8271076-9831-5870-b131-3b0a264d5167

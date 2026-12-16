@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_8e.Thm_GlobalTheory_ThetaIsoGood_mapA_ne
 -- name    : GlobalTheory.ThetaIsoGood.mapA_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T17:06:51.571155+00:00
 -- url     : https://prove2.me/theorems/798e46ef-06b1-5370-af11-5d06020499a6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_de.Thm_GlobalTheory_LiftLevel_MovedClass_partAt_eq_smul
 -- name    : GlobalTheory.LiftLevel.MovedClass.partAt_eq_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:16:16.578492+00:00
 -- url     : https://prove2.me/theorems/30dea562-9951-5b7b-8ba2-1923bcc3cee9

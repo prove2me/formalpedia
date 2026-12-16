@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_b3.Thm_GlobalTheory_TwLatRat_seam_lat_gmap
 -- name    : GlobalTheory.TwLatRat.seam_lat_gmap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T17:08:24.516793+00:00
 -- url     : https://prove2.me/theorems/3ab38883-56c7-5cf5-9f53-bdc82cf6d1e2

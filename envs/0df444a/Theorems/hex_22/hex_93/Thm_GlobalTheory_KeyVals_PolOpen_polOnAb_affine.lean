@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_93.Thm_GlobalTheory_KeyVals_PolOpen_polOnAb_affine
 -- name    : GlobalTheory.KeyVals.PolOpen.polOnAb_affine
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:22:06.869832+00:00
 -- url     : https://prove2.me/theorems/2293cc29-82b5-5b53-a21b-619c3e183a2c

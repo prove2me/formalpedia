@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_74.Thm_GlobalTheory_LineIdeal_exists_dominant
 -- name    : GlobalTheory.LineIdeal.exists_dominant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:19:03.360599+00:00
 -- url     : https://prove2.me/theorems/977446d1-5207-5d75-9f99-5a1ce7439320

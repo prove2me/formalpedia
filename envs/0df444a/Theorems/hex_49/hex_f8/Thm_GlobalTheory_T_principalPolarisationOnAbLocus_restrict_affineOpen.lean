@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_f8.Thm_GlobalTheory_T_principalPolarisationOnAbLocus_restrict_affineOpen
 -- name    : GlobalTheory.T.principalPolarisationOnAbLocus_restrict_affineOpen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:39:43.2458+00:00
 -- url     : https://prove2.me/theorems/49f8c9d0-5d4f-5b67-bae9-b1fc442a0a9e

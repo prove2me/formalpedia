@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_90.Thm_GlobalTheory_Mem_Col2_TC_RcHyp_hyps_of_isTw
 -- name    : GlobalTheory.Mem.Col2.TC.RcHyp.hyps_of_isTw
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T12:27:42.459256+00:00
 -- url     : https://prove2.me/theorems/3b90dc4c-e3e9-516a-bdb9-bc5d2818e1fb

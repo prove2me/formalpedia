@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_26.Thm_GlobalTheory_T_lastSeesaw_periodNonvanishing
 -- name    : GlobalTheory.T.lastSeesaw_periodNonvanishing
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T09:22:55.51494+00:00
 -- url     : https://prove2.me/theorems/96264841-8859-533b-995e-b85c0c1128aa

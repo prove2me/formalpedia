@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_5f.Thm_GlobalTheory_LatValUnr_dvd_discr_of_sq
 -- name    : GlobalTheory.LatValUnr.dvd_discr_of_sq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-14T05:38:55.483526+00:00
 -- url     : https://prove2.me/theorems/c45fffb9-e456-5ed2-b1f8-34bdea863596

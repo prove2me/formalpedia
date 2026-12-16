@@ -20,7 +20,7 @@
 --
 --   **Formalization Note** $\Gamma_K(m)$ is `menuFactor m K`. For $K\ge2$ one has $m-e^{\omega_K}=m-m^{1/K}>0$, so $\Gamma_K(m)$ is well defined. Convexity in $K$ is stated through its consequence used in the paper, item 2, for integer $K$. The rate is stated as $K\,(\Gamma_K(m)-1)\to m\log m/(2(m-1))$.
 -- source:
---   M. Hu (2026), A 1.543 Guarantee for Base-Stock Policies in Perishable Inventory Systems, working paper, SSRN 7826008 (https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7826008), Section 5, discussion after Theorem 4, pp. 22-23; Introduction, p. 3.
+--   M. Hu (2026), A 1.543 Guarantee for Base-Stock Policies in Perishable Inventory Systems, working paper, arXiv:2612.23335 (https://arxiv.org/abs/2612.23335), Section 5, discussion after Theorem 4, pp. 22-23; Introduction, p. 3.
 
 import Mathlib
 import Definitions.hex_44.hex_d0.Def_perishable_inventory_costs

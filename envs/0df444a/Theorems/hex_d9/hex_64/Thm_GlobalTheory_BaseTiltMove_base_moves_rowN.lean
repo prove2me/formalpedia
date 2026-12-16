@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_64.Thm_GlobalTheory_BaseTiltMove_base_moves_rowN
 -- name    : GlobalTheory.BaseTiltMove.base_moves_rowN
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T03:18:22.912817+00:00
 -- url     : https://prove2.me/theorems/d964f872-45e6-5a84-a6de-b15d20d53d0d

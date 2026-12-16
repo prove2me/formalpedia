@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_f7.Thm_GlobalTheory_LevelDescent_cond_iff
 -- name    : GlobalTheory.LevelDescent.cond_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T03:50:21.949355+00:00
 -- url     : https://prove2.me/theorems/39f7ceb2-6b5d-5328-9947-0176569611a8

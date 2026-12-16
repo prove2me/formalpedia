@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_1d.Thm_GlobalTheory_PolFan_Mark_exists_zsmul_mem_of_finrank_le_of_le
 -- name    : GlobalTheory.PolFan.Mark.exists_zsmul_mem_of_finrank_le_of_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:30:45.732502+00:00
 -- url     : https://prove2.me/theorems/711d1118-1a74-5c5b-96e1-3a4eac77d7a6

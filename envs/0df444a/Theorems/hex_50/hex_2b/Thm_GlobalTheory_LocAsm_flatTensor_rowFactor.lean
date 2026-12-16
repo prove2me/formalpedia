@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_2b.Thm_GlobalTheory_LocAsm_flatTensor_rowFactor
 -- name    : GlobalTheory.LocAsm.flatTensor_rowFactor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:27:04.851479+00:00
 -- url     : https://prove2.me/theorems/502b0ba1-2283-522c-8e48-a94dae7e3b0e

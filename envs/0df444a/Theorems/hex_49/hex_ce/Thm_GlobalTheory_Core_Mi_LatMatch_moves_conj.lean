@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_ce.Thm_GlobalTheory_Core_Mi_LatMatch_moves_conj
 -- name    : GlobalTheory.Core.Mi.LatMatch.moves_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:35:18.611899+00:00
 -- url     : https://prove2.me/theorems/49ce27fe-23e9-54ce-86cf-a7a975c1bcc9

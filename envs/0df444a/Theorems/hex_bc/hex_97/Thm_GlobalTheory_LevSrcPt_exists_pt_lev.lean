@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_97.Thm_GlobalTheory_LevSrcPt_exists_pt_lev
 -- name    : GlobalTheory.LevSrcPt.exists_pt_lev
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T03:51:23.707023+00:00
 -- url     : https://prove2.me/theorems/bc9795cc-18b1-5502-89ef-bb0ba2e948fb

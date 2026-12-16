@@ -15,11 +15,11 @@
 --
 --   $$\int_x^1G(v)\,dv\le Q\,\psi(x),\qquad \psi(x)=e(1-x)\,x^{x/(1-x)} .$$
 --
---   This is the deterministic inequality (B.5) in the proof of Theorem 1 of the source paper, which turns the joint charge (B.4) into a bound on the average saving; there $Q\psi(x)=Q\max_{K\ge1}\int_x^1Ke^{1-Kv}dv$. The paper bounds the tail integral by $Q(1-e^{-a(1-u)})/(aA(u))$ whenever $0<a\le A'(u)/A(u)$ (eq. (B.6)), chooses $t$ maximizing $\min\{A'(u)/A(u),1/u\}$ on $[x,1]$, shows $A(v)\ge e^{Kv-1}/K$ on $[x,1/K]$ for the maximum value $K$, and maximizes $e^{1-Kx}-e^{1-K}$ over $K$.
+--   This is the deterministic inequality (B.7) in the proof of Theorem 1 of the source paper, which turns the joint charge (B.6) into a bound on the average saving; there $Q\psi(x)=Q\max_{K\ge1}\int_x^1Ke^{1-Kv}dv$. The paper bounds the tail integral by $Q(1-e^{-a(1-u)})/(aA(u))$ whenever $0<a\le A'(u)/A(u)$ (eq. (B.8)), chooses $t$ maximizing $\min\{A'(u)/A(u),1/u\}$ on $[x,1]$, shows $A(v)\ge e^{Kv-1}/K$ on $[x,1/K]$ for the maximum value $K$, and maximizes $e^{1-Kx}-e^{1-K}$ over $K$.
 --
 --   **Formalization Note** The integrals are interval integrals, the right derivative is `HasDerivWithinAt A (A' u) (Set.Ici u) u`, and the power is `Real.rpow`.
 -- source:
---   M. Hu (2026), A 1.543 Guarantee for Base-Stock Policies in Perishable Inventory Systems, working paper (manuscript of Dec 2026, not yet posted), Online Appendix B.1, proof of Theorem 1, Step 3, eqs. (B.5) and (B.6), pp. ec5-ec6.
+--   M. Hu (2026), A 1.543 Guarantee for Base-Stock Policies in Perishable Inventory Systems, working paper, arXiv:2612.23335 (https://arxiv.org/abs/2612.23335), Online Appendix B.1, proof of Theorem 1, Step 3, eqs. (B.7) and (B.8), pp. ec10-ec12.
 
 import Mathlib
 

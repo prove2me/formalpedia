@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_f0.Thm_GlobalTheory_LatSumCmp_defTerm_pair
 -- name    : GlobalTheory.LatSumCmp.defTerm_pair
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-14T05:34:53.869662+00:00
 -- url     : https://prove2.me/theorems/92f0a387-2b5c-5166-8844-5ad6219e5f7e

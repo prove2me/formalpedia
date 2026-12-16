@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_b7.Thm_GlobalTheory_TwTop_xiTop_eq_prod
 -- name    : GlobalTheory.TwTop.xiTop_eq_prod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T17:08:55.615344+00:00
 -- url     : https://prove2.me/theorems/8ab7d6e4-25cb-5518-841b-51e5fd03dcbb

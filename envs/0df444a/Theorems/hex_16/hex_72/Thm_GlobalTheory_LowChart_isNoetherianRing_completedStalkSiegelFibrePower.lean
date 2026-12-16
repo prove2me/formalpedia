@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_72.Thm_GlobalTheory_LowChart_isNoetherianRing_completedStalkSiegelFibrePower
 -- name    : GlobalTheory.LowChart.isNoetherianRing_completedStalkSiegelFibrePower
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:29:23.096174+00:00
 -- url     : https://prove2.me/theorems/16727115-7fa8-5353-b4bb-84e74f0f8c58

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_b8.Thm_GlobalTheory_T_chart_embedding_holds
 -- name    : GlobalTheory.T.chart_embedding_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T16:07:33.543958+00:00
 -- url     : https://prove2.me/theorems/41b8b4cd-5dc5-5848-b286-c523d1ea66bc

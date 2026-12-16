@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_af.Thm_GlobalTheory_LatJet_An_Chain_iterD_ofFn_zero
 -- name    : GlobalTheory.LatJet.An.Chain.iterD_ofFn_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-14T05:34:28.578313+00:00
 -- url     : https://prove2.me/theorems/11af5f79-e6d2-565b-9bb7-f314129c17ab

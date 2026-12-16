@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_7c.Thm_GlobalTheory_LevelFaithful_rTup_eq_one_of_cong
 -- name    : GlobalTheory.LevelFaithful.rTup_eq_one_of_cong
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T03:56:55.473561+00:00
 -- url     : https://prove2.me/theorems/bb7c008a-8952-59a4-9835-7816dba3ffd3

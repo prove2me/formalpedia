@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_5d.Thm_GlobalTheory_T_mem_lattice_iff_uniformiser_reduction_vanishes
 -- name    : GlobalTheory.T.mem_lattice_iff_uniformiser_reduction_vanishes
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T14:09:07.911741+00:00
 -- url     : https://prove2.me/theorems/105de202-5f57-5e40-ba45-80f4d42a938a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_81.Thm_GlobalTheory_T_exists_isIdemSum_conj_of_isIdemSum
 -- name    : GlobalTheory.T.exists_isIdemSum_conj_of_isIdemSum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T17:20:56.318869+00:00
 -- url     : https://prove2.me/theorems/68810ff1-a00c-5baa-979e-6b9a0182e770

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_4f.Thm_GlobalTheory_JacFramePair_isJacFrame_pairing
 -- name    : GlobalTheory.JacFramePair.isJacFrame_pairing
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:07:17.397959+00:00
 -- url     : https://prove2.me/theorems/7b4ffe55-e3ec-57b9-8318-faf0618ded17

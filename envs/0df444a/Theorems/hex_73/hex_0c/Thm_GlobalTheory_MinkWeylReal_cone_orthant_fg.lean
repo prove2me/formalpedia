@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_0c.Thm_GlobalTheory_MinkWeylReal_cone_orthant_fg
 -- name    : GlobalTheory.MinkWeylReal.cone_orthant_fg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T17:55:34.551618+00:00
 -- url     : https://prove2.me/theorems/730c9a04-2941-53db-b190-ea9f7481c3b0

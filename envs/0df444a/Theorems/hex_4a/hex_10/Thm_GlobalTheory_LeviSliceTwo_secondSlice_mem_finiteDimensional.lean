@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_10.Thm_GlobalTheory_LeviSliceTwo_secondSlice_mem_finiteDimensional
 -- name    : GlobalTheory.LeviSliceTwo.secondSlice_mem_finiteDimensional
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T11:43:38.632143+00:00
 -- url     : https://prove2.me/theorems/4a1035ef-3dc7-5b46-aa33-f424d6c71713

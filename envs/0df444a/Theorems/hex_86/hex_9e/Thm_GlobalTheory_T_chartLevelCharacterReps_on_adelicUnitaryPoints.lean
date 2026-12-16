@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_9e.Thm_GlobalTheory_T_chartLevelCharacterReps_on_adelicUnitaryPoints
 -- name    : GlobalTheory.T.chartLevelCharacterReps_on_adelicUnitaryPoints
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:00:16.798468+00:00
 -- url     : https://prove2.me/theorems/869ea5cb-a1c8-5efe-9aad-a8e0878a21b6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_4f.Thm_GlobalTheory_LevProd_Fwd_ratM_inj
 -- name    : GlobalTheory.LevProd.Fwd.ratM_inj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T03:52:04.403908+00:00
 -- url     : https://prove2.me/theorems/8f4fa1b8-8b82-5cd5-bd5e-f12c11b8c97a

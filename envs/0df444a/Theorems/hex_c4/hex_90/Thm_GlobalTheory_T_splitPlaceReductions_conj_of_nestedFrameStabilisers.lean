@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_90.Thm_GlobalTheory_T_splitPlaceReductions_conj_of_nestedFrameStabilisers
 -- name    : GlobalTheory.T.splitPlaceReductions_conj_of_nestedFrameStabilisers
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T13:15:19.15189+00:00
 -- url     : https://prove2.me/theorems/c4903387-ab6e-592c-824f-2b8825945ccc

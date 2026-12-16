@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_08.Thm_GlobalTheory_T_framePolynomial_integerExponent_degree_eq
 -- name    : GlobalTheory.T.framePolynomial_integerExponent_degree_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T14:58:55.455689+00:00
 -- url     : https://prove2.me/theorems/2108ae3c-1cbc-5350-a910-36436bb377e3

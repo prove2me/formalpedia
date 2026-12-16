@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_39.Thm_GlobalTheory_T_bialgebraPullbackTwoVariables_res_cocycle_eq
 -- name    : GlobalTheory.T.bialgebraPullbackTwoVariables_res_cocycle_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T23:04:22.755062+00:00
 -- url     : https://prove2.me/theorems/0e39ed7b-4a89-55fc-b00b-8ccc26b7d85d

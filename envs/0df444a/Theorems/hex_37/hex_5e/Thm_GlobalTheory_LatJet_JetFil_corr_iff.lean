@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_5e.Thm_GlobalTheory_LatJet_JetFil_corr_iff
 -- name    : GlobalTheory.LatJet.JetFil.corr_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T03:38:31.641997+00:00
 -- url     : https://prove2.me/theorems/375ed5cf-db83-5a6c-9461-ffead84228c0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_d1.Thm_Formalism_MainNotions_Proposition5Numerics_stmtE_of_mem
 -- name    : Formalism.MainNotions.Proposition5Numerics.stmtE_of_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T12:02:40.413742+00:00
 -- url     : https://prove2.me/theorems/2dd13b57-cdef-59bd-a903-b7fede6840a0

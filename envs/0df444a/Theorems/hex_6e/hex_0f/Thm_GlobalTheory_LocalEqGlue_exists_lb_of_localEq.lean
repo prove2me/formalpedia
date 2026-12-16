@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_0f.Thm_GlobalTheory_LocalEqGlue_exists_lb_of_localEq
 -- name    : GlobalTheory.LocalEqGlue.exists_lb_of_localEq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:26:08.433398+00:00
 -- url     : https://prove2.me/theorems/6e0f3f25-00c7-5d2d-881a-0be1cdb92caf

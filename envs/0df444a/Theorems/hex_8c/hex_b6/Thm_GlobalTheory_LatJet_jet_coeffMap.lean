@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_b6.Thm_GlobalTheory_LatJet_jet_coeffMap
 -- name    : GlobalTheory.LatJet.jet_coeffMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:45:55.830883+00:00
 -- url     : https://prove2.me/theorems/8cb6c29e-987b-5a4a-b7e8-6692c7cfa953

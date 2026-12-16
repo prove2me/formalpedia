@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_7e.Thm_GlobalTheory_T_localBasis_change_integral_unit_det
 -- name    : GlobalTheory.T.localBasis_change_integral_unit_det
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T14:57:46.082867+00:00
 -- url     : https://prove2.me/theorems/837e550f-8eab-5957-97a0-d743adc235b1

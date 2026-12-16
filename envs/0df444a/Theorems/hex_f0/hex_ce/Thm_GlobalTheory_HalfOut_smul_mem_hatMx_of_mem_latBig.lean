@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_ce.Thm_GlobalTheory_HalfOut_smul_mem_hatMx_of_mem_latBig
 -- name    : GlobalTheory.HalfOut.smul_mem_hatMx_of_mem_latBig
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T12:56:13.435499+00:00
 -- url     : https://prove2.me/theorems/f0cee50a-e0db-57c8-9cab-d9f8bedc5229

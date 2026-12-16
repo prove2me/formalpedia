@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_5d.Thm_GlobalTheory_LineDual_pr_zero_right
 -- name    : GlobalTheory.LineDual.pr_zero_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:13:22.357744+00:00
 -- url     : https://prove2.me/theorems/925d5b97-eecb-5114-bb3c-5b7cdf662a98

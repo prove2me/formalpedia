@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_a3.Thm_GlobalTheory_LocMod_SplitUnif_eq_mul_of_val_lt_one
 -- name    : GlobalTheory.LocMod.SplitUnif.eq_mul_of_val_lt_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:28:17.466476+00:00
 -- url     : https://prove2.me/theorems/2fa3fb25-f5b3-5110-8395-607a951e9dd4

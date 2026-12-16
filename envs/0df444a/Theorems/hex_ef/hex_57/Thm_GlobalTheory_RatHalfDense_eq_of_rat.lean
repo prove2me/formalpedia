@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_57.Thm_GlobalTheory_RatHalfDense_eq_of_rat
 -- name    : GlobalTheory.RatHalfDense.eq_of_rat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T14:59:24.567994+00:00
 -- url     : https://prove2.me/theorems/ef5770bc-e112-5f55-973c-792c0d31ea38

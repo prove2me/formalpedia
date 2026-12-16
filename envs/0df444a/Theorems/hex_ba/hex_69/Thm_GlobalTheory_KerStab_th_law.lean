@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_69.Thm_GlobalTheory_KerStab_th_law
 -- name    : GlobalTheory.KerStab.th_law
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-11T06:40:56.078243+00:00
 -- url     : https://prove2.me/theorems/ba690fa5-c5d3-5781-987d-0c827c6bca04

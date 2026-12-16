@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_ad.Thm_GlobalTheory_T_isFinite_twisted_kernel_cubeLambda
 -- name    : GlobalTheory.T.isFinite_twisted_kernel_cubeLambda
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T09:24:42.451066+00:00
 -- url     : https://prove2.me/theorems/81adef91-836b-5ae8-acdb-049d61841ec3

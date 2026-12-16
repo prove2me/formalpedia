@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_59.Thm_GlobalTheory_T_quasicoherent_hom_from_affine
 -- name    : GlobalTheory.T.quasicoherent_hom_from_affine
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T15:50:07.799506+00:00
 -- url     : https://prove2.me/theorems/3c59e162-f61d-5f72-82e4-e4385f4dcba1

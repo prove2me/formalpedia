@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_03.Thm_GlobalTheory_MiTop_LineAtT_first_scale
 -- name    : GlobalTheory.MiTop.LineAtT.first_scale
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:12:11.005344+00:00
 -- url     : https://prove2.me/theorems/9c03d3a8-3b7f-5dc9-b1a6-18f93c89033b

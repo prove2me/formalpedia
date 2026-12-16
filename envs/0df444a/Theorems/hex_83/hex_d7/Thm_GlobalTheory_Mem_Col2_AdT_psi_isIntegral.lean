@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_d7.Thm_GlobalTheory_Mem_Col2_AdT_psi_isIntegral
 -- name    : GlobalTheory.Mem.Col2.AdT.psi_isIntegral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-11T06:50:14.62572+00:00
 -- url     : https://prove2.me/theorems/83d796e9-25db-5661-9154-8af78e8d1e31

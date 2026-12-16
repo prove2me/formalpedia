@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_27.Thm_GlobalTheory_StdMove_std_moved_lattice
 -- name    : GlobalTheory.StdMove.std_moved_lattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T14:07:48.280551+00:00
 -- url     : https://prove2.me/theorems/a4278d16-8ffa-556e-9759-6e0f32a567ad

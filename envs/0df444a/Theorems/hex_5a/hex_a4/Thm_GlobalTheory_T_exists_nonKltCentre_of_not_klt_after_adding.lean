@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_a4.Thm_GlobalTheory_T_exists_nonKltCentre_of_not_klt_after_adding
 -- name    : GlobalTheory.T.exists_nonKltCentre_of_not_klt_after_adding
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T21:54:03.943725+00:00
 -- url     : https://prove2.me/theorems/5aa428e3-97ec-571a-a9b2-9695bcfc1e54

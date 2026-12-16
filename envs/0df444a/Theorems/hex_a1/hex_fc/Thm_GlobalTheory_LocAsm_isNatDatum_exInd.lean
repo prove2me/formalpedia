@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_fc.Thm_GlobalTheory_LocAsm_isNatDatum_exInd
 -- name    : GlobalTheory.LocAsm.isNatDatum_exInd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:26:52.261348+00:00
 -- url     : https://prove2.me/theorems/a1fcb622-640e-5411-9acf-8e2a838a6e53

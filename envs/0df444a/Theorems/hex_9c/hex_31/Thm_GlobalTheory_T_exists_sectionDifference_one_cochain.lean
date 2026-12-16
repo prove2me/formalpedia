@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_31.Thm_GlobalTheory_T_exists_sectionDifference_one_cochain
 -- name    : GlobalTheory.T.exists_sectionDifference_one_cochain
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:43:16.80593+00:00
 -- url     : https://prove2.me/theorems/9c319693-12c4-5b42-b662-b5c7b9180a95

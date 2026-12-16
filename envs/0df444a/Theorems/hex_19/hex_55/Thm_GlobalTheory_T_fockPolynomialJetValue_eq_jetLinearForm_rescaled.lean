@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_55.Thm_GlobalTheory_T_fockPolynomialJetValue_eq_jetLinearForm_rescaled
 -- name    : GlobalTheory.T.fockPolynomialJetValue_eq_jetLinearForm_rescaled
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T14:53:43.554578+00:00
 -- url     : https://prove2.me/theorems/1955c272-2455-53c4-b7f7-63894bc06abe

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_38.Thm_GlobalTheory_HodgePow_hodge_eight_mul_iso_hodge_pow_eight
 -- name    : GlobalTheory.HodgePow.hodge_eight_mul_iso_hodge_pow_eight
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T12:59:58.164221+00:00
 -- url     : https://prove2.me/theorems/b038eb83-69d9-5014-b9d8-199c3d83653d

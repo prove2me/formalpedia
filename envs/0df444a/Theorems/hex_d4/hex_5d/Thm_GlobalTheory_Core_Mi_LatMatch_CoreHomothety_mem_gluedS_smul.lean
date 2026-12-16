@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_5d.Thm_GlobalTheory_Core_Mi_LatMatch_CoreHomothety_mem_gluedS_smul
 -- name    : GlobalTheory.Core.Mi.LatMatch.CoreHomothety.mem_gluedS_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-14T06:01:09.697507+00:00
 -- url     : https://prove2.me/theorems/d45d8bb7-145f-5e98-bbcb-efc13b1816c4

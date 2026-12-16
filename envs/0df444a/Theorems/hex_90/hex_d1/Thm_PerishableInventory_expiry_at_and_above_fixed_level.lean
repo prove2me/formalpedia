@@ -19,7 +19,7 @@
 --
 --   **Formalization Note** The stationary policy is `StationaryPolicy μ m` in `perishable_inventory_stationary`; $Y_0$ is `π.stock 0` and $V$ is `π.meanExpiry`. The function $H_L$ is passed as `H` with its defining equation, using the demands $D_0,\dots,D_{L-1}$ of the same environment, and $H'_{L,+}(s)$ is `derivWithin H (Set.Ici s) s`, the derivative within $[s,\infty)$; since $H_L$ is convex, this is its right derivative. The demand law $\mu$ is a probability measure on $\mathbb R$ with $\mu((-\infty,0))=0$ (nonnegative demand) and finite mean, and $h>0$, $p>0$; these are the standing assumptions of Section 3 of the paper.
 -- source:
---   M. Hu (2026), A 1.543 Guarantee for Base-Stock Policies in Perishable Inventory Systems, working paper, SSRN 7826008 (https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7826008), Online Appendix B.1, Lemma B.1 (Expiry at and Above a Fixed Level), eq. (B.1), p. ec6; proof on pp. ec6-ec9; its case r = s is inequality (5) of Section 4, p. 10.
+--   M. Hu (2026), A 1.543 Guarantee for Base-Stock Policies in Perishable Inventory Systems, working paper, arXiv:2612.23335 (https://arxiv.org/abs/2612.23335), Online Appendix B.1, Lemma B.1 (Expiry at and Above a Fixed Level), eq. (B.1), p. ec6; proof on pp. ec6-ec9; its case r = s is inequality (5) of Section 4, p. 10.
 
 import Mathlib
 import Definitions.hex_52.hex_87.Def_perishable_inventory_stationary

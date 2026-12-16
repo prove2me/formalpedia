@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_f3.Thm_GlobalTheory_LevTopCong_diag_comm_embX
 -- name    : GlobalTheory.LevTopCong.diag_comm_embX
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T03:55:11.442515+00:00
 -- url     : https://prove2.me/theorems/78f376ae-32a2-5a57-864d-b475e4beaf68

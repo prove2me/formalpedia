@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_ec.Thm_GlobalTheory_CompanionTheory_RenumDS_continuous_ujRen_symm
 -- name    : GlobalTheory.CompanionTheory.RenumDS.continuous_ujRen_symm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:01:14.693908+00:00
 -- url     : https://prove2.me/theorems/1bece6f0-f232-586b-8b95-f04c60df4a12

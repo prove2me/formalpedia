@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_f6.Thm_GlobalTheory_T_adelicMatrixCongruenceBadPrime_iff_completion
 -- name    : GlobalTheory.T.adelicMatrixCongruenceBadPrime_iff_completion
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-11T05:04:26.861706+00:00
 -- url     : https://prove2.me/theorems/baf6fc33-0ddb-5bf7-9dbf-84595409b426

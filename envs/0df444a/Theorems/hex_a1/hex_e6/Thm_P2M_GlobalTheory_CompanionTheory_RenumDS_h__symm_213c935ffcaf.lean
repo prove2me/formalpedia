@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_e6.Thm_P2M_GlobalTheory_CompanionTheory_RenumDS_h__symm_213c935ffcaf
 -- name    : P2M_GlobalTheory_CompanionTheory_RenumDS_h__symm_213c935ffcaf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:08:37.054015+00:00
 -- url     : https://prove2.me/theorems/a1e6534e-58ba-5a4a-8772-3fae8d1cf024

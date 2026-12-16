@@ -11,11 +11,11 @@
 --
 --   $$\sum_{t<L}\Big[R_t\,\mathbf 1_{\{Y_t\ge r\}}+M_t\min\{(Y_t-s)^+,r-s\}\Big]\ \le\ \sum_{t<L}E_t .$$
 --
---   This is inequality (B.3), Steps 1 and 2 of the proof of Lemma 2 in the source paper. The marks satisfy $M_t\in\{0,1\}$, any $m$ consecutive dates contain at most one mark, and a date with $R_t>0$ or $M_t=1$ starts a window whose reversed expiries sum to $s-Z_t$; selecting such windows from the left and charging each to the expiry in it gives the bound.
+--   This is inequality (B.4), Steps 1 and 2 of the proof of Lemma B.1 in the source paper. The marks satisfy $M_t\in\{0,1\}$, any $m$ consecutive dates contain at most one mark, and a date with $R_t>0$ or $M_t=1$ starts a window whose reversed expiries sum to $s-Z_t$; selecting such windows from the left and charging each to the expiry in it gives the bound.
 --
 --   **Formalization Note** $R_t$ is `reversedFirstExpiry m (L - t) (fun i => d (t + i)) s` and $M_t$ is `reversedFirstMark m (L - t) (fun i => d (t + i)) s (s + 1)`, the right derivative because $s<s+1$ (both from `perishable_inventory_marks`). The window hypothesis is written with `Finset.Ico i (i + m)`.
 -- source:
---   M. Hu (2026), A 1.543 Guarantee for Base-Stock Policies in Perishable Inventory Systems, working paper (manuscript of Dec 2026, not yet posted), Online Appendix B.1, proof of Lemma 2, Steps 1 and 2, eqs. (B.2) and (B.3), pp. ec4-ec5.
+--   M. Hu (2026), A 1.543 Guarantee for Base-Stock Policies in Perishable Inventory Systems, working paper, arXiv:2612.23335 (https://arxiv.org/abs/2612.23335), Online Appendix B.1, proof of Lemma B.1, Steps 1 and 2, eqs. (B.3) and (B.4), pp. ec6-ec8.
 
 import Mathlib
 import Definitions.hex_52.hex_03.Def_perishable_inventory_marks

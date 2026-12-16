@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_b7.Thm_GlobalTheory_LatJet_An_holLift_of_jetCalc
 -- name    : GlobalTheory.LatJet.An.holLift_of_jetCalc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T03:45:47.084931+00:00
 -- url     : https://prove2.me/theorems/01b7ab6e-ff71-5ca8-901d-4e44404021be

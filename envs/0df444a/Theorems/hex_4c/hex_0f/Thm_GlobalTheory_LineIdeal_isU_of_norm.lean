@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_0f.Thm_GlobalTheory_LineIdeal_isU_of_norm
 -- name    : GlobalTheory.LineIdeal.isU_of_norm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:16:16.609483+00:00
 -- url     : https://prove2.me/theorems/4c0f70cf-443e-567a-85b0-bfc6f0fa9168

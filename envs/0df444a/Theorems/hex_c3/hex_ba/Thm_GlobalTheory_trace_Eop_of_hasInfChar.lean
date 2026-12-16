@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_ba.Thm_GlobalTheory_trace_Eop_of_hasInfChar
 -- name    : GlobalTheory.trace_Eop_of_hasInfChar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:33:01.271879+00:00
 -- url     : https://prove2.me/theorems/c3ba8fea-81ff-58e2-b120-b163c7683abd

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_3f.Thm_GlobalTheory_T_fieldIso_matrixCongruence_automorphismCongruence
 -- name    : GlobalTheory.T.fieldIso_matrixCongruence_automorphismCongruence
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T17:20:47.175558+00:00
 -- url     : https://prove2.me/theorems/713fccbc-e02e-51cd-99ff-e159ab54739c

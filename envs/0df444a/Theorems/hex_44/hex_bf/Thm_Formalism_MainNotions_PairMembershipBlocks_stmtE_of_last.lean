@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_bf.Thm_Formalism_MainNotions_PairMembershipBlocks_stmtE_of_last
 -- name    : Formalism.MainNotions.PairMembershipBlocks.stmtE_of_last
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T12:20:19.882976+00:00
 -- url     : https://prove2.me/theorems/44bf2819-4141-5de3-8625-f8d1e723445f

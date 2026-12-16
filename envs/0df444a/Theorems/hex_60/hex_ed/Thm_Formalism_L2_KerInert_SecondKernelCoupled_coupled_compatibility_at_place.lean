@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_ed.Thm_Formalism_L2_KerInert_SecondKernelCoupled_coupled_compatibility_at_place
 -- name    : Formalism.L2.KerInert.SecondKernelCoupled.coupled_compatibility_at_place
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:33:26.18269+00:00
 -- url     : https://prove2.me/theorems/60ed1cf1-475a-5375-bb3b-9ca38d7f8aad

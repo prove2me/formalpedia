@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_67.Thm_GlobalTheory_LocComp_combAt_o
 -- name    : GlobalTheory.LocComp.combAt_o
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:29:28.335431+00:00
 -- url     : https://prove2.me/theorems/2067bf87-2446-5971-b7d9-a266c16828c1

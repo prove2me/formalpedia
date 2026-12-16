@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_da.Thm_GlobalTheory_RouteSeesaw_seesaw_product
 -- name    : GlobalTheory.RouteSeesaw.seesaw_product
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T14:50:41.212484+00:00
 -- url     : https://prove2.me/theorems/42dab0bd-bd02-576c-8042-c52c01e09102

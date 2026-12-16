@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_40.Thm_GlobalTheory_LineIdeal_loc_of_int
 -- name    : GlobalTheory.LineIdeal.loc_of_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:20:29.90736+00:00
 -- url     : https://prove2.me/theorems/0f409ae3-f7f5-54dd-bcb2-07357ad3119f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_9d.Thm_GlobalTheory_CuspRep_ZcTrace_sum_Eop
 -- name    : GlobalTheory.CuspRep.ZcTrace.sum_Eop
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:38:59.662486+00:00
 -- url     : https://prove2.me/theorems/6d9d84e1-dd40-52bc-b2a8-2a60be686bc9

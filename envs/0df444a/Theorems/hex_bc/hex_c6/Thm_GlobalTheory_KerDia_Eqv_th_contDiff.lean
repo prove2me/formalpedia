@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_c6.Thm_GlobalTheory_KerDia_Eqv_th_contDiff
 -- name    : GlobalTheory.KerDia.Eqv.th_contDiff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:32:04.500344+00:00
 -- url     : https://prove2.me/theorems/bcc68cac-caff-58b0-9fec-38062a5a1dfe

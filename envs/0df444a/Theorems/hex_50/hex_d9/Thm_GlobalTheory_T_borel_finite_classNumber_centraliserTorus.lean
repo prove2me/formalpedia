@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_d9.Thm_GlobalTheory_T_borel_finite_classNumber_centraliserTorus
 -- name    : GlobalTheory.T.borel_finite_classNumber_centraliserTorus
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:35:39.419002+00:00
 -- url     : https://prove2.me/theorems/50d9d260-3a83-59da-a1ed-2963b24b8ee8

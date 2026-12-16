@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_e1.Thm_GlobalTheory_Mem_Col2_AdT_twZeta_pow_eq_one
 -- name    : GlobalTheory.Mem.Col2.AdT.twZeta_pow_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-11T06:51:09.055271+00:00
 -- url     : https://prove2.me/theorems/55e1f83d-b79c-5cc7-9c6a-e0ed134146f4

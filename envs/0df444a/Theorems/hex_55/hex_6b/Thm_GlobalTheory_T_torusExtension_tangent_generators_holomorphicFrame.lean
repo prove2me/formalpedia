@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_6b.Thm_GlobalTheory_T_torusExtension_tangent_generators_holomorphicFrame
 -- name    : GlobalTheory.T.torusExtension_tangent_generators_holomorphicFrame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T09:25:28.421281+00:00
 -- url     : https://prove2.me/theorems/556b7644-c579-5c1b-8d1a-6057b8d38177

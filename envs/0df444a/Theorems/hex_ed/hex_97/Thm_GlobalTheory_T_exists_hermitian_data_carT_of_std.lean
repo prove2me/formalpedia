@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_97.Thm_GlobalTheory_T_exists_hermitian_data_carT_of_std
 -- name    : GlobalTheory.T.exists_hermitian_data_carT_of_std
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T09:23:36.374852+00:00
 -- url     : https://prove2.me/theorems/ed97f0a6-ccf5-5724-b217-c475404ad593

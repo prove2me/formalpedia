@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_20.Thm_GlobalTheory_T_itSpans_MY_succ
 -- name    : GlobalTheory.T.itSpans_MY_succ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T14:57:37.649548+00:00
 -- url     : https://prove2.me/theorems/d3206a55-43e1-5aee-af04-e6dd15039055

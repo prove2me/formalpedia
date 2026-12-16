@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_e5.Thm_GlobalTheory_T_leadingMonomialProducts_linearIndependent
 -- name    : GlobalTheory.T.leadingMonomialProducts_linearIndependent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T12:13:22.406302+00:00
 -- url     : https://prove2.me/theorems/9fe59195-6bd2-544e-a069-271c737f0753

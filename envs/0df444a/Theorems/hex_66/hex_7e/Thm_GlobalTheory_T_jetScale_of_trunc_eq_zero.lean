@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_7e.Thm_GlobalTheory_T_jetScale_of_trunc_eq_zero
 -- name    : GlobalTheory.T.jetScale_of_trunc_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T14:56:55.434231+00:00
 -- url     : https://prove2.me/theorems/667e145d-5e20-54df-9388-fe3f1ba48111

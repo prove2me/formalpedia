@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_33.Thm_GlobalTheory_T_hermitian_adapted_plane_factor
 -- name    : GlobalTheory.T.hermitian_adapted_plane_factor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T17:36:31.508404+00:00
 -- url     : https://prove2.me/theorems/343301de-d735-5b11-ba58-52436b25740b

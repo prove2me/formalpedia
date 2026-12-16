@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_ca.Thm_GlobalTheory_SqTower_bottom_const_normal
 -- name    : GlobalTheory.SqTower.bottom_const_normal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T14:51:24.443467+00:00
 -- url     : https://prove2.me/theorems/53cac8eb-e9b4-53a5-9d0c-c367feadd4e4

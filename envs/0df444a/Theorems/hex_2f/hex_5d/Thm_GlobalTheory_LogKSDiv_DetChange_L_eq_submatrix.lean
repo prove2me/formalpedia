@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_5d.Thm_GlobalTheory_LogKSDiv_DetChange_L_eq_submatrix
 -- name    : GlobalTheory.LogKSDiv.DetChange.L_eq_submatrix
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T17:03:43.608181+00:00
 -- url     : https://prove2.me/theorems/2f5d8ee8-7478-5f13-8fb1-b58f5ec462af

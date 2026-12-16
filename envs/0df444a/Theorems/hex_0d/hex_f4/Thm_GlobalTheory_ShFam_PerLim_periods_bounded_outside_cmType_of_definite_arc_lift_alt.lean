@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_f4.Thm_GlobalTheory_ShFam_PerLim_periods_bounded_outside_cmType_of_definite_arc_lift_alt
 -- name    : GlobalTheory.ShFam.PerLim.periods_bounded_outside_cmType_of_definite_arc_lift_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T09:11:59.372933+00:00
 -- url     : https://prove2.me/theorems/0df4e183-9c4a-553d-b83b-abfc54a24fbe

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_7d.Thm_GlobalTheory_Mem_KJoinLat_join_subspace_real_data_lattice
 -- name    : GlobalTheory.Mem.KJoinLat.join_subspace_real_data_lattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T17:16:39.871027+00:00
 -- url     : https://prove2.me/theorems/807d76db-e54b-5a19-b3a8-d81cdb713a1b

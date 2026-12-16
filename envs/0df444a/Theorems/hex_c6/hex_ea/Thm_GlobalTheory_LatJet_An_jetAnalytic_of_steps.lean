@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_ea.Thm_GlobalTheory_LatJet_An_jetAnalytic_of_steps
 -- name    : GlobalTheory.LatJet.An.jetAnalytic_of_steps
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T03:45:44.362486+00:00
 -- url     : https://prove2.me/theorems/c6ea18a5-8347-5271-b15d-8e9d3d45b276

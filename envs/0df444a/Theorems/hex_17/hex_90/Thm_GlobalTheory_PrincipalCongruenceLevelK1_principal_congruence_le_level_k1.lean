@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_90.Thm_GlobalTheory_PrincipalCongruenceLevelK1_principal_congruence_le_level_k1
 -- name    : GlobalTheory.PrincipalCongruenceLevelK1.principal_congruence_le_level_k1
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T12:51:27.603432+00:00
 -- url     : https://prove2.me/theorems/17906cdd-c9d1-5284-8438-5b3540c16eee

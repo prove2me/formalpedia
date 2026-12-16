@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_07.Thm_GlobalTheory_T_rowForms_weight_eq_parameter_sub_rho
 -- name    : GlobalTheory.T.rowForms_weight_eq_parameter_sub_rho
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T13:39:15.969019+00:00
 -- url     : https://prove2.me/theorems/33077e4b-ac65-5cbf-94a0-3ff2b7a63d61

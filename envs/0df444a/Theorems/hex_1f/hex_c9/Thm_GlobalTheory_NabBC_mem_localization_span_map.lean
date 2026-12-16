@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_c9.Thm_GlobalTheory_NabBC_mem_localization_span_map
 -- name    : GlobalTheory.NabBC.mem_localization_span_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T10:14:06.725224+00:00
 -- url     : https://prove2.me/theorems/1fc9ca0c-292f-5b88-a497-d201f64eaedf

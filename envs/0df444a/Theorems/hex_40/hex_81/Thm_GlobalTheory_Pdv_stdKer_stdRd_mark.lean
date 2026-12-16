@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_81.Thm_GlobalTheory_Pdv_stdKer_stdRd_mark
 -- name    : GlobalTheory.Pdv.stdKer_stdRd_mark
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T17:14:35.730209+00:00
 -- url     : https://prove2.me/theorems/40817c83-fd32-5f43-9deb-af3cdbe31dfa

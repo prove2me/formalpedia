@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_1f.Thm_GlobalTheory_JR_OrbLC_orbital_integrals_invariant_locally_constant
 -- name    : GlobalTheory.JR.OrbLC.orbital_integrals_invariant_locally_constant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:07:46.120481+00:00
 -- url     : https://prove2.me/theorems/ca1f876a-d1c3-5fe6-8100-d69522d7c2ef

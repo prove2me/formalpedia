@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_b1.Thm_GlobalTheory_bilinForm_exists_primitive_of_ne_zero
 -- name    : GlobalTheory.bilinForm_exists_primitive_of_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:32:55.597164+00:00
 -- url     : https://prove2.me/theorems/dfb1a8a6-26c1-5707-a9d1-77764c4d161f

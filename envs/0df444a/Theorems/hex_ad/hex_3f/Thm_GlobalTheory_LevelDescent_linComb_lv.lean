@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_3f.Thm_GlobalTheory_LevelDescent_linComb_lv
 -- name    : GlobalTheory.LevelDescent.linComb_lv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T03:50:39.292475+00:00
 -- url     : https://prove2.me/theorems/ad3f9ba2-59e3-5604-894d-48ac7c290c4d

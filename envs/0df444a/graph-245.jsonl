@@ -67219,18 +67219,18 @@
 {"parent": "GlobalTheory.BirigidLift.triv_right", "child": "GlobalTheory.SqZero.IsAway.swap", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.BirigidLift.triv_right", "child": "GlobalTheory.IsSymplecticBasisOfType.swap", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.BirigidLift.triv_right", "child": "P2M_GlobalTheory_exists_etale_lift_of_etale__a24e3223580a", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.ShFam.PerLim.exists_periods_tendsto_span", "child": "ReciprocityTheory.ChartRestriction.G.DVR.HasGen.gen", "via": ["statement"]}
-{"parent": "GlobalTheory.ShFam.PerLim.exists_periods_tendsto_span", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ExistsArcLiftPeriodsTendstoSpan", "via": ["statement"]}
-{"parent": "GlobalTheory.ShFam.PerLim.exists_periods_tendsto_span", "child": "GlobalTheory.ShFam.FinalTheorems.gen", "via": ["statement"]}
-{"parent": "GlobalTheory.ShFam.PerLim.exists_periods_tendsto_span", "child": "Development_AbelianVarietyTheory_Proofs_ThetaShiftProofs_HolomorphicHomDetermined", "via": ["statement"]}
-{"parent": "GlobalTheory.ShFam.PerLim.exists_periods_tendsto_span", "child": "GlobalTheory.SmallExtLift.Rel.gen", "via": ["statement"]}
-{"parent": "GlobalTheory.ShFam.PerLim.exists_periods_tendsto_span", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ExistsContinuousLatticeVectorsAlongArcStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.ShFam.PerLim.exists_periods_tendsto_span", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_MonoSpMapRingOfIntegersAlt", "via": ["statement"]}
-{"parent": "GlobalTheory.ShFam.PerLim.exists_periods_tendsto_span", "child": "GlobalTheory.ZH.FibTorus.gen", "via": ["statement"]}
-{"parent": "GlobalTheory.ShFam.PerLim.exists_periods_tendsto_span", "child": "Formalism.GradedWeylDivisibility.CoeffHom.gen", "via": ["statement"]}
-{"parent": "GlobalTheory.ShFam.PerLim.exists_periods_tendsto_span", "child": "GlobalTheory.ZJ.TestNorm.IsLift.gen", "via": ["statement"]}
-{"parent": "GlobalTheory.ShFam.PerLim.exists_periods_tendsto_span", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_SabPull", "via": ["statement"]}
-{"parent": "GlobalTheory.ShFam.PerLim.exists_periods_tendsto_span", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_PullbackSections_HolomorphicFamilies_UnitHmE", "via": ["statement"]}
+{"parent": "GlobalTheory.ShFam.PerLim.exists_periods_tendsto_span", "child": "ReciprocityTheory.ChartRestriction.G.DVR.HasGen.gen", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ShFam.PerLim.exists_periods_tendsto_span", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ExistsArcLiftPeriodsTendstoSpan", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ShFam.PerLim.exists_periods_tendsto_span", "child": "GlobalTheory.ShFam.FinalTheorems.gen", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ShFam.PerLim.exists_periods_tendsto_span", "child": "Development_AbelianVarietyTheory_Proofs_ThetaShiftProofs_HolomorphicHomDetermined", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ShFam.PerLim.exists_periods_tendsto_span", "child": "GlobalTheory.SmallExtLift.Rel.gen", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ShFam.PerLim.exists_periods_tendsto_span", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ExistsContinuousLatticeVectorsAlongArcStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ShFam.PerLim.exists_periods_tendsto_span", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_MonoSpMapRingOfIntegersAlt", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ShFam.PerLim.exists_periods_tendsto_span", "child": "GlobalTheory.ZH.FibTorus.gen", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ShFam.PerLim.exists_periods_tendsto_span", "child": "Formalism.GradedWeylDivisibility.CoeffHom.gen", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ShFam.PerLim.exists_periods_tendsto_span", "child": "GlobalTheory.ZJ.TestNorm.IsLift.gen", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ShFam.PerLim.exists_periods_tendsto_span", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_SabPull", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ShFam.PerLim.exists_periods_tendsto_span", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_PullbackSections_HolomorphicFamilies_UnitHmE", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.IoConj.eq_top_of_span", "child": "Formalism_SharpRestriction_Divisibility_GeneratorPowers_ThExprUniqOfChartIndep2", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.IoConj.eq_top_of_span", "child": "Development_AbelianVarietyTheory_Definitions_ThetaValues_ExistsRootNotMem", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.IoConj.eq_top_of_span", "child": "Development_AbelianVarietyTheory_Proofs_UnitaryExistence_ExistsIoLFRecIff", "via": ["solution", "statement"]}
@@ -69856,19 +69856,19 @@
 {"parent": "Formalism.MainNotions.ColumnSystems.Pf.GenusGluing.floor_cap", "child": "Formalism_SharpRestriction_GrowthBounds_StandardPolynomials_ColXPH", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp03_k3013", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp03_k2350", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.T.exists_continuous_lattice_vectors_along_arc", "child": "GlobalTheory.SS.Smoothening.Cov.single", "via": ["statement"]}
-{"parent": "GlobalTheory.T.exists_continuous_lattice_vectors_along_arc", "child": "GlobalTheory.Ex.OneGen.UnivBasis.ex", "via": ["statement"]}
-{"parent": "GlobalTheory.T.exists_continuous_lattice_vectors_along_arc", "child": "ReciprocityTheory.ChartRestriction.G.DVR.HasGen.gen", "via": ["statement"]}
-{"parent": "GlobalTheory.T.exists_continuous_lattice_vectors_along_arc", "child": "GlobalTheory.ShFam.FinalTheorems.gen", "via": ["statement"]}
-{"parent": "GlobalTheory.T.exists_continuous_lattice_vectors_along_arc", "child": "Formalism.MainNotions.WeightFamilies.PacketAlongFamilyInClass.lam", "via": ["statement"]}
-{"parent": "GlobalTheory.T.exists_continuous_lattice_vectors_along_arc", "child": "GlobalTheory.SmallExtLift.Rel.gen", "via": ["statement"]}
-{"parent": "GlobalTheory.T.exists_continuous_lattice_vectors_along_arc", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ExistsContinuousLatticeVectorsAlongArcStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.T.exists_continuous_lattice_vectors_along_arc", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_MonoSpMapRingOfIntegersAlt", "via": ["statement"]}
-{"parent": "GlobalTheory.T.exists_continuous_lattice_vectors_along_arc", "child": "GlobalTheory.ZH.FibTorus.gen", "via": ["statement"]}
-{"parent": "GlobalTheory.T.exists_continuous_lattice_vectors_along_arc", "child": "Formalism.GradedWeylDivisibility.CoeffHom.gen", "via": ["statement"]}
-{"parent": "GlobalTheory.T.exists_continuous_lattice_vectors_along_arc", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ExistsContinuousLatticeVectorsAlongArc", "via": ["statement"]}
-{"parent": "GlobalTheory.T.exists_continuous_lattice_vectors_along_arc", "child": "GlobalTheory.ZJ.TestNorm.IsLift.gen", "via": ["statement"]}
-{"parent": "GlobalTheory.T.exists_continuous_lattice_vectors_along_arc", "child": "GlobalTheory.IsSiegel.mk", "via": ["statement"]}
+{"parent": "GlobalTheory.T.exists_continuous_lattice_vectors_along_arc", "child": "GlobalTheory.SS.Smoothening.Cov.single", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.exists_continuous_lattice_vectors_along_arc", "child": "GlobalTheory.Ex.OneGen.UnivBasis.ex", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.exists_continuous_lattice_vectors_along_arc", "child": "ReciprocityTheory.ChartRestriction.G.DVR.HasGen.gen", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.exists_continuous_lattice_vectors_along_arc", "child": "GlobalTheory.ShFam.FinalTheorems.gen", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.exists_continuous_lattice_vectors_along_arc", "child": "Formalism.MainNotions.WeightFamilies.PacketAlongFamilyInClass.lam", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.exists_continuous_lattice_vectors_along_arc", "child": "GlobalTheory.SmallExtLift.Rel.gen", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.exists_continuous_lattice_vectors_along_arc", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ExistsContinuousLatticeVectorsAlongArcStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.exists_continuous_lattice_vectors_along_arc", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_MonoSpMapRingOfIntegersAlt", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.exists_continuous_lattice_vectors_along_arc", "child": "GlobalTheory.ZH.FibTorus.gen", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.exists_continuous_lattice_vectors_along_arc", "child": "Formalism.GradedWeylDivisibility.CoeffHom.gen", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.exists_continuous_lattice_vectors_along_arc", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ExistsContinuousLatticeVectorsAlongArc", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.exists_continuous_lattice_vectors_along_arc", "child": "GlobalTheory.ZJ.TestNorm.IsLift.gen", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.exists_continuous_lattice_vectors_along_arc", "child": "GlobalTheory.IsSiegel.mk", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.TwBridge.RepsOnto.exists_toLocGL_mem", "child": "Development_AbelianVarietyTheory_Definitions_LatticeFrames_EntryAgree", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.TwBridge.RepsOnto.exists_toLocGL_mem", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_ExistsUniqueCompletionMatrixOfRationalTwistAut", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.TwBridge.RepsOnto.exists_toLocGL_mem", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_ExistsRationalDoubleCosetRepresentativeBounds", "via": ["solution", "statement"]}
@@ -96041,17 +96041,17 @@
 {"parent": "GlobalTheory.AdTh.ioExt_and_oneMapRow0_ofFive", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_GenReads", "via": ["statement"]}
 {"parent": "GlobalTheory.AdTh.ioExt_and_oneMapRow0_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_OscillatorModelValuesFifth", "via": ["statement"]}
 {"parent": "GlobalTheory.AdTh.ioExt_and_oneMapRow0_ofFive", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_LatticeIsometrySignSecond", "via": ["statement"]}
-{"parent": "GlobalTheory.SeesawSumTarget.seesaw_sum", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsWeilDatumOfSplittingCharacters", "via": ["statement"]}
-{"parent": "GlobalTheory.SeesawSumTarget.seesaw_sum", "child": "Formalism.DivisionValues.W5.blk", "via": ["statement"]}
-{"parent": "GlobalTheory.SeesawSumTarget.seesaw_sum", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExternalProductOnHermitianSumSmulLeft", "via": ["statement"]}
-{"parent": "GlobalTheory.SeesawSumTarget.seesaw_sum", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_ThetaTensorRuleTargetOrthogonalSum", "via": ["statement"]}
-{"parent": "GlobalTheory.SeesawSumTarget.seesaw_sum", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsIsEtaTildeUnramified", "via": ["statement"]}
-{"parent": "GlobalTheory.SeesawSumTarget.seesaw_sum", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_IsBiThetaIffJoin", "via": ["statement"]}
-{"parent": "GlobalTheory.SeesawSumTarget.seesaw_sum", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_BlkGLMem", "via": ["statement"]}
-{"parent": "GlobalTheory.SeesawSumTarget.seesaw_sum", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_WeilDatumUniqueOnThetaFunctions", "via": ["statement"]}
-{"parent": "GlobalTheory.SeesawSumTarget.seesaw_sum", "child": "GlobalTheory.LocalData.isLocalField", "via": ["statement"]}
-{"parent": "GlobalTheory.SeesawSumTarget.seesaw_sum", "child": "Formalism_LocalToGlobal_BesselHermitianTheta_LemmasChr", "via": ["statement"]}
-{"parent": "GlobalTheory.SeesawSumTarget.seesaw_sum", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_SeesawOneSourceOrthogonalSumTargets", "via": ["statement"]}
+{"parent": "GlobalTheory.SeesawSumTarget.seesaw_sum", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsWeilDatumOfSplittingCharacters", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.SeesawSumTarget.seesaw_sum", "child": "Formalism.DivisionValues.W5.blk", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.SeesawSumTarget.seesaw_sum", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExternalProductOnHermitianSumSmulLeft", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.SeesawSumTarget.seesaw_sum", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_ThetaTensorRuleTargetOrthogonalSum", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.SeesawSumTarget.seesaw_sum", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsIsEtaTildeUnramified", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.SeesawSumTarget.seesaw_sum", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_IsBiThetaIffJoin", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.SeesawSumTarget.seesaw_sum", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_BlkGLMem", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.SeesawSumTarget.seesaw_sum", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_WeilDatumUniqueOnThetaFunctions", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.SeesawSumTarget.seesaw_sum", "child": "GlobalTheory.LocalData.isLocalField", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.SeesawSumTarget.seesaw_sum", "child": "Formalism_LocalToGlobal_BesselHermitianTheta_LemmasChr", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.SeesawSumTarget.seesaw_sum", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_SeesawOneSourceOrthogonalSumTargets", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.BigOn.SplitRows.lUnif_of_rows_alt", "child": "Formalism.FourierDecayAlt.P.MAx2.R2.hT", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.BigOn.SplitRows.lUnif_of_rows_alt", "child": "Development_AutomorphicArithmetic_ThetaCorrespondence_ThetaPairLifts_ThirdPlaceSeries_SplitLiftsBijectiveBase", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.BigOn.SplitRows.lUnif_of_rows_alt", "child": "Formalism.FourierDecayAlt.P.LEx2.L2", "via": ["solution", "statement"]}
@@ -98439,10 +98439,10 @@
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_WeilEisensteinSiegelConvergence", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_StandardUnitaryChartMemRationalIff", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_WeilEisensteinSiegelConvergence", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_ContinuousWeilSchrodingerStandardUnnEvalZero", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_WeilEisensteinSiegelConvergence", "child": "Development_AbelianVarietyTheory_Definitions_LatticeFrames_HalfData", "via": ["statement"]}
-{"parent": "GlobalTheory.T.periodAllData_products_eq_fourierJacobiPeriod", "child": "Development_AbelianVarietyTheory_Definitions_TwistedInnerProducts_IsVacFOfIsVacVec", "via": ["statement"]}
-{"parent": "GlobalTheory.T.periodAllData_products_eq_fourierJacobiPeriod", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_PeriodAllDataProductsEqFourierJacobiPeriodStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.T.periodAllData_products_eq_fourierJacobiPeriod", "child": "Development_AbelianVarietyTheory_Definitions_TwistedInnerProducts_PartFixed", "via": ["statement"]}
-{"parent": "GlobalTheory.T.periodAllData_products_eq_fourierJacobiPeriod", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_PeriodAllDataProductsEqFourierJacobiPeriod", "via": ["statement"]}
+{"parent": "GlobalTheory.T.periodAllData_products_eq_fourierJacobiPeriod", "child": "Development_AbelianVarietyTheory_Definitions_TwistedInnerProducts_IsVacFOfIsVacVec", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.periodAllData_products_eq_fourierJacobiPeriod", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_PeriodAllDataProductsEqFourierJacobiPeriodStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.periodAllData_products_eq_fourierJacobiPeriod", "child": "Development_AbelianVarietyTheory_Definitions_TwistedInnerProducts_PartFixed", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.periodAllData_products_eq_fourierJacobiPeriod", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_PeriodAllDataProductsEqFourierJacobiPeriod", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.SupLaw.cosetSum_comm", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_BaseEmbeddingReadingEvalAdelicFunction", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.SupLaw.cosetSum_comm", "child": "Development_AbelianVarietyTheory_Definitions_NonGaloisDescent_UnivSupOfIsotypicPartsInternalDirectSum", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.SupLaw.cosetSum_comm", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_CommuteAllLifts", "via": ["solution", "statement"]}

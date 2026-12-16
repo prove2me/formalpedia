@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_4b.Thm_GlobalTheory_T_weil_datum_product_compatibility
 -- name    : GlobalTheory.T.weil_datum_product_compatibility
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T09:26:20.263381+00:00
 -- url     : https://prove2.me/theorems/de4b5ee4-c857-52bb-a4b2-4899ee908890

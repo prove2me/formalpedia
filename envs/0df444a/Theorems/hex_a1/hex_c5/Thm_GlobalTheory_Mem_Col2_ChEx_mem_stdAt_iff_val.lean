@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_c5.Thm_GlobalTheory_Mem_Col2_ChEx_mem_stdAt_iff_val
 -- name    : GlobalTheory.Mem.Col2.ChEx.mem_stdAt_iff_val
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-11T06:46:45.152156+00:00
 -- url     : https://prove2.me/theorems/a1c5d7e6-39b2-5309-b6aa-683f9d6f80d2

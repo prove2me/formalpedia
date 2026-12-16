@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_3f.Thm_GlobalTheory_Mem_Col2_AdT_PlaceUnder_main
 -- name    : GlobalTheory.Mem.Col2.AdT.PlaceUnder.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T21:08:15.356507+00:00
 -- url     : https://prove2.me/theorems/453f8232-1698-5829-9c0a-a476a4951139

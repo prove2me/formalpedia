@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_c0.Thm_GlobalTheory_TorusAction_exists_oAct_of_map_lattice
 -- name    : GlobalTheory.TorusAction.exists_oAct_of_map_lattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:24:19.236906+00:00
 -- url     : https://prove2.me/theorems/69c0c77a-758f-525d-ba62-d37487950e16

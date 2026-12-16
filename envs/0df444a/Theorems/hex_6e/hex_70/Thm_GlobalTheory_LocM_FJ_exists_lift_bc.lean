@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_70.Thm_GlobalTheory_LocM_FJ_exists_lift_bc
 -- name    : GlobalTheory.LocM.FJ.exists_lift_bc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:34:29.73257+00:00
 -- url     : https://prove2.me/theorems/6e700e43-53d5-5511-a1a2-5a9877664195

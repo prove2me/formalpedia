@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_31.Thm_Formalism_MainNotions_G_CmpJ_PCard_finite_fac
 -- name    : Formalism.MainNotions.G.CmpJ.PCard.finite_fac
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:12:58.491042+00:00
 -- url     : https://prove2.me/theorems/a531c6ea-88c7-53b1-8f1e-3205a1eb6f92

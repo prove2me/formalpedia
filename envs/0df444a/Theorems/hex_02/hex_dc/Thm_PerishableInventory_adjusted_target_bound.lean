@@ -19,7 +19,7 @@
 --
 --   **Formalization Note** The target $s_{\rm adj}$ is passed with its defining equation, and $\mathbb P(Z\le s)$ is computed from the demands $D_0,\dots,D_{m-1}$ of a demand environment `S`, as in `additiveTarget`; its value does not depend on the environment. $C(s_{\rm adj})$ is `avgCost S m h p w (fun _ _ => sAdj)`. The inequality $0\le C_1-C^*$ holds by truncation in $[0,\infty]$ and is not stated. The demand law $\mu$ is a probability measure on $\mathbb R$ with $\mu((-\infty,0))=0$ (nonnegative demand) and finite mean, and the costs satisfy $h>0$, $p>0$, $w\ge0$; these are the standing assumptions of Section 3 of the paper.
 -- source:
---   M. Hu (2026), A 1.543 Guarantee for Base-Stock Policies in Perishable Inventory Systems, working paper, SSRN 7826008 (https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7826008), Section 4.2, eq. (10) and Theorem 2 (Extra Cost as Shelf Life Grows), eq. (11), p. 13; proof in Online Appendix B.3, Steps 1 and 2, pp. ec14-ec17.
+--   M. Hu (2026), A 1.543 Guarantee for Base-Stock Policies in Perishable Inventory Systems, working paper, arXiv:2612.23335 (https://arxiv.org/abs/2612.23335), Section 4.2, eq. (10) and Theorem 2 (Extra Cost as Shelf Life Grows), eq. (11), p. 13; proof in Online Appendix B.3, Steps 1 and 2, pp. ec14-ec17.
 
 import Mathlib
 import Definitions.hex_44.hex_d0.Def_perishable_inventory_costs

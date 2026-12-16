@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_ab.Thm_GlobalTheory_PDivGroup_saturated_omegaMap_and_surjective_vecExtMap
 -- name    : GlobalTheory.PDivGroup.saturated_omegaMap_and_surjective_vecExtMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T17:09:34.146336+00:00
 -- url     : https://prove2.me/theorems/45ab0b43-6ccf-5880-bbc1-855c21022292

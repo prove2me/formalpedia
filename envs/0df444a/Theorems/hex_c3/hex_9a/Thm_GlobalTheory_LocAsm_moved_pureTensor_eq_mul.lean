@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_9a.Thm_GlobalTheory_LocAsm_moved_pureTensor_eq_mul
 -- name    : GlobalTheory.LocAsm.moved_pureTensor_eq_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:27:59.496479+00:00
 -- url     : https://prove2.me/theorems/c39af4f4-0c34-5b36-bbf8-5c75d206ea4e

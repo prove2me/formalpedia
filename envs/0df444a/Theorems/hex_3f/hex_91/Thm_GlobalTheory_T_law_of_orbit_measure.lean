@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_91.Thm_GlobalTheory_T_law_of_orbit_measure
 -- name    : GlobalTheory.T.law_of_orbit_measure
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T15:09:31.564416+00:00
 -- url     : https://prove2.me/theorems/3f91288f-242e-5142-8062-ed0429f0f1cf

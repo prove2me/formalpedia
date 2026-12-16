@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_69.Thm_GlobalTheory_LagrangianAverage_schr_smul_fun
 -- name    : GlobalTheory.LagrangianAverage.schr_smul_fun
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T03:45:31.083292+00:00
 -- url     : https://prove2.me/theorems/cc69a026-41a7-542f-95b6-02ee475bae3b

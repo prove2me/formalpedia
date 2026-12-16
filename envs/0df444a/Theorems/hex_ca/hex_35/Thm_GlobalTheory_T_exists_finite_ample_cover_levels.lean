@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_35.Thm_GlobalTheory_T_exists_finite_ample_cover_levels
 -- name    : GlobalTheory.T.exists_finite_ample_cover_levels
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T17:53:19.742097+00:00
 -- url     : https://prove2.me/theorems/ca35fdc7-82ce-50ab-a981-38b70c3ac6cc

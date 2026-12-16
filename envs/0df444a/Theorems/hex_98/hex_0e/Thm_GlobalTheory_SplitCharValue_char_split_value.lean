@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_0e.Thm_GlobalTheory_SplitCharValue_char_split_value
 -- name    : GlobalTheory.SplitCharValue.char_split_value
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T16:03:57.302913+00:00
 -- url     : https://prove2.me/theorems/980e14e1-c045-553a-afeb-bbfad3c6724b

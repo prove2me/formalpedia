@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_6f.Thm_GlobalTheory_CompanionTheory_PointSurjectivity_exists_acyclic_cechLB_fibre
 -- name    : GlobalTheory.CompanionTheory.PointSurjectivity.exists_acyclic_cechLB_fibre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T17:20:21.563999+00:00
 -- url     : https://prove2.me/theorems/f96f353f-0bbd-5f82-920f-4b46ad974809

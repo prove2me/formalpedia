@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_3f.Thm_GlobalTheory_T_exists_effective_cartierDivisorPullback_of_dominant
 -- name    : GlobalTheory.T.exists_effective_cartierDivisorPullback_of_dominant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T14:46:12.827202+00:00
 -- url     : https://prove2.me/theorems/e73f954f-b456-5eb4-b795-57de07d88b6e

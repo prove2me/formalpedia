@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_31.Thm_GlobalTheory_SUGenPairs_prod_conj
 -- name    : GlobalTheory.SUGenPairs.prod_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:33:38.149399+00:00
 -- url     : https://prove2.me/theorems/7031b7e0-4d40-5ac7-90ad-1dbd08fded30

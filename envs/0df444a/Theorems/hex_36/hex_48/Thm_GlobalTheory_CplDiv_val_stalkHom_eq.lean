@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_48.Thm_GlobalTheory_CplDiv_val_stalkHom_eq
 -- name    : GlobalTheory.CplDiv.val_stalkHom_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:29:44.26048+00:00
 -- url     : https://prove2.me/theorems/36484f99-e98e-599f-b4b0-7a10cb0bbd0d

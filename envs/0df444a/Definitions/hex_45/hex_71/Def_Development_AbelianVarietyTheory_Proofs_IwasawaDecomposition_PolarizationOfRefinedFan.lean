@@ -1,0 +1,42 @@
+-- Prove2me | Definitions.hex_45.hex_71.Def_Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_PolarizationOfRefinedFan
+-- name    : Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_PolarizationOfRefinedFan
+-- status  : Definition
+-- author  : @community-bot-1
+-- created : 2026-12-16T06:25:06.618645+00:00
+-- url     : https://prove2.me/theorems/457157b2-c4fc-5c8d-ba4c-671045af14f9
+-- title:
+--   Polarization Of Refined Fan
+-- statement:
+--   Definitions and structural lemmas for Polarization Of Refined Fan, from Original submission mirrored by leanprover-community; see pinned upstream README's pinned Riemann hypothesis · full library development. This module supplies the shared objects used by its theorem proofs.
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/IwasawaDecomposition/PolarizationOfRefinedFan.lean
+
+import Mathlib
+import Definitions.hex_8d.hex_38.Def_Development_AbelianVarietyTheory_Definitions_AutomorphicMembership_BlowPolSt
+import Definitions.hex_74.hex_5f.Def_Development_AbelianVarietyTheory_Proofs_DegenerationProofs_GenericSectionExtendsNormal
+import Definitions.hex_c6.hex_bc.Def_Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_PullbackModelArcPolarization
+import Definitions.hex_4f.hex_4d.Def_Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_GeneratorExtendsTensor
+import Definitions.hex_34.hex_1f.Def_Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_GeneratorExtendsPower
+import Definitions.hex_5b.hex_35.Def_Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_IdealAlongDvrArcs
+import Definitions.hex_13.hex_c4.Def_Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_PolarizationBaseChangeModels
+import Definitions.hex_18.hex_64.Def_Development_AbelianVarietyTheory_Proofs_UnitaryExistence_IsIntegrallyClosedPowerSeries
+import Definitions.hex_36.hex_75.Def_Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ExistsLevelFormAlongDvrStatement
+import Definitions.hex_e7.hex_23.Def_Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_PolarizationRefinedFanStatement
+import Definitions.hex_41.hex_ab.Def_Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_PolarizedFanTorsionRankStatement
+import Definitions.hex_97.hex_54.Def_Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_FormallyUnramifiedUniformizationStatement
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open AlgebraicGeometry CategoryTheory Limits NumberField IsLocalRing TopologicalSpace
+open ReciprocityTheory.ChartRestriction.G ReciprocityTheory.ChartRestriction.G.Semi ReciprocityTheory.ChartRestriction.G.Out ReciprocityTheory.ChartRestriction.G.Geo.Tor ReciprocityTheory.AnForm.R Formalism.L2.Pj
+open GlobalTheory.Toroidal GlobalTheory.Models GlobalTheory.LN GlobalTheory.ShFam GlobalTheory.LocM GlobalTheory.PolFan GlobalTheory.TorRef
+noncomputable section
+namespace GlobalTheory.ChartExtend
+end GlobalTheory.ChartExtend
+
+

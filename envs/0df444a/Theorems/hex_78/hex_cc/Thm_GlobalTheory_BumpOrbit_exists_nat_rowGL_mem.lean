@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_cc.Thm_GlobalTheory_BumpOrbit_exists_nat_rowGL_mem
 -- name    : GlobalTheory.BumpOrbit.exists_nat_rowGL_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T03:45:48.320159+00:00
 -- url     : https://prove2.me/theorems/78ccaade-4b84-5517-83b3-39d5c37d9b27

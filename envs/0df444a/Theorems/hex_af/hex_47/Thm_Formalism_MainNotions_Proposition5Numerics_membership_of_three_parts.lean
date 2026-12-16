@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_47.Thm_Formalism_MainNotions_Proposition5Numerics_membership_of_three_parts
 -- name    : Formalism.MainNotions.Proposition5Numerics.membership_of_three_parts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T11:11:53.732318+00:00
 -- url     : https://prove2.me/theorems/af478a01-c502-53ed-91d6-8d60f342b48b

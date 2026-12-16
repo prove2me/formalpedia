@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_e9.Thm_GlobalTheory_T_exists_shift_semicharacters_nested_lattices
 -- name    : GlobalTheory.T.exists_shift_semicharacters_nested_lattices
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:36:24.118302+00:00
 -- url     : https://prove2.me/theorems/6ae96265-c4c4-56ad-9dbd-98fd3a061f98

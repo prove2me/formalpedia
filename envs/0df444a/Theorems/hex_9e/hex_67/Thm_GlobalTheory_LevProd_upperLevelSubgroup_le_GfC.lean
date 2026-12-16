@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_67.Thm_GlobalTheory_LevProd_upperLevelSubgroup_le_GfC
 -- name    : GlobalTheory.LevProd.upperLevelSubgroup_le_GfC
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T03:51:53.947371+00:00
 -- url     : https://prove2.me/theorems/9e676f55-bf49-52ec-a191-584aa67849dd

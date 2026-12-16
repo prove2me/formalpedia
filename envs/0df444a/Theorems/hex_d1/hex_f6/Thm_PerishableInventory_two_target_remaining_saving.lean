@@ -11,11 +11,11 @@
 --
 --   $$0\ \le\ C(\pi_2)-C^*\ \le\ x_\star\,(C_1-B)-\frac{8G}{9}.$$
 --
---   This is eq. (17) of the source paper. With the two-target rule in place, the right-hand side bounds the remaining saving per period from observing all ages and allowing any order quantity, and it can be computed from the demand distribution, the costs and the best fixed target without computing $C^*$.
+--   This is eq. (18) of the source paper. With the two-target rule in place, the right-hand side bounds the remaining saving per period from observing all ages and allowing any order quantity, and it can be computed from the demand distribution, the costs and the best fixed target without computing $C^*$.
 --
 --   **Formalization Note** As in Proposition 5, $\beta$, $\lambda$, $H$, $\Delta$ and $G$ are passed with their defining equations, and $x_\star$ enters as a real $x\in(0,1)$ with $e(1-x)x^{x/(1-x)}=1$, as in Theorem 1. Average costs take values in $[0,\infty]$, so the two inequalities are stated as $C^*\le C(\pi_2)$ and $C(\pi_2)+\frac89G\le C^*+x\,(C_1-B)$, where $C_1-B$ is truncated subtraction in $[0,\infty]$, which loses nothing because $B\le C^*\le C_1$. The rule $\pi_2$ is `countRule` with $K=2$, run through `onHandTarget`.
 -- source:
---   M. Hu (2026), A 1.543 Guarantee for Base-Stock Policies in Perishable Inventory Systems, working paper (manuscript of Dec 2026, not yet posted), Section 4.5, eq. (17) and the sentences around it, after Proposition 5 (Savings from Using the On-Hand Count); x_star is the constant of Theorem 1.
+--   M. Hu (2026), A 1.543 Guarantee for Base-Stock Policies in Perishable Inventory Systems, working paper, arXiv:2612.23335 (https://arxiv.org/abs/2612.23335), Section 4.5, eq. (18) and the sentences around it, after Proposition 5 (Savings from Using the On-Hand Count), p. 21; x_star is the constant of Theorem 1.
 
 import Mathlib
 import Definitions.hex_66.hex_49.Def_perishable_inventory_onhand

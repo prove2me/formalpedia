@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_e9.Thm_GlobalTheory_Mem_Col2_FunMv_exists_fun
 -- name    : GlobalTheory.Mem.Col2.FunMv.exists_fun
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T06:47:49.803427+00:00
 -- url     : https://prove2.me/theorems/42e91bd7-f6c4-5b32-9a45-07fc935ce635

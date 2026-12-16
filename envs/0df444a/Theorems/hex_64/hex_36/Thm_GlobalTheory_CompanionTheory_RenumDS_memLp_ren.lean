@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_36.Thm_GlobalTheory_CompanionTheory_RenumDS_memLp_ren
 -- name    : GlobalTheory.CompanionTheory.RenumDS.memLp_ren
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:01:40.772025+00:00
 -- url     : https://prove2.me/theorems/643680ca-9699-51d8-bed1-09bb6838c7c6

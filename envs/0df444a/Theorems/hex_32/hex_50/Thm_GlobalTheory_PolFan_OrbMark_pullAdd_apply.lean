@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_50.Thm_GlobalTheory_PolFan_OrbMark_pullAdd_apply
 -- name    : GlobalTheory.PolFan.OrbMark.pullAdd_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:28:06.381328+00:00
 -- url     : https://prove2.me/theorems/32506248-83e9-5e7e-9c3b-f36d59198c59

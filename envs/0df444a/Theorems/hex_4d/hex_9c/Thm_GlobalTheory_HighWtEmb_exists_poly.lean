@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_9c.Thm_GlobalTheory_HighWtEmb_exists_poly
 -- name    : GlobalTheory.HighWtEmb.exists_poly
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:09:32.532493+00:00
 -- url     : https://prove2.me/theorems/4d9c6071-da63-5f9a-96d1-cdd70cf1e6c1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_65.Thm_GlobalTheory_ChartTwist_chart_dict
 -- name    : GlobalTheory.ChartTwist.chart_dict
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T22:15:42.050132+00:00
 -- url     : https://prove2.me/theorems/e665679c-4a7e-5421-8536-75c37c26a875

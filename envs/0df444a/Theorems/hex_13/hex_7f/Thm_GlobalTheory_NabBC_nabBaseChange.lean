@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_7f.Thm_GlobalTheory_NabBC_nabBaseChange
 -- name    : GlobalTheory.NabBC.nabBaseChange
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T09:40:13.187482+00:00
 -- url     : https://prove2.me/theorems/137ff33e-2344-53bb-90b7-4d132a27c6a9

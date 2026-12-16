@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_2a.Thm_GlobalTheory_SeeSaw_DiffDual_trInt_coe
 -- name    : GlobalTheory.SeeSaw.DiffDual.trInt_coe
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T17:09:18.325786+00:00
 -- url     : https://prove2.me/theorems/ed2abefb-da54-5e0a-9565-247459a5c374

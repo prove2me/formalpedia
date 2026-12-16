@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_90.Thm_GlobalTheory_KerDia_Eqv_opOf_equiv
 -- name    : GlobalTheory.KerDia.Eqv.opOf_equiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:22:19.771002+00:00
 -- url     : https://prove2.me/theorems/8c902801-7b98-55cb-8b99-e922064faf73

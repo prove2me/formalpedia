@@ -19,7 +19,7 @@
 --
 --   **Formalization Note** $C_L^{\rm blk}$ is `blockObjective S m L h p w` in `perishable_inventory_calibration`, with $\mathbb E P_L(s)$ computed from the demands of a demand environment `S`; its value does not depend on the environment. The second bound is stated in the multiplied form $(1-x_L)(C_L^{\rm blk}(s_L^{\rm blk})-B)\le C^*-B$, and differences in $[0,\infty]$ are truncated at $0$. The root $x_L$ is passed as a real $x$ with $0<x<1$ and $e(1-x)x^{x/(1-x)}=k/L$; by `fixed_root_facts` exactly one such $x$ exists. The demand law $\mu$ is a probability measure on $\mathbb R$ with $\mu((-\infty,0))=0$ (nonnegative demand) and finite mean, and the costs satisfy $h>0$, $p>0$, $w\ge0$; these are the standing assumptions of Section 3 of the paper.
 -- source:
---   M. Hu (2026), A 1.543 Guarantee for Base-Stock Policies in Perishable Inventory Systems, working paper, SSRN 7826008 (https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7826008), Section 4.1, "A calculation using blocks of a fixed length", eqs. (8) and (9), p. 12; proof in Online Appendix B.1, pp. ec9-ec13.
+--   M. Hu (2026), A 1.543 Guarantee for Base-Stock Policies in Perishable Inventory Systems, working paper, arXiv:2612.23335 (https://arxiv.org/abs/2612.23335), Section 4.1, "A calculation using blocks of a fixed length", eqs. (8) and (9), p. 12; proof in Online Appendix B.1, pp. ec9-ec13.
 
 import Mathlib
 import Definitions.hex_72.hex_da.Def_perishable_inventory_calibration

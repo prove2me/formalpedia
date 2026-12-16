@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_93.Thm_GlobalTheory_LocM_FJ_smul_mem_adm
 -- name    : GlobalTheory.LocM.FJ.smul_mem_adm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:30:00.900484+00:00
 -- url     : https://prove2.me/theorems/a893d1dd-ffa6-5727-a1ff-f72234f4a11d

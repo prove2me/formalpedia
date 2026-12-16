@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_4d.Thm_GlobalTheory_T_exists_nhds_characterUnit_kernel_action
 -- name    : GlobalTheory.T.exists_nhds_characterUnit_kernel_action
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T12:01:09.980613+00:00
 -- url     : https://prove2.me/theorems/2d4d2ef0-8bfc-55d7-a17e-2dc11ad14e7c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_bb.Thm_QAlgorithms_Papers_Independent_Intake100_P57_pretty_good_measurement_lower_bound
 -- name    : QAlgorithms.Papers.Independent.Intake100.P57.pretty_good_measurement_lower_bound
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-10-30T14:02:17.657372+00:00
 -- url     : https://prove2.me/theorems/8cbbe41d-a211-4af1-a118-d659b1a0a357

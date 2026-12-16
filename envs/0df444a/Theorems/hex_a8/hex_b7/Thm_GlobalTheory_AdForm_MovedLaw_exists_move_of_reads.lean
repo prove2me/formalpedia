@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_b7.Thm_GlobalTheory_AdForm_MovedLaw_exists_move_of_reads
 -- name    : GlobalTheory.AdForm.MovedLaw.exists_move_of_reads
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T12:44:17.412302+00:00
 -- url     : https://prove2.me/theorems/a8b7c662-10aa-57cb-a9c2-8e2a17698aee

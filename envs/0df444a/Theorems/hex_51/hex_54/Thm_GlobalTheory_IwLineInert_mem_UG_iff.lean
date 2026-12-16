@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_54.Thm_GlobalTheory_IwLineInert_mem_UG_iff
 -- name    : GlobalTheory.IwLineInert.mem_UG_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T03:26:29.575452+00:00
 -- url     : https://prove2.me/theorems/5154e0f1-ddaa-5011-9e77-b797b2e0d032

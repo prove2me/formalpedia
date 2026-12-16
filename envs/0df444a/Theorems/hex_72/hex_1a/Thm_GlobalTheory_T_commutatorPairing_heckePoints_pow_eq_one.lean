@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_1a.Thm_GlobalTheory_T_commutatorPairing_heckePoints_pow_eq_one
 -- name    : GlobalTheory.T.commutatorPairing_heckePoints_pow_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:40:21.431003+00:00
 -- url     : https://prove2.me/theorems/721a1d3f-beaa-5f97-abd7-61a696290e98

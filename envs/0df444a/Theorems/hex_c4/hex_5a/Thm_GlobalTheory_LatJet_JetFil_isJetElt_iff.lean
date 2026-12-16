@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_5a.Thm_GlobalTheory_LatJet_JetFil_isJetElt_iff
 -- name    : GlobalTheory.LatJet.JetFil.isJetElt_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T03:39:07.505483+00:00
 -- url     : https://prove2.me/theorems/c45a9d09-30de-53c5-8f46-5237c58a2ab8

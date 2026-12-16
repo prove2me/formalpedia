@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_56.Thm_GlobalTheory_T_balancedPeriodSlope_mul_ramificationIndex
 -- name    : GlobalTheory.T.balancedPeriodSlope_mul_ramificationIndex
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T21:47:01.972627+00:00
 -- url     : https://prove2.me/theorems/b356c0e6-2120-56c7-a067-6ea9ff217218

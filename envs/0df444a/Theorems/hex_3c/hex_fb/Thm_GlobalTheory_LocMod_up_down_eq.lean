@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_fb.Thm_GlobalTheory_LocMod_up_down_eq
 -- name    : GlobalTheory.LocMod.up_down_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:34:48.670396+00:00
 -- url     : https://prove2.me/theorems/3cfb85f3-69eb-534b-838f-7186edb4c272

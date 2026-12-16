@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_36.Thm_GlobalTheory_LinCombCP_val_nestGen
 -- name    : GlobalTheory.LinCombCP.val_nestGen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:19:38.252787+00:00
 -- url     : https://prove2.me/theorems/473663d9-c77a-5009-805e-e35f4987b9ad

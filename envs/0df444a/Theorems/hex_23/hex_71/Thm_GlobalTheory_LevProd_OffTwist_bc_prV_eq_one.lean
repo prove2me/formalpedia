@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_71.Thm_GlobalTheory_LevProd_OffTwist_bc_prV_eq_one
 -- name    : GlobalTheory.LevProd.OffTwist.bc_prV_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T03:56:32.354142+00:00
 -- url     : https://prove2.me/theorems/2371177d-31f0-5a0d-b515-719bc05d608e

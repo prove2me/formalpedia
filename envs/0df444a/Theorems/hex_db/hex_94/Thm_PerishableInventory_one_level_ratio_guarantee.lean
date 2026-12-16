@@ -17,7 +17,7 @@
 --
 --   In the current version of the paper, Theorem 1 gives the smaller factor $\gamma_\star=1.542211\ldots<1.543$; see the item `one_level_ratio_1543`. This item keeps the earlier factor $e/(e-1)$, which follows from the current one.
 -- source:
---   M. Hu (2026), A 1.543 Guarantee for Base-Stock Policies in Perishable Inventory Systems, working paper, SSRN 7826008 (https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7826008), Section 4, Theorem 1 and the discussion after it, pp. 9-10, of which this is the weaker form with e/(e-1) in place of gamma_star; abstract of an earlier version.
+--   M. Hu (2026), A 1.543 Guarantee for Base-Stock Policies in Perishable Inventory Systems, working paper, arXiv:2612.23335 (https://arxiv.org/abs/2612.23335), Section 4, Theorem 1 and the discussion after it, pp. 9-10, of which this is the weaker form with e/(e-1) in place of gamma_star; abstract of an earlier version.
 
 import Mathlib
 import Definitions.hex_44.hex_d0.Def_perishable_inventory_costs

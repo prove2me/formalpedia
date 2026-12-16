@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_48.Thm_GlobalTheory_LevFrame_exists_pow_intAtA
 -- name    : GlobalTheory.LevFrame.exists_pow_intAtA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T03:43:47.402479+00:00
 -- url     : https://prove2.me/theorems/ed48a6bb-aca2-5a6e-93c9-1219f3a03826

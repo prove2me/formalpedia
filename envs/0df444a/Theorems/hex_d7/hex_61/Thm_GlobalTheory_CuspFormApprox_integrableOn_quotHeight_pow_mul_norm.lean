@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_61.Thm_GlobalTheory_CuspFormApprox_integrableOn_quotHeight_pow_mul_norm
 -- name    : GlobalTheory.CuspFormApprox.integrableOn_quotHeight_pow_mul_norm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T03:16:27.298513+00:00
 -- url     : https://prove2.me/theorems/d761782d-8e48-535a-9061-298719838e57

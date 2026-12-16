@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_89.Thm_GlobalTheory_T_continuous_iteratedWeilAction_biTheta
 -- name    : GlobalTheory.T.continuous_iteratedWeilAction_biTheta
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T09:23:56.009072+00:00
 -- url     : https://prove2.me/theorems/4789f766-7606-5572-a457-8090e7bac754

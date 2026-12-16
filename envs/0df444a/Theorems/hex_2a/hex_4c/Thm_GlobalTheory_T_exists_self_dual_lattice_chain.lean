@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_4c.Thm_GlobalTheory_T_exists_self_dual_lattice_chain
 -- name    : GlobalTheory.T.exists_self_dual_lattice_chain
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T16:16:02.702066+00:00
 -- url     : https://prove2.me/theorems/2a4c6daa-664a-59bc-9d75-580829eeb8a0

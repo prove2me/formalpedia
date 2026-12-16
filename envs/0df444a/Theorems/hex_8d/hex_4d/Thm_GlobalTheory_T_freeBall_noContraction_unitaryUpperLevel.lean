@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_4d.Thm_GlobalTheory_T_freeBall_noContraction_unitaryUpperLevel
 -- name    : GlobalTheory.T.freeBall_noContraction_unitaryUpperLevel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T17:18:04.181096+00:00
 -- url     : https://prove2.me/theorems/8d4dec25-e703-5c23-a80e-b70c24c167c4

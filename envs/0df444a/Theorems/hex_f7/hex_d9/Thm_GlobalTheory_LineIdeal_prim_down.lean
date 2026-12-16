@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_d9.Thm_GlobalTheory_LineIdeal_prim_down
 -- name    : GlobalTheory.LineIdeal.prim_down
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:16:28.2555+00:00
 -- url     : https://prove2.me/theorems/f7d9eb80-4379-5d59-900a-70ff66199579

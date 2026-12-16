@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_0e.Thm_GlobalTheory_Mem_Col2_ChEx_bc_prV_mem_UPts
 -- name    : GlobalTheory.Mem.Col2.ChEx.bc_prV_mem_UPts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-11T06:45:14.913684+00:00
 -- url     : https://prove2.me/theorems/890e00eb-e686-5ef8-969b-f02b8b005ba0

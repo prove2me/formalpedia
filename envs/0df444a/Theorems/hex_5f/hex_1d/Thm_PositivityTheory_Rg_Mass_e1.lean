@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_1d.Thm_PositivityTheory_Rg_Mass_e1
 -- name    : PositivityTheory.Rg.Mass.e1
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T16:10:32.967058+00:00
 -- url     : https://prove2.me/theorems/5f1dde09-2ed8-5da3-83b3-018a6dc100e4

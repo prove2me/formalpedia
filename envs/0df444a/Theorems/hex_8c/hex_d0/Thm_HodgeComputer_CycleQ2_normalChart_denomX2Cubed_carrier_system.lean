@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_d0.Thm_HodgeComputer_CycleQ2_normalChart_denomX2Cubed_carrier_system
 -- name    : HodgeComputer.CycleQ2.normalChart_denomX2Cubed_carrier_system
--- status  : Open
+-- status  : Disproved
 -- author  : @pageman
 -- created : 2026-11-24T22:21:40.430412+00:00
 -- url     : https://prove2.me/theorems/8cd02786-f2f3-400c-83ca-2d2c6d5806e3

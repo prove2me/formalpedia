@@ -25,7 +25,7 @@
 --
 --   In the current version of the paper, the block objective is eq. (8) and the block bound is eq. (9), with $1-x_L$ in place of $1-\exp(-k/L)$, where $x_L\in(0,1)$ solves $e(1-x)x^{x/(1-x)}=k/L$; see the item `fixed_block_guarantee_root`. This item keeps the bound of an earlier version.
 -- source:
---   M. Hu (2026), A 1.543 Guarantee for Base-Stock Policies in Perishable Inventory Systems, working paper, SSRN 7826008 (https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7826008), Section 4.1, eqs. (8) and (9), p. 12, of which this is the earlier form with 1 - exp(-k/L) in place of 1 - x_L.
+--   M. Hu (2026), A 1.543 Guarantee for Base-Stock Policies in Perishable Inventory Systems, working paper, arXiv:2612.23335 (https://arxiv.org/abs/2612.23335), Section 4.1, eqs. (8) and (9), p. 12, of which this is the earlier form with 1 - exp(-k/L) in place of 1 - x_L.
 
 import Mathlib
 import Definitions.hex_72.hex_da.Def_perishable_inventory_calibration

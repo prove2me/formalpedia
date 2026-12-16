@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_0d.Thm_GlobalTheory_T_sourceLiftAtGluedPlace_proof
 -- name    : GlobalTheory.T.sourceLiftAtGluedPlace_proof
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T10:17:08.309235+00:00
 -- url     : https://prove2.me/theorems/170da4d5-f4ae-5bc0-8141-11dde8579ac8

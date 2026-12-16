@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_d0.Thm_GlobalTheory_RSThetaLow_rsHat_eq
 -- name    : GlobalTheory.RSThetaLow.rsHat_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:30:12.770142+00:00
 -- url     : https://prove2.me/theorems/6fd0daae-534f-5578-a545-39a8e3ad35d3

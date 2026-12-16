@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_11.Thm_GlobalTheory_CechPer_fderiv_partial_symm
 -- name    : GlobalTheory.CechPer.fderiv_partial_symm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:38:35.811709+00:00
 -- url     : https://prove2.me/theorems/b41100a6-c7b7-5272-994e-9e5b521a8899

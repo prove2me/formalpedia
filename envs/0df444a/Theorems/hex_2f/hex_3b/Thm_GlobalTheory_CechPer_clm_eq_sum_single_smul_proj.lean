@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_3b.Thm_GlobalTheory_CechPer_clm_eq_sum_single_smul_proj
 -- name    : GlobalTheory.CechPer.clm_eq_sum_single_smul_proj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:35:53.833226+00:00
 -- url     : https://prove2.me/theorems/2f3bfd2c-a0a5-5f3c-beae-f2b91c2f049c

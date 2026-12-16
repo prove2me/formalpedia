@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_7d.Thm_Formalism_L2_KerInert_SecondKernelSeries_eFac_ne_zero
 -- name    : Formalism.L2.KerInert.SecondKernelSeries.eFac_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:38:05.26616+00:00
 -- url     : https://prove2.me/theorems/417defb3-2f28-55df-8a41-1eae7fcb3e86

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_1f.Thm_GlobalTheory_T_lieBasis_torusExtension_of_lifts_and_duals
 -- name    : GlobalTheory.T.lieBasis_torusExtension_of_lifts_and_duals
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T09:29:13.877747+00:00
 -- url     : https://prove2.me/theorems/141f9ed1-e754-535a-8a76-565b0eb7f9a0

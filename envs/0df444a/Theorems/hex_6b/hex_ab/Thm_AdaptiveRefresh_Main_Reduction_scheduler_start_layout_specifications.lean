@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_ab.Thm_AdaptiveRefresh_Main_Reduction_scheduler_start_layout_specifications
 -- name    : AdaptiveRefresh.Main.Reduction.scheduler_start_layout_specifications
--- status  : Open
+-- status  : Proved
 -- author  : @diandian
 -- created : 2026-12-16T01:46:16.932372+00:00
 -- url     : https://prove2.me/theorems/6babd2e7-8893-5551-8ed0-ed0721eec55c

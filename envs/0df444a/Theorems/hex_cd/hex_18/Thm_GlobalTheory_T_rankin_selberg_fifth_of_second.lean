@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_18.Thm_GlobalTheory_T_rankin_selberg_fifth_of_second
 -- name    : GlobalTheory.T.rankin_selberg_fifth_of_second
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T16:17:27.766839+00:00
 -- url     : https://prove2.me/theorems/cd1875c6-9142-53ae-ae07-139e69a95f5b

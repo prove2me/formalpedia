@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_e1.Thm_GlobalTheory_T_rigid_model_section_jet_evaluation
 -- name    : GlobalTheory.T.rigid_model_section_jet_evaluation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T21:14:57.562043+00:00
 -- url     : https://prove2.me/theorems/18e18d7f-296d-5642-951f-27beba2e6ebf

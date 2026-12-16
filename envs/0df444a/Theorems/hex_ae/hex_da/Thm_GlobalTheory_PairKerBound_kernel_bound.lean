@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_da.Thm_GlobalTheory_PairKerBound_kernel_bound
 -- name    : GlobalTheory.PairKerBound.kernel_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T09:08:55.921768+00:00
 -- url     : https://prove2.me/theorems/aeda7d80-5d4d-57da-b2ff-70a0eab216a1

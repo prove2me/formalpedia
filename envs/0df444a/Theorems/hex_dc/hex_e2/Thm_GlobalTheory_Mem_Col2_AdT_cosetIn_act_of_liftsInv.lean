@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_e2.Thm_GlobalTheory_Mem_Col2_AdT_cosetIn_act_of_liftsInv
 -- name    : GlobalTheory.Mem.Col2.AdT.cosetIn_act_of_liftsInv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T21:43:24.696668+00:00
 -- url     : https://prove2.me/theorems/dce22dc3-e501-505e-8331-8acea51f16a9

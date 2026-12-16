@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_b2.Thm_GlobalTheory_T_exists_localCoefficientField_embedding_kernelPlace
 -- name    : GlobalTheory.T.exists_localCoefficientField_embedding_kernelPlace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T15:39:54.80765+00:00
 -- url     : https://prove2.me/theorems/4ab232b1-656e-58bb-8c70-70e8be2891b7

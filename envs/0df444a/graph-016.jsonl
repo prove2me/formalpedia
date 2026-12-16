@@ -30954,7 +30954,7 @@
 {"parent": "GraphTensorCP.lemma_3_2", "child": "GraphTensorCP_polyMulTensor", "via": ["statement"]}
 {"parent": "GraphTensorCP.lemma_3_2", "child": "mme_degeneration", "via": ["statement"]}
 {"parent": "GraphTensorCP.lemma_3_2", "child": "mme_tensor_rank", "via": ["statement"]}
-{"parent": "GraphTensorCP.lemma_4_2", "child": "GraphTensorCP_profile", "via": ["statement"]}
+{"parent": "GraphTensorCP.lemma_4_2", "child": "GraphTensorCP_profile", "via": ["solution", "statement"]}
 {"parent": "GraphTensorCP.lemma_4_5", "child": "GraphTensorCP_profile", "via": ["statement"]}
 {"parent": "GraphTensorCP.lemma_4_8", "child": "GraphTensorCP_profile", "via": ["statement"]}
 {"parent": "GraphTensorCP.lemma_5_1", "child": "GraphTensorCP_specWeight", "via": ["statement"]}
@@ -30978,8 +30978,8 @@
 {"parent": "GraphTensorCP.theorem_2_20", "child": "GraphTensorCP_AsympRestrict", "via": ["solution", "statement"]}
 {"parent": "GraphTensorCP.theorem_2_20", "child": "GraphTensorCP_specWeight", "via": ["solution", "statement"]}
 {"parent": "GraphTensorCP.theorem_2_20", "child": "mme_tensor_rank", "via": ["solution", "statement"]}
-{"parent": "GraphTensorCP.theorem_4_10", "child": "GraphTensorCP_wt", "via": ["statement"]}
-{"parent": "GraphTensorCP.theorem_4_10", "child": "mme_tensor_rank", "via": ["statement"]}
+{"parent": "GraphTensorCP.theorem_4_10", "child": "GraphTensorCP_wt", "via": ["solution", "statement"]}
+{"parent": "GraphTensorCP.theorem_4_10", "child": "mme_tensor_rank", "via": ["solution", "statement"]}
 {"parent": "GraphTensorCP_AsympRestrict", "child": "mme_tensor", "via": ["statement"]}
 {"parent": "GraphTensorCP_AsympRestrict", "child": "mme_tensor_rank", "via": ["statement"]}
 {"parent": "GraphTensorCP_IsAlignedPartialSum", "child": "mme_tensor", "via": ["statement"]}

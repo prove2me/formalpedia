@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_69.Thm_GlobalTheory_T_flagModel_global_height_identity
 -- name    : GlobalTheory.T.flagModel_global_height_identity
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T14:48:45.401056+00:00
 -- url     : https://prove2.me/theorems/2a693153-4ec6-5872-beed-bb3a49bc7303

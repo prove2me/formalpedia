@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_c3.Thm_GlobalTheory_GenCoef_totalDegree_le_of_mem_of_parts
 -- name    : GlobalTheory.GenCoef.totalDegree_le_of_mem_of_parts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T16:48:35.88645+00:00
 -- url     : https://prove2.me/theorems/35c304be-3ec1-53a6-a95d-eb1ea7887e02

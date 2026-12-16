@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_0e.Thm_GlobalTheory_LineProj_pr_coeff_mem
 -- name    : GlobalTheory.LineProj.pr_coeff_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:29:11.574481+00:00
 -- url     : https://prove2.me/theorems/df0e0e7a-11cc-594d-b138-6d102993cf6d

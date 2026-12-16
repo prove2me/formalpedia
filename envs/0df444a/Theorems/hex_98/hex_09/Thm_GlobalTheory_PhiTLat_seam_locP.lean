@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_09.Thm_GlobalTheory_PhiTLat_seam_locP
 -- name    : GlobalTheory.PhiTLat.seam_locP
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T16:23:33.499174+00:00
 -- url     : https://prove2.me/theorems/9809203a-447c-5d15-985a-35a75c85aab3

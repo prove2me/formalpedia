@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_97.Thm_GlobalTheory_Mem_Col2_AdT_twPsiQ_isIntegral
 -- name    : GlobalTheory.Mem.Col2.AdT.twPsiQ_isIntegral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-11T06:50:59.141133+00:00
 -- url     : https://prove2.me/theorems/c597077c-41ea-5ba2-b4fb-8b917bb44cd6

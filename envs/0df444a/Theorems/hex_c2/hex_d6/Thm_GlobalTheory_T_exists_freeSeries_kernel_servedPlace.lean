@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_d6.Thm_GlobalTheory_T_exists_freeSeries_kernel_servedPlace
 -- name    : GlobalTheory.T.exists_freeSeries_kernel_servedPlace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T15:38:11.720615+00:00
 -- url     : https://prove2.me/theorems/c2d6c1ef-aedd-50ff-a265-2ac883d8eb82

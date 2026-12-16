@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_a8.Thm_GlobalTheory_T_modelCuspForms_span_usedRunReadings
 -- name    : GlobalTheory.T.modelCuspForms_span_usedRunReadings
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T17:17:44.854889+00:00
 -- url     : https://prove2.me/theorems/68a85b20-b9f8-5ff4-aa02-db4607f5c454

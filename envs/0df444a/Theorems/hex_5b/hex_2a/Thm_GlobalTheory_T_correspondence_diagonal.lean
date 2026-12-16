@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_2a.Thm_GlobalTheory_T_correspondence_diagonal
 -- name    : GlobalTheory.T.correspondence_diagonal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T09:29:56.641518+00:00
 -- url     : https://prove2.me/theorems/5b2a67c6-0673-50d1-bc34-076c8eea8b65

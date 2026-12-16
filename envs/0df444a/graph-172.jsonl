@@ -11494,8 +11494,8 @@
 {"parent": "Development_WeilBound_RepresentationTheoryGL_ResidualSpectrum_SliceTensors_CasimirOnParabolicInduction", "child": "Development_WeilBound_RepresentationTheoryGL_ResidualSpectrum_SliceTensors_ExistsHasInfCharGL", "via": ["statement"]}
 {"parent": "GlobalTheory.T.hodgeTate_inclusion_integralChart", "child": "Development_AbelianVarietyTheory_Proofs_JetHarmonics_HodgeTateInclusionIntegralChart", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.hodgeTate_inclusion_integralChart", "child": "Development_AbelianVarietyTheory_Proofs_JetHarmonics_HodgeTateInclusionIntegralChartStatement", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.T.hodgeTate_inclusion_integralChart", "child": "GlobalTheory.SqZero.UnitInChart.map", "via": ["statement"]}
-{"parent": "GlobalTheory.T.hodgeTate_inclusion_integralChart", "child": "Formalism.GradedWeylDivisibility.CoeffHom.algebraMap", "via": ["statement"]}
+{"parent": "GlobalTheory.T.hodgeTate_inclusion_integralChart", "child": "GlobalTheory.SqZero.UnitInChart.map", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.hodgeTate_inclusion_integralChart", "child": "Formalism.GradedWeylDivisibility.CoeffHom.algebraMap", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.hodgeTate_inclusion_integralChart", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_TaylorDiscriminants_ConnectionKillsSeries", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.hodgeTate_inclusion_integralChart", "child": "Development_AbelianVarietyTheory_Definitions_Jets_TwoPlaces", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.exists_scalar_innerProductFormula_unitCoefficient", "child": "Development_AbelianVarietyTheory_Definitions_TwistedInnerProducts_ConjScalarAtOf", "via": ["solution", "statement"]}

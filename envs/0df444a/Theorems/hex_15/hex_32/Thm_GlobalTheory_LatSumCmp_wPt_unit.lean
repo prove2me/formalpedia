@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_32.Thm_GlobalTheory_LatSumCmp_wPt_unit
 -- name    : GlobalTheory.LatSumCmp.wPt_unit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-14T05:36:33.807598+00:00
 -- url     : https://prove2.me/theorems/1532cacc-376a-54c5-810d-f7301aaff22a

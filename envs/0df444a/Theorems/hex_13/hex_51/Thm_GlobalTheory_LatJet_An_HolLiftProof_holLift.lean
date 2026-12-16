@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_51.Thm_GlobalTheory_LatJet_An_HolLiftProof_holLift
 -- name    : GlobalTheory.LatJet.An.HolLiftProof.holLift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T03:38:34.785309+00:00
 -- url     : https://prove2.me/theorems/1351da61-e7d3-54e9-8d61-be2a73f449a8

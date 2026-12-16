@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_92.Thm_GlobalTheory_LevelSeries_denomAt_of_isRat_of_bnd
 -- name    : GlobalTheory.LevelSeries.denomAt_of_isRat_of_bnd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T22:54:28.174836+00:00
 -- url     : https://prove2.me/theorems/53926943-f84e-57fb-ac95-a71573f5f6ad

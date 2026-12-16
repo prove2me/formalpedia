@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_07.Thm_GlobalTheory_T_derivationContraction_lieDerivative_deRham_rules
 -- name    : GlobalTheory.T.derivationContraction_lieDerivative_deRham_rules
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T09:17:02.316401+00:00
 -- url     : https://prove2.me/theorems/3b075337-9ab2-52f6-84e7-f6e65faad23b

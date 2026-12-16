@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_47.Thm_GlobalTheory_LevTopCong_congLev_le_levTop
 -- name    : GlobalTheory.LevTopCong.congLev_le_levTop
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T03:53:44.497381+00:00
 -- url     : https://prove2.me/theorems/2747874d-beac-5ce0-af9d-fed66923d37e

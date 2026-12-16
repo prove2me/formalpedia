@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_02.Thm_GlobalTheory_T_realPoints_act_fock_by_realComponents_basis
 -- name    : GlobalTheory.T.realPoints_act_fock_by_realComponents_basis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T09:19:38.654807+00:00
 -- url     : https://prove2.me/theorems/2b020741-31ae-5648-b6b6-ee04d25691c2

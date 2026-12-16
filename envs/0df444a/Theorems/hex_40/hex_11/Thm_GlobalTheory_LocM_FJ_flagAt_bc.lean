@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_11.Thm_GlobalTheory_LocM_FJ_flagAt_bc
 -- name    : GlobalTheory.LocM.FJ.flagAt_bc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:34:24.76087+00:00
 -- url     : https://prove2.me/theorems/4011ba19-7341-5116-b6dc-7b1c2ed69210

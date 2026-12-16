@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_9d.Thm_GlobalTheory_T_exists_innerStepThetaLifts
 -- name    : GlobalTheory.T.exists_innerStepThetaLifts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T00:16:50.114823+00:00
 -- url     : https://prove2.me/theorems/249d613d-0cdb-5f7d-a662-c24c306bdbc6

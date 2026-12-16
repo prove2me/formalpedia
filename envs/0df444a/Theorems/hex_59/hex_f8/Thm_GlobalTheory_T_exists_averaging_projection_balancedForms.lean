@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_f8.Thm_GlobalTheory_T_exists_averaging_projection_balancedForms
 -- name    : GlobalTheory.T.exists_averaging_projection_balancedForms
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T15:11:38.272569+00:00
 -- url     : https://prove2.me/theorems/59f883fe-8874-5602-b8d9-9c02cec9185d

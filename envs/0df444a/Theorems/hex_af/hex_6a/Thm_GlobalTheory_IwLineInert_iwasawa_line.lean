@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_6a.Thm_GlobalTheory_IwLineInert_iwasawa_line
 -- name    : GlobalTheory.IwLineInert.iwasawa_line
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T03:29:04.332624+00:00
 -- url     : https://prove2.me/theorems/af6a90dd-3d3d-5008-891a-68604551df03

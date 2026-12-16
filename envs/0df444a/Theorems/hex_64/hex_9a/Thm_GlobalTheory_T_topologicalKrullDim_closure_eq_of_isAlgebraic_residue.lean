@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_9a.Thm_GlobalTheory_T_topologicalKrullDim_closure_eq_of_isAlgebraic_residue
 -- name    : GlobalTheory.T.topologicalKrullDim_closure_eq_of_isAlgebraic_residue
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T15:00:36.628418+00:00
 -- url     : https://prove2.me/theorems/649afa35-cfc0-574f-81bd-eab77f0e9afd

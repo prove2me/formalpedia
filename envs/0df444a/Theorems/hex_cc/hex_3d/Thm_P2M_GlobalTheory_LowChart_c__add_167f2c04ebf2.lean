@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_3d.Thm_P2M_GlobalTheory_LowChart_c__add_167f2c04ebf2
 -- name    : P2M_GlobalTheory_LowChart_c__add_167f2c04ebf2
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:53:28.678033+00:00
 -- url     : https://prove2.me/theorems/cc3dac98-6d7f-5ef6-92f5-a2ac4218e89e

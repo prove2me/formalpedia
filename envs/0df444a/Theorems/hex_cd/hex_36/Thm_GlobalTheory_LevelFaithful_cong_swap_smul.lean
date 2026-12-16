@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_36.Thm_GlobalTheory_LevelFaithful_cong_swap_smul
 -- name    : GlobalTheory.LevelFaithful.cong_swap_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T03:58:17.722553+00:00
 -- url     : https://prove2.me/theorems/cd3665eb-0dce-59b4-b078-75f81227a190

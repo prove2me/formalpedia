@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_18.Thm_GlobalTheory_T_similitudeCentraliser_classNumber_finite_borel
 -- name    : GlobalTheory.T.similitudeCentraliser_classNumber_finite_borel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:35:30.809915+00:00
 -- url     : https://prove2.me/theorems/c318b625-5f0a-54ae-b564-7a19c9840f3f

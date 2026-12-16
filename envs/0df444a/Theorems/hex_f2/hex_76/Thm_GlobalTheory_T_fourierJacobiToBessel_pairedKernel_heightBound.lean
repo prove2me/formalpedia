@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_76.Thm_GlobalTheory_T_fourierJacobiToBessel_pairedKernel_heightBound
 -- name    : GlobalTheory.T.fourierJacobiToBessel_pairedKernel_heightBound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T10:10:31.411825+00:00
 -- url     : https://prove2.me/theorems/f276115e-3ea8-50db-b139-716d94de3117

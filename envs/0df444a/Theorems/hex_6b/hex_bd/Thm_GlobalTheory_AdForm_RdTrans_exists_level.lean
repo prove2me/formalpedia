@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_bd.Thm_GlobalTheory_AdForm_RdTrans_exists_level
 -- name    : GlobalTheory.AdForm.RdTrans.exists_level
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:37:55.764127+00:00
 -- url     : https://prove2.me/theorems/6bbd8b00-88aa-59d3-99f2-8d134706b3ba

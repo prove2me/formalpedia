@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_4e.Thm_GlobalTheory_LatIdemVac_splitIdem_mul_mem
 -- name    : GlobalTheory.LatIdemVac.splitIdem_mul_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:38:51.054635+00:00
 -- url     : https://prove2.me/theorems/ed4ea2a4-f77a-5d21-aada-896554e188f7

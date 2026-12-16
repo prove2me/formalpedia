@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_9e.Thm_GlobalTheory_LevProd_Fwd_locHom_eq_one
 -- name    : GlobalTheory.LevProd.Fwd.locHom_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-14T05:49:30.566213+00:00
 -- url     : https://prove2.me/theorems/869e7645-4c7d-56e6-a5a6-7177f63dfde3

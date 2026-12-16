@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_7d.Thm_GlobalTheory_T_lagrangian_set_additive_subgroup
 -- name    : GlobalTheory.T.lagrangian_set_additive_subgroup
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T15:47:58.7301+00:00
 -- url     : https://prove2.me/theorems/8f7dc523-67c7-56a9-807a-dd6d513546f2

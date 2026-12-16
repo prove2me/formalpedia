@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_65.Thm_GlobalTheory_T_exists_lineBundle_pinched_of_matching_generators
 -- name    : GlobalTheory.T.exists_lineBundle_pinched_of_matching_generators
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T10:54:54.874416+00:00
 -- url     : https://prove2.me/theorems/9e65aebf-6c67-51ea-a73a-3c99de213d7d

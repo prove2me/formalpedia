@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_77.Thm_GlobalTheory_LocM_FJ_FlagIndep_linInd_of_frame
 -- name    : GlobalTheory.LocM.FJ.FlagIndep.linInd_of_frame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-11T05:26:49.122135+00:00
 -- url     : https://prove2.me/theorems/9477880b-354d-5f00-8a06-cd5fe42204df

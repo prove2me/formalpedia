@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_71.Thm_GlobalTheory_T_thetaLift_forms_internal_direct_sum_isotypic
 -- name    : GlobalTheory.T.thetaLift_forms_internal_direct_sum_isotypic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-07T18:32:44.087486+00:00
 -- url     : https://prove2.me/theorems/13714a21-e749-5ca1-8edc-62396c89f1d7

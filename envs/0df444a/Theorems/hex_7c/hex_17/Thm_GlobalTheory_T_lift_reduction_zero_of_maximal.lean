@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_17.Thm_GlobalTheory_T_lift_reduction_zero_of_maximal
 -- name    : GlobalTheory.T.lift_reduction_zero_of_maximal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T15:24:46.837776+00:00
 -- url     : https://prove2.me/theorems/7c17074b-c812-5da5-8572-ac9b56f21dd3

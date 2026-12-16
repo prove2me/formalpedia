@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_2f.Thm_GlobalTheory_LineSplit_mem_latV_iff_wParts
 -- name    : GlobalTheory.LineSplit.mem_latV_iff_wParts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:29:47.381998+00:00
 -- url     : https://prove2.me/theorems/bc2f9f56-3bc3-59c2-a3d8-99e5c219a64e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_32.Thm_GlobalTheory_LevelLine_mulVec_sec
 -- name    : GlobalTheory.LevelLine.mulVec_sec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:05:23.27225+00:00
 -- url     : https://prove2.me/theorems/42323d18-499b-5f63-866d-84783d4c3b7c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_05.Thm_GlobalTheory_LineSelfDual_hT_frame
 -- name    : GlobalTheory.LineSelfDual.hT_frame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:30:00.543482+00:00
 -- url     : https://prove2.me/theorems/17051b77-c01d-5a31-9f05-448ed64cde6f

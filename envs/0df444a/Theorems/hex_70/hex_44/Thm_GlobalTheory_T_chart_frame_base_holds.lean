@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_44.Thm_GlobalTheory_T_chart_frame_base_holds
 -- name    : GlobalTheory.T.chart_frame_base_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T16:07:51.165555+00:00
 -- url     : https://prove2.me/theorems/7044ce43-d760-52b1-a9bc-6194fec7a287

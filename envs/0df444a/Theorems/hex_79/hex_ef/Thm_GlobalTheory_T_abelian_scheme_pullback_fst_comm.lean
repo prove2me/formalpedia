@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_ef.Thm_GlobalTheory_T_abelian_scheme_pullback_fst_comm
 -- name    : GlobalTheory.T.abelian_scheme_pullback_fst_comm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T15:48:57.310992+00:00
 -- url     : https://prove2.me/theorems/79ef298c-926f-5fbf-bead-3aa2c9647439

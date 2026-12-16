@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_e8.Thm_GlobalTheory_LocM_FJ_coeff_powLS_of_not_dvd
 -- name    : GlobalTheory.LocM.FJ.coeff_powLS_of_not_dvd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:26:48.858234+00:00
 -- url     : https://prove2.me/theorems/0ce8894e-0d25-54e7-b445-f8e48cf93d55

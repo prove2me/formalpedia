@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_86.Thm_GlobalTheory_LineIdeal_last_iff
 -- name    : GlobalTheory.LineIdeal.last_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:19:16.073537+00:00
 -- url     : https://prove2.me/theorems/03869aac-6e31-505f-b34d-699c19d6e999

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_73.Thm_Formalism_L2_G_TwTie0_clsAt0_twLoc
 -- name    : Formalism.L2.G.TwTie0.clsAt0_twLoc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T03:24:50.878299+00:00
 -- url     : https://prove2.me/theorems/7373f8e5-c200-5361-b9c3-b0a3e3cc2f9d

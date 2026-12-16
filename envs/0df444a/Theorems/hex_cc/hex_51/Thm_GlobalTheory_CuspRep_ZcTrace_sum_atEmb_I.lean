@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_51.Thm_GlobalTheory_CuspRep_ZcTrace_sum_atEmb_I
 -- name    : GlobalTheory.CuspRep.ZcTrace.sum_atEmb_I
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:42:23.065628+00:00
 -- url     : https://prove2.me/theorems/cc513f9d-9d01-5cf8-9d71-3d30706eea50

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_0d.Thm_GlobalTheory_LatConjOne_coordIn_eq_of_jet
 -- name    : GlobalTheory.LatConjOne.coordIn_eq_of_jet
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:42:42.832068+00:00
 -- url     : https://prove2.me/theorems/c80d4f5a-4654-5884-b3b0-84b68b21c6ac

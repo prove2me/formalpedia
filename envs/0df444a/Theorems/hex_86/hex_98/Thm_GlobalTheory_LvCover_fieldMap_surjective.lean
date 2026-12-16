@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_98.Thm_GlobalTheory_LvCover_fieldMap_surjective
 -- name    : GlobalTheory.LvCover.fieldMap_surjective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-11T06:51:06.191665+00:00
 -- url     : https://prove2.me/theorems/8698ed08-912e-57ef-a7d0-56991abd17ba

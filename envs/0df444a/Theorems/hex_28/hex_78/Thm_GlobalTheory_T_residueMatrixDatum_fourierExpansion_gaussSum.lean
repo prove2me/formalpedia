@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_78.Thm_GlobalTheory_T_residueMatrixDatum_fourierExpansion_gaussSum
 -- name    : GlobalTheory.T.residueMatrixDatum_fourierExpansion_gaussSum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T12:12:12.76251+00:00
 -- url     : https://prove2.me/theorems/2878920d-7a46-57d3-b55a-22854b6904fb

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_4e.Thm_GlobalTheory_T_local_component_measure_value
 -- name    : GlobalTheory.T.local_component_measure_value
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T15:49:06.598616+00:00
 -- url     : https://prove2.me/theorems/1a4ee77d-d61b-5368-9023-7a358c476640

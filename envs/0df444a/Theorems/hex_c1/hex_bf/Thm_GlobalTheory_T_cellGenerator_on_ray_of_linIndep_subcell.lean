@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_bf.Thm_GlobalTheory_T_cellGenerator_on_ray_of_linIndep_subcell
 -- name    : GlobalTheory.T.cellGenerator_on_ray_of_linIndep_subcell
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T23:00:49.37876+00:00
 -- url     : https://prove2.me/theorems/c1bfcb20-f9b9-5d7e-a476-21ad70ed6486

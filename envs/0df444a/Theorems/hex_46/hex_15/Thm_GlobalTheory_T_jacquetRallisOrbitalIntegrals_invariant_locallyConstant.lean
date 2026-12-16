@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_15.Thm_GlobalTheory_T_jacquetRallisOrbitalIntegrals_invariant_locallyConstant
 -- name    : GlobalTheory.T.jacquetRallisOrbitalIntegrals_invariant_locallyConstant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:15:13.096175+00:00
 -- url     : https://prove2.me/theorems/4615d3d7-1ea6-57d2-a1a6-f20226353b2c

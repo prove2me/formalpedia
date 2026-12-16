@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_76.Thm_GlobalTheory_LineIdeal_e_half
 -- name    : GlobalTheory.LineIdeal.e_half
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:18:18.085969+00:00
 -- url     : https://prove2.me/theorems/a4764ddc-5556-5aac-8a02-ebb67e6876ed

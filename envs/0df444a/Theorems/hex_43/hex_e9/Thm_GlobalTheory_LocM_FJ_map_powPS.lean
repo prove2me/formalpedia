@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_e9.Thm_GlobalTheory_LocM_FJ_map_powPS
 -- name    : GlobalTheory.LocM.FJ.map_powPS
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:27:20.752807+00:00
 -- url     : https://prove2.me/theorems/43e99578-6af6-52d6-88ea-bf4b6652aaba

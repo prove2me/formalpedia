@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_b4.Thm_GlobalTheory_KeyVals_LieRel_exists_matrix
 -- name    : GlobalTheory.KeyVals.LieRel.exists_matrix
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:23:38.62589+00:00
 -- url     : https://prove2.me/theorems/06b42afe-d6d5-5621-9392-4268b05bb23d

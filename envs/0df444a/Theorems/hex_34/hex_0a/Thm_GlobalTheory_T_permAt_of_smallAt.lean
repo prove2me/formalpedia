@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_0a.Thm_GlobalTheory_T_permAt_of_smallAt
 -- name    : GlobalTheory.T.permAt_of_smallAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T15:14:17.545078+00:00
 -- url     : https://prove2.me/theorems/340aae74-4e8a-57b7-b499-5e88b1c3afe9

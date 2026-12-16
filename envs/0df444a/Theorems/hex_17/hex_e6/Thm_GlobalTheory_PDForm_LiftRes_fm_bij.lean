@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_e6.Thm_GlobalTheory_PDForm_LiftRes_fm_bij
 -- name    : GlobalTheory.PDForm.LiftRes.fm_bij
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T11:30:35.620108+00:00
 -- url     : https://prove2.me/theorems/17e6abdf-8037-5342-962b-30b7a65666bf

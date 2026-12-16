@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_bd.Thm_GlobalTheory_LiftDat_RowKer_full_std
 -- name    : GlobalTheory.LiftDat.RowKer.full_std
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:15:56.4364+00:00
 -- url     : https://prove2.me/theorems/4fbd2273-6371-58f4-871e-f370299fa62e

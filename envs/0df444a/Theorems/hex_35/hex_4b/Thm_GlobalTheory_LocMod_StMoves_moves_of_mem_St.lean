@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_4b.Thm_GlobalTheory_LocMod_StMoves_moves_of_mem_St
 -- name    : GlobalTheory.LocMod.StMoves.moves_of_mem_St
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-11T06:44:09.914626+00:00
 -- url     : https://prove2.me/theorems/354b6e83-8edd-582a-b594-7df8f8779e1e

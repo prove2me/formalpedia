@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_b0.Thm_GlobalTheory_LevProd_Fwd_mem_prCat
 -- name    : GlobalTheory.LevProd.Fwd.mem_prCat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T03:36:35.16837+00:00
 -- url     : https://prove2.me/theorems/51b0a677-a294-5b45-b745-d2f970843be4

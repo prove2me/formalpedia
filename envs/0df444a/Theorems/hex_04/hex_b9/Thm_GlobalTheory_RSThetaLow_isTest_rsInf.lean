@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_b9.Thm_GlobalTheory_RSThetaLow_isTest_rsInf
 -- name    : GlobalTheory.RSThetaLow.isTest_rsInf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T02:48:18.778797+00:00
 -- url     : https://prove2.me/theorems/04b9d9f7-7e4b-528d-b613-fd3ae17352fa

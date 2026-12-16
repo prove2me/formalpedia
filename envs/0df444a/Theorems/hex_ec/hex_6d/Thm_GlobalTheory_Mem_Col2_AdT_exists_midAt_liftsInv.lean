@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_6d.Thm_GlobalTheory_Mem_Col2_AdT_exists_midAt_liftsInv
 -- name    : GlobalTheory.Mem.Col2.AdT.exists_midAt_liftsInv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-11T06:43:58.566759+00:00
 -- url     : https://prove2.me/theorems/ec6d3cf9-89b1-5f59-8d74-616b25b63909

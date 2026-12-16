@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_28.Thm_GlobalTheory_SuppLevO_finE_mem_lev
 -- name    : GlobalTheory.SuppLevO.finE_mem_lev
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T13:45:26.855625+00:00
 -- url     : https://prove2.me/theorems/72280b22-689a-5363-95dc-e1dad8e1aae9

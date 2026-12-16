@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_4b.Thm_GlobalTheory_PolFan_CarDim_cell_of_quot_cell
 -- name    : GlobalTheory.PolFan.CarDim.cell_of_quot_cell
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:02:19.778487+00:00
 -- url     : https://prove2.me/theorems/b24b609d-50a3-525c-8f8d-ce453d30bb3a

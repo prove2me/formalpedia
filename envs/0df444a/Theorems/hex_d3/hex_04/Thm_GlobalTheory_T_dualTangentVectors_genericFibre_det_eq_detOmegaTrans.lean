@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_04.Thm_GlobalTheory_T_dualTangentVectors_genericFibre_det_eq_detOmegaTrans
 -- name    : GlobalTheory.T.dualTangentVectors_genericFibre_det_eq_detOmegaTrans
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:35:49.748485+00:00
 -- url     : https://prove2.me/theorems/d3048ca6-0330-59d2-a16c-69fcdc59cdd7

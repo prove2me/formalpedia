@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_78.Thm_GlobalTheory_MemberLatFull_den_of_large
 -- name    : GlobalTheory.MemberLatFull.den_of_large
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T15:48:58.148185+00:00
 -- url     : https://prove2.me/theorems/3b78d978-4600-5efe-9325-e5335fc184ef

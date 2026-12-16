@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_8b.Thm_GlobalTheory_MinkWeylReal_minkR
 -- name    : GlobalTheory.MinkWeylReal.minkR
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T17:59:12.219985+00:00
 -- url     : https://prove2.me/theorems/fe8b91ea-b0a2-5fa4-8fc8-536157698ff0

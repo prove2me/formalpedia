@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_4a.Thm_GlobalTheory_PolFan_baseFun_props
 -- name    : GlobalTheory.PolFan.baseFun_props
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:53:58.168243+00:00
 -- url     : https://prove2.me/theorems/594a8450-a288-57fd-8cec-f1d16b961dd7

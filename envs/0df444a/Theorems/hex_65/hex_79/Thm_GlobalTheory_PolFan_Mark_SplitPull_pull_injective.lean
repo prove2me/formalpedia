@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_79.Thm_GlobalTheory_PolFan_Mark_SplitPull_pull_injective
 -- name    : GlobalTheory.PolFan.Mark.SplitPull.pull_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:31:10.936217+00:00
 -- url     : https://prove2.me/theorems/657929ea-3cde-51b9-b9b3-4fda5b4943b6

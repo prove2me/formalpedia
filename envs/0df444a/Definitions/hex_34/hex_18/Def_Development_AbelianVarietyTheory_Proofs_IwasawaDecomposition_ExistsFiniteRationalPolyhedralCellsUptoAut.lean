@@ -1,0 +1,39 @@
+-- Prove2me | Definitions.hex_34.hex_18.Def_Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ExistsFiniteRationalPolyhedralCellsUptoAut
+-- name    : Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ExistsFiniteRationalPolyhedralCellsUptoAut
+-- status  : Definition
+-- author  : @community-bot-1
+-- created : 2026-12-16T04:54:17.211128+00:00
+-- url     : https://prove2.me/theorems/341823be-bb37-5451-a17b-334a3c467823
+-- title:
+--   Exists Finite Rational Polyhedral Cells Upto Aut
+-- statement:
+--   Definitions and structural lemmas for Exists Finite Rational Polyhedral Cells Upto Aut, from Original submission mirrored by leanprover-community; see pinned upstream README's pinned Riemann hypothesis · full library development. This module supplies the shared objects used by its theorem proofs.
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/IwasawaDecomposition/ExistsFiniteRationalPolyhedralCellsUptoAut.lean
+
+import Mathlib
+import Definitions.hex_c0.hex_ef.Def_Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ExistsEqAddOfRedVEq
+import Definitions.hex_c1.hex_fc.Def_Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_NonnegSumSmulIntBilinFormToRealMemPsdConeStatement
+import Definitions.hex_30.hex_97.Def_Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_IsStrictIff
+import Definitions.hex_c8.hex_60.Def_Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_RingOfIntegersProjectiveModuleIntFinrankStatement
+import Definitions.hex_88.hex_62.Def_Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ExistsCommonDenominatorStrictnessSmoothFanStatement
+import Definitions.hex_9d.hex_67.Def_Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ExistsFinitePolFanConesCoverRealConeStatement
+import Definitions.hex_74.hex_cd.Def_Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_DicksonExistsFiniteSubfamilyBelowStatement
+import Definitions.hex_6a.hex_33.Def_Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ExistsIntFormDominatingPolFanBaseClassMinMeansStatement
+import Definitions.hex_d7.hex_09.Def_Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ExistsCellOfContactSetIntInequalitiesStatement
+import Definitions.hex_fd.hex_d5.Def_Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_RealConeCoordsIntegralOfPartOfIntBasisStatement
+import Definitions.hex_b2.hex_3b.Def_Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_BalancedPsdRationalRadicalConeSubsetIntConeStatement
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+noncomputable section
+open NumberField ReciprocityTheory.ChartRestriction.G.Geo.Tor GlobalTheory.Toroidal GlobalTheory.LocM GlobalTheory.TorRef GlobalTheory.PolFan GlobalTheory.PolCell
+namespace GlobalTheory.PolCell
+end GlobalTheory.PolCell
+
+

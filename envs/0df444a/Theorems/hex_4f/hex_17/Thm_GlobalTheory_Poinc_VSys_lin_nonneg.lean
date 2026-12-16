@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_17.Thm_GlobalTheory_Poinc_VSys_lin_nonneg
 -- name    : GlobalTheory.Poinc.VSys.lin_nonneg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T14:44:20.422369+00:00
 -- url     : https://prove2.me/theorems/4f171407-1dc3-5d8c-88bf-29a5fa8aedf2

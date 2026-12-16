@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_2f.Thm_Formalism_MainNotions_G_CmpJ_PCard_finrank_M_sigma
 -- name    : Formalism.MainNotions.G.CmpJ.PCard.finrank_M_sigma
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:13:06.793803+00:00
 -- url     : https://prove2.me/theorems/042f98c5-97b4-52b6-99f5-b10aeb52beba

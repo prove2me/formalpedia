@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_04.Thm_GlobalTheory_T_isPlaceModel_tensorIntegralIndicator
 -- name    : GlobalTheory.T.isPlaceModel_tensorIntegralIndicator
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T17:28:20.283618+00:00
 -- url     : https://prove2.me/theorems/1604b7d1-b46c-55a2-8756-12f4b1a74ffa

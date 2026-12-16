@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_2c.Thm_GlobalTheory_T_chartLevels_keep_standardLattice
 -- name    : GlobalTheory.T.chartLevels_keep_standardLattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T17:09:11.41362+00:00
 -- url     : https://prove2.me/theorems/802c129f-4cf2-54f8-b874-ca6a756dda60

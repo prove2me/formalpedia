@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_e4.Thm_GlobalTheory_PolKerPull_ker_pull
 -- name    : GlobalTheory.PolKerPull.ker_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:47:55.491152+00:00
 -- url     : https://prove2.me/theorems/a5e4a1db-c569-5a75-ae6c-9a09e877fd9c

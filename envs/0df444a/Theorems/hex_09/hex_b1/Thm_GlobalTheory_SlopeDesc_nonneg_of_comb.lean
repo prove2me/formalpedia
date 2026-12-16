@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_b1.Thm_GlobalTheory_SlopeDesc_nonneg_of_comb
 -- name    : GlobalTheory.SlopeDesc.nonneg_of_comb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T14:50:30.097485+00:00
 -- url     : https://prove2.me/theorems/09b1c368-867d-5432-a168-0813779b3995

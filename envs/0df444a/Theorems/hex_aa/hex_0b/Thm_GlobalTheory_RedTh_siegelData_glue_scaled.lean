@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_0b.Thm_GlobalTheory_RedTh_siegelData_glue_scaled
 -- name    : GlobalTheory.RedTh.siegelData_glue_scaled
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:58:12.796199+00:00
 -- url     : https://prove2.me/theorems/aa0b297d-5456-5cac-b2aa-0eebaae99af1

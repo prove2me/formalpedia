@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_97.Thm_GlobalTheory_T_canonicalRigidifiedExtension_pullback_naturality
 -- name    : GlobalTheory.T.canonicalRigidifiedExtension_pullback_naturality
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T23:02:51.001352+00:00
 -- url     : https://prove2.me/theorems/d897a533-daca-553f-8af7-393d65de5a1d

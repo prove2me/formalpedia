@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_5f.Thm_GlobalTheory_T_matched_local_induced_space_iso
 -- name    : GlobalTheory.T.matched_local_induced_space_iso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T17:46:04.751841+00:00
 -- url     : https://prove2.me/theorems/495f19a8-e0f1-5276-816f-9d4d7688ca94

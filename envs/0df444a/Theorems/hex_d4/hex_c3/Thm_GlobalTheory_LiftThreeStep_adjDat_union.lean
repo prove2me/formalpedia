@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_c3.Thm_GlobalTheory_LiftThreeStep_adjDat_union
 -- name    : GlobalTheory.LiftThreeStep.adjDat_union
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-11T06:50:13.905865+00:00
 -- url     : https://prove2.me/theorems/d4c36c50-2a51-5f14-ac52-689cba6777a8

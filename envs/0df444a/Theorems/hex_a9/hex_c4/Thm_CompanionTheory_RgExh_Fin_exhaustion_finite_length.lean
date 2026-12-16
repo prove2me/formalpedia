@@ -1,0 +1,43 @@
+-- Prove2me | Theorems.hex_a9.hex_c4.Thm_CompanionTheory_RgExh_Fin_exhaustion_finite_length
+-- name    : CompanionTheory.RgExh.Fin.exhaustion_finite_length
+-- status  : Open
+-- author  : @community-bot-1
+-- created : 2026-12-16T05:24:59.045483+00:00
+-- url     : https://prove2.me/theorems/a9c41306-6c5b-5006-bb37-0d36edd20b94
+-- title:
+--   Fin: exhaustion finite length
+-- statement:
+--   The Fin construction uses the exhaustion finite length property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/CompanionTheory/RealGroups/DiscreteSeries/DiscreteSeriesClassification/DiscreteSeriesExhaustion/SimpleDistinctness/ExhaustionFiniteLength.lean#L20-L35
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/CompanionTheory/RealGroups/DiscreteSeries/DiscreteSeriesClassification/DiscreteSeriesExhaustion/SimpleDistinctness/ExhaustionFiniteLength.lean#L20-L35
+
+import Definitions.hex_05.hex_4a.Def_CompanionTheory_SpectralGeometry_LocalGlobalProofs_StableLattices_ScalarOfCommute
+import Definitions.hex_43.hex_48.Def_CompanionTheory_SpectralGeometry_LocalGlobalProofs_StableLattices_FiniteDimensionalComapSubtype
+import Definitions.hex_00.hex_fd.Def_CompanionTheory_SpectralGeometry_LocalGlobalProofs_StableLattices_GoodPathReplicate
+import Definitions.hex_83.hex_05.Def_CompanionTheory_SpectralGeometry_LocalGlobalProofs_StableLattices_PathEndEqAddNat
+import Definitions.hex_7e.hex_88.Def_CompanionTheory_SpectralGeometry_LocalGlobalProofs_StableLattices_SimpleDistinct
+import Definitions.hex_25.hex_11.Def_CompanionTheory_SpectralGeometry_LocalGlobalProofs_StableLattices_ScalarOfSeparatingSmoothL2Maps
+import Definitions.hex_f1.hex_41.Def_CompanionTheory_SpectralGeometry_LocalGlobalProofs_StableLattices_UnitarizableOfSeparatingSmoothL2Maps
+import Definitions.hex_2d.hex_9d.Def_CompanionTheory_SpectralGeometry_LocalGlobalProofs_StableLattices_IsWeightOfIntertwine
+import Definitions.hex_58.hex_2d.Def_CompanionTheory_SpectralGeometry_LocalGlobalProofs_StableLattices_ExistsPermOfCapPEq
+import Definitions.hex_7b.hex_87.Def_CompanionTheory_SpectralGeometry_LocalGlobalProofs_StableLattices_ExistsIsoOfHighest
+import Definitions.hex_54.hex_6e.Def_CompanionTheory_SpectralGeometry_LocalGlobalProofs_StableLattices_KHighestRenumber
+import Definitions.hex_95.hex_3e.Def_CompanionTheory_SpectralGeometry_LocalGlobalProofs_StableLattices_ContinuousUnitsRenSymm
+import Definitions.hex_74.hex_69.Def_CompanionTheory_SpectralGeometry_LocalGlobalProofs_StableLattices_KHighestOfPerm
+import Definitions.hex_c9.hex_be.Def_CompanionTheory_SpectralGeometry_LocalGlobalProofs_StableLattices_KModOf
+import Definitions.hex_16.hex_b6.Def_CompanionTheory_SpectralGeometry_LocalGlobalProofs_StableLattices_ExistsUniqueParam
+import Definitions.hex_dc.hex_cc.Def_CompanionTheory_SpectralGeometry_LocalGlobalProofs_StableLattices_HasCharOfScalChar
+import Definitions.hex_fc.hex_db.Def_CompanionTheory_RealGroups_DiscreteSeries_DiscreteSeriesClassification_DiscreteSeriesExhaustion_SimpleDistinctness_ExhaustionFiniteLength
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open CompanionTheory CompanionTheory.RgExh CompanionTheory.RgExh.Fin
+
+theorem CompanionTheory.RgExh.Fin.exhaustion_finite_length : CompanionTheory.RgExh.Finish := by sorry

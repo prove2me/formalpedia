@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_1e.Thm_GlobalTheory_Mem_Col2_AdT_AdelicValuationDictionary_entry_iff
 -- name    : GlobalTheory.Mem.Col2.AdT.AdelicValuationDictionary.entry_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T21:07:54.38248+00:00
 -- url     : https://prove2.me/theorems/fe1e005d-3c68-548c-9747-810d28305245

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_db.Thm_GlobalTheory_T_lineBundleLiftObstruction_pairPullback
 -- name    : GlobalTheory.T.lineBundleLiftObstruction_pairPullback
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T12:16:46.437659+00:00
 -- url     : https://prove2.me/theorems/56db8fd4-0856-5940-b055-0dede6e0e093

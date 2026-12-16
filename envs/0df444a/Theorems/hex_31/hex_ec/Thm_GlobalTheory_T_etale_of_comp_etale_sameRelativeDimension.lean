@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_ec.Thm_GlobalTheory_T_etale_of_comp_etale_sameRelativeDimension
 -- name    : GlobalTheory.T.etale_of_comp_etale_sameRelativeDimension
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T13:43:23.213058+00:00
 -- url     : https://prove2.me/theorems/31ecd257-3ba5-550f-8cfe-980814db6aef

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_6b.Thm_GlobalTheory_T_cuspForm_GL_iterated_decay_moderateGrowth
 -- name    : GlobalTheory.T.cuspForm_GL_iterated_decay_moderateGrowth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T10:06:08.786689+00:00
 -- url     : https://prove2.me/theorems/946b9eb5-41b8-5868-bc31-cb385fda99a2

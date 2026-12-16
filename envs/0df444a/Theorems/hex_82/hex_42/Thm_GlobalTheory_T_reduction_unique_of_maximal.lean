@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_42.Thm_GlobalTheory_T_reduction_unique_of_maximal
 -- name    : GlobalTheory.T.reduction_unique_of_maximal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T13:07:02.067673+00:00
 -- url     : https://prove2.me/theorems/824248c9-31e0-5344-9e1f-fdc49f083989

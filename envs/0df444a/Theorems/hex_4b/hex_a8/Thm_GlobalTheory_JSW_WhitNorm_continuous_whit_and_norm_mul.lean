@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_a8.Thm_GlobalTheory_JSW_WhitNorm_continuous_whit_and_norm_mul
 -- name    : GlobalTheory.JSW.WhitNorm.continuous_whit_and_norm_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T03:57:43.019198+00:00
 -- url     : https://prove2.me/theorems/4ba83c80-12f7-563a-82c1-bc193a7b50a1

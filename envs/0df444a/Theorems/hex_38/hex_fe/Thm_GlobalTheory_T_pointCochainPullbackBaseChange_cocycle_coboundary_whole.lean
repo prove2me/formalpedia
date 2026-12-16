@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_fe.Thm_GlobalTheory_T_pointCochainPullbackBaseChange_cocycle_coboundary_whole
 -- name    : GlobalTheory.T.pointCochainPullbackBaseChange_cocycle_coboundary_whole
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T13:44:27.759484+00:00
 -- url     : https://prove2.me/theorems/38fe3e8b-797a-5c9d-96a9-10808c25d7a9

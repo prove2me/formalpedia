@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_26.Thm_GlobalTheory_LocGrpIff_coord_mem_RFJ
 -- name    : GlobalTheory.LocGrpIff.coord_mem_RFJ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T22:48:02.449554+00:00
 -- url     : https://prove2.me/theorems/1a26ed55-60f3-5fe4-9b0c-36e381601346

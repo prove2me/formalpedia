@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_10.Thm_GlobalTheory_LocMod_StdTheta_half_of_isSB
 -- name    : GlobalTheory.LocMod.StdTheta.half_of_isSB
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:33:03.908944+00:00
 -- url     : https://prove2.me/theorems/cf10fe54-49f6-5f00-a5f2-ce2c5f99c33d

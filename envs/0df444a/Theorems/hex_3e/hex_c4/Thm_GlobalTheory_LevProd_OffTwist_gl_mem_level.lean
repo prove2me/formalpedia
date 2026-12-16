@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_c4.Thm_GlobalTheory_LevProd_OffTwist_gl_mem_level
 -- name    : GlobalTheory.LevProd.OffTwist.gl_mem_level
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T03:55:40.826537+00:00
 -- url     : https://prove2.me/theorems/3ec41d04-ff5e-5cba-bb98-84686c263b01

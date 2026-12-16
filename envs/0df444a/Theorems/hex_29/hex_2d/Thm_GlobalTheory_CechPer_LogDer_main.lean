@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_2d.Thm_GlobalTheory_CechPer_LogDer_main
 -- name    : GlobalTheory.CechPer.LogDer.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-14T05:45:54.252883+00:00
 -- url     : https://prove2.me/theorems/292df50d-c4e1-5109-ad3c-5edf16658bf2

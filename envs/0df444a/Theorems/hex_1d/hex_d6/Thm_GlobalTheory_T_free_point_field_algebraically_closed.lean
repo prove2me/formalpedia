@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_d6.Thm_GlobalTheory_T_free_point_field_algebraically_closed
 -- name    : GlobalTheory.T.free_point_field_algebraically_closed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:45:13.111508+00:00
 -- url     : https://prove2.me/theorems/1dd62385-8601-581e-b62f-de2709cdb972

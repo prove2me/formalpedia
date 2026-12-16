@@ -19,7 +19,7 @@
 --
 --   In the current version of the paper, this is Table 1; the item title keeps its earlier number.
 -- source:
---   M. Hu (2026), A 1.543 Guarantee for Base-Stock Policies in Perishable Inventory Systems, working paper, SSRN 7826008 (https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7826008), Section 5, Table 1 and the discussion after Theorem 4, pp. 22-23; Introduction, p. 3.
+--   M. Hu (2026), A 1.543 Guarantee for Base-Stock Policies in Perishable Inventory Systems, working paper, arXiv:2612.23335 (https://arxiv.org/abs/2612.23335), Section 5, Table 1 and the discussion after Theorem 4, pp. 22-23; Introduction, p. 3.
 
 import Mathlib
 import Definitions.hex_44.hex_d0.Def_perishable_inventory_costs

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_87.Thm_GlobalTheory_AdForm_MovedLaw_exists_move
 -- name    : GlobalTheory.AdForm.MovedLaw.exists_move
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T12:47:22.557855+00:00
 -- url     : https://prove2.me/theorems/8d87cd03-830b-5031-a6e1-0e75a2512dfd

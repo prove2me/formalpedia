@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_79.Thm_GlobalTheory_LagrUniq_eq_smul_evalZero
 -- name    : GlobalTheory.LagrUniq.eq_smul_evalZero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T06:42:12.380946+00:00
 -- url     : https://prove2.me/theorems/f7798c97-05b0-5e3a-a1aa-94170afc7e85

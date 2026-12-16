@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_09.Thm_GlobalTheory_PtExt_contr_chern_eq_tanCoc
 -- name    : GlobalTheory.PtExt.contr_chern_eq_tanCoc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T15:49:23.142482+00:00
 -- url     : https://prove2.me/theorems/58094a51-f4b2-5866-b596-5b582f987c17

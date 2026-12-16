@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_de.Thm_GlobalTheory_T_kodaira_spencer_of_direct_sum_deformation
 -- name    : GlobalTheory.T.kodaira_spencer_of_direct_sum_deformation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T11:08:15.323706+00:00
 -- url     : https://prove2.me/theorems/02dec65d-b2be-5d41-857e-c364cfd108c9

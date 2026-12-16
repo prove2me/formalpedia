@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_d1.Thm_GlobalTheory_LineIdeal_kap_test
 -- name    : GlobalTheory.LineIdeal.kap_test
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:16:29.757603+00:00
 -- url     : https://prove2.me/theorems/2ed137e2-c8bc-5bb5-9571-4a05003e0445

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_d2.Thm_GlobalTheory_EX_G4_wClosed
 -- name    : GlobalTheory.EX.G4.wClosed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T12:15:20.740655+00:00
 -- url     : https://prove2.me/theorems/e4d20439-d94a-55a2-8ecd-0ff0cba51582

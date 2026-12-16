@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_22.Thm_GlobalTheory_LevPin_exists_levelData
 -- name    : GlobalTheory.LevPin.exists_levelData
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T03:44:41.279651+00:00
 -- url     : https://prove2.me/theorems/cd22b956-daf4-5dd5-a5f2-8eb74c1b605b

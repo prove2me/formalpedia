@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_ea.Thm_GlobalTheory_LocM_FJ_exists_isSeries
 -- name    : GlobalTheory.LocM.FJ.exists_isSeries
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T21:12:00.554075+00:00
 -- url     : https://prove2.me/theorems/9ceaf0c7-c057-5dca-b44d-e25b1df450c3

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_2e.Thm_GlobalTheory_Mem_Col2_ChEx_TwLift_exists_ptAt_bar_cq_eq
 -- name    : GlobalTheory.Mem.Col2.ChEx.TwLift.exists_ptAt_bar_cq_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-11T06:44:31.265845+00:00
 -- url     : https://prove2.me/theorems/c52ec5f9-cba4-5908-a329-89dadc960eca

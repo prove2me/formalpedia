@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_94.Thm_UpperTheory_V_Z_Tf_GlobalTraceComparison_Pi_ker
 -- name    : UpperTheory.V.Z.Tf.GlobalTraceComparison.Pi.ker
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:27:52.711419+00:00
 -- url     : https://prove2.me/theorems/b5945381-b195-5252-b93d-16127b33c86e

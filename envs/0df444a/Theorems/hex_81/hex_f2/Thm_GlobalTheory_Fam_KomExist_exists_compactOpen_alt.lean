@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_f2.Thm_GlobalTheory_Fam_KomExist_exists_compactOpen_alt
 -- name    : GlobalTheory.Fam.KomExist.exists_compactOpen_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:43:06.07287+00:00
 -- url     : https://prove2.me/theorems/81f2606c-8039-5231-aeae-647c23b37bc4

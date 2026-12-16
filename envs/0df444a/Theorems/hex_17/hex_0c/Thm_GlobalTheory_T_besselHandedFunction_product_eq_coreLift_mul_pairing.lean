@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_0c.Thm_GlobalTheory_T_besselHandedFunction_product_eq_coreLift_mul_pairing
 -- name    : GlobalTheory.T.besselHandedFunction_product_eq_coreLift_mul_pairing
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T09:14:01.528915+00:00
 -- url     : https://prove2.me/theorems/170c7d93-a64f-5784-9bf9-853063c36760

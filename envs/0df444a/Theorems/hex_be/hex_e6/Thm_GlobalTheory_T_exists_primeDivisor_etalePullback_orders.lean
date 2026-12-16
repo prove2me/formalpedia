@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_e6.Thm_GlobalTheory_T_exists_primeDivisor_etalePullback_orders
 -- name    : GlobalTheory.T.exists_primeDivisor_etalePullback_orders
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T17:11:22.923515+00:00
 -- url     : https://prove2.me/theorems/bee6ef41-6fe7-5c3b-b28a-4f491e75f36b

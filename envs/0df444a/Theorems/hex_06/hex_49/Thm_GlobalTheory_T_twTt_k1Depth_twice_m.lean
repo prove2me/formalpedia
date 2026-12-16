@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_49.Thm_GlobalTheory_T_twTt_k1Depth_twice_m
 -- name    : GlobalTheory.T.twTt_k1Depth_twice_m
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T12:00:26.833097+00:00
 -- url     : https://prove2.me/theorems/0649232b-3cae-5f6d-95f2-a0937cd5249f

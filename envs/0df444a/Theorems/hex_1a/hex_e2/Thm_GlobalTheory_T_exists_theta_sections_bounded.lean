@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_e2.Thm_GlobalTheory_T_exists_theta_sections_bounded
 -- name    : GlobalTheory.T.exists_theta_sections_bounded
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T13:30:45.521012+00:00
 -- url     : https://prove2.me/theorems/1ae22e51-19ad-5cda-988b-77ad83d07411

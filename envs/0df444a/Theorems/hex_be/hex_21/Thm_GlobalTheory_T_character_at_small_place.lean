@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_21.Thm_GlobalTheory_T_character_at_small_place
 -- name    : GlobalTheory.T.character_at_small_place
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T14:02:13.007324+00:00
 -- url     : https://prove2.me/theorems/be21ff88-480f-5530-97b3-a51e8b49de91

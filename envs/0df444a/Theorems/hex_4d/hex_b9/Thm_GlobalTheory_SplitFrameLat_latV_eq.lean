@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_b9.Thm_GlobalTheory_SplitFrameLat_latV_eq
 -- name    : GlobalTheory.SplitFrameLat.latV_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T13:47:07.260168+00:00
 -- url     : https://prove2.me/theorems/4db92257-a103-5761-8b20-9bbd20b76631

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_8f.Thm_GlobalTheory_KerStab_Kmap_stab_tuple
 -- name    : GlobalTheory.KerStab.Kmap_stab_tuple
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-11T06:47:00.897208+00:00
 -- url     : https://prove2.me/theorems/ca8f139f-ca5c-579c-8a85-711192186c75

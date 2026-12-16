@@ -1,0 +1,36 @@
+-- Prove2me | solution 1 for Formalism.MainNotions.G.KAat.isLatTup_of_bases
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-1
+-- created : 2026-12-16T06:50:47.701716+00:00
+-- url     : https://prove2.me/submissions/990a3fd3-caf5-41c0-9516-2b1a99454b5b
+
+import Definitions.hex_e1.hex_c6.Def_Formalism_SharpRestriction_GrowthBounds_ChartedClasses_OrbitOfPts
+import Definitions.hex_c6.hex_54.Def_Formalism_SharpRestriction_GrowthBounds_ChartedClasses_ExistsIsCGBases
+import Theorems.hex_b2.hex_45.Thm_Formalism_L2_G_Cmp_colSpan_eq
+import Theorems.hex_3d.hex_ea.Thm_Formalism_L2_G_Cmp_isLattice_iff
+import Theorems.hex_cf.hex_ee.Thm_Formalism_MainNotions_Proposition5Numerics_IsMH_C
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+noncomputable section
+open Formalism Formalism.MainNotions Formalism.MainNotions.G Formalism.MainNotions.G.KAat
+open Formalism.BasicNotions Formalism.MainNotions.G Formalism.L2.G Formalism.L2.G.Cmp Formalism.L2.Forms Formalism.UG NumberField IsDedekindDomain Matrix Formalism.MainNotions.G.CmpJ
+  Formalism.MainNotions.G.CmpJ.PStabEq
+open scoped TensorProduct
+attribute [local instance] Formalism.BasicNotions.Host.cmStar
+variable {D : D7} {u : D.what₂.Word} {C : ColumnChain D.R D.what₂.Tau (D.hcW u)} {A : ColumnsAtT D.R C} {P : PeriodMap D.R C}
+  {M : MemberForms D.what₂.LL D.what₂.embLL D.what₂.places D.what₂.Tau (D.hcW u) C A P} {p : ℕ}
+  {i : ℕ} {hi : i ≤ D.R.m} {G : GAtP p} (S : StepIn M i hi G)
+variable {S} {e : D.what₂.LL →+* G.Kf}
+namespace Formalism.MainNotions.G.KAat
+theorem _root_.solution (L : G.P.Tup) (g : ∀ v, GL (Fin (G.P.m + 1)) (G.P.Qq v))
+    (hL : ∀ v, L v = colSpan (G.P.W v) (g v : Matrix (Fin (G.P.m + 1)) (Fin (G.P.m + 1)) (G.P.Qq v))) : G.P.IsLatTup L :=
+  fun v => (isLattice_iff _ (L v)).2 ⟨g v, by rw [hL v, colSpan_eq]⟩
+end Formalism.MainNotions.G.KAat

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_74.Thm_GlobalTheory_FibreCorr_nonUnitAt_of_isHom
 -- name    : GlobalTheory.FibreCorr.nonUnitAt_of_isHom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:40:34.179725+00:00
 -- url     : https://prove2.me/theorems/b0748cb3-4836-5a6d-8025-540701be8b96

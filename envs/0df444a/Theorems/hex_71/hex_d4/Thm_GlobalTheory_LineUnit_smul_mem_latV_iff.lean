@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_d4.Thm_GlobalTheory_LineUnit_smul_mem_latV_iff
 -- name    : GlobalTheory.LineUnit.smul_mem_latV_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T21:47:18.18218+00:00
 -- url     : https://prove2.me/theorems/71d470a9-a956-5a1e-8fac-1d810f3e3e0b

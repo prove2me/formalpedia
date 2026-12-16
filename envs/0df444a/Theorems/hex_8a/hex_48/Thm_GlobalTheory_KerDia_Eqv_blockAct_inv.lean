@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_48.Thm_GlobalTheory_KerDia_Eqv_blockAct_inv
 -- name    : GlobalTheory.KerDia.Eqv.blockAct_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:19:32.584494+00:00
 -- url     : https://prove2.me/theorems/8a48c28d-115e-539e-bad1-d8406d58d563

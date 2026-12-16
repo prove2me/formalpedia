@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_fd.Thm_GlobalTheory_PolFan_isCone_pull_of_surjective
 -- name    : GlobalTheory.PolFan.isCone_pull_of_surjective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T13:40:15.084757+00:00
 -- url     : https://prove2.me/theorems/f3fdbb1b-216c-5631-bc57-52975e863d36

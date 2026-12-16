@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_46.Thm_GlobalTheory_Mem_Col2_AdT_Opn_exists_princ_loc_step
 -- name    : GlobalTheory.Mem.Col2.AdT.Opn.exists_princ_loc_step
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-11T06:45:06.858339+00:00
 -- url     : https://prove2.me/theorems/4546fe6d-bb3e-59a9-b8d5-2534701b0375

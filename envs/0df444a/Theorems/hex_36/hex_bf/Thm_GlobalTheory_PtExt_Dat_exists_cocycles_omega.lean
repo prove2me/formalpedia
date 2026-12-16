@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_bf.Thm_GlobalTheory_PtExt_Dat_exists_cocycles_omega
 -- name    : GlobalTheory.PtExt.Dat.exists_cocycles_omega
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:39:02.813489+00:00
 -- url     : https://prove2.me/theorems/36bf3455-8307-5cb8-89b7-b8d28ac67ae6

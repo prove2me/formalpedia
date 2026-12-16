@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_71.Thm_P2M_GlobalTheory_LevProd_locHom_eq_one_of_grpAt__7a5fdcbef1f1
 -- name    : P2M_GlobalTheory_LevProd_locHom_eq_one_of_grpAt__7a5fdcbef1f1
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:50:36.125588+00:00
 -- url     : https://prove2.me/theorems/6771e6de-eb26-5f96-a438-16a69f6b7ce8

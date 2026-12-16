@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_32.Thm_GlobalTheory_T_permutation_at_small_place
 -- name    : GlobalTheory.T.permutation_at_small_place
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T13:39:44.354426+00:00
 -- url     : https://prove2.me/theorems/473229d9-ae03-57e4-9d45-681dcd9b9bbb

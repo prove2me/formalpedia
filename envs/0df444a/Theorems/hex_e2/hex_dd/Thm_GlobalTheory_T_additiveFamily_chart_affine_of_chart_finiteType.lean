@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_dd.Thm_GlobalTheory_T_additiveFamily_chart_affine_of_chart_finiteType
 -- name    : GlobalTheory.T.additiveFamily_chart_affine_of_chart_finiteType
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T12:11:12.152246+00:00
 -- url     : https://prove2.me/theorems/e2dd40bb-e5d4-5b66-9deb-df468dfb74af

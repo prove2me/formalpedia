@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_60.Thm_GlobalTheory_LocAsm_exists_comb_op
 -- name    : GlobalTheory.LocAsm.exists_comb_op
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:33:41.378236+00:00
 -- url     : https://prove2.me/theorems/2860f2c5-32c3-5ab8-be97-1a49839168f4

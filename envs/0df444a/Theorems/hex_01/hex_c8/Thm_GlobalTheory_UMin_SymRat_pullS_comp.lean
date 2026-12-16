@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_c8.Thm_GlobalTheory_UMin_SymRat_pullS_comp
 -- name    : GlobalTheory.UMin.SymRat.pullS_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:28:52.730875+00:00
 -- url     : https://prove2.me/theorems/01c800aa-f02f-5336-9e46-8155b2176435

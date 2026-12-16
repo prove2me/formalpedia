@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_92.Thm_GlobalTheory_T_extra_projection_level_character
 -- name    : GlobalTheory.T.extra_projection_level_character
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T14:56:46.974968+00:00
 -- url     : https://prove2.me/theorems/2592fa08-b9a5-5c6e-b27f-bff5a345ed6d

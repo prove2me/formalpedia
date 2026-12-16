@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_35.Thm_GlobalTheory_PDForm_HotFil_hot_fil
 -- name    : GlobalTheory.PDForm.HotFil.hot_fil
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T12:15:14.239949+00:00
 -- url     : https://prove2.me/theorems/eb357fbe-6c55-596a-a623-67f4fb15eb33

@@ -19,7 +19,7 @@
 --
 --   **Formalization Note** The statement is made in an arbitrary demand environment `S`; $s_0$ is `additiveTarget S m h p w`, whose value depends only on $\mu$ and $m$. The left side is a truncated difference in $[0,\infty]$; since $C(s_0)\ge C^*$ in the model, it is the ordinary difference. The demand law $\mu$ is a probability measure on $\mathbb R$ with $\mu((-\infty,0))=0$ (nonnegative demand) and finite mean, and the costs satisfy $h>0$, $p>0$, $w\ge0$; these are the standing assumptions of Section 3 of the paper.
 -- source:
---   M. Hu (2026), A 1.543 Guarantee for Base-Stock Policies in Perishable Inventory Systems, working paper, SSRN 7826008 (https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7826008), Section 4.4, Proposition 4 (A Daily Cost Bound for a Fixed Target), p. 17; proof in Online Appendix B.5, p. ec22.
+--   M. Hu (2026), A 1.543 Guarantee for Base-Stock Policies in Perishable Inventory Systems, working paper, arXiv:2612.23335 (https://arxiv.org/abs/2612.23335), Section 4.4, Proposition 4 (A Daily Cost Bound for a Fixed Target), p. 17; proof in Online Appendix B.5, p. ec22.
 
 import Mathlib
 import Definitions.hex_44.hex_d0.Def_perishable_inventory_costs

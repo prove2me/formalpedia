@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_17.Thm_GlobalTheory_Pdv_stepZero_trivial_stabilisers_trueColumns
 -- name    : GlobalTheory.Pdv.stepZero_trivial_stabilisers_trueColumns
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T16:03:10.496472+00:00
 -- url     : https://prove2.me/theorems/82171d30-5f0b-5baa-abc6-2b76f9811863

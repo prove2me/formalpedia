@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_e5.Thm_GlobalTheory_LocGrpIff_coord_mem_R
 -- name    : GlobalTheory.LocGrpIff.coord_mem_R
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T22:46:42.813564+00:00
 -- url     : https://prove2.me/theorems/75e564bd-3881-5e72-b197-389a9f570480

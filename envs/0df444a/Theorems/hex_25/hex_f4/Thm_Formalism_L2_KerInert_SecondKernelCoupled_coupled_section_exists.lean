@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_f4.Thm_Formalism_L2_KerInert_SecondKernelCoupled_coupled_section_exists
 -- name    : Formalism.L2.KerInert.SecondKernelCoupled.coupled_section_exists
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:33:27.773479+00:00
 -- url     : https://prove2.me/theorems/25f4562a-deda-5a06-bdc8-f09e17caf968

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_7a.Thm_GlobalTheory_T_polarisationBaseFunction_properties
 -- name    : GlobalTheory.T.polarisationBaseFunction_properties
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T23:03:40.42192+00:00
 -- url     : https://prove2.me/theorems/657a720e-5d8e-50a7-8eb2-35def8a288a1

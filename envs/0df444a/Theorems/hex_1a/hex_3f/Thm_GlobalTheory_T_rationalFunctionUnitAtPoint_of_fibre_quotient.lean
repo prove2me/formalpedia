@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_3f.Thm_GlobalTheory_T_rationalFunctionUnitAtPoint_of_fibre_quotient
 -- name    : GlobalTheory.T.rationalFunctionUnitAtPoint_of_fibre_quotient
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T14:48:02.888943+00:00
 -- url     : https://prove2.me/theorems/1a3fc90c-f116-5616-a34e-b549cb412035

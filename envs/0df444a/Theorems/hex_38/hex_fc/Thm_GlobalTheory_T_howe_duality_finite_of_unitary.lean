@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_fc.Thm_GlobalTheory_T_howe_duality_finite_of_unitary
 -- name    : GlobalTheory.T.howe_duality_finite_of_unitary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:23:10.170366+00:00
 -- url     : https://prove2.me/theorems/38fc8bdb-5612-5233-a95b-55d8947d0f9b

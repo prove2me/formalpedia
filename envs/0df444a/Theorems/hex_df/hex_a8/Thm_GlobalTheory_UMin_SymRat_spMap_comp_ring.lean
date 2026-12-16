@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_a8.Thm_GlobalTheory_UMin_SymRat_spMap_comp_ring
 -- name    : GlobalTheory.UMin.SymRat.spMap_comp_ring
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:34:59.792974+00:00
 -- url     : https://prove2.me/theorems/dfa8ee51-1573-5172-864f-e3b0cf08b7f8

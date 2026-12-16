@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_26.Thm_GlobalTheory_T_rank_one_theta_total
 -- name    : GlobalTheory.T.rank_one_theta_total
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T09:24:51.795085+00:00
 -- url     : https://prove2.me/theorems/71263088-e25a-5d4a-8fb1-a357033d8d04

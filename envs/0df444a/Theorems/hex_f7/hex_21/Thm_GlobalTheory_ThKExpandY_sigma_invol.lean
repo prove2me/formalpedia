@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_21.Thm_GlobalTheory_ThKExpandY_sigma_invol
 -- name    : GlobalTheory.ThKExpandY.sigma_invol
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T17:11:47.911018+00:00
 -- url     : https://prove2.me/theorems/f721638b-3e8e-50cd-84d9-06c9d0b6cb85

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_bf.Thm_GlobalTheory_T_isUnitAwayFromLevel_prod_normalised_matrixGaussSum
 -- name    : GlobalTheory.T.isUnitAwayFromLevel_prod_normalised_matrixGaussSum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T12:01:24.93051+00:00
 -- url     : https://prove2.me/theorems/20bfd009-a375-5853-91e0-2fb133b3a106

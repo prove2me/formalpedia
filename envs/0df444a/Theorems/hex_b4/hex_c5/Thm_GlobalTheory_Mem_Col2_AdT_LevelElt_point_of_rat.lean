@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_c5.Thm_GlobalTheory_Mem_Col2_AdT_LevelElt_point_of_rat
 -- name    : GlobalTheory.Mem.Col2.AdT.LevelElt.point_of_rat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:07:37.910289+00:00
 -- url     : https://prove2.me/theorems/b4c5c44a-13e1-5e83-b23f-8b0d05cc829b

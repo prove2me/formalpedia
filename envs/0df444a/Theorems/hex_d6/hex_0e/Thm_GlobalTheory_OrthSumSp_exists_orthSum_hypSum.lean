@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_0e.Thm_GlobalTheory_OrthSumSp_exists_orthSum_hypSum
 -- name    : GlobalTheory.OrthSumSp.exists_orthSum_hypSum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T17:08:15.533355+00:00
 -- url     : https://prove2.me/theorems/d60e17b9-7234-542c-9921-9dba2769f28a

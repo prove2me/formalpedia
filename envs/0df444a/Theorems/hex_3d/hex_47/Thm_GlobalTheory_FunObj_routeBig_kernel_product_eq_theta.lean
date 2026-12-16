@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_47.Thm_GlobalTheory_FunObj_routeBig_kernel_product_eq_theta
 -- name    : GlobalTheory.FunObj.routeBig_kernel_product_eq_theta
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T14:26:32.495367+00:00
 -- url     : https://prove2.me/theorems/3d47db4a-612c-5365-99d1-864574697f16

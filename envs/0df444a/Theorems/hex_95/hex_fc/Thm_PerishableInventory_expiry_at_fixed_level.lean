@@ -22,7 +22,7 @@
 --
 --   In the current version of the paper, this result is inequality (5) of Section 4, the case $r=s$ of Lemma B.1 (Expiry at and Above a Fixed Level) in Online Appendix B.1; see the item `expiry_at_and_above_fixed_level`. The item title keeps an earlier number.
 -- source:
---   M. Hu (2026), A 1.543 Guarantee for Base-Stock Policies in Perishable Inventory Systems, working paper, SSRN 7826008 (https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7826008), Section 4, inequality (5), p. 10, the case r = s of Lemma B.1 (Expiry at and Above a Fixed Level), stated in Online Appendix B.1, p. ec6, and proved on pp. ec6-ec9; stationary policies as in Section 3.2 and Lemma 1, pp. 8-9.
+--   M. Hu (2026), A 1.543 Guarantee for Base-Stock Policies in Perishable Inventory Systems, working paper, arXiv:2612.23335 (https://arxiv.org/abs/2612.23335), Section 4, inequality (5), p. 10, the case r = s of Lemma B.1 (Expiry at and Above a Fixed Level), stated in Online Appendix B.1, p. ec6, and proved on pp. ec6-ec9; stationary policies as in Section 3.2 and Lemma 1, pp. 8-9.
 
 import Mathlib
 import Definitions.hex_52.hex_87.Def_perishable_inventory_stationary

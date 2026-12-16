@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_1e.Thm_GlobalTheory_LevOnto_map_pr_eq_one
 -- name    : GlobalTheory.LevOnto.map_pr_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T03:45:03.443985+00:00
 -- url     : https://prove2.me/theorems/b21e38fe-8801-5814-b21e-2894703f47c9

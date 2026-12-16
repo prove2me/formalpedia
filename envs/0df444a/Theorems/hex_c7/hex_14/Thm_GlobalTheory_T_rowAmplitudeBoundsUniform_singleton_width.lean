@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_14.Thm_GlobalTheory_T_rowAmplitudeBoundsUniform_singleton_width
 -- name    : GlobalTheory.T.rowAmplitudeBoundsUniform_singleton_width
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T17:07:16.800739+00:00
 -- url     : https://prove2.me/theorems/c7143c37-f101-5baa-90d9-d00bff2721dc

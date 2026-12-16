@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_6f.Thm_GlobalTheory_KTypeFin_eval_combo
 -- name    : GlobalTheory.KTypeFin.eval_combo
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T03:46:36.402815+00:00
 -- url     : https://prove2.me/theorems/3d6fea46-4f30-5baf-8563-1ca16c7a4ca0

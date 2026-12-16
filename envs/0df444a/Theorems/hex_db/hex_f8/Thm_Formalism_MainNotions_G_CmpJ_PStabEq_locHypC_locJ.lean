@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_f8.Thm_Formalism_MainNotions_G_CmpJ_PStabEq_locHypC_locJ
 -- name    : Formalism.MainNotions.G.CmpJ.PStabEq.locHypC_locJ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T03:44:32.925485+00:00
 -- url     : https://prove2.me/theorems/dbf8fb7c-f2a3-56bf-b553-544b73c7fbac

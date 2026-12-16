@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_8d.Thm_GlobalTheory_Fc_R1_ZLAt_row_zL
 -- name    : GlobalTheory.Fc.R1.ZLAt.row_zL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T03:28:11.954565+00:00
 -- url     : https://prove2.me/theorems/658de1bb-ab50-5b0c-bd05-102bf7d8f344

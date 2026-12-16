@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_41.Thm_GlobalTheory_Fam_FinData_main_alt_alt
 -- name    : GlobalTheory.Fam.FinData.main_alt_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:42:44.834949+00:00
 -- url     : https://prove2.me/theorems/d64198e1-5058-54d4-bbc9-3a9cac57284d

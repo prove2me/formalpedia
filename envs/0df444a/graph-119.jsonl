@@ -82947,46 +82947,46 @@
 {"parent": "Formalism.L2.Col.ciAddChar_one_ne", "child": "Formalism_LocalToGlobal_Columns_FiniteSumNonzeroLargeDepth", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.Col.ciAddChar_one_ne", "child": "Formalism_LocalToGlobal_Columns_CyclotomicIsCyclotomicExtension", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.Ar.root_model_on_cover", "child": "Development_AutomorphicSpectrum_Definitions_GlobalGeometry_EmbedsGeneric", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.root_model_on_cover", "child": "GlobalTheory.AbLaw.CubeGen.TrivAt.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.root_model_on_cover", "child": "GlobalTheory.MemKL.comp", "via": ["statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.root_model_on_cover", "child": "GlobalTheory.AbLaw.CubeGen.TrivAt.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.root_model_on_cover", "child": "GlobalTheory.MemKL.comp", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.Ar.root_model_on_cover", "child": "Development_AutomorphicSpectrum_Proofs_GeometryProofs_LogResolutionPotentialPullbackStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.Ar.root_model_on_cover", "child": "Development_AutomorphicSpectrum_Proofs_GeometryProofs_HodgeCompDescentFourthStatement", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.root_model_on_cover", "child": "GlobalTheory.IsAdicFamily.comp", "via": ["statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.root_model_on_cover", "child": "GlobalTheory.IsAdicFamily.comp", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.Ar.root_model_on_cover", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ExtensionDescent_GlobalSectionsRankAlgClosed", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.Ar.root_model_on_cover", "child": "Development_AutomorphicSpectrum_Proofs_GeometryProofs_RootOriginCoordsOverField", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.Ar.root_model_on_cover", "child": "Development_AutomorphicSpectrum_Proofs_GeometryProofs_IsSmoothHermTrivLine", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.Ar.root_model_on_cover", "child": "Development_AutomorphicSpectrum_Proofs_GeometryProofs_DominatingRegularPushStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.Ar.root_model_on_cover", "child": "Development_AutomorphicSpectrum_Proofs_GeometryProofs_ComplexPointsIffCentresStatement", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.root_model_on_cover", "child": "GlobalTheory.ComplexPointsGroup.IsContFamily.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.root_model_on_cover", "child": "GlobalTheory.SepPoints.SameGerms.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.root_model_on_cover", "child": "GlobalTheory.IsGradedMap.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.root_model_on_cover", "child": "GlobalTheory.SqZero.IsAway.lift", "via": ["statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.root_model_on_cover", "child": "GlobalTheory.ComplexPointsGroup.IsContFamily.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.root_model_on_cover", "child": "GlobalTheory.SepPoints.SameGerms.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.root_model_on_cover", "child": "GlobalTheory.IsGradedMap.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.root_model_on_cover", "child": "GlobalTheory.SqZero.IsAway.lift", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.Ar.root_model_on_cover", "child": "Development_AutomorphicSpectrum_Proofs_GeometryProofs_RootOriginCoordFieldStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.Ar.root_model_on_cover", "child": "Development_AutomorphicSpectrum_Proofs_MetricProofs_ExistsAnalyticLogResolutionStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.Ar.root_model_on_cover", "child": "Development_AutomorphicSpectrum_Proofs_GeometryProofs_HodgeCompDescentThirdStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.Ar.root_model_on_cover", "child": "Development_AutomorphicSpectrum_Proofs_GeometryProofs_HodgeCompDescentFirstStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.Ar.root_model_on_cover", "child": "Development_AutomorphicSpectrum_Proofs_GeometryProofs_DegreeReindexedCoordsStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.Ar.root_model_on_cover", "child": "Development_AutomorphicSpectrum_Proofs_GeometryProofs_HolomorphicDegreeCompositionStatement", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.root_model_on_cover", "child": "GlobalTheory.CompanionTheory.Ar.IsCtrOf.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.root_model_on_cover", "child": "ReciprocityTheory.ChartRestriction.G.Geo.Tor.IsGrpPullback.comp", "via": ["statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.root_model_on_cover", "child": "GlobalTheory.CompanionTheory.Ar.IsCtrOf.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.root_model_on_cover", "child": "ReciprocityTheory.ChartRestriction.G.Geo.Tor.IsGrpPullback.comp", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.Ar.root_model_on_cover", "child": "Development_AutomorphicSpectrum_Proofs_GeometryProofs_HodgeCptBirationalArithVarStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.Ar.root_model_on_cover", "child": "Development_AutomorphicSpectrum_Proofs_GeometryProofs_HodgeCompDescentSecondStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.Ar.root_model_on_cover", "child": "Development_AutomorphicSpectrum_Proofs_GeometryProofs_DominatingCoordsReindexedStatement", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.root_model_on_cover", "child": "GlobalTheory.UU.CubWeil.comp", "via": ["statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.root_model_on_cover", "child": "GlobalTheory.UU.CubWeil.comp", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.Ar.root_model_on_cover", "child": "Development_AutomorphicSpectrum_Proofs_GeometryProofs_LogResolutionReindexedStatement", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.root_model_on_cover", "child": "GlobalTheory.AbelianExp.HolOn.comp", "via": ["statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.root_model_on_cover", "child": "GlobalTheory.AbelianExp.HolOn.comp", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.Ar.root_model_on_cover", "child": "Development_AutomorphicSpectrum_Proofs_GeometryProofs_HodgeCompDescentFifthStatement", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.root_model_on_cover", "child": "GlobalTheory.ZH.RatModel.IsHom.comp", "via": ["statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.root_model_on_cover", "child": "GlobalTheory.ZH.RatModel.IsHom.comp", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.Ar.root_model_on_cover", "child": "Development_AutomorphicSpectrum_Definitions_DivisibilityTowers_GoodOrigin", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.root_model_on_cover", "child": "GlobalTheory.UU.IsCPMap.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.root_model_on_cover", "child": "GlobalTheory.FormalPoint.HasCoords.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.root_model_on_cover", "child": "GlobalTheory.UU.InK.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.root_model_on_cover", "child": "P2M_GroundTheory_Heights__Heights_HilbertSamuel_GenOnFibres_IsRep_lift_a77fb64b07a2", "via": ["statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.root_model_on_cover", "child": "GlobalTheory.UU.IsCPMap.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.root_model_on_cover", "child": "GlobalTheory.FormalPoint.HasCoords.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.root_model_on_cover", "child": "GlobalTheory.UU.InK.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.root_model_on_cover", "child": "P2M_GroundTheory_Heights__Heights_HilbertSamuel_GenOnFibres_IsRep_lift_a77fb64b07a2", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.Ar.root_model_on_cover", "child": "Development_AutomorphicSpectrum_Proofs_GeometryProofs_MemAbLocusIff", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.Ar.root_model_on_cover", "child": "Development_AutomorphicSpectrum_Statements_GeometryStatements_FlatLineGenerator", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.Ar.root_model_on_cover", "child": "Development_AutomorphicSpectrum_Proofs_MetricProofs_LogResolutionFunctorialHolomorphicStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.Ar.root_model_on_cover", "child": "Development_AutomorphicSpectrum_Proofs_GeometryProofs_PositiveHomogeneousPotentialStatement", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.root_model_on_cover", "child": "GlobalTheory.WeilCube.IsRatio.comp", "via": ["statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.root_model_on_cover", "child": "GlobalTheory.WeilCube.IsRatio.comp", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.Ar.root_model_on_cover", "child": "Development_AutomorphicSpectrum_Proofs_GeometryProofs_FlatOnLogResolutionCorrStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.Ar.root_model_on_cover", "child": "Development_AutomorphicSpectrum_Statements_GeometryStatements_CardComapMulFinsumEqFinsumFibres", "via": ["solution", "statement"]}
 {"parent": "Formalism_LocalToGlobal_Divisibility_JetBounds_PlaceInputAllEntries", "child": "Formalism_LocalToGlobal_Divisibility_JetBounds_MinorProductsLattice", "via": ["statement"]}

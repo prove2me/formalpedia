@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_ea.Thm_GlobalTheory_Mem_Col2_AdT_SplitChi_exists_root_GL
 -- name    : GlobalTheory.Mem.Col2.AdT.SplitChi.exists_root_GL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:13:56.718057+00:00
 -- url     : https://prove2.me/theorems/a8ead35b-0197-5351-9c4d-a608d4baf206

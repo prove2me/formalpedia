@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_db.Thm_GlobalTheory_T_smallRoute_kernel_eq_char_mul_thetaKernel
 -- name    : GlobalTheory.T.smallRoute_kernel_eq_char_mul_thetaKernel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T10:23:03.532122+00:00
 -- url     : https://prove2.me/theorems/37dbe5b6-8232-574d-9ab9-6eda6ad1aa42

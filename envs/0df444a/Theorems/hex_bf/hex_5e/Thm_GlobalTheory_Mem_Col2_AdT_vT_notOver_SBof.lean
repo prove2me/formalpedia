@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_5e.Thm_GlobalTheory_Mem_Col2_AdT_vT_notOver_SBof
 -- name    : GlobalTheory.Mem.Col2.AdT.vT_notOver_SBof
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-11T06:47:49.375068+00:00
 -- url     : https://prove2.me/theorems/bf5e1bdb-1633-56c3-b551-794d3338f0fc

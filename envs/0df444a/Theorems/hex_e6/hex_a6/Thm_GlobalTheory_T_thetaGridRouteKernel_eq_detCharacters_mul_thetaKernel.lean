@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_a6.Thm_GlobalTheory_T_thetaGridRouteKernel_eq_detCharacters_mul_thetaKernel
 -- name    : GlobalTheory.T.thetaGridRouteKernel_eq_detCharacters_mul_thetaKernel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T08:19:06.425348+00:00
 -- url     : https://prove2.me/theorems/e6a60672-3800-5a67-9121-4b7c657daa3b

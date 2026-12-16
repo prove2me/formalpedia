@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_36.Thm_GlobalTheory_RealMult_Obj_IsPullBy_comp
 -- name    : GlobalTheory.RealMult.Obj.IsPullBy.comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:33:19.354037+00:00
 -- url     : https://prove2.me/theorems/e63606f2-7462-59d3-af78-9f8369f02e25

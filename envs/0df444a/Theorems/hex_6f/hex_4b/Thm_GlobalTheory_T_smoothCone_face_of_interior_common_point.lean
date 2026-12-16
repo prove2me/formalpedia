@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_4b.Thm_GlobalTheory_T_smoothCone_face_of_interior_common_point
 -- name    : GlobalTheory.T.smoothCone_face_of_interior_common_point
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T15:48:54.849369+00:00
 -- url     : https://prove2.me/theorems/6f4b6d75-7997-5d6b-accd-5c6d9ca1fea8

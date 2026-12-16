@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_50.Thm_GlobalTheory_Obs_PrimitivePullback_sumPull_bijective
 -- name    : GlobalTheory.Obs.PrimitivePullback.sumPull_bijective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T13:26:45.857076+00:00
 -- url     : https://prove2.me/theorems/8f50c0de-5481-544b-a241-a88e72342e64

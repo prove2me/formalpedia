@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_b6.Thm_GlobalTheory_T_natDegree_minpoly_eq_of_separable_commutant_comm
 -- name    : GlobalTheory.T.natDegree_minpoly_eq_of_separable_commutant_comm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:40:53.797501+00:00
 -- url     : https://prove2.me/theorems/f0b6346a-9ccd-529f-8706-059e557c7284

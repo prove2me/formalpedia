@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_da.Thm_GlobalTheory_T_component_data_hodge_bound
 -- name    : GlobalTheory.T.component_data_hodge_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T10:16:48.745223+00:00
 -- url     : https://prove2.me/theorems/59da9374-8ecf-541e-8ccb-e0c427fca371

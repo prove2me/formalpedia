@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_c2.Thm_GlobalTheory_T_section_constant_on_fibres_descends
 -- name    : GlobalTheory.T.section_constant_on_fibres_descends
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T10:45:29.538332+00:00
 -- url     : https://prove2.me/theorems/fcc2d285-e3b6-590c-8a6c-1873ec4d5416

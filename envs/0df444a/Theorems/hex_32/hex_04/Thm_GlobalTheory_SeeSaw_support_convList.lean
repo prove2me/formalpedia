@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_04.Thm_GlobalTheory_SeeSaw_support_convList
 -- name    : GlobalTheory.SeeSaw.support_convList
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T16:10:13.317254+00:00
 -- url     : https://prove2.me/theorems/320492b1-202b-590c-a762-c1de2b95a40f

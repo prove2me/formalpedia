@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_fc.Thm_GlobalTheory_CompanionTheory_Ar_Sl_LineProof_line_of_key
 -- name    : GlobalTheory.CompanionTheory.Ar.Sl.LineProof.line_of_key
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T15:06:20.488088+00:00
 -- url     : https://prove2.me/theorems/44fca0c8-b4d8-51a3-95c9-ac99e95ff718

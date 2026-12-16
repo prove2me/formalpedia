@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_0c.Thm_GlobalTheory_LatModel_HalfLower_lower_eq_of_scale
 -- name    : GlobalTheory.LatModel.HalfLower.lower_eq_of_scale
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T03:45:10.842887+00:00
 -- url     : https://prove2.me/theorems/050c8841-9bf0-5adf-b0ed-f5630a892891

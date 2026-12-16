@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_c5.Thm_GlobalTheory_T_smoothAlgebra_lifts_over_square_zero_thickening
 -- name    : GlobalTheory.T.smoothAlgebra_lifts_over_square_zero_thickening
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:35:43.829625+00:00
 -- url     : https://prove2.me/theorems/a2c5cd4e-b081-549d-81a0-e8128c027590

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_a6.Thm_GlobalTheory_T_unitaryPair_maps_completedHomLattice_onto_translate
 -- name    : GlobalTheory.T.unitaryPair_maps_completedHomLattice_onto_translate
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T16:25:01.274299+00:00
 -- url     : https://prove2.me/theorems/f2a66c19-eda9-5b71-a604-facfb639945c

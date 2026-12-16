@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_96.Thm_GlobalTheory_T_itSpans_MY_last_MX
 -- name    : GlobalTheory.T.itSpans_MY_last_MX
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T15:38:30.466354+00:00
 -- url     : https://prove2.me/theorems/da965be5-af97-5bae-8619-b59d664fc165

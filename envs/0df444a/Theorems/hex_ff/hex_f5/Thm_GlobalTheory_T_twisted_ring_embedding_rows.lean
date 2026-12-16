@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_f5.Thm_GlobalTheory_T_twisted_ring_embedding_rows
 -- name    : GlobalTheory.T.twisted_ring_embedding_rows
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T15:14:48.163576+00:00
 -- url     : https://prove2.me/theorems/fff58ecc-aca9-5c49-884d-445b9fef0c53

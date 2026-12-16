@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_fe.Thm_GlobalTheory_FibreDense_isPrime_fibre
 -- name    : GlobalTheory.FibreDense.isPrime_fibre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:40:24.808277+00:00
 -- url     : https://prove2.me/theorems/f1feec79-b424-56bd-b8b0-c5d4c8d04f82

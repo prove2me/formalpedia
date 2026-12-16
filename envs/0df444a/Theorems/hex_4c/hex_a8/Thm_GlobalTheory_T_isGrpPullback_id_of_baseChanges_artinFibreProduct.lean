@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_a8.Thm_GlobalTheory_T_isGrpPullback_id_of_baseChanges_artinFibreProduct
 -- name    : GlobalTheory.T.isGrpPullback_id_of_baseChanges_artinFibreProduct
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:54:17.336031+00:00
 -- url     : https://prove2.me/theorems/4ca812e5-6554-5823-8feb-59d8c10e63fc

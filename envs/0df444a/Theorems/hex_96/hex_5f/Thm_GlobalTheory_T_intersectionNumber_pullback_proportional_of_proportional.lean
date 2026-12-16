@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_5f.Thm_GlobalTheory_T_intersectionNumber_pullback_proportional_of_proportional
 -- name    : GlobalTheory.T.intersectionNumber_pullback_proportional_of_proportional
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T15:01:27.741028+00:00
 -- url     : https://prove2.me/theorems/965fe97b-bec4-5ebf-8835-69c8062e4b6b

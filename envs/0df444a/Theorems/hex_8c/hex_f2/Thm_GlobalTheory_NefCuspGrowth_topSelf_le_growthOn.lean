@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_f2.Thm_GlobalTheory_NefCuspGrowth_topSelf_le_growthOn
 -- name    : GlobalTheory.NefCuspGrowth.topSelf_le_growthOn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T14:51:31.741529+00:00
 -- url     : https://prove2.me/theorems/8cf237cb-44f2-5eaf-b406-2069fa09833a

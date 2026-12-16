@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_b9.Thm_GlobalTheory_JetIntegral_jetInt
 -- name    : GlobalTheory.JetIntegral.jetInt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:18:57.068453+00:00
 -- url     : https://prove2.me/theorems/2bb91dc6-2728-5f5c-ade2-46468640ed68

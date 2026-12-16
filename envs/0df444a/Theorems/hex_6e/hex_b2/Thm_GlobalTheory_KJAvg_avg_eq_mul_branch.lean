@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_b2.Thm_GlobalTheory_KJAvg_avg_eq_mul_branch
 -- name    : GlobalTheory.KJAvg.avg_eq_mul_branch
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T22:43:25.661428+00:00
 -- url     : https://prove2.me/theorems/6eb2a1e4-8ac7-5ed5-964a-b04073b436be

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_a2.Thm_GlobalTheory_T_exists_translates_surjective_fibrewise_dense_open
 -- name    : GlobalTheory.T.exists_translates_surjective_fibrewise_dense_open
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T12:11:52.42301+00:00
 -- url     : https://prove2.me/theorems/51a28ef0-6c5b-5e8c-b74c-f2148e27132f

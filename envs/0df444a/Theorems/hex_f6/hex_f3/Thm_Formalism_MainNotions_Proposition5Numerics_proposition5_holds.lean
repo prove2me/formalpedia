@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_f3.Thm_Formalism_MainNotions_Proposition5Numerics_proposition5_holds
 -- name    : Formalism.MainNotions.Proposition5Numerics.proposition5_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T12:05:48.022917+00:00
 -- url     : https://prove2.me/theorems/f6f3af15-f8ca-5f17-bb24-743bc6541c36

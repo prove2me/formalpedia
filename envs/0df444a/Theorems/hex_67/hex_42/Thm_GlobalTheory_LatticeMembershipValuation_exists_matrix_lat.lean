@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_42.Thm_GlobalTheory_LatticeMembershipValuation_exists_matrix_lat
 -- name    : GlobalTheory.LatticeMembershipValuation.exists_matrix_lat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-14T05:37:28.408624+00:00
 -- url     : https://prove2.me/theorems/67425452-5acf-54fa-950c-5c6a404b93a7

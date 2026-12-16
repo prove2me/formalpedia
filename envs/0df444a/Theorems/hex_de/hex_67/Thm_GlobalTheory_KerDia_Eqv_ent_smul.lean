@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_67.Thm_GlobalTheory_KerDia_Eqv_ent_smul
 -- name    : GlobalTheory.KerDia.Eqv.ent_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:22:07.4904+00:00
 -- url     : https://prove2.me/theorems/de67752f-f7b9-5283-83b7-bc94df033a38

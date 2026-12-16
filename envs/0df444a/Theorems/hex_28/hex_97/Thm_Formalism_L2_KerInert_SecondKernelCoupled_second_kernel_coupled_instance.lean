@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_97.Thm_Formalism_L2_KerInert_SecondKernelCoupled_second_kernel_coupled_instance
 -- name    : Formalism.L2.KerInert.SecondKernelCoupled.second_kernel_coupled_instance
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:37:59.49743+00:00
 -- url     : https://prove2.me/theorems/28977402-65a8-5c8a-a4e6-829cf9f0e676

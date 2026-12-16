@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_eb.Thm_GlobalTheory_RealMult_Obj_IsPullBy_cancel
 -- name    : GlobalTheory.RealMult.Obj.IsPullBy.cancel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:30:47.814221+00:00
 -- url     : https://prove2.me/theorems/e2ebbb0f-e567-5022-ada3-afbd8512248a

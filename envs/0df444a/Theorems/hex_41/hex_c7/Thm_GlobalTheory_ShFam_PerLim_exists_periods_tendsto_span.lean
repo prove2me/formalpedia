@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_c7.Thm_GlobalTheory_ShFam_PerLim_exists_periods_tendsto_span
 -- name    : GlobalTheory.ShFam.PerLim.exists_periods_tendsto_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T06:16:20.915634+00:00
 -- url     : https://prove2.me/theorems/41c74627-55da-5438-9c23-5b4fd5fd584d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_4b.Thm_GlobalTheory_LocMod_TOneModel_isPlaceModel_tensorOne
 -- name    : GlobalTheory.LocMod.TOneModel.isPlaceModel_tensorOne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T15:10:32.366966+00:00
 -- url     : https://prove2.me/theorems/ca4b09d0-8e38-512a-b6c3-338bb50678f7

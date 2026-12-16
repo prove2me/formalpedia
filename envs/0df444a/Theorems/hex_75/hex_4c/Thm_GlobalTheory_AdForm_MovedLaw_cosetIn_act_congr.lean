@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_4c.Thm_GlobalTheory_AdForm_MovedLaw_cosetIn_act_congr
 -- name    : GlobalTheory.AdForm.MovedLaw.cosetIn_act_congr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T12:43:59.920895+00:00
 -- url     : https://prove2.me/theorems/754c59ac-3f66-5746-bc73-9f423119bce5

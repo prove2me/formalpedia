@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_e6.Thm_GlobalTheory_T_exists_separatingSection_of_isolatedNonKltPoint
 -- name    : GlobalTheory.T.exists_separatingSection_of_isolatedNonKltPoint
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T17:14:19.08709+00:00
 -- url     : https://prove2.me/theorems/97e62b21-9643-5641-ac7c-90a435f5de2b

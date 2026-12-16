@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_8d.Thm_GlobalTheory_LagrUniq_form_unique
 -- name    : GlobalTheory.LagrUniq.form_unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-11T06:38:55.758694+00:00
 -- url     : https://prove2.me/theorems/438d1c13-c830-52f8-a279-e0ff22427267

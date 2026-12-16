@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_e0.Thm_GlobalTheory_PDForm_exists_lift_of_pdDerivation
 -- name    : GlobalTheory.PDForm.exists_lift_of_pdDerivation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T10:59:59.777256+00:00
 -- url     : https://prove2.me/theorems/08e06fe5-d617-5e80-9476-35edef06efd1

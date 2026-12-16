@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_44.Thm_GlobalTheory_SplitCharValue_exists_pow_rel
 -- name    : GlobalTheory.SplitCharValue.exists_pow_rel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T16:10:44.001966+00:00
 -- url     : https://prove2.me/theorems/d9445613-3001-55aa-93b6-cd5a8cbfd42f

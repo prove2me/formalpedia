@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_b2.Thm_GlobalTheory_CompanionTheory_Ar_Fan_IntegerFinrankMultiplicativity_finrank_int_eq_finrank_mul
 -- name    : GlobalTheory.CompanionTheory.Ar.Fan.IntegerFinrankMultiplicativity.finrank_int_eq_finrank_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:06:35.105579+00:00
 -- url     : https://prove2.me/theorems/f3b2ae99-d9c3-57ff-bd88-c2477916485f

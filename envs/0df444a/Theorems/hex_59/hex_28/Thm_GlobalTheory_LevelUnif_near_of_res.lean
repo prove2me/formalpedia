@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_28.Thm_GlobalTheory_LevelUnif_near_of_res
 -- name    : GlobalTheory.LevelUnif.near_of_res
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:19:26.526568+00:00
 -- url     : https://prove2.me/theorems/592883bc-d1d3-5502-b4e1-2903d0a90949

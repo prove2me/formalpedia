@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_81.Thm_GlobalTheory_T_kernelEntries_compatible_trueColumns
 -- name    : GlobalTheory.T.kernelEntries_compatible_trueColumns
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T17:07:46.261128+00:00
 -- url     : https://prove2.me/theorems/9f818493-4e6d-5564-828b-b38e5d4bf984

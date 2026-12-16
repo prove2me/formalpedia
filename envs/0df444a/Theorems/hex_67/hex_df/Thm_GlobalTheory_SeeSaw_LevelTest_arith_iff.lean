@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_df.Thm_GlobalTheory_SeeSaw_LevelTest_arith_iff
 -- name    : GlobalTheory.SeeSaw.LevelTest.arith_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T14:48:47.415006+00:00
 -- url     : https://prove2.me/theorems/67df77d8-ef7a-5374-8a05-e6304005d288

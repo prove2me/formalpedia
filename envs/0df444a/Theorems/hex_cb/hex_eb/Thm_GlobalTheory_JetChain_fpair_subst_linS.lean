@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_eb.Thm_GlobalTheory_JetChain_fpair_subst_linS
 -- name    : GlobalTheory.JetChain.fpair_subst_linS
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-11T06:36:45.303893+00:00
 -- url     : https://prove2.me/theorems/cbeb8d19-d46c-5df9-b256-9497effaec6d

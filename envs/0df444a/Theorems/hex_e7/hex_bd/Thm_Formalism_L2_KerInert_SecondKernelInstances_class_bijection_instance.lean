@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_bd.Thm_Formalism_L2_KerInert_SecondKernelInstances_class_bijection_instance
 -- name    : Formalism.L2.KerInert.SecondKernelInstances.class_bijection_instance
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T03:40:47.06293+00:00
 -- url     : https://prove2.me/theorems/e7bdacc5-40f6-52f0-9b25-90a080489850

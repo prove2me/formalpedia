@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_04.Thm_GlobalTheory_T_exists_lift_dualWeylTensorReduction
 -- name    : GlobalTheory.T.exists_lift_dualWeylTensorReduction
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T15:50:15.447284+00:00
 -- url     : https://prove2.me/theorems/2b046094-a6b8-5c2f-8971-dee50ee41929

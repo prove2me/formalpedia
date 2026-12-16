@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_ae.Thm_GlobalTheory_HoweNonsplit_unique_maximal
 -- name    : GlobalTheory.HoweNonsplit.unique_maximal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:28:30.046354+00:00
 -- url     : https://prove2.me/theorems/29aec6b8-7db5-5d2c-a9af-b4faa2611b9a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_1e.Thm_GlobalTheory_T_rationalTopFormPullback_ne_zero_of_etale
 -- name    : GlobalTheory.T.rationalTopFormPullback_ne_zero_of_etale
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T17:05:34.316762+00:00
 -- url     : https://prove2.me/theorems/0a1e0c9e-85d5-560f-8765-2a355ce3b66b

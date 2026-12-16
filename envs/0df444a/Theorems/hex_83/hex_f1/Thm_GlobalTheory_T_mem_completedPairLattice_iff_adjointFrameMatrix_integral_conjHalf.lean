@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_f1.Thm_GlobalTheory_T_mem_completedPairLattice_iff_adjointFrameMatrix_integral_conjHalf
 -- name    : GlobalTheory.T.mem_completedPairLattice_iff_adjointFrameMatrix_integral_conjHalf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T11:20:10.018198+00:00
 -- url     : https://prove2.me/theorems/83f1eb57-6707-5aea-abe4-c37acfd5fcfb

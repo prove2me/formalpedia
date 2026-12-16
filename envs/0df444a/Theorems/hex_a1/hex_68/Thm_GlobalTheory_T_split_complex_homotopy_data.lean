@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_68.Thm_GlobalTheory_T_split_complex_homotopy_data
 -- name    : GlobalTheory.T.split_complex_homotopy_data
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T15:42:25.231959+00:00
 -- url     : https://prove2.me/theorems/a1688142-9c12-53fa-ac33-cb99fa7b35e0

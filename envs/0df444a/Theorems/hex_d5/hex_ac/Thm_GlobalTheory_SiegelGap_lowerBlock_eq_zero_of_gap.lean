@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_ac.Thm_GlobalTheory_SiegelGap_lowerBlock_eq_zero_of_gap
 -- name    : GlobalTheory.SiegelGap.lowerBlock_eq_zero_of_gap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:58:31.48591+00:00
 -- url     : https://prove2.me/theorems/d5aca8b2-08f6-54ea-8306-e30bcc9b4aa0

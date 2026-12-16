@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_6e.Thm_GlobalTheory_PolFan_maxMult_lt_top
 -- name    : GlobalTheory.PolFan.maxMult_lt_top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T11:31:21.236191+00:00
 -- url     : https://prove2.me/theorems/426e98d0-1b25-55d4-8e9a-c46c3a73bb73

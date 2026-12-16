@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_32.Thm_GlobalTheory_LagIntTransl_diagW_schr
 -- name    : GlobalTheory.LagIntTransl.diagW_schr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:36:58.725734+00:00
 -- url     : https://prove2.me/theorems/6632cefe-d4e3-5954-a2e6-012900a311a7

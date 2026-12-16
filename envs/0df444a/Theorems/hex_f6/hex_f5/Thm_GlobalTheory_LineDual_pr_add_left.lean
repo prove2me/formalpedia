@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_f5.Thm_GlobalTheory_LineDual_pr_add_left
 -- name    : GlobalTheory.LineDual.pr_add_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:13:20.842479+00:00
 -- url     : https://prove2.me/theorems/f6f52e80-bc1f-5b41-b998-c6ccc3aaef3a

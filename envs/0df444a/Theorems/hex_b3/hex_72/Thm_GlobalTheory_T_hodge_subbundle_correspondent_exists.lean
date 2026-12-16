@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_72.Thm_GlobalTheory_T_hodge_subbundle_correspondent_exists
 -- name    : GlobalTheory.T.hodge_subbundle_correspondent_exists
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T16:19:31.127467+00:00
 -- url     : https://prove2.me/theorems/b3728e8f-7606-5323-86a5-097549cf465f

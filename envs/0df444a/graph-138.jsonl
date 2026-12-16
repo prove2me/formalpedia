@@ -38314,49 +38314,49 @@
 {"parent": "Formalism.IndefR.Links.RealDat.exLift_of_ex", "child": "Formalism.IndefR.Cx.CxCore.h2", "via": ["solution", "statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ExistsDiamondElementsStepLevels", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_MemSmulLk", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ExistsDiamondElementsStepLevels", "child": "Formalism_LocalToGlobal_GlobalTheory_GL6_PSplitT", "via": ["statement"]}
-{"parent": "GlobalTheory.ModelIndep.exists_equiv_two_models", "child": "GlobalTheory.SecRingIso.Corresp.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.ModelIndep.exists_equiv_two_models", "child": "Formalism.GradedWeylDivisibility.CoeffHom.algebraMap", "via": ["statement"]}
+{"parent": "GlobalTheory.ModelIndep.exists_equiv_two_models", "child": "GlobalTheory.SecRingIso.Corresp.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ModelIndep.exists_equiv_two_models", "child": "Formalism.GradedWeylDivisibility.CoeffHom.algebraMap", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ModelIndep.exists_equiv_two_models", "child": "Formalism_LocalToGlobal_ProjectiveLattices_HasDataCondition", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ModelIndep.exists_equiv_two_models", "child": "Formalism_LocalToGlobal_ProjectiveLattices_ResChPrime", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.ModelIndep.exists_equiv_two_models", "child": "ReciprocityTheory.PGsh.b4", "via": ["statement"]}
-{"parent": "GlobalTheory.ModelIndep.exists_equiv_two_models", "child": "GlobalTheory.FormalValue.HasCoords.comp", "via": ["statement"]}
+{"parent": "GlobalTheory.ModelIndep.exists_equiv_two_models", "child": "ReciprocityTheory.PGsh.b4", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ModelIndep.exists_equiv_two_models", "child": "GlobalTheory.FormalValue.HasCoords.comp", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ModelIndep.exists_equiv_two_models", "child": "Development_AbelianVarietyTheory_Proofs_UnitaryExistence_ExistsEmbeddingCompleteAlgClosedFixedCarrierStatement", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.ModelIndep.exists_equiv_two_models", "child": "GlobalTheory.ZV.ActsBy.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.ModelIndep.exists_equiv_two_models", "child": "ReciprocityTheory.PGsh.a1", "via": ["statement"]}
+{"parent": "GlobalTheory.ModelIndep.exists_equiv_two_models", "child": "GlobalTheory.ZV.ActsBy.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ModelIndep.exists_equiv_two_models", "child": "ReciprocityTheory.PGsh.a1", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ModelIndep.exists_equiv_two_models", "child": "Development_AbelianVarietyTheory_Proofs_UnitaryExistence_SemiAbelianDvrExtensionsIsoCompatible", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.ModelIndep.exists_equiv_two_models", "child": "GlobalTheory.TrivSubscheme.LocTrivOver.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.ModelIndep.exists_equiv_two_models", "child": "GlobalTheory.UU.CubWeil.comp", "via": ["statement"]}
+{"parent": "GlobalTheory.ModelIndep.exists_equiv_two_models", "child": "GlobalTheory.TrivSubscheme.LocTrivOver.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ModelIndep.exists_equiv_two_models", "child": "GlobalTheory.UU.CubWeil.comp", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ModelIndep.exists_equiv_two_models", "child": "Development_AbelianVarietyTheory_Proofs_UnitaryExistence_DegenerationDataCoordsNeZeroLatticesIsomorphicStatement", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.ModelIndep.exists_equiv_two_models", "child": "GlobalTheory.AmpleLocal.IsLoc.le", "via": ["statement"]}
-{"parent": "GlobalTheory.ModelIndep.exists_equiv_two_models", "child": "GlobalTheory.MemKL.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.ModelIndep.exists_equiv_two_models", "child": "GlobalTheory.UU.IsCPMap.comp", "via": ["statement"]}
+{"parent": "GlobalTheory.ModelIndep.exists_equiv_two_models", "child": "GlobalTheory.AmpleLocal.IsLoc.le", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ModelIndep.exists_equiv_two_models", "child": "GlobalTheory.MemKL.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ModelIndep.exists_equiv_two_models", "child": "GlobalTheory.UU.IsCPMap.comp", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ModelIndep.exists_equiv_two_models", "child": "Formalism_LocalToGlobal_ProjectiveLattices_LatPAddRight", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ModelIndep.exists_equiv_two_models", "child": "Formalism_LocalToGlobal_ProjectiveLattices_FamilyUniformisationBasePointOrthogonalBis", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.ModelIndep.exists_equiv_two_models", "child": "GlobalTheory.IntegralExpansion.SecIsMul.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.ModelIndep.exists_equiv_two_models", "child": "GlobalTheory.UU.InK.comp", "via": ["statement"]}
+{"parent": "GlobalTheory.ModelIndep.exists_equiv_two_models", "child": "GlobalTheory.IntegralExpansion.SecIsMul.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ModelIndep.exists_equiv_two_models", "child": "GlobalTheory.UU.InK.comp", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ModelIndep.exists_equiv_two_models", "child": "Formalism_LocalToGlobal_ProjectiveLattices_ParCanon", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ModelIndep.exists_equiv_two_models", "child": "Development_AbelianVarietyTheory_Proofs_TorusSplitting_DegenerationDataAtModelPointOfUniformisation", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.ModelIndep.exists_equiv_two_models", "child": "ReciprocityTheory.ChartRestriction.G.Geo.Tor.IsGrpPullback.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.ModelIndep.exists_equiv_two_models", "child": "Formalism.MainNotions.G.KapIDef.le", "via": ["statement"]}
-{"parent": "GlobalTheory.ModelIndep.exists_equiv_two_models", "child": "Formalism.MainNotions.G.EpDef.le", "via": ["statement"]}
-{"parent": "GlobalTheory.ModelIndep.exists_equiv_two_models", "child": "GlobalTheory.WeilCube.IsRatio.comp", "via": ["statement"]}
+{"parent": "GlobalTheory.ModelIndep.exists_equiv_two_models", "child": "ReciprocityTheory.ChartRestriction.G.Geo.Tor.IsGrpPullback.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ModelIndep.exists_equiv_two_models", "child": "Formalism.MainNotions.G.KapIDef.le", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ModelIndep.exists_equiv_two_models", "child": "Formalism.MainNotions.G.EpDef.le", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ModelIndep.exists_equiv_two_models", "child": "GlobalTheory.WeilCube.IsRatio.comp", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ModelIndep.exists_equiv_two_models", "child": "Development_AbelianVarietyTheory_Proofs_UnitaryExistence_IsOpenOfRangeGenericSubset", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.ModelIndep.exists_equiv_two_models", "child": "GlobalTheory.IsPolynomialFunction.comp", "via": ["statement"]}
+{"parent": "GlobalTheory.ModelIndep.exists_equiv_two_models", "child": "GlobalTheory.IsPolynomialFunction.comp", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ModelIndep.exists_equiv_two_models", "child": "Formalism_SharpRestriction_Divisibility_GeneratorPowers_ThExprUniqOfChartIndep2", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.ModelIndep.exists_equiv_two_models", "child": "GlobalTheory.FormalPoint.HasCoords.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.ModelIndep.exists_equiv_two_models", "child": "GlobalTheory.Unif.PolyStep.Rel.comp", "via": ["statement"]}
+{"parent": "GlobalTheory.ModelIndep.exists_equiv_two_models", "child": "GlobalTheory.FormalPoint.HasCoords.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ModelIndep.exists_equiv_two_models", "child": "GlobalTheory.Unif.PolyStep.Rel.comp", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ModelIndep.exists_equiv_two_models", "child": "Formalism_LocalToGlobal_ProjectiveLattices_ExistsParameterConditions", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.ModelIndep.exists_equiv_two_models", "child": "GlobalTheory.AbLaw.CubeGen.TrivAt.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.ModelIndep.exists_equiv_two_models", "child": "GlobalTheory.IsAdicFamily.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.ModelIndep.exists_equiv_two_models", "child": "GlobalTheory.UU.RedOnto.Coords.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.ModelIndep.exists_equiv_two_models", "child": "GlobalTheory.TrivSubscheme.TrivOver.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.ModelIndep.exists_equiv_two_models", "child": "GlobalTheory.MapToProj.Propor.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.ModelIndep.exists_equiv_two_models", "child": "GlobalTheory.UT.CoefVal.HV.le", "via": ["statement"]}
+{"parent": "GlobalTheory.ModelIndep.exists_equiv_two_models", "child": "GlobalTheory.AbLaw.CubeGen.TrivAt.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ModelIndep.exists_equiv_two_models", "child": "GlobalTheory.IsAdicFamily.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ModelIndep.exists_equiv_two_models", "child": "GlobalTheory.UU.RedOnto.Coords.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ModelIndep.exists_equiv_two_models", "child": "GlobalTheory.TrivSubscheme.TrivOver.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ModelIndep.exists_equiv_two_models", "child": "GlobalTheory.MapToProj.Propor.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ModelIndep.exists_equiv_two_models", "child": "GlobalTheory.UT.CoefVal.HV.le", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ModelIndep.exists_equiv_two_models", "child": "Development_AbelianVarietyTheory_Proofs_UnitaryExistence_LatticePeriodFormIndependentOfModels", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.ModelIndep.exists_equiv_two_models", "child": "GlobalTheory.SepPoints.SameGerms.comp", "via": ["statement"]}
+{"parent": "GlobalTheory.ModelIndep.exists_equiv_two_models", "child": "GlobalTheory.SepPoints.SameGerms.comp", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ModelIndep.exists_equiv_two_models", "child": "Formalism_LocalToGlobal_ProjectiveLattices_DepLaws", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.ModelIndep.exists_equiv_two_models", "child": "GlobalTheory.ZH.RatModel.IsHom.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.ModelIndep.exists_equiv_two_models", "child": "GlobalTheory.IsGradedMap.comp", "via": ["statement"]}
+{"parent": "GlobalTheory.ModelIndep.exists_equiv_two_models", "child": "GlobalTheory.ZH.RatModel.IsHom.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ModelIndep.exists_equiv_two_models", "child": "GlobalTheory.IsGradedMap.comp", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.UnitaryDense.cay_invol", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_IncludeLInjective", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.UnitaryDense.cay_invol", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ZariskiDenseRationalPointsDefiniteUnitaryCharZer", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.UnitaryDense.cay_invol", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_CayleyTransformMemRationalUnitaryGroup", "via": ["solution", "statement"]}

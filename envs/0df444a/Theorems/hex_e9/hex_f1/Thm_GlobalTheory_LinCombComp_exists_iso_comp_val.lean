@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_f1.Thm_GlobalTheory_LinCombComp_exists_iso_comp_val
 -- name    : GlobalTheory.LinCombComp.exists_iso_comp_val
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T09:19:48.791264+00:00
 -- url     : https://prove2.me/theorems/e9f13f9a-fcea-51f6-b48b-1582fce38d61

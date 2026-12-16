@@ -16670,14 +16670,14 @@
 {"parent": "GlobalTheory.T.det_trace_pow_matrix_ne_zero_of_separable", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_DetTracePowGramNeZero", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.det_trace_pow_matrix_ne_zero_of_separable", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_DetTracePowGramNeZeroStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.det_trace_pow_matrix_ne_zero_of_separable", "child": "GlobalTheory.LocalData.isLocalField", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.IntCuspLat.exists_smul_nonneg_of_shortRule", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsSmulNonnegOfShortRule", "via": ["statement"]}
-{"parent": "GlobalTheory.IntCuspLat.exists_smul_nonneg_of_shortRule", "child": "Development_AbelianVarietyTheory_Proofs_RingsOfIntegers_ShortGeneratorPlaceValuationBoundProof", "via": ["statement"]}
-{"parent": "GlobalTheory.IntCuspLat.exists_smul_nonneg_of_shortRule", "child": "Development_AbelianVarietyTheory_Proofs_RingsOfIntegers_LatticeTrivialAtPrimeIndicesAndUnits", "via": ["statement"]}
-{"parent": "GlobalTheory.IntCuspLat.exists_smul_nonneg_of_shortRule", "child": "Development_AbelianVarietyTheory_Proofs_RingsOfIntegers_IsotropicGroupPrimaryDecomposition", "via": ["statement"]}
-{"parent": "GlobalTheory.IntCuspLat.exists_smul_nonneg_of_shortRule", "child": "Development_AbelianVarietyTheory_Proofs_RingsOfIntegers_HarmonicValueTranslatedProductValuationBound", "via": ["statement"]}
-{"parent": "GlobalTheory.IntCuspLat.exists_smul_nonneg_of_shortRule", "child": "Development_AbelianVarietyTheory_Proofs_RingsOfIntegers_ShortBoundOfTrivAt", "via": ["statement"]}
-{"parent": "GlobalTheory.IntCuspLat.exists_smul_nonneg_of_shortRule", "child": "Formalism_LocalToGlobal_ProjectiveLattices_XcLat", "via": ["statement"]}
-{"parent": "GlobalTheory.IntCuspLat.exists_smul_nonneg_of_shortRule", "child": "Development_AutomorphicArithmetic_CyclotomicBounds_RamifiedDiscriminants_VdHLeNatAbs", "via": ["statement"]}
+{"parent": "GlobalTheory.IntCuspLat.exists_smul_nonneg_of_shortRule", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsSmulNonnegOfShortRule", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.IntCuspLat.exists_smul_nonneg_of_shortRule", "child": "Development_AbelianVarietyTheory_Proofs_RingsOfIntegers_ShortGeneratorPlaceValuationBoundProof", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.IntCuspLat.exists_smul_nonneg_of_shortRule", "child": "Development_AbelianVarietyTheory_Proofs_RingsOfIntegers_LatticeTrivialAtPrimeIndicesAndUnits", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.IntCuspLat.exists_smul_nonneg_of_shortRule", "child": "Development_AbelianVarietyTheory_Proofs_RingsOfIntegers_IsotropicGroupPrimaryDecomposition", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.IntCuspLat.exists_smul_nonneg_of_shortRule", "child": "Development_AbelianVarietyTheory_Proofs_RingsOfIntegers_HarmonicValueTranslatedProductValuationBound", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.IntCuspLat.exists_smul_nonneg_of_shortRule", "child": "Development_AbelianVarietyTheory_Proofs_RingsOfIntegers_ShortBoundOfTrivAt", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.IntCuspLat.exists_smul_nonneg_of_shortRule", "child": "Formalism_LocalToGlobal_ProjectiveLattices_XcLat", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.IntCuspLat.exists_smul_nonneg_of_shortRule", "child": "Development_AutomorphicArithmetic_CyclotomicBounds_RamifiedDiscriminants_VdHLeNatAbs", "via": ["solution", "statement"]}
 {"parent": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_ConstantMultiplierGoodStatement", "child": "Development_WeilBound_RepresentationTheoryGL_EisensteinSeries_SiegelEisensteinContinuation_DictInf", "via": ["statement"]}
 {"parent": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_ConstantMultiplierGoodStatement", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_ConstantMultiplierGood", "via": ["statement"]}
 {"parent": "PositivityTheory.Mix.exists_glue", "child": "Development_WeilBound_ThetaLifts_LeviDeterminants_MixedModels_PureSt", "via": ["solution", "statement"]}

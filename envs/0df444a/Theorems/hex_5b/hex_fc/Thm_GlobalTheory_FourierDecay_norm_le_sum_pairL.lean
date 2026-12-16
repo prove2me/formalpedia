@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_fc.Thm_GlobalTheory_FourierDecay_norm_le_sum_pairL
 -- name    : GlobalTheory.FourierDecay.norm_le_sum_pairL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T03:22:50.032675+00:00
 -- url     : https://prove2.me/theorems/5bfcf19d-785d-5800-90df-6ef3cdbde218

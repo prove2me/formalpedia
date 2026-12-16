@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_f7.Thm_GlobalTheory_T_exists_lineBundleLocalSectionFamily_unit_at_point
 -- name    : GlobalTheory.T.exists_lineBundleLocalSectionFamily_unit_at_point
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T13:06:49.785786+00:00
 -- url     : https://prove2.me/theorems/3ef7fec0-b194-5b88-9204-b378105282b2

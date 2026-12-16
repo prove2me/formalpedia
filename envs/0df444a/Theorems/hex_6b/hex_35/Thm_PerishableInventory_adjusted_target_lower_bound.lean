@@ -7,7 +7,7 @@
 -- title:
 --   Theorem 2, Step 1: $C^*\ge g(s_{\rm adj})+\lambda_mw\,\mathbb E(s_{\rm adj}-Z)^+$
 -- statement:
---   Under the assumptions of Theorem 1 (i.i.d. nonnegative daily demand with law $\mu$ and finite mean, shelf life $m\ge1$, costs $h>0$, $p>0$, $w\ge0$), let $\rho=p/(p+h)$, $\lambda_m=(1-\rho)/(1-\rho^m)$, $Z=D_0+\cdots+D_{m-1}$ and $s_{\rm adj}$ the adjusted target of eq. (9). Then the unrestricted optimum satisfies
+--   Under the assumptions of Theorem 1 (i.i.d. nonnegative daily demand with law $\mu$ and finite mean, shelf life $m\ge1$, costs $h>0$, $p>0$, $w\ge0$), let $\rho=p/(p+h)$, $\lambda_m=(1-\rho)/(1-\rho^m)$, $Z=D_0+\cdots+D_{m-1}$ and $s_{\rm adj}$ the adjusted target of eq. (10). Then the unrestricted optimum satisfies
 --
 --   $$C^*\ \ge\ g(s_{\rm adj})+\lambda_m\,w\,\mathbb E(s_{\rm adj}-Z)^+ ,$$
 --
@@ -15,7 +15,7 @@
 --
 --   **Formalization Note** $s_{\rm adj}$ is passed with its defining equation, as in `adjusted_target_bound`, and $\mathbb E(s_{\rm adj}-Z)^+$ and $\mathbb P(Z\le s)$ are computed from the demands of a demand environment `S`; their values do not depend on the environment. $C^*$ is `optCost`. The demand law $\mu$ is a probability measure on $\mathbb R$ with $\mu((-\infty,0))=0$ (nonnegative demand) and finite mean, and the costs satisfy $h>0$, $p>0$, $w\ge0$; these are the standing assumptions of Section 3 of the paper.
 -- source:
---   M. Hu (2026), A 1.543 Guarantee for Base-Stock Policies in Perishable Inventory Systems, working paper (manuscript of Dec 2026, not yet posted), Section 4.2, eq. (9) and Theorem 2; proof in Online Appendix B.3, Step 1, pp. ec7-ec8.
+--   M. Hu (2026), A 1.543 Guarantee for Base-Stock Policies in Perishable Inventory Systems, working paper, arXiv:2612.23335 (https://arxiv.org/abs/2612.23335), Section 4.2, eq. (10) and Theorem 2, p. 13; proof in Online Appendix B.3, Step 1, pp. ec14-ec15.
 
 import Mathlib
 import Definitions.hex_44.hex_d0.Def_perishable_inventory_costs

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_36.Thm_GlobalTheory_PolFan_OffDom_exists_extension
 -- name    : GlobalTheory.PolFan.OffDom.exists_extension
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T17:57:38.357004+00:00
 -- url     : https://prove2.me/theorems/ad36baf8-ef8a-5163-944d-9233dda7449f

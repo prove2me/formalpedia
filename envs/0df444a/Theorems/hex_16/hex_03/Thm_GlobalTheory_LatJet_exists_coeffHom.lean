@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_03.Thm_GlobalTheory_LatJet_exists_coeffHom
 -- name    : GlobalTheory.LatJet.exists_coeffHom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:43:29.418089+00:00
 -- url     : https://prove2.me/theorems/1603e65c-a8f6-538b-9c4e-67f853c9ea25

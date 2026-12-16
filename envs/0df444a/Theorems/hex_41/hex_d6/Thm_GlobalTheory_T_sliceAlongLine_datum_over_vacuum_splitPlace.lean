@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_d6.Thm_GlobalTheory_T_sliceAlongLine_datum_over_vacuum_splitPlace
 -- name    : GlobalTheory.T.sliceAlongLine_datum_over_vacuum_splitPlace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T21:13:25.415579+00:00
 -- url     : https://prove2.me/theorems/41d60287-f080-5538-8a46-e9ad9b7b7242

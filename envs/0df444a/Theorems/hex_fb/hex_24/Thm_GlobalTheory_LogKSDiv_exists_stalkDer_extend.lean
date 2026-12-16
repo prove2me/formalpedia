@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_24.Thm_GlobalTheory_LogKSDiv_exists_stalkDer_extend
 -- name    : GlobalTheory.LogKSDiv.exists_stalkDer_extend
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T17:05:32.440794+00:00
 -- url     : https://prove2.me/theorems/fb24260e-57f9-5b74-94a5-688621f02ff8

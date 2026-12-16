@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_59.Thm_GlobalTheory_PolLocFin_polData_locFin
 -- name    : GlobalTheory.PolLocFin.polData_locFin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T11:54:52.405028+00:00
 -- url     : https://prove2.me/theorems/5859baf0-8f8d-58f7-851d-9e23554b8d6b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_5b.Thm_GlobalTheory_LieLift_main
 -- name    : GlobalTheory.LieLift.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:10:29.713861+00:00
 -- url     : https://prove2.me/theorems/125b38bc-0bce-52f5-a6be-93ebfa2d12f1

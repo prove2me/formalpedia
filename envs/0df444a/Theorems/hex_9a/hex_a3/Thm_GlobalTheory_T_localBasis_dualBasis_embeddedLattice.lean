@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_a3.Thm_GlobalTheory_T_localBasis_dualBasis_embeddedLattice
 -- name    : GlobalTheory.T.localBasis_dualBasis_embeddedLattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T15:42:54.376932+00:00
 -- url     : https://prove2.me/theorems/9aa36c1c-f9d8-50c4-92a5-92eed1840ecf

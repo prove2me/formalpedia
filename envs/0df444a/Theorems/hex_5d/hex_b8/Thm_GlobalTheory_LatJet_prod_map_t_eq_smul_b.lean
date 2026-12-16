@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_b8.Thm_GlobalTheory_LatJet_prod_map_t_eq_smul_b
 -- name    : GlobalTheory.LatJet.prod_map_t_eq_smul_b
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:44:25.712729+00:00
 -- url     : https://prove2.me/theorems/5db86045-39d6-59e9-9de7-f832f02f92d7

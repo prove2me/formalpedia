@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_e4.Thm_GlobalTheory_T_admissibleBasePoint_unitary_normalisesLevel
 -- name    : GlobalTheory.T.admissibleBasePoint_unitary_normalisesLevel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T17:06:10.894982+00:00
 -- url     : https://prove2.me/theorems/8ce4be20-1fd3-505b-a6bd-719e47dbd1c7

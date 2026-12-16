@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_25.Thm_GlobalTheory_T_eventually_constructedPoint_hostSize_numerical
 -- name    : GlobalTheory.T.eventually_constructedPoint_hostSize_numerical
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T21:53:22.341158+00:00
 -- url     : https://prove2.me/theorems/2e257f94-8dc5-53c2-b4a7-ad34545c4b78

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_32.Thm_GlobalTheory_T_linearOn_isFine_of_linearOn_polarisationBaseFunction
 -- name    : GlobalTheory.T.linearOn_isFine_of_linearOn_polarisationBaseFunction
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:59:25.78364+00:00
 -- url     : https://prove2.me/theorems/f732012b-fe3e-531d-8b05-5dc05fd4a6b9

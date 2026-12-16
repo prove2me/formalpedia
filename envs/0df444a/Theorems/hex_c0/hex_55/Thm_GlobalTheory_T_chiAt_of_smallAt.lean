@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_55.Thm_GlobalTheory_T_chiAt_of_smallAt
 -- name    : GlobalTheory.T.chiAt_of_smallAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T16:09:28.481481+00:00
 -- url     : https://prove2.me/theorems/c0554a34-9e7e-55c6-a5c0-3c6bac1edc46

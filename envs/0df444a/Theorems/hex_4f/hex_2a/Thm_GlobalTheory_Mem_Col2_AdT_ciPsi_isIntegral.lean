@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_2a.Thm_GlobalTheory_Mem_Col2_AdT_ciPsi_isIntegral
 -- name    : GlobalTheory.Mem.Col2.AdT.ciPsi_isIntegral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-11T06:43:41.529329+00:00
 -- url     : https://prove2.me/theorems/4f2a75bc-4171-53ea-b099-747446fb006a

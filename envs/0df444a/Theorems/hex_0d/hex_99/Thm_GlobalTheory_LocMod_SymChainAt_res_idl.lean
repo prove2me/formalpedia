@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_99.Thm_GlobalTheory_LocMod_SymChainAt_res_idl
 -- name    : GlobalTheory.LocMod.SymChainAt.res_idl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T15:34:56.875662+00:00
 -- url     : https://prove2.me/theorems/0d991350-5035-5e41-9db8-a89ed105a585

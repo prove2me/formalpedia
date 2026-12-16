@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_26.Thm_GlobalTheory_LastRowLat_levRow_mem_St
 -- name    : GlobalTheory.LastRowLat.levRow_mem_St
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T06:49:49.173955+00:00
 -- url     : https://prove2.me/theorems/be262af7-486d-5f5a-a7f5-f3ff570acbbd

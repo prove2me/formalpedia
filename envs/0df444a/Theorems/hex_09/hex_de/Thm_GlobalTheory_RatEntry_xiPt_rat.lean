@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_de.Thm_GlobalTheory_RatEntry_xiPt_rat
 -- name    : GlobalTheory.RatEntry.xiPt_rat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T17:12:06.347996+00:00
 -- url     : https://prove2.me/theorems/09deaccf-9056-51c6-a0f2-706a96261524

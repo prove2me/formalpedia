@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_47.Thm_GlobalTheory_LocAsm_flatTensor_exOne_eq_exInd
 -- name    : GlobalTheory.LocAsm.flatTensor_exOne_eq_exInd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:27:12.703949+00:00
 -- url     : https://prove2.me/theorems/db47645d-fb41-53a1-8b09-40aaf8f20656

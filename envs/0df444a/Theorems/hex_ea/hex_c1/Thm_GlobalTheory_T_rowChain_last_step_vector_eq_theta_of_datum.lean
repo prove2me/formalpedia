@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_c1.Thm_GlobalTheory_T_rowChain_last_step_vector_eq_theta_of_datum
 -- name    : GlobalTheory.T.rowChain_last_step_vector_eq_theta_of_datum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:32:16.974642+00:00
 -- url     : https://prove2.me/theorems/eac10f93-3e95-546c-8807-8c1c39ec8b1d

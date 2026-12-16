@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_c3.Thm_GlobalTheory_T_couplingCosetInFrames_shape_at_bad_prime
 -- name    : GlobalTheory.T.couplingCosetInFrames_shape_at_bad_prime
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-11T05:06:46.207387+00:00
 -- url     : https://prove2.me/theorems/ebc348ea-c0b6-5714-9346-f055df2fe9b0

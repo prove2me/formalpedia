@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_11.Thm_GlobalTheory_LineIdeal_int_of_loc
 -- name    : GlobalTheory.LineIdeal.int_of_loc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:15:57.510464+00:00
 -- url     : https://prove2.me/theorems/0611ed03-1e64-5fd4-9684-26d211018789

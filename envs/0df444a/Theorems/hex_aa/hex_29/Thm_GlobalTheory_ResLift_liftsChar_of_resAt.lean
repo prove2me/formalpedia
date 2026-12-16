@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_29.Thm_GlobalTheory_ResLift_liftsChar_of_resAt
 -- name    : GlobalTheory.ResLift.liftsChar_of_resAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T14:42:46.457714+00:00
 -- url     : https://prove2.me/theorems/aa29790f-99a2-5dff-896d-f8db779b77da

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_5f.Thm_GlobalTheory_T_lineBundleLiftObstruction_tensor_additive
 -- name    : GlobalTheory.T.lineBundleLiftObstruction_tensor_additive
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T17:12:04.239072+00:00
 -- url     : https://prove2.me/theorems/545fb183-08fb-5b98-9204-64c2a1401565

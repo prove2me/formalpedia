@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_46.Thm_GlobalTheory_LineIdeal_mem_latV_iff
 -- name    : GlobalTheory.LineIdeal.mem_latV_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:15:51.357437+00:00
 -- url     : https://prove2.me/theorems/fa469171-bc79-563e-9fa0-21bc0822cf0e

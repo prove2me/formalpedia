@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_5d.Thm_GlobalTheory_T_weil_realPoint_fockVector_positiveDefinite_det
 -- name    : GlobalTheory.T.weil_realPoint_fockVector_positiveDefinite_det
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T14:45:40.926348+00:00
 -- url     : https://prove2.me/theorems/b75dd8f6-650c-5023-bd08-e4346611b8f5

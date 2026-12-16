@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_21.Thm_GlobalTheory_Fam_monoW_of_normalFrames
 -- name    : GlobalTheory.Fam.monoW_of_normalFrames
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T12:25:33.556823+00:00
 -- url     : https://prove2.me/theorems/db21eadc-adbb-5d35-b1c6-cd125f34b88e

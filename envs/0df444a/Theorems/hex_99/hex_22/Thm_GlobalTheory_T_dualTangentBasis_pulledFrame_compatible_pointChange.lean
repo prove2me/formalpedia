@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_22.Thm_GlobalTheory_T_dualTangentBasis_pulledFrame_compatible_pointChange
 -- name    : GlobalTheory.T.dualTangentBasis_pulledFrame_compatible_pointChange
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:31:45.676297+00:00
 -- url     : https://prove2.me/theorems/99229d18-2469-5ac6-a29e-5b54f27e9dc6

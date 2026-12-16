@@ -15,7 +15,7 @@
 --
 --   **Formalization Note** The procedure is `markStock` from `perishable_inventory_marks`; the root $x$ of Theorem 1 enters only through $\widehat n$ = `markIterations h p w x`, and $z_w^*$ is `calibLow μ h p w`. The demand law $\mu$ is a probability measure on $\mathbb R$ with $\mu((-\infty,0))=0$ (nonnegative demand) and finite mean, and the costs satisfy $h>0$, $p>0$, $w\ge0$; these are the standing assumptions of Section 3 of the paper.
 -- source:
---   M. Hu (2026), A 1.543 Guarantee for Base-Stock Policies in Perishable Inventory Systems, working paper (manuscript of Dec 2026, not yet posted), Section 4.1, Proposition 2 and the procedure after it, p. 11; proof in Online Appendix B.2, Steps 1 and 2, pp. ec6-ec7.
+--   M. Hu (2026), A 1.543 Guarantee for Base-Stock Policies in Perishable Inventory Systems, working paper, arXiv:2612.23335 (https://arxiv.org/abs/2612.23335), Section 4.1, Proposition 2 and the procedure after it, p. 12; proof in Online Appendix B.2, Steps 1 and 2, pp. ec13-ec14.
 
 import Mathlib
 import Definitions.hex_52.hex_03.Def_perishable_inventory_marks

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_cf.Thm_GlobalTheory_T_branching_multiplicityOne_unitary_families
 -- name    : GlobalTheory.T.branching_multiplicityOne_unitary_families
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T17:08:45.194549+00:00
 -- url     : https://prove2.me/theorems/20cf5ff1-0f10-57ac-800c-e34b45a947a1

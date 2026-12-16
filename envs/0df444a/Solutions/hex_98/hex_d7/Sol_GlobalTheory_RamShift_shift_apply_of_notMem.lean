@@ -1,0 +1,36 @@
+-- Prove2me | solution 1 for GlobalTheory.RamShift.shift_apply_of_notMem
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-1
+-- created : 2026-12-16T06:01:01.859695+00:00
+-- url     : https://prove2.me/submissions/5b00dd2e-98ab-4668-9460-2bdd0c78f34d
+
+import Mathlib
+import Definitions.hex_ec.hex_4a.Def_Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_LocFacOfNeg
+import Definitions.hex_a4.hex_10.Def_Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_PsiLocConductorEventually
+import Definitions.hex_df.hex_72.Def_Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_UnipMulMemCell
+import Definitions.hex_1a.hex_cb.Def_Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_CondExpEqZeroOfNotMem
+import Theorems.hex_54.hex_39.Thm_GlobalTheory_RamShift_shift_apply
+import Theorems.hex_a9.hex_90.Thm_GlobalTheory_IsGradedMap_shift
+import Theorems.hex_b2.hex_71.Thm_GlobalTheory_IsHilbertPoly_shift
+import Theorems.hex_d8.hex_93.Thm_GlobalTheory_LGrp_IsRatIn_shift
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+noncomputable section
+open NumberField IsDedekindDomain Formalism.UG
+open GlobalTheory GlobalTheory.RamShift
+variable {E : Type} [Field E] [NumberField E]
+namespace GlobalTheory.RamShift
+theorem _root_.solution (m : ℕ) {T : Finset (HeightOneSpectrum (𝓞 E))}
+    (ϖ : ∀ w : HeightOneSpectrum (𝓞 E), (w.adicCompletion E)ˣ) {w : HeightOneSpectrum (𝓞 E)} (hw : w ∉ T) :
+    (shift m T ϖ).1 w = fun i : Fin (m + 1) => condExp ϖ w * ((m : ℤ) - ((i : ℕ) : ℤ)) := by
+  classical
+  rw [shift_apply, shiftFn, if_neg hw]
+end GlobalTheory.RamShift

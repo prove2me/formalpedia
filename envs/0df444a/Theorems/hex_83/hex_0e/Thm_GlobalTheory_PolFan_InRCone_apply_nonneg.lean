@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_0e.Thm_GlobalTheory_PolFan_InRCone_apply_nonneg
 -- name    : GlobalTheory.PolFan.InRCone.apply_nonneg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T03:40:15.056217+00:00
 -- url     : https://prove2.me/theorems/830e8477-78c7-5975-b3b1-770230317304

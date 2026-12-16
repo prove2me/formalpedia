@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_e3.Thm_GlobalTheory_T_exists_spread_eigenFrame_lieAlgebra_toroidalComponent
 -- name    : GlobalTheory.T.exists_spread_eigenFrame_lieAlgebra_toroidalComponent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T17:04:54.425502+00:00
 -- url     : https://prove2.me/theorems/dde30345-7852-5b04-b826-560a7e148c8c

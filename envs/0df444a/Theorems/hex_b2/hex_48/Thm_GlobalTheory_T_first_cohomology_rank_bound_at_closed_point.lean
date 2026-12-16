@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_48.Thm_GlobalTheory_T_first_cohomology_rank_bound_at_closed_point
 -- name    : GlobalTheory.T.first_cohomology_rank_bound_at_closed_point
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T15:50:39.919238+00:00
 -- url     : https://prove2.me/theorems/b248cec8-66ee-5d62-a349-53de231ca113

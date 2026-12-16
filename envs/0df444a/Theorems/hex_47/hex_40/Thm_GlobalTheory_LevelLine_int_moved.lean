@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_40.Thm_GlobalTheory_LevelLine_int_moved
 -- name    : GlobalTheory.LevelLine.int_moved
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:06:01.088254+00:00
 -- url     : https://prove2.me/theorems/474011b0-b797-52cd-92ba-d7ea8ede97cf

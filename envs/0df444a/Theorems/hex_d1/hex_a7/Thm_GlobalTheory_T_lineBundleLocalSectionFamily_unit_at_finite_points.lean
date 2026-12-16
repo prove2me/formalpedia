@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_a7.Thm_GlobalTheory_T_lineBundleLocalSectionFamily_unit_at_finite_points
 -- name    : GlobalTheory.T.lineBundleLocalSectionFamily_unit_at_finite_points
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T13:37:33.028492+00:00
 -- url     : https://prove2.me/theorems/d1a7fc23-7b42-56e0-bfa4-713ce6e34f0c

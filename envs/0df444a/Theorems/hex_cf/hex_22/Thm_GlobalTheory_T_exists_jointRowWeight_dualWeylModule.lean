@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_22.Thm_GlobalTheory_T_exists_jointRowWeight_dualWeylModule
 -- name    : GlobalTheory.T.exists_jointRowWeight_dualWeylModule
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T12:58:24.1757+00:00
 -- url     : https://prove2.me/theorems/cf224aac-e9df-5494-8ab6-d66986d6a8c3

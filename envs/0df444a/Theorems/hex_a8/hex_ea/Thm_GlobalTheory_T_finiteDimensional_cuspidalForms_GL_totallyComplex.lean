@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_ea.Thm_GlobalTheory_T_finiteDimensional_cuspidalForms_GL_totallyComplex
 -- name    : GlobalTheory.T.finiteDimensional_cuspidalForms_GL_totallyComplex
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T09:19:24.614587+00:00
 -- url     : https://prove2.me/theorems/a8ea0727-66d0-579f-bc79-eb3885198f04

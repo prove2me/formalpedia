@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_ae.Thm_GlobalTheory_LevProd_Fwd_mem_levQ
 -- name    : GlobalTheory.LevProd.Fwd.mem_levQ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-14T05:48:59.500484+00:00
 -- url     : https://prove2.me/theorems/8eae8968-8828-50cb-a4ca-a1d4f069a5d4

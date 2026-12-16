@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_34.Thm_GalTw_GlobalTheory_SphUnr_hasSatGL_of_equiv_prodIrr
 -- name    : GalTw.GlobalTheory.SphUnr.hasSatGL_of_equiv_prodIrr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:09:09.024113+00:00
 -- url     : https://prove2.me/theorems/5e34c295-6db1-596f-9bf5-49c84b6ae701

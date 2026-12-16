@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_a6.Thm_GlobalTheory_T_level_places_under_injective
 -- name    : GlobalTheory.T.level_places_under_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T15:43:10.491475+00:00
 -- url     : https://prove2.me/theorems/e7a69bee-26fa-5db4-95a6-1872373cef8f

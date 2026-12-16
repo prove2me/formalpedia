@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_bf.Thm_GlobalTheory_T_fibreProduct_spec_fieldPoint_factors
 -- name    : GlobalTheory.T.fibreProduct_spec_fieldPoint_factors
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T23:01:08.254517+00:00
 -- url     : https://prove2.me/theorems/d9bfa569-01df-5003-a2eb-f063bd23f226

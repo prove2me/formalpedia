@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_a9.Thm_GlobalTheory_LocalEqGlue_cancel_nzd
 -- name    : GlobalTheory.LocalEqGlue.cancel_nzd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:26:25.015192+00:00
 -- url     : https://prove2.me/theorems/baa9cafe-34c5-530b-b380-299290c25118

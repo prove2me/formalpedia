@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_6f.Thm_GlobalTheory_LinCombCP_isCub_comp
 -- name    : GlobalTheory.LinCombCP.isCub_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:18:17.63926+00:00
 -- url     : https://prove2.me/theorems/fc6f4282-d438-5786-a616-ed6da226c9f2

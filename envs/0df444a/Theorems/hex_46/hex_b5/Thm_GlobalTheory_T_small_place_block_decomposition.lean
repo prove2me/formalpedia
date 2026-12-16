@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_b5.Thm_GlobalTheory_T_small_place_block_decomposition
 -- name    : GlobalTheory.T.small_place_block_decomposition
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T13:52:11.206664+00:00
 -- url     : https://prove2.me/theorems/46b5779a-8fb3-5022-9727-838dd9ad1dc4

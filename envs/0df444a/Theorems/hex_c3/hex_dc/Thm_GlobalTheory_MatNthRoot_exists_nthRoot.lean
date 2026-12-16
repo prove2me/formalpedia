@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_dc.Thm_GlobalTheory_MatNthRoot_exists_nthRoot
 -- name    : GlobalTheory.MatNthRoot.exists_nthRoot
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T21:45:25.792476+00:00
 -- url     : https://prove2.me/theorems/c3dcec0e-4e1e-567f-97f4-f80c5f597caa

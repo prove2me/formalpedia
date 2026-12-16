@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_40.Thm_GlobalTheory_T_small_place_finite_set_alt
 -- name    : GlobalTheory.T.small_place_finite_set_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T16:05:45.74673+00:00
 -- url     : https://prove2.me/theorems/5f40c371-36da-5d1f-a5c6-9cecb5777601

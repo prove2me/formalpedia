@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_48.Thm_GlobalTheory_T_divisibility_statement
 -- name    : GlobalTheory.T.divisibility_statement
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T13:09:43.338432+00:00
 -- url     : https://prove2.me/theorems/9848f381-6fec-574a-80ad-5bde29fa8099

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_7f.Thm_GlobalTheory_T_frameRelation_integerExponentSection_baseChange
 -- name    : GlobalTheory.T.frameRelation_integerExponentSection_baseChange
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T17:31:40.546068+00:00
 -- url     : https://prove2.me/theorems/ce7f6193-ba5a-5585-9375-a60e0da837c3

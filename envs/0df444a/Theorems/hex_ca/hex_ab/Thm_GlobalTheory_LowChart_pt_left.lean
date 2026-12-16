@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_ab.Thm_GlobalTheory_LowChart_pt_left
 -- name    : GlobalTheory.LowChart.pt_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:30:24.576533+00:00
 -- url     : https://prove2.me/theorems/caab312f-1402-5f5c-b812-0030b4a13587

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_6c.Thm_GlobalTheory_LiftFour_isHalf_dil
 -- name    : GlobalTheory.LiftFour.isHalf_dil
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:19:26.737511+00:00
 -- url     : https://prove2.me/theorems/566cd03e-a8b9-5a0b-ba17-20249a7ec491

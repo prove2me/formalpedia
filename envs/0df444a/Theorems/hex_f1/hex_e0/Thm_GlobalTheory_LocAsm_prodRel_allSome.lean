@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_e0.Thm_GlobalTheory_LocAsm_prodRel_allSome
 -- name    : GlobalTheory.LocAsm.prodRel_allSome
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:27:12.995993+00:00
 -- url     : https://prove2.me/theorems/f1e0e3f9-5ab9-506f-8af9-58c2273d9138

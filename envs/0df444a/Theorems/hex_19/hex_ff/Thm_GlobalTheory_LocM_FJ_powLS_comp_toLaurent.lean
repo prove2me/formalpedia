@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_ff.Thm_GlobalTheory_LocM_FJ_powLS_comp_toLaurent
 -- name    : GlobalTheory.LocM.FJ.powLS_comp_toLaurent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:34:41.337665+00:00
 -- url     : https://prove2.me/theorems/19ff6716-1b8a-58ac-9397-2083fb25cb0e

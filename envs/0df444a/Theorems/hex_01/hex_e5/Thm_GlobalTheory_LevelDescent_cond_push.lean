@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_e5.Thm_GlobalTheory_LevelDescent_cond_push
 -- name    : GlobalTheory.LevelDescent.cond_push
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T03:57:08.381492+00:00
 -- url     : https://prove2.me/theorems/01e52726-b38c-5eee-a2d6-f0c11044bfeb

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_af.Thm_GlobalTheory_T_kernelEntry_rationalEquivariance_transports
 -- name    : GlobalTheory.T.kernelEntry_rationalEquivariance_transports
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:17:20.401379+00:00
 -- url     : https://prove2.me/theorems/eeaf91e6-4b6b-5b05-883c-a3d606c0a6ec

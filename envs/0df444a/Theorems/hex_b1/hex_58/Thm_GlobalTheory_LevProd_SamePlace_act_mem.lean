@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_58.Thm_GlobalTheory_LevProd_SamePlace_act_mem
 -- name    : GlobalTheory.LevProd.SamePlace.act_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T03:56:08.567134+00:00
 -- url     : https://prove2.me/theorems/b1588baa-3834-5631-a0f4-9d568fb44f61

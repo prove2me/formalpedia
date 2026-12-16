@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_d8.Thm_GlobalTheory_CompanionTheory_Relay_compact_datum_intersection
 -- name    : GlobalTheory.CompanionTheory.Relay.compact_datum_intersection
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:29:52.138506+00:00
 -- url     : https://prove2.me/theorems/bed8d98c-80e7-5af1-b47a-5bb2c28cafc5

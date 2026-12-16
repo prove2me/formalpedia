@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_6a.Thm_GlobalTheory_T_cup_pullback_cocycles_pointValue
 -- name    : GlobalTheory.T.cup_pullback_cocycles_pointValue
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T17:27:01.125304+00:00
 -- url     : https://prove2.me/theorems/d96a75d4-2146-501e-9f64-4a314c305af7

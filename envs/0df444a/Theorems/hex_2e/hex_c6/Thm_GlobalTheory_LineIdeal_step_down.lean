@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_c6.Thm_GlobalTheory_LineIdeal_step_down
 -- name    : GlobalTheory.LineIdeal.step_down
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:16:30.720489+00:00
 -- url     : https://prove2.me/theorems/2ec6eaad-a1f8-5dcc-b4bd-122d001d2436

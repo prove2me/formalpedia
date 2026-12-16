@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_7c.Thm_GlobalTheory_T_polKerAt_pullback_of_isGrpPullback
 -- name    : GlobalTheory.T.polKerAt_pullback_of_isGrpPullback
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T23:18:52.962501+00:00
 -- url     : https://prove2.me/theorems/ab7c0846-f436-5962-ada1-fd1c80927fcb

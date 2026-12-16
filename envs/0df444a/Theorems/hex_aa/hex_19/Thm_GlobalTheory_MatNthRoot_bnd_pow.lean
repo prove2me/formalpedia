@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_19.Thm_GlobalTheory_MatNthRoot_bnd_pow
 -- name    : GlobalTheory.MatNthRoot.bnd_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T21:43:02.981521+00:00
 -- url     : https://prove2.me/theorems/aa19a1eb-d483-5d5b-aab6-50f52fd96c32

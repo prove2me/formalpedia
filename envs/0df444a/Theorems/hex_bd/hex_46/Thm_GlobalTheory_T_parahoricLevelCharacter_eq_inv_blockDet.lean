@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_46.Thm_GlobalTheory_T_parahoricLevelCharacter_eq_inv_blockDet
 -- name    : GlobalTheory.T.parahoricLevelCharacter_eq_inv_blockDet
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T11:42:45.51577+00:00
 -- url     : https://prove2.me/theorems/bd467d62-a2e3-56c9-8ff4-1a7dd35f5a37

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_f8.Thm_GlobalTheory_T_twisted_k1_block_decomposition
 -- name    : GlobalTheory.T.twisted_k1_block_decomposition
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T15:07:04.415613+00:00
 -- url     : https://prove2.me/theorems/3ef88f50-4577-5f62-bb72-9f5240cdc5df

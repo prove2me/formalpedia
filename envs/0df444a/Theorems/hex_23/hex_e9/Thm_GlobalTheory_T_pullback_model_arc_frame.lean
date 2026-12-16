@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_e9.Thm_GlobalTheory_T_pullback_model_arc_frame
 -- name    : GlobalTheory.T.pullback_model_arc_frame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T12:09:02.233225+00:00
 -- url     : https://prove2.me/theorems/23e99f42-9ded-50e1-9b77-d4ca859722f2

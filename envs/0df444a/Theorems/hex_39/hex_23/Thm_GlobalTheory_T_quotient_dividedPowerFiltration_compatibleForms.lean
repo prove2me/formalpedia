@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_23.Thm_GlobalTheory_T_quotient_dividedPowerFiltration_compatibleForms
 -- name    : GlobalTheory.T.quotient_dividedPowerFiltration_compatibleForms
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T14:16:35.81107+00:00
 -- url     : https://prove2.me/theorems/3923d6c5-51b5-5f33-8d07-b6d02689c51c

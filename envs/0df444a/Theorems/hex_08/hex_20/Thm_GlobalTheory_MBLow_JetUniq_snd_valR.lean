@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_20.Thm_GlobalTheory_MBLow_JetUniq_snd_valR
 -- name    : GlobalTheory.MBLow.JetUniq.snd_valR
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T05:22:44.654887+00:00
 -- url     : https://prove2.me/theorems/0820e88a-12a1-5cf6-bb6b-9510c3f63df0

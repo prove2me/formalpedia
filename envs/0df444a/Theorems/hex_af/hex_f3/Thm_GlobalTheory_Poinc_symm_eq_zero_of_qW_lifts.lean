@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_f3.Thm_GlobalTheory_Poinc_symm_eq_zero_of_qW_lifts
 -- name    : GlobalTheory.Poinc.symm_eq_zero_of_qW_lifts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T12:59:58.913732+00:00
 -- url     : https://prove2.me/theorems/aff33ee7-3a04-557f-a82c-e714fa881d3f

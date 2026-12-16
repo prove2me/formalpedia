@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_8c.Thm_GlobalTheory_SplitDualElt_comp_lift_mul
 -- name    : GlobalTheory.SplitDualElt.comp_lift_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T14:50:27.918246+00:00
 -- url     : https://prove2.me/theorems/d58c7c6f-4a55-5316-8ba4-8dcc1ee1a149

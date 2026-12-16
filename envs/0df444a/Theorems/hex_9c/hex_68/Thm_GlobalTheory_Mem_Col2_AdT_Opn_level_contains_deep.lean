@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_68.Thm_GlobalTheory_Mem_Col2_AdT_Opn_level_contains_deep
 -- name    : GlobalTheory.Mem.Col2.AdT.Opn.level_contains_deep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T21:06:22.870142+00:00
 -- url     : https://prove2.me/theorems/9c685f3a-fbf8-56b2-821b-a78e0ffb1fff

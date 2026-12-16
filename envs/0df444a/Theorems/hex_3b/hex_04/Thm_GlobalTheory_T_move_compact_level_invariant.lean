@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_04.Thm_GlobalTheory_T_move_compact_level_invariant
 -- name    : GlobalTheory.T.move_compact_level_invariant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T16:34:11.557118+00:00
 -- url     : https://prove2.me/theorems/3b04148e-c16c-582b-bab8-78b39b7917dc

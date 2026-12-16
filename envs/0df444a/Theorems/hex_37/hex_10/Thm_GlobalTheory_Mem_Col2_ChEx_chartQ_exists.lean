@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_10.Thm_GlobalTheory_Mem_Col2_ChEx_chartQ_exists
 -- name    : GlobalTheory.Mem.Col2.ChEx.chartQ_exists
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T05:14:52.706493+00:00
 -- url     : https://prove2.me/theorems/3710046c-daef-5f78-81a2-dfdb4d3a3a03

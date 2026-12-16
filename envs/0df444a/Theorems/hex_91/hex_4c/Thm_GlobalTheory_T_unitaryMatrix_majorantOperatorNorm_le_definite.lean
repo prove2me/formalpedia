@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_4c.Thm_GlobalTheory_T_unitaryMatrix_majorantOperatorNorm_le_definite
 -- name    : GlobalTheory.T.unitaryMatrix_majorantOperatorNorm_le_definite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T13:45:05.780032+00:00
 -- url     : https://prove2.me/theorems/914cdafe-b7f8-55c9-b391-3a1dd6aa48a2

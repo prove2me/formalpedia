@@ -61955,7 +61955,7 @@
 {"parent": "PositivityTheory.HtPt.Ra.monomialCount_col_mem_span", "child": "Development_AutomorphicSpectrum_Definitions_CommutativeAlgebra_StepOrderRes", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.HtPt.Ra.monomialCount_col_mem_span", "child": "Development_WeilBound_CoreStatements_HodgeTatePoints_RaCoord", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.HtPt.Ra.monomialCount_col_mem_span", "child": "Development_WeilBound_CoreStatements_HodgeTatePoints_RaCpaf", "via": ["solution", "statement"]}
-{"parent": "OpenProblems.QEDM045.claim", "child": "QED_M045", "via": ["statement"]}
+{"parent": "OpenProblems.QEDM045.claim", "child": "QED_M045", "via": ["solution", "statement"]}
 {"parent": "GroundTheory_HeightsAndTheta_Heights_HilbertSamuel_PKleimanScheme", "child": "GroundTheory_HeightsAndTheta_Heights_HilbertSamuel_StatementsAmpleOfGenTwist", "via": ["statement"]}
 {"parent": "GroundTheory_HeightsAndTheta_Heights_HilbertSamuel_PKleimanScheme", "child": "GroundTheory_HeightsAndTheta_Heights_HilbertSamuel_StatementsKleimanScheme", "via": ["statement"]}
 {"parent": "GroundTheory_HeightsAndTheta_Heights_HilbertSamuel_PKleimanScheme", "child": "GroundTheory_HeightsAndTheta_Heights_HilbertSamuel_ImportsSide", "via": ["statement"]}

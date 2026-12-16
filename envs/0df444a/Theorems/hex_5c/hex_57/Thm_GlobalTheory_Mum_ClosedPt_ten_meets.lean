@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_57.Thm_GlobalTheory_Mum_ClosedPt_ten_meets
 -- name    : GlobalTheory.Mum.ClosedPt.ten_meets
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:01:50.942274+00:00
 -- url     : https://prove2.me/theorems/5c578903-1d38-5912-bef6-f1eb3a5c58c3

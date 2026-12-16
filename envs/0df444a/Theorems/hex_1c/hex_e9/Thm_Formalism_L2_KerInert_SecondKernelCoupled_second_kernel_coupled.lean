@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_e9.Thm_Formalism_L2_KerInert_SecondKernelCoupled_second_kernel_coupled
 -- name    : Formalism.L2.KerInert.SecondKernelCoupled.second_kernel_coupled
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:38:22.524201+00:00
 -- url     : https://prove2.me/theorems/1ce931dc-9b4c-5543-a254-6b9386b48555

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_13.Thm_GlobalTheory_AmpRecordGap_ampOn_singleton
 -- name    : GlobalTheory.AmpRecordGap.ampOn_singleton
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T14:22:47.392824+00:00
 -- url     : https://prove2.me/theorems/5d1329c6-cb96-5e00-8a4f-254569b87afc

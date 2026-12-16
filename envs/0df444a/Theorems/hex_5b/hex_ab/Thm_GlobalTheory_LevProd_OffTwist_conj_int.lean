@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_ab.Thm_GlobalTheory_LevProd_OffTwist_conj_int
 -- name    : GlobalTheory.LevProd.OffTwist.conj_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T03:51:40.200921+00:00
 -- url     : https://prove2.me/theorems/5babbb1b-c76a-502c-8455-89a77655b2f0

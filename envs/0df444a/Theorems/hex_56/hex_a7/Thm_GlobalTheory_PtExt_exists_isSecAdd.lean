@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_a7.Thm_GlobalTheory_PtExt_exists_isSecAdd
 -- name    : GlobalTheory.PtExt.exists_isSecAdd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:47:01.956852+00:00
 -- url     : https://prove2.me/theorems/56a7dd07-10d9-5ba5-8189-ef6d20da447c

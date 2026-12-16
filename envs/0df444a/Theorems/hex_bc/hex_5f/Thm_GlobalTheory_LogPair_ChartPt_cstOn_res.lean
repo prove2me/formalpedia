@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_5f.Thm_GlobalTheory_LogPair_ChartPt_cstOn_res
 -- name    : GlobalTheory.LogPair.ChartPt.cstOn_res
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:29:30.334608+00:00
 -- url     : https://prove2.me/theorems/bc5fba91-d827-5b81-8131-24e5b67d1213

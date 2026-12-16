@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_fb.Thm_GlobalTheory_T_exists_supportedRule_of_flagComponentSection
 -- name    : GlobalTheory.T.exists_supportedRule_of_flagComponentSection
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T12:58:24.02437+00:00
 -- url     : https://prove2.me/theorems/fdfbc73e-6ce3-5df8-964a-5d711e6d8a0a

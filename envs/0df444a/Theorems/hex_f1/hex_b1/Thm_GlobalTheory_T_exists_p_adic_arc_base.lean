@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_b1.Thm_GlobalTheory_T_exists_p_adic_arc_base
 -- name    : GlobalTheory.T.exists_p_adic_arc_base
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T11:24:00.902729+00:00
 -- url     : https://prove2.me/theorems/f1b117e6-02de-5303-83f2-095da31e2461

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_e8.Thm_GlobalTheory_HodgePow_cls_hodge_powObj
 -- name    : GlobalTheory.HodgePow.cls_hodge_powObj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:05:39.003707+00:00
 -- url     : https://prove2.me/theorems/35e82b55-7ad1-5b82-9b80-78eb5c7e0f51

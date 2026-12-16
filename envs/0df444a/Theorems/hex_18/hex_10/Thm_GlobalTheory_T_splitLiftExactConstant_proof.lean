@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_10.Thm_GlobalTheory_T_splitLiftExactConstant_proof
 -- name    : GlobalTheory.T.splitLiftExactConstant_proof
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T09:16:44.66367+00:00
 -- url     : https://prove2.me/theorems/18101250-cba9-5623-b075-7248151a721e

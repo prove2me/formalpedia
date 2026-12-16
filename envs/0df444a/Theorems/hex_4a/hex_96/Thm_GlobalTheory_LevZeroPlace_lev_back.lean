@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_96.Thm_GlobalTheory_LevZeroPlace_lev_back
 -- name    : GlobalTheory.LevZeroPlace.lev_back
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T03:53:01.630896+00:00
 -- url     : https://prove2.me/theorems/4a962b74-e6c4-57bf-92af-546d6288ee95

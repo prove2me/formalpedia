@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_58.Thm_GlobalTheory_T_monomorphism_trivial_on_kernel
 -- name    : GlobalTheory.T.monomorphism_trivial_on_kernel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:58:14.536626+00:00
 -- url     : https://prove2.me/theorems/d7580c0a-b3fa-533a-a4cd-c364185c7672

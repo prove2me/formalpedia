@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_a3.Thm_GlobalTheory_T_prime_over_typePrime_fixedPlace_or_conj
 -- name    : GlobalTheory.T.prime_over_typePrime_fixedPlace_or_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T15:39:30.905705+00:00
 -- url     : https://prove2.me/theorems/eca37c18-2127-57f8-ae01-cefcefe877ac

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_74.Thm_Formalism_MainNotions_G_CmpJ_PCard_finrank_M_le
 -- name    : Formalism.MainNotions.G.CmpJ.PCard.finrank_M_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:14:38.116922+00:00
 -- url     : https://prove2.me/theorems/b674d5fd-5404-559b-8c97-29e049ddabca

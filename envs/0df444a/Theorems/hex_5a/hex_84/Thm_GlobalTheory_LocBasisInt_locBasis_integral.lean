@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_84.Thm_GlobalTheory_LocBasisInt_locBasis_integral
 -- name    : GlobalTheory.LocBasisInt.locBasis_integral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T13:48:25.682005+00:00
 -- url     : https://prove2.me/theorems/5a84b8f0-f356-56b6-b39a-77b30a1177a1

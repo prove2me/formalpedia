@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_c2.Thm_GlobalTheory_T_geometricallyIntegral_algebraicConstants_mem_range
 -- name    : GlobalTheory.T.geometricallyIntegral_algebraicConstants_mem_range
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T14:55:04.162972+00:00
 -- url     : https://prove2.me/theorems/cec28b86-e630-5ccd-bc05-487998440cdb

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_aa.Thm_GlobalTheory_CompanionTheory_RenumDS_kfin_ren
 -- name    : GlobalTheory.CompanionTheory.RenumDS.kfin_ren
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:08:05.549713+00:00
 -- url     : https://prove2.me/theorems/1daa3708-3c60-547b-ac1f-2f1e01dedbe2

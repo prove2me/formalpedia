@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_eb.Thm_GlobalTheory_LevChr_lam_eq_inv_xi
 -- name    : GlobalTheory.LevChr.lam_eq_inv_xi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T03:37:35.4798+00:00
 -- url     : https://prove2.me/theorems/3beb2556-6e64-59d5-b653-aa971e27f5e3

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_ae.Thm_GlobalTheory_EX_RangeOne_inputs
 -- name    : GlobalTheory.EX.RangeOne.inputs
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T12:15:58.90035+00:00
 -- url     : https://prove2.me/theorems/85aec49a-9e9d-5672-8f9e-3aa3a660a7fe

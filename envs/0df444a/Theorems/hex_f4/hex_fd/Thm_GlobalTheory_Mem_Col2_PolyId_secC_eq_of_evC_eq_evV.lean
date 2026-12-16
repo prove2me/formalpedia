@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_fd.Thm_GlobalTheory_Mem_Col2_PolyId_secC_eq_of_evC_eq_evV
 -- name    : GlobalTheory.Mem.Col2.PolyId.secC_eq_of_evC_eq_evV
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-11T06:50:41.816788+00:00
 -- url     : https://prove2.me/theorems/f4fd1d0b-8697-52de-8dc7-ef95515aa10a

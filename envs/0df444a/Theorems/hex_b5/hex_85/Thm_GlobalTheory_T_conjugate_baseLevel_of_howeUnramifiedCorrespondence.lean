@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_85.Thm_GlobalTheory_T_conjugate_baseLevel_of_howeUnramifiedCorrespondence
 -- name    : GlobalTheory.T.conjugate_baseLevel_of_howeUnramifiedCorrespondence
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T08:25:01.688989+00:00
 -- url     : https://prove2.me/theorems/b585b49f-f503-5bd8-9d03-164992e6e952

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_8a.Thm_GlobalTheory_T_isPointOf_decoratedLattice_splicedAtPlace
 -- name    : GlobalTheory.T.isPointOf_decoratedLattice_splicedAtPlace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T17:16:20.940951+00:00
 -- url     : https://prove2.me/theorems/538ab78c-249f-5e9a-aff0-da16e5f7ee35

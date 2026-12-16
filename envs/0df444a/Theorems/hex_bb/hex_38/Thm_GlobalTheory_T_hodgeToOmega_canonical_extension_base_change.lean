@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_38.Thm_GlobalTheory_T_hodgeToOmega_canonical_extension_base_change
 -- name    : GlobalTheory.T.hodgeToOmega_canonical_extension_base_change
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T23:01:40.665468+00:00
 -- url     : https://prove2.me/theorems/bb38d0cc-8888-5bb6-9b0d-2a238180735e

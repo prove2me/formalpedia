@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_37.Thm_GlobalTheory_LastLevUnit_symPr_conjLevel_last
 -- name    : GlobalTheory.LastLevUnit.symPr_conjLevel_last
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:35:58.550336+00:00
 -- url     : https://prove2.me/theorems/3537805f-c125-5fd5-9014-866ba682e0c0

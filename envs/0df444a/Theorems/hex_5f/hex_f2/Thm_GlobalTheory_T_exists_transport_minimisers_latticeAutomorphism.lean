@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_f2.Thm_GlobalTheory_T_exists_transport_minimisers_latticeAutomorphism
 -- name    : GlobalTheory.T.exists_transport_minimisers_latticeAutomorphism
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T14:56:49.92799+00:00
 -- url     : https://prove2.me/theorems/5ff2e642-b3f9-5f4a-bf43-242821d0d7a8

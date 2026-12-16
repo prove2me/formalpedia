@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_3e.Thm_GlobalTheory_Mem_Col2_ChEx_lev_iff_frames
 -- name    : GlobalTheory.Mem.Col2.ChEx.lev_iff_frames
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-11T06:46:11.196415+00:00
 -- url     : https://prove2.me/theorems/b13e7423-afe8-52ab-bc6e-25de292fcc89

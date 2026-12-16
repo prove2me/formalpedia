@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_b9.Thm_GlobalTheory_LineIdeal_line_loc
 -- name    : GlobalTheory.LineIdeal.line_loc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:36:19.09699+00:00
 -- url     : https://prove2.me/theorems/67b98c53-6135-5a0a-b8c1-26c4192276b4

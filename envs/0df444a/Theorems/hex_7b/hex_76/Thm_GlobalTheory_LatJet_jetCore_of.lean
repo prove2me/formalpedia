@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_76.Thm_GlobalTheory_LatJet_jetCore_of
 -- name    : GlobalTheory.LatJet.jetCore_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:43:22.638728+00:00
 -- url     : https://prove2.me/theorems/7b765dc7-57f3-55e7-af72-5ade60373344

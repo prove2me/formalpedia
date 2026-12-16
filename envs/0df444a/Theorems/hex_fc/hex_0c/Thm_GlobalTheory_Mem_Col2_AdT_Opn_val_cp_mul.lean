@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_0c.Thm_GlobalTheory_Mem_Col2_AdT_Opn_val_cp_mul
 -- name    : GlobalTheory.Mem.Col2.AdT.Opn.val_cp_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-11T06:42:52.605383+00:00
 -- url     : https://prove2.me/theorems/fc0c7793-5cef-5402-94b5-070d2b9bfa3c

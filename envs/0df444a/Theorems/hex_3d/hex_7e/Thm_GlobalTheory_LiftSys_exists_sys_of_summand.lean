@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_7e.Thm_GlobalTheory_LiftSys_exists_sys_of_summand
 -- name    : GlobalTheory.LiftSys.exists_sys_of_summand
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T22:49:20.355269+00:00
 -- url     : https://prove2.me/theorems/3d7e7e8b-732e-5e4c-9ed5-ab0c3249f861

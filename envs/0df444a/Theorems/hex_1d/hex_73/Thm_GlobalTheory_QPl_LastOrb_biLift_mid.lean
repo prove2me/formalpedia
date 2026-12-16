@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_73.Thm_GlobalTheory_QPl_LastOrb_biLift_mid
 -- name    : GlobalTheory.QPl.LastOrb.biLift_mid
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T16:18:50.649504+00:00
 -- url     : https://prove2.me/theorems/1d737456-9d5a-58bd-bfc4-da977a48ab4b

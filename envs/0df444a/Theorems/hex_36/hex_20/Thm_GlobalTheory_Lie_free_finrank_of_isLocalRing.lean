@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_20.Thm_GlobalTheory_Lie_free_finrank_of_isLocalRing
 -- name    : GlobalTheory.Lie.free_finrank_of_isLocalRing
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:17:00.569641+00:00
 -- url     : https://prove2.me/theorems/362098b2-ae58-5f20-8f04-dfa0630943ca

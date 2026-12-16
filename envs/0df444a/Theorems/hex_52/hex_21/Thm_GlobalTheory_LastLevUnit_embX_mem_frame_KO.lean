@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_21.Thm_GlobalTheory_LastLevUnit_embX_mem_frame_KO
 -- name    : GlobalTheory.LastLevUnit.embX_mem_frame_KO
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:35:19.825791+00:00
 -- url     : https://prove2.me/theorems/52215879-7a7a-5b54-81b6-518498ad130b

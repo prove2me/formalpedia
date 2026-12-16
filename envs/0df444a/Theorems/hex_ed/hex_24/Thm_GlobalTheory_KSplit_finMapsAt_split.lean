@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_24.Thm_GlobalTheory_KSplit_finMapsAt_split
 -- name    : GlobalTheory.KSplit.finMapsAt_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T06:46:57.56092+00:00
 -- url     : https://prove2.me/theorems/ed24ff3b-502c-5ba5-90fb-3947c47774c1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_3b.Thm_GlobalTheory_T_selfDual_lattice_eq_of_splitPlace_frame_span
 -- name    : GlobalTheory.T.selfDual_lattice_eq_of_splitPlace_frame_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T15:40:31.488479+00:00
 -- url     : https://prove2.me/theorems/773b8aa4-5963-53ce-bd58-48739907f14d

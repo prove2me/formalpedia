@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_2e.Thm_GlobalTheory_T_latticeValueIntegrality_unramified_of_jetIntegrality
 -- name    : GlobalTheory.T.latticeValueIntegrality_unramified_of_jetIntegrality
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:29:17.637414+00:00
 -- url     : https://prove2.me/theorems/f62e3232-df94-5141-866d-05421100291e

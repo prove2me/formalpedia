@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_c7.Thm_GlobalTheory_LevelUnif_edgeSum_elem
 -- name    : GlobalTheory.LevelUnif.edgeSum_elem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:12:52.191379+00:00
 -- url     : https://prove2.me/theorems/87c786ac-da64-50f7-bba1-21fd805ed3be

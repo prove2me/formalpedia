@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_9e.Thm_GlobalTheory_T_polynomial_mem_span_lifted_maps
 -- name    : GlobalTheory.T.polynomial_mem_span_lifted_maps
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T12:16:33.982682+00:00
 -- url     : https://prove2.me/theorems/d49ebc99-6205-5a9d-b79b-ade5b3ad5220

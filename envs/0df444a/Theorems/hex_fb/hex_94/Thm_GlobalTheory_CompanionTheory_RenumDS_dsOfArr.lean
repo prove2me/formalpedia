@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_94.Thm_GlobalTheory_CompanionTheory_RenumDS_dsOfArr
 -- name    : GlobalTheory.CompanionTheory.RenumDS.dsOfArr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:01:32.294994+00:00
 -- url     : https://prove2.me/theorems/fb945853-2da9-53e1-b541-ad9237bfdb3b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_0a.Thm_GlobalTheory_T_exists_level_pow_prime_fourth_power_descent
 -- name    : GlobalTheory.T.exists_level_pow_prime_fourth_power_descent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:45:45.796155+00:00
 -- url     : https://prove2.me/theorems/bb0a7529-d236-58e9-9554-a77f42fb61bc

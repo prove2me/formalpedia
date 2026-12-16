@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_4e.Thm_GlobalTheory_CompanionTheory_RenumDS_cdom_ren
 -- name    : GlobalTheory.CompanionTheory.RenumDS.cdom_ren
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:01:00.227262+00:00
 -- url     : https://prove2.me/theorems/134e36d0-0d27-59e6-b7e1-516915957897

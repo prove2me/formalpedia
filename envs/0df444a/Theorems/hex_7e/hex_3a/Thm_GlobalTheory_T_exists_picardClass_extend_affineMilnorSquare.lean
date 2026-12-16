@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_3a.Thm_GlobalTheory_T_exists_picardClass_extend_affineMilnorSquare
 -- name    : GlobalTheory.T.exists_picardClass_extend_affineMilnorSquare
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T12:07:38.945135+00:00
 -- url     : https://prove2.me/theorems/7e3a6979-a658-5ed3-be0a-f781c55ad2cf

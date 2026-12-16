@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_55.Thm_GlobalTheory_T_isAffineOpen_preimage_add_inf_preimage_sub_grpScheme
 -- name    : GlobalTheory.T.isAffineOpen_preimage_add_inf_preimage_sub_grpScheme
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T09:21:28.614938+00:00
 -- url     : https://prove2.me/theorems/7155c954-350d-5dbb-b035-ec35be8b2ea8

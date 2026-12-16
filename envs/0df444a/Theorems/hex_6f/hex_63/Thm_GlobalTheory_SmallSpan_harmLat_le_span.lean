@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_63.Thm_GlobalTheory_SmallSpan_harmLat_le_span
 -- name    : GlobalTheory.SmallSpan.harmLat_le_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T15:30:48.518577+00:00
 -- url     : https://prove2.me/theorems/6f63a52e-ef67-57d1-bb97-791cc72644eb

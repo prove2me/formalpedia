@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_29.Thm_GlobalTheory_T_integrable_theta_kernel_product
 -- name    : GlobalTheory.T.integrable_theta_kernel_product
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T14:00:52.783246+00:00
 -- url     : https://prove2.me/theorems/7e2975b4-0f3b-579f-82ef-78653a1bebcf

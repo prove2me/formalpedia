@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_85.Thm_GlobalTheory_SeeSawLastValue_autFun_multT
 -- name    : GlobalTheory.SeeSawLastValue.autFun_multT
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T17:11:10.27761+00:00
 -- url     : https://prove2.me/theorems/7e85c8dc-d045-53b8-8dcf-3c7ed16c9c8b

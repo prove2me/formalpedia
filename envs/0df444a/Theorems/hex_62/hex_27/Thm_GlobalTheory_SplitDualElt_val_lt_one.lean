@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_27.Thm_GlobalTheory_SplitDualElt_val_lt_one
 -- name    : GlobalTheory.SplitDualElt.val_lt_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T14:56:36.912316+00:00
 -- url     : https://prove2.me/theorems/6227d5a1-2632-5640-94d7-589d1900c9aa

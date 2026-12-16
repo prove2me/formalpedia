@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_83.Thm_GlobalTheory_T_trueChainKernel_eq_classSum_jets
 -- name    : GlobalTheory.T.trueChainKernel_eq_classSum_jets
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T17:12:54.880809+00:00
 -- url     : https://prove2.me/theorems/a683e3b6-fe3a-5fec-ab07-365d89ed54a5

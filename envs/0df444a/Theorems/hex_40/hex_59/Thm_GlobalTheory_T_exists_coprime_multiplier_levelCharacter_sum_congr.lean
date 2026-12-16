@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_59.Thm_GlobalTheory_T_exists_coprime_multiplier_levelCharacter_sum_congr
 -- name    : GlobalTheory.T.exists_coprime_multiplier_levelCharacter_sum_congr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T13:01:02.267015+00:00
 -- url     : https://prove2.me/theorems/4059ad31-d2cb-5afd-bdb9-b617868cb89d

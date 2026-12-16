@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_b0.Thm_GlobalTheory_DblTargetSiegel_mul_diagCols_transpose
 -- name    : GlobalTheory.DblTargetSiegel.mul_diagCols_transpose
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:43:29.3066+00:00
 -- url     : https://prove2.me/theorems/b4b083a4-8c3c-5a21-96c3-22f51820af06

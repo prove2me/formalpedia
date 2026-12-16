@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_a4.Thm_GlobalTheory_LastVertexLoc_rows_of_block_cast
 -- name    : GlobalTheory.LastVertexLoc.rows_of_block_cast
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:43:10.733721+00:00
 -- url     : https://prove2.me/theorems/5ba4f24d-9190-5f92-9f28-d9e3fcf6cc6f

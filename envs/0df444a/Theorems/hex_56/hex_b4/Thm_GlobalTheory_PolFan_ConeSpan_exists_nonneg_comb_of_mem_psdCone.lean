@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_b4.Thm_GlobalTheory_PolFan_ConeSpan_exists_nonneg_comb_of_mem_psdCone
 -- name    : GlobalTheory.PolFan.ConeSpan.exists_nonneg_comb_of_mem_psdCone
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T15:45:47.389524+00:00
 -- url     : https://prove2.me/theorems/56b4136d-7bf8-56b8-862c-6a0d1a045dfe

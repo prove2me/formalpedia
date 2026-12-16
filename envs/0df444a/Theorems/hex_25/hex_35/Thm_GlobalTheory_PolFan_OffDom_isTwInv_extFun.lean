@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_35.Thm_GlobalTheory_PolFan_OffDom_isTwInv_extFun
 -- name    : GlobalTheory.PolFan.OffDom.isTwInv_extFun
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:48:48.086697+00:00
 -- url     : https://prove2.me/theorems/2535716e-2f2b-5e0a-8e88-f7a9ea5b8738

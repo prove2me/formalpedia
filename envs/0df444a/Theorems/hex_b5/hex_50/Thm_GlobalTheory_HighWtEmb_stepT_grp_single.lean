@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_50.Thm_GlobalTheory_HighWtEmb_stepT_grp_single
 -- name    : GlobalTheory.HighWtEmb.stepT_grp_single
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:10:02.510481+00:00
 -- url     : https://prove2.me/theorems/b550e916-b6d9-5189-be17-9d3ec27c5694

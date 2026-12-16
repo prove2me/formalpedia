@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_9b.Thm_GlobalTheory_HilbFam_EisCmp_hasSum_gTerm
 -- name    : GlobalTheory.HilbFam.EisCmp.hasSum_gTerm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:03:12.70951+00:00
 -- url     : https://prove2.me/theorems/5a9bdd14-d03f-5c27-a8fe-e50974dfb186

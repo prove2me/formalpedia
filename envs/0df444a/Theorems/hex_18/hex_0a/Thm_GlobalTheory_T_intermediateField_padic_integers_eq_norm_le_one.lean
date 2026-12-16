@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_0a.Thm_GlobalTheory_T_intermediateField_padic_integers_eq_norm_le_one
 -- name    : GlobalTheory.T.intermediateField_padic_integers_eq_norm_le_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T15:39:39.683301+00:00
 -- url     : https://prove2.me/theorems/180aa439-7dbc-5030-be46-f9a98e2da02f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_6a.Thm_GlobalTheory_LiftLevel_MovedClass_actO_actO_inv
 -- name    : GlobalTheory.LiftLevel.MovedClass.actO_actO_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:15:29.685064+00:00
 -- url     : https://prove2.me/theorems/cb6a2f27-08e1-56bd-be6c-07fc1f399d97

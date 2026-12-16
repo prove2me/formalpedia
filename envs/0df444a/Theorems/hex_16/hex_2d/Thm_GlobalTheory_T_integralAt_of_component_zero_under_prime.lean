@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_2d.Thm_GlobalTheory_T_integralAt_of_component_zero_under_prime
 -- name    : GlobalTheory.T.integralAt_of_component_zero_under_prime
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T17:06:37.613081+00:00
 -- url     : https://prove2.me/theorems/162d97e8-835e-5257-8934-1feaafe032b6

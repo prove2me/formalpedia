@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_33.Thm_GlobalTheory_PlaceSplitPt_le_one_of_map
 -- name    : GlobalTheory.PlaceSplitPt.le_one_of_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T15:35:33.381744+00:00
 -- url     : https://prove2.me/theorems/b333161d-614a-5f94-987b-099fff3e58f7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_97.Thm_GlobalTheory_T_ampleTheta_wideRange_large_constants
 -- name    : GlobalTheory.T.ampleTheta_wideRange_large_constants
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T13:06:05.687843+00:00
 -- url     : https://prove2.me/theorems/48979ae3-456d-5435-b1ee-7e54dfa6d6c3

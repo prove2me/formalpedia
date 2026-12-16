@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_1d.Thm_GlobalTheory_LocMod_StdHomDown_down_mem_integer
 -- name    : GlobalTheory.LocMod.StdHomDown.down_mem_integer
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-11T06:43:35.861992+00:00
 -- url     : https://prove2.me/theorems/f61dc6a0-aa85-53d2-b663-4dc2b79a25f8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_71.Thm_GlobalTheory_T_ordFrac_functionFieldMap_of_essentiallyEtale
 -- name    : GlobalTheory.T.ordFrac_functionFieldMap_of_essentiallyEtale
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T17:12:20.442101+00:00
 -- url     : https://prove2.me/theorems/8871373f-b5c1-5cc4-9397-12a5461b3825

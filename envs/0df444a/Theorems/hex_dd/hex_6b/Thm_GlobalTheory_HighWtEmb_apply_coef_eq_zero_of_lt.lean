@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_6b.Thm_GlobalTheory_HighWtEmb_apply_coef_eq_zero_of_lt
 -- name    : GlobalTheory.HighWtEmb.apply_coef_eq_zero_of_lt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T12:57:33.623661+00:00
 -- url     : https://prove2.me/theorems/dd6bd6a8-3c29-590b-80d2-dfa5b77fa402

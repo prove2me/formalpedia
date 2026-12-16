@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_bd.Thm_GlobalTheory_Mem_Col2_ChEx_basePt_facts
 -- name    : GlobalTheory.Mem.Col2.ChEx.basePt_facts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-11T06:47:57.5201+00:00
 -- url     : https://prove2.me/theorems/e2bd6603-e877-51ae-a4d3-7d8748e7f0ec

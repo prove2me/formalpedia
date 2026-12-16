@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_88.Thm_GlobalTheory_LogKSDiv_span_logDer_germs
 -- name    : GlobalTheory.LogKSDiv.span_logDer_germs
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T17:11:41.706189+00:00
 -- url     : https://prove2.me/theorems/7288b2b3-740a-545e-8efd-73819b1755bd

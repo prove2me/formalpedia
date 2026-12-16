@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_37.Thm_GlobalTheory_T_trivial_locus_represents_triviality
 -- name    : GlobalTheory.T.trivial_locus_represents_triviality
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T12:59:39.914753+00:00
 -- url     : https://prove2.me/theorems/6737e652-e393-51e6-9e22-f6092f1d2f90

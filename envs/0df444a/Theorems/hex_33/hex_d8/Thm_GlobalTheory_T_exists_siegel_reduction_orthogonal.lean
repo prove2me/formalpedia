@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_d8.Thm_GlobalTheory_T_exists_siegel_reduction_orthogonal
 -- name    : GlobalTheory.T.exists_siegel_reduction_orthogonal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:59:03.907718+00:00
 -- url     : https://prove2.me/theorems/33d8f9ce-e9d6-5a70-9991-53f6051617f6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_ce.Thm_GlobalTheory_T_recursion_local_row_condition
 -- name    : GlobalTheory.T.recursion_local_row_condition
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T15:10:58.562399+00:00
 -- url     : https://prove2.me/theorems/e9cee375-bdca-5372-a01d-844458ac1b69

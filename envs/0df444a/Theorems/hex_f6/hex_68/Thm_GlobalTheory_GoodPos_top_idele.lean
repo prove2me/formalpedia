@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_68.Thm_GlobalTheory_GoodPos_top_idele
 -- name    : GlobalTheory.GoodPos.top_idele
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:22:07.825639+00:00
 -- url     : https://prove2.me/theorems/f668daf7-fb88-5bb5-8413-468739919922

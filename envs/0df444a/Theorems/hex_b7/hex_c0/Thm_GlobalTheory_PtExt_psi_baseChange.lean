@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_c0.Thm_GlobalTheory_PtExt_psi_baseChange
 -- name    : GlobalTheory.PtExt.psi_baseChange
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:55:00.929502+00:00
 -- url     : https://prove2.me/theorems/b7c0cc95-1893-58f5-a590-7b89c9697c5b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_af.Thm_GlobalTheory_T_local_system_bases_nonempty
 -- name    : GlobalTheory.T.local_system_bases_nonempty
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T19:35:36.403224+00:00
 -- url     : https://prove2.me/theorems/d2af23c6-f7bb-5f38-bec3-01ee7206e6f7

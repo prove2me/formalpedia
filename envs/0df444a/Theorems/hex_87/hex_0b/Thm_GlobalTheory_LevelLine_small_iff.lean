@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_0b.Thm_GlobalTheory_LevelLine_small_iff
 -- name    : GlobalTheory.LevelLine.small_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:06:15.664816+00:00
 -- url     : https://prove2.me/theorems/870bedbc-c874-5ee2-9e14-c87cfcc39209

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_74.Thm_GlobalTheory_KerDia_Eqv_opOf_move
 -- name    : GlobalTheory.KerDia.Eqv.opOf_move
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:23:36.154483+00:00
 -- url     : https://prove2.me/theorems/007438bd-9fa1-5dbc-843d-e632f937d748

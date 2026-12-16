@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_6d.Thm_GlobalTheory_KerStab_Kmap_stab
 -- name    : GlobalTheory.KerStab.Kmap_stab
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-11T05:10:25.133409+00:00
 -- url     : https://prove2.me/theorems/046d95d0-ad93-5e8c-8779-8f65f515ae22

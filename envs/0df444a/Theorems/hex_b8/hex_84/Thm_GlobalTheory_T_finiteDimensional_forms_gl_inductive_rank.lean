@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_84.Thm_GlobalTheory_T_finiteDimensional_forms_gl_inductive_rank
 -- name    : GlobalTheory.T.finiteDimensional_forms_gl_inductive_rank
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T10:14:45.678077+00:00
 -- url     : https://prove2.me/theorems/b8845161-f0b3-55c7-9c9d-6abb11939624

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_11.Thm_GlobalTheory_T_lineBundleLiftObstruction_eq_of_cohomologous
 -- name    : GlobalTheory.T.lineBundleLiftObstruction_eq_of_cohomologous
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T14:07:07.342998+00:00
 -- url     : https://prove2.me/theorems/f7115cb0-17ba-5d1b-b322-7dc79c3345e3

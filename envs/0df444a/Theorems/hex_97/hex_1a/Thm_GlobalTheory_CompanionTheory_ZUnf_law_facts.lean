@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_1a.Thm_GlobalTheory_CompanionTheory_ZUnf_law_facts
 -- name    : GlobalTheory.CompanionTheory.ZUnf.law_facts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:38:40.2356+00:00
 -- url     : https://prove2.me/theorems/971a08eb-47f6-5d9c-90bb-c6cd2fa8a89c

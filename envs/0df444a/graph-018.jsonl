@@ -14732,14 +14732,14 @@
 {"parent": "HodgeComputer.CycleQ2.normalChart_denomX2Cubed_carrier_character_lift", "child": "HodgeComputerCycleQ2NumeratorCharacter", "via": ["solution", "statement"]}
 {"parent": "HodgeComputer.CycleQ2.normalChart_denomX2Cubed_carrier_character_lift", "child": "HodgeComputerCycleQ2SparseSource", "via": ["solution", "statement"]}
 {"parent": "HodgeComputer.CycleQ2.normalChart_denomX2Cubed_carrier_character_lift", "child": "HodgeComputerNormalChart", "via": ["solution", "statement"]}
-{"parent": "HodgeComputer.CycleQ2.normalChart_denomX2Cubed_carrier_homogeneous", "child": "HodgeComputerCycleQ2", "via": ["statement"]}
-{"parent": "HodgeComputer.CycleQ2.normalChart_denomX2Cubed_carrier_homogeneous", "child": "HodgeComputerCycleQ2Character", "via": ["statement"]}
-{"parent": "HodgeComputer.CycleQ2.normalChart_denomX2Cubed_carrier_homogeneous", "child": "HodgeComputerCycleQ2ChartDivergence", "via": ["statement"]}
-{"parent": "HodgeComputer.CycleQ2.normalChart_denomX2Cubed_carrier_homogeneous", "child": "HodgeComputerCycleQ2DenomX2Cubed", "via": ["statement"]}
-{"parent": "HodgeComputer.CycleQ2.normalChart_denomX2Cubed_carrier_homogeneous", "child": "HodgeComputerCycleQ2GradedLinear", "via": ["statement"]}
-{"parent": "HodgeComputer.CycleQ2.normalChart_denomX2Cubed_carrier_homogeneous", "child": "HodgeComputerCycleQ2NumeratorCharacter", "via": ["statement"]}
-{"parent": "HodgeComputer.CycleQ2.normalChart_denomX2Cubed_carrier_homogeneous", "child": "HodgeComputerCycleQ2SparseSource", "via": ["statement"]}
-{"parent": "HodgeComputer.CycleQ2.normalChart_denomX2Cubed_carrier_homogeneous", "child": "HodgeComputerNormalChart", "via": ["statement"]}
+{"parent": "HodgeComputer.CycleQ2.normalChart_denomX2Cubed_carrier_homogeneous", "child": "HodgeComputerCycleQ2", "via": ["solution", "statement"]}
+{"parent": "HodgeComputer.CycleQ2.normalChart_denomX2Cubed_carrier_homogeneous", "child": "HodgeComputerCycleQ2Character", "via": ["solution", "statement"]}
+{"parent": "HodgeComputer.CycleQ2.normalChart_denomX2Cubed_carrier_homogeneous", "child": "HodgeComputerCycleQ2ChartDivergence", "via": ["solution", "statement"]}
+{"parent": "HodgeComputer.CycleQ2.normalChart_denomX2Cubed_carrier_homogeneous", "child": "HodgeComputerCycleQ2DenomX2Cubed", "via": ["solution", "statement"]}
+{"parent": "HodgeComputer.CycleQ2.normalChart_denomX2Cubed_carrier_homogeneous", "child": "HodgeComputerCycleQ2GradedLinear", "via": ["solution", "statement"]}
+{"parent": "HodgeComputer.CycleQ2.normalChart_denomX2Cubed_carrier_homogeneous", "child": "HodgeComputerCycleQ2NumeratorCharacter", "via": ["solution", "statement"]}
+{"parent": "HodgeComputer.CycleQ2.normalChart_denomX2Cubed_carrier_homogeneous", "child": "HodgeComputerCycleQ2SparseSource", "via": ["solution", "statement"]}
+{"parent": "HodgeComputer.CycleQ2.normalChart_denomX2Cubed_carrier_homogeneous", "child": "HodgeComputerNormalChart", "via": ["solution", "statement"]}
 {"parent": "HodgeComputer.CycleQ2.normalChart_denomX2Cubed_carrier_system", "child": "HodgeComputer.CycleQ2.normalChart_denomX2Cubed_carrier_character_lift", "via": ["solution"]}
 {"parent": "HodgeComputer.CycleQ2.normalChart_denomX2Cubed_carrier_system", "child": "HodgeComputer.CycleQ2.normalChart_denomX2Cubed_carrier_homogeneous", "via": ["solution"]}
 {"parent": "HodgeComputer.CycleQ2.normalChart_denomX2Cubed_carrier_system", "child": "HodgeComputerCycleQ2", "via": ["solution", "statement"]}
@@ -80067,9 +80067,9 @@
 {"parent": "L22EigEst.lemma_4_7", "child": "L22EigEst_subMat", "via": ["statement"]}
 {"parent": "L22EigEst.lemma_4_7", "child": "L22EigEst_zeroed", "via": ["statement"]}
 {"parent": "L22EigEst.lemma_4_7", "child": "WainwrightHDS_EigPert_opNorm2", "via": ["statement"]}
-{"parent": "L22EigEst.theorem_4", "child": "L22EigEst_QueryPlan", "via": ["statement"]}
-{"parent": "L22EigEst.theorem_4", "child": "L22EigEst_rowSq", "via": ["statement"]}
-{"parent": "L22EigEst.theorem_4", "child": "WainwrightHDS_EigPert_gamma", "via": ["statement"]}
+{"parent": "L22EigEst.theorem_4", "child": "L22EigEst_QueryPlan", "via": ["solution", "statement"]}
+{"parent": "L22EigEst.theorem_4", "child": "L22EigEst_rowSq", "via": ["solution", "statement"]}
+{"parent": "L22EigEst.theorem_4", "child": "WainwrightHDS_EigPert_gamma", "via": ["solution", "statement"]}
 {"parent": "L22EigEst.theorem_5", "child": "L22EigEst_BoundedRowNorm", "via": ["statement"]}
 {"parent": "L22EigEst.theorem_5", "child": "L22EigEst_QueryPlan", "via": ["statement"]}
 {"parent": "L22EigEst.theorem_5", "child": "WainwrightHDS_EigPert_gamma", "via": ["statement"]}

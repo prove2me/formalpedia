@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_29.Thm_GlobalTheory_LevProd_OffTwist_locHom_mem_KO
 -- name    : GlobalTheory.LevProd.OffTwist.locHom_mem_KO
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:19:02.900652+00:00
 -- url     : https://prove2.me/theorems/f3290014-ec23-5246-921e-d036c47d20f5

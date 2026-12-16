@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_9b.Thm_GlobalTheory_LocAsm_sum_reps_mul_indicator_eq_self
 -- name    : GlobalTheory.LocAsm.sum_reps_mul_indicator_eq_self
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:30:09.224746+00:00
 -- url     : https://prove2.me/theorems/429b7dc9-46a7-5a23-903d-06cb2b8054bb

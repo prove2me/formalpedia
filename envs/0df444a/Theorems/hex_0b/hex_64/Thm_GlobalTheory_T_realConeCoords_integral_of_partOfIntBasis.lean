@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_64.Thm_GlobalTheory_T_realConeCoords_integral_of_partOfIntBasis
 -- name    : GlobalTheory.T.realConeCoords_integral_of_partOfIntBasis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T23:11:46.103733+00:00
 -- url     : https://prove2.me/theorems/0b640b68-c744-53c9-a47e-668ae855b021

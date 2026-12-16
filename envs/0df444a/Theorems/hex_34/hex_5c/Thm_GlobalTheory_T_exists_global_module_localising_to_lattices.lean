@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_5c.Thm_GlobalTheory_T_exists_global_module_localising_to_lattices
 -- name    : GlobalTheory.T.exists_global_module_localising_to_lattices
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T15:46:38.752071+00:00
 -- url     : https://prove2.me/theorems/345c70c1-6a61-5d86-b946-721c0d3de53b

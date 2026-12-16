@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_f1.Thm_GlobalTheory_Desc_EmbeddingLemmas_baseIndexConstant_injective
 -- name    : GlobalTheory.Desc.EmbeddingLemmas.baseIndexConstant_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T03:52:13.872701+00:00
 -- url     : https://prove2.me/theorems/e4f129df-1c4f-5630-aa81-d37ad7964220

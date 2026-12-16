@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_08.Thm_GlobalTheory_T_semiAbelian_hom_extends_at_stalk_agreeing_on_open
 -- name    : GlobalTheory.T.semiAbelian_hom_extends_at_stalk_agreeing_on_open
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:41:39.831576+00:00
 -- url     : https://prove2.me/theorems/140818df-15b1-5b3d-8caf-b0e02f59d593

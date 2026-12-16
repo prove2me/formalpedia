@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_0c.Thm_GlobalTheory_LocAsm_moved_exOne_fill
 -- name    : GlobalTheory.LocAsm.moved_exOne_fill
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:29:57.224819+00:00
 -- url     : https://prove2.me/theorems/b30c3bd3-e963-56ca-805f-906df9471acb

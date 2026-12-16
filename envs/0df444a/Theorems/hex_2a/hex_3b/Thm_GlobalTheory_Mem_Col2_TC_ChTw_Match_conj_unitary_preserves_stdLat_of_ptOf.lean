@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_3b.Thm_GlobalTheory_Mem_Col2_TC_ChTw_Match_conj_unitary_preserves_stdLat_of_ptOf
 -- name    : GlobalTheory.Mem.Col2.TC.ChTw.Match.conj_unitary_preserves_stdLat_of_ptOf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T12:52:56.621734+00:00
 -- url     : https://prove2.me/theorems/2a3b1c86-f8ce-5338-87e6-a26a7bc494f3

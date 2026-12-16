@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_72.Thm_GlobalTheory_HilbFam_EisCmp_isGVal_of_isEis
 -- name    : GlobalTheory.HilbFam.EisCmp.isGVal_of_isEis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:03:26.608394+00:00
 -- url     : https://prove2.me/theorems/95726dd1-4a65-566d-83c5-3bc6ff8d8d73

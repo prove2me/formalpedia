@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_4c.Thm_GlobalTheory_LastVertexLoc_colAt_moved
 -- name    : GlobalTheory.LastVertexLoc.colAt_moved
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:39:12.288319+00:00
 -- url     : https://prove2.me/theorems/224c8c0d-618a-5837-90b0-6035052ca092

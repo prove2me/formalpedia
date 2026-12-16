@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_e1.Thm_GlobalTheory_T_flag_deformation_const_of_kodaira_spencer_zero
 -- name    : GlobalTheory.T.flag_deformation_const_of_kodaira_spencer_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T10:08:20.616764+00:00
 -- url     : https://prove2.me/theorems/6ae1dba5-a3aa-54f1-815c-72bae08d3323

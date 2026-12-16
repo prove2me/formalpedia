@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_c0.Thm_GlobalTheory_T_exteriorPowerTwo_diagonal_additive_eq_zero_projective
 -- name    : GlobalTheory.T.exteriorPowerTwo_diagonal_additive_eq_zero_projective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T09:17:10.645478+00:00
 -- url     : https://prove2.me/theorems/eac0f6fa-cb23-576d-9ddc-c64b8507bb24

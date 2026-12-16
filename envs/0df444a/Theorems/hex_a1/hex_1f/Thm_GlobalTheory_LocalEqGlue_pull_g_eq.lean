@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_1f.Thm_GlobalTheory_LocalEqGlue_pull_g_eq
 -- name    : GlobalTheory.LocalEqGlue.pull_g_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:25:53.693768+00:00
 -- url     : https://prove2.me/theorems/a11fe3e5-b66f-5a15-867f-cf5140c455a1

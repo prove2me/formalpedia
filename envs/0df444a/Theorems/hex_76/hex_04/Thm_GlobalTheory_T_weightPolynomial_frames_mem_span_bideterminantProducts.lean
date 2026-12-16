@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_04.Thm_GlobalTheory_T_weightPolynomial_frames_mem_span_bideterminantProducts
 -- name    : GlobalTheory.T.weightPolynomial_frames_mem_span_bideterminantProducts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T14:43:54.382+00:00
 -- url     : https://prove2.me/theorems/76041de8-9be5-5c46-bc81-03ea154d0d28

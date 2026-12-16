@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_7e.Thm_GlobalTheory_Desc_EmbeddingLemmas_cst_inj
 -- name    : GlobalTheory.Desc.EmbeddingLemmas.cst_inj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:00:37.476196+00:00
 -- url     : https://prove2.me/theorems/db7e0ff6-c508-5a59-a1f2-377e2421a9c4

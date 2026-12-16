@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_89.Thm_GlobalTheory_T_poincare_bundle_isomorphism_compat
 -- name    : GlobalTheory.T.poincare_bundle_isomorphism_compat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T23:05:17.379802+00:00
 -- url     : https://prove2.me/theorems/a18936f8-6f4f-5214-ad54-a9120c684805

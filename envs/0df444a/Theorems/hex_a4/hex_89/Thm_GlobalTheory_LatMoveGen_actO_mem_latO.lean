@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_89.Thm_GlobalTheory_LatMoveGen_actO_mem_latO
 -- name    : GlobalTheory.LatMoveGen.actO_mem_latO
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T17:08:16.762893+00:00
 -- url     : https://prove2.me/theorems/a4896402-c7f0-55da-a653-f54ff252ee4d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_5d.Thm_GlobalTheory_T_isIntegralInConeDegree_of_valuativeBound
 -- name    : GlobalTheory.T.isIntegralInConeDegree_of_valuativeBound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T16:11:32.640993+00:00
 -- url     : https://prove2.me/theorems/195d532e-40e9-55dd-95fb-e444ce801a54

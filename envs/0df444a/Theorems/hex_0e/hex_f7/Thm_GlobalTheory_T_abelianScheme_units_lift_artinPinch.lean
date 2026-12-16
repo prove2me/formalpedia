@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_f7.Thm_GlobalTheory_T_abelianScheme_units_lift_artinPinch
 -- name    : GlobalTheory.T.abelianScheme_units_lift_artinPinch
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T23:00:52.785799+00:00
 -- url     : https://prove2.me/theorems/0ef702b2-e8a7-5375-adaf-0aec30bc5200

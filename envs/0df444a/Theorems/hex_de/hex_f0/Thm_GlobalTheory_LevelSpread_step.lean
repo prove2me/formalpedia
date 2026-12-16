@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_f0.Thm_GlobalTheory_LevelSpread_step
 -- name    : GlobalTheory.LevelSpread.step
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:06:58.808712+00:00
 -- url     : https://prove2.me/theorems/def0559b-21c5-51f1-9df3-f406ffb1fa8f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_72.Thm_GlobalTheory_T_exists_multCellsAmong_of_isPolyFan
 -- name    : GlobalTheory.T.exists_multCellsAmong_of_isPolyFan
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T23:05:46.788975+00:00
 -- url     : https://prove2.me/theorems/a9720e1c-5141-5ef0-a87f-e390fd12d9fe

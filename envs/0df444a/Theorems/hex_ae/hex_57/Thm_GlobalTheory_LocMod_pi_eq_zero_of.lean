@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_57.Thm_GlobalTheory_LocMod_pi_eq_zero_of
 -- name    : GlobalTheory.LocMod.pi_eq_zero_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:34:13.21648+00:00
 -- url     : https://prove2.me/theorems/ae577ef2-7342-5cdc-b9e1-f45561930c7a

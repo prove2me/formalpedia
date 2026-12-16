@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_7d.Thm_GlobalTheory_Core_Rk_Exh_SmallSupp_wcoef_eq_zero_off_prin
 -- name    : GlobalTheory.Core.Rk.Exh.SmallSupp.wcoef_eq_zero_off_prin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T22:25:26.578739+00:00
 -- url     : https://prove2.me/theorems/a87d4d82-9f65-5625-9f53-6fe3021ce7d0

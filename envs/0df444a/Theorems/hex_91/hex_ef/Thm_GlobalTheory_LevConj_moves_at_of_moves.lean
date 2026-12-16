@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_ef.Thm_GlobalTheory_LevConj_moves_at_of_moves
 -- name    : GlobalTheory.LevConj.moves_at_of_moves
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T22:55:17.57827+00:00
 -- url     : https://prove2.me/theorems/91ef2cf2-b451-5173-81e3-e8bcef80b323

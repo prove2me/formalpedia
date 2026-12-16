@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_07.Thm_GlobalTheory_T_jointRowWeight_bounds_dualWeylModule
 -- name    : GlobalTheory.T.jointRowWeight_bounds_dualWeylModule
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T13:51:20.909621+00:00
 -- url     : https://prove2.me/theorems/8f07544d-75c3-5524-872a-653f7d9d8dcb

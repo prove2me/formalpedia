@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_5f.Thm_GlobalTheory_LocMod_StdTheta_half_inf_half
 -- name    : GlobalTheory.LocMod.StdTheta.half_inf_half
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:26:53.177529+00:00
 -- url     : https://prove2.me/theorems/805f7429-75a6-5d19-a078-454f317771d3

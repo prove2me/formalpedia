@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_b4.Thm_GlobalTheory_SeeSaw_InLev0_smul_ker
 -- name    : GlobalTheory.SeeSaw.InLev0.smul_ker
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T12:59:08.90685+00:00
 -- url     : https://prove2.me/theorems/f8b48599-8e99-5b8c-b95c-409e16ec3d62

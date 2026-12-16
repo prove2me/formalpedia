@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_11.Thm_GlobalTheory_LiftLevel_MovedClass_tens_two
 -- name    : GlobalTheory.LiftLevel.MovedClass.tens_two
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:15:57.464591+00:00
 -- url     : https://prove2.me/theorems/61119e81-c1a2-5a45-9db6-e361e596a965

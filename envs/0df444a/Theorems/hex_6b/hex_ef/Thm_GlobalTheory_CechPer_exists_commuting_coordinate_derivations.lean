@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_ef.Thm_GlobalTheory_CechPer_exists_commuting_coordinate_derivations
 -- name    : GlobalTheory.CechPer.exists_commuting_coordinate_derivations
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-14T05:58:19.130504+00:00
 -- url     : https://prove2.me/theorems/6befcd76-1ed3-5ff7-97d0-2607f2d8ff8f

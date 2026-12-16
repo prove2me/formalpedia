@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_4f.Thm_GlobalTheory_LocAsm_flatTensor_moved_pureTensor
 -- name    : GlobalTheory.LocAsm.flatTensor_moved_pureTensor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:27:03.431402+00:00
 -- url     : https://prove2.me/theorems/734f7563-2afe-5875-8fd7-08abbd862e03

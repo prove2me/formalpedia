@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_b3.Thm_GlobalTheory_T_exists_localFormOfTensorSection_in_chart
 -- name    : GlobalTheory.T.exists_localFormOfTensorSection_in_chart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:16:30.186485+00:00
 -- url     : https://prove2.me/theorems/75b3192e-c29d-5179-aef8-7dae909b76fd

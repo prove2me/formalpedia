@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_88.Thm_GlobalTheory_LastPositionLin_lastLin_zero
 -- name    : GlobalTheory.LastPositionLin.lastLin_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:43:21.489486+00:00
 -- url     : https://prove2.me/theorems/1b88c8af-9967-5ea9-a881-f1355b73d20c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_c7.Thm_GlobalTheory_T_normOneAdelicGL_locallyCompact_discrete_finiteCovolume
 -- name    : GlobalTheory.T.normOneAdelicGL_locallyCompact_discrete_finiteCovolume
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T13:00:38.33091+00:00
 -- url     : https://prove2.me/theorems/20c73899-14eb-5a37-9d75-0dc9c3c4d5ed

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_ce.Thm_GlobalTheory_T_nonempty_toroidal_boundary_data_of_snc
 -- name    : GlobalTheory.T.nonempty_toroidal_boundary_data_of_snc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T09:24:24.232405+00:00
 -- url     : https://prove2.me/theorems/39ceb5fa-f6eb-55a2-b523-415ea569d2fd

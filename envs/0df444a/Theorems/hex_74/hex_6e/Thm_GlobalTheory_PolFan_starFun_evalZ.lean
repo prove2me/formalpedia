@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_6e.Thm_GlobalTheory_PolFan_starFun_evalZ
 -- name    : GlobalTheory.PolFan.starFun_evalZ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T03:41:10.012787+00:00
 -- url     : https://prove2.me/theorems/746edb97-709c-5e43-ab1c-2df74c9eabc5

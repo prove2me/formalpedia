@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_15.Thm_GlobalTheory_PolFan_CarDim_exists_cell_quot_orad_of_inRCone
 -- name    : GlobalTheory.PolFan.CarDim.exists_cell_quot_orad_of_inRCone
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:32:53.567653+00:00
 -- url     : https://prove2.me/theorems/5a15699e-e093-5e11-83f8-8846bcc6c407

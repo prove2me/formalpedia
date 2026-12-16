@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_a4.Thm_GlobalTheory_Overlattice_exists_unimodular_overlattice
 -- name    : GlobalTheory.Overlattice.exists_unimodular_overlattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:32:25.39783+00:00
 -- url     : https://prove2.me/theorems/d0a4ab11-26f0-51d7-acd1-13cb02ba09a3

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_9b.Thm_GlobalTheory_T_exists_haar_unipotent_radical_conj_scaling
 -- name    : GlobalTheory.T.exists_haar_unipotent_radical_conj_scaling
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T17:15:42.744708+00:00
 -- url     : https://prove2.me/theorems/f59bd97f-975f-5a1f-af34-37e6312c737f

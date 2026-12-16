@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_a5.Thm_GlobalTheory_LocalEqGlue_rs_rs
 -- name    : GlobalTheory.LocalEqGlue.rs_rs
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:27:38.258262+00:00
 -- url     : https://prove2.me/theorems/d3a55912-45a8-56a5-973a-5ef42ff6b314

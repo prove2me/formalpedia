@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_ab.Thm_GlobalTheory_T_theta_lift_chain_scalar
 -- name    : GlobalTheory.T.theta_lift_chain_scalar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T17:17:04.891495+00:00
 -- url     : https://prove2.me/theorems/7eab87fd-02c2-59a8-8e4d-8f1823b2ff5f

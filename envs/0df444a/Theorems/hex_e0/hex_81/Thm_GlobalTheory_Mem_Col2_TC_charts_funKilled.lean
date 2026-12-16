@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_81.Thm_GlobalTheory_Mem_Col2_TC_charts_funKilled
 -- name    : GlobalTheory.Mem.Col2.TC.charts_funKilled
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T11:21:13.898956+00:00
 -- url     : https://prove2.me/theorems/e081520c-a98a-573c-94b3-37ab30bec287

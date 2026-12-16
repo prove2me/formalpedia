@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_bf.Thm_GlobalTheory_DualApprox_chartAt_of_finiteType
 -- name    : GlobalTheory.DualApprox.chartAt_of_finiteType
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T10:10:24.208628+00:00
 -- url     : https://prove2.me/theorems/efbf47f3-5011-5d48-9f4f-50bfa4c568ed

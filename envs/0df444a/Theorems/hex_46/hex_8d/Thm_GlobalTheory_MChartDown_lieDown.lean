@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_8d.Thm_GlobalTheory_MChartDown_lieDown
 -- name    : GlobalTheory.MChartDown.lieDown
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-11T06:46:57.090529+00:00
 -- url     : https://prove2.me/theorems/468df3ac-cdb7-5923-9198-a08d1ef48cc4

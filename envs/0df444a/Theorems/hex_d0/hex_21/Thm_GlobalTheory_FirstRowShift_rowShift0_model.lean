@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_21.Thm_GlobalTheory_FirstRowShift_rowShift0_model
 -- name    : GlobalTheory.FirstRowShift.rowShift0_model
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T09:16:07.695632+00:00
 -- url     : https://prove2.me/theorems/d021baed-389e-5315-8feb-45f342876769

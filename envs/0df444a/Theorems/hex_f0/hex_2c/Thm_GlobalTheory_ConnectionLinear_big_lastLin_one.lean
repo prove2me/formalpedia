@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_2c.Thm_GlobalTheory_ConnectionLinear_big_lastLin_one
 -- name    : GlobalTheory.ConnectionLinear.big_lastLin_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T11:55:28.637325+00:00
 -- url     : https://prove2.me/theorems/f02cccb2-0fe0-596b-b2eb-d795f21312c3

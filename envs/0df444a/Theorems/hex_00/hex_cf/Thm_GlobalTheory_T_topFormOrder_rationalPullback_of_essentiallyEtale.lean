@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_cf.Thm_GlobalTheory_T_topFormOrder_rationalPullback_of_essentiallyEtale
 -- name    : GlobalTheory.T.topFormOrder_rationalPullback_of_essentiallyEtale
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T17:18:03.098223+00:00
 -- url     : https://prove2.me/theorems/00cf8560-a4c8-5919-9d65-8964e4a8e8e3

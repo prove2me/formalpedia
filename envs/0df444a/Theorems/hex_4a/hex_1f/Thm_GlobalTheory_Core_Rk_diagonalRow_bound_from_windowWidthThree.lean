@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_1f.Thm_GlobalTheory_Core_Rk_diagonalRow_bound_from_windowWidthThree
 -- name    : GlobalTheory.Core.Rk.diagonalRow_bound_from_windowWidthThree
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T22:20:50.594882+00:00
 -- url     : https://prove2.me/theorems/4a1fd665-2dc4-572d-8b1c-489d428d5c36

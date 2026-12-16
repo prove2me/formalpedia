@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_d2.Thm_GlobalTheory_KerTup_jetP_zero
 -- name    : GlobalTheory.KerTup.jetP_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T03:39:25.214489+00:00
 -- url     : https://prove2.me/theorems/33d27eb8-3c92-51d6-8b7f-c2c9ff93436a

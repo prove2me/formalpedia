@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_be.Thm_GlobalTheory_LocalEqGlue_resU_pullU_congr
 -- name    : GlobalTheory.LocalEqGlue.resU_pullU_congr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:26:28.943764+00:00
 -- url     : https://prove2.me/theorems/e5be21e9-9dd8-55dd-b5d1-2554bc98274a

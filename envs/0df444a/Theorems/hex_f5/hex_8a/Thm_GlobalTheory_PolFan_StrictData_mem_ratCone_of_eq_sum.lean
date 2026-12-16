@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_8a.Thm_GlobalTheory_PolFan_StrictData_mem_ratCone_of_eq_sum
 -- name    : GlobalTheory.PolFan.StrictData.mem_ratCone_of_eq_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:30:31.861932+00:00
 -- url     : https://prove2.me/theorems/f58a11dd-5a39-58ab-85b5-eba984b6066c

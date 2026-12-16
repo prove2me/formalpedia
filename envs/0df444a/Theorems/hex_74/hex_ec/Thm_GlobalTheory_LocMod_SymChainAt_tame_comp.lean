@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_ec.Thm_GlobalTheory_LocMod_SymChainAt_tame_comp
 -- name    : GlobalTheory.LocMod.SymChainAt.tame_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T15:29:17.897394+00:00
 -- url     : https://prove2.me/theorems/74ecb1aa-20a6-53cb-9c05-c503e02d28ed

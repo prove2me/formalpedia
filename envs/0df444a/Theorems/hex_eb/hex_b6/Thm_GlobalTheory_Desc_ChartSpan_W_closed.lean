@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_b6.Thm_GlobalTheory_Desc_ChartSpan_W_closed
 -- name    : GlobalTheory.Desc.ChartSpan.W_closed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T03:17:47.893489+00:00
 -- url     : https://prove2.me/theorems/ebb67428-d7e1-5c3d-b586-cb89e4d86d88

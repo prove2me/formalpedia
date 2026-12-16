@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_d3.Thm_GlobalTheory_T_strong_approximation_decomposition
 -- name    : GlobalTheory.T.strong_approximation_decomposition
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T14:48:01.360821+00:00
 -- url     : https://prove2.me/theorems/2bd3decd-95b6-5f4e-9637-749cc2e0e020

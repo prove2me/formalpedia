@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_18.Thm_GlobalTheory_T_doubling_pair_global_integral
 -- name    : GlobalTheory.T.doubling_pair_global_integral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T15:00:39.608898+00:00
 -- url     : https://prove2.me/theorems/cf1814c9-2154-5cc9-9edb-69defb1319b1

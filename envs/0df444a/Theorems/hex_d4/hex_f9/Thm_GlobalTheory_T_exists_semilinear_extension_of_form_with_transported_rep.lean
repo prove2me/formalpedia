@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_f9.Thm_GlobalTheory_T_exists_semilinear_extension_of_form_with_transported_rep
 -- name    : GlobalTheory.T.exists_semilinear_extension_of_form_with_transported_rep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T15:50:48.429044+00:00
 -- url     : https://prove2.me/theorems/d4f9c334-6911-5af9-93af-0debef5704ee

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_aa.Thm_GlobalTheory_T_unit_cocycle_lift_minimal_generators
 -- name    : GlobalTheory.T.unit_cocycle_lift_minimal_generators
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T15:44:59.930313+00:00
 -- url     : https://prove2.me/theorems/c2aab17d-7681-5524-97c8-d673a4f16cf9

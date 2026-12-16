@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_92.Thm_GlobalTheory_LineIdeal_exists_unit_mult_latLoc
 -- name    : GlobalTheory.LineIdeal.exists_unit_mult_latLoc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:18:51.020888+00:00
 -- url     : https://prove2.me/theorems/0992e94f-5709-5db2-8811-bfc7e18213c3

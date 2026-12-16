@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_5d.Thm_GlobalTheory_T_genericGerm_functionField_isFractionRing_affineChart
 -- name    : GlobalTheory.T.genericGerm_functionField_isFractionRing_affineChart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T17:24:47.569655+00:00
 -- url     : https://prove2.me/theorems/af5d97a5-965c-596d-9348-18f6bad28058

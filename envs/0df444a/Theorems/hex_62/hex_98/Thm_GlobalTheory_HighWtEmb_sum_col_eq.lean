@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_98.Thm_GlobalTheory_HighWtEmb_sum_col_eq
 -- name    : GlobalTheory.HighWtEmb.sum_col_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:06:52.924244+00:00
 -- url     : https://prove2.me/theorems/629809eb-e4e6-5823-9514-313dd7ef081f

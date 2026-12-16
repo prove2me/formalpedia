@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_60.Thm_GlobalTheory_CplDiv_exists_norm_le_of_mem_map_pow
 -- name    : GlobalTheory.CplDiv.exists_norm_le_of_mem_map_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:42:52.610766+00:00
 -- url     : https://prove2.me/theorems/0f600d57-c1a8-5d61-b715-cf32e431bfe1

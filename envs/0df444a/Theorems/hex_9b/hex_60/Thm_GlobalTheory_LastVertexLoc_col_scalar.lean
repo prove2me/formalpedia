@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_60.Thm_GlobalTheory_LastVertexLoc_col_scalar
 -- name    : GlobalTheory.LastVertexLoc.col_scalar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:37:14.478485+00:00
 -- url     : https://prove2.me/theorems/9b601c18-5043-56a1-b3fe-55d048eeb12f

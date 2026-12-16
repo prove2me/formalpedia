@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_5b.Thm_GlobalTheory_T_weilCoefficient_externalProduct_eq_mul_orthogonalSum
 -- name    : GlobalTheory.T.weilCoefficient_externalProduct_eq_mul_orthogonalSum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T09:19:12.106259+00:00
 -- url     : https://prove2.me/theorems/8e5b921b-b10a-5bfa-96b7-41b56bf85b33

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_b1.Thm_GlobalTheory_SeamTwist_seamHom_mem_locP
 -- name    : GlobalTheory.SeamTwist.seamHom_mem_locP
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T17:14:43.311452+00:00
 -- url     : https://prove2.me/theorems/f7b16acc-25f2-596a-bb0d-e55d31be865a

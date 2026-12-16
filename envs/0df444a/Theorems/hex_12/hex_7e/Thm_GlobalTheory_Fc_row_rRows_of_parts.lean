@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_7e.Thm_GlobalTheory_Fc_row_rRows_of_parts
 -- name    : GlobalTheory.Fc.row_rRows_of_parts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T03:25:07.753692+00:00
 -- url     : https://prove2.me/theorems/127e0638-eb91-55bc-a763-54c3db96e6ef

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_d5.Thm_GlobalTheory_LocArc_arc_localise
 -- name    : GlobalTheory.LocArc.arc_localise
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T22:47:01.652737+00:00
 -- url     : https://prove2.me/theorems/c3d5cc77-3ecd-57fc-bb16-8ce5e2a6f701

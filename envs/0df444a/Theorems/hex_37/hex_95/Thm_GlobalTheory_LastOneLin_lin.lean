@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_95.Thm_GlobalTheory_LastOneLin_lin
 -- name    : GlobalTheory.LastOneLin.lin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T17:29:09.442826+00:00
 -- url     : https://prove2.me/theorems/37956d7c-8449-5a47-ad95-8b993aecfa75

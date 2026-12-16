@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_2e.Thm_GlobalTheory_Mem_R3_OkVals_large_coefficientField_contains_twist_values
 -- name    : GlobalTheory.Mem.R3.OkVals.large_coefficientField_contains_twist_values
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T08:17:42.395329+00:00
 -- url     : https://prove2.me/theorems/732e849f-ea01-5eeb-9c1d-ca6f7cb81c18

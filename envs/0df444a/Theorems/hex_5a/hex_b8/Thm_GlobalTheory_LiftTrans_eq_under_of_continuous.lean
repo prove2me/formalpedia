@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_b8.Thm_GlobalTheory_LiftTrans_eq_under_of_continuous
 -- name    : GlobalTheory.LiftTrans.eq_under_of_continuous
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:14:10.686561+00:00
 -- url     : https://prove2.me/theorems/5ab82452-6a04-5cce-8a6d-f238961e6985

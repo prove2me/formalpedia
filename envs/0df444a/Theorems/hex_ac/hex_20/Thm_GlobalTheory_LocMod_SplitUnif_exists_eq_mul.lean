@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_20.Thm_GlobalTheory_LocMod_SplitUnif_exists_eq_mul
 -- name    : GlobalTheory.LocMod.SplitUnif.exists_eq_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:30:08.76828+00:00
 -- url     : https://prove2.me/theorems/ac209143-6802-539a-9980-ec55b78d682c

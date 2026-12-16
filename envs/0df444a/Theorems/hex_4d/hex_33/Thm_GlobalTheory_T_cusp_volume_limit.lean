@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_33.Thm_GlobalTheory_T_cusp_volume_limit
 -- name    : GlobalTheory.T.cusp_volume_limit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T13:50:29.951489+00:00
 -- url     : https://prove2.me/theorems/4d339ea0-54ad-5c20-9348-243a11fd2303

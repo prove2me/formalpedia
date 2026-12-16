@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_37.Thm_Formalism_MainNotions_PairMembershipBlocks_stmtE_of_pl
 -- name    : Formalism.MainNotions.PairMembershipBlocks.stmtE_of_pl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T12:20:14.040936+00:00
 -- url     : https://prove2.me/theorems/84376368-7b45-584d-ba4f-9c82699c7c86

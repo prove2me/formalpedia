@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_a5.Thm_GlobalTheory_CellDec_lastRow_tl_mul_mem_latt_iff
 -- name    : GlobalTheory.CellDec.lastRow_tl_mul_mem_latt_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T03:49:39.643912+00:00
 -- url     : https://prove2.me/theorems/64a5061f-884f-58a6-8f44-38c8125aff1c

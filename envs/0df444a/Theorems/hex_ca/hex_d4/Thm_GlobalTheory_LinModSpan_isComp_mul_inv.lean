@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_d4.Thm_GlobalTheory_LinModSpan_isComp_mul_inv
 -- name    : GlobalTheory.LinModSpan.isComp_mul_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:14:41.234597+00:00
 -- url     : https://prove2.me/theorems/cad40a4b-70e8-57a6-a616-9f073ba41635

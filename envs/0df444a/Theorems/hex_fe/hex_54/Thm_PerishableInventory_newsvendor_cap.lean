@@ -12,11 +12,11 @@
 --   1. For every admissible policy $\pi$, there is an admissible policy $\pi'$, on the same demands and information, whose available stock never exceeds $z^*$ and whose cost is no higher: $Y'_t\le z^*$ in every period and on every demand path, and $C(\pi')\le C(\pi)$.
 --   2. Some base stock in $[0,z^*]$ is a best base stock: $C(s)=C_1$ for some $s\in[0,z^*]$.
 --
---   This is the newsvendor cap of Section 3.2: capping requests at $z^*$ can only reduce expiry, stock above $z^*$ cannot lower holding and lost-sales cost, and, since the cost of a fixed target varies continuously with the target, a best fixed target exists in $[0,z^*]$. It justifies restricting attention to stock in $[0,z^*]$, as in Lemma 1, Lemma 2 and inequality (6), and taking the best fixed target $s_*\le z^*$ in Section 4.5.
+--   This is the newsvendor cap of Section 3.2: capping requests at $z^*$ can only reduce expiry, stock above $z^*$ cannot lower holding and lost-sales cost, and, since the cost of a fixed target varies continuously with the target, a best fixed target exists in $[0,z^*]$. It justifies restricting attention to stock in $[0,z^*]$, as in Lemma 1, Lemma B.1 and inequality (B.2), and taking the best fixed target $s_*\le z^*$ in Section 4.5.
 --
 --   **Formalization Note** Demands are those of a demand environment `S`, numbered from $0$. A policy is a target process adapted to the filtration of `S` (`Policy S`), and its available stock in period $t$ is `stockAfterOrder`, $Y_t=\max\{I_t,y_t\}$, where $I_t$ is the stock on hand before ordering, under the FIFO dynamics of `perishable_inventory_dynamics`. As in Online Appendix A.3, $\pi'$ requests $\min\{Y_t,z^*\}$, where $Y_t$ is the available stock of $\pi$. $C(\pi)$ is `avgCost`, a value in $[0,\infty]$, and $C_1$ is `menuCost μ m h p w 1`, the infimum over all demand environments and all policies whose targets take a single value.
 -- source:
---   M. Hu (2026), A 1.543 Guarantee for Base-Stock Policies in Perishable Inventory Systems, working paper (manuscript of Dec 2026, not yet posted), Section 3.2 (The Newsvendor Cap and Clearing Cycles), first paragraph; proof in Online Appendix A.3, first paragraph.
+--   M. Hu (2026), A 1.543 Guarantee for Base-Stock Policies in Perishable Inventory Systems, working paper, arXiv:2612.23335 (https://arxiv.org/abs/2612.23335), Section 3.2 (The Newsvendor Cap and Clearing Cycles), first paragraph, p. 8; proof in Online Appendix A.3, first paragraph, pp. ec3-ec4.
 
 import Mathlib
 import Definitions.hex_66.hex_49.Def_perishable_inventory_onhand

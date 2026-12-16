@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_be.Thm_GlobalTheory_T_exists_section_nonvanishing_point
 -- name    : GlobalTheory.T.exists_section_nonvanishing_point
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T12:58:21.231473+00:00
 -- url     : https://prove2.me/theorems/47be6d27-7caa-5fc3-9093-52e77349c2c7

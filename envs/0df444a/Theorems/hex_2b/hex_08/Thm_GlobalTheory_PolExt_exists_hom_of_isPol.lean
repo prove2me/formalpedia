@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_08.Thm_GlobalTheory_PolExt_exists_hom_of_isPol
 -- name    : GlobalTheory.PolExt.exists_hom_of_isPol
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T15:07:12.987884+00:00
 -- url     : https://prove2.me/theorems/2b0827a1-fede-5f25-8429-fe5c5ec1f330

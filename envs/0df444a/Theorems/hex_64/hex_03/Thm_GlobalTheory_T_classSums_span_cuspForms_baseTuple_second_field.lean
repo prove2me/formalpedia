@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_03.Thm_GlobalTheory_T_classSums_span_cuspForms_baseTuple_second_field
 -- name    : GlobalTheory.T.classSums_span_cuspForms_baseTuple_second_field
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T18:18:34.415785+00:00
 -- url     : https://prove2.me/theorems/64030817-96fd-5958-92ef-cae8d2b1aa86

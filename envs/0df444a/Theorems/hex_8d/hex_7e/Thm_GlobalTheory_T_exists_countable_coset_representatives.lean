@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_7e.Thm_GlobalTheory_T_exists_countable_coset_representatives
 -- name    : GlobalTheory.T.exists_countable_coset_representatives
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T17:17:52.381483+00:00
 -- url     : https://prove2.me/theorems/8d7e7a2b-f058-5ab3-977d-70397b6ce4f6

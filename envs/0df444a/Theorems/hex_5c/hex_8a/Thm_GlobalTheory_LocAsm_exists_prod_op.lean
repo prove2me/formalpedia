@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_8a.Thm_GlobalTheory_LocAsm_exists_prod_op
 -- name    : GlobalTheory.LocAsm.exists_prod_op
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:26:44.823139+00:00
 -- url     : https://prove2.me/theorems/5c8a389a-e5ee-578e-82dd-82da73e5d84c

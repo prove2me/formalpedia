@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_ec.Thm_GlobalTheory_T_exists_descended_lineBundle_equivariantGenerator
 -- name    : GlobalTheory.T.exists_descended_lineBundle_equivariantGenerator
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T15:51:30.200354+00:00
 -- url     : https://prove2.me/theorems/31ecb384-00b9-53d9-9f64-3d66f4a1af91

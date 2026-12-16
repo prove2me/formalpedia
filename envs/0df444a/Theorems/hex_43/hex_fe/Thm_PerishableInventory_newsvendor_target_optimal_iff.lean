@@ -20,7 +20,7 @@
 --
 --   In the current version of the paper, this result is Theorem 3; the item title keeps its earlier number.
 -- source:
---   M. Hu (2026), A 1.543 Guarantee for Base-Stock Policies in Perishable Inventory Systems, working paper, SSRN 7826008 (https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7826008), Section 4.4, Theorem 3 (Optimality of the Newsvendor Target) and condition (14), pp. 15-16; b(z*) defined on p. 15; proof in Online Appendix B.5, pp. ec20-ec21.
+--   M. Hu (2026), A 1.543 Guarantee for Base-Stock Policies in Perishable Inventory Systems, working paper, arXiv:2612.23335 (https://arxiv.org/abs/2612.23335), Section 4.4, Theorem 3 (Optimality of the Newsvendor Target) and condition (14), pp. 15-16; b(z*) defined on p. 15; proof in Online Appendix B.5, pp. ec20-ec21.
 
 import Mathlib
 import Definitions.hex_44.hex_d0.Def_perishable_inventory_costs

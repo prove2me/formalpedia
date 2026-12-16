@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_0f.Thm_GlobalTheory_Fam_IdemSplitTw_idem_eq_add_twist_alt
 -- name    : GlobalTheory.Fam.IdemSplitTw.idem_eq_add_twist_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:39:36.893392+00:00
 -- url     : https://prove2.me/theorems/e90faa02-e30a-5c62-ac7c-4a9d32aad9e5

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_06.Thm_GlobalTheory_TwLevPow_twLev_pow
 -- name    : GlobalTheory.TwLevPow.twLev_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T13:54:41.87877+00:00
 -- url     : https://prove2.me/theorems/0006c5aa-d035-540a-a119-dc6ffb0aa028

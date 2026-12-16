@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_fe.Thm_Formalism_L2_KerInert_SecondKernelInstances_clsBij_of
 -- name    : Formalism.L2.KerInert.SecondKernelInstances.clsBij_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T03:43:35.476825+00:00
 -- url     : https://prove2.me/theorems/19fe20c7-37a0-599f-8708-36a4fde165f3

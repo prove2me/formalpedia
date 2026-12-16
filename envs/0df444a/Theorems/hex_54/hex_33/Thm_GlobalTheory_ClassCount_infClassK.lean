@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_33.Thm_GlobalTheory_ClassCount_infClassK
 -- name    : GlobalTheory.ClassCount.infClassK
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-14T06:03:42.230883+00:00
 -- url     : https://prove2.me/theorems/54333f94-d32d-5652-add0-9dd62f0c84b7

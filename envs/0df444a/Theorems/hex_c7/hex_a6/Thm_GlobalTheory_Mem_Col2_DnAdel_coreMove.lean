@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_a6.Thm_GlobalTheory_Mem_Col2_DnAdel_coreMove
 -- name    : GlobalTheory.Mem.Col2.DnAdel.coreMove
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T06:55:08.434974+00:00
 -- url     : https://prove2.me/theorems/c7a67bee-f991-5e82-ba06-4081d38fe9d5

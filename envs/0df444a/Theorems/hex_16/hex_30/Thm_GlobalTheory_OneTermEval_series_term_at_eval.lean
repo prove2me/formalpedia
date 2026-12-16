@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_30.Thm_GlobalTheory_OneTermEval_series_term_at_eval
 -- name    : GlobalTheory.OneTermEval.series_term_at_eval
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T14:43:39.564432+00:00
 -- url     : https://prove2.me/theorems/16301912-4174-5b27-b0d3-b6e25c0001b1

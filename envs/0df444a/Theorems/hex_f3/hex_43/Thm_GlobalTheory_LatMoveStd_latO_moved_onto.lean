@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_43.Thm_GlobalTheory_LatMoveStd_latO_moved_onto
 -- name    : GlobalTheory.LatMoveStd.latO_moved_onto
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T14:34:22.353155+00:00
 -- url     : https://prove2.me/theorems/f34306c5-5d32-5ea1-a51c-63671f97926c

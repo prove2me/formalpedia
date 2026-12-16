@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_0c.Thm_GlobalTheory_T_exists_detPowerSection_ne_zero_definite
 -- name    : GlobalTheory.T.exists_detPowerSection_ne_zero_definite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T13:10:58.932555+00:00
 -- url     : https://prove2.me/theorems/c80c8c4a-dc09-55af-a0ad-8c1bc55c1558

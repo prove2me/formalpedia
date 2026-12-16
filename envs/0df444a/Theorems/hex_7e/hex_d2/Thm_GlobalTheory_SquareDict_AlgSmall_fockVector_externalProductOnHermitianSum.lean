@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_d2.Thm_GlobalTheory_SquareDict_AlgSmall_fockVector_externalProductOnHermitianSum
 -- name    : GlobalTheory.SquareDict.AlgSmall.fockVector_externalProductOnHermitianSum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T09:25:38.972245+00:00
 -- url     : https://prove2.me/theorems/7ed29f0c-3c6e-5d1f-a826-d4bc5641ccf8

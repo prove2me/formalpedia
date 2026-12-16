@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_26.Thm_GlobalTheory_Mem_Col2_ChEx_thetaOpen_cutQ
 -- name    : GlobalTheory.Mem.Col2.ChEx.thetaOpen_cutQ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-11T05:07:17.521297+00:00
 -- url     : https://prove2.me/theorems/9b269199-395f-561e-8864-e03898b5f1b6

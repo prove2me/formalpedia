@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_94.Thm_GlobalTheory_T_exists_smoothCone_interior_definite_balancedForm
 -- name    : GlobalTheory.T.exists_smoothCone_interior_definite_balancedForm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T14:46:58.919679+00:00
 -- url     : https://prove2.me/theorems/e994dc0d-8f86-5ba1-be6a-8c88393eb1cc

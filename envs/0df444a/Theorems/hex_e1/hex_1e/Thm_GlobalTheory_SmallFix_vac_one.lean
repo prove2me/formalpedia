@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_1e.Thm_GlobalTheory_SmallFix_vac_one
 -- name    : GlobalTheory.SmallFix.vac_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T15:25:19.695185+00:00
 -- url     : https://prove2.me/theorems/e11e802e-f57a-5f31-9452-b09f0e9cc5fc

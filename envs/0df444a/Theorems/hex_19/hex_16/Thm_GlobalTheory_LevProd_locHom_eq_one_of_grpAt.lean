@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_16.Thm_GlobalTheory_LevProd_locHom_eq_one_of_grpAt
 -- name    : GlobalTheory.LevProd.locHom_eq_one_of_grpAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T09:19:51.383225+00:00
 -- url     : https://prove2.me/theorems/19167b48-45e9-5edb-b676-9006c50a3046

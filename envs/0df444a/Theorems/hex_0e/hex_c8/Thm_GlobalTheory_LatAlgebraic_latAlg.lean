@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_c8.Thm_GlobalTheory_LatAlgebraic_latAlg
 -- name    : GlobalTheory.LatAlgebraic.latAlg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:43:03.972706+00:00
 -- url     : https://prove2.me/theorems/0ec8bef1-165b-5f25-83da-66569bb4b3f7

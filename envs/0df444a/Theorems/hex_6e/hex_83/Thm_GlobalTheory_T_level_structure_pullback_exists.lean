@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_83.Thm_GlobalTheory_T_level_structure_pullback_exists
 -- name    : GlobalTheory.T.level_structure_pullback_exists
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T23:03:14.249779+00:00
 -- url     : https://prove2.me/theorems/6e83cd79-a0a4-5d0c-8f58-c318910ee091

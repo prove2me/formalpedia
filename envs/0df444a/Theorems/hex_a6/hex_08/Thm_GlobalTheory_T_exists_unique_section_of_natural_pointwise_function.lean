@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_08.Thm_GlobalTheory_T_exists_unique_section_of_natural_pointwise_function
 -- name    : GlobalTheory.T.exists_unique_section_of_natural_pointwise_function
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T13:38:32.528645+00:00
 -- url     : https://prove2.me/theorems/a608efb1-acd6-59eb-a9f0-6e6c4a1477ba

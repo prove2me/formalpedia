@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_b6.Thm_GlobalTheory_Mem_Col2_AdT_SplitChi_bc_prV_eq_one_of_split
 -- name    : GlobalTheory.Mem.Col2.AdT.SplitChi.bc_prV_eq_one_of_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:06:51.074399+00:00
 -- url     : https://prove2.me/theorems/04b6e36f-4cf5-5959-9f3a-6660d4b79a47

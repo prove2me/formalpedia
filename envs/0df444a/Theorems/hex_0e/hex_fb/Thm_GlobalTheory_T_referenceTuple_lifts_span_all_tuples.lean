@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_fb.Thm_GlobalTheory_T_referenceTuple_lifts_span_all_tuples
 -- name    : GlobalTheory.T.referenceTuple_lifts_span_all_tuples
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T12:01:49.796875+00:00
 -- url     : https://prove2.me/theorems/0efb0524-c1fc-5bc7-9786-1c4973335604

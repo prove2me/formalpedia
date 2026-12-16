@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_25.Thm_GlobalTheory_LocalEqGlue_inf_preimage_le
 -- name    : GlobalTheory.LocalEqGlue.inf_preimage_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:33:46.213069+00:00
 -- url     : https://prove2.me/theorems/bb251832-48ad-5bd0-9ccd-8d2d57b88235

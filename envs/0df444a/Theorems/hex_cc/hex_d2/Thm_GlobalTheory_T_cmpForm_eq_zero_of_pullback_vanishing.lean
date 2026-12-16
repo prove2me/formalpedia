@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_d2.Thm_GlobalTheory_T_cmpForm_eq_zero_of_pullback_vanishing
 -- name    : GlobalTheory.T.cmpForm_eq_zero_of_pullback_vanishing
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T15:45:36.024875+00:00
 -- url     : https://prove2.me/theorems/ccd29677-0b7d-5677-a1b3-85da8269425d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_17.Thm_GlobalTheory_Mem_Col2_ChEx_TwLift_cosetIn_eq
 -- name    : GlobalTheory.Mem.Col2.ChEx.TwLift.cosetIn_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-11T06:43:26.898659+00:00
 -- url     : https://prove2.me/theorems/e9178af5-cc16-5260-b344-56d71756c6dc

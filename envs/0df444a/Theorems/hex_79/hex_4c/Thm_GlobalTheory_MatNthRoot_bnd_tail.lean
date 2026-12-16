@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_4c.Thm_GlobalTheory_MatNthRoot_bnd_tail
 -- name    : GlobalTheory.MatNthRoot.bnd_tail
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-11T06:49:23.730134+00:00
 -- url     : https://prove2.me/theorems/794c661a-e4ba-5d05-9764-bac3870568c6

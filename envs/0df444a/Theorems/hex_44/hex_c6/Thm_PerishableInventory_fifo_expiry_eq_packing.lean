@@ -21,7 +21,7 @@
 --
 --   **Formalization Note** Periods are indexed from $0$, so period $t$ here is period $t+1$ of the paper. The dynamics are those of the definition file `perishable_inventory_dynamics`: `expiry m d y t` is $E_t$ and `packing m n d y` is $P_n(y)$.
 -- source:
---   M. Hu (2026), A 1.543 Guarantee for Base-Stock Policies in Perishable Inventory Systems, working paper, SSRN 7826008 (https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7826008), Section 3.1, eq. (1) and Proposition 1 (FIFO Expiry), first sentence, p. 8; proof in Online Appendix A.2, pp. ec1-ec3.
+--   M. Hu (2026), A 1.543 Guarantee for Base-Stock Policies in Perishable Inventory Systems, working paper, arXiv:2612.23335 (https://arxiv.org/abs/2612.23335), Section 3.1, eq. (1) and Proposition 1 (FIFO Expiry), first sentence, p. 8; proof in Online Appendix A.2, pp. ec1-ec3.
 
 import Mathlib
 import Definitions.hex_90.hex_e1.Def_perishable_inventory_dynamics

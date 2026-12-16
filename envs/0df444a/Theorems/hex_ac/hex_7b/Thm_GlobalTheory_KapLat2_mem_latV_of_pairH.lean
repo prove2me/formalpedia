@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_7b.Thm_GlobalTheory_KapLat2_mem_latV_of_pairH
 -- name    : GlobalTheory.KapLat2.mem_latV_of_pairH
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:28:09.06698+00:00
 -- url     : https://prove2.me/theorems/ac7b2cfb-001d-540a-8f60-77c56bde0848

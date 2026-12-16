@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_a6.Thm_UpperTheory_V_Z_Tf_GlobalTraceComparison_Pi_zero
 -- name    : UpperTheory.V.Z.Tf.GlobalTraceComparison.Pi.zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:18:53.258379+00:00
 -- url     : https://prove2.me/theorems/5ea66ffe-ed83-5b6c-84f7-cd05bdfdee06

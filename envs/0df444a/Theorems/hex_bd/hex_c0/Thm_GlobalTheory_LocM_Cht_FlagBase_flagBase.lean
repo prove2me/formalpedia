@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_c0.Thm_GlobalTheory_LocM_Cht_FlagBase_flagBase
 -- name    : GlobalTheory.LocM.Cht.FlagBase.flagBase
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T22:52:30.912924+00:00
 -- url     : https://prove2.me/theorems/bdc091e5-1406-5c9e-af32-dd9a8b113bd9

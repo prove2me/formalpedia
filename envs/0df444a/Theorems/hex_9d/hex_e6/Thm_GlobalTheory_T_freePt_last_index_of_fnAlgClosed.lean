@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_e6.Thm_GlobalTheory_T_freePt_last_index_of_fnAlgClosed
 -- name    : GlobalTheory.T.freePt_last_index_of_fnAlgClosed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:41:39.751042+00:00
 -- url     : https://prove2.me/theorems/9de64eed-1e97-5d8e-b40e-39cf2a365b48

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_4c.Thm_GlobalTheory_JR_UnitStep_matchAt_mul
 -- name    : GlobalTheory.JR.UnitStep.matchAt_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:09:07.688769+00:00
 -- url     : https://prove2.me/theorems/b34c841f-f4f0-523b-a3cb-71d65424808d

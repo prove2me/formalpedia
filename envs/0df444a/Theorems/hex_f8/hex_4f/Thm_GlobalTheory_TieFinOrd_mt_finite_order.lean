@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_4f.Thm_GlobalTheory_TieFinOrd_mt_finite_order
 -- name    : GlobalTheory.TieFinOrd.mt_finite_order
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T17:04:31.009865+00:00
 -- url     : https://prove2.me/theorems/f84fb678-c68a-564b-b3ea-bfcead12bbe2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_2b.Thm_GlobalTheory_T_appellHumbert_exists_lineBundle_posDef_hermitian
 -- name    : GlobalTheory.T.appellHumbert_exists_lineBundle_posDef_hermitian
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:33:55.5909+00:00
 -- url     : https://prove2.me/theorems/e42bbf8b-0506-5e42-8002-c94e22a64b5c

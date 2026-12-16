@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_2a.Thm_GlobalTheory_RealGeo_PhaseOne_tieC_of_serOf
 -- name    : GlobalTheory.RealGeo.PhaseOne.tieC_of_serOf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-09T18:19:50.69849+00:00
 -- url     : https://prove2.me/theorems/902add5d-d939-5b4a-a138-5b0ba6631b5d

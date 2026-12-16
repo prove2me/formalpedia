@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_35.Thm_GlobalTheory_RSUnfoldW_sInv_mul
 -- name    : GlobalTheory.RSUnfoldW.sInv_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T03:13:48.770735+00:00
 -- url     : https://prove2.me/theorems/6435f1d1-067f-5d44-ab64-5ce3a908441a

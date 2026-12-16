@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_42.Thm_GlobalTheory_LineProj_pr_cA_mem
 -- name    : GlobalTheory.LineProj.pr_cA_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:21:00.23348+00:00
 -- url     : https://prove2.me/theorems/724236b4-fdf0-51af-b442-e24dc7cba2b2

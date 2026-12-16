@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_e5.Thm_GlobalTheory_T_tangent_flag_hodge_index_vanishing
 -- name    : GlobalTheory.T.tangent_flag_hodge_index_vanishing
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T09:30:00.217961+00:00
 -- url     : https://prove2.me/theorems/e2e53916-af06-5632-be10-e4cd5fdb218e

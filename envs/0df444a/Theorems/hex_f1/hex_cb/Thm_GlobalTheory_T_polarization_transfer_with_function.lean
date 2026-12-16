@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_cb.Thm_GlobalTheory_T_polarization_transfer_with_function
 -- name    : GlobalTheory.T.polarization_transfer_with_function
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T15:04:50.313022+00:00
 -- url     : https://prove2.me/theorems/f1cbd59d-04e3-58fa-8952-d415418b42d2

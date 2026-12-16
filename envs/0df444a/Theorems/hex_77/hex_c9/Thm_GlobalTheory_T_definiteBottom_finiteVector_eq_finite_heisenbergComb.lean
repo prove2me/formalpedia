@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_c9.Thm_GlobalTheory_T_definiteBottom_finiteVector_eq_finite_heisenbergComb
 -- name    : GlobalTheory.T.definiteBottom_finiteVector_eq_finite_heisenbergComb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T15:02:40.37902+00:00
 -- url     : https://prove2.me/theorems/77c9038a-e3ba-55d5-b46a-c2ee72b4ffb7

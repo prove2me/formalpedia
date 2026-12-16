@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_01.Thm_GlobalTheory_LagrUniq_exists_intertwiner
 -- name    : GlobalTheory.LagrUniq.exists_intertwiner
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-11T06:42:38.802117+00:00
 -- url     : https://prove2.me/theorems/a5016f33-0fb7-5980-a961-e791ce4ce130

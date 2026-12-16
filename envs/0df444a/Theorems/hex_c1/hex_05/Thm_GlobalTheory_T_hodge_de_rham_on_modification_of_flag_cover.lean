@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_05.Thm_GlobalTheory_T_hodge_de_rham_on_modification_of_flag_cover
 -- name    : GlobalTheory.T.hodge_de_rham_on_modification_of_flag_cover
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T09:22:05.47502+00:00
 -- url     : https://prove2.me/theorems/c10516d4-b69f-5ed0-b326-a3bd4632a728

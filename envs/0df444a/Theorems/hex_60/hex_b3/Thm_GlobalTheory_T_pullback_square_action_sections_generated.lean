@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_b3.Thm_GlobalTheory_T_pullback_square_action_sections_generated
 -- name    : GlobalTheory.T.pullback_square_action_sections_generated
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:57:38.771975+00:00
 -- url     : https://prove2.me/theorems/60b34a8d-c687-5c79-bce7-7d10a3c97ee4

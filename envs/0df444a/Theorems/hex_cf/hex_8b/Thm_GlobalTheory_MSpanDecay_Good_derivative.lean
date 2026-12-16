@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_8b.Thm_GlobalTheory_MSpanDecay_Good_derivative
 -- name    : GlobalTheory.MSpanDecay.Good.derivative
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-14T06:05:20.194374+00:00
 -- url     : https://prove2.me/theorems/cf8b825d-bb5f-5fd9-9cef-c0617e627b57

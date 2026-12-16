@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_37.Thm_GlobalTheory_EX_RangeOne_rangeOne_abs
 -- name    : GlobalTheory.EX.RangeOne.rangeOne_abs
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T12:20:41.905219+00:00
 -- url     : https://prove2.me/theorems/3e37260c-8cf2-5c5f-bef0-c9159aca428f

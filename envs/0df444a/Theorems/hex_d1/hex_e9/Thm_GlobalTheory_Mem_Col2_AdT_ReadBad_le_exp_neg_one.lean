@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_e9.Thm_GlobalTheory_Mem_Col2_AdT_ReadBad_le_exp_neg_one
 -- name    : GlobalTheory.Mem.Col2.AdT.ReadBad.le_exp_neg_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-11T06:53:03.378649+00:00
 -- url     : https://prove2.me/theorems/d1e91f28-1f3d-57c5-86ce-45acf9624db0

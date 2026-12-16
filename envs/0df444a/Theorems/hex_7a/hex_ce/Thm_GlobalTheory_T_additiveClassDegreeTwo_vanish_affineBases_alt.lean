@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_ce.Thm_GlobalTheory_T_additiveClassDegreeTwo_vanish_affineBases_alt
 -- name    : GlobalTheory.T.additiveClassDegreeTwo_vanish_affineBases_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T13:04:35.110141+00:00
 -- url     : https://prove2.me/theorems/7aceb7c9-c965-5bb9-a5f1-aab60613e088

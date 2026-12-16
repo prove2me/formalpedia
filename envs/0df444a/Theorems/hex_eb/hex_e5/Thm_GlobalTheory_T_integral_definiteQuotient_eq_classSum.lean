@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_e5.Thm_GlobalTheory_T_integral_definiteQuotient_eq_classSum
 -- name    : GlobalTheory.T.integral_definiteQuotient_eq_classSum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T13:48:11.879302+00:00
 -- url     : https://prove2.me/theorems/ebe53bad-c5de-505b-8bca-8f87ef9149c6

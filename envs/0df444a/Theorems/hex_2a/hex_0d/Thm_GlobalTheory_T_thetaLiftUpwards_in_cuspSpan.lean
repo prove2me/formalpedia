@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_0d.Thm_GlobalTheory_T_thetaLiftUpwards_in_cuspSpan
 -- name    : GlobalTheory.T.thetaLiftUpwards_in_cuspSpan
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T01:28:17.643396+00:00
 -- url     : https://prove2.me/theorems/2a0d6d3c-192a-5682-8d7a-f5899af86ef5

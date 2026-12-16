@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_d9.Thm_GlobalTheory_Core_Mi_LatMatch_scl_ne
 -- name    : GlobalTheory.Core.Mi.LatMatch.scl_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T03:12:56.168487+00:00
 -- url     : https://prove2.me/theorems/9fd95c60-b784-58c8-9b33-9564dacc074a

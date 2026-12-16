@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_60.Thm_GlobalTheory_LinCombCP_nestGen_isGen
 -- name    : GlobalTheory.LinCombCP.nestGen_isGen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:11:52.166231+00:00
 -- url     : https://prove2.me/theorems/31606967-c754-575b-a0c7-9ea2629761b3

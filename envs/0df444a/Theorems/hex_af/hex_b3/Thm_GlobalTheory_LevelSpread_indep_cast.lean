@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_b3.Thm_GlobalTheory_LevelSpread_indep_cast
 -- name    : GlobalTheory.LevelSpread.indep_cast
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:06:29.810973+00:00
 -- url     : https://prove2.me/theorems/afb30a7d-67f9-5147-907f-0c1efeef3f8a

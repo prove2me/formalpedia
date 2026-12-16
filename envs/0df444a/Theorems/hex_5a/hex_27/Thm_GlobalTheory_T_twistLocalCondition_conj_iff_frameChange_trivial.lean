@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_27.Thm_GlobalTheory_T_twistLocalCondition_conj_iff_frameChange_trivial
 -- name    : GlobalTheory.T.twistLocalCondition_conj_iff_frameChange_trivial
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T15:03:56.183872+00:00
 -- url     : https://prove2.me/theorems/5a278ea2-ac51-5113-bf05-58ab9d928f88

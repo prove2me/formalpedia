@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_9c.Thm_GlobalTheory_ExpandDenomUniform_psi_eq_one
 -- name    : GlobalTheory.ExpandDenomUniform.psi_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T03:27:05.646857+00:00
 -- url     : https://prove2.me/theorems/4a9c2691-c362-5ab5-9aee-5bdff64e1043

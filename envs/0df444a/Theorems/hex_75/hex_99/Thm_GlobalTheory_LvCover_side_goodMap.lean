@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_99.Thm_GlobalTheory_LvCover_side_goodMap
 -- name    : GlobalTheory.LvCover.side_goodMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-11T06:47:09.934112+00:00
 -- url     : https://prove2.me/theorems/759975f7-9bab-5838-868d-7933a1589a87

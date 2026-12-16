@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_2c.Thm_GlobalTheory_T_coefficient_levi_equivariance
 -- name    : GlobalTheory.T.coefficient_levi_equivariance
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T17:25:57.358534+00:00
 -- url     : https://prove2.me/theorems/9d2c54d6-6014-5564-9970-17bc4cf3159d

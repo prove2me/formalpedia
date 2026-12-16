@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_28.Thm_GlobalTheory_LagrangianAverage_schr_add_fun
 -- name    : GlobalTheory.LagrangianAverage.schr_add_fun
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T03:45:24.424773+00:00
 -- url     : https://prove2.me/theorems/6f288579-03b1-514b-9e25-6477027b8cb2

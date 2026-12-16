@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_87.Thm_GlobalTheory_LocExt_exists_isCN_common_of_finite
 -- name    : GlobalTheory.LocExt.exists_isCN_common_of_finite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:27:25.668316+00:00
 -- url     : https://prove2.me/theorems/68879142-dee2-5fc1-a13a-6a834d452e18

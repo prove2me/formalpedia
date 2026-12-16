@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_cc.Thm_GlobalTheory_T_twistedPullbackPolynomial_rightAction_of_cocycle
 -- name    : GlobalTheory.T.twistedPullbackPolynomial_rightAction_of_cocycle
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T15:50:47.964929+00:00
 -- url     : https://prove2.me/theorems/1accc585-fb9e-5b75-8267-02eb32802121

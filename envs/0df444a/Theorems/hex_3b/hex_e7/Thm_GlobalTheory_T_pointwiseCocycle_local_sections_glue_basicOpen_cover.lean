@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_e7.Thm_GlobalTheory_T_pointwiseCocycle_local_sections_glue_basicOpen_cover
 -- name    : GlobalTheory.T.pointwiseCocycle_local_sections_glue_basicOpen_cover
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T14:03:48.684263+00:00
 -- url     : https://prove2.me/theorems/3be7d1a4-d53c-5666-a1a2-a7c2a10a7fad

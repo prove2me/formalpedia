@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_a1.Thm_GlobalTheory_T_exists_vacuumIdentityConstants_uniformisedCover
 -- name    : GlobalTheory.T.exists_vacuumIdentityConstants_uniformisedCover
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T12:07:02.735743+00:00
 -- url     : https://prove2.me/theorems/48a11503-46f8-534e-85f2-a9fab36ed03a

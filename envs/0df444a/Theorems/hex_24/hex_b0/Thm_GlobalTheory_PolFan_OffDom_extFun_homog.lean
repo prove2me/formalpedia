@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_b0.Thm_GlobalTheory_PolFan_OffDom_extFun_homog
 -- name    : GlobalTheory.PolFan.OffDom.extFun_homog
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:51:57.100673+00:00
 -- url     : https://prove2.me/theorems/24b099dd-cb78-5eb3-8980-8ece2539e13a

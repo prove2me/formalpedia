@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_d3.Thm_GlobalTheory_LinCombCP_isCub_prod
 -- name    : GlobalTheory.LinCombCP.isCub_prod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:11:52.163516+00:00
 -- url     : https://prove2.me/theorems/b8d393c7-742f-579f-a5c0-d655be09345d

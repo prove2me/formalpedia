@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_2a.Thm_GlobalTheory_FrameOf_frameAt_of
 -- name    : GlobalTheory.FrameOf.frameAt_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:08:43.410514+00:00
 -- url     : https://prove2.me/theorems/df2ac3bf-e03d-5bc5-ac33-4d5391060e68

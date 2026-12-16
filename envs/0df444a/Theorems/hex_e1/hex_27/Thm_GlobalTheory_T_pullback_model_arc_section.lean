@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_27.Thm_GlobalTheory_T_pullback_model_arc_section
 -- name    : GlobalTheory.T.pullback_model_arc_section
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T15:46:49.653562+00:00
 -- url     : https://prove2.me/theorems/e1277e0d-0d17-5da9-ada3-2caf9490bd85

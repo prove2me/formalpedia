@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_37.Thm_GlobalTheory_Mem_Col2_AdT_Opn_exists_depth
 -- name    : GlobalTheory.Mem.Col2.AdT.Opn.exists_depth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-11T06:49:22.862476+00:00
 -- url     : https://prove2.me/theorems/fa3727fd-f199-5526-948d-3c9947ec9c8e

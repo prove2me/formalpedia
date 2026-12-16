@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_d3.Thm_GlobalTheory_LinCombCP_prodGen_isGen
 -- name    : GlobalTheory.LinCombCP.prodGen_isGen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:19:05.23466+00:00
 -- url     : https://prove2.me/theorems/19d3b092-1a26-57a8-bd3a-9f68f72c2f3b

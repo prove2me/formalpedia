@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_93.Thm_GlobalTheory_T_small_place_block_decomposition_alt
 -- name    : GlobalTheory.T.small_place_block_decomposition_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T15:11:28.787734+00:00
 -- url     : https://prove2.me/theorems/8a939f1e-92b8-593d-b726-2eb58a66346e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_97.Thm_GlobalTheory_T_intersectionNumber_pullback_dimSuccDivisors_eq_zero
 -- name    : GlobalTheory.T.intersectionNumber_pullback_dimSuccDivisors_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T17:19:02.697123+00:00
 -- url     : https://prove2.me/theorems/43978ec2-e800-5249-b833-90ca17b9c875

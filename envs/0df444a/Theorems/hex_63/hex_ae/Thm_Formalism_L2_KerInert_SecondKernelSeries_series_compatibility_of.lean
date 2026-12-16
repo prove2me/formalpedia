@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_ae.Thm_Formalism_L2_KerInert_SecondKernelSeries_series_compatibility_of
 -- name    : Formalism.L2.KerInert.SecondKernelSeries.series_compatibility_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:34:00.951364+00:00
 -- url     : https://prove2.me/theorems/63ae9200-f964-56fd-b727-8b2cefe1d75a

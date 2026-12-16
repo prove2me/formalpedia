@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_ec.Thm_GlobalTheory_CuspFormApprox_th_formApprox_of
 -- name    : GlobalTheory.CuspFormApprox.th_formApprox_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T03:52:02.415485+00:00
 -- url     : https://prove2.me/theorems/bfec6c57-9732-549e-b736-e331e0eb39af

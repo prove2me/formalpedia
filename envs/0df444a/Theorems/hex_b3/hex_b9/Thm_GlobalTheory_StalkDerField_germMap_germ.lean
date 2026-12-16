@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_b9.Thm_GlobalTheory_StalkDerField_germMap_germ
 -- name    : GlobalTheory.StalkDerField.germMap_germ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T17:08:23.020751+00:00
 -- url     : https://prove2.me/theorems/b3b98e14-9682-5ee7-ae56-02fb2a74b1b9

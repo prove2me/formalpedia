@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_88.Thm_GlobalTheory_AHBundle_exists_lb_of_hermitian_int
 -- name    : GlobalTheory.AHBundle.exists_lb_of_hermitian_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T11:11:00.669666+00:00
 -- url     : https://prove2.me/theorems/f4883a8a-2ffd-5142-bb15-a7d753af2f10

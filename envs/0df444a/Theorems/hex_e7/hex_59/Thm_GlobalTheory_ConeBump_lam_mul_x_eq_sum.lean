@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_59.Thm_GlobalTheory_ConeBump_lam_mul_x_eq_sum
 -- name    : GlobalTheory.ConeBump.lam_mul_x_eq_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T03:50:57.196796+00:00
 -- url     : https://prove2.me/theorems/e7596e55-4f1d-5aa0-83a2-11b6e3cea51d

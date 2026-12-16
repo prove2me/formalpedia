@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_5f.Thm_GlobalTheory_T_small_lift_base_change_local
 -- name    : GlobalTheory.T.small_lift_base_change_local
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T15:41:13.060552+00:00
 -- url     : https://prove2.me/theorems/565fb860-c5ef-5ade-a6d4-ec707a6107e4

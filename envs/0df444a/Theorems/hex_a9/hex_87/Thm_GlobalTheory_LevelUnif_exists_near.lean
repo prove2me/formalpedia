@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_87.Thm_GlobalTheory_LevelUnif_exists_near
 -- name    : GlobalTheory.LevelUnif.exists_near
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:12:39.963632+00:00
 -- url     : https://prove2.me/theorems/a9875a35-d487-5cca-b536-1fa344d98cad

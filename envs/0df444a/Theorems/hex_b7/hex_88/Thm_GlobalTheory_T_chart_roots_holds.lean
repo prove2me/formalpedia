@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_88.Thm_GlobalTheory_T_chart_roots_holds
 -- name    : GlobalTheory.T.chart_roots_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T16:15:49.420506+00:00
 -- url     : https://prove2.me/theorems/b78867bb-34fe-5000-82d0-b54f64c30d45

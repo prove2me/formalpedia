@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_3b.Thm_GlobalTheory_CompanLocal_mem_latS_dual_of_mem_latCo
 -- name    : GlobalTheory.CompanLocal.mem_latS_dual_of_mem_latCo
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:29:06.578033+00:00
 -- url     : https://prove2.me/theorems/943b9a3a-6baa-56e5-90f3-e82271ec1944

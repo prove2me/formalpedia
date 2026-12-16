@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_6b.Thm_GlobalTheory_LevZero_StabMatch_sMoves_of_moves
 -- name    : GlobalTheory.LevZero.StabMatch.sMoves_of_moves
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T03:52:22.228334+00:00
 -- url     : https://prove2.me/theorems/7b6b2158-f595-5dff-bda7-881cf6c61b5e

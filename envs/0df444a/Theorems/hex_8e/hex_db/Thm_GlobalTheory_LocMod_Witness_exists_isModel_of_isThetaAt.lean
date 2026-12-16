@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_db.Thm_GlobalTheory_LocMod_Witness_exists_isModel_of_isThetaAt
 -- name    : GlobalTheory.LocMod.Witness.exists_isModel_of_isThetaAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:26:57.844614+00:00
 -- url     : https://prove2.me/theorems/8edb99c5-a1d0-5437-808d-05a1d0c20c9f

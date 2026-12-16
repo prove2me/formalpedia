@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_c4.Thm_GlobalTheory_T_lowPart_invariant_submodule_equiv
 -- name    : GlobalTheory.T.lowPart_invariant_submodule_equiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-14T05:48:05.943725+00:00
 -- url     : https://prove2.me/theorems/9fc4611e-6b44-526d-bf6d-f0b7a6fdb23b

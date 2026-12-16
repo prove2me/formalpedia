@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_8a.Thm_GlobalTheory_T_pinchingSquare_unitsPatch
 -- name    : GlobalTheory.T.pinchingSquare_unitsPatch
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T15:11:08.404738+00:00
 -- url     : https://prove2.me/theorems/cc8ac23c-8b71-50d0-b9e7-d0ca08521614

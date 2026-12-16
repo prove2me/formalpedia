@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_8d.Thm_GlobalTheory_T_theta_pair_compact_action
 -- name    : GlobalTheory.T.theta_pair_compact_action
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T12:08:32.766695+00:00
 -- url     : https://prove2.me/theorems/ea8d9be4-db03-5ef1-9523-33e575b298de

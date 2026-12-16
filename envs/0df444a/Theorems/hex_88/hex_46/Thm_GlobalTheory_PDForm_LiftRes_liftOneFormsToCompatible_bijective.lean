@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_46.Thm_GlobalTheory_PDForm_LiftRes_liftOneFormsToCompatible_bijective
 -- name    : GlobalTheory.PDForm.LiftRes.liftOneFormsToCompatible_bijective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T11:26:20.937978+00:00
 -- url     : https://prove2.me/theorems/88465665-ed4d-5f4a-9392-9b6edb95bd30

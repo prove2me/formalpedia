@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_82.Thm_Formalism_L2_KerInert_SecondKernelInstances_second_kernel_chain_instance
 -- name    : Formalism.L2.KerInert.SecondKernelInstances.second_kernel_chain_instance
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T03:44:36.056919+00:00
 -- url     : https://prove2.me/theorems/9e82e330-0af7-58e8-b325-a8d3102fcf48

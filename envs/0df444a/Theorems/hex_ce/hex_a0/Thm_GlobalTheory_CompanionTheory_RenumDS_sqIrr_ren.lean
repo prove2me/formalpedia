@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_a0.Thm_GlobalTheory_CompanionTheory_RenumDS_sqIrr_ren
 -- name    : GlobalTheory.CompanionTheory.RenumDS.sqIrr_ren
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:11:39.137366+00:00
 -- url     : https://prove2.me/theorems/cea06c72-05ed-5f42-b784-68e828ca7b9d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_be.Thm_GlobalTheory_T_doubleSpace_section_intersectionNumber_eq_base
 -- name    : GlobalTheory.T.doubleSpace_section_intersectionNumber_eq_base
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T17:17:20.266391+00:00
 -- url     : https://prove2.me/theorems/40befc12-77d6-5e2d-9fa4-982634fb6aa3

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_34.Thm_Formalism_L2_KerInert_SecondKernelInstances_second_kernel_entry_instance
 -- name    : Formalism.L2.KerInert.SecondKernelInstances.second_kernel_entry_instance
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T03:44:08.115162+00:00
 -- url     : https://prove2.me/theorems/be34ebb4-2a82-5574-8d3e-94e01017818e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_99.Thm_GlobalTheory_T_CechFlatComplex
 -- name    : GlobalTheory.T.CechFlatComplex
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T12:03:50.075009+00:00
 -- url     : https://prove2.me/theorems/d9994c20-6b9b-5794-8f8c-9872c8a1e38f

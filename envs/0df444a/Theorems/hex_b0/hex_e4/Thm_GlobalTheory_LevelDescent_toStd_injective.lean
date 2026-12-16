@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_e4.Thm_GlobalTheory_LevelDescent_toStd_injective
 -- name    : GlobalTheory.LevelDescent.toStd_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T03:50:08.090588+00:00
 -- url     : https://prove2.me/theorems/b0e438a1-55d9-5af0-99c8-3f15821c6f2d

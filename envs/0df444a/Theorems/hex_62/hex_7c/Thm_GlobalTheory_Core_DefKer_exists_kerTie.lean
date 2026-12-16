@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_7c.Thm_GlobalTheory_Core_DefKer_exists_kerTie
 -- name    : GlobalTheory.Core.DefKer.exists_kerTie
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T05:14:13.490793+00:00
 -- url     : https://prove2.me/theorems/627cb77e-f821-5979-a437-bf3366e380c6

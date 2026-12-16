@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_46.Thm_GlobalTheory_PDForm_hot_values
 -- name    : GlobalTheory.PDForm.hot_values
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T08:50:55.98596+00:00
 -- url     : https://prove2.me/theorems/2a46394f-1938-548e-8bbb-0d4e78cba6a4

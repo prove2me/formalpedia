@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_7f.Thm_GlobalTheory_CountRow_row_counts_of_ties_alt
 -- name    : GlobalTheory.CountRow.row_counts_of_ties_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:40:57.615502+00:00
 -- url     : https://prove2.me/theorems/927fb5bf-ea7c-5807-9d57-187a1541394c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_a4.Thm_GlobalTheory_Mem_Col2_ChEx_qbLoc_chr_exp
 -- name    : GlobalTheory.Mem.Col2.ChEx.qbLoc_chr_exp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-11T06:51:25.548741+00:00
 -- url     : https://prove2.me/theorems/92a4bf12-8c0a-51bf-9bb3-15d7ecf8720f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_60.Thm_GlobalTheory_LiftDat_RowKer_rowRed_zero
 -- name    : GlobalTheory.LiftDat.RowKer.rowRed_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:14:44.26089+00:00
 -- url     : https://prove2.me/theorems/1860c6a3-38b6-5365-acf7-592fcaf80ce4

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_39.Thm_GlobalTheory_HighWtEmb_exists_coefPoly
 -- name    : GlobalTheory.HighWtEmb.exists_coefPoly
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:08:31.500172+00:00
 -- url     : https://prove2.me/theorems/c739e28d-eeb1-59d2-a2ed-649c6eeedb43

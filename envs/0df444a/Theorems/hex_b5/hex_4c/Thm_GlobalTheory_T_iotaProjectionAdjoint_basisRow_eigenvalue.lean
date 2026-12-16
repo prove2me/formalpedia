@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_4c.Thm_GlobalTheory_T_iotaProjectionAdjoint_basisRow_eigenvalue
 -- name    : GlobalTheory.T.iotaProjectionAdjoint_basisRow_eigenvalue
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T02:22:17.887612+00:00
 -- url     : https://prove2.me/theorems/b54c8c8e-cf1f-577d-a70f-f5517e5cc40c

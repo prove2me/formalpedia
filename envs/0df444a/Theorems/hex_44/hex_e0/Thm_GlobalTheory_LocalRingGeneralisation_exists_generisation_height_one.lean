@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_e0.Thm_GlobalTheory_LocalRingGeneralisation_exists_generisation_height_one
 -- name    : GlobalTheory.LocalRingGeneralisation.exists_generisation_height_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:30:35.803483+00:00
 -- url     : https://prove2.me/theorems/44e0234d-df53-5988-b821-5a1a7263d810

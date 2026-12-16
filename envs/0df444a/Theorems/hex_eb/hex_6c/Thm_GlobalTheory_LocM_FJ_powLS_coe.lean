@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_6c.Thm_GlobalTheory_LocM_FJ_powLS_coe
 -- name    : GlobalTheory.LocM.FJ.powLS_coe
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:20:18.589471+00:00
 -- url     : https://prove2.me/theorems/eb6c3f25-ea9a-542c-a430-e61844c94d13

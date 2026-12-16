@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_e4.Thm_GlobalTheory_T_twistDeterminant_mul_integralForms_rayClassCover
 -- name    : GlobalTheory.T.twistDeterminant_mul_integralForms_rayClassCover
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T12:14:18.132255+00:00
 -- url     : https://prove2.me/theorems/2ae488e1-6a06-50f9-a660-d594565efb11

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_cc.Thm_GlobalTheory_LevProd_OffTwist_pr_mem_int
 -- name    : GlobalTheory.LevProd.OffTwist.pr_mem_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T03:57:16.494646+00:00
 -- url     : https://prove2.me/theorems/b8cc402c-4f53-59cc-a9aa-6190f1fd67ca

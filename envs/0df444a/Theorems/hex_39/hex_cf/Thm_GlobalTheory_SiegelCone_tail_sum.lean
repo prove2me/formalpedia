@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_cf.Thm_GlobalTheory_SiegelCone_tail_sum
 -- name    : GlobalTheory.SiegelCone.tail_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:57:12.371519+00:00
 -- url     : https://prove2.me/theorems/39cfbbe1-7621-5d4d-9b76-f5085c9c80e7

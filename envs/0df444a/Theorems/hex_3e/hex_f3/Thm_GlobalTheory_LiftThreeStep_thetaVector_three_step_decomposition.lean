@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_f3.Thm_GlobalTheory_LiftThreeStep_thetaVector_three_step_decomposition
 -- name    : GlobalTheory.LiftThreeStep.thetaVector_three_step_decomposition
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-11T06:47:29.488224+00:00
 -- url     : https://prove2.me/theorems/3ef35862-c369-50d1-80f9-173f321eaeaa

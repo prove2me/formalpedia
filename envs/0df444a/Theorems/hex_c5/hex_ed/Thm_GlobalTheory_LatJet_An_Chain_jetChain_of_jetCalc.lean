@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_ed.Thm_GlobalTheory_LatJet_An_Chain_jetChain_of_jetCalc
 -- name    : GlobalTheory.LatJet.An.Chain.jetChain_of_jetCalc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-14T05:46:49.447096+00:00
 -- url     : https://prove2.me/theorems/c5ed942c-8a9c-5f1d-b112-ec0e9acf47f4

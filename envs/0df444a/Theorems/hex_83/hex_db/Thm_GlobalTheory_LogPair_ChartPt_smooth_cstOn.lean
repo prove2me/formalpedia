@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_db.Thm_GlobalTheory_LogPair_ChartPt_smooth_cstOn
 -- name    : GlobalTheory.LogPair.ChartPt.smooth_cstOn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:29:47.682635+00:00
 -- url     : https://prove2.me/theorems/83dbe021-f700-559c-82a8-55618e8e668c

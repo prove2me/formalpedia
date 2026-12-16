@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_03.Thm_GlobalTheory_LiftFour_isHalf_add
 -- name    : GlobalTheory.LiftFour.isHalf_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:16:06.288677+00:00
 -- url     : https://prove2.me/theorems/b00314b9-4ce9-5fc7-a8ea-971a3874fcff

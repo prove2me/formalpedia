@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_fa.Thm_GlobalTheory_JacMono_monoAt_of_cols
 -- name    : GlobalTheory.JacMono.monoAt_of_cols
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:08:44.183952+00:00
 -- url     : https://prove2.me/theorems/0ffa329b-4691-5bdc-ae32-4edf6866c7bd

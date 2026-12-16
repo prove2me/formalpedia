@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_ad.Thm_GlobalTheory_BaseChainTop_comb_pureTensorO
 -- name    : GlobalTheory.BaseChainTop.comb_pureTensorO
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T03:44:51.72201+00:00
 -- url     : https://prove2.me/theorems/19ad09fa-9af0-58f6-b450-5e284f6248b8

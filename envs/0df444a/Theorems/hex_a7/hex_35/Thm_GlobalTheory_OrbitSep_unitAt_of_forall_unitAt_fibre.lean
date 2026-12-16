@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_35.Thm_GlobalTheory_OrbitSep_unitAt_of_forall_unitAt_fibre
 -- name    : GlobalTheory.OrbitSep.unitAt_of_forall_unitAt_fibre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T12:23:45.521225+00:00
 -- url     : https://prove2.me/theorems/a735490b-ceb5-59aa-97f2-16a2df2138cf

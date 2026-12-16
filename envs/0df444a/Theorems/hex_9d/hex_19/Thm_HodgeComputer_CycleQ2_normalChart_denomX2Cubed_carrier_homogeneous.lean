@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_19.Thm_HodgeComputer_CycleQ2_normalChart_denomX2Cubed_carrier_homogeneous
 -- name    : HodgeComputer.CycleQ2.normalChart_denomX2Cubed_carrier_homogeneous
--- status  : Open
+-- status  : Disproved
 -- author  : @pageman
 -- created : 2026-11-24T22:51:48.194721+00:00
 -- url     : https://prove2.me/theorems/9d19b37c-e542-481a-9ea1-db53824ef0be

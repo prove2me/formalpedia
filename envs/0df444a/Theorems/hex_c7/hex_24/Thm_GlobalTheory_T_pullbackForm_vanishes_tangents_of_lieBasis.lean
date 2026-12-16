@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_24.Thm_GlobalTheory_T_pullbackForm_vanishes_tangents_of_lieBasis
 -- name    : GlobalTheory.T.pullbackForm_vanishes_tangents_of_lieBasis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T15:39:48.093856+00:00
 -- url     : https://prove2.me/theorems/c724b871-1a72-50f0-afe2-fced8d6b040d

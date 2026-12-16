@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_5d.Thm_GlobalTheory_T_row_level_reduction_criterion
 -- name    : GlobalTheory.T.row_level_reduction_criterion
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T13:08:00.403828+00:00
 -- url     : https://prove2.me/theorems/005de97b-72ac-5e30-aeb9-2b3946a88088

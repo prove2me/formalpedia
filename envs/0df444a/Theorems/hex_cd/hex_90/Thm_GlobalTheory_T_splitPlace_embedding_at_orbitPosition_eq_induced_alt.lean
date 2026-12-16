@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_90.Thm_GlobalTheory_T_splitPlace_embedding_at_orbitPosition_eq_induced_alt
 -- name    : GlobalTheory.T.splitPlace_embedding_at_orbitPosition_eq_induced_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T15:40:29.571198+00:00
 -- url     : https://prove2.me/theorems/cd906893-2761-57e7-9740-5ba1f76bac84

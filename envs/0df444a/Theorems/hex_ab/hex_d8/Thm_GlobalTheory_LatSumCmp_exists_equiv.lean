@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_d8.Thm_GlobalTheory_LatSumCmp_exists_equiv
 -- name    : GlobalTheory.LatSumCmp.exists_equiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-14T05:40:03.298987+00:00
 -- url     : https://prove2.me/theorems/abd8bcda-2a04-5b3f-b806-b768e37caa2c

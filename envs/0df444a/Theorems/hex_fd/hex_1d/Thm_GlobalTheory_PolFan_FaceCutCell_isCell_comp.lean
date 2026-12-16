@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_1d.Thm_GlobalTheory_PolFan_FaceCutCell_isCell_comp
 -- name    : GlobalTheory.PolFan.FaceCutCell.isCell_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:21:37.866614+00:00
 -- url     : https://prove2.me/theorems/fd1de703-3571-5915-b92a-f3b709f76e7f

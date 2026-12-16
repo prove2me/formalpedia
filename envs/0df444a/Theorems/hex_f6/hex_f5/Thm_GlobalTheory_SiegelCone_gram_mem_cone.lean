@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_f5.Thm_GlobalTheory_SiegelCone_gram_mem_cone
 -- name    : GlobalTheory.SiegelCone.gram_mem_cone
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:43:56.059017+00:00
 -- url     : https://prove2.me/theorems/f6f586b9-e4c6-5e83-9049-f4b89ddc87c1

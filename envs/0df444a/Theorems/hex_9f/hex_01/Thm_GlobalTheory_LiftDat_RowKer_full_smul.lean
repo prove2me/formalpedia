@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_01.Thm_GlobalTheory_LiftDat_RowKer_full_smul
 -- name    : GlobalTheory.LiftDat.RowKer.full_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:17:02.450754+00:00
 -- url     : https://prove2.me/theorems/9f0177a2-c010-5c8f-a7ef-901a5e047ff4

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_70.Thm_GlobalTheory_T_hookLogSum_sub_sizeTerm_le_lowerBound
 -- name    : GlobalTheory.T.hookLogSum_sub_sizeTerm_le_lowerBound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T15:03:15.371889+00:00
 -- url     : https://prove2.me/theorems/fd70eb89-4d19-5ac7-8a60-773b2a4f5ffa

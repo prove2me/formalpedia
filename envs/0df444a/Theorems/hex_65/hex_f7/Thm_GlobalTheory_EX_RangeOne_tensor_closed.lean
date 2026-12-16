@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_f7.Thm_GlobalTheory_EX_RangeOne_tensor_closed
 -- name    : GlobalTheory.EX.RangeOne.tensor_closed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T12:17:38.390622+00:00
 -- url     : https://prove2.me/theorems/65f7c155-ef40-5a55-baec-dbd69a089c9c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_67.Thm_GlobalTheory_MuUnrOff_mu_charUnramAt
 -- name    : GlobalTheory.MuUnrOff.mu_charUnramAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T17:05:09.627862+00:00
 -- url     : https://prove2.me/theorems/4f67dc59-7b3d-5b64-9a5f-61a954c431e6

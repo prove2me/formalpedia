@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_2d.Thm_GlobalTheory_T_coefficient_unipotent_levi_invariance
 -- name    : GlobalTheory.T.coefficient_unipotent_levi_invariance
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T14:53:56.308153+00:00
 -- url     : https://prove2.me/theorems/c22d86a5-07d2-5d47-bd98-70ad1bace0c9

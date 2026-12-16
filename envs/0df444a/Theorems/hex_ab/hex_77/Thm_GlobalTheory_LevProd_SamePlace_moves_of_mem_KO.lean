@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_77.Thm_GlobalTheory_LevProd_SamePlace_moves_of_mem_KO
 -- name    : GlobalTheory.LevProd.SamePlace.moves_of_mem_KO
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T17:48:34.41148+00:00
 -- url     : https://prove2.me/theorems/ab771fb8-ef0f-5542-b80b-0ad157226bfa

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_e2.Thm_GlobalTheory_T_euler_char_hom_additive_short_exact
 -- name    : GlobalTheory.T.euler_char_hom_additive_short_exact
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T13:41:41.841035+00:00
 -- url     : https://prove2.me/theorems/5be29854-2b0e-55e9-9fc2-6510d595e5a6

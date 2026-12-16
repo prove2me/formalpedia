@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_2d.Thm_GlobalTheory_T_finitePart_mem_level_of_thetaDatum_ne_zero
 -- name    : GlobalTheory.T.finitePart_mem_level_of_thetaDatum_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T15:31:59.14554+00:00
 -- url     : https://prove2.me/theorems/df2d90eb-2d40-5862-ac5e-c0cea13883b8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_51.Thm_GlobalTheory_LevZeroUniq_red_iff
 -- name    : GlobalTheory.LevZeroUniq.red_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-11T05:25:26.506566+00:00
 -- url     : https://prove2.me/theorems/77517832-b657-5605-8c02-7653395f67b5

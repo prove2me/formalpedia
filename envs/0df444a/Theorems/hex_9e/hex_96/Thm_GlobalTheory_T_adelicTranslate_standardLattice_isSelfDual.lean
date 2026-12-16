@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_96.Thm_GlobalTheory_T_adelicTranslate_standardLattice_isSelfDual
 -- name    : GlobalTheory.T.adelicTranslate_standardLattice_isSelfDual
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T16:10:05.43618+00:00
 -- url     : https://prove2.me/theorems/9e969cec-f3e2-55ff-a287-b41412b3328a

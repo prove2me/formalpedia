@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_64.Thm_GlobalTheory_T_routeBigVertex_kernelProduct_eq_const_mul_thetaKernel
 -- name    : GlobalTheory.T.routeBigVertex_kernelProduct_eq_const_mul_thetaKernel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T17:04:06.87574+00:00
 -- url     : https://prove2.me/theorems/ef643bab-499d-59b2-a53b-b17a01c6c17b

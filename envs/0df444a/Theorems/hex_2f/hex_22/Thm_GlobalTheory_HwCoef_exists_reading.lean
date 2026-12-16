@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_22.Thm_GlobalTheory_HwCoef_exists_reading
 -- name    : GlobalTheory.HwCoef.exists_reading
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:29:43.655083+00:00
 -- url     : https://prove2.me/theorems/2f222000-8692-5973-9bf6-7f2adbda2e43

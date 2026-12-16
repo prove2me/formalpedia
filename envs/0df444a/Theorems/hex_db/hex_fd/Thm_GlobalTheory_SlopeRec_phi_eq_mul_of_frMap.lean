@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_fd.Thm_GlobalTheory_SlopeRec_phi_eq_mul_of_frMap
 -- name    : GlobalTheory.SlopeRec.phi_eq_mul_of_frMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T15:39:03.341683+00:00
 -- url     : https://prove2.me/theorems/dbfdedd7-67b1-531c-944a-481708826773

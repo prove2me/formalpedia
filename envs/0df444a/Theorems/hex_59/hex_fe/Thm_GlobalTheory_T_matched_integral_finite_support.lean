@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_fe.Thm_GlobalTheory_T_matched_integral_finite_support
 -- name    : GlobalTheory.T.matched_integral_finite_support
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T09:32:39.378485+00:00
 -- url     : https://prove2.me/theorems/59feca63-be68-55d6-83e4-8bc86cc79c1c

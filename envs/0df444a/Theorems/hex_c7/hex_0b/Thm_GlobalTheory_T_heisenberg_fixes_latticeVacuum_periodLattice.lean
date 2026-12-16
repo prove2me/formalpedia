@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_0b.Thm_GlobalTheory_T_heisenberg_fixes_latticeVacuum_periodLattice
 -- name    : GlobalTheory.T.heisenberg_fixes_latticeVacuum_periodLattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T16:12:06.727818+00:00
 -- url     : https://prove2.me/theorems/c70be7c8-71c0-5474-9958-760e5e301edf

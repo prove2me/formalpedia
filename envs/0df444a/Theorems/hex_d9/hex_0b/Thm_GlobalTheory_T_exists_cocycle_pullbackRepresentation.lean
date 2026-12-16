@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_0b.Thm_GlobalTheory_T_exists_cocycle_pullbackRepresentation
 -- name    : GlobalTheory.T.exists_cocycle_pullbackRepresentation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T15:14:05.879272+00:00
 -- url     : https://prove2.me/theorems/d90bd4b9-d92b-5ff4-b7ee-e76f174104dc

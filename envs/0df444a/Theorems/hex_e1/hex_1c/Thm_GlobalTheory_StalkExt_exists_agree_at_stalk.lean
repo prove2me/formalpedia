@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_1c.Thm_GlobalTheory_StalkExt_exists_agree_at_stalk
 -- name    : GlobalTheory.StalkExt.exists_agree_at_stalk
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:36:42.92869+00:00
 -- url     : https://prove2.me/theorems/e11c267a-28a2-5804-bb6d-3e7e5b066991

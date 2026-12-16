@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_9d.Thm_GlobalTheory_T_fromSpecResidueField_comp_aut_eq_of_fixes
 -- name    : GlobalTheory.T.fromSpecResidueField_comp_aut_eq_of_fixes
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T14:48:46.726758+00:00
 -- url     : https://prove2.me/theorems/969dd858-333e-5ce8-8e04-8fec5b3a0ee9

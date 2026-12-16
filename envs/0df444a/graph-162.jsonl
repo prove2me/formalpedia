@@ -23444,16 +23444,16 @@
 {"parent": "GlobalTheory.T.exists_multilinearMap_of_isotypic_commuting_subgroups", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ExistsMultilinearMapOfIsotypicCommutingSubgroups", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.exists_multilinearMap_of_isotypic_commuting_subgroups", "child": "Development_AbelianVarietyTheory_Definitions_AutomorphicMembership_ContinuousMapPFin", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.exists_normalisedData_allTuples_of_baseTuple", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsNormalisedDataAllTuplesOfBaseTuple", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.T.exists_normalisedData_allTuples_of_baseTuple", "child": "GlobalTheory.Serre.IsLinearPullback.id", "via": ["statement"]}
+{"parent": "GlobalTheory.T.exists_normalisedData_allTuples_of_baseTuple", "child": "GlobalTheory.Serre.IsLinearPullback.id", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.exists_normalisedData_allTuples_of_baseTuple", "child": "Formalism_LocalToGlobal_IndefiniteReal_ConcretePkgSpec", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.T.exists_normalisedData_allTuples_of_baseTuple", "child": "P2M_GlobalTheory_UnipotentInvariant_BiInvariant_what__0c48a7516dd9", "via": ["statement"]}
-{"parent": "GlobalTheory.T.exists_normalisedData_allTuples_of_baseTuple", "child": "GlobalTheory.ThetaAffineGlue.IsMap.id", "via": ["statement"]}
+{"parent": "GlobalTheory.T.exists_normalisedData_allTuples_of_baseTuple", "child": "P2M_GlobalTheory_UnipotentInvariant_BiInvariant_what__0c48a7516dd9", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.exists_normalisedData_allTuples_of_baseTuple", "child": "GlobalTheory.ThetaAffineGlue.IsMap.id", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.exists_normalisedData_allTuples_of_baseTuple", "child": "Formalism_LocalToGlobal_IndefiniteReal_FWExist", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.exists_normalisedData_allTuples_of_baseTuple", "child": "Formalism_LocalRingCardinality_DataExtra", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.exists_normalisedData_allTuples_of_baseTuple", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsNormalisedDataAllTuplesOfBaseTupleStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.exists_normalisedData_allTuples_of_baseTuple", "child": "Formalism_LocalRingCardinality_DataTies", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.exists_normalisedData_allTuples_of_baseTuple", "child": "Formalism_LocalToGlobal_IndefiniteReal_OneMapT", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.T.exists_normalisedData_allTuples_of_baseTuple", "child": "GlobalTheory.IsGradedMap.id", "via": ["statement"]}
+{"parent": "GlobalTheory.T.exists_normalisedData_allTuples_of_baseTuple", "child": "GlobalTheory.IsGradedMap.id", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.RgEisSo.extensionEmbedding_algebraMap_of_totallyReal", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_ExtensionEmbeddingAlgebraMapOfTotallyReal", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.RgEisSo.extensionEmbedding_algebraMap_of_totallyReal", "child": "Formalism.GradedWeylDivisibility.CoeffHom.algebraMap", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.RgEisSo.extensionEmbedding_algebraMap_of_totallyReal", "child": "Development_WeilBound_RepresentationTheoryGL_EisensteinSeries_SiegelEisensteinHalfPlane_SiegelOneDescent_Descend2", "via": ["solution", "statement"]}
@@ -28911,7 +28911,7 @@
 {"parent": "GlobalTheory.T.integralChart_colength_bound_prime_two", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_TaylorDiscriminants_ConnectionKillsSeries", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.integralChart_colength_bound_prime_two", "child": "Development_AbelianVarietyTheory_Proofs_JetHarmonics_IntegralChartColengthBoundPrimeTwo", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.integralChart_colength_bound_prime_two", "child": "Development_AbelianVarietyTheory_Definitions_Jets_TwoPlaces", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.T.integralChart_colength_bound_prime_two", "child": "GlobalTheory.SqZero.UnitInChart.map", "via": ["statement"]}
+{"parent": "GlobalTheory.T.integralChart_colength_bound_prime_two", "child": "GlobalTheory.SqZero.UnitInChart.map", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.integralChart_colength_bound_prime_two", "child": "Development_AbelianVarietyTheory_Proofs_JetHarmonics_IntegralChartColengthBoundPrimeTwoStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.integralChart_colength_bound_prime_two", "child": "Development_AutomorphicArithmetic_CMTraceForms_Places", "via": ["solution", "statement"]}
 {"parent": "Tile_Movies_Event", "child": "Tile_ATAM_FiniteRun_part2", "via": ["statement"]}

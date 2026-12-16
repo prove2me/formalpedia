@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_e1.Thm_GlobalTheory_T_weilPairing_condition_locus_isClopen
 -- name    : GlobalTheory.T.weilPairing_condition_locus_isClopen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T23:02:32.828353+00:00
 -- url     : https://prove2.me/theorems/dde11bfd-5f39-5c5c-a391-a772571f7e16

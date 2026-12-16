@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_a9.Thm_GlobalTheory_SWPairProof_swPair
 -- name    : GlobalTheory.SWPairProof.swPair
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T09:13:24.573112+00:00
 -- url     : https://prove2.me/theorems/5ea9b354-a222-58db-af59-7dbab6f6bd97

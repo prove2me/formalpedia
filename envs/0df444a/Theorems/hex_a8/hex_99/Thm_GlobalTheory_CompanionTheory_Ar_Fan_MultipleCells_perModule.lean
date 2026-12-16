@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_99.Thm_GlobalTheory_CompanionTheory_Ar_Fan_MultipleCells_perModule
 -- name    : GlobalTheory.CompanionTheory.Ar.Fan.MultipleCells.perModule
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:42:30.567832+00:00
 -- url     : https://prove2.me/theorems/a899d2a8-a79e-5f46-bedf-17b6686109f0

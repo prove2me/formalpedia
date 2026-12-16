@@ -19566,11 +19566,11 @@
 {"parent": "GlobalTheory.PlaceInt.short_value_on_cover", "child": "Development_AbelianVarietyTheory_Proofs_UnitaryExistence_FramedModuliAlgebraicLawsChartWeightIntegrality", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.PlaceInt.short_value_on_cover", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_PullbackSections_IndepPts", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.PlaceInt.short_value_on_cover", "child": "Development_AbelianVarietyTheory_Proofs_RingsOfIntegers_ExistsThetaValData", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.PlaceInt.short_value_on_cover", "child": "GlobalTheory.SqZero.UnitInChart.map", "via": ["statement"]}
+{"parent": "GlobalTheory.PlaceInt.short_value_on_cover", "child": "GlobalTheory.SqZero.UnitInChart.map", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.PlaceInt.short_value_on_cover", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_PullbackSections_HolomorphicFamilies_ChartValJ", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.PlaceInt.short_value_on_cover", "child": "Development_AbelianVarietyTheory_Proofs_RingsOfIntegers_EvROfFrMapFromTest", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.PlaceInt.short_value_on_cover", "child": "Development_AbelianVarietyTheory_Proofs_RingsOfIntegers_ExistsFiniteExtUniformisedChartRationalTorsionStatement", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.PlaceInt.short_value_on_cover", "child": "GlobalTheory.SegreCoord.RankOne.map", "via": ["statement"]}
+{"parent": "GlobalTheory.PlaceInt.short_value_on_cover", "child": "GlobalTheory.SegreCoord.RankOne.map", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.PlaceInt.short_value_on_cover", "child": "Development_AbelianVarietyTheory_Proofs_CuspFormEvaluations_FramedPointsLiftToLevelCover", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ThK.PlaneCo.Std.incM_sum", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExtensionDerivativeGlueCommute", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ThK.PlaneCo.Std.incM_sum", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_EventuallySelfDualLatticeIndicatorIsVacuum", "via": ["solution", "statement"]}
@@ -55313,38 +55313,38 @@
 {"parent": "GlobalTheory.ThK.PlaneForm.sum_sI_mul_pairI", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_VacGlueIndicator", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ThK.PlaneForm.sum_sI_mul_pairI", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_PlaneTransformSymplectic", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ThK.PlaneForm.sum_sI_mul_pairI", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_SiegelWeilAnisotropicHermitian", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.T.exists_finiteExt_uniformisedChart_rationalTorsion", "child": "GlobalTheory.Unif.PolyStep.Rel.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.T.exists_finiteExt_uniformisedChart_rationalTorsion", "child": "GlobalTheory.WeilCube.IsRatio.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.T.exists_finiteExt_uniformisedChart_rationalTorsion", "child": "GlobalTheory.SS.FrobLB.Fix.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.T.exists_finiteExt_uniformisedChart_rationalTorsion", "child": "GlobalTheory.IsAdicFamily.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.T.exists_finiteExt_uniformisedChart_rationalTorsion", "child": "GlobalTheory.TrivSubscheme.LocTrivOver.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.T.exists_finiteExt_uniformisedChart_rationalTorsion", "child": "GlobalTheory.UU.IsCPMap.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.T.exists_finiteExt_uniformisedChart_rationalTorsion", "child": "GlobalTheory.FormalPoint.HasCoords.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.T.exists_finiteExt_uniformisedChart_rationalTorsion", "child": "GlobalTheory.AbLaw.CubeGen.TrivAt.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.T.exists_finiteExt_uniformisedChart_rationalTorsion", "child": "GlobalTheory.ZH.RatModel.IsHom.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.T.exists_finiteExt_uniformisedChart_rationalTorsion", "child": "GlobalTheory.LocLift.IsExp.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.T.exists_finiteExt_uniformisedChart_rationalTorsion", "child": "GlobalTheory.IsPolynomialFunction.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.T.exists_finiteExt_uniformisedChart_rationalTorsion", "child": "GlobalTheory.MemKL.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.T.exists_finiteExt_uniformisedChart_rationalTorsion", "child": "GlobalTheory.SecRingIso.Corresp.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.T.exists_finiteExt_uniformisedChart_rationalTorsion", "child": "GlobalTheory.RelExp.HolAt.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.T.exists_finiteExt_uniformisedChart_rationalTorsion", "child": "GlobalTheory.UU.InK.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.T.exists_finiteExt_uniformisedChart_rationalTorsion", "child": "ReciprocityTheory.ChartRestriction.G.Geo.Tor.IsGrpPullback.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.T.exists_finiteExt_uniformisedChart_rationalTorsion", "child": "GlobalTheory.SS.FrobSub.Raises.comp", "via": ["statement"]}
+{"parent": "GlobalTheory.T.exists_finiteExt_uniformisedChart_rationalTorsion", "child": "GlobalTheory.Unif.PolyStep.Rel.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.exists_finiteExt_uniformisedChart_rationalTorsion", "child": "GlobalTheory.WeilCube.IsRatio.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.exists_finiteExt_uniformisedChart_rationalTorsion", "child": "GlobalTheory.SS.FrobLB.Fix.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.exists_finiteExt_uniformisedChart_rationalTorsion", "child": "GlobalTheory.IsAdicFamily.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.exists_finiteExt_uniformisedChart_rationalTorsion", "child": "GlobalTheory.TrivSubscheme.LocTrivOver.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.exists_finiteExt_uniformisedChart_rationalTorsion", "child": "GlobalTheory.UU.IsCPMap.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.exists_finiteExt_uniformisedChart_rationalTorsion", "child": "GlobalTheory.FormalPoint.HasCoords.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.exists_finiteExt_uniformisedChart_rationalTorsion", "child": "GlobalTheory.AbLaw.CubeGen.TrivAt.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.exists_finiteExt_uniformisedChart_rationalTorsion", "child": "GlobalTheory.ZH.RatModel.IsHom.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.exists_finiteExt_uniformisedChart_rationalTorsion", "child": "GlobalTheory.LocLift.IsExp.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.exists_finiteExt_uniformisedChart_rationalTorsion", "child": "GlobalTheory.IsPolynomialFunction.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.exists_finiteExt_uniformisedChart_rationalTorsion", "child": "GlobalTheory.MemKL.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.exists_finiteExt_uniformisedChart_rationalTorsion", "child": "GlobalTheory.SecRingIso.Corresp.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.exists_finiteExt_uniformisedChart_rationalTorsion", "child": "GlobalTheory.RelExp.HolAt.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.exists_finiteExt_uniformisedChart_rationalTorsion", "child": "GlobalTheory.UU.InK.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.exists_finiteExt_uniformisedChart_rationalTorsion", "child": "ReciprocityTheory.ChartRestriction.G.Geo.Tor.IsGrpPullback.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.exists_finiteExt_uniformisedChart_rationalTorsion", "child": "GlobalTheory.SS.FrobSub.Raises.comp", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.exists_finiteExt_uniformisedChart_rationalTorsion", "child": "Development_AbelianVarietyTheory_Proofs_RingsOfIntegers_ExistsFiniteExtUniformisedChartRationalTorsionStatement", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.T.exists_finiteExt_uniformisedChart_rationalTorsion", "child": "GlobalTheory.MapToProj.Propor.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.T.exists_finiteExt_uniformisedChart_rationalTorsion", "child": "GlobalTheory.TrivSubscheme.TrivOver.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.T.exists_finiteExt_uniformisedChart_rationalTorsion", "child": "GlobalTheory.SS.Translates.Ext.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.T.exists_finiteExt_uniformisedChart_rationalTorsion", "child": "GlobalTheory.ZV.ActsBy.comp", "via": ["statement"]}
+{"parent": "GlobalTheory.T.exists_finiteExt_uniformisedChart_rationalTorsion", "child": "GlobalTheory.MapToProj.Propor.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.exists_finiteExt_uniformisedChart_rationalTorsion", "child": "GlobalTheory.TrivSubscheme.TrivOver.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.exists_finiteExt_uniformisedChart_rationalTorsion", "child": "GlobalTheory.SS.Translates.Ext.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.exists_finiteExt_uniformisedChart_rationalTorsion", "child": "GlobalTheory.ZV.ActsBy.comp", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.exists_finiteExt_uniformisedChart_rationalTorsion", "child": "Development_AbelianVarietyTheory_Proofs_RingsOfIntegers_ExistsFiniteExtUniformisedChartRationalTorsion", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.T.exists_finiteExt_uniformisedChart_rationalTorsion", "child": "GlobalTheory.IsGradedMap.comp", "via": ["statement"]}
+{"parent": "GlobalTheory.T.exists_finiteExt_uniformisedChart_rationalTorsion", "child": "GlobalTheory.IsGradedMap.comp", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.exists_finiteExt_uniformisedChart_rationalTorsion", "child": "Development_AbelianVarietyTheory_Definitions_PlaceAdaptation_AdaptStd", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.T.exists_finiteExt_uniformisedChart_rationalTorsion", "child": "GlobalTheory.IntegralExpansion.SecIsMul.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.T.exists_finiteExt_uniformisedChart_rationalTorsion", "child": "GlobalTheory.AbelianExp.HolOn.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.T.exists_finiteExt_uniformisedChart_rationalTorsion", "child": "GlobalTheory.UU.CubWeil.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.T.exists_finiteExt_uniformisedChart_rationalTorsion", "child": "GlobalTheory.UU.RedOnto.Coords.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.T.exists_finiteExt_uniformisedChart_rationalTorsion", "child": "GlobalTheory.ComplexPointsGroup.IsContFamily.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.T.exists_finiteExt_uniformisedChart_rationalTorsion", "child": "GlobalTheory.SepPoints.SameGerms.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.T.exists_finiteExt_uniformisedChart_rationalTorsion", "child": "GlobalTheory.FormalValue.HasCoords.comp", "via": ["statement"]}
+{"parent": "GlobalTheory.T.exists_finiteExt_uniformisedChart_rationalTorsion", "child": "GlobalTheory.IntegralExpansion.SecIsMul.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.exists_finiteExt_uniformisedChart_rationalTorsion", "child": "GlobalTheory.AbelianExp.HolOn.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.exists_finiteExt_uniformisedChart_rationalTorsion", "child": "GlobalTheory.UU.CubWeil.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.exists_finiteExt_uniformisedChart_rationalTorsion", "child": "GlobalTheory.UU.RedOnto.Coords.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.exists_finiteExt_uniformisedChart_rationalTorsion", "child": "GlobalTheory.ComplexPointsGroup.IsContFamily.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.exists_finiteExt_uniformisedChart_rationalTorsion", "child": "GlobalTheory.SepPoints.SameGerms.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.exists_finiteExt_uniformisedChart_rationalTorsion", "child": "GlobalTheory.FormalValue.HasCoords.comp", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.SplitCorr.dual_splitLab", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsSmoothVecLowKSub", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.SplitCorr.dual_splitLab", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_AutomorphicForms__ExistsNormLeHeightPow_a73f111d375ada63", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.SplitCorr.dual_splitLab", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_GaloisGeometry__HoweUnram_eefddb7069b11965", "via": ["solution", "statement"]}
@@ -87691,9 +87691,9 @@
 {"parent": "Gp91.WG.tau_boundL", "child": "CompanionTheory_AutomorphicTheory_PieriRules_ThetaBesselIsometries_BesselSettingUniformConstantStatement", "via": ["solution", "statement"]}
 {"parent": "Gp91.WG.tau_boundL", "child": "CompanionTheory_AutomorphicTheory_PieriRules_ThetaBesselIsometries_FamilyFunctionalSpanDualStatement", "via": ["solution", "statement"]}
 {"parent": "Gp91.WG.tau_boundL", "child": "CompanionTheory_AutomorphicTheory_PieriRules_ThetaBesselIsometries_IsCoefContinuousOn", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.SupFull.exists_smul_short_nonneg", "child": "Development_AutomorphicArithmetic_CyclotomicBounds_RamifiedDiscriminants_VdHLeNatAbs", "via": ["statement"]}
-{"parent": "GlobalTheory.SupFull.exists_smul_short_nonneg", "child": "Development_AbelianVarietyTheory_Proofs_RingsOfIntegers_ShortGeneratorPlaceValuationBoundProof", "via": ["statement"]}
-{"parent": "GlobalTheory.SupFull.exists_smul_short_nonneg", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsSmulShortNonneg", "via": ["statement"]}
+{"parent": "GlobalTheory.SupFull.exists_smul_short_nonneg", "child": "Development_AutomorphicArithmetic_CyclotomicBounds_RamifiedDiscriminants_VdHLeNatAbs", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.SupFull.exists_smul_short_nonneg", "child": "Development_AbelianVarietyTheory_Proofs_RingsOfIntegers_ShortGeneratorPlaceValuationBoundProof", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.SupFull.exists_smul_short_nonneg", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsSmulShortNonneg", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.ThKOwn.KPol.evI_half_trace", "child": "Development_AutomorphicSpectrum_Proofs_MembershipProofs_BoundMulTranslate", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.ThKOwn.KPol.evI_half_trace", "child": "Development_WeilBound_ThetaLifts_SchwartzMoments_SchwartzDqTendsto", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.ThKOwn.KPol.evI_half_trace", "child": "Development_AutomorphicSpectrum_Proofs_DivisibilityProofs_PureEqPureA", "via": ["solution", "statement"]}

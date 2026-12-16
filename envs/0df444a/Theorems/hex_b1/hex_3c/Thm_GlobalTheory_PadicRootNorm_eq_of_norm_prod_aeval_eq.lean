@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_3c.Thm_GlobalTheory_PadicRootNorm_eq_of_norm_prod_aeval_eq
 -- name    : GlobalTheory.PadicRootNorm.eq_of_norm_prod_aeval_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T11:10:55.929487+00:00
 -- url     : https://prove2.me/theorems/b13c6dbf-34f4-53a5-a091-42ad493979fc

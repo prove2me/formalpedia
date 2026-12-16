@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_b0.Thm_GlobalTheory_LiftSys_exists_defect_cocycle
 -- name    : GlobalTheory.LiftSys.exists_defect_cocycle
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-11T06:53:04.314355+00:00
 -- url     : https://prove2.me/theorems/2cb0a3c5-3a4d-5e01-a545-4f430af82ed3

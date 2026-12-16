@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_a4.Thm_GlobalTheory_T_routeDatum_mem_algebraicVectors_grid_frames
 -- name    : GlobalTheory.T.routeDatum_mem_algebraicVectors_grid_frames
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T09:23:12.870463+00:00
 -- url     : https://prove2.me/theorems/7aa4c8a2-ab19-554d-ae7b-9622f55a2231

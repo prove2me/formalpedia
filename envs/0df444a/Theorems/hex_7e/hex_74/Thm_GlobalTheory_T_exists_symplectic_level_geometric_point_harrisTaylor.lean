@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_74.Thm_GlobalTheory_T_exists_symplectic_level_geometric_point_harrisTaylor
 -- name    : GlobalTheory.T.exists_symplectic_level_geometric_point_harrisTaylor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:54:09.237348+00:00
 -- url     : https://prove2.me/theorems/7e74fb60-0d56-5a98-b962-e71fab5efac2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_95.Thm_GlobalTheory_T_variableMatrixDetPoly_pow_mul_mem_dualWeyl
 -- name    : GlobalTheory.T.variableMatrixDetPoly_pow_mul_mem_dualWeyl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T15:22:46.644484+00:00
 -- url     : https://prove2.me/theorems/de95931e-4506-5ea7-aa0a-d9a25931bbd0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_bf.Thm_GlobalTheory_LiftFour_redM_frMapO_add
 -- name    : GlobalTheory.LiftFour.redM_frMapO_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:11:04.543699+00:00
 -- url     : https://prove2.me/theorems/27bfbfd8-088b-539a-a920-17268a19bd8d

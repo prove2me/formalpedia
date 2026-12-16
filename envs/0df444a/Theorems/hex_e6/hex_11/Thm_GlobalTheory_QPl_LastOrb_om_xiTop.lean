@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_11.Thm_GlobalTheory_QPl_LastOrb_om_xiTop
 -- name    : GlobalTheory.QPl.LastOrb.om_xiTop
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T16:14:41.834+00:00
 -- url     : https://prove2.me/theorems/e611f2e9-8541-5c75-9f36-5535bba3fbdb

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_d4.Thm_GlobalTheory_PolFan_MultBound_perModule
 -- name    : GlobalTheory.PolFan.MultBound.perModule
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T11:43:10.094488+00:00
 -- url     : https://prove2.me/theorems/4cd40189-a14a-585d-9736-e478576067c8

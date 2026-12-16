@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_1f.Thm_GlobalTheory_T_polarization_base_change_models
 -- name    : GlobalTheory.T.polarization_base_change_models
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T10:20:35.618693+00:00
 -- url     : https://prove2.me/theorems/771f3b9e-fa10-516c-9030-efed5cc5571b

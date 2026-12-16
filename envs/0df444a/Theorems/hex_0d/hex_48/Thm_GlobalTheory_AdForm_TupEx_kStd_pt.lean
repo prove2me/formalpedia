@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_48.Thm_GlobalTheory_AdForm_TupEx_kStd_pt
 -- name    : GlobalTheory.AdForm.TupEx.kStd_pt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:33:18.887558+00:00
 -- url     : https://prove2.me/theorems/0d48ebbb-2754-587f-9b2f-b1fef4ace6b1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_98.Thm_GlobalTheory_LatValUnr_ne_d_of_c_eq_zero
 -- name    : GlobalTheory.LatValUnr.ne_d_of_c_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-14T05:36:27.644694+00:00
 -- url     : https://prove2.me/theorems/fd984cd6-cbab-57f0-ac5d-91993a737169

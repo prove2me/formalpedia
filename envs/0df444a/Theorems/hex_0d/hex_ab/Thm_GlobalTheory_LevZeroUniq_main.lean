@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_ab.Thm_GlobalTheory_LevZeroUniq_main
 -- name    : GlobalTheory.LevZeroUniq.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-11T06:41:55.345873+00:00
 -- url     : https://prove2.me/theorems/0dab1f90-dfc2-5801-8214-035d71490d77

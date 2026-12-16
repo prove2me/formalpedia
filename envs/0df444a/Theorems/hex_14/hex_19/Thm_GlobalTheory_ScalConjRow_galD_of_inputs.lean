@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_19.Thm_GlobalTheory_ScalConjRow_galD_of_inputs
 -- name    : GlobalTheory.ScalConjRow.galD_of_inputs
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T09:11:48.808484+00:00
 -- url     : https://prove2.me/theorems/14193497-0ec2-5124-bbbe-cb9d0d5c183e

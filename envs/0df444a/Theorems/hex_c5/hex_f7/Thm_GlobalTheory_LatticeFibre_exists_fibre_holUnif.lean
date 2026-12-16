@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_f7.Thm_GlobalTheory_LatticeFibre_exists_fibre_holUnif
 -- name    : GlobalTheory.LatticeFibre.exists_fibre_holUnif
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-14T05:46:50.153674+00:00
 -- url     : https://prove2.me/theorems/c5f71f58-cf33-56c1-8eee-389865c2eefe

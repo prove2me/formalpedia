@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_f4.Thm_GlobalTheory_T_exists_flatSectionValue_eq_mul_det_inv
 -- name    : GlobalTheory.T.exists_flatSectionValue_eq_mul_det_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T17:10:18.344492+00:00
 -- url     : https://prove2.me/theorems/c9f443c4-b6ff-53a4-a21f-11e9b7706ae7

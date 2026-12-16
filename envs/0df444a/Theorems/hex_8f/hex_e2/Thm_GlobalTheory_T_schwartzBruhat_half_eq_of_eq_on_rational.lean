@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_e2.Thm_GlobalTheory_T_schwartzBruhat_half_eq_of_eq_on_rational
 -- name    : GlobalTheory.T.schwartzBruhat_half_eq_of_eq_on_rational
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T17:21:27.337216+00:00
 -- url     : https://prove2.me/theorems/8fe2526f-768d-51bc-a34e-9c0b061c302b

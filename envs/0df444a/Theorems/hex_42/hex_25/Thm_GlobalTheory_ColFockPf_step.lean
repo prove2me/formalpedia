@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_25.Thm_GlobalTheory_ColFockPf_step
 -- name    : GlobalTheory.ColFockPf.step
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T11:08:30.424013+00:00
 -- url     : https://prove2.me/theorems/42253ffc-bed9-5d92-8040-2f364cf2dd2d

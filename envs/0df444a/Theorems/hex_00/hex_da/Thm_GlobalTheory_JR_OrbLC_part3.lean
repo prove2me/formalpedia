@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_da.Thm_GlobalTheory_JR_OrbLC_part3
 -- name    : GlobalTheory.JR.OrbLC.part3
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:06:57.306009+00:00
 -- url     : https://prove2.me/theorems/00da4a06-acf0-5580-9626-67aba496ad2e

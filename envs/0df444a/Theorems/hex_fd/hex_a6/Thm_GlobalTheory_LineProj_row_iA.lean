@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_a6.Thm_GlobalTheory_LineProj_row_iA
 -- name    : GlobalTheory.LineProj.row_iA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:27:06.986789+00:00
 -- url     : https://prove2.me/theorems/fda60bfd-7ff7-5cc0-801c-0e3a3332dbfe

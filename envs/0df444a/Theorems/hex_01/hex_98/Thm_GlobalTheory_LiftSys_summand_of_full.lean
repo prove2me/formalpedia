@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_98.Thm_GlobalTheory_LiftSys_summand_of_full
 -- name    : GlobalTheory.LiftSys.summand_of_full
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T22:47:35.556993+00:00
 -- url     : https://prove2.me/theorems/01987d85-e924-5c88-ba50-175d2846a3b4

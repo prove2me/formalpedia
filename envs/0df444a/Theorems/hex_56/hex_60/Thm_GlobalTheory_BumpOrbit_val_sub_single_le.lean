@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_60.Thm_GlobalTheory_BumpOrbit_val_sub_single_le
 -- name    : GlobalTheory.BumpOrbit.val_sub_single_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T03:46:23.219178+00:00
 -- url     : https://prove2.me/theorems/56608cdf-5d39-5899-8f9c-42f2c162732b

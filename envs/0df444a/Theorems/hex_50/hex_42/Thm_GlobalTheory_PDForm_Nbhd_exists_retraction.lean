@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_42.Thm_GlobalTheory_PDForm_Nbhd_exists_retraction
 -- name    : GlobalTheory.PDForm.Nbhd.exists_retraction
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T15:03:21.373214+00:00
 -- url     : https://prove2.me/theorems/50428f5a-cbfe-5c71-a218-5b53806eb7ae

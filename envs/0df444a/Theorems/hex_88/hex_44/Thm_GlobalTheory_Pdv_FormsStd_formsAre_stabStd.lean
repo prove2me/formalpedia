@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_44.Thm_GlobalTheory_Pdv_FormsStd_formsAre_stabStd
 -- name    : GlobalTheory.Pdv.FormsStd.formsAre_stabStd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T15:56:53.330805+00:00
 -- url     : https://prove2.me/theorems/88448b65-a222-52e7-a400-a5ae93ef8e57

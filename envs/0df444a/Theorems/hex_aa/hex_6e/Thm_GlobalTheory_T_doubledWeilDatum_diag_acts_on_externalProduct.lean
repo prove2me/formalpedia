@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_6e.Thm_GlobalTheory_T_doubledWeilDatum_diag_acts_on_externalProduct
 -- name    : GlobalTheory.T.doubledWeilDatum_diag_acts_on_externalProduct
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T09:20:10.121468+00:00
 -- url     : https://prove2.me/theorems/aa6eb6b4-348d-5e9c-b1e6-3f662cb461e6

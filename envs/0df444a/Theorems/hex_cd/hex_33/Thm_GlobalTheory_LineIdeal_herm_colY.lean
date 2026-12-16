@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_33.Thm_GlobalTheory_LineIdeal_herm_colY
 -- name    : GlobalTheory.LineIdeal.herm_colY
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:19:04.758128+00:00
 -- url     : https://prove2.me/theorems/cd33012e-1904-5495-9576-d16328a9f1c0

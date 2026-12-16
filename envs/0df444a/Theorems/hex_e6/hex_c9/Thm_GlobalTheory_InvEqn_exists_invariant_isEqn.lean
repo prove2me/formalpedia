@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_c9.Thm_GlobalTheory_InvEqn_exists_invariant_isEqn
 -- name    : GlobalTheory.InvEqn.exists_invariant_isEqn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T17:12:00.577103+00:00
 -- url     : https://prove2.me/theorems/e6c9a767-19ac-5279-8514-0775193f1e8c

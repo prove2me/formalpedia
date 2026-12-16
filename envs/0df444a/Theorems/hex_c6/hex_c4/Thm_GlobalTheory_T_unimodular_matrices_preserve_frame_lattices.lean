@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_c4.Thm_GlobalTheory_T_unimodular_matrices_preserve_frame_lattices
 -- name    : GlobalTheory.T.unimodular_matrices_preserve_frame_lattices
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T16:07:19.400486+00:00
 -- url     : https://prove2.me/theorems/c6c4532c-6368-5731-ba04-7dbc9488139c

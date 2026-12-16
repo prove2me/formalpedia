@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_45.Thm_GlobalTheory_T_cocompactness
 -- name    : GlobalTheory.T.cocompactness
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T14:10:07.766667+00:00
 -- url     : https://prove2.me/theorems/d1458601-5924-5cf0-bcc8-7ab6a80253c5

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_59.Thm_GlobalTheory_LinCombComp_gm_gen_sum
 -- name    : GlobalTheory.LinCombComp.gm_gen_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:17:54.70906+00:00
 -- url     : https://prove2.me/theorems/aa59ef3a-f2a4-501f-92cb-83031325dd32

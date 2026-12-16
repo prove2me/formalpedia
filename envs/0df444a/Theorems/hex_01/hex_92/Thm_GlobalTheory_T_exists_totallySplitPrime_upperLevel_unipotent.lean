@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_92.Thm_GlobalTheory_T_exists_totallySplitPrime_upperLevel_unipotent
 -- name    : GlobalTheory.T.exists_totallySplitPrime_upperLevel_unipotent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T13:45:53.897984+00:00
 -- url     : https://prove2.me/theorems/0192f840-8ae5-560b-b8cb-26d7c949ffc7

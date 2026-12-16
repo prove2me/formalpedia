@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_cf.Thm_GlobalTheory_T_lineMultiple_mem_splitCoreLattice_completion_iff
 -- name    : GlobalTheory.T.lineMultiple_mem_splitCoreLattice_completion_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T09:25:46.405248+00:00
 -- url     : https://prove2.me/theorems/e6cfda94-03f8-5291-9075-ff7c3a9255a0

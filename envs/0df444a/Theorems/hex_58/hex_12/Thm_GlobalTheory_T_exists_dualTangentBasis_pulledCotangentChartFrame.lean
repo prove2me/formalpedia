@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_12.Thm_GlobalTheory_T_exists_dualTangentBasis_pulledCotangentChartFrame
 -- name    : GlobalTheory.T.exists_dualTangentBasis_pulledCotangentChartFrame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T05:16:39.061482+00:00
 -- url     : https://prove2.me/theorems/58122fee-12cf-55d3-a3c9-3c26e387fd6f

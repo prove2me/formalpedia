@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_e4.Thm_GlobalTheory_AdForm_TupEx_exists_chr
 -- name    : GlobalTheory.AdForm.TupEx.exists_chr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:38:59.452383+00:00
 -- url     : https://prove2.me/theorems/8ae4de04-f7b4-5221-96d0-d9abf8b26926

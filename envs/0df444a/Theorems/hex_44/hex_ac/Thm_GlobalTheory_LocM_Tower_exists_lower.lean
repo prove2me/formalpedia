@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_ac.Thm_GlobalTheory_LocM_Tower_exists_lower
 -- name    : GlobalTheory.LocM.Tower.exists_lower
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T22:56:58.28651+00:00
 -- url     : https://prove2.me/theorems/44ac4d7c-9d7d-5e38-95fa-513f8395acad

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_77.Thm_GlobalTheory_T_exact_ratio_of_fundamental_domain
 -- name    : GlobalTheory.T.exact_ratio_of_fundamental_domain
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T16:20:36.896061+00:00
 -- url     : https://prove2.me/theorems/e67709e8-124d-5bd3-be8f-794401df9974

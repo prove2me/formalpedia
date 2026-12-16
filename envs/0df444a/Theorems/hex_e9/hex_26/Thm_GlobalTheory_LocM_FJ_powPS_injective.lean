@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_26.Thm_GlobalTheory_LocM_FJ_powPS_injective
 -- name    : GlobalTheory.LocM.FJ.powPS_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:26:58.49648+00:00
 -- url     : https://prove2.me/theorems/e926e822-e1b4-57d0-b41d-5330c9fd55bc

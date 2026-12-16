@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_49.Thm_GlobalTheory_PadicRootNorm_card_filter_eq
 -- name    : GlobalTheory.PadicRootNorm.card_filter_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:58:03.286373+00:00
 -- url     : https://prove2.me/theorems/9b497d12-70d4-5343-8bb1-7c746b7f56ff

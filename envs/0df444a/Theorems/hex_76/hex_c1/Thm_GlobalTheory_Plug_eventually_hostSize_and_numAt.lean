@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_c1.Thm_GlobalTheory_Plug_eventually_hostSize_and_numAt
 -- name    : GlobalTheory.Plug.eventually_hostSize_and_numAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T17:14:06.706516+00:00
 -- url     : https://prove2.me/theorems/76c1cc2d-8417-5f5d-ab08-b35c1dd94357

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_9d.Thm_GlobalTheory_Mem_R3_Rw_Mats_mats_laws
 -- name    : GlobalTheory.Mem.R3.Rw.Mats.mats_laws
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T17:13:40.656013+00:00
 -- url     : https://prove2.me/theorems/289d0501-9ebb-5851-8d3f-252c02f12a90

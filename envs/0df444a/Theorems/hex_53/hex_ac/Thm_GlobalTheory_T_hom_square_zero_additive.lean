@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_ac.Thm_GlobalTheory_T_hom_square_zero_additive
 -- name    : GlobalTheory.T.hom_square_zero_additive
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T14:25:06.463256+00:00
 -- url     : https://prove2.me/theorems/53ac1462-1925-5637-9bcb-02963016e9f7

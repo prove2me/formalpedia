@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_93.Thm_GlobalTheory_LieLift_grpPullback_self
 -- name    : GlobalTheory.LieLift.grpPullback_self
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:15:40.932411+00:00
 -- url     : https://prove2.me/theorems/c49318f3-72e5-5387-914c-c798aed5a4e3

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_45.Thm_GlobalTheory_Fc_FourBoundsAtBundles_pDiv_of
 -- name    : GlobalTheory.Fc.FourBoundsAtBundles.pDiv_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T03:30:52.21046+00:00
 -- url     : https://prove2.me/theorems/2b45b1d6-c51b-5516-b5a8-0d46f5b7ffeb

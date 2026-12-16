@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_37.Thm_GlobalTheory_CplLev_cong_seam
 -- name    : GlobalTheory.CplLev.cong_seam
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-11T06:18:13.465386+00:00
 -- url     : https://prove2.me/theorems/7737b403-214f-52d0-bb60-58f9328eda4c

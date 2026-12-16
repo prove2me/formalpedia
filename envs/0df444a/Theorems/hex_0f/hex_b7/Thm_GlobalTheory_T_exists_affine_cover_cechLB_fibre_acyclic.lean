@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_b7.Thm_GlobalTheory_T_exists_affine_cover_cechLB_fibre_acyclic
 -- name    : GlobalTheory.T.exists_affine_cover_cechLB_fibre_acyclic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T15:04:19.012995+00:00
 -- url     : https://prove2.me/theorems/0fb7c3d9-1a35-5cc1-9544-70c2010f556b

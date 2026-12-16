@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_13.Thm_GlobalTheory_T_square_zero_inclusion_hom_ext
 -- name    : GlobalTheory.T.square_zero_inclusion_hom_ext
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T15:06:07.810729+00:00
 -- url     : https://prove2.me/theorems/a613c7f6-2942-5d84-aaf0-86cac36a7417

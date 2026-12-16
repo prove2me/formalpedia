@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_78.Thm_GlobalTheory_LiftLevel_MovedClass_tens_mono
 -- name    : GlobalTheory.LiftLevel.MovedClass.tens_mono
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:18:24.33896+00:00
 -- url     : https://prove2.me/theorems/d27883c4-989c-5ba3-a012-3ff9f9a5dc87

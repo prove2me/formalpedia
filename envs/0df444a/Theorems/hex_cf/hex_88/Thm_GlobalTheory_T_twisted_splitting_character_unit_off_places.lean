@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_88.Thm_GlobalTheory_T_twisted_splitting_character_unit_off_places
 -- name    : GlobalTheory.T.twisted_splitting_character_unit_off_places
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T15:42:38.547356+00:00
 -- url     : https://prove2.me/theorems/cf88f3b3-7e3f-52d5-9181-f3aee0914fde

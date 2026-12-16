@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_35.Thm_GlobalTheory_T_exists_coefficientField_contains_heckeEigenvalues
 -- name    : GlobalTheory.T.exists_coefficientField_contains_heckeEigenvalues
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T09:18:44.548487+00:00
 -- url     : https://prove2.me/theorems/7435ccab-9b7e-53d9-bdb6-86108cef30b4

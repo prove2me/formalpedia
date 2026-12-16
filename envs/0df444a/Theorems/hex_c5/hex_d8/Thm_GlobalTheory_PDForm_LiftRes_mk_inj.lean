@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_d8.Thm_GlobalTheory_PDForm_LiftRes_mk_inj
 -- name    : GlobalTheory.PDForm.LiftRes.mk_inj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T12:01:50.029587+00:00
 -- url     : https://prove2.me/theorems/c5d8ed79-0838-583f-bc6b-91822623ef69

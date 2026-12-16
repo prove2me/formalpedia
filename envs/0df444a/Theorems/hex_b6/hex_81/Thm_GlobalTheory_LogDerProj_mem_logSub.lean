@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_81.Thm_GlobalTheory_LogDerProj_mem_logSub
 -- name    : GlobalTheory.LogDerProj.mem_logSub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:26:18.587921+00:00
 -- url     : https://prove2.me/theorems/b68109df-a90e-5ce7-9be3-27cfb81b5bb9

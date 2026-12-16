@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_e2.Thm_GlobalTheory_PDForm_lift_forms_bij
 -- name    : GlobalTheory.PDForm.lift_forms_bij
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T13:22:14.529062+00:00
 -- url     : https://prove2.me/theorems/bbe2d0f8-41f1-512d-bbc1-36ecdb3e5c7c

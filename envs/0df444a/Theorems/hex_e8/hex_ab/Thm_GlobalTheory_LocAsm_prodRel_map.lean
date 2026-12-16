@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_ab.Thm_GlobalTheory_LocAsm_prodRel_map
 -- name    : GlobalTheory.LocAsm.prodRel_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:27:16.055899+00:00
 -- url     : https://prove2.me/theorems/e8ab32a0-c28f-555f-81cc-a000e8ef03b1

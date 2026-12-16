@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_69.Thm_GlobalTheory_T_prod_bideterminants_eq_columnChoice_minorProduct
 -- name    : GlobalTheory.T.prod_bideterminants_eq_columnChoice_minorProduct
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T15:08:15.047232+00:00
 -- url     : https://prove2.me/theorems/52690cdb-cafa-5bc3-a416-117c058b9b50

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_17.Thm_GlobalTheory_T_row_cusp_multiplicity_input
 -- name    : GlobalTheory.T.row_cusp_multiplicity_input
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T13:50:51.339516+00:00
 -- url     : https://prove2.me/theorems/fd17a0fb-011b-5c00-a4a6-7b5eeefd1c2d

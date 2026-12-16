@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_6e.Thm_GlobalTheory_T_chainMove_characters_eq_rho_up_to_base
 -- name    : GlobalTheory.T.chainMove_characters_eq_rho_up_to_base
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T17:10:27.697035+00:00
 -- url     : https://prove2.me/theorems/896ed804-82df-5be0-846f-d6f9e780eb39

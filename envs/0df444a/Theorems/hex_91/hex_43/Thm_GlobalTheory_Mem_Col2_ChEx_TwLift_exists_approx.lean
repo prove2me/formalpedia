@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_43.Thm_GlobalTheory_Mem_Col2_ChEx_TwLift_exists_approx
 -- name    : GlobalTheory.Mem.Col2.ChEx.TwLift.exists_approx
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-11T06:43:45.157358+00:00
 -- url     : https://prove2.me/theorems/9143d1fa-c7fd-50a1-b5d3-87ece6e8f6dd

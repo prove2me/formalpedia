@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_91.Thm_GlobalTheory_T_theta_automorphic_of_convergence
 -- name    : GlobalTheory.T.theta_automorphic_of_convergence
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T10:07:58.411563+00:00
 -- url     : https://prove2.me/theorems/a691d59e-25e0-51b5-9c3a-ad8b1c633e5b

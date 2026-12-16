@@ -11,17 +11,17 @@
 --
 --   $$s_{\rm adj}=\inf\{s\ge0:(p+h)F(s)+\lambda_mw\,\mathbb P(Z\le s)\ge p\},$$
 --
---   the adjusted target of eq. (9). For each $m$, take the supremum of $C(s_{\rm adj})/C^*-1$ over all such demand laws with $C^*>0$, where $C(s_{\rm adj})$ is the long-run average cost of ordering up to $s_{\rm adj}$ every period and $C^*$ is the unrestricted optimum; the law may depend on $m$. Then, as $m\to\infty$,
+--   the adjusted target of eq. (10). For each $m$, take the supremum of $C(s_{\rm adj})/C^*-1$ over all such demand laws with $C^*>0$, where $C(s_{\rm adj})$ is the long-run average cost of ordering up to $s_{\rm adj}$ every period and $C^*$ is the unrestricted optimum; the law may depend on $m$. Then, as $m\to\infty$,
 --
 --   $$\sup_D\left(\frac{C(s_{\rm adj})}{C^*}-1\right)\ \sim\ \frac{w}{mh}\,\rho^m,$$
 --
 --   that is, the ratio of the two sides tends to one.
 --
---   This is the middle relation of eq. (11) in Theorem 2 (Extra Cost as Shelf Life Grows). The adjusted target, which the retailer computes before operations from the distributions of demand over one day and over one shelf life, attains the same sharp asymptote as the best fixed target, whose relation is the item `shelf_life_asymptotics`.
+--   This is the middle relation of eq. (12) in Theorem 2 (Extra Cost as Shelf Life Grows). The adjusted target, which the retailer computes before operations from the distributions of demand over one day and over one shelf life, attains the same sharp asymptote as the best fixed target, whose relation is the item `shelf_life_asymptotics`.
 --
---   **Formalization Note** The supremum is `⨆` in $\mathbb R$ over probability measures $\mu$ on $\mathbb R$ with $\mu((-\infty,0))=0$, finite mean and $C^*\ne0$, and over the demand environments `S` for $\mu$, on which $s_{\rm adj}$ and $C(s_{\rm adj})$ are computed; their values depend only on $\mu$ and $m$. The ratio is `(avgCost S m h p w (fun _ _ => s) / optCost μ m h p w).toReal`, with `s` the `sInf` that defines $s_{\rm adj}$, and $\sim$ is `Asymptotics.IsEquivalent atTop`. A measure that fails one of the conditions contributes $0$, the supremum of an empty family in $\mathbb R$; this does not change the supremum, which is nonnegative because $C(s_{\rm adj})\ge C^*$. The ratios are bounded above by $1+\frac{w}{mh}\rho^m$ by eq. (10), so the supremum is finite.
+--   **Formalization Note** The supremum is `⨆` in $\mathbb R$ over probability measures $\mu$ on $\mathbb R$ with $\mu((-\infty,0))=0$, finite mean and $C^*\ne0$, and over the demand environments `S` for $\mu$, on which $s_{\rm adj}$ and $C(s_{\rm adj})$ are computed; their values depend only on $\mu$ and $m$. The ratio is `(avgCost S m h p w (fun _ _ => s) / optCost μ m h p w).toReal`, with `s` the `sInf` that defines $s_{\rm adj}$, and $\sim$ is `Asymptotics.IsEquivalent atTop`. A measure that fails one of the conditions contributes $0$, the supremum of an empty family in $\mathbb R$; this does not change the supremum, which is nonnegative because $C(s_{\rm adj})\ge C^*$. The ratios are bounded above by $1+\frac{w}{mh}\rho^m$ by eq. (11), so the supremum is finite.
 -- source:
---   M. Hu (2026), A 1.543 Guarantee for Base-Stock Policies in Perishable Inventory Systems, working paper (manuscript of Dec 2026, not yet posted), Section 4.2, Theorem 2 (Extra Cost as Shelf Life Grows), eq. (11), middle relation; proof in Online Appendix B.3, last sentence of the proof of Theorem 2.
+--   M. Hu (2026), A 1.543 Guarantee for Base-Stock Policies in Perishable Inventory Systems, working paper, arXiv:2612.23335 (https://arxiv.org/abs/2612.23335), Section 4.2, Theorem 2 (Extra Cost as Shelf Life Grows), eq. (12), middle relation, p. 13; proof in Online Appendix B.3, last sentence of the proof of Theorem 2, p. ec19.
 
 import Mathlib
 import Definitions.hex_66.hex_49.Def_perishable_inventory_onhand

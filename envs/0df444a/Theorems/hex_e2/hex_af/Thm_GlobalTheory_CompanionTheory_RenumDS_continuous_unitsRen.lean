@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_af.Thm_GlobalTheory_CompanionTheory_RenumDS_continuous_unitsRen
 -- name    : GlobalTheory.CompanionTheory.RenumDS.continuous_unitsRen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:10:12.850187+00:00
 -- url     : https://prove2.me/theorems/e2afdc91-64ea-54df-8806-a8fda69ca691

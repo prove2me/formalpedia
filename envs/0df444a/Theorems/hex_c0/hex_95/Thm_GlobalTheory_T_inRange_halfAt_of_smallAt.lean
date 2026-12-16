@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_95.Thm_GlobalTheory_T_inRange_halfAt_of_smallAt
 -- name    : GlobalTheory.T.inRange_halfAt_of_smallAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T15:10:08.785648+00:00
 -- url     : https://prove2.me/theorems/c0956139-fa3d-5ef1-9b44-60a5d08b07c8

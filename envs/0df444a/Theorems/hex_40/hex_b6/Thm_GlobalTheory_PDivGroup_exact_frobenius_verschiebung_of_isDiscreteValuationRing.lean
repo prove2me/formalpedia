@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_b6.Thm_GlobalTheory_PDivGroup_exact_frobenius_verschiebung_of_isDiscreteValuationRing
 -- name    : GlobalTheory.PDivGroup.exact_frobenius_verschiebung_of_isDiscreteValuationRing
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T12:56:11.085921+00:00
 -- url     : https://prove2.me/theorems/40b612fb-ba69-5c43-859f-1890bf582171

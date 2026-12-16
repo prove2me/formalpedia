@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_c1.Thm_GlobalTheory_LineDual_pr_gen
 -- name    : GlobalTheory.LineDual.pr_gen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:13:12.49158+00:00
 -- url     : https://prove2.me/theorems/b3c19e8b-dd56-5554-b7fb-d632488a389d

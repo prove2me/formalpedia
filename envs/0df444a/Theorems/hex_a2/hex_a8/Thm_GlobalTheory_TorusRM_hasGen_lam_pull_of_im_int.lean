@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_a8.Thm_GlobalTheory_TorusRM_hasGen_lam_pull_of_im_int
 -- name    : GlobalTheory.TorusRM.hasGen_lam_pull_of_im_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:38:34.666082+00:00
 -- url     : https://prove2.me/theorems/a2a8ac48-f5e2-57e2-a433-b2d386ab52a7

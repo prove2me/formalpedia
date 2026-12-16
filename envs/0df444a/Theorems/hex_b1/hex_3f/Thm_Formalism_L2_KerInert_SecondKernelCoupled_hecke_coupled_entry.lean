@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_3f.Thm_Formalism_L2_KerInert_SecondKernelCoupled_hecke_coupled_entry
 -- name    : Formalism.L2.KerInert.SecondKernelCoupled.hecke_coupled_entry
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:33:35.597115+00:00
 -- url     : https://prove2.me/theorems/b13f6213-8992-546a-a86c-ec7620ac67c8

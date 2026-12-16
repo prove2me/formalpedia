@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_38.Thm_GlobalTheory_PolArcExtend_extend
 -- name    : GlobalTheory.PolArcExtend.extend
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:38:36.349038+00:00
 -- url     : https://prove2.me/theorems/3238d211-80ce-559e-b2c5-b37d98c6be85

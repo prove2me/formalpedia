@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_98.Thm_GlobalTheory_LinCombCP_exists_cp_linComb
 -- name    : GlobalTheory.LinCombCP.exists_cp_linComb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:12:58.096114+00:00
 -- url     : https://prove2.me/theorems/359872e8-b054-5b68-900f-c72f25985503

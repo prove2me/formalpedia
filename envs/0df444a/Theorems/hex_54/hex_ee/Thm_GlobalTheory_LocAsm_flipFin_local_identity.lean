@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_ee.Thm_GlobalTheory_LocAsm_flipFin_local_identity
 -- name    : GlobalTheory.LocAsm.flipFin_local_identity
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:27:31.601234+00:00
 -- url     : https://prove2.me/theorems/54ee2d92-00ea-5da6-93ca-145f34ef11ef

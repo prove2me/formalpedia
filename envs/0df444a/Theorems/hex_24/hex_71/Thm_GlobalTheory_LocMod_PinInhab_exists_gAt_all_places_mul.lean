@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_71.Thm_GlobalTheory_LocMod_PinInhab_exists_gAt_all_places_mul
 -- name    : GlobalTheory.LocMod.PinInhab.exists_gAt_all_places_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-11T06:43:20.131181+00:00
 -- url     : https://prove2.me/theorems/2471fe9d-d60e-5eae-9028-9a4b54dd857f

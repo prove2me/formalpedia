@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_26.Thm_GlobalTheory_RowVal_mid_theta
 -- name    : GlobalTheory.RowVal.mid_theta
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:17:19.369941+00:00
 -- url     : https://prove2.me/theorems/5a26de93-b27b-5e71-b3d2-33adddd66aca

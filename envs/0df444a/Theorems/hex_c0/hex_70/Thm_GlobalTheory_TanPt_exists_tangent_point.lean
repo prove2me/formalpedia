@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_70.Thm_GlobalTheory_TanPt_exists_tangent_point
 -- name    : GlobalTheory.TanPt.exists_tangent_point
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T23:02:20.090648+00:00
 -- url     : https://prove2.me/theorems/c0705703-f6c9-58de-b07a-419af2f0a9de

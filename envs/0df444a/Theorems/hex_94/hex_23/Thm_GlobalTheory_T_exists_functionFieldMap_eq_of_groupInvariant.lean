@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_23.Thm_GlobalTheory_T_exists_functionFieldMap_eq_of_groupInvariant
 -- name    : GlobalTheory.T.exists_functionFieldMap_eq_of_groupInvariant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T14:46:19.949484+00:00
 -- url     : https://prove2.me/theorems/942318f5-df20-5790-94ad-b351a00526e6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_e2.Thm_GlobalTheory_T_tuple_integralForms_row_place_by_place
 -- name    : GlobalTheory.T.tuple_integralForms_row_place_by_place
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T12:04:56.486264+00:00
 -- url     : https://prove2.me/theorems/b6e25098-e871-59c5-a77f-ddcdf02af05d

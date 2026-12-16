@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_bd.Thm_GlobalTheory_RefSum_ThetaExp_big_le
 -- name    : GlobalTheory.RefSum.ThetaExp.big_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T16:19:00.760719+00:00
 -- url     : https://prove2.me/theorems/18bd177e-93b2-5306-b355-b735969868b4

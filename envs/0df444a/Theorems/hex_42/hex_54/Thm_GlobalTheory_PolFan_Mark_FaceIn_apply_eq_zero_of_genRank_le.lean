@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_54.Thm_GlobalTheory_PolFan_Mark_FaceIn_apply_eq_zero_of_genRank_le
 -- name    : GlobalTheory.PolFan.Mark.FaceIn.apply_eq_zero_of_genRank_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:30:52.27983+00:00
 -- url     : https://prove2.me/theorems/42543a4c-c199-5d32-869f-bdc7017813d4

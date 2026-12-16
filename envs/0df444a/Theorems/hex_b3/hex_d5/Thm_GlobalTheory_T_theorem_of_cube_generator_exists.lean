@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_d5.Thm_GlobalTheory_T_theorem_of_cube_generator_exists
 -- name    : GlobalTheory.T.theorem_of_cube_generator_exists
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T14:19:12.585091+00:00
 -- url     : https://prove2.me/theorems/b3d54676-08dc-5599-bd51-4be23d1edb14

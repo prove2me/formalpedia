@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_13.Thm_GlobalTheory_T_picardClass_locally_trivial_of_trivial_smooth_normal_cover
 -- name    : GlobalTheory.T.picardClass_locally_trivial_of_trivial_smooth_normal_cover
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T12:58:07.538077+00:00
 -- url     : https://prove2.me/theorems/441330f1-965e-58bd-b971-5098dc76c5bc

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_b0.Thm_GlobalTheory_T_nonempty_adapted_of_intStep
 -- name    : GlobalTheory.T.nonempty_adapted_of_intStep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T09:17:25.964601+00:00
 -- url     : https://prove2.me/theorems/31b08779-3ab6-55a5-bb8d-844c35709a8d

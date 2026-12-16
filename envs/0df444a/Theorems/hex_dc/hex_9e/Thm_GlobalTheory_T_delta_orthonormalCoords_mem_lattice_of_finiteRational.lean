@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_9e.Thm_GlobalTheory_T_delta_orthonormalCoords_mem_lattice_of_finiteRational
 -- name    : GlobalTheory.T.delta_orthonormalCoords_mem_lattice_of_finiteRational
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T17:13:00.754929+00:00
 -- url     : https://prove2.me/theorems/dc9e3ab1-c778-5605-a8d2-7ed10ea5fcb8

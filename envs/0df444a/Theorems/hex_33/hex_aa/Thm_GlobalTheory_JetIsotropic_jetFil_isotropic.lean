@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_aa.Thm_GlobalTheory_JetIsotropic_jetFil_isotropic
 -- name    : GlobalTheory.JetIsotropic.jetFil_isotropic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:27:46.137581+00:00
 -- url     : https://prove2.me/theorems/33aad680-a3be-5df2-b9e6-ce3b5fbfc3e7

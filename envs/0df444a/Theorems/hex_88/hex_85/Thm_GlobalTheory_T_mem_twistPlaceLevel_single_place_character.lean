@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_85.Thm_GlobalTheory_T_mem_twistPlaceLevel_single_place_character
 -- name    : GlobalTheory.T.mem_twistPlaceLevel_single_place_character
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T12:21:24.216724+00:00
 -- url     : https://prove2.me/theorems/8885c12a-a355-5794-bf73-773a21d4decb

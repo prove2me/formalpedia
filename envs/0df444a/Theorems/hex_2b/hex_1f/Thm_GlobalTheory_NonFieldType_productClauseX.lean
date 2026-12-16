@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_1f.Thm_GlobalTheory_NonFieldType_productClauseX
 -- name    : GlobalTheory.NonFieldType.productClauseX
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T10:07:55.686872+00:00
 -- url     : https://prove2.me/theorems/2b1f2f50-6cf1-5405-882e-9d6f0ef24b1f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_9d.Thm_GlobalTheory_UMin_SymRat_thList_congr
 -- name    : GlobalTheory.UMin.SymRat.thList_congr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:29:12.517145+00:00
 -- url     : https://prove2.me/theorems/159dce82-21c5-55fb-b523-8261c19f3fbe

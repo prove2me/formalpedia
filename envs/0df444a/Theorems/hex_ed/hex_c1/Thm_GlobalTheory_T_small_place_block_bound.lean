@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_c1.Thm_GlobalTheory_T_small_place_block_bound
 -- name    : GlobalTheory.T.small_place_block_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T13:47:25.621618+00:00
 -- url     : https://prove2.me/theorems/edc142c0-f43c-5950-9bd5-67087c204972

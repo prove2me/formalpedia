@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_18.Thm_GlobalTheory_T_ramifiedThetaLift_commutes_splitPlace_operators
 -- name    : GlobalTheory.T.ramifiedThetaLift_commutes_splitPlace_operators
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T09:32:46.838548+00:00
 -- url     : https://prove2.me/theorems/2418a614-5665-5ba6-93fe-c19ed929bfca

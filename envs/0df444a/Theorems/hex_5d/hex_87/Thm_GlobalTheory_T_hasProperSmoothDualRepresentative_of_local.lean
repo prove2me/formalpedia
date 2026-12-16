@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_87.Thm_GlobalTheory_T_hasProperSmoothDualRepresentative_of_local
 -- name    : GlobalTheory.T.hasProperSmoothDualRepresentative_of_local
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T15:47:23.581209+00:00
 -- url     : https://prove2.me/theorems/5d87a09a-76bc-528c-86b8-a393e4087183

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_01.Thm_GlobalTheory_T_hodge_correspondence_unique_right
 -- name    : GlobalTheory.T.hodge_correspondence_unique_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T16:14:08.258813+00:00
 -- url     : https://prove2.me/theorems/c0015b41-2886-5dae-8caa-c044c855f187

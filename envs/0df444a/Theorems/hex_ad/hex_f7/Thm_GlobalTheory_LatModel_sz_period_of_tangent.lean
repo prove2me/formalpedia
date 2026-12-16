@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_f7.Thm_GlobalTheory_LatModel_sz_period_of_tangent
 -- name    : GlobalTheory.LatModel.sz_period_of_tangent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T03:44:47.550019+00:00
 -- url     : https://prove2.me/theorems/adf7e7a8-8174-598f-9462-d04e26cca8e7

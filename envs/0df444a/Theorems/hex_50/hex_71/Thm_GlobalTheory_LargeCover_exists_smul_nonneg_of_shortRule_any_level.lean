@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_71.Thm_GlobalTheory_LargeCover_exists_smul_nonneg_of_shortRule_any_level
 -- name    : GlobalTheory.LargeCover.exists_smul_nonneg_of_shortRule_any_level
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T15:47:52.305987+00:00
 -- url     : https://prove2.me/theorems/5071829f-0d3e-5f39-9a5e-6b6a1d10e0df

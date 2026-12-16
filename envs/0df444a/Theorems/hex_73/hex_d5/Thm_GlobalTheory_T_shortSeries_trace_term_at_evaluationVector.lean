@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_d5.Thm_GlobalTheory_T_shortSeries_trace_term_at_evaluationVector
 -- name    : GlobalTheory.T.shortSeries_trace_term_at_evaluationVector
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T17:17:46.1299+00:00
 -- url     : https://prove2.me/theorems/73d57f23-9078-529d-8d17-2d7e208699c3

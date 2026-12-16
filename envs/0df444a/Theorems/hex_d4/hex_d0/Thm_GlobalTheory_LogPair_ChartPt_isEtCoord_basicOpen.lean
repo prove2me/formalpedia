@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_d0.Thm_GlobalTheory_LogPair_ChartPt_isEtCoord_basicOpen
 -- name    : GlobalTheory.LogPair.ChartPt.isEtCoord_basicOpen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:31:17.936435+00:00
 -- url     : https://prove2.me/theorems/d4d089ab-2acd-5668-bd98-23d7c355024b

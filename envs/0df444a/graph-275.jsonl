@@ -1564,17 +1564,17 @@
 {"parent": "GlobalTheory.GenFibre.stalkId_eq_top_of_dim_zero", "child": "P2M_UpperTheory_Reformulated_B_JumpSetsAlt_complex_normed_instance_compat__9bf716f68154", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.GenFibre.stalkId_eq_top_of_dim_zero", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_InRealConeSelf", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.GenFibre.stalkId_eq_top_of_dim_zero", "child": "P2M_GlobalTheory_exists_pow_smul_mem_range_of_surjective_baseChange__8fa7102229f8", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.KerDia.Eqv.ent_smul", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_KernelEntryRationalEquivarianceTransports", "via": ["statement"]}
-{"parent": "GlobalTheory.KerDia.Eqv.ent_smul", "child": "Formalism.L2.DIV.ChainTie.chain", "via": ["statement"]}
-{"parent": "GlobalTheory.KerDia.Eqv.ent_smul", "child": "Formalism.L2.Th1.B.Jets.chain", "via": ["statement"]}
-{"parent": "GlobalTheory.KerDia.Eqv.ent_smul", "child": "Formalism.BranchingDeterminantCap.VacLev.sharp", "via": ["statement"]}
-{"parent": "GlobalTheory.KerDia.Eqv.ent_smul", "child": "Formalism.ELL.FormalGroupCubeJets.chain", "via": ["statement"]}
-{"parent": "GlobalTheory.KerDia.Eqv.ent_smul", "child": "Formalism.FrobeniusOrbits.Cond.emb", "via": ["statement"]}
-{"parent": "GlobalTheory.KerDia.Eqv.ent_smul", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_PolOfFnOfOne", "via": ["statement"]}
-{"parent": "GlobalTheory.KerDia.Eqv.ent_smul", "child": "Formalism.L2.Host.Frame.range", "via": ["statement"]}
-{"parent": "GlobalTheory.KerDia.Eqv.ent_smul", "child": "GlobalTheory.Harm.IsPerp.act", "via": ["statement"]}
-{"parent": "GlobalTheory.KerDia.Eqv.ent_smul", "child": "Formalism.L2.DIV.FirstCols.chain", "via": ["statement"]}
-{"parent": "GlobalTheory.KerDia.Eqv.ent_smul", "child": "Formalism.L2.Forms.Frames.IsON.tr", "via": ["statement"]}
+{"parent": "GlobalTheory.KerDia.Eqv.ent_smul", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_KernelEntryRationalEquivarianceTransports", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.KerDia.Eqv.ent_smul", "child": "Formalism.L2.DIV.ChainTie.chain", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.KerDia.Eqv.ent_smul", "child": "Formalism.L2.Th1.B.Jets.chain", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.KerDia.Eqv.ent_smul", "child": "Formalism.BranchingDeterminantCap.VacLev.sharp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.KerDia.Eqv.ent_smul", "child": "Formalism.ELL.FormalGroupCubeJets.chain", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.KerDia.Eqv.ent_smul", "child": "Formalism.FrobeniusOrbits.Cond.emb", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.KerDia.Eqv.ent_smul", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_PolOfFnOfOne", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.KerDia.Eqv.ent_smul", "child": "Formalism.L2.Host.Frame.range", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.KerDia.Eqv.ent_smul", "child": "GlobalTheory.Harm.IsPerp.act", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.KerDia.Eqv.ent_smul", "child": "Formalism.L2.DIV.FirstCols.chain", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.KerDia.Eqv.ent_smul", "child": "Formalism.L2.Forms.Frames.IsON.tr", "via": ["solution", "statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_RestrictedTensorSchwartzFunctionStatement", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_RestrictedTensorSchwartzFunction", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_RestrictedTensorSchwartzFunctionStatement", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_CTSmallCone", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_RestrictedTensorSchwartzFunctionStatement", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_SiegelWeilAnisotropicHermitian", "via": ["statement"]}
@@ -1910,26 +1910,26 @@
 {"parent": "GlobalTheory.LineDual.cA_mem_idAt", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_MemHomLatticeCompletionIffSupportedMaps", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.LineDual.cA_mem_idAt", "child": "Development_AbelianVarietyTheory_Proofs_UnitaryExistence_AdelicUnitaryLatticeSelfDualTraceForm", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.LineDual.cA_mem_idAt", "child": "Development_AbelianVarietyTheory_Definitions_TwistedInnerProducts_IsHermitianAuxiliaryVectorSystemBesselVectors", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.KerDia.Eqv.th_move", "child": "Development_AbelianVarietyTheory_Proofs_GlobalInterpolation_FirstCoupledKernelEquivariantCosets", "via": ["statement"]}
-{"parent": "GlobalTheory.KerDia.Eqv.th_move", "child": "Formalism.L2.DIV.ChainTie.chain", "via": ["statement"]}
-{"parent": "GlobalTheory.KerDia.Eqv.th_move", "child": "Formalism.ELL.FormalGroupCubeJets.chain", "via": ["statement"]}
-{"parent": "GlobalTheory.KerDia.Eqv.th_move", "child": "Formalism.FrobeniusOrbits.Cond.emb", "via": ["statement"]}
-{"parent": "GlobalTheory.KerDia.Eqv.th_move", "child": "Development_AbelianVarietyTheory_Proofs_GlobalInterpolation_XiEntryInvariant", "via": ["statement"]}
-{"parent": "GlobalTheory.KerDia.Eqv.th_move", "child": "Formalism_LocalToGlobal_KernelLattices_KernelLocalFactors_ThetaLocalEquivalence_ThEquivPStepCIff", "via": ["statement"]}
-{"parent": "GlobalTheory.KerDia.Eqv.th_move", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_OrdSubConjEqNeg", "via": ["statement"]}
-{"parent": "GlobalTheory.KerDia.Eqv.th_move", "child": "Formalism_LocalToGlobal_KernelLattices_ENatEq", "via": ["statement"]}
-{"parent": "GlobalTheory.KerDia.Eqv.th_move", "child": "Development_AbelianVarietyTheory_Proofs_GlobalInterpolation_ThetaStepDistributionEquivariantRational", "via": ["statement"]}
-{"parent": "GlobalTheory.KerDia.Eqv.th_move", "child": "Formalism.L2.DIV.FirstCols.chain", "via": ["statement"]}
-{"parent": "GlobalTheory.KerDia.Eqv.th_move", "child": "Formalism_LocalToGlobal_KernelLattices_KernelLocalFactors_ThetaLocalEquivalence_ThEquivPOf", "via": ["statement"]}
-{"parent": "GlobalTheory.KerDia.Eqv.th_move", "child": "Formalism_LocalToGlobal_KernelLattices_KernelLocalFactors_RkConj", "via": ["statement"]}
-{"parent": "GlobalTheory.KerDia.Eqv.th_move", "child": "Formalism.L2.Th1.B.Jets.chain", "via": ["statement"]}
-{"parent": "GlobalTheory.KerDia.Eqv.th_move", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_GmapToAddSubgroup", "via": ["statement"]}
-{"parent": "GlobalTheory.KerDia.Eqv.th_move", "child": "Development_AbelianVarietyTheory_Proofs_GlobalInterpolation_KAtTopEquiv", "via": ["statement"]}
-{"parent": "GlobalTheory.KerDia.Eqv.th_move", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_PolOfFnOfOne", "via": ["statement"]}
-{"parent": "GlobalTheory.KerDia.Eqv.th_move", "child": "GlobalTheory.Harm.IsPerp.act", "via": ["statement"]}
-{"parent": "GlobalTheory.KerDia.Eqv.th_move", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_KmapEq", "via": ["statement"]}
-{"parent": "GlobalTheory.KerDia.Eqv.th_move", "child": "Development_AbelianVarietyTheory_Proofs_GlobalInterpolation_KmapOfOkOfVecP", "via": ["statement"]}
-{"parent": "GlobalTheory.KerDia.Eqv.th_move", "child": "Formalism_LocalToGlobal_KernelLattices_KernelLocalFactors_RkVolLaHyp", "via": ["statement"]}
+{"parent": "GlobalTheory.KerDia.Eqv.th_move", "child": "Development_AbelianVarietyTheory_Proofs_GlobalInterpolation_FirstCoupledKernelEquivariantCosets", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.KerDia.Eqv.th_move", "child": "Formalism.L2.DIV.ChainTie.chain", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.KerDia.Eqv.th_move", "child": "Formalism.ELL.FormalGroupCubeJets.chain", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.KerDia.Eqv.th_move", "child": "Formalism.FrobeniusOrbits.Cond.emb", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.KerDia.Eqv.th_move", "child": "Development_AbelianVarietyTheory_Proofs_GlobalInterpolation_XiEntryInvariant", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.KerDia.Eqv.th_move", "child": "Formalism_LocalToGlobal_KernelLattices_KernelLocalFactors_ThetaLocalEquivalence_ThEquivPStepCIff", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.KerDia.Eqv.th_move", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_OrdSubConjEqNeg", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.KerDia.Eqv.th_move", "child": "Formalism_LocalToGlobal_KernelLattices_ENatEq", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.KerDia.Eqv.th_move", "child": "Development_AbelianVarietyTheory_Proofs_GlobalInterpolation_ThetaStepDistributionEquivariantRational", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.KerDia.Eqv.th_move", "child": "Formalism.L2.DIV.FirstCols.chain", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.KerDia.Eqv.th_move", "child": "Formalism_LocalToGlobal_KernelLattices_KernelLocalFactors_ThetaLocalEquivalence_ThEquivPOf", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.KerDia.Eqv.th_move", "child": "Formalism_LocalToGlobal_KernelLattices_KernelLocalFactors_RkConj", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.KerDia.Eqv.th_move", "child": "Formalism.L2.Th1.B.Jets.chain", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.KerDia.Eqv.th_move", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_GmapToAddSubgroup", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.KerDia.Eqv.th_move", "child": "Development_AbelianVarietyTheory_Proofs_GlobalInterpolation_KAtTopEquiv", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.KerDia.Eqv.th_move", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_PolOfFnOfOne", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.KerDia.Eqv.th_move", "child": "GlobalTheory.Harm.IsPerp.act", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.KerDia.Eqv.th_move", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_KmapEq", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.KerDia.Eqv.th_move", "child": "Development_AbelianVarietyTheory_Proofs_GlobalInterpolation_KmapOfOkOfVecP", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.KerDia.Eqv.th_move", "child": "Formalism_LocalToGlobal_KernelLattices_KernelLocalFactors_RkVolLaHyp", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.AV.AbVar.int_of_charpoly_rat_of_monic_annihilator", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_ExistsDimEqOne", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.AV.AbVar.int_of_charpoly_rat_of_monic_annihilator", "child": "GlobalTheory.SegreCoord.RankOne.map", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.AV.AbVar.int_of_charpoly_rat_of_monic_annihilator", "child": "GlobalTheory.FormalIsogeny.FiniteReduction.map", "via": ["solution", "statement"]}
@@ -2080,18 +2080,18 @@
 {"parent": "GlobalTheory.CompanionTheory.Ar.Fan.evalR_vorFun_eq", "child": "ReciprocityTheory.L2DbarEstimates.Y.b", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.Ar.Fan.evalR_vorFun_eq", "child": "ReciprocityTheory.L2DbarEstimates.Ck.d", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.Ar.Fan.evalR_vorFun_eq", "child": "CompanionTheory_SpectralGeometry_LocalGlobalProofs_ConvexCones_VorFunHomogSuperadd", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.T.kernelEntry_rationalEquivariance_transports", "child": "Formalism.BranchingDeterminantCap.VacLev.sharp", "via": ["statement"]}
-{"parent": "GlobalTheory.T.kernelEntry_rationalEquivariance_transports", "child": "Formalism.ELL.FormalGroupCubeJets.chain", "via": ["statement"]}
-{"parent": "GlobalTheory.T.kernelEntry_rationalEquivariance_transports", "child": "Formalism.FrobeniusOrbits.Cond.emb", "via": ["statement"]}
-{"parent": "GlobalTheory.T.kernelEntry_rationalEquivariance_transports", "child": "Formalism.L2.DIV.ChainTie.chain", "via": ["statement"]}
-{"parent": "GlobalTheory.T.kernelEntry_rationalEquivariance_transports", "child": "Formalism.L2.Th1.B.Jets.chain", "via": ["statement"]}
-{"parent": "GlobalTheory.T.kernelEntry_rationalEquivariance_transports", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_KernelEntryRationalEquivarianceTransportsStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.T.kernelEntry_rationalEquivariance_transports", "child": "Formalism.L2.Forms.Frames.IsON.tr", "via": ["statement"]}
-{"parent": "GlobalTheory.T.kernelEntry_rationalEquivariance_transports", "child": "Formalism.L2.Host.Frame.range", "via": ["statement"]}
-{"parent": "GlobalTheory.T.kernelEntry_rationalEquivariance_transports", "child": "GlobalTheory.Harm.IsPerp.act", "via": ["statement"]}
-{"parent": "GlobalTheory.T.kernelEntry_rationalEquivariance_transports", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_KmapEq", "via": ["statement"]}
-{"parent": "GlobalTheory.T.kernelEntry_rationalEquivariance_transports", "child": "Formalism.L2.DIV.FirstCols.chain", "via": ["statement"]}
-{"parent": "GlobalTheory.T.kernelEntry_rationalEquivariance_transports", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_KernelEntryRationalEquivarianceTransports", "via": ["statement"]}
+{"parent": "GlobalTheory.T.kernelEntry_rationalEquivariance_transports", "child": "Formalism.BranchingDeterminantCap.VacLev.sharp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.kernelEntry_rationalEquivariance_transports", "child": "Formalism.ELL.FormalGroupCubeJets.chain", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.kernelEntry_rationalEquivariance_transports", "child": "Formalism.FrobeniusOrbits.Cond.emb", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.kernelEntry_rationalEquivariance_transports", "child": "Formalism.L2.DIV.ChainTie.chain", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.kernelEntry_rationalEquivariance_transports", "child": "Formalism.L2.Th1.B.Jets.chain", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.kernelEntry_rationalEquivariance_transports", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_KernelEntryRationalEquivarianceTransportsStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.kernelEntry_rationalEquivariance_transports", "child": "Formalism.L2.Forms.Frames.IsON.tr", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.kernelEntry_rationalEquivariance_transports", "child": "Formalism.L2.Host.Frame.range", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.kernelEntry_rationalEquivariance_transports", "child": "GlobalTheory.Harm.IsPerp.act", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.kernelEntry_rationalEquivariance_transports", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_KmapEq", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.kernelEntry_rationalEquivariance_transports", "child": "Formalism.L2.DIV.FirstCols.chain", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.kernelEntry_rationalEquivariance_transports", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_KernelEntryRationalEquivarianceTransports", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.SiegelWeilFormula.KAway.free_etale_sheaf_zmod_exists_hom_sending_generator", "child": "Development_WeilBound_CoreStatements_AutomorphicKernels_SiegelWeilFormula_AwayActions_Imports", "via": ["statement"]}
 {"parent": "PositivityTheory.SiegelWeilFormula.KAway.free_etale_sheaf_zmod_exists_hom_sending_generator", "child": "GlobalTheory.LFun.IsSatVecU.map", "via": ["statement"]}
 {"parent": "PositivityTheory.SiegelWeilFormula.KAway.free_etale_sheaf_zmod_exists_hom_sending_generator", "child": "GlobalTheory.RestrMeas.IsHaarProd.map", "via": ["statement"]}

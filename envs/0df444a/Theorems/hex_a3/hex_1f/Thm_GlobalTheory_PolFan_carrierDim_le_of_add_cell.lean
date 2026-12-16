@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_1f.Thm_GlobalTheory_PolFan_carrierDim_le_of_add_cell
 -- name    : GlobalTheory.PolFan.carrierDim_le_of_add_cell
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:33:01.696347+00:00
 -- url     : https://prove2.me/theorems/a31ff710-59fc-5008-adfe-23ad795920b2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_40.Thm_GlobalTheory_T_genericGaussFactorisation_coeff_smul_injective
 -- name    : GlobalTheory.T.genericGaussFactorisation_coeff_smul_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T14:49:47.82148+00:00
 -- url     : https://prove2.me/theorems/7d40bd15-a3ad-58d8-8222-a50f4903ddc5

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_65.Thm_GlobalTheory_BumpOrbit_exists_bump_ideal_rowGL
 -- name    : GlobalTheory.BumpOrbit.exists_bump_ideal_rowGL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T03:41:35.688664+00:00
 -- url     : https://prove2.me/theorems/7165942c-6599-537a-b75d-cd73b8fe0138

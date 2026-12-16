@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_8f.Thm_GlobalTheory_LocGrpIff_flagFrame_jac
 -- name    : GlobalTheory.LocGrpIff.flagFrame_jac
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T21:40:39.349632+00:00
 -- url     : https://prove2.me/theorems/338f5c87-c213-5a6a-9401-92ca57d69e7a

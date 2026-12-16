@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_73.Thm_GlobalTheory_SeeSaw_biAct_all
 -- name    : GlobalTheory.SeeSaw.biAct_all
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T09:36:03.14284+00:00
 -- url     : https://prove2.me/theorems/d373e279-a06f-530a-847a-7a4047557963

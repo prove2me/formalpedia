@@ -5059,9 +5059,9 @@
 {"parent": "GlobalTheory.TransportHeisF.memS_of_UG", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_AdelicSchwartzDeterminedBySchrodingerThetaValues", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.TransportHeisF.memS_of_UG", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ContDiffThetaTransformRealLinesCmExtensionStatement", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp02_k0565", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.T.local_system_bases_nonempty", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_LocalSystemBasesNonempty", "via": ["statement"]}
-{"parent": "GlobalTheory.T.local_system_bases_nonempty", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_LocalSystemBasesNonemptyStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.T.local_system_bases_nonempty", "child": "Development_AbelianVarietyTheory_Definitions_AutomorphicMembership_MultiplicationLatticeSecond", "via": ["statement"]}
+{"parent": "GlobalTheory.T.local_system_bases_nonempty", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_LocalSystemBasesNonempty", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.local_system_bases_nonempty", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_LocalSystemBasesNonemptyStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.local_system_bases_nonempty", "child": "Development_AbelianVarietyTheory_Definitions_AutomorphicMembership_MultiplicationLatticeSecond", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.positive_quadratic_uniform_lower_bound", "child": "Development_AbelianVarietyTheory_Definitions_AutomorphicMembership_ContinuousAndSmul", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.positive_quadratic_uniform_lower_bound", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_PositiveQuadraticUniformLowerBoundStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.positive_quadratic_uniform_lower_bound", "child": "ReciprocityTheory.L2DbarEstimates.Ck.d", "via": ["solution", "statement"]}

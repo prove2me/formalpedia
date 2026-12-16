@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_94.Thm_Formalism_MainNotions_PairMembershipBlocks_stmtE_of_chain
 -- name    : Formalism.MainNotions.PairMembershipBlocks.stmtE_of_chain
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T12:20:20.5279+00:00
 -- url     : https://prove2.me/theorems/46941e82-3d6a-5fd5-a8eb-1b4d56faf80f

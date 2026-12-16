@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_b1.Thm_GlobalTheory_LevZeroChar_map_conj_local
 -- name    : GlobalTheory.LevZeroChar.map_conj_local
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T03:53:23.716568+00:00
 -- url     : https://prove2.me/theorems/d4b10613-5d1e-5a0d-b705-7d5104d62d2d

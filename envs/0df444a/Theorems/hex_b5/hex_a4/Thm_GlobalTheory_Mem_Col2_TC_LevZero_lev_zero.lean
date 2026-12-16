@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_a4.Thm_GlobalTheory_Mem_Col2_TC_LevZero_lev_zero
 -- name    : GlobalTheory.Mem.Col2.TC.LevZero.lev_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-11T06:47:07.311328+00:00
 -- url     : https://prove2.me/theorems/b5a43077-c2fb-5eea-9c79-31238229a3a2

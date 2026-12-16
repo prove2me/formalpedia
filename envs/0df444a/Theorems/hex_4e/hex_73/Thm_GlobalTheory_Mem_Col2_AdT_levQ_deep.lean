@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_73.Thm_GlobalTheory_Mem_Col2_AdT_levQ_deep
 -- name    : GlobalTheory.Mem.Col2.AdT.levQ_deep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-11T05:20:35.566679+00:00
 -- url     : https://prove2.me/theorems/4e7386f5-0669-58df-8d0b-83cf1ee8858c

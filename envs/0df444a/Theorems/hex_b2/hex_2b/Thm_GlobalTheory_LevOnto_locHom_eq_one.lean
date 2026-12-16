@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_2b.Thm_GlobalTheory_LevOnto_locHom_eq_one
 -- name    : GlobalTheory.LevOnto.locHom_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T09:06:53.665688+00:00
 -- url     : https://prove2.me/theorems/b22bb2e9-e976-5862-a523-0b4158267bb2

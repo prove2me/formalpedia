@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_6b.Thm_GlobalTheory_Fc_R1_ZLAt_zL_of_hPA
 -- name    : GlobalTheory.Fc.R1.ZLAt.zL_of_hPA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T03:54:32.158488+00:00
 -- url     : https://prove2.me/theorems/526b836d-f29a-5fc1-bfb4-3b50d9d05dad

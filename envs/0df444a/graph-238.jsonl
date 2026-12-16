@@ -84812,8 +84812,8 @@
 {"parent": "CollectivityEntanglement.lemma_13", "child": "CollectivityEntanglement_Transport", "via": ["statement"]}
 {"parent": "LangSilvermanConjecture_Arithmetic_AbelianHeights_Neron_SmoothModel", "child": "LangSilvermanConjecture_Arithmetic_AbelianHeights_AbelianVariety", "via": ["statement"]}
 {"parent": "EffectiveRidout_Statement_v2", "child": "EffectiveRidout_Arithmetic_Roth_ridoutWith_explicit_v2", "via": ["statement"]}
-{"parent": "DenserPlanarSC.lemma_9", "child": "DenserPlanarSC_ArithmeticSpecs", "via": ["statement"]}
-{"parent": "DenserPlanarSC.lemma_9", "child": "DenserPlanarSC_ReversibleCircuit", "via": ["statement"]}
+{"parent": "DenserPlanarSC.lemma_9", "child": "DenserPlanarSC_ArithmeticSpecs", "via": ["solution", "statement"]}
+{"parent": "DenserPlanarSC.lemma_9", "child": "DenserPlanarSC_ReversibleCircuit", "via": ["solution", "statement"]}
 {"parent": "PhotonicLXEB_outProb", "child": "PhotonicLXEB_fockVec", "via": ["statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp18_k4005", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "SharpMordellConjecture_Arithmetic_SmoothCurve_instAlgebraBaseCarrierFunctionField", "child": "SharpMordellConjecture_Arithmetic_SmoothCurve_instCommRingBase", "via": ["statement"]}

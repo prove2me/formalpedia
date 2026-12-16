@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_b7.Thm_GlobalTheory_RowDivMem_proj_rowAct
 -- name    : GlobalTheory.RowDivMem.proj_rowAct
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T12:54:47.069358+00:00
 -- url     : https://prove2.me/theorems/48b7cbe3-5401-5fd0-97a5-f512f8077a52

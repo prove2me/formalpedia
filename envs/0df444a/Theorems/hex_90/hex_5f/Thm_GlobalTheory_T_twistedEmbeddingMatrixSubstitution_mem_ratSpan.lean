@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_5f.Thm_GlobalTheory_T_twistedEmbeddingMatrixSubstitution_mem_ratSpan
 -- name    : GlobalTheory.T.twistedEmbeddingMatrixSubstitution_mem_ratSpan
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T14:52:43.747488+00:00
 -- url     : https://prove2.me/theorems/905f26f2-900b-5711-aad1-e2ecc32787dc

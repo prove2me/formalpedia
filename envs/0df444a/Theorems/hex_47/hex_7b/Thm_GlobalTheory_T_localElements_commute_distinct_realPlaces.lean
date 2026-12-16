@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_7b.Thm_GlobalTheory_T_localElements_commute_distinct_realPlaces
 -- name    : GlobalTheory.T.localElements_commute_distinct_realPlaces
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T13:59:53.541459+00:00
 -- url     : https://prove2.me/theorems/477b4306-76b7-591a-a3a8-7e5afef88f2c

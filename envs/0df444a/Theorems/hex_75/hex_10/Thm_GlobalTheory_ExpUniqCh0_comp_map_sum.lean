@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_10.Thm_GlobalTheory_ExpUniqCh0_comp_map_sum
 -- name    : GlobalTheory.ExpUniqCh0.comp_map_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-11T06:20:53.665035+00:00
 -- url     : https://prove2.me/theorems/751035a4-d8d0-56c7-a12f-754bf23cdbce

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_f3.Thm_GlobalTheory_T_unfolding_only_baseGram_rational_points_contribute
 -- name    : GlobalTheory.T.unfolding_only_baseGram_rational_points_contribute
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T09:24:51.297228+00:00
 -- url     : https://prove2.me/theorems/f6f382f9-6900-583e-b6b2-52aaa6e5a483

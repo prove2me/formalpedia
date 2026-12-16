@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_18.Thm_GlobalTheory_LamPairing_weilIs_lam
 -- name    : GlobalTheory.LamPairing.weilIs_lam
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:33:33.885337+00:00
 -- url     : https://prove2.me/theorems/1018ee47-ad14-59fa-89e1-9faa6a03b851

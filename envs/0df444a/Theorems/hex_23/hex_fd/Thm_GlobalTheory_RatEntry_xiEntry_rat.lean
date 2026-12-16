@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_fd.Thm_GlobalTheory_RatEntry_xiEntry_rat
 -- name    : GlobalTheory.RatEntry.xiEntry_rat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T17:06:02.56362+00:00
 -- url     : https://prove2.me/theorems/23fde85d-5232-5513-aeea-a03da58f8398

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_11.Thm_GlobalTheory_KapLat_pairH_int
 -- name    : GlobalTheory.KapLat.pairH_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:22:55.417489+00:00
 -- url     : https://prove2.me/theorems/ac11827e-2527-5a21-80f7-18f160a9fad7

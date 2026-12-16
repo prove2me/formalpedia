@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_5c.Thm_GlobalTheory_T_exists_middleStep_level_inverse_lifts
 -- name    : GlobalTheory.T.exists_middleStep_level_inverse_lifts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-11T05:39:32.980294+00:00
 -- url     : https://prove2.me/theorems/be5caa9c-34ef-56fd-bda1-d2bc0fb8fb00

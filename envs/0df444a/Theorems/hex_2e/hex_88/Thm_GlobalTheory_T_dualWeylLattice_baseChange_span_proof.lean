@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_88.Thm_GlobalTheory_T_dualWeylLattice_baseChange_span_proof
 -- name    : GlobalTheory.T.dualWeylLattice_baseChange_span_proof
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T10:54:10.374861+00:00
 -- url     : https://prove2.me/theorems/2e886fb7-1d88-5c93-9594-97eb0af6d6d3

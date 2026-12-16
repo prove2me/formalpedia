@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_f9.Thm_GlobalTheory_JR_OrbLC_lastDet_act_sec
 -- name    : GlobalTheory.JR.OrbLC.lastDet_act_sec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:07:29.765738+00:00
 -- url     : https://prove2.me/theorems/2bf950aa-74ab-5f67-bdf8-760ff960f4fc

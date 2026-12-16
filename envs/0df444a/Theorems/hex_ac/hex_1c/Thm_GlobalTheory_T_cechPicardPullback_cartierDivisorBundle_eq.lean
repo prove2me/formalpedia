@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_1c.Thm_GlobalTheory_T_cechPicardPullback_cartierDivisorBundle_eq
 -- name    : GlobalTheory.T.cechPicardPullback_cartierDivisorBundle_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T15:07:48.315891+00:00
 -- url     : https://prove2.me/theorems/ac1cc37c-6e33-525f-a31d-d4c29df85ccc

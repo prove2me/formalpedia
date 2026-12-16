@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_44.Thm_GlobalTheory_LocArc_locModel_arc
 -- name    : GlobalTheory.LocArc.locModel_arc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T22:47:34.186683+00:00
 -- url     : https://prove2.me/theorems/2644fab0-8981-59c7-9ad4-d10f1e374314

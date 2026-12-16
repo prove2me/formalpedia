@@ -15,7 +15,7 @@
 --
 --   **Formalization Note** The supremum is `⨆` in $\mathbb R$ over probability measures $\mu$ on $\mathbb R$ with $\mu((-\infty,0))=0$, finite mean and $C^*\ne0$, the ratio is `(menuCost μ m h p w 1 / optCost μ m h p w).toReal`, and $\sim$ is `Asymptotics.IsEquivalent atTop`. The ratios are bounded by Theorem 1, so the supremum is finite.
 -- source:
---   M. Hu (2026), A 1.543 Guarantee for Base-Stock Policies in Perishable Inventory Systems, working paper, SSRN 7826008 (https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7826008), Section 4.2, Theorem 2 (Extra Cost as Shelf Life Grows), eq. (12), p. 13; proof in Online Appendix B.3, Steps 3 and 4, pp. ec17-ec19.
+--   M. Hu (2026), A 1.543 Guarantee for Base-Stock Policies in Perishable Inventory Systems, working paper, arXiv:2612.23335 (https://arxiv.org/abs/2612.23335), Section 4.2, Theorem 2 (Extra Cost as Shelf Life Grows), eq. (12), p. 13; proof in Online Appendix B.3, Steps 3 and 4, pp. ec17-ec19.
 
 import Mathlib
 import Definitions.hex_44.hex_d0.Def_perishable_inventory_costs

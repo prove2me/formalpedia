@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_2e.Thm_GlobalTheory_Mem_Col2_AdT_LevelElt_support_one
 -- name    : GlobalTheory.Mem.Col2.AdT.LevelElt.support_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:06:53.305739+00:00
 -- url     : https://prove2.me/theorems/d82ede14-932f-5340-9acb-e4328d9b03a4

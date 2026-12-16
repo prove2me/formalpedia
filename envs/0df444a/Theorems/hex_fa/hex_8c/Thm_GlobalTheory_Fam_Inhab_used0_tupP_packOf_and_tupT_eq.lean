@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_8c.Thm_GlobalTheory_Fam_Inhab_used0_tupP_packOf_and_tupT_eq
 -- name    : GlobalTheory.Fam.Inhab.used0_tupP_packOf_and_tupT_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:43:09.263402+00:00
 -- url     : https://prove2.me/theorems/fa8cc0a0-d7fe-54a6-85cd-6a55bd693903

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_7e.Thm_GlobalTheory_ShareOn_Reading_rdLin_linearIndependent
 -- name    : GlobalTheory.ShareOn.Reading.rdLin_linearIndependent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T15:51:53.715476+00:00
 -- url     : https://prove2.me/theorems/f57ed049-a8d8-5fe1-8285-2f71faa8ad92

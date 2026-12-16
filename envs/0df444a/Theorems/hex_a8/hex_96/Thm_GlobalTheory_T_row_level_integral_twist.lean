@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_96.Thm_GlobalTheory_T_row_level_integral_twist
 -- name    : GlobalTheory.T.row_level_integral_twist
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T17:24:34.796013+00:00
 -- url     : https://prove2.me/theorems/a896e78b-da3d-5436-be90-4263d1cfa2da

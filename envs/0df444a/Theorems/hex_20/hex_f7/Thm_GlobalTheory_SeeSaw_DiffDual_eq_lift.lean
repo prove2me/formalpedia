@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_f7.Thm_GlobalTheory_SeeSaw_DiffDual_eq_lift
 -- name    : GlobalTheory.SeeSaw.DiffDual.eq_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T17:17:31.812054+00:00
 -- url     : https://prove2.me/theorems/20f76c6c-c684-53ea-b709-9424e23cf3d0

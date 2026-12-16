@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_8e.Thm_GlobalTheory_T_exists_finiteType_additiveLineBundleFamily_affine
 -- name    : GlobalTheory.T.exists_finiteType_additiveLineBundleFamily_affine
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T09:29:54.224769+00:00
 -- url     : https://prove2.me/theorems/2c8ee25c-1340-5f2c-a290-e20b9a60e2a0

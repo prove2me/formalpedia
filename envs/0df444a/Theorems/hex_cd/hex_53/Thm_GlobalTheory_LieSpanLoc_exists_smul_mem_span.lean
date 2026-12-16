@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_53.Thm_GlobalTheory_LieSpanLoc_exists_smul_mem_span
 -- name    : GlobalTheory.LieSpanLoc.exists_smul_mem_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:10:23.980111+00:00
 -- url     : https://prove2.me/theorems/cd530067-849f-541d-b360-da011ae547b1

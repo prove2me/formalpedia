@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_26.Thm_GlobalTheory_T_length_formula_of_total_mass_one
 -- name    : GlobalTheory.T.length_formula_of_total_mass_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T15:41:12.897142+00:00
 -- url     : https://prove2.me/theorems/5f261938-4956-502e-89e2-c372d6c8de41

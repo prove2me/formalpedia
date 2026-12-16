@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_8c.Thm_GlobalTheory_Mem_Col2_AdT_chiInv_at_twist
 -- name    : GlobalTheory.Mem.Col2.AdT.chiInv_at_twist
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T17:04:23.571931+00:00
 -- url     : https://prove2.me/theorems/9c8c3ac6-e9c8-57c8-979f-f2bff00c976b

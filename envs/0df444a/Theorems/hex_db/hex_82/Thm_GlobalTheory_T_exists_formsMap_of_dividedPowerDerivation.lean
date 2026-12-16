@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_82.Thm_GlobalTheory_T_exists_formsMap_of_dividedPowerDerivation
 -- name    : GlobalTheory.T.exists_formsMap_of_dividedPowerDerivation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T12:44:12.554769+00:00
 -- url     : https://prove2.me/theorems/db82ca50-1959-55de-90cf-25a5a60cf508

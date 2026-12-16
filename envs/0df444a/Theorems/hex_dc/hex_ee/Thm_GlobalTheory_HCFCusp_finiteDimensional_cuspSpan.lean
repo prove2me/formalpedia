@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_ee.Thm_GlobalTheory_HCFCusp_finiteDimensional_cuspSpan
 -- name    : GlobalTheory.HCFCusp.finiteDimensional_cuspSpan
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T10:11:23.707219+00:00
 -- url     : https://prove2.me/theorems/dceefeb6-4c1a-5ff3-9514-0c05a7d54d27

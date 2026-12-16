@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_61.Thm_GlobalTheory_LogPair_ChartPt_resG_comp
 -- name    : GlobalTheory.LogPair.ChartPt.resG_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:27:39.370726+00:00
 -- url     : https://prove2.me/theorems/fa617448-16e3-50a1-a3d3-f0b957cbabc5

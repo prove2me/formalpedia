@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_a1.Thm_GlobalTheory_LevProd_wt_eq
 -- name    : GlobalTheory.LevProd.wt_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T03:53:24.641585+00:00
 -- url     : https://prove2.me/theorems/58a174a4-276e-5fb9-9d6f-1b8013244960

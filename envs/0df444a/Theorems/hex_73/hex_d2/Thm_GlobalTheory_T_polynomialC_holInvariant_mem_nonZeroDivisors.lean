@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_d2.Thm_GlobalTheory_T_polynomialC_holInvariant_mem_nonZeroDivisors
 -- name    : GlobalTheory.T.polynomialC_holInvariant_mem_nonZeroDivisors
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T15:26:49.365656+00:00
 -- url     : https://prove2.me/theorems/73d2e244-d627-5deb-b022-4d35f0d964df

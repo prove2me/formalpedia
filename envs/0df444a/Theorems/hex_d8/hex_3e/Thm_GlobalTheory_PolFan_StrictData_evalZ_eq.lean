@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_3e.Thm_GlobalTheory_PolFan_StrictData_evalZ_eq
 -- name    : GlobalTheory.PolFan.StrictData.evalZ_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:32:46.524475+00:00
 -- url     : https://prove2.me/theorems/d83e287c-de99-53ca-897c-09dc86058a73

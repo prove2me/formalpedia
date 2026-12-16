@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_d1.Thm_GlobalTheory_T_splitLocalLevel_firstFactor_reads_component
 -- name    : GlobalTheory.T.splitLocalLevel_firstFactor_reads_component
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T17:49:24.957487+00:00
 -- url     : https://prove2.me/theorems/22d16605-3662-5acf-8012-f082a80ad247

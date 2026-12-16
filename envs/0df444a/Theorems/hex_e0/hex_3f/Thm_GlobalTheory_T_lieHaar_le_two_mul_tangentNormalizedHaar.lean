@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_3f.Thm_GlobalTheory_T_lieHaar_le_two_mul_tangentNormalizedHaar
 -- name    : GlobalTheory.T.lieHaar_le_two_mul_tangentNormalizedHaar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T17:18:15.509962+00:00
 -- url     : https://prove2.me/theorems/e03fb6db-f948-5dd0-99d3-43144ffb711c

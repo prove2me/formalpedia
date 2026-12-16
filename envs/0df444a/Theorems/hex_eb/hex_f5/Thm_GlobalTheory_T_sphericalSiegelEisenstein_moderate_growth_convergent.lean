@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_f5.Thm_GlobalTheory_T_sphericalSiegelEisenstein_moderate_growth_convergent
 -- name    : GlobalTheory.T.sphericalSiegelEisenstein_moderate_growth_convergent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T12:09:21.919167+00:00
 -- url     : https://prove2.me/theorems/ebf51128-7ad1-5b9f-9c71-24f44690b71c

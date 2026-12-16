@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_02.Thm_GlobalTheory_NestedStab_redFn_conj_of_stab_le
 -- name    : GlobalTheory.NestedStab.redFn_conj_of_stab_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T11:55:11.477016+00:00
 -- url     : https://prove2.me/theorems/5e021daa-4b0d-530a-b529-8c326240de77

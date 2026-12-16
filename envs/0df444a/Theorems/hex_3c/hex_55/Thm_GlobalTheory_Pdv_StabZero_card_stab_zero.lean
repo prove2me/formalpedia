@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_55.Thm_GlobalTheory_Pdv_StabZero_card_stab_zero
 -- name    : GlobalTheory.Pdv.StabZero.card_stab_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T15:56:47.904781+00:00
 -- url     : https://prove2.me/theorems/3c55f474-de0d-5cf6-9c4c-cc2d56bdfc69

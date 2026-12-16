@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_07.Thm_GlobalTheory_SiegTh_SymE_card
 -- name    : GlobalTheory.SiegTh.SymE.card
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:30:00.41031+00:00
 -- url     : https://prove2.me/theorems/6d0744af-424e-5b42-a0a2-88ec87139d19

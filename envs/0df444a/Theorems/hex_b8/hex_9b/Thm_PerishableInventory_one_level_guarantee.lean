@@ -23,7 +23,7 @@
 --
 --   In the current version of the paper, Theorem 1 replaces $1/e$ by $x_\star=0.351580\ldots$, the root of $e(1-x)x^{x/(1-x)}=1$, and the factor $e/(e-1)$ by $\gamma_\star=1/(1-x_\star)=1.542211\ldots$; see the goal `one_level_guarantee_root`. This item keeps the earlier bound, which follows from the current one because $x_\star<1/e$, and which the paper derives from inequality (5), the case $r=s$ of Lemma B.1 (Section 4).
 -- source:
---   M. Hu (2026), A 1.543 Guarantee for Base-Stock Policies in Perishable Inventory Systems, working paper, SSRN 7826008 (https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7826008), Section 4, Theorem 1 (One Base-Stock Level), eq. (3), p. 9, of which this is the weaker form with 1/e in place of x_star; Section 4, eqs. (5) and (6) and the paragraph after them, pp. 10-11, which derive it from inequality (5), the case r = s of Lemma B.1.
+--   M. Hu (2026), A 1.543 Guarantee for Base-Stock Policies in Perishable Inventory Systems, working paper, arXiv:2612.23335 (https://arxiv.org/abs/2612.23335), Section 4, Theorem 1 (One Base-Stock Level), eq. (3), p. 9, of which this is the weaker form with 1/e in place of x_star; Section 4, eqs. (5) and (6) and the paragraph after them, pp. 10-11, which derive it from inequality (5), the case r = s of Lemma B.1.
 
 import Mathlib
 import Definitions.hex_44.hex_d0.Def_perishable_inventory_costs

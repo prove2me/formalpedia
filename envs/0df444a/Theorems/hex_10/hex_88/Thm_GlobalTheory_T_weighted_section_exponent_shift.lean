@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_88.Thm_GlobalTheory_T_weighted_section_exponent_shift
 -- name    : GlobalTheory.T.weighted_section_exponent_shift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T14:57:10.824821+00:00
 -- url     : https://prove2.me/theorems/1088cf0a-34de-546a-bb6b-302e8ea8f84a

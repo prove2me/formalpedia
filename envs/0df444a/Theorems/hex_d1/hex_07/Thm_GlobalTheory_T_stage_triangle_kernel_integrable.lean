@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_07.Thm_GlobalTheory_T_stage_triangle_kernel_integrable
 -- name    : GlobalTheory.T.stage_triangle_kernel_integrable
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T13:06:31.213533+00:00
 -- url     : https://prove2.me/theorems/d1076f39-963e-5689-8427-1bec42891613

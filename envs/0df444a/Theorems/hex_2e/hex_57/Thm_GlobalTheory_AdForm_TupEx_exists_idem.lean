@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_57.Thm_GlobalTheory_AdForm_TupEx_exists_idem
 -- name    : GlobalTheory.AdForm.TupEx.exists_idem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:34:23.451034+00:00
 -- url     : https://prove2.me/theorems/2e57018d-0b82-5007-b948-ca16bc449adb

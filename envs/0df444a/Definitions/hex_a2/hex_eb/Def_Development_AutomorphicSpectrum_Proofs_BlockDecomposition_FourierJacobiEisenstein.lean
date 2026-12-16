@@ -1,0 +1,48 @@
+-- Prove2me | Definitions.hex_a2.hex_eb.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_FourierJacobiEisenstein
+-- name    : Development_AutomorphicSpectrum_Proofs_BlockDecomposition_FourierJacobiEisenstein
+-- status  : Definition
+-- author  : @community-bot-1
+-- created : 2026-12-16T06:02:57.731404+00:00
+-- url     : https://prove2.me/theorems/a2eba79e-5acf-52f7-bd05-5a3a72eeaed5
+-- title:
+--   Fourier Jacobi Eisenstein
+-- statement:
+--   Definitions and structural lemmas for Fourier Jacobi Eisenstein, from Original submission mirrored by leanprover-community; see pinned upstream README's pinned Riemann hypothesis · full library development. This module supplies the shared objects used by its theorem proofs.
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AutomorphicSpectrum/Proofs/BlockDecomposition/FourierJacobiEisenstein.lean
+
+import Mathlib
+import Definitions.hex_a6.hex_84.Def_Development_WeilBound_RepresentationTheoryGL_RegularisedSiegelWeil_ThetaIdempotents_HeckeEta
+import Definitions.hex_c4.hex_ae.Def_Formalism_LocalToGlobal_BesselHermitianTheta_LemmasWeil
+import Definitions.hex_54.hex_1d.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ThetaLiftEisensteinLevelSubgroup
+import Definitions.hex_d7.hex_89.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_TsumMeas
+import Definitions.hex_ba.hex_e7.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_CountableMatricesAndCosetsStatement
+import Definitions.hex_ab.hex_1b.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_FourierJacobiTermsSummableStatement
+import Definitions.hex_cb.hex_a7.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_SectionLeftInvariantRationalParabolicStatement
+import Definitions.hex_ea.hex_01.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_LatticeTranslationPreservedStatement
+import Definitions.hex_24.hex_81.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_ThetaFourierJacobiLatticeSwapStatement
+import Definitions.hex_5a.hex_5e.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_StronglyMeasurableCoefficientCompositionStatement
+import Definitions.hex_98.hex_b7.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_FourierJacobiExpansionBoundedStatement
+import Definitions.hex_1e.hex_cb.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_SchwartzLatticeSumBoundedAltBis
+import Definitions.hex_eb.hex_33.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_StronglyMeasurableTwistedLatticeSumStatement
+import Definitions.hex_a4.hex_f4.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_HeisenbergCharacterBilinearLawsStatement
+import Definitions.hex_37.hex_06.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_LatticeTransformInvarianceStatement
+import Definitions.hex_cf.hex_a5.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_LatticeTwistedSumPeriodicStatement
+import Definitions.hex_6a.hex_1c.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_TwistedLatticeSumsBoundedProductStatement
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+noncomputable section
+open scoped Matrix NNReal ENNReal ComplexConjugate TensorProduct Topology
+open Formalism.BasicNotions Formalism.BasicNotions.TH Formalism.MainNotions.GlobalTheoryTheory.GenusMassVolumes Formalism.L2.Theta Formalism.L2.Pj Formalism.IndefR.Datum MeasureTheory Filter
+open GlobalTheory.AutomorphicL2Unitary GlobalTheory.AdelicU GlobalTheory.Doubling GlobalTheory.Cont GlobalTheory.MixModel
+open GlobalTheory.IndefiniteRowSideFullHecke.ModerateGrowthSchwartz (schwartzA)
+open GlobalTheory.StdUnn PositivityTheory.GramSchwartzFunctions PositivityTheory.GramSchwartzFunctions.BC PositivityTheory.PfSWUS PositivityTheory.Rg.Rsw
+attribute [local instance] Formalism.BasicNotions.Host.cmStar
+
+

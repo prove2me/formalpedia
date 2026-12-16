@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_ee.Thm_GlobalTheory_NonFieldType_nonFieldTypeVanishing
 -- name    : GlobalTheory.NonFieldType.nonFieldTypeVanishing
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T08:46:14.3397+00:00
 -- url     : https://prove2.me/theorems/f3ee52b0-13c8-5923-893c-16491edc39aa

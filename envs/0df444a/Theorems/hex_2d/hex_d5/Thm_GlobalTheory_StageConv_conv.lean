@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_d5.Thm_GlobalTheory_StageConv_conv
 -- name    : GlobalTheory.StageConv.conv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T10:52:43.759258+00:00
 -- url     : https://prove2.me/theorems/2dd5ac81-97ab-57d7-961c-ad033931dcda

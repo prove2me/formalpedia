@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_1a.Thm_GlobalTheory_T_exists_pushoutTorsorSection_every_point
 -- name    : GlobalTheory.T.exists_pushoutTorsorSection_every_point
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:44:10.086164+00:00
 -- url     : https://prove2.me/theorems/e41a46a1-7467-5822-90eb-d42796e68257

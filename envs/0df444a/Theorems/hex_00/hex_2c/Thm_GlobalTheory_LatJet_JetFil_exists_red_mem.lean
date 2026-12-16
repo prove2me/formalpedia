@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_2c.Thm_GlobalTheory_LatJet_JetFil_exists_red_mem
 -- name    : GlobalTheory.LatJet.JetFil.exists_red_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T03:45:07.204402+00:00
 -- url     : https://prove2.me/theorems/002ce796-e8dd-5281-a4a6-6fe07e90066f

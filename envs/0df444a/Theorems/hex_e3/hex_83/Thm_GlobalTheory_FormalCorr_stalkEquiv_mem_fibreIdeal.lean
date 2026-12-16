@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_83.Thm_GlobalTheory_FormalCorr_stalkEquiv_mem_fibreIdeal
 -- name    : GlobalTheory.FormalCorr.stalkEquiv_mem_fibreIdeal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:05:45.190609+00:00
 -- url     : https://prove2.me/theorems/e383efa9-f94e-533e-a728-41e79504d0a4

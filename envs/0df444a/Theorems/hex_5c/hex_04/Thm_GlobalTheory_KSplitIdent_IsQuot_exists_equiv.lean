@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_04.Thm_GlobalTheory_KSplitIdent_IsQuot_exists_equiv
 -- name    : GlobalTheory.KSplitIdent.IsQuot.exists_equiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:17:52.331483+00:00
 -- url     : https://prove2.me/theorems/5c048e6d-f91b-57e1-81c6-fe709363992f

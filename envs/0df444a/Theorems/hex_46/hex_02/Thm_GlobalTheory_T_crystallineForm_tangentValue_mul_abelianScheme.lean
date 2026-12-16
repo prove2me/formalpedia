@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_02.Thm_GlobalTheory_T_crystallineForm_tangentValue_mul_abelianScheme
 -- name    : GlobalTheory.T.crystallineForm_tangentValue_mul_abelianScheme
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T15:39:02.883887+00:00
 -- url     : https://prove2.me/theorems/46022651-55d7-560c-94f8-db7210a951b7

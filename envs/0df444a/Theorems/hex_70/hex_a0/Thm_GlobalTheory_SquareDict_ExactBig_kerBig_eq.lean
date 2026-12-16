@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_a0.Thm_GlobalTheory_SquareDict_ExactBig_kerBig_eq
 -- name    : GlobalTheory.SquareDict.ExactBig.kerBig_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T09:19:52.059641+00:00
 -- url     : https://prove2.me/theorems/70a01732-852e-5eb5-a60a-c55555bbf569

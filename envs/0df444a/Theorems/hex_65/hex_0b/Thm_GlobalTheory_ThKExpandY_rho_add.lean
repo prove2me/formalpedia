@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_0b.Thm_GlobalTheory_ThKExpandY_rho_add
 -- name    : GlobalTheory.ThKExpandY.rho_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T17:09:22.848317+00:00
 -- url     : https://prove2.me/theorems/650b8779-b2c7-5462-872a-5848af124804

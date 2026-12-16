@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_a9.Thm_PositivityTheory_Rg_Mass_oneVecBinary
 -- name    : PositivityTheory.Rg.Mass.oneVecBinary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T16:05:44.45563+00:00
 -- url     : https://prove2.me/theorems/41a93482-48a5-5f1e-8a37-bec1a321dd32

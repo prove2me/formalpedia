@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_7d.Thm_GlobalTheory_T_unipotent_shift_invariance
 -- name    : GlobalTheory.T.unipotent_shift_invariance
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T13:44:58.357635+00:00
 -- url     : https://prove2.me/theorems/fb7dde61-8401-52c2-9ed9-3ae04a80fcda

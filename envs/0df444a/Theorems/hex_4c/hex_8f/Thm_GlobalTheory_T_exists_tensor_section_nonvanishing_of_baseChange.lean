@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_8f.Thm_GlobalTheory_T_exists_tensor_section_nonvanishing_of_baseChange
 -- name    : GlobalTheory.T.exists_tensor_section_nonvanishing_of_baseChange
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T13:02:40.811068+00:00
 -- url     : https://prove2.me/theorems/4c8f6580-9040-58e2-969c-fa1ebb6566a4

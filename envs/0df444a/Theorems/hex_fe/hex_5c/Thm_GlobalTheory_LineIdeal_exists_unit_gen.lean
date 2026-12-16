@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_5c.Thm_GlobalTheory_LineIdeal_exists_unit_gen
 -- name    : GlobalTheory.LineIdeal.exists_unit_gen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:18:43.067207+00:00
 -- url     : https://prove2.me/theorems/fe5cc98e-4e18-5ebf-890b-dc4f753a9b84

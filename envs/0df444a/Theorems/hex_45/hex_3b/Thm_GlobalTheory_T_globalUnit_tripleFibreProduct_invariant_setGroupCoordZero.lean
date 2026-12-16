@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_3b.Thm_GlobalTheory_T_globalUnit_tripleFibreProduct_invariant_setGroupCoordZero
 -- name    : GlobalTheory.T.globalUnit_tripleFibreProduct_invariant_setGroupCoordZero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T09:23:44.959563+00:00
 -- url     : https://prove2.me/theorems/453b3040-e74c-5bf7-ac2f-1cc29021b4b7

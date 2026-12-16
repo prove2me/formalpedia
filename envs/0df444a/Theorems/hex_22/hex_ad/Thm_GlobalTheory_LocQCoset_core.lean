@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_ad.Thm_GlobalTheory_LocQCoset_core
 -- name    : GlobalTheory.LocQCoset.core
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:26:41.568691+00:00
 -- url     : https://prove2.me/theorems/22add0c3-c3dd-5f9c-bc0a-ddcd1b4ca6a0

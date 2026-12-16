@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_d7.Thm_GlobalTheory_QuotUnfBound_unfolded_rat_inv
 -- name    : GlobalTheory.QuotUnfBound.unfolded_rat_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T16:32:58.416467+00:00
 -- url     : https://prove2.me/theorems/2bd711ee-9d19-5ae8-bc19-f1d4ab8762f5

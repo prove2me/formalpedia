@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_2b.Thm_GlobalTheory_LocBasisBasR_main
 -- name    : GlobalTheory.LocBasisBasR.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-11T06:48:57.083105+00:00
 -- url     : https://prove2.me/theorems/112b6329-4e82-5a80-9104-f988ec440336

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_cc.Thm_GlobalTheory_T_unfoldedPeriod_eq_integral_besselPeriods
 -- name    : GlobalTheory.T.unfoldedPeriod_eq_integral_besselPeriods
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T09:15:53.640626+00:00
 -- url     : https://prove2.me/theorems/51cc5e1d-0a45-571a-87e1-cf521ff3073e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_51.Thm_GlobalTheory_LevFrame_exists_coprime_dvd
 -- name    : GlobalTheory.LevFrame.exists_coprime_dvd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T03:43:47.63205+00:00
 -- url     : https://prove2.me/theorems/515124bf-c62f-522c-a1de-df0dec98423b

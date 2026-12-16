@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_a9.Thm_GlobalTheory_SquareDict_kerSmall_eq_thetaKO
 -- name    : GlobalTheory.SquareDict.kerSmall_eq_thetaKO
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T09:16:08.1108+00:00
 -- url     : https://prove2.me/theorems/95a976a9-6ade-54d6-b171-84f33141de3c

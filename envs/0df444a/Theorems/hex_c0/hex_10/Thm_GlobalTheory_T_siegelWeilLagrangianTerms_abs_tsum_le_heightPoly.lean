@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_10.Thm_GlobalTheory_T_siegelWeilLagrangianTerms_abs_tsum_le_heightPoly
 -- name    : GlobalTheory.T.siegelWeilLagrangianTerms_abs_tsum_le_heightPoly
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T09:28:43.977863+00:00
 -- url     : https://prove2.me/theorems/c0108d43-22d7-560e-a5b0-b149c1b04469

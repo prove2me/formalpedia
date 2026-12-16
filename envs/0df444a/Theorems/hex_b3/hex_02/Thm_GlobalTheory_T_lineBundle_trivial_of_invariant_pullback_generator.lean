@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_02.Thm_GlobalTheory_T_lineBundle_trivial_of_invariant_pullback_generator
 -- name    : GlobalTheory.T.lineBundle_trivial_of_invariant_pullback_generator
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T10:22:41.055021+00:00
 -- url     : https://prove2.me/theorems/b3024984-0c14-5bdb-9ddb-abece52b3528

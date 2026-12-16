@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_36.Thm_GlobalTheory_T_slope_phi_group_extension_dvr
 -- name    : GlobalTheory.T.slope_phi_group_extension_dvr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T17:07:03.903648+00:00
 -- url     : https://prove2.me/theorems/8636c503-cb64-51ad-9cf3-f96a275ff145

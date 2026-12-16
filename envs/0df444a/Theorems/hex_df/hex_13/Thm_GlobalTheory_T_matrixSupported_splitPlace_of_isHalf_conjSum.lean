@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_13.Thm_GlobalTheory_T_matrixSupported_splitPlace_of_isHalf_conjSum
 -- name    : GlobalTheory.T.matrixSupported_splitPlace_of_isHalf_conjSum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T17:36:05.627602+00:00
 -- url     : https://prove2.me/theorems/df135955-f59e-5974-9bde-0b7193e5f21d

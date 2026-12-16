@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_b6.Thm_GlobalTheory_T_isTotallySplitRationalPrime_of_splitsCompletely
 -- name    : GlobalTheory.T.isTotallySplitRationalPrime_of_splitsCompletely
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T13:48:25.709824+00:00
 -- url     : https://prove2.me/theorems/51b6e798-6403-5163-9fb8-41fd16e3faca

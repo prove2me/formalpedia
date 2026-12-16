@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_a1.Thm_GlobalTheory_PtVanish_cmpForm_eq_zero_of_tanVal
 -- name    : GlobalTheory.PtVanish.cmpForm_eq_zero_of_tanVal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T13:48:46.251582+00:00
 -- url     : https://prove2.me/theorems/38a1e8ac-99aa-576b-868d-3c10fe11b98b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_bd.Thm_GlobalTheory_Pdv_stdKer_stdRd
 -- name    : GlobalTheory.Pdv.stdKer_stdRd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T17:08:06.33398+00:00
 -- url     : https://prove2.me/theorems/b4bdfd0e-506f-5022-a762-e7bb6bb28c20

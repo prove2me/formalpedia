@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_31.Thm_GlobalTheory_LiftTrans_under_under
 -- name    : GlobalTheory.LiftTrans.under_under
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:12:57.792717+00:00
 -- url     : https://prove2.me/theorems/a4311132-4483-5432-8fc6-67fc2143a15b

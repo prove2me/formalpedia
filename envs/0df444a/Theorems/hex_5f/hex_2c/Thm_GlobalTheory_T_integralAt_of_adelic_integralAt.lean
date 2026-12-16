@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_2c.Thm_GlobalTheory_T_integralAt_of_adelic_integralAt
 -- name    : GlobalTheory.T.integralAt_of_adelic_integralAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T17:11:32.248417+00:00
 -- url     : https://prove2.me/theorems/5f2c67ee-6def-52c7-b898-20998dd8e563

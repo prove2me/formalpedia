@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_e1.Thm_GlobalTheory_FourierDecay_infFourier_fderiv
 -- name    : GlobalTheory.FourierDecay.infFourier_fderiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T03:22:45.432982+00:00
 -- url     : https://prove2.me/theorems/b4e185eb-05fc-58d6-852f-c6860eb12cab

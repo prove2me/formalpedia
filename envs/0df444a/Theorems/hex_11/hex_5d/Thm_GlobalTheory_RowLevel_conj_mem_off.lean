@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_5d.Thm_GlobalTheory_RowLevel_conj_mem_off
 -- name    : GlobalTheory.RowLevel.conj_mem_off
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-11T05:13:03.181593+00:00
 -- url     : https://prove2.me/theorems/115da91b-e588-5f11-87e1-c02c8fad7c06

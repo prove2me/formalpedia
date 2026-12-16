@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_c1.Thm_GlobalTheory_T_exists_global_harmonic_congr_column_polynomial
 -- name    : GlobalTheory.T.exists_global_harmonic_congr_column_polynomial
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T17:18:28.63232+00:00
 -- url     : https://prove2.me/theorems/a1c133d3-8f9a-5b69-b996-f420bd6d6713

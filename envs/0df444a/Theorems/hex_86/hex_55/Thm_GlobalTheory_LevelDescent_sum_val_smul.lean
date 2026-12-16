@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_55.Thm_GlobalTheory_LevelDescent_sum_val_smul
 -- name    : GlobalTheory.LevelDescent.sum_val_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T03:50:40.095697+00:00
 -- url     : https://prove2.me/theorems/8655b53b-f858-5a53-8838-0eeffaa1b606

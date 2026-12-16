@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_00.Thm_GlobalTheory_T_rationalFixatorOfColumns_isSemidirectLattice
 -- name    : GlobalTheory.T.rationalFixatorOfColumns_isSemidirectLattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T09:28:21.249906+00:00
 -- url     : https://prove2.me/theorems/99007da8-8300-5b23-a63f-8becdea62cae

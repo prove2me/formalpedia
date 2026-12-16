@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_66.Thm_GlobalTheory_LvCover_exists_goodMap_rankZero
 -- name    : GlobalTheory.LvCover.exists_goodMap_rankZero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-11T06:47:14.274402+00:00
 -- url     : https://prove2.me/theorems/a866574b-6aa1-52d1-8750-004f2d123aa4

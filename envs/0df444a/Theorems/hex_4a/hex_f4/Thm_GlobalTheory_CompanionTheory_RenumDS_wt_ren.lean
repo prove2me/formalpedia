@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_f4.Thm_GlobalTheory_CompanionTheory_RenumDS_wt_ren
 -- name    : GlobalTheory.CompanionTheory.RenumDS.wt_ren
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:06:57.313487+00:00
 -- url     : https://prove2.me/theorems/4af4cede-82b2-595d-95e2-afa88d4b45ed

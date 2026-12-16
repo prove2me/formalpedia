@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_0c.Thm_GlobalTheory_LocalEqGlue_rs_appLE
 -- name    : GlobalTheory.LocalEqGlue.rs_appLE
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:33:37.045915+00:00
 -- url     : https://prove2.me/theorems/e40ca3db-70cd-5088-8194-edb71d5eab08

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_6e.Thm_GlobalTheory_T_dependency_statement
 -- name    : GlobalTheory.T.dependency_statement
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T14:58:29.863477+00:00
 -- url     : https://prove2.me/theorems/496e349c-f9e3-5f8c-b633-2d0462850d36

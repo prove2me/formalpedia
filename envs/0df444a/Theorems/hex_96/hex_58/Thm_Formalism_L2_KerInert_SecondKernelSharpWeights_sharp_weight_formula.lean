@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_58.Thm_Formalism_L2_KerInert_SecondKernelSharpWeights_sharp_weight_formula
 -- name    : Formalism.L2.KerInert.SecondKernelSharpWeights.sharp_weight_formula
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:34:46.035946+00:00
 -- url     : https://prove2.me/theorems/9658f7a3-53cb-512e-bb85-d7a9bbf582d0

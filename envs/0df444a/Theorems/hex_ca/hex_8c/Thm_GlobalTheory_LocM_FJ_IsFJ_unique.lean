@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_8c.Thm_GlobalTheory_LocM_FJ_IsFJ_unique
 -- name    : GlobalTheory.LocM.FJ.IsFJ.unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T21:14:03.126828+00:00
 -- url     : https://prove2.me/theorems/ca8cd076-f4d7-5ea9-b120-3e1a07d6e3e3

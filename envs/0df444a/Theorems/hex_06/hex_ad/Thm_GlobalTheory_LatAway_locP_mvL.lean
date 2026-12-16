@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_ad.Thm_GlobalTheory_LatAway_locP_mvL
 -- name    : GlobalTheory.LatAway.locP_mvL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-11T06:45:07.306322+00:00
 -- url     : https://prove2.me/theorems/06ad12c5-465f-52fd-847c-35b657bdbe8f

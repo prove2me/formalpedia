@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_6c.Thm_GlobalTheory_CompanionTheory_Ar_Cusp_CorrPsh_chart_formula
 -- name    : GlobalTheory.CompanionTheory.Ar.Cusp.CorrPsh.chart_formula
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T13:23:13.269745+00:00
 -- url     : https://prove2.me/theorems/fd6cc284-a157-5869-864d-1166c1c602de

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_c2.Thm_GlobalTheory_T_chernCocycle_tangentContraction_cohomologous_torsor
 -- name    : GlobalTheory.T.chernCocycle_tangentContraction_cohomologous_torsor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T13:37:46.602636+00:00
 -- url     : https://prove2.me/theorems/e3c2256d-d0c9-5066-9acd-801f07bd4305

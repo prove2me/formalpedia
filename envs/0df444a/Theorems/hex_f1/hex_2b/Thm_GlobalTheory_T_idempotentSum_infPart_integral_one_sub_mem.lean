@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_2b.Thm_GlobalTheory_T_idempotentSum_infPart_integral_one_sub_mem
 -- name    : GlobalTheory.T.idempotentSum_infPart_integral_one_sub_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T14:47:54.891486+00:00
 -- url     : https://prove2.me/theorems/f12b00aa-1e0c-5819-b440-ff4da4e9eec5

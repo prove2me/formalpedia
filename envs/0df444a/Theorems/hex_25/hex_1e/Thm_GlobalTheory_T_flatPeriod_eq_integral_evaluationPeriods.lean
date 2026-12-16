@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_1e.Thm_GlobalTheory_T_flatPeriod_eq_integral_evaluationPeriods
 -- name    : GlobalTheory.T.flatPeriod_eq_integral_evaluationPeriods
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T11:01:06.320894+00:00
 -- url     : https://prove2.me/theorems/251ed66d-fb89-5a8e-8658-cd280e7e039b

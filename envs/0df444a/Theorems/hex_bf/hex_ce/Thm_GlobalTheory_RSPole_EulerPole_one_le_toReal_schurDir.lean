@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_ce.Thm_GlobalTheory_RSPole_EulerPole_one_le_toReal_schurDir
 -- name    : GlobalTheory.RSPole.EulerPole.one_le_toReal_schurDir
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T03:13:37.831422+00:00
 -- url     : https://prove2.me/theorems/bfce92bf-3152-5c6b-b293-47e4cbc1fcc6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_66.Thm_GlobalTheory_PDivGroup_vecExtMap_surjective_of_omegaMap_bijective
 -- name    : GlobalTheory.PDivGroup.vecExtMap_surjective_of_omegaMap_bijective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T10:06:51.784404+00:00
 -- url     : https://prove2.me/theorems/ce663fc8-e689-5e5c-95df-3536c04eca12

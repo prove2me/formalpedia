@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_de.Thm_GlobalTheory_LocM_FJ_flagAt_bcField
 -- name    : GlobalTheory.LocM.FJ.flagAt_bcField
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:31:02.096985+00:00
 -- url     : https://prove2.me/theorems/16defbf7-2d0f-5aa3-8d35-7427a1ff7c13

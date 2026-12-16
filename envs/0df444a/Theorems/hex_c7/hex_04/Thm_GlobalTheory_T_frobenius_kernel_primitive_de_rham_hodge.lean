@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_04.Thm_GlobalTheory_T_frobenius_kernel_primitive_de_rham_hodge
 -- name    : GlobalTheory.T.frobenius_kernel_primitive_de_rham_hodge
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:43:01.137073+00:00
 -- url     : https://prove2.me/theorems/c704d671-e4dd-5f28-8117-81ee1e1f2321

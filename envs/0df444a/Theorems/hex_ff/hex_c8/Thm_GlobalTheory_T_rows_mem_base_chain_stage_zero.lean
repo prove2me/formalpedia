@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_c8.Thm_GlobalTheory_T_rows_mem_base_chain_stage_zero
 -- name    : GlobalTheory.T.rows_mem_base_chain_stage_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T14:48:02.266716+00:00
 -- url     : https://prove2.me/theorems/ffc8e4b1-f16f-5d0c-880d-c4fe46299486

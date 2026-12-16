@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_75.Thm_GlobalTheory_LocMod_SplitUnif_incl_eq_mul
 -- name    : GlobalTheory.LocMod.SplitUnif.incl_eq_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:26:40.156697+00:00
 -- url     : https://prove2.me/theorems/44757cf3-f6db-55bf-bfa7-8cea06d73093

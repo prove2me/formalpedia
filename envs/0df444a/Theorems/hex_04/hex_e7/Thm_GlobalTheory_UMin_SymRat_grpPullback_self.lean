@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_e7.Thm_GlobalTheory_UMin_SymRat_grpPullback_self
 -- name    : GlobalTheory.UMin.SymRat.grpPullback_self
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:30:54.137853+00:00
 -- url     : https://prove2.me/theorems/04e7f914-a7df-59eb-8f33-37e44922a401

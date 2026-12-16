@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_61.Thm_GlobalTheory_Mem_Col2_AdT_AdTieNear_congE_of_near
 -- name    : GlobalTheory.Mem.Col2.AdT.AdTieNear.congE_of_near
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T17:31:20.311564+00:00
 -- url     : https://prove2.me/theorems/9f6169f0-b78e-5e9f-8ded-e4f883e5ca41

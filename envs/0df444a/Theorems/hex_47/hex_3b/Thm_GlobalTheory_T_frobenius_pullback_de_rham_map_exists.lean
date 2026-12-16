@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_3b.Thm_GlobalTheory_T_frobenius_pullback_de_rham_map_exists
 -- name    : GlobalTheory.T.frobenius_pullback_de_rham_map_exists
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T17:40:33.356972+00:00
 -- url     : https://prove2.me/theorems/473b11f3-ddf5-5e60-89e6-2436bddf4071

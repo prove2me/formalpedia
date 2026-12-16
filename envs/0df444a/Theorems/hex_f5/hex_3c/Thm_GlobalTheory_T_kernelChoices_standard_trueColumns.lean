@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_3c.Thm_GlobalTheory_T_kernelChoices_standard_trueColumns
 -- name    : GlobalTheory.T.kernelChoices_standard_trueColumns
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T16:09:13.183723+00:00
 -- url     : https://prove2.me/theorems/f53c8a80-22ef-565d-a5c5-ce3cd400cfed

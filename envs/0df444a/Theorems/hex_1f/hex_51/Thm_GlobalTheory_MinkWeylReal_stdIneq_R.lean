@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_51.Thm_GlobalTheory_MinkWeylReal_stdIneq_R
 -- name    : GlobalTheory.MinkWeylReal.stdIneq_R
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:52:07.410537+00:00
 -- url     : https://prove2.me/theorems/1f51f50d-f537-5cf8-ae07-0eb0b60186e6

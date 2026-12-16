@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_e5.Thm_Formalism_L2_KerInert_SecondKernelInstances_admissible_third_instance
 -- name    : Formalism.L2.KerInert.SecondKernelInstances.admissible_third_instance
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T03:44:21.719318+00:00
 -- url     : https://prove2.me/theorems/62e531e9-b8f3-5b7b-8f30-b853ba8f601e

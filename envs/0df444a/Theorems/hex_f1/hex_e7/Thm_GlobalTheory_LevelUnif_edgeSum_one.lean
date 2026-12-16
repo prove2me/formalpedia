@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_e7.Thm_GlobalTheory_LevelUnif_edgeSum_one
 -- name    : GlobalTheory.LevelUnif.edgeSum_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:14:12.999624+00:00
 -- url     : https://prove2.me/theorems/f1e76d71-fe4c-59c2-92e1-bf4ff4f48b4e

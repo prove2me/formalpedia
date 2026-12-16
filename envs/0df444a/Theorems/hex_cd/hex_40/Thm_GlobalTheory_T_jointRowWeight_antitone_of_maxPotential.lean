@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_40.Thm_GlobalTheory_T_jointRowWeight_antitone_of_maxPotential
 -- name    : GlobalTheory.T.jointRowWeight_antitone_of_maxPotential
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T12:57:19.477711+00:00
 -- url     : https://prove2.me/theorems/cd409d21-9b63-5efb-93ec-08242178b310

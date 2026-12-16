@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_84.Thm_GlobalTheory_T_localisation_formLattice_iff_classValues_weylLattice
 -- name    : GlobalTheory.T.localisation_formLattice_iff_classValues_weylLattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T15:01:45.055756+00:00
 -- url     : https://prove2.me/theorems/09845473-6cd9-5c8c-a023-8d64e7ae0c16

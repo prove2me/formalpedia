@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_12.Thm_GlobalTheory_T_continuous_weilSchrodinger_standardUnn_eval_zero
 -- name    : GlobalTheory.T.continuous_weilSchrodinger_standardUnn_eval_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T09:32:09.042948+00:00
 -- url     : https://prove2.me/theorems/33125a74-5440-5009-8214-233123e923c8

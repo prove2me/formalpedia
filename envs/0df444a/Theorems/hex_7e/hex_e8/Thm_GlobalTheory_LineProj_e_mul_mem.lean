@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_e8.Thm_GlobalTheory_LineProj_e_mul_mem
 -- name    : GlobalTheory.LineProj.e_mul_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:16:10.636024+00:00
 -- url     : https://prove2.me/theorems/7ee864bf-9a2d-575a-a645-773459a4d04d

@@ -9,7 +9,7 @@
 -- statement:
 --   This file defines the procedure of Proposition 2 of the source paper, which computes a base stock from simulated demands using marks of a reversed store, on top of `perishable_inventory_calibration`.
 --
---   **Reversed store.** For demands $d_0,\dots,d_{n-1}$ and a constant target $s$, `reversedFirstExpiry m n d s` is the expiry on the first date of a store that starts empty, orders up to $s$ every period and serves $d_{n-1},\dots,d_0$ in this order. By the FIFO identity (Proposition 1) applied to the reversed sequence, it equals $P_{1:n}(s)-P_{2:n}(s)$, the drop in the largest total surplus of disjoint complete lifetime windows when the first date is removed. In the paper this is $R_1(s)$ in eq. (B.1).
+--   **Reversed store.** For demands $d_0,\dots,d_{n-1}$ and a constant target $s$, `reversedFirstExpiry m n d s` is the expiry on the first date of a store that starts empty, orders up to $s$ every period and serves $d_{n-1},\dots,d_0$ in this order. By the FIFO identity (Proposition 1) applied to the reversed sequence, it equals $P_{1:n}(s)-P_{2:n}(s)$, the drop in the largest total surplus of disjoint complete lifetime windows when the first date is removed. In the paper this is $R_1(s)$ in eq. (B.3).
 --
 --   **Mark.** `reversedFirstMark m n d s z` is the right derivative of this expiry at $s$ when $s<z$ and its left derivative when $s\ge z$. The first date is marked when this derivative equals one.
 --
@@ -17,7 +17,7 @@
 --
 --   **Formalization Note** The procedure takes the root $x$ of Theorem 1 as a parameter, because $\widehat n$ depends on $\gamma_\star=1/(1-x_\star)$. The lower quantile $z_w^*=F^{-1}(p/(p+h+w))$ is `calibLow` from `perishable_inventory_calibration`.
 -- source:
---   M. Hu (2026), A 1.543 Guarantee for Base-Stock Policies in Perishable Inventory Systems, working paper, SSRN 7826008 (https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7826008), Section 4.1, the marks (p. 11) and Proposition 2 (Computing a Base Stock) with the procedure after it (p. 12); Online Appendix B.1, the reversed store's expiry recursion (B.3) and its marks, pp. ec6-ec7, and B.2, pp. ec13-ec14.
+--   M. Hu (2026), A 1.543 Guarantee for Base-Stock Policies in Perishable Inventory Systems, working paper, arXiv:2612.23335 (https://arxiv.org/abs/2612.23335), Section 4.1, the marks (p. 11) and Proposition 2 (Computing a Base Stock) with the procedure after it (p. 12); Online Appendix B.1, the reversed store's expiry recursion (B.3) and its marks, pp. ec6-ec7, and B.2, pp. ec13-ec14.
 
 import Mathlib
 import Definitions.hex_72.hex_da.Def_perishable_inventory_calibration

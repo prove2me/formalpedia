@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_db.Thm_GlobalTheory_T_heckeCosetProducts_commute_splitPlace
 -- name    : GlobalTheory.T.heckeCosetProducts_commute_splitPlace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T15:09:47.496955+00:00
 -- url     : https://prove2.me/theorems/2edb472e-4eb9-5f14-b40e-eca6121d21af

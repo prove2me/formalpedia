@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_4a.Thm_GlobalTheory_Mem_Col2_AdT_ReadBad_core
 -- name    : GlobalTheory.Mem.Col2.AdT.ReadBad.core
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T05:04:43.695556+00:00
 -- url     : https://prove2.me/theorems/4e4acc05-025f-5288-b7f2-a244b35f3d16

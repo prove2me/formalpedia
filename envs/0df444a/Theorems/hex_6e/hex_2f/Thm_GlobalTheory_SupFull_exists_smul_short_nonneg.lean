@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_2f.Thm_GlobalTheory_SupFull_exists_smul_short_nonneg
 -- name    : GlobalTheory.SupFull.exists_smul_short_nonneg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T03:30:11.257064+00:00
 -- url     : https://prove2.me/theorems/6e2f8b3b-829a-5d2b-974f-d7d183e217ae

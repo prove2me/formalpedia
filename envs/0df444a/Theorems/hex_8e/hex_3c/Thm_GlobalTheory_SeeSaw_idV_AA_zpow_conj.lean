@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_3c.Thm_GlobalTheory_SeeSaw_idV_AA_zpow_conj
 -- name    : GlobalTheory.SeeSaw.idV_AA_zpow_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T17:16:01.914162+00:00
 -- url     : https://prove2.me/theorems/8e3cb1d9-9a08-5850-9c8c-a02b3a70e57e

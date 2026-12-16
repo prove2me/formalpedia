@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_a3.Thm_GlobalTheory_T_squareZeroLiftSystem_filtration_inf_eq_and_full
 -- name    : GlobalTheory.T.squareZeroLiftSystem_filtration_inf_eq_and_full
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T15:35:04.189191+00:00
 -- url     : https://prove2.me/theorems/59a3ad62-56a6-524d-b06d-05430dccbc82

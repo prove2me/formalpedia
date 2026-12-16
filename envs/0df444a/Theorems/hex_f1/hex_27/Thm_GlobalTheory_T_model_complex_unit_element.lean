@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_27.Thm_GlobalTheory_T_model_complex_unit_element
 -- name    : GlobalTheory.T.model_complex_unit_element
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T15:39:20.77023+00:00
 -- url     : https://prove2.me/theorems/f127cbbb-5901-58fc-b70e-22256e67a37a

@@ -15,7 +15,7 @@
 --
 --   **Formalization Note** The count is `markDraws` from `perishable_inventory_marks`; $\alpha$ is `μ (Set.Ici (nvTarget μ h p))` and both sides are in $[0,\infty]$. The demand law $\mu$ is a probability measure on $\mathbb R$ with $\mu((-\infty,0))=0$ (nonnegative demand) and finite mean, and the costs satisfy $h>0$, $p>0$, $w\ge0$; these are the standing assumptions of Section 3 of the paper.
 -- source:
---   M. Hu (2026), A 1.543 Guarantee for Base-Stock Policies in Perishable Inventory Systems, working paper (manuscript of Dec 2026, not yet posted), Section 4.1, Proposition 2, p. 11; proof in Online Appendix B.2, last sentence, p. ec7.
+--   M. Hu (2026), A 1.543 Guarantee for Base-Stock Policies in Perishable Inventory Systems, working paper, arXiv:2612.23335 (https://arxiv.org/abs/2612.23335), Section 4.1, Proposition 2, p. 12; proof in Online Appendix B.2, last sentence, p. ec14.
 
 import Mathlib
 import Definitions.hex_52.hex_03.Def_perishable_inventory_marks

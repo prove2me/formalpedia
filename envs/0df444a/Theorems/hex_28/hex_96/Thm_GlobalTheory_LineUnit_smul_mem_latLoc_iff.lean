@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_96.Thm_GlobalTheory_LineUnit_smul_mem_latLoc_iff
 -- name    : GlobalTheory.LineUnit.smul_mem_latLoc_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T22:47:26.314485+00:00
 -- url     : https://prove2.me/theorems/289606a7-ffd6-5e13-bd79-2576052a5689

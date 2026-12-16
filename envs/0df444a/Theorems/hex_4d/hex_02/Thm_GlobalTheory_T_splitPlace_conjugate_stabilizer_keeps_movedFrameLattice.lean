@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_02.Thm_GlobalTheory_T_splitPlace_conjugate_stabilizer_keeps_movedFrameLattice
 -- name    : GlobalTheory.T.splitPlace_conjugate_stabilizer_keeps_movedFrameLattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T17:55:36.295248+00:00
 -- url     : https://prove2.me/theorems/4d02a80a-fe88-58ee-a39b-c00c928ffc2d

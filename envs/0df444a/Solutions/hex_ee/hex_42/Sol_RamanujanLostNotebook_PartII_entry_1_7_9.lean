@@ -1,0 +1,56 @@
+-- Prove2me | solution 1 for RamanujanLostNotebook.PartII.entry_1_7_9
+-- status  : ACCEPTED   (prove)
+-- author  : @FormallyCorrect
+-- created : 2026-12-16T01:31:50.700967+00:00
+-- url     : https://prove2.me/submissions/33cb666e-1d5a-4cec-9615-9d7a56ff699f
+
+import Definitions.hex_b6.hex_a7.Def_RamanujanLostNotebook_PartII_shared_qPoch
+import Definitions.hex_85.hex_5c.Def_RamanujanLostNotebook_PartII_shared_ramanujanTheta
+import Definitions.hex_2d.hex_23.Def_RNotes_P2M_PartII_entry_3_4_5_aux
+import Definitions.hex_de.hex_a5.Def_RNotes_PartII_Chapter01_Entry_1_7_9
+import Mathlib
+
+set_option linter.all false
+set_option linter.deprecated false
+
+/-!
+# Prove2Me node `RamanujanLostNotebook.PartII.entry_1_7_9`
+
+Title: General theta from a Lambert series.
+Source: G. E. Andrews and B. C. Berndt, Ramanujan's Lost Notebook, Part II, Springer 2009, Chapter 1, Entry 1.7.9, p. 35, unnumbered display.
+Follows from: `RNotes.PartII.Chapter01.Entry_1_7_9.identity`. `Entry_1_7_9.identity`: leftSeries q = ramanujanTheta (q^3) (q^5) on ‖q‖<1.
+Difference: Platform `qPoch`/`qPochInf` are the same products as rnote's `finiteQPoch` (product over range n of 1 - a*q^k) and `qPochhammerInfinity` (tprod of the same factors); a unit-level translation only.
+Difference: Summability of the series is a separate conjunct in the node; rnote proves it as standalone lemmas only in part (see note).
+-/
+namespace RamanujanLostNotebook.PartII
+end RamanujanLostNotebook.PartII
+
+open RamanujanLostNotebook.PartII
+theorem solution (q : ℂ) (hq : ‖q‖ < 1) :
+    Summable (fun n : ℕ => (-1 : ℂ) ^ n * q ^ (n * (n + 1) / 2) /
+      (qPoch q q n * (1 - q ^ (2 * n + 1)))) ∧
+    (∑' n : ℕ, (-1 : ℂ) ^ n * q ^ (n * (n + 1) / 2) /
+        (qPoch q q n * (1 - q ^ (2 * n + 1)))) =
+      ramanujanTheta (q ^ 3) (q ^ 5) := by
+  have hterm : (fun n : ℕ => (-1 : ℂ) ^ n * q ^ (n * (n + 1) / 2) /
+      (qPoch q q n * (1 - q ^ (2 * n + 1))))
+      = fun n : ℕ => RNotes.PartII.Chapter01.Entry_1_7_9.leftTerm q n := by
+    funext n
+    unfold RNotes.PartII.Chapter01.Entry_1_7_9.leftTerm
+    simp only [qPoch_eq_finiteQPoch, RNotesQseries.triangular]
+  have hsum : Summable (fun n : ℕ => (-1 : ℂ) ^ n * q ^ (n * (n + 1) / 2) /
+      (qPoch q q n * (1 - q ^ (2 * n + 1)))) := by
+    have hdouble := RNotes.PartII.Chapter01.Entry_1_7_9.doubleTerm_summable q hq
+    have hiter := hdouble.hasSum.prod_fiberwise fun n => (hdouble.prod_factor n).hasSum
+    have hrows : Summable (fun n : ℕ => RNotes.PartII.Chapter01.Entry_1_7_9.leftTerm q n) :=
+      hiter.summable.congr fun n =>
+        RNotes.PartII.Chapter01.Entry_1_7_9.row_eq_leftTerm q hq n
+    rw [hterm]
+    exact hrows
+  have hval : (∑' n : ℕ, (-1 : ℂ) ^ n * q ^ (n * (n + 1) / 2) /
+      (qPoch q q n * (1 - q ^ (2 * n + 1)))) = ramanujanTheta (q ^ 3) (q ^ 5) := by
+    rw [hterm]
+    change RNotes.PartII.Chapter01.Entry_1_7_9.leftSeries q = ramanujanTheta (q ^ 3) (q ^ 5)
+    rw [RNotes.PartII.Chapter01.Entry_1_7_9.identity q hq]
+    rfl
+  exact ⟨hsum, hval⟩

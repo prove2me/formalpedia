@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_d4.Thm_GlobalTheory_T_complexValue_det_shift_mul_ratSpan
 -- name    : GlobalTheory.T.complexValue_det_shift_mul_ratSpan
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T14:44:51.782303+00:00
 -- url     : https://prove2.me/theorems/66d4012d-669f-5ade-89e0-b2cb861ef5da

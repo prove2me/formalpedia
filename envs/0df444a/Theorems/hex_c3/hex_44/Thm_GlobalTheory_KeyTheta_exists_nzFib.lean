@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_44.Thm_GlobalTheory_KeyTheta_exists_nzFib
 -- name    : GlobalTheory.KeyTheta.exists_nzFib
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:24:45.38823+00:00
 -- url     : https://prove2.me/theorems/c34430f0-24c8-5dc8-af01-2b748267ce23

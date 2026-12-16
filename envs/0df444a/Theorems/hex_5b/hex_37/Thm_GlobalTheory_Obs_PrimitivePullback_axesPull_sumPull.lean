@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_37.Thm_GlobalTheory_Obs_PrimitivePullback_axesPull_sumPull
 -- name    : GlobalTheory.Obs.PrimitivePullback.axesPull_sumPull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T13:10:54.984679+00:00
 -- url     : https://prove2.me/theorems/5b37fec7-bc5b-5121-9443-044ede8c0fe2

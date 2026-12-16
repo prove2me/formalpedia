@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_f6.Thm_GlobalTheory_PolFan_Mark_FaceIn_inRCone_of_add
 -- name    : GlobalTheory.PolFan.Mark.FaceIn.inRCone_of_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:34:49.917781+00:00
 -- url     : https://prove2.me/theorems/97f6bef6-f9ad-5b47-bd50-c256567f625d

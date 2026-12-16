@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_49.Thm_GlobalTheory_LastOneLin_biTheta_biComb_any
 -- name    : GlobalTheory.LastOneLin.biTheta_biComb_any
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:34:55.194485+00:00
 -- url     : https://prove2.me/theorems/9149fc94-8331-5d78-a9d4-c0eac16146db

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_21.Thm_GlobalTheory_T_rational_cover_bound
 -- name    : GlobalTheory.T.rational_cover_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T17:18:09.267704+00:00
 -- url     : https://prove2.me/theorems/7b212bfe-32bc-5f3b-818a-365866bbd32c

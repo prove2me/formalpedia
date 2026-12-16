@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_c7.Thm_GlobalTheory_T_isRegular_fderiv_constant_vector_uniformised
 -- name    : GlobalTheory.T.isRegular_fderiv_constant_vector_uniformised
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:42:51.782045+00:00
 -- url     : https://prove2.me/theorems/48c7c99b-f05f-52bc-8897-761b56c4d1d1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_59.Thm_GlobalTheory_T_seeSawWeilBiAction_commutes
 -- name    : GlobalTheory.T.seeSawWeilBiAction_commutes
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T10:49:16.26417+00:00
 -- url     : https://prove2.me/theorems/f059d1ca-dd90-517f-ba2e-7b2796a391e0

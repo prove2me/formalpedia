@@ -96247,11 +96247,11 @@
 {"parent": "ConvexBodyAffineGeometry.mahler_lp_poly_kernel_deg3", "child": "ConvexBodyAffineGeometry_9X3A1C", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp07_k3509", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp09_k1467", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.LatJet.jet_coeffMap", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_Divisors__GrothendieckDeformation_ff6b09ea23de3379", "via": ["statement"]}
-{"parent": "GlobalTheory.LatJet.jet_coeffMap", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_JetRingComplexEmbedding", "via": ["statement"]}
-{"parent": "GlobalTheory.LatJet.jet_coeffMap", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_Divisors__CrysToDRBijective_ca93d872d6a16924", "via": ["statement"]}
-{"parent": "GlobalTheory.LatJet.jet_coeffMap", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_JetAnalytic", "via": ["statement"]}
-{"parent": "GlobalTheory.LatJet.jet_coeffMap", "child": "ReciprocityTheory.L2DbarEstimates.Y.b", "via": ["statement"]}
+{"parent": "GlobalTheory.LatJet.jet_coeffMap", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_Divisors__GrothendieckDeformation_ff6b09ea23de3379", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.LatJet.jet_coeffMap", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_JetRingComplexEmbedding", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.LatJet.jet_coeffMap", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_Divisors__CrysToDRBijective_ca93d872d6a16924", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.LatJet.jet_coeffMap", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_JetAnalytic", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.LatJet.jet_coeffMap", "child": "ReciprocityTheory.L2DbarEstimates.Y.b", "via": ["solution", "statement"]}
 {"parent": "DynStochMatching.Reward.compatibility_admissible", "child": "DynStochMatching_Reward_Compatibility", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp09_k1439", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "HeilFiniteFieldNorm", "child": "HeilDigitDesign", "via": ["statement"]}
@@ -96408,17 +96408,17 @@
 {"parent": "UnconditionalPebbling.natSum_congr", "child": "UnconditionalPebblingCore_8EJRFV", "via": ["solution", "statement"]}
 {"parent": "NonlinearChoiDegreeD.cubic_choi_n2_16x16_minimal_poly", "child": "NonlinearChoiDegreeD_88JV9H", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp07_k3388", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.LatJet.jetFil_act_stable", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsAdditiveLiftIff", "via": ["statement"]}
-{"parent": "GlobalTheory.LatJet.jetFil_act_stable", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_Divisors__GrothendieckDeformation_ff6b09ea23de3379", "via": ["statement"]}
-{"parent": "GlobalTheory.LatJet.jetFil_act_stable", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_JetRingMorphismCompatibleNilpotent", "via": ["statement"]}
-{"parent": "GlobalTheory.LatJet.jetFil_act_stable", "child": "ReciprocityTheory.L2DbarEstimates.Ck.d", "via": ["statement"]}
-{"parent": "GlobalTheory.LatJet.jetFil_act_stable", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_Divisors__CrysToDRBijective_ca93d872d6a16924", "via": ["statement"]}
-{"parent": "GlobalTheory.LatJet.jetFil_act_stable", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_JetGroupMorphismBaseChange", "via": ["statement"]}
-{"parent": "GlobalTheory.LatJet.jetFil_act_stable", "child": "Formalism.BaseCaseIdentities.OrdGE.X", "via": ["statement"]}
-{"parent": "GlobalTheory.LatJet.jetFil_act_stable", "child": "Formalism.GradedWeylDivisibility.CoeffHom.algebraMap", "via": ["statement"]}
-{"parent": "GlobalTheory.LatJet.jetFil_act_stable", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_Divisors__ExistsCrystalPairing_2ad229ba9dec169c", "via": ["statement"]}
-{"parent": "GlobalTheory.LatJet.jetFil_act_stable", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_JetAnalytic", "via": ["statement"]}
-{"parent": "GlobalTheory.LatJet.jetFil_act_stable", "child": "GlobalTheory.ThetaFn.HasAnConst.act", "via": ["statement"]}
+{"parent": "GlobalTheory.LatJet.jetFil_act_stable", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsAdditiveLiftIff", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.LatJet.jetFil_act_stable", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_Divisors__GrothendieckDeformation_ff6b09ea23de3379", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.LatJet.jetFil_act_stable", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_JetRingMorphismCompatibleNilpotent", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.LatJet.jetFil_act_stable", "child": "ReciprocityTheory.L2DbarEstimates.Ck.d", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.LatJet.jetFil_act_stable", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_Divisors__CrysToDRBijective_ca93d872d6a16924", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.LatJet.jetFil_act_stable", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_JetGroupMorphismBaseChange", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.LatJet.jetFil_act_stable", "child": "Formalism.BaseCaseIdentities.OrdGE.X", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.LatJet.jetFil_act_stable", "child": "Formalism.GradedWeylDivisibility.CoeffHom.algebraMap", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.LatJet.jetFil_act_stable", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_Divisors__ExistsCrystalPairing_2ad229ba9dec169c", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.LatJet.jetFil_act_stable", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_JetAnalytic", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.LatJet.jetFil_act_stable", "child": "GlobalTheory.ThetaFn.HasAnConst.act", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp09_k1464", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "DynApproxIdx_Main_NativeGoodCanonicalPreparedPatchProgramInput", "child": "DynApproxIdx_Main_NativeGoodCanonicalPreparedPatchInput", "via": ["statement"]}
 {"parent": "DynApproxIdx_Main_NativeGoodCanonicalPreparedPatchProgramInput", "child": "DynApproxIdx_Main_NativeGoodCanonicalInstalledWindow", "via": ["statement"]}

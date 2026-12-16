@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_50.Thm_GlobalTheory_PolFan_CarDim_exists_pull_mkQ_eq_of_vanish
 -- name    : GlobalTheory.PolFan.CarDim.exists_pull_mkQ_eq_of_vanish
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:32:36.886517+00:00
 -- url     : https://prove2.me/theorems/e450b445-0db3-5c11-8bf2-ac1e2ce22885

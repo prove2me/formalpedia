@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_c9.Thm_GlobalTheory_PsCo_Plug_hyperZero_of_intX
 -- name    : GlobalTheory.PsCo.Plug.hyperZero_of_intX
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T16:15:10.653156+00:00
 -- url     : https://prove2.me/theorems/6bc98d82-e64e-5a32-84f9-14a6e5525d78

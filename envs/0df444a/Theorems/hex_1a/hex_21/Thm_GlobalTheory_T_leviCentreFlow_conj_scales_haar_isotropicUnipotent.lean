@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_21.Thm_GlobalTheory_T_leviCentreFlow_conj_scales_haar_isotropicUnipotent
 -- name    : GlobalTheory.T.leviCentreFlow_conj_scales_haar_isotropicUnipotent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T09:20:14.416619+00:00
 -- url     : https://prove2.me/theorems/1a21abe6-813d-5e82-8454-6c64f7a1b641

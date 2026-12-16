@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_dc.Thm_GlobalTheory_T_lambda_value_edge_sum
 -- name    : GlobalTheory.T.lambda_value_edge_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T13:40:23.959867+00:00
 -- url     : https://prove2.me/theorems/9bdce549-4e2f-5a1c-94dc-01ae87905fa5

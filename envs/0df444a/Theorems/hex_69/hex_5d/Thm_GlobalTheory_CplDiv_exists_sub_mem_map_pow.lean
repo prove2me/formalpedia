@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_5d.Thm_GlobalTheory_CplDiv_exists_sub_mem_map_pow
 -- name    : GlobalTheory.CplDiv.exists_sub_mem_map_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:43:07.532931+00:00
 -- url     : https://prove2.me/theorems/695d687e-f96d-554e-a397-28b6a09e2ed5

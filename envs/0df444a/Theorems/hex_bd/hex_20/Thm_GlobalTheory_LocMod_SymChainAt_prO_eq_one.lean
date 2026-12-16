@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_20.Thm_GlobalTheory_LocMod_SymChainAt_prO_eq_one
 -- name    : GlobalTheory.LocMod.SymChainAt.prO_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T15:34:13.393479+00:00
 -- url     : https://prove2.me/theorems/bd20f940-2ce1-592a-8735-d427b754b374

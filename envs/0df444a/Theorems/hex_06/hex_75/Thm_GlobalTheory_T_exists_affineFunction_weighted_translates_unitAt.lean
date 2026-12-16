@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_75.Thm_GlobalTheory_T_exists_affineFunction_weighted_translates_unitAt
 -- name    : GlobalTheory.T.exists_affineFunction_weighted_translates_unitAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T14:53:46.845882+00:00
 -- url     : https://prove2.me/theorems/06754bd4-78f4-5192-937d-68eb3ccd1b32

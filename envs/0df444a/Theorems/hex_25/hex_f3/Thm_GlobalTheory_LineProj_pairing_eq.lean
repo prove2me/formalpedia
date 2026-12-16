@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_f3.Thm_GlobalTheory_LineProj_pairing_eq
 -- name    : GlobalTheory.LineProj.pairing_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:20:20.308183+00:00
 -- url     : https://prove2.me/theorems/25f3ba7b-08f0-5a18-b32d-5be539491960

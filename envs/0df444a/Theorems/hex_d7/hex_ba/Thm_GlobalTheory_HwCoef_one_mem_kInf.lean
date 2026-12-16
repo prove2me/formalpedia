@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_ba.Thm_GlobalTheory_HwCoef_one_mem_kInf
 -- name    : GlobalTheory.HwCoef.one_mem_kInf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:29:07.814873+00:00
 -- url     : https://prove2.me/theorems/d7ba8af5-2648-5971-a125-54bf198272ab

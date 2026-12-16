@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_45.Thm_GlobalTheory_LineDual_pr_neg_right
 -- name    : GlobalTheory.LineDual.pr_neg_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:13:21.012488+00:00
 -- url     : https://prove2.me/theorems/4e450600-af3d-5cfe-8340-a852f13121cb

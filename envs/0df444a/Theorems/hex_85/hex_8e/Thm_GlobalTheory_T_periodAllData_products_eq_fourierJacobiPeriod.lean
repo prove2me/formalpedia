@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_8e.Thm_GlobalTheory_T_periodAllData_products_eq_fourierJacobiPeriod
 -- name    : GlobalTheory.T.periodAllData_products_eq_fourierJacobiPeriod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T05:17:08.301675+00:00
 -- url     : https://prove2.me/theorems/858e4157-efc7-5f3f-b6c7-e2b461fc3199

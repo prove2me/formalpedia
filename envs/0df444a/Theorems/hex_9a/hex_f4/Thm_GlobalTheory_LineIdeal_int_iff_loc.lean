@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_f4.Thm_GlobalTheory_LineIdeal_int_iff_loc
 -- name    : GlobalTheory.LineIdeal.int_iff_loc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:15:47.031473+00:00
 -- url     : https://prove2.me/theorems/9af4b53f-c181-5f1d-bde4-18a601ceae9b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_32.Thm_GlobalTheory_T_appellHumbertFactor_imForm_integral_on_lattice
 -- name    : GlobalTheory.T.appellHumbertFactor_imForm_integral_on_lattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:33:56.481976+00:00
 -- url     : https://prove2.me/theorems/ed32c078-c9c5-5d57-bf43-0d5281718066

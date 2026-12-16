@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_f7.Thm_GlobalTheory_LinCombComp_trF_sum
 -- name    : GlobalTheory.LinCombComp.trF_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:14:48.863631+00:00
 -- url     : https://prove2.me/theorems/4ef7750b-0356-5dd9-a99b-76a4e7c3cc0b

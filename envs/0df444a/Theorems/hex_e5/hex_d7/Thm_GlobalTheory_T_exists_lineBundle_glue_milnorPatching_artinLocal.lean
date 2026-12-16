@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_d7.Thm_GlobalTheory_T_exists_lineBundle_glue_milnorPatching_artinLocal
 -- name    : GlobalTheory.T.exists_lineBundle_glue_milnorPatching_artinLocal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:54:16.587879+00:00
 -- url     : https://prove2.me/theorems/e5d7d543-9b86-5041-86e6-0ad1be711102

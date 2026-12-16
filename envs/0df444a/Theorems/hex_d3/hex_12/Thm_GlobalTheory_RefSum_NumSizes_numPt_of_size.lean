@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_12.Thm_GlobalTheory_RefSum_NumSizes_numPt_of_size
 -- name    : GlobalTheory.RefSum.NumSizes.numPt_of_size
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T16:13:11.344518+00:00
 -- url     : https://prove2.me/theorems/d3125872-b724-5dfc-8c4d-7be55829e3ae

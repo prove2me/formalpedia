@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_c6.Thm_GlobalTheory_SeamTwist_seamHom_mem_twO
 -- name    : GlobalTheory.SeamTwist.seamHom_mem_twO
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T17:07:06.877241+00:00
 -- url     : https://prove2.me/theorems/c8c68036-d46d-547b-9177-21cfebbbdb97

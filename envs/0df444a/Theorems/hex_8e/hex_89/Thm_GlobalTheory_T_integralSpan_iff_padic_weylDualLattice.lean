@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_89.Thm_GlobalTheory_T_integralSpan_iff_padic_weylDualLattice
 -- name    : GlobalTheory.T.integralSpan_iff_padic_weylDualLattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T14:59:05.792239+00:00
 -- url     : https://prove2.me/theorems/8e89dc5b-0321-5d59-9462-3bc3fb8a4e9d

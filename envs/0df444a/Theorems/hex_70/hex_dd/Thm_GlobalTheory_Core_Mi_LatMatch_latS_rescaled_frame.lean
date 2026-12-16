@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_dd.Thm_GlobalTheory_Core_Mi_LatMatch_latS_rescaled_frame
 -- name    : GlobalTheory.Core.Mi.LatMatch.latS_rescaled_frame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:46:33.084999+00:00
 -- url     : https://prove2.me/theorems/70dd2b9c-010f-5fa8-9cb3-3b6dc6b0db89

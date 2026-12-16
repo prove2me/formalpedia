@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_1f.Thm_GlobalTheory_QPl_LastOrb_biComb_aconv
 -- name    : GlobalTheory.QPl.LastOrb.biComb_aconv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T16:08:55.916565+00:00
 -- url     : https://prove2.me/theorems/581f348a-0c0a-5f2a-9e38-4608f8b4c139

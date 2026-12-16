@@ -16,7 +16,7 @@
 --
 --   **Formalization Note** The power $x^{x/(1-x)}$ is `Real.rpow`, and the decimal bounds are stated with rational numbers.
 -- source:
---   M. Hu (2026), A 1.543 Guarantee for Base-Stock Policies in Perishable Inventory Systems, working paper, SSRN 7826008 (https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7826008), Section 4, eq. (4), p. 9; discussion after Proposition 3, p. 14; Online Appendix B.1, end of the proof of Theorem 1, pp. ec12-ec13.
+--   M. Hu (2026), A 1.543 Guarantee for Base-Stock Policies in Perishable Inventory Systems, working paper, arXiv:2612.23335 (https://arxiv.org/abs/2612.23335), Section 4, eq. (4), p. 9; discussion after Proposition 3, p. 14; Online Appendix B.1, end of the proof of Theorem 1, pp. ec12-ec13.
 
 import Mathlib
 

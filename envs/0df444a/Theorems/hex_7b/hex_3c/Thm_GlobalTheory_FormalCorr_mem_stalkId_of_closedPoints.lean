@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_3c.Thm_GlobalTheory_FormalCorr_mem_stalkId_of_closedPoints
 -- name    : GlobalTheory.FormalCorr.mem_stalkId_of_closedPoints
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:05:27.870205+00:00
 -- url     : https://prove2.me/theorems/7b3c00c3-6e06-5a3b-a99d-7e36b00f1ec5

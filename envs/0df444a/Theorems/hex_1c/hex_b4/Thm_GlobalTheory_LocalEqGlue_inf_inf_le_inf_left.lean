@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_b4.Thm_GlobalTheory_LocalEqGlue_inf_inf_le_inf_left
 -- name    : GlobalTheory.LocalEqGlue.inf_inf_le_inf_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:30:37.391072+00:00
 -- url     : https://prove2.me/theorems/1cb4f8d8-dc59-5b82-9425-fe05f00936b1

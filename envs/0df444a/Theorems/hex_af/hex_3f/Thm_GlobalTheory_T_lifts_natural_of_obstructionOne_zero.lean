@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_3f.Thm_GlobalTheory_T_lifts_natural_of_obstructionOne_zero
 -- name    : GlobalTheory.T.lifts_natural_of_obstructionOne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T14:59:24.705219+00:00
 -- url     : https://prove2.me/theorems/af3f79a1-7d25-5e89-93dc-b06cfceb35a0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_98.Thm_GlobalTheory_LocGrpIff_mem_jacGrp_of_RFJ
 -- name    : GlobalTheory.LocGrpIff.mem_jacGrp_of_RFJ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T22:51:52.986588+00:00
 -- url     : https://prove2.me/theorems/3b98c1fa-8ce0-50d7-985d-2b786e8b8909

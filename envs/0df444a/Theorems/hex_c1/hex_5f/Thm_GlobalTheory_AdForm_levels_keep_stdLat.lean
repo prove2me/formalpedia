@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_5f.Thm_GlobalTheory_AdForm_levels_keep_stdLat
 -- name    : GlobalTheory.AdForm.levels_keep_stdLat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T14:22:09.574367+00:00
 -- url     : https://prove2.me/theorems/c15f1c0e-ece1-5129-a972-38177f8c08cd

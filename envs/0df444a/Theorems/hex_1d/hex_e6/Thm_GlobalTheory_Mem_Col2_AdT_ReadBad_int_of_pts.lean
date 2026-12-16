@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_e6.Thm_GlobalTheory_Mem_Col2_AdT_ReadBad_int_of_pts
 -- name    : GlobalTheory.Mem.Col2.AdT.ReadBad.int_of_pts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-11T06:43:33.060193+00:00
 -- url     : https://prove2.me/theorems/1de64588-08fb-5151-ae7b-e52344be31d6

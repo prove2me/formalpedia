@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_b9.Thm_GlobalTheory_T_exists_charts_reading_step_zero
 -- name    : GlobalTheory.T.exists_charts_reading_step_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T15:00:29.973596+00:00
 -- url     : https://prove2.me/theorems/19b96441-ff14-5c59-ab4b-258f4615390f

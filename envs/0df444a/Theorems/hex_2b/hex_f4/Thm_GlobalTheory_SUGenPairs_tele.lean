@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_f4.Thm_GlobalTheory_SUGenPairs_tele
 -- name    : GlobalTheory.SUGenPairs.tele
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:33:32.946776+00:00
 -- url     : https://prove2.me/theorems/2bf43cab-1231-5061-b325-20a5d4faedde

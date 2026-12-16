@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_3f.Thm_GlobalTheory_LevelTr_level_translate
 -- name    : GlobalTheory.LevelTr.level_translate
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T22:46:16.505919+00:00
 -- url     : https://prove2.me/theorems/533fd4d9-2735-52d7-b8eb-eccda1a5b80d

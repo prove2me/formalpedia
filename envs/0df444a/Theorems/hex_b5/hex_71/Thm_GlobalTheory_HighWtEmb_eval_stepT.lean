@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_71.Thm_GlobalTheory_HighWtEmb_eval_stepT
 -- name    : GlobalTheory.HighWtEmb.eval_stepT
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:01:39.419353+00:00
 -- url     : https://prove2.me/theorems/b57145c4-19d3-5438-976e-69b58997ebdc

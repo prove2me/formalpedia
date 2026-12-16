@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_ab.Thm_GlobalTheory_T_exists_finite_order_levelMove_universalSemiAbelian
 -- name    : GlobalTheory.T.exists_finite_order_levelMove_universalSemiAbelian
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T15:15:36.383433+00:00
 -- url     : https://prove2.me/theorems/f6ab2ae9-45ca-5363-a0d2-3a95e0175533

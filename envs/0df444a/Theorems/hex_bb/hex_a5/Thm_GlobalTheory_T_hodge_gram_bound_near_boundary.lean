@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_a5.Thm_GlobalTheory_T_hodge_gram_bound_near_boundary
 -- name    : GlobalTheory.T.hodge_gram_bound_near_boundary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T09:19:51.603857+00:00
 -- url     : https://prove2.me/theorems/bba58256-c3a0-53d2-9929-ee91101e17ae

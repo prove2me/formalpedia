@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_fc.Thm_GlobalTheory_T_conjFixed_integral_isUnit_or_idem_sub_unit
 -- name    : GlobalTheory.T.conjFixed_integral_isUnit_or_idem_sub_unit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T17:04:52.305142+00:00
 -- url     : https://prove2.me/theorems/3ffcd178-927b-5cbd-87c3-92e8981dfe49

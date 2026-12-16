@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_21.Thm_GlobalTheory_LiftFour_dil_add
 -- name    : GlobalTheory.LiftFour.dil_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:15:50.112076+00:00
 -- url     : https://prove2.me/theorems/a82196f4-64e2-5ea6-821c-12eb8b58f6b0

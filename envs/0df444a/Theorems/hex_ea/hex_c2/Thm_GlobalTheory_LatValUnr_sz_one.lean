@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_c2.Thm_GlobalTheory_LatValUnr_sz_one
 -- name    : GlobalTheory.LatValUnr.sz_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:34:02.278114+00:00
 -- url     : https://prove2.me/theorems/eac29e55-f436-523a-941e-d289f3a997f3

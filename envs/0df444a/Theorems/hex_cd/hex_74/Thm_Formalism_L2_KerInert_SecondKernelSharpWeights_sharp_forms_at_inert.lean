@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_74.Thm_Formalism_L2_KerInert_SecondKernelSharpWeights_sharp_forms_at_inert
 -- name    : Formalism.L2.KerInert.SecondKernelSharpWeights.sharp_forms_at_inert
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:33:56.850679+00:00
 -- url     : https://prove2.me/theorems/cd744441-83d5-5892-988c-ff36d141aec6

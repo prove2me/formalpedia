@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_66.Thm_GlobalTheory_LvCover_j_s_of_snd
 -- name    : GlobalTheory.LvCover.j_s_of_snd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-11T06:46:24.977482+00:00
 -- url     : https://prove2.me/theorems/3f660b27-b753-5eca-b1c3-f75675e8896c

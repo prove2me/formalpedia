@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_f1.Thm_GlobalTheory_Transport_Pen_mem_homS_iff
 -- name    : GlobalTheory.Transport.Pen.mem_homS_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T14:03:40.779133+00:00
 -- url     : https://prove2.me/theorems/62f13918-b8cd-5f84-8201-38ab75d5f516

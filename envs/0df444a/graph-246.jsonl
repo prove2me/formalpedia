@@ -26055,43 +26055,43 @@
 {"parent": "GlobalTheory.AscFlatEquiFB.mul_bx_cs", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_JacobiToBesselFlatIntertwinesWeilAction", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.AscFlatEquiFB.mul_bx_cs", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_ExistsWeilDatumHermitianPair", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.AscFlatEquiFB.mul_bx_cs", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_ExistsRationalOrbitPointEqBesselBasePoint", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.SplitLin.OppLagr.act_linBar", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_LinearModelUnitaryConjugateStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.SplitLin.OppLagr.act_linBar", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_LinearModelCompactConjugateExistsStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.SplitLin.OppLagr.act_linBar", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsUnipotentMapsForThetaTriple", "via": ["statement"]}
-{"parent": "GlobalTheory.SplitLin.OppLagr.act_linBar", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_AdelicHeisenbergActsByLocalSchrodinger", "via": ["statement"]}
-{"parent": "GlobalTheory.SplitLin.OppLagr.act_linBar", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_DistribHaarCharEqAddEquivAddHaarChar", "via": ["statement"]}
-{"parent": "GlobalTheory.SplitLin.OppLagr.act_linBar", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_LocalFieldNormValuation", "via": ["statement"]}
-{"parent": "GlobalTheory.SplitLin.OppLagr.act_linBar", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsDiagonalLagrangianInvariantForm", "via": ["statement"]}
-{"parent": "GlobalTheory.SplitLin.OppLagr.act_linBar", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_WeilObjectsInhabited", "via": ["statement"]}
-{"parent": "GlobalTheory.SplitLin.OppLagr.act_linBar", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_LocalUnitaryMatrixSurjective", "via": ["statement"]}
-{"parent": "GlobalTheory.SplitLin.OppLagr.act_linBar", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_DoubleSplittingPairIdentityStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.SplitLin.OppLagr.act_linBar", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_SiegelWeilAnisotropicHermitian", "via": ["statement"]}
-{"parent": "GlobalTheory.SplitLin.OppLagr.act_linBar", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_LinearModelUnitaryIntertwinesStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.SplitLin.OppLagr.act_linBar", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ThetaActionExistsStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.SplitLin.OppLagr.act_linBar", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_FromBlocksSubOne", "via": ["statement"]}
-{"parent": "GlobalTheory.SplitLin.OppLagr.act_linBar", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_StandardAdelicCharacterNontrivialAtPlaces", "via": ["statement"]}
-{"parent": "GlobalTheory.SplitLin.OppLagr.act_linBar", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_DoubleScalingLocalEquivarianceStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.SplitLin.OppLagr.act_linBar", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_LocalMomentMatrixTransform", "via": ["statement"]}
-{"parent": "GlobalTheory.SplitLin.OppLagr.act_linBar", "child": "Development_AutomorphicArithmetic_LocalEmbeddings_SplitLin", "via": ["statement"]}
-{"parent": "GlobalTheory.SplitLin.OppLagr.act_linBar", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_LocalCharacterNormOneUnit", "via": ["statement"]}
-{"parent": "GlobalTheory.SplitLin.OppLagr.act_linBar", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_IsCompactIsOpenUnitsAt", "via": ["statement"]}
-{"parent": "GlobalTheory.SplitLin.OppLagr.act_linBar", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_LinearModelDoubleSplittingStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.SplitLin.OppLagr.act_linBar", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_EqOfComponentTensorAdelicFunctionEq", "via": ["statement"]}
-{"parent": "GlobalTheory.SplitLin.OppLagr.act_linBar", "child": "ReciprocityTheory.L2DbarEstimates.Ck.d", "via": ["statement"]}
-{"parent": "GlobalTheory.SplitLin.OppLagr.act_linBar", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_SchwartzAdelicEqSpanPure", "via": ["statement"]}
-{"parent": "GlobalTheory.SplitLin.OppLagr.act_linBar", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_LinearModelCompactEquivarianceStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.SplitLin.OppLagr.act_linBar", "child": "GlobalTheory.LocalData.isLocalField", "via": ["statement"]}
-{"parent": "GlobalTheory.SplitLin.OppLagr.act_linBar", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_DoubledVacuumTwistedVacuumConditionDoubledLattic", "via": ["statement"]}
-{"parent": "GlobalTheory.SplitLin.OppLagr.act_linBar", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_IndicatorIntMMemSB", "via": ["statement"]}
-{"parent": "GlobalTheory.SplitLin.OppLagr.act_linBar", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_IsJacMapZero", "via": ["statement"]}
-{"parent": "GlobalTheory.SplitLin.OppLagr.act_linBar", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_CTSmallCone", "via": ["statement"]}
-{"parent": "GlobalTheory.SplitLin.OppLagr.act_linBar", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_SchrodingerPreservesSchwartzBruhat", "via": ["statement"]}
-{"parent": "GlobalTheory.SplitLin.OppLagr.act_linBar", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_DoubleScalingIwasawaDecompositionStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.SplitLin.OppLagr.act_linBar", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_DiscreteSeriesHermitianUnique", "via": ["statement"]}
-{"parent": "GlobalTheory.SplitLin.OppLagr.act_linBar", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_DoubleScalingLocalIdentityStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.SplitLin.OppLagr.act_linBar", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsHomSuppSplit", "via": ["statement"]}
-{"parent": "GlobalTheory.SplitLin.OppLagr.act_linBar", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsFactorPureTensorComponentAtPlace", "via": ["statement"]}
-{"parent": "GlobalTheory.SplitLin.OppLagr.act_linBar", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_SplitPlaceCharacterComponentSmoothUnitaryConduct", "via": ["statement"]}
+{"parent": "GlobalTheory.SplitLin.OppLagr.act_linBar", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_LinearModelUnitaryConjugateStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.SplitLin.OppLagr.act_linBar", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_LinearModelCompactConjugateExistsStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.SplitLin.OppLagr.act_linBar", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsUnipotentMapsForThetaTriple", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.SplitLin.OppLagr.act_linBar", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_AdelicHeisenbergActsByLocalSchrodinger", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.SplitLin.OppLagr.act_linBar", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_DistribHaarCharEqAddEquivAddHaarChar", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.SplitLin.OppLagr.act_linBar", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_LocalFieldNormValuation", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.SplitLin.OppLagr.act_linBar", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsDiagonalLagrangianInvariantForm", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.SplitLin.OppLagr.act_linBar", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_WeilObjectsInhabited", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.SplitLin.OppLagr.act_linBar", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_LocalUnitaryMatrixSurjective", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.SplitLin.OppLagr.act_linBar", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_DoubleSplittingPairIdentityStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.SplitLin.OppLagr.act_linBar", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_SiegelWeilAnisotropicHermitian", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.SplitLin.OppLagr.act_linBar", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_LinearModelUnitaryIntertwinesStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.SplitLin.OppLagr.act_linBar", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ThetaActionExistsStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.SplitLin.OppLagr.act_linBar", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_FromBlocksSubOne", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.SplitLin.OppLagr.act_linBar", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_StandardAdelicCharacterNontrivialAtPlaces", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.SplitLin.OppLagr.act_linBar", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_DoubleScalingLocalEquivarianceStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.SplitLin.OppLagr.act_linBar", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_LocalMomentMatrixTransform", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.SplitLin.OppLagr.act_linBar", "child": "Development_AutomorphicArithmetic_LocalEmbeddings_SplitLin", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.SplitLin.OppLagr.act_linBar", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_LocalCharacterNormOneUnit", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.SplitLin.OppLagr.act_linBar", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_IsCompactIsOpenUnitsAt", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.SplitLin.OppLagr.act_linBar", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_LinearModelDoubleSplittingStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.SplitLin.OppLagr.act_linBar", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_EqOfComponentTensorAdelicFunctionEq", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.SplitLin.OppLagr.act_linBar", "child": "ReciprocityTheory.L2DbarEstimates.Ck.d", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.SplitLin.OppLagr.act_linBar", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_SchwartzAdelicEqSpanPure", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.SplitLin.OppLagr.act_linBar", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_LinearModelCompactEquivarianceStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.SplitLin.OppLagr.act_linBar", "child": "GlobalTheory.LocalData.isLocalField", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.SplitLin.OppLagr.act_linBar", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_DoubledVacuumTwistedVacuumConditionDoubledLattic", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.SplitLin.OppLagr.act_linBar", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_IndicatorIntMMemSB", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.SplitLin.OppLagr.act_linBar", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_IsJacMapZero", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.SplitLin.OppLagr.act_linBar", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_CTSmallCone", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.SplitLin.OppLagr.act_linBar", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_SchrodingerPreservesSchwartzBruhat", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.SplitLin.OppLagr.act_linBar", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_DoubleScalingIwasawaDecompositionStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.SplitLin.OppLagr.act_linBar", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_DiscreteSeriesHermitianUnique", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.SplitLin.OppLagr.act_linBar", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_DoubleScalingLocalIdentityStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.SplitLin.OppLagr.act_linBar", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsHomSuppSplit", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.SplitLin.OppLagr.act_linBar", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsFactorPureTensorComponentAtPlace", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.SplitLin.OppLagr.act_linBar", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_SplitPlaceCharacterComponentSmoothUnitaryConduct", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.doubling_pair_unfolding_lattice", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_CTSmallCone", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.doubling_pair_unfolding_lattice", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_RegFamOfContinuousAt", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.doubling_pair_unfolding_lattice", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_DoublingPairUnfoldingLatticeStatement", "via": ["solution", "statement"]}

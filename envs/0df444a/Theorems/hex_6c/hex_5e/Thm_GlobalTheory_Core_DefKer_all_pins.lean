@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_5e.Thm_GlobalTheory_Core_DefKer_all_pins
 -- name    : GlobalTheory.Core.DefKer.all_pins
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T11:49:31.486086+00:00
 -- url     : https://prove2.me/theorems/6c5eb034-751b-53d3-a2e8-6f4e45ab73e7

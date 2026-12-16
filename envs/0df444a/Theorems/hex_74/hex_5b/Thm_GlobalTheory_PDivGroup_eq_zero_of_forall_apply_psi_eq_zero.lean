@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_5b.Thm_GlobalTheory_PDivGroup_eq_zero_of_forall_apply_psi_eq_zero
 -- name    : GlobalTheory.PDivGroup.eq_zero_of_forall_apply_psi_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:54:55.948436+00:00
 -- url     : https://prove2.me/theorems/745b5400-3328-5ce6-993f-ca4ca8213d64

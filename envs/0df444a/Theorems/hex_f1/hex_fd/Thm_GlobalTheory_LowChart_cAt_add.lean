@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_fd.Thm_GlobalTheory_LowChart_cAt_add
 -- name    : GlobalTheory.LowChart.cAt_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:33:37.347624+00:00
 -- url     : https://prove2.me/theorems/f1fde2c5-1ca8-596f-8978-c4940d45bc0b

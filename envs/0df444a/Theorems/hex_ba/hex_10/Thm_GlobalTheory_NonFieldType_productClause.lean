@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_10.Thm_GlobalTheory_NonFieldType_productClause
 -- name    : GlobalTheory.NonFieldType.productClause
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T08:43:10.991136+00:00
 -- url     : https://prove2.me/theorems/ba10870a-649f-590f-9e06-48c77b7f2cfb

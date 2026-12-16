@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_55.Thm_GlobalTheory_T_local_groups_matrix_reading
 -- name    : GlobalTheory.T.local_groups_matrix_reading
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T16:11:29.084513+00:00
 -- url     : https://prove2.me/theorems/8355f129-57f4-5222-89ac-0f61ce2728e5

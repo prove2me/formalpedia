@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_23.Thm_Formalism_L2_KerInert_KernelStabilizer_stabilizer_all_instances
 -- name    : Formalism.L2.KerInert.KernelStabilizer.stabilizer_all_instances
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T03:47:06.948487+00:00
 -- url     : https://prove2.me/theorems/8e23b6cc-0758-5341-975c-01afbaf96feb

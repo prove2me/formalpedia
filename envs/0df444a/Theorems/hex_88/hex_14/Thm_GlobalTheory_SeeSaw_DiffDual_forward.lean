@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_14.Thm_GlobalTheory_SeeSaw_DiffDual_forward
 -- name    : GlobalTheory.SeeSaw.DiffDual.forward
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T17:08:51.164363+00:00
 -- url     : https://prove2.me/theorems/88141496-f820-54a9-8eb5-02bdc9981002

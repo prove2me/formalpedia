@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_43.Thm_GlobalTheory_Fc_R1_row_hServ_of_kerServ_alt
 -- name    : GlobalTheory.Fc.R1.row_hServ_of_kerServ_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:41:14.394467+00:00
 -- url     : https://prove2.me/theorems/ad439758-1d8a-5c91-8df1-9d685674f9de

@@ -25,7 +25,7 @@
 --
 --   **Formalization Note** The Lean names are `lowerQuantile`, `calibLow` ($z_w^*$), `calibG` ($\sigma_{\rm grad}$), `calibIterations` ($n$), `cycleLength` ($N$, a least element via `sInf`, which is $0$ for an empty set), `calibStep` ($H_j$), `calibNext` (next position), `calibState` (level and position), `calibratedStock` ($\widehat s$), `calibDraws` (number of draws) and `blockObjective` ($C_L^{\rm blk}$). The window count is a parameter `count`, so the procedure is defined for every choice of maximizing collection.
 -- source:
---   M. Hu (2026), A 1.543 Guarantee for Base-Stock Policies in Perishable Inventory Systems, working paper, SSRN 7826008 (https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7826008), Section 4.1, eq. (8) (block objective), p. 12; the simulation procedure is Proposition 2 of an earlier version of the paper.
+--   M. Hu (2026), A 1.543 Guarantee for Base-Stock Policies in Perishable Inventory Systems, working paper, arXiv:2612.23335 (https://arxiv.org/abs/2612.23335), Section 4.1, eq. (8) (block objective), p. 12; the simulation procedure is Proposition 2 of an earlier version of the paper.
 
 import Mathlib
 import Definitions.hex_44.hex_d0.Def_perishable_inventory_costs

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_4f.Thm_GlobalTheory_LocAsm_placeAt_iff
 -- name    : GlobalTheory.LocAsm.placeAt_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:27:52.509611+00:00
 -- url     : https://prove2.me/theorems/b84fe126-2e17-531a-8c82-b08b219d70da

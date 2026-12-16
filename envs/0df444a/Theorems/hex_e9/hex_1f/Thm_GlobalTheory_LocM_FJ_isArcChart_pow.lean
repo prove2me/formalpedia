@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_1f.Thm_GlobalTheory_LocM_FJ_isArcChart_pow
 -- name    : GlobalTheory.LocM.FJ.isArcChart_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:29:40.099121+00:00
 -- url     : https://prove2.me/theorems/e91f3557-4a20-5f8d-86e0-26d5f70bd71d

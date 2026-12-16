@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_51.Thm_GlobalTheory_FamTrace_PairsFwd_mat_int
 -- name    : GlobalTheory.FamTrace.PairsFwd.mat_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T12:27:15.716709+00:00
 -- url     : https://prove2.me/theorems/28517376-6fee-5563-92f4-0c6b5cb00845

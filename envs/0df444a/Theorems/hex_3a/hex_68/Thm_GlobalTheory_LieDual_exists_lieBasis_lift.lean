@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_68.Thm_GlobalTheory_LieDual_exists_lieBasis_lift
 -- name    : GlobalTheory.LieDual.exists_lieBasis_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-11T06:42:37.729036+00:00
 -- url     : https://prove2.me/theorems/3a68adc0-3baa-5ee3-9427-23efd2995a83

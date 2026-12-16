@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_eb.Thm_GlobalTheory_Transport_Pen_two_sided
 -- name    : GlobalTheory.Transport.Pen.two_sided
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T14:08:54.985781+00:00
 -- url     : https://prove2.me/theorems/51eb3e23-9cbb-563f-83c8-30fecaad4f8f

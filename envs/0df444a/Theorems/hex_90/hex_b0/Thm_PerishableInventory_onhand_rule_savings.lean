@@ -11,7 +11,7 @@
 --
 --   $$\gamma(x)\ \le\ L_x(s)-L_x(\rho(x))\qquad\text{for every }x\ge0,$$
 --
---   where $L_x(r)=g(r)+w\,\mathbb E(r-T_x)^+$ with $T_x=D_m+\max\{x,D_{1:m-1}\}$ is the score of eq. (15), $g(r)=h\,\mathbb E(r-D)^++p\,\mathbb E(D-r)^+$ and $D_{1:k}=D_1+\dots+D_k$. Then
+--   where $L_x(r)=g(r)+w\,\mathbb E(r-T_x)^+$ with $T_x=D_m+\max\{x,D_{1:m-1}\}$ is the score of eq. (16), $g(r)=h\,\mathbb E(r-D)^++p\,\mathbb E(D-r)^+$ and $D_{1:k}=D_1+\dots+D_k$. Then
 --
 --   $$C(\pi_\rho)+\mathbb P(D_{1:m-1}\ge z^*)\ \mathbb E\,\gamma\big((s-D)^+\big)\ \le\ C(s),$$
 --
@@ -21,7 +21,7 @@
 --
 --   **Formalization Note** Demands are those of a demand environment, numbered from $0$, so $D_{1:m-1}$ is $D_0+\dots+D_{m-2}$ and $D_m$ is $D_{m-1}$. The policy's targets are `onHandTarget m ρ D` from `perishable_inventory_onhand`, and $L_x$ is `onHandScore`. Average costs take values in $[0,\infty]$, and the saving enters through `ENNReal.ofReal` of the real product. No measurability of $\gamma$ is assumed.
 -- source:
---   M. Hu (2026), A 1.543 Guarantee for Base-Stock Policies in Perishable Inventory Systems, working paper (manuscript of Dec 2026, not yet posted), Online Appendix B.7, proof of Proposition 5 (Savings from Using the On-Hand Count), Steps 2 and 3.
+--   M. Hu (2026), A 1.543 Guarantee for Base-Stock Policies in Perishable Inventory Systems, working paper, arXiv:2612.23335 (https://arxiv.org/abs/2612.23335), Online Appendix B.7, proof of Proposition 5 (Savings from Using the On-Hand Count), Steps 2 and 3, pp. ec24-ec26.
 
 import Mathlib
 import Definitions.hex_66.hex_49.Def_perishable_inventory_onhand

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_e6.Thm_GlobalTheory_Mem_Col2_ChEx_smul_sub_mem_of_princ
 -- name    : GlobalTheory.Mem.Col2.ChEx.smul_sub_mem_of_princ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-11T06:46:59.317598+00:00
 -- url     : https://prove2.me/theorems/34e6923d-4dd5-5545-b02f-8887d1169595

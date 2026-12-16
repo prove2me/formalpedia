@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_11.Thm_GlobalTheory_SpreadPoint_exists_away
 -- name    : GlobalTheory.SpreadPoint.exists_away
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:53:57.658477+00:00
 -- url     : https://prove2.me/theorems/89117272-b55a-5901-bb91-4ffd7b6a08aa

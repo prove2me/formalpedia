@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_6a.Thm_GlobalTheory_T_besselMean_period_converges_continuous
 -- name    : GlobalTheory.T.besselMean_period_converges_continuous
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T13:07:21.345501+00:00
 -- url     : https://prove2.me/theorems/576af6f8-a6e6-5c38-b7e9-bffe57879e81

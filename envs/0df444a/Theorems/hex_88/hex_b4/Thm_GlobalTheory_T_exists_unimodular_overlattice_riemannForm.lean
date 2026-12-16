@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_b4.Thm_GlobalTheory_T_exists_unimodular_overlattice_riemannForm
 -- name    : GlobalTheory.T.exists_unimodular_overlattice_riemannForm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:35:14.556612+00:00
 -- url     : https://prove2.me/theorems/88b41762-efec-5a8f-acd3-50b197530d68

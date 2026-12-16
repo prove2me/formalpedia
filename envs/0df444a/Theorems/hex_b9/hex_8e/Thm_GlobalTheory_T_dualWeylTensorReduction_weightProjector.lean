@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_8e.Thm_GlobalTheory_T_dualWeylTensorReduction_weightProjector
 -- name    : GlobalTheory.T.dualWeylTensorReduction_weightProjector
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T15:48:39.539678+00:00
 -- url     : https://prove2.me/theorems/b98e5bf6-481c-507d-a76c-d0270298c81b

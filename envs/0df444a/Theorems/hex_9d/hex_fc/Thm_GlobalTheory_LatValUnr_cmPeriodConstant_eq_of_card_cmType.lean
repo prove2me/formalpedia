@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_fc.Thm_GlobalTheory_LatValUnr_cmPeriodConstant_eq_of_card_cmType
 -- name    : GlobalTheory.LatValUnr.cmPeriodConstant_eq_of_card_cmType
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-14T05:37:14.350383+00:00
 -- url     : https://prove2.me/theorems/9dfc5b18-243e-5a12-baaa-8f5536b24983

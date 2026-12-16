@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_09.Thm_GlobalTheory_SquareDict_AlgSmall_fockVector_product_adjointReading_algebraic
 -- name    : GlobalTheory.SquareDict.AlgSmall.fockVector_product_adjointReading_algebraic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T09:22:05.396311+00:00
 -- url     : https://prove2.me/theorems/47097a8a-d062-5111-85b8-71c0235c0595

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_b2.Thm_GlobalTheory_LevOnto_locHom_gl
 -- name    : GlobalTheory.LevOnto.locHom_gl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T03:45:02.611518+00:00
 -- url     : https://prove2.me/theorems/3ab236c7-55f9-52c4-b469-94385f26052c

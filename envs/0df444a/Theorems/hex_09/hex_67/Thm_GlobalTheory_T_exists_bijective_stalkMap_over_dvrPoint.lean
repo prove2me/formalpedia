@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_67.Thm_GlobalTheory_T_exists_bijective_stalkMap_over_dvrPoint
 -- name    : GlobalTheory.T.exists_bijective_stalkMap_over_dvrPoint
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T17:08:32.335534+00:00
 -- url     : https://prove2.me/theorems/09670cf9-7391-5862-aa36-adebe6727b5a

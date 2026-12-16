@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_9e.Thm_GlobalTheory_T_isCompact_definiteUnitary_restricted_product
 -- name    : GlobalTheory.T.isCompact_definiteUnitary_restricted_product
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T15:51:56.648866+00:00
 -- url     : https://prove2.me/theorems/fe9ed71d-5747-5728-a9b2-b2657169aef8

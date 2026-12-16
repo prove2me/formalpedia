@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_bd.Thm_GlobalTheory_T_smooth_integral_linear_change
 -- name    : GlobalTheory.T.smooth_integral_linear_change
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T15:55:20.272097+00:00
 -- url     : https://prove2.me/theorems/d2bd31c3-f890-5fdb-8339-a8d4051132d4

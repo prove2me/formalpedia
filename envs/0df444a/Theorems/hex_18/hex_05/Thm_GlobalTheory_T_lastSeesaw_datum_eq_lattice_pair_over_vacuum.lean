@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_05.Thm_GlobalTheory_T_lastSeesaw_datum_eq_lattice_pair_over_vacuum
 -- name    : GlobalTheory.T.lastSeesaw_datum_eq_lattice_pair_over_vacuum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T13:36:44.176495+00:00
 -- url     : https://prove2.me/theorems/180546b8-8624-51d1-b101-86b68f3749c8

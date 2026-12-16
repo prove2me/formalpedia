@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_e2.Thm_GlobalTheory_LineProj_e_vecB_mem
 -- name    : GlobalTheory.LineProj.e_vecB_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:16:24.81403+00:00
 -- url     : https://prove2.me/theorems/c9e2989e-c559-519f-8b32-09e99ddc8913

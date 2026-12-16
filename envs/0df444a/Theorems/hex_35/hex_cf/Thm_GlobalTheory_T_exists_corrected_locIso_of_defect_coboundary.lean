@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_cf.Thm_GlobalTheory_T_exists_corrected_locIso_of_defect_coboundary
 -- name    : GlobalTheory.T.exists_corrected_locIso_of_defect_coboundary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T10:14:59.448314+00:00
 -- url     : https://prove2.me/theorems/35cfacb7-ce57-503f-8ef2-f1501018f60f

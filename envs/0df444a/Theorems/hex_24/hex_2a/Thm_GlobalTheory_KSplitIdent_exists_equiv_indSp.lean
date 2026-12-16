@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_2a.Thm_GlobalTheory_KSplitIdent_exists_equiv_indSp
 -- name    : GlobalTheory.KSplitIdent.exists_equiv_indSp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:20:55.376428+00:00
 -- url     : https://prove2.me/theorems/242a0a3d-fb21-516d-8d3a-529fefa6acb8

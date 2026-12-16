@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_cf.Thm_GlobalTheory_T_generic_flag_triangular_relay
 -- name    : GlobalTheory.T.generic_flag_triangular_relay
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T17:06:21.698543+00:00
 -- url     : https://prove2.me/theorems/cecf44a8-a97c-574b-83b4-4ca32430636b

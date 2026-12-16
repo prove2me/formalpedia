@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_d8.Thm_GlobalTheory_MinkWeylReal_core
 -- name    : GlobalTheory.MinkWeylReal.core
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T17:48:43.708121+00:00
 -- url     : https://prove2.me/theorems/3cd84fd8-83ab-55d4-9017-0d0444352ac6

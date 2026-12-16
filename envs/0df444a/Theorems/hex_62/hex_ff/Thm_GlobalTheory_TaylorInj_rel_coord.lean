@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_ff.Thm_GlobalTheory_TaylorInj_rel_coord
 -- name    : GlobalTheory.TaylorInj.rel_coord
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:37:18.709733+00:00
 -- url     : https://prove2.me/theorems/62ff62e4-7376-535e-adce-4f2f45f0b33e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_24.Thm_GlobalTheory_RSThetaLow_stronglyMeasurable_rsHat
 -- name    : GlobalTheory.RSThetaLow.stronglyMeasurable_rsHat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:27:35.729076+00:00
 -- url     : https://prove2.me/theorems/c4242126-c9ec-5b3f-9a92-ae191d3c7755

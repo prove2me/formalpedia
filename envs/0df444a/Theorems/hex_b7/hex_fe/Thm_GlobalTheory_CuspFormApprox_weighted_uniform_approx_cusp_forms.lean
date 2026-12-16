@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_fe.Thm_GlobalTheory_CuspFormApprox_weighted_uniform_approx_cusp_forms
 -- name    : GlobalTheory.CuspFormApprox.weighted_uniform_approx_cusp_forms
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T03:13:05.923644+00:00
 -- url     : https://prove2.me/theorems/b7fe2a21-1dc7-56da-b82f-f3db9fb42239

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_df.Thm_GlobalTheory_T_stdChar_symplectic_halfPeriodLattice_eq_one
 -- name    : GlobalTheory.T.stdChar_symplectic_halfPeriodLattice_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T17:11:44.914661+00:00
 -- url     : https://prove2.me/theorems/b2dfeadf-dd8a-5e3c-849d-64c2c73e142a

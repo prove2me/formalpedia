@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_66.Thm_GlobalTheory_T_realization_embedding_compatible
 -- name    : GlobalTheory.T.realization_embedding_compatible
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T13:54:28.466794+00:00
 -- url     : https://prove2.me/theorems/ae66ee44-c129-5277-85a9-a4fe5c9b7c85

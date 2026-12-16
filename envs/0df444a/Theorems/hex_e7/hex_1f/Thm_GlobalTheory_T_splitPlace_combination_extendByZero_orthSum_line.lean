@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_1f.Thm_GlobalTheory_T_splitPlace_combination_extendByZero_orthSum_line
 -- name    : GlobalTheory.T.splitPlace_combination_extendByZero_orthSum_line
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T21:13:13.716454+00:00
 -- url     : https://prove2.me/theorems/e71f1323-d842-51c2-b0e0-2474e65010b7

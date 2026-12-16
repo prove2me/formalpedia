@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_ec.Thm_GlobalTheory_RowVal_biL_inv
 -- name    : GlobalTheory.RowVal.biL_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:37:55.009483+00:00
 -- url     : https://prove2.me/theorems/1eec1777-0859-5ef0-ad75-b675cf147db1

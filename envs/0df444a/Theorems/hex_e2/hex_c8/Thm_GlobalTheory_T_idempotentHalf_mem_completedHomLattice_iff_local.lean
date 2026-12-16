@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_c8.Thm_GlobalTheory_T_idempotentHalf_mem_completedHomLattice_iff_local
 -- name    : GlobalTheory.T.idempotentHalf_mem_completedHomLattice_iff_local
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T17:05:58.518838+00:00
 -- url     : https://prove2.me/theorems/e2c855c0-f7dd-505e-9061-2b01afe28f73

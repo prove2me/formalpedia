@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_af.Thm_GlobalTheory_LineProj_sum_incA_mulVec
 -- name    : GlobalTheory.LineProj.sum_incA_mulVec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:29:28.386605+00:00
 -- url     : https://prove2.me/theorems/17afea45-9fc8-51bb-8fe6-d7c2a6333dae

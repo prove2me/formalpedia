@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_b3.Thm_Formalism_MainNotions_G_CmpJ_PCard_card_of_ge
 -- name    : Formalism.MainNotions.G.CmpJ.PCard.card_of_ge
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:06:15.886174+00:00
 -- url     : https://prove2.me/theorems/beb34e3c-b575-5388-a4bd-930f40e75881

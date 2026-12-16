@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_04.Thm_GlobalTheory_T_principal_near_boundary
 -- name    : GlobalTheory.T.principal_near_boundary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T10:14:04.255706+00:00
 -- url     : https://prove2.me/theorems/ad049555-7c4a-5cef-94a7-0c31cb2d6d01

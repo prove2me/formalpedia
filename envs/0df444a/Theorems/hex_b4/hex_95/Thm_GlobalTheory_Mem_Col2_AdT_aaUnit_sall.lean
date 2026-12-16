@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_95.Thm_GlobalTheory_Mem_Col2_AdT_aaUnit_sall
 -- name    : GlobalTheory.Mem.Col2.AdT.aaUnit_sall
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-11T06:45:50.44437+00:00
 -- url     : https://prove2.me/theorems/b4952e57-db2c-555f-b2ef-91d015cdd325

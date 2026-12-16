@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_b9.Thm_GlobalTheory_T_pDivGroup_cocycle_mem_cob_range_of_diagonalSum_zero
 -- name    : GlobalTheory.T.pDivGroup_cocycle_mem_cob_range_of_diagonalSum_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T15:17:05.787112+00:00
 -- url     : https://prove2.me/theorems/a5b969a6-89c5-5af6-be63-0b7d552cd578

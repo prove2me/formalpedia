@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_6f.Thm_GlobalTheory_T_dualWeylTensorLift_equivariant
 -- name    : GlobalTheory.T.dualWeylTensorLift_equivariant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T15:40:16.037577+00:00
 -- url     : https://prove2.me/theorems/8c6f485e-0ae0-50ef-a957-8a08dcb5844c

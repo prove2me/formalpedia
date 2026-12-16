@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_a7.Thm_GlobalTheory_Mem_Col2_AdSupport_adAt_entry_eq_one_of_not_over
 -- name    : GlobalTheory.Mem.Col2.AdSupport.adAt_entry_eq_one_of_not_over
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-11T06:43:39.195765+00:00
 -- url     : https://prove2.me/theorems/c6a75711-3dd7-5e7e-a09d-e855223d7748

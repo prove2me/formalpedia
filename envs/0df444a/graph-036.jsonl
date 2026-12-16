@@ -748,7 +748,7 @@
 {"parent": "QAlgorithms.Papers.Independent.Intake100.P57.instantaneous_measurement_impossible", "child": "QAlgorithms_Papers_Independent_Intake100_P57", "via": ["statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Intake100.P57.port_teleportation_diamond", "child": "QAlgorithms_Papers_Independent_Intake100_P57", "via": ["statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Intake100.P57.positive_trace_inequality", "child": "QAlgorithms_Papers_Independent_Intake100_P57", "via": ["statement"]}
-{"parent": "QAlgorithms.Papers.Independent.Intake100.P57.pretty_good_measurement_lower_bound", "child": "QAlgorithms_Papers_Independent_Intake100_P57", "via": ["statement"]}
+{"parent": "QAlgorithms.Papers.Independent.Intake100.P57.pretty_good_measurement_lower_bound", "child": "QAlgorithms_Papers_Independent_Intake100_P57", "via": ["solution", "statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Intake100.P58.claim_19", "child": "QAlgorithms_Papers_Independent_Intake100_P58", "via": ["solution", "statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Intake100.P58.companion_inverse_recurrence_bases", "child": "QAlgorithms_Papers_Independent_Intake100_P58", "via": ["solution", "statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Intake100.P58.corollary_4_4", "child": "QAlgorithms_Papers_Independent_Intake100_P58", "via": ["statement"]}

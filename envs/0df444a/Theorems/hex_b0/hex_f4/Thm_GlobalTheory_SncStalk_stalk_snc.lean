@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_f4.Thm_GlobalTheory_SncStalk_stalk_snc
 -- name    : GlobalTheory.SncStalk.stalk_snc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T17:08:42.030966+00:00
 -- url     : https://prove2.me/theorems/b0f4fca8-bbab-5304-9643-7deecb1550a1

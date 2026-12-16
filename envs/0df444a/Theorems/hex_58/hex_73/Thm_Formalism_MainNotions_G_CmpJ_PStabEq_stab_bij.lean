@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_73.Thm_Formalism_MainNotions_G_CmpJ_PStabEq_stab_bij
 -- name    : Formalism.MainNotions.G.CmpJ.PStabEq.stab_bij
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T03:39:33.644728+00:00
 -- url     : https://prove2.me/theorems/5873b01e-6610-5d04-9833-7ff475da4ad0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_4a.Thm_GlobalTheory_Mem_Col2_AdT_lamGBS_top_mul_lam_eq_one
 -- name    : GlobalTheory.Mem.Col2.AdT.lamGBS_top_mul_lam_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-11T06:45:26.352472+00:00
 -- url     : https://prove2.me/theorems/124af14e-5214-504b-87ae-d1ddaabb62ce

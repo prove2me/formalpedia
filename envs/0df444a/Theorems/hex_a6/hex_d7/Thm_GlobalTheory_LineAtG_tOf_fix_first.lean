@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_d7.Thm_GlobalTheory_LineAtG_tOf_fix_first
 -- name    : GlobalTheory.LineAtG.tOf_fix_first
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:14:16.386593+00:00
 -- url     : https://prove2.me/theorems/a6d76209-7549-5cf4-b4bc-5e3173aa5b5a

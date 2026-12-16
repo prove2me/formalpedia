@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_47.Thm_GlobalTheory_Mem_Col2_AdT_inverseHalfDifferent_local_trivial_at_prime_norm
 -- name    : GlobalTheory.Mem.Col2.AdT.inverseHalfDifferent_local_trivial_at_prime_norm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-11T06:45:37.329333+00:00
 -- url     : https://prove2.me/theorems/c4472443-cd4e-5266-912f-ac42f794ed44

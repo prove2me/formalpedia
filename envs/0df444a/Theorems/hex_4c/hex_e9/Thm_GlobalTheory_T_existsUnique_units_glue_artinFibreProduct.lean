@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_e9.Thm_GlobalTheory_T_existsUnique_units_glue_artinFibreProduct
 -- name    : GlobalTheory.T.existsUnique_units_glue_artinFibreProduct
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:58:22.146842+00:00
 -- url     : https://prove2.me/theorems/4ce94ee1-b7fc-5a49-8777-4520679b3d62

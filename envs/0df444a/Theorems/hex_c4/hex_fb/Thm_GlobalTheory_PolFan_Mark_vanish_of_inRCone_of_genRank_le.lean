@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_fb.Thm_GlobalTheory_PolFan_Mark_vanish_of_inRCone_of_genRank_le
 -- name    : GlobalTheory.PolFan.Mark.vanish_of_inRCone_of_genRank_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:29:16.920627+00:00
 -- url     : https://prove2.me/theorems/c4fb20ea-f330-5a5e-9824-c06c4b4b89f3

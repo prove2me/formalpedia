@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_19.Thm_GlobalTheory_T_level_places_finite
 -- name    : GlobalTheory.T.level_places_finite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T15:40:37.421341+00:00
 -- url     : https://prove2.me/theorems/6819a4f4-3c97-50cf-b637-d1cc9735e608

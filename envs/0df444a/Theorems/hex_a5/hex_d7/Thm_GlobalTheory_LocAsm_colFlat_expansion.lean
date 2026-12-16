@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_d7.Thm_GlobalTheory_LocAsm_colFlat_expansion
 -- name    : GlobalTheory.LocAsm.colFlat_expansion
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:33:40.974239+00:00
 -- url     : https://prove2.me/theorems/a5d78393-2d74-54f1-8fe7-1b175870294d

@@ -15,7 +15,7 @@
 --
 --   **Formalization Note** $W(s)$ is passed as a real `W` with the limit hypothesis, as in `base_stock_average_cost`; $\mathbb E(s-Z)^+$ is computed from the demands of a demand environment `S` and $\mathbb E(s-D)^+$ from $\mu$. The demand law $\mu$ is a probability measure on $\mathbb R$ with $\mu((-\infty,0))=0$ (nonnegative demand) and finite mean, and $h>0$, $p>0$; these are the standing assumptions of Section 3 of the paper.
 -- source:
---   M. Hu (2026), A 1.543 Guarantee for Base-Stock Policies in Perishable Inventory Systems, working paper (manuscript of Dec 2026, not yet posted), Online Appendix B.3, proof of Theorem 2, Step 2, pp. ec8-ec9.
+--   M. Hu (2026), A 1.543 Guarantee for Base-Stock Policies in Perishable Inventory Systems, working paper, arXiv:2612.23335 (https://arxiv.org/abs/2612.23335), Online Appendix B.3, proof of Theorem 2, Step 2, pp. ec15-ec17.
 
 import Mathlib
 import Definitions.hex_44.hex_d0.Def_perishable_inventory_costs

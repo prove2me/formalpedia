@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_1d.Thm_GlobalTheory_LineDual_latV_entry_mem_idAt
 -- name    : GlobalTheory.LineDual.latV_entry_mem_idAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:17:26.571505+00:00
 -- url     : https://prove2.me/theorems/111d457f-145f-5876-bdf5-a1450da29b80

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_9d.Thm_GlobalTheory_T_projectedLift_unipotentType_baseLevelForm
 -- name    : GlobalTheory.T.projectedLift_unipotentType_baseLevelForm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T10:28:59.832825+00:00
 -- url     : https://prove2.me/theorems/ca9db946-343d-51d3-8590-1028aae704aa

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_12.Thm_GlobalTheory_T_inRange_kapAt_of_smallAt
 -- name    : GlobalTheory.T.inRange_kapAt_of_smallAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T16:12:10.16487+00:00
 -- url     : https://prove2.me/theorems/e9120913-8dc5-50c2-a9ef-f1c374afe95b

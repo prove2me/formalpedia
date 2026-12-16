@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_1c.Thm_GlobalTheory_ThetaUniq_unique_of_ratInv
 -- name    : GlobalTheory.ThetaUniq.unique_of_ratInv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T12:14:43.918115+00:00
 -- url     : https://prove2.me/theorems/2f1c47c4-5f6d-5f6e-a482-337710d81194

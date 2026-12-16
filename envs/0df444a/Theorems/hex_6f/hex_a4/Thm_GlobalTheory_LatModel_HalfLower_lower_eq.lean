@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_a4.Thm_GlobalTheory_LatModel_HalfLower_lower_eq
 -- name    : GlobalTheory.LatModel.HalfLower.lower_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:39:17.807943+00:00
 -- url     : https://prove2.me/theorems/6fa4d5b7-d095-503f-9f1d-b68755d14c62

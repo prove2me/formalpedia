@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_6e.Thm_GlobalTheory_KerVal_onMin_canInv_mem
 -- name    : GlobalTheory.KerVal.onMin_canInv_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-11T06:39:06.103378+00:00
 -- url     : https://prove2.me/theorems/d96ec543-4681-5abc-a1d1-6cb2c63dbc72

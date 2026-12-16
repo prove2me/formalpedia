@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_b1.Thm_GlobalTheory_T_weak_resolution_of_principalisation
 -- name    : GlobalTheory.T.weak_resolution_of_principalisation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T14:58:28.345267+00:00
 -- url     : https://prove2.me/theorems/b5b15410-2f93-52cd-81a7-e2d06ccccc9b

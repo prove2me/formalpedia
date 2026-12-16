@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_f2.Thm_GlobalTheory_T_herm_adapted_compact_open_volume
 -- name    : GlobalTheory.T.herm_adapted_compact_open_volume
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:16:02.209285+00:00
 -- url     : https://prove2.me/theorems/f3f2c12c-68a0-5789-8b3e-cd426406f95a

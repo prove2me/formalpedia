@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_3a.Thm_GlobalTheory_LowChart_existsUnique_factor
 -- name    : GlobalTheory.LowChart.existsUnique_factor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:29:18.361216+00:00
 -- url     : https://prove2.me/theorems/b53ae63e-fc27-578b-9a01-a09e1948e408

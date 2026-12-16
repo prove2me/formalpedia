@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_73.Thm_GlobalTheory_T_local_functional_triple_translate_equivariant
 -- name    : GlobalTheory.T.local_functional_triple_translate_equivariant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T09:29:39.31766+00:00
 -- url     : https://prove2.me/theorems/4c732e3a-63e4-5e4a-9f28-722e5042c3fc

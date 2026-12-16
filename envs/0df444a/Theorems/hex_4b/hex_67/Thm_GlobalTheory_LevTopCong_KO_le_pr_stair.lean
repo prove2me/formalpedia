@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_67.Thm_GlobalTheory_LevTopCong_KO_le_pr_stair
 -- name    : GlobalTheory.LevTopCong.KO_le_pr_stair
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T03:49:39.763909+00:00
 -- url     : https://prove2.me/theorems/4b67fc9d-850f-5380-913e-52fd93d903e6

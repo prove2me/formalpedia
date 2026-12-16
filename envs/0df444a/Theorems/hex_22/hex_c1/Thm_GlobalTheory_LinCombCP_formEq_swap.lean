@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_c1.Thm_GlobalTheory_LinCombCP_formEq_swap
 -- name    : GlobalTheory.LinCombCP.formEq_swap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:13:02.404148+00:00
 -- url     : https://prove2.me/theorems/22c12d18-7b84-5be1-ad02-0500b057d65d

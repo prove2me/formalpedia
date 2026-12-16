@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_5b.Thm_GlobalTheory_ColAtPart_colAt_smul_of_mul_idem
 -- name    : GlobalTheory.ColAtPart.colAt_smul_of_mul_idem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:42:46.076476+00:00
 -- url     : https://prove2.me/theorems/745bcd00-aa9b-5495-a5d5-531f9a2d09c8

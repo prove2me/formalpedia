@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_cd.Thm_GlobalTheory_T_exists_semiAbelianMap_model_of_integralFramedPoint
 -- name    : GlobalTheory.T.exists_semiAbelianMap_model_of_integralFramedPoint
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T17:18:20.176143+00:00
 -- url     : https://prove2.me/theorems/1acd2edf-cc66-594b-b390-05834898f46f

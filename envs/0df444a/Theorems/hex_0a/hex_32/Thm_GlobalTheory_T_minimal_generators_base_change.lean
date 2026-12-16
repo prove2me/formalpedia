@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_32.Thm_GlobalTheory_T_minimal_generators_base_change
 -- name    : GlobalTheory.T.minimal_generators_base_change
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T16:03:22.881392+00:00
 -- url     : https://prove2.me/theorems/0a327973-beae-5917-a952-039e2984c4f3

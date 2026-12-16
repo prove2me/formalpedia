@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_30.Thm_GlobalTheory_ChainOnto_CoefSuppPf_coefSupp
 -- name    : GlobalTheory.ChainOnto.CoefSuppPf.coefSupp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T22:25:24.796524+00:00
 -- url     : https://prove2.me/theorems/a4307d11-586e-579e-829d-4eec5ce9c1b1

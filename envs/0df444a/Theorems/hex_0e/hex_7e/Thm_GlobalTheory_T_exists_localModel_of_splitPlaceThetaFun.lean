@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_7e.Thm_GlobalTheory_T_exists_localModel_of_splitPlaceThetaFun
 -- name    : GlobalTheory.T.exists_localModel_of_splitPlaceThetaFun
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:30:34.581276+00:00
 -- url     : https://prove2.me/theorems/0e7ea163-70fa-517a-a9ac-39832aad3900

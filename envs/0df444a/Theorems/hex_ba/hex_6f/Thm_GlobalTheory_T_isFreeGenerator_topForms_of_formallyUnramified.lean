@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_6f.Thm_GlobalTheory_T_isFreeGenerator_topForms_of_formallyUnramified
 -- name    : GlobalTheory.T.isFreeGenerator_topForms_of_formallyUnramified
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T17:17:09.229475+00:00
 -- url     : https://prove2.me/theorems/ba6f7150-ab26-5d82-8f58-9f1274f55552

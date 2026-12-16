@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_18.Thm_GlobalTheory_LevProd_SamePlace_phi_mem_KO
 -- name    : GlobalTheory.LevProd.SamePlace.phi_mem_KO
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T03:50:33.06998+00:00
 -- url     : https://prove2.me/theorems/671868d5-994e-5816-9420-c9d71192446e

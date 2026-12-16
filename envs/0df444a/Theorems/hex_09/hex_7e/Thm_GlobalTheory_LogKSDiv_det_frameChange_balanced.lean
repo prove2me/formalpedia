@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_7e.Thm_GlobalTheory_LogKSDiv_det_frameChange_balanced
 -- name    : GlobalTheory.LogKSDiv.det_frameChange_balanced
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T17:01:29.783487+00:00
 -- url     : https://prove2.me/theorems/097e1221-3cf6-58f0-a154-2ba7bae8eed2

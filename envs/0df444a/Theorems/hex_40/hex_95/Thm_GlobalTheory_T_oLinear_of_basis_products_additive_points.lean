@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_95.Thm_GlobalTheory_T_oLinear_of_basis_products_additive_points
 -- name    : GlobalTheory.T.oLinear_of_basis_products_additive_points
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:57:03.287266+00:00
 -- url     : https://prove2.me/theorems/4095131e-93bc-512b-afb4-50e8db6c7c57

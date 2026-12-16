@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_56.Thm_GlobalTheory_Mem_Col2_AdT_PlaceUnder_exists_star_ne
 -- name    : GlobalTheory.Mem.Col2.AdT.PlaceUnder.exists_star_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-11T06:44:03.729539+00:00
 -- url     : https://prove2.me/theorems/ad56cdbf-19fb-5789-862b-e1ca8aa15af2

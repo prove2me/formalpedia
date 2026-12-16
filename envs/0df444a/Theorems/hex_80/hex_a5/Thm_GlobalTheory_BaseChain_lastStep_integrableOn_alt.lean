@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_a5.Thm_GlobalTheory_BaseChain_lastStep_integrableOn_alt
 -- name    : GlobalTheory.BaseChain.lastStep_integrableOn_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:37:13.540753+00:00
 -- url     : https://prove2.me/theorems/80a566dd-e5f7-53fe-aa4d-833e9adc236c

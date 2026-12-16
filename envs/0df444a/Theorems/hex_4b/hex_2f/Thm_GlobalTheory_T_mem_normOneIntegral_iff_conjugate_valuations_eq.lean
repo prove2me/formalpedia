@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_2f.Thm_GlobalTheory_T_mem_normOneIntegral_iff_conjugate_valuations_eq
 -- name    : GlobalTheory.T.mem_normOneIntegral_iff_conjugate_valuations_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T13:45:16.071351+00:00
 -- url     : https://prove2.me/theorems/4b2fd474-b807-51d8-a1aa-9ae5ec8a787e

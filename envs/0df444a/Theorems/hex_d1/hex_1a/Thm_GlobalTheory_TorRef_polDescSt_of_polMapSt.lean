@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_1a.Thm_GlobalTheory_TorRef_polDescSt_of_polMapSt
 -- name    : GlobalTheory.TorRef.polDescSt_of_polMapSt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T15:45:32.164391+00:00
 -- url     : https://prove2.me/theorems/d11ad2c4-0d07-5ab3-9765-3b70b42e35ce

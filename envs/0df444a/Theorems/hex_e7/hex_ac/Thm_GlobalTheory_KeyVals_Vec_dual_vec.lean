@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_ac.Thm_GlobalTheory_KeyVals_Vec_dual_vec
 -- name    : GlobalTheory.KeyVals.Vec.dual_vec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:21:55.403437+00:00
 -- url     : https://prove2.me/theorems/e7acb645-c8e5-59d7-a806-504541dd59ff

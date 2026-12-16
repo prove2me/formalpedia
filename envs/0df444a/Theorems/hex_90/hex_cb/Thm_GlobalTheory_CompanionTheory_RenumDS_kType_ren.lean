@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_cb.Thm_GlobalTheory_CompanionTheory_RenumDS_kType_ren
 -- name    : GlobalTheory.CompanionTheory.RenumDS.kType_ren
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:08:07.12148+00:00
 -- url     : https://prove2.me/theorems/90cb8da3-37db-5e0e-9fb0-bac484a51a78

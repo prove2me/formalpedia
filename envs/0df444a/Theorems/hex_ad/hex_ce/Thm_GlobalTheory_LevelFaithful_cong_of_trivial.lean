@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_ce.Thm_GlobalTheory_LevelFaithful_cong_of_trivial
 -- name    : GlobalTheory.LevelFaithful.cong_of_trivial
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T03:51:16.384953+00:00
 -- url     : https://prove2.me/theorems/adce1fea-8ece-5b7a-91ef-717c61879226

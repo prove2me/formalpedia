@@ -518,24 +518,24 @@
 {"parent": "GlobalTheory.TwFam.AdicSum.thickMap_fst", "child": "GlobalTheory.VB.IsVB.pullback", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.TwFam.AdicSum.thickMap_fst", "child": "GlobalTheory.KS.AdjDlog.thick", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.TwFam.AdicSum.thickMap_fst", "child": "Development_AbelianVarietyTheory_Proofs_CoherentCohomologyProofs_AbelianProjectiveBaseChange", "via": ["solution", "statement"]}
-{"parent": "P2M_GlobalTheory_LowChart_c__add_167f2c04ebf2", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_GeomRegFibAdicCompletionOfEssFiniteTypeInt", "via": ["statement"]}
-{"parent": "P2M_GlobalTheory_LowChart_c__add_167f2c04ebf2", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_IsSymplecticOfTranslFixed", "via": ["statement"]}
-{"parent": "P2M_GlobalTheory_LowChart_c__add_167f2c04ebf2", "child": "Development_AbelianVarietyTheory_Proofs_FoundationProofs_GeometricallyIntegralIffGeometricallyConnectedOf", "via": ["statement"]}
-{"parent": "P2M_GlobalTheory_LowChart_c__add_167f2c04ebf2", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_SmoothProjectiveStalkFactorial", "via": ["statement"]}
-{"parent": "P2M_GlobalTheory_LowChart_c__add_167f2c04ebf2", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_IsRegularRingOfIsDiscreteValuationRing", "via": ["statement"]}
-{"parent": "P2M_GlobalTheory_LowChart_c__add_167f2c04ebf2", "child": "Development_AbelianVarietyTheory_Definitions_ModuliSpaces_IsSeparatedOfIsQProjOver", "via": ["statement"]}
-{"parent": "P2M_GlobalTheory_LowChart_c__add_167f2c04ebf2", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_PlaceDivisors_SiegelPullbackTransfer_ExistsGenTransfer", "via": ["statement"]}
-{"parent": "P2M_GlobalTheory_LowChart_c__add_167f2c04ebf2", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_IsNoetherianRingCompletedStalkSiegelFibrePower", "via": ["statement"]}
-{"parent": "P2M_GlobalTheory_LowChart_c__add_167f2c04ebf2", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_StalkGenerizationGermCompat", "via": ["statement"]}
-{"parent": "P2M_GlobalTheory_LowChart_c__add_167f2c04ebf2", "child": "Development_AbelianVarietyTheory_Proofs_HomogeneousIdeals_ExistsUniqueFactorCompletedStalkOfMap", "via": ["statement"]}
-{"parent": "P2M_GlobalTheory_LowChart_c__add_167f2c04ebf2", "child": "Development_AbelianVarietyTheory_Definitions_ModuliSpaces_ExistsPelRepIsPEL", "via": ["statement"]}
-{"parent": "P2M_GlobalTheory_LowChart_c__add_167f2c04ebf2", "child": "ReciprocityTheory.L2DbarEstimates.Y.b", "via": ["statement"]}
-{"parent": "P2M_GlobalTheory_LowChart_c__add_167f2c04ebf2", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_AutomorphicForms__SiegelToroidalIntegral_e42d91fa8fb07a06", "via": ["statement"]}
-{"parent": "P2M_GlobalTheory_LowChart_c__add_167f2c04ebf2", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_RegularLocalRingNormalDomain", "via": ["statement"]}
-{"parent": "P2M_GlobalTheory_LowChart_c__add_167f2c04ebf2", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ExtensionDescent_DegProd", "via": ["statement"]}
-{"parent": "P2M_GlobalTheory_LowChart_c__add_167f2c04ebf2", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_IsRegularLocalRingAdicCompletion", "via": ["statement"]}
-{"parent": "P2M_GlobalTheory_LowChart_c__add_167f2c04ebf2", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_SiegelObjectPullbackExistsAndPrincipal", "via": ["statement"]}
-{"parent": "P2M_GlobalTheory_LowChart_c__add_167f2c04ebf2", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_IsRegularRingOfSmooth", "via": ["statement"]}
+{"parent": "P2M_GlobalTheory_LowChart_c__add_167f2c04ebf2", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_GeomRegFibAdicCompletionOfEssFiniteTypeInt", "via": ["solution", "statement"]}
+{"parent": "P2M_GlobalTheory_LowChart_c__add_167f2c04ebf2", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_IsSymplecticOfTranslFixed", "via": ["solution", "statement"]}
+{"parent": "P2M_GlobalTheory_LowChart_c__add_167f2c04ebf2", "child": "Development_AbelianVarietyTheory_Proofs_FoundationProofs_GeometricallyIntegralIffGeometricallyConnectedOf", "via": ["solution", "statement"]}
+{"parent": "P2M_GlobalTheory_LowChart_c__add_167f2c04ebf2", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_SmoothProjectiveStalkFactorial", "via": ["solution", "statement"]}
+{"parent": "P2M_GlobalTheory_LowChart_c__add_167f2c04ebf2", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_IsRegularRingOfIsDiscreteValuationRing", "via": ["solution", "statement"]}
+{"parent": "P2M_GlobalTheory_LowChart_c__add_167f2c04ebf2", "child": "Development_AbelianVarietyTheory_Definitions_ModuliSpaces_IsSeparatedOfIsQProjOver", "via": ["solution", "statement"]}
+{"parent": "P2M_GlobalTheory_LowChart_c__add_167f2c04ebf2", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_PlaceDivisors_SiegelPullbackTransfer_ExistsGenTransfer", "via": ["solution", "statement"]}
+{"parent": "P2M_GlobalTheory_LowChart_c__add_167f2c04ebf2", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_IsNoetherianRingCompletedStalkSiegelFibrePower", "via": ["solution", "statement"]}
+{"parent": "P2M_GlobalTheory_LowChart_c__add_167f2c04ebf2", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_StalkGenerizationGermCompat", "via": ["solution", "statement"]}
+{"parent": "P2M_GlobalTheory_LowChart_c__add_167f2c04ebf2", "child": "Development_AbelianVarietyTheory_Proofs_HomogeneousIdeals_ExistsUniqueFactorCompletedStalkOfMap", "via": ["solution", "statement"]}
+{"parent": "P2M_GlobalTheory_LowChart_c__add_167f2c04ebf2", "child": "Development_AbelianVarietyTheory_Definitions_ModuliSpaces_ExistsPelRepIsPEL", "via": ["solution", "statement"]}
+{"parent": "P2M_GlobalTheory_LowChart_c__add_167f2c04ebf2", "child": "ReciprocityTheory.L2DbarEstimates.Y.b", "via": ["solution", "statement"]}
+{"parent": "P2M_GlobalTheory_LowChart_c__add_167f2c04ebf2", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_AutomorphicForms__SiegelToroidalIntegral_e42d91fa8fb07a06", "via": ["solution", "statement"]}
+{"parent": "P2M_GlobalTheory_LowChart_c__add_167f2c04ebf2", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_RegularLocalRingNormalDomain", "via": ["solution", "statement"]}
+{"parent": "P2M_GlobalTheory_LowChart_c__add_167f2c04ebf2", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ExtensionDescent_DegProd", "via": ["solution", "statement"]}
+{"parent": "P2M_GlobalTheory_LowChart_c__add_167f2c04ebf2", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_IsRegularLocalRingAdicCompletion", "via": ["solution", "statement"]}
+{"parent": "P2M_GlobalTheory_LowChart_c__add_167f2c04ebf2", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_SiegelObjectPullbackExistsAndPrincipal", "via": ["solution", "statement"]}
+{"parent": "P2M_GlobalTheory_LowChart_c__add_167f2c04ebf2", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_IsRegularRingOfSmooth", "via": ["solution", "statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_CellVolumeMulCoef", "child": "GlobalTheory.Wick.dividedContraction_one", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_CellVolumeMulCoef", "child": "GlobalTheory.BesselChar.mt_inv_mul", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_CellVolumeMulCoef", "child": "GlobalTheory.WeierstrassCurve.affineMap_affineX", "via": ["statement"]}
@@ -2764,12 +2764,12 @@
 {"parent": "GlobalTheory.Core.Mi.LatGlue.mt_one", "child": "GlobalTheory.RatSubst.mt_one", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Core.Mi.LatGlue.mt_one", "child": "GlobalTheory.BesselChar.mt_one", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Core.Mi.LatGlue.mt_one", "child": "GlobalTheory.AdelicLatMove.mt_one", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.Mum.Ext.q_props", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_SectionPullbackThetaValue", "via": ["statement"]}
-{"parent": "GlobalTheory.Mum.Ext.q_props", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_SmoothRayQuotient", "via": ["statement"]}
-{"parent": "GlobalTheory.Mum.Ext.q_props", "child": "Development_AbelianVarietyTheory_Definitions_Uniformization_SeriesFrame", "via": ["statement"]}
-{"parent": "GlobalTheory.Mum.Ext.q_props", "child": "Development_AbelianVarietyTheory_Definitions_Degenerations_AdmissibleBaseOfCompleteDvr", "via": ["statement"]}
-{"parent": "GlobalTheory.Mum.Ext.q_props", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_ExistsLeadOfUnif", "via": ["statement"]}
-{"parent": "GlobalTheory.Mum.Ext.q_props", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_TorusExtensionSmoothAffineSurjectiveFourierTerms", "via": ["statement"]}
+{"parent": "GlobalTheory.Mum.Ext.q_props", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_SectionPullbackThetaValue", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mum.Ext.q_props", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_SmoothRayQuotient", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mum.Ext.q_props", "child": "Development_AbelianVarietyTheory_Definitions_Uniformization_SeriesFrame", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mum.Ext.q_props", "child": "Development_AbelianVarietyTheory_Definitions_Degenerations_AdmissibleBaseOfCompleteDvr", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mum.Ext.q_props", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_ExistsLeadOfUnif", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mum.Ext.q_props", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_TorusExtensionSmoothAffineSurjectiveFourierTerms", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.SubsetVecs.sum_mul_zero", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_LastRowColumnProductDataHaveVectors", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.SubsetVecs.sum_mul_zero", "child": "Formalism.FourierDecayAlt.P.LEx1.L2", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.SubsetVecs.sum_mul_zero", "child": "Development_AbelianVarietyTheory_Definitions_LatticeFrames_IsCombAt", "via": ["solution", "statement"]}

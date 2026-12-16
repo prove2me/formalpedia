@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_54.Thm_GlobalTheory_T_siegelGram_mem_cone_integer_squares
 -- name    : GlobalTheory.T.siegelGram_mem_cone_integer_squares
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:58:26.239581+00:00
 -- url     : https://prove2.me/theorems/35543d1f-9166-50ea-b81b-b3a15cf59db7

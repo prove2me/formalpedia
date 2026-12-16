@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_f9.Thm_GlobalTheory_ConeBump_disp_proper_near
 -- name    : GlobalTheory.ConeBump.disp_proper_near
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T03:44:26.900733+00:00
 -- url     : https://prove2.me/theorems/04f93b67-d1dc-5e32-96e6-c2f39a8acc7b

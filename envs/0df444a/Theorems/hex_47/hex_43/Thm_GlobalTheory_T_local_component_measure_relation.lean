@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_43.Thm_GlobalTheory_T_local_component_measure_relation
 -- name    : GlobalTheory.T.local_component_measure_relation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T15:41:09.871416+00:00
 -- url     : https://prove2.me/theorems/47438dad-89f8-5203-b007-a8b6dd52f804

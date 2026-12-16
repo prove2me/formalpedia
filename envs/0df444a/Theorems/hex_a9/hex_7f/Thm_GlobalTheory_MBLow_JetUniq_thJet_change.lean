@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_7f.Thm_GlobalTheory_MBLow_JetUniq_thJet_change
 -- name    : GlobalTheory.MBLow.JetUniq.thJet_change
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-11T06:50:25.942349+00:00
 -- url     : https://prove2.me/theorems/a97f17a6-cc3b-5007-94f1-750f7924c9fe

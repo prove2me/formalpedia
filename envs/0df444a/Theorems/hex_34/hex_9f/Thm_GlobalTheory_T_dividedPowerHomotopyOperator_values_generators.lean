@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_9f.Thm_GlobalTheory_T_dividedPowerHomotopyOperator_values_generators
 -- name    : GlobalTheory.T.dividedPowerHomotopyOperator_values_generators
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T10:08:52.115395+00:00
 -- url     : https://prove2.me/theorems/349fab90-e58f-529a-b0f2-a1b42965e501

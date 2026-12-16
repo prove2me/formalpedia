@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_94.Thm_GlobalTheory_BaseCmp_exists_move
 -- name    : GlobalTheory.BaseCmp.exists_move
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T09:27:47.892912+00:00
 -- url     : https://prove2.me/theorems/f694292d-b935-5581-b0e4-f9f43dabac6b

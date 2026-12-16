@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_a1.Thm_GlobalTheory_PolFan_Mark_inRCone_of_evalZ_sum_le
 -- name    : GlobalTheory.PolFan.Mark.inRCone_of_evalZ_sum_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:33:30.237555+00:00
 -- url     : https://prove2.me/theorems/41a1f7f1-3836-590d-a720-c9a172e75bd6

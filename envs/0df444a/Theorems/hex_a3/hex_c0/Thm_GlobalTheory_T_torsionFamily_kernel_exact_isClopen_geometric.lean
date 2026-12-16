@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_c0.Thm_GlobalTheory_T_torsionFamily_kernel_exact_isClopen_geometric
 -- name    : GlobalTheory.T.torsionFamily_kernel_exact_isClopen_geometric
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T23:01:25.852946+00:00
 -- url     : https://prove2.me/theorems/a3c010f0-f871-557c-b88c-75f0ea522630

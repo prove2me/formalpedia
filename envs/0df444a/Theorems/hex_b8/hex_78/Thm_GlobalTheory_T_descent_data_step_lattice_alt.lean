@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_78.Thm_GlobalTheory_T_descent_data_step_lattice_alt
 -- name    : GlobalTheory.T.descent_data_step_lattice_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T17:14:01.090845+00:00
 -- url     : https://prove2.me/theorems/b8787c92-7b81-5a27-ae08-662b40c752cd

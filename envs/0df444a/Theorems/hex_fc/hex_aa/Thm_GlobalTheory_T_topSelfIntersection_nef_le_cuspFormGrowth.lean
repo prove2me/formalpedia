@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_aa.Thm_GlobalTheory_T_topSelfIntersection_nef_le_cuspFormGrowth
 -- name    : GlobalTheory.T.topSelfIntersection_nef_le_cuspFormGrowth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T17:18:05.013199+00:00
 -- url     : https://prove2.me/theorems/fcaa60a2-a31c-5765-88cb-3ad4eb862704

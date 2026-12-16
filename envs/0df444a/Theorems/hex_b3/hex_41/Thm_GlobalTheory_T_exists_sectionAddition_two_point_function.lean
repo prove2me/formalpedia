@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_41.Thm_GlobalTheory_T_exists_sectionAddition_two_point_function
 -- name    : GlobalTheory.T.exists_sectionAddition_two_point_function
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:43:34.062755+00:00
 -- url     : https://prove2.me/theorems/b341efaa-31b2-5bb0-8ef4-cc3c13f5b412

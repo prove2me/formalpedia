@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_77.Thm_GlobalTheory_LastVertexLoc_rowAt_moved
 -- name    : GlobalTheory.LastVertexLoc.rowAt_moved
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:45:13.04933+00:00
 -- url     : https://prove2.me/theorems/7677c7fe-9619-533f-b2c0-e7dc6f0a84f9

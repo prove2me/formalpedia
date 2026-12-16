@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_f2.Thm_GlobalTheory_HolUnifSec_hasGen_of_periodic
 -- name    : GlobalTheory.HolUnifSec.hasGen_of_periodic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:18:45.423369+00:00
 -- url     : https://prove2.me/theorems/58f23a87-4f8a-5ee1-ac41-76a970a69ab6

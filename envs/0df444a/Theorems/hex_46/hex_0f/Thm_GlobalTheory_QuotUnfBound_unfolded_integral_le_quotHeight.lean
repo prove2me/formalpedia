@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_0f.Thm_GlobalTheory_QuotUnfBound_unfolded_integral_le_quotHeight
 -- name    : GlobalTheory.QuotUnfBound.unfolded_integral_le_quotHeight
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T16:24:30.102675+00:00
 -- url     : https://prove2.me/theorems/460fb3de-8abc-5aba-a59f-460ddcad23c9

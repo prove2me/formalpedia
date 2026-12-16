@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_c1.Thm_GlobalTheory_T_verschiebung_frobenius_kernel_range
 -- name    : GlobalTheory.T.verschiebung_frobenius_kernel_range
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T14:20:14.921229+00:00
 -- url     : https://prove2.me/theorems/ffc1a731-aefb-5bbc-8c36-3c8a8b6395ce

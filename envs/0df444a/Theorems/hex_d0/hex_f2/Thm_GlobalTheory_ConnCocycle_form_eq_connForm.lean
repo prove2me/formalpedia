@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_f2.Thm_GlobalTheory_ConnCocycle_form_eq_connForm
 -- name    : GlobalTheory.ConnCocycle.form_eq_connForm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T14:17:38.415995+00:00
 -- url     : https://prove2.me/theorems/d0f21356-09f4-5046-b532-35b85d42c588

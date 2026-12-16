@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_a2.Thm_GlobalTheory_SeeSaw_DiffDual_lift_int_mem
 -- name    : GlobalTheory.SeeSaw.DiffDual.lift_int_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T17:08:52.600485+00:00
 -- url     : https://prove2.me/theorems/2ba2bcde-fc4d-5557-bb48-4bd1a1326272

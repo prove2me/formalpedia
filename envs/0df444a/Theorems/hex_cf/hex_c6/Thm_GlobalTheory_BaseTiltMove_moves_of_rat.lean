@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_c6.Thm_GlobalTheory_BaseTiltMove_moves_of_rat
 -- name    : GlobalTheory.BaseTiltMove.moves_of_rat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T03:26:45.494738+00:00
 -- url     : https://prove2.me/theorems/cfc6ddd0-684c-5cda-9681-15e3261d8fc6

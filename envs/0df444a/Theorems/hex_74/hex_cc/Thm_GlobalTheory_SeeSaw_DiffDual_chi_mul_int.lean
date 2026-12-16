@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_cc.Thm_GlobalTheory_SeeSaw_DiffDual_chi_mul_int
 -- name    : GlobalTheory.SeeSaw.DiffDual.chi_mul_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T17:08:51.101256+00:00
 -- url     : https://prove2.me/theorems/74cc6736-abaf-5843-aa9a-d194d5ec9d34

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_93.Thm_GlobalTheory_Transport_Last_two_sided
 -- name    : GlobalTheory.Transport.Last.two_sided
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T14:17:51.086191+00:00
 -- url     : https://prove2.me/theorems/0d9333ce-8d4f-5e6f-9a9c-2e280509421d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_d2.Thm_GlobalTheory_T_descent_data_step_lattice
 -- name    : GlobalTheory.T.descent_data_step_lattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T14:45:12.32333+00:00
 -- url     : https://prove2.me/theorems/6fd2a7ba-057f-5afb-91f9-8bb00233a0dc

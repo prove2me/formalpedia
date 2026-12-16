@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_aa.Thm_GlobalTheory_FibreDense_exists_toStalk
 -- name    : GlobalTheory.FibreDense.exists_toStalk
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:39:56.224861+00:00
 -- url     : https://prove2.me/theorems/07aa3d3a-58e1-5c3f-9bbc-818f1ba38abb

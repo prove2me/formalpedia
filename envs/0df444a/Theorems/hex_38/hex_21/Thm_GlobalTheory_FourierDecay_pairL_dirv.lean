@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_21.Thm_GlobalTheory_FourierDecay_pairL_dirv
 -- name    : GlobalTheory.FourierDecay.pairL_dirv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T03:23:17.218102+00:00
 -- url     : https://prove2.me/theorems/3821dbe4-f5cd-5eb5-b55a-e63ba089be6e

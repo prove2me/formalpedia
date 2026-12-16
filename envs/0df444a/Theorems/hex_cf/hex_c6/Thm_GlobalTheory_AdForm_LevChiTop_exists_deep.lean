@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_c6.Thm_GlobalTheory_AdForm_LevChiTop_exists_deep
 -- name    : GlobalTheory.AdForm.LevChiTop.exists_deep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:26:45.711681+00:00
 -- url     : https://prove2.me/theorems/cfc67c31-5477-573f-bef1-70b8bb00ba9e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_72.Thm_GlobalTheory_SBMove_actO_mem_stdHom
 -- name    : GlobalTheory.SBMove.actO_mem_stdHom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T17:05:17.813313+00:00
 -- url     : https://prove2.me/theorems/4e72eca1-5bbc-5e41-bc16-3c06d79cf66c

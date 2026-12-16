@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_d0.Thm_GlobalTheory_LiftLevel_MovedClass_mem_sh
 -- name    : GlobalTheory.LiftLevel.MovedClass.mem_sh
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:15:29.403269+00:00
 -- url     : https://prove2.me/theorems/46d02c2b-867c-5732-a45b-d5f126b54ad6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_f2.Thm_GlobalTheory_T_theta_lift_witt_index_vanishing
 -- name    : GlobalTheory.T.theta_lift_witt_index_vanishing
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T09:29:24.226402+00:00
 -- url     : https://prove2.me/theorems/b9f2442a-e2a1-54a4-b661-45e47f4827d3

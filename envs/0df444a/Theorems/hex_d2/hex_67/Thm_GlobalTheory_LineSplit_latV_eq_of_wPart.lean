@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_67.Thm_GlobalTheory_LineSplit_latV_eq_of_wPart
 -- name    : GlobalTheory.LineSplit.latV_eq_of_wPart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:27:59.025554+00:00
 -- url     : https://prove2.me/theorems/d267b88d-2a23-558b-b0fd-85ca1fae9bfd

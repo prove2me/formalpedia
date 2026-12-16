@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_fc.Thm_GlobalTheory_SmallSpan_smallSt
 -- name    : GlobalTheory.SmallSpan.smallSt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T15:38:50.995509+00:00
 -- url     : https://prove2.me/theorems/a9fcadbe-bc37-500a-8fc3-5ed2779d2ade

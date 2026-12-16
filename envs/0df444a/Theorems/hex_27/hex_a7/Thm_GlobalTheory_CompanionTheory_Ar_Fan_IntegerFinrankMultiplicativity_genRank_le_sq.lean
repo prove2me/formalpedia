@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_a7.Thm_GlobalTheory_CompanionTheory_Ar_Fan_IntegerFinrankMultiplicativity_genRank_le_sq
 -- name    : GlobalTheory.CompanionTheory.Ar.Fan.IntegerFinrankMultiplicativity.genRank_le_sq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:42:22.113047+00:00
 -- url     : https://prove2.me/theorems/27a7292e-9ae7-501b-a003-493a509d5f15

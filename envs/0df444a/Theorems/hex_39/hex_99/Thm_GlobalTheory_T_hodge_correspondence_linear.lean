@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_99.Thm_GlobalTheory_T_hodge_correspondence_linear
 -- name    : GlobalTheory.T.hodge_correspondence_linear
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T15:46:22.613753+00:00
 -- url     : https://prove2.me/theorems/3999ef64-8be2-5a30-95e1-21d31e3c4aad

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_8e.Thm_GlobalTheory_LineProj_lineProj_mem
 -- name    : GlobalTheory.LineProj.lineProj_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:16:18.177347+00:00
 -- url     : https://prove2.me/theorems/978efe57-e1df-51c9-8935-c792b700732e

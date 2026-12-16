@@ -55973,7 +55973,7 @@
 {"parent": "GlobalTheory.SymBridge.TopAgree.zPos_ixSucc_inl", "child": "Development_AbelianVarietyTheory_Definitions_LatticeFrames_PhiTopAgree", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.SymBridge.TopAgree.zPos_ixSucc_inl", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_ZPosIxSuccInl", "via": ["solution", "statement"]}
 {"parent": "Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_RankPointCounts_BwdPairOfTermBeta", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_RankPointCounts_FStarBwd", "via": ["statement"]}
-{"parent": "GlobalTheory.T.log_resolution_reindexed", "child": "P2M_GroundTheory_Heights__Heights_HilbertSamuel_GenOnFibres_IsRep_lift_a77fb64b07a2", "via": ["statement"]}
+{"parent": "GlobalTheory.T.log_resolution_reindexed", "child": "P2M_GroundTheory_Heights__Heights_HilbertSamuel_GenOnFibres_IsRep_lift_a77fb64b07a2", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.log_resolution_reindexed", "child": "Development_AutomorphicSpectrum_Definitions_GlobalGeometry_EmbedsGeneric", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.log_resolution_reindexed", "child": "Development_AutomorphicSpectrum_Proofs_GeometryProofs_LogResolutionReindexed", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.log_resolution_reindexed", "child": "Development_AutomorphicSpectrum_Proofs_GeometryProofs_IsSmoothHermTrivLine", "via": ["solution", "statement"]}
@@ -66101,7 +66101,7 @@
 {"parent": "GlobalTheory.T.holomorphicCuspSections_eq_span_readings", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_HolomorphicCuspSectionsEqSpanReadings", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.holomorphicCuspSections_eq_span_readings", "child": "Formalism_LocalToGlobal_IndefiniteReal_RhoGeo", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.holomorphicCuspSections_eq_span_readings", "child": "Formalism_LocalToGlobal_ProjectiveLattices_ThProps", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.T.holomorphicCuspSections_eq_span_readings", "child": "Formalism.L2.Host.Frame.range", "via": ["statement"]}
+{"parent": "GlobalTheory.T.holomorphicCuspSections_eq_span_readings", "child": "Formalism.L2.Host.Frame.range", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.holomorphicCuspSections_eq_span_readings", "child": "Formalism_LocalToGlobal_ProjectiveLattices_CuspFormsFiniteDimensionalOf", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.holomorphicCuspSections_eq_span_readings", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_HolomorphicCuspSectionsEqSpanReadingsStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.holomorphicCuspSections_eq_span_readings", "child": "Formalism_LocalToGlobal_IndefiniteReal_FWExist", "via": ["solution", "statement"]}

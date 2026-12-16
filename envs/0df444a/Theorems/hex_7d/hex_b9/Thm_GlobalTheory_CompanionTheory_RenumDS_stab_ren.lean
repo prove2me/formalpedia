@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_b9.Thm_GlobalTheory_CompanionTheory_RenumDS_stab_ren
 -- name    : GlobalTheory.CompanionTheory.RenumDS.stab_ren
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:00:54.607481+00:00
 -- url     : https://prove2.me/theorems/7db9f53a-d3f5-5b0e-9a91-12e1260ba297

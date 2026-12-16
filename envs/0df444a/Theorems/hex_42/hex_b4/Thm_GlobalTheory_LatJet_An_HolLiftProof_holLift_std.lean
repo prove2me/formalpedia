@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_b4.Thm_GlobalTheory_LatJet_An_HolLiftProof_holLift_std
 -- name    : GlobalTheory.LatJet.An.HolLiftProof.holLift_std
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T03:39:16.951385+00:00
 -- url     : https://prove2.me/theorems/42b40bcf-be30-5384-b8d2-c4ee05ce8428

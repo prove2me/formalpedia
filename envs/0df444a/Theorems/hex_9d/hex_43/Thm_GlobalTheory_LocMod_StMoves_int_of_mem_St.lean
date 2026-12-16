@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_43.Thm_GlobalTheory_LocMod_StMoves_int_of_mem_St
 -- name    : GlobalTheory.LocMod.StMoves.int_of_mem_St
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-11T06:46:26.606605+00:00
 -- url     : https://prove2.me/theorems/9d43f2f3-0cbe-5b3d-ab55-70e57b56f404

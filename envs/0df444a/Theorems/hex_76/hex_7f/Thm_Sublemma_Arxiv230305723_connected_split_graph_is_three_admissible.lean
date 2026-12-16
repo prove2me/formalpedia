@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_7f.Thm_Sublemma_Arxiv230305723_connected_split_graph_is_three_admissible
 -- name    : Sublemma.Arxiv230305723.connected_split_graph_is_three_admissible
--- status  : Open
+-- status  : Proved
 -- author  : @1-13rm0d
 -- created : 2026-12-16T02:58:37.129814+00:00
 -- url     : https://prove2.me/theorems/767f6537-1229-5b7f-b9ab-770da36bcc7f

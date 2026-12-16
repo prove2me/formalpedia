@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_c2.Thm_GlobalTheory_T_principalCongruence_le_topLevel_classSum
 -- name    : GlobalTheory.T.principalCongruence_le_topLevel_classSum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:12:24.297386+00:00
 -- url     : https://prove2.me/theorems/bcc22802-2a87-5b06-9ae7-ad540cd228b3

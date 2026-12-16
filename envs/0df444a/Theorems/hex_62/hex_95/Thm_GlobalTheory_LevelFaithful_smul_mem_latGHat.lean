@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_95.Thm_GlobalTheory_LevelFaithful_smul_mem_latGHat
 -- name    : GlobalTheory.LevelFaithful.smul_mem_latGHat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T03:57:01.897603+00:00
 -- url     : https://prove2.me/theorems/62953f73-566a-5e34-8a5c-bf6845dad71f

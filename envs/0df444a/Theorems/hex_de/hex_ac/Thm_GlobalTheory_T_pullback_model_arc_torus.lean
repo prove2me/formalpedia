@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_ac.Thm_GlobalTheory_T_pullback_model_arc_torus
 -- name    : GlobalTheory.T.pullback_model_arc_torus
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:34:23.628045+00:00
 -- url     : https://prove2.me/theorems/deacfd87-9b6a-5f0c-b852-acea1ae832a4

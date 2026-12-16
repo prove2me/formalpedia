@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_66.Thm_GlobalTheory_MspanROrth_measurable_comp_infGL_prod
 -- name    : GlobalTheory.MspanROrth.measurable_comp_infGL_prod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T03:06:47.197956+00:00
 -- url     : https://prove2.me/theorems/58666fe4-41db-57c4-b103-3d0364fcff07

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_5c.Thm_GlobalTheory_ChainTw_upQ_holds
 -- name    : GlobalTheory.ChainTw.upQ_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T22:18:50.380569+00:00
 -- url     : https://prove2.me/theorems/cd5ca8d9-0e72-5a77-8962-b76598ba9745

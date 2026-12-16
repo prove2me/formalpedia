@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_7c.Thm_GlobalTheory_JacMono_monoAt_of_jacFrame
 -- name    : GlobalTheory.JacMono.monoAt_of_jacFrame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T16:57:53.944235+00:00
 -- url     : https://prove2.me/theorems/5e7c2f1a-bbe0-5d10-ba1a-45d53d53d0bb

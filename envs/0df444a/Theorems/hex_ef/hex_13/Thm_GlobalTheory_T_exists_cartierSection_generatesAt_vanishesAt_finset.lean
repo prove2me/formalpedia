@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_13.Thm_GlobalTheory_T_exists_cartierSection_generatesAt_vanishesAt_finset
 -- name    : GlobalTheory.T.exists_cartierSection_generatesAt_vanishesAt_finset
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T14:50:02.001578+00:00
 -- url     : https://prove2.me/theorems/ef1304c5-dced-5b2b-8ed0-1a3fd5f066bc
