@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_a7.Thm_GlobalTheory_T_intersection_number_multilinear_symm
 -- name    : GlobalTheory.T.intersection_number_multilinear_symm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-14T05:39:51.707254+00:00
 -- url     : https://prove2.me/theorems/74a74505-75a6-52f8-ad3d-a026a9735a67

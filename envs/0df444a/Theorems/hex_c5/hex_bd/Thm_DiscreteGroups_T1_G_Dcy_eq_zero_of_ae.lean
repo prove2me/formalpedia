@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_bd.Thm_DiscreteGroups_T1_G_Dcy_eq_zero_of_ae
 -- name    : DiscreteGroups.T1.G.Dcy.eq_zero_of_ae
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T11:17:47.124624+00:00
 -- url     : https://prove2.me/theorems/c5bdaf45-83ba-564a-86c0-323e61c5292f

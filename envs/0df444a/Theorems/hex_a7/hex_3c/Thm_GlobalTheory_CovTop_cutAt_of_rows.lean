@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_3c.Thm_GlobalTheory_CovTop_cutAt_of_rows
 -- name    : GlobalTheory.CovTop.cutAt_of_rows
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-11T05:15:39.075843+00:00
 -- url     : https://prove2.me/theorems/a73cf715-c4db-5f22-a0c0-3526e2199a00

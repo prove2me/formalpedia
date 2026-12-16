@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_89.Thm_GlobalTheory_LastRowLat_inBasis_KO
 -- name    : GlobalTheory.LastRowLat.inBasis_KO
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-11T06:41:26.691464+00:00
 -- url     : https://prove2.me/theorems/3d89d175-8189-5fe7-b63d-54e557913aae

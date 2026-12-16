@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_68.Thm_GlobalTheory_KTrivGenericPt_trivAlong_field
 -- name    : GlobalTheory.KTrivGenericPt.trivAlong_field
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:18:32.273632+00:00
 -- url     : https://prove2.me/theorems/5d68bce4-6625-5c6c-b389-a2daec35c6cc

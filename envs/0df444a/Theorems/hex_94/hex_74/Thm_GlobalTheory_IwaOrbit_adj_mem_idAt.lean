@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_74.Thm_GlobalTheory_IwaOrbit_adj_mem_idAt
 -- name    : GlobalTheory.IwaOrbit.adj_mem_idAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:04:35.398497+00:00
 -- url     : https://prove2.me/theorems/947408e0-1d20-5f83-9bcd-6aab941b612c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_a7.Thm_GlobalTheory_KeyTheta_ratio_value
 -- name    : GlobalTheory.KeyTheta.ratio_value
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:22:49.948945+00:00
 -- url     : https://prove2.me/theorems/75a7f526-81f8-51a5-8b8d-8dab1cd7353f

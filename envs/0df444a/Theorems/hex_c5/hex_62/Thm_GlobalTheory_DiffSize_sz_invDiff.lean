@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_62.Thm_GlobalTheory_DiffSize_sz_invDiff
 -- name    : GlobalTheory.DiffSize.sz_invDiff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T12:16:49.915555+00:00
 -- url     : https://prove2.me/theorems/c56246e8-3002-5e37-83f5-a314aa5675ae

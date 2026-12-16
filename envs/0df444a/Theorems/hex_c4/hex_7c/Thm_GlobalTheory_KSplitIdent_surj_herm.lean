@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_7c.Thm_GlobalTheory_KSplitIdent_surj_herm
 -- name    : GlobalTheory.KSplitIdent.surj_herm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:25:56.925331+00:00
 -- url     : https://prove2.me/theorems/c47c1c8a-e34b-51f1-a00b-93b33ee7835a

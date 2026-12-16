@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_f5.Thm_GlobalTheory_Desc_UnionFib_isSemiAbelian_of_ext
 -- name    : GlobalTheory.Desc.UnionFib.isSemiAbelian_of_ext
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:59:23.962744+00:00
 -- url     : https://prove2.me/theorems/fef59897-f9e3-528f-a849-5fe58fbb8d23

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_8c.Thm_GlobalTheory_LastLineLat_line_mem
 -- name    : GlobalTheory.LastLineLat.line_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:35:49.358625+00:00
 -- url     : https://prove2.me/theorems/2e8c16cf-48c2-56f8-b8d7-01d865229d9b

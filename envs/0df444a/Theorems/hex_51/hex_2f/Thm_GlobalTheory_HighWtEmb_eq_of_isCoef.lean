@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_2f.Thm_GlobalTheory_HighWtEmb_eq_of_isCoef
 -- name    : GlobalTheory.HighWtEmb.eq_of_isCoef
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:05:34.510888+00:00
 -- url     : https://prove2.me/theorems/512f7022-5fb1-51a2-b85c-43975d15b518

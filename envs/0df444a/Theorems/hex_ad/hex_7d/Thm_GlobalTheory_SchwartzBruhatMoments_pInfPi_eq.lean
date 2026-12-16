@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_7d.Thm_GlobalTheory_SchwartzBruhatMoments_pInfPi_eq
 -- name    : GlobalTheory.SchwartzBruhatMoments.pInfPi_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-14T06:06:09.735967+00:00
 -- url     : https://prove2.me/theorems/ad7d1f89-c77c-5a86-b074-bc8e81f076a3

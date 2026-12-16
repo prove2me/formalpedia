@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_5a.Thm_UpperTheory_V_Z_Tf_GlobalTraceComparison_Pi_aeEq
 -- name    : UpperTheory.V.Z.Tf.GlobalTraceComparison.Pi.aeEq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:22:35.499523+00:00
 -- url     : https://prove2.me/theorems/305aa940-84dd-5e11-8725-c53a44a06168

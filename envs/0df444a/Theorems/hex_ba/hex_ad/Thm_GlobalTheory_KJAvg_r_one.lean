@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_ad.Thm_GlobalTheory_KJAvg_r_one
 -- name    : GlobalTheory.KJAvg.r_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T22:43:01.950713+00:00
 -- url     : https://prove2.me/theorems/baadf5c9-49de-5bfa-afb8-67951821cc65

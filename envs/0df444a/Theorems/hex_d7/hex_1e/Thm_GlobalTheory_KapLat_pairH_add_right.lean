@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_1e.Thm_GlobalTheory_KapLat_pairH_add_right
 -- name    : GlobalTheory.KapLat.pairH_add_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:18:26.605371+00:00
 -- url     : https://prove2.me/theorems/d71eabf8-1d18-51f3-825f-32c8a71ee82a

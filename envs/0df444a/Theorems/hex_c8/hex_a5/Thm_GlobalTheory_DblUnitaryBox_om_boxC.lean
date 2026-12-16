@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_a5.Thm_GlobalTheory_DblUnitaryBox_om_boxC
 -- name    : GlobalTheory.DblUnitaryBox.om_boxC
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:27:04.960206+00:00
 -- url     : https://prove2.me/theorems/c8a516a6-9bcd-588d-b20d-28e6ef5dd33d

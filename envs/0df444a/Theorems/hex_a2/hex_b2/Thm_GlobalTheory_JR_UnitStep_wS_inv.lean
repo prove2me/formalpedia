@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_b2.Thm_GlobalTheory_JR_UnitStep_wS_inv
 -- name    : GlobalTheory.JR.UnitStep.wS_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:10:24.128487+00:00
 -- url     : https://prove2.me/theorems/a2b2325f-482d-5c24-af50-b7f013801bb7

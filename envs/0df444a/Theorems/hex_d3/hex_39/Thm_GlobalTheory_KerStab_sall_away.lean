@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_39.Thm_GlobalTheory_KerStab_sall_away
 -- name    : GlobalTheory.KerStab.sall_away
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-11T06:46:47.874544+00:00
 -- url     : https://prove2.me/theorems/d33980e6-a667-5fbe-84c2-bab48346ce92

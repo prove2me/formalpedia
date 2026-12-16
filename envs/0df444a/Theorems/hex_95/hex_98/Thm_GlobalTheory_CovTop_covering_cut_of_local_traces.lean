@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_98.Thm_GlobalTheory_CovTop_covering_cut_of_local_traces
 -- name    : GlobalTheory.CovTop.covering_cut_of_local_traces
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T12:00:09.589696+00:00
 -- url     : https://prove2.me/theorems/9598c9e0-af18-5118-af36-a7287dcb99dc

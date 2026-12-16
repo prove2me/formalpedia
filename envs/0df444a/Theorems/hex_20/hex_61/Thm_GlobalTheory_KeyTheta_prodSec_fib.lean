@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_61.Thm_GlobalTheory_KeyTheta_prodSec_fib
 -- name    : GlobalTheory.KeyTheta.prodSec_fib
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:30:19.553292+00:00
 -- url     : https://prove2.me/theorems/20615a0e-31c5-53ce-920e-60fd3e2b51bb

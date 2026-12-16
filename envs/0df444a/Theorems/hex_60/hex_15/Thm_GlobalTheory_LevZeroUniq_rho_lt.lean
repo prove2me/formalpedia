@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_15.Thm_GlobalTheory_LevZeroUniq_rho_lt
 -- name    : GlobalTheory.LevZeroUniq.rho_lt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-11T06:41:47.332705+00:00
 -- url     : https://prove2.me/theorems/6015e343-51ff-5345-bbdd-740c6741726b

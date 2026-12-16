@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_0b.Thm_GlobalTheory_FibreExp_exists_exp_lattice
 -- name    : GlobalTheory.FibreExp.exists_exp_lattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T12:18:43.912788+00:00
 -- url     : https://prove2.me/theorems/4f0b236b-eae4-5313-a15f-6e44b1a94db2

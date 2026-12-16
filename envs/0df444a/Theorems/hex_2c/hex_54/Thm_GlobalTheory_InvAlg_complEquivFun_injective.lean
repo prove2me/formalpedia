@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_54.Thm_GlobalTheory_InvAlg_complEquivFun_injective
 -- name    : GlobalTheory.InvAlg.complEquivFun_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:01:16.409248+00:00
 -- url     : https://prove2.me/theorems/2c54e103-73c3-5a06-bc54-6d525181fa5b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_a4.Thm_GlobalTheory_CoverFin_coverSt_fin
 -- name    : GlobalTheory.CoverFin.coverSt_fin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T07:07:45.771716+00:00
 -- url     : https://prove2.me/theorems/f2a4b8c4-cb51-5578-84db-588b0ab3826f

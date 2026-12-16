@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_da.Thm_ApproxStabilizerRank_general_lower_bound_194
 -- name    : ApproxStabilizerRank.general_lower_bound_194
--- status  : Open
+-- status  : Proved
 -- author  : @wdaochen
 -- created : 2026-12-15T19:35:42.620624+00:00
 -- url     : https://prove2.me/theorems/b2dadbb8-c708-556a-97d6-a8bce0dc3ef1

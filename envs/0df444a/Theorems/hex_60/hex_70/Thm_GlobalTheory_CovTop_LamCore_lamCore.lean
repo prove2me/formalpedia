@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_70.Thm_GlobalTheory_CovTop_LamCore_lamCore
 -- name    : GlobalTheory.CovTop.LamCore.lamCore
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:57:56.947632+00:00
 -- url     : https://prove2.me/theorems/60706d90-4958-5932-8456-c7987b6da2b1

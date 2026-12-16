@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_6e.Thm_GlobalTheory_LocM_Tower_ev_eq_of_dvd
 -- name    : GlobalTheory.LocM.Tower.ev_eq_of_dvd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T22:48:52.881756+00:00
 -- url     : https://prove2.me/theorems/f16e9b3b-8714-5c9e-9917-bddb7ba84a0c

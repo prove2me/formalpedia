@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_f7.Thm_GlobalTheory_HolUnifSec_holoOn_of_comp
 -- name    : GlobalTheory.HolUnifSec.holoOn_of_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:32:10.635834+00:00
 -- url     : https://prove2.me/theorems/1bf7e84b-36ef-59e9-9f2e-3aaa90e4142d

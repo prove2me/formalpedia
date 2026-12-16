@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_27.Thm_GlobalTheory_KeyVals_DualBasis_isTangent_val
 -- name    : GlobalTheory.KeyVals.DualBasis.isTangent_val
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:22:09.28334+00:00
 -- url     : https://prove2.me/theorems/7b2723b4-0f2e-5077-83d3-f920d0edba07

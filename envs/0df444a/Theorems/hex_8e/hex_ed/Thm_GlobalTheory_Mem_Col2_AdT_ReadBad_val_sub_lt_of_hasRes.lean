@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_ed.Thm_GlobalTheory_Mem_Col2_AdT_ReadBad_val_sub_lt_of_hasRes
 -- name    : GlobalTheory.Mem.Col2.AdT.ReadBad.val_sub_lt_of_hasRes
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-11T06:45:00.598481+00:00
 -- url     : https://prove2.me/theorems/8eedf6c3-b5ae-57d5-a735-7d9c738df446

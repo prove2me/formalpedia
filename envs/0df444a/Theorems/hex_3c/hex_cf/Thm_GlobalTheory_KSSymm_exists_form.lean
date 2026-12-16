@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_cf.Thm_GlobalTheory_KSSymm_exists_form
 -- name    : GlobalTheory.KSSymm.exists_form
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:27:23.287315+00:00
 -- url     : https://prove2.me/theorems/3ccf8be3-048e-5625-af83-27c28ee85fb4

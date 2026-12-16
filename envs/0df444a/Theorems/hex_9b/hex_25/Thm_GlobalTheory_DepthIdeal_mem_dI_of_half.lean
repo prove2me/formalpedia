@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_25.Thm_GlobalTheory_DepthIdeal_mem_dI_of_half
 -- name    : GlobalTheory.DepthIdeal.mem_dI_of_half
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T12:14:33.049806+00:00
 -- url     : https://prove2.me/theorems/9b25d1ad-b1b6-54c0-aa2b-0f149f250728

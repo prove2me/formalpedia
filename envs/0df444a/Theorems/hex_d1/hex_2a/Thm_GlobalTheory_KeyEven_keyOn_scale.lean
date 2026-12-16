@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_2a.Thm_GlobalTheory_KeyEven_keyOn_scale
 -- name    : GlobalTheory.KeyEven.keyOn_scale
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:34:05.627763+00:00
 -- url     : https://prove2.me/theorems/d12a61d2-d5fd-5c83-896c-48746095226b

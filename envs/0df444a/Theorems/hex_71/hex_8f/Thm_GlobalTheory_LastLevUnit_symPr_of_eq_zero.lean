@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_8f.Thm_GlobalTheory_LastLevUnit_symPr_of_eq_zero
 -- name    : GlobalTheory.LastLevUnit.symPr_of_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:39:44.334051+00:00
 -- url     : https://prove2.me/theorems/718f2600-0ea1-51fa-9b72-85a5914113be

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_ba.Thm_GlobalTheory_LocMod_TensorModel_isModel_tensor
 -- name    : GlobalTheory.LocMod.TensorModel.isModel_tensor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T15:38:47.109841+00:00
 -- url     : https://prove2.me/theorems/caba4022-59cd-5e1b-aa30-bc79309de318

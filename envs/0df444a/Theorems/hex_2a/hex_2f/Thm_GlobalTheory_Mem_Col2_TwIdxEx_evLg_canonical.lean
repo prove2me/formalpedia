@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_2f.Thm_GlobalTheory_Mem_Col2_TwIdxEx_evLg_canonical
 -- name    : GlobalTheory.Mem.Col2.TwIdxEx.evLg_canonical
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T10:05:26.277182+00:00
 -- url     : https://prove2.me/theorems/2a2f9b94-ab21-5f06-bb81-ade28a90a3e8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_ce.Thm_GlobalTheory_JetTransport_jetMap_zero
 -- name    : GlobalTheory.JetTransport.jetMap_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-11T06:37:49.486193+00:00
 -- url     : https://prove2.me/theorems/52ce2ffe-28ff-5ce2-892e-faa38f7b2c69

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_f3.Thm_GlobalTheory_RSTheta_isClosed_latt
 -- name    : GlobalTheory.RSTheta.isClosed_latt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-14T06:02:38.585824+00:00
 -- url     : https://prove2.me/theorems/cbf38345-3c78-515f-8329-7fd1e261b949

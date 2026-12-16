@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_7f.Thm_GlobalTheory_GoodPos_val_norm_xi
 -- name    : GlobalTheory.GoodPos.val_norm_xi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:21:03.695614+00:00
 -- url     : https://prove2.me/theorems/c97fe0ef-438a-50ad-8b87-20bfed3f5acf

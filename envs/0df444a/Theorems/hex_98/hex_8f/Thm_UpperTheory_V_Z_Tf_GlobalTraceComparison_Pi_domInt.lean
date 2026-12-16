@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_8f.Thm_UpperTheory_V_Z_Tf_GlobalTraceComparison_Pi_domInt
 -- name    : UpperTheory.V.Z.Tf.GlobalTraceComparison.Pi.domInt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:33:03.36284+00:00
 -- url     : https://prove2.me/theorems/988f16c9-9989-5a62-88a4-91dc7e2d8888

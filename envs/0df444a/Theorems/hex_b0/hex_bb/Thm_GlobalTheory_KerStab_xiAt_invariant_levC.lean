@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_bb.Thm_GlobalTheory_KerStab_xiAt_invariant_levC
 -- name    : GlobalTheory.KerStab.xiAt_invariant_levC
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-11T06:39:16.49026+00:00
 -- url     : https://prove2.me/theorems/b0bbccce-9580-51ce-a95f-34cc85530cfb

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_32.Thm_P2M_GlobalTheory_DblWeilBox_om__left_boxC_dbd9b902e535
 -- name    : P2M_GlobalTheory_DblWeilBox_om__left_boxC_dbd9b902e535
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:11:41.499063+00:00
 -- url     : https://prove2.me/theorems/b83203c5-88fb-52c7-bc07-f1d728d1f135

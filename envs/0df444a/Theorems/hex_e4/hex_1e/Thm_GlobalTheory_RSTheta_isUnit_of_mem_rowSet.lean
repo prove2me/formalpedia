@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_1e.Thm_GlobalTheory_RSTheta_isUnit_of_mem_rowSet
 -- name    : GlobalTheory.RSTheta.isUnit_of_mem_rowSet
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-14T06:01:35.837397+00:00
 -- url     : https://prove2.me/theorems/e41e2d88-91b5-5964-853f-9b7ce6b7ca17

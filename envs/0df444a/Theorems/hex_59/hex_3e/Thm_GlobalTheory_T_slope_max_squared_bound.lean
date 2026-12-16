@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_3e.Thm_GlobalTheory_T_slope_max_squared_bound
 -- name    : GlobalTheory.T.slope_max_squared_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:23:41.997182+00:00
 -- url     : https://prove2.me/theorems/593e7b5c-501e-5955-b1f4-8afc54f7b314

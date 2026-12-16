@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_d6.Thm_GlobalTheory_LocM_Cht_FamPf_fK_agree
 -- name    : GlobalTheory.LocM.Cht.FamPf.fK_agree
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-11T06:48:47.585585+00:00
 -- url     : https://prove2.me/theorems/45d6ef23-58a2-5243-bdb6-d5412f25bac1

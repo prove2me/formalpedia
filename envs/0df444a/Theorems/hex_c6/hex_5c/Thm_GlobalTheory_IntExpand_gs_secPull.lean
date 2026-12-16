@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_5c.Thm_GlobalTheory_IntExpand_gs_secPull
 -- name    : GlobalTheory.IntExpand.gs_secPull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:01:27.396802+00:00
 -- url     : https://prove2.me/theorems/c65c4498-528a-5daf-b90d-586843ca0a61

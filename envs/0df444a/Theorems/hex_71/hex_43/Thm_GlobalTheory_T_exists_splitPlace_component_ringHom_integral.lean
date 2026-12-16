@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_43.Thm_GlobalTheory_T_exists_splitPlace_component_ringHom_integral
 -- name    : GlobalTheory.T.exists_splitPlace_component_ringHom_integral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:41:16.707914+00:00
 -- url     : https://prove2.me/theorems/71435fb0-ea79-58c8-8cce-34f1045ea056

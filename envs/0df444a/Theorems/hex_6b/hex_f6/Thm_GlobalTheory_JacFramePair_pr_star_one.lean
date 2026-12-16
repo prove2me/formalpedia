@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_f6.Thm_GlobalTheory_JacFramePair_pr_star_one
 -- name    : GlobalTheory.JacFramePair.pr_star_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:07:46.596215+00:00
 -- url     : https://prove2.me/theorems/6bf66e48-556a-53d9-ac5d-08281a4a2f08

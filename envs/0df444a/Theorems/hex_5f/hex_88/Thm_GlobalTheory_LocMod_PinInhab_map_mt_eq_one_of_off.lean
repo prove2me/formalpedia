@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_88.Thm_GlobalTheory_LocMod_PinInhab_map_mt_eq_one_of_off
 -- name    : GlobalTheory.LocMod.PinInhab.map_mt_eq_one_of_off
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-11T05:12:53.877486+00:00
 -- url     : https://prove2.me/theorems/5f8881c2-acb9-5549-8515-ad17a2604243

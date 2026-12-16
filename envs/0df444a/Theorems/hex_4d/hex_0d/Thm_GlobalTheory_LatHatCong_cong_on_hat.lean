@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_0d.Thm_GlobalTheory_LatHatCong_cong_on_hat
 -- name    : GlobalTheory.LatHatCong.cong_on_hat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T22:45:19.832466+00:00
 -- url     : https://prove2.me/theorems/4d0d1475-1bf5-5249-8dfd-56b2c4a47aa7

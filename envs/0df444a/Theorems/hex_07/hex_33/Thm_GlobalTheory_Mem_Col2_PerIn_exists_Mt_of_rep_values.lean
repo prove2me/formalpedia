@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_33.Thm_GlobalTheory_Mem_Col2_PerIn_exists_Mt_of_rep_values
 -- name    : GlobalTheory.Mem.Col2.PerIn.exists_Mt_of_rep_values
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-11T06:48:25.591652+00:00
 -- url     : https://prove2.me/theorems/07335f0f-2db8-5aa8-9e43-739d6bddf8fa

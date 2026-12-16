@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_58.Thm_GlobalTheory_IdemSumSet_places_eq_of_isIdemSum
 -- name    : GlobalTheory.IdemSumSet.places_eq_of_isIdemSum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:01:03.891189+00:00
 -- url     : https://prove2.me/theorems/7a5808ac-252a-571e-9645-f4f7a4556cd4

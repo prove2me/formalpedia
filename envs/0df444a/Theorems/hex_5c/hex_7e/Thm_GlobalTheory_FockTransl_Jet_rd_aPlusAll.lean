@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_7e.Thm_GlobalTheory_FockTransl_Jet_rd_aPlusAll
 -- name    : GlobalTheory.FockTransl.Jet.rd_aPlusAll
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-11T06:14:50.295355+00:00
 -- url     : https://prove2.me/theorems/5c7e250a-59f3-5959-ba08-bcb60f6f23d8

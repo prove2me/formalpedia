@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_72.Thm_GlobalTheory_ParPt_fst_derHom_spMap
 -- name    : GlobalTheory.ParPt.fst_derHom_spMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-14T06:07:38.997473+00:00
 -- url     : https://prove2.me/theorems/d0726ddd-8a02-57c0-a0ce-6b7649bbf579

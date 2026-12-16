@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_25.Thm_GlobalTheory_LocCarry_mem_latS_latAd_iff
 -- name    : GlobalTheory.LocCarry.mem_latS_latAd_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-11T05:09:22.593595+00:00
 -- url     : https://prove2.me/theorems/de25ce67-9c8e-59ad-b478-d5645107e162

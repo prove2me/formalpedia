@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_2a.Thm_GlobalTheory_KSplitIdent_acts_zero
 -- name    : GlobalTheory.KSplitIdent.acts_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:17:54.952882+00:00
 -- url     : https://prove2.me/theorems/de2aa2d3-467f-55a2-a58d-e8e960b33e32

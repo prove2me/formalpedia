@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_e2.Thm_GlobalTheory_KerDia_Eqv_half_cast
 -- name    : GlobalTheory.KerDia.Eqv.half_cast
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:19:16.992156+00:00
 -- url     : https://prove2.me/theorems/65e2678f-2eb1-569f-952b-4bca5bab3b10

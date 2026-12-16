@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_6c.Thm_GlobalTheory_FanTheta_isLB_detOm_of_smooth
 -- name    : GlobalTheory.FanTheta.isLB_detOm_of_smooth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T09:18:04.190756+00:00
 -- url     : https://prove2.me/theorems/d16cb15a-d2cc-5a9a-9ff2-b4867122db24

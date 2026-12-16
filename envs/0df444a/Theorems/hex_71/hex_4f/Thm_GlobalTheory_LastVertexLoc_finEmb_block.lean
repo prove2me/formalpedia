@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_4f.Thm_GlobalTheory_LastVertexLoc_finEmb_block
 -- name    : GlobalTheory.LastVertexLoc.finEmb_block
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T17:36:24.907093+00:00
 -- url     : https://prove2.me/theorems/714f6145-0756-50f2-83ca-b8eec176fe46

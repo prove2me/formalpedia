@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_80.Thm_GlobalTheory_AHPos_exists_lb_of_posDef
 -- name    : GlobalTheory.AHPos.exists_lb_of_posDef
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:36:43.736692+00:00
 -- url     : https://prove2.me/theorems/5180f4e2-3e71-554c-9751-6a724f413e5c

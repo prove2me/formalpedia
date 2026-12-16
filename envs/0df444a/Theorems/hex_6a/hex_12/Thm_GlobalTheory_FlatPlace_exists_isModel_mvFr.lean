@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_12.Thm_GlobalTheory_FlatPlace_exists_isModel_mvFr
 -- name    : GlobalTheory.FlatPlace.exists_isModel_mvFr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T12:33:57.126769+00:00
 -- url     : https://prove2.me/theorems/6a12a3e3-7663-5528-b08c-ebc1f5562e9e

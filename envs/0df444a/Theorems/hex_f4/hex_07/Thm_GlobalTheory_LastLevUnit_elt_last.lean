@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_07.Thm_GlobalTheory_LastLevUnit_elt_last
 -- name    : GlobalTheory.LastLevUnit.elt_last
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:34:46.69708+00:00
 -- url     : https://prove2.me/theorems/f4070bcb-468b-57d4-abc2-8e966ba540aa

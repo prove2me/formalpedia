@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_67.Thm_GlobalTheory_HolUnifSec_dim_le
 -- name    : GlobalTheory.HolUnifSec.dim_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:33:51.304649+00:00
 -- url     : https://prove2.me/theorems/ec67f5d1-4156-52b2-8866-199e836dc8ee

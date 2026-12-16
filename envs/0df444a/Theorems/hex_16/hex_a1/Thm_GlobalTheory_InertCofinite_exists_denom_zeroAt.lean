@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_a1.Thm_GlobalTheory_InertCofinite_exists_denom_zeroAt
 -- name    : GlobalTheory.InertCofinite.exists_denom_zeroAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-11T06:31:20.426375+00:00
 -- url     : https://prove2.me/theorems/16a1c5a9-6981-5315-b036-00f809d9886f

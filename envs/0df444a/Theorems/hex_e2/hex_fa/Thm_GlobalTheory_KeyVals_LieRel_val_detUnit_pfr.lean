@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_fa.Thm_GlobalTheory_KeyVals_LieRel_val_detUnit_pfr
 -- name    : GlobalTheory.KeyVals.LieRel.val_detUnit_pfr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:20:52.353121+00:00
 -- url     : https://prove2.me/theorems/e2fad78d-0fbf-5eab-93a6-6f57b58b8fcc

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_d6.Thm_GlobalTheory_Mem_Col2_ChEx_frStab_iff_image
 -- name    : GlobalTheory.Mem.Col2.ChEx.frStab_iff_image
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-11T06:45:39.686657+00:00
 -- url     : https://prove2.me/theorems/bfd6fecc-4037-5305-a5c5-51c9ba76dd92

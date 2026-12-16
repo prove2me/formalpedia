@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_76.Thm_GlobalTheory_HorizProof_exists_frac_map
 -- name    : GlobalTheory.HorizProof.exists_frac_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:05:49.312425+00:00
 -- url     : https://prove2.me/theorems/c676d26c-863e-51cb-8502-7bbdb14e7a45

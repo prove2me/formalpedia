@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_3f.Thm_GlobalTheory_JetGen_nonempty_basis_lie
 -- name    : GlobalTheory.JetGen.nonempty_basis_lie
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:13:59.371714+00:00
 -- url     : https://prove2.me/theorems/433fee85-6a06-5d08-a675-1fddb0153e71

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_84.Thm_GlobalTheory_LastVertexLoc_prod_edgeFactor_last
 -- name    : GlobalTheory.LastVertexLoc.prod_edgeFactor_last
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:39:08.357902+00:00
 -- url     : https://prove2.me/theorems/2084f053-8121-52c2-9ebd-37503551bd51

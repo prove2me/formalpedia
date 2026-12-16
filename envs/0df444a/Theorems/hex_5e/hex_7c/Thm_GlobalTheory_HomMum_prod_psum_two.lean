@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_7c.Thm_GlobalTheory_HomMum_prod_psum_two
 -- name    : GlobalTheory.HomMum.prod_psum_two
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:01:26.309221+00:00
 -- url     : https://prove2.me/theorems/5e7c6ce8-1315-5e53-b5b0-802fefc55418

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_76.Thm_GlobalTheory_Core_Mi_LatMatch_CoreHomothety_emb_central_frame
 -- name    : GlobalTheory.Core.Mi.LatMatch.CoreHomothety.emb_central_frame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-14T06:00:46.750772+00:00
 -- url     : https://prove2.me/theorems/9976a5bf-d60f-5fe2-98b2-2e57ec63e039

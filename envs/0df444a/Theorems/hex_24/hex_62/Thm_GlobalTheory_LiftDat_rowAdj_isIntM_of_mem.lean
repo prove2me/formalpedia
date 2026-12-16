@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_62.Thm_GlobalTheory_LiftDat_rowAdj_isIntM_of_mem
 -- name    : GlobalTheory.LiftDat.rowAdj_isIntM_of_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-11T06:47:19.36891+00:00
 -- url     : https://prove2.me/theorems/24623e4c-5a27-5c2d-a1e5-dcd86c98a077

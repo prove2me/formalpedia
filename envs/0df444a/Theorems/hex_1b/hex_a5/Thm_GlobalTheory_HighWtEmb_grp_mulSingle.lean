@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_a5.Thm_GlobalTheory_HighWtEmb_grp_mulSingle
 -- name    : GlobalTheory.HighWtEmb.grp_mulSingle
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:07:32.093453+00:00
 -- url     : https://prove2.me/theorems/1ba5fdf4-b181-5121-9636-aa7f2e94c109

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_26.Thm_GlobalTheory_KSplit_mapB_unit
 -- name    : GlobalTheory.KSplit.mapB_unit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T06:46:50.083659+00:00
 -- url     : https://prove2.me/theorems/b326d19f-007a-5593-a111-ce489457d8ff

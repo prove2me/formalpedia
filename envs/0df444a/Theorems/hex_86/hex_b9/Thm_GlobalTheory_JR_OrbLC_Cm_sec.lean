@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_b9.Thm_GlobalTheory_JR_OrbLC_Cm_sec
 -- name    : GlobalTheory.JR.OrbLC.Cm_sec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:01:06.101288+00:00
 -- url     : https://prove2.me/theorems/86b9b38f-28b6-5a9f-8309-fe03db4a4f90

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_4e.Thm_GlobalTheory_KeyValsSec_exists_locSec
 -- name    : GlobalTheory.KeyValsSec.exists_locSec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:20:52.354645+00:00
 -- url     : https://prove2.me/theorems/4f4e1d37-3966-5ae4-a620-f06b93b7323d

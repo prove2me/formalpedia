@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_46.Thm_GlobalTheory_JSW_measurable_comp_infGL_prod
 -- name    : GlobalTheory.JSW.measurable_comp_infGL_prod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-14T06:04:30.529047+00:00
 -- url     : https://prove2.me/theorems/c046e6da-504b-59eb-a3f3-b151e25a10ba

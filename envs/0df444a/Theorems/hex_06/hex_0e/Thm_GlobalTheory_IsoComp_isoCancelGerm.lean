@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_0e.Thm_GlobalTheory_IsoComp_isoCancelGerm
 -- name    : GlobalTheory.IsoComp.isoCancelGerm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:02:30.462305+00:00
 -- url     : https://prove2.me/theorems/060ece8f-ccf1-5875-83ee-8b93878349db

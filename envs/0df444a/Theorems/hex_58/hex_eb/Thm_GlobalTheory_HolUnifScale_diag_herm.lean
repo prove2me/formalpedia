@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_eb.Thm_GlobalTheory_HolUnifScale_diag_herm
 -- name    : GlobalTheory.HolUnifScale.diag_herm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:02:45.845119+00:00
 -- url     : https://prove2.me/theorems/58ebfb94-4767-5f2a-9f11-fcf9f3d57b7c

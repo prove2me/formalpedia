@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_8d.Thm_GlobalTheory_T_archimedeanLevelVolume_mul_relIndex
 -- name    : GlobalTheory.T.archimedeanLevelVolume_mul_relIndex
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-11T05:13:09.326082+00:00
 -- url     : https://prove2.me/theorems/978d792a-2f6f-55c3-99b2-1fde3a6986f0

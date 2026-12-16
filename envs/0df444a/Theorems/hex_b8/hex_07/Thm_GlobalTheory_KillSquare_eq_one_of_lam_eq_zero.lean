@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_07.Thm_GlobalTheory_KillSquare_eq_one_of_lam_eq_zero
 -- name    : GlobalTheory.KillSquare.eq_one_of_lam_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:25:23.19468+00:00
 -- url     : https://prove2.me/theorems/b80797fc-9f44-528b-bdf3-f4b3f6b839ec

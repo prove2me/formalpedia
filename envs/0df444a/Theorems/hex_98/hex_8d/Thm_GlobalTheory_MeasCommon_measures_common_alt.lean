@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_8d.Thm_GlobalTheory_MeasCommon_measures_common_alt
 -- name    : GlobalTheory.MeasCommon.measures_common_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-11T06:48:11.125362+00:00
 -- url     : https://prove2.me/theorems/988db3e7-8d56-5d94-b76c-544eb0aba15e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_ab.Thm_GlobalTheory_UPoinc_UOver_exists_spread
 -- name    : GlobalTheory.UPoinc.UOver.exists_spread
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T05:13:55.712154+00:00
 -- url     : https://prove2.me/theorems/67aba7e4-72ac-5ecc-b6b3-7e49f2c38eab

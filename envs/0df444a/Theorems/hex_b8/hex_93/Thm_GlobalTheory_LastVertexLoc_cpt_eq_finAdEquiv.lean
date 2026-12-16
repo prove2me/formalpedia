@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_93.Thm_GlobalTheory_LastVertexLoc_cpt_eq_finAdEquiv
 -- name    : GlobalTheory.LastVertexLoc.cpt_eq_finAdEquiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:44:11.785159+00:00
 -- url     : https://prove2.me/theorems/b893c3d1-d627-5cdc-9aa8-3ca24cb5a90a

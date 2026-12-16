@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_2e.Thm_GlobalTheory_LastOneLin_sum_fin
 -- name    : GlobalTheory.LastOneLin.sum_fin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:35:08.815265+00:00
 -- url     : https://prove2.me/theorems/ed2ef2f9-b4ba-59dc-9754-8d0ee3f68314

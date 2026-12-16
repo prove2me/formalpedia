@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_09.Thm_GlobalTheory_LatValUnr_card_eq_finrank
 -- name    : GlobalTheory.LatValUnr.card_eq_finrank
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-14T05:36:35.310848+00:00
 -- url     : https://prove2.me/theorems/ba09699c-f23c-5936-9e3a-65f2952fb729

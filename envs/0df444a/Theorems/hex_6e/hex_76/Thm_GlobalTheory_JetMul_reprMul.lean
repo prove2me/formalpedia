@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_76.Thm_GlobalTheory_JetMul_reprMul
 -- name    : GlobalTheory.JetMul.reprMul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:18:43.889154+00:00
 -- url     : https://prove2.me/theorems/6e76100e-19d1-5e6a-9aab-50e7477a428b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_7a.Thm_GlobalTheory_KeyTheta_prodSec_mem
 -- name    : GlobalTheory.KeyTheta.prodSec_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:22:34.298838+00:00
 -- url     : https://prove2.me/theorems/7e7aec16-365b-5101-a18e-c5e9293634d6

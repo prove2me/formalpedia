@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_80.Thm_GlobalTheory_MBLow_JetUniq_grpPullback_id
 -- name    : GlobalTheory.MBLow.JetUniq.grpPullback_id
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-11T06:46:36.076329+00:00
 -- url     : https://prove2.me/theorems/e980ca48-a5ee-582f-9220-380377cf2695

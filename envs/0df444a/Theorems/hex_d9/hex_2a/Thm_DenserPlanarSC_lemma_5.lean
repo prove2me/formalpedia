@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_2a.Thm_DenserPlanarSC_lemma_5
 -- name    : DenserPlanarSC.lemma_5
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T09:16:43.987513+00:00
 -- url     : https://prove2.me/theorems/d92a66c2-c3cd-5225-a6de-e8fe4e7dca88

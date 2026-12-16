@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_a9.Thm_GlobalTheory_Poinc_FinPts_preimage_nonempty
 -- name    : GlobalTheory.Poinc.FinPts.preimage_nonempty
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-14T06:05:42.167717+00:00
 -- url     : https://prove2.me/theorems/d8a96e8c-a1be-5bb8-af96-c09349fe7baa

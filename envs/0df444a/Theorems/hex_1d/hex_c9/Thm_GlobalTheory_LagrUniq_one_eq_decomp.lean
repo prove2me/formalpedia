@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_c9.Thm_GlobalTheory_LagrUniq_one_eq_decomp
 -- name    : GlobalTheory.LagrUniq.one_eq_decomp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-11T06:45:42.613381+00:00
 -- url     : https://prove2.me/theorems/1dc9da2f-6811-5a17-8450-560f83259cf0

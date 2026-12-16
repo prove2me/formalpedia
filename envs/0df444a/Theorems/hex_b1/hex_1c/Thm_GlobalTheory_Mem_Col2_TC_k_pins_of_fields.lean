@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_1c.Thm_GlobalTheory_Mem_Col2_TC_k_pins_of_fields
 -- name    : GlobalTheory.Mem.Col2.TC.k_pins_of_fields
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T14:28:14.767781+00:00
 -- url     : https://prove2.me/theorems/b11c8e53-7a94-5682-bb7f-8387fc59f3b4

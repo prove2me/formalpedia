@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_fd.Thm_GlobalTheory_UPoinc_LocSpread_exists_hom
 -- name    : GlobalTheory.UPoinc.LocSpread.exists_hom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:35:43.775706+00:00
 -- url     : https://prove2.me/theorems/e4fd4c81-f565-5b37-9bd3-ef73d5e003df

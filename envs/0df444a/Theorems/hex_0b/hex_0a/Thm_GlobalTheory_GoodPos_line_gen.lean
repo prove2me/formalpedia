@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_0a.Thm_GlobalTheory_GoodPos_line_gen
 -- name    : GlobalTheory.GoodPos.line_gen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T05:05:21.814689+00:00
 -- url     : https://prove2.me/theorems/0b0a9d5f-a89a-5825-bbc3-38b34f95f375

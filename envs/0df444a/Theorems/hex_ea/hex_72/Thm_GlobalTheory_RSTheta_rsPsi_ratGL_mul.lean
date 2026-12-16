@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_72.Thm_GlobalTheory_RSTheta_rsPsi_ratGL_mul
 -- name    : GlobalTheory.RSTheta.rsPsi_ratGL_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-14T06:03:14.120001+00:00
 -- url     : https://prove2.me/theorems/ea721ede-a7ec-5857-8cb7-073f24b0c921

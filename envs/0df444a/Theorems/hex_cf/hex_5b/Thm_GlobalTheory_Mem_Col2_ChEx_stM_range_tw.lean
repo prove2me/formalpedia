@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_5b.Thm_GlobalTheory_Mem_Col2_ChEx_stM_range_tw
 -- name    : GlobalTheory.Mem.Col2.ChEx.stM_range_tw
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-11T06:47:04.894483+00:00
 -- url     : https://prove2.me/theorems/cf5bd742-1974-54f1-81af-db9a56529a14

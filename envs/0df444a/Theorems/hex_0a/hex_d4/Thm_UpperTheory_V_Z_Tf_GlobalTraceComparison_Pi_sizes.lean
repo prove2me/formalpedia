@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_d4.Thm_UpperTheory_V_Z_Tf_GlobalTraceComparison_Pi_sizes
 -- name    : UpperTheory.V.Z.Tf.GlobalTraceComparison.Pi.sizes
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:19:32.025043+00:00
 -- url     : https://prove2.me/theorems/0ad43a12-e1e4-5e33-9bbb-eb4f7b3bdea9

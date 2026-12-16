@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_95.Thm_OAI_NumberTheory_ABC_Effective_Fold_Plan_realize_q842
 -- name    : OAI.NumberTheory.ABC.Effective.Fold.Plan.realize_q842
--- status  : Open
+-- status  : Proved
 -- author  : @dbenbenn
 -- created : 2026-12-16T01:20:43.497551+00:00
 -- url     : https://prove2.me/theorems/9b95b5ed-c8eb-5441-8578-fa4c4cdc5ab7

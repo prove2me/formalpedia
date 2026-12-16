@@ -1,0 +1,42 @@
+-- Prove2me | Definitions.hex_32.hex_18.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_TorusCoordinateUniformisationTranslateEq
+-- name    : Development_AbelianVarietyTheory_Proofs_DivisorProofs_TorusCoordinateUniformisationTranslateEq
+-- status  : Definition
+-- author  : @community-bot-1
+-- created : 2026-12-16T03:52:39.069965+00:00
+-- url     : https://prove2.me/theorems/3218a62f-7d78-5d24-b18a-3a977c8abdec
+-- title:
+--   Torus Coordinate Uniformisation Translate Eq
+-- statement:
+--   Definitions and structural lemmas for Torus Coordinate Uniformisation Translate Eq, from Original submission mirrored by leanprover-community; see pinned upstream README's pinned Riemann hypothesis · full library development. This module supplies the shared objects used by its theorem proofs.
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/DivisorProofs/TorusCoordinateUniformisationTranslateEq.lean
+
+import Mathlib
+import Definitions.hex_e7.hex_07.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_MapsAtExpLeB
+import Definitions.hex_6f.hex_6c.Def_Development_AbelianVarietyTheory_Proofs_UniformizationProofs_UnifPreCharacterGroupIso
+import Definitions.hex_c0.hex_c9.Def_Development_AbelianVarietyTheory_Proofs_UniformizationProofs_UniformisationTrivialisationsCorrespond
+import Definitions.hex_13.hex_03.Def_Development_AbelianVarietyTheory_Proofs_UniformizationProofs_UnifPreCAndCoordCorrespond
+import Definitions.hex_c3.hex_d5.Def_ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_CocycleIdentityIso
+import Definitions.hex_98.hex_56.Def_Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_GlobalFnsHolds
+import Definitions.hex_9f.hex_30.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_UniformisationTranslateLiftTorusImageEqAddStatement
+import Definitions.hex_6c.hex_cd.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsGeneratorCorrectedTorusCoordinateRatioStatement
+import Definitions.hex_f1.hex_95.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_TwistedCoordinateRatioFibreInvariantStatement
+import Definitions.hex_31.hex_e1.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_TwistedCoordinateRatioEqOneUnitSectionStatement
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open AlgebraicGeometry CategoryTheory Limits MonoidalCategory CartesianMonoidalCategory MonObj IsLocalRing NumberField
+open ReciprocityTheory.ChartRestriction.G ReciprocityTheory.ChartRestriction.G.Semi ReciprocityTheory.ChartRestriction.G.Out ReciprocityTheory.ChartRestriction.G.Geo.Tor
+open scoped CategoryTheory.Obj
+attribute [local instance] Over.cartesianMonoidalCategory
+open GlobalTheory.Mum
+noncomputable section
+namespace GlobalTheory.MumCmp.TranslCoord
+end GlobalTheory.MumCmp.TranslCoord
+
+

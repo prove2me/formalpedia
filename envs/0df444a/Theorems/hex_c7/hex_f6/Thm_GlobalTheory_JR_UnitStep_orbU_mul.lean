@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_f6.Thm_GlobalTheory_JR_UnitStep_orbU_mul
 -- name    : GlobalTheory.JR.UnitStep.orbU_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T11:31:13.280947+00:00
 -- url     : https://prove2.me/theorems/c7f68ef5-9469-5ba5-a6b7-a6d0934edac3

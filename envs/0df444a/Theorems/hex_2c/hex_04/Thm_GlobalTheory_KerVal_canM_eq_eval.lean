@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_04.Thm_GlobalTheory_KerVal_canM_eq_eval
 -- name    : GlobalTheory.KerVal.canM_eq_eval
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-11T06:38:13.769859+00:00
 -- url     : https://prove2.me/theorems/2c044011-6582-593d-b8d2-0f5405d71fc9

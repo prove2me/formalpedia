@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for OAI.NumberTheory.ABC.Effective.optimal_multiplier
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @dbenbenn
 -- created : 2026-12-16T01:17:26.804843+00:00
 -- url     : https://prove2.me/submissions/f4c3694e-a6d4-4dca-962d-521f7b561c50
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Lean
 import Mathlib.Algebra.Algebra.Tower

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_07.Thm_GlobalTheory_LevZeroFamRead_red_of_isLoc
 -- name    : GlobalTheory.LevZeroFamRead.red_of_isLoc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-11T06:48:22.813457+00:00
 -- url     : https://prove2.me/theorems/9907ed28-d85b-5643-8c5e-ce3a462e5e4a

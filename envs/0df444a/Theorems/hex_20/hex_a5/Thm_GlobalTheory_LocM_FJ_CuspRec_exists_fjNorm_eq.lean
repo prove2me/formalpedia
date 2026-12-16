@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_a5.Thm_GlobalTheory_LocM_FJ_CuspRec_exists_fjNorm_eq
 -- name    : GlobalTheory.LocM.FJ.CuspRec.exists_fjNorm_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T22:51:02.168267+00:00
 -- url     : https://prove2.me/theorems/20a58946-714d-529d-8643-3de79f25755c

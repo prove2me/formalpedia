@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_75.Thm_GlobalTheory_HarmInj_pInf_injOn_harm
 -- name    : GlobalTheory.HarmInj.pInf_injOn_harm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:02:43.152017+00:00
 -- url     : https://prove2.me/theorems/1f756598-09ca-535f-8ca8-1ca057e67089

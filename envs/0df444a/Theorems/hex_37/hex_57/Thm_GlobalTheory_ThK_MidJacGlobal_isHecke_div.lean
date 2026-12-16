@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_57.Thm_GlobalTheory_ThK_MidJacGlobal_isHecke_div
 -- name    : GlobalTheory.ThK.MidJacGlobal.isHecke_div
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-14T06:05:46.885455+00:00
 -- url     : https://prove2.me/theorems/37579771-0779-59d9-9486-4a7e4a24bee2

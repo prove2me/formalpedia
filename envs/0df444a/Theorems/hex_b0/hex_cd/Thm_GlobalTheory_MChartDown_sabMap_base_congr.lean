@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_cd.Thm_GlobalTheory_MChartDown_sabMap_base_congr
 -- name    : GlobalTheory.MChartDown.sabMap_base_congr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-11T06:46:22.660752+00:00
 -- url     : https://prove2.me/theorems/b0cd8f85-2b26-54e4-8492-57a5dd3b96c3

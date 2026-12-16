@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_64.Thm_GlobalTheory_T_primitiveBalancedForm_eq_of_same_ray
 -- name    : GlobalTheory.T.primitiveBalancedForm_eq_of_same_ray
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T11:17:23.857395+00:00
 -- url     : https://prove2.me/theorems/ff6433a4-b2f6-5f1b-a00b-8c45c332aab5

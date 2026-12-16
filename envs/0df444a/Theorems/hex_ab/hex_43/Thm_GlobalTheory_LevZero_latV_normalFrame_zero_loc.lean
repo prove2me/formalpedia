@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_43.Thm_GlobalTheory_LevZero_latV_normalFrame_zero_loc
 -- name    : GlobalTheory.LevZero.latV_normalFrame_zero_loc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-11T06:41:39.417708+00:00
 -- url     : https://prove2.me/theorems/ab43d5d7-f108-5966-8c7e-827805658245

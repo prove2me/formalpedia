@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_2c.Thm_GlobalTheory_T_balancedPsdRationalRadicalCone_subset_intCone
 -- name    : GlobalTheory.T.balancedPsdRationalRadicalCone_subset_intCone
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-14T06:05:16.944486+00:00
 -- url     : https://prove2.me/theorems/4d2cec7d-0d25-52b9-a60e-9bdecc9cea42

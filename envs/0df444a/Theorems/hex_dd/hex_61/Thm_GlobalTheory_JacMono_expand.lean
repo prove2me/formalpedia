@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_61.Thm_GlobalTheory_JacMono_expand
 -- name    : GlobalTheory.JacMono.expand
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:08:01.972168+00:00
 -- url     : https://prove2.me/theorems/dd611cac-2c5f-528e-a049-fed742191a96

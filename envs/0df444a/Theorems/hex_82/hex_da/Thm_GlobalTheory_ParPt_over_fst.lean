@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_da.Thm_GlobalTheory_ParPt_over_fst
 -- name    : GlobalTheory.ParPt.over_fst
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-14T06:08:29.040982+00:00
 -- url     : https://prove2.me/theorems/82da1c61-a9f3-5be8-9360-c991a7174c23

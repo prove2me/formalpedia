@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_2e.Thm_GlobalTheory_JR_OrbLC_act_mul
 -- name    : GlobalTheory.JR.OrbLC.act_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:01:29.959131+00:00
 -- url     : https://prove2.me/theorems/bb2e7e94-17ad-5a6f-8cab-6e3c1fb4482e

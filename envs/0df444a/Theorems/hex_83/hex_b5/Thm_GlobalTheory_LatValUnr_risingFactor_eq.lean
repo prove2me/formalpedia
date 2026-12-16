@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_b5.Thm_GlobalTheory_LatValUnr_risingFactor_eq
 -- name    : GlobalTheory.LatValUnr.risingFactor_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-14T05:37:53.010039+00:00
 -- url     : https://prove2.me/theorems/83b56673-8980-5b1c-8534-57f6c9b429ce

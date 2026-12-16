@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_ae.Thm_GlobalTheory_T_hilbertEisensteinExpansion_of_lipschitz_hecke_zeta
 -- name    : GlobalTheory.T.hilbertEisensteinExpansion_of_lipschitz_hecke_zeta
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T09:21:22.38121+00:00
 -- url     : https://prove2.me/theorems/60ae1dd7-2493-5146-9921-d8a20a6ced08

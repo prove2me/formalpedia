@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_55.Thm_OAI_NumberTheory_ABC_Effective_Fold_Plan_ec41470_3400_1g1_4093_q842
 -- name    : OAI.NumberTheory.ABC.Effective.Fold.Plan.ec41470_3400_1g1_4093_q842
--- status  : Open
+-- status  : Proved
 -- author  : @dbenbenn
 -- created : 2026-12-16T01:33:30.278736+00:00
 -- url     : https://prove2.me/theorems/4955da55-bdcd-5b0c-aa32-681fad94ba1c

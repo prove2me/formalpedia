@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_80.Thm_GraphTensorCP_wt_tensorQ_mul
 -- name    : GraphTensorCP_wt_tensorQ_mul
--- status  : Open
+-- status  : Proved
 -- author  : @OvermanOu
 -- created : 2026-12-16T01:09:47.083256+00:00
 -- url     : https://prove2.me/theorems/96802e1c-9878-5c70-af17-e1a8adec13cd

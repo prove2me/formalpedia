@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_45.Thm_GlobalTheory_LevPin_mxAt_of_half
 -- name    : GlobalTheory.LevPin.mxAt_of_half
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T17:05:37.78358+00:00
 -- url     : https://prove2.me/theorems/d6458899-d777-50f4-887d-c7d62c334db1

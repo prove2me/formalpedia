@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_43.Thm_GlobalTheory_PtExt_lie_psi_cl_eq_tanVal
 -- name    : GlobalTheory.PtExt.lie_psi_cl_eq_tanVal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-11T05:30:27.876535+00:00
 -- url     : https://prove2.me/theorems/4a43865d-33c6-521e-a6f6-7ed70a7b3912

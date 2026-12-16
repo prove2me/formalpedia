@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_76.Thm_GlobalTheory_LieGenStep_map_fockDeg_add_two_le
 -- name    : GlobalTheory.LieGenStep.map_fockDeg_add_two_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T16:02:49.478234+00:00
 -- url     : https://prove2.me/theorems/dc766764-18f5-5805-baf3-38e64adef4c0

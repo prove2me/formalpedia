@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_8e.Thm_GlobalTheory_KerDia_Eqv_scal_theta
 -- name    : GlobalTheory.KerDia.Eqv.scal_theta
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:22:23.712329+00:00
 -- url     : https://prove2.me/theorems/418e7572-31b7-5163-af45-29ebf810816b

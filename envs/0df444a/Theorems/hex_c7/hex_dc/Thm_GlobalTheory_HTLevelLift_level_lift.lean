@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_dc.Thm_GlobalTheory_HTLevelLift_level_lift
 -- name    : GlobalTheory.HTLevelLift.level_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T23:04:45.862057+00:00
 -- url     : https://prove2.me/theorems/c7dc0efb-d159-520c-8264-b53f9a30d1a1

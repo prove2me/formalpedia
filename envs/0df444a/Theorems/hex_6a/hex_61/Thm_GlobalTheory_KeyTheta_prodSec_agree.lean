@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_61.Thm_GlobalTheory_KeyTheta_prodSec_agree
 -- name    : GlobalTheory.KeyTheta.prodSec_agree
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:23:22.459369+00:00
 -- url     : https://prove2.me/theorems/6a61fbfd-4553-5092-aa92-288657b7c403

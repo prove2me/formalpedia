@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_16.Thm_GlobalTheory_LogKSDiv_DetChange_sym_entry
 -- name    : GlobalTheory.LogKSDiv.DetChange.sym_entry
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T17:01:36.807323+00:00
 -- url     : https://prove2.me/theorems/c416c5bc-71f2-53f8-8066-ad5dd26654e3

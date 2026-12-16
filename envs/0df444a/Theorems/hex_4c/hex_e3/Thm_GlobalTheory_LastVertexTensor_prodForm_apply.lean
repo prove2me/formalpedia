@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_e3.Thm_GlobalTheory_LastVertexTensor_prodForm_apply
 -- name    : GlobalTheory.LastVertexTensor.prodForm_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:39:24.705723+00:00
 -- url     : https://prove2.me/theorems/4ce37f76-7b5d-57e4-beaf-09ff31da30c3

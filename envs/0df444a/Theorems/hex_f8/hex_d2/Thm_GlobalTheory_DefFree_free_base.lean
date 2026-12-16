@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_d2.Thm_GlobalTheory_DefFree_free_base
 -- name    : GlobalTheory.DefFree.free_base
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-11T06:32:19.653641+00:00
 -- url     : https://prove2.me/theorems/f8d2233f-7f47-55fa-bf30-b5d01722e180

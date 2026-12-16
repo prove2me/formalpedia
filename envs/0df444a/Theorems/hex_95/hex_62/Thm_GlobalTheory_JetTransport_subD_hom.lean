@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_62.Thm_GlobalTheory_JetTransport_subD_hom
 -- name    : GlobalTheory.JetTransport.subD_hom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-11T06:40:10.292602+00:00
 -- url     : https://prove2.me/theorems/9562dc01-43fe-5940-82f9-ff3beb65fd1f

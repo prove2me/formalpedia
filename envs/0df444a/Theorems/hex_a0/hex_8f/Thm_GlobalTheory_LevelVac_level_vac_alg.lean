@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_8f.Thm_GlobalTheory_LevelVac_level_vac_alg
 -- name    : GlobalTheory.LevelVac.level_vac_alg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T15:59:57.305215+00:00
 -- url     : https://prove2.me/theorems/a08f4246-34a9-5896-855d-f3a0131d9900

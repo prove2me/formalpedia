@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_7d.Thm_GlobalTheory_Mem_Col2_PolyId_shiftOf_lamT_succ
 -- name    : GlobalTheory.Mem.Col2.PolyId.shiftOf_lamT_succ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-11T06:46:44.498875+00:00
 -- url     : https://prove2.me/theorems/a67d60f2-d2ac-5871-8dcf-5bd93d798d97

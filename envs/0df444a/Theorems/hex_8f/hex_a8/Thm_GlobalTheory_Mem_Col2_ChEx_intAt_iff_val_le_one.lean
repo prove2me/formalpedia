@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_a8.Thm_GlobalTheory_Mem_Col2_ChEx_intAt_iff_val_le_one
 -- name    : GlobalTheory.Mem.Col2.ChEx.intAt_iff_val_le_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-11T06:54:11.578874+00:00
 -- url     : https://prove2.me/theorems/8fa8a305-48d6-5618-a89a-1df633dbd4b6

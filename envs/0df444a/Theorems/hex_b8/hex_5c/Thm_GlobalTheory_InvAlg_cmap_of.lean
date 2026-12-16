@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_5c.Thm_GlobalTheory_InvAlg_cmap_of
 -- name    : GlobalTheory.InvAlg.cmap_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:01:27.568547+00:00
 -- url     : https://prove2.me/theorems/b85cebe3-ade4-51bd-bb95-68a97486a007

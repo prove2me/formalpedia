@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_74.Thm_GlobalTheory_HoweLocal_howeDualityFor_closure
 -- name    : GlobalTheory.HoweLocal.howeDualityFor_closure
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:08:17.082934+00:00
 -- url     : https://prove2.me/theorems/f9741a47-78df-5111-b35d-fa4b4cbced34

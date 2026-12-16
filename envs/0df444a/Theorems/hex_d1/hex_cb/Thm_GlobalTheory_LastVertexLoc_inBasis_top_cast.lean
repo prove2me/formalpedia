@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_cb.Thm_GlobalTheory_LastVertexLoc_inBasis_top_cast
 -- name    : GlobalTheory.LastVertexLoc.inBasis_top_cast
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-14T05:36:13.837727+00:00
 -- url     : https://prove2.me/theorems/d1cbb586-ccda-5358-b581-415118191440

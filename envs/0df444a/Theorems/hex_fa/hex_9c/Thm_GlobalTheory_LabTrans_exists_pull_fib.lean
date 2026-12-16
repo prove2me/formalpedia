@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_9c.Thm_GlobalTheory_LabTrans_exists_pull_fib
 -- name    : GlobalTheory.LabTrans.exists_pull_fib
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:28:59.960007+00:00
 -- url     : https://prove2.me/theorems/fa9cd53d-df9e-5510-8c7e-17c1fd5611bb

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_70.Thm_GlobalTheory_LevZeroUniq_intM_J
 -- name    : GlobalTheory.LevZeroUniq.intM_J
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-11T06:41:34.563049+00:00
 -- url     : https://prove2.me/theorems/597049d2-3486-5b78-a46f-639975fdaac2

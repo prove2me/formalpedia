@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_1f.Thm_GlobalTheory_HilbFam_BrVal_card_realEmb
 -- name    : GlobalTheory.HilbFam.BrVal.card_realEmb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:05:22.079032+00:00
 -- url     : https://prove2.me/theorems/ca1f6a1b-7082-575e-9a16-76e9578ec873

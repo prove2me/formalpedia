@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_7c.Thm_GlobalTheory_PolFan_baseFun_twist
 -- name    : GlobalTheory.PolFan.baseFun_twist
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T16:59:15.422607+00:00
 -- url     : https://prove2.me/theorems/a67ce9ff-6b98-5cd1-8164-c355bb9b4ab8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_54.Thm_Formalism_L2_G_ServT_service_of_tied_selection
 -- name    : Formalism.L2.G.ServT.service_of_tied_selection
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:43:32.357723+00:00
 -- url     : https://prove2.me/theorems/f6540207-a121-5603-8565-761d48a8cce0

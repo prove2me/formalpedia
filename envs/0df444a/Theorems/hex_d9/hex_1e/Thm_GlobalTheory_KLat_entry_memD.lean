@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_1e.Thm_GlobalTheory_KLat_entry_memD
 -- name    : GlobalTheory.KLat.entry_memD
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T14:34:00.142764+00:00
 -- url     : https://prove2.me/theorems/d91e2b48-67fd-5a86-8ef5-593734e36d98

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_cc.Thm_GlobalTheory_IwaOrbit_mulVec_mem_intAt
 -- name    : GlobalTheory.IwaOrbit.mulVec_mem_intAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:03:23.895496+00:00
 -- url     : https://prove2.me/theorems/0bcc0df4-598a-54c5-8e09-6e650ecf779d

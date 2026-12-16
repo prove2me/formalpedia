@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_82.Thm_GlobalTheory_FanTheta_isLB_detOm
 -- name    : GlobalTheory.FanTheta.isLB_detOm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T09:18:06.62592+00:00
 -- url     : https://prove2.me/theorems/55828c35-cd31-505d-be74-5f04357a88c4

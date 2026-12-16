@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_e5.Thm_GlobalTheory_KSLift_main
 -- name    : GlobalTheory.KSLift.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:15:23.500431+00:00
 -- url     : https://prove2.me/theorems/ede558cc-1aff-5212-bf1e-fe7ef1b3e85c

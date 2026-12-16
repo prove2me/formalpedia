@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_b7.Thm_GlobalTheory_KeyUnitModels_norm_bounds
 -- name    : GlobalTheory.KeyUnitModels.norm_bounds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:27:06.349949+00:00
 -- url     : https://prove2.me/theorems/95b7ab52-52e0-540c-9600-762da1e040b7

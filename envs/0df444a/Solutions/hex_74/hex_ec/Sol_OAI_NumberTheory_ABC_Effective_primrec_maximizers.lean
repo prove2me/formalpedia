@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for OAI.NumberTheory.ABC.Effective.primrec_maximizers
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @dbenbenn
 -- created : 2026-12-16T01:17:28.962829+00:00
 -- url     : https://prove2.me/submissions/6fa555d9-82bd-4679-9d3e-64782f6d70ef
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Lean
 import Mathlib.Algebra.Algebra.Tower

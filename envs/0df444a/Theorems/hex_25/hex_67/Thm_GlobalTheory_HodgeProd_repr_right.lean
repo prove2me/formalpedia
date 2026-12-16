@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_67.Thm_GlobalTheory_HodgeProd_repr_right
 -- name    : GlobalTheory.HodgeProd.repr_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:06:52.247084+00:00
 -- url     : https://prove2.me/theorems/2567d807-6758-5736-a0cd-b802d406c918

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_91.Thm_GlobalTheory_LastOmb_weil_last_local
 -- name    : GlobalTheory.LastOmb.weil_last_local
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T22:43:44.277563+00:00
 -- url     : https://prove2.me/theorems/e29189cd-a579-5e74-8619-df06d5fc8bc1

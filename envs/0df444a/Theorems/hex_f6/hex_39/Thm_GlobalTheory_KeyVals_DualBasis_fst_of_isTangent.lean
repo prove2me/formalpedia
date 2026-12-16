@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_39.Thm_GlobalTheory_KeyVals_DualBasis_fst_of_isTangent
 -- name    : GlobalTheory.KeyVals.DualBasis.fst_of_isTangent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:20:55.558917+00:00
 -- url     : https://prove2.me/theorems/f639d19d-9a0e-5e8b-9ca3-b5c5d6df98b7

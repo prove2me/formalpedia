@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_cd.Thm_GlobalTheory_JetChain_fpair_sum_right
 -- name    : GlobalTheory.JetChain.fpair_sum_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-11T06:31:23.460387+00:00
 -- url     : https://prove2.me/theorems/39cd7411-614e-5bdb-974f-fbd94dc60ec5

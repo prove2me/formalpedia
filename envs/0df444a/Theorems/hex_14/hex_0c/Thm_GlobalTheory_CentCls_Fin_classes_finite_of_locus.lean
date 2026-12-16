@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_0c.Thm_GlobalTheory_CentCls_Fin_classes_finite_of_locus
 -- name    : GlobalTheory.CentCls.Fin.classes_finite_of_locus
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T11:10:26.231788+00:00
 -- url     : https://prove2.me/theorems/140c7aa2-d29e-570b-a5fa-0e492a6cd85e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_97.Thm_GlobalTheory_LocM_Cht_FamPf_vec_eq_of_cart
 -- name    : GlobalTheory.LocM.Cht.FamPf.vec_eq_of_cart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-11T06:45:01.383834+00:00
 -- url     : https://prove2.me/theorems/83976256-f590-512a-b971-80bd3f5554dd

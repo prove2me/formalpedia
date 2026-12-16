@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_f4.Thm_GlobalTheory_FlatPlace_flatTensor_pureTensor_eq_prod_locA
 -- name    : GlobalTheory.FlatPlace.flatTensor_pureTensor_eq_prod_locA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T12:38:55.111567+00:00
 -- url     : https://prove2.me/theorems/c8f45a8b-9c0a-52d5-93a2-06ff3d8baa94

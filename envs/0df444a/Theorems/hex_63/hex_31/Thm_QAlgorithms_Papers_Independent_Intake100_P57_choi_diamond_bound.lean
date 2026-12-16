@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_31.Thm_QAlgorithms_Papers_Independent_Intake100_P57_choi_diamond_bound
 -- name    : QAlgorithms.Papers.Independent.Intake100.P57.choi_diamond_bound
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-10-30T13:58:30.986263+00:00
 -- url     : https://prove2.me/theorems/6331d688-e720-4af4-8bf0-b3308da92afd

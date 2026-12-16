@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_77.Thm_GlobalTheory_LastTAllPf_comb_eq_foldr
 -- name    : GlobalTheory.LastTAllPf.comb_eq_foldr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T06:46:31.758174+00:00
 -- url     : https://prove2.me/theorems/e27701a6-22ef-53e8-850b-2c909f16a8ca

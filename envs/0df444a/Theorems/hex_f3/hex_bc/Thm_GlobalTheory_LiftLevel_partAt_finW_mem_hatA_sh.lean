@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_bc.Thm_GlobalTheory_LiftLevel_partAt_finW_mem_hatA_sh
 -- name    : GlobalTheory.LiftLevel.partAt_finW_mem_hatA_sh
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-11T06:54:03.251227+00:00
 -- url     : https://prove2.me/theorems/f3bc36a2-e77d-524a-be38-160eaf3559de

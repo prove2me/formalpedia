@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_e3.Thm_GlobalTheory_IdemSubDiff_isIdemSum_sdiff
 -- name    : GlobalTheory.IdemSubDiff.isIdemSum_sdiff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:07:37.851569+00:00
 -- url     : https://prove2.me/theorems/a7e358ea-50c1-5e7b-85b9-268c7213d354

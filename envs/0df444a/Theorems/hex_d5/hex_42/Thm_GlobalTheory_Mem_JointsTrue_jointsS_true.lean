@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_42.Thm_GlobalTheory_Mem_JointsTrue_jointsS_true
 -- name    : GlobalTheory.Mem.JointsTrue.jointsS_true
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T16:04:58.655161+00:00
 -- url     : https://prove2.me/theorems/d542d740-f275-5cc9-9995-a030d7041256

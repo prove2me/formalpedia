@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_57.Thm_GlobalTheory_LogKSDiv_DetChange_lhs_entry
 -- name    : GlobalTheory.LogKSDiv.DetChange.lhs_entry
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T17:08:03.627852+00:00
 -- url     : https://prove2.me/theorems/c157b91a-f8e1-5521-9680-14f646d93891

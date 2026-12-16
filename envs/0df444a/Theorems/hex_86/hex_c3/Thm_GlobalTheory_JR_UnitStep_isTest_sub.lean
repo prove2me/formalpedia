@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_c3.Thm_GlobalTheory_JR_UnitStep_isTest_sub
 -- name    : GlobalTheory.JR.UnitStep.isTest_sub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:10:23.616483+00:00
 -- url     : https://prove2.me/theorems/86c3599b-1842-530c-8323-47f348ba5377

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_34.Thm_GlobalTheory_Mem_Col2_ChEx_map_conj_levStab
 -- name    : GlobalTheory.Mem.Col2.ChEx.map_conj_levStab
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-11T06:48:48.793993+00:00
 -- url     : https://prove2.me/theorems/943436be-fb04-5ee5-9d1b-b613b7e0394d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_90.Thm_GlobalTheory_LastVertexTensor_vac_col
 -- name    : GlobalTheory.LastVertexTensor.vac_col
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:39:24.77509+00:00
 -- url     : https://prove2.me/theorems/c590240d-45bd-5697-8c2f-c30906df08a9

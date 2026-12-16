@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_28.Thm_GlobalTheory_MSpanDecay_Good_growth
 -- name    : GlobalTheory.MSpanDecay.Good.growth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-14T06:02:28.963908+00:00
 -- url     : https://prove2.me/theorems/d228ce04-4eb6-5831-b82a-d24c1f2d4f0f

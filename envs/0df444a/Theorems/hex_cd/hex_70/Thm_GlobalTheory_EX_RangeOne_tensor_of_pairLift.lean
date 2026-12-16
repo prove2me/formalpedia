@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_70.Thm_GlobalTheory_EX_RangeOne_tensor_of_pairLift
 -- name    : GlobalTheory.EX.RangeOne.tensor_of_pairLift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T12:16:17.543749+00:00
 -- url     : https://prove2.me/theorems/cd70b3ac-7931-56ee-98e9-510cde8f5019

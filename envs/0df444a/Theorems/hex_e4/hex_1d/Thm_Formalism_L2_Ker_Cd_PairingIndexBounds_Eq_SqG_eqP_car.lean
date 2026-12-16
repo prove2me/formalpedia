@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_1d.Thm_Formalism_L2_Ker_Cd_PairingIndexBounds_Eq_SqG_eqP_car
 -- name    : Formalism.L2.Ker.Cd.PairingIndexBounds.Eq.SqG.eqP_car
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:06:58.313779+00:00
 -- url     : https://prove2.me/theorems/e41d55cd-385f-5d9b-9b5e-72041be5c973

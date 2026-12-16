@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_bc.Thm_GlobalTheory_IsoRes_resIso_pgen
 -- name    : GlobalTheory.IsoRes.resIso_pgen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:01:51.613315+00:00
 -- url     : https://prove2.me/theorems/3ebcaa90-04d8-56f4-bd7f-c5637da5930f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_a0.Thm_GlobalTheory_LatModel_HalfFormUnit_span_bcMap
 -- name    : GlobalTheory.LatModel.HalfFormUnit.span_bcMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:39:17.532691+00:00
 -- url     : https://prove2.me/theorems/e0a0b6fe-365d-5693-a028-cd86378f08da

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_fc.Thm_GlobalTheory_JetChain_fpair_mul_C_right
 -- name    : GlobalTheory.JetChain.fpair_mul_C_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-11T06:35:39.19458+00:00
 -- url     : https://prove2.me/theorems/4bfcc8c7-2572-5bcf-8855-297dd456f451

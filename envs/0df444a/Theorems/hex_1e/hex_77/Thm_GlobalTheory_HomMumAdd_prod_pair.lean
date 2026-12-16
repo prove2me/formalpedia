@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_77.Thm_GlobalTheory_HomMumAdd_prod_pair
 -- name    : GlobalTheory.HomMumAdd.prod_pair
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:02:31.67839+00:00
 -- url     : https://prove2.me/theorems/1e77d1ff-4d61-5daf-9e4c-cbe9303da05d

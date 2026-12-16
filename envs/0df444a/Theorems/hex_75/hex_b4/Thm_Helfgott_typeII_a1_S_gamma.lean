@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_b4.Thm_Helfgott_typeII_a1_S_gamma
 -- name    : Helfgott.typeII_a1_S_gamma
--- status  : Open
+-- status  : Proved
 -- author  : @Barry_Wu
 -- created : 2026-12-16T01:23:58.987642+00:00
 -- url     : https://prove2.me/theorems/75b44819-355f-507f-bfe8-da7449abdb63

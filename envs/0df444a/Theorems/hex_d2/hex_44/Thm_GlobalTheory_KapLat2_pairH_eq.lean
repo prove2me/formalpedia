@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_44.Thm_GlobalTheory_KapLat2_pairH_eq
 -- name    : GlobalTheory.KapLat2.pairH_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:26:47.176388+00:00
 -- url     : https://prove2.me/theorems/d244c081-d12b-5f0b-b45a-732e5cf72af5

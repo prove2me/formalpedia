@@ -49432,7 +49432,7 @@
 {"parent": "CertRandQROM.corollary_4_2", "child": "CertRandQROM_queryNorm", "via": ["statement"]}
 {"parent": "CertRandQROM.lemma_3_1_trace_dist_le_euclid", "child": "CommitOpen_Benign_Model", "via": ["solution", "statement"]}
 {"parent": "CertRandQROM.lemma_3_1_trace_dist_le_euclid", "child": "SqrtQueries.pure_traceDist_le", "via": ["solution"]}
-{"parent": "CertRandQROM.lemma_3_3_query_norms", "child": "CertRandQROM_queryNorm", "via": ["statement"]}
+{"parent": "CertRandQROM.lemma_3_3_query_norms", "child": "CertRandQROM_queryNorm", "via": ["solution", "statement"]}
 {"parent": "CertRandQROM.lemma_3_4_swapping", "child": "CertRandQROM_queryNorm", "via": ["statement"]}
 {"parent": "CertRandQROM.lemma_4_1_local_stability", "child": "CertRandQROM_queryNorm", "via": ["statement"]}
 {"parent": "CertRandQROM.lemma_4_3_reprogramming", "child": "CertRandQROM_flipOn", "via": ["statement"]}

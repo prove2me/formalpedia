@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_de.Thm_GlobalTheory_LocSuppTw_finE_gAt_mem
 -- name    : GlobalTheory.LocSuppTw.finE_gAt_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T15:34:13.307362+00:00
 -- url     : https://prove2.me/theorems/29de5235-c5fb-5cca-bfcf-4a0f730eb2d1

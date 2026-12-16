@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_d6.Thm_GlobalTheory_HTWeilLocus_weil_locus_clopen
 -- name    : GlobalTheory.HTWeilLocus.weil_locus_clopen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:31:50.328698+00:00
 -- url     : https://prove2.me/theorems/52d6054d-3ba5-506a-ac53-aed32f27dc67

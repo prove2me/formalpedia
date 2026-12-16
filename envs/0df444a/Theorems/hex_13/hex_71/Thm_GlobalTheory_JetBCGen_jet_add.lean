@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_71.Thm_GlobalTheory_JetBCGen_jet_add
 -- name    : GlobalTheory.JetBCGen.jet_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:08:14.054413+00:00
 -- url     : https://prove2.me/theorems/1371aaf5-cfdd-571c-bfe1-d23a1d721a48

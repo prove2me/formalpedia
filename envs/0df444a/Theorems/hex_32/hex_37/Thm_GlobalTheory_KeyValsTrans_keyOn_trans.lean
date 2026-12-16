@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_37.Thm_GlobalTheory_KeyValsTrans_keyOn_trans
 -- name    : GlobalTheory.KeyValsTrans.keyOn_trans
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:24:30.773566+00:00
 -- url     : https://prove2.me/theorems/32375f3c-c76f-5ce7-9b69-4dca8fab6766

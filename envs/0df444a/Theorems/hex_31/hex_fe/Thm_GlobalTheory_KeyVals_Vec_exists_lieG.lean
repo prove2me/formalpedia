@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_fe.Thm_GlobalTheory_KeyVals_Vec_exists_lieG
 -- name    : GlobalTheory.KeyVals.Vec.exists_lieG
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:21:33.614139+00:00
 -- url     : https://prove2.me/theorems/31fe9ee6-fd48-56aa-bcbd-795d5e48636a

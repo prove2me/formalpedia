@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_bd.Thm_GlobalTheory_FinPl_InvLat_int_of_psi_line
 -- name    : GlobalTheory.FinPl.InvLat.int_of_psi_line
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T12:29:55.798182+00:00
 -- url     : https://prove2.me/theorems/5bbd327d-d342-5717-aa50-d4c3747463f2

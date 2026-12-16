@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_ae.Thm_GlobalTheory_KSAgree_TanLoc_exists_comb_basicOpen
 -- name    : GlobalTheory.KSAgree.TanLoc.exists_comb_basicOpen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T22:48:23.489534+00:00
 -- url     : https://prove2.me/theorems/18aecb4b-8266-57ce-994c-bd550423ad6b

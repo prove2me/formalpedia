@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_d1.Thm_GlobalTheory_KeyVals_LieRel_genPt_appLE
 -- name    : GlobalTheory.KeyVals.LieRel.genPt_appLE
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:24:11.339326+00:00
 -- url     : https://prove2.me/theorems/c2d14ca0-a9dc-5fa6-a503-cb5da61ef167

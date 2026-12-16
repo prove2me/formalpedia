@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_4b.Thm_GlobalTheory_TwPlaces_isLocFac_of
 -- name    : GlobalTheory.TwPlaces.isLocFac_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-14T06:09:49.075705+00:00
 -- url     : https://prove2.me/theorems/144b039b-1c1e-59c0-8f69-5e627bc17e75

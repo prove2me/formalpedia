@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_1d.Thm_GlobalTheory_JR_DenseMatch_frequently_separable
 -- name    : GlobalTheory.JR.DenseMatch.frequently_separable
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:01:02.372275+00:00
 -- url     : https://prove2.me/theorems/f81dea84-057f-5a92-8c30-86e9af1edfcb

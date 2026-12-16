@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_34.Thm_GlobalTheory_FinPl_PtInv_inv_int_of_pt
 -- name    : GlobalTheory.FinPl.PtInv.inv_int_of_pt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T12:29:48.736139+00:00
 -- url     : https://prove2.me/theorems/b1348871-cb86-5956-9fdd-6b11ac5a3f06

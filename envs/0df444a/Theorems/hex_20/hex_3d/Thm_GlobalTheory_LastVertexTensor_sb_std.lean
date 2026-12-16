@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_3d.Thm_GlobalTheory_LastVertexTensor_sb_std
 -- name    : GlobalTheory.LastVertexTensor.sb_std
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:45:18.458901+00:00
 -- url     : https://prove2.me/theorems/203d7a10-8309-53e3-8810-01e724f27835

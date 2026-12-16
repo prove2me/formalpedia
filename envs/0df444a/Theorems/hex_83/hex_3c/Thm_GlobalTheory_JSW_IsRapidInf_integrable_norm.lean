@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_3c.Thm_GlobalTheory_JSW_IsRapidInf_integrable_norm
 -- name    : GlobalTheory.JSW.IsRapidInf.integrable_norm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-14T06:04:13.822823+00:00
 -- url     : https://prove2.me/theorems/833cf89f-21d0-5738-ba8b-05124e191218

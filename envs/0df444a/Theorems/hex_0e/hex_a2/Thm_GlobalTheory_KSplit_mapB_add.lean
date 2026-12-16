@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_a2.Thm_GlobalTheory_KSplit_mapB_add
 -- name    : GlobalTheory.KSplit.mapB_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T06:47:10.015872+00:00
 -- url     : https://prove2.me/theorems/0ea2466f-c97f-57b8-82f0-2c7334eb1b47

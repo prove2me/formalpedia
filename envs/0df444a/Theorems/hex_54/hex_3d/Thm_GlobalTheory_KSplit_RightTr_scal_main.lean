@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_3d.Thm_GlobalTheory_KSplit_RightTr_scal_main
 -- name    : GlobalTheory.KSplit.RightTr.scal_main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:18:53.319771+00:00
 -- url     : https://prove2.me/theorems/543d25b7-4f1e-5f14-a231-5c431b8dc035

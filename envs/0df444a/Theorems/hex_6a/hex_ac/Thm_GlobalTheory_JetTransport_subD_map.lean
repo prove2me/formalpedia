@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_ac.Thm_GlobalTheory_JetTransport_subD_map
 -- name    : GlobalTheory.JetTransport.subD_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-11T06:40:46.838716+00:00
 -- url     : https://prove2.me/theorems/6aac73db-adcc-516a-b5c0-e32e03e4553d

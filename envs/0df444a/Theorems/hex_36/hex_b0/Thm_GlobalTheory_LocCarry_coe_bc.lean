@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_b0.Thm_GlobalTheory_LocCarry_coe_bc
 -- name    : GlobalTheory.LocCarry.coe_bc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-11T06:50:42.128018+00:00
 -- url     : https://prove2.me/theorems/36b064a1-33e0-5766-92fc-5a4b42099a14

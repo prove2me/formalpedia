@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_21.Thm_GlobalTheory_LiftInterp_castWt_deMul
 -- name    : GlobalTheory.LiftInterp.castWt_deMul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-11T06:44:07.598492+00:00
 -- url     : https://prove2.me/theorems/6421a56c-a810-5824-8efa-ea041a68b081

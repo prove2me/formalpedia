@@ -29005,9 +29005,9 @@
 {"parent": "MayersQBC_cheatProb", "child": "QAlgorithms_Defs_Information", "via": ["statement"]}
 {"parent": "MayersQBC_expectedFidelity", "child": "QAlgorithms_Defs_Information", "via": ["statement"]}
 {"parent": "MayersQBC_expectedFidelity", "child": "QAlgorithms_Defs_QuantumInformation", "via": ["statement"]}
-{"parent": "MayersQKD.info_bound", "child": "MayersQKD_Attack", "via": ["statement"]}
+{"parent": "MayersQKD.info_bound", "child": "MayersQKD_Attack", "via": ["solution", "statement"]}
 {"parent": "MayersQKD.info_bound", "child": "MayersQKD_condLaw", "via": ["statement"]}
-{"parent": "MayersQKD.info_bound", "child": "MayersQKD_testEffect", "via": ["statement"]}
+{"parent": "MayersQKD.info_bound", "child": "MayersQKD_testEffect", "via": ["solution", "statement"]}
 {"parent": "MayersQKD.info_bound", "child": "MayersQKD_transcript", "via": ["statement"]}
 {"parent": "MayersQKD.info_bound", "child": "WildeQIT_FinDist", "via": ["statement"]}
 {"parent": "MayersQKD.lemma_1", "child": "MayersQKD_Attack", "via": ["solution", "statement"]}
@@ -29017,8 +29017,8 @@
 {"parent": "MayersQKD.matEntry_shift", "child": "MayersQKD_rhoX", "via": ["solution", "statement"]}
 {"parent": "MayersQKD.random_f_distance", "child": "MayersQKD_Bits", "via": ["solution", "statement"]}
 {"parent": "MayersQKD.random_f_distance", "child": "WildeQIT_binaryEntropy", "via": ["solution", "statement"]}
-{"parent": "MayersQKD.ratio_bound", "child": "MayersQKD_Attack", "via": ["statement"]}
-{"parent": "MayersQKD.ratio_bound", "child": "MayersQKD_testEffect", "via": ["statement"]}
+{"parent": "MayersQKD.ratio_bound", "child": "MayersQKD_Attack", "via": ["solution", "statement"]}
+{"parent": "MayersQKD.ratio_bound", "child": "MayersQKD_testEffect", "via": ["solution", "statement"]}
 {"parent": "MayersQKD.rhoPrefix_entry", "child": "MayersQKD_rhoX", "via": ["solution", "statement"]}
 {"parent": "MayersQKD.rhoX_entry", "child": "MayersQKD_rhoX", "via": ["solution", "statement"]}
 {"parent": "MayersQKD.rhoX_eq_shift", "child": "MayersQKD_rhoX", "via": ["solution", "statement"]}
@@ -29027,16 +29027,16 @@
 {"parent": "MayersQKD.sampling_bound", "child": "MayersQKD_T0", "via": ["solution", "statement"]}
 {"parent": "MayersQKD.sampling_bound", "child": "MayersQKD_condLaw", "via": ["solution", "statement"]}
 {"parent": "MayersQKD.sampling_bound", "child": "MayersQKD_testEffect", "via": ["solution", "statement"]}
-{"parent": "MayersQKD.string_qot_security", "child": "MayersQKD_Attack", "via": ["statement"]}
+{"parent": "MayersQKD.string_qot_security", "child": "MayersQKD_Attack", "via": ["solution", "statement"]}
 {"parent": "MayersQKD.string_qot_security", "child": "MayersQKD_Bits", "via": ["statement"]}
 {"parent": "MayersQKD.string_qot_security", "child": "MayersQKD_transcript", "via": ["statement"]}
 {"parent": "MayersQKD.string_qot_security", "child": "WildeQIT_FinDist", "via": ["statement"]}
 {"parent": "MayersQKD.string_qot_security", "child": "WildeQIT_binaryEntropy", "via": ["statement"]}
-{"parent": "MayersQKD.trace_formulas", "child": "MayersBC_bb84State", "via": ["statement"]}
-{"parent": "MayersQKD.trace_formulas", "child": "MayersQKD_Attack", "via": ["statement"]}
-{"parent": "MayersQKD.trace_formulas", "child": "MayersQKD_Lsub", "via": ["statement"]}
-{"parent": "MayersQKD.trace_formulas", "child": "MayersQKD_T0", "via": ["statement"]}
-{"parent": "MayersQKD.trace_formulas", "child": "MayersQKD_testEffect", "via": ["statement"]}
+{"parent": "MayersQKD.trace_formulas", "child": "MayersBC_bb84State", "via": ["solution", "statement"]}
+{"parent": "MayersQKD.trace_formulas", "child": "MayersQKD_Attack", "via": ["solution", "statement"]}
+{"parent": "MayersQKD.trace_formulas", "child": "MayersQKD_Lsub", "via": ["solution", "statement"]}
+{"parent": "MayersQKD.trace_formulas", "child": "MayersQKD_T0", "via": ["solution", "statement"]}
+{"parent": "MayersQKD.trace_formulas", "child": "MayersQKD_testEffect", "via": ["solution", "statement"]}
 {"parent": "MayersQKD_Attack", "child": "MayersQKD_Bits", "via": ["statement"]}
 {"parent": "MayersQKD_Attack", "child": "MayersQKD_IsMeasurement", "via": ["statement"]}
 {"parent": "MayersQKD_Attack", "child": "MayersQKD_T0", "via": ["statement"]}

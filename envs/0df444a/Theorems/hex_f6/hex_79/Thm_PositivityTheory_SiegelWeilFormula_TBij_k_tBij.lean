@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_79.Thm_PositivityTheory_SiegelWeilFormula_TBij_k_tBij
 -- name    : PositivityTheory.SiegelWeilFormula.TBij_k.tBij
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T05:06:17.756722+00:00
 -- url     : https://prove2.me/theorems/f679ff28-b1ef-5100-8d7e-1a891f224b39

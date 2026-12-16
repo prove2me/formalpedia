@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_7a.Thm_GlobalTheory_HalfOut_aa_le_one
 -- name    : GlobalTheory.HalfOut.aa_le_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T12:48:29.735285+00:00
 -- url     : https://prove2.me/theorems/7f7ae477-24de-5c25-9c81-79989eed7d33

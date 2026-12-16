@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_4a.Thm_P2M_GlobalTheory_SeeSaw_LastPrim_latV_entry_mem__62df123e82f8
 -- name    : P2M_GlobalTheory_SeeSaw_LastPrim_latV_entry_mem__62df123e82f8
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-14T05:59:41.727868+00:00
 -- url     : https://prove2.me/theorems/da4a15c2-d46b-59bc-aced-639938531b28

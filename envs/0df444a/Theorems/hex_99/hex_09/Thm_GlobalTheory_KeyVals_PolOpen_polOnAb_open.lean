@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_09.Thm_GlobalTheory_KeyVals_PolOpen_polOnAb_open
 -- name    : GlobalTheory.KeyVals.PolOpen.polOnAb_open
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:21:50.784101+00:00
 -- url     : https://prove2.me/theorems/9909b1a5-784a-57b6-a301-be57d210c0dd

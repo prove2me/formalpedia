@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_90.Thm_GlobalTheory_Core_Mi_LatMatch_CoreHomothety_moves_inv
 -- name    : GlobalTheory.Core.Mi.LatMatch.CoreHomothety.moves_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-14T05:46:10.068479+00:00
 -- url     : https://prove2.me/theorems/bb90d50b-7712-5d3f-8098-6d52fe7ce2ea

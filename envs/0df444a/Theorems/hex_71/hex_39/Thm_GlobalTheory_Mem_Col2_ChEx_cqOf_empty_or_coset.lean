@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_39.Thm_GlobalTheory_Mem_Col2_ChEx_cqOf_empty_or_coset
 -- name    : GlobalTheory.Mem.Col2.ChEx.cqOf_empty_or_coset
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-11T06:46:17.450164+00:00
 -- url     : https://prove2.me/theorems/71398521-7f6c-5825-8b66-2ce8a41bbd9b

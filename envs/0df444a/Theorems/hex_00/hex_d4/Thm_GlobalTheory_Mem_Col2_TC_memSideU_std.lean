@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_d4.Thm_GlobalTheory_Mem_Col2_TC_memSideU_std
 -- name    : GlobalTheory.Mem.Col2.TC.memSideU_std
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T14:28:36.314878+00:00
 -- url     : https://prove2.me/theorems/00d4f003-6188-5450-bba5-7c9d718b80ba

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_41.Thm_GlobalTheory_LatPair_StabScal_scal_comm
 -- name    : GlobalTheory.LatPair.StabScal.scal_comm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-14T05:36:13.245488+00:00
 -- url     : https://prove2.me/theorems/9241ed73-06a9-50ea-bdf3-7c2fe992cf16

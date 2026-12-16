@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_c4.Thm_GlobalTheory_JacMono_line_eps
 -- name    : GlobalTheory.JacMono.line_eps
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:08:43.386035+00:00
 -- url     : https://prove2.me/theorems/66c4e365-15a6-5a21-b2d6-5d6e238ec8ab

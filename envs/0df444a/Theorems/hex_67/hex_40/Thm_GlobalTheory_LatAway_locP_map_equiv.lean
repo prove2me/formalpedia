@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_40.Thm_GlobalTheory_LatAway_locP_map_equiv
 -- name    : GlobalTheory.LatAway.locP_map_equiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-11T06:44:58.727926+00:00
 -- url     : https://prove2.me/theorems/6740f1d9-c1c8-5d10-9bb9-5bdbee084520

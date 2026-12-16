@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_e4.Thm_GlobalTheory_JetChain_fpair_smul_left
 -- name    : GlobalTheory.JetChain.fpair_smul_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-11T06:37:02.066236+00:00
 -- url     : https://prove2.me/theorems/69e4e15b-b3cc-5155-8ecf-c4117cc17636

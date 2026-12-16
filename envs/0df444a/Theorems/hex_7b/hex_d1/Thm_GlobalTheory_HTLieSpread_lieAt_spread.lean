@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_d1.Thm_GlobalTheory_HTLieSpread_lieAt_spread
 -- name    : GlobalTheory.HTLieSpread.lieAt_spread
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T23:10:21.04374+00:00
 -- url     : https://prove2.me/theorems/7bd13605-8b16-5a29-baa6-f6a928e1306d

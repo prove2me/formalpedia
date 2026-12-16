@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_99.Thm_GlobalTheory_LatIdemVac_tensorAt_halfInd
 -- name    : GlobalTheory.LatIdemVac.tensorAt_halfInd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:38:23.308433+00:00
 -- url     : https://prove2.me/theorems/559970bb-e879-5de0-a40d-831447f6e603

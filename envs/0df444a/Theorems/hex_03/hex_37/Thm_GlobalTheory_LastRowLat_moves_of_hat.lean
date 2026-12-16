@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_37.Thm_GlobalTheory_LastRowLat_moves_of_hat
 -- name    : GlobalTheory.LastRowLat.moves_of_hat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T06:44:09.119418+00:00
 -- url     : https://prove2.me/theorems/0337bb42-15d0-5477-b082-4c08570dee73

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_36.Thm_GlobalTheory_DescRank_desc_of_baseChange
 -- name    : GlobalTheory.DescRank.desc_of_baseChange
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T12:14:54.096807+00:00
 -- url     : https://prove2.me/theorems/fc3629f5-bba6-5334-96b1-e32e4af29a14

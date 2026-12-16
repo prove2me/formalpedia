@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_d5.Thm_GlobalTheory_KJRealLive_comb_smul
 -- name    : GlobalTheory.KJRealLive.comb_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:30:44.259557+00:00
 -- url     : https://prove2.me/theorems/31d535f0-bea6-5092-8ec9-0e1663abb822

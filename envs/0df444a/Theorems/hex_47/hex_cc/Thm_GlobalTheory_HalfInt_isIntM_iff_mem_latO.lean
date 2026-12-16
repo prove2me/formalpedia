@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_cc.Thm_GlobalTheory_HalfInt_isIntM_iff_mem_latO
 -- name    : GlobalTheory.HalfInt.isIntM_iff_mem_latO
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T12:44:51.746652+00:00
 -- url     : https://prove2.me/theorems/47cc863d-4934-5dcd-ae16-30e6650c94ee

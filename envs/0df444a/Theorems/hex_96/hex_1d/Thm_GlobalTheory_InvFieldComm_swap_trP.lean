@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_1d.Thm_GlobalTheory_InvFieldComm_swap_trP
 -- name    : GlobalTheory.InvFieldComm.swap_trP
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-11T06:38:09.850624+00:00
 -- url     : https://prove2.me/theorems/961d9551-7fad-5949-a44c-2d5c823992f3

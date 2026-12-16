@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_29.Thm_GlobalTheory_HalfRatio_ratio_exists
 -- name    : GlobalTheory.HalfRatio.ratio_exists
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T12:54:20.40002+00:00
 -- url     : https://prove2.me/theorems/ce29f88b-3491-5dc6-b946-424b0ddf8ed9

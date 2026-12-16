@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_cb.Thm_GlobalTheory_KLat_col_mem
 -- name    : GlobalTheory.KLat.col_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T14:20:48.715535+00:00
 -- url     : https://prove2.me/theorems/90cb9436-9c52-51e8-9923-3b176f222f2e

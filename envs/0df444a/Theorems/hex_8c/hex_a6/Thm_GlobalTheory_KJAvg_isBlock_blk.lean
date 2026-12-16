@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_a6.Thm_GlobalTheory_KJAvg_isBlock_blk
 -- name    : GlobalTheory.KJAvg.isBlock_blk
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T22:41:38.76538+00:00
 -- url     : https://prove2.me/theorems/8ca6df0c-d3a2-50f1-aafc-e1745e26b611

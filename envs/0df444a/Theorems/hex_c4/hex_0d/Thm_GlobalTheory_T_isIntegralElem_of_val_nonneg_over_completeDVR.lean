@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_0d.Thm_GlobalTheory_T_isIntegralElem_of_val_nonneg_over_completeDVR
 -- name    : GlobalTheory.T.isIntegralElem_of_val_nonneg_over_completeDVR
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:22:11.388469+00:00
 -- url     : https://prove2.me/theorems/c40d298f-1405-5c9f-9eb4-80104eb70d11

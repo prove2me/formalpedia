@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_3c.Thm_GlobalTheory_EigDescentFrac_baseChange_eq_iSup_eigK
 -- name    : GlobalTheory.EigDescentFrac.baseChange_eq_iSup_eigK
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T12:17:34.070765+00:00
 -- url     : https://prove2.me/theorems/573ce78b-10bd-5b0d-a318-06a0cf06afdd

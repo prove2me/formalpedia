@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_14.Thm_GlobalTheory_LastVertexTensor_om_model
 -- name    : GlobalTheory.LastVertexTensor.om_model
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T05:15:43.355153+00:00
 -- url     : https://prove2.me/theorems/ab148ef5-e9ed-5eeb-98c9-e3e16d0c43ce

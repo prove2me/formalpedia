@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_47.Thm_GlobalTheory_KTrivGenericPt_kTriv_of_polAt_generic
 -- name    : GlobalTheory.KTrivGenericPt.kTriv_of_polAt_generic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T17:27:57.831153+00:00
 -- url     : https://prove2.me/theorems/ba47df66-3b6e-562f-9ad9-9a25be60a3f0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_a6.Thm_GlobalTheory_LatConjOne_isCMType_comp
 -- name    : GlobalTheory.LatConjOne.isCMType_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:42:42.323845+00:00
 -- url     : https://prove2.me/theorems/99a65bd3-3ccf-5fdd-878a-0175724bd0a9

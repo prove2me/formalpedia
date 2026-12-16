@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_b2.Thm_GlobalTheory_HoweLocal_howeDualityFor_locOps
 -- name    : GlobalTheory.HoweLocal.howeDualityFor_locOps
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T05:14:30.01552+00:00
 -- url     : https://prove2.me/theorems/eeb22280-0ca3-5b9e-b9e8-d3cb9e898842

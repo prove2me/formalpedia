@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_f0.Thm_GlobalTheory_Mem_Col2_ChEx_frsF_ya_symm
 -- name    : GlobalTheory.Mem.Col2.ChEx.frsF_ya_symm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-11T06:50:42.684307+00:00
 -- url     : https://prove2.me/theorems/fff0c115-2420-53da-85e6-41cd8d481b7f

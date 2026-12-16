@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_27.Thm_GlobalTheory_Mem_Col2_ChEx_chr_frames
 -- name    : GlobalTheory.Mem.Col2.ChEx.chr_frames
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-11T06:50:42.027242+00:00
 -- url     : https://prove2.me/theorems/94271bf9-dab8-5389-8c2e-91c22deff4fb

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_06.Thm_GlobalTheory_CechPer_exists_holUnif_square
 -- name    : GlobalTheory.CechPer.exists_holUnif_square
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T12:17:23.180458+00:00
 -- url     : https://prove2.me/theorems/4d0635b3-2cf9-58aa-b055-8ca38ab106fa

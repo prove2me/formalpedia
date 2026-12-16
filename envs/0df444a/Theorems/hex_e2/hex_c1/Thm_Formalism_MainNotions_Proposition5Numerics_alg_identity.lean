@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_c1.Thm_Formalism_MainNotions_Proposition5Numerics_alg_identity
 -- name    : Formalism.MainNotions.Proposition5Numerics.alg_identity
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T21:04:41.844724+00:00
 -- url     : https://prove2.me/theorems/e2c19ff7-d99b-5d35-bf27-be8cf6e0ae04

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_37.Thm_GlobalTheory_FlatPlace_isComp_attChr
 -- name    : GlobalTheory.FlatPlace.isComp_attChr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T12:35:29.210796+00:00
 -- url     : https://prove2.me/theorems/0137cb70-a22d-5d1e-ba41-ffe61f705419

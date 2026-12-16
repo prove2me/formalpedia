@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_32.Thm_GlobalTheory_HomMum_prod_psum_eq_one
 -- name    : GlobalTheory.HomMum.prod_psum_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:06:16.078876+00:00
 -- url     : https://prove2.me/theorems/2a32aced-f5ba-52ea-9a19-c02c960b4a97

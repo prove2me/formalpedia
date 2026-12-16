@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_60.Thm_GlobalTheory_FlatPlace_chrP_big
 -- name    : GlobalTheory.FlatPlace.chrP_big
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T12:32:20.064003+00:00
 -- url     : https://prove2.me/theorems/5260a833-9498-51fd-99cc-5642fe01a84a

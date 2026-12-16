@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_a5.Thm_GlobalTheory_IsoFinExt_isPullback_compare
 -- name    : GlobalTheory.IsoFinExt.isPullback_compare
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:29:33.842626+00:00
 -- url     : https://prove2.me/theorems/3ba54740-9666-5845-aef8-413c4c49bec2

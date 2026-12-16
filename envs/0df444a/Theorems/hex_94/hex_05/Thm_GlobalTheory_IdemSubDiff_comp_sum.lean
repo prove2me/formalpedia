@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_05.Thm_GlobalTheory_IdemSubDiff_comp_sum
 -- name    : GlobalTheory.IdemSubDiff.comp_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:01:38.068882+00:00
 -- url     : https://prove2.me/theorems/9405ca64-9142-56f5-864a-740d275cc8fd

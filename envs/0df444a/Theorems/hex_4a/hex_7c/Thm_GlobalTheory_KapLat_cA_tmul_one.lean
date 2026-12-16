@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_7c.Thm_GlobalTheory_KapLat_cA_tmul_one
 -- name    : GlobalTheory.KapLat.cA_tmul_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:17:38.737714+00:00
 -- url     : https://prove2.me/theorems/4a7c9ff2-a1bf-5665-ab44-8f4edb1cb353

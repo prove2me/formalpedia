@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_af.Thm_GlobalTheory_HTSpecTate_tateIsoO_iff_of_specializes
 -- name    : GlobalTheory.HTSpecTate.tateIsoO_iff_of_specializes
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:27:26.039125+00:00
 -- url     : https://prove2.me/theorems/99af1a29-34cb-569c-802e-67e601037107

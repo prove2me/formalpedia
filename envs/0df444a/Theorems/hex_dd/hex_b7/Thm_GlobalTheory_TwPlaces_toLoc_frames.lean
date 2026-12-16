@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_b7.Thm_GlobalTheory_TwPlaces_toLoc_frames
 -- name    : GlobalTheory.TwPlaces.toLoc_frames
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-14T06:11:36.096138+00:00
 -- url     : https://prove2.me/theorems/ddb7f2e1-69f3-5bbb-bd8f-c9c6f0614a93

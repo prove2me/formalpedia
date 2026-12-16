@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_76.Thm_GlobalTheory_LastPrimSplit_row_jac
 -- name    : GlobalTheory.LastPrimSplit.row_jac
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:41:34.593425+00:00
 -- url     : https://prove2.me/theorems/047686de-1b1d-5b86-a9f3-46ea2c29adf2

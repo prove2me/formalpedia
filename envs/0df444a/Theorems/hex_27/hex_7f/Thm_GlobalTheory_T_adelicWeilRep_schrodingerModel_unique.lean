@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_7f.Thm_GlobalTheory_T_adelicWeilRep_schrodingerModel_unique
 -- name    : GlobalTheory.T.adelicWeilRep_schrodingerModel_unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T17:02:45.117519+00:00
 -- url     : https://prove2.me/theorems/277f4ec3-0e01-5231-a844-bd6fb697b997

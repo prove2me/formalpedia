@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_d2.Thm_GlobalTheory_LevProd_Fwd_locM_of_pr
 -- name    : GlobalTheory.LevProd.Fwd.locM_of_pr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-14T05:45:44.545108+00:00
 -- url     : https://prove2.me/theorems/96d25c36-cb1a-54b7-87f9-d503fb47caf5

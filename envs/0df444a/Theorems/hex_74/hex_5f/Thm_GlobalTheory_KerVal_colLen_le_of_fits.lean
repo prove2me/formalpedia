@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_5f.Thm_GlobalTheory_KerVal_colLen_le_of_fits
 -- name    : GlobalTheory.KerVal.colLen_le_of_fits
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-11T06:38:38.047936+00:00
 -- url     : https://prove2.me/theorems/745fcba0-b43a-5fc5-bd8d-290ff865844d

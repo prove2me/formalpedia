@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_3b.Thm_GlobalTheory_HarmKStab_atPl_mem_tensHarm
 -- name    : GlobalTheory.HarmKStab.atPl_mem_tensHarm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T12:53:33.755473+00:00
 -- url     : https://prove2.me/theorems/c03babb9-18c6-5712-90d1-c37eca79acc6

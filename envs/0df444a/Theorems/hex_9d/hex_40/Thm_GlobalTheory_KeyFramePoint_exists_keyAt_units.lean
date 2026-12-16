@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_40.Thm_GlobalTheory_KeyFramePoint_exists_keyAt_units
 -- name    : GlobalTheory.KeyFramePoint.exists_keyAt_units
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T22:50:03.413927+00:00
 -- url     : https://prove2.me/theorems/9d409744-b28e-56f5-bb5f-48107d37ec7b

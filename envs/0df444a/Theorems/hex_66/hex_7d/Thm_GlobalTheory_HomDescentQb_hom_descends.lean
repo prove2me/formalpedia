@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_7d.Thm_GlobalTheory_HomDescentQb_hom_descends
 -- name    : GlobalTheory.HomDescentQb.hom_descends
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T09:04:19.044888+00:00
 -- url     : https://prove2.me/theorems/667dcac8-1a24-58f1-ac93-aa42f09f8e9b

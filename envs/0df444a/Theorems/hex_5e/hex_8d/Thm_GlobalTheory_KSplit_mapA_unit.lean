@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_8d.Thm_GlobalTheory_KSplit_mapA_unit
 -- name    : GlobalTheory.KSplit.mapA_unit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T06:45:18.410055+00:00
 -- url     : https://prove2.me/theorems/5e8db67d-d121-53ab-be6f-fd6663e4363a

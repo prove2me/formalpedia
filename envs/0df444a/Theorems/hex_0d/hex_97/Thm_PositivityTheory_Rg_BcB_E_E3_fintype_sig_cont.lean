@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_97.Thm_PositivityTheory_Rg_BcB_E_E3_fintype_sig_cont
 -- name    : PositivityTheory.Rg.BcB.E.E3.fintype.sig_cont
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T21:11:15.802429+00:00
 -- url     : https://prove2.me/theorems/0d9749fb-e4b9-51ea-8c8c-b2291437050a

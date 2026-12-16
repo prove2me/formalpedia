@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_a0.Thm_GlobalTheory_Mem_Col2_TC_LevZero_moves_iff
 -- name    : GlobalTheory.Mem.Col2.TC.LevZero.moves_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-11T06:46:50.168208+00:00
 -- url     : https://prove2.me/theorems/0fa0d89e-58e1-5818-9d4a-4688118bc244

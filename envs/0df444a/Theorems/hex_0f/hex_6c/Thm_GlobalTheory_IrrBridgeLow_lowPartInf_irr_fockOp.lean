@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_6c.Thm_GlobalTheory_IrrBridgeLow_lowPartInf_irr_fockOp
 -- name    : GlobalTheory.IrrBridgeLow.lowPartInf_irr_fockOp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:10:24.974622+00:00
 -- url     : https://prove2.me/theorems/0f6c0440-c729-5d8a-afc5-261800471e31

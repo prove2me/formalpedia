@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_29.Thm_GlobalTheory_KStabSub_sub_stab
 -- name    : GlobalTheory.KStabSub.sub_stab
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:17:32.849714+00:00
 -- url     : https://prove2.me/theorems/5b294b9f-adb1-5c23-9786-011455a05034

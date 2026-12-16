@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_c6.Thm_GlobalTheory_EvenTransl_exists_even_of_sym
 -- name    : GlobalTheory.EvenTransl.exists_even_of_sym
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T12:19:53.60642+00:00
 -- url     : https://prove2.me/theorems/bac61af1-e5bd-58f2-8170-0d01a05777fa

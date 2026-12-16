@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_0d.Thm_GlobalTheory_MBLow_JetUniq_le_toProd
 -- name    : GlobalTheory.MBLow.JetUniq.le_toProd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T05:25:32.280629+00:00
 -- url     : https://prove2.me/theorems/790dd969-da83-5de7-b4fc-9d4a411e3ea9

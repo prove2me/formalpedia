@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_b4.Thm_GlobalTheory_Mum_Two_Fac_pt_ext
 -- name    : GlobalTheory.Mum.Two.Fac.pt_ext
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-14T06:08:01.882944+00:00
 -- url     : https://prove2.me/theorems/d1b47ee1-2fea-5683-92c9-772ce5cb9012

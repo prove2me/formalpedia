@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_e2.Thm_GlobalTheory_LieDual_tanVal_pullForm
 -- name    : GlobalTheory.LieDual.tanVal_pullForm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-11T06:50:28.409572+00:00
 -- url     : https://prove2.me/theorems/8ce2e0b9-97a0-5832-b15f-5bfa9889e295

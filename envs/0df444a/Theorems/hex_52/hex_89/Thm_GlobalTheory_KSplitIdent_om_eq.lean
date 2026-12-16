@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_89.Thm_GlobalTheory_KSplitIdent_om_eq
 -- name    : GlobalTheory.KSplitIdent.om_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:19:25.938836+00:00
 -- url     : https://prove2.me/theorems/5289743b-b141-574a-8cb4-0c61dd453b4f

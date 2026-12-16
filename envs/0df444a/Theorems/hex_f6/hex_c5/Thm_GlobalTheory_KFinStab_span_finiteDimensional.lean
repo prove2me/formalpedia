@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_c5.Thm_GlobalTheory_KFinStab_span_finiteDimensional
 -- name    : GlobalTheory.KFinStab.span_finiteDimensional
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:21:58.786487+00:00
 -- url     : https://prove2.me/theorems/f6c55ea8-8c1c-5281-9c58-7fa66aed62c8

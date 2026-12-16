@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_26.Thm_GlobalTheory_HomMumAdd_pair_add_of_surj
 -- name    : GlobalTheory.HomMumAdd.pair_add_of_surj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:10:26.59008+00:00
 -- url     : https://prove2.me/theorems/ae261f49-8eb8-58aa-86e0-712a75440582

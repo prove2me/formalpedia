@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_be.Thm_GlobalTheory_KeyVals_PolOpen_mem_abLocus_of_open
 -- name    : GlobalTheory.KeyVals.PolOpen.mem_abLocus_of_open
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:21:47.817349+00:00
 -- url     : https://prove2.me/theorems/53be70cd-d4c3-5475-b426-ba2ffabd929f

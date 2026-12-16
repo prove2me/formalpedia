@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_dd.Thm_OAI_NumberTheory_ABC_Effective_Fold_ec83087_5791_1_8772_q842
 -- name    : OAI.NumberTheory.ABC.Effective.Fold.ec83087_5791_1_8772_q842
--- status  : Open
+-- status  : Proved
 -- author  : @dbenbenn
 -- created : 2026-12-16T01:41:09.580997+00:00
 -- url     : https://prove2.me/theorems/3cddcfc1-9e03-5529-a5d3-f572a384e560

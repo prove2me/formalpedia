@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_23.Thm_GlobalTheory_LiftInterp_bchar_ne_zero
 -- name    : GlobalTheory.LiftInterp.bchar_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-11T06:48:59.698619+00:00
 -- url     : https://prove2.me/theorems/37238353-c596-5633-b7d5-74f6c06bfd5f

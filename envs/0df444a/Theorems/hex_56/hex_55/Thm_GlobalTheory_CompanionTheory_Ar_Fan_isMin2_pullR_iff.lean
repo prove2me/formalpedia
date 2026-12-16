@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_55.Thm_GlobalTheory_CompanionTheory_Ar_Fan_isMin2_pullR_iff
 -- name    : GlobalTheory.CompanionTheory.Ar.Fan.isMin2_pullR_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-14T06:06:28.280281+00:00
 -- url     : https://prove2.me/theorems/5655b848-e7ff-5c6a-ba30-3dbb4ba3fe03

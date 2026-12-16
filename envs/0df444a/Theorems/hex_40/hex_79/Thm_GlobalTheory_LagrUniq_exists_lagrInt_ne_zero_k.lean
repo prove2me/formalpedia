@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_79.Thm_GlobalTheory_LagrUniq_exists_lagrInt_ne_zero_k
 -- name    : GlobalTheory.LagrUniq.exists_lagrInt_ne_zero_k
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:40:12.237196+00:00
 -- url     : https://prove2.me/theorems/4079d55a-d571-5582-ab7a-f7030a95b2a9

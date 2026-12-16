@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_79.Thm_GlobalTheory_HarmInj_tensHarm_le_chiPart
 -- name    : GlobalTheory.HarmInj.tensHarm_le_chiPart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:02:32.187528+00:00
 -- url     : https://prove2.me/theorems/d07903a7-ad46-57ec-a05e-f34910f9d104

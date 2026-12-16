@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_a9.Thm_GlobalTheory_KillSquare_pow_sq_eq_one_of_lam_trivial
 -- name    : GlobalTheory.KillSquare.pow_sq_eq_one_of_lam_trivial
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:24:24.812994+00:00
 -- url     : https://prove2.me/theorems/fda94a2b-994d-545b-8499-cb13a29835e5

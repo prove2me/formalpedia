@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_88.Thm_GlobalTheory_EX_RangeOne_numCore_thr
 -- name    : GlobalTheory.EX.RangeOne.numCore_thr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T12:21:55.812773+00:00
 -- url     : https://prove2.me/theorems/c0889bc6-4505-57f3-947e-27b7ace27295

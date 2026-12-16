@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_bf.Thm_GlobalTheory_RSTheta_isOpen_rowSet
 -- name    : GlobalTheory.RSTheta.isOpen_rowSet
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-14T06:01:24.488752+00:00
 -- url     : https://prove2.me/theorems/8dbf909a-9dce-5e38-8498-6870bde8edd0

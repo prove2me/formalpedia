@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_88.Thm_GlobalTheory_JR_UnitStep_orbG_mul
 -- name    : GlobalTheory.JR.UnitStep.orbG_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T11:36:05.145247+00:00
 -- url     : https://prove2.me/theorems/9f88bc12-9002-58f3-82b9-aa353fc6ac4e

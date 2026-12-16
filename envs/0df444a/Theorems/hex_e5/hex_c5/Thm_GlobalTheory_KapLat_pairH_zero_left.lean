@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_c5.Thm_GlobalTheory_KapLat_pairH_zero_left
 -- name    : GlobalTheory.KapLat.pairH_zero_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:28:05.998103+00:00
 -- url     : https://prove2.me/theorems/e5c5c6c8-5cc1-50a5-a48f-c1f6f2aae4c1

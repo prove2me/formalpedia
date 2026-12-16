@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_bc.Thm_GlobalTheory_LastLinR_castSch_lin
 -- name    : GlobalTheory.LastLinR.castSch_lin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:34:41.189188+00:00
 -- url     : https://prove2.me/theorems/9abcf424-e71f-58ca-99fc-f481546978c7

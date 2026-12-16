@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_82.Thm_GlobalTheory_LastVertexTensor_lat_col
 -- name    : GlobalTheory.LastVertexTensor.lat_col
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:39:52.222548+00:00
 -- url     : https://prove2.me/theorems/a082afe7-c417-57be-9d79-329529c28df5

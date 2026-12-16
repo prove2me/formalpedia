@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_ea.Thm_GlobalTheory_InertCofinite_intG_part_cofinite
 -- name    : GlobalTheory.InertCofinite.intG_part_cofinite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-11T06:32:10.825544+00:00
 -- url     : https://prove2.me/theorems/8fea8658-23c0-5cc9-af3a-ea2c8a4624ad

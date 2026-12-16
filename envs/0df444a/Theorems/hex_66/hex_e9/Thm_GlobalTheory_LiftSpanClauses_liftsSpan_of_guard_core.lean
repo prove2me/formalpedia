@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_e9.Thm_GlobalTheory_LiftSpanClauses_liftsSpan_of_guard_core
 -- name    : GlobalTheory.LiftSpanClauses.liftsSpan_of_guard_core
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T10:22:35.431058+00:00
 -- url     : https://prove2.me/theorems/66e9aeac-cd47-5750-ad73-5a3f65b884a5

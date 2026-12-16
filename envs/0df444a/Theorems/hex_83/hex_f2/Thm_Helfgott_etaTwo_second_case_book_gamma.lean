@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_f2.Thm_Helfgott_etaTwo_second_case_book_gamma
 -- name    : Helfgott.etaTwo_second_case_book_gamma
--- status  : Open
+-- status  : Proved
 -- author  : @Barry_Wu
 -- created : 2026-12-16T01:31:26.536076+00:00
 -- url     : https://prove2.me/theorems/83f2b737-68ec-5b8b-b069-2c7cf1456657

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_6c.Thm_GlobalTheory_JetMul_finite_jet_index
 -- name    : GlobalTheory.JetMul.finite_jet_index
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:19:06.481755+00:00
 -- url     : https://prove2.me/theorems/786c9516-77f2-57f1-9dd1-9616c0a9c539

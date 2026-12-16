@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_87.Thm_GlobalTheory_Izumi_exists_point_of_isLocalHom
 -- name    : GlobalTheory.Izumi.exists_point_of_isLocalHom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:01:02.972054+00:00
 -- url     : https://prove2.me/theorems/e387284f-9d0b-5e8f-9fe7-9c383474876b

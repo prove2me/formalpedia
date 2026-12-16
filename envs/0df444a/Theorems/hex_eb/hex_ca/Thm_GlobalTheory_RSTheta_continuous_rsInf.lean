@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_ca.Thm_GlobalTheory_RSTheta_continuous_rsInf
 -- name    : GlobalTheory.RSTheta.continuous_rsInf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-14T06:06:59.157539+00:00
 -- url     : https://prove2.me/theorems/ebca4c78-260e-5c60-819d-8b8307a01ae7

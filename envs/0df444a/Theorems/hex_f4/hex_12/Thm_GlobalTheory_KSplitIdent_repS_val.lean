@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_12.Thm_GlobalTheory_KSplitIdent_repS_val
 -- name    : GlobalTheory.KSplitIdent.repS_val
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:18:06.163471+00:00
 -- url     : https://prove2.me/theorems/f41275ef-ba1f-52a3-bae0-a988428ebcc8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_7d.Thm_GlobalTheory_KerDia_Eqv_thC_contDiff
 -- name    : GlobalTheory.KerDia.Eqv.thC_contDiff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:26:10.210711+00:00
 -- url     : https://prove2.me/theorems/6d7da62d-98a9-52df-af21-20043a7178ee

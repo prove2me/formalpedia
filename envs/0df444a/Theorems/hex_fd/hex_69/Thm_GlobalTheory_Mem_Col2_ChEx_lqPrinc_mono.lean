@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_69.Thm_GlobalTheory_Mem_Col2_ChEx_lqPrinc_mono
 -- name    : GlobalTheory.Mem.Col2.ChEx.lqPrinc_mono
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-11T06:46:55.020295+00:00
 -- url     : https://prove2.me/theorems/fd6922c0-39ae-53a1-8a01-416b20ca40e0

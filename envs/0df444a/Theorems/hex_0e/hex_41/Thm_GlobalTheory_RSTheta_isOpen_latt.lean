@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_41.Thm_GlobalTheory_RSTheta_isOpen_latt
 -- name    : GlobalTheory.RSTheta.isOpen_latt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-14T06:01:54.365597+00:00
 -- url     : https://prove2.me/theorems/0e410009-54ea-57d7-a589-69d4a5c16104

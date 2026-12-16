@@ -71448,8 +71448,8 @@
 {"parent": "Formalism.L2.Ker.Cd.IntegralLatticeDensity.IO.HfInt_mono", "child": "Formalism.BasicNotions.Loc.GoodCoef.mono", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.Ker.Cd.IntegralLatticeDensity.IO.HfInt_mono", "child": "Formalism.L2.GlobalTheoryTheory.IntegralLatticeDensity.theta_norm_unitary_invariant_of_bounds", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp16_k2155", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "QACTC0.claim_28", "child": "QACTC0_WStates", "via": ["statement"]}
-{"parent": "QACTC0.claim_28", "child": "QACTC0_QACProb", "via": ["statement"]}
+{"parent": "QACTC0.claim_28", "child": "QACTC0_WStates", "via": ["solution", "statement"]}
+{"parent": "QACTC0.claim_28", "child": "QACTC0_QACProb", "via": ["solution", "statement"]}
 {"parent": "InfoPotentialQIC.theorem_8_1", "child": "InfoPotentialQIC_AND", "via": ["statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp17_k3399", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "RobustQAC0_Classes", "child": "RobustQAC0_Circuit", "via": ["statement"]}
@@ -87051,90 +87051,90 @@
 {"parent": "MultiQHT.lemma_4_6", "child": "MultiQHT_Operators", "via": ["statement"]}
 {"parent": "MultiQHT.lemma_4_6", "child": "QAlgorithms_Papers_Independent_Next46_P02", "via": ["statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp17_k3351", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.CoverFin.coverSt_fin", "child": "GlobalTheory.SS.FrobSub.Raises.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.CoverFin.coverSt_fin", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_HomExtNormalSt", "via": ["statement"]}
-{"parent": "GlobalTheory.CoverFin.coverSt_fin", "child": "GlobalTheory.SpecialTorsion.Killed.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.CoverFin.coverSt_fin", "child": "GlobalTheory.LevelTheta.Above.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.CoverFin.coverSt_fin", "child": "GlobalTheory.HolHom.HolAt.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.CoverFin.coverSt_fin", "child": "GlobalTheory.TrivSubscheme.LocTrivOver.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.CoverFin.coverSt_fin", "child": "GlobalTheory.ZM.TMap.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.CoverFin.coverSt_fin", "child": "GlobalTheory.ComplexPointsGroup.IsContFamily.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.CoverFin.coverSt_fin", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_ExistsLocalModelSystemAmpleFramesFullLevelStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.CoverFin.coverSt_fin", "child": "GlobalTheory.AbLaw.CubeGen.TrivAt.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.CoverFin.coverSt_fin", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ExistsInclusionLocalizationReflexStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.CoverFin.coverSt_fin", "child": "GlobalTheory.LocLift.IsExp.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.CoverFin.coverSt_fin", "child": "GlobalTheory.UU.InK.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.CoverFin.coverSt_fin", "child": "GlobalTheory.RepUniq.Frame.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.CoverFin.coverSt_fin", "child": "GlobalTheory.ZM.UnivProp.TBy.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.CoverFin.coverSt_fin", "child": "ReciprocityTheory.ChartRestriction.G.Geo.Tor.IsGrpPullback.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.CoverFin.coverSt_fin", "child": "GlobalTheory.Unif.PolyStep.Rel.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.CoverFin.coverSt_fin", "child": "GlobalTheory.Ex.RealAt.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.CoverFin.coverSt_fin", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_ModuliSchemeLevelMapsHeckePointsStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.CoverFin.coverSt_fin", "child": "GlobalTheory.HolHom.IsDerivAt.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.CoverFin.coverSt_fin", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_N3OfN2OneModel", "via": ["statement"]}
-{"parent": "GlobalTheory.CoverFin.coverSt_fin", "child": "GlobalTheory.ThetaAffineGlue.IsMap.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.CoverFin.coverSt_fin", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_LevelStructureConditionsAndSplitFibresStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.CoverFin.coverSt_fin", "child": "GlobalTheory.IntegralExpansion.SecIsMul.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.CoverFin.coverSt_fin", "child": "GlobalTheory.SS.FrobLB.Fix.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.CoverFin.coverSt_fin", "child": "GlobalTheory.SepPoints.SameGerms.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.CoverFin.coverSt_fin", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_PrimeToPartLevelExistsUniqueMono", "via": ["statement"]}
-{"parent": "GlobalTheory.CoverFin.coverSt_fin", "child": "GlobalTheory.UU.CubWeil.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.CoverFin.coverSt_fin", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_LocalModelSystemTransitionSiegelClausesStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.CoverFin.coverSt_fin", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_ExistsNormalModelAboveFiniteCoverStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.CoverFin.coverSt_fin", "child": "ReciprocityTheory.L2DbarEstimates.Y.b", "via": ["statement"]}
-{"parent": "GlobalTheory.CoverFin.coverSt_fin", "child": "GlobalTheory.ZM.NearBuild.FibData.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.CoverFin.coverSt_fin", "child": "GlobalTheory.ThetaCocycle.PullsBack.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.CoverFin.coverSt_fin", "child": "GlobalTheory.RepUniq.Same.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.CoverFin.coverSt_fin", "child": "GlobalTheory.PowUnif.IsHolFamily.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.CoverFin.coverSt_fin", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_IsDedFracLocalizationAwayStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.CoverFin.coverSt_fin", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ModelInclusionLevelChangeStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.CoverFin.coverSt_fin", "child": "GlobalTheory.LevQuot.SemiTwist.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.CoverFin.coverSt_fin", "child": "GlobalTheory.FormalPoint.HasCoords.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.CoverFin.coverSt_fin", "child": "GlobalTheory.IsGradedMap.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.CoverFin.coverSt_fin", "child": "ReciprocityTheory.L2DbarEstimates.CkR.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.CoverFin.coverSt_fin", "child": "GlobalTheory.ZH.RatModel.IsHom.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.CoverFin.coverSt_fin", "child": "GlobalTheory.IsRigFrame.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.CoverFin.coverSt_fin", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_CoefficientFieldIntegersDedekindFractionField", "via": ["statement"]}
-{"parent": "GlobalTheory.CoverFin.coverSt_fin", "child": "GlobalTheory.MemKL.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.CoverFin.coverSt_fin", "child": "GlobalTheory.IsAlgebraicIn.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.CoverFin.coverSt_fin", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_RaisedModelFiniteCoverAmpleFrames", "via": ["statement"]}
-{"parent": "GlobalTheory.CoverFin.coverSt_fin", "child": "GlobalTheory.AbelianExp.HolOn.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.CoverFin.coverSt_fin", "child": "GlobalTheory.FamRep.IsTM.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.CoverFin.coverSt_fin", "child": "Formalism.GradedWeylDivisibility.CoeffHom.algebraMap", "via": ["statement"]}
-{"parent": "GlobalTheory.CoverFin.coverSt_fin", "child": "GlobalTheory.UU.RedOnto.Coords.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.CoverFin.coverSt_fin", "child": "GlobalTheory.ZJ.KerSubgroup.Rel.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.CoverFin.coverSt_fin", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_ExistsFullLevelAmpleModelOfSemistableReductionStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.CoverFin.coverSt_fin", "child": "GlobalTheory.WeilCube.IsRatio.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.CoverFin.coverSt_fin", "child": "GlobalTheory.UU.IsCPMap.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.CoverFin.coverSt_fin", "child": "ReciprocityTheory.L2DbarEstimates.SmoothR.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.CoverFin.coverSt_fin", "child": "GlobalTheory.SecRingIso.Corresp.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.CoverFin.coverSt_fin", "child": "GlobalTheory.TUniq.Compat.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.CoverFin.coverSt_fin", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_ModelDominatedOfMapToBaseModelStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.CoverFin.coverSt_fin", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_BaseModelLevelChangeStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.CoverFin.coverSt_fin", "child": "GlobalTheory.FrameFinite.Det.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.CoverFin.coverSt_fin", "child": "GlobalTheory.IsPolynomialFunction.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.CoverFin.coverSt_fin", "child": "GlobalTheory.RigidGeneric.Pulls.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.CoverFin.coverSt_fin", "child": "GlobalTheory.PerfectPairing.Val.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.CoverFin.coverSt_fin", "child": "GlobalTheory.KTrivSpread.TrivAlong.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.CoverFin.coverSt_fin", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_ExistsGlobalModelOfLocalModels", "via": ["statement"]}
-{"parent": "GlobalTheory.CoverFin.coverSt_fin", "child": "GlobalTheory.IsAdicFamily.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.CoverFin.coverSt_fin", "child": "Development_AbelianVarietyTheory_Proofs_UniformizationProofs_AllSixAbelianSchemeLawsHoldStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.CoverFin.coverSt_fin", "child": "GlobalTheory.FormalValue.HasCoords.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.CoverFin.coverSt_fin", "child": "GlobalTheory.ThetaSpecialise.IsPull.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.CoverFin.coverSt_fin", "child": "GlobalTheory.Degen.FormalEmb.Rel.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.CoverFin.coverSt_fin", "child": "GlobalTheory.RelExp.HolAt.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.CoverFin.coverSt_fin", "child": "GlobalTheory.ZV.ActsBy.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.CoverFin.coverSt_fin", "child": "GlobalTheory.SS.Translates.Ext.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.CoverFin.coverSt_fin", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_HomExtensionSemiAbelianDiscreteValuationRing", "via": ["statement"]}
-{"parent": "GlobalTheory.CoverFin.coverSt_fin", "child": "GlobalTheory.PureType.IsHomFamily.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.CoverFin.coverSt_fin", "child": "Development_AbelianVarietyTheory_Proofs_DegenerationProofs_SemistableReductionPpavPadicFieldStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.CoverFin.coverSt_fin", "child": "GlobalTheory.TrivSubscheme.TrivOver.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.CoverFin.coverSt_fin", "child": "GlobalTheory.GenSystem.Rel.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.CoverFin.coverSt_fin", "child": "GlobalTheory.MapToProj.Propor.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.CoverFin.coverSt_fin", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_FourthClauseHolds", "via": ["statement"]}
-{"parent": "GlobalTheory.CoverFin.coverSt_fin", "child": "GlobalTheory.Specialise.Specializes.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.CoverFin.coverSt_fin", "child": "GlobalTheory.DedekindExt.Agree.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.CoverFin.coverSt_fin", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ExistsFiniteAmpleCoverLevels", "via": ["statement"]}
+{"parent": "GlobalTheory.CoverFin.coverSt_fin", "child": "GlobalTheory.SS.FrobSub.Raises.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CoverFin.coverSt_fin", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_HomExtNormalSt", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CoverFin.coverSt_fin", "child": "GlobalTheory.SpecialTorsion.Killed.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CoverFin.coverSt_fin", "child": "GlobalTheory.LevelTheta.Above.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CoverFin.coverSt_fin", "child": "GlobalTheory.HolHom.HolAt.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CoverFin.coverSt_fin", "child": "GlobalTheory.TrivSubscheme.LocTrivOver.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CoverFin.coverSt_fin", "child": "GlobalTheory.ZM.TMap.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CoverFin.coverSt_fin", "child": "GlobalTheory.ComplexPointsGroup.IsContFamily.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CoverFin.coverSt_fin", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_ExistsLocalModelSystemAmpleFramesFullLevelStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CoverFin.coverSt_fin", "child": "GlobalTheory.AbLaw.CubeGen.TrivAt.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CoverFin.coverSt_fin", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ExistsInclusionLocalizationReflexStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CoverFin.coverSt_fin", "child": "GlobalTheory.LocLift.IsExp.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CoverFin.coverSt_fin", "child": "GlobalTheory.UU.InK.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CoverFin.coverSt_fin", "child": "GlobalTheory.RepUniq.Frame.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CoverFin.coverSt_fin", "child": "GlobalTheory.ZM.UnivProp.TBy.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CoverFin.coverSt_fin", "child": "ReciprocityTheory.ChartRestriction.G.Geo.Tor.IsGrpPullback.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CoverFin.coverSt_fin", "child": "GlobalTheory.Unif.PolyStep.Rel.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CoverFin.coverSt_fin", "child": "GlobalTheory.Ex.RealAt.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CoverFin.coverSt_fin", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_ModuliSchemeLevelMapsHeckePointsStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CoverFin.coverSt_fin", "child": "GlobalTheory.HolHom.IsDerivAt.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CoverFin.coverSt_fin", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_N3OfN2OneModel", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CoverFin.coverSt_fin", "child": "GlobalTheory.ThetaAffineGlue.IsMap.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CoverFin.coverSt_fin", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_LevelStructureConditionsAndSplitFibresStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CoverFin.coverSt_fin", "child": "GlobalTheory.IntegralExpansion.SecIsMul.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CoverFin.coverSt_fin", "child": "GlobalTheory.SS.FrobLB.Fix.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CoverFin.coverSt_fin", "child": "GlobalTheory.SepPoints.SameGerms.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CoverFin.coverSt_fin", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_PrimeToPartLevelExistsUniqueMono", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CoverFin.coverSt_fin", "child": "GlobalTheory.UU.CubWeil.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CoverFin.coverSt_fin", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_LocalModelSystemTransitionSiegelClausesStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CoverFin.coverSt_fin", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_ExistsNormalModelAboveFiniteCoverStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CoverFin.coverSt_fin", "child": "ReciprocityTheory.L2DbarEstimates.Y.b", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CoverFin.coverSt_fin", "child": "GlobalTheory.ZM.NearBuild.FibData.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CoverFin.coverSt_fin", "child": "GlobalTheory.ThetaCocycle.PullsBack.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CoverFin.coverSt_fin", "child": "GlobalTheory.RepUniq.Same.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CoverFin.coverSt_fin", "child": "GlobalTheory.PowUnif.IsHolFamily.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CoverFin.coverSt_fin", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_IsDedFracLocalizationAwayStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CoverFin.coverSt_fin", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ModelInclusionLevelChangeStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CoverFin.coverSt_fin", "child": "GlobalTheory.LevQuot.SemiTwist.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CoverFin.coverSt_fin", "child": "GlobalTheory.FormalPoint.HasCoords.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CoverFin.coverSt_fin", "child": "GlobalTheory.IsGradedMap.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CoverFin.coverSt_fin", "child": "ReciprocityTheory.L2DbarEstimates.CkR.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CoverFin.coverSt_fin", "child": "GlobalTheory.ZH.RatModel.IsHom.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CoverFin.coverSt_fin", "child": "GlobalTheory.IsRigFrame.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CoverFin.coverSt_fin", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_CoefficientFieldIntegersDedekindFractionField", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CoverFin.coverSt_fin", "child": "GlobalTheory.MemKL.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CoverFin.coverSt_fin", "child": "GlobalTheory.IsAlgebraicIn.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CoverFin.coverSt_fin", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_RaisedModelFiniteCoverAmpleFrames", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CoverFin.coverSt_fin", "child": "GlobalTheory.AbelianExp.HolOn.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CoverFin.coverSt_fin", "child": "GlobalTheory.FamRep.IsTM.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CoverFin.coverSt_fin", "child": "Formalism.GradedWeylDivisibility.CoeffHom.algebraMap", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CoverFin.coverSt_fin", "child": "GlobalTheory.UU.RedOnto.Coords.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CoverFin.coverSt_fin", "child": "GlobalTheory.ZJ.KerSubgroup.Rel.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CoverFin.coverSt_fin", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_ExistsFullLevelAmpleModelOfSemistableReductionStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CoverFin.coverSt_fin", "child": "GlobalTheory.WeilCube.IsRatio.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CoverFin.coverSt_fin", "child": "GlobalTheory.UU.IsCPMap.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CoverFin.coverSt_fin", "child": "ReciprocityTheory.L2DbarEstimates.SmoothR.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CoverFin.coverSt_fin", "child": "GlobalTheory.SecRingIso.Corresp.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CoverFin.coverSt_fin", "child": "GlobalTheory.TUniq.Compat.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CoverFin.coverSt_fin", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_ModelDominatedOfMapToBaseModelStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CoverFin.coverSt_fin", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_BaseModelLevelChangeStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CoverFin.coverSt_fin", "child": "GlobalTheory.FrameFinite.Det.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CoverFin.coverSt_fin", "child": "GlobalTheory.IsPolynomialFunction.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CoverFin.coverSt_fin", "child": "GlobalTheory.RigidGeneric.Pulls.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CoverFin.coverSt_fin", "child": "GlobalTheory.PerfectPairing.Val.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CoverFin.coverSt_fin", "child": "GlobalTheory.KTrivSpread.TrivAlong.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CoverFin.coverSt_fin", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_ExistsGlobalModelOfLocalModels", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CoverFin.coverSt_fin", "child": "GlobalTheory.IsAdicFamily.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CoverFin.coverSt_fin", "child": "Development_AbelianVarietyTheory_Proofs_UniformizationProofs_AllSixAbelianSchemeLawsHoldStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CoverFin.coverSt_fin", "child": "GlobalTheory.FormalValue.HasCoords.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CoverFin.coverSt_fin", "child": "GlobalTheory.ThetaSpecialise.IsPull.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CoverFin.coverSt_fin", "child": "GlobalTheory.Degen.FormalEmb.Rel.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CoverFin.coverSt_fin", "child": "GlobalTheory.RelExp.HolAt.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CoverFin.coverSt_fin", "child": "GlobalTheory.ZV.ActsBy.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CoverFin.coverSt_fin", "child": "GlobalTheory.SS.Translates.Ext.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CoverFin.coverSt_fin", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_HomExtensionSemiAbelianDiscreteValuationRing", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CoverFin.coverSt_fin", "child": "GlobalTheory.PureType.IsHomFamily.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CoverFin.coverSt_fin", "child": "Development_AbelianVarietyTheory_Proofs_DegenerationProofs_SemistableReductionPpavPadicFieldStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CoverFin.coverSt_fin", "child": "GlobalTheory.TrivSubscheme.TrivOver.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CoverFin.coverSt_fin", "child": "GlobalTheory.GenSystem.Rel.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CoverFin.coverSt_fin", "child": "GlobalTheory.MapToProj.Propor.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CoverFin.coverSt_fin", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_FourthClauseHolds", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CoverFin.coverSt_fin", "child": "GlobalTheory.Specialise.Specializes.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CoverFin.coverSt_fin", "child": "GlobalTheory.DedekindExt.Agree.comp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CoverFin.coverSt_fin", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ExistsFiniteAmpleCoverLevels", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp17_k3051", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "HastingsSuperadd_NearMaxMixed", "child": "HastingsSuperadd_RandomChannel", "via": ["statement"]}
 {"parent": "HastingsSuperadd_NearMaxMixed", "child": "HastingsSuperadd_ConjChannel", "via": ["statement"]}
@@ -89521,7 +89521,7 @@
 {"parent": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ExpansionScaledSectionCoordinates", "child": "GlobalTheory.LinDescent.gs_zero", "via": ["statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp17_k3809", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "TCS500_Check_6785", "child": "TCS500_A_Automata", "via": ["statement"]}
-{"parent": "GMProbEnc.corollary_1", "child": "GMProbEnc_QR", "via": ["statement"]}
+{"parent": "GMProbEnc.corollary_1", "child": "GMProbEnc_QR", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.StrInert.param_eq_ubc_satV_alt", "child": "Development_AutomorphicArithmetic_ThetaCorrespondence_ThetaPairLifts_ThirdPlaceSeries_CharacterChoiceData", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.StrInert.param_eq_ubc_satV_alt", "child": "GlobalTheory.IndefiniteRowSideFullHecke.FockOrthogonalDecomposition.KfinTied.some", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.StrInert.param_eq_ubc_satV_alt", "child": "Development_AbelianVarietyTheory_Proofs_SatakeParameters_ThetaEigenCompatibilitySeventh", "via": ["solution", "statement"]}

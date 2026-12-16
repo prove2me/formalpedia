@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_2c.Thm_GlobalTheory_LevelSeries_exists_coprime_isIntegral_of_bnd
 -- name    : GlobalTheory.LevelSeries.exists_coprime_isIntegral_of_bnd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T22:55:37.188417+00:00
 -- url     : https://prove2.me/theorems/5f2c3b35-141a-5796-8302-c325e9d7393c

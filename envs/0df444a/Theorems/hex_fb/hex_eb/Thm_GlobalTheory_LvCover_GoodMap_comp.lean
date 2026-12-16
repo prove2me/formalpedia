@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_eb.Thm_GlobalTheory_LvCover_GoodMap_comp
 -- name    : GlobalTheory.LvCover.GoodMap.comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-11T06:44:29.744172+00:00
 -- url     : https://prove2.me/theorems/fbeb59ee-15e6-53b7-abdd-8157578cc150

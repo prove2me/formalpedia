@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_91.Thm_GlobalTheory_PolFan_CellClass_perModule
 -- name    : GlobalTheory.PolFan.CellClass.perModule
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:46:30.718404+00:00
 -- url     : https://prove2.me/theorems/ec91e97a-07eb-512f-9f21-3b6da7dfe95e

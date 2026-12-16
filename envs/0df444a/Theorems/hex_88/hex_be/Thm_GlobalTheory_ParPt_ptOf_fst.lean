@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_be.Thm_GlobalTheory_ParPt_ptOf_fst
 -- name    : GlobalTheory.ParPt.ptOf_fst
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-14T06:01:58.515336+00:00
 -- url     : https://prove2.me/theorems/88be1684-e288-53a3-ab54-427c015ac686

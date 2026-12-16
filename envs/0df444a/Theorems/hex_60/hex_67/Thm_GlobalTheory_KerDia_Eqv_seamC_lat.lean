@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_67.Thm_GlobalTheory_KerDia_Eqv_seamC_lat
 -- name    : GlobalTheory.KerDia.Eqv.seamC_lat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:26:07.471073+00:00
 -- url     : https://prove2.me/theorems/60675c5b-0e65-5781-a4e1-62a7e2bb7c5d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_b2.Thm_GlobalTheory_Core_Mi_LatMatch_CoreHomothety_moves_conj
 -- name    : GlobalTheory.Core.Mi.LatMatch.CoreHomothety.moves_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-14T05:44:39.804337+00:00
 -- url     : https://prove2.me/theorems/a2b23d23-dc01-5c17-8f73-dbe8c00e37f9

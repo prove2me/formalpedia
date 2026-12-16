@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_e8.Thm_GlobalTheory_LastPrimSplit_map_row
 -- name    : GlobalTheory.LastPrimSplit.map_row
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:39:33.666795+00:00
 -- url     : https://prove2.me/theorems/f9e8c10c-0b61-5094-b599-45dd9789f1d8

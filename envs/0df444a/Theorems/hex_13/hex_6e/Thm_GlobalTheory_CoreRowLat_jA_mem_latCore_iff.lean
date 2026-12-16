@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_6e.Thm_GlobalTheory_CoreRowLat_jA_mem_latCore_iff
 -- name    : GlobalTheory.CoreRowLat.jA_mem_latCore_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T12:45:52.68603+00:00
 -- url     : https://prove2.me/theorems/136eba4e-c396-521e-8c58-c9c93a31f76c

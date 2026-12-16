@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_6e.Thm_GlobalTheory_TorusRM_LamAdd_lam_shift
 -- name    : GlobalTheory.TorusRM.LamAdd.lam_shift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T09:06:58.670904+00:00
 -- url     : https://prove2.me/theorems/df6e1a39-2faf-57f3-a091-d9c63bb4e051

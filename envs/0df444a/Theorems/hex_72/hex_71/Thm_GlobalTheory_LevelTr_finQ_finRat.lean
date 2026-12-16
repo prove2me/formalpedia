@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_71.Thm_GlobalTheory_LevelTr_finQ_finRat
 -- name    : GlobalTheory.LevelTr.finQ_finRat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T22:47:22.372949+00:00
 -- url     : https://prove2.me/theorems/72713a06-5f25-5a35-a031-c14949283ee5

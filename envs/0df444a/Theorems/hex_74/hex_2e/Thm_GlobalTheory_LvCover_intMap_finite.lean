@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_2e.Thm_GlobalTheory_LvCover_intMap_finite
 -- name    : GlobalTheory.LvCover.intMap_finite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-11T06:53:47.524632+00:00
 -- url     : https://prove2.me/theorems/742ef30a-589e-52a9-bee4-1f3d67f7d8e3

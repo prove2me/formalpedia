@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_70.Thm_GlobalTheory_KeyValsTrans_exists_refactor
 -- name    : GlobalTheory.KeyValsTrans.exists_refactor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:21:24.022395+00:00
 -- url     : https://prove2.me/theorems/c170e6dc-65e1-5bf3-8675-fc6407af5a1d

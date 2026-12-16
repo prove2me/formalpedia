@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_68.Thm_GlobalTheory_Mem_Col2_TC_ChTw_Match_hasRes_conj
 -- name    : GlobalTheory.Mem.Col2.TC.ChTw.Match.hasRes_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T12:53:32.835331+00:00
 -- url     : https://prove2.me/theorems/9d68d1ba-de9d-5946-b6ce-67dd639495ac

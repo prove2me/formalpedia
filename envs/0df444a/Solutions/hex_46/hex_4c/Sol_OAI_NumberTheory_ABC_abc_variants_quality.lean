@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for OAI.NumberTheory.ABC.abc.variants.quality
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @dbenbenn
 -- created : 2026-12-14T15:14:50.111293+00:00
 -- url     : https://prove2.me/submissions/d1dd0802-5f05-4142-a75c-e80b41904a62
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Mathlib.Analysis.SpecialFunctions.Pow.Real
 import Definitions.hex_bf.hex_e6.Def_ABCRadical

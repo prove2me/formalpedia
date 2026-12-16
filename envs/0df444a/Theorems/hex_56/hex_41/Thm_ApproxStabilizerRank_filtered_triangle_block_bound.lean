@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_41.Thm_ApproxStabilizerRank_filtered_triangle_block_bound
 -- name    : ApproxStabilizerRank.filtered_triangle_block_bound
--- status  : Open
+-- status  : Proved
 -- author  : @wdaochen
 -- created : 2026-12-15T23:28:25.816138+00:00
 -- url     : https://prove2.me/theorems/56413954-117c-52fb-aeb5-60cb26de1555

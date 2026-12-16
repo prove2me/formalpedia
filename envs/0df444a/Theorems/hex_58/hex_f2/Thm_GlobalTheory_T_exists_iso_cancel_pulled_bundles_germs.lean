@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_f2.Thm_GlobalTheory_T_exists_iso_cancel_pulled_bundles_germs
 -- name    : GlobalTheory.T.exists_iso_cancel_pulled_bundles_germs
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:45:06.861289+00:00
 -- url     : https://prove2.me/theorems/58f210ae-8e0a-5419-aec8-63ef9873e6df

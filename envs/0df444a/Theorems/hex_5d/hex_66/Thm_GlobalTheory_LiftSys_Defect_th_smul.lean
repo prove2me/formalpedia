@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_66.Thm_GlobalTheory_LiftSys_Defect_th_smul
 -- name    : GlobalTheory.LiftSys.Defect.th_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-11T06:54:19.245624+00:00
 -- url     : https://prove2.me/theorems/5d66bc74-13fc-5128-8c51-79882a2c5184

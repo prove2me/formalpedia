@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_e6.Thm_GlobalTheory_JR_DenseMatch_charpoly_companion
 -- name    : GlobalTheory.JR.DenseMatch.charpoly_companion
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:04:54.034696+00:00
 -- url     : https://prove2.me/theorems/47e6d0de-244a-581e-89ee-0c3ff09444b0

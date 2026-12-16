@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_a2.Thm_GlobalTheory_JR_LinDesc_desc_unit_eq
 -- name    : GlobalTheory.JR.LinDesc.desc_unit_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:01:16.258186+00:00
 -- url     : https://prove2.me/theorems/31a2a3d2-e333-5528-85ff-e7f85b7de3bf

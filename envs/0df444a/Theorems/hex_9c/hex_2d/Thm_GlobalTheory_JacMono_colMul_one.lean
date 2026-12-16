@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_2d.Thm_GlobalTheory_JacMono_colMul_one
 -- name    : GlobalTheory.JacMono.colMul_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:15:24.007792+00:00
 -- url     : https://prove2.me/theorems/9c2d730e-fa10-51e0-890b-105c96e58f76

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_f3.Thm_GlobalTheory_KJAvg_cont_blkfam
 -- name    : GlobalTheory.KJAvg.cont_blkfam
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T22:38:55.882475+00:00
 -- url     : https://prove2.me/theorems/36f35d11-125f-59fe-9d19-523447697c07

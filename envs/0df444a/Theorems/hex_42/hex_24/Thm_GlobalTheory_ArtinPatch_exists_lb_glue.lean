@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_24.Thm_GlobalTheory_ArtinPatch_exists_lb_glue
 -- name    : GlobalTheory.ArtinPatch.exists_lb_glue
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-11T05:54:59.848153+00:00
 -- url     : https://prove2.me/theorems/422454d0-510e-5555-9cbf-42917f11b6a0

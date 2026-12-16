@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_92.Thm_QACTC0_fact_13
 -- name    : QACTC0.fact_13
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T05:15:39.409671+00:00
 -- url     : https://prove2.me/theorems/f7922901-8e49-5fcc-a006-761d862af228

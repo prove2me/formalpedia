@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_9b.Thm_GlobalTheory_Mem_Col2_Reside_stab_eq
 -- name    : GlobalTheory.Mem.Col2.Reside.stab_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T11:19:56.228588+00:00
 -- url     : https://prove2.me/theorems/5a9b8989-85e1-5a18-b4de-e50c9a0aec1b

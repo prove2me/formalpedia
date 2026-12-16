@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_d4.Thm_GlobalTheory_LocM_FJ_exists_pt_of_flagAt
 -- name    : GlobalTheory.LocM.FJ.exists_pt_of_flagAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-11T06:46:10.786109+00:00
 -- url     : https://prove2.me/theorems/4fd47833-1aa0-57d2-b25d-281c257691b3

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_11.Thm_GlobalTheory_HighWtEmb_sum_expand
 -- name    : GlobalTheory.HighWtEmb.sum_expand
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:04:06.333215+00:00
 -- url     : https://prove2.me/theorems/55112e38-6985-5ef4-9710-d8cfbfde99aa

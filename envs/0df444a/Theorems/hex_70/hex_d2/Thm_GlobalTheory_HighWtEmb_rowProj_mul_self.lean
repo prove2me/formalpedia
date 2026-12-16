@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_d2.Thm_GlobalTheory_HighWtEmb_rowProj_mul_self
 -- name    : GlobalTheory.HighWtEmb.rowProj_mul_self
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:07:31.945472+00:00
 -- url     : https://prove2.me/theorems/70d21db9-d19b-521e-baf5-b29d3117f273

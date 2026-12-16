@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_89.Thm_GlobalTheory_LocM_Tower_exists_ptC
 -- name    : GlobalTheory.LocM.Tower.exists_ptC
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T22:52:25.290319+00:00
 -- url     : https://prove2.me/theorems/39890cfc-addb-55aa-bcd7-06673d98a778

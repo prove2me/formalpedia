@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_ba.Thm_GlobalTheory_RealMult_Obj_exists_holUnif_ringHom_lift
 -- name    : GlobalTheory.RealMult.Obj.exists_holUnif_ringHom_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T05:15:41.17537+00:00
 -- url     : https://prove2.me/theorems/50ba356e-2ac7-5f12-b9c6-dc14aa99f9e7

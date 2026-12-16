@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_09.Thm_GlobalTheory_HilbFam_EisCmp_card_realEmb
 -- name    : GlobalTheory.HilbFam.EisCmp.card_realEmb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:01:50.29681+00:00
 -- url     : https://prove2.me/theorems/4209d2b5-1a02-59db-a8e2-4a7ed41b6936

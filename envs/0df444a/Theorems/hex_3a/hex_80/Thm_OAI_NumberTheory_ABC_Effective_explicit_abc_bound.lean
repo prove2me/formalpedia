@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_80.Thm_OAI_NumberTheory_ABC_Effective_explicit_abc_bound
 -- name    : OAI.NumberTheory.ABC.Effective.explicit_abc_bound
--- status  : Open
+-- status  : Proved
 -- author  : @dbenbenn
 -- created : 2026-12-14T15:03:03.660604+00:00
 -- url     : https://prove2.me/theorems/3a80afcc-4ebf-5aac-8810-7829216dc6b2

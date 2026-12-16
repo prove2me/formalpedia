@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_13.Thm_GlobalTheory_holUnif_rescale
 -- name    : GlobalTheory.holUnif_rescale
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:30:08.275004+00:00
 -- url     : https://prove2.me/theorems/5e1352c7-d441-5684-9376-d5c0f042fa5e

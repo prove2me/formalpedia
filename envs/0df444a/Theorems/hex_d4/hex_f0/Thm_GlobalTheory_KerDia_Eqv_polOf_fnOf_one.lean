@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_f0.Thm_GlobalTheory_KerDia_Eqv_polOf_fnOf_one
 -- name    : GlobalTheory.KerDia.Eqv.polOf_fnOf_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:19:21.992594+00:00
 -- url     : https://prove2.me/theorems/d4f0f470-4ea9-5022-9739-1aa92af3c0fa

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_24.Thm_GlobalTheory_LiftSys_K_inf_eq_and_full
 -- name    : GlobalTheory.LiftSys.K_inf_eq_and_full
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T13:32:22.973591+00:00
 -- url     : https://prove2.me/theorems/0924d3e7-f0e0-5977-bad6-aa995ed2ac37

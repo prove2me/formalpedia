@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_65.Thm_GlobalTheory_KerDia_Eqv_thCEq_of_ind
 -- name    : GlobalTheory.KerDia.Eqv.thCEq_of_ind
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:28:55.770772+00:00
 -- url     : https://prove2.me/theorems/2e658050-c875-54d7-ae3a-39fcc7207c50

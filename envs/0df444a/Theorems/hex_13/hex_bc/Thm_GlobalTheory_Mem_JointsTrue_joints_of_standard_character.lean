@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_bc.Thm_GlobalTheory_Mem_JointsTrue_joints_of_standard_character
 -- name    : GlobalTheory.Mem.JointsTrue.joints_of_standard_character
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T06:47:24.034576+00:00
 -- url     : https://prove2.me/theorems/13bc1abb-34ce-5586-8472-290f6a43aa73

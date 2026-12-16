@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_49.Thm_GlobalTheory_JetIntegral_sz_mul
 -- name    : GlobalTheory.JetIntegral.sz_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T09:06:36.954415+00:00
 -- url     : https://prove2.me/theorems/3d491180-d690-584d-ae34-e108e014439b

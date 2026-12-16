@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_3a.Thm_GlobalTheory_HilbFam_LatDen_nat_mul_integral_mem_lattice
 -- name    : GlobalTheory.HilbFam.LatDen.nat_mul_integral_mem_lattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:09:41.733497+00:00
 -- url     : https://prove2.me/theorems/153a9b62-d2db-5163-ae33-14267bd55641

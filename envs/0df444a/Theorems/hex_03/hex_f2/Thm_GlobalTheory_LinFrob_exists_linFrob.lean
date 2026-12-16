@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_f2.Thm_GlobalTheory_LinFrob_exists_linFrob
 -- name    : GlobalTheory.LinFrob.exists_linFrob
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T14:58:08.204526+00:00
 -- url     : https://prove2.me/theorems/03f2e9d1-9e59-52cb-8e61-16d80ae834d1

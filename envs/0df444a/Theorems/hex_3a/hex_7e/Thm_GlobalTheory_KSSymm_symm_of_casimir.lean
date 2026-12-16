@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_7e.Thm_GlobalTheory_KSSymm_symm_of_casimir
 -- name    : GlobalTheory.KSSymm.symm_of_casimir
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:22:11.206464+00:00
 -- url     : https://prove2.me/theorems/3a7ee5ef-11ab-59e6-90a0-5e770f94a678

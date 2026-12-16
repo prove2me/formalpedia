@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_96.Thm_GlobalTheory_JetBCGen_ext_of_isBC
 -- name    : GlobalTheory.JetBCGen.ext_of_isBC
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:08:06.798052+00:00
 -- url     : https://prove2.me/theorems/0a9623be-bbf0-5da1-ab8a-a14a765bddde

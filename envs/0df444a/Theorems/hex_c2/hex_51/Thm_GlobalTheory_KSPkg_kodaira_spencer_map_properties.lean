@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_51.Thm_GlobalTheory_KSPkg_kodaira_spencer_map_properties
 -- name    : GlobalTheory.KSPkg.kodaira_spencer_map_properties
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:22:46.735714+00:00
 -- url     : https://prove2.me/theorems/c251e034-8ef7-521b-984c-0c05c0c472c7

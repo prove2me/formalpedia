@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_c1.Thm_OAI_NumberTheory_ABC_Effective_Fold_Plan_paths_q842
 -- name    : OAI.NumberTheory.ABC.Effective.Fold.Plan.paths_q842
--- status  : Open
+-- status  : Proved
 -- author  : @dbenbenn
 -- created : 2026-12-16T01:33:02.940584+00:00
 -- url     : https://prove2.me/theorems/62c19bbf-0ac4-579d-b594-f07e431c7bc5

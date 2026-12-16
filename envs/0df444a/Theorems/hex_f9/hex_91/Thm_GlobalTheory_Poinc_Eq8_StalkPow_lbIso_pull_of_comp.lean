@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_91.Thm_GlobalTheory_Poinc_Eq8_StalkPow_lbIso_pull_of_comp
 -- name    : GlobalTheory.Poinc.Eq8.StalkPow.lbIso_pull_of_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-14T06:07:08.559612+00:00
 -- url     : https://prove2.me/theorems/f991456f-22c3-5858-a9f5-88e2b609b074

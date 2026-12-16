@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_79.Thm_GlobalTheory_Core_Mi_LatMatch_CoreHomothety_moves_trans
 -- name    : GlobalTheory.Core.Mi.LatMatch.CoreHomothety.moves_trans
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-14T05:39:59.809271+00:00
 -- url     : https://prove2.me/theorems/9c79cebc-8472-58f7-b73d-0fbfdc24079d

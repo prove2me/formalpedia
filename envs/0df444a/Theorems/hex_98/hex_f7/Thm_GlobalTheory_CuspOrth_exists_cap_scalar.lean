@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_f7.Thm_GlobalTheory_CuspOrth_exists_cap_scalar
 -- name    : GlobalTheory.CuspOrth.exists_cap_scalar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-14T05:59:05.272981+00:00
 -- url     : https://prove2.me/theorems/98f77c3c-d4f2-51e8-8f9b-3743e5076444

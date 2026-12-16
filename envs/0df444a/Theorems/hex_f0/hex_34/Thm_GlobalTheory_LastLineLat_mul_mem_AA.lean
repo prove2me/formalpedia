@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_34.Thm_GlobalTheory_LastLineLat_mul_mem_AA
 -- name    : GlobalTheory.LastLineLat.mul_mem_AA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:35:20.735033+00:00
 -- url     : https://prove2.me/theorems/f0347f53-d524-5b9a-865f-5136e208c43b

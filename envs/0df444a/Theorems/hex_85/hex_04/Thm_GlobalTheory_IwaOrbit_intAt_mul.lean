@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_04.Thm_GlobalTheory_IwaOrbit_intAt_mul
 -- name    : GlobalTheory.IwaOrbit.intAt_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:00:20.554168+00:00
 -- url     : https://prove2.me/theorems/850423fd-dd18-5e7f-9e46-5b9594e66370

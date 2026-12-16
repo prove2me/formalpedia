@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_ef.Thm_GlobalTheory_JetIntegral_padicVal_nonneg
 -- name    : GlobalTheory.JetIntegral.padicVal_nonneg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:19:17.114919+00:00
 -- url     : https://prove2.me/theorems/a4efac80-a3f9-507c-aeb6-5e3ed212cdb9

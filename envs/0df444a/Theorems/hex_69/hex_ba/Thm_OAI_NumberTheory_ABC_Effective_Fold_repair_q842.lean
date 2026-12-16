@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_ba.Thm_OAI_NumberTheory_ABC_Effective_Fold_repair_q842
 -- name    : OAI.NumberTheory.ABC.Effective.Fold.repair_q842
--- status  : Open
+-- status  : Proved
 -- author  : @dbenbenn
 -- created : 2026-12-16T01:28:44.808178+00:00
 -- url     : https://prove2.me/theorems/69ba1790-116e-5594-a737-a45da63de61a

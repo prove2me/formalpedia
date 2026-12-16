@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_7c.Thm_GlobalTheory_DimRed_lift_of_split
 -- name    : GlobalTheory.DimRed.lift_of_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T12:17:27.716174+00:00
 -- url     : https://prove2.me/theorems/0a7cf0ed-d0c4-5529-a378-3e7dd419ddbe

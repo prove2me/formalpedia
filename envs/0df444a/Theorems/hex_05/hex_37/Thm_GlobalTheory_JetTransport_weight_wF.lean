@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_37.Thm_GlobalTheory_JetTransport_weight_wF
 -- name    : GlobalTheory.JetTransport.weight_wF
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-11T06:40:02.848572+00:00
 -- url     : https://prove2.me/theorems/05379af2-eb2b-5fac-b685-01f932154868

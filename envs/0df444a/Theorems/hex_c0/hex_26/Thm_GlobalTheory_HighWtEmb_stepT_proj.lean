@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_26.Thm_GlobalTheory_HighWtEmb_stepT_proj
 -- name    : GlobalTheory.HighWtEmb.stepT_proj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:04:30.226053+00:00
 -- url     : https://prove2.me/theorems/c026c633-8d1f-5c9d-9398-83eb0ea1107a

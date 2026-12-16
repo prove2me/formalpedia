@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_2c.Thm_GlobalTheory_KeyVals_LieRel_exists_prod
 -- name    : GlobalTheory.KeyVals.LieRel.exists_prod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:29:09.926082+00:00
 -- url     : https://prove2.me/theorems/4a2ccfd1-af1c-586f-88b5-3df79e51b8b4

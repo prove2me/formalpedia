@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_a8.Thm_GlobalTheory_Izumi_exists_le_span_sup_pow
 -- name    : GlobalTheory.Izumi.exists_le_span_sup_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:01:24.606153+00:00
 -- url     : https://prove2.me/theorems/78a88ccf-9551-5ae4-84ba-fb3655aa9611

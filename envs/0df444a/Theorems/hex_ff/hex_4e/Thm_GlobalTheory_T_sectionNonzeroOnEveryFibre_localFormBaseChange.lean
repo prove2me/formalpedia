@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_4e.Thm_GlobalTheory_T_sectionNonzeroOnEveryFibre_localFormBaseChange
 -- name    : GlobalTheory.T.sectionNonzeroOnEveryFibre_localFormBaseChange
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-14T05:44:57.901583+00:00
 -- url     : https://prove2.me/theorems/ff4ef9ef-90b2-5b21-a58e-f5397a544409

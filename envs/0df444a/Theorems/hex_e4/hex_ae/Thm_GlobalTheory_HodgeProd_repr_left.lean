@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_ae.Thm_GlobalTheory_HodgeProd_repr_left
 -- name    : GlobalTheory.HodgeProd.repr_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:01:47.16525+00:00
 -- url     : https://prove2.me/theorems/e4ae9a9e-364b-58cd-9402-55eaf8aac9a2

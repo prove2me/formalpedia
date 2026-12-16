@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_3d.Thm_GlobalTheory_HodgeProd_detUnit_append
 -- name    : GlobalTheory.HodgeProd.detUnit_append
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:03:31.82116+00:00
 -- url     : https://prove2.me/theorems/fb3dd930-ea49-5175-a7a4-852279142455

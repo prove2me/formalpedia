@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_39.Thm_GlobalTheory_LocMod_PinInhab_mem_grpAt_of_supp
 -- name    : GlobalTheory.LocMod.PinInhab.mem_grpAt_of_supp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-11T06:43:58.479537+00:00
 -- url     : https://prove2.me/theorems/e4391655-9f59-5c42-a672-9a49c6bef201

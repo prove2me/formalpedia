@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_f9.Thm_GlobalTheory_HypSumWitt_exists_hypSum_orthDec_hypDec
 -- name    : GlobalTheory.HypSumWitt.exists_hypSum_orthDec_hypDec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T22:39:08.605886+00:00
 -- url     : https://prove2.me/theorems/30f930d0-f694-5580-88d2-5fc6885edd8a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_73.Thm_Formalism_L2_Ker_Cd_CarC_thIndEq_ambOf_car
 -- name    : Formalism.L2.Ker.Cd.CarC.thIndEq_ambOf_car
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:39:53.141298+00:00
 -- url     : https://prove2.me/theorems/db7388de-950f-52c0-88cc-85d7222f7e64

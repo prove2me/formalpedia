@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_55.Thm_GlobalTheory_AxisTrivExt_exists_extension_square_of_axes_trivial
 -- name    : GlobalTheory.AxisTrivExt.exists_extension_square_of_axes_trivial
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:48:24.155492+00:00
 -- url     : https://prove2.me/theorems/5e55341a-eaf5-5acc-8803-47911c27ca5a

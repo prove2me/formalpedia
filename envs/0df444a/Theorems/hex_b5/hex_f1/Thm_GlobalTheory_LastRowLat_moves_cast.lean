@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_f1.Thm_GlobalTheory_LastRowLat_moves_cast
 -- name    : GlobalTheory.LastRowLat.moves_cast
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T06:48:32.985532+00:00
 -- url     : https://prove2.me/theorems/b5f1348e-c41b-5b4b-ba85-bd98f7d23189

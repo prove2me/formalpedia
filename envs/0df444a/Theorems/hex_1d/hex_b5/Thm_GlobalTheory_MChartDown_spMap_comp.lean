@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_b5.Thm_GlobalTheory_MChartDown_spMap_comp
 -- name    : GlobalTheory.MChartDown.spMap_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-11T06:46:24.642239+00:00
 -- url     : https://prove2.me/theorems/1db5476c-413a-5441-b366-98c64489b929

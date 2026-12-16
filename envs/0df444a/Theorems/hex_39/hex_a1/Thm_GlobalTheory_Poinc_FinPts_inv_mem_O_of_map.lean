@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_a1.Thm_GlobalTheory_Poinc_FinPts_inv_mem_O_of_map
 -- name    : GlobalTheory.Poinc.FinPts.inv_mem_O_of_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-14T06:03:49.849008+00:00
 -- url     : https://prove2.me/theorems/39a1785a-4fdd-54da-b1f9-db9b3de25727

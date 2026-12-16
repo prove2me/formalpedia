@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_13.Thm_Helfgott_a1_numeric_cert_S_gamma
 -- name    : Helfgott.a1_numeric_cert_S_gamma
--- status  : Open
+-- status  : Proved
 -- author  : @Barry_Wu
 -- created : 2026-12-16T01:27:08.621918+00:00
 -- url     : https://prove2.me/theorems/ea13faec-d42d-55d2-b210-34e72d22b988

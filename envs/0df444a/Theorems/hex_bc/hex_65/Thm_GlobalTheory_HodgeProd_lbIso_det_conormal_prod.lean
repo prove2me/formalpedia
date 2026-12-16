@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_65.Thm_GlobalTheory_HodgeProd_lbIso_det_conormal_prod
 -- name    : GlobalTheory.HodgeProd.lbIso_det_conormal_prod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:01:21.886087+00:00
 -- url     : https://prove2.me/theorems/bc65af22-28eb-50e6-abf6-48b2325f20f5

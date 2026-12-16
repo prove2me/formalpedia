@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_17.Thm_GlobalTheory_LineUnit_mem_intLoc_of_stable
 -- name    : GlobalTheory.LineUnit.mem_intLoc_of_stable
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T22:46:21.339875+00:00
 -- url     : https://prove2.me/theorems/6d17faae-0f1f-5388-9d09-431e5e61afdb

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_f9.Thm_Formalism_L2_G_link_of_local_closed
 -- name    : Formalism.L2.G.link_of_local_closed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:15:10.546869+00:00
 -- url     : https://prove2.me/theorems/81f9c601-1460-50ec-90ca-7723b0eb172d

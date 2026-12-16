@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_6e.Thm_GlobalTheory_LatSCore_prSC_int_iff
 -- name    : GlobalTheory.LatSCore.prSC_int_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-11T06:41:17.740887+00:00
 -- url     : https://prove2.me/theorems/b26e9021-ca92-5220-89af-38eb0e160746

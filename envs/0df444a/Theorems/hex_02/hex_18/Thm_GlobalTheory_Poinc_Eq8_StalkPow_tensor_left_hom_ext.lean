@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_18.Thm_GlobalTheory_Poinc_Eq8_StalkPow_tensor_left_hom_ext
 -- name    : GlobalTheory.Poinc.Eq8.StalkPow.tensor_left_hom_ext
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-14T06:08:13.236382+00:00
 -- url     : https://prove2.me/theorems/02184c20-f83f-5657-8962-90b75911f156

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_8b.Thm_GlobalTheory_FlatScal_scal
 -- name    : GlobalTheory.FlatScal.scal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T09:16:33.324327+00:00
 -- url     : https://prove2.me/theorems/2f8b8f04-5795-543a-be68-8571bed31dc8

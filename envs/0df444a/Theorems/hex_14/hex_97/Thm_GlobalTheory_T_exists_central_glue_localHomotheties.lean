@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_97.Thm_GlobalTheory_T_exists_central_glue_localHomotheties
 -- name    : GlobalTheory.T.exists_central_glue_localHomotheties
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:18:02.101887+00:00
 -- url     : https://prove2.me/theorems/1497eb9c-2fd2-5e15-b177-cf4c3a08002b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_6a.Thm_GlobalTheory_CMPowerIsogeny_exists_isogeny
 -- name    : GlobalTheory.CMPowerIsogeny.exists_isogeny
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T11:01:55.754477+00:00
 -- url     : https://prove2.me/theorems/f76aabe9-28cc-5005-ba25-570e42ba4c86

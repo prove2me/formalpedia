@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_00.Thm_GlobalTheory_GraphLocal_exists_isFreeGen_locAt_formOrd
 -- name    : GlobalTheory.GraphLocal.exists_isFreeGen_locAt_formOrd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T12:44:09.346527+00:00
 -- url     : https://prove2.me/theorems/7300fd24-520e-5e4b-b858-b073519f4120

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_f8.Thm_GlobalTheory_KeyUnitGood_isUnit_key_of_good
 -- name    : GlobalTheory.KeyUnitGood.isUnit_key_of_good
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T06:42:34.161+00:00
 -- url     : https://prove2.me/theorems/3cf8f1c2-92e1-5fc7-bc03-8963dc76b856

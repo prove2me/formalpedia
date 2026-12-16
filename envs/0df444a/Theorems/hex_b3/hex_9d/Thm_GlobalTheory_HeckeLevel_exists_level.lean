@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_9d.Thm_GlobalTheory_HeckeLevel_exists_level
 -- name    : GlobalTheory.HeckeLevel.exists_level
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T12:56:12.415481+00:00
 -- url     : https://prove2.me/theorems/b39d5e13-30ea-5b8d-9ca9-33100fe0401d

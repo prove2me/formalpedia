@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_6f.Thm_GlobalTheory_LevConj_latV_supp_iff
 -- name    : GlobalTheory.LevConj.latV_supp_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T22:47:32.275844+00:00
 -- url     : https://prove2.me/theorems/266fed82-03bd-5bb6-b663-85e72a256577

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_78.Thm_GlobalTheory_FirstRowEndLaw_Tflip_law
 -- name    : GlobalTheory.FirstRowEndLaw.Tflip_law
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:31:39.359409+00:00
 -- url     : https://prove2.me/theorems/f2780eaa-6247-5a9e-9161-2b97a4a5cc67

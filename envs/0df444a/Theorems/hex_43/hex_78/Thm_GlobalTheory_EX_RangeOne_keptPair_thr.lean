@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_78.Thm_GlobalTheory_EX_RangeOne_keptPair_thr
 -- name    : GlobalTheory.EX.RangeOne.keptPair_thr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T12:15:23.818407+00:00
 -- url     : https://prove2.me/theorems/43780878-948a-5073-af04-eeec3c6da408

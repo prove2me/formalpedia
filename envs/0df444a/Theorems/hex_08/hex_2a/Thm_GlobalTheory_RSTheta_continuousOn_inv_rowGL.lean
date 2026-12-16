@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_2a.Thm_GlobalTheory_RSTheta_continuousOn_inv_rowGL
 -- name    : GlobalTheory.RSTheta.continuousOn_inv_rowGL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-14T06:02:16.005681+00:00
 -- url     : https://prove2.me/theorems/082a4e82-be40-546f-b48b-48ec6c9928c0

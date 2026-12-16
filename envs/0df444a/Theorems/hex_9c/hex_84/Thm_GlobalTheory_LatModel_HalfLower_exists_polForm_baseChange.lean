@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_84.Thm_GlobalTheory_LatModel_HalfLower_exists_polForm_baseChange
 -- name    : GlobalTheory.LatModel.HalfLower.exists_polForm_baseChange
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:39:24.726259+00:00
 -- url     : https://prove2.me/theorems/9c844ea7-f17f-5c07-ae43-517469b309ea

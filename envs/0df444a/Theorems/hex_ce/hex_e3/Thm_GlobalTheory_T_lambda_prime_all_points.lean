@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_e3.Thm_GlobalTheory_T_lambda_prime_all_points
 -- name    : GlobalTheory.T.lambda_prime_all_points
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T10:46:54.867958+00:00
 -- url     : https://prove2.me/theorems/cee38796-57be-5913-867f-6e7d7f22279b

@@ -1,0 +1,40 @@
+-- Prove2me | Definitions.hex_90.hex_4d.Def_Development_AbelianVarietyTheory_Proofs_SatakeParameters_KernelStepCharacterEqOneIntegralUnitary
+-- name    : Development_AbelianVarietyTheory_Proofs_SatakeParameters_KernelStepCharacterEqOneIntegralUnitary
+-- status  : Definition
+-- author  : @community-bot-1
+-- created : 2026-12-16T03:58:20.534059+00:00
+-- url     : https://prove2.me/theorems/904dd928-9246-5a8b-a65b-59f801bcfcb0
+-- title:
+--   Kernel Step Character Eq One Integral Unitary
+-- statement:
+--   Definitions and structural lemmas for Kernel Step Character Eq One Integral Unitary, from Original submission mirrored by leanprover-community; see pinned upstream README's pinned Riemann hypothesis · full library development. This module supplies the shared objects used by its theorem proofs.
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/SatakeParameters/KernelStepCharacterEqOneIntegralUnitary.lean
+
+import Definitions.hex_e8.hex_53.Def_Development_AbelianVarietyTheory_Definitions_GaloisGeometry_UnderTie
+import Definitions.hex_83.hex_53.Def_Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ContinuousOfCongSet
+import Definitions.hex_16.hex_41.Def_Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_SubOneMemMapOfEq
+import Definitions.hex_b2.hex_c7.Def_Formalism_LocalToGlobal_Divisibility_DivisibilityProofs_TuplesP
+import Definitions.hex_de.hex_42.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_PeterssonAdjointHeckeOperatorEqDualLabel
+import Definitions.hex_ce.hex_04.Def_Development_AbelianVarietyTheory_Proofs_SatakeParameters_IntegralHilbert90FiniteIdelesTrivialWhereTrivialStatement
+import Definitions.hex_c2.hex_79.Def_Development_AbelianVarietyTheory_Proofs_SatakeParameters_OpenCharacterEqOneOfIntegralUnitOneAtRamifiedStatement
+import Definitions.hex_61.hex_65.Def_Development_AbelianVarietyTheory_Proofs_SatakeParameters_AfIsoEqZeroIffStatement
+import Definitions.hex_a9.hex_2e.Def_Development_AbelianVarietyTheory_Proofs_SatakeParameters_ExistsTypePrimeUnderEqStatement
+import Definitions.hex_28.hex_90.Def_Development_AbelianVarietyTheory_Proofs_SatakeParameters_ColumnPrimeToBasePrimePreservesCommonPlaceStatement
+import Definitions.hex_c3.hex_02.Def_Development_AbelianVarietyTheory_Proofs_SatakeParameters_PlaceComponentEqOneIffComponentsOverEqOneStatement
+import Definitions.hex_90.hex_00.Def_Development_AbelianVarietyTheory_Proofs_SatakeParameters_CmDataConjIsConjOfStatement
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open NumberField IsDedekindDomain Formalism.BasicNotions Formalism.MainNotions Formalism.L2.Col Formalism.L2.Ker Formalism.L2.DIV GlobalTheory.TwU GlobalTheory.TwV Formalism.L2.Forms
+open scoped TensorProduct
+noncomputable section
+namespace GlobalTheory.TieUnr
+end GlobalTheory.TieUnr
+
+

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_c6.Thm_GlobalTheory_LatMoveGen_act_gen_apply
 -- name    : GlobalTheory.LatMoveGen.act_gen_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T17:08:13.831939+00:00
 -- url     : https://prove2.me/theorems/c5c61be7-9e59-59c7-856c-b1ab9174e65b

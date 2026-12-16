@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_07.Thm_GlobalTheory_KerDia_Eqv_fnOf_move
 -- name    : GlobalTheory.KerDia.Eqv.fnOf_move
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T11:59:29.936591+00:00
 -- url     : https://prove2.me/theorems/ca079c7c-bb6a-55e4-8c21-85d00f6a6a39

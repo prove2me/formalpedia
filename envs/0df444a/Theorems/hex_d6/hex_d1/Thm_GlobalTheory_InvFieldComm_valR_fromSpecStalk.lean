@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_d1.Thm_GlobalTheory_InvFieldComm_valR_fromSpecStalk
 -- name    : GlobalTheory.InvFieldComm.valR_fromSpecStalk
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-11T06:38:28.893799+00:00
 -- url     : https://prove2.me/theorems/d6d19d41-db0c-5b86-a5d7-1d6bdfb9a3c7

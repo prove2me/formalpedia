@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_3a.Thm_OAI_NumberTheory_ABC_Effective_Fold_letter_q842
 -- name    : OAI.NumberTheory.ABC.Effective.Fold.letter_q842
--- status  : Open
+-- status  : Proved
 -- author  : @dbenbenn
 -- created : 2026-12-16T01:28:44.704055+00:00
 -- url     : https://prove2.me/theorems/8d3a37fa-cc27-5593-ae44-46ab3e6f7041

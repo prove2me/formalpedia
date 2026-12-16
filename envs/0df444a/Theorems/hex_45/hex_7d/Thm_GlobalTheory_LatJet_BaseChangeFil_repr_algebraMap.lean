@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_7d.Thm_GlobalTheory_LatJet_BaseChangeFil_repr_algebraMap
 -- name    : GlobalTheory.LatJet.BaseChangeFil.repr_algebraMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-14T06:08:04.368101+00:00
 -- url     : https://prove2.me/theorems/457d032b-a86b-58dd-ae1d-3d78621f3817

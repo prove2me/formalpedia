@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for OAI.NumberTheory.ABC.Effective.explicit_abc_bound
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @dbenbenn
 -- created : 2026-12-16T01:17:24.602092+00:00
 -- url     : https://prove2.me/submissions/462e27a1-66f0-4e56-a755-de48cdbae602
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Lean
 import Mathlib.Algebra.Algebra.Tower

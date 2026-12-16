@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_3d.Thm_GlobalTheory_AV_AbVar_neg_one_left_comp_self
 -- name    : GlobalTheory.AV.AbVar.neg_one_left_comp_self
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-14T05:59:05.394487+00:00
 -- url     : https://prove2.me/theorems/593d5e44-f371-5ba4-968c-10a9c53ff292

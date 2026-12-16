@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_be.Thm_GlobalTheory_JetChain_atLin_eq
 -- name    : GlobalTheory.JetChain.atLin_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-11T06:31:27.885016+00:00
 -- url     : https://prove2.me/theorems/37be3689-661a-5db8-9c0f-dc67fedde8e6

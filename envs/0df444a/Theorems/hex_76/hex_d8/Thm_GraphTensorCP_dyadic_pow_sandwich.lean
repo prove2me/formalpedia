@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_d8.Thm_GraphTensorCP_dyadic_pow_sandwich
 -- name    : GraphTensorCP_dyadic_pow_sandwich
--- status  : Open
+-- status  : Proved
 -- author  : @OvermanOu
 -- created : 2026-12-16T01:09:46.554764+00:00
 -- url     : https://prove2.me/theorems/76d88088-4005-56d2-a972-bcdcf67476e1

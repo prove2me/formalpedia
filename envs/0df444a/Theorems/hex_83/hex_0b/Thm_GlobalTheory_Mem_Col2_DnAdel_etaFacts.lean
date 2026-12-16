@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_0b.Thm_GlobalTheory_Mem_Col2_DnAdel_etaFacts
 -- name    : GlobalTheory.Mem.Col2.DnAdel.etaFacts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T06:46:05.581069+00:00
 -- url     : https://prove2.me/theorems/830bc510-6f1d-5511-bc63-d2599478c952

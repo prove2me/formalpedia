@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_f8.Thm_GlobalTheory_HighWtEmb_proj_mul_self
 -- name    : GlobalTheory.HighWtEmb.proj_mul_self
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:11:21.353654+00:00
 -- url     : https://prove2.me/theorems/8df8dd65-2f13-5dbe-b7e7-3b05a551b457

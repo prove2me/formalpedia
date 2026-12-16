@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_44.Thm_GlobalTheory_LiftLevel_partAt_mem_liftL
 -- name    : GlobalTheory.LiftLevel.partAt_mem_liftL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T22:52:24.622869+00:00
 -- url     : https://prove2.me/theorems/064462c4-2104-56b1-b319-28ab62401ea3

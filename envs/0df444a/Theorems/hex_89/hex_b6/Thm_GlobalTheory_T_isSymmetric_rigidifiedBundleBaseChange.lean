@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_b6.Thm_GlobalTheory_T_isSymmetric_rigidifiedBundleBaseChange
 -- name    : GlobalTheory.T.isSymmetric_rigidifiedBundleBaseChange
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:26:35.813781+00:00
 -- url     : https://prove2.me/theorems/89b6d267-42fc-5a9b-a861-87bed959861e

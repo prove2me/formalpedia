@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_04.Thm_GlobalTheory_JacMono_line_mem
 -- name    : GlobalTheory.JacMono.line_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:08:40.153736+00:00
 -- url     : https://prove2.me/theorems/7904f3d3-b841-57c5-bfae-9824c0efe429

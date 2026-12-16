@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_97.Thm_GlobalTheory_KeyVals_isSymmetric_bL
 -- name    : GlobalTheory.KeyVals.isSymmetric_bL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:21:38.566848+00:00
 -- url     : https://prove2.me/theorems/be97de51-6159-5c32-a30e-7c5785ccd551

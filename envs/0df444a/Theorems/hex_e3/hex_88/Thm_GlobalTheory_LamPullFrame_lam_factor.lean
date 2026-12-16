@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_88.Thm_GlobalTheory_LamPullFrame_lam_factor
 -- name    : GlobalTheory.LamPullFrame.lam_factor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T09:16:43.508585+00:00
 -- url     : https://prove2.me/theorems/e38893e8-d41b-5a91-a4ef-5f89fbefc49e

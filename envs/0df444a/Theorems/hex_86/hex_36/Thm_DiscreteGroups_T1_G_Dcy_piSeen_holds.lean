@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_36.Thm_DiscreteGroups_T1_G_Dcy_piSeen_holds
 -- name    : DiscreteGroups.T1.G.Dcy.piSeen_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T11:13:59.77268+00:00
 -- url     : https://prove2.me/theorems/8636777c-1380-5a64-8d5b-790ac31d8033

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_d4.Thm_GlobalTheory_KerDia_Eqv_amb_eq
 -- name    : GlobalTheory.KerDia.Eqv.amb_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:19:40.969089+00:00
 -- url     : https://prove2.me/theorems/7cd47680-d514-58cc-88a0-b1d40d2c8a93

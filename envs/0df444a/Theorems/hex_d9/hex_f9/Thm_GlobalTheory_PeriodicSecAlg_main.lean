@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_f9.Thm_GlobalTheory_PeriodicSecAlg_main
 -- name    : GlobalTheory.PeriodicSecAlg.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:22:53.608757+00:00
 -- url     : https://prove2.me/theorems/d9f987cb-9986-5011-886f-b3bb9e4c179e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_7d.Thm_OAI_NumberTheory_ABC_Effective_Fold_Plan_leg_q842
 -- name    : OAI.NumberTheory.ABC.Effective.Fold.Plan.leg_q842
--- status  : Open
+-- status  : Proved
 -- author  : @dbenbenn
 -- created : 2026-12-16T01:33:02.756545+00:00
 -- url     : https://prove2.me/theorems/b77d5b81-7d47-50a2-b9a8-4e132bc95629

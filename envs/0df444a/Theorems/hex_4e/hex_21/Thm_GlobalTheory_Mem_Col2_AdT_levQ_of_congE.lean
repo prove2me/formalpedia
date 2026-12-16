@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_21.Thm_GlobalTheory_Mem_Col2_AdT_levQ_of_congE
 -- name    : GlobalTheory.Mem.Col2.AdT.levQ_of_congE
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-11T06:45:33.261714+00:00
 -- url     : https://prove2.me/theorems/4e211182-97a2-5c4c-b30f-c8d5f284a3f6

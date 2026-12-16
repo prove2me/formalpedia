@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_23.Thm_GlobalTheory_T_integralSection_expands_integrally_genericFibre
 -- name    : GlobalTheory.T.integralSection_expands_integrally_genericFibre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:44:44.704787+00:00
 -- url     : https://prove2.me/theorems/6e23cc51-a597-5bab-967f-0f85f8ede92f

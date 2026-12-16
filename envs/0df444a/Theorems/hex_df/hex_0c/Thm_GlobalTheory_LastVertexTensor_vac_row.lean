@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_0c.Thm_GlobalTheory_LastVertexTensor_vac_row
 -- name    : GlobalTheory.LastVertexTensor.vac_row
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:43:15.393557+00:00
 -- url     : https://prove2.me/theorems/df0cdda1-3ad2-5650-b292-7c37a0194526

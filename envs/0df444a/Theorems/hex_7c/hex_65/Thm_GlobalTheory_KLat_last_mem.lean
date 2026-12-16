@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_65.Thm_GlobalTheory_KLat_last_mem
 -- name    : GlobalTheory.KLat.last_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T14:26:36.451219+00:00
 -- url     : https://prove2.me/theorems/7c65e94e-6535-5c50-b7d9-578526bac984

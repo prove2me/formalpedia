@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_06.Thm_DenserPlanarSC_proposition_5
 -- name    : DenserPlanarSC.proposition_5
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T09:16:52.479504+00:00
 -- url     : https://prove2.me/theorems/60062ff9-4dff-5338-a2a0-7c43d33b7733

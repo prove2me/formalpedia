@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_00.Thm_GlobalTheory_Core_Rk_TrueModel_exists_choices
 -- name    : GlobalTheory.Core.Rk.TrueModel.exists_choices
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T12:36:34.315384+00:00
 -- url     : https://prove2.me/theorems/430079b2-d5d6-528e-a9a1-e8340fc2cefc

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_52.Thm_GlobalTheory_EX_RangeOne_keptBlocks
 -- name    : GlobalTheory.EX.RangeOne.keptBlocks
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T12:16:09.789707+00:00
 -- url     : https://prove2.me/theorems/94524313-d7cf-502e-9eef-d6de60ba01c5

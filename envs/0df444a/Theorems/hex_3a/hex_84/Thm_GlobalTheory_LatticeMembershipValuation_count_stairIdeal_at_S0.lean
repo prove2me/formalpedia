@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_84.Thm_GlobalTheory_LatticeMembershipValuation_count_stairIdeal_at_S0
 -- name    : GlobalTheory.LatticeMembershipValuation.count_stairIdeal_at_S0
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-14T05:36:25.435175+00:00
 -- url     : https://prove2.me/theorems/3a84e07e-452c-5f45-a4bd-57ea3a1a30c7

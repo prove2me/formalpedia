@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_2d.Thm_GlobalTheory_BiRoot_trivial_factor
 -- name    : GlobalTheory.BiRoot.trivial_factor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:32:14.41111+00:00
 -- url     : https://prove2.me/theorems/232dbe9a-b847-5c35-8e10-19ae32adc7a0

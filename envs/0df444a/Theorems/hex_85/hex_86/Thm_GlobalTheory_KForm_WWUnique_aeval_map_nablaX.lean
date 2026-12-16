@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_86.Thm_GlobalTheory_KForm_WWUnique_aeval_map_nablaX
 -- name    : GlobalTheory.KForm.WWUnique.aeval_map_nablaX
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-11T06:41:14.517434+00:00
 -- url     : https://prove2.me/theorems/85861a3f-d4d6-5707-8147-94f41b212275

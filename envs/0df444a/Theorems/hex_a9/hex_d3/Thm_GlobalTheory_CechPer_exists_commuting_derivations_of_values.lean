@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_d3.Thm_GlobalTheory_CechPer_exists_commuting_derivations_of_values
 -- name    : GlobalTheory.CechPer.exists_commuting_derivations_of_values
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-14T06:00:49.619898+00:00
 -- url     : https://prove2.me/theorems/a9d314d3-82d6-54e0-8b42-404b666318b7

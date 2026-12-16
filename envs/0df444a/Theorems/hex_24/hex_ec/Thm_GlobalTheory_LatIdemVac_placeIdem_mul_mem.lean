@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_ec.Thm_GlobalTheory_LatIdemVac_placeIdem_mul_mem
 -- name    : GlobalTheory.LatIdemVac.placeIdem_mul_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:38:25.349343+00:00
 -- url     : https://prove2.me/theorems/24ecef8d-8129-5336-b4ee-529aedda980b

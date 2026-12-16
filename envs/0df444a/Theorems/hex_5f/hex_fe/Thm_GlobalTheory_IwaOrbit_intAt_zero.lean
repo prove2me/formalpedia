@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_fe.Thm_GlobalTheory_IwaOrbit_intAt_zero
 -- name    : GlobalTheory.IwaOrbit.intAt_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:08:50.431637+00:00
 -- url     : https://prove2.me/theorems/5ffef121-e280-50cc-82b4-6fd6ab181918

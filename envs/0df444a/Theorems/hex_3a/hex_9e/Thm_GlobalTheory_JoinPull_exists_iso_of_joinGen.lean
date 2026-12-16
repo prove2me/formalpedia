@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_9e.Thm_GlobalTheory_JoinPull_exists_iso_of_joinGen
 -- name    : GlobalTheory.JoinPull.exists_iso_of_joinGen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:25:32.761539+00:00
 -- url     : https://prove2.me/theorems/3a9e1ff4-78e2-54b4-9f0a-0ecc1855a8df

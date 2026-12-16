@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_28.Thm_GlobalTheory_HalfOut_local_le
 -- name    : GlobalTheory.HalfOut.local_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T12:55:06.71066+00:00
 -- url     : https://prove2.me/theorems/1d28a886-642c-51ce-8538-4cfd7112e22f

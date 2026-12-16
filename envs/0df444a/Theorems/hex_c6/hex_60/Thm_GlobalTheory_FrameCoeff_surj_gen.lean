@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_60.Thm_GlobalTheory_FrameCoeff_surj_gen
 -- name    : GlobalTheory.FrameCoeff.surj_gen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T12:34:56.517883+00:00
 -- url     : https://prove2.me/theorems/c66007c6-4bc9-5daf-81e7-3a5ac07c2480

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_83.Thm_GlobalTheory_LogPole_locallyQuasiFinite_cellMap
 -- name    : GlobalTheory.LogPole.locallyQuasiFinite_cellMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T16:59:40.123525+00:00
 -- url     : https://prove2.me/theorems/b9834ac3-7563-568c-bef0-d762579b9fd2

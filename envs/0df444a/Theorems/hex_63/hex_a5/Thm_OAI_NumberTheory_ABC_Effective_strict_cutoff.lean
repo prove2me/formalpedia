@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_a5.Thm_OAI_NumberTheory_ABC_Effective_strict_cutoff
 -- name    : OAI.NumberTheory.ABC.Effective.strict_cutoff
--- status  : Open
+-- status  : Proved
 -- author  : @dbenbenn
 -- created : 2026-12-14T15:02:21.480972+00:00
 -- url     : https://prove2.me/theorems/63a54977-5c9d-59c3-b430-138cfdb959c9

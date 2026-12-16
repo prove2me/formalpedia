@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_dd.Thm_GlobalTheory_LastRowLat_hat_stab_conj
 -- name    : GlobalTheory.LastRowLat.hat_stab_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-11T06:47:29.498497+00:00
 -- url     : https://prove2.me/theorems/9fddc732-59fe-5319-9a2d-ca50cecbd49b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_02.Thm_GlobalTheory_HilbFam_CondNumber_exists_mem_condQ
 -- name    : GlobalTheory.HilbFam.CondNumber.exists_mem_condQ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:03:12.697967+00:00
 -- url     : https://prove2.me/theorems/e402f694-d10e-5581-b679-e38fdeafd2a2

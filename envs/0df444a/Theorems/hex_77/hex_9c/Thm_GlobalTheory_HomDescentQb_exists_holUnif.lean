@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_9c.Thm_GlobalTheory_HomDescentQb_exists_holUnif
 -- name    : GlobalTheory.HomDescentQb.exists_holUnif
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T09:00:35.017464+00:00
 -- url     : https://prove2.me/theorems/779c2bb3-eff2-55e6-b839-b2942df45a34

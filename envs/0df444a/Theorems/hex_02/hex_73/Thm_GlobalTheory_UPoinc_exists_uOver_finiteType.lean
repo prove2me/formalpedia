@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_73.Thm_GlobalTheory_UPoinc_exists_uOver_finiteType
 -- name    : GlobalTheory.UPoinc.exists_uOver_finiteType
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:49:50.211228+00:00
 -- url     : https://prove2.me/theorems/0273f713-e2cd-5291-895f-9e49e554063c

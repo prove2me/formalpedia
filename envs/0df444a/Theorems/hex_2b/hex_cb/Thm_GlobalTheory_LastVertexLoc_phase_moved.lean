@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_cb.Thm_GlobalTheory_LastVertexLoc_phase_moved
 -- name    : GlobalTheory.LastVertexLoc.phase_moved
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-14T05:36:28.618359+00:00
 -- url     : https://prove2.me/theorems/2bcbb51d-5cda-53b0-96a2-ba31efe67415

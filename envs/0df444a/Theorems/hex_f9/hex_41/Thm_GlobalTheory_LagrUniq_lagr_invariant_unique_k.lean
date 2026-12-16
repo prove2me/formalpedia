@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_41.Thm_GlobalTheory_LagrUniq_lagr_invariant_unique_k
 -- name    : GlobalTheory.LagrUniq.lagr_invariant_unique_k
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:33:15.740275+00:00
 -- url     : https://prove2.me/theorems/f941ae7c-7a60-5ffb-b011-7a2035717714

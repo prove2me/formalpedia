@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_a2.Thm_GlobalTheory_InvFieldComm_fst_trP
 -- name    : GlobalTheory.InvFieldComm.fst_trP
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-11T06:28:21.688464+00:00
 -- url     : https://prove2.me/theorems/15a2ca08-93ff-5bd9-95b0-1a142d287135

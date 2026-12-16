@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_fe.Thm_GlobalTheory_UPel_HT_ES_PIsogExt_pow_comp_of_isGrpPullback
 -- name    : GlobalTheory.UPel.HT.ES.PIsogExt.pow_comp_of_isGrpPullback
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-14T06:07:40.761529+00:00
 -- url     : https://prove2.me/theorems/89fee76b-9fcd-5551-b8df-3f2664a0a369

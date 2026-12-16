@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_97.Thm_GlobalTheory_CompanionTheory_CapScal_capScal
 -- name    : GlobalTheory.CompanionTheory.CapScal.capScal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:49:32.48683+00:00
 -- url     : https://prove2.me/theorems/a997bc2a-44a5-527d-b0df-e396a941b0c2

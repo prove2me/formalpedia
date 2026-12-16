@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_f2.Thm_GlobalTheory_Core_Mi_ChainLast_colMul_jX
 -- name    : GlobalTheory.Core.Mi.ChainLast.colMul_jX
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-14T06:07:56.592404+00:00
 -- url     : https://prove2.me/theorems/1bf2110e-73a3-500c-9859-de507aa0e234

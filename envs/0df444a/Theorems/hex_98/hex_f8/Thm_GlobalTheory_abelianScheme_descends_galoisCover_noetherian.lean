@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_f8.Thm_GlobalTheory_abelianScheme_descends_galoisCover_noetherian
 -- name    : GlobalTheory.abelianScheme_descends_galoisCover_noetherian
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:07:59.474258+00:00
 -- url     : https://prove2.me/theorems/98f82318-e4c3-5c8a-8794-a1ee7b8be3fb

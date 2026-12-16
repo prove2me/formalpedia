@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_9e.Thm_GlobalTheory_HaarPull_integrable_glue
 -- name    : GlobalTheory.HaarPull.integrable_glue
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:19:51.622061+00:00
 -- url     : https://prove2.me/theorems/e49e7ad7-d4e2-580b-8dbd-3cda57b56c3b

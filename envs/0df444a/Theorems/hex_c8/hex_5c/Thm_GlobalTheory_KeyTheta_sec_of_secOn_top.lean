@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_5c.Thm_GlobalTheory_KeyTheta_sec_of_secOn_top
 -- name    : GlobalTheory.KeyTheta.sec_of_secOn_top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:22:46.395118+00:00
 -- url     : https://prove2.me/theorems/c85cf10c-8c6b-5bcd-bf93-6d5457572947

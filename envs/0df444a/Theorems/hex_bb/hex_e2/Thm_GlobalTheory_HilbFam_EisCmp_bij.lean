@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_e2.Thm_GlobalTheory_HilbFam_EisCmp_bij
 -- name    : GlobalTheory.HilbFam.EisCmp.bij
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:03:36.306395+00:00
 -- url     : https://prove2.me/theorems/bbe21e9d-2852-5b73-b7ef-9b3d3074784f

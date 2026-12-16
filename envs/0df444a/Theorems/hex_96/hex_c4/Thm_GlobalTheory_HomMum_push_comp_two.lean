@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_c4.Thm_GlobalTheory_HomMum_push_comp_two
 -- name    : GlobalTheory.HomMum.push_comp_two
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:02:06.470103+00:00
 -- url     : https://prove2.me/theorems/96c4e65d-73e8-5db3-b060-769f5d24976e

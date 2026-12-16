@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_d6.Thm_GlobalTheory_PinchUnits_main
 -- name    : GlobalTheory.PinchUnits.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T17:46:18.007016+00:00
 -- url     : https://prove2.me/theorems/95d6a630-45fd-5c7a-a8a0-d1d8789c0b46

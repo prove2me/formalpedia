@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_82.Thm_GlobalTheory_Mem_Col2_ChEx_lamExp_of_princ
 -- name    : GlobalTheory.Mem.Col2.ChEx.lamExp_of_princ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-11T06:48:57.707289+00:00
 -- url     : https://prove2.me/theorems/c782ca94-d6f5-5ecd-9603-da9dce4b76dd

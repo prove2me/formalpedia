@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_67.Thm_GlobalTheory_KapLat_pairH_neg_right
 -- name    : GlobalTheory.KapLat.pairH_neg_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:20:47.765202+00:00
 -- url     : https://prove2.me/theorems/826779d3-1e18-56e5-ac67-2ff8d57a4b61

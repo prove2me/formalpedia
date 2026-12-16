@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_a9.Thm_GlobalTheory_HighWtEmb_grp_of_single
 -- name    : GlobalTheory.HighWtEmb.grp_of_single
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:10:07.683904+00:00
 -- url     : https://prove2.me/theorems/5aa9ae17-58de-5062-badc-ce270db6855e

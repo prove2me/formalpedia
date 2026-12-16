@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_53.Thm_GlobalTheory_Mem_CsumForm_cSum_toCx_rowForm
 -- name    : GlobalTheory.Mem.CsumForm.cSum_toCx_rowForm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T17:07:52.669758+00:00
 -- url     : https://prove2.me/theorems/ce53d192-3707-51ee-8541-7ece34936e0a

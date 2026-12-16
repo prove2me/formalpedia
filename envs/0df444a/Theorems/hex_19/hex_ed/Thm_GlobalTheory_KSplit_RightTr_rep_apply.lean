@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_ed.Thm_GlobalTheory_KSplit_RightTr_rep_apply
 -- name    : GlobalTheory.KSplit.RightTr.rep_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:28:26.475287+00:00
 -- url     : https://prove2.me/theorems/19eda151-8d03-5488-99bf-2ab123724702

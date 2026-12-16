@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_d4.Thm_GlobalTheory_KSPkg_ksPackage
 -- name    : GlobalTheory.KSPkg.ksPackage
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T22:51:25.473544+00:00
 -- url     : https://prove2.me/theorems/cdd45679-881b-5066-9531-76c20772eef0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_d3.Thm_GlobalTheory_T_principalPolarisationOnAbLocus_genericFibre
 -- name    : GlobalTheory.T.principalPolarisationOnAbLocus_genericFibre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:36:33.114542+00:00
 -- url     : https://prove2.me/theorems/33d38cff-b119-5ecb-bc5e-8f5a65cf064c

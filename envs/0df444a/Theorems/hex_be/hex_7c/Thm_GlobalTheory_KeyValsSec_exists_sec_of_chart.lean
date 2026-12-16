@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_7c.Thm_GlobalTheory_KeyValsSec_exists_sec_of_chart
 -- name    : GlobalTheory.KeyValsSec.exists_sec_of_chart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:20:33.769424+00:00
 -- url     : https://prove2.me/theorems/be7cfd09-529f-5f11-beb8-39d09e2c0eaa

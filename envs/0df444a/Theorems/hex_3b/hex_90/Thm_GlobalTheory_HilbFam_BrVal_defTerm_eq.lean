@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_90.Thm_GlobalTheory_HilbFam_BrVal_defTerm_eq
 -- name    : GlobalTheory.HilbFam.BrVal.defTerm_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:00:57.518575+00:00
 -- url     : https://prove2.me/theorems/3b908df3-b6d3-5401-9e7c-8cb5e53ace1e

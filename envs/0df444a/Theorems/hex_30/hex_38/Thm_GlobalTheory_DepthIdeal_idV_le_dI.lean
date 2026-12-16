@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_38.Thm_GlobalTheory_DepthIdeal_idV_le_dI
 -- name    : GlobalTheory.DepthIdeal.idV_le_dI
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T12:09:37.308693+00:00
 -- url     : https://prove2.me/theorems/30381dfd-d144-5cb9-a7bb-ded0bccb5d04

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_7d.Thm_GlobalTheory_LocM_FJ_FlagIndep_eig_of_comb
 -- name    : GlobalTheory.LocM.FJ.FlagIndep.eig_of_comb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-11T06:46:51.941581+00:00
 -- url     : https://prove2.me/theorems/067d8667-8542-521c-8297-20a84b1dd2f6

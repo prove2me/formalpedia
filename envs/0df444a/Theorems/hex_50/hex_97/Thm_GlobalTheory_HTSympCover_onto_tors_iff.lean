@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_97.Thm_GlobalTheory_HTSympCover_onto_tors_iff
 -- name    : GlobalTheory.HTSympCover.onto_tors_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:27:41.052604+00:00
 -- url     : https://prove2.me/theorems/5097f3c3-ad00-519a-8e7a-ce7fd934a3ef

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_e9.Thm_GlobalTheory_KSplitIdent_exists_quot_ind
 -- name    : GlobalTheory.KSplitIdent.exists_quot_ind
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:26:19.783925+00:00
 -- url     : https://prove2.me/theorems/f3e920be-8298-55e7-aab7-fd52e25b7817

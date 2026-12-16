@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_24.Thm_GlobalTheory_EX_RangeOne_numCore_std
 -- name    : GlobalTheory.EX.RangeOne.numCore_std
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T12:15:23.788488+00:00
 -- url     : https://prove2.me/theorems/b624c795-8e74-5710-a120-130028819f10

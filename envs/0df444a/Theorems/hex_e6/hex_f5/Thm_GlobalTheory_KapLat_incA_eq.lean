@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_f5.Thm_GlobalTheory_KapLat_incA_eq
 -- name    : GlobalTheory.KapLat.incA_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:25:59.658186+00:00
 -- url     : https://prove2.me/theorems/e6f5a7a4-f6e9-530d-b6f6-cf1c35461ab0

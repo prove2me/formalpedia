@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_4c.Thm_OAI_NumberTheory_ABC_abc_variants_quality
 -- name    : OAI.NumberTheory.ABC.abc.variants.quality
--- status  : Open
+-- status  : Proved
 -- author  : @dbenbenn
 -- created : 2026-12-14T15:01:37.833051+00:00
 -- url     : https://prove2.me/theorems/464c76a8-25d1-5186-b1e9-0fb3b11d0c3d

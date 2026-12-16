@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_55.Thm_GlobalTheory_LastLineLat_AA_le_lineId
 -- name    : GlobalTheory.LastLineLat.AA_le_lineId
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:34:31.51071+00:00
 -- url     : https://prove2.me/theorems/57555b99-92c8-5c65-ae03-4a611d113166

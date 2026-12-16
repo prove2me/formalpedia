@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_7e.Thm_GlobalTheory_Core_Mi_LatMatch_CoreHomothety_sMoves_trans
 -- name    : GlobalTheory.Core.Mi.LatMatch.CoreHomothety.sMoves_trans
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-14T06:02:09.889119+00:00
 -- url     : https://prove2.me/theorems/687ea662-9ea7-517b-9601-5cc57f0451f1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_33.Thm_GlobalTheory_KeyUnitModels_lieComb_one
 -- name    : GlobalTheory.KeyUnitModels.lieComb_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:21:45.590396+00:00
 -- url     : https://prove2.me/theorems/5d33873b-aa56-5e3c-a9fe-4a4e576be6c7

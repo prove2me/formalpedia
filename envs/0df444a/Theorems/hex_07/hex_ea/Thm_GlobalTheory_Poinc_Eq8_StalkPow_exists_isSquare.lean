@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_ea.Thm_GlobalTheory_Poinc_Eq8_StalkPow_exists_isSquare
 -- name    : GlobalTheory.Poinc.Eq8.StalkPow.exists_isSquare
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-14T06:07:56.400111+00:00
 -- url     : https://prove2.me/theorems/07ea5fae-5ce7-5f81-b980-428fc0aba860

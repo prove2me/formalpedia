@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_e2.Thm_GlobalTheory_LocExt_exists_isCN_cover_of_finite
 -- name    : GlobalTheory.LocExt.exists_isCN_cover_of_finite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T09:25:03.911166+00:00
 -- url     : https://prove2.me/theorems/c3e270ff-7ff2-5981-b1ad-7d3db7f982e0

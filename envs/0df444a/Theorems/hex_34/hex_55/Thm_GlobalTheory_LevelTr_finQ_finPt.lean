@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_55.Thm_GlobalTheory_LevelTr_finQ_finPt
 -- name    : GlobalTheory.LevelTr.finQ_finPt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T21:41:01.696993+00:00
 -- url     : https://prove2.me/theorems/34555276-e2c7-56b8-bdd6-7513e6d5c272

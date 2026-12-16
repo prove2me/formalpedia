@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_0d.Thm_GlobalTheory_InvFieldComm_dual_pt
 -- name    : GlobalTheory.InvFieldComm.dual_pt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-11T06:27:56.375804+00:00
 -- url     : https://prove2.me/theorems/dd0dbd46-0234-5661-9c8c-8e8e75c54f31

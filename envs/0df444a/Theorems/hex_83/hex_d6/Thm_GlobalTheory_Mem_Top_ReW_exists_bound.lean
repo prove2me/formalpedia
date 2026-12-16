@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_d6.Thm_GlobalTheory_Mem_Top_ReW_exists_bound
 -- name    : GlobalTheory.Mem.Top.ReW.exists_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T11:50:32.307634+00:00
 -- url     : https://prove2.me/theorems/83d63249-7e62-53ac-9030-7071352d46d6

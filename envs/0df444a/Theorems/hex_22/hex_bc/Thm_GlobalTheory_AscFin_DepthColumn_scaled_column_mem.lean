@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_bc.Thm_GlobalTheory_AscFin_DepthColumn_scaled_column_mem
 -- name    : GlobalTheory.AscFin.DepthColumn.scaled_column_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:48:37.280353+00:00
 -- url     : https://prove2.me/theorems/22bcc846-a15e-5abc-9b6b-554f38860e55

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_e1.Thm_GlobalTheory_SiegelTor_exists_inclusion_cycAway
 -- name    : GlobalTheory.SiegelTor.exists_inclusion_cycAway
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T17:38:29.477318+00:00
 -- url     : https://prove2.me/theorems/13e1304e-be27-55a6-beed-1200d5579d03

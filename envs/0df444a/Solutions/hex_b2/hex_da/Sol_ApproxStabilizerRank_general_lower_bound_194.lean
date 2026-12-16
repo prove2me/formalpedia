@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for ApproxStabilizerRank.general_lower_bound_194
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @wdaochen
 -- created : 2026-12-15T23:31:16.952358+00:00
 -- url     : https://prove2.me/submissions/3c11661c-128a-4165-b3be-6dd7700a1c70
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Theorems.hex_5f.hex_75.Thm_ApproxStabilizerRank_clifford_averaging_tensor_power
 import Theorems.hex_56.hex_41.Thm_ApproxStabilizerRank_filtered_triangle_block_bound

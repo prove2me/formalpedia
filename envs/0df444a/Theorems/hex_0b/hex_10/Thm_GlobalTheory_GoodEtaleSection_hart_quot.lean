@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_10.Thm_GlobalTheory_GoodEtaleSection_hart_quot
 -- name    : GlobalTheory.GoodEtaleSection.hart_quot
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T12:35:42.542851+00:00
 -- url     : https://prove2.me/theorems/0b10baea-1523-52ff-83a2-1b739c3858d3

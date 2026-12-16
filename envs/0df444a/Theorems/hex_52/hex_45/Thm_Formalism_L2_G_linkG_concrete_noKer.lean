@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_45.Thm_Formalism_L2_G_linkG_concrete_noKer
 -- name    : Formalism.L2.G.linkG_concrete_noKer
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-14T06:00:03.353327+00:00
 -- url     : https://prove2.me/theorems/524511ae-0e0e-5bae-a6dd-47673091165b

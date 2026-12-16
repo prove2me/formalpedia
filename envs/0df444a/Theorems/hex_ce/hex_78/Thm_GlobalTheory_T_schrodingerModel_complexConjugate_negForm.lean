@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_78.Thm_GlobalTheory_T_schrodingerModel_complexConjugate_negForm
 -- name    : GlobalTheory.T.schrodingerModel_complexConjugate_negForm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-14T06:01:03.770857+00:00
 -- url     : https://prove2.me/theorems/ce78a042-7b8a-5308-8f43-05956085ba91

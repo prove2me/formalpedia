@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_e6.Thm_GlobalTheory_AHPos_smoothOfRelativeDimension_of_holUnif
 -- name    : GlobalTheory.AHPos.smoothOfRelativeDimension_of_holUnif
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:29:12.707722+00:00
 -- url     : https://prove2.me/theorems/dde6bf05-22b5-5ab5-9d17-fd04267114c2

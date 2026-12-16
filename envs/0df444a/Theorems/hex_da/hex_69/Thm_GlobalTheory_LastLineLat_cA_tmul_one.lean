@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_69.Thm_GlobalTheory_LastLineLat_cA_tmul_one
 -- name    : GlobalTheory.LastLineLat.cA_tmul_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:35:02.087615+00:00
 -- url     : https://prove2.me/theorems/da69c370-1dbf-5619-ac97-60e372e3ef67

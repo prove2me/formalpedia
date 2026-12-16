@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_79.Thm_GlobalTheory_LastPrimSplit_incAdj_yZero_apply
 -- name    : GlobalTheory.LastPrimSplit.incAdj_yZero_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:34:50.713008+00:00
 -- url     : https://prove2.me/theorems/98790ece-0bd0-589a-877d-174c0d3f5711

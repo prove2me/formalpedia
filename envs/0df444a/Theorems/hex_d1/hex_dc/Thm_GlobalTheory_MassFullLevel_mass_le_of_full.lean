@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_dc.Thm_GlobalTheory_MassFullLevel_mass_le_of_full
 -- name    : GlobalTheory.MassFullLevel.mass_le_of_full
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T15:30:32.911523+00:00
 -- url     : https://prove2.me/theorems/d1dc725c-31d9-583e-a7ce-6d0faef3b06d

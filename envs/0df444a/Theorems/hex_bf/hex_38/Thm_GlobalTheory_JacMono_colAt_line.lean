@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_38.Thm_GlobalTheory_JacMono_colAt_line
 -- name    : GlobalTheory.JacMono.colAt_line
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:07:40.201427+00:00
 -- url     : https://prove2.me/theorems/bf3881b2-fecf-5d0d-be9a-2c1ba722e1d8

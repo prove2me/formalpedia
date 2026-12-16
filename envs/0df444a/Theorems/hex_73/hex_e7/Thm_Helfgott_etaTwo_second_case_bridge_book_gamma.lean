@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_e7.Thm_Helfgott_etaTwo_second_case_bridge_book_gamma
 -- name    : Helfgott.etaTwo_second_case_bridge_book_gamma
--- status  : Open
+-- status  : Proved
 -- author  : @Barry_Wu
 -- created : 2026-12-16T01:30:48.328073+00:00
 -- url     : https://prove2.me/theorems/73e78d07-4538-5026-bad8-baf9b79317d2

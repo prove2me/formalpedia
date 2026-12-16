@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_9d.Thm_GlobalTheory_CovTop_rat_of_hypotheses
 -- name    : GlobalTheory.CovTop.rat_of_hypotheses
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T15:06:04.40247+00:00
 -- url     : https://prove2.me/theorems/769d2310-69f4-5b9f-8d0c-5022bf35e867

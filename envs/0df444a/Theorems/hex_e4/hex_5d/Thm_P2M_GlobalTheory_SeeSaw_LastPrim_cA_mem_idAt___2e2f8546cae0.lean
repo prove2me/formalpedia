@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_5d.Thm_P2M_GlobalTheory_SeeSaw_LastPrim_cA_mem_idAt___2e2f8546cae0
 -- name    : P2M_GlobalTheory_SeeSaw_LastPrim_cA_mem_idAt___2e2f8546cae0
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-14T06:00:12.225501+00:00
 -- url     : https://prove2.me/theorems/e45d59a6-1bfb-5105-95c0-fcafc5f85432

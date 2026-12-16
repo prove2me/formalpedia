@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_32.Thm_GlobalTheory_GoodPos_isU_alpha
 -- name    : GlobalTheory.GoodPos.isU_alpha
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T16:56:33.210944+00:00
 -- url     : https://prove2.me/theorems/56321d2b-dc7b-5d37-a273-e4b9a614759b

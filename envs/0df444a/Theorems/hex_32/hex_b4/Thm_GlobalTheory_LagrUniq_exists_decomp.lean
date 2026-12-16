@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_b4.Thm_GlobalTheory_LagrUniq_exists_decomp
 -- name    : GlobalTheory.LagrUniq.exists_decomp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-11T05:23:56.717714+00:00
 -- url     : https://prove2.me/theorems/32b4adde-667c-5b90-854b-3e14c0f86787

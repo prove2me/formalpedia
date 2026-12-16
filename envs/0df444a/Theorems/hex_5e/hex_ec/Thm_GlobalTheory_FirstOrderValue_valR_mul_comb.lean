@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_ec.Thm_GlobalTheory_FirstOrderValue_valR_mul_comb
 -- name    : GlobalTheory.FirstOrderValue.valR_mul_comb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T12:33:21.068939+00:00
 -- url     : https://prove2.me/theorems/5eec4f4f-7269-5d1c-840e-1f56543dfec8

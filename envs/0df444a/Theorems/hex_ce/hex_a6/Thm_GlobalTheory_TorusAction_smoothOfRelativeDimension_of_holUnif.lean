@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_a6.Thm_GlobalTheory_TorusAction_smoothOfRelativeDimension_of_holUnif
 -- name    : GlobalTheory.TorusAction.smoothOfRelativeDimension_of_holUnif
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T09:06:48.725205+00:00
 -- url     : https://prove2.me/theorems/cea6dc3d-56e9-5b79-85dc-61dcb2e6fc1d

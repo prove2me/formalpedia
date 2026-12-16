@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_f1.Thm_GlobalTheory_PtExtNat_isCan_pull
 -- name    : GlobalTheory.PtExtNat.isCan_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-11T05:37:35.650702+00:00
 -- url     : https://prove2.me/theorems/aef1b866-3323-5e66-9ab9-fb447e9c493b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_c5.Thm_GlobalTheory_LastOneLin_place_idem
 -- name    : GlobalTheory.LastOneLin.place_idem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:35:03.532069+00:00
 -- url     : https://prove2.me/theorems/a9c55f51-0f5e-5811-b980-1918a2fe42c9

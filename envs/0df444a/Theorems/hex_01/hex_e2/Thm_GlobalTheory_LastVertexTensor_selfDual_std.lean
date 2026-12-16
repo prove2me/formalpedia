@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_e2.Thm_GlobalTheory_LastVertexTensor_selfDual_std
 -- name    : GlobalTheory.LastVertexTensor.selfDual_std
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:45:21.716917+00:00
 -- url     : https://prove2.me/theorems/01e21502-e831-51a3-9ffa-d195971a8d95

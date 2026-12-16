@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_64.Thm_GlobalTheory_T_carriesLatticeCompletion_iff_forall_place
 -- name    : GlobalTheory.T.carriesLatticeCompletion_iff_forall_place
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:31:47.491713+00:00
 -- url     : https://prove2.me/theorems/a0647c75-3220-532b-b54a-babcbd921f8e

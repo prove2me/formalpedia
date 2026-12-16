@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_ca.Thm_GlobalTheory_Mem_Col2_ChEx_exists_stepLevel_conj
 -- name    : GlobalTheory.Mem.Col2.ChEx.exists_stepLevel_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-11T06:48:45.493747+00:00
 -- url     : https://prove2.me/theorems/a8ca7ea9-94ab-53b3-b81f-885e92a13d93

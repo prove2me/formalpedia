@@ -8716,7 +8716,7 @@
 {"parent": "LimitedPersuasion.lemma_2", "child": "LimitedPersuasion_PointCollection", "via": ["statement"]}
 {"parent": "LimitedPersuasion.lemma_3", "child": "LimitedPersuasion_Model", "via": ["statement"]}
 {"parent": "LimitedPersuasion.lemma_4", "child": "LimitedPersuasion_PointCollection", "via": ["statement"]}
-{"parent": "LimitedPersuasion.recPt_utility", "child": "LimitedPersuasion_PointCollection", "via": ["statement"]}
+{"parent": "LimitedPersuasion.recPt_utility", "child": "LimitedPersuasion_PointCollection", "via": ["solution", "statement"]}
 {"parent": "LimitedPersuasion.rhoE_eq_of_symmetric", "child": "LimitedPersuasion_Model", "via": ["solution", "statement"]}
 {"parent": "LimitedPersuasion.theorem_1", "child": "LimitedPersuasion_PointCollection", "via": ["statement"]}
 {"parent": "LimitedPersuasion_PointCollection", "child": "LimitedPersuasion_Model", "via": ["statement"]}
@@ -27561,7 +27561,7 @@
 {"parent": "LowDimMeanEst.lemma_25", "child": "LowDimMeanEst_Basic", "via": ["statement"]}
 {"parent": "LowDimMeanEst.lemma_3", "child": "LowDimMeanEst_Algorithm2", "via": ["statement"]}
 {"parent": "LowDimMeanEst.lemma_3", "child": "LowDimMeanEst_TrimmingMatrix", "via": ["statement"]}
-{"parent": "LowDimMeanEst.lemma_4", "child": "LowDimMeanEst_Algorithm2", "via": ["statement"]}
+{"parent": "LowDimMeanEst.lemma_4", "child": "LowDimMeanEst_Algorithm2", "via": ["solution", "statement"]}
 {"parent": "LowDimMeanEst.lemma_43", "child": "LowDimMeanEst_TrimmingMatrix", "via": ["statement"]}
 {"parent": "LowDimMeanEst.lemma_44", "child": "LowDimMeanEst_TrimmingMatrix", "via": ["statement"]}
 {"parent": "LowDimMeanEst.lemma_5", "child": "LowDimMeanEst_Algorithm1", "via": ["statement"]}

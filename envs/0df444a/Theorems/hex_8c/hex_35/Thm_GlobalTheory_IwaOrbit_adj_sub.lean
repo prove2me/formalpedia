@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_35.Thm_GlobalTheory_IwaOrbit_adj_sub
 -- name    : GlobalTheory.IwaOrbit.adj_sub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:00:05.546414+00:00
 -- url     : https://prove2.me/theorems/8c35fd46-7b99-50da-b227-648d7c0cc6a1

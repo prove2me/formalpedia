@@ -14802,7 +14802,7 @@
 {"parent": "OAI.UniversalTensorSquare.sg10351", "child": "OAIQ259US012", "via": ["solution"]}
 {"parent": "OAI.UniversalTensorSquare.sg1036", "child": "OAI.Saxl.saxl_kronecker_pos", "via": ["solution"]}
 {"parent": "OAI.UniversalTensorSquare.sg1036", "child": "OAI.UniversalTensorSquare.rowSquare_join", "via": ["solution"]}
-{"parent": "OAI.UniversalTensorSquare.sg1036", "child": "OAIQ259US007", "via": ["statement"]}
+{"parent": "OAI.UniversalTensorSquare.sg1036", "child": "OAIQ259US007", "via": ["solution", "statement"]}
 {"parent": "OAI.UniversalTensorSquare.sg1036", "child": "OAIQ259US021", "via": ["solution"]}
 {"parent": "OAI.UniversalTensorSquare.sg1036", "child": "OAIQ259US022", "via": ["solution"]}
 {"parent": "OAI.UniversalTensorSquare.sg1036", "child": "UniversalTensorSquares", "via": ["solution"]}
@@ -14910,7 +14910,7 @@
 {"parent": "OAI.UniversalTensorSquare.sg10389", "child": "OAIQ259US012", "via": ["solution"]}
 {"parent": "OAI.UniversalTensorSquare.sg1039", "child": "OAI.Saxl.saxl_kronecker_pos", "via": ["solution"]}
 {"parent": "OAI.UniversalTensorSquare.sg1039", "child": "OAI.UniversalTensorSquare.rowSquare_join", "via": ["solution"]}
-{"parent": "OAI.UniversalTensorSquare.sg1039", "child": "OAIQ259US007", "via": ["statement"]}
+{"parent": "OAI.UniversalTensorSquare.sg1039", "child": "OAIQ259US007", "via": ["solution", "statement"]}
 {"parent": "OAI.UniversalTensorSquare.sg1039", "child": "OAIQ259US021", "via": ["solution"]}
 {"parent": "OAI.UniversalTensorSquare.sg1039", "child": "OAIQ259US022", "via": ["solution"]}
 {"parent": "OAI.UniversalTensorSquare.sg1039", "child": "UniversalTensorSquares", "via": ["solution"]}
@@ -15043,7 +15043,7 @@
 {"parent": "OAI.UniversalTensorSquare.sg10409", "child": "OAIQ259US012", "via": ["solution"]}
 {"parent": "OAI.UniversalTensorSquare.sg1041", "child": "OAI.Saxl.saxl_kronecker_pos", "via": ["solution"]}
 {"parent": "OAI.UniversalTensorSquare.sg1041", "child": "OAI.UniversalTensorSquare.rowSquare_join", "via": ["solution"]}
-{"parent": "OAI.UniversalTensorSquare.sg1041", "child": "OAIQ259US007", "via": ["statement"]}
+{"parent": "OAI.UniversalTensorSquare.sg1041", "child": "OAIQ259US007", "via": ["solution", "statement"]}
 {"parent": "OAI.UniversalTensorSquare.sg1041", "child": "OAIQ259US021", "via": ["solution"]}
 {"parent": "OAI.UniversalTensorSquare.sg1041", "child": "OAIQ259US022", "via": ["solution"]}
 {"parent": "OAI.UniversalTensorSquare.sg1041", "child": "UniversalTensorSquares", "via": ["solution"]}
@@ -15063,7 +15063,7 @@
 {"parent": "OAI.UniversalTensorSquare.sg10428", "child": "UniversalTensorSquares", "via": ["solution"]}
 {"parent": "OAI.UniversalTensorSquare.sg1043", "child": "OAI.Saxl.saxl_kronecker_pos", "via": ["solution"]}
 {"parent": "OAI.UniversalTensorSquare.sg1043", "child": "OAI.UniversalTensorSquare.rowSquare_join", "via": ["solution"]}
-{"parent": "OAI.UniversalTensorSquare.sg1043", "child": "OAIQ259US007", "via": ["statement"]}
+{"parent": "OAI.UniversalTensorSquare.sg1043", "child": "OAIQ259US007", "via": ["solution", "statement"]}
 {"parent": "OAI.UniversalTensorSquare.sg1043", "child": "OAIQ259US021", "via": ["solution"]}
 {"parent": "OAI.UniversalTensorSquare.sg1043", "child": "OAIQ259US022", "via": ["solution"]}
 {"parent": "OAI.UniversalTensorSquare.sg1043", "child": "UniversalTensorSquares", "via": ["solution"]}
@@ -17151,7 +17151,7 @@
 {"parent": "OAI.UniversalTensorSquare.sg120", "child": "OAI.Saxl.saxl_kronecker_pos", "via": ["solution"]}
 {"parent": "OAI.UniversalTensorSquare.sg120", "child": "OAI.UniversalTensorSquare.rowSquare_join", "via": ["solution"]}
 {"parent": "OAI.UniversalTensorSquare.sg120", "child": "OAIQ259US004", "via": ["solution"]}
-{"parent": "OAI.UniversalTensorSquare.sg120", "child": "OAIQ259US007", "via": ["statement"]}
+{"parent": "OAI.UniversalTensorSquare.sg120", "child": "OAIQ259US007", "via": ["solution", "statement"]}
 {"parent": "OAI.UniversalTensorSquare.sg120", "child": "OAIQ259US021", "via": ["solution"]}
 {"parent": "OAI.UniversalTensorSquare.sg120", "child": "OAIQ259US022", "via": ["solution"]}
 {"parent": "OAI.UniversalTensorSquare.sg120", "child": "UniversalTensorSquares", "via": ["solution"]}
@@ -18960,7 +18960,7 @@
 {"parent": "OAI.UniversalTensorSquare.sg12317", "child": "UniversalTensorSquares", "via": ["solution"]}
 {"parent": "OAI.UniversalTensorSquare.sg1232", "child": "OAI.UniversalTensorSquare.rowSquare_trivial", "via": ["solution"]}
 {"parent": "OAI.UniversalTensorSquare.sg1232", "child": "OAIQ259US004", "via": ["solution"]}
-{"parent": "OAI.UniversalTensorSquare.sg1232", "child": "OAIQ259US007", "via": ["statement"]}
+{"parent": "OAI.UniversalTensorSquare.sg1232", "child": "OAIQ259US007", "via": ["solution", "statement"]}
 {"parent": "OAI.UniversalTensorSquare.sg1232", "child": "OAIQ259US021", "via": ["solution"]}
 {"parent": "OAI.UniversalTensorSquare.sg1232", "child": "OAIQ259US022", "via": ["solution"]}
 {"parent": "OAI.UniversalTensorSquare.sg1232", "child": "UniversalTensorSquares", "via": ["solution"]}
@@ -19243,7 +19243,7 @@
 {"parent": "OAI.UniversalTensorSquare.sg1262", "child": "OAI.Saxl.saxl_kronecker_pos", "via": ["solution"]}
 {"parent": "OAI.UniversalTensorSquare.sg1262", "child": "OAI.UniversalTensorSquare.rowSquare_compact", "via": ["solution"]}
 {"parent": "OAI.UniversalTensorSquare.sg1262", "child": "OAI.UniversalTensorSquare.rowSquare_join", "via": ["solution"]}
-{"parent": "OAI.UniversalTensorSquare.sg1262", "child": "OAIQ259US007", "via": ["statement"]}
+{"parent": "OAI.UniversalTensorSquare.sg1262", "child": "OAIQ259US007", "via": ["solution", "statement"]}
 {"parent": "OAI.UniversalTensorSquare.sg1262", "child": "OAIQ259US021", "via": ["solution"]}
 {"parent": "OAI.UniversalTensorSquare.sg1262", "child": "UniversalTensorSquares", "via": ["solution"]}
 {"parent": "OAI.UniversalTensorSquare.sg12669", "child": "OAI.Saxl.Balance.short_pair_support", "via": ["solution"]}
@@ -19580,7 +19580,7 @@
 {"parent": "OAI.UniversalTensorSquare.sg12996", "child": "UniversalTensorSquares", "via": ["solution"]}
 {"parent": "OAI.UniversalTensorSquare.sg13", "child": "OAI.UniversalTensorSquare.rowSquare_trivial", "via": ["solution"]}
 {"parent": "OAI.UniversalTensorSquare.sg13", "child": "OAIQ259US004", "via": ["solution"]}
-{"parent": "OAI.UniversalTensorSquare.sg13", "child": "OAIQ259US007", "via": ["statement"]}
+{"parent": "OAI.UniversalTensorSquare.sg13", "child": "OAIQ259US007", "via": ["solution", "statement"]}
 {"parent": "OAI.UniversalTensorSquare.sg13", "child": "OAIQ259US021", "via": ["solution"]}
 {"parent": "OAI.UniversalTensorSquare.sg13", "child": "OAIQ259US022", "via": ["solution"]}
 {"parent": "OAI.UniversalTensorSquare.sg13", "child": "UniversalTensorSquares", "via": ["solution"]}
@@ -20992,7 +20992,7 @@
 {"parent": "OAI.UniversalTensorSquare.sg13269", "child": "UniversalTensorSquares", "via": ["solution"]}
 {"parent": "OAI.UniversalTensorSquare.sg1327", "child": "OAI.UniversalTensorSquare.rowSquare_trivial", "via": ["solution"]}
 {"parent": "OAI.UniversalTensorSquare.sg1327", "child": "OAIQ259US004", "via": ["solution"]}
-{"parent": "OAI.UniversalTensorSquare.sg1327", "child": "OAIQ259US007", "via": ["statement"]}
+{"parent": "OAI.UniversalTensorSquare.sg1327", "child": "OAIQ259US007", "via": ["solution", "statement"]}
 {"parent": "OAI.UniversalTensorSquare.sg1327", "child": "OAIQ259US021", "via": ["solution"]}
 {"parent": "OAI.UniversalTensorSquare.sg1327", "child": "OAIQ259US022", "via": ["solution"]}
 {"parent": "OAI.UniversalTensorSquare.sg1327", "child": "UniversalTensorSquares", "via": ["solution"]}
@@ -22330,7 +22330,7 @@
 {"parent": "OAI.UniversalTensorSquare.sg1377", "child": "OAI.Saxl.saxl_kronecker_pos", "via": ["solution"]}
 {"parent": "OAI.UniversalTensorSquare.sg1377", "child": "OAI.UniversalTensorSquare.rowSquare_compact", "via": ["solution"]}
 {"parent": "OAI.UniversalTensorSquare.sg1377", "child": "OAI.UniversalTensorSquare.rowSquare_join", "via": ["solution"]}
-{"parent": "OAI.UniversalTensorSquare.sg1377", "child": "OAIQ259US007", "via": ["statement"]}
+{"parent": "OAI.UniversalTensorSquare.sg1377", "child": "OAIQ259US007", "via": ["solution", "statement"]}
 {"parent": "OAI.UniversalTensorSquare.sg1377", "child": "OAIQ259US021", "via": ["solution"]}
 {"parent": "OAI.UniversalTensorSquare.sg1377", "child": "UniversalTensorSquares", "via": ["solution"]}
 {"parent": "OAI.UniversalTensorSquare.sg13772", "child": "OAI.Saxl.saxl_kronecker_pos", "via": ["solution"]}
@@ -22351,13 +22351,13 @@
 {"parent": "OAI.UniversalTensorSquare.sg1378", "child": "OAI.Saxl.saxl_kronecker_pos", "via": ["solution"]}
 {"parent": "OAI.UniversalTensorSquare.sg1378", "child": "OAI.UniversalTensorSquare.rowSquare_compact", "via": ["solution"]}
 {"parent": "OAI.UniversalTensorSquare.sg1378", "child": "OAI.UniversalTensorSquare.rowSquare_join", "via": ["solution"]}
-{"parent": "OAI.UniversalTensorSquare.sg1378", "child": "OAIQ259US007", "via": ["statement"]}
+{"parent": "OAI.UniversalTensorSquare.sg1378", "child": "OAIQ259US007", "via": ["solution", "statement"]}
 {"parent": "OAI.UniversalTensorSquare.sg1378", "child": "OAIQ259US021", "via": ["solution"]}
 {"parent": "OAI.UniversalTensorSquare.sg1378", "child": "UniversalTensorSquares", "via": ["solution"]}
 {"parent": "OAI.UniversalTensorSquare.sg1379", "child": "OAI.Saxl.saxl_kronecker_pos", "via": ["solution"]}
 {"parent": "OAI.UniversalTensorSquare.sg1379", "child": "OAI.UniversalTensorSquare.rowSquare_compact", "via": ["solution"]}
 {"parent": "OAI.UniversalTensorSquare.sg1379", "child": "OAI.UniversalTensorSquare.rowSquare_join", "via": ["solution"]}
-{"parent": "OAI.UniversalTensorSquare.sg1379", "child": "OAIQ259US007", "via": ["statement"]}
+{"parent": "OAI.UniversalTensorSquare.sg1379", "child": "OAIQ259US007", "via": ["solution", "statement"]}
 {"parent": "OAI.UniversalTensorSquare.sg1379", "child": "OAIQ259US021", "via": ["solution"]}
 {"parent": "OAI.UniversalTensorSquare.sg1379", "child": "UniversalTensorSquares", "via": ["solution"]}
 {"parent": "OAI.UniversalTensorSquare.sg13795", "child": "OAI.Saxl.saxl_kronecker_pos", "via": ["solution"]}
@@ -22388,7 +22388,7 @@
 {"parent": "OAI.UniversalTensorSquare.sg1382", "child": "OAI.Saxl.saxl_kronecker_pos", "via": ["solution"]}
 {"parent": "OAI.UniversalTensorSquare.sg1382", "child": "OAI.UniversalTensorSquare.rowSquare_join", "via": ["solution"]}
 {"parent": "OAI.UniversalTensorSquare.sg1382", "child": "OAI.UniversalTensorSquare.sg0", "via": ["solution"]}
-{"parent": "OAI.UniversalTensorSquare.sg1382", "child": "OAIQ259US007", "via": ["statement"]}
+{"parent": "OAI.UniversalTensorSquare.sg1382", "child": "OAIQ259US007", "via": ["solution", "statement"]}
 {"parent": "OAI.UniversalTensorSquare.sg1382", "child": "OAIQ259US021", "via": ["solution"]}
 {"parent": "OAI.UniversalTensorSquare.sg1382", "child": "OAIQ259US022", "via": ["solution"]}
 {"parent": "OAI.UniversalTensorSquare.sg1382", "child": "UniversalTensorSquares", "via": ["solution"]}
@@ -22424,7 +22424,7 @@
 {"parent": "OAI.UniversalTensorSquare.sg1386", "child": "OAI.Saxl.saxl_kronecker_pos", "via": ["solution"]}
 {"parent": "OAI.UniversalTensorSquare.sg1386", "child": "OAI.UniversalTensorSquare.rowSquare_compact", "via": ["solution"]}
 {"parent": "OAI.UniversalTensorSquare.sg1386", "child": "OAI.UniversalTensorSquare.rowSquare_join", "via": ["solution"]}
-{"parent": "OAI.UniversalTensorSquare.sg1386", "child": "OAIQ259US007", "via": ["statement"]}
+{"parent": "OAI.UniversalTensorSquare.sg1386", "child": "OAIQ259US007", "via": ["solution", "statement"]}
 {"parent": "OAI.UniversalTensorSquare.sg1386", "child": "OAIQ259US021", "via": ["solution"]}
 {"parent": "OAI.UniversalTensorSquare.sg1386", "child": "UniversalTensorSquares", "via": ["solution"]}
 {"parent": "OAI.UniversalTensorSquare.sg13877", "child": "OAI.Saxl.saxl_kronecker_pos", "via": ["solution"]}
@@ -22438,7 +22438,7 @@
 {"parent": "OAI.UniversalTensorSquare.sg1388", "child": "OAI.Saxl.saxl_kronecker_pos", "via": ["solution"]}
 {"parent": "OAI.UniversalTensorSquare.sg1388", "child": "OAI.UniversalTensorSquare.rowSquare_compact", "via": ["solution"]}
 {"parent": "OAI.UniversalTensorSquare.sg1388", "child": "OAI.UniversalTensorSquare.rowSquare_join", "via": ["solution"]}
-{"parent": "OAI.UniversalTensorSquare.sg1388", "child": "OAIQ259US007", "via": ["statement"]}
+{"parent": "OAI.UniversalTensorSquare.sg1388", "child": "OAIQ259US007", "via": ["solution", "statement"]}
 {"parent": "OAI.UniversalTensorSquare.sg1388", "child": "OAIQ259US021", "via": ["solution"]}
 {"parent": "OAI.UniversalTensorSquare.sg1388", "child": "UniversalTensorSquares", "via": ["solution"]}
 {"parent": "OAI.UniversalTensorSquare.sg13883", "child": "OAI.Saxl.saxl_kronecker_pos", "via": ["solution"]}
@@ -22451,7 +22451,7 @@
 {"parent": "OAI.UniversalTensorSquare.sg1391", "child": "OAI.Saxl.saxl_kronecker_pos", "via": ["solution"]}
 {"parent": "OAI.UniversalTensorSquare.sg1391", "child": "OAI.UniversalTensorSquare.rowSquare_join", "via": ["solution"]}
 {"parent": "OAI.UniversalTensorSquare.sg1391", "child": "OAI.UniversalTensorSquare.sg0", "via": ["solution"]}
-{"parent": "OAI.UniversalTensorSquare.sg1391", "child": "OAIQ259US007", "via": ["statement"]}
+{"parent": "OAI.UniversalTensorSquare.sg1391", "child": "OAIQ259US007", "via": ["solution", "statement"]}
 {"parent": "OAI.UniversalTensorSquare.sg1391", "child": "OAIQ259US021", "via": ["solution"]}
 {"parent": "OAI.UniversalTensorSquare.sg1391", "child": "OAIQ259US022", "via": ["solution"]}
 {"parent": "OAI.UniversalTensorSquare.sg1391", "child": "UniversalTensorSquares", "via": ["solution"]}
@@ -22574,7 +22574,7 @@
 {"parent": "OAI.UniversalTensorSquare.sg1416", "child": "UniversalTensorSquares", "via": ["solution"]}
 {"parent": "OAI.UniversalTensorSquare.sg1418", "child": "OAI.Saxl.saxl_kronecker_pos", "via": ["solution"]}
 {"parent": "OAI.UniversalTensorSquare.sg1418", "child": "OAI.UniversalTensorSquare.rowSquare_join", "via": ["solution"]}
-{"parent": "OAI.UniversalTensorSquare.sg1418", "child": "OAIQ259US007", "via": ["statement"]}
+{"parent": "OAI.UniversalTensorSquare.sg1418", "child": "OAIQ259US007", "via": ["solution", "statement"]}
 {"parent": "OAI.UniversalTensorSquare.sg1418", "child": "OAIQ259US021", "via": ["solution"]}
 {"parent": "OAI.UniversalTensorSquare.sg1418", "child": "OAIQ259US022", "via": ["solution"]}
 {"parent": "OAI.UniversalTensorSquare.sg1418", "child": "UniversalTensorSquares", "via": ["solution"]}
@@ -22630,7 +22630,7 @@
 {"parent": "OAI.UniversalTensorSquare.sg1425", "child": "UniversalTensorSquares", "via": ["solution"]}
 {"parent": "OAI.UniversalTensorSquare.sg1428", "child": "OAI.Saxl.saxl_kronecker_pos", "via": ["solution"]}
 {"parent": "OAI.UniversalTensorSquare.sg1428", "child": "OAI.UniversalTensorSquare.rowSquare_join", "via": ["solution"]}
-{"parent": "OAI.UniversalTensorSquare.sg1428", "child": "OAIQ259US007", "via": ["statement"]}
+{"parent": "OAI.UniversalTensorSquare.sg1428", "child": "OAIQ259US007", "via": ["solution", "statement"]}
 {"parent": "OAI.UniversalTensorSquare.sg1428", "child": "OAIQ259US021", "via": ["solution"]}
 {"parent": "OAI.UniversalTensorSquare.sg1428", "child": "OAIQ259US022", "via": ["solution"]}
 {"parent": "OAI.UniversalTensorSquare.sg1428", "child": "UniversalTensorSquares", "via": ["solution"]}
@@ -23003,7 +23003,7 @@
 {"parent": "OAI.UniversalTensorSquare.sg151", "child": "OAI.Saxl.saxl_kronecker_pos", "via": ["solution"]}
 {"parent": "OAI.UniversalTensorSquare.sg151", "child": "OAI.UniversalTensorSquare.rowSquare_compact", "via": ["solution"]}
 {"parent": "OAI.UniversalTensorSquare.sg151", "child": "OAI.UniversalTensorSquare.rowSquare_join", "via": ["solution"]}
-{"parent": "OAI.UniversalTensorSquare.sg151", "child": "OAIQ259US007", "via": ["statement"]}
+{"parent": "OAI.UniversalTensorSquare.sg151", "child": "OAIQ259US007", "via": ["solution", "statement"]}
 {"parent": "OAI.UniversalTensorSquare.sg151", "child": "OAIQ259US021", "via": ["solution"]}
 {"parent": "OAI.UniversalTensorSquare.sg151", "child": "UniversalTensorSquares", "via": ["solution"]}
 {"parent": "OAI.UniversalTensorSquare.sg15128", "child": "OAI.UniversalTensorSquare.rowSquare_join", "via": ["solution"]}
@@ -23025,13 +23025,13 @@
 {"parent": "OAI.UniversalTensorSquare.sg1521", "child": "OAI.Saxl.saxl_kronecker_pos", "via": ["solution"]}
 {"parent": "OAI.UniversalTensorSquare.sg1521", "child": "OAI.UniversalTensorSquare.rowSquare_compact", "via": ["solution"]}
 {"parent": "OAI.UniversalTensorSquare.sg1521", "child": "OAI.UniversalTensorSquare.rowSquare_join", "via": ["solution"]}
-{"parent": "OAI.UniversalTensorSquare.sg1521", "child": "OAIQ259US007", "via": ["statement"]}
+{"parent": "OAI.UniversalTensorSquare.sg1521", "child": "OAIQ259US007", "via": ["solution", "statement"]}
 {"parent": "OAI.UniversalTensorSquare.sg1521", "child": "OAIQ259US021", "via": ["solution"]}
 {"parent": "OAI.UniversalTensorSquare.sg1521", "child": "UniversalTensorSquares", "via": ["solution"]}
 {"parent": "OAI.UniversalTensorSquare.sg1522", "child": "OAI.Saxl.saxl_kronecker_pos", "via": ["solution"]}
 {"parent": "OAI.UniversalTensorSquare.sg1522", "child": "OAI.UniversalTensorSquare.rowSquare_compact", "via": ["solution"]}
 {"parent": "OAI.UniversalTensorSquare.sg1522", "child": "OAI.UniversalTensorSquare.rowSquare_join", "via": ["solution"]}
-{"parent": "OAI.UniversalTensorSquare.sg1522", "child": "OAIQ259US007", "via": ["statement"]}
+{"parent": "OAI.UniversalTensorSquare.sg1522", "child": "OAIQ259US007", "via": ["solution", "statement"]}
 {"parent": "OAI.UniversalTensorSquare.sg1522", "child": "OAIQ259US021", "via": ["solution"]}
 {"parent": "OAI.UniversalTensorSquare.sg1522", "child": "UniversalTensorSquares", "via": ["solution"]}
 {"parent": "OAI.UniversalTensorSquare.sg15223", "child": "OAI.UniversalTensorSquare.rowSquare_join", "via": ["solution"]}
@@ -23042,7 +23042,7 @@
 {"parent": "OAI.UniversalTensorSquare.sg1523", "child": "OAI.Saxl.saxl_kronecker_pos", "via": ["solution"]}
 {"parent": "OAI.UniversalTensorSquare.sg1523", "child": "OAI.UniversalTensorSquare.rowSquare_compact", "via": ["solution"]}
 {"parent": "OAI.UniversalTensorSquare.sg1523", "child": "OAI.UniversalTensorSquare.rowSquare_join", "via": ["solution"]}
-{"parent": "OAI.UniversalTensorSquare.sg1523", "child": "OAIQ259US007", "via": ["statement"]}
+{"parent": "OAI.UniversalTensorSquare.sg1523", "child": "OAIQ259US007", "via": ["solution", "statement"]}
 {"parent": "OAI.UniversalTensorSquare.sg1523", "child": "OAIQ259US021", "via": ["solution"]}
 {"parent": "OAI.UniversalTensorSquare.sg1523", "child": "UniversalTensorSquares", "via": ["solution"]}
 {"parent": "OAI.UniversalTensorSquare.sg15231", "child": "OAI.Saxl.saxl_kronecker_pos", "via": ["solution"]}
@@ -24152,7 +24152,7 @@
 {"parent": "OAI.UniversalTensorSquare.sg165", "child": "OAIQ259US007", "via": ["solution", "statement"]}
 {"parent": "OAI.UniversalTensorSquare.sg1650", "child": "OAI.UniversalTensorSquare.rowSquare_trivial", "via": ["solution"]}
 {"parent": "OAI.UniversalTensorSquare.sg1650", "child": "OAIQ259US004", "via": ["solution"]}
-{"parent": "OAI.UniversalTensorSquare.sg1650", "child": "OAIQ259US007", "via": ["statement"]}
+{"parent": "OAI.UniversalTensorSquare.sg1650", "child": "OAIQ259US007", "via": ["solution", "statement"]}
 {"parent": "OAI.UniversalTensorSquare.sg1650", "child": "OAIQ259US021", "via": ["solution"]}
 {"parent": "OAI.UniversalTensorSquare.sg1650", "child": "OAIQ259US022", "via": ["solution"]}
 {"parent": "OAI.UniversalTensorSquare.sg1650", "child": "UniversalTensorSquares", "via": ["solution"]}
@@ -24614,7 +24614,7 @@
 {"parent": "OAI.UniversalTensorSquare.sg16805", "child": "UniversalTensorSquares", "via": ["solution"]}
 {"parent": "OAI.UniversalTensorSquare.sg1682", "child": "OAI.UniversalTensorSquare.rowSquare_trivial", "via": ["solution"]}
 {"parent": "OAI.UniversalTensorSquare.sg1682", "child": "OAIQ259US004", "via": ["solution"]}
-{"parent": "OAI.UniversalTensorSquare.sg1682", "child": "OAIQ259US007", "via": ["statement"]}
+{"parent": "OAI.UniversalTensorSquare.sg1682", "child": "OAIQ259US007", "via": ["solution", "statement"]}
 {"parent": "OAI.UniversalTensorSquare.sg1682", "child": "OAIQ259US021", "via": ["solution"]}
 {"parent": "OAI.UniversalTensorSquare.sg1682", "child": "OAIQ259US022", "via": ["solution"]}
 {"parent": "OAI.UniversalTensorSquare.sg1682", "child": "UniversalTensorSquares", "via": ["solution"]}
@@ -25365,7 +25365,7 @@
 {"parent": "OAI.UniversalTensorSquare.sg17534", "child": "UniversalTensorSquares", "via": ["solution"]}
 {"parent": "OAI.UniversalTensorSquare.sg1754", "child": "OAI.UniversalTensorSquare.rowSquare_trivial", "via": ["solution"]}
 {"parent": "OAI.UniversalTensorSquare.sg1754", "child": "OAIQ259US004", "via": ["solution"]}
-{"parent": "OAI.UniversalTensorSquare.sg1754", "child": "OAIQ259US007", "via": ["statement"]}
+{"parent": "OAI.UniversalTensorSquare.sg1754", "child": "OAIQ259US007", "via": ["solution", "statement"]}
 {"parent": "OAI.UniversalTensorSquare.sg1754", "child": "OAIQ259US021", "via": ["solution"]}
 {"parent": "OAI.UniversalTensorSquare.sg1754", "child": "OAIQ259US022", "via": ["solution"]}
 {"parent": "OAI.UniversalTensorSquare.sg1754", "child": "UniversalTensorSquares", "via": ["solution"]}
@@ -25452,7 +25452,7 @@
 {"parent": "OAI.UniversalTensorSquare.sg1756", "child": "OAI.UniversalTensorSquare.rowSquare_join", "via": ["solution"]}
 {"parent": "OAI.UniversalTensorSquare.sg1756", "child": "OAI.UniversalTensorSquare.sg0", "via": ["solution"]}
 {"parent": "OAI.UniversalTensorSquare.sg1756", "child": "OAI.UniversalTensorSquare.sg20", "via": ["solution"]}
-{"parent": "OAI.UniversalTensorSquare.sg1756", "child": "OAIQ259US007", "via": ["statement"]}
+{"parent": "OAI.UniversalTensorSquare.sg1756", "child": "OAIQ259US007", "via": ["solution", "statement"]}
 {"parent": "OAI.UniversalTensorSquare.sg1756", "child": "OAIQ259US021", "via": ["solution"]}
 {"parent": "OAI.UniversalTensorSquare.sg1756", "child": "UniversalTensorSquares", "via": ["solution"]}
 {"parent": "OAI.UniversalTensorSquare.sg17561", "child": "OAI.UniversalTensorSquare.rowSquare_compact", "via": ["solution"]}
@@ -25695,7 +25695,7 @@
 {"parent": "OAI.UniversalTensorSquare.sg1767", "child": "OAI.UniversalTensorSquare.rowSquare_compact", "via": ["solution"]}
 {"parent": "OAI.UniversalTensorSquare.sg1767", "child": "OAI.UniversalTensorSquare.rowSquare_join", "via": ["solution"]}
 {"parent": "OAI.UniversalTensorSquare.sg1767", "child": "OAI.UniversalTensorSquare.sg0", "via": ["solution"]}
-{"parent": "OAI.UniversalTensorSquare.sg1767", "child": "OAIQ259US007", "via": ["statement"]}
+{"parent": "OAI.UniversalTensorSquare.sg1767", "child": "OAIQ259US007", "via": ["solution", "statement"]}
 {"parent": "OAI.UniversalTensorSquare.sg1767", "child": "OAIQ259US021", "via": ["solution"]}
 {"parent": "OAI.UniversalTensorSquare.sg1767", "child": "UniversalTensorSquares", "via": ["solution"]}
 {"parent": "OAI.UniversalTensorSquare.sg17676", "child": "OAI.Saxl.saxl_kronecker_pos", "via": ["solution"]}
@@ -25819,7 +25819,7 @@
 {"parent": "OAI.UniversalTensorSquare.sg1776", "child": "OAIQ259US021", "via": ["solution"]}
 {"parent": "OAI.UniversalTensorSquare.sg1776", "child": "OAIQ259US022", "via": ["solution"]}
 {"parent": "OAI.UniversalTensorSquare.sg1776", "child": "UniversalTensorSquares", "via": ["solution"]}
-{"parent": "OAI.UniversalTensorSquare.sg178", "child": "OAIQ259US007", "via": ["statement"]}
+{"parent": "OAI.UniversalTensorSquare.sg178", "child": "OAIQ259US007", "via": ["solution", "statement"]}
 {"parent": "OAI.UniversalTensorSquare.sg178", "child": "OAIQ259US021", "via": ["solution"]}
 {"parent": "OAI.UniversalTensorSquare.sg178", "child": "OAIQ259US022", "via": ["solution"]}
 {"parent": "OAI.UniversalTensorSquare.sg178", "child": "UniversalTensorSquares", "via": ["solution"]}
@@ -26020,7 +26020,7 @@
 {"parent": "OAI.UniversalTensorSquare.sg17948", "child": "UniversalTensorSquares", "via": ["solution"]}
 {"parent": "OAI.UniversalTensorSquare.sg180", "child": "OAI.UniversalTensorSquare.rowDiagram_eq", "via": ["solution"]}
 {"parent": "OAI.UniversalTensorSquare.sg180", "child": "OAI.UniversalTensorSquare.seven_kronecker_pos", "via": ["solution"]}
-{"parent": "OAI.UniversalTensorSquare.sg180", "child": "OAIQ259US007", "via": ["statement"]}
+{"parent": "OAI.UniversalTensorSquare.sg180", "child": "OAIQ259US007", "via": ["solution", "statement"]}
 {"parent": "OAI.UniversalTensorSquare.sg180", "child": "OAIQ259US021", "via": ["solution"]}
 {"parent": "OAI.UniversalTensorSquare.sg180", "child": "UniversalTensorSquares", "via": ["solution"]}
 {"parent": "OAI.UniversalTensorSquare.sg18017", "child": "OAI.Saxl.Balance.short_pair_support", "via": ["solution"]}
@@ -26327,7 +26327,7 @@
 {"parent": "OAI.UniversalTensorSquare.sg18099", "child": "UniversalTensorSquares", "via": ["solution"]}
 {"parent": "OAI.UniversalTensorSquare.sg181", "child": "OAI.UniversalTensorSquare.rowDiagram_eq", "via": ["solution"]}
 {"parent": "OAI.UniversalTensorSquare.sg181", "child": "OAI.UniversalTensorSquare.seven_kronecker_pos", "via": ["solution"]}
-{"parent": "OAI.UniversalTensorSquare.sg181", "child": "OAIQ259US007", "via": ["statement"]}
+{"parent": "OAI.UniversalTensorSquare.sg181", "child": "OAIQ259US007", "via": ["solution", "statement"]}
 {"parent": "OAI.UniversalTensorSquare.sg181", "child": "OAIQ259US021", "via": ["solution"]}
 {"parent": "OAI.UniversalTensorSquare.sg181", "child": "UniversalTensorSquares", "via": ["solution"]}
 {"parent": "OAI.UniversalTensorSquare.sg18101", "child": "OAI.UniversalTensorSquare.rowSquare_compact", "via": ["solution"]}
@@ -26408,7 +26408,7 @@
 {"parent": "OAI.UniversalTensorSquare.sg1812", "child": "OAI.Saxl.saxl_kronecker_pos", "via": ["solution"]}
 {"parent": "OAI.UniversalTensorSquare.sg1812", "child": "OAI.UniversalTensorSquare.rowSquare_compact", "via": ["solution"]}
 {"parent": "OAI.UniversalTensorSquare.sg1812", "child": "OAI.UniversalTensorSquare.rowSquare_join", "via": ["solution"]}
-{"parent": "OAI.UniversalTensorSquare.sg1812", "child": "OAIQ259US007", "via": ["statement"]}
+{"parent": "OAI.UniversalTensorSquare.sg1812", "child": "OAIQ259US007", "via": ["solution", "statement"]}
 {"parent": "OAI.UniversalTensorSquare.sg1812", "child": "OAIQ259US021", "via": ["solution"]}
 {"parent": "OAI.UniversalTensorSquare.sg1812", "child": "UniversalTensorSquares", "via": ["solution"]}
 {"parent": "OAI.UniversalTensorSquare.sg18124", "child": "OAI.Saxl.saxl_kronecker_pos", "via": ["solution"]}
@@ -26445,7 +26445,7 @@
 {"parent": "OAI.UniversalTensorSquare.sg1815", "child": "OAI.Saxl.saxl_kronecker_pos", "via": ["solution"]}
 {"parent": "OAI.UniversalTensorSquare.sg1815", "child": "OAI.UniversalTensorSquare.rowSquare_compact", "via": ["solution"]}
 {"parent": "OAI.UniversalTensorSquare.sg1815", "child": "OAI.UniversalTensorSquare.rowSquare_join", "via": ["solution"]}
-{"parent": "OAI.UniversalTensorSquare.sg1815", "child": "OAIQ259US007", "via": ["statement"]}
+{"parent": "OAI.UniversalTensorSquare.sg1815", "child": "OAIQ259US007", "via": ["solution", "statement"]}
 {"parent": "OAI.UniversalTensorSquare.sg1815", "child": "OAIQ259US021", "via": ["solution"]}
 {"parent": "OAI.UniversalTensorSquare.sg1815", "child": "UniversalTensorSquares", "via": ["solution"]}
 {"parent": "OAI.UniversalTensorSquare.sg1817", "child": "OAI.Saxl.saxl_kronecker_pos", "via": ["solution"]}
@@ -28318,7 +28318,7 @@
 {"parent": "OAI.UniversalTensorSquare.sg1966", "child": "OAI.Saxl.saxl_kronecker_pos", "via": ["solution"]}
 {"parent": "OAI.UniversalTensorSquare.sg1966", "child": "OAI.UniversalTensorSquare.rowSquare_join", "via": ["solution"]}
 {"parent": "OAI.UniversalTensorSquare.sg1966", "child": "OAI.UniversalTensorSquare.sg2", "via": ["solution"]}
-{"parent": "OAI.UniversalTensorSquare.sg1966", "child": "OAIQ259US007", "via": ["statement"]}
+{"parent": "OAI.UniversalTensorSquare.sg1966", "child": "OAIQ259US007", "via": ["solution", "statement"]}
 {"parent": "OAI.UniversalTensorSquare.sg1966", "child": "OAIQ259US021", "via": ["solution"]}
 {"parent": "OAI.UniversalTensorSquare.sg1966", "child": "OAIQ259US022", "via": ["solution"]}
 {"parent": "OAI.UniversalTensorSquare.sg1966", "child": "UniversalTensorSquares", "via": ["solution"]}
@@ -28453,7 +28453,7 @@
 {"parent": "OAI.UniversalTensorSquare.sg199", "child": "OAI.Saxl.saxl_kronecker_pos", "via": ["solution"]}
 {"parent": "OAI.UniversalTensorSquare.sg199", "child": "OAI.UniversalTensorSquare.rowSquare_compact", "via": ["solution"]}
 {"parent": "OAI.UniversalTensorSquare.sg199", "child": "OAI.UniversalTensorSquare.rowSquare_join", "via": ["solution"]}
-{"parent": "OAI.UniversalTensorSquare.sg199", "child": "OAIQ259US007", "via": ["statement"]}
+{"parent": "OAI.UniversalTensorSquare.sg199", "child": "OAIQ259US007", "via": ["solution", "statement"]}
 {"parent": "OAI.UniversalTensorSquare.sg199", "child": "OAIQ259US021", "via": ["solution"]}
 {"parent": "OAI.UniversalTensorSquare.sg199", "child": "UniversalTensorSquares", "via": ["solution"]}
 {"parent": "OAI.UniversalTensorSquare.sg19904", "child": "OAI.Saxl.specht_sign_transpose_uts", "via": ["solution"]}
@@ -28647,7 +28647,7 @@
 {"parent": "OAI.UniversalTensorSquare.sg202", "child": "OAI.Saxl.saxl_kronecker_pos", "via": ["solution"]}
 {"parent": "OAI.UniversalTensorSquare.sg202", "child": "OAI.UniversalTensorSquare.rowSquare_compact", "via": ["solution"]}
 {"parent": "OAI.UniversalTensorSquare.sg202", "child": "OAI.UniversalTensorSquare.rowSquare_join", "via": ["solution"]}
-{"parent": "OAI.UniversalTensorSquare.sg202", "child": "OAIQ259US007", "via": ["statement"]}
+{"parent": "OAI.UniversalTensorSquare.sg202", "child": "OAIQ259US007", "via": ["solution", "statement"]}
 {"parent": "OAI.UniversalTensorSquare.sg202", "child": "OAIQ259US021", "via": ["solution"]}
 {"parent": "OAI.UniversalTensorSquare.sg202", "child": "UniversalTensorSquares", "via": ["solution"]}
 {"parent": "OAI.UniversalTensorSquare.sg20223", "child": "OAI.UniversalTensorSquare.rowSquare_compact", "via": ["solution"]}
@@ -36260,7 +36260,7 @@
 {"parent": "OAI.UniversalTensorSquare.sg2224", "child": "OAI.Saxl.saxl_kronecker_pos", "via": ["solution"]}
 {"parent": "OAI.UniversalTensorSquare.sg2224", "child": "OAI.UniversalTensorSquare.rowSquare_compact", "via": ["solution"]}
 {"parent": "OAI.UniversalTensorSquare.sg2224", "child": "OAI.UniversalTensorSquare.rowSquare_join", "via": ["solution"]}
-{"parent": "OAI.UniversalTensorSquare.sg2224", "child": "OAIQ259US007", "via": ["statement"]}
+{"parent": "OAI.UniversalTensorSquare.sg2224", "child": "OAIQ259US007", "via": ["solution", "statement"]}
 {"parent": "OAI.UniversalTensorSquare.sg2224", "child": "OAIQ259US021", "via": ["solution"]}
 {"parent": "OAI.UniversalTensorSquare.sg2224", "child": "UniversalTensorSquares", "via": ["solution"]}
 {"parent": "OAI.UniversalTensorSquare.sg22240", "child": "OAI.UniversalTensorSquare.rowSquare_join", "via": ["solution"]}
@@ -37979,7 +37979,7 @@
 {"parent": "OAI.UniversalTensorSquare.sg22508", "child": "UniversalTensorSquares", "via": ["solution"]}
 {"parent": "OAI.UniversalTensorSquare.sg2251", "child": "OAI.UniversalTensorSquare.rowSquare_trivial", "via": ["solution"]}
 {"parent": "OAI.UniversalTensorSquare.sg2251", "child": "OAIQ259US004", "via": ["solution"]}
-{"parent": "OAI.UniversalTensorSquare.sg2251", "child": "OAIQ259US007", "via": ["statement"]}
+{"parent": "OAI.UniversalTensorSquare.sg2251", "child": "OAIQ259US007", "via": ["solution", "statement"]}
 {"parent": "OAI.UniversalTensorSquare.sg2251", "child": "OAIQ259US021", "via": ["solution"]}
 {"parent": "OAI.UniversalTensorSquare.sg2251", "child": "OAIQ259US022", "via": ["solution"]}
 {"parent": "OAI.UniversalTensorSquare.sg2251", "child": "UniversalTensorSquares", "via": ["solution"]}
@@ -39723,7 +39723,7 @@
 {"parent": "OAI.UniversalTensorSquare.sg228", "child": "OAI.Saxl.saxl_kronecker_pos", "via": ["solution"]}
 {"parent": "OAI.UniversalTensorSquare.sg228", "child": "OAI.UniversalTensorSquare.rowSquare_compact", "via": ["solution"]}
 {"parent": "OAI.UniversalTensorSquare.sg228", "child": "OAI.UniversalTensorSquare.rowSquare_join", "via": ["solution"]}
-{"parent": "OAI.UniversalTensorSquare.sg228", "child": "OAIQ259US007", "via": ["statement"]}
+{"parent": "OAI.UniversalTensorSquare.sg228", "child": "OAIQ259US007", "via": ["solution", "statement"]}
 {"parent": "OAI.UniversalTensorSquare.sg228", "child": "OAIQ259US021", "via": ["solution"]}
 {"parent": "OAI.UniversalTensorSquare.sg228", "child": "UniversalTensorSquares", "via": ["solution"]}
 {"parent": "OAI.UniversalTensorSquare.sg22800", "child": "OAI.UniversalTensorSquare.rowSquare_join", "via": ["solution"]}
@@ -40703,7 +40703,7 @@
 {"parent": "OAI.UniversalTensorSquare.sg2296", "child": "OAI.Saxl.saxl_kronecker_pos", "via": ["solution"]}
 {"parent": "OAI.UniversalTensorSquare.sg2296", "child": "OAI.UniversalTensorSquare.rowSquare_compact", "via": ["solution"]}
 {"parent": "OAI.UniversalTensorSquare.sg2296", "child": "OAI.UniversalTensorSquare.rowSquare_join", "via": ["solution"]}
-{"parent": "OAI.UniversalTensorSquare.sg2296", "child": "OAIQ259US007", "via": ["statement"]}
+{"parent": "OAI.UniversalTensorSquare.sg2296", "child": "OAIQ259US007", "via": ["solution", "statement"]}
 {"parent": "OAI.UniversalTensorSquare.sg2296", "child": "OAIQ259US021", "via": ["solution"]}
 {"parent": "OAI.UniversalTensorSquare.sg2296", "child": "UniversalTensorSquares", "via": ["solution"]}
 {"parent": "OAI.UniversalTensorSquare.sg22960", "child": "OAI.Saxl.Balance.short_pair_support", "via": ["solution"]}
@@ -41157,7 +41157,7 @@
 {"parent": "OAI.UniversalTensorSquare.sg2302", "child": "OAI.Saxl.saxl_kronecker_pos", "via": ["solution"]}
 {"parent": "OAI.UniversalTensorSquare.sg2302", "child": "OAI.UniversalTensorSquare.rowSquare_compact", "via": ["solution"]}
 {"parent": "OAI.UniversalTensorSquare.sg2302", "child": "OAI.UniversalTensorSquare.rowSquare_join", "via": ["solution"]}
-{"parent": "OAI.UniversalTensorSquare.sg2302", "child": "OAIQ259US007", "via": ["statement"]}
+{"parent": "OAI.UniversalTensorSquare.sg2302", "child": "OAIQ259US007", "via": ["solution", "statement"]}
 {"parent": "OAI.UniversalTensorSquare.sg2302", "child": "OAIQ259US021", "via": ["solution"]}
 {"parent": "OAI.UniversalTensorSquare.sg2302", "child": "UniversalTensorSquares", "via": ["solution"]}
 {"parent": "OAI.UniversalTensorSquare.sg23020", "child": "OAI.UniversalTensorSquare.rowSquare_compact", "via": ["solution"]}
@@ -41997,7 +41997,7 @@
 {"parent": "OAI.UniversalTensorSquare.sg23139", "child": "UniversalTensorSquares", "via": ["solution"]}
 {"parent": "OAI.UniversalTensorSquare.sg2314", "child": "OAI.Saxl.saxl_kronecker_pos", "via": ["solution"]}
 {"parent": "OAI.UniversalTensorSquare.sg2314", "child": "OAI.UniversalTensorSquare.rowSquare_join", "via": ["solution"]}
-{"parent": "OAI.UniversalTensorSquare.sg2314", "child": "OAIQ259US007", "via": ["statement"]}
+{"parent": "OAI.UniversalTensorSquare.sg2314", "child": "OAIQ259US007", "via": ["solution", "statement"]}
 {"parent": "OAI.UniversalTensorSquare.sg2314", "child": "OAIQ259US021", "via": ["solution"]}
 {"parent": "OAI.UniversalTensorSquare.sg2314", "child": "OAIQ259US022", "via": ["solution"]}
 {"parent": "OAI.UniversalTensorSquare.sg2314", "child": "UniversalTensorSquares", "via": ["solution"]}
@@ -42300,7 +42300,7 @@
 {"parent": "OAI.UniversalTensorSquare.sg23179", "child": "UniversalTensorSquares", "via": ["solution"]}
 {"parent": "OAI.UniversalTensorSquare.sg2318", "child": "OAI.Saxl.saxl_kronecker_pos", "via": ["solution"]}
 {"parent": "OAI.UniversalTensorSquare.sg2318", "child": "OAI.UniversalTensorSquare.rowSquare_join", "via": ["solution"]}
-{"parent": "OAI.UniversalTensorSquare.sg2318", "child": "OAIQ259US007", "via": ["statement"]}
+{"parent": "OAI.UniversalTensorSquare.sg2318", "child": "OAIQ259US007", "via": ["solution", "statement"]}
 {"parent": "OAI.UniversalTensorSquare.sg2318", "child": "OAIQ259US021", "via": ["solution"]}
 {"parent": "OAI.UniversalTensorSquare.sg2318", "child": "OAIQ259US022", "via": ["solution"]}
 {"parent": "OAI.UniversalTensorSquare.sg2318", "child": "UniversalTensorSquares", "via": ["solution"]}
@@ -43949,7 +43949,7 @@
 {"parent": "OAI.UniversalTensorSquare.sg2341", "child": "OAI.Saxl.saxl_kronecker_pos", "via": ["solution"]}
 {"parent": "OAI.UniversalTensorSquare.sg2341", "child": "OAI.UniversalTensorSquare.rowSquare_compact", "via": ["solution"]}
 {"parent": "OAI.UniversalTensorSquare.sg2341", "child": "OAI.UniversalTensorSquare.rowSquare_join", "via": ["solution"]}
-{"parent": "OAI.UniversalTensorSquare.sg2341", "child": "OAIQ259US007", "via": ["statement"]}
+{"parent": "OAI.UniversalTensorSquare.sg2341", "child": "OAIQ259US007", "via": ["solution", "statement"]}
 {"parent": "OAI.UniversalTensorSquare.sg2341", "child": "OAIQ259US021", "via": ["solution"]}
 {"parent": "OAI.UniversalTensorSquare.sg2341", "child": "UniversalTensorSquares", "via": ["solution"]}
 {"parent": "OAI.UniversalTensorSquare.sg23410", "child": "OAI.UniversalTensorSquare.rowSquare_compact", "via": ["solution"]}
@@ -45318,7 +45318,7 @@
 {"parent": "OAI.UniversalTensorSquare.sg2360", "child": "OAI.Saxl.saxl_kronecker_pos", "via": ["solution"]}
 {"parent": "OAI.UniversalTensorSquare.sg2360", "child": "OAI.UniversalTensorSquare.rowSquare_compact", "via": ["solution"]}
 {"parent": "OAI.UniversalTensorSquare.sg2360", "child": "OAI.UniversalTensorSquare.rowSquare_join", "via": ["solution"]}
-{"parent": "OAI.UniversalTensorSquare.sg2360", "child": "OAIQ259US007", "via": ["statement"]}
+{"parent": "OAI.UniversalTensorSquare.sg2360", "child": "OAIQ259US007", "via": ["solution", "statement"]}
 {"parent": "OAI.UniversalTensorSquare.sg2360", "child": "OAIQ259US021", "via": ["solution"]}
 {"parent": "OAI.UniversalTensorSquare.sg2360", "child": "UniversalTensorSquares", "via": ["solution"]}
 {"parent": "OAI.UniversalTensorSquare.sg23600", "child": "OAI.UniversalTensorSquare.rowSquare_join", "via": ["solution"]}
@@ -46261,7 +46261,7 @@
 {"parent": "OAI.UniversalTensorSquare.sg2373", "child": "OAI.Saxl.saxl_kronecker_pos", "via": ["solution"]}
 {"parent": "OAI.UniversalTensorSquare.sg2373", "child": "OAI.UniversalTensorSquare.rowSquare_compact", "via": ["solution"]}
 {"parent": "OAI.UniversalTensorSquare.sg2373", "child": "OAI.UniversalTensorSquare.rowSquare_join", "via": ["solution"]}
-{"parent": "OAI.UniversalTensorSquare.sg2373", "child": "OAIQ259US007", "via": ["statement"]}
+{"parent": "OAI.UniversalTensorSquare.sg2373", "child": "OAIQ259US007", "via": ["solution", "statement"]}
 {"parent": "OAI.UniversalTensorSquare.sg2373", "child": "OAIQ259US021", "via": ["solution"]}
 {"parent": "OAI.UniversalTensorSquare.sg2373", "child": "UniversalTensorSquares", "via": ["solution"]}
 {"parent": "OAI.UniversalTensorSquare.sg23730", "child": "OAI.UniversalTensorSquare.rowSquare_join", "via": ["solution"]}
@@ -46328,7 +46328,7 @@
 {"parent": "OAI.UniversalTensorSquare.sg2374", "child": "OAI.Saxl.saxl_kronecker_pos", "via": ["solution"]}
 {"parent": "OAI.UniversalTensorSquare.sg2374", "child": "OAI.UniversalTensorSquare.rowSquare_compact", "via": ["solution"]}
 {"parent": "OAI.UniversalTensorSquare.sg2374", "child": "OAI.UniversalTensorSquare.rowSquare_join", "via": ["solution"]}
-{"parent": "OAI.UniversalTensorSquare.sg2374", "child": "OAIQ259US007", "via": ["statement"]}
+{"parent": "OAI.UniversalTensorSquare.sg2374", "child": "OAIQ259US007", "via": ["solution", "statement"]}
 {"parent": "OAI.UniversalTensorSquare.sg2374", "child": "OAIQ259US021", "via": ["solution"]}
 {"parent": "OAI.UniversalTensorSquare.sg2374", "child": "UniversalTensorSquares", "via": ["solution"]}
 {"parent": "OAI.UniversalTensorSquare.sg23741", "child": "OAI.Saxl.saxl_kronecker_pos", "via": ["solution"]}
@@ -46688,7 +46688,7 @@
 {"parent": "OAI.UniversalTensorSquare.sg2379", "child": "OAI.Saxl.saxl_kronecker_pos", "via": ["solution"]}
 {"parent": "OAI.UniversalTensorSquare.sg2379", "child": "OAI.UniversalTensorSquare.rowSquare_compact", "via": ["solution"]}
 {"parent": "OAI.UniversalTensorSquare.sg2379", "child": "OAI.UniversalTensorSquare.rowSquare_join", "via": ["solution"]}
-{"parent": "OAI.UniversalTensorSquare.sg2379", "child": "OAIQ259US007", "via": ["statement"]}
+{"parent": "OAI.UniversalTensorSquare.sg2379", "child": "OAIQ259US007", "via": ["solution", "statement"]}
 {"parent": "OAI.UniversalTensorSquare.sg2379", "child": "OAIQ259US021", "via": ["solution"]}
 {"parent": "OAI.UniversalTensorSquare.sg2379", "child": "UniversalTensorSquares", "via": ["solution"]}
 {"parent": "OAI.UniversalTensorSquare.sg23794", "child": "OAI.UniversalTensorSquare.rowSquare_compact", "via": ["solution"]}
@@ -48301,7 +48301,7 @@
 {"parent": "OAI.UniversalTensorSquare.sg2406", "child": "OAI.Saxl.saxl_kronecker_pos", "via": ["solution"]}
 {"parent": "OAI.UniversalTensorSquare.sg2406", "child": "OAI.UniversalTensorSquare.rowSquare_compact", "via": ["solution"]}
 {"parent": "OAI.UniversalTensorSquare.sg2406", "child": "OAI.UniversalTensorSquare.rowSquare_join", "via": ["solution"]}
-{"parent": "OAI.UniversalTensorSquare.sg2406", "child": "OAIQ259US007", "via": ["statement"]}
+{"parent": "OAI.UniversalTensorSquare.sg2406", "child": "OAIQ259US007", "via": ["solution", "statement"]}
 {"parent": "OAI.UniversalTensorSquare.sg2406", "child": "OAIQ259US021", "via": ["solution"]}
 {"parent": "OAI.UniversalTensorSquare.sg2406", "child": "UniversalTensorSquares", "via": ["solution"]}
 {"parent": "OAI.UniversalTensorSquare.sg24060", "child": "OAI.Saxl.specht_sign_transpose_uts", "via": ["solution"]}
@@ -48355,7 +48355,7 @@
 {"parent": "OAI.UniversalTensorSquare.sg2407", "child": "OAI.Saxl.saxl_kronecker_pos", "via": ["solution"]}
 {"parent": "OAI.UniversalTensorSquare.sg2407", "child": "OAI.UniversalTensorSquare.rowSquare_compact", "via": ["solution"]}
 {"parent": "OAI.UniversalTensorSquare.sg2407", "child": "OAI.UniversalTensorSquare.rowSquare_join", "via": ["solution"]}
-{"parent": "OAI.UniversalTensorSquare.sg2407", "child": "OAIQ259US007", "via": ["statement"]}
+{"parent": "OAI.UniversalTensorSquare.sg2407", "child": "OAIQ259US007", "via": ["solution", "statement"]}
 {"parent": "OAI.UniversalTensorSquare.sg2407", "child": "OAIQ259US021", "via": ["solution"]}
 {"parent": "OAI.UniversalTensorSquare.sg2407", "child": "UniversalTensorSquares", "via": ["solution"]}
 {"parent": "OAI.UniversalTensorSquare.sg24070", "child": "OAI.UniversalTensorSquare.rowSquare_join", "via": ["solution"]}
@@ -54639,7 +54639,7 @@
 {"parent": "OAI.UniversalTensorSquare.sg2507", "child": "OAI.UniversalTensorSquare.rowSquare_join", "via": ["solution"]}
 {"parent": "OAI.UniversalTensorSquare.sg2507", "child": "OAI.UniversalTensorSquare.sg109", "via": ["solution"]}
 {"parent": "OAI.UniversalTensorSquare.sg2507", "child": "OAIQ259US004", "via": ["solution"]}
-{"parent": "OAI.UniversalTensorSquare.sg2507", "child": "OAIQ259US007", "via": ["statement"]}
+{"parent": "OAI.UniversalTensorSquare.sg2507", "child": "OAIQ259US007", "via": ["solution", "statement"]}
 {"parent": "OAI.UniversalTensorSquare.sg2507", "child": "OAIQ259US021", "via": ["solution"]}
 {"parent": "OAI.UniversalTensorSquare.sg2507", "child": "OAIQ259US022", "via": ["solution"]}
 {"parent": "OAI.UniversalTensorSquare.sg2507", "child": "UniversalTensorSquares", "via": ["solution"]}
@@ -60830,7 +60830,7 @@
 {"parent": "OAI.UniversalTensorSquare.sg25959", "child": "OAIQ259US012", "via": ["solution"]}
 {"parent": "OAI.UniversalTensorSquare.sg2596", "child": "OAI.UniversalTensorSquare.rowSquare_trivial", "via": ["solution"]}
 {"parent": "OAI.UniversalTensorSquare.sg2596", "child": "OAIQ259US004", "via": ["solution"]}
-{"parent": "OAI.UniversalTensorSquare.sg2596", "child": "OAIQ259US007", "via": ["statement"]}
+{"parent": "OAI.UniversalTensorSquare.sg2596", "child": "OAIQ259US007", "via": ["solution", "statement"]}
 {"parent": "OAI.UniversalTensorSquare.sg2596", "child": "OAIQ259US021", "via": ["solution"]}
 {"parent": "OAI.UniversalTensorSquare.sg2596", "child": "OAIQ259US022", "via": ["solution"]}
 {"parent": "OAI.UniversalTensorSquare.sg2596", "child": "UniversalTensorSquares", "via": ["solution"]}
@@ -62604,7 +62604,7 @@
 {"parent": "OAI.UniversalTensorSquare.sg26259", "child": "UniversalTensorSquares", "via": ["solution"]}
 {"parent": "OAI.UniversalTensorSquare.sg2626", "child": "OAI.UniversalTensorSquare.rowSquare_trivial", "via": ["solution"]}
 {"parent": "OAI.UniversalTensorSquare.sg2626", "child": "OAIQ259US004", "via": ["solution"]}
-{"parent": "OAI.UniversalTensorSquare.sg2626", "child": "OAIQ259US007", "via": ["statement"]}
+{"parent": "OAI.UniversalTensorSquare.sg2626", "child": "OAIQ259US007", "via": ["solution", "statement"]}
 {"parent": "OAI.UniversalTensorSquare.sg2626", "child": "OAIQ259US021", "via": ["solution"]}
 {"parent": "OAI.UniversalTensorSquare.sg2626", "child": "OAIQ259US022", "via": ["solution"]}
 {"parent": "OAI.UniversalTensorSquare.sg2626", "child": "UniversalTensorSquares", "via": ["solution"]}
@@ -67227,7 +67227,7 @@
 {"parent": "OAI.UniversalTensorSquare.sg27019", "child": "OAIQ259US012", "via": ["solution"]}
 {"parent": "OAI.UniversalTensorSquare.sg2702", "child": "OAI.UniversalTensorSquare.rowSquare_trivial", "via": ["solution"]}
 {"parent": "OAI.UniversalTensorSquare.sg2702", "child": "OAIQ259US004", "via": ["solution"]}
-{"parent": "OAI.UniversalTensorSquare.sg2702", "child": "OAIQ259US007", "via": ["statement"]}
+{"parent": "OAI.UniversalTensorSquare.sg2702", "child": "OAIQ259US007", "via": ["solution", "statement"]}
 {"parent": "OAI.UniversalTensorSquare.sg2702", "child": "OAIQ259US021", "via": ["solution"]}
 {"parent": "OAI.UniversalTensorSquare.sg2702", "child": "OAIQ259US022", "via": ["solution"]}
 {"parent": "OAI.UniversalTensorSquare.sg2702", "child": "UniversalTensorSquares", "via": ["solution"]}
@@ -70248,7 +70248,7 @@
 {"parent": "OAI.UniversalTensorSquare.sg2746", "child": "OAI.Saxl.saxl_kronecker_pos", "via": ["solution"]}
 {"parent": "OAI.UniversalTensorSquare.sg2746", "child": "OAI.UniversalTensorSquare.rowSquare_compact", "via": ["solution"]}
 {"parent": "OAI.UniversalTensorSquare.sg2746", "child": "OAI.UniversalTensorSquare.rowSquare_join", "via": ["solution"]}
-{"parent": "OAI.UniversalTensorSquare.sg2746", "child": "OAIQ259US007", "via": ["statement"]}
+{"parent": "OAI.UniversalTensorSquare.sg2746", "child": "OAIQ259US007", "via": ["solution", "statement"]}
 {"parent": "OAI.UniversalTensorSquare.sg2746", "child": "OAIQ259US021", "via": ["solution"]}
 {"parent": "OAI.UniversalTensorSquare.sg2746", "child": "UniversalTensorSquares", "via": ["solution"]}
 {"parent": "OAI.UniversalTensorSquare.sg27460", "child": "OAI.Saxl.saxl_kronecker_pos", "via": ["solution"]}
@@ -73657,7 +73657,7 @@
 {"parent": "OAI.UniversalTensorSquare.sg28059", "child": "UniversalTensorSquares", "via": ["solution"]}
 {"parent": "OAI.UniversalTensorSquare.sg2806", "child": "OAI.Saxl.saxl_kronecker_pos", "via": ["solution"]}
 {"parent": "OAI.UniversalTensorSquare.sg2806", "child": "OAI.UniversalTensorSquare.rowSquare_join", "via": ["solution"]}
-{"parent": "OAI.UniversalTensorSquare.sg2806", "child": "OAIQ259US007", "via": ["statement"]}
+{"parent": "OAI.UniversalTensorSquare.sg2806", "child": "OAIQ259US007", "via": ["solution", "statement"]}
 {"parent": "OAI.UniversalTensorSquare.sg2806", "child": "OAIQ259US021", "via": ["solution"]}
 {"parent": "OAI.UniversalTensorSquare.sg2806", "child": "OAIQ259US022", "via": ["solution"]}
 {"parent": "OAI.UniversalTensorSquare.sg2806", "child": "UniversalTensorSquares", "via": ["solution"]}
@@ -78864,7 +78864,7 @@
 {"parent": "OAI.UniversalTensorSquare.sg2891", "child": "OAI.UniversalTensorSquare.rowSquare_compact", "via": ["solution"]}
 {"parent": "OAI.UniversalTensorSquare.sg2891", "child": "OAI.UniversalTensorSquare.rowSquare_join", "via": ["solution"]}
 {"parent": "OAI.UniversalTensorSquare.sg2891", "child": "OAI.UniversalTensorSquare.sg0", "via": ["solution"]}
-{"parent": "OAI.UniversalTensorSquare.sg2891", "child": "OAIQ259US007", "via": ["statement"]}
+{"parent": "OAI.UniversalTensorSquare.sg2891", "child": "OAIQ259US007", "via": ["solution", "statement"]}
 {"parent": "OAI.UniversalTensorSquare.sg2891", "child": "OAIQ259US021", "via": ["solution"]}
 {"parent": "OAI.UniversalTensorSquare.sg2891", "child": "UniversalTensorSquares", "via": ["solution"]}
 {"parent": "OAI.UniversalTensorSquare.sg28912", "child": "OAI.Saxl.Balance.short_pair_support", "via": ["solution"]}
@@ -78982,7 +78982,7 @@
 {"parent": "OAI.UniversalTensorSquare.sg2893", "child": "OAI.UniversalTensorSquare.rowSquare_compact", "via": ["solution"]}
 {"parent": "OAI.UniversalTensorSquare.sg2893", "child": "OAI.UniversalTensorSquare.rowSquare_join", "via": ["solution"]}
 {"parent": "OAI.UniversalTensorSquare.sg2893", "child": "OAI.UniversalTensorSquare.sg0", "via": ["solution"]}
-{"parent": "OAI.UniversalTensorSquare.sg2893", "child": "OAIQ259US007", "via": ["statement"]}
+{"parent": "OAI.UniversalTensorSquare.sg2893", "child": "OAIQ259US007", "via": ["solution", "statement"]}
 {"parent": "OAI.UniversalTensorSquare.sg2893", "child": "OAIQ259US021", "via": ["solution"]}
 {"parent": "OAI.UniversalTensorSquare.sg2893", "child": "UniversalTensorSquares", "via": ["solution"]}
 {"parent": "OAI.UniversalTensorSquare.sg28931", "child": "OAI.Saxl.saxl_kronecker_pos", "via": ["solution"]}
@@ -85956,7 +85956,7 @@
 {"parent": "OAI.UniversalTensorSquare.sg3004", "child": "OAI.Saxl.saxl_kronecker_pos", "via": ["solution"]}
 {"parent": "OAI.UniversalTensorSquare.sg3004", "child": "OAI.UniversalTensorSquare.rowSquare_compact", "via": ["solution"]}
 {"parent": "OAI.UniversalTensorSquare.sg3004", "child": "OAI.UniversalTensorSquare.rowSquare_join", "via": ["solution"]}
-{"parent": "OAI.UniversalTensorSquare.sg3004", "child": "OAIQ259US007", "via": ["statement"]}
+{"parent": "OAI.UniversalTensorSquare.sg3004", "child": "OAIQ259US007", "via": ["solution", "statement"]}
 {"parent": "OAI.UniversalTensorSquare.sg3004", "child": "OAIQ259US021", "via": ["solution"]}
 {"parent": "OAI.UniversalTensorSquare.sg3004", "child": "UniversalTensorSquares", "via": ["solution"]}
 {"parent": "OAI.UniversalTensorSquare.sg30040", "child": "OAI.UniversalTensorSquare.rowSquare_compact", "via": ["solution"]}
@@ -86147,7 +86147,7 @@
 {"parent": "OAI.UniversalTensorSquare.sg3007", "child": "OAI.Saxl.saxl_kronecker_pos", "via": ["solution"]}
 {"parent": "OAI.UniversalTensorSquare.sg3007", "child": "OAI.UniversalTensorSquare.rowSquare_compact", "via": ["solution"]}
 {"parent": "OAI.UniversalTensorSquare.sg3007", "child": "OAI.UniversalTensorSquare.rowSquare_join", "via": ["solution"]}
-{"parent": "OAI.UniversalTensorSquare.sg3007", "child": "OAIQ259US007", "via": ["statement"]}
+{"parent": "OAI.UniversalTensorSquare.sg3007", "child": "OAIQ259US007", "via": ["solution", "statement"]}
 {"parent": "OAI.UniversalTensorSquare.sg3007", "child": "OAIQ259US021", "via": ["solution"]}
 {"parent": "OAI.UniversalTensorSquare.sg3007", "child": "UniversalTensorSquares", "via": ["solution"]}
 {"parent": "OAI.UniversalTensorSquare.sg30070", "child": "OAI.Saxl.Balance.short_pair_support", "via": ["solution"]}
@@ -86226,7 +86226,7 @@
 {"parent": "OAI.UniversalTensorSquare.sg3008", "child": "OAI.Saxl.saxl_kronecker_pos", "via": ["solution"]}
 {"parent": "OAI.UniversalTensorSquare.sg3008", "child": "OAI.UniversalTensorSquare.rowSquare_compact", "via": ["solution"]}
 {"parent": "OAI.UniversalTensorSquare.sg3008", "child": "OAI.UniversalTensorSquare.rowSquare_join", "via": ["solution"]}
-{"parent": "OAI.UniversalTensorSquare.sg3008", "child": "OAIQ259US007", "via": ["statement"]}
+{"parent": "OAI.UniversalTensorSquare.sg3008", "child": "OAIQ259US007", "via": ["solution", "statement"]}
 {"parent": "OAI.UniversalTensorSquare.sg3008", "child": "OAIQ259US021", "via": ["solution"]}
 {"parent": "OAI.UniversalTensorSquare.sg3008", "child": "UniversalTensorSquares", "via": ["solution"]}
 {"parent": "OAI.UniversalTensorSquare.sg30080", "child": "OAI.Saxl.saxl_kronecker_pos", "via": ["solution"]}
@@ -86429,7 +86429,7 @@
 {"parent": "OAI.UniversalTensorSquare.sg3012", "child": "OAI.Saxl.saxl_kronecker_pos", "via": ["solution"]}
 {"parent": "OAI.UniversalTensorSquare.sg3012", "child": "OAI.UniversalTensorSquare.rowSquare_join", "via": ["solution"]}
 {"parent": "OAI.UniversalTensorSquare.sg3012", "child": "OAI.UniversalTensorSquare.sg0", "via": ["solution"]}
-{"parent": "OAI.UniversalTensorSquare.sg3012", "child": "OAIQ259US007", "via": ["statement"]}
+{"parent": "OAI.UniversalTensorSquare.sg3012", "child": "OAIQ259US007", "via": ["solution", "statement"]}
 {"parent": "OAI.UniversalTensorSquare.sg3012", "child": "OAIQ259US021", "via": ["solution"]}
 {"parent": "OAI.UniversalTensorSquare.sg3012", "child": "OAIQ259US022", "via": ["solution"]}
 {"parent": "OAI.UniversalTensorSquare.sg3012", "child": "UniversalTensorSquares", "via": ["solution"]}
@@ -86594,7 +86594,7 @@
 {"parent": "OAI.UniversalTensorSquare.sg3015", "child": "OAI.Saxl.saxl_kronecker_pos", "via": ["solution"]}
 {"parent": "OAI.UniversalTensorSquare.sg3015", "child": "OAI.UniversalTensorSquare.rowSquare_join", "via": ["solution"]}
 {"parent": "OAI.UniversalTensorSquare.sg3015", "child": "OAI.UniversalTensorSquare.sg0", "via": ["solution"]}
-{"parent": "OAI.UniversalTensorSquare.sg3015", "child": "OAIQ259US007", "via": ["statement"]}
+{"parent": "OAI.UniversalTensorSquare.sg3015", "child": "OAIQ259US007", "via": ["solution", "statement"]}
 {"parent": "OAI.UniversalTensorSquare.sg3015", "child": "OAIQ259US021", "via": ["solution"]}
 {"parent": "OAI.UniversalTensorSquare.sg3015", "child": "OAIQ259US022", "via": ["solution"]}
 {"parent": "OAI.UniversalTensorSquare.sg3015", "child": "UniversalTensorSquares", "via": ["solution"]}
@@ -86698,7 +86698,7 @@
 {"parent": "OAI.UniversalTensorSquare.sg3017", "child": "OAI.Saxl.saxl_kronecker_pos", "via": ["solution"]}
 {"parent": "OAI.UniversalTensorSquare.sg3017", "child": "OAI.UniversalTensorSquare.rowSquare_join", "via": ["solution"]}
 {"parent": "OAI.UniversalTensorSquare.sg3017", "child": "OAI.UniversalTensorSquare.sg0", "via": ["solution"]}
-{"parent": "OAI.UniversalTensorSquare.sg3017", "child": "OAIQ259US007", "via": ["statement"]}
+{"parent": "OAI.UniversalTensorSquare.sg3017", "child": "OAIQ259US007", "via": ["solution", "statement"]}
 {"parent": "OAI.UniversalTensorSquare.sg3017", "child": "OAIQ259US021", "via": ["solution"]}
 {"parent": "OAI.UniversalTensorSquare.sg3017", "child": "OAIQ259US022", "via": ["solution"]}
 {"parent": "OAI.UniversalTensorSquare.sg3017", "child": "UniversalTensorSquares", "via": ["solution"]}
@@ -86980,7 +86980,7 @@
 {"parent": "OAI.UniversalTensorSquare.sg3022", "child": "OAI.Saxl.saxl_kronecker_pos", "via": ["solution"]}
 {"parent": "OAI.UniversalTensorSquare.sg3022", "child": "OAI.UniversalTensorSquare.rowSquare_compact", "via": ["solution"]}
 {"parent": "OAI.UniversalTensorSquare.sg3022", "child": "OAI.UniversalTensorSquare.rowSquare_join", "via": ["solution"]}
-{"parent": "OAI.UniversalTensorSquare.sg3022", "child": "OAIQ259US007", "via": ["statement"]}
+{"parent": "OAI.UniversalTensorSquare.sg3022", "child": "OAIQ259US007", "via": ["solution", "statement"]}
 {"parent": "OAI.UniversalTensorSquare.sg3022", "child": "OAIQ259US021", "via": ["solution"]}
 {"parent": "OAI.UniversalTensorSquare.sg3022", "child": "UniversalTensorSquares", "via": ["solution"]}
 {"parent": "OAI.UniversalTensorSquare.sg30220", "child": "OAI.UniversalTensorSquare.rowSquare_join", "via": ["solution"]}
@@ -87052,7 +87052,7 @@
 {"parent": "OAI.UniversalTensorSquare.sg3024", "child": "OAI.Saxl.saxl_kronecker_pos", "via": ["solution"]}
 {"parent": "OAI.UniversalTensorSquare.sg3024", "child": "OAI.UniversalTensorSquare.rowSquare_compact", "via": ["solution"]}
 {"parent": "OAI.UniversalTensorSquare.sg3024", "child": "OAI.UniversalTensorSquare.rowSquare_join", "via": ["solution"]}
-{"parent": "OAI.UniversalTensorSquare.sg3024", "child": "OAIQ259US007", "via": ["statement"]}
+{"parent": "OAI.UniversalTensorSquare.sg3024", "child": "OAIQ259US007", "via": ["solution", "statement"]}
 {"parent": "OAI.UniversalTensorSquare.sg3024", "child": "OAIQ259US021", "via": ["solution"]}
 {"parent": "OAI.UniversalTensorSquare.sg3024", "child": "UniversalTensorSquares", "via": ["solution"]}
 {"parent": "OAI.UniversalTensorSquare.sg30240", "child": "OAI.UniversalTensorSquare.rowSquare_compact", "via": ["solution"]}
@@ -87428,7 +87428,7 @@
 {"parent": "OAI.UniversalTensorSquare.sg3031", "child": "OAI.Saxl.saxl_kronecker_pos", "via": ["solution"]}
 {"parent": "OAI.UniversalTensorSquare.sg3031", "child": "OAI.UniversalTensorSquare.rowSquare_join", "via": ["solution"]}
 {"parent": "OAI.UniversalTensorSquare.sg3031", "child": "OAI.UniversalTensorSquare.sg0", "via": ["solution"]}
-{"parent": "OAI.UniversalTensorSquare.sg3031", "child": "OAIQ259US007", "via": ["statement"]}
+{"parent": "OAI.UniversalTensorSquare.sg3031", "child": "OAIQ259US007", "via": ["solution", "statement"]}
 {"parent": "OAI.UniversalTensorSquare.sg3031", "child": "OAIQ259US021", "via": ["solution"]}
 {"parent": "OAI.UniversalTensorSquare.sg3031", "child": "OAIQ259US022", "via": ["solution"]}
 {"parent": "OAI.UniversalTensorSquare.sg3031", "child": "UniversalTensorSquares", "via": ["solution"]}
@@ -87752,7 +87752,7 @@
 {"parent": "OAI.UniversalTensorSquare.sg3036", "child": "OAI.Saxl.saxl_kronecker_pos", "via": ["solution"]}
 {"parent": "OAI.UniversalTensorSquare.sg3036", "child": "OAI.UniversalTensorSquare.rowSquare_join", "via": ["solution"]}
 {"parent": "OAI.UniversalTensorSquare.sg3036", "child": "OAI.UniversalTensorSquare.sg0", "via": ["solution"]}
-{"parent": "OAI.UniversalTensorSquare.sg3036", "child": "OAIQ259US007", "via": ["statement"]}
+{"parent": "OAI.UniversalTensorSquare.sg3036", "child": "OAIQ259US007", "via": ["solution", "statement"]}
 {"parent": "OAI.UniversalTensorSquare.sg3036", "child": "OAIQ259US021", "via": ["solution"]}
 {"parent": "OAI.UniversalTensorSquare.sg3036", "child": "OAIQ259US022", "via": ["solution"]}
 {"parent": "OAI.UniversalTensorSquare.sg3036", "child": "UniversalTensorSquares", "via": ["solution"]}
@@ -87952,7 +87952,7 @@
 {"parent": "OAI.UniversalTensorSquare.sg3040", "child": "OAI.Saxl.saxl_kronecker_pos", "via": ["solution"]}
 {"parent": "OAI.UniversalTensorSquare.sg3040", "child": "OAI.UniversalTensorSquare.rowSquare_join", "via": ["solution"]}
 {"parent": "OAI.UniversalTensorSquare.sg3040", "child": "OAI.UniversalTensorSquare.sg0", "via": ["solution"]}
-{"parent": "OAI.UniversalTensorSquare.sg3040", "child": "OAIQ259US007", "via": ["statement"]}
+{"parent": "OAI.UniversalTensorSquare.sg3040", "child": "OAIQ259US007", "via": ["solution", "statement"]}
 {"parent": "OAI.UniversalTensorSquare.sg3040", "child": "OAIQ259US021", "via": ["solution"]}
 {"parent": "OAI.UniversalTensorSquare.sg3040", "child": "OAIQ259US022", "via": ["solution"]}
 {"parent": "OAI.UniversalTensorSquare.sg3040", "child": "UniversalTensorSquares", "via": ["solution"]}
@@ -88125,7 +88125,7 @@
 {"parent": "OAI.UniversalTensorSquare.sg3044", "child": "OAI.Saxl.saxl_kronecker_pos", "via": ["solution"]}
 {"parent": "OAI.UniversalTensorSquare.sg3044", "child": "OAI.UniversalTensorSquare.rowSquare_compact", "via": ["solution"]}
 {"parent": "OAI.UniversalTensorSquare.sg3044", "child": "OAI.UniversalTensorSquare.rowSquare_join", "via": ["solution"]}
-{"parent": "OAI.UniversalTensorSquare.sg3044", "child": "OAIQ259US007", "via": ["statement"]}
+{"parent": "OAI.UniversalTensorSquare.sg3044", "child": "OAIQ259US007", "via": ["solution", "statement"]}
 {"parent": "OAI.UniversalTensorSquare.sg3044", "child": "OAIQ259US021", "via": ["solution"]}
 {"parent": "OAI.UniversalTensorSquare.sg3044", "child": "UniversalTensorSquares", "via": ["solution"]}
 {"parent": "OAI.UniversalTensorSquare.sg30441", "child": "OAI.Saxl.saxl_kronecker_pos", "via": ["solution"]}
@@ -88581,7 +88581,7 @@
 {"parent": "OAI.UniversalTensorSquare.sg3051", "child": "OAI.Saxl.saxl_kronecker_pos", "via": ["solution"]}
 {"parent": "OAI.UniversalTensorSquare.sg3051", "child": "OAI.UniversalTensorSquare.rowSquare_join", "via": ["solution"]}
 {"parent": "OAI.UniversalTensorSquare.sg3051", "child": "OAI.UniversalTensorSquare.sg0", "via": ["solution"]}
-{"parent": "OAI.UniversalTensorSquare.sg3051", "child": "OAIQ259US007", "via": ["statement"]}
+{"parent": "OAI.UniversalTensorSquare.sg3051", "child": "OAIQ259US007", "via": ["solution", "statement"]}
 {"parent": "OAI.UniversalTensorSquare.sg3051", "child": "OAIQ259US021", "via": ["solution"]}
 {"parent": "OAI.UniversalTensorSquare.sg3051", "child": "OAIQ259US022", "via": ["solution"]}
 {"parent": "OAI.UniversalTensorSquare.sg3051", "child": "UniversalTensorSquares", "via": ["solution"]}
@@ -88734,7 +88734,7 @@
 {"parent": "OAI.UniversalTensorSquare.sg3054", "child": "OAI.Saxl.saxl_kronecker_pos", "via": ["solution"]}
 {"parent": "OAI.UniversalTensorSquare.sg3054", "child": "OAI.UniversalTensorSquare.rowSquare_join", "via": ["solution"]}
 {"parent": "OAI.UniversalTensorSquare.sg3054", "child": "OAI.UniversalTensorSquare.sg0", "via": ["solution"]}
-{"parent": "OAI.UniversalTensorSquare.sg3054", "child": "OAIQ259US007", "via": ["statement"]}
+{"parent": "OAI.UniversalTensorSquare.sg3054", "child": "OAIQ259US007", "via": ["solution", "statement"]}
 {"parent": "OAI.UniversalTensorSquare.sg3054", "child": "OAIQ259US021", "via": ["solution"]}
 {"parent": "OAI.UniversalTensorSquare.sg3054", "child": "OAIQ259US022", "via": ["solution"]}
 {"parent": "OAI.UniversalTensorSquare.sg3054", "child": "UniversalTensorSquares", "via": ["solution"]}
@@ -89145,7 +89145,7 @@
 {"parent": "OAI.UniversalTensorSquare.sg30599", "child": "UniversalTensorSquares", "via": ["solution"]}
 {"parent": "OAI.UniversalTensorSquare.sg306", "child": "OAI.UniversalTensorSquare.rowSquare_trivial", "via": ["solution"]}
 {"parent": "OAI.UniversalTensorSquare.sg306", "child": "OAIQ259US004", "via": ["solution"]}
-{"parent": "OAI.UniversalTensorSquare.sg306", "child": "OAIQ259US007", "via": ["statement"]}
+{"parent": "OAI.UniversalTensorSquare.sg306", "child": "OAIQ259US007", "via": ["solution", "statement"]}
 {"parent": "OAI.UniversalTensorSquare.sg306", "child": "OAIQ259US021", "via": ["solution"]}
 {"parent": "OAI.UniversalTensorSquare.sg306", "child": "OAIQ259US022", "via": ["solution"]}
 {"parent": "OAI.UniversalTensorSquare.sg306", "child": "UniversalTensorSquares", "via": ["solution"]}
@@ -98602,7 +98602,7 @@
 {"parent": "OAI.UniversalTensorSquare.sg31997", "child": "UniversalTensorSquares", "via": ["solution"]}
 {"parent": "OAI.UniversalTensorSquare.sg32", "child": "OAI.UniversalTensorSquare.five_kronecker_pos", "via": ["solution"]}
 {"parent": "OAI.UniversalTensorSquare.sg32", "child": "OAI.UniversalTensorSquare.rowDiagram_eq", "via": ["solution"]}
-{"parent": "OAI.UniversalTensorSquare.sg32", "child": "OAIQ259US007", "via": ["statement"]}
+{"parent": "OAI.UniversalTensorSquare.sg32", "child": "OAIQ259US007", "via": ["solution", "statement"]}
 {"parent": "OAI.UniversalTensorSquare.sg32", "child": "OAIQ259US021", "via": ["solution"]}
 {"parent": "OAI.UniversalTensorSquare.sg32", "child": "UniversalTensorSquares", "via": ["solution"]}
 {"parent": "OAI.UniversalTensorSquare.sg320", "child": "OAI.UniversalTensorSquare.rowSquare_compact", "via": ["solution"]}

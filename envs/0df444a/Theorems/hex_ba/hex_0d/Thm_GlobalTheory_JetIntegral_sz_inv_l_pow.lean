@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_0d.Thm_GlobalTheory_JetIntegral_sz_inv_l_pow
 -- name    : GlobalTheory.JetIntegral.sz_inv_l_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:19:23.722242+00:00
 -- url     : https://prove2.me/theorems/ba0d6971-3109-57c4-952f-e685beec9a57

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_43.Thm_GlobalTheory_CuspOrth_eq_of_ip_eq
 -- name    : GlobalTheory.CuspOrth.eq_of_ip_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-14T05:42:02.36448+00:00
 -- url     : https://prove2.me/theorems/074312bf-755b-5fac-a58e-a02da8fab1fb

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_8f.Thm_GlobalTheory_Mem_Col2_ChEx_prV_sigR_eq
 -- name    : GlobalTheory.Mem.Col2.ChEx.prV_sigR_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-11T06:46:42.552115+00:00
 -- url     : https://prove2.me/theorems/168f10c9-3a66-5e0e-93b8-bbc5aae3a2f6

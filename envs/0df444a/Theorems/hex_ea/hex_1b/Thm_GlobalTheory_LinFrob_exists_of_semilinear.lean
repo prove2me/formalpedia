@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_1b.Thm_GlobalTheory_LinFrob_exists_of_semilinear
 -- name    : GlobalTheory.LinFrob.exists_of_semilinear
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T15:01:49.842225+00:00
 -- url     : https://prove2.me/theorems/ea1b6de9-ea5e-56b8-9610-85a032162238

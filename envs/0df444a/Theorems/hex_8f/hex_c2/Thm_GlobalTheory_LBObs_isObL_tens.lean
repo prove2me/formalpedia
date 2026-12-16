@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_c2.Thm_GlobalTheory_LBObs_isObL_tens
 -- name    : GlobalTheory.LBObs.isObL_tens
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T14:32:18.574274+00:00
 -- url     : https://prove2.me/theorems/8fc200d0-36c6-5a07-b3d5-aa47f1709357

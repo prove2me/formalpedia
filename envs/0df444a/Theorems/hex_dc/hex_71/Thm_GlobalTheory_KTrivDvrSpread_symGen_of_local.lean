@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_71.Thm_GlobalTheory_KTrivDvrSpread_symGen_of_local
 -- name    : GlobalTheory.KTrivDvrSpread.symGen_of_local
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:25:54.894303+00:00
 -- url     : https://prove2.me/theorems/dc713e14-8e30-57ac-b2cd-6f12efa2ea04

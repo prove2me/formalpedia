@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_c6.Thm_GlobalTheory_LocM_FJ_isFrame_id
 -- name    : GlobalTheory.LocM.FJ.isFrame_id
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T22:48:37.980035+00:00
 -- url     : https://prove2.me/theorems/51c69628-261c-5472-be77-27df09ca941f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_f9.Thm_GlobalTheory_LagrUniq_smul_of_commute
 -- name    : GlobalTheory.LagrUniq.smul_of_commute
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-11T06:46:36.245746+00:00
 -- url     : https://prove2.me/theorems/d4f90a1b-4021-50b8-a8ad-78088891eb59

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_86.Thm_GlobalTheory_Lev_conj_frameMatrix_submatrix_equiv
 -- name    : GlobalTheory.Lev.conj_frameMatrix_submatrix_equiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-14T05:35:27.819736+00:00
 -- url     : https://prove2.me/theorems/c48669f5-763f-5df1-ae0f-92e736e6ea1f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_c4.Thm_GlobalTheory_JetChain_pderiv_linS
 -- name    : GlobalTheory.JetChain.pderiv_linS
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-11T06:35:40.468258+00:00
 -- url     : https://prove2.me/theorems/62c441bf-be89-59a0-ae26-ff3de1cbf972

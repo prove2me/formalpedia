@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_72.Thm_GlobalTheory_GoodPos_level_norm
 -- name    : GlobalTheory.GoodPos.level_norm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:12:06.896722+00:00
 -- url     : https://prove2.me/theorems/3172bdd7-a768-5f6a-abe2-b173b0db061a

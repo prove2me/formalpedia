@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_3a.Thm_GlobalTheory_RealMult_Obj_holUnif_dim_eq
 -- name    : GlobalTheory.RealMult.Obj.holUnif_dim_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:22:51.30135+00:00
 -- url     : https://prove2.me/theorems/d13ab70f-14ac-5944-a3c2-feab1d083f65

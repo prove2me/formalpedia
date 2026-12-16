@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_84.Thm_GlobalTheory_HTSheaf_IsLiftAt_mem_fibLat
 -- name    : GlobalTheory.HTSheaf.IsLiftAt.mem_fibLat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:22:12.948066+00:00
 -- url     : https://prove2.me/theorems/d184be60-0d1b-5a8b-b223-883ad09ab335

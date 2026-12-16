@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_a2.Thm_GlobalTheory_MixXDblEv_law_one
 -- name    : GlobalTheory.MixXDblEv.law_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-14T06:06:27.02178+00:00
 -- url     : https://prove2.me/theorems/91a2304b-ea8a-5a78-94eb-8790d1db045e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_be.Thm_GlobalTheory_InvFieldComm_swap_snd_snd
 -- name    : GlobalTheory.InvFieldComm.swap_snd_snd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-11T06:28:59.277167+00:00
 -- url     : https://prove2.me/theorems/e1befc49-e4b9-5a4a-9d47-da90de6df567

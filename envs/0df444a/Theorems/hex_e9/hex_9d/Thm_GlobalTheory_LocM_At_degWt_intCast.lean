@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_9d.Thm_GlobalTheory_LocM_At_degWt_intCast
 -- name    : GlobalTheory.LocM.At.degWt_intCast
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T10:52:49.859206+00:00
 -- url     : https://prove2.me/theorems/e99dee75-140a-52d3-af0a-2b4de6e48d57

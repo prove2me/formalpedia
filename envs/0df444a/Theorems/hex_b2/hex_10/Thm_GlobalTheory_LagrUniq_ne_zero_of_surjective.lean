@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_10.Thm_GlobalTheory_LagrUniq_ne_zero_of_surjective
 -- name    : GlobalTheory.LagrUniq.ne_zero_of_surjective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-11T06:38:54.851453+00:00
 -- url     : https://prove2.me/theorems/b2104689-48f6-5fad-85b1-d1d259641b1b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_c4.Thm_GlobalTheory_LastTAllPf_vac_of_list
 -- name    : GlobalTheory.LastTAllPf.vac_of_list
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-11T06:53:41.46948+00:00
 -- url     : https://prove2.me/theorems/7cc498a5-98db-5b67-ac22-4d3a061d019f

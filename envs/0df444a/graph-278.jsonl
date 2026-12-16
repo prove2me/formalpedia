@@ -96519,28 +96519,28 @@
 {"parent": "ShapiroKaramataAczelVascGeometry.sum1_add", "child": "ShapiroKaramataAczelVascGeometry_9QFTM1", "via": ["solution", "statement"]}
 {"parent": "ShapiroKaramataAczelVascGeometry.shapiro_n14_strictly_positive_refutation", "child": "ShapiroKaramataAczelVascGeometry_9QFTM1", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp08_k3298", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.LastVertexLoc.rows_of_block", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_GridStandardVacuumScalarEqProdLocalPlaces", "via": ["statement"]}
-{"parent": "GlobalTheory.LastVertexLoc.rows_of_block", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_WeilActionSchrodingerModelFiniteIdempotent", "via": ["statement"]}
-{"parent": "GlobalTheory.LastVertexLoc.rows_of_block", "child": "Formalism.FourierDecayAlt.P.LEx2.L2", "via": ["statement"]}
-{"parent": "GlobalTheory.LastVertexLoc.rows_of_block", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_LatHatStabOfHatL", "via": ["statement"]}
-{"parent": "GlobalTheory.LastVertexLoc.rows_of_block", "child": "Formalism.L2.Th1.F.TaylorWp.T.id", "via": ["statement"]}
-{"parent": "GlobalTheory.LastVertexLoc.rows_of_block", "child": "GlobalTheory.LocalData.isLocalField", "via": ["statement"]}
-{"parent": "GlobalTheory.LastVertexLoc.rows_of_block", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_DetUnitaryConjAtPlaceEqDetLatticeBasisComponent", "via": ["statement"]}
-{"parent": "GlobalTheory.LastVertexLoc.rows_of_block", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_ActOChiRight", "via": ["statement"]}
-{"parent": "GlobalTheory.LastVertexLoc.rows_of_block", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_ExpansionSumProdLastVertexMovedEq", "via": ["statement"]}
-{"parent": "GlobalTheory.LastVertexLoc.rows_of_block", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_FlippedLocalTotalTensorFixedByInnerVertexLevel", "via": ["statement"]}
-{"parent": "GlobalTheory.LastVertexLoc.rows_of_block", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsIsThetaAtOfVac", "via": ["statement"]}
-{"parent": "GlobalTheory.LastVertexLoc.rows_of_block", "child": "GlobalTheory.LocalQuad.HermClass.Congr.submatrix", "via": ["statement"]}
-{"parent": "GlobalTheory.LastVertexLoc.rows_of_block", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_GivenLevelInner", "via": ["statement"]}
-{"parent": "GlobalTheory.LastVertexLoc.rows_of_block", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_RowShiftEq", "via": ["statement"]}
-{"parent": "GlobalTheory.LastVertexLoc.rows_of_block", "child": "Formalism.FourierDecayAlt.P.Mx6.PC.IsPolyS.id", "via": ["statement"]}
-{"parent": "GlobalTheory.LastVertexLoc.rows_of_block", "child": "GlobalTheory.IsGradedMap.id", "via": ["statement"]}
-{"parent": "GlobalTheory.LastVertexLoc.rows_of_block", "child": "Formalism.FourierDecayAlt.P.LEx1.L2", "via": ["statement"]}
-{"parent": "GlobalTheory.LastVertexLoc.rows_of_block", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_TopPairSourceCharProdLocalIdeles", "via": ["statement"]}
-{"parent": "GlobalTheory.LastVertexLoc.rows_of_block", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_ColPtInvMemStdLatIff", "via": ["statement"]}
-{"parent": "GlobalTheory.LastVertexLoc.rows_of_block", "child": "Formalism.L2.Th1.E.AnaSys.Rd.id", "via": ["statement"]}
-{"parent": "GlobalTheory.LastVertexLoc.rows_of_block", "child": "GlobalTheory.LocalQuad.HermClass.Congr.fromBlocks", "via": ["statement"]}
-{"parent": "GlobalTheory.LastVertexLoc.rows_of_block", "child": "P2M_Formalism_BasicNotions_Examples__LocF_isLocalField_abf02d17db6b", "via": ["statement"]}
+{"parent": "GlobalTheory.LastVertexLoc.rows_of_block", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_GridStandardVacuumScalarEqProdLocalPlaces", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.LastVertexLoc.rows_of_block", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_WeilActionSchrodingerModelFiniteIdempotent", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.LastVertexLoc.rows_of_block", "child": "Formalism.FourierDecayAlt.P.LEx2.L2", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.LastVertexLoc.rows_of_block", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_LatHatStabOfHatL", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.LastVertexLoc.rows_of_block", "child": "Formalism.L2.Th1.F.TaylorWp.T.id", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.LastVertexLoc.rows_of_block", "child": "GlobalTheory.LocalData.isLocalField", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.LastVertexLoc.rows_of_block", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_DetUnitaryConjAtPlaceEqDetLatticeBasisComponent", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.LastVertexLoc.rows_of_block", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_ActOChiRight", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.LastVertexLoc.rows_of_block", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_ExpansionSumProdLastVertexMovedEq", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.LastVertexLoc.rows_of_block", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_FlippedLocalTotalTensorFixedByInnerVertexLevel", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.LastVertexLoc.rows_of_block", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsIsThetaAtOfVac", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.LastVertexLoc.rows_of_block", "child": "GlobalTheory.LocalQuad.HermClass.Congr.submatrix", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.LastVertexLoc.rows_of_block", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_GivenLevelInner", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.LastVertexLoc.rows_of_block", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_RowShiftEq", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.LastVertexLoc.rows_of_block", "child": "Formalism.FourierDecayAlt.P.Mx6.PC.IsPolyS.id", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.LastVertexLoc.rows_of_block", "child": "GlobalTheory.IsGradedMap.id", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.LastVertexLoc.rows_of_block", "child": "Formalism.FourierDecayAlt.P.LEx1.L2", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.LastVertexLoc.rows_of_block", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_TopPairSourceCharProdLocalIdeles", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.LastVertexLoc.rows_of_block", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_ColPtInvMemStdLatIff", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.LastVertexLoc.rows_of_block", "child": "Formalism.L2.Th1.E.AnaSys.Rd.id", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.LastVertexLoc.rows_of_block", "child": "GlobalTheory.LocalQuad.HermClass.Congr.fromBlocks", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.LastVertexLoc.rows_of_block", "child": "P2M_Formalism_BasicNotions_Examples__LocF_isLocalField_abf02d17db6b", "via": ["solution", "statement"]}
 {"parent": "OV98.deltaMat_3_sym_boundary", "child": "OV98KostkaObstructionNonAsymptoticFock_86CB15", "via": ["solution", "statement"]}
 {"parent": "Airr_86VV0F.OV97.plucker_projection_domination", "child": "OV97HermiteBiehlerPluckerAsymptotics_86VV0F", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp07_k3433", "child": "GoldbachSieve", "via": ["solution", "statement"]}

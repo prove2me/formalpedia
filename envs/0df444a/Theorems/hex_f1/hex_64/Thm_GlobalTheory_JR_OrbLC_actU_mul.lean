@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_64.Thm_GlobalTheory_JR_OrbLC_actU_mul
 -- name    : GlobalTheory.JR.OrbLC.actU_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:03:16.625637+00:00
 -- url     : https://prove2.me/theorems/f1640c6b-c19b-5ba8-a2a1-e9cd51de4b2a

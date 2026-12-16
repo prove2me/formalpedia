@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_03.Thm_GlobalTheory_Mem_Col2_RatFrPt_glEquiv_mem_iff
 -- name    : GlobalTheory.Mem.Col2.RatFrPt.glEquiv_mem_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-11T06:52:25.261935+00:00
 -- url     : https://prove2.me/theorems/170397f5-05cf-5c3b-83cf-b9e27cb18081

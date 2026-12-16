@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_5b.Thm_GlobalTheory_LatAway_seam_locP_inj
 -- name    : GlobalTheory.LatAway.seam_locP_inj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-11T06:39:27.582745+00:00
 -- url     : https://prove2.me/theorems/855ba5dc-fc3f-5404-8331-d84d212d71a1

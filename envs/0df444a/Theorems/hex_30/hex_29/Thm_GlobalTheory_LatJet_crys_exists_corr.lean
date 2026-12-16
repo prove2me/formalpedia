@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_29.Thm_GlobalTheory_LatJet_crys_exists_corr
 -- name    : GlobalTheory.LatJet.crys_exists_corr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:39:50.833205+00:00
 -- url     : https://prove2.me/theorems/3029966d-4224-5bc0-80c5-8200403d389e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_62.Thm_GlobalTheory_LastPositionLin_lastDat_lin
 -- name    : GlobalTheory.LastPositionLin.lastDat_lin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:36:21.244062+00:00
 -- url     : https://prove2.me/theorems/f762f854-33bc-5f9f-8ddb-4f6c3f6a4788

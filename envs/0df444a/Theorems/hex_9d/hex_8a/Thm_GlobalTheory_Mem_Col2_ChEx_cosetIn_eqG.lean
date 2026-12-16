@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_8a.Thm_GlobalTheory_Mem_Col2_ChEx_cosetIn_eqG
 -- name    : GlobalTheory.Mem.Col2.ChEx.cosetIn_eqG
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-11T06:48:12.155961+00:00
 -- url     : https://prove2.me/theorems/9d8a598a-1e61-565b-8958-a5e7f33fdc9d

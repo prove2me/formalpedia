@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_40.Thm_GlobalTheory_LocM_Cht_FamPf_rat_core
 -- name    : GlobalTheory.LocM.Cht.FamPf.rat_core
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-11T06:44:11.512396+00:00
 -- url     : https://prove2.me/theorems/5740b17f-1f93-5d68-9dba-66bd2801f371

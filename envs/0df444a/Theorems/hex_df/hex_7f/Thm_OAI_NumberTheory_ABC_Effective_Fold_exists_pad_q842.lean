@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_7f.Thm_OAI_NumberTheory_ABC_Effective_Fold_exists_pad_q842
 -- name    : OAI.NumberTheory.ABC.Effective.Fold.exists_pad_q842
--- status  : Open
+-- status  : Proved
 -- author  : @dbenbenn
 -- created : 2026-12-16T01:21:10.800512+00:00
 -- url     : https://prove2.me/theorems/df7f67aa-ca8f-5e30-984a-b215393d50e6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_21.Thm_GlobalTheory_FinPlLoc_glue
 -- name    : GlobalTheory.FinPlLoc.glue
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T12:41:03.305383+00:00
 -- url     : https://prove2.me/theorems/a321ef5d-45ac-56ab-8ff2-377c4a614de8

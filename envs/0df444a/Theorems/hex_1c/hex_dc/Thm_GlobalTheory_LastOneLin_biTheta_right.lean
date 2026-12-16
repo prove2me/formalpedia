@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_dc.Thm_GlobalTheory_LastOneLin_biTheta_right
 -- name    : GlobalTheory.LastOneLin.biTheta_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:43:00.115204+00:00
 -- url     : https://prove2.me/theorems/1cdcdf42-ab85-5c48-af9e-a2df75c9e48d

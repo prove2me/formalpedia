@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_45.Thm_GlobalTheory_Mem_Col2_ChEx_ptDet_cqOf
 -- name    : GlobalTheory.Mem.Col2.ChEx.ptDet_cqOf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-11T06:48:32.637976+00:00
 -- url     : https://prove2.me/theorems/7545551d-021f-5e0f-bf2e-af6241ee5db4

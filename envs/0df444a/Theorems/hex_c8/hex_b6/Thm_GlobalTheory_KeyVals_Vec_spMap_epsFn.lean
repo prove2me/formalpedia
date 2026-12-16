@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_b6.Thm_GlobalTheory_KeyVals_Vec_spMap_epsFn
 -- name    : GlobalTheory.KeyVals.Vec.spMap_epsFn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:22:49.87933+00:00
 -- url     : https://prove2.me/theorems/c8b6d6d9-b9cf-5d7e-8e4b-f87145471a6d

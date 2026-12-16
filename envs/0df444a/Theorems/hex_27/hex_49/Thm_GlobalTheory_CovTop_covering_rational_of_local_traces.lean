@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_49.Thm_GlobalTheory_CovTop_covering_rational_of_local_traces
 -- name    : GlobalTheory.CovTop.covering_rational_of_local_traces
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T22:32:09.940378+00:00
 -- url     : https://prove2.me/theorems/27496dc7-5f99-5515-a4eb-51873b0abce8

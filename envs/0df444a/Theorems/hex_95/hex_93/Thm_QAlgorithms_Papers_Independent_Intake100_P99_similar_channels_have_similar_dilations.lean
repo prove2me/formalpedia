@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_93.Thm_QAlgorithms_Papers_Independent_Intake100_P99_similar_channels_have_similar_dilations
 -- name    : QAlgorithms.Papers.Independent.Intake100.P99.similar_channels_have_similar_dilations
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-10-30T16:15:17.526267+00:00
 -- url     : https://prove2.me/theorems/95936a46-4dcb-45ea-b4f6-00b663710f9f

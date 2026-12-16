@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_d3.Thm_GlobalTheory_Poinc_FinPts_isIntegral_of_poly
 -- name    : GlobalTheory.Poinc.FinPts.isIntegral_of_poly
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-14T06:06:37.822884+00:00
 -- url     : https://prove2.me/theorems/21d3287e-68bc-52a6-af2a-05990366f1e7

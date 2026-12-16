@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_34.Thm_GlobalTheory_KeyVals_DualBasis_exists_prod
 -- name    : GlobalTheory.KeyVals.DualBasis.exists_prod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:24:15.138369+00:00
 -- url     : https://prove2.me/theorems/4234d579-61cf-5654-8eb1-543f98f17cc9

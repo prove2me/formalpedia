@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_9d.Thm_GlobalTheory_T_diagonalLagrangian_invariantForm_unique
 -- name    : GlobalTheory.T.diagonalLagrangian_invariantForm_unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:06:51.102389+00:00
 -- url     : https://prove2.me/theorems/9a9de2b2-2e5a-57cc-8f03-b5d0d8a651fa

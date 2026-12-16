@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_28.Thm_Formalism_MainNotions_PairMembershipBlocks_restMEM_of_last
 -- name    : Formalism.MainNotions.PairMembershipBlocks.restMEM_of_last
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T12:20:20.152666+00:00
 -- url     : https://prove2.me/theorems/f6285967-58c7-52ed-8ddf-6f538a4c1f72

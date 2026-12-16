@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_21.Thm_GlobalTheory_CompanionTheory_Ar_Fan_vorFun_homog_superadd
 -- name    : GlobalTheory.CompanionTheory.Ar.Fan.vorFun_homog_superadd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T11:31:27.301238+00:00
 -- url     : https://prove2.me/theorems/c421fd2a-e127-5731-99c0-8c4f7f2e36b9

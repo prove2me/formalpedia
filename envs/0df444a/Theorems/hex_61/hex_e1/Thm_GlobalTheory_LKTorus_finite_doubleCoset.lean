@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_e1.Thm_GlobalTheory_LKTorus_finite_doubleCoset
 -- name    : GlobalTheory.LKTorus.finite_doubleCoset
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-11T05:32:53.47399+00:00
 -- url     : https://prove2.me/theorems/61e1613c-b35f-502f-ac60-ff8f9620e205

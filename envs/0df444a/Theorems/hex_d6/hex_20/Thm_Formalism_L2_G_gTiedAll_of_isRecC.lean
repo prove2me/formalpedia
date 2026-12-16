@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_20.Thm_Formalism_L2_G_gTiedAll_of_isRecC
 -- name    : Formalism.L2.G.gTiedAll_of_isRecC
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-14T06:06:46.007981+00:00
 -- url     : https://prove2.me/theorems/d620af1a-fe1a-566a-bd80-33a395dac999

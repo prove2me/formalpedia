@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_52.Thm_GlobalTheory_FamWtZero_exists_psi_van
 -- name    : GlobalTheory.FamWtZero.exists_psi_van
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T12:20:13.999314+00:00
 -- url     : https://prove2.me/theorems/b852b98c-ce2d-5661-8062-8dc8cbef08c2

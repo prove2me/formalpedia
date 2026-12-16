@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_38.Thm_GlobalTheory_KerDia_Eqv_xiOver_law
 -- name    : GlobalTheory.KerDia.Eqv.xiOver_law
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:32:12.780225+00:00
 -- url     : https://prove2.me/theorems/893849d0-8f3f-5660-86cc-2dbc323bb8b1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_49.Thm_GlobalTheory_JetBCGen_eq_jet_of_isJetElt
 -- name    : GlobalTheory.JetBCGen.eq_jet_of_isJetElt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:08:05.665175+00:00
 -- url     : https://prove2.me/theorems/72498bf1-1da6-5c79-b521-19a56fffd7f5

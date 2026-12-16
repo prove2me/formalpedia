@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_f2.Thm_GlobalTheory_JetChain_applyQ_eq
 -- name    : GlobalTheory.JetChain.applyQ_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-11T06:36:49.857454+00:00
 -- url     : https://prove2.me/theorems/5df257fe-5e4c-5f6a-97a8-c682bd746c45

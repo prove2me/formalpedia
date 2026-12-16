@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_2f.Thm_GlobalTheory_JacMono_herm_smul_right
 -- name    : GlobalTheory.JacMono.herm_smul_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:08:40.504818+00:00
 -- url     : https://prove2.me/theorems/752f82f3-08c1-5cd9-beb9-45a011a2e9bd

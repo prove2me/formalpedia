@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_c1.Thm_GlobalTheory_JetBCGen_map_t
 -- name    : GlobalTheory.JetBCGen.map_t
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:21:45.322677+00:00
 -- url     : https://prove2.me/theorems/a9c16bb8-0447-5691-b6ef-fc55c7c861b2

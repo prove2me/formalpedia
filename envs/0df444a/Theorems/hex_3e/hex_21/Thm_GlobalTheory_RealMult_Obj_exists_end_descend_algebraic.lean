@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_21.Thm_GlobalTheory_RealMult_Obj_exists_end_descend_algebraic
 -- name    : GlobalTheory.RealMult.Obj.exists_end_descend_algebraic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:18:31.801574+00:00
 -- url     : https://prove2.me/theorems/3e21ed5b-d11c-559b-9d40-c49ae6272a80

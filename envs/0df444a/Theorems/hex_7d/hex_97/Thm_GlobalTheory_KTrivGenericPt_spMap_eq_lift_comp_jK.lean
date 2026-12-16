@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_97.Thm_GlobalTheory_KTrivGenericPt_spMap_eq_lift_comp_jK
 -- name    : GlobalTheory.KTrivGenericPt.spMap_eq_lift_comp_jK
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:22:25.541898+00:00
 -- url     : https://prove2.me/theorems/7d97e601-7d97-51e1-ab6a-8165e3bd810c

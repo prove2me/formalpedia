@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_e8.Thm_GlobalTheory_JR_UnitStep_mom_sec_zero
 -- name    : GlobalTheory.JR.UnitStep.mom_sec_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:09:01.423052+00:00
 -- url     : https://prove2.me/theorems/1de8c319-f59b-5ba7-b7f5-6f51ac3fa100

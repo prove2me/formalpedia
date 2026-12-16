@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_06.Thm_GlobalTheory_T_mem_primitiveSubmodule_of_isCan_of_rigToExt_eq_zero
 -- name    : GlobalTheory.T.mem_primitiveSubmodule_of_isCan_of_rigToExt_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-11T05:39:18.04055+00:00
 -- url     : https://prove2.me/theorems/1f06ec27-853e-53c6-8acc-5f3b36d66fae

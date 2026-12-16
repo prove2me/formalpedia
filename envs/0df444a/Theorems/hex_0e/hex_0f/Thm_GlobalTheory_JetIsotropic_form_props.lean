@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_0f.Thm_GlobalTheory_JetIsotropic_form_props
 -- name    : GlobalTheory.JetIsotropic.form_props
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:21:30.502067+00:00
 -- url     : https://prove2.me/theorems/0e0f0993-5906-5f88-b0ec-11de02ee0c68

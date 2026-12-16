@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_1f.Thm_GlobalTheory_HighWtEmb_transfer
 -- name    : GlobalTheory.HighWtEmb.transfer
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:24:08.330151+00:00
 -- url     : https://prove2.me/theorems/751fb7dc-9a20-5865-b867-91b2c8a64973

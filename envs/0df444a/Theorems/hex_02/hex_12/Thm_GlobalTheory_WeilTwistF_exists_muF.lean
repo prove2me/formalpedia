@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_12.Thm_GlobalTheory_WeilTwistF_exists_muF
 -- name    : GlobalTheory.WeilTwistF.exists_muF
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T17:45:39.562971+00:00
 -- url     : https://prove2.me/theorems/0212d99f-f698-5c0a-aed3-55c5523aa3fb

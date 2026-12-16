@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_66.Thm_GlobalTheory_KSplit_indicator_eq
 -- name    : GlobalTheory.KSplit.indicator_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T06:39:24.594717+00:00
 -- url     : https://prove2.me/theorems/0a6648da-7739-57ea-adcc-49e3efafdd16

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_47.Thm_GlobalTheory_Mem_Col2_FunMv_hasRes_mul
 -- name    : GlobalTheory.Mem.Col2.FunMv.hasRes_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T06:46:56.169851+00:00
 -- url     : https://prove2.me/theorems/2d47b918-91c9-5f61-b762-bbd784dfbcce

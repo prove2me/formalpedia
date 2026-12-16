@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_7b.Thm_GlobalTheory_JR_UnitStep_mom_act_zero
 -- name    : GlobalTheory.JR.UnitStep.mom_act_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:10:21.036384+00:00
 -- url     : https://prove2.me/theorems/567bdbb8-ec0d-5b02-8899-7612a84831c3

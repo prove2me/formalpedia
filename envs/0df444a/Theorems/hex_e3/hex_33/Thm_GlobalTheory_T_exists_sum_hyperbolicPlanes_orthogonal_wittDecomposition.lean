@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_33.Thm_GlobalTheory_T_exists_sum_hyperbolicPlanes_orthogonal_wittDecomposition
 -- name    : GlobalTheory.T.exists_sum_hyperbolicPlanes_orthogonal_wittDecomposition
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-11T05:36:08.829622+00:00
 -- url     : https://prove2.me/theorems/e333df69-30e1-563b-85c6-0c253acc0075

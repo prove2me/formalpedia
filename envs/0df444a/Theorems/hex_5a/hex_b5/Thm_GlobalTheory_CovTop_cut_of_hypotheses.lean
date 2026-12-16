@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_b5.Thm_GlobalTheory_CovTop_cut_of_hypotheses
 -- name    : GlobalTheory.CovTop.cut_of_hypotheses
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-11T05:08:47.156932+00:00
 -- url     : https://prove2.me/theorems/5ab5bc8d-f279-57bc-8d0b-16c7ad8605f6

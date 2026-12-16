@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_30.Thm_GlobalTheory_LatSumCmp_vPt_inj
 -- name    : GlobalTheory.LatSumCmp.vPt_inj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-14T05:46:54.294191+00:00
 -- url     : https://prove2.me/theorems/7730a619-2714-506e-b6de-dd86efe8a876

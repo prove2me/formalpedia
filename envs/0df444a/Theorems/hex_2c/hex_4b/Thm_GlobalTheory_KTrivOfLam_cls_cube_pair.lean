@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_4b.Thm_GlobalTheory_KTrivOfLam_cls_cube_pair
 -- name    : GlobalTheory.KTrivOfLam.cls_cube_pair
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T06:46:26.459484+00:00
 -- url     : https://prove2.me/theorems/2c4bd766-a642-5613-9319-67a810a2d5c8

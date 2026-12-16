@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for OAI.NumberTheory.ABC.Effective.Fold.Plan.leg_q842
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @dbenbenn
 -- created : 2026-12-16T01:36:33.706722+00:00
 -- url     : https://prove2.me/submissions/34e94489-36d9-4c50-97fa-a390915eb121
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Lean
 import Mathlib.Algebra.BigOperators.Fin

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_6e.Thm_GlobalTheory_JetChain_eval_jetLin
 -- name    : GlobalTheory.JetChain.eval_jetLin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-11T06:35:42.710103+00:00
 -- url     : https://prove2.me/theorems/476ee741-199a-5817-991c-9a897fe99849

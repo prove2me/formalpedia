@@ -92662,7 +92662,7 @@
 {"parent": "GlobalTheory.EtC.MVExact.md_comp", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_LocallyEqualOrUnit", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.EtC.MVExact.md_comp", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_EtaleSheafShortComplexExactIffLocallyStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.EtC.MVExact.md_comp", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_FreeEtaleModuleSheafMapMonoEpiIso", "via": ["solution", "statement"]}
-{"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp01_remainder", "child": "GoldbachSieve", "via": ["statement"]}
+{"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp01_remainder", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.TorsionForm.Gauge.NablaConj.mder_congr", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExtMapComp", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.TorsionForm.Gauge.NablaConj.mder_congr", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ReframeVerticalDerivative", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.TorsionForm.Gauge.NablaConj.mder_congr", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_FrameMapWedgeCompat", "via": ["solution", "statement"]}

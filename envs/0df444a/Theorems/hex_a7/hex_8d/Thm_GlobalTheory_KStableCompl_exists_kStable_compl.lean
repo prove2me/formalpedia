@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_8d.Thm_GlobalTheory_KStableCompl_exists_kStable_compl
 -- name    : GlobalTheory.KStableCompl.exists_kStable_compl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T22:44:11.901811+00:00
 -- url     : https://prove2.me/theorems/a78d3085-c710-5568-86db-811823603e5f

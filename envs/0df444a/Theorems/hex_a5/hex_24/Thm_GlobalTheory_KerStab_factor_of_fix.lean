@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_24.Thm_GlobalTheory_KerStab_factor_of_fix
 -- name    : GlobalTheory.KerStab.factor_of_fix
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-11T06:40:44.322765+00:00
 -- url     : https://prove2.me/theorems/a524d706-21c3-56fa-bfd9-ed572cb54a44

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_62.Thm_GlobalTheory_LiftInterp_castFrame_symm_cast
 -- name    : GlobalTheory.LiftInterp.castFrame_symm_cast
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-11T06:43:04.994209+00:00
 -- url     : https://prove2.me/theorems/776225cd-e3df-52ff-bf70-1d31e44247b4

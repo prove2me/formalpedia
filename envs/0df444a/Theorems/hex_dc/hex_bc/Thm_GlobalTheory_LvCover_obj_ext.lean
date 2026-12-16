@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_bc.Thm_GlobalTheory_LvCover_obj_ext
 -- name    : GlobalTheory.LvCover.obj_ext
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-11T06:47:07.567995+00:00
 -- url     : https://prove2.me/theorems/dcbcf987-2e70-5cc0-9ad1-2df79d08bcf7

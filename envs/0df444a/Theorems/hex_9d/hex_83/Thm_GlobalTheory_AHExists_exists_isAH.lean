@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_83.Thm_GlobalTheory_AHExists_exists_isAH
 -- name    : GlobalTheory.AHExists.exists_isAH
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:57:36.894363+00:00
 -- url     : https://prove2.me/theorems/9d8355e7-be43-51d3-a6a7-0e50fa5bf893

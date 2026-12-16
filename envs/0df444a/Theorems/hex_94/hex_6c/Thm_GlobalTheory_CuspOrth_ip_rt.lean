@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_6c.Thm_GlobalTheory_CuspOrth_ip_rt
 -- name    : GlobalTheory.CuspOrth.ip_rt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-14T05:56:56.386202+00:00
 -- url     : https://prove2.me/theorems/946c2bb1-f018-5c62-baae-e55e27daa02a

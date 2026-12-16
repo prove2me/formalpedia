@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_bb.Thm_GlobalTheory_LatIdemVac_tensorAt_trans
 -- name    : GlobalTheory.LatIdemVac.tensorAt_trans
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:41:55.813679+00:00
 -- url     : https://prove2.me/theorems/77bbad79-844d-5328-aef6-d353caa434e3

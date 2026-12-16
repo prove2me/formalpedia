@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_ef.Thm_GlobalTheory_CommonCover_exists_cover_field
 -- name    : GlobalTheory.CommonCover.exists_cover_field
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:01:15.462503+00:00
 -- url     : https://prove2.me/theorems/0def8fdd-ab60-58aa-bce7-f48803c62d45

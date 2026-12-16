@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_d9.Thm_GlobalTheory_Mem_Col2_LowerTie_lowerMap_std
 -- name    : GlobalTheory.Mem.Col2.LowerTie.lowerMap_std
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T14:45:17.754138+00:00
 -- url     : https://prove2.me/theorems/03d98037-2285-5445-a697-ef08a44b29d6

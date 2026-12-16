@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_35.Thm_GlobalTheory_JetTransport_jetLin_map
 -- name    : GlobalTheory.JetTransport.jetLin_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-11T06:40:28.779588+00:00
 -- url     : https://prove2.me/theorems/2235c67b-765c-571b-a7c7-394ecddfbb0c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_e5.Thm_GlobalTheory_LastLevUnit_givenLevel_pos
 -- name    : GlobalTheory.LastLevUnit.givenLevel_pos
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:36:24.129041+00:00
 -- url     : https://prove2.me/theorems/21e525e7-c8d4-5288-b901-5b94f1b7ab9a

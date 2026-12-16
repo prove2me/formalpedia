@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_02.Thm_Formalism_MainNotions_Proposition5Numerics_restAlgG
 -- name    : Formalism.MainNotions.Proposition5Numerics.restAlgG
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T22:03:53.54955+00:00
 -- url     : https://prove2.me/theorems/6e02366f-2491-5d5c-8ac3-4b1b7ae74252

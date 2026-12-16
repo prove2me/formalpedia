@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_d8.Thm_GlobalTheory_ChartReps_reps_of_chart
 -- name    : GlobalTheory.ChartReps.reps_of_chart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:05:25.208814+00:00
 -- url     : https://prove2.me/theorems/e7d87caa-081e-548f-87dd-5fd28088e88c

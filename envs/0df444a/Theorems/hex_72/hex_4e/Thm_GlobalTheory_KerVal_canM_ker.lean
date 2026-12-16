@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_4e.Thm_GlobalTheory_KerVal_canM_ker
 -- name    : GlobalTheory.KerVal.canM_ker
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-11T06:38:16.316988+00:00
 -- url     : https://prove2.me/theorems/724e787c-4a35-5f46-a938-4a96b2f492af

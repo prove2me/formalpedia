@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_f9.Thm_GlobalTheory_InvFieldComm_top_le_trP
 -- name    : GlobalTheory.InvFieldComm.top_le_trP
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-11T06:30:48.52968+00:00
 -- url     : https://prove2.me/theorems/d3f9ccb9-46f6-5d8b-b40f-c311c59bbf93

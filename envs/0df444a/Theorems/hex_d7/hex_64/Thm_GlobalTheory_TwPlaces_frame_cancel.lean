@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_64.Thm_GlobalTheory_TwPlaces_frame_cancel
 -- name    : GlobalTheory.TwPlaces.frame_cancel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-14T06:06:07.774049+00:00
 -- url     : https://prove2.me/theorems/d7643b70-bdaf-5de4-afb0-e367048efaf2

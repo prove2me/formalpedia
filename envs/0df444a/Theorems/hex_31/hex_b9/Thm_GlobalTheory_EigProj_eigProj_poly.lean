@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_b9.Thm_GlobalTheory_EigProj_eigProj_poly
 -- name    : GlobalTheory.EigProj.eigProj_poly
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:13:23.934295+00:00
 -- url     : https://prove2.me/theorems/31b9c869-42d5-59b4-9355-7e9f3e93bd01

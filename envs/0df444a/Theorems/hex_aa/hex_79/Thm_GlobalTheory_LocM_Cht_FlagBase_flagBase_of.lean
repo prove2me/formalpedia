@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_79.Thm_GlobalTheory_LocM_Cht_FlagBase_flagBase_of
 -- name    : GlobalTheory.LocM.Cht.FlagBase.flagBase_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T22:46:58.98247+00:00
 -- url     : https://prove2.me/theorems/aa796f4c-ccbf-5b71-acfd-6e81c0836994

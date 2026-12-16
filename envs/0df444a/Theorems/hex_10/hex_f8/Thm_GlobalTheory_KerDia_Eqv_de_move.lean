@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_f8.Thm_GlobalTheory_KerDia_Eqv_de_move
 -- name    : GlobalTheory.KerDia.Eqv.de_move
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:24:03.284269+00:00
 -- url     : https://prove2.me/theorems/10f86f81-749b-5dad-8eb6-70503c72294c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_27.Thm_GlobalTheory_LogKSDiv_LocSpan_stalkHom_comp_algX
 -- name    : GlobalTheory.LogKSDiv.LocSpan.stalkHom_comp_algX
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T17:04:14.795284+00:00
 -- url     : https://prove2.me/theorems/b227de9d-7799-59a6-8c07-dfdfb462b39a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_ed.Thm_GlobalTheory_EvZeroUniq_rho_apply_zero
 -- name    : GlobalTheory.EvZeroUniq.rho_apply_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-14T06:03:51.134288+00:00
 -- url     : https://prove2.me/theorems/caed65d0-0735-5084-8392-bc518190cb21

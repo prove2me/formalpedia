@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_5e.Thm_GlobalTheory_HilbFam_EisCmp_term_eq
 -- name    : GlobalTheory.HilbFam.EisCmp.term_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:01:34.792362+00:00
 -- url     : https://prove2.me/theorems/fc5efaec-e4b4-56e8-8980-bc2ecb82fb70

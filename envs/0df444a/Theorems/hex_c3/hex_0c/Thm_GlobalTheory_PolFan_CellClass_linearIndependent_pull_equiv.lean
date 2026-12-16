@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_0c.Thm_GlobalTheory_PolFan_CellClass_linearIndependent_pull_equiv
 -- name    : GlobalTheory.PolFan.CellClass.linearIndependent_pull_equiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:51:06.75201+00:00
 -- url     : https://prove2.me/theorems/c30c0e38-ed4c-58ab-8b64-85aba7f94076

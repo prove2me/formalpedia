@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_82.Thm_GlobalTheory_HilbFam_BrVal_isGVal_of_isEisValue
 -- name    : GlobalTheory.HilbFam.BrVal.isGVal_of_isEisValue
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:03:12.917679+00:00
 -- url     : https://prove2.me/theorems/e5828d22-4d37-5c44-ae6d-24cbcdcf40ed

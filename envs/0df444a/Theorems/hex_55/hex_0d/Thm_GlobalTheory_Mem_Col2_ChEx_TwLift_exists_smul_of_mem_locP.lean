@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_0d.Thm_GlobalTheory_Mem_Col2_ChEx_TwLift_exists_smul_of_mem_locP
 -- name    : GlobalTheory.Mem.Col2.ChEx.TwLift.exists_smul_of_mem_locP
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-11T06:44:48.897253+00:00
 -- url     : https://prove2.me/theorems/550d8131-dfa6-5479-a44a-c9878e7050eb

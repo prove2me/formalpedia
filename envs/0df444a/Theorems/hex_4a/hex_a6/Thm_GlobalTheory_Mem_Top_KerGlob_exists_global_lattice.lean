@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_a6.Thm_GlobalTheory_Mem_Top_KerGlob_exists_global_lattice
 -- name    : GlobalTheory.Mem.Top.KerGlob.exists_global_lattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T13:44:37.535081+00:00
 -- url     : https://prove2.me/theorems/4aa6797c-4c73-5e43-a2c4-3de07e5f0257

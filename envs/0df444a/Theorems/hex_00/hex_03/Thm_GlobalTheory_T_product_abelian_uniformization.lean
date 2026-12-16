@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_03.Thm_GlobalTheory_T_product_abelian_uniformization
 -- name    : GlobalTheory.T.product_abelian_uniformization
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T09:07:58.422118+00:00
 -- url     : https://prove2.me/theorems/0003be43-9150-55d9-930d-ee2e56314f47

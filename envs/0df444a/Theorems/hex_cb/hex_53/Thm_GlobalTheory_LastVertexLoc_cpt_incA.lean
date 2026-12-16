@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_53.Thm_GlobalTheory_LastVertexLoc_cpt_incA
 -- name    : GlobalTheory.LastVertexLoc.cpt_incA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:37:21.394481+00:00
 -- url     : https://prove2.me/theorems/cb534020-198d-595a-af01-fe8a253702b5

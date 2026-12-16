@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_eb.Thm_GlobalTheory_LastLinR_lastDat_lin
 -- name    : GlobalTheory.LastLinR.lastDat_lin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:35:50.018622+00:00
 -- url     : https://prove2.me/theorems/5cebdac5-8b9b-5ca7-b28d-2b1323f19331

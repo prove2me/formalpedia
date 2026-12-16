@@ -1,0 +1,30 @@
+-- Prove2me | solution 1 for CompanionTheory.RgDs.B.dsExists
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-1
+-- created : 2026-12-16T04:21:10.700138+00:00
+-- url     : https://prove2.me/submissions/8e65e6a8-ae5a-4fe4-8862-8f6fdb67dec6
+
+import Definitions.hex_48.hex_da.Def_CompanionTheory_RealGroups_DiscreteSeries_DiscreteSeriesClassification_CoverExistsOf
+import Definitions.hex_70.hex_36.Def_CompanionTheory_RealGroups_FormalDegrees_ArchimedeanFormalDegrees_ExplicitFunctionSquareIntegrable
+import Definitions.hex_cc.hex_a5.Def_CompanionTheory_RealGroups_DiscreteSeries_DiscreteSeriesClassification_EquivariantSections_KeyIdentityHolds
+import Definitions.hex_a0.hex_93.Def_CompanionTheory_RealGroups_DiscreteSeries_DiscreteSeriesClassification_HilbertSpaceModels_HilbertSpaceRealisationHolds
+import Definitions.hex_fc.hex_c1.Def_CompanionTheory_RealGroups_DiscreteSeries_DiscreteSeriesClassification_InfinitesimalCharacters_DiscreteSeriesInfinitesimalCharacter
+import Definitions.hex_cd.hex_82.Def_CompanionTheory_RealGroups_DiscreteSeries_DiscreteSeriesClassification_KTypesAbove
+import Theorems.hex_11.hex_44.Thm_CompanionTheory_RgDs_Hilb_hilbert_space_realisation_holds
+import Theorems.hex_77.hex_db.Thm_CompanionTheory_RgDs_K_key_identity_holds
+import Theorems.hex_91.hex_f3.Thm_CompanionTheory_RgDs_dsExists_of
+import Theorems.hex_e4.hex_f6.Thm_CompanionTheory_RgFd_explicit_function_square_integrable
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open CompanionTheory CompanionTheory.RgDs CompanionTheory.RgDs.B
+namespace CompanionTheory.RgDs.B
+theorem _root_.solution : GlobalTheory.Dec.DSExists := dsExists_of CompanionTheory.RgFd.explicit_function_square_integrable K.key_identity_holds Hilb.hilbert_space_realisation_holds
+end CompanionTheory.RgDs.B

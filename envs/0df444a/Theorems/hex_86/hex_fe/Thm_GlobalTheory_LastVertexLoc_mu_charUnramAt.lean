@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_fe.Thm_GlobalTheory_LastVertexLoc_mu_charUnramAt
 -- name    : GlobalTheory.LastVertexLoc.mu_charUnramAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-14T05:37:17.164126+00:00
 -- url     : https://prove2.me/theorems/86fe01ef-c7a0-579f-9f93-0f89328bddef

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_ce.Thm_OAI_NumberTheory_ABC_Effective_log_radical_bound
 -- name    : OAI.NumberTheory.ABC.Effective.log_radical_bound
--- status  : Open
+-- status  : Proved
 -- author  : @dbenbenn
 -- created : 2026-12-14T15:01:08.072128+00:00
 -- url     : https://prove2.me/theorems/1bcec441-51dc-529e-ad9a-642659290d2b

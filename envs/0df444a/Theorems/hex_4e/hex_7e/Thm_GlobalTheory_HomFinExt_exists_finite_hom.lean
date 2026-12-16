@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_7e.Thm_GlobalTheory_HomFinExt_exists_finite_hom
 -- name    : GlobalTheory.HomFinExt.exists_finite_hom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:06:39.927483+00:00
 -- url     : https://prove2.me/theorems/4e7ebe47-4423-52c0-8188-b255fd7e8439

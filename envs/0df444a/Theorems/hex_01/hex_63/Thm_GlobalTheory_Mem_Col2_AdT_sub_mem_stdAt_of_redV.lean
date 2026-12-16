@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_63.Thm_GlobalTheory_Mem_Col2_AdT_sub_mem_stdAt_of_redV
 -- name    : GlobalTheory.Mem.Col2.AdT.sub_mem_stdAt_of_redV
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-11T06:46:53.072651+00:00
 -- url     : https://prove2.me/theorems/01636db4-5283-51f6-b279-fc6cfa85e3dd

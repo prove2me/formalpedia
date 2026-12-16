@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_e4.Thm_GlobalTheory_Poinc_FinPts_mem_O_of_isIntegral
 -- name    : GlobalTheory.Poinc.FinPts.mem_O_of_isIntegral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-14T06:05:00.904508+00:00
 -- url     : https://prove2.me/theorems/52e4e698-4fd1-54c4-a752-c9342f5e21fa

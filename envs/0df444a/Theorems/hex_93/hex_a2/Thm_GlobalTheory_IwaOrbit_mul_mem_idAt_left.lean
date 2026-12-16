@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_a2.Thm_GlobalTheory_IwaOrbit_mul_mem_idAt_left
 -- name    : GlobalTheory.IwaOrbit.mul_mem_idAt_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:00:29.70218+00:00
 -- url     : https://prove2.me/theorems/93a29fd8-5174-596d-b13f-c5e55bd42b22

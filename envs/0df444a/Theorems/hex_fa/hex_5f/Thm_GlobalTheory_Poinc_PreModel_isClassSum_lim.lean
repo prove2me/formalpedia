@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_5f.Thm_GlobalTheory_Poinc_PreModel_isClassSum_lim
 -- name    : GlobalTheory.Poinc.PreModel.isClassSum_lim
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-14T06:10:09.552549+00:00
 -- url     : https://prove2.me/theorems/fa5f64d8-fe97-5008-835e-85ba38fff2ff

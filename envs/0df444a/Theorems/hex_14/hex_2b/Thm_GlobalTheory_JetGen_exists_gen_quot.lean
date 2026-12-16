@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_2b.Thm_GlobalTheory_JetGen_exists_gen_quot
 -- name    : GlobalTheory.JetGen.exists_gen_quot
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:13:53.566163+00:00
 -- url     : https://prove2.me/theorems/142b10fa-4512-5d74-aff0-81c78f1a08ce

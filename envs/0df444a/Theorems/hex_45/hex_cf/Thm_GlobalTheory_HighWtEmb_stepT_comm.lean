@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_cf.Thm_GlobalTheory_HighWtEmb_stepT_comm
 -- name    : GlobalTheory.HighWtEmb.stepT_comm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:04:28.391911+00:00
 -- url     : https://prove2.me/theorems/45cf5d56-4bb5-5b47-8103-e1f485b1df83

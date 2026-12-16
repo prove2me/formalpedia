@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_b7.Thm_GlobalTheory_LatIdemVac_tensorWith_apply
 -- name    : GlobalTheory.LatIdemVac.tensorWith_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:42:11.823448+00:00
 -- url     : https://prove2.me/theorems/79b76879-5ce3-5250-9200-f132883fb6f1

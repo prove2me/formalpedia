@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_0f.Thm_GlobalTheory_LvCover_M_dvd_top
 -- name    : GlobalTheory.LvCover.M_dvd_top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-11T06:44:47.852495+00:00
 -- url     : https://prove2.me/theorems/920f0efd-8a9a-577b-94a0-cde1a25e16b0

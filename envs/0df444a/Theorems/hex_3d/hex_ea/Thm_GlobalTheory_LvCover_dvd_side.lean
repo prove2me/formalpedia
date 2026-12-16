@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_ea.Thm_GlobalTheory_LvCover_dvd_side
 -- name    : GlobalTheory.LvCover.dvd_side
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-11T06:44:29.508697+00:00
 -- url     : https://prove2.me/theorems/3deaa332-6019-5298-aae7-f0a89883225b

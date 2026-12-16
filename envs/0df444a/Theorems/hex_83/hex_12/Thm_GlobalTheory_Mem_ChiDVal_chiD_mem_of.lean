@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_12.Thm_GlobalTheory_Mem_ChiDVal_chiD_mem_of
 -- name    : GlobalTheory.Mem.ChiDVal.chiD_mem_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T11:48:27.075666+00:00
 -- url     : https://prove2.me/theorems/83120443-4c97-57c2-9099-1b8bede23a21

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_04.Thm_GlobalTheory_TaylorInj_rel_pow
 -- name    : GlobalTheory.TaylorInj.rel_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:39:45.823885+00:00
 -- url     : https://prove2.me/theorems/0004d278-15dd-5656-9039-12fb27ffea62

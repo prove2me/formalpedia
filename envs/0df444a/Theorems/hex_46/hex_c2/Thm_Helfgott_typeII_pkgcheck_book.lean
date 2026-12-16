@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_c2.Thm_Helfgott_typeII_pkgcheck_book
 -- name    : Helfgott.typeII_pkgcheck_book
--- status  : Open
+-- status  : Proved
 -- author  : @Barry_Wu
 -- created : 2026-12-15T12:48:25.823479+00:00
 -- url     : https://prove2.me/theorems/46c26dfb-c308-5148-a2ae-9e87ea938dbb

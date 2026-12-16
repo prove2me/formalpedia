@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_75.Thm_GlobalTheory_JetTransport_weight_wD
 -- name    : GlobalTheory.JetTransport.weight_wD
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-11T06:37:48.355567+00:00
 -- url     : https://prove2.me/theorems/c5753589-3bf6-5d17-a36c-631af3405137

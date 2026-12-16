@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_da.Thm_PositivityTheory_Rg_BcB_SpectralAccumulation_LV_tens_typ
 -- name    : PositivityTheory.Rg.BcB.SpectralAccumulation.LV.tens_typ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:00:57.438928+00:00
 -- url     : https://prove2.me/theorems/cada6ff7-4704-5e8b-aeea-4cf185704e77

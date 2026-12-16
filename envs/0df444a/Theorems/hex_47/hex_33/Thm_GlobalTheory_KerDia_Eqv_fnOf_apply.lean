@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_33.Thm_GlobalTheory_KerDia_Eqv_fnOf_apply
 -- name    : GlobalTheory.KerDia.Eqv.fnOf_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:24:07.484126+00:00
 -- url     : https://prove2.me/theorems/47339c8b-4c9f-5ae0-9cbe-25cd041ec976

@@ -74100,19 +74100,19 @@
 {"parent": "GlobalTheory.ScalarReps.actO_half", "child": "GlobalTheory.IsLogBounded.diagonal", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ScalarReps.actO_half", "child": "Formalism.FourierDecayAlt.P.LEx2.L2", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ScalarReps.actO_half", "child": "Formalism.MainNotions.Lnk.Mod.he", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.Mem.Col2.TwEx.evLg_canonical", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ExistsColumnInputAssembled", "via": ["statement"]}
-{"parent": "GlobalTheory.Mem.Col2.TwEx.evLg_canonical", "child": "Formalism.L2.Host.Frame.range", "via": ["statement"]}
-{"parent": "GlobalTheory.Mem.Col2.TwEx.evLg_canonical", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ExistsColInJetsIn", "via": ["statement"]}
-{"parent": "GlobalTheory.Mem.Col2.TwEx.evLg_canonical", "child": "Formalism_LocalToGlobal_KernelLattices_KerHypAll", "via": ["statement"]}
-{"parent": "GlobalTheory.Mem.Col2.TwEx.evLg_canonical", "child": "Development_AbelianVarietyTheory_Definitions_AutomorphicMembership_CmQuadraticFormEqAlternatingForm", "via": ["statement"]}
-{"parent": "GlobalTheory.Mem.Col2.TwEx.evLg_canonical", "child": "Formalism.L2.Host.HostTied.embE", "via": ["statement"]}
-{"parent": "GlobalTheory.Mem.Col2.TwEx.evLg_canonical", "child": "Development_AbelianVarietyTheory_Definitions_AutomorphicMembership_FixedVectorEqOfStandardData", "via": ["statement"]}
-{"parent": "GlobalTheory.Mem.Col2.TwEx.evLg_canonical", "child": "Development_AbelianVarietyTheory_Definitions_AutomorphicMembership_IsTwIffCanonEq", "via": ["statement"]}
-{"parent": "GlobalTheory.Mem.Col2.TwEx.evLg_canonical", "child": "Development_AbelianVarietyTheory_Definitions_AutomorphicMembership_IsHalfPtIff", "via": ["statement"]}
-{"parent": "GlobalTheory.Mem.Col2.TwEx.evLg_canonical", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_JetsInOfIsTw", "via": ["statement"]}
-{"parent": "GlobalTheory.Mem.Col2.TwEx.evLg_canonical", "child": "Development_AbelianVarietyTheory_Definitions_GlobalTwisting_IdxMatNF", "via": ["statement"]}
-{"parent": "GlobalTheory.Mem.Col2.TwEx.evLg_canonical", "child": "Formalism.BasicNotions.D7.NuFull.rank", "via": ["statement"]}
-{"parent": "GlobalTheory.Mem.Col2.TwEx.evLg_canonical", "child": "Development_AbelianVarietyTheory_Definitions_AutomorphicMembership_JetsInIffStepField", "via": ["statement"]}
+{"parent": "GlobalTheory.Mem.Col2.TwEx.evLg_canonical", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ExistsColumnInputAssembled", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mem.Col2.TwEx.evLg_canonical", "child": "Formalism.L2.Host.Frame.range", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mem.Col2.TwEx.evLg_canonical", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ExistsColInJetsIn", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mem.Col2.TwEx.evLg_canonical", "child": "Formalism_LocalToGlobal_KernelLattices_KerHypAll", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mem.Col2.TwEx.evLg_canonical", "child": "Development_AbelianVarietyTheory_Definitions_AutomorphicMembership_CmQuadraticFormEqAlternatingForm", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mem.Col2.TwEx.evLg_canonical", "child": "Formalism.L2.Host.HostTied.embE", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mem.Col2.TwEx.evLg_canonical", "child": "Development_AbelianVarietyTheory_Definitions_AutomorphicMembership_FixedVectorEqOfStandardData", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mem.Col2.TwEx.evLg_canonical", "child": "Development_AbelianVarietyTheory_Definitions_AutomorphicMembership_IsTwIffCanonEq", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mem.Col2.TwEx.evLg_canonical", "child": "Development_AbelianVarietyTheory_Definitions_AutomorphicMembership_IsHalfPtIff", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mem.Col2.TwEx.evLg_canonical", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_JetsInOfIsTw", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mem.Col2.TwEx.evLg_canonical", "child": "Development_AbelianVarietyTheory_Definitions_GlobalTwisting_IdxMatNF", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mem.Col2.TwEx.evLg_canonical", "child": "Formalism.BasicNotions.D7.NuFull.rank", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mem.Col2.TwEx.evLg_canonical", "child": "Development_AbelianVarietyTheory_Definitions_AutomorphicMembership_JetsInIffStepField", "via": ["solution", "statement"]}
 {"parent": "DynApproxIdx.Main.chronological_shared_parse_workload", "child": "DynApproxIdx_Main_OnlineParseTranscript", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.CTFin.Slice1.Height.height_lev_le", "child": "Formalism.L2.DIV.DivClauses.height", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.CTFin.Slice1.Height.height_lev_le", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_CommuteRtOfMemZalg", "via": ["solution", "statement"]}
@@ -93513,19 +93513,19 @@
 {"parent": "GlobalTheory.DilScalar.idemAt_mul_int", "child": "Formalism_LocalToGlobal_IndefiniteReal_FinitePlaces_FinPartDetAtInvInt", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.DilScalar.idemAt_mul_int", "child": "Formalism.FourierDecayAlt.P.LEx2.L2", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.DilScalar.idemAt_mul_int", "child": "Formalism.MainNotions.Lnk.Mod.he", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.Mem.Col2.TwIdxEx.evLg_canonical", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ExistsColumnInputAssembled", "via": ["statement"]}
-{"parent": "GlobalTheory.Mem.Col2.TwIdxEx.evLg_canonical", "child": "Formalism.L2.Host.Frame.range", "via": ["statement"]}
-{"parent": "GlobalTheory.Mem.Col2.TwIdxEx.evLg_canonical", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ExistsColInJetsIn", "via": ["statement"]}
-{"parent": "GlobalTheory.Mem.Col2.TwIdxEx.evLg_canonical", "child": "Formalism_LocalToGlobal_KernelLattices_KerHypAll", "via": ["statement"]}
-{"parent": "GlobalTheory.Mem.Col2.TwIdxEx.evLg_canonical", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_EvLgCanonical", "via": ["statement"]}
-{"parent": "GlobalTheory.Mem.Col2.TwIdxEx.evLg_canonical", "child": "Development_AbelianVarietyTheory_Definitions_AutomorphicMembership_CmQuadraticFormEqAlternatingForm", "via": ["statement"]}
-{"parent": "GlobalTheory.Mem.Col2.TwIdxEx.evLg_canonical", "child": "Formalism.L2.Host.HostTied.embE", "via": ["statement"]}
-{"parent": "GlobalTheory.Mem.Col2.TwIdxEx.evLg_canonical", "child": "Development_AbelianVarietyTheory_Definitions_AutomorphicMembership_FixedVectorEqOfStandardData", "via": ["statement"]}
-{"parent": "GlobalTheory.Mem.Col2.TwIdxEx.evLg_canonical", "child": "Development_AbelianVarietyTheory_Definitions_AutomorphicMembership_IsTwIffCanonEq", "via": ["statement"]}
-{"parent": "GlobalTheory.Mem.Col2.TwIdxEx.evLg_canonical", "child": "Development_AbelianVarietyTheory_Definitions_AutomorphicMembership_IsHalfPtIff", "via": ["statement"]}
-{"parent": "GlobalTheory.Mem.Col2.TwIdxEx.evLg_canonical", "child": "Development_AbelianVarietyTheory_Definitions_GlobalTwisting_IdxMatNF", "via": ["statement"]}
-{"parent": "GlobalTheory.Mem.Col2.TwIdxEx.evLg_canonical", "child": "Formalism.BasicNotions.D7.NuFull.rank", "via": ["statement"]}
-{"parent": "GlobalTheory.Mem.Col2.TwIdxEx.evLg_canonical", "child": "Development_AbelianVarietyTheory_Definitions_AutomorphicMembership_JetsInIffStepField", "via": ["statement"]}
+{"parent": "GlobalTheory.Mem.Col2.TwIdxEx.evLg_canonical", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ExistsColumnInputAssembled", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mem.Col2.TwIdxEx.evLg_canonical", "child": "Formalism.L2.Host.Frame.range", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mem.Col2.TwIdxEx.evLg_canonical", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ExistsColInJetsIn", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mem.Col2.TwIdxEx.evLg_canonical", "child": "Formalism_LocalToGlobal_KernelLattices_KerHypAll", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mem.Col2.TwIdxEx.evLg_canonical", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_EvLgCanonical", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mem.Col2.TwIdxEx.evLg_canonical", "child": "Development_AbelianVarietyTheory_Definitions_AutomorphicMembership_CmQuadraticFormEqAlternatingForm", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mem.Col2.TwIdxEx.evLg_canonical", "child": "Formalism.L2.Host.HostTied.embE", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mem.Col2.TwIdxEx.evLg_canonical", "child": "Development_AbelianVarietyTheory_Definitions_AutomorphicMembership_FixedVectorEqOfStandardData", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mem.Col2.TwIdxEx.evLg_canonical", "child": "Development_AbelianVarietyTheory_Definitions_AutomorphicMembership_IsTwIffCanonEq", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mem.Col2.TwIdxEx.evLg_canonical", "child": "Development_AbelianVarietyTheory_Definitions_AutomorphicMembership_IsHalfPtIff", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mem.Col2.TwIdxEx.evLg_canonical", "child": "Development_AbelianVarietyTheory_Definitions_GlobalTwisting_IdxMatNF", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mem.Col2.TwIdxEx.evLg_canonical", "child": "Formalism.BasicNotions.D7.NuFull.rank", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mem.Col2.TwIdxEx.evLg_canonical", "child": "Development_AbelianVarietyTheory_Definitions_AutomorphicMembership_JetsInIffStepField", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.WeilCont.sum_mul_zero_prod", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_DoubledUnitaryPartnerDiagStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.WeilCont.sum_mul_zero_prod", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsLocalFiniteDimFinitePartsWeilOperators", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.WeilCont.sum_mul_zero_prod", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_IsUSplittingInl", "via": ["solution", "statement"]}

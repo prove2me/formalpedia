@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_94.Thm_GlobalTheory_KerDia_Eqv_xiAt_law
 -- name    : GlobalTheory.KerDia.Eqv.xiAt_law
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T11:57:59.507182+00:00
 -- url     : https://prove2.me/theorems/f394fbca-ea91-5b21-a3b1-db55ca31c6d1

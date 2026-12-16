@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_a2.Thm_GlobalTheory_LatJet_detGen_apply_ne_zero_of_isDiff
 -- name    : GlobalTheory.LatJet.detGen_apply_ne_zero_of_isDiff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:39:17.580538+00:00
 -- url     : https://prove2.me/theorems/93a22212-4744-54aa-8a79-ded960ed5065

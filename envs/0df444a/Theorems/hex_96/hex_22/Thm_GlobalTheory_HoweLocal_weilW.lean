@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_22.Thm_GlobalTheory_HoweLocal_weilW
 -- name    : GlobalTheory.HoweLocal.weilW
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:00:15.922657+00:00
 -- url     : https://prove2.me/theorems/96227b94-8de8-569f-9b17-04354df745cd

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_8b.Thm_GlobalTheory_HighWtEmb_sum_unit
 -- name    : GlobalTheory.HighWtEmb.sum_unit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:24:46.627357+00:00
 -- url     : https://prove2.me/theorems/a28ba0a0-b7f8-5cef-9f04-13ec2d209b39

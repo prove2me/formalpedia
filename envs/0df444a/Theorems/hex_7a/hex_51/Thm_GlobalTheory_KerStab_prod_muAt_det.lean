@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_51.Thm_GlobalTheory_KerStab_prod_muAt_det
 -- name    : GlobalTheory.KerStab.prod_muAt_det
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-11T06:46:33.350781+00:00
 -- url     : https://prove2.me/theorems/7a510945-d343-52d1-8017-abfe7da4f6b7

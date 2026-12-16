@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_bc.Thm_GlobalTheory_MChartDown_dualMapR_comp
 -- name    : GlobalTheory.MChartDown.dualMapR_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-11T06:46:50.720628+00:00
 -- url     : https://prove2.me/theorems/bcbc3800-d81b-520b-922f-c58eb2dae495

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_68.Thm_GlobalTheory_LatConjOne_cmPeriodConstant_eq_of_card_cmType
 -- name    : GlobalTheory.LatConjOne.cmPeriodConstant_eq_of_card_cmType
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:27:12.820635+00:00
 -- url     : https://prove2.me/theorems/146812b3-fbdc-5aa8-a465-8d0f669bcc00

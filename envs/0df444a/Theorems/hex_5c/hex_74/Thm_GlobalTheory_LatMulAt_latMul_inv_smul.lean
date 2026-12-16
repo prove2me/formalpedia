@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_74.Thm_GlobalTheory_LatMulAt_latMul_inv_smul
 -- name    : GlobalTheory.LatMulAt.latMul_inv_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T17:00:40.280732+00:00
 -- url     : https://prove2.me/theorems/5c7464fe-cfae-5ff8-92fc-c56e9d5320c6

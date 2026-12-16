@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_b6.Thm_GlobalTheory_JR_OrbLC_eta_eventually
 -- name    : GlobalTheory.JR.OrbLC.eta_eventually
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:13:56.866539+00:00
 -- url     : https://prove2.me/theorems/8eb6df8c-03df-545a-a909-dde22f7be864

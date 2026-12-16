@@ -69384,20 +69384,20 @@
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_BijectiveLiftSemiOfSemilinearHomStatement", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_Divisors__BijectiveCechDeRhamComparisonDegreeOne_e66aab1df6bb4c3a", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_BijectiveLiftSemiOfSemilinearHomStatement", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsUniqueIsPullForm", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_BijectiveLiftSemiOfSemilinearHomStatement", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_BijectiveLiftSemiOfSemilinearHom", "via": ["statement"]}
-{"parent": "GlobalTheory.LastSeesaw.upLast", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_LocallyCompactSecondCountableT2", "via": ["statement"]}
-{"parent": "GlobalTheory.LastSeesaw.upLast", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_TameFunctionalVacuumIrreducibilityStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.LastSeesaw.upLast", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_ThetaTensorRuleTargetOrthogonalSum", "via": ["statement"]}
-{"parent": "GlobalTheory.LastSeesaw.upLast", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_HeisenbergVacuumCommutantPreservesLatticeVacua", "via": ["statement"]}
-{"parent": "GlobalTheory.LastSeesaw.upLast", "child": "Development_AbelianVarietyTheory_Definitions_TwistedInnerProducts_PartFixed", "via": ["statement"]}
-{"parent": "GlobalTheory.LastSeesaw.upLast", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_LastSeesawPeriodNonvanishing", "via": ["statement"]}
-{"parent": "GlobalTheory.LastSeesaw.upLast", "child": "Development_AbelianVarietyTheory_PublishedTheorems_TwistedTraceFormula_UnifModGrowthOfIsUnifModerate", "via": ["statement"]}
-{"parent": "GlobalTheory.LastSeesaw.upLast", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_ThetaHeisenbergConjugationNegHermitianSpace", "via": ["statement"]}
-{"parent": "GlobalTheory.LastSeesaw.upLast", "child": "Development_AbelianVarietyTheory_Definitions_TwistedInnerProducts_IsVacFOfIsVacVec", "via": ["statement"]}
-{"parent": "GlobalTheory.LastSeesaw.upLast", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_WeilKernelFunctionalSuperpositionIsTameStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.LastSeesaw.upLast", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_WeilDatumTransportSourceRationalIsometry", "via": ["statement"]}
-{"parent": "GlobalTheory.LastSeesaw.upLast", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_ExistsWeilDatumHermitianPair", "via": ["statement"]}
-{"parent": "GlobalTheory.LastSeesaw.upLast", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_IsWeilDatumConjNegHermitianSpaces", "via": ["statement"]}
-{"parent": "GlobalTheory.LastSeesaw.upLast", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_UnitaryQuotientHeightOrthogonalSumComparableStatement", "via": ["statement"]}
+{"parent": "GlobalTheory.LastSeesaw.upLast", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_LocallyCompactSecondCountableT2", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.LastSeesaw.upLast", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_TameFunctionalVacuumIrreducibilityStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.LastSeesaw.upLast", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_ThetaTensorRuleTargetOrthogonalSum", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.LastSeesaw.upLast", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_HeisenbergVacuumCommutantPreservesLatticeVacua", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.LastSeesaw.upLast", "child": "Development_AbelianVarietyTheory_Definitions_TwistedInnerProducts_PartFixed", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.LastSeesaw.upLast", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_LastSeesawPeriodNonvanishing", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.LastSeesaw.upLast", "child": "Development_AbelianVarietyTheory_PublishedTheorems_TwistedTraceFormula_UnifModGrowthOfIsUnifModerate", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.LastSeesaw.upLast", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_ThetaHeisenbergConjugationNegHermitianSpace", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.LastSeesaw.upLast", "child": "Development_AbelianVarietyTheory_Definitions_TwistedInnerProducts_IsVacFOfIsVacVec", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.LastSeesaw.upLast", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_WeilKernelFunctionalSuperpositionIsTameStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.LastSeesaw.upLast", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_WeilDatumTransportSourceRationalIsometry", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.LastSeesaw.upLast", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_ExistsWeilDatumHermitianPair", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.LastSeesaw.upLast", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_IsWeilDatumConjNegHermitianSpaces", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.LastSeesaw.upLast", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_UnitaryQuotientHeightOrthogonalSumComparableStatement", "via": ["solution", "statement"]}
 {"parent": "Development_WeilBound_CoreStatements_TemperedRepresentationTheory_WeilThetaConvergence_WeilThetaConvergenceOfSiegelSet", "child": "Development_WeilBound_ThetaLifts_Reductions_SiegelOfCore", "via": ["statement"]}
 {"parent": "Development_WeilBound_CoreStatements_TemperedRepresentationTheory_WeilThetaConvergence_WeilThetaConvergenceOfSiegelSet", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_ThetaConvergenceOfSiegelSetStatement", "via": ["statement"]}
 {"parent": "Formalism.L2.Ker.Cd.IntegralLatticeDensity.SO.exists_nat_clearing_order_denominators", "child": "Formalism_LocalToGlobal_KernelLattices_ColumnData_StdOKP", "via": ["solution", "statement"]}

@@ -76286,7 +76286,7 @@
 {"parent": "AutLimits.lemma_10", "child": "AutLimits_Symplectic", "via": ["statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp18_k4287", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "BogomolovMiyaokaYau_Arithmetic_SmoothCurve_instIsIntegralX", "child": "BogomolovMiyaokaYau_Arithmetic_SmoothCurve", "via": ["statement"]}
-{"parent": "DenserPlanarSC.lemma_3", "child": "DenserPlanarSC_SkewTreeQROM", "via": ["statement"]}
+{"parent": "DenserPlanarSC.lemma_3", "child": "DenserPlanarSC_SkewTreeQROM", "via": ["solution", "statement"]}
 {"parent": "HarrowThesis.DualPairs.young_symmetrizer", "child": "HarrowThesis_DualPairs_SchurData", "via": ["statement"]}
 {"parent": "EffectiveSubspace_ExplicitBounds_SubspaceTheorem_exists_hyperplane_of_singleBound_v2", "child": "EffectiveSubspace_Arithmetic_Roth_Subspace_singleBound_v2", "via": ["statement"]}
 {"parent": "EffectiveSubspace_ExplicitBounds_SubspaceTheorem_exists_hyperplane_of_singleBound_v2", "child": "EffectiveSubspace_Arithmetic_Roth_Subspace_leftHandSide_v2", "via": ["statement"]}
@@ -77217,7 +77217,7 @@
 {"parent": "AHU_Arith_ell", "child": "AHU_Arith_remSeq", "via": ["statement"]}
 {"parent": "HarrowNielsenRobust.proposition_2", "child": "HarrowNielsenRobust_Simulation", "via": ["statement"]}
 {"parent": "HarrowNielsenRobust.proposition_2", "child": "HarrowNielsenRobust_Basic", "via": ["statement"]}
-{"parent": "DenserPlanarSC.lemma_4", "child": "DenserPlanarSC_PhaseGradient", "via": ["statement"]}
+{"parent": "DenserPlanarSC.lemma_4", "child": "DenserPlanarSC_PhaseGradient", "via": ["solution", "statement"]}
 {"parent": "CollectivityEntanglement.lemma_10", "child": "CollectivityEntanglement_Basic", "via": ["statement"]}
 {"parent": "ProductStateApprox.lemma_18_5", "child": "ProductStateApprox_Quantum", "via": ["statement"]}
 {"parent": "SkolemPositivity_Arithmetic_Roth_Positivity_IsClassForm_v2", "child": "SkolemPositivity_Arithmetic_Roth_Subspace_expPolySum_v2", "via": ["statement"]}
@@ -78394,8 +78394,8 @@
 {"parent": "SampMinEnt.lemma_7_1", "child": "SampMinEnt_Operators", "via": ["statement"]}
 {"parent": "SampMinEnt.lemma_7_1", "child": "SampMinEnt_Samp", "via": ["statement"]}
 {"parent": "SampMinEnt.lemma_7_1", "child": "SampMinEnt_Entropy", "via": ["statement"]}
-{"parent": "DenserPlanarSC.lemma_8", "child": "DenserPlanarSC_ArithmeticSpecs", "via": ["statement"]}
-{"parent": "DenserPlanarSC.lemma_8", "child": "DenserPlanarSC_ReversibleCircuit", "via": ["statement"]}
+{"parent": "DenserPlanarSC.lemma_8", "child": "DenserPlanarSC_ArithmeticSpecs", "via": ["solution", "statement"]}
+{"parent": "DenserPlanarSC.lemma_8", "child": "DenserPlanarSC_ReversibleCircuit", "via": ["solution", "statement"]}
 {"parent": "SutterCapApprox.lemma_4_6", "child": "ShadowTomography_QuantumLB_vnEntropy", "via": ["statement"]}
 {"parent": "SutterCapApprox.lemma_4_6", "child": "SutterCapApprox_Basic", "via": ["statement"]}
 {"parent": "SutterCapApprox.lemma_4_6", "child": "SutterCapApprox_HolevoEncoder", "via": ["statement"]}
@@ -79430,8 +79430,8 @@
 {"parent": "RenyiCMI.corollary_26", "child": "WildeQIT_partialTrace", "via": ["statement"]}
 {"parent": "RenyiCMI.corollary_26", "child": "RenyiCMI_Optimized", "via": ["statement"]}
 {"parent": "RenyiCMI.corollary_26", "child": "MomentPolytopes_QuantumFunctionals_RelativeEntropy", "via": ["statement"]}
-{"parent": "DenserPlanarSC.proposition_5", "child": "DenserPlanarSC_QubitGates", "via": ["statement"]}
-{"parent": "DenserPlanarSC.proposition_5", "child": "DenserPlanarSC_MANormalForm", "via": ["statement"]}
+{"parent": "DenserPlanarSC.proposition_5", "child": "DenserPlanarSC_QubitGates", "via": ["solution", "statement"]}
+{"parent": "DenserPlanarSC.proposition_5", "child": "DenserPlanarSC_MANormalForm", "via": ["solution", "statement"]}
 {"parent": "MittenQLDPC_MagicInjection", "child": "MittenQLDPC_LiftedProduct", "via": ["statement"]}
 {"parent": "AbcInequalityFields_AbcStatement_SharpInequalityAllDegrees_v2", "child": "AbcInequalityFields_AbcStatement_SharpInequalityAt_v2", "via": ["statement"]}
 {"parent": "Common_AbelianSetting_specMap", "child": "Common_AbelianSetting_Ground", "via": ["statement"]}
@@ -84196,8 +84196,8 @@
 {"parent": "SkolemPositivity_Arithmetic_Roth_Positivity_SignThresholdEffective", "child": "SkolemPositivity_Arithmetic_Roth_Positivity_SignThresholdWith", "via": ["statement"]}
 {"parent": "BipartiteQS.SchurWeyl.lemma_1_5", "child": "BipartiteQS_SchurWeyl_GroupAlgebra", "via": ["solution", "statement"]}
 {"parent": "ProductStateApprox.theorem_8", "child": "ProductStateApprox_Hamiltonian", "via": ["statement"]}
-{"parent": "DenserPlanarSC.lemma_5", "child": "DenserPlanarSC_MultiplexedRotation", "via": ["statement"]}
-{"parent": "DenserPlanarSC.lemma_5", "child": "DenserPlanarSC_PhaseGradient", "via": ["statement"]}
+{"parent": "DenserPlanarSC.lemma_5", "child": "DenserPlanarSC_MultiplexedRotation", "via": ["solution", "statement"]}
+{"parent": "DenserPlanarSC.lemma_5", "child": "DenserPlanarSC_PhaseGradient", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp18_k4222", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "AHU.Sorting.corollary_theorem_3_10", "child": "AHU_Sorting_Selects", "via": ["statement"]}
 {"parent": "AHU.Sorting.corollary_theorem_3_10", "child": "AHU_Sorting_DecisionTree", "via": ["statement"]}
@@ -84663,8 +84663,8 @@
 {"parent": "CovariantLearning.corollary_14", "child": "CovariantLearning_Protocols", "via": ["statement"]}
 {"parent": "CovariantLearning.corollary_14", "child": "CovariantLearning_SchurWeyl", "via": ["statement"]}
 {"parent": "CollectivityEntanglement.lemma_21", "child": "CollectivityEntanglement_Boson", "via": ["statement"]}
-{"parent": "DenserPlanarSC.lemma_6", "child": "DenserPlanarSC_MultiplexedRotation", "via": ["statement"]}
-{"parent": "DenserPlanarSC.lemma_6", "child": "DenserPlanarSC_PhaseGradient", "via": ["statement"]}
+{"parent": "DenserPlanarSC.lemma_6", "child": "DenserPlanarSC_MultiplexedRotation", "via": ["solution", "statement"]}
+{"parent": "DenserPlanarSC.lemma_6", "child": "DenserPlanarSC_PhaseGradient", "via": ["solution", "statement"]}
 {"parent": "ExplicitSuperadd.proposition_3", "child": "ExplicitSuperadd_MeasuredChannel", "via": ["statement"]}
 {"parent": "ExplicitSuperadd.proposition_3", "child": "ExplicitSuperadd_Adders", "via": ["statement"]}
 {"parent": "CumulantFermion.lemma_4_11", "child": "CumulantFermion_Green", "via": ["statement"]}

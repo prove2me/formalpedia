@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_46.Thm_GlobalTheory_TorusOntoSpread_restrict_surjective
 -- name    : GlobalTheory.TorusOntoSpread.restrict_surjective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-14T06:09:07.224244+00:00
 -- url     : https://prove2.me/theorems/41466ef8-713b-504c-a192-8174e87dbc2a

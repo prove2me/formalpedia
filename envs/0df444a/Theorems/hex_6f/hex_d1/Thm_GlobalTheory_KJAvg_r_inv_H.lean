@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_d1.Thm_GlobalTheory_KJAvg_r_inv_H
 -- name    : GlobalTheory.KJAvg.r_inv_H
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T22:41:34.561849+00:00
 -- url     : https://prove2.me/theorems/6fd1f0c4-7153-5bb9-af98-27d1dfe0a629

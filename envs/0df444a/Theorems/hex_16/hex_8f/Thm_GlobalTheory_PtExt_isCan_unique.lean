@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_8f.Thm_GlobalTheory_PtExt_isCan_unique
 -- name    : GlobalTheory.PtExt.isCan_unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T21:14:34.263717+00:00
 -- url     : https://prove2.me/theorems/168f2c9a-cd37-5dfe-8eb7-1b20c456da23

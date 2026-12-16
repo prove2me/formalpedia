@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_4d.Thm_GlobalTheory_KTrivOfLam_kTriv_of_lam_iso
 -- name    : GlobalTheory.KTrivOfLam.kTriv_of_lam_iso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-11T05:12:08.719984+00:00
 -- url     : https://prove2.me/theorems/274d31a6-2d2c-5688-b24d-3ce6070e1081

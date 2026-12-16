@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_18.Thm_GlobalTheory_LastVertexLoc_isAdmissible_Tflip
 -- name    : GlobalTheory.LastVertexLoc.isAdmissible_Tflip
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-14T05:37:17.851188+00:00
 -- url     : https://prove2.me/theorems/a218f33f-185e-5a9d-aab4-1c5ff9c4edc8

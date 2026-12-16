@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_d7.Thm_GlobalTheory_MBLow_Cl_JetGen_tangent_generators
 -- name    : GlobalTheory.MBLow.Cl.JetGen.tangent_generators
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T08:50:17.948368+00:00
 -- url     : https://prove2.me/theorems/7bd79fdf-8ce5-538b-8972-cfbdb0eeefe9

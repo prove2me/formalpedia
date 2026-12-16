@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_76.Thm_Formalism_L2_Ker_Cd_laHyp_ambOf_top
 -- name    : Formalism.L2.Ker.Cd.laHyp_ambOf_top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T11:32:21.056508+00:00
 -- url     : https://prove2.me/theorems/1176efe0-1fa8-58f0-af2f-96b70d1f34c4

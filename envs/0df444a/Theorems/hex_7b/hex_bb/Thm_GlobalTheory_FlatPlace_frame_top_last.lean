@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_bb.Thm_GlobalTheory_FlatPlace_frame_top_last
 -- name    : GlobalTheory.FlatPlace.frame_top_last
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T12:38:55.243936+00:00
 -- url     : https://prove2.me/theorems/7bbbe6e6-0827-5251-94d9-bdde71ad2fa1

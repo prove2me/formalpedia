@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_d3.Thm_GlobalTheory_LatModel_HalfLower_form_act
 -- name    : GlobalTheory.LatModel.HalfLower.form_act
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:43:29.820803+00:00
 -- url     : https://prove2.me/theorems/2fd37acf-eb2b-5551-b679-f695de77d74e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_be.Thm_P2M_GroundTheory_Heights__Heights_BaseChangeLogBound_full_9f66148d56ef
 -- name    : P2M_GroundTheory_Heights__Heights_BaseChangeLogBound_full_9f66148d56ef
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T11:31:01.053053+00:00
 -- url     : https://prove2.me/theorems/79be8e74-361c-509b-ad5e-9d15aaf78b7f

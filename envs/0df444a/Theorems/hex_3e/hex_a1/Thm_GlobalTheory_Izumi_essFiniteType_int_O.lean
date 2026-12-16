@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_a1.Thm_GlobalTheory_Izumi_essFiniteType_int_O
 -- name    : GlobalTheory.Izumi.essFiniteType_int_O
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:28:58.943985+00:00
 -- url     : https://prove2.me/theorems/3ea196b2-4187-51b1-a690-e1ffa520389d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_40.Thm_GlobalTheory_KerStab_xiAt_stab
 -- name    : GlobalTheory.KerStab.xiAt_stab
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-11T06:46:39.449646+00:00
 -- url     : https://prove2.me/theorems/c6409805-93e2-5dd2-abb9-c0612a94891b

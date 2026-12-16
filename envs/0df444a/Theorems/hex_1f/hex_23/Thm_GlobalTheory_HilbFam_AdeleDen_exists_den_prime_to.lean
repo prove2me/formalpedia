@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_23.Thm_GlobalTheory_HilbFam_AdeleDen_exists_den_prime_to
 -- name    : GlobalTheory.HilbFam.AdeleDen.exists_den_prime_to
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:31:03.209742+00:00
 -- url     : https://prove2.me/theorems/1f23f739-451e-5197-bfc4-4c05eed1107b

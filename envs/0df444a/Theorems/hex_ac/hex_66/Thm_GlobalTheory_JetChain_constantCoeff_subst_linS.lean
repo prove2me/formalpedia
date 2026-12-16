@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_66.Thm_GlobalTheory_JetChain_constantCoeff_subst_linS
 -- name    : GlobalTheory.JetChain.constantCoeff_subst_linS
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-11T06:35:29.040544+00:00
 -- url     : https://prove2.me/theorems/ac66bb8f-cdec-506b-b1d0-870316facc16

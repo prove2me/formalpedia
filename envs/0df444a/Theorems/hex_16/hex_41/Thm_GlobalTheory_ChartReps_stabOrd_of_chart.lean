@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_41.Thm_GlobalTheory_ChartReps_stabOrd_of_chart
 -- name    : GlobalTheory.ChartReps.stabOrd_of_chart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:11:30.557174+00:00
 -- url     : https://prove2.me/theorems/1641e198-d1e8-5e58-b68a-ed30c18a80c9

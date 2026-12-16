@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_61.Thm_GlobalTheory_JetExp_expansion_of_jetInt
 -- name    : GlobalTheory.JetExp.expansion_of_jetInt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:27:13.426139+00:00
 -- url     : https://prove2.me/theorems/366137d3-045d-5576-9bce-ff7d08d77629

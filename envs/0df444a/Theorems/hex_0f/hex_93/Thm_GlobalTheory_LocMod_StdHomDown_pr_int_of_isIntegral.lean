@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_93.Thm_GlobalTheory_LocMod_StdHomDown_pr_int_of_isIntegral
 -- name    : GlobalTheory.LocMod.StdHomDown.pr_int_of_isIntegral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-11T06:49:48.540728+00:00
 -- url     : https://prove2.me/theorems/0f939283-f496-5075-b938-30116e8fbd5d

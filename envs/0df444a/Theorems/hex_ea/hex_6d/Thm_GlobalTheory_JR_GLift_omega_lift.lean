@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_6d.Thm_GlobalTheory_JR_GLift_omega_lift
 -- name    : GlobalTheory.JR.GLift.omega_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-11T06:41:48.223332+00:00
 -- url     : https://prove2.me/theorems/ea6d6ade-5007-5273-bc74-6fe6fdd52ddd

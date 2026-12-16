@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_fd.Thm_GlobalTheory_KeyVals_nzFib_of_isLocSec
 -- name    : GlobalTheory.KeyVals.nzFib_of_isLocSec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:28:59.365134+00:00
 -- url     : https://prove2.me/theorems/defddd5a-1305-5772-9620-5618ef0541fc

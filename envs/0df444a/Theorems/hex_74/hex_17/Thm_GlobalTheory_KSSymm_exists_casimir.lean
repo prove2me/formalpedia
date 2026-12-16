@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_17.Thm_GlobalTheory_KSSymm_exists_casimir
 -- name    : GlobalTheory.KSSymm.exists_casimir
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:19:43.895153+00:00
 -- url     : https://prove2.me/theorems/74172f05-0d07-5eff-a4aa-2f2158f0e9f9

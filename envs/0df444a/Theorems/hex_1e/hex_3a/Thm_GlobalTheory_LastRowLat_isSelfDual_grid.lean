@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_3a.Thm_GlobalTheory_LastRowLat_isSelfDual_grid
 -- name    : GlobalTheory.LastRowLat.isSelfDual_grid
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T06:41:45.314251+00:00
 -- url     : https://prove2.me/theorems/1e3a0af1-f7e3-5a2e-9743-a6617a8ad79d

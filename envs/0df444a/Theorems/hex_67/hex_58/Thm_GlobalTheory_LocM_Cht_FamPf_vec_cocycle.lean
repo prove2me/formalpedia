@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_58.Thm_GlobalTheory_LocM_Cht_FamPf_vec_cocycle
 -- name    : GlobalTheory.LocM.Cht.FamPf.vec_cocycle
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-11T06:46:02.5287+00:00
 -- url     : https://prove2.me/theorems/6758c452-f367-56e7-bdcd-4ace63419800

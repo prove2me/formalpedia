@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_cc.Thm_GlobalTheory_KerVal_colsOf_map
 -- name    : GlobalTheory.KerVal.colsOf_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-11T06:38:46.251733+00:00
 -- url     : https://prove2.me/theorems/0fcc859b-fae3-5855-8556-142b935516e1

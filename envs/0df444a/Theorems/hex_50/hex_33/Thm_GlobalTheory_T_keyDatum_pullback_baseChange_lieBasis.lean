@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_33.Thm_GlobalTheory_T_keyDatum_pullback_baseChange_lieBasis
 -- name    : GlobalTheory.T.keyDatum_pullback_baseChange_lieBasis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-14T05:50:05.419817+00:00
 -- url     : https://prove2.me/theorems/50338cbe-d82b-52d4-bdc0-573f8cdc7270

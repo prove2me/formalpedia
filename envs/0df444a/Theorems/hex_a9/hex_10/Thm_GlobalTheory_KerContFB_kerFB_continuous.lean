@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_10.Thm_GlobalTheory_KerContFB_kerFB_continuous
 -- name    : GlobalTheory.KerContFB.kerFB_continuous
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T10:10:29.97074+00:00
 -- url     : https://prove2.me/theorems/a910ca9b-725d-56e9-a54b-b38477578771

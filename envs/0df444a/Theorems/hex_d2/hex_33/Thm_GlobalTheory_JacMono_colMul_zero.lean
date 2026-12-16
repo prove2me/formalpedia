@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_33.Thm_GlobalTheory_JacMono_colMul_zero
 -- name    : GlobalTheory.JacMono.colMul_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:15:20.460202+00:00
 -- url     : https://prove2.me/theorems/d233dd0b-e2fc-507f-8e6b-3ffee3167841

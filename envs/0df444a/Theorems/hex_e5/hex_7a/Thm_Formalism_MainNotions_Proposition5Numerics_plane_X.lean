@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_7a.Thm_Formalism_MainNotions_Proposition5Numerics_plane_X
 -- name    : Formalism.MainNotions.Proposition5Numerics.plane_X
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T22:01:55.2225+00:00
 -- url     : https://prove2.me/theorems/e57abd31-286a-554b-8638-c842a0373925

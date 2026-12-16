@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_ec.Thm_OAI_NumberTheory_ABC_Effective_primrec_maximizers
 -- name    : OAI.NumberTheory.ABC.Effective.primrec_maximizers
--- status  : Open
+-- status  : Proved
 -- author  : @dbenbenn
 -- created : 2026-12-14T15:02:42.185384+00:00
 -- url     : https://prove2.me/theorems/74ec41ef-dc40-5698-9363-a7392ef1f390

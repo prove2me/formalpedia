@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_1d.Thm_Formalism_L2_Ker_Cd_CarC_thEquivP_ambOf_tiesD
 -- name    : Formalism.L2.Ker.Cd.CarC.thEquivP_ambOf_tiesD
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:26:14.972487+00:00
 -- url     : https://prove2.me/theorems/0f1d6478-8732-5d10-877e-cc2337c1e7cf

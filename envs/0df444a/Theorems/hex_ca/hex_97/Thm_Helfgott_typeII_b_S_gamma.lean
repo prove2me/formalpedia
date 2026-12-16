@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_97.Thm_Helfgott_typeII_b_S_gamma
 -- name    : Helfgott.typeII_b_S_gamma
--- status  : Open
+-- status  : Proved
 -- author  : @Barry_Wu
 -- created : 2026-12-16T01:24:43.15936+00:00
 -- url     : https://prove2.me/theorems/ca97dbda-985d-5e50-818e-f3492d370346

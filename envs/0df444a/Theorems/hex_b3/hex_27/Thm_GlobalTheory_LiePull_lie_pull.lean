@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_27.Thm_GlobalTheory_LiePull_lie_pull
 -- name    : GlobalTheory.LiePull.lie_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T22:55:33.107594+00:00
 -- url     : https://prove2.me/theorems/b3273454-19bc-5f7d-8c4e-f7bfc0b542a6

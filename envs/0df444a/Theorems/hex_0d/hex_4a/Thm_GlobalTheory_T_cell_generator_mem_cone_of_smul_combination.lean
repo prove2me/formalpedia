@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_4a.Thm_GlobalTheory_T_cell_generator_mem_cone_of_smul_combination
 -- name    : GlobalTheory.T.cell_generator_mem_cone_of_smul_combination
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-14T06:06:29.541992+00:00
 -- url     : https://prove2.me/theorems/0d4a7bbe-4c03-5228-8194-e1dcd69955f4

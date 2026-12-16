@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_24.Thm_Helfgott_etaTwo_second_case_core_book_gamma
 -- name    : Helfgott.etaTwo_second_case_core_book_gamma
--- status  : Open
+-- status  : Proved
 -- author  : @Barry_Wu
 -- created : 2026-12-16T01:31:08.10534+00:00
 -- url     : https://prove2.me/theorems/9824f54c-e5aa-52cf-a6fa-75e77ea8560d

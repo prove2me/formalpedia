@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_c9.Thm_GlobalTheory_LvCover_j_s_eq
 -- name    : GlobalTheory.LvCover.j_s_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-11T06:53:26.836544+00:00
 -- url     : https://prove2.me/theorems/f3c986b3-ceab-524a-83fe-dc0d10674a51

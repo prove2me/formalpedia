@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_8f.Thm_GlobalTheory_LatJet_ProdZero_b_mul_prod_eq_zero
 -- name    : GlobalTheory.LatJet.ProdZero.b_mul_prod_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:44:20.486777+00:00
 -- url     : https://prove2.me/theorems/778ff60a-cfcf-5bf5-bee0-f581e2654514

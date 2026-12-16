@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_de.Thm_Helfgott_typeII_a2_S_gamma
 -- name    : Helfgott.typeII_a2_S_gamma
--- status  : Open
+-- status  : Proved
 -- author  : @Barry_Wu
 -- created : 2026-12-16T01:24:23.641273+00:00
 -- url     : https://prove2.me/theorems/9ede7793-cf9b-5580-a387-bcbd1f276a7f

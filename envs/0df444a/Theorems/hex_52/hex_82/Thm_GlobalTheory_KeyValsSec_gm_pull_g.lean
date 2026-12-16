@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_82.Thm_GlobalTheory_KeyValsSec_gm_pull_g
 -- name    : GlobalTheory.KeyValsSec.gm_pull_g
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:29:41.48282+00:00
 -- url     : https://prove2.me/theorems/5282083d-0620-577c-87fe-c33fa52539d6

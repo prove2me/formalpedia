@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_96.Thm_GlobalTheory_UPel_HT_ES_KerUPart_exists_kerUPart
 -- name    : GlobalTheory.UPel.HT.ES.KerUPart.exists_kerUPart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T17:48:23.127702+00:00
 -- url     : https://prove2.me/theorems/8496da1d-c2bd-5a5e-851e-cd597dbf6ea7

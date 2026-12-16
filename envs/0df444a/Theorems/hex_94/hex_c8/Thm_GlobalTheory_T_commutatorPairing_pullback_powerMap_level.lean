@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_c8.Thm_GlobalTheory_T_commutatorPairing_pullback_powerMap_level
 -- name    : GlobalTheory.T.commutatorPairing_pullback_powerMap_level
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T17:46:49.644467+00:00
 -- url     : https://prove2.me/theorems/94c86788-8ea8-5772-9c50-af496cdbf160

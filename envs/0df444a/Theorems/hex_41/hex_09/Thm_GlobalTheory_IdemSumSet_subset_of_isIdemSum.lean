@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_09.Thm_GlobalTheory_IdemSumSet_subset_of_isIdemSum
 -- name    : GlobalTheory.IdemSumSet.subset_of_isIdemSum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:01:39.400198+00:00
 -- url     : https://prove2.me/theorems/41092da2-c0d7-5687-ab39-6f1c02340b08

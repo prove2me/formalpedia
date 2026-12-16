@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_d5.Thm_GlobalTheory_HighWtEmb_apply_coef_eq_zero_of_col
 -- name    : GlobalTheory.HighWtEmb.apply_coef_eq_zero_of_col
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:25:27.685363+00:00
 -- url     : https://prove2.me/theorems/ded519c0-05b5-5cfd-877b-d277119ad30e

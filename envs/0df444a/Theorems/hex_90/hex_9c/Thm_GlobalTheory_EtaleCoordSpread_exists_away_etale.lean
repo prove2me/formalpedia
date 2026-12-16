@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_9c.Thm_GlobalTheory_EtaleCoordSpread_exists_away_etale
 -- name    : GlobalTheory.EtaleCoordSpread.exists_away_etale
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T12:22:16.989588+00:00
 -- url     : https://prove2.me/theorems/909cae90-6b90-5916-88cb-c834a64a0717

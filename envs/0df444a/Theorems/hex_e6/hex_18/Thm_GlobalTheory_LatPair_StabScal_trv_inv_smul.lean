@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_18.Thm_GlobalTheory_LatPair_StabScal_trv_inv_smul
 -- name    : GlobalTheory.LatPair.StabScal.trv_inv_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-14T05:38:48.010473+00:00
 -- url     : https://prove2.me/theorems/e618eb15-9176-58a6-8242-a32fe8fbdf70

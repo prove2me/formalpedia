@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_23.Thm_GlobalTheory_KerDia_Eqv_detPow_ne
 -- name    : GlobalTheory.KerDia.Eqv.detPow_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T12:05:44.723815+00:00
 -- url     : https://prove2.me/theorems/892371a4-c7d0-55a3-ad9c-bf25f464ac5d

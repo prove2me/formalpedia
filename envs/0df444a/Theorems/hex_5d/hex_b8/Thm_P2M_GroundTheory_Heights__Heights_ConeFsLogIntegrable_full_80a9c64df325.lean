@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_b8.Thm_P2M_GroundTheory_Heights__Heights_ConeFsLogIntegrable_full_80a9c64df325
 -- name    : P2M_GroundTheory_Heights__Heights_ConeFsLogIntegrable_full_80a9c64df325
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T11:28:06.905915+00:00
 -- url     : https://prove2.me/theorems/5db89484-a87e-57d9-b6ca-9a29e4f7be17

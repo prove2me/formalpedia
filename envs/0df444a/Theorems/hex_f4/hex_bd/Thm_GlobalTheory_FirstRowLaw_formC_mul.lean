@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_bd.Thm_GlobalTheory_FirstRowLaw_formC_mul
 -- name    : GlobalTheory.FirstRowLaw.formC_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-14T06:12:34.7748+00:00
 -- url     : https://prove2.me/theorems/f4bd6a24-1004-5f62-a0ee-3d7dcb31fe8a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_68.Thm_GlobalTheory_ConnectionLinear_lastLin_one
 -- name    : GlobalTheory.ConnectionLinear.lastLin_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T11:50:54.821274+00:00
 -- url     : https://prove2.me/theorems/68688c7e-c92b-58db-944d-06624f6b6d98

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_14.Thm_GlobalTheory_KSplit_mapB_ne_zero
 -- name    : GlobalTheory.KSplit.mapB_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T06:40:03.649477+00:00
 -- url     : https://prove2.me/theorems/891444bd-3692-548a-a39a-85edb44345f9

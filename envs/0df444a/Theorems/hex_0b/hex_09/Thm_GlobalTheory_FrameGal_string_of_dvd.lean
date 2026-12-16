@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_09.Thm_GlobalTheory_FrameGal_string_of_dvd
 -- name    : GlobalTheory.FrameGal.string_of_dvd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T09:57:55.61447+00:00
 -- url     : https://prove2.me/theorems/0b094afa-708c-5582-a5d7-a7d12beafc6a

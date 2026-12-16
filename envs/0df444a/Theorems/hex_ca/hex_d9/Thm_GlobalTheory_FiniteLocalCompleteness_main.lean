@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_d9.Thm_GlobalTheory_FiniteLocalCompleteness_main
 -- name    : GlobalTheory.FiniteLocalCompleteness.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T16:53:02.676761+00:00
 -- url     : https://prove2.me/theorems/cad98e59-8835-57e2-856b-ca11d95f4acb

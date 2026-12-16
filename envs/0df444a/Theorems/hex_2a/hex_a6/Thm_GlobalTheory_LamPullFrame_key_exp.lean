@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_a6.Thm_GlobalTheory_LamPullFrame_key_exp
 -- name    : GlobalTheory.LamPullFrame.key_exp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:33:50.061984+00:00
 -- url     : https://prove2.me/theorems/2aa6d705-f787-50cc-a7bf-66101696ae0b

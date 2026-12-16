@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_4c.Thm_GlobalTheory_HighWtEmb_apply_proj
 -- name    : GlobalTheory.HighWtEmb.apply_proj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T12:57:51.670537+00:00
 -- url     : https://prove2.me/theorems/fc4c5457-db25-595c-8faf-fbe855ae563d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_b2.Thm_GlobalTheory_LastRowLat_moves_neg
 -- name    : GlobalTheory.LastRowLat.moves_neg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T06:53:58.723843+00:00
 -- url     : https://prove2.me/theorems/56b2ea80-9f77-5afc-a78d-0a2e2c1627ee

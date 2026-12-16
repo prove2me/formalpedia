@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_c3.Thm_GlobalTheory_IsoFinExt_isIso_of_compare
 -- name    : GlobalTheory.IsoFinExt.isIso_of_compare
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:29:52.506295+00:00
 -- url     : https://prove2.me/theorems/4ec3b06c-4b8a-5297-a48d-94d5d720d34c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_0c.Thm_GlobalTheory_IdemSingleSum_sum_single
 -- name    : GlobalTheory.IdemSingleSum.sum_single
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:08:44.647261+00:00
 -- url     : https://prove2.me/theorems/aa0c025a-3572-5069-bbeb-603b89bdabb4

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_6d.Thm_GlobalTheory_JR_UnitStep_qU_actU
 -- name    : GlobalTheory.JR.UnitStep.qU_actU
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:10:14.304488+00:00
 -- url     : https://prove2.me/theorems/db6da5da-fc0b-57da-970c-11d32a03d382

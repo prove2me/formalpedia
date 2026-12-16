@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_01.Thm_GlobalTheory_LocMod_PinInhab_pr_eq_zero_of_off
 -- name    : GlobalTheory.LocMod.PinInhab.pr_eq_zero_of_off
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-11T06:44:35.065031+00:00
 -- url     : https://prove2.me/theorems/35017560-7225-54d3-b354-1bfdde68efce

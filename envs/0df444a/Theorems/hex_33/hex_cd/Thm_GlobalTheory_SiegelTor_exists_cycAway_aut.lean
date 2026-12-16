@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_cd.Thm_GlobalTheory_SiegelTor_exists_cycAway_aut
 -- name    : GlobalTheory.SiegelTor.exists_cycAway_aut
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T21:50:17.121263+00:00
 -- url     : https://prove2.me/theorems/33cd9102-6082-5f2a-8b5f-0123bf1955e9

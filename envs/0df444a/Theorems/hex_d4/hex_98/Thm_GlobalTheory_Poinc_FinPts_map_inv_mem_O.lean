@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_98.Thm_GlobalTheory_Poinc_FinPts_map_inv_mem_O
 -- name    : GlobalTheory.Poinc.FinPts.map_inv_mem_O
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-14T06:09:54.559154+00:00
 -- url     : https://prove2.me/theorems/d498321e-7069-5f8b-bff9-dcff7613c729

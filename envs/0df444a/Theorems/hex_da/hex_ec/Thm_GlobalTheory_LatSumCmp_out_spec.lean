@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_ec.Thm_GlobalTheory_LatSumCmp_out_spec
 -- name    : GlobalTheory.LatSumCmp.out_spec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-14T05:37:03.854911+00:00
 -- url     : https://prove2.me/theorems/daecfb11-a7e8-56c4-9478-003b369d1d44

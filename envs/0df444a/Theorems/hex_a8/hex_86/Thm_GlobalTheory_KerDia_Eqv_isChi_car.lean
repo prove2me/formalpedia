@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_86.Thm_GlobalTheory_KerDia_Eqv_isChi_car
 -- name    : GlobalTheory.KerDia.Eqv.isChi_car
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:22:16.085216+00:00
 -- url     : https://prove2.me/theorems/a8861850-7d41-5139-8362-503c1461327e

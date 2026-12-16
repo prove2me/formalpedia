@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_c8.Thm_GlobalTheory_KeyVals_LieRel_isLieComb_of_tangent
 -- name    : GlobalTheory.KeyVals.LieRel.isLieComb_of_tangent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:20:32.333578+00:00
 -- url     : https://prove2.me/theorems/88c8addc-f850-5a97-a751-1ac873f77a23

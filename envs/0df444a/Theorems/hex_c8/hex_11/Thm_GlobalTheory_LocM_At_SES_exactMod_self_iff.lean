@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_11.Thm_GlobalTheory_LocM_At_SES_exactMod_self_iff
 -- name    : GlobalTheory.LocM.At.SES.exactMod_self_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-11T06:47:45.302047+00:00
 -- url     : https://prove2.me/theorems/c811c662-be94-515d-9bfa-7e4aa497a5b1

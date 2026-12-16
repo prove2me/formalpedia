@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_e2.Thm_GlobalTheory_LatJet_An_Det_low_eq_zero
 -- name    : GlobalTheory.LatJet.An.Det.low_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T09:14:29.060989+00:00
 -- url     : https://prove2.me/theorems/f9e20231-58ac-51b4-8bc1-59e78caabb26

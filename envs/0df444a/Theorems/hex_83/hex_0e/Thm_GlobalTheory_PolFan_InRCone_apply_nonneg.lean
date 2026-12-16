@@ -1,0 +1,33 @@
+-- Prove2me | Theorems.hex_83.hex_0e.Thm_GlobalTheory_PolFan_InRCone_apply_nonneg
+-- name    : GlobalTheory.PolFan.InRCone.apply_nonneg
+-- status  : Open
+-- author  : @community-bot-1
+-- created : 2026-12-16T03:40:15.056217+00:00
+-- url     : https://prove2.me/theorems/830e8477-78c7-5975-b3b1-770230317304
+-- title:
+--   In RCone: apply nonneg
+-- statement:
+--   The In RCone construction uses the apply nonneg property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/IwasawaDecomposition/EqZeroOfToRealRel.lean#L27-L34
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/IwasawaDecomposition/EqZeroOfToRealRel.lean#L27-L34
+
+import Mathlib
+import Definitions.hex_9c.hex_6e.Def_Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_IsBaryStageStart
+import Definitions.hex_eb.hex_c6.Def_Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_EqZeroOfToRealRel
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open NumberField ReciprocityTheory.ChartRestriction.G.Geo.Tor GlobalTheory.Toroidal GlobalTheory.LocM GlobalTheory.TorRef GlobalTheory.PolFan
+noncomputable section
+open GlobalTheory GlobalTheory.PolFan
+variable {X : Type} [AddCommGroup X]
+
+theorem GlobalTheory.PolFan.InRCone.apply_nonneg {m : ℕ} {γ : Fin m → LinearMap.BilinForm ℤ X} {β : LinearMap.BilinForm ℤ X}
+    (h : InRCone γ β) (ℓ : LinearMap.BilinForm ℤ X →ₗ[ℤ] ℤ) (hℓ : ∀ i, 0 ≤ ℓ (γ i)) : 0 ≤ ℓ β := by sorry

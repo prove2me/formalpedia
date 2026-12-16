@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_01.Thm_GlobalTheory_LatJet_ProdZero_prod_eq_zero
 -- name    : GlobalTheory.LatJet.ProdZero.prod_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:39:11.189778+00:00
 -- url     : https://prove2.me/theorems/ae01baa1-2e06-5363-9ef4-8ed25c28459b

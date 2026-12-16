@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_7e.Thm_GlobalTheory_KTrivDvrSpread_trivAlong_of_generic
 -- name    : GlobalTheory.KTrivDvrSpread.trivAlong_of_generic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:16:55.32212+00:00
 -- url     : https://prove2.me/theorems/197eeb54-dec4-574a-85c2-fdef0d6b3f27

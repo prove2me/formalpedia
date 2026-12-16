@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_b9.Thm_GlobalTheory_DefectHom_exists_defect
 -- name    : GlobalTheory.DefectHom.exists_defect
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T11:59:12.298112+00:00
 -- url     : https://prove2.me/theorems/e4b9a74a-a15b-57f2-b561-9ca3bda51c04

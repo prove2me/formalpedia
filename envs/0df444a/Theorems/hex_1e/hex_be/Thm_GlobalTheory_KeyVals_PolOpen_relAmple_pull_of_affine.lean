@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_be.Thm_GlobalTheory_KeyVals_PolOpen_relAmple_pull_of_affine
 -- name    : GlobalTheory.KeyVals.PolOpen.relAmple_pull_of_affine
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:21:46.041515+00:00
 -- url     : https://prove2.me/theorems/1ebeee63-6270-52b6-a9dc-c4edf354ecec

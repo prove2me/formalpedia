@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_9b.Thm_GlobalTheory_LastLineLat_of_tmul_eq
 -- name    : GlobalTheory.LastLineLat.of_tmul_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:35:42.77825+00:00
 -- url     : https://prove2.me/theorems/789b58a3-2fb8-556c-bd63-4a703d6b5716

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_3f.Thm_GraphTensorCP_sum_perm_specWeight
 -- name    : GraphTensorCP_sum_perm_specWeight
--- status  : Open
+-- status  : Proved
 -- author  : @OvermanOu
 -- created : 2026-12-16T01:10:05.923429+00:00
 -- url     : https://prove2.me/theorems/da3f31ea-0790-546f-9ac3-39eff9ac9a8d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_ba.Thm_GlobalTheory_KeyEven_resG_constFn
 -- name    : GlobalTheory.KeyEven.resG_constFn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:36:05.363785+00:00
 -- url     : https://prove2.me/theorems/53baaa6d-f0d4-5471-b44f-270530df4369

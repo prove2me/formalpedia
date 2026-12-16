@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_6d.Thm_GlobalTheory_JR_UnitStep_qU_of_hasInv
 -- name    : GlobalTheory.JR.UnitStep.qU_of_hasInv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T11:36:03.98575+00:00
 -- url     : https://prove2.me/theorems/456da41e-a9f2-5f5d-b740-2f20623d77e1

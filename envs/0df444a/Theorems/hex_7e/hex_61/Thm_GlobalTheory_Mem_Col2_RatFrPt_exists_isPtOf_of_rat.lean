@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_61.Thm_GlobalTheory_Mem_Col2_RatFrPt_exists_isPtOf_of_rat
 -- name    : GlobalTheory.Mem.Col2.RatFrPt.exists_isPtOf_of_rat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T21:07:19.904489+00:00
 -- url     : https://prove2.me/theorems/7e61feed-a9dc-535f-8dfb-e86884d4f57f

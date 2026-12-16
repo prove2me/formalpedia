@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_74.Thm_OAI_NumberTheory_ABC_abc
 -- name    : OAI.NumberTheory.ABC.abc
--- status  : Open
+-- status  : Proved
 -- author  : @dbenbenn
 -- created : 2026-12-14T15:02:09.543636+00:00
 -- url     : https://prove2.me/theorems/51745373-9e63-5d36-8ceb-29762a6d247e

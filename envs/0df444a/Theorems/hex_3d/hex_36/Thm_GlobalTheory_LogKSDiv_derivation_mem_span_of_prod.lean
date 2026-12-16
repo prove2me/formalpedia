@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_36.Thm_GlobalTheory_LogKSDiv_derivation_mem_span_of_prod
 -- name    : GlobalTheory.LogKSDiv.derivation_mem_span_of_prod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T06:53:55.064041+00:00
 -- url     : https://prove2.me/theorems/3d3682a1-1bf4-5870-a294-f6159530a2b6

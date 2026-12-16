@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_b5.Thm_GlobalTheory_LagrUniq_exists_lagrInt_ne_zero
 -- name    : GlobalTheory.LagrUniq.exists_lagrInt_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:39:09.231608+00:00
 -- url     : https://prove2.me/theorems/2db5064b-cedd-5547-b2cf-0fdf4b70b017

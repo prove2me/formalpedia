@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_68.Thm_GraphTensorCP_flatteningRank_kron
 -- name    : GraphTensorCP_flatteningRank_kron
--- status  : Open
+-- status  : Proved
 -- author  : @OvermanOu
 -- created : 2026-12-16T01:09:47.044391+00:00
 -- url     : https://prove2.me/theorems/d4680e4e-02c9-55cb-a777-697d4256a5d2

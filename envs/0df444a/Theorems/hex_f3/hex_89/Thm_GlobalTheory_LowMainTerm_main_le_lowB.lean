@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_89.Thm_GlobalTheory_LowMainTerm_main_le_lowB
 -- name    : GlobalTheory.LowMainTerm.main_le_lowB
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T13:05:02.373092+00:00
 -- url     : https://prove2.me/theorems/f3894002-038f-5cd8-b682-46c44fcf4cbe

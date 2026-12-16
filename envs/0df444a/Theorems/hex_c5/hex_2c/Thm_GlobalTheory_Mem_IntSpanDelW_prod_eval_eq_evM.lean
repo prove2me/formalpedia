@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_2c.Thm_GlobalTheory_Mem_IntSpanDelW_prod_eval_eq_evM
 -- name    : GlobalTheory.Mem.IntSpanDelW.prod_eval_eq_evM
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T06:46:54.773066+00:00
 -- url     : https://prove2.me/theorems/c52c5847-b83d-50b8-bcc1-88f3bbc0ea0b

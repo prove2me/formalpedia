@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_3e.Thm_GlobalTheory_KeyEven_ThetaNorm_main
 -- name    : GlobalTheory.KeyEven.ThetaNorm.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:34:24.839235+00:00
 -- url     : https://prove2.me/theorems/da3e27cc-d10a-5297-91f5-04fb9371e5d4

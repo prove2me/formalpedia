@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_12.Thm_GlobalTheory_KeyUnitModels_countable_sections
 -- name    : GlobalTheory.KeyUnitModels.countable_sections
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:34:33.965082+00:00
 -- url     : https://prove2.me/theorems/b012f3bb-abac-570e-ad6c-4983ee0bf602

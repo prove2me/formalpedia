@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_4c.Thm_GlobalTheory_JoinPull_part_g_eq_one
 -- name    : GlobalTheory.JoinPull.part_g_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:16:54.820812+00:00
 -- url     : https://prove2.me/theorems/044c9f3a-52fe-5da0-8dff-221f0f243ef5

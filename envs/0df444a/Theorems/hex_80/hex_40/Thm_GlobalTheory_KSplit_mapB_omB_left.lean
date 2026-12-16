@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_40.Thm_GlobalTheory_KSplit_mapB_omB_left
 -- name    : GlobalTheory.KSplit.mapB_omB_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T06:47:16.407796+00:00
 -- url     : https://prove2.me/theorems/8040d81a-7734-53e2-ab06-d518b3cb9a49

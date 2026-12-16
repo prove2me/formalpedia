@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_a0.Thm_GlobalTheory_IopRead_indicator_reads
 -- name    : GlobalTheory.IopRead.indicator_reads
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T16:17:31.344704+00:00
 -- url     : https://prove2.me/theorems/25a03b86-c004-5f83-a62e-1bd2300b73a4

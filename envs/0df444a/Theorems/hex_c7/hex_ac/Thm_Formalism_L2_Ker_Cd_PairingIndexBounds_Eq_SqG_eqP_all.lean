@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_ac.Thm_Formalism_L2_Ker_Cd_PairingIndexBounds_Eq_SqG_eqP_all
 -- name    : Formalism.L2.Ker.Cd.PairingIndexBounds.Eq.SqG.eqP_all
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:34:13.010904+00:00
 -- url     : https://prove2.me/theorems/c7ac0062-c1cf-5681-bc26-fd67eb32af75

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_7a.Thm_GlobalTheory_LabExt_qkExt_refl
 -- name    : GlobalTheory.LabExt.qkExt_refl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:22:05.549819+00:00
 -- url     : https://prove2.me/theorems/927aa7ae-d1f4-5f6c-85f4-5543ec1ec0bf

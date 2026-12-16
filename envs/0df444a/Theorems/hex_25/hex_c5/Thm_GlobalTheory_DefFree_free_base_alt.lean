@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_c5.Thm_GlobalTheory_DefFree_free_base_alt
 -- name    : GlobalTheory.DefFree.free_base_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:56:58.245707+00:00
 -- url     : https://prove2.me/theorems/25c5bae8-f9db-5852-b2cc-7037d5725207

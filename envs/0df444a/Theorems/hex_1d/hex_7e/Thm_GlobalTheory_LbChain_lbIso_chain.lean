@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_7e.Thm_GlobalTheory_LbChain_lbIso_chain
 -- name    : GlobalTheory.LbChain.lbIso_chain
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-14T05:36:03.068481+00:00
 -- url     : https://prove2.me/theorems/1d7e369a-ab7a-5708-b3be-a4a07754a73f

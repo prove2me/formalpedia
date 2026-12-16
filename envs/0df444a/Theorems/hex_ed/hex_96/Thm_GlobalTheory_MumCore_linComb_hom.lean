@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_96.Thm_GlobalTheory_MumCore_linComb_hom
 -- name    : GlobalTheory.MumCore.linComb_hom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-14T06:06:33.063097+00:00
 -- url     : https://prove2.me/theorems/ed96b31a-1921-5231-bdc3-fd3d1bf2b06c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_49.Thm_GlobalTheory_PolCell_exists_linW_eq
 -- name    : GlobalTheory.PolCell.exists_linW_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:20:17.474009+00:00
 -- url     : https://prove2.me/theorems/a3499972-fc4b-59b1-8455-b2eb39cb65b9

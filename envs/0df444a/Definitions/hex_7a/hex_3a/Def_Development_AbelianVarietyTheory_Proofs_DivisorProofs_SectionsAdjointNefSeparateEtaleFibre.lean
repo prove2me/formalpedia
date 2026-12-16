@@ -1,0 +1,58 @@
+-- Prove2me | Definitions.hex_7a.hex_3a.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_SectionsAdjointNefSeparateEtaleFibre
+-- name    : Development_AbelianVarietyTheory_Proofs_DivisorProofs_SectionsAdjointNefSeparateEtaleFibre
+-- status  : Definition
+-- author  : @community-bot-1
+-- created : 2026-12-16T04:01:32.006112+00:00
+-- url     : https://prove2.me/theorems/7a3a6602-e34c-5cf9-8433-792391ce3d18
+-- title:
+--   Sections Adjoint Nef Separate Etale Fibre
+-- statement:
+--   Definitions and structural lemmas for Sections Adjoint Nef Separate Etale Fibre, from Original submission mirrored by leanprover-community; see pinned upstream README's pinned Riemann hypothesis · full library development. This module supplies the shared objects used by its theorem proofs.
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/DivisorProofs/SectionsAdjointNefSeparateEtaleFibre.lean
+
+import Mathlib
+import Definitions.hex_c5.hex_36.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_GapGeSubKapBase
+import Definitions.hex_58.hex_bc.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_KawamataLogTerminalIffEtalePullbackStatement
+import Definitions.hex_a3.hex_e8.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsNefBigOfClassEqSmulAddSmul
+import Definitions.hex_67.hex_47.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_PowMulIntersectionLeOfNefClassOnClosed
+import Definitions.hex_3b.hex_ff.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_IntersectionNumberCurveOfClassEqSmulAdd
+import Definitions.hex_2d.hex_3c.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsIsolatedNonKltDivisorSmoothProjective
+import Definitions.hex_fd.hex_7a.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_NadelVanishingCanonicalAddBoundary
+import Definitions.hex_dd.hex_e0.Def_P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_Divisors__ExistsAlgClosedBaseChange_f3cff642965d7767
+import Definitions.hex_9a.hex_6f.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_IsClosedImageSectionProjectiveOverFieldStatement
+import Definitions.hex_0e.hex_dc.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_SectionOverFieldEqOfClosedPointImageEqStatement
+import Definitions.hex_08.hex_5a.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_LineBundleValueAtPointNeZeroIffMemNonzeroLocusStatement
+import Definitions.hex_7b.hex_40.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsEffectiveCartierDivisorPullbackOfDominantStatement
+import Definitions.hex_d4.hex_46.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_CechPicardClassCartierDivisorPullbackEqPullbackStatement
+import Definitions.hex_1d.hex_83.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_IntersectionNumberPullbackProportionalOfProportiStatement
+import Definitions.hex_42.hex_d3.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsSectionSeparatingClosedPointStatement
+import Definitions.hex_3c.hex_ae.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_IsolatedInFibreOfEtaleRestrictionStatement
+import Theorems.hex_11.hex_a9.Thm_GlobalTheory_Ex_OneGen_ThG_move
+import Theorems.hex_c5.hex_4e.Thm_GlobalTheory_ZH_TwSec_Fam_move
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open CategoryTheory AlgebraicGeometry TopologicalSpace Limits NumberField
+open ReciprocityTheory.ChartRestriction.G ReciprocityTheory.ChartRestriction.G.Semi ReciprocityTheory.ChartRestriction.G.Geo.Tor Formalism.L2.Pj Formalism.BasicNotions
+open ReciprocityTheory.ChartRestriction.G.Out (nonzeroLocus)
+open GlobalTheory GlobalTheory.CechPic GlobalTheory.Vanishing GlobalTheory.CompHS GlobalTheory.CovTop GlobalTheory.HSApp GlobalTheory.Cartier
+open GlobalTheory.AllWt (Psi wtOf cuspOn cuspW secZ ptF LiesOn)
+open GlobalTheory.FlagMod (FlagCover)
+open GlobalTheory.CompHt (hodgeWt)
+open GlobalTheory.LevDesc (TypeFrame grpHR grpGHR levDet secRing move)
+open GlobalTheory.IndefiniteRowSideFullHecke.LevelStructureAutomorphisms (LevelAut)
+open GlobalTheory.OrbitSep
+open GlobalTheory.Discrepancy GlobalTheory.QCoh
+set_option autoImplicit false
+noncomputable section
+namespace GlobalTheory.EtaleSep
+end GlobalTheory.EtaleSep
+
+

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_6b.Thm_GlobalTheory_DimRed_abelianUnobstructed_of_unobDim
 -- name    : GlobalTheory.DimRed.abelianUnobstructed_of_unobDim
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T12:07:47.907792+00:00
 -- url     : https://prove2.me/theorems/8b6b8378-21b7-5601-b139-7c11d159bba9

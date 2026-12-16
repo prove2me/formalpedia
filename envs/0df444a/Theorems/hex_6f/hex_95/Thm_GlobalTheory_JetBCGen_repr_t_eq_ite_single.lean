@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_95.Thm_GlobalTheory_JetBCGen_repr_t_eq_ite_single
 -- name    : GlobalTheory.JetBCGen.repr_t_eq_ite_single
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:20:57.951417+00:00
 -- url     : https://prove2.me/theorems/6f95f76f-b76c-58fd-81ea-1ed0b7be2e09

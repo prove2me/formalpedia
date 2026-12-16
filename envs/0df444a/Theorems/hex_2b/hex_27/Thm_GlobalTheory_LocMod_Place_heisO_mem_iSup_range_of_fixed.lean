@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_27.Thm_GlobalTheory_LocMod_Place_heisO_mem_iSup_range_of_fixed
 -- name    : GlobalTheory.LocMod.Place.heisO_mem_iSup_range_of_fixed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-11T06:53:27.964966+00:00
 -- url     : https://prove2.me/theorems/2b2703ab-4edf-5bf6-920b-05205f754489

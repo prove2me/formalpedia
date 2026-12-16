@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_db.Thm_GlobalTheory_HTSympRep_lemCyc
 -- name    : GlobalTheory.HTSympRep.lemCyc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T12:45:08.551468+00:00
 -- url     : https://prove2.me/theorems/c7db7654-bfa9-5248-9842-d62cb258117d

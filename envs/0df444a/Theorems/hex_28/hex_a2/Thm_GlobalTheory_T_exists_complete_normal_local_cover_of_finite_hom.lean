@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_a2.Thm_GlobalTheory_T_exists_complete_normal_local_cover_of_finite_hom
 -- name    : GlobalTheory.T.exists_complete_normal_local_cover_of_finite_hom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:23:46.045171+00:00
 -- url     : https://prove2.me/theorems/28a293db-bae5-5373-ad81-932122a04005

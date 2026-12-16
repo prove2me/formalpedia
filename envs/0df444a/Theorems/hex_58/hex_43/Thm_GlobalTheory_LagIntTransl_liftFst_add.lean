@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_43.Thm_GlobalTheory_LagIntTransl_liftFst_add
 -- name    : GlobalTheory.LagIntTransl.liftFst_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:32:02.187576+00:00
 -- url     : https://prove2.me/theorems/58437614-6a0f-5f1e-9e99-723bd591564e

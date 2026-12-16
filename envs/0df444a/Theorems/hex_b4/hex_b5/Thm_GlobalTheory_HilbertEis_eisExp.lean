@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_b5.Thm_GlobalTheory_HilbertEis_eisExp
 -- name    : GlobalTheory.HilbertEis.eisExp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:02:49.382214+00:00
 -- url     : https://prove2.me/theorems/b4b57943-6384-5839-9244-1d8d55ef2962

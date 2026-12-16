@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_9d.Thm_GlobalTheory_Mem_KJoinLat_join_subspace_lattice_condition
 -- name    : GlobalTheory.Mem.KJoinLat.join_subspace_lattice_condition
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T17:23:08.443313+00:00
 -- url     : https://prove2.me/theorems/219d3259-71a7-5d9b-8150-0c62299dbf3e

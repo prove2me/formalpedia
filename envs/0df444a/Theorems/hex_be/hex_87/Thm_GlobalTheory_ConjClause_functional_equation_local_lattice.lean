@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_87.Thm_GlobalTheory_ConjClause_functional_equation_local_lattice
 -- name    : GlobalTheory.ConjClause.functional_equation_local_lattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:52:11.836987+00:00
 -- url     : https://prove2.me/theorems/be878447-5349-5662-835d-38064f8aa7f2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_a0.Thm_GlobalTheory_Mem_KJoinLat_joinSI_nonempty_and_V0_spans
 -- name    : GlobalTheory.Mem.KJoinLat.joinSI_nonempty_and_V0_spans
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T06:48:41.583938+00:00
 -- url     : https://prove2.me/theorems/d9a07369-3de6-5634-939a-22d042753b16

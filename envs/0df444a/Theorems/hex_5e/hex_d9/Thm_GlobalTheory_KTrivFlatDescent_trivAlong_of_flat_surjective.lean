@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_d9.Thm_GlobalTheory_KTrivFlatDescent_trivAlong_of_flat_surjective
 -- name    : GlobalTheory.KTrivFlatDescent.trivAlong_of_flat_surjective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:19:29.005073+00:00
 -- url     : https://prove2.me/theorems/5ed934ad-b5be-5825-aaff-fc9c33aa0f98

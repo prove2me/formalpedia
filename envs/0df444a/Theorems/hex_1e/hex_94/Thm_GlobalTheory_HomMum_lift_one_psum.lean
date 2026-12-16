@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_94.Thm_GlobalTheory_HomMum_lift_one_psum
 -- name    : GlobalTheory.HomMum.lift_one_psum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:03:26.882548+00:00
 -- url     : https://prove2.me/theorems/1e94a6a2-f1ce-5586-a506-1de1c8db5b30

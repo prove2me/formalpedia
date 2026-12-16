@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_16.Thm_Formalism_MainNotions_Proposition5Numerics_plane_hom
 -- name    : Formalism.MainNotions.Proposition5Numerics.plane_hom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T21:58:50.566043+00:00
 -- url     : https://prove2.me/theorems/691673e4-7c59-54e4-bd67-a4d57657cd1a

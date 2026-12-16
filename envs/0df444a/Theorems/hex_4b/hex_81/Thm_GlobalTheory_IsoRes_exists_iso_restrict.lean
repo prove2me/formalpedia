@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_81.Thm_GlobalTheory_IsoRes_exists_iso_restrict
 -- name    : GlobalTheory.IsoRes.exists_iso_restrict
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:08:03.350035+00:00
 -- url     : https://prove2.me/theorems/4b81369e-77bb-5211-8e51-262307880ffb

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_6b.Thm_GlobalTheory_HoweSplitSmall_howe_split_ker_small
 -- name    : GlobalTheory.HoweSplitSmall.howe_split_ker_small
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T17:13:23.22424+00:00
 -- url     : https://prove2.me/theorems/b06bdba0-772f-52eb-8348-41a8576f6ba4

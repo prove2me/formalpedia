@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_7c.Thm_GlobalTheory_LastRowLat_hat_stab_of_St
 -- name    : GlobalTheory.LastRowLat.hat_stab_of_St
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-11T06:47:01.737275+00:00
 -- url     : https://prove2.me/theorems/797c4600-9821-5a9c-9146-1a8fcfc2d7a1

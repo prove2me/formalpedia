@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_39.Thm_GlobalTheory_HilbFam_fourier_with_support
 -- name    : GlobalTheory.HilbFam.fourier_with_support
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:04:59.247229+00:00
 -- url     : https://prove2.me/theorems/6b3962e5-db9a-5389-8d78-0b291c4f198d

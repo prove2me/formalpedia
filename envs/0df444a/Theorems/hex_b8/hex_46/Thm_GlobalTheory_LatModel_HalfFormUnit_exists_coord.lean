@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_46.Thm_GlobalTheory_LatModel_HalfFormUnit_exists_coord
 -- name    : GlobalTheory.LatModel.HalfFormUnit.exists_coord
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:45:16.485509+00:00
 -- url     : https://prove2.me/theorems/b846285d-a75f-5199-a430-6230718d6cc8

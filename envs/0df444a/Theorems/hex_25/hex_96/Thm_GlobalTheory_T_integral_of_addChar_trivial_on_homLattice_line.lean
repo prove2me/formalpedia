@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_96.Thm_GlobalTheory_T_integral_of_addChar_trivial_on_homLattice_line
 -- name    : GlobalTheory.T.integral_of_addChar_trivial_on_homLattice_line
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:25:37.108532+00:00
 -- url     : https://prove2.me/theorems/2596bd54-4730-537d-af59-b5f7d3976a0f

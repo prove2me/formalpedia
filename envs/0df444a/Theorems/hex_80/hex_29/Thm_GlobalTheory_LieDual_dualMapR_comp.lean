@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_29.Thm_GlobalTheory_LieDual_dualMapR_comp
 -- name    : GlobalTheory.LieDual.dualMapR_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-11T06:51:10.522241+00:00
 -- url     : https://prove2.me/theorems/8029efc4-7714-5b75-bdd9-d7a4276a60f9

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_f4.Thm_GlobalTheory_InvFormRetract_dVal_smul
 -- name    : GlobalTheory.InvFormRetract.dVal_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:03:23.977754+00:00
 -- url     : https://prove2.me/theorems/59f40092-9c9f-5695-af7f-66ac05593769

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_26.Thm_GlobalTheory_LineUnit_isUnit_of_reflect
 -- name    : GlobalTheory.LineUnit.isUnit_of_reflect
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T22:46:23.953197+00:00
 -- url     : https://prove2.me/theorems/862688ec-ea2f-5d22-8b84-595b439b9763

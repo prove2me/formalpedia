@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_99.Thm_GlobalTheory_InvGlue_invertible_of_locally_singly_generated
 -- name    : GlobalTheory.InvGlue.invertible_of_locally_singly_generated
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:02:48.431611+00:00
 -- url     : https://prove2.me/theorems/2c991427-3f49-505d-b53d-3c3c37022faf

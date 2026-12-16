@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_81.Thm_GlobalTheory_Mem_Col2_ChEx_TwLift_exists_pow_intAt_mul
 -- name    : GlobalTheory.Mem.Col2.ChEx.TwLift.exists_pow_intAt_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-11T06:43:57.922723+00:00
 -- url     : https://prove2.me/theorems/fb81831c-a004-5223-9e82-21454b01852e

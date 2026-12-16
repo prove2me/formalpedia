@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_17.Thm_GlobalTheory_KTrivSqZero_kTriv_lift
 -- name    : GlobalTheory.KTrivSqZero.kTriv_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:19:30.12115+00:00
 -- url     : https://prove2.me/theorems/fc1738df-2afa-54cd-9e8a-0c8dfd2e2ef1

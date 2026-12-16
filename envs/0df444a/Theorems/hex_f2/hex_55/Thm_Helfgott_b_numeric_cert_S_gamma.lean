@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_55.Thm_Helfgott_b_numeric_cert_S_gamma
 -- name    : Helfgott.b_numeric_cert_S_gamma
--- status  : Open
+-- status  : Proved
 -- author  : @Barry_Wu
 -- created : 2026-12-16T01:29:16.573153+00:00
 -- url     : https://prove2.me/theorems/f2555fa7-8007-56e9-85cc-c347547459b7

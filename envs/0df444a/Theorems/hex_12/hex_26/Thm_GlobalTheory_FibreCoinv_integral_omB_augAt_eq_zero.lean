@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_26.Thm_GlobalTheory_FibreCoinv_integral_omB_augAt_eq_zero
 -- name    : GlobalTheory.FibreCoinv.integral_omB_augAt_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-11T06:20:58.680246+00:00
 -- url     : https://prove2.me/theorems/12268951-847b-52c4-b1a8-d13f746d5887

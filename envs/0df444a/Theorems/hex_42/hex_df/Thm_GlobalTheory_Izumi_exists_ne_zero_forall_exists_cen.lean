@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_df.Thm_GlobalTheory_Izumi_exists_ne_zero_forall_exists_cen
 -- name    : GlobalTheory.Izumi.exists_ne_zero_forall_exists_cen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:03:46.305264+00:00
 -- url     : https://prove2.me/theorems/42df30d8-fb68-56c0-993a-2d3115caffa0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_85.Thm_GlobalTheory_GtHodge_isVB_omega_and_lbIso_hodge
 -- name    : GlobalTheory.GtHodge.isVB_omega_and_lbIso_hodge
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T12:38:40.831578+00:00
 -- url     : https://prove2.me/theorems/52854979-5be8-51b6-ab03-16df823f53b9

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_ce.Thm_GlobalTheory_JR_OrbLC_companion_pow_mulVec
 -- name    : GlobalTheory.JR.OrbLC.companion_pow_mulVec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:06:46.403014+00:00
 -- url     : https://prove2.me/theorems/9ccefa1d-5be8-53a7-89d5-584c3bd79203

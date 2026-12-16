@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_f7.Thm_GlobalTheory_InvAlg_Levels_compat_le
 -- name    : GlobalTheory.InvAlg.Levels.compat_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:01:07.308235+00:00
 -- url     : https://prove2.me/theorems/e2f73798-64c9-5d40-ad24-d564617d5a97

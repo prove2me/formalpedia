@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_2a.Thm_GlobalTheory_KeyOpen_glue_units
 -- name    : GlobalTheory.KeyOpen.glue_units
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T06:41:59.273208+00:00
 -- url     : https://prove2.me/theorems/982ae17e-81a8-5a40-871b-6cd88af0cb8c

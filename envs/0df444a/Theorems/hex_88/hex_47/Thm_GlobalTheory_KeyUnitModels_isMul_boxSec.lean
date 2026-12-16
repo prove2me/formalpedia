@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_47.Thm_GlobalTheory_KeyUnitModels_isMul_boxSec
 -- name    : GlobalTheory.KeyUnitModels.isMul_boxSec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T15:59:58.324289+00:00
 -- url     : https://prove2.me/theorems/8847fd71-84cc-561d-a1b3-7d776d0f8211

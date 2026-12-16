@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_d1.Thm_GlobalTheory_JetCalcPf_iFD_eq_iterD
 -- name    : GlobalTheory.JetCalcPf.iFD_eq_iterD
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:18:59.989232+00:00
 -- url     : https://prove2.me/theorems/b4d16a65-b36c-5935-97c3-8c706f6c3eeb

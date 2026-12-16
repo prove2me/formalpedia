@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_f3.Thm_GlobalTheory_loc_units_eq
 -- name    : GlobalTheory.loc_units_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T21:40:16.247481+00:00
 -- url     : https://prove2.me/theorems/81f33511-db62-5b79-a2ca-a2c77a1b2e9d

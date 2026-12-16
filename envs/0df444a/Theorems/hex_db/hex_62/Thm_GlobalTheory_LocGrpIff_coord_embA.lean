@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_62.Thm_GlobalTheory_LocGrpIff_coord_embA
 -- name    : GlobalTheory.LocGrpIff.coord_embA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T22:55:47.339709+00:00
 -- url     : https://prove2.me/theorems/db62933a-40dc-578d-98df-1ee9a8ae58d9

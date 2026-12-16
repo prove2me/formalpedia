@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_2c.Thm_GlobalTheory_HalfLiftRed_exists_half_dil_redM_eq
 -- name    : GlobalTheory.HalfLiftRed.exists_half_dil_redM_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-11T06:31:45.425715+00:00
 -- url     : https://prove2.me/theorems/812c1bfa-e42c-5511-879b-559501534bd4

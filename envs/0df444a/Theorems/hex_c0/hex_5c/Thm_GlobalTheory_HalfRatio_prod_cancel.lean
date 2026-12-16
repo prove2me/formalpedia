@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_5c.Thm_GlobalTheory_HalfRatio_prod_cancel
 -- name    : GlobalTheory.HalfRatio.prod_cancel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T12:53:53.56215+00:00
 -- url     : https://prove2.me/theorems/c05cb7d5-bf7d-577a-be6e-85dbbc3386b0

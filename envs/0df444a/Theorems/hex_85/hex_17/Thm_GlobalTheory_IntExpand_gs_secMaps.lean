@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_17.Thm_GlobalTheory_IntExpand_gs_secMaps
 -- name    : GlobalTheory.IntExpand.gs_secMaps
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:10:06.452587+00:00
 -- url     : https://prove2.me/theorems/85177896-585f-5cb9-86bc-d49310a2bf11

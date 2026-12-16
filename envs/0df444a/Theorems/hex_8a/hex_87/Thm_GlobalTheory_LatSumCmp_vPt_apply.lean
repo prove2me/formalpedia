@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_87.Thm_GlobalTheory_LatSumCmp_vPt_apply
 -- name    : GlobalTheory.LatSumCmp.vPt_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-14T05:37:03.158045+00:00
 -- url     : https://prove2.me/theorems/8a87a624-e510-52f1-97bc-6ba55a0aeb98

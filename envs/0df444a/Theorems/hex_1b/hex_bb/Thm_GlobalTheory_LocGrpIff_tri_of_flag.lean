@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_bb.Thm_GlobalTheory_LocGrpIff_tri_of_flag
 -- name    : GlobalTheory.LocGrpIff.tri_of_flag
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T22:47:40.137705+00:00
 -- url     : https://prove2.me/theorems/1bbb82dc-0d9c-5070-b7fb-30f6a38a5312

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_44.Thm_GlobalTheory_SiegelGap_chain
 -- name    : GlobalTheory.SiegelGap.chain
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:23:55.127489+00:00
 -- url     : https://prove2.me/theorems/d344c27f-05c3-5ac4-8939-53cb88e42735

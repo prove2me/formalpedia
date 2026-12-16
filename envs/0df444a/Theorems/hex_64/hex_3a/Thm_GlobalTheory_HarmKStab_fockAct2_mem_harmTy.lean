@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_3a.Thm_GlobalTheory_HarmKStab_fockAct2_mem_harmTy
 -- name    : GlobalTheory.HarmKStab.fockAct2_mem_harmTy
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:03:17.610485+00:00
 -- url     : https://prove2.me/theorems/643a2e7d-a895-5d06-ae18-2acd31315315

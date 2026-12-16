@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_aa.Thm_GlobalTheory_Mem_Col2_FunMv_hasRes_sum
 -- name    : GlobalTheory.Mem.Col2.FunMv.hasRes_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-11T06:46:23.271284+00:00
 -- url     : https://prove2.me/theorems/bcaa5171-ee4b-50fc-81bf-b91091d13fdf

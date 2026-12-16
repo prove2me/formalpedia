@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_0f.Thm_GlobalTheory_LabelTransfer_isAlgebraic_padicAlgCl
 -- name    : GlobalTheory.LabelTransfer.isAlgebraic_padicAlgCl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:22:47.157485+00:00
 -- url     : https://prove2.me/theorems/c60f8373-0272-5992-80e8-ba7e94b85ed3

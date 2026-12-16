@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_d8.Thm_GlobalTheory_MiTop_matches_differ_central
 -- name    : GlobalTheory.MiTop.matches_differ_central
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T15:50:22.735515+00:00
 -- url     : https://prove2.me/theorems/03d879f6-d2b4-5396-a9e0-e585d1bd014e

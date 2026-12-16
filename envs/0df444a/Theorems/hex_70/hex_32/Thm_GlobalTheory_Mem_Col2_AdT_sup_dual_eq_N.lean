@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_32.Thm_GlobalTheory_Mem_Col2_AdT_sup_dual_eq_N
 -- name    : GlobalTheory.Mem.Col2.AdT.sup_dual_eq_N
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-11T06:46:30.739145+00:00
 -- url     : https://prove2.me/theorems/70320808-8574-5a95-a35a-42bbe4125ff6

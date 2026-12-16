@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_ef.Thm_GlobalTheory_HTSheaf_nsmul_mem_fibLat_preSub
 -- name    : GlobalTheory.HTSheaf.nsmul_mem_fibLat_preSub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T17:44:25.382819+00:00
 -- url     : https://prove2.me/theorems/15efac31-491b-58e0-b024-a23239008d60

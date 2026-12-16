@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_fb.Thm_GlobalTheory_HalfRatio_exists_unitOn
 -- name    : GlobalTheory.HalfRatio.exists_unitOn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:04:53.838045+00:00
 -- url     : https://prove2.me/theorems/71fb225e-0a8b-561f-ab16-ba4343f309e3

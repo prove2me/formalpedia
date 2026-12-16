@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_6e.Thm_GlobalTheory_LagrUniq_exists_model
 -- name    : GlobalTheory.LagrUniq.exists_model
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-11T06:38:39.701279+00:00
 -- url     : https://prove2.me/theorems/8f6e8e58-551c-5ecf-ae3b-28fe65e58ed9

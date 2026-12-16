@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_1f.Thm_GlobalTheory_FockPlace_isThetaAt_pureTensorO
 -- name    : GlobalTheory.FockPlace.isThetaAt_pureTensorO
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T12:34:36.541478+00:00
 -- url     : https://prove2.me/theorems/e71fcb8c-7515-5ce6-98d7-fbd2978f6ed0

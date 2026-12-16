@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_b8.Thm_GlobalTheory_ThK_MidJacGlobal_isPair_big
 -- name    : GlobalTheory.ThK.MidJacGlobal.isPair_big
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-14T06:09:23.623182+00:00
 -- url     : https://prove2.me/theorems/62b8a5ee-9fe0-5723-84e4-2852d381881d

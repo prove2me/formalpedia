@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_bd.Thm_GlobalTheory_LatPair_StabScal_transvection_smul_stdPair
 -- name    : GlobalTheory.LatPair.StabScal.transvection_smul_stdPair
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-14T05:38:43.729701+00:00
 -- url     : https://prove2.me/theorems/a9bd731f-9dc1-5ccc-b2a9-fffff7213a0a

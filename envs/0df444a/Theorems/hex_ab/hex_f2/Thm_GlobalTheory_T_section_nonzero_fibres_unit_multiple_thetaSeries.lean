@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_f2.Thm_GlobalTheory_T_section_nonzero_fibres_unit_multiple_thetaSeries
 -- name    : GlobalTheory.T.section_nonzero_fibres_unit_multiple_thetaSeries
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-14T06:06:33.471317+00:00
 -- url     : https://prove2.me/theorems/abf2e3c0-a83f-5551-814d-1ce9a5c29754

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_8d.Thm_GlobalTheory_LogKSDiv_PairEntry_symPair_entry
 -- name    : GlobalTheory.LogKSDiv.PairEntry.symPair_entry
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-11T06:54:15.95283+00:00
 -- url     : https://prove2.me/theorems/ef8dc72d-d267-574c-8930-e10140f434a1

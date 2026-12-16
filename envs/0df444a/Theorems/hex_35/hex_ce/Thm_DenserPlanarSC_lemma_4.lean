@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_ce.Thm_DenserPlanarSC_lemma_4
 -- name    : DenserPlanarSC.lemma_4
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T09:16:11.40048+00:00
 -- url     : https://prove2.me/theorems/35ce2d94-84fd-5a41-92ae-94cd7db35ffb

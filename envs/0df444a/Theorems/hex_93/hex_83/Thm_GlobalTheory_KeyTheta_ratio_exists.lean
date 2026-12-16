@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_83.Thm_GlobalTheory_KeyTheta_ratio_exists
 -- name    : GlobalTheory.KeyTheta.ratio_exists
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:21:57.860777+00:00
 -- url     : https://prove2.me/theorems/938320bc-be1c-5bd2-bc19-7d9e7a7a705a

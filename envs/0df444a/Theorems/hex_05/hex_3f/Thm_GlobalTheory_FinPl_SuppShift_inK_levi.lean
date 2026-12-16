@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_3f.Thm_GlobalTheory_FinPl_SuppShift_inK_levi
 -- name    : GlobalTheory.FinPl.SuppShift.inK_levi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:22:30.909551+00:00
 -- url     : https://prove2.me/theorems/053ff717-b552-593d-965b-8c38b3369d24

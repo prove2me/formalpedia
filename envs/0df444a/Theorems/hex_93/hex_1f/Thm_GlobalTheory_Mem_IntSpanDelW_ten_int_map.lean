@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_1f.Thm_GlobalTheory_Mem_IntSpanDelW_ten_int_map
 -- name    : GlobalTheory.Mem.IntSpanDelW.ten_int_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T06:46:50.446531+00:00
 -- url     : https://prove2.me/theorems/931fa4b9-0346-576f-b52c-cf59d967d02f

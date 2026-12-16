@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_ef.Thm_GlobalTheory_KeyUnitModels_SplitLoc_split_of_pullback
 -- name    : GlobalTheory.KeyUnitModels.SplitLoc.split_of_pullback
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T22:45:04.723385+00:00
 -- url     : https://prove2.me/theorems/deef517b-513f-5ab1-8740-304e634ef63b

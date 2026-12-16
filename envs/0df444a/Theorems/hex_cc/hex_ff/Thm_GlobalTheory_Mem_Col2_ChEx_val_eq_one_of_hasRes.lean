@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_ff.Thm_GlobalTheory_Mem_Col2_ChEx_val_eq_one_of_hasRes
 -- name    : GlobalTheory.Mem.Col2.ChEx.val_eq_one_of_hasRes
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-11T06:51:01.884167+00:00
 -- url     : https://prove2.me/theorems/ccff62d0-5fff-5702-84cd-4ce28ff907b5

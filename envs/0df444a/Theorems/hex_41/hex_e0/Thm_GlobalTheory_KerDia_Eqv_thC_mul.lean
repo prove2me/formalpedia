@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_e0.Thm_GlobalTheory_KerDia_Eqv_thC_mul
 -- name    : GlobalTheory.KerDia.Eqv.thC_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:26:08.280652+00:00
 -- url     : https://prove2.me/theorems/41e0969f-963b-5d04-b2f5-c2bfc8b5ba9f

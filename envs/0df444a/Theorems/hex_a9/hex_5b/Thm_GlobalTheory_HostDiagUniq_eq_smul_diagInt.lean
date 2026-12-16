@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_5b.Thm_GlobalTheory_HostDiagUniq_eq_smul_diagInt
 -- name    : GlobalTheory.HostDiagUniq.eq_smul_diagInt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:00:44.511611+00:00
 -- url     : https://prove2.me/theorems/a95bcf4a-0a93-5cd5-a80f-6916d94749e1

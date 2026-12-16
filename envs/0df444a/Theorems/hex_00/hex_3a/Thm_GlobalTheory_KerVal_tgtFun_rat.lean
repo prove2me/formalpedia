@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_3a.Thm_GlobalTheory_KerVal_tgtFun_rat
 -- name    : GlobalTheory.KerVal.tgtFun_rat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T06:39:30.383012+00:00
 -- url     : https://prove2.me/theorems/003af890-152a-54a0-817c-865fdffb1a3c

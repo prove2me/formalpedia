@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_7b.Thm_GlobalTheory_LabTrans_exists_fib_cancel
 -- name    : GlobalTheory.LabTrans.exists_fib_cancel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:21:57.064067+00:00
 -- url     : https://prove2.me/theorems/d97b36d3-1bbf-535e-a7b4-1afe6f502a93

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_dc.Thm_GlobalTheory_PolFan_classMin_add_le
 -- name    : GlobalTheory.PolFan.classMin_add_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:22:00.725008+00:00
 -- url     : https://prove2.me/theorems/9cdc7bc8-1ad9-5f34-b306-e3b91dd1678e

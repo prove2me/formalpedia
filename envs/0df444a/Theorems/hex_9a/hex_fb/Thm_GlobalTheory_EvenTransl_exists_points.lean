@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_fb.Thm_GlobalTheory_EvenTransl_exists_points
 -- name    : GlobalTheory.EvenTransl.exists_points
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T12:23:27.185588+00:00
 -- url     : https://prove2.me/theorems/9afb7943-7b0f-5ee8-97f6-d1dacf149abc

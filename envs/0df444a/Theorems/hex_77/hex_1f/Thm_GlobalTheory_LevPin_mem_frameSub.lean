@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_1f.Thm_GlobalTheory_LevPin_mem_frameSub
 -- name    : GlobalTheory.LevPin.mem_frameSub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T17:31:35.319662+00:00
 -- url     : https://prove2.me/theorems/771f33be-6653-5ea8-a13b-e7d2da1f5a09

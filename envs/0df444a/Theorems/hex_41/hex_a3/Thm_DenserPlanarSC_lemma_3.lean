@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_a3.Thm_DenserPlanarSC_lemma_3
 -- name    : DenserPlanarSC.lemma_3
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T09:14:38.73066+00:00
 -- url     : https://prove2.me/theorems/41a3168b-89d8-540e-b2ad-dda5a1bef872

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_63.Thm_GlobalTheory_KerStab_xiAt_invariant
 -- name    : GlobalTheory.KerStab.xiAt_invariant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-11T06:41:23.146659+00:00
 -- url     : https://prove2.me/theorems/9d639e62-928a-57b8-a6ce-ca5e24882275

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_7c.Thm_OAI_NumberTheory_ABC_abc_variants_lt_constant_mul
 -- name    : OAI.NumberTheory.ABC.abc.variants.lt_constant_mul
--- status  : Open
+-- status  : Proved
 -- author  : @dbenbenn
 -- created : 2026-12-14T15:00:30.097274+00:00
 -- url     : https://prove2.me/theorems/2c7c2594-c534-5b12-9fdf-21995ad0034a

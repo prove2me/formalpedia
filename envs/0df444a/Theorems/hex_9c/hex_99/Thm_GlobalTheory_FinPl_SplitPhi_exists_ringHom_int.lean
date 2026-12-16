@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_99.Thm_GlobalTheory_FinPl_SplitPhi_exists_ringHom_int
 -- name    : GlobalTheory.FinPl.SplitPhi.exists_ringHom_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T12:36:03.686215+00:00
 -- url     : https://prove2.me/theorems/9c995dd2-0cec-59da-863b-af6556bf4170

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_63.Thm_GlobalTheory_FormalModel_exists_model
 -- name    : GlobalTheory.FormalModel.exists_model
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:20:21.878914+00:00
 -- url     : https://prove2.me/theorems/d4635a1d-7526-5de3-ab27-ef3647a43bd1

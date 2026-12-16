@@ -98984,7 +98984,7 @@
 {"parent": "SimpleOmega94.local_conc_step1", "child": "SimpleOmega94_CauchyPairing", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp21_k3130", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp21_k2812", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "OAI.NumberTheory.ABC.Effective.log_radical_bound", "child": "ABCEffective", "via": ["statement"]}
+{"parent": "OAI.NumberTheory.ABC.Effective.log_radical_bound", "child": "ABCEffective", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp22_k3349", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp21_k3414", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "WSubmissionWeightedGlobalTernaryArenaPairMass", "child": "WSubmissionWeightedGlobalTernarySignedPadding", "via": ["statement"]}

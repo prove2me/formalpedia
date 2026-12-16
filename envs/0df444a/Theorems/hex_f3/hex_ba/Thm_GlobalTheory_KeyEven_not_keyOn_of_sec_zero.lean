@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_ba.Thm_GlobalTheory_KeyEven_not_keyOn_of_sec_zero
 -- name    : GlobalTheory.KeyEven.not_keyOn_of_sec_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:35:20.352249+00:00
 -- url     : https://prove2.me/theorems/f3bacfba-2487-513c-ba6f-688b114fac5c

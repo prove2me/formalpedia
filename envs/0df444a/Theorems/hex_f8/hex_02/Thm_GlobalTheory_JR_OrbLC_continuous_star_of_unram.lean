@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_02.Thm_GlobalTheory_JR_OrbLC_continuous_star_of_unram
 -- name    : GlobalTheory.JR.OrbLC.continuous_star_of_unram
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:06:56.385583+00:00
 -- url     : https://prove2.me/theorems/f80249f6-ea94-5d2b-9b52-917f61249401

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_f9.Thm_GlobalTheory_FlatPlace_isCombAt_of_one
 -- name    : GlobalTheory.FlatPlace.isCombAt_of_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T12:37:43.848424+00:00
 -- url     : https://prove2.me/theorems/8df95d58-9215-5ec9-988d-1a7c4c9d25b4

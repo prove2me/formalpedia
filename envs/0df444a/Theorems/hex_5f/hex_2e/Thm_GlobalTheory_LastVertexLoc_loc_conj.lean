@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_2e.Thm_GlobalTheory_LastVertexLoc_loc_conj
 -- name    : GlobalTheory.LastVertexLoc.loc_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T16:59:08.155297+00:00
 -- url     : https://prove2.me/theorems/5f2e15f6-7ec1-5d76-84f9-b1a55773cdd5

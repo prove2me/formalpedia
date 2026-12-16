@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_0a.Thm_GlobalTheory_CuspOrth_exists_cuspSub_range
 -- name    : GlobalTheory.CuspOrth.exists_cuspSub_range
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-14T06:00:20.502849+00:00
 -- url     : https://prove2.me/theorems/a50a8bb8-ac3a-5391-a247-c0f4bf2096cc

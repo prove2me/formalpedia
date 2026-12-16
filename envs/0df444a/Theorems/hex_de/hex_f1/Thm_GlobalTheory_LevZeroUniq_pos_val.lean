@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_f1.Thm_GlobalTheory_LevZeroUniq_pos_val
 -- name    : GlobalTheory.LevZeroUniq.pos_val
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-11T06:48:35.493324+00:00
 -- url     : https://prove2.me/theorems/def161a4-0eb2-5199-a2f3-44e5bb29d309

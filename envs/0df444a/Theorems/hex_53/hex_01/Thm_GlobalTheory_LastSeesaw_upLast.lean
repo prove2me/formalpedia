@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_01.Thm_GlobalTheory_LastSeesaw_upLast
 -- name    : GlobalTheory.LastSeesaw.upLast
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T05:09:06.495951+00:00
 -- url     : https://prove2.me/theorems/530130c5-a181-508b-bcb4-fb42ab7ac582

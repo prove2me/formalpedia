@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_37.Thm_GlobalTheory_JacLineSplit_mem_of_map_twKer
 -- name    : GlobalTheory.JacLineSplit.mem_of_map_twKer
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:10:35.107842+00:00
 -- url     : https://prove2.me/theorems/fb373b8e-819d-577c-a8ab-133889c94de9

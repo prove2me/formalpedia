@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_e9.Thm_GlobalTheory_LastOneLin_comb_aconv_pair
 -- name    : GlobalTheory.LastOneLin.comb_aconv_pair
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:35:09.762458+00:00
 -- url     : https://prove2.me/theorems/f0e9f4e8-2ae2-54ec-bc13-487582ad2fc4

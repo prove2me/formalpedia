@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_1a.Thm_GlobalTheory_LastVertexLoc_detIdl_eq
 -- name    : GlobalTheory.LastVertexLoc.detIdl_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T17:41:56.573496+00:00
 -- url     : https://prove2.me/theorems/3a1a6047-053c-567f-a2bb-4f5abbdd76a5

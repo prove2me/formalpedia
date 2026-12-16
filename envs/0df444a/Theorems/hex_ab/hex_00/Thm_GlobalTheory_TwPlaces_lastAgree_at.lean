@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_00.Thm_GlobalTheory_TwPlaces_lastAgree_at
 -- name    : GlobalTheory.TwPlaces.lastAgree_at
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-14T06:12:24.902374+00:00
 -- url     : https://prove2.me/theorems/ab003a74-c13c-54e0-938a-acfc609a62e9

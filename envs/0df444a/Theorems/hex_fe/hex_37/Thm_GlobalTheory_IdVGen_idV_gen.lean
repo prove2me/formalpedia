@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_37.Thm_GlobalTheory_IdVGen_idV_gen
 -- name    : GlobalTheory.IdVGen.idV_gen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T21:12:36.122917+00:00
 -- url     : https://prove2.me/theorems/fe375747-6a96-5d5f-8664-f37598481ed5

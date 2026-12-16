@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_1a.Thm_GlobalTheory_JR_UnitStep_matchAt_mul_zero
 -- name    : GlobalTheory.JR.UnitStep.matchAt_mul_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:08:46.015439+00:00
 -- url     : https://prove2.me/theorems/301a2fda-258d-5b56-9b9a-e64af44ab7d1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_58.Thm_GlobalTheory_LiftInterp_zero_mem_SS
 -- name    : GlobalTheory.LiftInterp.zero_mem_SS
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-11T06:52:48.589503+00:00
 -- url     : https://prove2.me/theorems/0458c418-b5e8-5951-8fc8-2181e0951eb1

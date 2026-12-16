@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_f8.Thm_GlobalTheory_LocMod_StMoves_mt_mul
 -- name    : GlobalTheory.LocMod.StMoves.mt_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-11T06:44:30.023537+00:00
 -- url     : https://prove2.me/theorems/39f8d42a-763d-5c6e-828a-d11f99c8f108

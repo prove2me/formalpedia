@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_a2.Thm_GlobalTheory_T_tateSimilitude_iff_of_specializes_geometric_points
 -- name    : GlobalTheory.T.tateSimilitude_iff_of_specializes_geometric_points
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:13:34.186663+00:00
 -- url     : https://prove2.me/theorems/b8a22d1f-7379-5100-919e-ac136fbcca58

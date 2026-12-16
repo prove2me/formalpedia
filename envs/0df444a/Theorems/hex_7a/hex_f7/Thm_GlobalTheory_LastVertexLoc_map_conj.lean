@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_f7.Thm_GlobalTheory_LastVertexLoc_map_conj
 -- name    : GlobalTheory.LastVertexLoc.map_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-14T05:38:12.355226+00:00
 -- url     : https://prove2.me/theorems/7af7706f-ae26-5a59-804c-3c276bed032a

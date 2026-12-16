@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_d8.Thm_GlobalTheory_KeySecRel_genPt_appLE
 -- name    : GlobalTheory.KeySecRel.genPt_appLE
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:21:45.649858+00:00
 -- url     : https://prove2.me/theorems/1cd8b7e0-c018-5251-a298-4cef68e6a2b0

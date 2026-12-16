@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_c1.Thm_GlobalTheory_LatModel_HalfLower_inK_injective
 -- name    : GlobalTheory.LatModel.HalfLower.inK_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:39:44.334704+00:00
 -- url     : https://prove2.me/theorems/acc14cd7-80f4-5f74-b56d-48f16ba492e8

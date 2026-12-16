@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_24.Thm_GlobalTheory_KeyVals_Vec_form_dUnit
 -- name    : GlobalTheory.KeyVals.Vec.form_dUnit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:21:11.188479+00:00
 -- url     : https://prove2.me/theorems/b4242f10-67fa-5460-a7ff-698ebe87048b

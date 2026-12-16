@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_c8.Thm_GlobalTheory_LevelLatticeCong_cong_on_sdLattice
 -- name    : GlobalTheory.LevelLatticeCong.cong_on_sdLattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T22:48:38.946691+00:00
 -- url     : https://prove2.me/theorems/5fc899fb-b636-5868-a66f-311b3c4af41b

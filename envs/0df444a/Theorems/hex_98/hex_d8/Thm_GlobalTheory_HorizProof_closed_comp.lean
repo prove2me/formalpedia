@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_d8.Thm_GlobalTheory_HorizProof_closed_comp
 -- name    : GlobalTheory.HorizProof.closed_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:02:14.506106+00:00
 -- url     : https://prove2.me/theorems/98d8abd4-9ccc-5b34-aaf7-f41cbf946d5f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_1e.Thm_GlobalTheory_GlueGrpLaw_exists_glued_grp
 -- name    : GlobalTheory.GlueGrpLaw.exists_glued_grp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:14:13.685853+00:00
 -- url     : https://prove2.me/theorems/d81e5c2d-e6fd-5c95-a612-07a6b105b2d2

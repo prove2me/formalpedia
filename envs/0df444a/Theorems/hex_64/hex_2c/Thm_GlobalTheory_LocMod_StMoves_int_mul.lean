@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_2c.Thm_GlobalTheory_LocMod_StMoves_int_mul
 -- name    : GlobalTheory.LocMod.StMoves.int_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-11T06:46:18.856076+00:00
 -- url     : https://prove2.me/theorems/642c12d0-2c73-55ec-88d0-43b9ae2cf811

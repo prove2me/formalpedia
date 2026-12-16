@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_c2.Thm_GlobalTheory_HomMum_push_pG_pair
 -- name    : GlobalTheory.HomMum.push_pG_pair
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:01:05.206043+00:00
 -- url     : https://prove2.me/theorems/66c2046e-c213-502e-9cd9-d13fd5c77090

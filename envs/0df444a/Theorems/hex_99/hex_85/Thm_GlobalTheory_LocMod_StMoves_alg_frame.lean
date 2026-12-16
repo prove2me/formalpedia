@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_85.Thm_GlobalTheory_LocMod_StMoves_alg_frame
 -- name    : GlobalTheory.LocMod.StMoves.alg_frame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-11T06:45:51.309297+00:00
 -- url     : https://prove2.me/theorems/99850d53-c99d-5748-a23f-e85c596db6c5

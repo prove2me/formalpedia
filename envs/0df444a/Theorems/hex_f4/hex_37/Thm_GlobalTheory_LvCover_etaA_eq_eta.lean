@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_37.Thm_GlobalTheory_LvCover_etaA_eq_eta
 -- name    : GlobalTheory.LvCover.etaA_eq_eta
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-11T06:55:07.59734+00:00
 -- url     : https://prove2.me/theorems/f437f4d3-a981-5ee7-82fb-6f4809045f52

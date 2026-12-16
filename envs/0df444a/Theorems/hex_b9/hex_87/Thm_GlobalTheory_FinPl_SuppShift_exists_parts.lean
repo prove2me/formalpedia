@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_87.Thm_GlobalTheory_FinPl_SuppShift_exists_parts
 -- name    : GlobalTheory.FinPl.SuppShift.exists_parts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T12:31:16.277168+00:00
 -- url     : https://prove2.me/theorems/b9873c03-a42a-5fff-a3f1-dacbf3ee36a8

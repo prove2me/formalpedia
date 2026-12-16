@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_9b.Thm_GlobalTheory_InvFieldComm_isTr_trP
 -- name    : GlobalTheory.InvFieldComm.isTr_trP
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-11T06:37:14.511774+00:00
 -- url     : https://prove2.me/theorems/8b9b9dde-6b10-512f-a618-a393dd5b5f11

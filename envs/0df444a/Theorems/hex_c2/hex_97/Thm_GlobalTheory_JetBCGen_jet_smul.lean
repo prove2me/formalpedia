@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_97.Thm_GlobalTheory_JetBCGen_jet_smul
 -- name    : GlobalTheory.JetBCGen.jet_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:08:13.877408+00:00
 -- url     : https://prove2.me/theorems/c2972992-7ab4-5c27-b30f-73fa7a988c5e

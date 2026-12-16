@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_1b.Thm_GlobalTheory_MatNthRoot_one_add_smul_pow
 -- name    : GlobalTheory.MatNthRoot.one_add_smul_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-11T06:45:30.128852+00:00
 -- url     : https://prove2.me/theorems/301b1b52-dcb1-5a74-99fa-79b6b6c5b27e

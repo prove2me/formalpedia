@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_4f.Thm_GlobalTheory_InvFieldComm_swap_dualMap_inc
 -- name    : GlobalTheory.InvFieldComm.swap_dualMap_inc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-11T06:28:38.4789+00:00
 -- url     : https://prove2.me/theorems/b14f89e1-8e95-5365-915f-8e8c4092a441

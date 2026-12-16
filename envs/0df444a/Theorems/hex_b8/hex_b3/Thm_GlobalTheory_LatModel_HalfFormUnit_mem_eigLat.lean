@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_b3.Thm_GlobalTheory_LatModel_HalfFormUnit_mem_eigLat
 -- name    : GlobalTheory.LatModel.HalfFormUnit.mem_eigLat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:43:52.878493+00:00
 -- url     : https://prove2.me/theorems/b8b3213b-9ec9-5c2a-86f1-c73334836b6d

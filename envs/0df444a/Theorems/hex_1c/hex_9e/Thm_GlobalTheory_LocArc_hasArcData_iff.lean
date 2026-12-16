@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_9e.Thm_GlobalTheory_LocArc_hasArcData_iff
 -- name    : GlobalTheory.LocArc.hasArcData_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T22:51:30.075264+00:00
 -- url     : https://prove2.me/theorems/1c9ee012-4668-5b9f-b612-b039fe64b78b

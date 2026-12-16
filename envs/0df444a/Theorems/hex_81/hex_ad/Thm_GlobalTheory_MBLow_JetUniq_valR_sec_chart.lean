@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_ad.Thm_GlobalTheory_MBLow_JetUniq_valR_sec_chart
 -- name    : GlobalTheory.MBLow.JetUniq.valR_sec_chart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-11T06:45:05.038116+00:00
 -- url     : https://prove2.me/theorems/81ad53df-059c-5d39-8494-6bca9c776701

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_2f.Thm_GlobalTheory_LieDual_epsScaleR_comp_dualMapR
 -- name    : GlobalTheory.LieDual.epsScaleR_comp_dualMapR
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-11T06:51:28.453048+00:00
 -- url     : https://prove2.me/theorems/602fa93c-2f5f-5883-a960-47da976fec99

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_41.Thm_GlobalTheory_LocGrpIff_flagFrame
 -- name    : GlobalTheory.LocGrpIff.flagFrame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T21:52:16.050417+00:00
 -- url     : https://prove2.me/theorems/7f41a5b5-0134-55df-a326-1f79a92e5c45

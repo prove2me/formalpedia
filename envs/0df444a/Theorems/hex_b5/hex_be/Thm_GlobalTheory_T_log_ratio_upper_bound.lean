@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_be.Thm_GlobalTheory_T_log_ratio_upper_bound
 -- name    : GlobalTheory.T.log_ratio_upper_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:34:09.898912+00:00
 -- url     : https://prove2.me/theorems/b5be7c8b-b0e7-5ebd-ba10-f24e640f5870

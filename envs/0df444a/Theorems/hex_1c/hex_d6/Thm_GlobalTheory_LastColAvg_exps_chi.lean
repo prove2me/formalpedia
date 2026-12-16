@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_d6.Thm_GlobalTheory_LastColAvg_exps_chi
 -- name    : GlobalTheory.LastColAvg.exps_chi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:42:53.546632+00:00
 -- url     : https://prove2.me/theorems/1cd6c46c-0c6f-5e6a-b6b8-13f22cf464c7

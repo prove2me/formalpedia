@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_8d.Thm_GlobalTheory_LatSumCmp_defTerm_eq
 -- name    : GlobalTheory.LatSumCmp.defTerm_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-14T05:39:20.005553+00:00
 -- url     : https://prove2.me/theorems/cb8d828f-a5ba-538a-9f04-0f4f9204a642

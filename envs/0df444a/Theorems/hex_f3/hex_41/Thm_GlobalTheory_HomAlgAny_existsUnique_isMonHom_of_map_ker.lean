@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_41.Thm_GlobalTheory_HomAlgAny_existsUnique_isMonHom_of_map_ker
 -- name    : GlobalTheory.HomAlgAny.existsUnique_isMonHom_of_map_ker
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:09:49.441314+00:00
 -- url     : https://prove2.me/theorems/f341adba-1628-5a3c-bd1d-68b10c5eb8b2

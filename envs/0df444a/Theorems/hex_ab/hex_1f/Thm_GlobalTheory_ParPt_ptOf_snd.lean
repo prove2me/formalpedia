@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_1f.Thm_GlobalTheory_ParPt_ptOf_snd
 -- name    : GlobalTheory.ParPt.ptOf_snd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-14T06:06:34.194506+00:00
 -- url     : https://prove2.me/theorems/ab1f2cd7-b69a-55b5-88d0-c7e739238bd5

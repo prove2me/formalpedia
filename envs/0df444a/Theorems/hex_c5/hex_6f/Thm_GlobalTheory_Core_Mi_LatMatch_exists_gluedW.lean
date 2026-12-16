@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_6f.Thm_GlobalTheory_Core_Mi_LatMatch_exists_gluedW
 -- name    : GlobalTheory.Core.Mi.LatMatch.exists_gluedW
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T12:55:42.074082+00:00
 -- url     : https://prove2.me/theorems/c56f1846-a4ae-5a9d-b40a-3b382dab9ca7

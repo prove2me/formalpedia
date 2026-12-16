@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_8d.Thm_GlobalTheory_EvZeroUniq_apply_eq_rho
 -- name    : GlobalTheory.EvZeroUniq.apply_eq_rho
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-14T06:03:24.859817+00:00
 -- url     : https://prove2.me/theorems/998d5269-0fa5-5cdc-98e6-997b7579f201

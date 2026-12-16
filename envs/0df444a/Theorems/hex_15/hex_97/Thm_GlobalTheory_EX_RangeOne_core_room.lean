@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_97.Thm_GlobalTheory_EX_RangeOne_core_room
 -- name    : GlobalTheory.EX.RangeOne.core_room
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T12:15:23.791117+00:00
 -- url     : https://prove2.me/theorems/1597246a-42b0-5806-a529-b83d687b126f

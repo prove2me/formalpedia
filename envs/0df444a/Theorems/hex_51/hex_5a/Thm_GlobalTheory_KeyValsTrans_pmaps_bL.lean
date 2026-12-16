@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_5a.Thm_GlobalTheory_KeyValsTrans_pmaps_bL
 -- name    : GlobalTheory.KeyValsTrans.pmaps_bL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:22:45.981294+00:00
 -- url     : https://prove2.me/theorems/515a61ee-149a-5d15-8aff-adeb3f3bf3df

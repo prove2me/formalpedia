@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_af.Thm_GlobalTheory_HighWtEmb_extHom_colAddGen
 -- name    : GlobalTheory.HighWtEmb.extHom_colAddGen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T13:21:46.152421+00:00
 -- url     : https://prove2.me/theorems/6dafb65b-71bd-5ea5-93fd-0dfd076ea771

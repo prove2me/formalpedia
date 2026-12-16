@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_a9.Thm_GlobalTheory_JR_UnitStep_match_zero
 -- name    : GlobalTheory.JR.UnitStep.match_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:09:52.924741+00:00
 -- url     : https://prove2.me/theorems/35a996b7-ac01-5180-9909-a53ec41c994e

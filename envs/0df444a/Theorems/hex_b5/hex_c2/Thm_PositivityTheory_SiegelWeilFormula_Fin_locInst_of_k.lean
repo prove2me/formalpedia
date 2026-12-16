@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_c2.Thm_PositivityTheory_SiegelWeilFormula_Fin_locInst_of_k
 -- name    : PositivityTheory.SiegelWeilFormula.Fin.locInst_of_k
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-14T06:09:40.852468+00:00
 -- url     : https://prove2.me/theorems/b5c2b48a-5b0d-582f-b6fb-f0d150c21226

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_1d.Thm_GlobalTheory_KeyOpenModel_exists_unit_open
 -- name    : GlobalTheory.KeyOpenModel.exists_unit_open
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:35:11.583844+00:00
 -- url     : https://prove2.me/theorems/4f1d3ec4-91cc-55a1-9a1e-ffa93116c9b7

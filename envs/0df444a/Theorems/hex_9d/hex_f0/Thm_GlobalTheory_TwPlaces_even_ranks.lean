@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_f0.Thm_GlobalTheory_TwPlaces_even_ranks
 -- name    : GlobalTheory.TwPlaces.even_ranks
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-14T06:11:38.360872+00:00
 -- url     : https://prove2.me/theorems/9df09047-74f8-5cda-9cca-7413ec33e3b3

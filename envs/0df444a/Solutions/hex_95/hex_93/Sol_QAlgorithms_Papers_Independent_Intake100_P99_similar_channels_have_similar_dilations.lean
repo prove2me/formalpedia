@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for QAlgorithms.Papers.Independent.Intake100.P99.similar_channels_have_similar_dilations
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @Brian Carpenter
 -- created : 2026-12-15T05:05:59.707905+00:00
 -- url     : https://prove2.me/submissions/81a306db-1fd1-49c7-a888-757cba7bf9ee
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Definitions.hex_21.hex_78.Def_QAlgorithms_Papers_Independent_Intake100_P99
 import Theorems.hex_62.hex_35.Thm_QAlgorithms_Papers_Independent_Intake100_P99_similar_channels_d_eq_one

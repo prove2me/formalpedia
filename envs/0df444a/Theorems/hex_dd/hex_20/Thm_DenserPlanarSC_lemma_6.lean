@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_20.Thm_DenserPlanarSC_lemma_6
 -- name    : DenserPlanarSC.lemma_6
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T09:16:43.881221+00:00
 -- url     : https://prove2.me/theorems/dd20f8e5-9c4e-529c-90a5-38ff5ecab6d8

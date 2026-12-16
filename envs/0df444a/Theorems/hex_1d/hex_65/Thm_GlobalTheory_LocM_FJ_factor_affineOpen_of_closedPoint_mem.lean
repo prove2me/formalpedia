@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_65.Thm_GlobalTheory_LocM_FJ_factor_affineOpen_of_closedPoint_mem
 -- name    : GlobalTheory.LocM.FJ.factor_affineOpen_of_closedPoint_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-11T06:42:47.113014+00:00
 -- url     : https://prove2.me/theorems/1d659fb9-523c-56f7-abc1-b326ce924565

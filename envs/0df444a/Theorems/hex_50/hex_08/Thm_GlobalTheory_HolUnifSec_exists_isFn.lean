@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_08.Thm_GlobalTheory_HolUnifSec_exists_isFn
 -- name    : GlobalTheory.HolUnifSec.exists_isFn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:21:13.695724+00:00
 -- url     : https://prove2.me/theorems/50088212-9862-56de-a533-8d1ccad95c11

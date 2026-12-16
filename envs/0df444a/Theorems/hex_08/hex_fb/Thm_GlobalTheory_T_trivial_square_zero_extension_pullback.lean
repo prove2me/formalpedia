@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_fb.Thm_GlobalTheory_T_trivial_square_zero_extension_pullback
 -- name    : GlobalTheory.T.trivial_square_zero_extension_pullback
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T05:37:37.118676+00:00
 -- url     : https://prove2.me/theorems/08fb2d4f-f24e-5fd1-ad3d-ee70d717d3e5

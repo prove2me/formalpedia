@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_27.Thm_GlobalTheory_T_axesO1_of_projective_rank_cup
 -- name    : GlobalTheory.T.axesO1_of_projective_rank_cup
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T11:40:52.081554+00:00
 -- url     : https://prove2.me/theorems/582756ba-35dd-5d11-8e7c-52185e52d154

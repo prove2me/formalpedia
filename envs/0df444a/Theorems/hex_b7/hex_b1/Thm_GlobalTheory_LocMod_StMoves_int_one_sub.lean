@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_b1.Thm_GlobalTheory_LocMod_StMoves_int_one_sub
 -- name    : GlobalTheory.LocMod.StMoves.int_one_sub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-11T06:46:27.449548+00:00
 -- url     : https://prove2.me/theorems/b7b11b3e-6c68-5a57-a369-666b4acd296a

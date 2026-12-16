@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_50.Thm_GlobalTheory_LastTAllPf_over_of_overAll
 -- name    : GlobalTheory.LastTAllPf.over_of_overAll
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-11T06:53:52.354879+00:00
 -- url     : https://prove2.me/theorems/1f50a708-186d-52fe-8c5c-87cd19824b37

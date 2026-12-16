@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_93.Thm_GlobalTheory_Mem_Col2_AdT_ReadBad_rhoP_ratA
 -- name    : GlobalTheory.Mem.Col2.AdT.ReadBad.rhoP_ratA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-11T06:44:14.762877+00:00
 -- url     : https://prove2.me/theorems/5c934aa5-9312-5975-8ff6-3866e87bab78

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_92.Thm_GlobalTheory_LatJet_An_Chain_iteratedFDeriv_coord
 -- name    : GlobalTheory.LatJet.An.Chain.iteratedFDeriv_coord
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-14T05:36:39.758477+00:00
 -- url     : https://prove2.me/theorems/15922ed1-af3d-53f5-a14b-e5a120728735

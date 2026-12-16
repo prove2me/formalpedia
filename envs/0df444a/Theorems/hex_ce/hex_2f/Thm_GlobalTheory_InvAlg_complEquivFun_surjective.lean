@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_2f.Thm_GlobalTheory_InvAlg_complEquivFun_surjective
 -- name    : GlobalTheory.InvAlg.complEquivFun_surjective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:04:10.011488+00:00
 -- url     : https://prove2.me/theorems/ce2f5fa4-9d92-5bfc-8f55-74082a263d59

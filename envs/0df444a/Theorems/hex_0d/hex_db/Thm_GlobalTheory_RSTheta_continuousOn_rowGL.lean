@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_db.Thm_GlobalTheory_RSTheta_continuousOn_rowGL
 -- name    : GlobalTheory.RSTheta.continuousOn_rowGL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-14T06:02:15.588263+00:00
 -- url     : https://prove2.me/theorems/0ddbb88b-3f41-5387-a20d-7952decd0761

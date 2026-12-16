@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_56.Thm_GlobalTheory_LagIntTransl_boxFun_schr
 -- name    : GlobalTheory.LagIntTransl.boxFun_schr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:37:09.28049+00:00
 -- url     : https://prove2.me/theorems/24564818-b6bc-5af3-9e21-a680ebd19e38

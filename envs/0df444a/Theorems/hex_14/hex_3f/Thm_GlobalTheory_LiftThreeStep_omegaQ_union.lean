@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_3f.Thm_GlobalTheory_LiftThreeStep_omegaQ_union
 -- name    : GlobalTheory.LiftThreeStep.omegaQ_union
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-11T06:45:59.443699+00:00
 -- url     : https://prove2.me/theorems/143f8342-8e09-5eea-b2ac-934f2eb50ae9

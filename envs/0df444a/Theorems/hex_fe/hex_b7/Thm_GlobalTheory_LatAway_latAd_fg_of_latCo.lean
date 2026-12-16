@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_b7.Thm_GlobalTheory_LatAway_latAd_fg_of_latCo
 -- name    : GlobalTheory.LatAway.latAd_fg_of_latCo
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-11T06:43:13.699542+00:00
 -- url     : https://prove2.me/theorems/feb707ae-54d6-5134-955d-98f937f9e943

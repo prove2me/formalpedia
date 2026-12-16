@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_7a.Thm_GlobalTheory_RSTheta_single_vecMul_rowGL
 -- name    : GlobalTheory.RSTheta.single_vecMul_rowGL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-14T06:05:49.398987+00:00
 -- url     : https://prove2.me/theorems/c47ad1e6-d593-522f-96e0-0250611ce2dd

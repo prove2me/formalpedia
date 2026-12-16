@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_f3.Thm_GlobalTheory_LevelSeries_trSp_le_of_subhalf
 -- name    : GlobalTheory.LevelSeries.trSp_le_of_subhalf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-11T06:43:07.490403+00:00
 -- url     : https://prove2.me/theorems/cdf3ebbc-6fd5-5575-9959-435b5d6a234f

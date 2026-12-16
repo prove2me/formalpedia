@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_95.Thm_GlobalTheory_LastLineLat_adj_rat
 -- name    : GlobalTheory.LastLineLat.adj_rat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:34:57.318453+00:00
 -- url     : https://prove2.me/theorems/77953dd6-d688-5ede-8230-8006888255ba

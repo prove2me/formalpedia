@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_b9.Thm_GlobalTheory_JR_DenseMatch_frequently_mom_ne_zero
 -- name    : GlobalTheory.JR.DenseMatch.frequently_mom_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:10:16.755617+00:00
 -- url     : https://prove2.me/theorems/52b986c8-c05e-5c9e-8e57-349db35888f9

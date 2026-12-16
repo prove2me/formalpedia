@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_21.Thm_GlobalTheory_T_size_bound_statement
 -- name    : GlobalTheory.T.size_bound_statement
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:42:27.168196+00:00
 -- url     : https://prove2.me/theorems/0b21e035-8259-5f57-8641-393430144454

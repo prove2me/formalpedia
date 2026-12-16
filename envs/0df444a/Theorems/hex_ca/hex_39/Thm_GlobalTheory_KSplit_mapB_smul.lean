@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_39.Thm_GlobalTheory_KSplit_mapB_smul
 -- name    : GlobalTheory.KSplit.mapB_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T06:40:39.370903+00:00
 -- url     : https://prove2.me/theorems/ca39a51c-2eee-58c0-b28b-05cd1ca4afc1

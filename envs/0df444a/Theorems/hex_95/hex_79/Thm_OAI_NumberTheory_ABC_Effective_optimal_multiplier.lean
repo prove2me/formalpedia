@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_79.Thm_OAI_NumberTheory_ABC_Effective_optimal_multiplier
 -- name    : OAI.NumberTheory.ABC.Effective.optimal_multiplier
--- status  : Open
+-- status  : Proved
 -- author  : @dbenbenn
 -- created : 2026-12-14T15:02:33.591677+00:00
 -- url     : https://prove2.me/theorems/9579a4f5-b5d0-59b9-81eb-4c05c3ee7ea7

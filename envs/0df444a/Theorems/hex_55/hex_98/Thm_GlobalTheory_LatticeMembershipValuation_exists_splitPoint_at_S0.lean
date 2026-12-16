@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_98.Thm_GlobalTheory_LatticeMembershipValuation_exists_splitPoint_at_S0
 -- name    : GlobalTheory.LatticeMembershipValuation.exists_splitPoint_at_S0
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-14T05:34:54.144435+00:00
 -- url     : https://prove2.me/theorems/5598889a-d476-5250-9119-5637b1a46f66

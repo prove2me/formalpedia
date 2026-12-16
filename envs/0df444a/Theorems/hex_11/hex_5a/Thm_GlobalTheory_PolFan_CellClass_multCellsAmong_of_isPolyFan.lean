@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_5a.Thm_GlobalTheory_PolFan_CellClass_multCellsAmong_of_isPolyFan
 -- name    : GlobalTheory.PolFan.CellClass.multCellsAmong_of_isPolyFan
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:53:12.219795+00:00
 -- url     : https://prove2.me/theorems/115a856a-5786-536b-aeb3-cd7469638aa2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_e0.Thm_GlobalTheory_LocMod_StdHomDown_tmul_eq
 -- name    : GlobalTheory.LocMod.StdHomDown.tmul_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-11T06:51:19.585796+00:00
 -- url     : https://prove2.me/theorems/69e0f979-70dc-5f4e-9fee-04fc2aba0280

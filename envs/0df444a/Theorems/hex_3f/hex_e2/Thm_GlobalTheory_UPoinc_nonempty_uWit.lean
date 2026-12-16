@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_e2.Thm_GlobalTheory_UPoinc_nonempty_uWit
 -- name    : GlobalTheory.UPoinc.nonempty_uWit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T09:01:24.763684+00:00
 -- url     : https://prove2.me/theorems/3fe27b6c-8751-5543-9a25-4c6e1ed1a583

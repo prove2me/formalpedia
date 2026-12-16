@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_49.Thm_GlobalTheory_CuspOrth_ip_rt_proj
 -- name    : GlobalTheory.CuspOrth.ip_rt_proj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-14T05:44:46.575051+00:00
 -- url     : https://prove2.me/theorems/eb49be09-5497-5be4-b6e0-f89b985e5ea6

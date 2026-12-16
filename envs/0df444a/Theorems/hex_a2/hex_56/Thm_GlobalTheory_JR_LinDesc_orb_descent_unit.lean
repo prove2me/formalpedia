@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_56.Thm_GlobalTheory_JR_LinDesc_orb_descent_unit
 -- name    : GlobalTheory.JR.LinDesc.orb_descent_unit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:01:51.945874+00:00
 -- url     : https://prove2.me/theorems/a2564949-38ac-5621-a931-9efb860304c9

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_31.Thm_GlobalTheory_MSpanDecay_Good_decays
 -- name    : GlobalTheory.MSpanDecay.Good.decays
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-14T06:07:50.070071+00:00
 -- url     : https://prove2.me/theorems/ea31f3ae-0101-557f-b59d-132acfb4d403

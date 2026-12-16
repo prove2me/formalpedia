@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_75.Thm_GlobalTheory_LevVol_volLev_mul_relIndex
 -- name    : GlobalTheory.LevVol.volLev_mul_relIndex
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T22:47:49.293762+00:00
 -- url     : https://prove2.me/theorems/db75a14c-d3fb-5ef2-ac2a-6592738ea528

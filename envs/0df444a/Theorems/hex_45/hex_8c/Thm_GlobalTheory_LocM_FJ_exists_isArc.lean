@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_8c.Thm_GlobalTheory_LocM_FJ_exists_isArc
 -- name    : GlobalTheory.LocM.FJ.exists_isArc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T21:14:33.543535+00:00
 -- url     : https://prove2.me/theorems/458cef6c-47de-560f-96f4-07fd9e0aca98

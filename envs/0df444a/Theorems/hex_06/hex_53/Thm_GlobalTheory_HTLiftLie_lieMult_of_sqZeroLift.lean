@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_53.Thm_GlobalTheory_HTLiftLie_lieMult_of_sqZeroLift
 -- name    : GlobalTheory.HTLiftLie.lieMult_of_sqZeroLift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T23:04:44.529677+00:00
 -- url     : https://prove2.me/theorems/0653a608-fa0a-59bf-b019-5d3abe0591dd

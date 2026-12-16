@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_04.Thm_GlobalTheory_LastColAvg_ker_fock_moved_fin
 -- name    : GlobalTheory.LastColAvg.ker_fock_moved_fin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:35:03.023102+00:00
 -- url     : https://prove2.me/theorems/83044be0-64e6-589e-9bd6-0e15ade07c4f

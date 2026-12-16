@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_84.Thm_GlobalTheory_LastVertexLoc_inBasis_grid_cast
 -- name    : GlobalTheory.LastVertexLoc.inBasis_grid_cast
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:37:28.417998+00:00
 -- url     : https://prove2.me/theorems/ed843ef9-bf27-5073-8f1f-f185b2a6567c

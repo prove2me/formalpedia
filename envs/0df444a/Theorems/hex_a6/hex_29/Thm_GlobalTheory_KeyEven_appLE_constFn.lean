@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_29.Thm_GlobalTheory_KeyEven_appLE_constFn
 -- name    : GlobalTheory.KeyEven.appLE_constFn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:34:02.688457+00:00
 -- url     : https://prove2.me/theorems/a629c120-9337-5f5f-9627-098dcfe4de22

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_8d.Thm_GlobalTheory_IntGauge_exists_intN
 -- name    : GlobalTheory.IntGauge.exists_intN
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:00:49.383959+00:00
 -- url     : https://prove2.me/theorems/f18d15db-e4d8-57b1-b979-dcb24a8a75c7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_a4.Thm_GlobalTheory_LatConjOne_isLatSum_iff
 -- name    : GlobalTheory.LatConjOne.isLatSum_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:38:49.608485+00:00
 -- url     : https://prove2.me/theorems/65a40e41-c16d-530b-88b2-fe8f266c3031

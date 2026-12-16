@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_f7.Thm_GlobalTheory_EisRuleProof_cK_ne_zero
 -- name    : GlobalTheory.EisRuleProof.cK_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:28:44.526277+00:00
 -- url     : https://prove2.me/theorems/d5f724e6-7158-53f4-b4dd-a6d2772e6f0f

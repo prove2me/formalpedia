@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_63.Thm_GlobalTheory_HTLieSpread_spread_of_coord
 -- name    : GlobalTheory.HTLieSpread.spread_of_coord
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T23:07:00.401322+00:00
 -- url     : https://prove2.me/theorems/8f631ae7-4dbd-5263-b25a-5f447687452c

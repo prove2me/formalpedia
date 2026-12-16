@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_0b.Thm_GlobalTheory_JetTransport_jetLin_congr
 -- name    : GlobalTheory.JetTransport.jetLin_congr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-11T06:37:59.446666+00:00
 -- url     : https://prove2.me/theorems/bc0bb614-2a98-5dd7-83b4-ae4b25da9616

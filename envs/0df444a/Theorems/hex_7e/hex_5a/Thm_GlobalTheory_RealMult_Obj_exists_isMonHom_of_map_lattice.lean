@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_5a.Thm_GlobalTheory_RealMult_Obj_exists_isMonHom_of_map_lattice
 -- name    : GlobalTheory.RealMult.Obj.exists_isMonHom_of_map_lattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:19:51.112472+00:00
 -- url     : https://prove2.me/theorems/7e5a333e-47ac-5dbd-a2f3-715a1ec762f8

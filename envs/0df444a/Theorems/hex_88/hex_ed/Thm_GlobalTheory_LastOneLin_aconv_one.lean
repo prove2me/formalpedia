@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_ed.Thm_GlobalTheory_LastOneLin_aconv_one
 -- name    : GlobalTheory.LastOneLin.aconv_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:43:39.152955+00:00
 -- url     : https://prove2.me/theorems/88ed2b3e-2753-596b-9bbe-4c613d4fb3be

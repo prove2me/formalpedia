@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_02.Thm_QAlgorithms_Papers_Independent_Intake100_P99_similar_channels_d_ge_two
 -- name    : QAlgorithms.Papers.Independent.Intake100.P99.similar_channels_d_ge_two
--- status  : Open
+-- status  : Proved
 -- author  : @Brian Carpenter
 -- created : 2026-12-15T05:05:57.367156+00:00
 -- url     : https://prove2.me/theorems/3502de13-d637-5aec-ac99-8326403d5007

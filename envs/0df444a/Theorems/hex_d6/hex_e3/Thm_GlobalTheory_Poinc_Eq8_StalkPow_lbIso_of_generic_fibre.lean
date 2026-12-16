@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_e3.Thm_GlobalTheory_Poinc_Eq8_StalkPow_lbIso_of_generic_fibre
 -- name    : GlobalTheory.Poinc.Eq8.StalkPow.lbIso_of_generic_fibre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-14T06:09:31.312679+00:00
 -- url     : https://prove2.me/theorems/d6e30082-095a-5e59-9316-f689b69dfbdd

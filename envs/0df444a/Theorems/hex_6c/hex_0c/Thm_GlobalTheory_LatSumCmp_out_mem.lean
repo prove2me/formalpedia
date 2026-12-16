@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_0c.Thm_GlobalTheory_LatSumCmp_out_mem
 -- name    : GlobalTheory.LatSumCmp.out_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-14T05:36:38.73423+00:00
 -- url     : https://prove2.me/theorems/6c0c81f0-a32c-560c-acff-74c8868e9f4c

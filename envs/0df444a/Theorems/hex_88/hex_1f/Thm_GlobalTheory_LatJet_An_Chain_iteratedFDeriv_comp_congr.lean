@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_1f.Thm_GlobalTheory_LatJet_An_Chain_iteratedFDeriv_comp_congr
 -- name    : GlobalTheory.LatJet.An.Chain.iteratedFDeriv_comp_congr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-14T05:37:19.572925+00:00
 -- url     : https://prove2.me/theorems/881f5097-91ce-5edf-a45c-d778932ea87e

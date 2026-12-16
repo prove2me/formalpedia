@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_6a.Thm_GlobalTheory_EvenTransl_exists_even_of_symVal
 -- name    : GlobalTheory.EvenTransl.exists_even_of_symVal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T12:25:18.586849+00:00
 -- url     : https://prove2.me/theorems/ce6a29da-0c45-5cce-a9d8-b1153707cce8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_87.Thm_GlobalTheory_JR_UnitStep_submonoid_eq_top
 -- name    : GlobalTheory.JR.UnitStep.submonoid_eq_top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:19:11.86375+00:00
 -- url     : https://prove2.me/theorems/16879dc9-9536-5723-b611-2a1ba991f8ce

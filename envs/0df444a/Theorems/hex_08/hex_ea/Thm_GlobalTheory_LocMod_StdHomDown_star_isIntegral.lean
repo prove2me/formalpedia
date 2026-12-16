@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_ea.Thm_GlobalTheory_LocMod_StdHomDown_star_isIntegral
 -- name    : GlobalTheory.LocMod.StdHomDown.star_isIntegral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-11T06:43:36.526765+00:00
 -- url     : https://prove2.me/theorems/08ea3b7b-68df-5e8f-a48d-2c7c429dc89a

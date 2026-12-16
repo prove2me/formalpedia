@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_79.Thm_GlobalTheory_JR_OrbLC_continuous_actU
 -- name    : GlobalTheory.JR.OrbLC.continuous_actU
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:07:48.109353+00:00
 -- url     : https://prove2.me/theorems/fd791a16-b674-572e-b3c2-3c03502f4730

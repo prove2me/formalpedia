@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_55.Thm_GlobalTheory_CuspOrth_exists_proj_of_finite
 -- name    : GlobalTheory.CuspOrth.exists_proj_of_finite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-14T05:57:02.26248+00:00
 -- url     : https://prove2.me/theorems/f9559178-3caf-5c8c-9fc1-1b15cee0d903

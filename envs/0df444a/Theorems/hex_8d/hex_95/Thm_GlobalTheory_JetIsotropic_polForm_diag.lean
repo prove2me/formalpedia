@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_95.Thm_GlobalTheory_JetIsotropic_polForm_diag
 -- name    : GlobalTheory.JetIsotropic.polForm_diag
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:19:40.664695+00:00
 -- url     : https://prove2.me/theorems/8d952141-843e-5d1f-a32d-ff02afedd7b2

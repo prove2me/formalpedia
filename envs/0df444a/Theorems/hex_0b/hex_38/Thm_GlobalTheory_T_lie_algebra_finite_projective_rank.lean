@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_38.Thm_GlobalTheory_T_lie_algebra_finite_projective_rank
 -- name    : GlobalTheory.T.lie_algebra_finite_projective_rank
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:15:09.333998+00:00
 -- url     : https://prove2.me/theorems/0b388f4a-be7e-5108-92e4-d89d748359ba

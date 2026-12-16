@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_f1.Thm_GlobalTheory_JetGen_main
 -- name    : GlobalTheory.JetGen.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T09:00:00.269309+00:00
 -- url     : https://prove2.me/theorems/08f1c719-158c-5041-8896-fe1d5ed71355

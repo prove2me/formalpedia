@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_3c.Thm_GlobalTheory_T_harrisTaylorType_iff_pulledBack_identity
 -- name    : GlobalTheory.T.harrisTaylorType_iff_pulledBack_identity
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:20:19.973974+00:00
 -- url     : https://prove2.me/theorems/1c3c3b85-16c5-5511-8056-0ca118dfd79d

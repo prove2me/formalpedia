@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_d2.Thm_GlobalTheory_LogKSDiv_DetChange_prod_pairs
 -- name    : GlobalTheory.LogKSDiv.DetChange.prod_pairs
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T17:02:53.317422+00:00
 -- url     : https://prove2.me/theorems/7ed24ff6-ad5c-5f0a-9548-a24916e88538

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_8f.Thm_GlobalTheory_LiftWeightForced_atPts_alt
 -- name    : GlobalTheory.LiftWeightForced.atPts_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T11:56:37.025381+00:00
 -- url     : https://prove2.me/theorems/738fdc74-448e-5802-8952-b3b0996b0459

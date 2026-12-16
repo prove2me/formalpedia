@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_8c.Thm_GlobalTheory_FinPl_InvStep_inv_int
 -- name    : GlobalTheory.FinPl.InvStep.inv_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T12:30:19.507491+00:00
 -- url     : https://prove2.me/theorems/9f8c3dc8-6aa2-54fe-9f15-5b5965bca912

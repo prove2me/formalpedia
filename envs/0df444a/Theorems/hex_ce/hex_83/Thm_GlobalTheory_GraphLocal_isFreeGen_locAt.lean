@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_83.Thm_GlobalTheory_GraphLocal_isFreeGen_locAt
 -- name    : GlobalTheory.GraphLocal.isFreeGen_locAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T12:51:59.804379+00:00
 -- url     : https://prove2.me/theorems/ce8350e5-46ce-5000-ab0d-c36a2d03120f

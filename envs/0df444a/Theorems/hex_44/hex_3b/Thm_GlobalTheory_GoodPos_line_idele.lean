@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_3b.Thm_GlobalTheory_GoodPos_line_idele
 -- name    : GlobalTheory.GoodPos.line_idele
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T06:29:11.156675+00:00
 -- url     : https://prove2.me/theorems/443b0623-cbbb-5cb6-a792-165775f11c40

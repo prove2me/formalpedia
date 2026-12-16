@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_9a.Thm_GlobalTheory_LatticeFibre_exists_holUnif_rescale
 -- name    : GlobalTheory.LatticeFibre.exists_holUnif_rescale
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-14T05:36:46.171913+00:00
 -- url     : https://prove2.me/theorems/fe9a11fd-77f1-5a9e-b502-6ed311882c62

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_f2.Thm_GlobalTheory_HalfRatio_ratio_indep
 -- name    : GlobalTheory.HalfRatio.ratio_indep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T12:54:32.620011+00:00
 -- url     : https://prove2.me/theorems/baf2e619-c8f0-5fd1-9e8e-fc3d987dba40

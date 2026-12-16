@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_71.Thm_GlobalTheory_KJAvg_eq_blk
 -- name    : GlobalTheory.KJAvg.eq_blk
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T22:41:06.458497+00:00
 -- url     : https://prove2.me/theorems/f2716462-1f9b-50d3-8ffc-b0e6c0b7f1e4

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_0f.Thm_GlobalTheory_LatJet_coeffHom_isDPMorphism
 -- name    : GlobalTheory.LatJet.coeffHom_isDPMorphism
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:39:33.227352+00:00
 -- url     : https://prove2.me/theorems/580fea89-0c86-574e-9477-5fbb90e6b70d

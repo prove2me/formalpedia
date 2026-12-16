@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_78.Thm_GlobalTheory_Mem_R3_Rw_Mats_lifts_laws
 -- name    : GlobalTheory.Mem.R3.Rw.Mats.lifts_laws
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T17:06:58.608571+00:00
 -- url     : https://prove2.me/theorems/81783cd9-650c-5695-94cd-5ec059c20ed8

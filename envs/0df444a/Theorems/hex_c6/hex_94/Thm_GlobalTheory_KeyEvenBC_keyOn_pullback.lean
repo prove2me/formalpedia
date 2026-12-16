@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_94.Thm_GlobalTheory_KeyEvenBC_keyOn_pullback
 -- name    : GlobalTheory.KeyEvenBC.keyOn_pullback
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:34:30.341268+00:00
 -- url     : https://prove2.me/theorems/c694228d-f66e-51f4-93a0-1f874061f8d1

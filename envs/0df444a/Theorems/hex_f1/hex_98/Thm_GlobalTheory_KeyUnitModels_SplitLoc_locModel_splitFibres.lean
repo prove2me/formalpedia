@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_98.Thm_GlobalTheory_KeyUnitModels_SplitLoc_locModel_splitFibres
 -- name    : GlobalTheory.KeyUnitModels.SplitLoc.locModel_splitFibres
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T22:44:42.456375+00:00
 -- url     : https://prove2.me/theorems/f19870dd-1304-5a3f-8cd5-f274d59cb5b4

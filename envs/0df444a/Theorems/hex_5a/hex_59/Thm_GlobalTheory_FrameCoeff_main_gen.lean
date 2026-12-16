@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_59.Thm_GlobalTheory_FrameCoeff_main_gen
 -- name    : GlobalTheory.FrameCoeff.main_gen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T12:34:55.141477+00:00
 -- url     : https://prove2.me/theorems/5a59b6ed-a204-5696-a07b-b9c551458772

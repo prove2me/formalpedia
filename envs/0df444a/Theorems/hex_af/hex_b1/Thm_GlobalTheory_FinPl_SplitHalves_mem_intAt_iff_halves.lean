@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_b1.Thm_GlobalTheory_FinPl_SplitHalves_mem_intAt_iff_halves
 -- name    : GlobalTheory.FinPl.SplitHalves.mem_intAt_iff_halves
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:29:58.972438+00:00
 -- url     : https://prove2.me/theorems/afb12598-80c4-59cf-ba25-672a4da07b79

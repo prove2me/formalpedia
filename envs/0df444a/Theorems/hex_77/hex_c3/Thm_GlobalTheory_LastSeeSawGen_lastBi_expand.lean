@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_c3.Thm_GlobalTheory_LastSeeSawGen_lastBi_expand
 -- name    : GlobalTheory.LastSeeSawGen.lastBi_expand
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:44:07.272275+00:00
 -- url     : https://prove2.me/theorems/77c3fa81-2910-5c2a-abc3-96e9cc3aa2cb

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_9e.Thm_GlobalTheory_LabTrans_eq_fracMap
 -- name    : GlobalTheory.LabTrans.eq_fracMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:21:58.048174+00:00
 -- url     : https://prove2.me/theorems/6b9ea270-18c4-5d1b-a401-fcf1f9d03ed4

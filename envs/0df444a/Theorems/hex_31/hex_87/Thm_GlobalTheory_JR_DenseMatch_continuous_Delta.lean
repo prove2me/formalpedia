@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_87.Thm_GlobalTheory_JR_DenseMatch_continuous_Delta
 -- name    : GlobalTheory.JR.DenseMatch.continuous_Delta
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:00:48.560935+00:00
 -- url     : https://prove2.me/theorems/318727ba-6f82-5f37-9e61-c0cf79044bc4

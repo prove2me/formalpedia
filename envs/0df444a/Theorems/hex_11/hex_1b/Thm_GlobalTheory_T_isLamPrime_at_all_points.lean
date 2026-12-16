@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_1b.Thm_GlobalTheory_T_isLamPrime_at_all_points
 -- name    : GlobalTheory.T.isLamPrime_at_all_points
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T13:14:48.730483+00:00
 -- url     : https://prove2.me/theorems/111bcb38-db8d-51d2-bb08-0287ad45f278

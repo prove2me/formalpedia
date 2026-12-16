@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_4f.Thm_GlobalTheory_BiRoot_ahFactor_trivial_of_theta
 -- name    : GlobalTheory.BiRoot.ahFactor_trivial_of_theta
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:33:00.462478+00:00
 -- url     : https://prove2.me/theorems/f74fc949-6eac-5a0d-94c1-828aa06fff37

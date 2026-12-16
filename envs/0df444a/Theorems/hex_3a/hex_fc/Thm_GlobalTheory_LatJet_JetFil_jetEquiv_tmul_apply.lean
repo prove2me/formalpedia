@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_fc.Thm_GlobalTheory_LatJet_JetFil_jetEquiv_tmul_apply
 -- name    : GlobalTheory.LatJet.JetFil.jetEquiv_tmul_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T09:17:16.826887+00:00
 -- url     : https://prove2.me/theorems/3afca1d5-2a51-5052-9c86-5b482e99cba6

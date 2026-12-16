@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_2d.Thm_GlobalTheory_KerValRat_evC_ratSpan
 -- name    : GlobalTheory.KerValRat.evC_ratSpan
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T12:21:15.140385+00:00
 -- url     : https://prove2.me/theorems/6f2d11af-1edc-51b9-9209-dedcd224c63a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_c2.Thm_GlobalTheory_TwPlaces_sgnAt_mul
 -- name    : GlobalTheory.TwPlaces.sgnAt_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-14T06:10:49.683852+00:00
 -- url     : https://prove2.me/theorems/76c200e4-dee9-5b81-b48d-9bd75dfeadc0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_41.Thm_GlobalTheory_KForm_WWUnique_ww_unique
 -- name    : GlobalTheory.KForm.WWUnique.ww_unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-11T06:43:25.342487+00:00
 -- url     : https://prove2.me/theorems/83419b6d-cd7e-5a06-98a6-fae649835f76

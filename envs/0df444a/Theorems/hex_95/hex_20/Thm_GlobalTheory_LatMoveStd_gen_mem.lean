@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_20.Thm_GlobalTheory_LatMoveStd_gen_mem
 -- name    : GlobalTheory.LatMoveStd.gen_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T14:33:19.099285+00:00
 -- url     : https://prove2.me/theorems/95204e4f-368a-5f22-9a3e-bf5db8b9d235

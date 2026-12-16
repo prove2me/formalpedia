@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_17.Thm_GlobalTheory_CuspOrth_exists_hull
 -- name    : GlobalTheory.CuspOrth.exists_hull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-14T05:56:45.504567+00:00
 -- url     : https://prove2.me/theorems/b51745ff-0ffb-511c-b6a7-57cc5b038615

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_93.Thm_GlobalTheory_LatPair_StabScal_scal_inv_smul
 -- name    : GlobalTheory.LatPair.StabScal.scal_inv_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-14T05:38:34.476488+00:00
 -- url     : https://prove2.me/theorems/159350b4-2bb2-50fb-b727-f2f596b59709

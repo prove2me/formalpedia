@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_02.Thm_GlobalTheory_LieRankUnif_card_eq_g
 -- name    : GlobalTheory.LieRankUnif.card_eq_g
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-11T06:46:51.181165+00:00
 -- url     : https://prove2.me/theorems/100272f4-5c37-55fc-934e-1a61b670cd18

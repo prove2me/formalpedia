@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_ce.Thm_GlobalTheory_LvCover_fieldMap_isPullback
 -- name    : GlobalTheory.LvCover.fieldMap_isPullback
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-11T06:43:59.189976+00:00
 -- url     : https://prove2.me/theorems/55cef743-76a0-5fbe-8eb3-de60b5ef5a67

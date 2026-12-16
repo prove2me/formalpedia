@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_b0.Thm_GlobalTheory_StairLine_idV_le_of_loc
 -- name    : GlobalTheory.StairLine.idV_le_of_loc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-11T05:35:12.906982+00:00
 -- url     : https://prove2.me/theorems/52b0c6b3-7696-52e0-b142-511b200138e1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_ee.Thm_GlobalTheory_InvertibleTopExteriorPower_invertible_alternatingMap_top
 -- name    : GlobalTheory.InvertibleTopExteriorPower.invertible_alternatingMap_top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:03:06.256619+00:00
 -- url     : https://prove2.me/theorems/aeee4c5b-b2b6-5f71-9121-ec7cd97dc79b

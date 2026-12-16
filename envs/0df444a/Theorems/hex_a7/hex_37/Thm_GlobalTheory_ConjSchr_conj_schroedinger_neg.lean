@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_37.Thm_GlobalTheory_ConjSchr_conj_schroedinger_neg
 -- name    : GlobalTheory.ConjSchr.conj_schroedinger_neg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:29:15.420832+00:00
 -- url     : https://prove2.me/theorems/a737b49f-35c3-5ae8-8526-bf970313a60c

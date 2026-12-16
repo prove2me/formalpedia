@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_05.Thm_GlobalTheory_LatJet_grpMor_isBC
 -- name    : GlobalTheory.LatJet.grpMor_isBC
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:43:25.607564+00:00
 -- url     : https://prove2.me/theorems/11053a53-707e-580c-9b2f-08d280bc804d

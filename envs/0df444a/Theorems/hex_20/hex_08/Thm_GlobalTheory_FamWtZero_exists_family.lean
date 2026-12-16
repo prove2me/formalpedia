@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_08.Thm_GlobalTheory_FamWtZero_exists_family
 -- name    : GlobalTheory.FamWtZero.exists_family
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T05:16:42.031932+00:00
 -- url     : https://prove2.me/theorems/20086d50-9f73-5f4c-b70c-c8cd9fca2147

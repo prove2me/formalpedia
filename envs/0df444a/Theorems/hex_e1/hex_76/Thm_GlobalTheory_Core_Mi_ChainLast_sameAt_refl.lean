@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_76.Thm_GlobalTheory_Core_Mi_ChainLast_sameAt_refl
 -- name    : GlobalTheory.Core.Mi.ChainLast.sameAt_refl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-14T06:04:41.361809+00:00
 -- url     : https://prove2.me/theorems/e176ec85-9e4b-5dc7-89b4-44ec358ac2c4

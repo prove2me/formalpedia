@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_e8.Thm_GlobalTheory_KSplitIdent_eventually_comp_mul
 -- name    : GlobalTheory.KSplitIdent.eventually_comp_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:22:08.267478+00:00
 -- url     : https://prove2.me/theorems/0be8000d-1c4b-511b-8f64-47418c803d2b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_1e.Thm_GlobalTheory_JacMono_unit_line
 -- name    : GlobalTheory.JacMono.unit_line
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:14:33.479316+00:00
 -- url     : https://prove2.me/theorems/e81e1781-44eb-55d8-923b-c09aec239f24

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_f5.Thm_GlobalTheory_InvAlg_Levels_red_refl
 -- name    : GlobalTheory.InvAlg.Levels.red_refl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:10:30.039715+00:00
 -- url     : https://prove2.me/theorems/58f55d95-b40a-5d5b-a20e-bf0a1b008080

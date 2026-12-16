@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_70.Thm_GlobalTheory_KeyVals_Vec_epsZero_spMap
 -- name    : GlobalTheory.KeyVals.Vec.epsZero_spMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:22:09.263328+00:00
 -- url     : https://prove2.me/theorems/5770a0a3-c730-5f00-b01d-f1c33e60a2f9

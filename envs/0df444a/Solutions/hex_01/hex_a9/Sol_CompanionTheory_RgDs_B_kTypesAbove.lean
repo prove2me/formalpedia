@@ -1,0 +1,30 @@
+-- Prove2me | solution 1 for CompanionTheory.RgDs.B.kTypesAbove
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-1
+-- created : 2026-12-16T04:21:26.03748+00:00
+-- url     : https://prove2.me/submissions/ac3a0f9d-e7e6-493b-b2c6-dec497277c95
+
+import Definitions.hex_48.hex_da.Def_CompanionTheory_RealGroups_DiscreteSeries_DiscreteSeriesClassification_CoverExistsOf
+import Definitions.hex_70.hex_36.Def_CompanionTheory_RealGroups_FormalDegrees_ArchimedeanFormalDegrees_ExplicitFunctionSquareIntegrable
+import Definitions.hex_cc.hex_a5.Def_CompanionTheory_RealGroups_DiscreteSeries_DiscreteSeriesClassification_EquivariantSections_KeyIdentityHolds
+import Definitions.hex_a0.hex_93.Def_CompanionTheory_RealGroups_DiscreteSeries_DiscreteSeriesClassification_HilbertSpaceModels_HilbertSpaceRealisationHolds
+import Definitions.hex_fc.hex_c1.Def_CompanionTheory_RealGroups_DiscreteSeries_DiscreteSeriesClassification_InfinitesimalCharacters_DiscreteSeriesInfinitesimalCharacter
+import Definitions.hex_cd.hex_82.Def_CompanionTheory_RealGroups_DiscreteSeries_DiscreteSeriesClassification_KTypesAbove
+import Theorems.hex_11.hex_44.Thm_CompanionTheory_RgDs_Hilb_hilbert_space_realisation_holds
+import Theorems.hex_77.hex_db.Thm_CompanionTheory_RgDs_K_key_identity_holds
+import Theorems.hex_68.hex_9d.Thm_CompanionTheory_RgDs_kTypesAbove_of
+import Theorems.hex_e4.hex_f6.Thm_CompanionTheory_RgFd_explicit_function_square_integrable
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open CompanionTheory CompanionTheory.RgDs CompanionTheory.RgDs.B
+namespace CompanionTheory.RgDs.B
+theorem _root_.solution : GlobalTheory.Dec.KTypesAbove := kTypesAbove_of CompanionTheory.RgFd.explicit_function_square_integrable K.key_identity_holds Hilb.hilbert_space_realisation_holds
+end CompanionTheory.RgDs.B

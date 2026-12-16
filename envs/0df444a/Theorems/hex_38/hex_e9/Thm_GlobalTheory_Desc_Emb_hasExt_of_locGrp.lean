@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_e9.Thm_GlobalTheory_Desc_Emb_hasExt_of_locGrp
 -- name    : GlobalTheory.Desc.Emb.hasExt_of_locGrp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:58:07.489306+00:00
 -- url     : https://prove2.me/theorems/38e97f4e-e655-5ad7-9e44-8c81d2ff4e3a

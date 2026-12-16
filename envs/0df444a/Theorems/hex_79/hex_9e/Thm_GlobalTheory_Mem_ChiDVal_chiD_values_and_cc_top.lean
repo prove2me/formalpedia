@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_9e.Thm_GlobalTheory_Mem_ChiDVal_chiD_values_and_cc_top
 -- name    : GlobalTheory.Mem.ChiDVal.chiD_values_and_cc_top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T11:30:07.411311+00:00
 -- url     : https://prove2.me/theorems/799e3f44-a5c5-57f0-b7c3-fbd7e4fa2a62

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_97.Thm_GlobalTheory_IntExpand_main
 -- name    : GlobalTheory.IntExpand.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:00:40.786267+00:00
 -- url     : https://prove2.me/theorems/8a97d152-1bc7-5898-b987-b1a66a7cd505

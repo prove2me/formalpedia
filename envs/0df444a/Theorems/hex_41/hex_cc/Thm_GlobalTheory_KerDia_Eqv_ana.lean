@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_cc.Thm_GlobalTheory_KerDia_Eqv_ana
 -- name    : GlobalTheory.KerDia.Eqv.ana
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T12:00:52.116666+00:00
 -- url     : https://prove2.me/theorems/41cc9326-ff80-5d9e-983f-55524840591e

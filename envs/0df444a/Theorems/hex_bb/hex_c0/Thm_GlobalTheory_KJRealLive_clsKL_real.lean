@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_c0.Thm_GlobalTheory_KJRealLive_clsKL_real
 -- name    : GlobalTheory.KJRealLive.clsKL_real
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:19:16.58023+00:00
 -- url     : https://prove2.me/theorems/bbc01c33-d21a-589e-aa0e-d077c0736c25

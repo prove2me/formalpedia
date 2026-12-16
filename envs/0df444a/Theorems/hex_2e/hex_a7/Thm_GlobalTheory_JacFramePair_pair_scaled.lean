@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_a7.Thm_GlobalTheory_JacFramePair_pair_scaled
 -- name    : GlobalTheory.JacFramePair.pair_scaled
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:07:17.36769+00:00
 -- url     : https://prove2.me/theorems/2ea7c5d6-0d5f-5302-aeb1-7969c08bbaef

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_38.Thm_OAI_NumberTheory_ABC_Effective_primrec_optimum
 -- name    : OAI.NumberTheory.ABC.Effective.primrec_optimum
--- status  : Open
+-- status  : Proved
 -- author  : @dbenbenn
 -- created : 2026-12-14T15:02:50.210594+00:00
 -- url     : https://prove2.me/theorems/a838ad76-81ce-5377-972a-2d7429cca30e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_e7.Thm_GlobalTheory_LatIdemVac_latO_at_le
 -- name    : GlobalTheory.LatIdemVac.latO_at_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:38:44.173287+00:00
 -- url     : https://prove2.me/theorems/6fe7c807-8ca2-5c7c-87e1-a7e8913aaf58

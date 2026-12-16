@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_20.Thm_GlobalTheory_KJRealLive_castP_mvZ
 -- name    : GlobalTheory.KJRealLive.castP_mvZ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:25:15.058477+00:00
 -- url     : https://prove2.me/theorems/12204af5-066d-5996-9be0-46e2b5572ef4

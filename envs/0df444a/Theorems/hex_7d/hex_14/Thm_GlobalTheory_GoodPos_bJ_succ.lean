@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_14.Thm_GlobalTheory_GoodPos_bJ_succ
 -- name    : GlobalTheory.GoodPos.bJ_succ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:15:29.450324+00:00
 -- url     : https://prove2.me/theorems/7d14e02a-fa14-593f-b4b4-53bb2cd455eb

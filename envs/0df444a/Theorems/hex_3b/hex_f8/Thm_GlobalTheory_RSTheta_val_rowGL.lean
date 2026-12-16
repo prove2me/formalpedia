@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_f8.Thm_GlobalTheory_RSTheta_val_rowGL
 -- name    : GlobalTheory.RSTheta.val_rowGL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-14T06:01:35.171477+00:00
 -- url     : https://prove2.me/theorems/3bf838dd-aa26-5330-9db2-0fb97ed44796

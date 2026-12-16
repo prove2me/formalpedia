@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_d1.Thm_GlobalTheory_T_isIdemSum_sub_of_subset_and_orthogonal
 -- name    : GlobalTheory.T.isIdemSum_sub_of_subset_and_orthogonal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T11:34:35.469937+00:00
 -- url     : https://prove2.me/theorems/a7d13ef7-2e35-5a7d-88e0-89ad2c4c257a

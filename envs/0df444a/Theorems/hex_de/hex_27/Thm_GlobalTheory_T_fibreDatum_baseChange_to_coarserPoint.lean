@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_27.Thm_GlobalTheory_T_fibreDatum_baseChange_to_coarserPoint
 -- name    : GlobalTheory.T.fibreDatum_baseChange_to_coarserPoint
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:49:42.342929+00:00
 -- url     : https://prove2.me/theorems/de2780ea-c4f6-5c3f-97c6-3bea321d4400

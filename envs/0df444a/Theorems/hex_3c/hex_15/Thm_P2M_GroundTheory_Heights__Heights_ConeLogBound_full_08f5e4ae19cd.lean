@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_15.Thm_P2M_GroundTheory_Heights__Heights_ConeLogBound_full_08f5e4ae19cd
 -- name    : P2M_GroundTheory_Heights__Heights_ConeLogBound_full_08f5e4ae19cd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T11:28:00.543945+00:00
 -- url     : https://prove2.me/theorems/3c15d9ac-15d2-5bc0-b521-464448c6c198

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_21.Thm_GlobalTheory_IwaOrbit_intAt_add
 -- name    : GlobalTheory.IwaOrbit.intAt_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:00:50.231933+00:00
 -- url     : https://prove2.me/theorems/0421c629-d622-5365-a2cb-0a65e9da713a

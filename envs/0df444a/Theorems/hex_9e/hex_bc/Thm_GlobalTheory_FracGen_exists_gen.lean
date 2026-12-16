@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_bc.Thm_GlobalTheory_FracGen_exists_gen
 -- name    : GlobalTheory.FracGen.exists_gen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T09:06:43.132911+00:00
 -- url     : https://prove2.me/theorems/9ebc322c-8b8e-5c79-b407-7f3760cf38ce

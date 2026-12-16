@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_fd.Thm_GlobalTheory_CechPer_isReg_fderiv_val
 -- name    : GlobalTheory.CechPer.isReg_fderiv_val
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T12:53:57.567088+00:00
 -- url     : https://prove2.me/theorems/edfd1a7e-c4f4-5ff1-b9b2-143788c4f55e

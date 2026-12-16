@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_20.Thm_GlobalTheory_PolFan_MultBound_transport
 -- name    : GlobalTheory.PolFan.MultBound.transport
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T11:31:10.527118+00:00
 -- url     : https://prove2.me/theorems/b72054f3-1aef-5ce3-903a-86db435e4194

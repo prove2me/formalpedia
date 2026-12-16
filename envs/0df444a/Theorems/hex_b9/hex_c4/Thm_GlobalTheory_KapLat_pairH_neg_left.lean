@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_c4.Thm_GlobalTheory_KapLat_pairH_neg_left
 -- name    : GlobalTheory.KapLat.pairH_neg_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:20:33.757497+00:00
 -- url     : https://prove2.me/theorems/b9c4b2d0-2250-5854-a4ab-1e390e05a657

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_c1.Thm_GlobalTheory_TorusRM_exists_theta_of_hasGen_lam_pull
 -- name    : GlobalTheory.TorusRM.exists_theta_of_hasGen_lam_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:47:13.444458+00:00
 -- url     : https://prove2.me/theorems/b1c1c698-b345-5154-a05f-1b95edd20d5d

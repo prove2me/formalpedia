@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_ee.Thm_GlobalTheory_GtHodge_shortExact_omegaSeq
 -- name    : GlobalTheory.GtHodge.shortExact_omegaSeq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T12:37:14.185007+00:00
 -- url     : https://prove2.me/theorems/42ee791e-c084-57fe-bd4a-36cf34b9f2a5

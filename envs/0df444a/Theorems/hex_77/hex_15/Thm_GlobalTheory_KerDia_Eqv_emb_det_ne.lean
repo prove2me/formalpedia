@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_15.Thm_GlobalTheory_KerDia_Eqv_emb_det_ne
 -- name    : GlobalTheory.KerDia.Eqv.emb_det_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:24:03.77815+00:00
 -- url     : https://prove2.me/theorems/771575e0-1363-523c-b971-28ad6a8398f1

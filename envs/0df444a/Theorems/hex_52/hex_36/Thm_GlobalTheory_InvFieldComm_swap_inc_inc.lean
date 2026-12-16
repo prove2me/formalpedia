@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_36.Thm_GlobalTheory_InvFieldComm_swap_inc_inc
 -- name    : GlobalTheory.InvFieldComm.swap_inc_inc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-11T06:28:16.374279+00:00
 -- url     : https://prove2.me/theorems/5236fbaa-9fca-5f0a-a93e-b2364a4cfbbe

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_04.Thm_GlobalTheory_LagrAvgAdm_avg_exists_clm
 -- name    : GlobalTheory.LagrAvgAdm.avg_exists_clm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:32:25.816029+00:00
 -- url     : https://prove2.me/theorems/8c04d119-6b06-5745-9e73-27b971d6c618

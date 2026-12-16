@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_23.Thm_GlobalTheory_HolUnifScale_diag_form
 -- name    : GlobalTheory.HolUnifScale.diag_form
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:06:08.516352+00:00
 -- url     : https://prove2.me/theorems/46236e58-4115-5a82-808e-4663fb7dafdb

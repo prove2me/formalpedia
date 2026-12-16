@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_f9.Thm_GlobalTheory_EvZeroUniq_schr_mem_schA
 -- name    : GlobalTheory.EvZeroUniq.schr_mem_schA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-14T06:07:21.187934+00:00
 -- url     : https://prove2.me/theorems/f6f9fec4-2fd4-5eb1-8980-0fd415f87b22

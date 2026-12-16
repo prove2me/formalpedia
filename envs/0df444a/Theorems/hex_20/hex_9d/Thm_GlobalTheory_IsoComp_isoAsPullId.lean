@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_9d.Thm_GlobalTheory_IsoComp_isoAsPullId
 -- name    : GlobalTheory.IsoComp.isoAsPullId
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:02:20.915149+00:00
 -- url     : https://prove2.me/theorems/209dd23d-4546-5602-8fff-b27b77bb3919

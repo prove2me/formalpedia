@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_6b.Thm_GlobalTheory_Poinc_FinPts_isIntegral_map_O
 -- name    : GlobalTheory.Poinc.FinPts.isIntegral_map_O
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-14T06:06:20.010627+00:00
 -- url     : https://prove2.me/theorems/226b7f4a-7e01-5958-a046-98617bda54e5

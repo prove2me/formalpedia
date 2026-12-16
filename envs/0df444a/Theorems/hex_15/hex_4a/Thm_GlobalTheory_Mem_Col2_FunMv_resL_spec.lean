@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_4a.Thm_GlobalTheory_Mem_Col2_FunMv_resL_spec
 -- name    : GlobalTheory.Mem.Col2.FunMv.resL_spec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-11T06:47:37.078067+00:00
 -- url     : https://prove2.me/theorems/154a4087-939f-5306-b425-84e4b5efb44d

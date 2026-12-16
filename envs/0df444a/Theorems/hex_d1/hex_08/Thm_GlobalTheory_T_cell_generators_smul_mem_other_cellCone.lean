@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_08.Thm_GlobalTheory_T_cell_generators_smul_mem_other_cellCone
 -- name    : GlobalTheory.T.cell_generators_smul_mem_other_cellCone
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-14T06:06:24.459423+00:00
 -- url     : https://prove2.me/theorems/d108e158-53b7-5fb5-8dbd-ee30d3fa8ca8
