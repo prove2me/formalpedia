@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_1e.Thm_GlobalTheory_T_shifted_weight_lattice_fg
 -- name    : GlobalTheory.T.shifted_weight_lattice_fg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:54:46.577604+00:00
 -- url     : https://prove2.me/theorems/761e4db3-cc15-5fc0-8270-7340f4ae89fd

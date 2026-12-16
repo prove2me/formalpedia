@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_fc.Thm_GlobalTheory_ThetaSBasis_exists_real_of_secBasis
 -- name    : GlobalTheory.ThetaSBasis.exists_real_of_secBasis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:24:35.253481+00:00
 -- url     : https://prove2.me/theorems/2cfceb9d-f8cd-5899-ad3f-3eba1820ede7

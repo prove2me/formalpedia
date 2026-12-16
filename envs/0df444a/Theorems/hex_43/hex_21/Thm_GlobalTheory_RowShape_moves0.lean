@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_21.Thm_GlobalTheory_RowShape_moves0
 -- name    : GlobalTheory.RowShape.moves0
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T11:20:59.319115+00:00
 -- url     : https://prove2.me/theorems/4321b615-8312-57fb-941b-b277e1da99f2

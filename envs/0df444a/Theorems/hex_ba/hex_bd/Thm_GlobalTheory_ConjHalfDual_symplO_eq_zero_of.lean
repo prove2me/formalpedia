@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_bd.Thm_GlobalTheory_ConjHalfDual_symplO_eq_zero_of
 -- name    : GlobalTheory.ConjHalfDual.symplO_eq_zero_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:23:42.880537+00:00
 -- url     : https://prove2.me/theorems/babd517d-0046-5dac-81c8-4b59960df3a4

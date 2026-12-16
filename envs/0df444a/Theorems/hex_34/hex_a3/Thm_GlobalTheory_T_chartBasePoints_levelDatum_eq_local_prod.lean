@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_a3.Thm_GlobalTheory_T_chartBasePoints_levelDatum_eq_local_prod
 -- name    : GlobalTheory.T.chartBasePoints_levelDatum_eq_local_prod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:35:09.413145+00:00
 -- url     : https://prove2.me/theorems/34a3260f-b634-51a0-9490-a4aa0203bd12

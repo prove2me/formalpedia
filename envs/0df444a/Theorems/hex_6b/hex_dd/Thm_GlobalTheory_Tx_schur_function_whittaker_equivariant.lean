@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_dd.Thm_GlobalTheory_Tx_schur_function_whittaker_equivariant
 -- name    : GlobalTheory.Tx.schur_function_whittaker_equivariant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:47:21.592486+00:00
 -- url     : https://prove2.me/theorems/6bddb948-a88b-5242-991b-815b5da115a8

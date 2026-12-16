@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_a2.Thm_GlobalTheory_FlatModel_norm_unit_int
 -- name    : GlobalTheory.FlatModel.norm_unit_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:44:51.551008+00:00
 -- url     : https://prove2.me/theorems/5ca2ce51-2e69-5ee4-928f-d5f85f82582d

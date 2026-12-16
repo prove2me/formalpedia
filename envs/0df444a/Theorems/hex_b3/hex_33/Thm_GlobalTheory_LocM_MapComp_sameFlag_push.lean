@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_33.Thm_GlobalTheory_LocM_MapComp_sameFlag_push
 -- name    : GlobalTheory.LocM.MapComp.sameFlag_push
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:30:13.724856+00:00
 -- url     : https://prove2.me/theorems/b333ec5c-017d-5903-82b3-8db1db46d0ab

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_a1.Thm_GlobalTheory_T_stepZeroChart_of_memberLevel
 -- name    : GlobalTheory.T.stepZeroChart_of_memberLevel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:42:26.560374+00:00
 -- url     : https://prove2.me/theorems/58a1a397-cf12-5102-bdf7-5ea4c1b9a922

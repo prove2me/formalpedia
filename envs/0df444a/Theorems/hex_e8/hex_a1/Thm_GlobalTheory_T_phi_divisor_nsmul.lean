@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_a1.Thm_GlobalTheory_T_phi_divisor_nsmul
 -- name    : GlobalTheory.T.phi_divisor_nsmul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:10:57.426429+00:00
 -- url     : https://prove2.me/theorems/e8a18a4f-837c-574e-ae66-286bfdd28296

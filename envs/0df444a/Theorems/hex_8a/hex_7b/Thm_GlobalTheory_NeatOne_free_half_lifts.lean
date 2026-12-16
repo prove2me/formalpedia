@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_7b.Thm_GlobalTheory_NeatOne_free_half_lifts
 -- name    : GlobalTheory.NeatOne.free_half_lifts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:54:40.90961+00:00
 -- url     : https://prove2.me/theorems/8a7b4b68-0fd2-5df3-b0fb-9a56b9fcde15

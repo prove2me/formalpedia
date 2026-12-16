@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_f4.Thm_GlobalTheory_FramePairGram_ofFrPt_v_eq
 -- name    : GlobalTheory.FramePairGram.ofFrPt_v_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:43:23.97332+00:00
 -- url     : https://prove2.me/theorems/e4f47404-b16c-5bbb-8b9b-5e8312c65d3f

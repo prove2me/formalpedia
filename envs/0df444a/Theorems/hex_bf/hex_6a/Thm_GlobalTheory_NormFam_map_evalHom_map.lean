@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_6a.Thm_GlobalTheory_NormFam_map_evalHom_map
 -- name    : GlobalTheory.NormFam.map_evalHom_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:22:42.803492+00:00
 -- url     : https://prove2.me/theorems/bf6adfba-586a-5988-a01f-c8edf8b1a37f

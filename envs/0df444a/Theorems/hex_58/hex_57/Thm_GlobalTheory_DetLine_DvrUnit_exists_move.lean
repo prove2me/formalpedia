@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_57.Thm_GlobalTheory_DetLine_DvrUnit_exists_move
 -- name    : GlobalTheory.DetLine.DvrUnit.exists_move
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:20:12.007854+00:00
 -- url     : https://prove2.me/theorems/5857f0b1-61c8-5726-8d06-e3fc7da0ea9b

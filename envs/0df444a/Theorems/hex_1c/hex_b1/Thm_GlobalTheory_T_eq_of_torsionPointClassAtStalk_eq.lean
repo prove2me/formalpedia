@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_b1.Thm_GlobalTheory_T_eq_of_torsionPointClassAtStalk_eq
 -- name    : GlobalTheory.T.eq_of_torsionPointClassAtStalk_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:58:07.470223+00:00
 -- url     : https://prove2.me/theorems/1cb1d060-2b2d-5ede-abac-b060c177d6b0

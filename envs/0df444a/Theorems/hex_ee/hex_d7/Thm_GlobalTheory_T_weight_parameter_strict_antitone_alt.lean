@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_d7.Thm_GlobalTheory_T_weight_parameter_strict_antitone_alt
 -- name    : GlobalTheory.T.weight_parameter_strict_antitone_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:42:54.410896+00:00
 -- url     : https://prove2.me/theorems/eed7be08-cfd2-5d88-ac98-4e024446375a

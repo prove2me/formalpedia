@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_b5.Thm_GlobalTheory_DetOmPull_charts_cover
 -- name    : GlobalTheory.DetOmPull.charts_cover
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:10:04.430636+00:00
 -- url     : https://prove2.me/theorems/93b5652d-9054-5411-abcc-2b34ceb6e7b7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_93.Thm_GlobalTheory_HeckeExist_exists_coset_frBor_of_hkKer
 -- name    : GlobalTheory.HeckeExist.exists_coset_frBor_of_hkKer
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T09:38:31.516424+00:00
 -- url     : https://prove2.me/theorems/ed93181a-0276-501f-815d-0ca0762af390

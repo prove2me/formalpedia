@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_de.Thm_GlobalTheory_DetLine_WedgePer_IsCoef_add
 -- name    : GlobalTheory.DetLine.WedgePer.IsCoef.add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:36:07.793586+00:00
 -- url     : https://prove2.me/theorems/1adebef8-401c-5f62-897e-d2cfbbd49c84

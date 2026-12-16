@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_14.Thm_GlobalTheory_FlagEmb_CellLU_exists_lu
 -- name    : GlobalTheory.FlagEmb.CellLU.exists_lu
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:22:25.327705+00:00
 -- url     : https://prove2.me/theorems/6e14d13a-942c-5815-8c40-be577c843d9d

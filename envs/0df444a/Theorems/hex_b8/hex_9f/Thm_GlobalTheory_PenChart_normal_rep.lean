@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_9f.Thm_GlobalTheory_PenChart_normal_rep
 -- name    : GlobalTheory.PenChart.normal_rep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:35:25.416613+00:00
 -- url     : https://prove2.me/theorems/b89f3a18-cb95-5fcd-b1c2-e380926a236f

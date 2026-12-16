@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_08.Thm_GlobalTheory_TorRef_AddDiv_isPhiDiv_add
 -- name    : GlobalTheory.TorRef.AddDiv.isPhiDiv_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:33:58.227288+00:00
 -- url     : https://prove2.me/theorems/dd082a5b-6c44-509e-90c6-8027d1302af2

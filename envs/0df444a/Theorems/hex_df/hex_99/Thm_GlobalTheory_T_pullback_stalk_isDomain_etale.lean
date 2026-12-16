@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_99.Thm_GlobalTheory_T_pullback_stalk_isDomain_etale
 -- name    : GlobalTheory.T.pullback_stalk_isDomain_etale
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:15:15.857365+00:00
 -- url     : https://prove2.me/theorems/df99f8f5-fa05-5c36-8660-868a21c79839

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_35.Thm_GlobalTheory_T_definite_cuspForms_finite_regularRepresentation
 -- name    : GlobalTheory.T.definite_cuspForms_finite_regularRepresentation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T17:41:01.613605+00:00
 -- url     : https://prove2.me/theorems/783509b4-737b-5ea3-9010-5f193c7c7e6d

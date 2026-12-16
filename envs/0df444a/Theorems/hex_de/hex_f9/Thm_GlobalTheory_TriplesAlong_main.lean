@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_f9.Thm_GlobalTheory_TriplesAlong_main
 -- name    : GlobalTheory.TriplesAlong.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T21:31:29.349962+00:00
 -- url     : https://prove2.me/theorems/def9cbf0-b946-5404-9234-1815689ec0db

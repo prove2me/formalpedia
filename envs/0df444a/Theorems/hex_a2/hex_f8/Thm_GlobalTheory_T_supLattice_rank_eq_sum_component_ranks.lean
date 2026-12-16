@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_f8.Thm_GlobalTheory_T_supLattice_rank_eq_sum_component_ranks
 -- name    : GlobalTheory.T.supLattice_rank_eq_sum_component_ranks
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:43:37.345929+00:00
 -- url     : https://prove2.me/theorems/a2f86dfa-253b-5c10-baa4-15cae96a5d84

@@ -63333,7 +63333,7 @@
 {"parent": "L1HamSim.theorem_11", "child": "L1HamSim_Evolution", "via": ["statement"]}
 {"parent": "L1HamSim.theorem_11", "child": "RandomDimReduction_Channel_Diamond", "via": ["statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp17_k4173", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "Prove2MePermutationDigraphGP.density_bounds", "child": "Prove2MePermutationDigraphGP", "via": ["statement"]}
+{"parent": "Prove2MePermutationDigraphGP.density_bounds", "child": "Prove2MePermutationDigraphGP", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp17_k4657", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "ZhangCMISelfComm.classical_pinsker", "child": "QAlgorithms_Defs_Information", "via": ["statement"]}
 {"parent": "ZhangCMISelfComm.classical_pinsker", "child": "ZhangCMISelfComm_selfCommutator", "via": ["statement"]}
@@ -64223,7 +64223,7 @@
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp17_k4644", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "EntPurification.lemma_2", "child": "EntPurification_Measures", "via": ["statement"]}
 {"parent": "EntPurification.lemma_2", "child": "EntPurification_LOq", "via": ["statement"]}
-{"parent": "Prove2MePermutationDigraphGP.strict_improvement", "child": "Prove2MePermutationDigraphGP", "via": ["statement"]}
+{"parent": "Prove2MePermutationDigraphGP.strict_improvement", "child": "Prove2MePermutationDigraphGP", "via": ["solution", "statement"]}
 {"parent": "CoherentZThreshold_Channel", "child": "CoherentZThreshold_Code", "via": ["statement"]}
 {"parent": "CoherentZThreshold_Channel", "child": "WildeQIT_traceNorm", "via": ["statement"]}
 {"parent": "CoherentZThreshold.eq_101_102", "child": "CoherentZThreshold_Polymer", "via": ["solution", "statement"]}
@@ -99348,25 +99348,25 @@
 {"parent": "PositivityTheory.RSHS.LocalComponentGL.generic_unitarisable", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_Divisors__DiscreteSpectrumGLTwoOfCuspidalSpectrum_fe97da3f31f7b8b0", "via": ["solution", "statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ArcFramedPointExtendsToModelBoundaryStatement", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_OrbitThickSt", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ArcFramedPointExtendsToModelBoundaryStatement", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ArcFramedPointExtendsToModelBoundary", "via": ["statement"]}
-{"parent": "GlobalTheory.InputsAtRecord.exists_gen_eta", "child": "Development_AbelianVarietyTheory_Proofs_CuspFormEvaluations_RunHypothesesFormsScalarsOfParameterConditionsStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.InputsAtRecord.exists_gen_eta", "child": "Development_AbelianVarietyTheory_Proofs_CubicalLineBundles_IntegralFormsLogSupNormLowerBoundAbsoluteStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.InputsAtRecord.exists_gen_eta", "child": "Development_AbelianVarietyTheory_Proofs_CuspFormEvaluations_ExistsAdmissibleThetaLatticeGeneratorsStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.InputsAtRecord.exists_gen_eta", "child": "Development_AbelianVarietyTheory_Proofs_TorusHaarMeasure_CuspFormBasisSharesDefiniteLiftIndexStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.InputsAtRecord.exists_gen_eta", "child": "Development_AbelianVarietyTheory_Proofs_HeightProofs_PageBoundPolynomialDomination", "via": ["statement"]}
-{"parent": "GlobalTheory.InputsAtRecord.exists_gen_eta", "child": "Development_AbelianVarietyTheory_Proofs_HeightProofs_ExistsIndexBoundHypothesesWithNetAllValuedPoints", "via": ["statement"]}
-{"parent": "GlobalTheory.InputsAtRecord.exists_gen_eta", "child": "Development_AbelianVarietyTheory_Proofs_UnramifiedDepth_HodgeTateInclusionChartCharactersStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.InputsAtRecord.exists_gen_eta", "child": "P2M_GlobalTheory_UnipotentInvariant_BiInvariant_what__0c48a7516dd9", "via": ["statement"]}
-{"parent": "GlobalTheory.InputsAtRecord.exists_gen_eta", "child": "Development_AbelianVarietyTheory_Proofs_HeightProofs_ExistsPrimeDataCurveLiftingHeightBoundsStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.InputsAtRecord.exists_gen_eta", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_PullbackSections_NoCommonZeroSt", "via": ["statement"]}
-{"parent": "GlobalTheory.InputsAtRecord.exists_gen_eta", "child": "Development_AbelianVarietyTheory_Proofs_CuspFormEvaluations_ThetaNetDimensionAndPointCountBound", "via": ["statement"]}
-{"parent": "GlobalTheory.InputsAtRecord.exists_gen_eta", "child": "Development_AbelianVarietyTheory_Proofs_TorusSplitting_ExistsScalarWeightAuxiliaryFormOfRunConditionsStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.InputsAtRecord.exists_gen_eta", "child": "Development_AbelianVarietyTheory_Definitions_HeightFunctions_ConclOfInputs4", "via": ["statement"]}
-{"parent": "GlobalTheory.InputsAtRecord.exists_gen_eta", "child": "GlobalTheory.NoCommonZeroCompare.IsQuad.cc", "via": ["statement"]}
-{"parent": "GlobalTheory.InputsAtRecord.exists_gen_eta", "child": "Development_AbelianVarietyTheory_Proofs_JetHarmonics_CombinedBoundForRunScalarsStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.InputsAtRecord.exists_gen_eta", "child": "P2M_GlobalTheory_SW_RecSum_what__64d88fdf33d4", "via": ["statement"]}
-{"parent": "GlobalTheory.InputsAtRecord.exists_gen_eta", "child": "Development_AbelianVarietyTheory_Proofs_TorusHaarMeasure_CuspFormBasisSharesIndefiniteLiftIndexStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.InputsAtRecord.exists_gen_eta", "child": "Development_AbelianVarietyTheory_Proofs_ThetaShiftProofs_RecursivePageLatticeBoundStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.InputsAtRecord.exists_gen_eta", "child": "Formalism_LocalToGlobal_ProjectiveLattices_DepthTie", "via": ["statement"]}
+{"parent": "GlobalTheory.InputsAtRecord.exists_gen_eta", "child": "Development_AbelianVarietyTheory_Proofs_CuspFormEvaluations_RunHypothesesFormsScalarsOfParameterConditionsStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.InputsAtRecord.exists_gen_eta", "child": "Development_AbelianVarietyTheory_Proofs_CubicalLineBundles_IntegralFormsLogSupNormLowerBoundAbsoluteStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.InputsAtRecord.exists_gen_eta", "child": "Development_AbelianVarietyTheory_Proofs_CuspFormEvaluations_ExistsAdmissibleThetaLatticeGeneratorsStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.InputsAtRecord.exists_gen_eta", "child": "Development_AbelianVarietyTheory_Proofs_TorusHaarMeasure_CuspFormBasisSharesDefiniteLiftIndexStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.InputsAtRecord.exists_gen_eta", "child": "Development_AbelianVarietyTheory_Proofs_HeightProofs_PageBoundPolynomialDomination", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.InputsAtRecord.exists_gen_eta", "child": "Development_AbelianVarietyTheory_Proofs_HeightProofs_ExistsIndexBoundHypothesesWithNetAllValuedPoints", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.InputsAtRecord.exists_gen_eta", "child": "Development_AbelianVarietyTheory_Proofs_UnramifiedDepth_HodgeTateInclusionChartCharactersStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.InputsAtRecord.exists_gen_eta", "child": "P2M_GlobalTheory_UnipotentInvariant_BiInvariant_what__0c48a7516dd9", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.InputsAtRecord.exists_gen_eta", "child": "Development_AbelianVarietyTheory_Proofs_HeightProofs_ExistsPrimeDataCurveLiftingHeightBoundsStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.InputsAtRecord.exists_gen_eta", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_PullbackSections_NoCommonZeroSt", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.InputsAtRecord.exists_gen_eta", "child": "Development_AbelianVarietyTheory_Proofs_CuspFormEvaluations_ThetaNetDimensionAndPointCountBound", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.InputsAtRecord.exists_gen_eta", "child": "Development_AbelianVarietyTheory_Proofs_TorusSplitting_ExistsScalarWeightAuxiliaryFormOfRunConditionsStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.InputsAtRecord.exists_gen_eta", "child": "Development_AbelianVarietyTheory_Definitions_HeightFunctions_ConclOfInputs4", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.InputsAtRecord.exists_gen_eta", "child": "GlobalTheory.NoCommonZeroCompare.IsQuad.cc", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.InputsAtRecord.exists_gen_eta", "child": "Development_AbelianVarietyTheory_Proofs_JetHarmonics_CombinedBoundForRunScalarsStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.InputsAtRecord.exists_gen_eta", "child": "P2M_GlobalTheory_SW_RecSum_what__64d88fdf33d4", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.InputsAtRecord.exists_gen_eta", "child": "Development_AbelianVarietyTheory_Proofs_TorusHaarMeasure_CuspFormBasisSharesIndefiniteLiftIndexStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.InputsAtRecord.exists_gen_eta", "child": "Development_AbelianVarietyTheory_Proofs_ThetaShiftProofs_RecursivePageLatticeBoundStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.InputsAtRecord.exists_gen_eta", "child": "Formalism_LocalToGlobal_ProjectiveLattices_DepthTie", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ConeRearr.integral_eq_ct", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_SmulVecMulVecMulVec", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ConeRearr.integral_eq_ct", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_EisAtMinusRho", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ConeRearr.integral_eq_ct", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_UnipotentNormalizerRational", "via": ["solution", "statement"]}

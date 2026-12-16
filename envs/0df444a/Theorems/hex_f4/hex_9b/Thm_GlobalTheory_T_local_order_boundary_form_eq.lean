@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_9b.Thm_GlobalTheory_T_local_order_boundary_form_eq
 -- name    : GlobalTheory.T.local_order_boundary_form_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:37:26.751786+00:00
 -- url     : https://prove2.me/theorems/f49be09e-8655-538b-96fb-23373e364ec9

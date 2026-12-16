@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_e7.Thm_GlobalTheory_FibreFlatGen_flat_of_flatOver_fields
 -- name    : GlobalTheory.FibreFlatGen.flat_of_flatOver_fields
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:22:02.188419+00:00
 -- url     : https://prove2.me/theorems/f0e76d38-c250-5d75-8964-d5067e3b7c51

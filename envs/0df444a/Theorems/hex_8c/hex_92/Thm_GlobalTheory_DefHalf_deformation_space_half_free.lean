@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_92.Thm_GlobalTheory_DefHalf_deformation_space_half_free
 -- name    : GlobalTheory.DefHalf.deformation_space_half_free
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:45:31.612829+00:00
 -- url     : https://prove2.me/theorems/8c92eb34-0d11-5c11-8e30-014c4cdf43a8

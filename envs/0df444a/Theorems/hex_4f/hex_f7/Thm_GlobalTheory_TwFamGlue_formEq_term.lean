@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_f7.Thm_GlobalTheory_TwFamGlue_formEq_term
 -- name    : GlobalTheory.TwFamGlue.formEq_term
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:08:05.468828+00:00
 -- url     : https://prove2.me/theorems/4ff71d47-2edb-52dc-935e-c0c71f665315

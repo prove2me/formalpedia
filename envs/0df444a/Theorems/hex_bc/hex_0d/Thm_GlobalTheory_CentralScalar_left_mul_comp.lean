@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_0d.Thm_GlobalTheory_CentralScalar_left_mul_comp
 -- name    : GlobalTheory.CentralScalar.left_mul_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:25:43.430239+00:00
 -- url     : https://prove2.me/theorems/bc0d1eed-16d0-56c6-95ac-f1d7f346b3e8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_92.Thm_GlobalTheory_FlagEmb_CellOpen_appLE_spMap_fromSpec
 -- name    : GlobalTheory.FlagEmb.CellOpen.appLE_spMap_fromSpec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:20:45.154194+00:00
 -- url     : https://prove2.me/theorems/e992b129-71f7-5c28-ad84-3d4a8987390f

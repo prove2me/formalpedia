@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_d6.Thm_GlobalTheory_TorRef_blowOrd_eqChar
 -- name    : GlobalTheory.TorRef.blowOrd_eqChar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T21:48:00.389938+00:00
 -- url     : https://prove2.me/theorems/29d64d04-4b17-57d3-b075-84102a6c3492

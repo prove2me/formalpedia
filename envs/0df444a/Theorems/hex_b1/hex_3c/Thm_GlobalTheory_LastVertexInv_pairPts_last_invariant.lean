@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_3c.Thm_GlobalTheory_LastVertexInv_pairPts_last_invariant
 -- name    : GlobalTheory.LastVertexInv.pairPts_last_invariant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T05:38:06.011733+00:00
 -- url     : https://prove2.me/theorems/b13ce3da-db14-5e93-b13e-4bad352dfe3e

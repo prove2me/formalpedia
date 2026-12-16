@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_4d.Thm_GlobalTheory_ShFam_Pad_carriedC_un
 -- name    : GlobalTheory.ShFam.Pad.carriedC_un
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:11:52.663481+00:00
 -- url     : https://prove2.me/theorems/cb4d461c-44fa-554c-b5f8-e27a634abf1e

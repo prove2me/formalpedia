@@ -44894,8 +44894,8 @@
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp01_k2799", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp01_k2944", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp01_k3650", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "Prove2MeUpperLowerLurothInterval.oriented_gap_lemma_sum", "child": "Prove2MeUpperLowerLurothInterval_GapPresentation", "via": ["statement"]}
-{"parent": "Prove2MeUpperLowerLurothInterval.oriented_gap_lemma_sum", "child": "Prove2MeUpperLowerLurothInterval", "via": ["statement"]}
+{"parent": "Prove2MeUpperLowerLurothInterval.oriented_gap_lemma_sum", "child": "Prove2MeUpperLowerLurothInterval_GapPresentation", "via": ["solution", "statement"]}
+{"parent": "Prove2MeUpperLowerLurothInterval.oriented_gap_lemma_sum", "child": "Prove2MeUpperLowerLurothInterval", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp01_k3787", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp01_k3534", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp01_k3843", "child": "GoldbachSieve", "via": ["solution", "statement"]}
@@ -67611,28 +67611,28 @@
 {"parent": "Formalism.MainNotions.TestSideWords.monomialAt_of_generatorProductsAt", "child": "Formalism_SharpRestriction_GrowthBounds_TwistedSubstitution_Lemma5aGeneratorProducts", "via": ["solution", "statement"]}
 {"parent": "Formalism.MainNotions.TestSideWords.monomialAt_of_generatorProductsAt", "child": "Formalism_SharpRestriction_GrowthBounds_TwistedSubstitution_Lemma5aMonomial", "via": ["solution", "statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_RigidifiedModelSectionNonvanishing", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_CoeffTopMonEqZero", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Relay.valuation_component_unique", "child": "Development_AutomorphicSpectrum_Definitions_DivisibilityTowers_GoodOrigin", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Relay.valuation_component_unique", "child": "Development_AutomorphicSpectrum_Proofs_GeometryProofs_ValuationComponentUnique", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Relay.valuation_component_unique", "child": "Development_AutomorphicSpectrum_Statements_GeometryStatements_ThmFlatA", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Relay.valuation_component_unique", "child": "Development_AutomorphicSpectrum_Statements_GeometryStatements_FlatDegree", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Relay.valuation_component_unique", "child": "Development_AutomorphicSpectrum_Statements_MetricStatements_RankBound", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Relay.valuation_component_unique", "child": "Development_AutomorphicSpectrum_Definitions_GlobalGeometry_TwistedDualRegularFormsFiniteCover", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Relay.valuation_component_unique", "child": "GroundTheory_HeightsAndTheta_Heights_ArithmeticBezout_SpecFirstDetFormNeZero", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Relay.valuation_component_unique", "child": "Development_AutomorphicSpectrum_Definitions_GlobalGeometry_BcMapBcVec", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Relay.valuation_component_unique", "child": "Development_AutomorphicSpectrum_Definitions_GlobalGeometry_CuspOnto", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Relay.valuation_component_unique", "child": "Development_AutomorphicSpectrum_Definitions_GlobalGeometry_CInfGood", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Relay.valuation_component_unique", "child": "Development_AutomorphicSpectrum_Definitions_CommutativeAlgebra_OnbMat", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Relay.valuation_component_unique", "child": "Development_AutomorphicSpectrum_Definitions_GlobalGeometry_FlatChernWeightEqOfIndependence", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Relay.valuation_component_unique", "child": "Development_WeilBound_CoreStatements_HomogeneousNonvanishing_YValComp", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Relay.valuation_component_unique", "child": "Formalism_LocalToGlobal_ProjectiveLattices_CompHt", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Relay.valuation_component_unique", "child": "Formalism_LocalToGlobal_IndefiniteForms_IndefiniteTree_RealCubicMeans_LogMeanShares_LogMeanStatements_ShareLow", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Relay.valuation_component_unique", "child": "Development_AbelianVarietyTheory_Definitions_Foundations_IsProbabilityMeasureMuPart", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Relay.valuation_component_unique", "child": "Development_AutomorphicSpectrum_Statements_MetricStatements_SmallOnTower", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Relay.valuation_component_unique", "child": "Formalism_LocalToGlobal_IndefiniteForms_IndefiniteTree_RealCubicMeans_LogMeanShares_LogMeanStatements_LineDegreeClosedFormula", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Relay.valuation_component_unique", "child": "Formalism_LocalToGlobal_IndefiniteForms_IndefiniteTree_RealCubicMeans_LogMeanShares_LogMeanStatements_HSClaim", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Relay.valuation_component_unique", "child": "Development_AutomorphicSpectrum_Definitions_MetricPeriods_RegularFormsIsBundleProjectiveCover", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Relay.valuation_component_unique", "child": "Development_AutomorphicSpectrum_Definitions_MetricPeriods_AdelicGLLastRowAndDetModuleUnderLeftMultiplicati", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Relay.valuation_component_unique", "child": "Development_AutomorphicSpectrum_Statements_GeometryStatements_LamLevel", "via": ["statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Relay.valuation_component_unique", "child": "Development_AutomorphicSpectrum_Definitions_DivisibilityTowers_GoodOrigin", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Relay.valuation_component_unique", "child": "Development_AutomorphicSpectrum_Proofs_GeometryProofs_ValuationComponentUnique", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Relay.valuation_component_unique", "child": "Development_AutomorphicSpectrum_Statements_GeometryStatements_ThmFlatA", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Relay.valuation_component_unique", "child": "Development_AutomorphicSpectrum_Statements_GeometryStatements_FlatDegree", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Relay.valuation_component_unique", "child": "Development_AutomorphicSpectrum_Statements_MetricStatements_RankBound", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Relay.valuation_component_unique", "child": "Development_AutomorphicSpectrum_Definitions_GlobalGeometry_TwistedDualRegularFormsFiniteCover", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Relay.valuation_component_unique", "child": "GroundTheory_HeightsAndTheta_Heights_ArithmeticBezout_SpecFirstDetFormNeZero", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Relay.valuation_component_unique", "child": "Development_AutomorphicSpectrum_Definitions_GlobalGeometry_BcMapBcVec", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Relay.valuation_component_unique", "child": "Development_AutomorphicSpectrum_Definitions_GlobalGeometry_CuspOnto", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Relay.valuation_component_unique", "child": "Development_AutomorphicSpectrum_Definitions_GlobalGeometry_CInfGood", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Relay.valuation_component_unique", "child": "Development_AutomorphicSpectrum_Definitions_CommutativeAlgebra_OnbMat", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Relay.valuation_component_unique", "child": "Development_AutomorphicSpectrum_Definitions_GlobalGeometry_FlatChernWeightEqOfIndependence", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Relay.valuation_component_unique", "child": "Development_WeilBound_CoreStatements_HomogeneousNonvanishing_YValComp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Relay.valuation_component_unique", "child": "Formalism_LocalToGlobal_ProjectiveLattices_CompHt", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Relay.valuation_component_unique", "child": "Formalism_LocalToGlobal_IndefiniteForms_IndefiniteTree_RealCubicMeans_LogMeanShares_LogMeanStatements_ShareLow", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Relay.valuation_component_unique", "child": "Development_AbelianVarietyTheory_Definitions_Foundations_IsProbabilityMeasureMuPart", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Relay.valuation_component_unique", "child": "Development_AutomorphicSpectrum_Statements_MetricStatements_SmallOnTower", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Relay.valuation_component_unique", "child": "Formalism_LocalToGlobal_IndefiniteForms_IndefiniteTree_RealCubicMeans_LogMeanShares_LogMeanStatements_LineDegreeClosedFormula", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Relay.valuation_component_unique", "child": "Formalism_LocalToGlobal_IndefiniteForms_IndefiniteTree_RealCubicMeans_LogMeanShares_LogMeanStatements_HSClaim", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Relay.valuation_component_unique", "child": "Development_AutomorphicSpectrum_Definitions_MetricPeriods_RegularFormsIsBundleProjectiveCover", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Relay.valuation_component_unique", "child": "Development_AutomorphicSpectrum_Definitions_MetricPeriods_AdelicGLLastRowAndDetModuleUnderLeftMultiplicati", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Relay.valuation_component_unique", "child": "Development_AutomorphicSpectrum_Statements_GeometryStatements_LamLevel", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.RealRatAct.X_mem", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_MaximalCompactActsOnFockVectorsBySubstitution", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.RealRatAct.X_mem", "child": "Development_AbelianVarietyTheory_Statements_PlaceShiftStatements_DictAt", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.RealRatAct.X_mem", "child": "Formalism.FourierDecayAlt.P.A6x6.X_mem", "via": ["statement"]}

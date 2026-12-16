@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_ad.Thm_GlobalTheory_TranslCP_exists_cubL
 -- name    : GlobalTheory.TranslCP.exists_cubL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:57:31.655686+00:00
 -- url     : https://prove2.me/theorems/02ad0f7c-fac7-5509-9d0c-0978b27795f7

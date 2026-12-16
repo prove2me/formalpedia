@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_5b.Thm_GlobalTheory_LocM_MapComp_IsBas_transfer
 -- name    : GlobalTheory.LocM.MapComp.IsBas.transfer
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:32:59.790018+00:00
 -- url     : https://prove2.me/theorems/d25b8894-d4b2-5b4d-af0f-90df5e2ee9df

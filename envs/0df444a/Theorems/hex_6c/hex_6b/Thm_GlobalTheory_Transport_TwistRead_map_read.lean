@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_6b.Thm_GlobalTheory_Transport_TwistRead_map_read
 -- name    : GlobalTheory.Transport.TwistRead.map_read
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:01:06.823355+00:00
 -- url     : https://prove2.me/theorems/6c6b0f34-fa5d-598d-851f-884a7413358c

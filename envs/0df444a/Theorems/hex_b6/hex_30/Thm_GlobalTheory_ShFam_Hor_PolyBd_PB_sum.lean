@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_30.Thm_GlobalTheory_ShFam_Hor_PolyBd_PB_sum
 -- name    : GlobalTheory.ShFam.Hor.PolyBd.PB.sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:23:42.294178+00:00
 -- url     : https://prove2.me/theorems/b630af31-3cce-534e-9848-9527148ee044

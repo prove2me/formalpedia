@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_53.Thm_GlobalTheory_CompanionTheory_Ar_SegreChart_Chart_PtsPosPartProjIndep
 -- name    : GlobalTheory.CompanionTheory.Ar.SegreChart.Chart.PtsPosPartProjIndep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:24:05.433689+00:00
 -- url     : https://prove2.me/theorems/af530cde-6719-5d39-ad82-09880d916aca

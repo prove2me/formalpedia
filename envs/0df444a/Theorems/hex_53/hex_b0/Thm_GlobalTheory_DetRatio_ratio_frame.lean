@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_b0.Thm_GlobalTheory_DetRatio_ratio_frame
 -- name    : GlobalTheory.DetRatio.ratio_frame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:19:11.706495+00:00
 -- url     : https://prove2.me/theorems/53b00b5e-72e4-5e93-b90d-5936de32fc44

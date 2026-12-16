@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_73.Thm_GlobalTheory_T_row_lattice_finitely_generated
 -- name    : GlobalTheory.T.row_lattice_finitely_generated
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:12:20.160837+00:00
 -- url     : https://prove2.me/theorems/a4737d02-01ce-5e13-becd-bf13bf6a05ba

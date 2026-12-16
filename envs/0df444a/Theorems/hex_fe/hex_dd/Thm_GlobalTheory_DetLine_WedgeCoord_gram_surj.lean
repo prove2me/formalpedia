@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_dd.Thm_GlobalTheory_DetLine_WedgeCoord_gram_surj
 -- name    : GlobalTheory.DetLine.WedgeCoord.gram_surj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:12:03.257917+00:00
 -- url     : https://prove2.me/theorems/feddd540-aa34-5acb-b25d-c68a52c5729e

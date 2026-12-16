@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_e9.Thm_GlobalTheory_FlatModel_map_pairDet_covec
 -- name    : GlobalTheory.FlatModel.map_pairDet_covec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:21:17.67334+00:00
 -- url     : https://prove2.me/theorems/79e974b3-e68e-5105-b221-e414201a8153

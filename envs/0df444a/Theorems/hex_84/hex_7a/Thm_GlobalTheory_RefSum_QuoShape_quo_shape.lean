@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_7a.Thm_GlobalTheory_RefSum_QuoShape_quo_shape
 -- name    : GlobalTheory.RefSum.QuoShape.quo_shape
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:22:34.634746+00:00
 -- url     : https://prove2.me/theorems/847aedfb-1b8e-5594-b5f6-93d64e0cde1f

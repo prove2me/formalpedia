@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_fd.Thm_GlobalTheory_T_exists_realisedThetaSystem_of_universalSectionBasis
 -- name    : GlobalTheory.T.exists_realisedThetaSystem_of_universalSectionBasis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:19:25.731369+00:00
 -- url     : https://prove2.me/theorems/6efdd596-30d2-5591-aab3-3940154ea319

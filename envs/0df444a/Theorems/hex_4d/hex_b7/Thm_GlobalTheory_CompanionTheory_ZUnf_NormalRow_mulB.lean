@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_b7.Thm_GlobalTheory_CompanionTheory_ZUnf_NormalRow_mulB
 -- name    : GlobalTheory.CompanionTheory.ZUnf.NormalRow.mulB
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T11:46:57.52599+00:00
 -- url     : https://prove2.me/theorems/4db7c44b-f34d-58df-a6ca-1a46d84f746a

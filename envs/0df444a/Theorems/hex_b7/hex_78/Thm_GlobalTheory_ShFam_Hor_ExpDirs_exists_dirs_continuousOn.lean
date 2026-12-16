@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_78.Thm_GlobalTheory_ShFam_Hor_ExpDirs_exists_dirs_continuousOn
 -- name    : GlobalTheory.ShFam.Hor.ExpDirs.exists_dirs_continuousOn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:36:00.751624+00:00
 -- url     : https://prove2.me/theorems/b77848f5-3186-54dc-a23f-a9b7431ea8e7

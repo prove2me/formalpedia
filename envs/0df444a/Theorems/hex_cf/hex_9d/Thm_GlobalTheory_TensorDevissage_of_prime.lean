@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_9d.Thm_GlobalTheory_TensorDevissage_of_prime
 -- name    : GlobalTheory.TensorDevissage.of_prime
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:24:20.599923+00:00
 -- url     : https://prove2.me/theorems/cf9d5bf0-1ac6-5c8c-b4bb-52deb90d9f1a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_c1.Thm_GlobalTheory_TwistCong_lamY_zero
 -- name    : GlobalTheory.TwistCong.lamY_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:46:10.148391+00:00
 -- url     : https://prove2.me/theorems/dfc1491d-7415-52fa-9881-6850c732b449

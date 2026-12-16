@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_c4.Thm_GlobalTheory_T_polarization_scaled_multiple
 -- name    : GlobalTheory.T.polarization_scaled_multiple
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:08:41.075486+00:00
 -- url     : https://prove2.me/theorems/3ac46888-0b93-5ce6-926b-dc7351337a46

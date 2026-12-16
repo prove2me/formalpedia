@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_88.Thm_GlobalTheory_T_exists_bounded_integer_goodCover_thetaSeries_integral
 -- name    : GlobalTheory.T.exists_bounded_integer_goodCover_thetaSeries_integral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:11:08.093473+00:00
 -- url     : https://prove2.me/theorems/2b8815e5-3d5e-51c0-b5e4-0043aec91d66

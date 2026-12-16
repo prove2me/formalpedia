@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_d1.Thm_Prove2MeRainbowStarGirth_triangle_free_without_infinite_biclique
 -- name    : Prove2MeRainbowStarGirth.triangle_free_without_infinite_biclique
--- status  : Open
+-- status  : Proved
 -- author  : @cinna-davis
 -- created : 2026-12-08T04:56:40.835487+00:00
 -- url     : https://prove2.me/theorems/a4d1809b-cfeb-5c97-9c49-e957ca87ea37

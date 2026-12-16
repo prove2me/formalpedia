@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_d1.Thm_GlobalTheory_ThetaDedekind_pushInvertible
 -- name    : GlobalTheory.ThetaDedekind.pushInvertible
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:20:20.373856+00:00
 -- url     : https://prove2.me/theorems/72d1a6bd-ea72-553b-99e1-c7232d45ecba

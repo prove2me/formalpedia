@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_ab.Thm_GlobalTheory_PlaceModel_exists_factor_pullback
 -- name    : GlobalTheory.PlaceModel.exists_factor_pullback
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:38:13.003189+00:00
 -- url     : https://prove2.me/theorems/daab9edc-4f81-5b45-a27d-f0054bed78f7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_b0.Thm_GlobalTheory_TorsionLocal_locally_eq_const_of_pow_eq_one
 -- name    : GlobalTheory.TorsionLocal.locally_eq_const_of_pow_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:52:45.888616+00:00
 -- url     : https://prove2.me/theorems/efb02f1e-2837-5fe2-aa78-37ccff569a22

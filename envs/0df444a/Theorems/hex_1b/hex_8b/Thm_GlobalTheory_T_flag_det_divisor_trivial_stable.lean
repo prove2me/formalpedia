@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_8b.Thm_GlobalTheory_T_flag_det_divisor_trivial_stable
 -- name    : GlobalTheory.T.flag_det_divisor_trivial_stable
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:45:18.102605+00:00
 -- url     : https://prove2.me/theorems/1b8b8f34-9e0e-5a4f-a766-b8309d907e17

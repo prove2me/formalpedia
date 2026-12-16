@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_0d.Thm_GlobalTheory_ThK_BotRam_mul_mem_coset
 -- name    : GlobalTheory.ThK.BotRam.mul_mem_coset
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:39:03.965018+00:00
 -- url     : https://prove2.me/theorems/a20d17fa-650e-5c1e-ba38-0b1970fa7c3e

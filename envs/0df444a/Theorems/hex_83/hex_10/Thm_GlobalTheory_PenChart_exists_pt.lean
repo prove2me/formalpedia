@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_10.Thm_GlobalTheory_PenChart_exists_pt
 -- name    : GlobalTheory.PenChart.exists_pt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:35:23.709048+00:00
 -- url     : https://prove2.me/theorems/83101389-1bd7-5755-9645-93c96c1d8867

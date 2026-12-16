@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_0f.Thm_GlobalTheory_T_flat_zero_from_resolution_and_gaga
 -- name    : GlobalTheory.T.flat_zero_from_resolution_and_gaga
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:27:25.640024+00:00
 -- url     : https://prove2.me/theorems/560f75e9-b058-532d-b7ae-6a36b6f3132b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_9d.Thm_GlobalTheory_T_theta_lift_haar_integral_convergent
 -- name    : GlobalTheory.T.theta_lift_haar_integral_convergent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:54:00.631298+00:00
 -- url     : https://prove2.me/theorems/9b9d71cd-2661-5da6-b3d4-57ccf5cbd78e

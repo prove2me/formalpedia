@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_d1.Thm_GlobalTheory_TwistRat_twist_eq_of_finHom
 -- name    : GlobalTheory.TwistRat.twist_eq_of_finHom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:46:00.473721+00:00
 -- url     : https://prove2.me/theorems/84d15660-6ee9-5137-b808-fd0a39a84336

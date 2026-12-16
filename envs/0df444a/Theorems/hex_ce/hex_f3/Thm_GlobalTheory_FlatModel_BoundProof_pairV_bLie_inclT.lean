@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_f3.Thm_GlobalTheory_FlatModel_BoundProof_pairV_bLie_inclT
 -- name    : GlobalTheory.FlatModel.BoundProof.pairV_bLie_inclT
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:42:15.777379+00:00
 -- url     : https://prove2.me/theorems/cef3ae3c-3ed1-56e9-aee2-66422c66358a

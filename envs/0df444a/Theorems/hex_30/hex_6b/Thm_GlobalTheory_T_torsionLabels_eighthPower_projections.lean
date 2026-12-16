@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_6b.Thm_GlobalTheory_T_torsionLabels_eighthPower_projections
 -- name    : GlobalTheory.T.torsionLabels_eighthPower_projections
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:31:45.471559+00:00
 -- url     : https://prove2.me/theorems/306b3d19-5e7c-5636-b5b9-959c94061537

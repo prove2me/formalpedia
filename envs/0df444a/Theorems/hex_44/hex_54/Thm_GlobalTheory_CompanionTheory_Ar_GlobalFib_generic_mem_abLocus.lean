@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_54.Thm_GlobalTheory_CompanionTheory_Ar_GlobalFib_generic_mem_abLocus
 -- name    : GlobalTheory.CompanionTheory.Ar.GlobalFib.generic_mem_abLocus
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:40:29.012385+00:00
 -- url     : https://prove2.me/theorems/4454272b-1e60-5f52-8d81-b1bfcee2ce44

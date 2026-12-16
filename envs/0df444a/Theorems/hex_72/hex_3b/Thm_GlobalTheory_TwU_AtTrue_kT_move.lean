@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_3b.Thm_GlobalTheory_TwU_AtTrue_kT_move
 -- name    : GlobalTheory.TwU.AtTrue.kT_move
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T17:44:44.707964+00:00
 -- url     : https://prove2.me/theorems/723bfb9f-4bc1-5346-a07b-f81f77420bdd

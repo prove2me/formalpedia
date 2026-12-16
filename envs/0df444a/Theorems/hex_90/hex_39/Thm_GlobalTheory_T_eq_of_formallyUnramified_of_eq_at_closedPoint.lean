@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_39.Thm_GlobalTheory_T_eq_of_formallyUnramified_of_eq_at_closedPoint
 -- name    : GlobalTheory.T.eq_of_formallyUnramified_of_eq_at_closedPoint
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:57:31.575905+00:00
 -- url     : https://prove2.me/theorems/9039130f-20ff-5a77-9a82-eda7f95a4f45

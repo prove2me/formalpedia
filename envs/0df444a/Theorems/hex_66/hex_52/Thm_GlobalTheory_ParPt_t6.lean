@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_52.Thm_GlobalTheory_ParPt_t6
 -- name    : GlobalTheory.ParPt.t6
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T09:35:33.004062+00:00
 -- url     : https://prove2.me/theorems/6652b4e6-9077-5711-841f-976e815e6cfc

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_9f.Thm_GlobalTheory_ShFam_Hor_LogCh_Glob_isLatBasis_act
 -- name    : GlobalTheory.ShFam.Hor.LogCh.Glob.isLatBasis_act
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:24:57.330067+00:00
 -- url     : https://prove2.me/theorems/d69fa37f-8912-5cfb-81d7-af779b649262

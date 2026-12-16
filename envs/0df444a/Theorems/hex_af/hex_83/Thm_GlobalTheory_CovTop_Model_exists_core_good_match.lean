@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_83.Thm_GlobalTheory_CovTop_Model_exists_core_good_match
 -- name    : GlobalTheory.CovTop.Model.exists_core_good_match
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T10:22:46.889916+00:00
 -- url     : https://prove2.me/theorems/af8368e0-daa0-565d-8d06-04c0a8e3aa15

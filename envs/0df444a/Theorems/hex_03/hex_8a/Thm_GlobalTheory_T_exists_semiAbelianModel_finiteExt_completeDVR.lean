@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_8a.Thm_GlobalTheory_T_exists_semiAbelianModel_finiteExt_completeDVR
 -- name    : GlobalTheory.T.exists_semiAbelianModel_finiteExt_completeDVR
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:30:27.525581+00:00
 -- url     : https://prove2.me/theorems/038ae6b3-1a1e-5cd1-abac-14785d477aa7

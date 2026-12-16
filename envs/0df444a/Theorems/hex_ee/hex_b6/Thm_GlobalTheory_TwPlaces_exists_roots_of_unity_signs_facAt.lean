@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_b6.Thm_GlobalTheory_TwPlaces_exists_roots_of_unity_signs_facAt
 -- name    : GlobalTheory.TwPlaces.exists_roots_of_unity_signs_facAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:12:01.541068+00:00
 -- url     : https://prove2.me/theorems/eeb6f4a2-cdf9-5410-967a-ed1fc86c4acd

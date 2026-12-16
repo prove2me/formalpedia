@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_fd.Thm_GlobalTheory_ShFam_Hor_LogCh_pushEx_left
 -- name    : GlobalTheory.ShFam.Hor.LogCh.pushEx_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:36:17.533971+00:00
 -- url     : https://prove2.me/theorems/68fd037c-5dfa-5e06-8b6f-6a1b1016e249

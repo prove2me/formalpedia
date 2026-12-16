@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_1e.Thm_GlobalTheory_T_cuspForm_integral_lattice_unramified_descent
 -- name    : GlobalTheory.T.cuspForm_integral_lattice_unramified_descent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T23:06:34.581767+00:00
 -- url     : https://prove2.me/theorems/881ef56a-5dba-5a0b-81c6-9f7334d8e39c

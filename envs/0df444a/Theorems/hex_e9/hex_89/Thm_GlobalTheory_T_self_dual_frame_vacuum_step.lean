@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_89.Thm_GlobalTheory_T_self_dual_frame_vacuum_step
 -- name    : GlobalTheory.T.self_dual_frame_vacuum_step
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:31:20.527925+00:00
 -- url     : https://prove2.me/theorems/e989e31d-b34c-5ded-8b6e-f1a55d4b9541

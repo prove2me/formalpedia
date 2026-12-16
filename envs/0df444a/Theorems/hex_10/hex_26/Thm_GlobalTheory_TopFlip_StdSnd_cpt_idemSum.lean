@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_26.Thm_GlobalTheory_TopFlip_StdSnd_cpt_idemSum
 -- name    : GlobalTheory.TopFlip.StdSnd.cpt_idemSum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T09:27:15.606892+00:00
 -- url     : https://prove2.me/theorems/1026a906-6f9c-5e76-b198-c83e07ed575f

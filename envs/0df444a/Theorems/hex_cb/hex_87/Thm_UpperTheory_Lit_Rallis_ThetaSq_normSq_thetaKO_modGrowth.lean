@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_87.Thm_UpperTheory_Lit_Rallis_ThetaSq_normSq_thetaKO_modGrowth
 -- name    : UpperTheory.Lit.Rallis.ThetaSq.normSq_thetaKO_modGrowth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T05:46:02.217794+00:00
 -- url     : https://prove2.me/theorems/cb87013a-17d0-5b22-ba20-26dd838000cc

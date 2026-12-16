@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_07.Thm_GlobalTheory_T_nonempty_theta_mod_of_is_canon
 -- name    : GlobalTheory.T.nonempty_theta_mod_of_is_canon
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:06:01.647403+00:00
 -- url     : https://prove2.me/theorems/44075df4-b8cd-5342-80c1-de0838e599ba

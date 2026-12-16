@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_9e.Thm_GlobalTheory_T_weight_parameter_strict_antitone
 -- name    : GlobalTheory.T.weight_parameter_strict_antitone
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:15:22.178637+00:00
 -- url     : https://prove2.me/theorems/3e9ec6a6-3ae0-5b18-8075-98376a8c2428

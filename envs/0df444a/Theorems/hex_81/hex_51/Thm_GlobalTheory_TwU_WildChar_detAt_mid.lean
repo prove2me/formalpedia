@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_51.Thm_GlobalTheory_TwU_WildChar_detAt_mid
 -- name    : GlobalTheory.TwU.WildChar.detAt_mid
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:54:33.713828+00:00
 -- url     : https://prove2.me/theorems/8151c58e-053d-5377-9809-a03dfa7250ca

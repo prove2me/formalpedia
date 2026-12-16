@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_52.Thm_Prove2MeTournamentDominationConnectivity_incident_vertices_connected
 -- name    : Prove2MeTournamentDominationConnectivity.incident_vertices_connected
--- status  : Open
+-- status  : Proved
 -- author  : @cinna-davis
 -- created : 2026-12-08T03:47:18.446692+00:00
 -- url     : https://prove2.me/theorems/f6524577-a331-5148-b119-5bf4a5632dad

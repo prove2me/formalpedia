@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_e3.Thm_GlobalTheory_ThKEvKernel_exists_adapted
 -- name    : GlobalTheory.ThKEvKernel.exists_adapted
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:10:53.827716+00:00
 -- url     : https://prove2.me/theorems/a7e36133-f7f9-569b-a9ca-7d811005218e

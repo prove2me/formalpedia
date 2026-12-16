@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_04.Thm_GlobalTheory_ShFam_ToroidalCompactificationData_met_posDef
 -- name    : GlobalTheory.ShFam.ToroidalCompactificationData.met_posDef
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:12:23.017764+00:00
 -- url     : https://prove2.me/theorems/920427ea-9d39-5046-a5b8-7b2d1bb0f599

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_88.Thm_GlobalTheory_FlagEmb_smooth_cbase
 -- name    : GlobalTheory.FlagEmb.smooth_cbase
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:23:53.954615+00:00
 -- url     : https://prove2.me/theorems/118812fc-a693-53e4-a5fe-bb8178708efc

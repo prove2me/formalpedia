@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_5d.Thm_GlobalTheory_ColVac_colVac
 -- name    : GlobalTheory.ColVac.colVac
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T11:08:17.974024+00:00
 -- url     : https://prove2.me/theorems/4a5d17b5-ecb9-51bf-ad87-cd4cab503721

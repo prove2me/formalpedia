@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_76.Thm_GlobalTheory_TwistRat_Right_adelicCompletion_integers_le_intAE
 -- name    : GlobalTheory.TwistRat.Right.adelicCompletion_integers_le_intAE
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:45:31.422587+00:00
 -- url     : https://prove2.me/theorems/9e769603-b3ce-5f11-a01c-1646508c4bcc

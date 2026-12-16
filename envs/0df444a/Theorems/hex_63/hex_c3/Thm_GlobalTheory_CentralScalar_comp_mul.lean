@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_c3.Thm_GlobalTheory_CentralScalar_comp_mul
 -- name    : GlobalTheory.CentralScalar.comp_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:21:50.490197+00:00
 -- url     : https://prove2.me/theorems/63c3d438-8ef2-5e53-86d9-a694ee571928

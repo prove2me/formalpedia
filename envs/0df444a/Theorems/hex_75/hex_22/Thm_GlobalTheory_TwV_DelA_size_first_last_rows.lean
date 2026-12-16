@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_22.Thm_GlobalTheory_TwV_DelA_size_first_last_rows
 -- name    : GlobalTheory.TwV.DelA.size_first_last_rows
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T08:36:31.664552+00:00
 -- url     : https://prove2.me/theorems/75228b75-c5c1-5bb6-961e-085ff146a790

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_9f.Thm_GlobalTheory_UMin_CrdSym_valR_unitOf
 -- name    : GlobalTheory.UMin.CrdSym.valR_unitOf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:52:48.676341+00:00
 -- url     : https://prove2.me/theorems/819fad68-adbb-5010-a7a4-7a17e04f5d19

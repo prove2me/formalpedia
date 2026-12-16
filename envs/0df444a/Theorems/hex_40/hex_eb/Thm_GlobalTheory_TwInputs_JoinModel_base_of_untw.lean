@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_eb.Thm_GlobalTheory_TwInputs_JoinModel_base_of_untw
 -- name    : GlobalTheory.TwInputs.JoinModel.base_of_untw
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T17:08:54.523591+00:00
 -- url     : https://prove2.me/theorems/40eb4e5c-f6cc-5f77-9907-d3cdd10f5bdd

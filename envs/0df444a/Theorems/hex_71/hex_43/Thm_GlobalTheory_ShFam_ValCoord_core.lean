@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_43.Thm_GlobalTheory_ShFam_ValCoord_core
 -- name    : GlobalTheory.ShFam.ValCoord.core
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:06:37.624899+00:00
 -- url     : https://prove2.me/theorems/714387e3-ab77-5e7f-b5e4-bb1a52316ae0

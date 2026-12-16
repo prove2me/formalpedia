@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_23.Thm_GlobalTheory_ThetaFibMaxG_core
 -- name    : GlobalTheory.ThetaFibMaxG.core
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:20:53.58329+00:00
 -- url     : https://prove2.me/theorems/472388d2-bd76-5541-9d07-d41edcbfd466

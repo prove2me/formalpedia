@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_7a.Thm_PositivityTheory_UnitarySelfGeneration_y_read_arch
 -- name    : PositivityTheory.UnitarySelfGeneration.y_read_arch
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T05:39:07.841301+00:00
 -- url     : https://prove2.me/theorems/027ad2de-55c1-527b-90dc-c570596198b8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_d5.Thm_GlobalTheory_TraitLiftGen_exists_cdvr_of_flat
 -- name    : GlobalTheory.TraitLiftGen.exists_cdvr_of_flat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:55:49.052151+00:00
 -- url     : https://prove2.me/theorems/d5d517e0-7c8e-56e2-a307-3e7317b29897

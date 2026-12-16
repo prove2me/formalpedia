@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_de.Thm_GlobalTheory_TwFam_Witness_of_integral
 -- name    : GlobalTheory.TwFam.Witness.of_integral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:07:15.71902+00:00
 -- url     : https://prove2.me/theorems/48def02b-b97e-5f74-bb3a-3276d3074ed9

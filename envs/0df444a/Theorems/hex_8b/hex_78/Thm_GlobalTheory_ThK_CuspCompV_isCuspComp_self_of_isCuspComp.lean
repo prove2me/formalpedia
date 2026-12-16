@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_78.Thm_GlobalTheory_ThK_CuspCompV_isCuspComp_self_of_isCuspComp
 -- name    : GlobalTheory.ThK.CuspCompV.isCuspComp_self_of_isCuspComp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:45:09.416603+00:00
 -- url     : https://prove2.me/theorems/8b783628-89db-5a4b-a504-dde41a756631

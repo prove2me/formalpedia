@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_f4.Thm_GlobalTheory_T_inCone_of_monomial_multiple
 -- name    : GlobalTheory.T.inCone_of_monomial_multiple
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:12:50.049487+00:00
 -- url     : https://prove2.me/theorems/38f48e5a-3db3-5408-a99d-5d7a2bd78f3b

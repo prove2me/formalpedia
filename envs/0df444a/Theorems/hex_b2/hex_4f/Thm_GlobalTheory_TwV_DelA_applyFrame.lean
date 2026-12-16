@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_4f.Thm_GlobalTheory_TwV_DelA_applyFrame
 -- name    : GlobalTheory.TwV.DelA.applyFrame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T08:31:31.854261+00:00
 -- url     : https://prove2.me/theorems/b24fdabc-911f-52e4-a4da-161cfbee64a7

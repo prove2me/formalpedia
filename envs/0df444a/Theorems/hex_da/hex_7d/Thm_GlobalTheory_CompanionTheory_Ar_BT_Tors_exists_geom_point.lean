@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_7d.Thm_GlobalTheory_CompanionTheory_Ar_BT_Tors_exists_geom_point
 -- name    : GlobalTheory.CompanionTheory.Ar.BT.Tors.exists_geom_point
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:11:24.199561+00:00
 -- url     : https://prove2.me/theorems/da7d9317-022c-5b20-944f-b72ca97cbbe9

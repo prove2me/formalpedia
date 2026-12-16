@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_f2.Thm_GlobalTheory_ShFam_Pad_ioOf_spec
 -- name    : GlobalTheory.ShFam.Pad.ioOf_spec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:43:59.729513+00:00
 -- url     : https://prove2.me/theorems/6df23254-0da6-5988-ba23-6e278b767cb0

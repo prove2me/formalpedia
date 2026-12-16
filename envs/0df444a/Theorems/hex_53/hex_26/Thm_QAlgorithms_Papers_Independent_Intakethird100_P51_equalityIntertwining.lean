@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_26.Thm_QAlgorithms_Papers_Independent_Intakethird100_P51_equalityIntertwining
 -- name    : QAlgorithms.Papers.Independent.Intakethird100.P51.equalityIntertwining
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-11-01T06:00:56.557204+00:00
 -- url     : https://prove2.me/theorems/5326a568-8283-4049-b69a-8b5ff52f37d6

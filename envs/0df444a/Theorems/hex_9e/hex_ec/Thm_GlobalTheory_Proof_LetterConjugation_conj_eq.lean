@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_ec.Thm_GlobalTheory_Proof_LetterConjugation_conj_eq
 -- name    : GlobalTheory.Proof.LetterConjugation.conj_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:53:02.17935+00:00
 -- url     : https://prove2.me/theorems/9eec6dc4-55d7-5095-a7bc-e26266be8e46

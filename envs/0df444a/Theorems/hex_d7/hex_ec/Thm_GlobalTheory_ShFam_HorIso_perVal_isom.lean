@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_ec.Thm_GlobalTheory_ShFam_HorIso_perVal_isom
 -- name    : GlobalTheory.ShFam.HorIso.perVal_isom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:30:23.20276+00:00
 -- url     : https://prove2.me/theorems/d7ecce0e-f93d-5194-bd6a-0378f67ba71b

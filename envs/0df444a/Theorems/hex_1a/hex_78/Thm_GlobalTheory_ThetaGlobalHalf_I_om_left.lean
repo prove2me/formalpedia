@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_78.Thm_GlobalTheory_ThetaGlobalHalf_I_om_left
 -- name    : GlobalTheory.ThetaGlobalHalf.I_om_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:23:06.871379+00:00
 -- url     : https://prove2.me/theorems/1a784fa3-f4aa-5919-beed-e7adc7f6daa1

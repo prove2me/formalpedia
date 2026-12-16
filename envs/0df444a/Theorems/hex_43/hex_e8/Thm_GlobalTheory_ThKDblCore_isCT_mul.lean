@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_e8.Thm_GlobalTheory_ThKDblCore_isCT_mul
 -- name    : GlobalTheory.ThKDblCore.isCT_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:04:04.993307+00:00
 -- url     : https://prove2.me/theorems/43e88d67-8a6e-5a9d-b80a-974153799b5f

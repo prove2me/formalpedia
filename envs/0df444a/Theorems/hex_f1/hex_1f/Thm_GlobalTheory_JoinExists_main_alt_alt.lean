@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_1f.Thm_GlobalTheory_JoinExists_main_alt_alt
 -- name    : GlobalTheory.JoinExists.main_alt_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:15:53.945584+00:00
 -- url     : https://prove2.me/theorems/f11f83ac-05e9-522b-b8b4-6c301ff7b2bd

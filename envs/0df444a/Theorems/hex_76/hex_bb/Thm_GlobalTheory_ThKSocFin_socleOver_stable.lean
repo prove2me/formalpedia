@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_bb.Thm_GlobalTheory_ThKSocFin_socleOver_stable
 -- name    : GlobalTheory.ThKSocFin.socleOver_stable
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T11:10:51.89782+00:00
 -- url     : https://prove2.me/theorems/76bba962-14de-51ba-b78a-0b7ccd5aad36

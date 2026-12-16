@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_38.Thm_GlobalTheory_PolFan_StarDen_module_den
 -- name    : GlobalTheory.PolFan.StarDen.module_den
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:04:08.845452+00:00
 -- url     : https://prove2.me/theorems/3b38e8a9-b056-594d-95f7-d6a9dcfd6790

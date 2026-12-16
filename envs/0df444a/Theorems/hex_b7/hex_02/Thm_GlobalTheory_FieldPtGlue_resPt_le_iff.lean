@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_02.Thm_GlobalTheory_FieldPtGlue_resPt_le_iff
 -- name    : GlobalTheory.FieldPtGlue.resPt_le_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:27:35.765102+00:00
 -- url     : https://prove2.me/theorems/b702037a-c0f0-54d7-a321-3768c58d86b1

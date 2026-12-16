@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_08.Thm_GlobalTheory_UMin_GalTh_thList_comp
 -- name    : GlobalTheory.UMin.GalTh.thList_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:36:47.990522+00:00
 -- url     : https://prove2.me/theorems/b1080a5d-0f6e-5dfc-935a-18294a763186

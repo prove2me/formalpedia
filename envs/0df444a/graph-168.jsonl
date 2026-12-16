@@ -52499,17 +52499,17 @@
 {"parent": "GlobalTheory.KFourier.star_mem_top", "child": "Development_AbelianVarietyTheory_Proofs_HeightProofs_IntegralNormSqReproducingKernelLeFinrank", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.KFourier.star_mem_top", "child": "Development_AbelianVarietyTheory_PublishedTheorems_TwistedTraceFormula_HarishChandraModulesOn", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.KFourier.star_mem_top", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_OneAddHsConjLe", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.PB.proportional", "child": "Development_AutomorphicSpectrum_Statements_MetricStatements_AgreementIffGuarded", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.PB.proportional", "child": "Development_AutomorphicSpectrum_Proofs_MetricProofs_RealisationPotentialDegreeCompatibilityStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.PB.proportional", "child": "Development_AutomorphicSpectrum_Proofs_MetricProofs_FlagVarietyAnalyticSystemExistsStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.PB.proportional", "child": "Development_AutomorphicSpectrum_Proofs_MetricProofs_Proportional", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.PB.proportional", "child": "Development_AutomorphicSpectrum_Definitions_MetricPeriods_Pull1", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.PB.proportional", "child": "Development_AutomorphicSpectrum_Proofs_MetricProofs_UniformisedDegreePolynomialAntisymmetricStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.PB.proportional", "child": "Development_AutomorphicSpectrum_Proofs_MetricProofs_FlagHeightPolynomialWeightForm", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.PB.proportional", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArithmeticIntersection_TsgPolyVolPolyCoeffEven", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.PB.proportional", "child": "Development_AutomorphicSpectrum_Proofs_MetricProofs_FlagVarietyBoundaryDimensionDropStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.PB.proportional", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_StatementsFibreLocal", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.PB.proportional", "child": "Development_AutomorphicSpectrum_Proofs_MetricProofs_WeightMapAntisymmetricDeltaIdentityStatement", "via": ["statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.PB.proportional", "child": "Development_AutomorphicSpectrum_Statements_MetricStatements_AgreementIffGuarded", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.PB.proportional", "child": "Development_AutomorphicSpectrum_Proofs_MetricProofs_RealisationPotentialDegreeCompatibilityStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.PB.proportional", "child": "Development_AutomorphicSpectrum_Proofs_MetricProofs_FlagVarietyAnalyticSystemExistsStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.PB.proportional", "child": "Development_AutomorphicSpectrum_Proofs_MetricProofs_Proportional", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.PB.proportional", "child": "Development_AutomorphicSpectrum_Definitions_MetricPeriods_Pull1", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.PB.proportional", "child": "Development_AutomorphicSpectrum_Proofs_MetricProofs_UniformisedDegreePolynomialAntisymmetricStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.PB.proportional", "child": "Development_AutomorphicSpectrum_Proofs_MetricProofs_FlagHeightPolynomialWeightForm", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.PB.proportional", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArithmeticIntersection_TsgPolyVolPolyCoeffEven", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.PB.proportional", "child": "Development_AutomorphicSpectrum_Proofs_MetricProofs_FlagVarietyBoundaryDimensionDropStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.PB.proportional", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_StatementsFibreLocal", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.PB.proportional", "child": "Development_AutomorphicSpectrum_Proofs_MetricProofs_WeightMapAntisymmetricDeltaIdentityStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.EtaAn.wtA_wEt_eq_zero", "child": "Development_AbelianVarietyTheory_Definitions_TorusSections_IsTorusOf", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.EtaAn.wtA_wEt_eq_zero", "child": "Formalism_LocalToGlobal_ProjectiveLattices_FreeBridge", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.EtaAn.wtA_wEt_eq_zero", "child": "Development_AbelianVarietyTheory_Proofs_TorusSplitting_ExistsCuspFormFourClausesExplicitConstant", "via": ["solution", "statement"]}

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_88.Thm_GlobalTheory_T_isAffineOpen_preimage_translates_separated_grp
 -- name    : GlobalTheory.T.isAffineOpen_preimage_translates_separated_grp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:15:49.507345+00:00
 -- url     : https://prove2.me/theorems/6a8802fc-317c-5533-abc5-4c0cf7195e36

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_83.Thm_GlobalTheory_FlagEmb_CellOpen_exists_isCellOpen
 -- name    : GlobalTheory.FlagEmb.CellOpen.exists_isCellOpen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:19:52.098642+00:00
 -- url     : https://prove2.me/theorems/87831179-d233-51c6-aa33-0562666b88d5

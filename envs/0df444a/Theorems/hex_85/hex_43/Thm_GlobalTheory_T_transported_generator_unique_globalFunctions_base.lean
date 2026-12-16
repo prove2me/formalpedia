@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_43.Thm_GlobalTheory_T_transported_generator_unique_globalFunctions_base
 -- name    : GlobalTheory.T.transported_generator_unique_globalFunctions_base
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:59:08.339485+00:00
 -- url     : https://prove2.me/theorems/8543e384-1e77-5919-90ee-247f8a7c2841

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_b9.Thm_GlobalTheory_TwV_DelA_entQFrame
 -- name    : GlobalTheory.TwV.DelA.entQFrame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:47:16.257735+00:00
 -- url     : https://prove2.me/theorems/51b92626-4f05-511e-8b4c-5737a575d6d5

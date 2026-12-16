@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_a4.Thm_GlobalTheory_ThK_DescB_LevRatInv_gen_inv
 -- name    : GlobalTheory.ThK.DescB.LevRatInv.gen_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T11:09:47.362051+00:00
 -- url     : https://prove2.me/theorems/10a458d2-7ad2-5e4a-a6b6-c93616b649fe

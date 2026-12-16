@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_79.Thm_GlobalTheory_Transport_TwistRead_read_sub_le
 -- name    : GlobalTheory.Transport.TwistRead.read_sub_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:01:09.260634+00:00
 -- url     : https://prove2.me/theorems/6679e049-0d12-5061-9291-9b8476898df7

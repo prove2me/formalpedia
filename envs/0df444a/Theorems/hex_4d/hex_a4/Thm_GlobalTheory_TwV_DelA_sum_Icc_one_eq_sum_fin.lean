@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_a4.Thm_GlobalTheory_TwV_DelA_sum_Icc_one_eq_sum_fin
 -- name    : GlobalTheory.TwV.DelA.sum_Icc_one_eq_sum_fin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:52:07.992794+00:00
 -- url     : https://prove2.me/theorems/4da48c34-48cf-538b-9c39-70418cb6a287

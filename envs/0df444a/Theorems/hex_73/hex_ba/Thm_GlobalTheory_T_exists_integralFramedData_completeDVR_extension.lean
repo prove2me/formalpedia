@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_ba.Thm_GlobalTheory_T_exists_integralFramedData_completeDVR_extension
 -- name    : GlobalTheory.T.exists_integralFramedData_completeDVR_extension
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:44:48.776892+00:00
 -- url     : https://prove2.me/theorems/73ba4ef0-87c2-5eb0-abd0-943ff5dffe4f

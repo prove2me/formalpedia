@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_dd.Thm_QAlgorithms_Papers_Independent_Intakethird100_P84_equalityInStrongSubadditivity
 -- name    : QAlgorithms.Papers.Independent.Intakethird100.P84.equalityInStrongSubadditivity
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-11-01T04:07:48.758826+00:00
 -- url     : https://prove2.me/theorems/17dddd46-0b05-4443-befd-40d81470e31d

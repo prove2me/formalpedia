@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_08.Thm_GlobalTheory_BdryUnit_ReadDet_val_bor
 -- name    : GlobalTheory.BdryUnit.ReadDet.val_bor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:18:14.521099+00:00
 -- url     : https://prove2.me/theorems/37082ee8-560f-50f3-be25-99afd6265ead

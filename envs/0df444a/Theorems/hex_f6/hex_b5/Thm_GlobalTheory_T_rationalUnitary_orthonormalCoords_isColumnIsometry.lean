@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_b5.Thm_GlobalTheory_T_rationalUnitary_orthonormalCoords_isColumnIsometry
 -- name    : GlobalTheory.T.rationalUnitary_orthonormalCoords_isColumnIsometry
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:18:08.449179+00:00
 -- url     : https://prove2.me/theorems/f6b55dfd-eb20-5636-81ee-b56cbb5fed9c

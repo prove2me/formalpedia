@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_0b.Thm_GlobalTheory_Fam_Rebase_exists_place
 -- name    : GlobalTheory.Fam.Rebase.exists_place
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:11:27.896169+00:00
 -- url     : https://prove2.me/theorems/e70be58b-4539-5fd2-85d7-9dce0e1f403b

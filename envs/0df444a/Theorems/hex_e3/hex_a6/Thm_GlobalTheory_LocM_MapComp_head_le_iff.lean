@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_a6.Thm_GlobalTheory_LocM_MapComp_head_le_iff
 -- name    : GlobalTheory.LocM.MapComp.head_le_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:26:35.963637+00:00
 -- url     : https://prove2.me/theorems/e3a62075-5e6e-5c8b-8783-93fac8e24fdf

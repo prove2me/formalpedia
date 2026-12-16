@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_99.Thm_GlobalTheory_ShFam_Pad_isBetti_flBetti
 -- name    : GlobalTheory.ShFam.Pad.isBetti_flBetti
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:34:16.068641+00:00
 -- url     : https://prove2.me/theorems/7d994ef1-6566-5f34-a140-762a357e0f32

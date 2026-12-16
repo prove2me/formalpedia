@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_6c.Thm_GlobalTheory_ConjFlat_isTangent_of_fibre
 -- name    : GlobalTheory.ConjFlat.isTangent_of_fibre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:42:40.2629+00:00
 -- url     : https://prove2.me/theorems/106c4859-62bc-5380-b6b8-d53ceaa3c13a

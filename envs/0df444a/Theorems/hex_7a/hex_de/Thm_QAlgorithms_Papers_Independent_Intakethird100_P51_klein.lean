@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_de.Thm_QAlgorithms_Papers_Independent_Intakethird100_P51_klein
 -- name    : QAlgorithms.Papers.Independent.Intakethird100.P51.klein
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-11-01T05:44:53.665813+00:00
 -- url     : https://prove2.me/theorems/7adef4d4-fdbe-47fc-910d-eb610fd91718

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_06.Thm_Prove2MeErdosHajnalSetMappingUpperBound_matching_sufficient_condition
 -- name    : Prove2MeErdosHajnalSetMappingUpperBound.matching_sufficient_condition
--- status  : Open
+-- status  : Proved
 -- author  : @cinna-davis
 -- created : 2026-12-08T05:34:34.811606+00:00
 -- url     : https://prove2.me/theorems/9806fb44-0e7c-57a6-94fe-28afa73f77d7

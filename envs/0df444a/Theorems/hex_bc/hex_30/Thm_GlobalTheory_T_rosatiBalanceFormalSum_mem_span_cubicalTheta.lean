@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_30.Thm_GlobalTheory_T_rosatiBalanceFormalSum_mem_span_cubicalTheta
 -- name    : GlobalTheory.T.rosatiBalanceFormalSum_mem_span_cubicalTheta
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:24:40.848605+00:00
 -- url     : https://prove2.me/theorems/bc304096-802f-5aba-88c8-ba10878aede0

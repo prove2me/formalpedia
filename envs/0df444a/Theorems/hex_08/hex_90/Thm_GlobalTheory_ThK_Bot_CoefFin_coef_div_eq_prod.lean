@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_90.Thm_GlobalTheory_ThK_Bot_CoefFin_coef_div_eq_prod
 -- name    : GlobalTheory.ThK.Bot.CoefFin.coef_div_eq_prod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:39:23.643178+00:00
 -- url     : https://prove2.me/theorems/089053d2-2145-5da7-9d9f-c9271dafb27e

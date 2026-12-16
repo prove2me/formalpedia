@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_58.Thm_GlobalTheory_CentralScalar_scalar_supp
 -- name    : GlobalTheory.CentralScalar.scalar_supp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:29:24.624875+00:00
 -- url     : https://prove2.me/theorems/305821eb-104a-5745-8124-ff80940bd616

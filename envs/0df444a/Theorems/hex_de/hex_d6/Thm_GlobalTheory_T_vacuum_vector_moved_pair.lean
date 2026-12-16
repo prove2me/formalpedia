@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_d6.Thm_GlobalTheory_T_vacuum_vector_moved_pair
 -- name    : GlobalTheory.T.vacuum_vector_moved_pair
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T05:14:48.681262+00:00
 -- url     : https://prove2.me/theorems/ded612a2-7f73-5f7c-929c-e066bf141fda

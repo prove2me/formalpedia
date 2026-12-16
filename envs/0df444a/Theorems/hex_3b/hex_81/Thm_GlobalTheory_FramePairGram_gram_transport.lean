@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_81.Thm_GlobalTheory_FramePairGram_gram_transport
 -- name    : GlobalTheory.FramePairGram.gram_transport
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:31:46.30497+00:00
 -- url     : https://prove2.me/theorems/3b81fd40-2fbd-56ae-9c35-1e5d8d0971ee

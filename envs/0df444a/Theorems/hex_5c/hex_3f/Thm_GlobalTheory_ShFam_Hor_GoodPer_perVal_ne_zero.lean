@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_3f.Thm_GlobalTheory_ShFam_Hor_GoodPer_perVal_ne_zero
 -- name    : GlobalTheory.ShFam.Hor.GoodPer.perVal_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:48:35.027095+00:00
 -- url     : https://prove2.me/theorems/5c3feb86-649e-5805-ba87-103716f2a660

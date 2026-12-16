@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_90.Thm_GlobalTheory_TwistRat_Right_sigR_tmul_one
 -- name    : GlobalTheory.TwistRat.Right.sigR_tmul_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:02:26.407276+00:00
 -- url     : https://prove2.me/theorems/2890364a-56c4-5ece-a955-b01fde9f5803

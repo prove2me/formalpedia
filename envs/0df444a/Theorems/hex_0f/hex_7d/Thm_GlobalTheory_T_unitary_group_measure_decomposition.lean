@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_7d.Thm_GlobalTheory_T_unitary_group_measure_decomposition
 -- name    : GlobalTheory.T.unitary_group_measure_decomposition
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:06:33.34721+00:00
 -- url     : https://prove2.me/theorems/0f7de947-c50c-5f43-8d17-77d79399de8e

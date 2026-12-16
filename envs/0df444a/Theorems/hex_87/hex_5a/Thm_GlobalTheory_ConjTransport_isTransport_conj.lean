@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_5a.Thm_GlobalTheory_ConjTransport_isTransport_conj
 -- name    : GlobalTheory.ConjTransport.isTransport_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:19:01.746674+00:00
 -- url     : https://prove2.me/theorems/875aced2-0986-5f2f-899b-d918ba80095c

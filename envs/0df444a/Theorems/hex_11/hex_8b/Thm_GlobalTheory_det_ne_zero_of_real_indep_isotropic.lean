@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_8b.Thm_GlobalTheory_det_ne_zero_of_real_indep_isotropic
 -- name    : GlobalTheory.det_ne_zero_of_real_indep_isotropic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:18:51.246634+00:00
 -- url     : https://prove2.me/theorems/118be6c8-9783-543f-a2eb-dc1653ea9820

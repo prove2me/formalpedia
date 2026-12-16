@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_fa.Thm_GlobalTheory_UMin_GenSym_polFib_base
 -- name    : GlobalTheory.UMin.GenSym.polFib_base
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:56:53.974478+00:00
 -- url     : https://prove2.me/theorems/5efa5474-ce91-521d-98c8-ca370fcc2061

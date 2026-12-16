@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_98.Thm_GlobalTheory_TriStep_valK_bilin
 -- name    : GlobalTheory.TriStep.valK_bilin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:50:10.24658+00:00
 -- url     : https://prove2.me/theorems/bf98318b-0798-55a9-8cbc-618b3bf0296c

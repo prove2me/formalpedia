@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_21.Thm_QAlgorithms_Papers_Independent_Intakethird100_P51_overlappingEntropy
 -- name    : QAlgorithms.Papers.Independent.Intakethird100.P51.overlappingEntropy
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-11-01T05:55:20.173348+00:00
 -- url     : https://prove2.me/theorems/a121daae-58d6-4dcb-b51d-99f44b053a24

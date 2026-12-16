@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_1f.Thm_GlobalTheory_InvertIdeal_exists_comb
 -- name    : GlobalTheory.InvertIdeal.exists_comb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:59:27.990488+00:00
 -- url     : https://prove2.me/theorems/3c1f2221-3799-5645-82d9-a1081600dba4

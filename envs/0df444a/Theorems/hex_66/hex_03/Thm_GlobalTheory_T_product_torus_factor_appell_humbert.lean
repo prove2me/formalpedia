@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_03.Thm_GlobalTheory_T_product_torus_factor_appell_humbert
 -- name    : GlobalTheory.T.product_torus_factor_appell_humbert
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:08:13.954872+00:00
 -- url     : https://prove2.me/theorems/66037a28-b9cc-552f-b5d1-e0fa974b390e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_0f.Thm_GlobalTheory_InertBigCell_exists_bigCell
 -- name    : GlobalTheory.InertBigCell.exists_bigCell
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T05:45:17.172607+00:00
 -- url     : https://prove2.me/theorems/370f3925-e926-5503-9eda-c128277dc86f

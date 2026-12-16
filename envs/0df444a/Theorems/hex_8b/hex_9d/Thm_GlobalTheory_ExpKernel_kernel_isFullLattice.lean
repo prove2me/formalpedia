@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_9d.Thm_GlobalTheory_ExpKernel_kernel_isFullLattice
 -- name    : GlobalTheory.ExpKernel.kernel_isFullLattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:38:39.97315+00:00
 -- url     : https://prove2.me/theorems/8b9dd3e1-9f87-5df6-bb2f-fdfe96715192

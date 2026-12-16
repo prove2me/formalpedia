@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_02.Thm_GlobalTheory_TypeChar_chi_mem_smallField
 -- name    : GlobalTheory.TypeChar.chi_mem_smallField
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:55:33.987252+00:00
 -- url     : https://prove2.me/theorems/7f022ea3-d211-500c-b49d-029d4158e359

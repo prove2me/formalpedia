@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_30.Thm_GlobalTheory_Tx_schur_function_smooth_right_invariant
 -- name    : GlobalTheory.Tx.schur_function_smooth_right_invariant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:52:59.967478+00:00
 -- url     : https://prove2.me/theorems/bc300166-3787-5ff0-a3d3-785fbeacb62a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_4c.Thm_GlobalTheory_TwU_AtTrue_ZeroChart_chart_of_member
 -- name    : GlobalTheory.TwU.AtTrue.ZeroChart.chart_of_member
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:09:19.395019+00:00
 -- url     : https://prove2.me/theorems/c94c84a6-fc50-5e60-9d34-9cfa8d7a69e7

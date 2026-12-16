@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_2c.Thm_GlobalTheory_T_boundedDomain_arithmeticGroup_locally_injective
 -- name    : GlobalTheory.T.boundedDomain_arithmeticGroup_locally_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:27:59.011064+00:00
 -- url     : https://prove2.me/theorems/5d2c0ae1-ea99-53bf-be71-71f798b2f42e

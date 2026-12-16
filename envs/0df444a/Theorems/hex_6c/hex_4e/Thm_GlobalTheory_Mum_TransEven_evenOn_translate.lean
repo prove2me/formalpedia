@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_4e.Thm_GlobalTheory_Mum_TransEven_evenOn_translate
 -- name    : GlobalTheory.Mum.TransEven.evenOn_translate
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:39:10.204269+00:00
 -- url     : https://prove2.me/theorems/6c4e834c-61cd-5412-a6bc-1e2b3b27e94a

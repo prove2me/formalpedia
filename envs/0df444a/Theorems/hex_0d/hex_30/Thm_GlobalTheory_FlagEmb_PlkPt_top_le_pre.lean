@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_30.Thm_GlobalTheory_FlagEmb_PlkPt_top_le_pre
 -- name    : GlobalTheory.FlagEmb.PlkPt.top_le_pre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:20:20.36365+00:00
 -- url     : https://prove2.me/theorems/0d3086aa-cea6-59c4-84d1-af06d75ddcfe

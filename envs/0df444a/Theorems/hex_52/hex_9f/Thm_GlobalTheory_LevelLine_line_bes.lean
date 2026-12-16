@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_9f.Thm_GlobalTheory_LevelLine_line_bes
 -- name    : GlobalTheory.LevelLine.line_bes
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:12:21.606481+00:00
 -- url     : https://prove2.me/theorems/529ff36c-c951-5409-bc6f-b2301b70094e

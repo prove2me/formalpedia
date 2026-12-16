@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_f9.Thm_GlobalTheory_RefLevel_refExp_level_le_one
 -- name    : GlobalTheory.RefLevel.refExp_level_le_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:42:33.949682+00:00
 -- url     : https://prove2.me/theorems/4cf9ae0d-0031-5002-b895-22d3380c18cb

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_c4.Thm_GlobalTheory_FrameAut_autSt_of_smallSt
 -- name    : GlobalTheory.FrameAut.autSt_of_smallSt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T12:54:14.734811+00:00
 -- url     : https://prove2.me/theorems/48c4c581-2e80-592b-95c2-caca96ef6f8c

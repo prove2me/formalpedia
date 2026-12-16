@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_46.Thm_GlobalTheory_TwV_cplCoset_frsF_mem
 -- name    : GlobalTheory.TwV.cplCoset_frsF_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:41:10.22637+00:00
 -- url     : https://prove2.me/theorems/f2464c89-9962-5cb2-b977-956a275f63c6

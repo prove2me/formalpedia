@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_e5.Thm_GlobalTheory_LowKScalar_lowPart_scalar_of_kEqOn
 -- name    : GlobalTheory.LowKScalar.lowPart_scalar_of_kEqOn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T05:18:17.26405+00:00
 -- url     : https://prove2.me/theorems/73e5ab4f-5b69-532a-9137-d3967f504f9e

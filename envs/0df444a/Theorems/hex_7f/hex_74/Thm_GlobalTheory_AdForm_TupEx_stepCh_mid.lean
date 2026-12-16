@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_74.Thm_GlobalTheory_AdForm_TupEx_stepCh_mid
 -- name    : GlobalTheory.AdForm.TupEx.stepCh_mid
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:41:25.696527+00:00
 -- url     : https://prove2.me/theorems/7f747c99-10f8-5c5a-b252-707fc234d9c9

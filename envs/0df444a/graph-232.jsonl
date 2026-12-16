@@ -69029,7 +69029,7 @@
 {"parent": "GlobalTheory.CurveDictionary.padicNorm_twoHundredSixteen_eq_one_of_five_le", "child": "Development_AbelianVarietyTheory_Proofs_FoundationProofs_IntSerOfIsWq", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CurveDictionary.padicNorm_twoHundredSixteen_eq_one_of_five_le", "child": "Formalism_LocalToGlobal_TorsionIntegrality_GaussSumParity_KurComplete", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CurveDictionary.padicNorm_twoHundredSixteen_eq_one_of_five_le", "child": "Formalism_LocalToGlobal_TorsionIntegrality_GaussSumParity_SecondLevelOfNorm", "via": ["solution", "statement"]}
-{"parent": "Prove2MeSteinerSailSupersaturation.monochromatic_sail_bound", "child": "Prove2MeSteinerSailSupersaturation", "via": ["statement"]}
+{"parent": "Prove2MeSteinerSailSupersaturation.monochromatic_sail_bound", "child": "Prove2MeSteinerSailSupersaturation", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.FockLineJ.dLine_sum", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_GenPtSubset", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.FockLineJ.dLine_sum", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_HeisenbergOneParamDerivOrthDecJoinedEqSum", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.FockLineJ.dLine_sum", "child": "Formalism.MainNotions.Lnk.Mod.hf", "via": ["solution", "statement"]}

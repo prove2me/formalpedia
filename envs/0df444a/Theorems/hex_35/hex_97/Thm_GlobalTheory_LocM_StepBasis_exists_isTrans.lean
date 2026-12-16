@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_97.Thm_GlobalTheory_LocM_StepBasis_exists_isTrans
 -- name    : GlobalTheory.LocM.StepBasis.exists_isTrans
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:42:39.787259+00:00
 -- url     : https://prove2.me/theorems/3597b51e-6f05-5f41-97b5-6056b0eee4cb

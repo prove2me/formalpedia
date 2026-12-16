@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_fd.Thm_GlobalTheory_CompPetOrth_orthogonal_mass_idem
 -- name    : GlobalTheory.CompPetOrth.orthogonal_mass_idem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:13:12.56857+00:00
 -- url     : https://prove2.me/theorems/b5fd24d2-4c4a-5113-910b-4cd179eb2e79

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_4b.Thm_GlobalTheory_UMin_Model_symTup_eq_zero
 -- name    : GlobalTheory.UMin.Model.symTup_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:50:11.846354+00:00
 -- url     : https://prove2.me/theorems/6f4b7c71-42ec-5931-ab7a-635740f5a22b

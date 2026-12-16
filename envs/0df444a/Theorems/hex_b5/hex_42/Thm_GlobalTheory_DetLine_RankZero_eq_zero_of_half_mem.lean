@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_42.Thm_GlobalTheory_DetLine_RankZero_eq_zero_of_half_mem
 -- name    : GlobalTheory.DetLine.RankZero.eq_zero_of_half_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:18:00.649146+00:00
 -- url     : https://prove2.me/theorems/b54295c3-cdb6-5e28-9c57-755d404f6832

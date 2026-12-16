@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_59.Thm_GlobalTheory_ShFam_Hor_LogCh_isLatBasis_of_ball
 -- name    : GlobalTheory.ShFam.Hor.LogCh.isLatBasis_of_ball
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:44:38.288359+00:00
 -- url     : https://prove2.me/theorems/8259b5d1-a430-5174-9a54-2a9b2492b74f

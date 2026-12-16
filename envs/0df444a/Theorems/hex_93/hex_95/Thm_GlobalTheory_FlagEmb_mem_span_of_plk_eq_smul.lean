@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_95.Thm_GlobalTheory_FlagEmb_mem_span_of_plk_eq_smul
 -- name    : GlobalTheory.FlagEmb.mem_span_of_plk_eq_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:07:32.789249+00:00
 -- url     : https://prove2.me/theorems/9395fd8a-fcc3-527d-bba2-6ac8101777f8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_9e.Thm_GlobalTheory_UMin_LocSecOfImm_res_appLE
 -- name    : GlobalTheory.UMin.LocSecOfImm.res_appLE
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:55:16.440637+00:00
 -- url     : https://prove2.me/theorems/f39e9213-d870-5666-9a85-dcc84c0b32e2

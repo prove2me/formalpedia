@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_ee.Thm_GlobalTheory_ShFam_HorIso_horVal_change
 -- name    : GlobalTheory.ShFam.HorIso.horVal_change
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:30:14.451628+00:00
 -- url     : https://prove2.me/theorems/0bee4c4f-71c8-52db-873f-0d4e2613c9f7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_70.Thm_GlobalTheory_T_liftTests_modularLattice_of_coreCompatibility
 -- name    : GlobalTheory.T.liftTests_modularLattice_of_coreCompatibility
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T16:56:20.550646+00:00
 -- url     : https://prove2.me/theorems/bd70ee8c-c0b9-50de-bc34-f295e88bd880

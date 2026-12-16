@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_3e.Thm_GlobalTheory_TwistCompare_exists_char_odd
 -- name    : GlobalTheory.TwistCompare.exists_char_odd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:47:38.903183+00:00
 -- url     : https://prove2.me/theorems/d93ea869-3436-5a73-9725-5cb11e511f5f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_8f.Thm_GlobalTheory_T_expansion_pairing_invariant_last_vertex_level
 -- name    : GlobalTheory.T.expansion_pairing_invariant_last_vertex_level
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:47:11.627648+00:00
 -- url     : https://prove2.me/theorems/1d8fad3f-7df7-5696-a89d-cb3aaf313f7d

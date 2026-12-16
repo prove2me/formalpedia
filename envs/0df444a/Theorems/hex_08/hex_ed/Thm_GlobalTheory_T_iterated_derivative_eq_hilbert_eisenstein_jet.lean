@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_ed.Thm_GlobalTheory_T_iterated_derivative_eq_hilbert_eisenstein_jet
 -- name    : GlobalTheory.T.iterated_derivative_eq_hilbert_eisenstein_jet
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:22:56.418182+00:00
 -- url     : https://prove2.me/theorems/08edfd78-506b-538e-880d-4e5996384357

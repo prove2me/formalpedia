@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_7c.Thm_GlobalTheory_FlagEmb_cell_smooth_normal
 -- name    : GlobalTheory.FlagEmb.cell_smooth_normal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:03:57.017409+00:00
 -- url     : https://prove2.me/theorems/427c2f6a-7794-5cb1-84e9-77d1fde7ae56

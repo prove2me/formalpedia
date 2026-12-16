@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_52.Thm_GlobalTheory_PetDef_nrm_eq_zero
 -- name    : GlobalTheory.PetDef.nrm_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T15:46:15.850912+00:00
 -- url     : https://prove2.me/theorems/3c528ed2-1089-50cd-8583-ffbde7bb3a58

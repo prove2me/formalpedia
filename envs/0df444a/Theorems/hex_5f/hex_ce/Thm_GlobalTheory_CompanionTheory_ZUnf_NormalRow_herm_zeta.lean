@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_ce.Thm_GlobalTheory_CompanionTheory_ZUnf_NormalRow_herm_zeta
 -- name    : GlobalTheory.CompanionTheory.ZUnf.NormalRow.herm_zeta
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T11:46:29.97963+00:00
 -- url     : https://prove2.me/theorems/5fce235a-fcf2-5b80-9ae9-51ca5c1505fd

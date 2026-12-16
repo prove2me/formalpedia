@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_ac.Thm_GlobalTheory_LocM_MapComp_sameFlag_iff
 -- name    : GlobalTheory.LocM.MapComp.sameFlag_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:30:30.947013+00:00
 -- url     : https://prove2.me/theorems/35ace77f-fb0c-58d6-bf42-b146be24a57b

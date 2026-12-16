@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_45.Thm_GlobalTheory_TorsSpec_etaSecL_add_geom
 -- name    : GlobalTheory.TorsSpec.etaSecL_add_geom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:53:01.423347+00:00
 -- url     : https://prove2.me/theorems/56453dac-5719-5e9c-832b-19e850f9d494

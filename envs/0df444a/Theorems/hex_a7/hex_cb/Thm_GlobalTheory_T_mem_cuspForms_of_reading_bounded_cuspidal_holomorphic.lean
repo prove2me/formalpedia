@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_cb.Thm_GlobalTheory_T_mem_cuspForms_of_reading_bounded_cuspidal_holomorphic
 -- name    : GlobalTheory.T.mem_cuspForms_of_reading_bounded_cuspidal_holomorphic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:14:27.043506+00:00
 -- url     : https://prove2.me/theorems/a7cb82dd-eae7-56f2-b406-38d9e27b7f9d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_85.Thm_GlobalTheory_FramePairGram_gram_of_comb
 -- name    : GlobalTheory.FramePairGram.gram_of_comb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:32:13.63687+00:00
 -- url     : https://prove2.me/theorems/da85e075-9639-5473-a028-1452b0df4532

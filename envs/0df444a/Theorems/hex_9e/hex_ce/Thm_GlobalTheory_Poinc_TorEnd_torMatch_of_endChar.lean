@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_ce.Thm_GlobalTheory_Poinc_TorEnd_torMatch_of_endChar
 -- name    : GlobalTheory.Poinc.TorEnd.torMatch_of_endChar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T08:58:39.349789+00:00
 -- url     : https://prove2.me/theorems/9ece262a-1f44-52e9-95fc-d6bc035949b3

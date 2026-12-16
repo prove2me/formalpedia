@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_06.Thm_GlobalTheory_IsogenyQuasiInverse_krullDim_eq
 -- name    : GlobalTheory.IsogenyQuasiInverse.krullDim_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:24:40.587479+00:00
 -- url     : https://prove2.me/theorems/8906d44a-6859-50bf-a271-878b51576ea7

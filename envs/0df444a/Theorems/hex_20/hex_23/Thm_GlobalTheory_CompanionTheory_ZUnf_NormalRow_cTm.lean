@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_23.Thm_GlobalTheory_CompanionTheory_ZUnf_NormalRow_cTm
 -- name    : GlobalTheory.CompanionTheory.ZUnf.NormalRow.cTm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T09:21:40.892722+00:00
 -- url     : https://prove2.me/theorems/20234457-cf01-5a80-be72-b7e4160a74e1

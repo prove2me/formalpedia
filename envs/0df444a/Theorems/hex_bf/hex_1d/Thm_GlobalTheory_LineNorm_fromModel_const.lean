@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_1d.Thm_GlobalTheory_LineNorm_fromModel_const
 -- name    : GlobalTheory.LineNorm.fromModel_const
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:31:18.450012+00:00
 -- url     : https://prove2.me/theorems/bf1d59c5-b6fa-52fa-8a81-bfceb0f9b6ec

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_3a.Thm_P2M_GlobalTheory_T_proportional__8a4d88a719ca
 -- name    : P2M_GlobalTheory_T_proportional__8a4d88a719ca
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:41:16.520756+00:00
 -- url     : https://prove2.me/theorems/2b3a503d-dd64-590b-8a3c-3aaa2e2772a3

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_d6.Thm_GlobalTheory_ArcChartExt_isArcChart_extend
 -- name    : GlobalTheory.ArcChartExt.isArcChart_extend
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:48:05.62828+00:00
 -- url     : https://prove2.me/theorems/b7d6562f-2f5c-55e8-9dad-b48ed2c64e95

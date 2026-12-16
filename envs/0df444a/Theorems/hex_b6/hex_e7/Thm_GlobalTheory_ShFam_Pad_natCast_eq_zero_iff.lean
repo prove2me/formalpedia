@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_e7.Thm_GlobalTheory_ShFam_Pad_natCast_eq_zero_iff
 -- name    : GlobalTheory.ShFam.Pad.natCast_eq_zero_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:36:22.154485+00:00
 -- url     : https://prove2.me/theorems/b6e7e99a-5cea-55a5-ae52-d9165088f1d6

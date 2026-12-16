@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_52.Thm_GlobalTheory_Poinc_FibLat_latAt_of_unif
 -- name    : GlobalTheory.Poinc.FibLat.latAt_of_unif
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:11:16.722571+00:00
 -- url     : https://prove2.me/theorems/4c5207a7-9f0c-50d6-83c8-7a262922958e

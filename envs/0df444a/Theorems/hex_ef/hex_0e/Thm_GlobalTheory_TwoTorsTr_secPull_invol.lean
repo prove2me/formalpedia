@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_0e.Thm_GlobalTheory_TwoTorsTr_secPull_invol
 -- name    : GlobalTheory.TwoTorsTr.secPull_invol
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:51:01.737677+00:00
 -- url     : https://prove2.me/theorems/ef0e2d07-c18d-5ce8-8b8b-c64773684487

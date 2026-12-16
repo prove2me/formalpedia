@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_d6.Thm_GlobalTheory_Transport_Entry_exists_inv_of_near
 -- name    : GlobalTheory.Transport.Entry.exists_inv_of_near
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T17:58:41.856849+00:00
 -- url     : https://prove2.me/theorems/29d69808-aaed-5639-9bae-fb6b1e5a4018

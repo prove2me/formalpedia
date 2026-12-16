@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_57.Thm_GlobalTheory_BdryUnit_ReadDet_vecs_basis
 -- name    : GlobalTheory.BdryUnit.ReadDet.vecs_basis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:19:41.893431+00:00
 -- url     : https://prove2.me/theorems/1657e998-377a-53b3-949f-fbadb81b6eb5

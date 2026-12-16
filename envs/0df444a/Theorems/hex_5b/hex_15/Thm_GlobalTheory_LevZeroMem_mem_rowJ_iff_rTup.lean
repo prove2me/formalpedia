@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_15.Thm_GlobalTheory_LevZeroMem_mem_rowJ_iff_rTup
 -- name    : GlobalTheory.LevZeroMem.mem_rowJ_iff_rTup
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T03:50:03.027064+00:00
 -- url     : https://prove2.me/theorems/5b15fc1f-2b5a-50a3-b385-a8a1fc864ad7

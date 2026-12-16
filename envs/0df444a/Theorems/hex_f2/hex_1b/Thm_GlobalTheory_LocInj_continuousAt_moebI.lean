@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_1b.Thm_GlobalTheory_LocInj_continuousAt_moebI
 -- name    : GlobalTheory.LocInj.continuousAt_moebI
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:37:13.094199+00:00
 -- url     : https://prove2.me/theorems/f21be0d3-89cd-554e-b783-94de6e445ace

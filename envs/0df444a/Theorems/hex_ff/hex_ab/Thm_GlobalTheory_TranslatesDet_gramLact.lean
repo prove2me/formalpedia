@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_ab.Thm_GlobalTheory_TranslatesDet_gramLact
 -- name    : GlobalTheory.TranslatesDet.gramLact
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:53:17.417485+00:00
 -- url     : https://prove2.me/theorems/ffab1189-9823-5c57-9726-369ce1583086

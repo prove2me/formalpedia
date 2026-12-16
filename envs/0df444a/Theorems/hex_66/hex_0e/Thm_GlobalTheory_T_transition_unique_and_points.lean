@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_0e.Thm_GlobalTheory_T_transition_unique_and_points
 -- name    : GlobalTheory.T.transition_unique_and_points
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:12:10.957481+00:00
 -- url     : https://prove2.me/theorems/660e36e6-69d2-5768-a411-5818e38c91ed

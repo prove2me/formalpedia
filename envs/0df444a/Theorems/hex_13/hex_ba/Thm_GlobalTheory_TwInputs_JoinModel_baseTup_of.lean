@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_ba.Thm_GlobalTheory_TwInputs_JoinModel_baseTup_of
 -- name    : GlobalTheory.TwInputs.JoinModel.baseTup_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:06:33.479529+00:00
 -- url     : https://prove2.me/theorems/13badaf2-8707-525a-9756-4c220a52292b

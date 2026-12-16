@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_82.Thm_GlobalTheory_BaseCmp_exists_om_eq
 -- name    : GlobalTheory.BaseCmp.exists_om_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:56:23.584965+00:00
 -- url     : https://prove2.me/theorems/5182b1cf-8167-5829-afe2-a28826392e73

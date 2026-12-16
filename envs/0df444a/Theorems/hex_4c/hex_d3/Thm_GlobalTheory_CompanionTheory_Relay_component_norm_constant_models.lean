@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_d3.Thm_GlobalTheory_CompanionTheory_Relay_component_norm_constant_models
 -- name    : GlobalTheory.CompanionTheory.Relay.component_norm_constant_models
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T01:08:29.275474+00:00
 -- url     : https://prove2.me/theorems/4cd38dba-d774-5a8e-8d97-d629310c6ba7

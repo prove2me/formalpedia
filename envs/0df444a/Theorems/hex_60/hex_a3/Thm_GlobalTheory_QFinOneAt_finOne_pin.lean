@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_a3.Thm_GlobalTheory_QFinOneAt_finOne_pin
 -- name    : GlobalTheory.QFinOneAt.finOne_pin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:30:31.481892+00:00
 -- url     : https://prove2.me/theorems/60a3df65-5b14-55fc-a753-83877a30b970

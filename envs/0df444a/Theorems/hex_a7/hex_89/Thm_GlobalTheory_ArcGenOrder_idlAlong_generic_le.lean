@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_89.Thm_GlobalTheory_ArcGenOrder_idlAlong_generic_le
 -- name    : GlobalTheory.ArcGenOrder.idlAlong_generic_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:22:01.936746+00:00
 -- url     : https://prove2.me/theorems/a78979bf-d506-5207-b315-1ccb734709b1

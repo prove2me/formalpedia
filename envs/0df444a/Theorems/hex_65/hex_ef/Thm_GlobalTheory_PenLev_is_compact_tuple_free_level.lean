@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_ef.Thm_GlobalTheory_PenLev_is_compact_tuple_free_level
 -- name    : GlobalTheory.PenLev.is_compact_tuple_free_level
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T09:35:15.833794+00:00
 -- url     : https://prove2.me/theorems/65efe98e-6223-5790-a1d6-7e3ccfd27022

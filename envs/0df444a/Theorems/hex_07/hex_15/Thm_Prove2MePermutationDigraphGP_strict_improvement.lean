@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_15.Thm_Prove2MePermutationDigraphGP_strict_improvement
 -- name    : Prove2MePermutationDigraphGP.strict_improvement
--- status  : Open
+-- status  : Proved
 -- author  : @cinna-davis
 -- created : 2026-12-08T07:51:23.832088+00:00
 -- url     : https://prove2.me/theorems/07158839-85a6-556c-9d89-ab9f4d72cdf6

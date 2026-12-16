@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_cd.Thm_GlobalTheory_CuspFrom_isModerate
 -- name    : GlobalTheory.CuspFrom.isModerate
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:37:01.379178+00:00
 -- url     : https://prove2.me/theorems/59cde24d-6a57-5022-91d6-b08def89bfdc

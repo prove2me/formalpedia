@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_66.Thm_GlobalTheory_T_tupleLevel_pos_odd_badPrimes_prime_to_level
 -- name    : GlobalTheory.T.tupleLevel_pos_odd_badPrimes_prime_to_level
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:01:47.060568+00:00
 -- url     : https://prove2.me/theorems/db6609cd-a073-5742-b660-10aa39f58745

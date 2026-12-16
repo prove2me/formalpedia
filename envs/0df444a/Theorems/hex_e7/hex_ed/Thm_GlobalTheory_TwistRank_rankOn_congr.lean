@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_ed.Thm_GlobalTheory_TwistRank_rankOn_congr
 -- name    : GlobalTheory.TwistRank.rankOn_congr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:32:09.678597+00:00
 -- url     : https://prove2.me/theorems/e7ed3c42-7c97-53ae-b889-8da98496b449

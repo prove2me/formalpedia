@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_2d.Thm_GlobalTheory_T_characterGroup_subsingleton_of_bounded_ramification
 -- name    : GlobalTheory.T.characterGroup_subsingleton_of_bounded_ramification
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:34:31.248026+00:00
 -- url     : https://prove2.me/theorems/f42dfe68-5772-5368-8420-a60dff34f8b6

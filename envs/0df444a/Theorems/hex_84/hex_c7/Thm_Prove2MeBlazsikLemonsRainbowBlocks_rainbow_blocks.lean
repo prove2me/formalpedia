@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_c7.Thm_Prove2MeBlazsikLemonsRainbowBlocks_rainbow_blocks
 -- name    : Prove2MeBlazsikLemonsRainbowBlocks.rainbow_blocks
--- status  : Open
+-- status  : Proved
 -- author  : @cinna-davis
 -- created : 2026-12-08T05:37:48.105752+00:00
 -- url     : https://prove2.me/theorems/84c7e696-9ad7-51e6-9e82-1b6a81d8261b

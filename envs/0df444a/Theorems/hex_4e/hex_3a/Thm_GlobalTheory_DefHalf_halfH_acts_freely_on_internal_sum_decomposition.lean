@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_3a.Thm_GlobalTheory_DefHalf_halfH_acts_freely_on_internal_sum_decomposition
 -- name    : GlobalTheory.DefHalf.halfH_acts_freely_on_internal_sum_decomposition
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:07:58.820872+00:00
 -- url     : https://prove2.me/theorems/4e3a0aec-24e2-5e00-8acc-53324dffc84c

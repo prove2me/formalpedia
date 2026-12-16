@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_ec.Thm_GlobalTheory_TwV_DelA_eval_adjPol
 -- name    : GlobalTheory.TwV.DelA.eval_adjPol
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:44:02.092359+00:00
 -- url     : https://prove2.me/theorems/66eceaab-cb71-5cd7-a176-48c252559cf3

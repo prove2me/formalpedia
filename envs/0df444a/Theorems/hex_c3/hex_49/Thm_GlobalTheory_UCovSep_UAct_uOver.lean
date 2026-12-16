@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_49.Thm_GlobalTheory_UCovSep_UAct_uOver
 -- name    : GlobalTheory.UCovSep.UAct.uOver
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:52:16.840313+00:00
 -- url     : https://prove2.me/theorems/c349a59f-db5b-5b5e-90aa-25585d72b139

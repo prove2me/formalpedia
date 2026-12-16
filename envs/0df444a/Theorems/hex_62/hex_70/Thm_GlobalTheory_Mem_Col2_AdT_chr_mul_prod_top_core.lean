@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_70.Thm_GlobalTheory_Mem_Col2_AdT_chr_mul_prod_top_core
 -- name    : GlobalTheory.Mem.Col2.AdT.chr_mul_prod_top_core
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T05:57:18.096014+00:00
 -- url     : https://prove2.me/theorems/627093f9-3194-5a4d-a052-3d874fd44ebb

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_d0.Thm_GlobalTheory_T_pair_evaluation_self_linear
 -- name    : GlobalTheory.T.pair_evaluation_self_linear
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:37:06.693575+00:00
 -- url     : https://prove2.me/theorems/28d0fce1-8813-5663-8ae3-df1b9e898afc

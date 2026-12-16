@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_37.Thm_GlobalTheory_T_finiteDimensional_forms_span_level
 -- name    : GlobalTheory.T.finiteDimensional_forms_span_level
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:47:46.768704+00:00
 -- url     : https://prove2.me/theorems/2137a57a-f630-5834-bb86-8ecfdfd72b72

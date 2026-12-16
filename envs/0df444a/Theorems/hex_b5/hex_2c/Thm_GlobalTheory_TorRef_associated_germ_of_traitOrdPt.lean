@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_2c.Thm_GlobalTheory_TorRef_associated_germ_of_traitOrdPt
 -- name    : GlobalTheory.TorRef.associated_germ_of_traitOrdPt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:34:18.180114+00:00
 -- url     : https://prove2.me/theorems/b52c63d1-745b-5226-bb9d-6165b82e592e

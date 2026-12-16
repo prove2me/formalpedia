@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_4e.Thm_GlobalTheory_TorsRational_exists_ext_points
 -- name    : GlobalTheory.TorsRational.exists_ext_points
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:11:12.848578+00:00
 -- url     : https://prove2.me/theorems/fb4e6c0d-4876-5913-a423-3c5d0f91375b

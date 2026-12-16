@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_a3.Thm_GlobalTheory_InvertIdeal_eventually_generates
 -- name    : GlobalTheory.InvertIdeal.eventually_generates
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:25:07.482947+00:00
 -- url     : https://prove2.me/theorems/e5a3e2b3-82dd-594a-9ca9-7c3ac54dc119

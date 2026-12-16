@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_3b.Thm_GlobalTheory_T_toricTorsionPoint_of_torusPoint_at_closedPointField
 -- name    : GlobalTheory.T.toricTorsionPoint_of_torusPoint_at_closedPointField
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:57:34.550134+00:00
 -- url     : https://prove2.me/theorems/163bb296-15df-53b3-b4de-8ef03f1f1674

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_e0.Thm_GlobalTheory_RowVertexInv_sum_prod_scale_movFn_eq
 -- name    : GlobalTheory.RowVertexInv.sum_prod_scale_movFn_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T11:25:02.111089+00:00
 -- url     : https://prove2.me/theorems/21e01067-724d-508b-b1da-56d841206e0f

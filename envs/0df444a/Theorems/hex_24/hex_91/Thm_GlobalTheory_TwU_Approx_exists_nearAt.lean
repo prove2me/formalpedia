@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_91.Thm_GlobalTheory_TwU_Approx_exists_nearAt
 -- name    : GlobalTheory.TwU.Approx.exists_nearAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:06:31.430629+00:00
 -- url     : https://prove2.me/theorems/24914785-1db0-5195-a0f4-998fa6dc072d

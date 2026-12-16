@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_d1.Thm_GlobalTheory_FlagEmb_Stab_spMap_dualMapR_id
 -- name    : GlobalTheory.FlagEmb.Stab.spMap_dualMapR_id
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:26:57.427878+00:00
 -- url     : https://prove2.me/theorems/7bd1de98-639c-5e68-8f8f-cbf268adf04d

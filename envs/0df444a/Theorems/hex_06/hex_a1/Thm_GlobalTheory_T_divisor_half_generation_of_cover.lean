@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_a1.Thm_GlobalTheory_T_divisor_half_generation_of_cover
 -- name    : GlobalTheory.T.divisor_half_generation_of_cover
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:51:20.283839+00:00
 -- url     : https://prove2.me/theorems/06a1e644-0fa3-51b8-83b2-9330ff9c8599

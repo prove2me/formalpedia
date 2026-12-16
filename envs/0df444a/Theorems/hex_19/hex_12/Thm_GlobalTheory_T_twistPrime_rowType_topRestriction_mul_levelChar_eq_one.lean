@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_12.Thm_GlobalTheory_T_twistPrime_rowType_topRestriction_mul_levelChar_eq_one
 -- name    : GlobalTheory.T.twistPrime_rowType_topRestriction_mul_levelChar_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:00:42.164293+00:00
 -- url     : https://prove2.me/theorems/1912a9cf-8c47-5608-aaf1-a66b18b741ec

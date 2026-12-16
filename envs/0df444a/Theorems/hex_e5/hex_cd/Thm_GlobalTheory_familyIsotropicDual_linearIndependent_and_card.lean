@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_cd.Thm_GlobalTheory_familyIsotropicDual_linearIndependent_and_card
 -- name    : GlobalTheory.familyIsotropicDual_linearIndependent_and_card
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:19:35.956495+00:00
 -- url     : https://prove2.me/theorems/e5cd1f56-8145-5e4c-a010-9f5d4422ccb4

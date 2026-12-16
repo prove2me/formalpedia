@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_a6.Thm_GlobalTheory_ThetaParity_theta_neg
 -- name    : GlobalTheory.ThetaParity.theta_neg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:27:42.018733+00:00
 -- url     : https://prove2.me/theorems/23a6f3b6-f005-560b-a9e5-0ccb04afdfe3

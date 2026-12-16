@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_66.Thm_GlobalTheory_T_posNormLine_selfDual_and_topLattice_splits
 -- name    : GlobalTheory.T.posNormLine_selfDual_and_topLattice_splits
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:10:26.711583+00:00
 -- url     : https://prove2.me/theorems/cc66939a-f289-560f-ac2f-cd935cd342a4

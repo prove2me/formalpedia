@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_c4.Thm_GlobalTheory_MovedUnifNe_exists_gq_of_cast
 -- name    : GlobalTheory.MovedUnifNe.exists_gq_of_cast
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:50:21.448486+00:00
 -- url     : https://prove2.me/theorems/1ac4a28c-ff29-55c0-b1dc-2b9ad5ddd448

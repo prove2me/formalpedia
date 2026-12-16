@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_3e.Thm_GlobalTheory_T_lowPart_preserved_by_equivariant
 -- name    : GlobalTheory.T.lowPart_preserved_by_equivariant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T03:14:28.684383+00:00
 -- url     : https://prove2.me/theorems/833e70db-fb46-5f44-bdd2-5528b33bd25e

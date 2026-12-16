@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_d4.Thm_GlobalTheory_CovTop_ShiftFG_latW_fg_pow
 -- name    : GlobalTheory.CovTop.ShiftFG.latW_fg_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:42:31.566922+00:00
 -- url     : https://prove2.me/theorems/3dd4be12-60e5-5dfc-bb2d-d695764cfd25

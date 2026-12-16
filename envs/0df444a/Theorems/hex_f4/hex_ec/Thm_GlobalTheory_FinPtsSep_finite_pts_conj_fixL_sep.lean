@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_ec.Thm_GlobalTheory_FinPtsSep_finite_pts_conj_fixL_sep
 -- name    : GlobalTheory.FinPtsSep.finite_pts_conj_fixL_sep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:02:40.746486+00:00
 -- url     : https://prove2.me/theorems/f4ec0e96-ecf3-5f92-9f22-fe56c5c17c5e

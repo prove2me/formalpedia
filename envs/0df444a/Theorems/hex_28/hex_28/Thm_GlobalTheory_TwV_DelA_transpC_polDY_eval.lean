@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_28.Thm_GlobalTheory_TwV_DelA_transpC_polDY_eval
 -- name    : GlobalTheory.TwV.DelA.transpC_polDY_eval
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:48:51.605554+00:00
 -- url     : https://prove2.me/theorems/2828e4e2-47bb-536f-9dd5-398f0fcfd64b

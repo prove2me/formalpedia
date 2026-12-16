@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_9e.Thm_GlobalTheory_GridJoin_exists_gridPre_of_sizes
 -- name    : GlobalTheory.GridJoin.exists_gridPre_of_sizes
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T05:09:00.642217+00:00
 -- url     : https://prove2.me/theorems/809e71eb-4e7a-5f94-98ab-e0ec5d91a1ff

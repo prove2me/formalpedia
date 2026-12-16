@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_fe.Thm_GlobalTheory_TensBimult_main
 -- name    : GlobalTheory.TensBimult.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T11:13:19.455309+00:00
 -- url     : https://prove2.me/theorems/2afec9e9-054d-5f58-b4ce-90e47ef6e814

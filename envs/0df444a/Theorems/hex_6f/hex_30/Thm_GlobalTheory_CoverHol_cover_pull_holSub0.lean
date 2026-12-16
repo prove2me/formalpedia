@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_30.Thm_GlobalTheory_CoverHol_cover_pull_holSub0
 -- name    : GlobalTheory.CoverHol.cover_pull_holSub0
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T07:11:24.236581+00:00
 -- url     : https://prove2.me/theorems/6f305113-ab90-5847-91d6-3a8cd7482f55

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_18.Thm_GlobalTheory_Proof_frame_combination_coeff_unique_concat_frame
 -- name    : GlobalTheory.Proof.frame_combination_coeff_unique.concat_frame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:25:45.927744+00:00
 -- url     : https://prove2.me/theorems/ef1898c8-6904-5402-b007-f13a5d25289c

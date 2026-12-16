@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_2b.Thm_GlobalTheory_FlatTwisting_mul_sig_mem_cuspOn
 -- name    : GlobalTheory.FlatTwisting.mul_sig_mem_cuspOn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:15:18.039043+00:00
 -- url     : https://prove2.me/theorems/be2b74e1-218d-5fa1-a846-9d98d727b50a

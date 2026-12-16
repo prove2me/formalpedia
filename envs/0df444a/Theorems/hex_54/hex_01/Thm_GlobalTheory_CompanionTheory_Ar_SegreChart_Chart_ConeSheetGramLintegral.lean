@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_01.Thm_GlobalTheory_CompanionTheory_Ar_SegreChart_Chart_ConeSheetGramLintegral
 -- name    : GlobalTheory.CompanionTheory.Ar.SegreChart.Chart.ConeSheetGramLintegral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:27:39.549409+00:00
 -- url     : https://prove2.me/theorems/54015e8c-d78f-59db-af9e-ecf866c8eecc

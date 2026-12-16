@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_55.Thm_GlobalTheory_CompanionTheory_Ar_BT_Tors_Ext_lift_of_ext
 -- name    : GlobalTheory.CompanionTheory.Ar.BT.Tors.Ext.lift_of_ext
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:41:40.432001+00:00
 -- url     : https://prove2.me/theorems/83550bac-78dc-54b0-bff6-7743ab621c5c

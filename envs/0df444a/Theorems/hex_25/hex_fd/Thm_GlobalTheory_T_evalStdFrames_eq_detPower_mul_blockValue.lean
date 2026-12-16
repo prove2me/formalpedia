@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_fd.Thm_GlobalTheory_T_evalStdFrames_eq_detPower_mul_blockValue
 -- name    : GlobalTheory.T.evalStdFrames_eq_detPower_mul_blockValue
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:02:24.192379+00:00
 -- url     : https://prove2.me/theorems/25fd2eb0-3baf-59e7-ac17-fd860af85b7a

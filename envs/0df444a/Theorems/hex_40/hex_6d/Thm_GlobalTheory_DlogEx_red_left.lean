@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_6d.Thm_GlobalTheory_DlogEx_red_left
 -- name    : GlobalTheory.DlogEx.red_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:59:22.49779+00:00
 -- url     : https://prove2.me/theorems/406d6b27-360e-56d4-bf79-3615e67269aa

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_37.Thm_GlobalTheory_CuspFrom_Vanish_exists_mem_of_wit
 -- name    : GlobalTheory.CuspFrom.Vanish.exists_mem_of_wit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:36:30.515488+00:00
 -- url     : https://prove2.me/theorems/3737ce89-63f9-5c10-b50b-362fc8c5a69c

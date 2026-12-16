@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_97.Thm_GlobalTheory_T_multiplicity_equality_statement
 -- name    : GlobalTheory.T.multiplicity_equality_statement
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T17:06:59.859339+00:00
 -- url     : https://prove2.me/theorems/c9971692-c749-5cc2-831b-a0e1e7fbf342

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_97.Thm_GlobalTheory_CompanionTheory_Conc_conc
 -- name    : GlobalTheory.CompanionTheory.Conc.conc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T09:06:00.211151+00:00
 -- url     : https://prove2.me/theorems/0e973add-ad9f-54eb-b1d8-6eb2e45f17c2

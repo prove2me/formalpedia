@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_75.Thm_GlobalTheory_T_mem_basicOpen_of_sectionRatioEq_basePoint
 -- name    : GlobalTheory.T.mem_basicOpen_of_sectionRatioEq_basePoint
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:52:56.86384+00:00
 -- url     : https://prove2.me/theorems/40757a1a-caf8-5576-b8a5-8783a768ac9a

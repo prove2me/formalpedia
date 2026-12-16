@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_4d.Thm_GlobalTheory_UMin_NormIso_exists_unit
 -- name    : GlobalTheory.UMin.NormIso.exists_unit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:56:02.820313+00:00
 -- url     : https://prove2.me/theorems/c04d9834-6eb0-5d02-b95f-52ee3bb12808

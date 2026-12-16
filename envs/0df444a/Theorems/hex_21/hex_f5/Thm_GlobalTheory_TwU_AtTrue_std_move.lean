@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_f5.Thm_GlobalTheory_TwU_AtTrue_std_move
 -- name    : GlobalTheory.TwU.AtTrue.std_move
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:08:24.227773+00:00
 -- url     : https://prove2.me/theorems/21f5b310-6ab6-541a-b994-31c1b2bb1e35

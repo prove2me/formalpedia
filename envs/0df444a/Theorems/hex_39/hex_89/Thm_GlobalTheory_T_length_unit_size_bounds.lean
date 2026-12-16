@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_89.Thm_GlobalTheory_T_length_unit_size_bounds
 -- name    : GlobalTheory.T.length_unit_size_bounds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:10:36.859466+00:00
 -- url     : https://prove2.me/theorems/3989b9a8-90d5-57e8-a57d-1a7efdfe3df3

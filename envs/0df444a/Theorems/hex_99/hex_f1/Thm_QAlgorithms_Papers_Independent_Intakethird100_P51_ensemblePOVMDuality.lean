@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_f1.Thm_QAlgorithms_Papers_Independent_Intakethird100_P51_ensemblePOVMDuality
 -- name    : QAlgorithms.Papers.Independent.Intakethird100.P51.ensemblePOVMDuality
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-11-01T06:03:52.313523+00:00
 -- url     : https://prove2.me/theorems/99f1c966-de71-4eb7-8c7d-ce65aac6552f

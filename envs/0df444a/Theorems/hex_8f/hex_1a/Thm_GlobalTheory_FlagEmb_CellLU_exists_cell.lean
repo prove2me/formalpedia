@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_1a.Thm_GlobalTheory_FlagEmb_CellLU_exists_cell
 -- name    : GlobalTheory.FlagEmb.CellLU.exists_cell
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:09:09.002487+00:00
 -- url     : https://prove2.me/theorems/8f1aab4c-b46b-5683-80e6-f0803dd6f01d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_c2.Thm_GlobalTheory_T_exists_finite_ext_two_torsion_rational_pullbacks
 -- name    : GlobalTheory.T.exists_finite_ext_two_torsion_rational_pullbacks
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:11:38.587097+00:00
 -- url     : https://prove2.me/theorems/6cc26e5b-5f39-57d4-b30e-fba7dd355569

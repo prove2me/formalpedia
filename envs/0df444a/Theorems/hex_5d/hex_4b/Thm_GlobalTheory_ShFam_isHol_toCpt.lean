@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_4b.Thm_GlobalTheory_ShFam_isHol_toCpt
 -- name    : GlobalTheory.ShFam.isHol_toCpt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:39:04.00798+00:00
 -- url     : https://prove2.me/theorems/5d4baa7d-702b-58a0-8df9-dde4c3b8ac98

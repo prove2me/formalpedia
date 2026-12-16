@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_29.Thm_GlobalTheory_TwRat_ratPt
 -- name    : GlobalTheory.TwRat.ratPt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:05:27.649485+00:00
 -- url     : https://prove2.me/theorems/7f29636b-f91c-54a2-897f-e20d5900b0f4

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_e7.Thm_GlobalTheory_FlatModel_RetractionModules_corr_prod
 -- name    : GlobalTheory.FlatModel.RetractionModules.corr_prod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:38:38.713387+00:00
 -- url     : https://prove2.me/theorems/dbe7d7ed-0086-5b3f-8b82-014a9c13fb27

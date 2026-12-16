@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_f5.Thm_GlobalTheory_T_exists_level_structure_rational_thetaPoint_subfield
 -- name    : GlobalTheory.T.exists_level_structure_rational_thetaPoint_subfield
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:25:44.737993+00:00
 -- url     : https://prove2.me/theorems/dff55969-18d6-5f0b-9240-b78979fb2448

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_b3.Thm_GlobalTheory_DetLine_WedgePer_relab_conj
 -- name    : GlobalTheory.DetLine.WedgePer.relab_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:42:09.701623+00:00
 -- url     : https://prove2.me/theorems/78b34340-2418-5be8-8b3e-d79059ce3cec

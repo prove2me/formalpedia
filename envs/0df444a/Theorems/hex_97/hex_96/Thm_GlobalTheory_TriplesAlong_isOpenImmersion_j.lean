@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_96.Thm_GlobalTheory_TriplesAlong_isOpenImmersion_j
 -- name    : GlobalTheory.TriplesAlong.isOpenImmersion_j
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T21:34:08.89304+00:00
 -- url     : https://prove2.me/theorems/97962248-5275-5eaf-990e-6c4110f326b1

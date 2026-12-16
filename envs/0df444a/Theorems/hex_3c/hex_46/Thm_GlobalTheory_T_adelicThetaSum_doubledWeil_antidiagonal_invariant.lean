@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_46.Thm_GlobalTheory_T_adelicThetaSum_doubledWeil_antidiagonal_invariant
 -- name    : GlobalTheory.T.adelicThetaSum_doubledWeil_antidiagonal_invariant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:23:52.284399+00:00
 -- url     : https://prove2.me/theorems/3c466dd0-020d-511a-93ed-dafadf702186

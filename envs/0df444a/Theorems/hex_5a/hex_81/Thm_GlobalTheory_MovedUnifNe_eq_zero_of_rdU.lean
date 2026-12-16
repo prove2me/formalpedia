@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_81.Thm_GlobalTheory_MovedUnifNe_eq_zero_of_rdU
 -- name    : GlobalTheory.MovedUnifNe.eq_zero_of_rdU
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:40:42.921579+00:00
 -- url     : https://prove2.me/theorems/5a81793f-ad61-5611-aefe-7519afea64d1

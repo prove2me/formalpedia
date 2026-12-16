@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_fa.Thm_GlobalTheory_TwU_XiTwo_repsOf_eq_image
 -- name    : GlobalTheory.TwU.XiTwo.repsOf_eq_image
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:06:43.853269+00:00
 -- url     : https://prove2.me/theorems/41fa600a-9d06-50d0-958a-ff21e68a493d

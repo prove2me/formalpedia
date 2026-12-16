@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_94.Thm_GlobalTheory_ParPt_key
 -- name    : GlobalTheory.ParPt.key
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-14T06:01:23.745491+00:00
 -- url     : https://prove2.me/theorems/4394fac5-4371-5c4d-b4f5-7178e7b10d50

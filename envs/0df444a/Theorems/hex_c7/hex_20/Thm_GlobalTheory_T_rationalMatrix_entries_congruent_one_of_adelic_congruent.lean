@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_20.Thm_GlobalTheory_T_rationalMatrix_entries_congruent_one_of_adelic_congruent
 -- name    : GlobalTheory.T.rationalMatrix_entries_congruent_one_of_adelic_congruent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:14:16.845488+00:00
 -- url     : https://prove2.me/theorems/c720afb6-6a49-5180-b840-f40929d55720

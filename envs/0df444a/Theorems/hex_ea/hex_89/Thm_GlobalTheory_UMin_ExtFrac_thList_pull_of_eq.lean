@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_89.Thm_GlobalTheory_UMin_ExtFrac_thList_pull_of_eq
 -- name    : GlobalTheory.UMin.ExtFrac.thList_pull_of_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:57:39.780784+00:00
 -- url     : https://prove2.me/theorems/ea896652-9de9-518b-8278-5bd165f0015e

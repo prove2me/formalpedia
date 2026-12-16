@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_e5.Thm_GlobalTheory_TensorDevissage_of_killed
 -- name    : GlobalTheory.TensorDevissage.of_killed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:37:44.734457+00:00
 -- url     : https://prove2.me/theorems/61e5c229-0329-5343-b0ff-c46793c2db1a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_1c.Thm_GlobalTheory_TupleBundle_ev_resG_top
 -- name    : GlobalTheory.TupleBundle.ev_resG_top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:06:40.869735+00:00
 -- url     : https://prove2.me/theorems/e81c88fc-00ef-5fe3-abb0-5b853549337d

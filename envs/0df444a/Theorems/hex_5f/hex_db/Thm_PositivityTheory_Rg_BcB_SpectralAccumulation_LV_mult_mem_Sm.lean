@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_db.Thm_PositivityTheory_Rg_BcB_SpectralAccumulation_LV_mult_mem_Sm
 -- name    : PositivityTheory.Rg.BcB.SpectralAccumulation.LV.mult_mem_Sm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T05:31:12.627795+00:00
 -- url     : https://prove2.me/theorems/5fdbc290-935d-5eb5-b709-59d4a40b51df

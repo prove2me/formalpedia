@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_76.Thm_GlobalTheory_ShFam_Hor_LogCh_IsLatFam_eventually_mem_of_graph
 -- name    : GlobalTheory.ShFam.Hor.LogCh.IsLatFam.eventually_mem_of_graph
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:43:45.626367+00:00
 -- url     : https://prove2.me/theorems/fd76cd17-136c-55ac-b323-0668a071392c

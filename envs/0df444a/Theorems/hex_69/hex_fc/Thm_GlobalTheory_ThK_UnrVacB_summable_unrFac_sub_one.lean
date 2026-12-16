@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_fc.Thm_GlobalTheory_ThK_UnrVacB_summable_unrFac_sub_one
 -- name    : GlobalTheory.ThK.UnrVacB.summable_unrFac_sub_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:01:46.453591+00:00
 -- url     : https://prove2.me/theorems/69fc7ac8-f038-53b8-b06c-34a36a898637

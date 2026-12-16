@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_b5.Thm_GlobalTheory_BottomIPData_data_exists
 -- name    : GlobalTheory.BottomIPData.data_exists
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-11T06:02:05.452761+00:00
 -- url     : https://prove2.me/theorems/ffb59f16-022a-58a1-a053-86560d3d6831

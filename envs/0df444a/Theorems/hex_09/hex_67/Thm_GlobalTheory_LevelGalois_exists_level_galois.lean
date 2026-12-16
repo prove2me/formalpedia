@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_67.Thm_GlobalTheory_LevelGalois_exists_level_galois
 -- name    : GlobalTheory.LevelGalois.exists_level_galois
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:04:17.466073+00:00
 -- url     : https://prove2.me/theorems/09674b99-c506-5f16-900f-bf20a990b141

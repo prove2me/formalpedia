@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_4e.Thm_GlobalTheory_PointDer_dualHom_snd
 -- name    : GlobalTheory.PointDer.dualHom_snd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:59:59.131605+00:00
 -- url     : https://prove2.me/theorems/a24e05c4-26c3-5ce6-804c-add0179919f2

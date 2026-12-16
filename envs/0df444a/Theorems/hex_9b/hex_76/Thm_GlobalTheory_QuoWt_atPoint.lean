@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_76.Thm_GlobalTheory_QuoWt_atPoint
 -- name    : GlobalTheory.QuoWt.atPoint
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:43:27.878877+00:00
 -- url     : https://prove2.me/theorems/9b76148a-bc42-5b82-a623-2b815082b361

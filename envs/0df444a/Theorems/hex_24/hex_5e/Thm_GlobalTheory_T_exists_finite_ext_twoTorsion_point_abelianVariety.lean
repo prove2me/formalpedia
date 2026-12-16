@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_5e.Thm_GlobalTheory_T_exists_finite_ext_twoTorsion_point_abelianVariety
 -- name    : GlobalTheory.T.exists_finite_ext_twoTorsion_point_abelianVariety
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:09:14.957152+00:00
 -- url     : https://prove2.me/theorems/245e7e86-c0a4-5426-9bfa-6d19242e888b

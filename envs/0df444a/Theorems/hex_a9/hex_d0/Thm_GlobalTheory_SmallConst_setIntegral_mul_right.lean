@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_d0.Thm_GlobalTheory_SmallConst_setIntegral_mul_right
 -- name    : GlobalTheory.SmallConst.setIntegral_mul_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:41:52.083422+00:00
 -- url     : https://prove2.me/theorems/a9d00ad0-52d4-5d2e-bc75-1909d91b00df

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_1f.Thm_GlobalTheory_T_exists_closed_algebraic_form_fderiv_uniformised
 -- name    : GlobalTheory.T.exists_closed_algebraic_form_fderiv_uniformised
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:04:07.025302+00:00
 -- url     : https://prove2.me/theorems/741f4b61-a080-548d-ac0a-f52fb7a35476

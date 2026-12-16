@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_d8.Thm_GlobalTheory_TypeConj_isTypeAt_star
 -- name    : GlobalTheory.TypeConj.isTypeAt_star
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:53:04.603922+00:00
 -- url     : https://prove2.me/theorems/b3d87d37-5c38-5083-98be-438536cbcc7d

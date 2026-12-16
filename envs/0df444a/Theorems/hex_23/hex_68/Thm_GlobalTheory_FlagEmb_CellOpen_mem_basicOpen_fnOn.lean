@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_68.Thm_GlobalTheory_FlagEmb_CellOpen_mem_basicOpen_fnOn
 -- name    : GlobalTheory.FlagEmb.CellOpen.mem_basicOpen_fnOn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:21:11.262564+00:00
 -- url     : https://prove2.me/theorems/23680f7e-c453-5af9-b1ee-a65d3a04252b

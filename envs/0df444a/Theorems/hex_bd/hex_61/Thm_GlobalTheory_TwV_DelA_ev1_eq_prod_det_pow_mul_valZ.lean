@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_61.Thm_GlobalTheory_TwV_DelA_ev1_eq_prod_det_pow_mul_valZ
 -- name    : GlobalTheory.TwV.DelA.ev1_eq_prod_det_pow_mul_valZ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T08:30:25.081329+00:00
 -- url     : https://prove2.me/theorems/bd61ff30-24cc-5dbc-804c-92927c64aafa

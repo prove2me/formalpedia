@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_82.Thm_GlobalTheory_ShFam_Pad_bettiCo_ne_zero
 -- name    : GlobalTheory.ShFam.Pad.bettiCo_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:29:32.752734+00:00
 -- url     : https://prove2.me/theorems/af825a25-978e-5fc5-b5cc-8c6727c24590

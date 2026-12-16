@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_6c.Thm_GlobalTheory_T_tameKernel_vector_unit_mul_dilated_flat
 -- name    : GlobalTheory.T.tameKernel_vector_unit_mul_dilated_flat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:26:59.860508+00:00
 -- url     : https://prove2.me/theorems/116cbee3-3f84-5138-bae7-b7ea0c5294db

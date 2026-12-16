@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_a3.Thm_GlobalTheory_NormClosure_isLocalization_away
 -- name    : GlobalTheory.NormClosure.isLocalization_away
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:23:18.95014+00:00
 -- url     : https://prove2.me/theorems/37a34ee5-2806-58b5-9f72-224c6d90bb94

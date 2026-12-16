@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_81.Thm_GlobalTheory_UMin_ChartDiv_chart_ratio_mem_O
 -- name    : GlobalTheory.UMin.ChartDiv.chart_ratio_mem_O
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:52:40.489848+00:00
 -- url     : https://prove2.me/theorems/49812e32-69da-5d20-b439-e9594a2316d3

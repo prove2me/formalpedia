@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_ff.Thm_GlobalTheory_T_torsionPointClassAtStalk_smul_action
 -- name    : GlobalTheory.T.torsionPointClassAtStalk_smul_action
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:56:10.759723+00:00
 -- url     : https://prove2.me/theorems/1cff609d-e97d-5dd1-ba23-6bec61b3379d

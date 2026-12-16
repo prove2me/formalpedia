@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_60.Thm_GlobalTheory_CompanionTheory_ZUnf_NormalRow_oneB
 -- name    : GlobalTheory.CompanionTheory.ZUnf.NormalRow.oneB
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T11:56:33.342094+00:00
 -- url     : https://prove2.me/theorems/6a606e7f-f6d2-5b3c-b1ee-d91bc9679e86

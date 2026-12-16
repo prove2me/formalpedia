@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_50.Thm_GlobalTheory_T_exists_hom_evenDefect_bimultiplicative_periods
 -- name    : GlobalTheory.T.exists_hom_evenDefect_bimultiplicative_periods
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:16:54.399488+00:00
 -- url     : https://prove2.me/theorems/d65007e3-ace4-5e95-8911-e899743bcec1

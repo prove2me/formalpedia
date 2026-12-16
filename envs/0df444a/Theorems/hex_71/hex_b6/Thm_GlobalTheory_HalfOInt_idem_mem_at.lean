@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_b6.Thm_GlobalTheory_HalfOInt_idem_mem_at
 -- name    : GlobalTheory.HalfOInt.idem_mem_at
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:26:17.294138+00:00
 -- url     : https://prove2.me/theorems/71b6e9a0-cf9d-56e9-b8c3-6dc137570d95

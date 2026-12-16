@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_bb.Thm_GlobalTheory_ShFam_Hor_LogCh_exists_expMaps_near_chart_centre
 -- name    : GlobalTheory.ShFam.Hor.LogCh.exists_expMaps_near_chart_centre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:25:58.731618+00:00
 -- url     : https://prove2.me/theorems/54bbb270-d0c8-5ff6-b0e5-2e2279cd31c0

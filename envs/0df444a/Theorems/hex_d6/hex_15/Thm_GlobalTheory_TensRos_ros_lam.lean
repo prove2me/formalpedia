@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_15.Thm_GlobalTheory_TensRos_ros_lam
 -- name    : GlobalTheory.TensRos.ros_lam
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:35:43.016583+00:00
 -- url     : https://prove2.me/theorems/d6154fe4-5fa9-5df1-8315-64d385535b3f

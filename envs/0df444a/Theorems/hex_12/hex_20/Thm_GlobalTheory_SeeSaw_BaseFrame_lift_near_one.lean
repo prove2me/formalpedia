@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_20.Thm_GlobalTheory_SeeSaw_BaseFrame_lift_near_one
 -- name    : GlobalTheory.SeeSaw.BaseFrame.lift_near_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:32:30.806567+00:00
 -- url     : https://prove2.me/theorems/1220a4a6-aabe-5a6f-b989-67512b1184d0

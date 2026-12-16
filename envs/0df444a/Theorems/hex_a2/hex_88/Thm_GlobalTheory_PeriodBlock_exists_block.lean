@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_88.Thm_GlobalTheory_PeriodBlock_exists_block
 -- name    : GlobalTheory.PeriodBlock.exists_block
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:53:21.28702+00:00
 -- url     : https://prove2.me/theorems/a2887ddd-df45-5287-8409-a3c9b4e02cba

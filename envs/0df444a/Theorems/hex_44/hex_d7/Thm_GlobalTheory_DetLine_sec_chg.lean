@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_d7.Thm_GlobalTheory_DetLine_sec_chg
 -- name    : GlobalTheory.DetLine.sec_chg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:25:33.025285+00:00
 -- url     : https://prove2.me/theorems/44d7c7f0-79d7-5646-b348-124f1ecc4da5

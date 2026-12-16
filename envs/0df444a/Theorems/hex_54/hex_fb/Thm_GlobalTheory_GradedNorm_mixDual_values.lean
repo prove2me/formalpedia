@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_fb.Thm_GlobalTheory_GradedNorm_mixDual_values
 -- name    : GlobalTheory.GradedNorm.mixDual_values
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:38:19.82539+00:00
 -- url     : https://prove2.me/theorems/54fbcefa-667a-5e06-9d7a-0ddf0318c2cd

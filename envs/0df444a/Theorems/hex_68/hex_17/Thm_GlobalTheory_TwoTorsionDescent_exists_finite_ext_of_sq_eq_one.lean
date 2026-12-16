@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_17.Thm_GlobalTheory_TwoTorsionDescent_exists_finite_ext_of_sq_eq_one
 -- name    : GlobalTheory.TwoTorsionDescent.exists_finite_ext_of_sq_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:47:48.119216+00:00
 -- url     : https://prove2.me/theorems/6817ac8d-7c8f-579a-a6ec-44ff9f475ddd

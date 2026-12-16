@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_38.Thm_GlobalTheory_PolKer_polMatch_zero_iff_polZero
 -- name    : GlobalTheory.PolKer.polMatch_zero_iff_polZero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:20:55.340051+00:00
 -- url     : https://prove2.me/theorems/a1388255-e2a2-55ba-ac3d-4281a9bc3161

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_f4.Thm_GlobalTheory_HalfOInt_idem_mem_intAf
 -- name    : GlobalTheory.HalfOInt.idem_mem_intAf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:26:12.930165+00:00
 -- url     : https://prove2.me/theorems/a7f458c0-babd-5aa7-8233-88afbda5b45c

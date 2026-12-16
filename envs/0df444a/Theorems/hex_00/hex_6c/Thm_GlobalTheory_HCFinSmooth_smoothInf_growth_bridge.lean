@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_6c.Thm_GlobalTheory_HCFinSmooth_smoothInf_growth_bridge
 -- name    : GlobalTheory.HCFinSmooth.smoothInf_growth_bridge
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:40:53.403781+00:00
 -- url     : https://prove2.me/theorems/006c05c9-5d66-59be-babb-54340327a568

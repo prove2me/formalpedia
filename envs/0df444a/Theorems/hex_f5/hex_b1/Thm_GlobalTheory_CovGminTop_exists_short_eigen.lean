@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_b1.Thm_GlobalTheory_CovGminTop_exists_short_eigen
 -- name    : GlobalTheory.CovGminTop.exists_short_eigen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:21:41.250237+00:00
 -- url     : https://prove2.me/theorems/f5b1be7d-0466-5570-b8f8-21a8b35cc808

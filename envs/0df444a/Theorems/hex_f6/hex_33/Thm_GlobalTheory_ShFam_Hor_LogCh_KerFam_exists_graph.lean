@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_33.Thm_GlobalTheory_ShFam_Hor_LogCh_KerFam_exists_graph
 -- name    : GlobalTheory.ShFam.Hor.LogCh.KerFam.exists_graph
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:17:40.231355+00:00
 -- url     : https://prove2.me/theorems/f63398cb-82b2-5567-a7e1-66aa755da964

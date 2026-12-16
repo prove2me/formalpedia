@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_8f.Thm_GlobalTheory_ShFam_exists_holo_frame
 -- name    : GlobalTheory.ShFam.exists_holo_frame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:44:23.281419+00:00
 -- url     : https://prove2.me/theorems/f68fa4b8-ff29-5651-8742-f47a5dfd4ba1

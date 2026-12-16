@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_23.Thm_GlobalTheory_BadLogCov_log_sum_bad_primes_le_sq
 -- name    : GlobalTheory.BadLogCov.log_sum_bad_primes_le_sq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:29:00.920591+00:00
 -- url     : https://prove2.me/theorems/4e23400c-7a9c-513a-810a-7cb8b50b5d92

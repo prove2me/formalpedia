@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_eb.Thm_GlobalTheory_T_starDepth_common_denominator_rank_le
 -- name    : GlobalTheory.T.starDepth_common_denominator_rank_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:46:36.744205+00:00
 -- url     : https://prove2.me/theorems/c1eb7f3b-2745-5466-ade5-a5380da155f1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_1c.Thm_GlobalTheory_T_trueColumnTupleKernels_rational
 -- name    : GlobalTheory.T.trueColumnTupleKernels_rational
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:56:46.83759+00:00
 -- url     : https://prove2.me/theorems/a61c159e-55ed-5de5-91f1-94a23cbd1c10

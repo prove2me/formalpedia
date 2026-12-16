@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_fa.Thm_GlobalTheory_T_weight_lattice_finitely_generated
 -- name    : GlobalTheory.T.weight_lattice_finitely_generated
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:14:58.056561+00:00
 -- url     : https://prove2.me/theorems/3dfaeb16-debb-5939-b20f-5b03b3975516

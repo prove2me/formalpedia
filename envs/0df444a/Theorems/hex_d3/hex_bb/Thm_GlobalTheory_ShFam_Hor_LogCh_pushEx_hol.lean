@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_bb.Thm_GlobalTheory_ShFam_Hor_LogCh_pushEx_hol
 -- name    : GlobalTheory.ShFam.Hor.LogCh.pushEx_hol
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:39:53.882924+00:00
 -- url     : https://prove2.me/theorems/d3bbccfd-9a4e-50d8-8952-84cc7bc4d861

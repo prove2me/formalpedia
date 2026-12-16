@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_d2.Thm_GlobalTheory_ShFam_Pad_Pull_Tri_trans
 -- name    : GlobalTheory.ShFam.Pad.Pull.Tri.trans
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:24:14.652786+00:00
 -- url     : https://prove2.me/theorems/ecd21f03-fa8f-5355-bfaa-1cc3cb1f287d

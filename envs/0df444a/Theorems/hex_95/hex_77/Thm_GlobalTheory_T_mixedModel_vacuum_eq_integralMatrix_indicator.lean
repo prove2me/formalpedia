@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_77.Thm_GlobalTheory_T_mixedModel_vacuum_eq_integralMatrix_indicator
 -- name    : GlobalTheory.T.mixedModel_vacuum_eq_integralMatrix_indicator
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:34:24.124453+00:00
 -- url     : https://prove2.me/theorems/9577803b-f045-51bc-abbb-160e3c54323b

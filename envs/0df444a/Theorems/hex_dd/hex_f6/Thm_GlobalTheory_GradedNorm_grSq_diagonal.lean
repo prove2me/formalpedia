@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_f6.Thm_GlobalTheory_GradedNorm_grSq_diagonal
 -- name    : GlobalTheory.GradedNorm.grSq_diagonal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:40:52.152673+00:00
 -- url     : https://prove2.me/theorems/ddf6594a-d5aa-5e5b-bc25-b585640edad4

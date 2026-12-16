@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_65.Thm_GlobalTheory_T_allGoodPrimeDepthDataExist_proof
 -- name    : GlobalTheory.T.allGoodPrimeDepthDataExist_proof
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T10:59:57.760652+00:00
 -- url     : https://prove2.me/theorems/13650fef-93ee-53b0-84db-e27295ad10a0

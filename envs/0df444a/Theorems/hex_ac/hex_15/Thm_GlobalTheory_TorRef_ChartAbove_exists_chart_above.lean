@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_15.Thm_GlobalTheory_TorRef_ChartAbove_exists_chart_above
 -- name    : GlobalTheory.TorRef.ChartAbove.exists_chart_above
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:29:53.831041+00:00
 -- url     : https://prove2.me/theorems/ac159b1d-a639-5ad5-ae2a-5d859539f196

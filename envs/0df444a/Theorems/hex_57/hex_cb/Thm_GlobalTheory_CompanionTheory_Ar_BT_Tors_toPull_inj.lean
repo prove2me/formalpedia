@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_cb.Thm_GlobalTheory_CompanionTheory_Ar_BT_Tors_toPull_inj
 -- name    : GlobalTheory.CompanionTheory.Ar.BT.Tors.toPull_inj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:03:48.700318+00:00
 -- url     : https://prove2.me/theorems/57cb569f-14c6-5db1-b7cd-387ac9e5b706

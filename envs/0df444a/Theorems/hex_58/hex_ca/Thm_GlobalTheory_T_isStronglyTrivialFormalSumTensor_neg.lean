@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_ca.Thm_GlobalTheory_T_isStronglyTrivialFormalSumTensor_neg
 -- name    : GlobalTheory.T.isStronglyTrivialFormalSumTensor_neg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:20:27.892648+00:00
 -- url     : https://prove2.me/theorems/58ca5593-c6b2-555a-a649-7202fd2f7a57

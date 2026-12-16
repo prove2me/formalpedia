@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_4f.Thm_GlobalTheory_T_torsionPoint_locally_constant_complexAbelian
 -- name    : GlobalTheory.T.torsionPoint_locally_constant_complexAbelian
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:55:51.638653+00:00
 -- url     : https://prove2.me/theorems/2f4fc077-66ed-5df9-b5f2-1965d5f2403a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_a7.Thm_GlobalTheory_TwFac_fac_exists_unique_const
 -- name    : GlobalTheory.TwFac.fac_exists_unique_const
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:34:09.754678+00:00
 -- url     : https://prove2.me/theorems/14a72f07-f19e-5f22-8e86-f3628cc70922

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_3d.Thm_GlobalTheory_TopLevelInv_isAdmissible_Tflip
 -- name    : GlobalTheory.TopLevelInv.isAdmissible_Tflip
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:42:28.045077+00:00
 -- url     : https://prove2.me/theorems/173dd906-0059-5f36-a0d9-de7c72429b5b

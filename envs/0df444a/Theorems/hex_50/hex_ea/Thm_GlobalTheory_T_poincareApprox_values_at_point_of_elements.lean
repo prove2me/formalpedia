@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_ea.Thm_GlobalTheory_T_poincareApprox_values_at_point_of_elements
 -- name    : GlobalTheory.T.poincareApprox_values_at_point_of_elements
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:45:14.982001+00:00
 -- url     : https://prove2.me/theorems/50ea11e0-76b2-551a-8f8b-1ac24e254335

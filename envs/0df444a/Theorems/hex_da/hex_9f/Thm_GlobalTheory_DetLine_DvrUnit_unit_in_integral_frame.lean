@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_9f.Thm_GlobalTheory_DetLine_DvrUnit_unit_in_integral_frame
 -- name    : GlobalTheory.DetLine.DvrUnit.unit_in_integral_frame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:19:08.246906+00:00
 -- url     : https://prove2.me/theorems/da9f5c88-5040-5800-b18b-de658f123e0f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_51.Thm_GlobalTheory_BdryUnit_ReadDet_exists_inv
 -- name    : GlobalTheory.BdryUnit.ReadDet.exists_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:16:42.820146+00:00
 -- url     : https://prove2.me/theorems/5051f4e5-ff89-5d6b-bbcb-91d58588af27

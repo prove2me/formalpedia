@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_14.Thm_GlobalTheory_TopFlip_StdLoc_inId_iff
 -- name    : GlobalTheory.TopFlip.StdLoc.inId_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:35:20.65455+00:00
 -- url     : https://prove2.me/theorems/3b147ca4-4871-5711-af63-a5fc711d6584

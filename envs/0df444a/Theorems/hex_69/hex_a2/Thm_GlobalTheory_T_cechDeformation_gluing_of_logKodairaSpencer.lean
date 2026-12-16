@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_a2.Thm_GlobalTheory_T_cechDeformation_gluing_of_logKodairaSpencer
 -- name    : GlobalTheory.T.cechDeformation_gluing_of_logKodairaSpencer
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T12:41:39.913634+00:00
 -- url     : https://prove2.me/theorems/69a2e7df-b840-5174-b6dd-58a8baa3988b

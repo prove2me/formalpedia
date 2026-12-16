@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_2a.Thm_GlobalTheory_RefSum_GlobalPoly_exists_polyBetween
 -- name    : GlobalTheory.RefSum.GlobalPoly.exists_polyBetween
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T11:02:20.261189+00:00
 -- url     : https://prove2.me/theorems/7b2a5a8c-e784-57f5-984b-7e913cf8d150

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_01.Thm_GlobalTheory_ThetaFibMaxG_span_top
 -- name    : GlobalTheory.ThetaFibMaxG.span_top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:26:47.863565+00:00
 -- url     : https://prove2.me/theorems/a2013e1c-de90-5d09-aa62-d0f2440f6933

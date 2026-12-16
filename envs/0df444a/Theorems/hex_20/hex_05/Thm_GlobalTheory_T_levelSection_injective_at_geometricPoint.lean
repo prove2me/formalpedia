@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_05.Thm_GlobalTheory_T_levelSection_injective_at_geometricPoint
 -- name    : GlobalTheory.T.levelSection_injective_at_geometricPoint
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:33:38.997484+00:00
 -- url     : https://prove2.me/theorems/20057173-c2fa-5e78-ad58-8144b654dea1

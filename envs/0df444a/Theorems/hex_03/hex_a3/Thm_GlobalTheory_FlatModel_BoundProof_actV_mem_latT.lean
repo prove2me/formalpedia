@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_a3.Thm_GlobalTheory_FlatModel_BoundProof_actV_mem_latT
 -- name    : GlobalTheory.FlatModel.BoundProof.actV_mem_latT
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:42:43.263601+00:00
 -- url     : https://prove2.me/theorems/03a34684-b177-5314-ae35-5bb29e6b3db0

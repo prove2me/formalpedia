@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_77.Thm_GlobalTheory_T_doubleThetaStep_integrand_finite_doubleCosets
 -- name    : GlobalTheory.T.doubleThetaStep_integrand_finite_doubleCosets
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:56:09.355725+00:00
 -- url     : https://prove2.me/theorems/14774266-1898-5b23-b5c4-1adcd6f13898

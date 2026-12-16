@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_09.Thm_GlobalTheory_CoordReduce_exists_isCoordPt_local
 -- name    : GlobalTheory.CoordReduce.exists_isCoordPt_local
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:48:49.604567+00:00
 -- url     : https://prove2.me/theorems/c10999e0-c45a-5dd2-9055-84777cd415f9

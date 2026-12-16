@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_92.Thm_GlobalTheory_ShFam_FlagCpt_met_congr
 -- name    : GlobalTheory.ShFam.FlagCpt.met_congr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:38:25.893642+00:00
 -- url     : https://prove2.me/theorems/ae92e16e-feb2-53ba-9bef-ac81bea6ee2c

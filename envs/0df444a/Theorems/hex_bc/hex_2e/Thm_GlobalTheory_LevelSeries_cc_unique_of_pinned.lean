@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_2e.Thm_GlobalTheory_LevelSeries_cc_unique_of_pinned
 -- name    : GlobalTheory.LevelSeries.cc_unique_of_pinned
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T08:56:55.43361+00:00
 -- url     : https://prove2.me/theorems/bc2ebffc-f756-5e68-9b11-be6a23f24124

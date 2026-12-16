@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_41.Thm_GlobalTheory_LocM_StepMono_tanEv_congr
 -- name    : GlobalTheory.LocM.StepMono.tanEv_congr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:40:44.666941+00:00
 -- url     : https://prove2.me/theorems/f84152ad-da23-5506-bbee-82fb609f813a

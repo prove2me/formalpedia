@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_ad.Thm_Prove2MeUpperLowerLurothInterval_oriented_gap_lemma_sum
 -- name    : Prove2MeUpperLowerLurothInterval.oriented_gap_lemma_sum
--- status  : Open
+-- status  : Disproved
 -- author  : @もち
 -- created : 2026-12-09T10:50:34.01641+00:00
 -- url     : https://prove2.me/theorems/21add2ad-59f2-530e-b79a-594f133c1de4

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_29.Thm_GlobalTheory_FlagEmb_isFrame_cell
 -- name    : GlobalTheory.FlagEmb.isFrame_cell
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:27:13.599795+00:00
 -- url     : https://prove2.me/theorems/8c293e87-e2e8-509c-b2b2-1e02cffc494b

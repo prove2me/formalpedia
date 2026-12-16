@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_c8.Thm_GlobalTheory_T_hermitianPairing_onto_inverseIdeal_at_place
 -- name    : GlobalTheory.T.hermitianPairing_onto_inverseIdeal_at_place
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:25:19.560948+00:00
 -- url     : https://prove2.me/theorems/8ec840fa-49b9-5188-b85b-a9e95eb6ef3a

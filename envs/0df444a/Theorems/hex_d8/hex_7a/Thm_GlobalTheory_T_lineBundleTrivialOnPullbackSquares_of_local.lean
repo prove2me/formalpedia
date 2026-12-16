@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_7a.Thm_GlobalTheory_T_lineBundleTrivialOnPullbackSquares_of_local
 -- name    : GlobalTheory.T.lineBundleTrivialOnPullbackSquares_of_local
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:32:20.866053+00:00
 -- url     : https://prove2.me/theorems/d87a96b7-914b-5b4f-b9ad-9fdb491fd312

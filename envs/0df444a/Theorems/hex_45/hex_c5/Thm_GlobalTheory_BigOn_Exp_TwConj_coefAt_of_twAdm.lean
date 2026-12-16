@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_c5.Thm_GlobalTheory_BigOn_Exp_TwConj_coefAt_of_twAdm
 -- name    : GlobalTheory.BigOn.Exp.TwConj.coefAt_of_twAdm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:26:52.739986+00:00
 -- url     : https://prove2.me/theorems/45c55ecf-6375-545c-9487-332b8808ed9d

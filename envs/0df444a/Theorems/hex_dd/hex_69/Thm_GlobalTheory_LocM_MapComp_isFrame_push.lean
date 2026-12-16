@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_69.Thm_GlobalTheory_LocM_MapComp_isFrame_push
 -- name    : GlobalTheory.LocM.MapComp.isFrame_push
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:29:18.819494+00:00
 -- url     : https://prove2.me/theorems/dd6959fc-c1ae-508c-a8e7-b0c0cc255c10

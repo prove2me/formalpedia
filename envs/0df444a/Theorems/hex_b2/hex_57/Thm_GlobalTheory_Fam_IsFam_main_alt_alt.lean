@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_57.Thm_GlobalTheory_Fam_IsFam_main_alt_alt
 -- name    : GlobalTheory.Fam.IsFam.main_alt_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T05:34:40.851673+00:00
 -- url     : https://prove2.me/theorems/b25782d6-3071-5955-8830-8f6788ce121f

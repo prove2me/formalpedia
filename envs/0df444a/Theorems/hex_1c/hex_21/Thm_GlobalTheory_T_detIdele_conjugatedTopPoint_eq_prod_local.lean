@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_21.Thm_GlobalTheory_T_detIdele_conjugatedTopPoint_eq_prod_local
 -- name    : GlobalTheory.T.detIdele_conjugatedTopPoint_eq_prod_local
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:56:04.077286+00:00
 -- url     : https://prove2.me/theorems/1c2121f8-5131-5cb4-8a05-7f3270a82714

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_8f.Thm_GlobalTheory_PenChart_repY_mem
 -- name    : GlobalTheory.PenChart.repY_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:20:11.40684+00:00
 -- url     : https://prove2.me/theorems/cb8f676a-6bf0-5128-baba-a9e79c8236eb

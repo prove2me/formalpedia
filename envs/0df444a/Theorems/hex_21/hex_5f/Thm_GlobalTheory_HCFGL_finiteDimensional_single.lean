@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_5f.Thm_GlobalTheory_HCFGL_finiteDimensional_single
 -- name    : GlobalTheory.HCFGL.finiteDimensional_single
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:27:35.267438+00:00
 -- url     : https://prove2.me/theorems/215f6b3e-9860-589c-b54a-72e2ecc4f3c4

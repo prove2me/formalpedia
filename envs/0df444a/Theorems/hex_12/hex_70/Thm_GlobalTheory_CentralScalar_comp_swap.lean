@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_70.Thm_GlobalTheory_CentralScalar_comp_swap
 -- name    : GlobalTheory.CentralScalar.comp_swap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:25:39.70814+00:00
 -- url     : https://prove2.me/theorems/1270ae75-1bbe-50a0-a382-ba289b5b2381

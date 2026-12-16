@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_dc.Thm_GlobalTheory_ThKCentreTransp_exists_central
 -- name    : GlobalTheory.ThKCentreTransp.exists_central
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:55:22.327193+00:00
 -- url     : https://prove2.me/theorems/63dc477c-505b-56e0-81d9-6a9f25eafa15

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_01.Thm_GlobalTheory_Proof_exists_descending_letter_chain_earlier
 -- name    : GlobalTheory.Proof.exists_descending_letter_chain.earlier
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:33:51.168145+00:00
 -- url     : https://prove2.me/theorems/9201cd41-7620-539b-ad2f-04f6af41731d

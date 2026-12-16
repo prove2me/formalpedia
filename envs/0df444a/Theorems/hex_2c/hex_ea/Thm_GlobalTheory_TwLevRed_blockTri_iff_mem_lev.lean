@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_ea.Thm_GlobalTheory_TwLevRed_blockTri_iff_mem_lev
 -- name    : GlobalTheory.TwLevRed.blockTri_iff_mem_lev
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:07:16.710145+00:00
 -- url     : https://prove2.me/theorems/2ceab21c-b6a6-5e84-a441-638e179ed85b

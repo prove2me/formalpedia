@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_fd.Thm_GlobalTheory_T_levelSection_smul_at_geometricPoint
 -- name    : GlobalTheory.T.levelSection_smul_at_geometricPoint
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:32:07.819286+00:00
 -- url     : https://prove2.me/theorems/4afd92df-60b8-53d3-9389-bda8969381d7

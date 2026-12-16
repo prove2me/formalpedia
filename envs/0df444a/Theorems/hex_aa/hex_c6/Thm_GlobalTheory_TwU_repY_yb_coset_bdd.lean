@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_c6.Thm_GlobalTheory_TwU_repY_yb_coset_bdd
 -- name    : GlobalTheory.TwU.repY_yb_coset_bdd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:07:52.482483+00:00
 -- url     : https://prove2.me/theorems/aac6433c-3187-56da-bdf7-dc13058631e5

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_3a.Thm_GlobalTheory_CovTop_HodgeGapBounds_gap_add_smul_hodge
 -- name    : GlobalTheory.CovTop.HodgeGapBounds.gap_add_smul_hodge
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:42:07.716585+00:00
 -- url     : https://prove2.me/theorems/7e3a296b-388a-5830-b745-e3a34b219374

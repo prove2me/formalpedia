@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_c8.Thm_GlobalTheory_CompanionTheory_Ar_BT_Tors_Ext_post_pow
 -- name    : GlobalTheory.CompanionTheory.Ar.BT.Tors.Ext.post_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:42:03.829862+00:00
 -- url     : https://prove2.me/theorems/c0c851d5-96f7-5c49-b3cf-bf9cd7d7123b

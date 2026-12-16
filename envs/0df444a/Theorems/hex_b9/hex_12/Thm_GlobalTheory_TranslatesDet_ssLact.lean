@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_12.Thm_GlobalTheory_TranslatesDet_ssLact
 -- name    : GlobalTheory.TranslatesDet.ssLact
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:55:31.529609+00:00
 -- url     : https://prove2.me/theorems/b9128e85-8c51-561c-8abf-74cb174b7d72

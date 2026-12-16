@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_12.Thm_GlobalTheory_PolTensBimult_main
 -- name    : GlobalTheory.PolTensBimult.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T09:54:57.364485+00:00
 -- url     : https://prove2.me/theorems/4f12a1db-354d-5267-b3a7-9c33e6ff391b

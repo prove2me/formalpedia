@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_22.Thm_GlobalTheory_FramePairGram_Comb_perFr_comb
 -- name    : GlobalTheory.FramePairGram.Comb.perFr_comb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:32:27.841048+00:00
 -- url     : https://prove2.me/theorems/4f22802b-2483-530d-a480-915aaeed2740

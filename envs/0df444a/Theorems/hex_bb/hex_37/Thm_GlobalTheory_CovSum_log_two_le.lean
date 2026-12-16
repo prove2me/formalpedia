@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_37.Thm_GlobalTheory_CovSum_log_two_le
 -- name    : GlobalTheory.CovSum.log_two_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:42:20.150241+00:00
 -- url     : https://prove2.me/theorems/bb37aee8-a669-50b5-9ecf-0a73857ea805

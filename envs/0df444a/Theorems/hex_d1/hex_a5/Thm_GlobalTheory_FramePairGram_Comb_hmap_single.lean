@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_a5.Thm_GlobalTheory_FramePairGram_Comb_hmap_single
 -- name    : GlobalTheory.FramePairGram.Comb.hmap_single
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:30:59.479492+00:00
 -- url     : https://prove2.me/theorems/d1a51d22-c32c-5896-8466-9e90981ab6c1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_57.Thm_GlobalTheory_T_typed_space_approximation
 -- name    : GlobalTheory.T.typed_space_approximation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:10:41.537847+00:00
 -- url     : https://prove2.me/theorems/555717db-8202-5f9a-b906-4a12ce07b650

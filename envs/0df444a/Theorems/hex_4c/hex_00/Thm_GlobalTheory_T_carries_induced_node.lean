@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_00.Thm_GlobalTheory_T_carries_induced_node
 -- name    : GlobalTheory.T.carries_induced_node
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:32:48.442103+00:00
 -- url     : https://prove2.me/theorems/4c00f4cc-3930-5db8-b1f3-2bc73738678c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_d9.Thm_GlobalTheory_ProjSpace_regAt_fnMap_of
 -- name    : GlobalTheory.ProjSpace.regAt_fnMap_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:41:27.116599+00:00
 -- url     : https://prove2.me/theorems/02d982d2-0afb-5aa4-afef-f897c42e1e26

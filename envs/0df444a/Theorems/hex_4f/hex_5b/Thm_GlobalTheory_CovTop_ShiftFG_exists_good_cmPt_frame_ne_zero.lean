@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_5b.Thm_GlobalTheory_CovTop_ShiftFG_exists_good_cmPt_frame_ne_zero
 -- name    : GlobalTheory.CovTop.ShiftFG.exists_good_cmPt_frame_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:40:42.856976+00:00
 -- url     : https://prove2.me/theorems/4f5b7106-0c14-5581-82db-4c5e43efe9e2

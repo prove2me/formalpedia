@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_f5.Thm_GlobalTheory_T_regular_of_periodic_regular_differences_ratio_cover
 -- name    : GlobalTheory.T.regular_of_periodic_regular_differences_ratio_cover
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:30:35.748903+00:00
 -- url     : https://prove2.me/theorems/42f5440e-3bc2-533d-a46c-f6690a3d22db

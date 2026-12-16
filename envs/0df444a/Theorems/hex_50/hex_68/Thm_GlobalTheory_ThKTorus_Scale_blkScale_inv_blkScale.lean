@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_68.Thm_GlobalTheory_ThKTorus_Scale_blkScale_inv_blkScale
 -- name    : GlobalTheory.ThKTorus.Scale.blkScale_inv_blkScale
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:20:29.176084+00:00
 -- url     : https://prove2.me/theorems/5068c94a-e76d-5111-b129-d443fbfcd69a

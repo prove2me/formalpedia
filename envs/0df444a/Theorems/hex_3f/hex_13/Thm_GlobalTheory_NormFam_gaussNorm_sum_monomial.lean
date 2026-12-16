@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_13.Thm_GlobalTheory_NormFam_gaussNorm_sum_monomial
 -- name    : GlobalTheory.NormFam.gaussNorm_sum_monomial
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:32:49.755592+00:00
 -- url     : https://prove2.me/theorems/3f13fdc7-a92f-59cd-83d6-8b609c72d211

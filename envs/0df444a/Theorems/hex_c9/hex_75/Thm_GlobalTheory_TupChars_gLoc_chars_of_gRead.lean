@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_75.Thm_GlobalTheory_TupChars_gLoc_chars_of_gRead
 -- name    : GlobalTheory.TupChars.gLoc_chars_of_gRead
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:02:32.685581+00:00
 -- url     : https://prove2.me/theorems/c975ab72-6308-5096-a641-0096c5113523

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_47.Thm_GlobalTheory_ChainOnto_ontoAll_of_classicalTheorems_and_hecke
 -- name    : GlobalTheory.ChainOnto.ontoAll_of_classicalTheorems_and_hecke
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T12:35:43.102782+00:00
 -- url     : https://prove2.me/theorems/58470e32-c00a-582a-8948-a78e6b0b158a

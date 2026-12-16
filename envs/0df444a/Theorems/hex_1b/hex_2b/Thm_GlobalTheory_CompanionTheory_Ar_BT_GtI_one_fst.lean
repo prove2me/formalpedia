@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_2b.Thm_GlobalTheory_CompanionTheory_Ar_BT_GtI_one_fst
 -- name    : GlobalTheory.CompanionTheory.Ar.BT.GtI.one_fst
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:40:03.395626+00:00
 -- url     : https://prove2.me/theorems/1b2b26f0-2c4d-5057-9848-c56d3be8fd2f

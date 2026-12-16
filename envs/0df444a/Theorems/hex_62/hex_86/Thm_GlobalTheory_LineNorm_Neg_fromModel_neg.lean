@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_86.Thm_GlobalTheory_LineNorm_Neg_fromModel_neg
 -- name    : GlobalTheory.LineNorm.Neg.fromModel_neg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:22:29.033939+00:00
 -- url     : https://prove2.me/theorems/62864ca6-d1be-58e8-bc34-81d36c3b8a00

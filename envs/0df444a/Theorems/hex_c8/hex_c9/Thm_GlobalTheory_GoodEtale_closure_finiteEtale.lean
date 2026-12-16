@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_c9.Thm_GlobalTheory_GoodEtale_closure_finiteEtale
 -- name    : GlobalTheory.GoodEtale.closure_finiteEtale
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T03:28:41.283476+00:00
 -- url     : https://prove2.me/theorems/c8c9615e-7d26-5028-978e-5d8bd7114bde

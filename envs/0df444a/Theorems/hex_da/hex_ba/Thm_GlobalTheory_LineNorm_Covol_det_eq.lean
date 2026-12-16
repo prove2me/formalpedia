@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_ba.Thm_GlobalTheory_LineNorm_Covol_det_eq
 -- name    : GlobalTheory.LineNorm.Covol.det_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:42:04.419126+00:00
 -- url     : https://prove2.me/theorems/daba39ad-ce69-5454-b1be-e9beeac817cf

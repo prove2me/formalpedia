@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_a0.Thm_GlobalTheory_JetsLevelZero_iInf_thRule_le_nuLocOf_charZero
 -- name    : GlobalTheory.JetsLevelZero.iInf_thRule_le_nuLocOf_charZero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:42:46.164654+00:00
 -- url     : https://prove2.me/theorems/d7a00283-3d1a-5e36-b3e3-e87d2fbbb43d

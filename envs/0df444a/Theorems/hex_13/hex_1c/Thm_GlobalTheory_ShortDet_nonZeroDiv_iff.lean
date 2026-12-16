@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_1c.Thm_GlobalTheory_ShortDet_nonZeroDiv_iff
 -- name    : GlobalTheory.ShortDet.nonZeroDiv_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:12:56.160583+00:00
 -- url     : https://prove2.me/theorems/131c679c-f1f5-5851-b4b4-f4596226edc5

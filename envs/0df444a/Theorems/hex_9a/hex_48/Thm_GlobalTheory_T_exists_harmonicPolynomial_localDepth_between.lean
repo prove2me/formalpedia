@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_48.Thm_GlobalTheory_T_exists_harmonicPolynomial_localDepth_between
 -- name    : GlobalTheory.T.exists_harmonicPolynomial_localDepth_between
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:15:52.39404+00:00
 -- url     : https://prove2.me/theorems/9a482ad3-a7e5-52c7-b533-fcea5fe6be76

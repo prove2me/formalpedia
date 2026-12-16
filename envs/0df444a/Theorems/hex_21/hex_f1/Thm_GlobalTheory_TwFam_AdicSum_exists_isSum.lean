@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_f1.Thm_GlobalTheory_TwFam_AdicSum_exists_isSum
 -- name    : GlobalTheory.TwFam.AdicSum.exists_isSum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:05:57.265607+00:00
 -- url     : https://prove2.me/theorems/21f1cae6-ef21-5123-adf9-e942c296464f

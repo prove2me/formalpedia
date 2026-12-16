@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_c0.Thm_GlobalTheory_T_exists_levelSection_of_ideal_torsion_at_geometricPoint
 -- name    : GlobalTheory.T.exists_levelSection_of_ideal_torsion_at_geometricPoint
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:28:28.904217+00:00
 -- url     : https://prove2.me/theorems/75c0d421-c4bc-505c-ac9c-d11079c990c9

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_9b.Thm_GlobalTheory_ConjHalfDual_cA_cA_self
 -- name    : GlobalTheory.ConjHalfDual.cA_cA_self
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:23:37.23529+00:00
 -- url     : https://prove2.me/theorems/f39b4d31-8f95-5968-b34a-8da2e9a9c814

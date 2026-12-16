@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_27.Thm_GlobalTheory_ThetaDedekind_isLB_detOm
 -- name    : GlobalTheory.ThetaDedekind.isLB_detOm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:23:48.355372+00:00
 -- url     : https://prove2.me/theorems/5627cf59-1323-58b9-b932-868693a90925

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_3f.Thm_GlobalTheory_CopEx_exists_cop
 -- name    : GlobalTheory.CopEx.exists_cop
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T12:43:47.96239+00:00
 -- url     : https://prove2.me/theorems/b63f5079-41c0-519b-817f-bf10dbb98a93

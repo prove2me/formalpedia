@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_5a.Thm_GlobalTheory_T_concreteChainAgreesAtTuple_of_normalisedRows
 -- name    : GlobalTheory.T.concreteChainAgreesAtTuple_of_normalisedRows
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:41:32.307015+00:00
 -- url     : https://prove2.me/theorems/775a0640-ae76-5b0d-ba48-1e1957d62772

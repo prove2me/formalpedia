@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_e1.Thm_GlobalTheory_ThKFunInf_integral_translate
 -- name    : GlobalTheory.ThKFunInf.integral_translate
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:12:48.273579+00:00
 -- url     : https://prove2.me/theorems/2fe1f7a3-450c-5daa-84b3-fa23a3b63ec9

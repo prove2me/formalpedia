@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_f9.Thm_GlobalTheory_ShFam_Hor_ExpDirs_dirs_basis
 -- name    : GlobalTheory.ShFam.Hor.ExpDirs.dirs_basis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:26:30.464411+00:00
 -- url     : https://prove2.me/theorems/4ef98ed0-acdc-569a-9868-df4cb816e846

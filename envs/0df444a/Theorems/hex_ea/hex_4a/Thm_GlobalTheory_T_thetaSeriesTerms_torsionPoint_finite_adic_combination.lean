@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_4a.Thm_GlobalTheory_T_thetaSeriesTerms_torsionPoint_finite_adic_combination
 -- name    : GlobalTheory.T.thetaSeriesTerms_torsionPoint_finite_adic_combination
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:46:16.08467+00:00
 -- url     : https://prove2.me/theorems/ea4a9c20-c1d2-5ec9-9dbd-e05a63940455

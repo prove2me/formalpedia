@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_be.Thm_GlobalTheory_T_self_dual_lattices_top_step
 -- name    : GlobalTheory.T.self_dual_lattices_top_step
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:27:15.471749+00:00
 -- url     : https://prove2.me/theorems/4cbed582-281a-5c8c-a379-5ce90cf58d5c

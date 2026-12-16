@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_b3.Thm_GlobalTheory_UMin_FinAct_finite_oActs
 -- name    : GlobalTheory.UMin.FinAct.finite_oActs
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:52:06.437837+00:00
 -- url     : https://prove2.me/theorems/27b39ca8-07f8-5362-9200-d18daf08dba2

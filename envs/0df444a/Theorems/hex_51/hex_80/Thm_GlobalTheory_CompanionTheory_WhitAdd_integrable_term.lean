@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_80.Thm_GlobalTheory_CompanionTheory_WhitAdd_integrable_term
 -- name    : GlobalTheory.CompanionTheory.WhitAdd.integrable_term
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T11:47:35.883891+00:00
 -- url     : https://prove2.me/theorems/5180eaac-4591-5934-977e-6203a867a151

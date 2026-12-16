@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_1c.Thm_GlobalTheory_LineNorm_Add_GivenBy_tens
 -- name    : GlobalTheory.LineNorm.Add.GivenBy.tens
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:57:46.662239+00:00
 -- url     : https://prove2.me/theorems/101cd93c-1fed-5510-af01-35945db566ba

@@ -9,7 +9,7 @@
 -- statement:
 --   Any two triangulated $2$-manifolds $K_1$ and $K_2$ whose polyhedra are homeomorphic are combinatorially equivalent.
 -- source:
---   E. E. Moise, Geometric Topology in Dimensions 2 and 3, Springer GTM 47, 1977, Chapter 8 (The triangulation theorem for 2-manifolds).
+--   E. E. Moise, Geometric Topology in Dimensions 2 and 3, Springer GTM 47, 1977, Chapter 8, Theorem 5 (The Hauptvermutung for 2-manifolds), p. 64.
 
 import Mathlib.Analysis.InnerProductSpace.PiL2
 import Definitions.hex_bd.hex_e7.Def_Moise_EuclideanComplex

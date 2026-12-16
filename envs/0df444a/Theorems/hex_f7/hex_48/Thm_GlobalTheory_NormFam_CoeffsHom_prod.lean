@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_48.Thm_GlobalTheory_NormFam_CoeffsHom_prod
 -- name    : GlobalTheory.NormFam.CoeffsHom.prod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:58:18.91708+00:00
 -- url     : https://prove2.me/theorems/f748820a-fd78-5aae-9016-0c47e7df0509

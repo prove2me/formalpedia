@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_82.Thm_GlobalTheory_T_exists_twistingSection_mul_lattice_value_le
 -- name    : GlobalTheory.T.exists_twistingSection_mul_lattice_value_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:46:43.273997+00:00
 -- url     : https://prove2.me/theorems/99829cc5-f83e-57b5-93d6-564b49406e2c

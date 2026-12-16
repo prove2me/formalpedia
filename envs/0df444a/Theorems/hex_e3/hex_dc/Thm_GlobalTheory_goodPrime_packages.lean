@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_dc.Thm_GlobalTheory_goodPrime_packages
 -- name    : GlobalTheory.goodPrime_packages
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:23:00.451971+00:00
 -- url     : https://prove2.me/theorems/e3dc0217-3435-5582-a5e2-59439f714468

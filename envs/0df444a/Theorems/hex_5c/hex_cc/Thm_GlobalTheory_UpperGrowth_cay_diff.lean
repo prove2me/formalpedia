@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_cc.Thm_GlobalTheory_UpperGrowth_cay_diff
 -- name    : GlobalTheory.UpperGrowth.cay_diff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:16:51.441524+00:00
 -- url     : https://prove2.me/theorems/5ccc2c37-23a5-5289-bdc0-8ef24e541c85

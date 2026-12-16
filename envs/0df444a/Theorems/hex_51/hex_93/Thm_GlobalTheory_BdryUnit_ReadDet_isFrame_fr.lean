@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_93.Thm_GlobalTheory_BdryUnit_ReadDet_isFrame_fr
 -- name    : GlobalTheory.BdryUnit.ReadDet.isFrame_fr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:01:43.213438+00:00
 -- url     : https://prove2.me/theorems/51932d33-4a08-5cd2-ad02-aeac5d8c715c

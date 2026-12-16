@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_b9.Thm_GlobalTheory_DetLine_isCombination_iff_of_sameVecs
 -- name    : GlobalTheory.DetLine.isCombination_iff_of_sameVecs
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:41:11.278608+00:00
 -- url     : https://prove2.me/theorems/b6b997bd-6a86-5348-81d0-88b33a051032

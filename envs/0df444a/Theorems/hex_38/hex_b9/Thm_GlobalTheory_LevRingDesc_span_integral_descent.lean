@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_b9.Thm_GlobalTheory_LevRingDesc_span_integral_descent
 -- name    : GlobalTheory.LevRingDesc.span_integral_descent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:51:51.533287+00:00
 -- url     : https://prove2.me/theorems/38b9f2a8-edd4-585e-aa78-fedd4ec93587

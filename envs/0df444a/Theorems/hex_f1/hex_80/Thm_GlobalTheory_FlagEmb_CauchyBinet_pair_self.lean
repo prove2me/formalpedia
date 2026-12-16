@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_80.Thm_GlobalTheory_FlagEmb_CauchyBinet_pair_self
 -- name    : GlobalTheory.FlagEmb.CauchyBinet.pair_self
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:21:54.377568+00:00
 -- url     : https://prove2.me/theorems/f1807f26-1816-5b24-b0ed-2f158427c060

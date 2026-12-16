@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_65.Thm_GlobalTheory_T_config_a_theta_local_factor
 -- name    : GlobalTheory.T.config_a_theta_local_factor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T03:41:32.991394+00:00
 -- url     : https://prove2.me/theorems/7b65acef-c16f-51cf-b701-02941fde47c9

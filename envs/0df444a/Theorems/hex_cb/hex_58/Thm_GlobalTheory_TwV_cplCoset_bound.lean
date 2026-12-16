@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_58.Thm_GlobalTheory_TwV_cplCoset_bound
 -- name    : GlobalTheory.TwV.cplCoset_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:42:27.298021+00:00
 -- url     : https://prove2.me/theorems/cb58995c-77ba-56af-a631-cb7e37c66254

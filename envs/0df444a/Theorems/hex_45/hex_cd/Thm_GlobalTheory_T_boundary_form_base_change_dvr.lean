@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_cd.Thm_GlobalTheory_T_boundary_form_base_change_dvr
 -- name    : GlobalTheory.T.boundary_form_base_change_dvr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:32:07.805497+00:00
 -- url     : https://prove2.me/theorems/45cd68dd-3641-58e9-9cb3-6b916d97f6b8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_81.Thm_GlobalTheory_FlagAmple_PlkLoc_mem_nonzeroLocus_secOfRat
 -- name    : GlobalTheory.FlagAmple.PlkLoc.mem_nonzeroLocus_secOfRat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:19:59.877224+00:00
 -- url     : https://prove2.me/theorems/f481d5c2-be42-5eba-ba41-58e639cfa06f

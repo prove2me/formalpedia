@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_d0.Thm_GlobalTheory_T_exists_freeThickening_level_finitelyMany_elements
 -- name    : GlobalTheory.T.exists_freeThickening_level_finitelyMany_elements
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:19:15.471233+00:00
 -- url     : https://prove2.me/theorems/b4d0e05e-7203-5b90-b81b-321be97cc452

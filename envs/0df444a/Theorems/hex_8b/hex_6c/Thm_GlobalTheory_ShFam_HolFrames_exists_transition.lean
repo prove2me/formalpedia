@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_6c.Thm_GlobalTheory_ShFam_HolFrames_exists_transition
 -- name    : GlobalTheory.ShFam.HolFrames.exists_transition
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:30:06.257601+00:00
 -- url     : https://prove2.me/theorems/8b6c2984-62c5-530a-8589-454cf1c56305

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_d7.Thm_GlobalTheory_ShFam_PtComp_compPt_surjective
 -- name    : GlobalTheory.ShFam.PtComp.compPt_surjective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:11:25.233502+00:00
 -- url     : https://prove2.me/theorems/f2d75711-0a01-56fb-8ab6-a398e7f83a0d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_a9.Thm_GlobalTheory_T_torsion_flat_locallyQuasiFinite
 -- name    : GlobalTheory.T.torsion_flat_locallyQuasiFinite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:38:34.332123+00:00
 -- url     : https://prove2.me/theorems/3fa956cc-eb29-5b85-b134-be55fa3af390

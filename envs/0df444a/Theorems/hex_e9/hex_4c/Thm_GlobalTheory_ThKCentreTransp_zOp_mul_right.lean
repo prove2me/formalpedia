@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_4c.Thm_GlobalTheory_ThKCentreTransp_zOp_mul_right
 -- name    : GlobalTheory.ThKCentreTransp.zOp_mul_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:00:29.369853+00:00
 -- url     : https://prove2.me/theorems/e94cfa09-8605-5fa9-8b75-1446eaa9b914

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_ee.Thm_GlobalTheory_T_fixedTorsion_transfer_jointlyMonic_homs
 -- name    : GlobalTheory.T.fixedTorsion_transfer_jointlyMonic_homs
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:51:32.25706+00:00
 -- url     : https://prove2.me/theorems/0aee0a2c-4cb8-5b13-bc15-cbb061e56090

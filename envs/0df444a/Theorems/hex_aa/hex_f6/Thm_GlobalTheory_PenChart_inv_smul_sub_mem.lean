@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_f6.Thm_GlobalTheory_PenChart_inv_smul_sub_mem
 -- name    : GlobalTheory.PenChart.inv_smul_sub_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:16:57.038107+00:00
 -- url     : https://prove2.me/theorems/aaf614c9-4c07-527a-a58c-1501336f0b0a

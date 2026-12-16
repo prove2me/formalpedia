@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_f2.Thm_GlobalTheory_T_exists_cm_point_nonvanishing_section
 -- name    : GlobalTheory.T.exists_cm_point_nonvanishing_section
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:06:01.980837+00:00
 -- url     : https://prove2.me/theorems/b5f24728-9d60-5cd9-831d-aa70cbb141d2

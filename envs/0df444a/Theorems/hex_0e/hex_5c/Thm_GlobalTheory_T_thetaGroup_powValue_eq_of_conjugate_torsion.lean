@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_5c.Thm_GlobalTheory_T_thetaGroup_powValue_eq_of_conjugate_torsion
 -- name    : GlobalTheory.T.thetaGroup_powValue_eq_of_conjugate_torsion
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:42:37.477475+00:00
 -- url     : https://prove2.me/theorems/0e5c0411-894f-5265-84a8-1f214700af47

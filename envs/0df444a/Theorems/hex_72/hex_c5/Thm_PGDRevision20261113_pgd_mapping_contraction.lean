@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_c5.Thm_PGDRevision20261113_pgd_mapping_contraction
 -- name    : PGDRevision20261113.pgd_mapping_contraction
--- status  : Open
+-- status  : Proved
 -- author  : @Somehow
 -- created : 2026-11-13T06:24:20.740253+00:00
 -- url     : https://prove2.me/theorems/72c5911d-09f7-4a1e-91d7-cbe546a6398a

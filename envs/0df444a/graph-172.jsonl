@@ -295,14 +295,14 @@
 {"parent": "GlobalTheory.CtLeviCont.isHermND_smul", "child": "Development_AbelianVarietyTheory_Definitions_Foundations_ConstTermOnMulLeftOfNormalizer", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CtLeviCont.isHermND_smul", "child": "Development_AbelianVarietyTheory_Proofs_UnitaryExistence_LcscAdelicUnitaryGroup", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CtLeviCont.isHermND_smul", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_SiegelWeilAnisotropicHermitian", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.goodPrime_packages", "child": "Development_AbelianVarietyTheory_Proofs_JetHarmonics_InertPrimeDepthDataExistsAtPointsProofStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.goodPrime_packages", "child": "Development_AbelianVarietyTheory_Proofs_JetHarmonics_LargePrimeDepthDataExistsAtPointsProofStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.goodPrime_packages", "child": "Development_AbelianVarietyTheory_Definitions_Jets_IsSelfOf", "via": ["statement"]}
-{"parent": "GlobalTheory.goodPrime_packages", "child": "Development_AutomorphicArithmetic_OrbitLabellings_ExistsPkgCsOfDegreeBoundAtInertPrimes", "via": ["statement"]}
-{"parent": "GlobalTheory.goodPrime_packages", "child": "Development_AbelianVarietyTheory_Proofs_JetHarmonics_AllGoodPrimeDepthDataExistProof", "via": ["statement"]}
-{"parent": "GlobalTheory.goodPrime_packages", "child": "Development_AbelianVarietyTheory_Proofs_JetHarmonics_PackagesExistFrobeniusComplexConjugationStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.goodPrime_packages", "child": "Development_AbelianVarietyTheory_Definitions_Jets_TwoPlaces", "via": ["statement"]}
-{"parent": "GlobalTheory.goodPrime_packages", "child": "Development_AbelianVarietyTheory_Proofs_JetHarmonics_SplitPrimeDepthDataExistsAtPointsProofStatement", "via": ["statement"]}
+{"parent": "GlobalTheory.goodPrime_packages", "child": "Development_AbelianVarietyTheory_Proofs_JetHarmonics_InertPrimeDepthDataExistsAtPointsProofStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.goodPrime_packages", "child": "Development_AbelianVarietyTheory_Proofs_JetHarmonics_LargePrimeDepthDataExistsAtPointsProofStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.goodPrime_packages", "child": "Development_AbelianVarietyTheory_Definitions_Jets_IsSelfOf", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.goodPrime_packages", "child": "Development_AutomorphicArithmetic_OrbitLabellings_ExistsPkgCsOfDegreeBoundAtInertPrimes", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.goodPrime_packages", "child": "Development_AbelianVarietyTheory_Proofs_JetHarmonics_AllGoodPrimeDepthDataExistProof", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.goodPrime_packages", "child": "Development_AbelianVarietyTheory_Proofs_JetHarmonics_PackagesExistFrobeniusComplexConjugationStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.goodPrime_packages", "child": "Development_AbelianVarietyTheory_Definitions_Jets_TwoPlaces", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.goodPrime_packages", "child": "Development_AbelianVarietyTheory_Proofs_JetHarmonics_SplitPrimeDepthDataExistsAtPointsProofStatement", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.SiegelWeilFormula.Act.C1.neg_incV", "child": "Development_WeilBound_CoreStatements_AutomorphicKernels_SiegelWeilFormula_SiegelWeilActions_FirstChernHodgeTateFacts", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.SiegelWeilFormula.Act.C1.neg_incV", "child": "Development_WeilBound_CoreStatements_AutomorphicKernels_SiegelWeilFormula_SiegelWeilActions_ContinuousCj", "via": ["solution", "statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_IsShear", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_MemCtIntSub", "via": ["statement"]}
@@ -13673,20 +13673,20 @@
 {"parent": "GlobalTheory.UpInj.injective_of_inner_eq", "child": "Formalism.FrobeniusOrbits.ThickOrbit.key", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.UpInj.injective_of_inner_eq", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_HasSumLocalEulerFactorHeckeOperatorsStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.UpInj.injective_of_inner_eq", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_QuotientEquivRestrictedComponentFamiliesStatement", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.CoverDescSpan.descent_comp", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_MulVecMemIdealLatHat", "via": ["statement"]}
-{"parent": "GlobalTheory.CoverDescSpan.descent_comp", "child": "Formalism.BasicNotions.D7.NuFull.rank", "via": ["statement"]}
-{"parent": "GlobalTheory.CoverDescSpan.descent_comp", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_CoverFormLevelInvariantMemSpanBaseForms", "via": ["statement"]}
-{"parent": "GlobalTheory.CoverDescSpan.descent_comp", "child": "Development_AbelianVarietyTheory_Proofs_FoundationProofs_ExistsCoversOfHalves", "via": ["statement"]}
-{"parent": "GlobalTheory.CoverDescSpan.descent_comp", "child": "Development_AbelianVarietyTheory_Counterexamples_ThetaValuation_CongruenceSpanLevel", "via": ["statement"]}
-{"parent": "GlobalTheory.CoverDescSpan.descent_comp", "child": "Development_AbelianVarietyTheory_Proofs_JetHarmonics_MemCuspFormsOfMultipleRationalIsometryMove", "via": ["statement"]}
-{"parent": "GlobalTheory.CoverDescSpan.descent_comp", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_MovedSectionReadingEqMovedFrameReading", "via": ["statement"]}
-{"parent": "GlobalTheory.CoverDescSpan.descent_comp", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_BaseCoverFramesDifferByRationalIsometry", "via": ["statement"]}
-{"parent": "GlobalTheory.CoverDescSpan.descent_comp", "child": "Development_AbelianVarietyTheory_Definitions_NonGaloisDescent_IntFormsSubset", "via": ["statement"]}
-{"parent": "GlobalTheory.CoverDescSpan.descent_comp", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_ExistsCoverDictionaryAdelicElementComponent", "via": ["statement"]}
-{"parent": "GlobalTheory.CoverDescSpan.descent_comp", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_RightTranslationLiftEqLevelMoveUnitConst", "via": ["statement"]}
-{"parent": "GlobalTheory.CoverDescSpan.descent_comp", "child": "Development_AbelianVarietyTheory_Definitions_HeightFunctions_XiValIffXiAt", "via": ["statement"]}
-{"parent": "GlobalTheory.CoverDescSpan.descent_comp", "child": "Development_AbelianVarietyTheory_Definitions_ExistenceOfLattices_CoeSelfDualLatticeInFrameCoordinatesEq", "via": ["statement"]}
-{"parent": "GlobalTheory.CoverDescSpan.descent_comp", "child": "ReciprocityTheory.MultiplicativeHeights.Closed.rank", "via": ["statement"]}
+{"parent": "GlobalTheory.CoverDescSpan.descent_comp", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_MulVecMemIdealLatHat", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CoverDescSpan.descent_comp", "child": "Formalism.BasicNotions.D7.NuFull.rank", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CoverDescSpan.descent_comp", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_CoverFormLevelInvariantMemSpanBaseForms", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CoverDescSpan.descent_comp", "child": "Development_AbelianVarietyTheory_Proofs_FoundationProofs_ExistsCoversOfHalves", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CoverDescSpan.descent_comp", "child": "Development_AbelianVarietyTheory_Counterexamples_ThetaValuation_CongruenceSpanLevel", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CoverDescSpan.descent_comp", "child": "Development_AbelianVarietyTheory_Proofs_JetHarmonics_MemCuspFormsOfMultipleRationalIsometryMove", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CoverDescSpan.descent_comp", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_MovedSectionReadingEqMovedFrameReading", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CoverDescSpan.descent_comp", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_BaseCoverFramesDifferByRationalIsometry", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CoverDescSpan.descent_comp", "child": "Development_AbelianVarietyTheory_Definitions_NonGaloisDescent_IntFormsSubset", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CoverDescSpan.descent_comp", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_ExistsCoverDictionaryAdelicElementComponent", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CoverDescSpan.descent_comp", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_RightTranslationLiftEqLevelMoveUnitConst", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CoverDescSpan.descent_comp", "child": "Development_AbelianVarietyTheory_Definitions_HeightFunctions_XiValIffXiAt", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CoverDescSpan.descent_comp", "child": "Development_AbelianVarietyTheory_Definitions_ExistenceOfLattices_CoeSelfDualLatticeInFrameCoordinatesEq", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CoverDescSpan.descent_comp", "child": "ReciprocityTheory.MultiplicativeHeights.Closed.rank", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.HeisFlip.at_neg_hTens", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_SchrodingerPreservesSchwartzBruhat", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.HeisFlip.at_neg_hTens", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_AdelicTraceSupportedAtSplitPlaceStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.HeisFlip.at_neg_hTens", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_LatAtVAtStable", "via": ["solution", "statement"]}
@@ -15969,19 +15969,19 @@
 {"parent": "GlobalTheory.BCT.GlobLev.sub_one_entry_mem", "child": "GlobalTheory.LocalData.isLocalField", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.BCT.GlobLev.sub_one_entry_mem", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_EventuallyLocalIntegralPointsMemOpenSubgroupDefi", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.BCT.GlobLev.sub_one_entry_mem", "child": "Formalism.UG.Final.SplitPts", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.CoverDescSpan.mem_span_baseForms", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_MulVecMemIdealLatHat", "via": ["statement"]}
-{"parent": "GlobalTheory.CoverDescSpan.mem_span_baseForms", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_CoverFormLevelInvariantMemSpanBaseForms", "via": ["statement"]}
-{"parent": "GlobalTheory.CoverDescSpan.mem_span_baseForms", "child": "Development_AbelianVarietyTheory_Proofs_FoundationProofs_ExistsCoversOfHalves", "via": ["statement"]}
-{"parent": "GlobalTheory.CoverDescSpan.mem_span_baseForms", "child": "Development_AbelianVarietyTheory_Counterexamples_ThetaValuation_CongruenceSpanLevel", "via": ["statement"]}
-{"parent": "GlobalTheory.CoverDescSpan.mem_span_baseForms", "child": "Development_AbelianVarietyTheory_Proofs_JetHarmonics_MemCuspFormsOfMultipleRationalIsometryMove", "via": ["statement"]}
-{"parent": "GlobalTheory.CoverDescSpan.mem_span_baseForms", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_MovedSectionReadingEqMovedFrameReading", "via": ["statement"]}
-{"parent": "GlobalTheory.CoverDescSpan.mem_span_baseForms", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_BaseCoverFramesDifferByRationalIsometry", "via": ["statement"]}
-{"parent": "GlobalTheory.CoverDescSpan.mem_span_baseForms", "child": "Development_AbelianVarietyTheory_Definitions_NonGaloisDescent_IntFormsSubset", "via": ["statement"]}
-{"parent": "GlobalTheory.CoverDescSpan.mem_span_baseForms", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_ExistsCoverDictionaryAdelicElementComponent", "via": ["statement"]}
-{"parent": "GlobalTheory.CoverDescSpan.mem_span_baseForms", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_RightTranslationLiftEqLevelMoveUnitConst", "via": ["statement"]}
-{"parent": "GlobalTheory.CoverDescSpan.mem_span_baseForms", "child": "Development_AbelianVarietyTheory_Definitions_HeightFunctions_XiValIffXiAt", "via": ["statement"]}
-{"parent": "GlobalTheory.CoverDescSpan.mem_span_baseForms", "child": "Development_AbelianVarietyTheory_Definitions_ExistenceOfLattices_CoeSelfDualLatticeInFrameCoordinatesEq", "via": ["statement"]}
-{"parent": "GlobalTheory.CoverDescSpan.mem_span_baseForms", "child": "UpperTheory.MUQ.mu", "via": ["statement"]}
+{"parent": "GlobalTheory.CoverDescSpan.mem_span_baseForms", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_MulVecMemIdealLatHat", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CoverDescSpan.mem_span_baseForms", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_CoverFormLevelInvariantMemSpanBaseForms", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CoverDescSpan.mem_span_baseForms", "child": "Development_AbelianVarietyTheory_Proofs_FoundationProofs_ExistsCoversOfHalves", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CoverDescSpan.mem_span_baseForms", "child": "Development_AbelianVarietyTheory_Counterexamples_ThetaValuation_CongruenceSpanLevel", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CoverDescSpan.mem_span_baseForms", "child": "Development_AbelianVarietyTheory_Proofs_JetHarmonics_MemCuspFormsOfMultipleRationalIsometryMove", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CoverDescSpan.mem_span_baseForms", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_MovedSectionReadingEqMovedFrameReading", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CoverDescSpan.mem_span_baseForms", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_BaseCoverFramesDifferByRationalIsometry", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CoverDescSpan.mem_span_baseForms", "child": "Development_AbelianVarietyTheory_Definitions_NonGaloisDescent_IntFormsSubset", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CoverDescSpan.mem_span_baseForms", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_ExistsCoverDictionaryAdelicElementComponent", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CoverDescSpan.mem_span_baseForms", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_RightTranslationLiftEqLevelMoveUnitConst", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CoverDescSpan.mem_span_baseForms", "child": "Development_AbelianVarietyTheory_Definitions_HeightFunctions_XiValIffXiAt", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CoverDescSpan.mem_span_baseForms", "child": "Development_AbelianVarietyTheory_Definitions_ExistenceOfLattices_CoeSelfDualLatticeInFrameCoordinatesEq", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CoverDescSpan.mem_span_baseForms", "child": "UpperTheory.MUQ.mu", "via": ["solution", "statement"]}
 {"parent": "RNotes_PartII_Chapter05_Entry_5_3_3", "child": "RNotes_PartII_Chapter03_Entry_3_4_5", "via": ["statement"]}
 {"parent": "RNotes_PartII_Chapter05_Entry_5_3_3", "child": "RNotes_PartII_Chapter05_Entry_5_3_1", "via": ["statement"]}
 {"parent": "PositivityTheory.Rg.Sw.Glob.RhoH.compAt_cT_mul", "child": "Development_WeilBound_RepresentationTheoryGL_SiegelWeilProof_HolomorphicContinuation_GlobalGaussLaws_FourierZeroN", "via": ["solution", "statement"]}

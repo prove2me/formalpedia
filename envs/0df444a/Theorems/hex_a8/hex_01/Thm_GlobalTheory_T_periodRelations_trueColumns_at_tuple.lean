@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_01.Thm_GlobalTheory_T_periodRelations_trueColumns_at_tuple
 -- name    : GlobalTheory.T.periodRelations_trueColumns_at_tuple
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:01:20.121696+00:00
 -- url     : https://prove2.me/theorems/a801ba4c-6fac-5e46-864b-b458616e720f

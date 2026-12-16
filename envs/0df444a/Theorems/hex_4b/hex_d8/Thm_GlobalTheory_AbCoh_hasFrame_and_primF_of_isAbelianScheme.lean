@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_d8.Thm_GlobalTheory_AbCoh_hasFrame_and_primF_of_isAbelianScheme
 -- name    : GlobalTheory.AbCoh.hasFrame_and_primF_of_isAbelianScheme
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:17:20.708984+00:00
 -- url     : https://prove2.me/theorems/4bd85d70-e261-56af-b2b8-96f4c527dd85

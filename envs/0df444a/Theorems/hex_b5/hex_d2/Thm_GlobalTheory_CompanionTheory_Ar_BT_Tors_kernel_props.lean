@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_d2.Thm_GlobalTheory_CompanionTheory_Ar_BT_Tors_kernel_props
 -- name    : GlobalTheory.CompanionTheory.Ar.BT.Tors.kernel_props
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:03:44.627783+00:00
 -- url     : https://prove2.me/theorems/b5d2ece7-a53a-5cd4-8239-2abc308e6648

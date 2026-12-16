@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_93.Thm_GlobalTheory_T_twistedExpansion_adicSums_admissibleBase
 -- name    : GlobalTheory.T.twistedExpansion_adicSums_admissibleBase
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T11:12:26.029379+00:00
 -- url     : https://prove2.me/theorems/b2939bf5-ffbd-5072-9029-3e03c4a75bfc

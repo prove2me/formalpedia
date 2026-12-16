@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_a1.Thm_GlobalTheory_PenChart_sub_of_mem
 -- name    : GlobalTheory.PenChart.sub_of_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:06:08.919991+00:00
 -- url     : https://prove2.me/theorems/07a1ae37-bbb9-5fdf-8430-6cde94ff4614

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_79.Thm_GlobalTheory_FlatModel_RetractionModules_exists_corr_left
 -- name    : GlobalTheory.FlatModel.RetractionModules.exists_corr_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:38:04.565665+00:00
 -- url     : https://prove2.me/theorems/8c79059e-11f4-53ac-9503-62b7e6bd6b47

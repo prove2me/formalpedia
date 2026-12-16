@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_9c.Thm_GlobalTheory_Mum_Desc_eqv_down
 -- name    : GlobalTheory.Mum.Desc.eqv_down
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:10:09.002361+00:00
 -- url     : https://prove2.me/theorems/fa9c2820-28a6-5428-96ee-665e54e431e6

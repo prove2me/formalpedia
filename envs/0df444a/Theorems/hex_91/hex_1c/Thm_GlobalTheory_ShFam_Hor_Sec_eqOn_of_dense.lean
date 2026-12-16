@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_1c.Thm_GlobalTheory_ShFam_Hor_Sec_eqOn_of_dense
 -- name    : GlobalTheory.ShFam.Hor.Sec.eqOn_of_dense
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:44:49.308553+00:00
 -- url     : https://prove2.me/theorems/911cdf34-ef20-5515-8cf0-b424b20a5da5

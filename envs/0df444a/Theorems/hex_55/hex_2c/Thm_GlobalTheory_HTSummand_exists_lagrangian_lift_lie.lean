@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_2c.Thm_GlobalTheory_HTSummand_exists_lagrangian_lift_lie
 -- name    : GlobalTheory.HTSummand.exists_lagrangian_lift_lie
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:12:27.867751+00:00
 -- url     : https://prove2.me/theorems/552c4345-f5dd-5fd4-83a7-60a14bc9af52

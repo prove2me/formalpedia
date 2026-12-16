@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_5e.Thm_GlobalTheory_LevRingDesc_pull_sum
 -- name    : GlobalTheory.LevRingDesc.pull_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:45:57.689689+00:00
 -- url     : https://prove2.me/theorems/645eeb88-ab2e-5d2b-bdc7-4861f446aa5a

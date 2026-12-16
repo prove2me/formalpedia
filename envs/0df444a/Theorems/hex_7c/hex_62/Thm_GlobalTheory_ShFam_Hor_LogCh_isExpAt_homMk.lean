@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_62.Thm_GlobalTheory_ShFam_Hor_LogCh_isExpAt_homMk
 -- name    : GlobalTheory.ShFam.Hor.LogCh.isExpAt_homMk
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:35:32.956489+00:00
 -- url     : https://prove2.me/theorems/7c6248ba-7ca3-5231-899e-c58ff857dc52

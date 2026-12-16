@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_a2.Thm_GlobalTheory_ExtCoeff_exists_extC
 -- name    : GlobalTheory.ExtCoeff.exists_extC
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:28:52.782567+00:00
 -- url     : https://prove2.me/theorems/78a2cacd-de7d-54f8-bc10-c6f709263708

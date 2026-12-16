@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_d6.Thm_GlobalTheory_T_point_decoration_agree_below
 -- name    : GlobalTheory.T.point_decoration_agree_below
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:06:33.561229+00:00
 -- url     : https://prove2.me/theorems/17d637f3-a96e-59e2-81f0-05d9ccfcf984

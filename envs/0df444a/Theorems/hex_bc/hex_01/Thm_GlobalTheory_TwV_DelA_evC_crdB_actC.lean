@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_01.Thm_GlobalTheory_TwV_DelA_evC_crdB_actC
 -- name    : GlobalTheory.TwV.DelA.evC_crdB_actC
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T08:31:35.647126+00:00
 -- url     : https://prove2.me/theorems/bc01c796-ae33-535a-9e13-2cee1a258701

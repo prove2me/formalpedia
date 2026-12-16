@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_5e.Thm_GlobalTheory_T_thetaOneMap_baseTuple_of_characterisation_extremal
 -- name    : GlobalTheory.T.thetaOneMap_baseTuple_of_characterisation_extremal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T05:50:22.743457+00:00
 -- url     : https://prove2.me/theorems/d15e5032-f3fe-5096-9b59-4ffabc874f5f

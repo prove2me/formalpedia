@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_cc.Thm_GlobalTheory_GeometricAction_geoAct
 -- name    : GlobalTheory.GeometricAction.geoAct
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T20:46:42.578993+00:00
 -- url     : https://prove2.me/theorems/c8cc7638-7fc9-5912-ae7a-7227ead0987c

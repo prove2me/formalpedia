@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_d8.Thm_GlobalTheory_FlatModel_coe_valued
 -- name    : GlobalTheory.FlatModel.coe_valued
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:58:53.7718+00:00
 -- url     : https://prove2.me/theorems/87d86031-3670-5dfa-8a8e-da7a672ea184

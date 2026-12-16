@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_3b.Thm_GlobalTheory_RatPt_isPtAd_rat
 -- name    : GlobalTheory.RatPt.isPtAd_rat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:44:35.959798+00:00
 -- url     : https://prove2.me/theorems/123bd9d3-b444-57a2-b5eb-99be0cdd660b

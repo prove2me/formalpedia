@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_51.Thm_GlobalTheory_CxConn_exists_holoOn_univ_of_local
 -- name    : GlobalTheory.CxConn.exists_holoOn_univ_of_local
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:17:54.618977+00:00
 -- url     : https://prove2.me/theorems/9251f739-1cd1-5832-be32-1425b949f97e

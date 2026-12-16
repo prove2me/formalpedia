@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_f3.Thm_GlobalTheory_T_seeSaw_twistPlace_finitely_many_cells
 -- name    : GlobalTheory.T.seeSaw_twistPlace_finitely_many_cells
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:28:31.487063+00:00
 -- url     : https://prove2.me/theorems/77f398ba-bbf0-5792-a710-2701b18cbd90

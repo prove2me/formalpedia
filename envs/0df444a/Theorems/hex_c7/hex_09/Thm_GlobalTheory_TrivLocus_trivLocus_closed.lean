@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_09.Thm_GlobalTheory_TrivLocus_trivLocus_closed
 -- name    : GlobalTheory.TrivLocus.trivLocus_closed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:06:27.604636+00:00
 -- url     : https://prove2.me/theorems/c709d03b-410f-5cae-9a22-8bfbf7cb1523

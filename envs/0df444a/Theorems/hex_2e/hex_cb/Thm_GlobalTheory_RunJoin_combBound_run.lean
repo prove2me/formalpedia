@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_cb.Thm_GlobalTheory_RunJoin_combBound_run
 -- name    : GlobalTheory.RunJoin.combBound_run
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T13:36:39.032557+00:00
 -- url     : https://prove2.me/theorems/2ecb7a0c-09a8-5561-9b65-027d6796cbbc

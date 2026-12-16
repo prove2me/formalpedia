@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_6c.Thm_GlobalTheory_T_exists_unitConstant_coverPullbackReading
 -- name    : GlobalTheory.T.exists_unitConstant_coverPullbackReading
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T07:16:03.477642+00:00
 -- url     : https://prove2.me/theorems/4f6c9dfd-bd65-511d-91f0-b2d8c5970da9

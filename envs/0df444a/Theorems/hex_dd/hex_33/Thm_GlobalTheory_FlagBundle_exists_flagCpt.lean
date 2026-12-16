@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_33.Thm_GlobalTheory_FlagBundle_exists_flagCpt
 -- name    : GlobalTheory.FlagBundle.exists_flagCpt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:58:44.277248+00:00
 -- url     : https://prove2.me/theorems/dd338df9-d407-591a-804e-5e3ddb888b2e

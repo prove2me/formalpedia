@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_81.Thm_GlobalTheory_T_exists_section_nonzero_uniformised_model_dvr
 -- name    : GlobalTheory.T.exists_section_nonzero_uniformised_model_dvr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:31:47.562941+00:00
 -- url     : https://prove2.me/theorems/a6810941-4644-5bac-bc6f-1f7e4ef39f96

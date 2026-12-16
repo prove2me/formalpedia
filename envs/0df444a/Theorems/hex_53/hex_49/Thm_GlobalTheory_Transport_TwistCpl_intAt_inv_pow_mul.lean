@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_49.Thm_GlobalTheory_Transport_TwistCpl_intAt_inv_pow_mul
 -- name    : GlobalTheory.Transport.TwistCpl.intAt_inv_pow_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:03:39.485386+00:00
 -- url     : https://prove2.me/theorems/5349baa5-00cc-5aac-901a-e41d45956364

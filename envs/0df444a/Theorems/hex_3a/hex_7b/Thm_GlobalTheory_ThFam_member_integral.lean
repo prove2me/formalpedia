@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_7b.Thm_GlobalTheory_ThFam_member_integral
 -- name    : GlobalTheory.ThFam.member_integral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:33:05.134283+00:00
 -- url     : https://prove2.me/theorems/3a7bd3d9-c0cf-569f-b477-dfae38c51963

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_e4.Thm_GlobalTheory_T_exists_sections_on_open_pull
 -- name    : GlobalTheory.T.exists_sections_on_open_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:37:24.418491+00:00
 -- url     : https://prove2.me/theorems/49e4704f-3216-5c15-8367-6e4c398a4804

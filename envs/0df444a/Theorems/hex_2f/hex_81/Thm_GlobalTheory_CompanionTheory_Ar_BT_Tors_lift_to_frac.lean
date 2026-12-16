@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_81.Thm_GlobalTheory_CompanionTheory_Ar_BT_Tors_lift_to_frac
 -- name    : GlobalTheory.CompanionTheory.Ar.BT.Tors.lift_to_frac
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:18:20.097485+00:00
 -- url     : https://prove2.me/theorems/2f815636-bdbb-58f9-b7c4-70573e2447bc

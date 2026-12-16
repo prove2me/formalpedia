@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_55.Thm_GlobalTheory_HilbFam_iterD_eq_jet_of_count
 -- name    : GlobalTheory.HilbFam.iterD_eq_jet_of_count
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T03:25:18.495706+00:00
 -- url     : https://prove2.me/theorems/89554cd0-f39d-55f3-8488-c57fc304c218

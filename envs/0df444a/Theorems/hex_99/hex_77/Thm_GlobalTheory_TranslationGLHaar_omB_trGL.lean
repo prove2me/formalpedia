@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_77.Thm_GlobalTheory_TranslationGLHaar_omB_trGL
 -- name    : GlobalTheory.TranslationGLHaar.omB_trGL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:58:18.892475+00:00
 -- url     : https://prove2.me/theorems/99776e1e-12bd-5d28-aff2-84d7e81bcde6

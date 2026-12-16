@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_95.Thm_GlobalTheory_SemiAbSurj_exists_root_unit
 -- name    : GlobalTheory.SemiAbSurj.exists_root_unit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:34:13.304315+00:00
 -- url     : https://prove2.me/theorems/7e959171-117b-53de-ad12-9ccc8abbaaf4

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_f8.Thm_GlobalTheory_TwFam_ExpandsIn_iff_expandsAt
 -- name    : GlobalTheory.TwFam.ExpandsIn.iff_expandsAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:06:06.822739+00:00
 -- url     : https://prove2.me/theorems/37f8a5dc-17c6-537d-8015-74dfb1044883

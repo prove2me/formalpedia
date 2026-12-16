@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_4d.Thm_GlobalTheory_T_finiteIdeleModulus_prod_localUnitIdeles
 -- name    : GlobalTheory.T.finiteIdeleModulus_prod_localUnitIdeles
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:46:51.495251+00:00
 -- url     : https://prove2.me/theorems/b34de34e-9298-5f98-ab65-9faaf67d465e

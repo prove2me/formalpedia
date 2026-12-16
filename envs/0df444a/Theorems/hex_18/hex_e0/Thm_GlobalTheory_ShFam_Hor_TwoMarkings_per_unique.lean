@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_e0.Thm_GlobalTheory_ShFam_Hor_TwoMarkings_per_unique
 -- name    : GlobalTheory.ShFam.Hor.TwoMarkings.per_unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:33:57.561335+00:00
 -- url     : https://prove2.me/theorems/18e0d78f-9dcb-59c0-8847-55e7be720f10

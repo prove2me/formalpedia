@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_de.Thm_GlobalTheory_TopRat_xiPt_top_smul
 -- name    : GlobalTheory.TopRat.xiPt_top_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:29:35.43252+00:00
 -- url     : https://prove2.me/theorems/42de8876-84b1-5e7e-8d84-15fd840b9972

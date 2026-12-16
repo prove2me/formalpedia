@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_f1.Thm_GlobalTheory_CovTop_BadRep_half_data
 -- name    : GlobalTheory.CovTop.BadRep.half_data
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:08:09.253762+00:00
 -- url     : https://prove2.me/theorems/baf12a71-183a-5818-804b-5b00caa11911

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_b0.Thm_GlobalTheory_CoverGalois_exists_goodCover_galois
 -- name    : GlobalTheory.CoverGalois.exists_goodCover_galois
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T17:20:12.588577+00:00
 -- url     : https://prove2.me/theorems/a6b08246-7c5c-51f2-9f60-ad1510dd4637

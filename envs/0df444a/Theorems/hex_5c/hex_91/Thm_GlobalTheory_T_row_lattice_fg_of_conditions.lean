@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_91.Thm_GlobalTheory_T_row_lattice_fg_of_conditions
 -- name    : GlobalTheory.T.row_lattice_fg_of_conditions
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:52:03.714926+00:00
 -- url     : https://prove2.me/theorems/5c9151ff-498a-50fa-8727-66bf818b3390

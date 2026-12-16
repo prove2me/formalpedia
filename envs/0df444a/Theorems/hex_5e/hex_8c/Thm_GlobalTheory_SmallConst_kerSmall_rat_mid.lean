@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_8c.Thm_GlobalTheory_SmallConst_kerSmall_rat_mid
 -- name    : GlobalTheory.SmallConst.kerSmall_rat_mid
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:14:38.88886+00:00
 -- url     : https://prove2.me/theorems/5e8c565d-fd07-595f-8879-6ece271d2d53

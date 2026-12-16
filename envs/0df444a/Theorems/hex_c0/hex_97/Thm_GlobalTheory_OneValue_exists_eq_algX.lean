@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_97.Thm_GlobalTheory_OneValue_exists_eq_algX
 -- name    : GlobalTheory.OneValue.exists_eq_algX
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:25:34.008664+00:00
 -- url     : https://prove2.me/theorems/c09782cc-9b97-5c79-8528-b22bdd94f287

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_b4.Thm_GlobalTheory_CoisoCount_rank_bound
 -- name    : GlobalTheory.CoisoCount.rank_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:17:30.751145+00:00
 -- url     : https://prove2.me/theorems/28b48f53-608d-5e7b-86ce-5e0406692029

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_cd.Thm_GlobalTheory_T_self_dual_frame_vacuum_step_alt
 -- name    : GlobalTheory.T.self_dual_frame_vacuum_step_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:34:56.303643+00:00
 -- url     : https://prove2.me/theorems/98cd8e8c-771e-546b-93c0-c355648a3e95

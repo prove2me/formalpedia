@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_f9.Thm_GlobalTheory_RefSum_ToWeight_size_le
 -- name    : GlobalTheory.RefSum.ToWeight.size_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:41:32.729601+00:00
 -- url     : https://prove2.me/theorems/28f909c9-ce9b-5141-8f10-0f2beaf98381

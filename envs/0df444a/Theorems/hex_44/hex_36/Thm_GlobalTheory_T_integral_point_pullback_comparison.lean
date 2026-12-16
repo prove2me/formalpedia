@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_36.Thm_GlobalTheory_T_integral_point_pullback_comparison
 -- name    : GlobalTheory.T.integral_point_pullback_comparison
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-11T05:37:06.836285+00:00
 -- url     : https://prove2.me/theorems/4436b363-187f-56ca-a4d0-65e74cebfbdd

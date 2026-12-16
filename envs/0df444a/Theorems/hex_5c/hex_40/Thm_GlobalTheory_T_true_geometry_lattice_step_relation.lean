@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_40.Thm_GlobalTheory_T_true_geometry_lattice_step_relation
 -- name    : GlobalTheory.T.true_geometry_lattice_step_relation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:59:33.058224+00:00
 -- url     : https://prove2.me/theorems/5c407a6e-9421-5858-bc20-1fb9c4d2e155

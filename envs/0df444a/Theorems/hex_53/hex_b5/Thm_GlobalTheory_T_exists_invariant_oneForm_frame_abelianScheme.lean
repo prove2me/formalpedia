@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_b5.Thm_GlobalTheory_T_exists_invariant_oneForm_frame_abelianScheme
 -- name    : GlobalTheory.T.exists_invariant_oneForm_frame_abelianScheme
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:24:41.369485+00:00
 -- url     : https://prove2.me/theorems/53b59e48-0ff8-51c8-8666-d6a34b739505

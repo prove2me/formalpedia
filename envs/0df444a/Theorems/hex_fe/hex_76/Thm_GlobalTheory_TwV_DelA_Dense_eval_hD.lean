@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_76.Thm_GlobalTheory_TwV_DelA_Dense_eval_hD
 -- name    : GlobalTheory.TwV.DelA.Dense.eval_hD
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:23:54.161798+00:00
 -- url     : https://prove2.me/theorems/fe762b4b-8694-5f04-beb9-849dd8652b7c

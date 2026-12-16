@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_63.Thm_GlobalTheory_TwFam_Gen0_gen_of_mem
 -- name    : GlobalTheory.TwFam.Gen0.gen_of_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:05:39.017435+00:00
 -- url     : https://prove2.me/theorems/57636245-a365-557f-9fce-d2c9fd3e0ac1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_b4.Thm_GlobalTheory_TwFamGlue_exists_down
 -- name    : GlobalTheory.TwFamGlue.exists_down
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:07:46.157659+00:00
 -- url     : https://prove2.me/theorems/17b41ae9-2157-5ee2-bd68-cdb026c90d3c

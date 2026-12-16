@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_78.Thm_GlobalTheory_TopZeroFirst_datum_end
 -- name    : GlobalTheory.TopZeroFirst.datum_end
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:35:41.662485+00:00
 -- url     : https://prove2.me/theorems/64788c6b-4f6b-51e4-bed7-ab8859cf3004

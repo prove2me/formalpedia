@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_47.Thm_GlobalTheory_TwoTors_tripleFibreProjOneThree_comp_fiberProductMulTwoToTwoTorsion
 -- name    : GlobalTheory.TwoTors.tripleFibreProjOneThree_comp_fiberProductMulTwoToTwoTorsion
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:51:53.884327+00:00
 -- url     : https://prove2.me/theorems/e647cc55-8891-5f3f-96d4-cfd389b87249

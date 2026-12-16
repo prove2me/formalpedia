@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_41.Thm_GlobalTheory_T_matched_triple_character_twist
 -- name    : GlobalTheory.T.matched_triple_character_twist
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T11:37:27.076559+00:00
 -- url     : https://prove2.me/theorems/264139c9-3112-5943-a7cf-7dc6532b37fe

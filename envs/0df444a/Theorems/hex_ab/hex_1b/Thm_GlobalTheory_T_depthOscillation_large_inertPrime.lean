@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_1b.Thm_GlobalTheory_T_depthOscillation_large_inertPrime
 -- name    : GlobalTheory.T.depthOscillation_large_inertPrime
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:53:44.430848+00:00
 -- url     : https://prove2.me/theorems/ab1b27dd-6874-51a5-bbb9-7bbd87f17546

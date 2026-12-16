@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_75.Thm_GlobalTheory_T_keepsRegular_compatible_map
 -- name    : GlobalTheory.T.keepsRegular_compatible_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:24:52.337655+00:00
 -- url     : https://prove2.me/theorems/ef75b71d-23af-58a3-8746-2e4cbfdedda2

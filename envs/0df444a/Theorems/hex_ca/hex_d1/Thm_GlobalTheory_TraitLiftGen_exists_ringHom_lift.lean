@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_d1.Thm_GlobalTheory_TraitLiftGen_exists_ringHom_lift
 -- name    : GlobalTheory.TraitLiftGen.exists_ringHom_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:55:04.813697+00:00
 -- url     : https://prove2.me/theorems/cad1212c-f6be-56e2-b801-1d42e499464e

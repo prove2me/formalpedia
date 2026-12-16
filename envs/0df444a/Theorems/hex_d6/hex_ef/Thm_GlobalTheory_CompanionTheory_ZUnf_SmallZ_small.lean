@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_ef.Thm_GlobalTheory_CompanionTheory_ZUnf_SmallZ_small
 -- name    : GlobalTheory.CompanionTheory.ZUnf.SmallZ.small
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T11:50:48.789002+00:00
 -- url     : https://prove2.me/theorems/d6efae31-54ea-5337-92e1-95177f27261f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_aa.Thm_GlobalTheory_TwistRat_twist_mem_fieldRange
 -- name    : GlobalTheory.TwistRat.twist_mem_fieldRange
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:45:21.947117+00:00
 -- url     : https://prove2.me/theorems/8aaab750-65bf-5e4a-81ff-427b899160b5

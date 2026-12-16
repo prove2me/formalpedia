@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_fd.Thm_GlobalTheory_LevRingDesc_exists_pullMap
 -- name    : GlobalTheory.LevRingDesc.exists_pullMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:45:20.717592+00:00
 -- url     : https://prove2.me/theorems/b5fd8a5b-d82e-5867-8e1c-83734fbbcf7a

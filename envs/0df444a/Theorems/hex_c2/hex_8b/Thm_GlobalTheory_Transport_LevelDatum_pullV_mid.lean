@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_8b.Thm_GlobalTheory_Transport_LevelDatum_pullV_mid
 -- name    : GlobalTheory.Transport.LevelDatum.pullV_mid
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:50:29.177746+00:00
 -- url     : https://prove2.me/theorems/c28bffe4-b16a-5fbe-8f98-6c4254c0b53d

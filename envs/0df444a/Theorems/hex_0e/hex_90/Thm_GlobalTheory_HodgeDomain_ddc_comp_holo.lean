@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_90.Thm_GlobalTheory_HodgeDomain_ddc_comp_holo
 -- name    : GlobalTheory.HodgeDomain.ddc_comp_holo
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:48:30.037578+00:00
 -- url     : https://prove2.me/theorems/0e90e982-826c-5b2f-a8ba-6cb4f098a442

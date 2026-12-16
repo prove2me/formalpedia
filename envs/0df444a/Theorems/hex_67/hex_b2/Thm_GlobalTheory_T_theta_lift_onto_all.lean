@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_b2.Thm_GlobalTheory_T_theta_lift_onto_all
 -- name    : GlobalTheory.T.theta_lift_onto_all
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:55:14.740067+00:00
 -- url     : https://prove2.me/theorems/67b2bc39-c5ac-5aba-8e02-1320b84befe2

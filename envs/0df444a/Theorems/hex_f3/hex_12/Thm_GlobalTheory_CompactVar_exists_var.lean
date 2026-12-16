@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_12.Thm_GlobalTheory_CompactVar_exists_var
 -- name    : GlobalTheory.CompactVar.exists_var
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:19:39.137486+00:00
 -- url     : https://prove2.me/theorems/f3124997-8ab4-5744-88ab-eb27dae99423

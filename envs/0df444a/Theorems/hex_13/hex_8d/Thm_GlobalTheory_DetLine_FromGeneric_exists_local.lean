@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_8d.Thm_GlobalTheory_DetLine_FromGeneric_exists_local
 -- name    : GlobalTheory.DetLine.FromGeneric.exists_local
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:06:36.072755+00:00
 -- url     : https://prove2.me/theorems/138d096e-131f-58a3-974d-66eadc1c735c

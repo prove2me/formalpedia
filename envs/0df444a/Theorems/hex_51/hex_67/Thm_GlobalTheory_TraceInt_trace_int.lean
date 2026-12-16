@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_67.Thm_GlobalTheory_TraceInt_trace_int
 -- name    : GlobalTheory.TraceInt.trace_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:51:27.264608+00:00
 -- url     : https://prove2.me/theorems/51677737-6228-5fac-b717-fe321317fe4d

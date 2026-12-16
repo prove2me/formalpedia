@@ -30913,13 +30913,13 @@
 {"parent": "GraphTensorCP.Supplement.theorem_3_4", "child": "GraphTensorCP_IsAlignedPartialSum", "via": ["statement"]}
 {"parent": "GraphTensorCP.Supplement.theorem_3_4", "child": "GraphTensorCP_wt", "via": ["statement"]}
 {"parent": "GraphTensorCP.Supplement.theorem_3_4", "child": "mme_degeneration", "via": ["statement"]}
-{"parent": "GraphTensorCP.Supplement.theorem_5_6", "child": "GraphTensorCP_IsDimMatrix", "via": ["statement"]}
-{"parent": "GraphTensorCP.Supplement.theorem_5_6", "child": "GraphTensorCP_Supplement_uCP", "via": ["statement"]}
-{"parent": "GraphTensorCP.Supplement.theorem_5_6", "child": "GraphTensorCP_maxCut", "via": ["statement"]}
-{"parent": "GraphTensorCP.Supplement.theorem_5_6", "child": "GraphTensorCP_specWeight", "via": ["statement"]}
-{"parent": "GraphTensorCP.Supplement.theorem_5_6", "child": "GraphTensorCP_uCPDelta", "via": ["statement"]}
-{"parent": "GraphTensorCP.Supplement.theorem_5_6", "child": "GraphTensorCP_wt", "via": ["statement"]}
-{"parent": "GraphTensorCP.Supplement.theorem_5_6", "child": "mme_tensor_rank", "via": ["statement"]}
+{"parent": "GraphTensorCP.Supplement.theorem_5_6", "child": "GraphTensorCP_IsDimMatrix", "via": ["solution", "statement"]}
+{"parent": "GraphTensorCP.Supplement.theorem_5_6", "child": "GraphTensorCP_Supplement_uCP", "via": ["solution", "statement"]}
+{"parent": "GraphTensorCP.Supplement.theorem_5_6", "child": "GraphTensorCP_maxCut", "via": ["solution", "statement"]}
+{"parent": "GraphTensorCP.Supplement.theorem_5_6", "child": "GraphTensorCP_specWeight", "via": ["solution", "statement"]}
+{"parent": "GraphTensorCP.Supplement.theorem_5_6", "child": "GraphTensorCP_uCPDelta", "via": ["solution", "statement"]}
+{"parent": "GraphTensorCP.Supplement.theorem_5_6", "child": "GraphTensorCP_wt", "via": ["solution", "statement"]}
+{"parent": "GraphTensorCP.Supplement.theorem_5_6", "child": "mme_tensor_rank", "via": ["solution", "statement"]}
 {"parent": "GraphTensorCP.Supplement.theorem_6_10", "child": "GraphTensorCP_Supplement_completeMultipartiteGraph", "via": ["statement"]}
 {"parent": "GraphTensorCP.Supplement.theorem_6_10", "child": "GraphTensorCP_Supplement_uCP", "via": ["statement"]}
 {"parent": "GraphTensorCP.Supplement.theorem_6_10", "child": "GraphTensorCP_maxCut", "via": ["statement"]}
@@ -30957,7 +30957,7 @@
 {"parent": "GraphTensorCP.lemma_4_2", "child": "GraphTensorCP_profile", "via": ["solution", "statement"]}
 {"parent": "GraphTensorCP.lemma_4_5", "child": "GraphTensorCP_profile", "via": ["statement"]}
 {"parent": "GraphTensorCP.lemma_4_8", "child": "GraphTensorCP_profile", "via": ["statement"]}
-{"parent": "GraphTensorCP.lemma_5_1", "child": "GraphTensorCP_specWeight", "via": ["statement"]}
+{"parent": "GraphTensorCP.lemma_5_1", "child": "GraphTensorCP_specWeight", "via": ["solution", "statement"]}
 {"parent": "GraphTensorCP.lemma_5_4", "child": "GraphTensorCP_specWeight", "via": ["solution", "statement"]}
 {"parent": "GraphTensorCP.lemma_5_4", "child": "GraphTensorCP_wt", "via": ["solution", "statement"]}
 {"parent": "GraphTensorCP.lemma_5_4", "child": "mme_tensor_rank", "via": ["solution", "statement"]}

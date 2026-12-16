@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_1c.Thm_GlobalTheory_GramFamily_isHolTo_cxPt
 -- name    : GlobalTheory.GramFamily.isHolTo_cxPt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:38:40.067163+00:00
 -- url     : https://prove2.me/theorems/601cd456-aa2f-51e1-bba2-fe68408d9d65

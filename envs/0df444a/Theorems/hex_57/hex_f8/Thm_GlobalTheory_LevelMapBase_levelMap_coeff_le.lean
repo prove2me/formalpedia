@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_f8.Thm_GlobalTheory_LevelMapBase_levelMap_coeff_le
 -- name    : GlobalTheory.LevelMapBase.levelMap_coeff_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:45:07.072899+00:00
 -- url     : https://prove2.me/theorems/57f8531e-da0b-58f3-864a-7a0de2c3c649

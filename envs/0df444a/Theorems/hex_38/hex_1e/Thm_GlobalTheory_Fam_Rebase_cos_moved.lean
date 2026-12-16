@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_1e.Thm_GlobalTheory_Fam_Rebase_cos_moved
 -- name    : GlobalTheory.Fam.Rebase.cos_moved
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:20:19.876992+00:00
 -- url     : https://prove2.me/theorems/381e4e37-d25f-55bd-9e94-d2e224deb08a

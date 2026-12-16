@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_33.Thm_GlobalTheory_RealGeoConst_exists_constants
 -- name    : GlobalTheory.RealGeoConst.exists_constants
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T21:17:05.811999+00:00
 -- url     : https://prove2.me/theorems/aa33dcc6-2f06-57b6-9472-1f31991adee1

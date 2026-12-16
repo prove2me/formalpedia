@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_b5.Thm_GlobalTheory_TopZeroFirst_fn_invariant
 -- name    : GlobalTheory.TopZeroFirst.fn_invariant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:40:20.564777+00:00
 -- url     : https://prove2.me/theorems/c0b59a4a-0b1e-5c4d-99a2-0c726295da3b

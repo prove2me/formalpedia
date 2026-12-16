@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_4b.Thm_GlobalTheory_CompanionTheory_LimV_carries_indFin
 -- name    : GlobalTheory.CompanionTheory.LimV.carries_indFin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:48:16.041035+00:00
 -- url     : https://prove2.me/theorems/614bc921-33c9-5035-bf3b-40f52ef0b52e

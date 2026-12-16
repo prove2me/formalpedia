@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_ea.Thm_GlobalTheory_T_commutator_pairing_eq_of_mumford_bundle_iso
 -- name    : GlobalTheory.T.commutator_pairing_eq_of_mumford_bundle_iso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:42:59.466542+00:00
 -- url     : https://prove2.me/theorems/6aea88d4-513b-5b09-af9a-3a9a1d577045

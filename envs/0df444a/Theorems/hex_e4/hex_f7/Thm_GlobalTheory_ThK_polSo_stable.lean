@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_f7.Thm_GlobalTheory_ThK_polSo_stable
 -- name    : GlobalTheory.ThK.polSo_stable
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:59:25.717705+00:00
 -- url     : https://prove2.me/theorems/e4f76dcc-9f28-5e1e-90ef-0ca4eab34d12

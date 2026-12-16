@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_80.Thm_GlobalTheory_T_isIntegralSection_everywhere_of_closedFibre
 -- name    : GlobalTheory.T.isIntegralSection_everywhere_of_closedFibre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:20:33.771833+00:00
 -- url     : https://prove2.me/theorems/70800200-66dd-5cd3-9af7-76eb00fa895e

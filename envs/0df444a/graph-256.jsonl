@@ -31699,23 +31699,23 @@
 {"parent": "GlobalTheory.SeeSaw.idV_le_idAt", "child": "Formalism.FourierDecayAlt.P.LEx2.L2", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.SeeSaw.idV_le_idAt", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_AutomorphicForms__ExistsNormLeHeightPow_a73f111d375ada63", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.SeeSaw.idV_le_idAt", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_AutomorphicForms__WeilRepresentationUnitaryPair_ea616377c41c0a47", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.Mem.Top.Bl.lUnif_atDat", "child": "Formalism_LocalToGlobal_NormalizedHeckeFactors_CoeffZeroNeOfMonicIrr", "via": ["statement"]}
-{"parent": "GlobalTheory.Mem.Top.Bl.lUnif_atDat", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_GeometricHalfCoreFormsUniformisationIntegral", "via": ["statement"]}
-{"parent": "GlobalTheory.Mem.Top.Bl.lUnif_atDat", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsEquivariantUnitConstantsGoodEmbeddingStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.Mem.Top.Bl.lUnif_atDat", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_GaloisGeometry__HoweUnram_eefddb7069b11965", "via": ["statement"]}
-{"parent": "GlobalTheory.Mem.Top.Bl.lUnif_atDat", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_HoldsUIff", "via": ["statement"]}
-{"parent": "GlobalTheory.Mem.Top.Bl.lUnif_atDat", "child": "Formalism_LocalToGlobal_Divisibility_LiftLat", "via": ["statement"]}
-{"parent": "GlobalTheory.Mem.Top.Bl.lUnif_atDat", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_LUnifOfRhoGeoEquivAll", "via": ["statement"]}
-{"parent": "GlobalTheory.Mem.Top.Bl.lUnif_atDat", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_AutomorphicForms__ExistsNormLeHeightPow_a73f111d375ada63", "via": ["statement"]}
-{"parent": "GlobalTheory.Mem.Top.Bl.lUnif_atDat", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_LUnifAtDat", "via": ["statement"]}
-{"parent": "GlobalTheory.Mem.Top.Bl.lUnif_atDat", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_PbEqOfPins", "via": ["statement"]}
-{"parent": "GlobalTheory.Mem.Top.Bl.lUnif_atDat", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_AutomorphicForms__HarishChandraFinite_65ac4ed5c44bce9e", "via": ["statement"]}
-{"parent": "GlobalTheory.Mem.Top.Bl.lUnif_atDat", "child": "Formalism.MainNotions.ModuliIntegralCharts.H1.FBIdAd.hX", "via": ["statement"]}
-{"parent": "GlobalTheory.Mem.Top.Bl.lUnif_atDat", "child": "Formalism_LocalToGlobal_IndefiniteReal_LinksW", "via": ["statement"]}
-{"parent": "GlobalTheory.Mem.Top.Bl.lUnif_atDat", "child": "GlobalTheory.FrameBiextId.hX", "via": ["statement"]}
-{"parent": "GlobalTheory.Mem.Top.Bl.lUnif_atDat", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_FinRepApply", "via": ["statement"]}
-{"parent": "GlobalTheory.Mem.Top.Bl.lUnif_atDat", "child": "Formalism_LocalToGlobal_IndefiniteReal_BaseLiftsPackageOfPrimitiveLinks", "via": ["statement"]}
-{"parent": "GlobalTheory.Mem.Top.Bl.lUnif_atDat", "child": "GlobalTheory.AnValPh1.hX", "via": ["statement"]}
+{"parent": "GlobalTheory.Mem.Top.Bl.lUnif_atDat", "child": "Formalism_LocalToGlobal_NormalizedHeckeFactors_CoeffZeroNeOfMonicIrr", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mem.Top.Bl.lUnif_atDat", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_GeometricHalfCoreFormsUniformisationIntegral", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mem.Top.Bl.lUnif_atDat", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsEquivariantUnitConstantsGoodEmbeddingStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mem.Top.Bl.lUnif_atDat", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_GaloisGeometry__HoweUnram_eefddb7069b11965", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mem.Top.Bl.lUnif_atDat", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_HoldsUIff", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mem.Top.Bl.lUnif_atDat", "child": "Formalism_LocalToGlobal_Divisibility_LiftLat", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mem.Top.Bl.lUnif_atDat", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_LUnifOfRhoGeoEquivAll", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mem.Top.Bl.lUnif_atDat", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_AutomorphicForms__ExistsNormLeHeightPow_a73f111d375ada63", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mem.Top.Bl.lUnif_atDat", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_LUnifAtDat", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mem.Top.Bl.lUnif_atDat", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_PbEqOfPins", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mem.Top.Bl.lUnif_atDat", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_AutomorphicForms__HarishChandraFinite_65ac4ed5c44bce9e", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mem.Top.Bl.lUnif_atDat", "child": "Formalism.MainNotions.ModuliIntegralCharts.H1.FBIdAd.hX", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mem.Top.Bl.lUnif_atDat", "child": "Formalism_LocalToGlobal_IndefiniteReal_LinksW", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mem.Top.Bl.lUnif_atDat", "child": "GlobalTheory.FrameBiextId.hX", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mem.Top.Bl.lUnif_atDat", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_FinRepApply", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mem.Top.Bl.lUnif_atDat", "child": "Formalism_LocalToGlobal_IndefiniteReal_BaseLiftsPackageOfPrimitiveLinks", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mem.Top.Bl.lUnif_atDat", "child": "GlobalTheory.AnValPh1.hX", "via": ["solution", "statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_ExistsOpenFixingSeesawVacuumDefiniteBottom", "child": "Formalism.FourierDecayAlt.P.StationaryPhaseModel.Sym.neg", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_ExistsOpenFixingSeesawVacuumDefiniteBottom", "child": "GlobalTheory.StepData.MaxM.neg", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_ExistsOpenFixingSeesawVacuumDefiniteBottom", "child": "GlobalTheory.ThetaModelGroup.IsLevel.neg", "via": ["statement"]}

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_9a.Thm_GlobalTheory_ShFam_Pad_Pull_grNorm_push
 -- name    : GlobalTheory.ShFam.Pad.Pull.grNorm_push
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:31:20.167524+00:00
 -- url     : https://prove2.me/theorems/739aa9ad-41ed-5a39-8fcb-8d8c95c4ce18

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_e9.Thm_GlobalTheory_UMin_ExtNZ_exists_sec_nz
 -- name    : GlobalTheory.UMin.ExtNZ.exists_sec_nz
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:55:36.340796+00:00
 -- url     : https://prove2.me/theorems/5ae9ef4a-aa33-5bee-91ed-eae5ab1026ca

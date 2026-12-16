@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_cd.Thm_GlobalTheory_FlatModel_RetractionModules_one_left_comp
 -- name    : GlobalTheory.FlatModel.RetractionModules.one_left_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:40:03.176017+00:00
 -- url     : https://prove2.me/theorems/3ecd25a7-bdc6-5680-96dd-fade78ee694b

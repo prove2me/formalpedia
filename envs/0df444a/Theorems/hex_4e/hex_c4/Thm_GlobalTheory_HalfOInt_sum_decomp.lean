@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_c4.Thm_GlobalTheory_HalfOInt_sum_decomp
 -- name    : GlobalTheory.HalfOInt.sum_decomp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:29:45.09126+00:00
 -- url     : https://prove2.me/theorems/4ec43331-df8c-5a3a-90eb-238744f8a8f7

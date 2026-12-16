@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_86.Thm_GlobalTheory_LocQCoset_coset_agree
 -- name    : GlobalTheory.LocQCoset.coset_agree
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:26:43.240577+00:00
 -- url     : https://prove2.me/theorems/638619c1-3a79-55c6-9938-96bea582b94f

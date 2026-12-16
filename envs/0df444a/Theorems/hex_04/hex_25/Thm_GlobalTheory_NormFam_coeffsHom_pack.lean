@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_25.Thm_GlobalTheory_NormFam_coeffsHom_pack
 -- name    : GlobalTheory.NormFam.coeffsHom_pack
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:22:43.577541+00:00
 -- url     : https://prove2.me/theorems/042584cb-aab0-581b-ab72-75124a91f94d

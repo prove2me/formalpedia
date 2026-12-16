@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_f2.Thm_GlobalTheory_T_naturalAction_inverseFrame_undoes_move
 -- name    : GlobalTheory.T.naturalAction_inverseFrame_undoes_move
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:05:37.643395+00:00
 -- url     : https://prove2.me/theorems/99f218cd-9de6-55e1-afd6-30262f81ab90

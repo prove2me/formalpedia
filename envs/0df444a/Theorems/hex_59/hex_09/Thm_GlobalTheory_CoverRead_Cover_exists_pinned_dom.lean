@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_09.Thm_GlobalTheory_CoverRead_Cover_exists_pinned_dom
 -- name    : GlobalTheory.CoverRead.Cover.exists_pinned_dom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T13:24:58.37034+00:00
 -- url     : https://prove2.me/theorems/5909fa58-9532-58ae-86bf-4a123bb46837

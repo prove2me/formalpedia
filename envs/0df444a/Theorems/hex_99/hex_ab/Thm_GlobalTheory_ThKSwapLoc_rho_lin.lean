@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_ab.Thm_GlobalTheory_ThKSwapLoc_rho_lin
 -- name    : GlobalTheory.ThKSwapLoc.rho_lin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:16:57.0522+00:00
 -- url     : https://prove2.me/theorems/99ab068b-41a7-527c-9a25-e419e575602b

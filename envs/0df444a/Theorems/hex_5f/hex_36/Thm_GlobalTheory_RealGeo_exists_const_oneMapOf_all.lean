@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_36.Thm_GlobalTheory_RealGeo_exists_const_oneMapOf_all
 -- name    : GlobalTheory.RealGeo.exists_const_oneMapOf_all
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T05:17:35.258832+00:00
 -- url     : https://prove2.me/theorems/5f366b8b-0dc8-52f5-accd-7316bb8d3fb8

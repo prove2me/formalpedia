@@ -9,7 +9,7 @@
 -- statement:
 --   Let $\gamma : S^1 \to \mathbb{R}^2$ be a continuous injective map. Then there exists a homeomorphism $h : \mathbb{R}^2 \to \mathbb{R}^2$ such that $h(\gamma(x)) = x$ for all $x \in S^1$.
 -- source:
---   E. E. Moise, Geometric Topology in Dimensions 2 and 3, Springer GTM 47, 1977, Chapter 9 (The Schönflies theorem).
+--   E. E. Moise, Geometric Topology in Dimensions 2 and 3, Springer GTM 47, 1977, Chapter 10, Theorem 4 (The Schönflies theorem, second form), p. 72.
 
 import Mathlib.Analysis.InnerProductSpace.PiL2
 

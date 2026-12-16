@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_c0.Thm_GlobalTheory_MBLow_keyValue_twoFibres
 -- name    : GlobalTheory.MBLow.keyValue_twoFibres
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T05:38:36.262731+00:00
 -- url     : https://prove2.me/theorems/6ec02018-c133-551c-9055-e574d290ae94

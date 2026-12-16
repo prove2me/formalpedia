@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_55.Thm_GlobalTheory_ShFam_Hor_PolyBd_PB_det
 -- name    : GlobalTheory.ShFam.Hor.PolyBd.PB.det
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:24:45.793681+00:00
 -- url     : https://prove2.me/theorems/41552c5f-f291-5429-b4fd-692196b50e8b

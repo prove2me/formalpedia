@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_11.Thm_GlobalTheory_CentralScalar_comp_eq_one
 -- name    : GlobalTheory.CentralScalar.comp_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:22:22.110486+00:00
 -- url     : https://prove2.me/theorems/4d112bda-37c9-5389-9a2d-ff86a4822937

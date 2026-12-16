@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_6e.Thm_GlobalTheory_T_finiteDatum_pair_classes_has_level
 -- name    : GlobalTheory.T.finiteDatum_pair_classes_has_level
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T17:35:43.010346+00:00
 -- url     : https://prove2.me/theorems/7d6e095d-1922-5f6d-bfc3-cfc0f28c9b2d

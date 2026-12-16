@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_47.Thm_GlobalTheory_CxPtsDense_exists_ne_zero_basicOpen_le
 -- name    : GlobalTheory.CxPtsDense.exists_ne_zero_basicOpen_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:27:09.225891+00:00
 -- url     : https://prove2.me/theorems/4c4796de-1869-5661-9fa7-c264204bdb81

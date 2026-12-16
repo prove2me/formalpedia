@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_52.Thm_GlobalTheory_ShFam_Pad_expo_detSym_eq
 -- name    : GlobalTheory.ShFam.Pad.expo_detSym_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:13:10.632236+00:00
 -- url     : https://prove2.me/theorems/a9521278-fcf9-5529-9db6-63c22e07f26b

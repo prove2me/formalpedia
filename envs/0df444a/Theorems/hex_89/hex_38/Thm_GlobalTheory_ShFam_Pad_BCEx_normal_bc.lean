@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_38.Thm_GlobalTheory_ShFam_Pad_BCEx_normal_bc
 -- name    : GlobalTheory.ShFam.Pad.BCEx.normal_bc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:26:51.042268+00:00
 -- url     : https://prove2.me/theorems/893814fd-3e16-51e7-aef3-6afdf4cde24c

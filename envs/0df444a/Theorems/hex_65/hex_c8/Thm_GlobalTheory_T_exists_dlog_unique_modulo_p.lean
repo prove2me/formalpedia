@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_c8.Thm_GlobalTheory_T_exists_dlog_unique_modulo_p
 -- name    : GlobalTheory.T.exists_dlog_unique_modulo_p
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:43:35.499516+00:00
 -- url     : https://prove2.me/theorems/65c84a77-07f6-5c0b-bccd-c4069b9d575c

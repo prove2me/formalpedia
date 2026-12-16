@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_19.Thm_Prove2MeSteinerSailSupersaturation_monochromatic_sail_bound
 -- name    : Prove2MeSteinerSailSupersaturation.monochromatic_sail_bound
--- status  : Open
+-- status  : Proved
 -- author  : @cinna-davis
 -- created : 2026-12-08T04:00:24.208825+00:00
 -- url     : https://prove2.me/theorems/4c1923a0-8807-5aa7-8fc6-af21c98117b1

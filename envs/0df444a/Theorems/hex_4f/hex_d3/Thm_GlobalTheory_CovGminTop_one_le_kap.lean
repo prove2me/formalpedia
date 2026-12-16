@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_d3.Thm_GlobalTheory_CovGminTop_one_le_kap
 -- name    : GlobalTheory.CovGminTop.one_le_kap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:04:49.113559+00:00
 -- url     : https://prove2.me/theorems/4fd3b81f-f539-5eab-adcf-97346b7c0104

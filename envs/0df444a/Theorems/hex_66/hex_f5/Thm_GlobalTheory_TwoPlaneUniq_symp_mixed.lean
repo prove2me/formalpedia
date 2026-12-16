@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_f5.Thm_GlobalTheory_TwoPlaneUniq_symp_mixed
 -- name    : GlobalTheory.TwoPlaneUniq.symp_mixed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:46:00.553309+00:00
 -- url     : https://prove2.me/theorems/66f55fa3-829e-51f2-9ac5-06478627dcb0

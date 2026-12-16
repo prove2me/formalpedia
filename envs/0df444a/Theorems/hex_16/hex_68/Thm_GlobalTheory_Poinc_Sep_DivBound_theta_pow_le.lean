@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_68.Thm_GlobalTheory_Poinc_Sep_DivBound_theta_pow_le
 -- name    : GlobalTheory.Poinc.Sep.DivBound.theta_pow_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T09:53:57.986365+00:00
 -- url     : https://prove2.me/theorems/1668c74d-1c29-560b-97fb-9f84e08fcc0d

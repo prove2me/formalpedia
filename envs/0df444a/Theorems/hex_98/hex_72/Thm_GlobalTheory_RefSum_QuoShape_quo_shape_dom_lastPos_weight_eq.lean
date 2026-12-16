@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_72.Thm_GlobalTheory_RefSum_QuoShape_quo_shape_dom_lastPos_weight_eq
 -- name    : GlobalTheory.RefSum.QuoShape.quo_shape_dom_lastPos_weight_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:43:39.245516+00:00
 -- url     : https://prove2.me/theorems/98728150-1baa-53b2-83ff-4ce4a009b813

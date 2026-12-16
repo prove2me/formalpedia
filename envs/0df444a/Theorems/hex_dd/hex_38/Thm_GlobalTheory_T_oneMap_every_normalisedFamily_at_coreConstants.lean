@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_38.Thm_GlobalTheory_T_oneMap_every_normalisedFamily_at_coreConstants
 -- name    : GlobalTheory.T.oneMap_every_normalisedFamily_at_coreConstants
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T06:14:00.269607+00:00
 -- url     : https://prove2.me/theorems/dd389ad0-34c0-599c-874d-ae0c19833352

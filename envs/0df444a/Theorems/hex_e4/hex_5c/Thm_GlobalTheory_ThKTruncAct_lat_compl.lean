@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_5c.Thm_GlobalTheory_ThKTruncAct_lat_compl
 -- name    : GlobalTheory.ThKTruncAct.lat_compl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:28:17.612208+00:00
 -- url     : https://prove2.me/theorems/e45cc311-8933-5c9f-93f3-48029bb47bff

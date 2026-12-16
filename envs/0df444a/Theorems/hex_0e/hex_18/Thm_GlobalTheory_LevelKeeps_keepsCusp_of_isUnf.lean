@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_18.Thm_GlobalTheory_LevelKeeps_keepsCusp_of_isUnf
 -- name    : GlobalTheory.LevelKeeps.keepsCusp_of_isUnf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T13:18:32.070383+00:00
 -- url     : https://prove2.me/theorems/0e180943-4c85-550b-b398-eadb03461dbd

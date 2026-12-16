@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_6f.Thm_GlobalTheory_BigOn_Exp_TwConj_exists_fixed_of_mem_span
 -- name    : GlobalTheory.BigOn.Exp.TwConj.exists_fixed_of_mem_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:16:08.131675+00:00
 -- url     : https://prove2.me/theorems/636fb4b3-9c49-5bb0-8172-4acbe2593651

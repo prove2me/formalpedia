@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_40.Thm_GlobalTheory_Proof_LetterConjugation_mult_add
 -- name    : GlobalTheory.Proof.LetterConjugation.mult_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:46:34.93111+00:00
 -- url     : https://prove2.me/theorems/b14089de-56d5-5efd-8cf5-e84fd1575a6b

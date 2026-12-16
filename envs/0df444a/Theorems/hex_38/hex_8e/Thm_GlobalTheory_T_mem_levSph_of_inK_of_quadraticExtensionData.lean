@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_8e.Thm_GlobalTheory_T_mem_levSph_of_inK_of_quadraticExtensionData
 -- name    : GlobalTheory.T.mem_levSph_of_inK_of_quadraticExtensionData
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:51:58.076763+00:00
 -- url     : https://prove2.me/theorems/388ebb7a-50b7-5437-81d6-704d4ecc951a

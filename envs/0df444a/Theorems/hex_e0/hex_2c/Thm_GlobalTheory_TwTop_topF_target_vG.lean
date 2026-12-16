@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_2c.Thm_GlobalTheory_TwTop_topF_target_vG
 -- name    : GlobalTheory.TwTop.topF_target_vG
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:50:08.946734+00:00
 -- url     : https://prove2.me/theorems/e02c2a18-29ea-511c-b2a4-6099fc0ea6c8

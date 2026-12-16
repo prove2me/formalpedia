@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_7f.Thm_GlobalTheory_TrueBranch_brEqv_formula
 -- name    : GlobalTheory.TrueBranch.brEqv_formula
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:02:09.030569+00:00
 -- url     : https://prove2.me/theorems/127f3bbb-8365-558d-b3e7-c7696e92ef14

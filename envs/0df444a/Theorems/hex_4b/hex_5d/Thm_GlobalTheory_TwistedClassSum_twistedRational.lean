@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_5d.Thm_GlobalTheory_TwistedClassSum_twistedRational
 -- name    : GlobalTheory.TwistedClassSum.twistedRational
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T18:28:23.684031+00:00
 -- url     : https://prove2.me/theorems/4b5d9662-16c5-5a59-9477-dd670c9267f7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_f8.Thm_GlobalTheory_FlagEmb_CauchyBinet_lform_plk_down
 -- name    : GlobalTheory.FlagEmb.CauchyBinet.lform_plk_down
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:20:23.020408+00:00
 -- url     : https://prove2.me/theorems/66f8f538-53c3-56a9-9b3c-493e0f00795f

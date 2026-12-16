@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_97.Thm_GlobalTheory_FlatModel_bot_mem
 -- name    : GlobalTheory.FlatModel.bot_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:20:10.405392+00:00
 -- url     : https://prove2.me/theorems/0897b46f-7a1b-51fb-8d16-709246b52698

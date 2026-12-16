@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_86.Thm_GlobalTheory_Transport_Entry_eq_of_near
 -- name    : GlobalTheory.Transport.Entry.eq_of_near
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T17:53:19.649489+00:00
 -- url     : https://prove2.me/theorems/df8695c2-b800-5471-a81e-f55e647f9f60

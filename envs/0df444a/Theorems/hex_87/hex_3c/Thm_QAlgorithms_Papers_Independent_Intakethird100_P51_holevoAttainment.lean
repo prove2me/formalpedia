@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_3c.Thm_QAlgorithms_Papers_Independent_Intakethird100_P51_holevoAttainment
 -- name    : QAlgorithms.Papers.Independent.Intakethird100.P51.holevoAttainment
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-11-01T06:02:37.026396+00:00
 -- url     : https://prove2.me/theorems/873c8ced-48e8-4d21-b757-e85d3dd4945e

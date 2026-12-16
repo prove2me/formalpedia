@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_e4.Thm_GlobalTheory_TranslationGLHaar_ker_fibre_mem_span
 -- name    : GlobalTheory.TranslationGLHaar.ker_fibre_mem_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:57:24.478592+00:00
 -- url     : https://prove2.me/theorems/aae45beb-0db8-54b9-89c7-d75a4119ec55

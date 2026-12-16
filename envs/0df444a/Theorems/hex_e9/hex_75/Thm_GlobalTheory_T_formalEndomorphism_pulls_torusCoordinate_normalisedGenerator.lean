@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_75.Thm_GlobalTheory_T_formalEndomorphism_pulls_torusCoordinate_normalisedGenerator
 -- name    : GlobalTheory.T.formalEndomorphism_pulls_torusCoordinate_normalisedGenerator
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:56:02.589718+00:00
 -- url     : https://prove2.me/theorems/e97516bf-2838-57dc-8e51-c80984efebad

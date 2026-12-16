@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_19.Thm_GlobalTheory_ShFam_LatPush_lat_push
 -- name    : GlobalTheory.ShFam.LatPush.lat_push
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:32:41.196586+00:00
 -- url     : https://prove2.me/theorems/e9199090-c3df-54ba-811e-dcfa2e665536

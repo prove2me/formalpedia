@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_7d.Thm_GlobalTheory_UMin_CrdSym_valR_pullO1_g
 -- name    : GlobalTheory.UMin.CrdSym.valR_pullO1_g
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:53:47.401572+00:00
 -- url     : https://prove2.me/theorems/3e7db88e-e795-5524-b56d-8a5840c187e9

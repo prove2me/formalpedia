@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_7c.Thm_GlobalTheory_T_traitUniformisation_pullback_finiteExtension
 -- name    : GlobalTheory.T.traitUniformisation_pullback_finiteExtension
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:55:41.774105+00:00
 -- url     : https://prove2.me/theorems/9e7c8dd7-9a85-5f1f-90e6-55c495dab4df

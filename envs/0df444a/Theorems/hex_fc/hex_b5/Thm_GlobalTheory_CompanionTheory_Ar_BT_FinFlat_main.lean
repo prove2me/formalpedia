@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_b5.Thm_GlobalTheory_CompanionTheory_Ar_BT_FinFlat_main
 -- name    : GlobalTheory.CompanionTheory.Ar.BT.FinFlat.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:37:22.994031+00:00
 -- url     : https://prove2.me/theorems/fcb5812a-33ec-5368-9d6c-2f3a16e9b158

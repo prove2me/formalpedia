@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_3c.Thm_GlobalTheory_FlatModel_isTanBasis_bc
 -- name    : GlobalTheory.FlatModel.isTanBasis_bc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:00:08.383162+00:00
 -- url     : https://prove2.me/theorems/e53cd2cc-9505-5178-8aaa-0a1017f8761f

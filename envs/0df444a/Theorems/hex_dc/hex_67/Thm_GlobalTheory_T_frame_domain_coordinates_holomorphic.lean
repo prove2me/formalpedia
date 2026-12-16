@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_67.Thm_GlobalTheory_T_frame_domain_coordinates_holomorphic
 -- name    : GlobalTheory.T.frame_domain_coordinates_holomorphic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:37:20.759701+00:00
 -- url     : https://prove2.me/theorems/dc67404f-4f56-54d1-a2aa-1c9681f9b6bd

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_b3.Thm_GlobalTheory_Mum_exists_norm_const
 -- name    : GlobalTheory.Mum.exists_norm_const
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T08:01:41.929637+00:00
 -- url     : https://prove2.me/theorems/73b356f2-5690-550d-baf2-7f31d302c3f4

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_7d.Thm_GlobalTheory_TwU_AtTrue_readsMove_holds
 -- name    : GlobalTheory.TwU.AtTrue.readsMove_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:05:23.408281+00:00
 -- url     : https://prove2.me/theorems/f57db3fa-c459-52e3-9170-4c95fe200947

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_51.Thm_GlobalTheory_RallisBottom_normBig_innerProduct
 -- name    : GlobalTheory.RallisBottom.normBig_innerProduct
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:52:33.771653+00:00
 -- url     : https://prove2.me/theorems/4f518cae-0e12-5ebe-8cb7-b06e7018b9e1

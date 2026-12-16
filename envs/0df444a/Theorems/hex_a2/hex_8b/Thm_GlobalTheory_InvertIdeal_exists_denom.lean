@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_8b.Thm_GlobalTheory_InvertIdeal_exists_denom
 -- name    : GlobalTheory.InvertIdeal.exists_denom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:18:13.798573+00:00
 -- url     : https://prove2.me/theorems/a28b241a-f389-5905-89e0-b218c7036772

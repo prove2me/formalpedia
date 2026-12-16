@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_8c.Thm_GlobalTheory_Poinc_Sep_DivInt_label_zero_of_mem_supI
 -- name    : GlobalTheory.Poinc.Sep.DivInt.label_zero_of_mem_supI
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:33:47.851559+00:00
 -- url     : https://prove2.me/theorems/5f8c2002-41a2-5f74-85f5-806a70b6c7fe

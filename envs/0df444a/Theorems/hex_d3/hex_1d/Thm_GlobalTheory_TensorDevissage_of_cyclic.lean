@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_1d.Thm_GlobalTheory_TensorDevissage_of_cyclic
 -- name    : GlobalTheory.TensorDevissage.of_cyclic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:39:49.903972+00:00
 -- url     : https://prove2.me/theorems/d31dc5c9-630a-58ea-8c42-69b8a70a2939

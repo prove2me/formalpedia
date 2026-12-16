@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_31.Thm_GlobalTheory_T_placeUnderTwistPrime_over_tupleRamifiedPrime
 -- name    : GlobalTheory.T.placeUnderTwistPrime_over_tupleRamifiedPrime
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:11:16.852796+00:00
 -- url     : https://prove2.me/theorems/e731a5fd-fd46-58c5-aea3-60191fe1ce06

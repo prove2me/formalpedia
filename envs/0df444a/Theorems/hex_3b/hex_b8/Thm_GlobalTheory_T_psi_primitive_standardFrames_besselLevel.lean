@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_b8.Thm_GlobalTheory_T_psi_primitive_standardFrames_besselLevel
 -- name    : GlobalTheory.T.psi_primitive_standardFrames_besselLevel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:12:31.681296+00:00
 -- url     : https://prove2.me/theorems/3bb80f2b-8ec0-5057-8a0e-5f7e7060ed53

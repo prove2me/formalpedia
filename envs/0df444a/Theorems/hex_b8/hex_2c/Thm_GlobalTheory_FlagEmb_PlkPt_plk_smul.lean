@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_2c.Thm_GlobalTheory_FlagEmb_PlkPt_plk_smul
 -- name    : GlobalTheory.FlagEmb.PlkPt.plk_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:19:51.506625+00:00
 -- url     : https://prove2.me/theorems/b82cc2e7-946c-5bc5-9f07-ea2188f6c106

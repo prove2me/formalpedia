@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_4d.Thm_GlobalTheory_T_exists_unique_vectorField_of_globalOneForm_values
 -- name    : GlobalTheory.T.exists_unique_vectorField_of_globalOneForm_values
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:42:54.301279+00:00
 -- url     : https://prove2.me/theorems/894de0f1-4d94-5697-a266-ccf63f6bf7b1

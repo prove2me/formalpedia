@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_93.Thm_GlobalTheory_CompanionTheory_ZUnf_CellGlue_bl_mulVec_zinc
 -- name    : GlobalTheory.CompanionTheory.ZUnf.CellGlue.bl_mulVec_zinc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T11:43:30.269342+00:00
 -- url     : https://prove2.me/theorems/bd93b2da-ed1d-58bb-ad46-eeaaff5144b4

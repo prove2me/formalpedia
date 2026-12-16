@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_95.Thm_GlobalTheory_FrameRead_exists_reading_lat
 -- name    : GlobalTheory.FrameRead.exists_reading_lat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:13:18.744486+00:00
 -- url     : https://prove2.me/theorems/2095904e-290b-597a-8011-c0be2bcd1804

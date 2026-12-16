@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_b1.Thm_GlobalTheory_CompleteCoords_complete_coords
 -- name    : GlobalTheory.CompleteCoords.complete_coords
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:18:45.550833+00:00
 -- url     : https://prove2.me/theorems/37b18f46-9954-5f01-b745-2f95dcc53947

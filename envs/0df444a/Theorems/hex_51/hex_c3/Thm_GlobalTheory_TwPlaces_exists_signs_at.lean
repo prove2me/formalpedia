@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_c3.Thm_GlobalTheory_TwPlaces_exists_signs_at
 -- name    : GlobalTheory.TwPlaces.exists_signs_at
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:11:35.398508+00:00
 -- url     : https://prove2.me/theorems/51c3ac37-1061-555d-9f94-9c08dfebdc4b

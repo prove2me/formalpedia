@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_62.Thm_GlobalTheory_TwU_WildChar_twist_empty_of_tieMoved
 -- name    : GlobalTheory.TwU.WildChar.twist_empty_of_tieMoved
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:06:40.88052+00:00
 -- url     : https://prove2.me/theorems/7362c8b0-15e9-579d-9160-e5058d34bdd5

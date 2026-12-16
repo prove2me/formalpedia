@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_4c.Thm_GlobalTheory_FlagEmb_CellOpen_appLE_sec
 -- name    : GlobalTheory.FlagEmb.CellOpen.appLE_sec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:19:48.21772+00:00
 -- url     : https://prove2.me/theorems/5f4c76e7-0a96-59cc-8307-c2e93570a2c3

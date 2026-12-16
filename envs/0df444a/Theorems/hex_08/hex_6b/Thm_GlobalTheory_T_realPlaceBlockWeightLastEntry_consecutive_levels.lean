@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_6b.Thm_GlobalTheory_T_realPlaceBlockWeightLastEntry_consecutive_levels
 -- name    : GlobalTheory.T.realPlaceBlockWeightLastEntry_consecutive_levels
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T08:50:38.677268+00:00
 -- url     : https://prove2.me/theorems/086bfe2e-5150-5ea0-b2e8-2736bef714de

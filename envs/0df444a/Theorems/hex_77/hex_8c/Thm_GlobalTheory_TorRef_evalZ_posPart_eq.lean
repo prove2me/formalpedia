@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_8c.Thm_GlobalTheory_TorRef_evalZ_posPart_eq
 -- name    : GlobalTheory.TorRef.evalZ_posPart_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:40:55.918732+00:00
 -- url     : https://prove2.me/theorems/778c2991-4bdb-52ef-8340-39375cbad75a

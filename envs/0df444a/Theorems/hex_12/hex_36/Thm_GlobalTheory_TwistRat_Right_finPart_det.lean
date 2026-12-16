@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_36.Thm_GlobalTheory_TwistRat_Right_finPart_det
 -- name    : GlobalTheory.TwistRat.Right.finPart_det
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:50:39.907906+00:00
 -- url     : https://prove2.me/theorems/1236ebac-9f93-5fa3-8233-18d8e336c902

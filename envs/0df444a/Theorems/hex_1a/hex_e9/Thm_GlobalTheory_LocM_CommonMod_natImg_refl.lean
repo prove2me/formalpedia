@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_e9.Thm_GlobalTheory_LocM_CommonMod_natImg_refl
 -- name    : GlobalTheory.LocM.CommonMod.natImg_refl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:30:37.410751+00:00
 -- url     : https://prove2.me/theorems/1ae9da15-d24f-57e0-9556-1ea6eb2c82c7

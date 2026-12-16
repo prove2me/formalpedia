@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_31.Thm_GlobalTheory_T_mul_starDepth_le_faceCut_on_cell
 -- name    : GlobalTheory.T.mul_starDepth_le_faceCut_on_cell
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T08:34:41.30825+00:00
 -- url     : https://prove2.me/theorems/f031c587-a37f-5f0d-946c-36dbf2d17fdf

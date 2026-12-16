@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_66.Thm_GlobalTheory_T_lower_block_parameter_twist_L_factor
 -- name    : GlobalTheory.T.lower_block_parameter_twist_L_factor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:39:10.888487+00:00
 -- url     : https://prove2.me/theorems/a8665cda-47d4-5abe-85e3-905bf5d16903

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_c6.Thm_GlobalTheory_ShFam_HorIso_multiplier_congr
 -- name    : GlobalTheory.ShFam.HorIso.multiplier_congr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:37:03.114299+00:00
 -- url     : https://prove2.me/theorems/4fc6b0cd-3027-5c70-b077-3664395d8d73

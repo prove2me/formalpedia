@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_09.Thm_GlobalTheory_T_cuspForm_supLattice_degree_twist_lower_bound
 -- name    : GlobalTheory.T.cuspForm_supLattice_degree_twist_lower_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:12:49.386485+00:00
 -- url     : https://prove2.me/theorems/4a095019-2aed-5adf-a6c9-44c9c559310c

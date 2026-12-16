@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_77.Thm_GlobalTheory_CorankOne_exists_modification
 -- name    : GlobalTheory.CorankOne.exists_modification
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:44:00.270218+00:00
 -- url     : https://prove2.me/theorems/aa7783bb-4e0e-57de-a72d-db8b82e7c437

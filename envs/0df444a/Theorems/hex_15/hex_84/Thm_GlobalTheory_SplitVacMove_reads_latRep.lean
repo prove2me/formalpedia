@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_84.Thm_GlobalTheory_SplitVacMove_reads_latRep
 -- name    : GlobalTheory.SplitVacMove.reads_latRep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:04:49.643278+00:00
 -- url     : https://prove2.me/theorems/1584da8c-6fd3-516c-bd78-e870b760b16c

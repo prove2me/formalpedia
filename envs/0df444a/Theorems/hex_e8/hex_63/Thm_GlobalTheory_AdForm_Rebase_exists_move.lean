@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_63.Thm_GlobalTheory_AdForm_Rebase_exists_move
 -- name    : GlobalTheory.AdForm.Rebase.exists_move
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:45:32.599642+00:00
 -- url     : https://prove2.me/theorems/e8639059-aafc-5c8f-b002-1bb45edb6696

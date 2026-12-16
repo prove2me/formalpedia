@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_c5.Thm_GlobalTheory_FlatModel_exists_ext_of_integral
 -- name    : GlobalTheory.FlatModel.exists_ext_of_integral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:38:28.052678+00:00
 -- url     : https://prove2.me/theorems/cbc5521d-9e67-51cc-954e-410c73bbf99f

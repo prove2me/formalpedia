@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_ae.Thm_GlobalTheory_ShFam_PerDet_hm_eq
 -- name    : GlobalTheory.ShFam.PerDet.hm_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:42:45.953215+00:00
 -- url     : https://prove2.me/theorems/21ae4a60-db49-5aa0-bc14-a9bf7bc4259a

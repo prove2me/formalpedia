@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_9e.Thm_GlobalTheory_ShFam_FlagCpt_divOf_add
 -- name    : GlobalTheory.ShFam.FlagCpt.divOf_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:39:53.01448+00:00
 -- url     : https://prove2.me/theorems/b09e3653-d92b-5f00-8a16-e6c71946e362

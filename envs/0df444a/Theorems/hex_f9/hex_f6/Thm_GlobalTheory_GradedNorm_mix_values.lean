@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_f6.Thm_GlobalTheory_GradedNorm_mix_values
 -- name    : GlobalTheory.GradedNorm.mix_values
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:39:59.225638+00:00
 -- url     : https://prove2.me/theorems/f9f6dfc3-ddbb-501c-be75-9158303c947b

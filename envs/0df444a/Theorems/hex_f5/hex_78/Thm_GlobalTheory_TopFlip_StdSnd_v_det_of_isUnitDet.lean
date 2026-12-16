@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_78.Thm_GlobalTheory_TopFlip_StdSnd_v_det_of_isUnitDet
 -- name    : GlobalTheory.TopFlip.StdSnd.v_det_of_isUnitDet
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:36:13.319518+00:00
 -- url     : https://prove2.me/theorems/f578ec22-1ff0-518f-83da-cbb7eefadfa0

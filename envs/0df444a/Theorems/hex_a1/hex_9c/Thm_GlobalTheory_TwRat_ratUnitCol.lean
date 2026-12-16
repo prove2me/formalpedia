@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_9c.Thm_GlobalTheory_TwRat_ratUnitCol
 -- name    : GlobalTheory.TwRat.ratUnitCol
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:05:22.215541+00:00
 -- url     : https://prove2.me/theorems/a19cc684-4e45-5253-9024-b56b91e79886

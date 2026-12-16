@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_07.Thm_GlobalTheory_T_adelicCharacters_at_det_rational_isometry_rep_level
 -- name    : GlobalTheory.T.adelicCharacters_at_det_rational_isometry_rep_level
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-11T05:10:46.530622+00:00
 -- url     : https://prove2.me/theorems/590739ec-b8ee-5fd1-8f17-1439c92398f7

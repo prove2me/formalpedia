@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_b3.Thm_GlobalTheory_PolFan_StarDen_starDepth_den
 -- name    : GlobalTheory.PolFan.StarDen.starDepth_den
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:08:41.115527+00:00
 -- url     : https://prove2.me/theorems/afb3ac16-beab-51d6-a94b-541e63ad0fbd

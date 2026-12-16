@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_c2.Thm_GlobalTheory_CovGminTop_norm_sum_le_of_gram
 -- name    : GlobalTheory.CovGminTop.norm_sum_le_of_gram
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:29:00.5497+00:00
 -- url     : https://prove2.me/theorems/d0c24340-0428-5340-ae07-ad8540e02a23

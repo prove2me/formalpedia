@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_86.Thm_GlobalTheory_FlatModel_RetractionModules_corr_left_unique
 -- name    : GlobalTheory.FlatModel.RetractionModules.corr_left_unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:40:36.614127+00:00
 -- url     : https://prove2.me/theorems/31860f31-ebbd-54c0-a75b-01afadf689b5

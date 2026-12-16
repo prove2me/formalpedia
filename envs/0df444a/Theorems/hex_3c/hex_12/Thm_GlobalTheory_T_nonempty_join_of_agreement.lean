@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_12.Thm_GlobalTheory_T_nonempty_join_of_agreement
 -- name    : GlobalTheory.T.nonempty_join_of_agreement
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-14T06:11:13.522068+00:00
 -- url     : https://prove2.me/theorems/3c124e12-0c8a-5f53-903a-3dfaeb6d7df3

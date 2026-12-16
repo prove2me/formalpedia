@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_6e.Thm_GlobalTheory_T_exists_thetaNormalisationConstant_origin
 -- name    : GlobalTheory.T.exists_thetaNormalisationConstant_origin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:44:20.040816+00:00
 -- url     : https://prove2.me/theorems/f56ecc93-bcd0-586b-8f69-272f0b93c349

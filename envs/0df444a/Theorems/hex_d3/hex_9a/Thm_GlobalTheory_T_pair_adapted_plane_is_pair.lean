@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_9a.Thm_GlobalTheory_T_pair_adapted_plane_is_pair
 -- name    : GlobalTheory.T.pair_adapted_plane_is_pair
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:08:39.87865+00:00
 -- url     : https://prove2.me/theorems/d39adcee-7c36-57e4-baab-6292a4132bb1

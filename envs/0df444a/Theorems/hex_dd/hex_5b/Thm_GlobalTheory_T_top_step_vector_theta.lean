@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_5b.Thm_GlobalTheory_T_top_step_vector_theta
 -- name    : GlobalTheory.T.top_step_vector_theta
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:52:13.737274+00:00
 -- url     : https://prove2.me/theorems/dd5b23dc-360e-5edb-98d2-fe0b7091b48e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_8d.Thm_GlobalTheory_PolFan_StarDen_cell_den
 -- name    : GlobalTheory.PolFan.StarDen.cell_den
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:03:25.238065+00:00
 -- url     : https://prove2.me/theorems/5c8d36af-6e9f-553a-8146-6c895bfde08e

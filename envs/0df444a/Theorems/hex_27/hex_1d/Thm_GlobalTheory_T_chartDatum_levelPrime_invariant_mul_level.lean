@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_1d.Thm_GlobalTheory_T_chartDatum_levelPrime_invariant_mul_level
 -- name    : GlobalTheory.T.chartDatum_levelPrime_invariant_mul_level
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:31:00.876578+00:00
 -- url     : https://prove2.me/theorems/271d6ba9-e57b-5372-8e04-60aa2414bb61

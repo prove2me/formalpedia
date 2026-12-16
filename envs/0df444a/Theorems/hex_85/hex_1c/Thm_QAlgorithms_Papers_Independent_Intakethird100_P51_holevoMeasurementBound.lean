@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_1c.Thm_QAlgorithms_Papers_Independent_Intakethird100_P51_holevoMeasurementBound
 -- name    : QAlgorithms.Papers.Independent.Intakethird100.P51.holevoMeasurementBound
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-11-01T06:01:48.925819+00:00
 -- url     : https://prove2.me/theorems/851cfa1e-4b58-46a6-8c08-ae5da51280d0

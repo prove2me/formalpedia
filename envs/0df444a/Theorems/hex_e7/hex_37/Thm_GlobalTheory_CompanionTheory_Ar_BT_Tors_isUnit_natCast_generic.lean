@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_37.Thm_GlobalTheory_CompanionTheory_Ar_BT_Tors_isUnit_natCast_generic
 -- name    : GlobalTheory.CompanionTheory.Ar.BT.Tors.isUnit_natCast_generic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:01:04.700288+00:00
 -- url     : https://prove2.me/theorems/e737c428-b78c-59c3-8c12-26028ad52150

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_62.Thm_GlobalTheory_LocM_CommonMod_map_mem_opn
 -- name    : GlobalTheory.LocM.CommonMod.map_mem_opn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:17:07.042019+00:00
 -- url     : https://prove2.me/theorems/ef621c57-a489-5d02-b9c3-7f73d4f5e6ae

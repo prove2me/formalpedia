@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_26.Thm_GlobalTheory_DetLine_exists_chg
 -- name    : GlobalTheory.DetLine.exists_chg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:26:20.779482+00:00
 -- url     : https://prove2.me/theorems/0526b29a-179a-5883-8a66-15e8527dbd79

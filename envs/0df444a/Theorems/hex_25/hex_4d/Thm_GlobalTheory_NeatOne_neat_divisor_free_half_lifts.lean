@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_4d.Thm_GlobalTheory_NeatOne_neat_divisor_free_half_lifts
 -- name    : GlobalTheory.NeatOne.neat_divisor_free_half_lifts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:50:55.804677+00:00
 -- url     : https://prove2.me/theorems/254d63a8-22c7-52c9-942f-59a413ec80bb

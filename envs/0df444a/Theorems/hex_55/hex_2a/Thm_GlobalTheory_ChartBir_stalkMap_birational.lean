@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_2a.Thm_GlobalTheory_ChartBir_stalkMap_birational
 -- name    : GlobalTheory.ChartBir.stalkMap_birational
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:36:10.834498+00:00
 -- url     : https://prove2.me/theorems/552a9b3e-4b55-5241-94d6-c9625ce17231

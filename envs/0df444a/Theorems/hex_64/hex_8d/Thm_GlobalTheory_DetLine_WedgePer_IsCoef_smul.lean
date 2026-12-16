@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_8d.Thm_GlobalTheory_DetLine_WedgePer_IsCoef_smul
 -- name    : GlobalTheory.DetLine.WedgePer.IsCoef.smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:38:24.682736+00:00
 -- url     : https://prove2.me/theorems/648df2bf-602c-5d62-a03a-e66adbca1734

@@ -9,7 +9,7 @@
 -- statement:
 --   Every topological $2$-manifold $M$ without boundary admits a triangulation by a Euclidean complex $K$ in $\mathbb{R}^5$.
 -- source:
---   E. E. Moise, Geometric Topology in Dimensions 2 and 3, Springer GTM 47, 1977, Chapter 8 (The triangulation theorem for 2-manifolds).
+--   E. E. Moise, Geometric Topology in Dimensions 2 and 3, Springer GTM 47, 1977, Chapter 8, Theorem 3 (T. Radó), pp. 60–63.
 
 import Mathlib.Analysis.InnerProductSpace.PiL2
 import Definitions.hex_bd.hex_e7.Def_Moise_EuclideanComplex

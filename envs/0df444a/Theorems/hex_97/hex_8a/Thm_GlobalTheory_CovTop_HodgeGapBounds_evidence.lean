@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_8a.Thm_GlobalTheory_CovTop_HodgeGapBounds_evidence
 -- name    : GlobalTheory.CovTop.HodgeGapBounds.evidence
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:43:28.335481+00:00
 -- url     : https://prove2.me/theorems/978aa5f7-9010-59bd-9537-112a572a0952

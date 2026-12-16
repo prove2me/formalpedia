@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_82.Thm_GlobalTheory_IdemKerDiv_resS_eq_zero_iff_mem
 -- name    : GlobalTheory.IdemKerDiv.resS_eq_zero_iff_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:26:41.422503+00:00
 -- url     : https://prove2.me/theorems/a282c3ea-11ed-5cb7-aef9-c432457594f7

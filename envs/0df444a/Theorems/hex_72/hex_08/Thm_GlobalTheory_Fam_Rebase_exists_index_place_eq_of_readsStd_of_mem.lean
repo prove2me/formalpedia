@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_08.Thm_GlobalTheory_Fam_Rebase_exists_index_place_eq_of_readsStd_of_mem
 -- name    : GlobalTheory.Fam.Rebase.exists_index_place_eq_of_readsStd_of_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:45:16.16515+00:00
 -- url     : https://prove2.me/theorems/7208a17e-06f5-56f9-968f-55016709417e

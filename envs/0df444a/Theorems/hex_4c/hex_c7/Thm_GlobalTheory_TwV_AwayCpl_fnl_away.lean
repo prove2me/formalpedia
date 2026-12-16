@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_c7.Thm_GlobalTheory_TwV_AwayCpl_fnl_away
 -- name    : GlobalTheory.TwV.AwayCpl.fnl_away
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:13:00.256701+00:00
 -- url     : https://prove2.me/theorems/4cc781be-b561-5c8f-a77f-ebc99281d1d0

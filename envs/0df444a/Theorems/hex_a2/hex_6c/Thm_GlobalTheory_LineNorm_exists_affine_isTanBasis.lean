@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_6c.Thm_GlobalTheory_LineNorm_exists_affine_isTanBasis
 -- name    : GlobalTheory.LineNorm.exists_affine_isTanBasis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:58:18.821213+00:00
 -- url     : https://prove2.me/theorems/a26c9b68-a4f8-507d-bb45-932d50c099e3

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_07.Thm_GlobalTheory_CoverDescSpan_mem_span_baseForms
 -- name    : GlobalTheory.CoverDescSpan.mem_span_baseForms
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T03:15:07.142596+00:00
 -- url     : https://prove2.me/theorems/ed073e0f-afc8-52b0-bea9-cce9a4f0bc3d

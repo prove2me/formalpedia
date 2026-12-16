@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_94.Thm_GlobalTheory_T_quotient_weight_gap_bounds
 -- name    : GlobalTheory.T.quotient_weight_gap_bounds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:37:03.139279+00:00
 -- url     : https://prove2.me/theorems/3a947e19-cd29-56e9-a0d7-946bf170fa9c

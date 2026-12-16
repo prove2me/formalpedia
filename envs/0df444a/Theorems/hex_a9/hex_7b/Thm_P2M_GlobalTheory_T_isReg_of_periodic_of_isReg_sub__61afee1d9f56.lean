@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_7b.Thm_P2M_GlobalTheory_T_isReg_of_periodic_of_isReg_sub__61afee1d9f56
 -- name    : P2M_GlobalTheory_T_isReg_of_periodic_of_isReg_sub__61afee1d9f56
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T05:48:13.103475+00:00
 -- url     : https://prove2.me/theorems/a97bf8d8-db34-57dd-9d0c-2a57aef5d620

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_33.Thm_GlobalTheory_T_polarized_fan_torsion_rank
 -- name    : GlobalTheory.T.polarized_fan_torsion_rank
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:09:14.734606+00:00
 -- url     : https://prove2.me/theorems/2c3374a8-c59c-51b7-b853-8f1df1a1c52a

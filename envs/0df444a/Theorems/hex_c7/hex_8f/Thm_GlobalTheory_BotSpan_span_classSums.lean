@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_8f.Thm_GlobalTheory_BotSpan_span_classSums
 -- name    : GlobalTheory.BotSpan.span_classSums
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:17:13.834488+00:00
 -- url     : https://prove2.me/theorems/c78fe6a5-d5c2-5441-97e2-a8f3eda0e872

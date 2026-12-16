@@ -9,7 +9,7 @@
 -- statement:
 --   Let $U, V \subseteq \mathbb{R}^2$ be open sets, $h : U \to V$ a homeomorphism, $C \subseteq U$ compact, and $\varepsilon > 0$. Then there exist finite Euclidean complexes $K_1, K_2$ in $\mathbb{R}^2$ with $C \subseteq |K_1| \subseteq U$, $|K_2| \subseteq V$, and a PL homeomorphism $f : |K_1| \to |K_2|$ such that $\|f(x) - h(x)\| < \varepsilon$ for all $x \in C$.
 -- source:
---   E. E. Moise, Geometric Topology in Dimensions 2 and 3, Springer GTM 47, 1977, Chapter 6 (PL approximations of homeomorphisms).
+--   E. E. Moise, Geometric Topology in Dimensions 2 and 3, Springer GTM 47, 1977, Chapter 6, Theorem 4, pp. 50–52.
 
 import Mathlib.Analysis.InnerProductSpace.PiL2
 import Definitions.hex_bd.hex_e7.Def_Moise_EuclideanComplex

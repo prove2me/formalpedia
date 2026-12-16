@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_72.Thm_GlobalTheory_T_seesaw_triple_implicit_identity
 -- name    : GlobalTheory.T.seesaw_triple_implicit_identity
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:27:38.891963+00:00
 -- url     : https://prove2.me/theorems/b972fbb2-c6f1-50ff-9cda-9fa931d29477

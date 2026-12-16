@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_31.Thm_GlobalTheory_TorRef_exists_common_polRay
 -- name    : GlobalTheory.TorRef.exists_common_polRay
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:33:31.558746+00:00
 -- url     : https://prove2.me/theorems/6531ec6b-1858-5301-a904-29dd3f59ca23

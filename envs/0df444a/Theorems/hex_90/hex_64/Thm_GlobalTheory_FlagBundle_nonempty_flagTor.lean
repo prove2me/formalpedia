@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_64.Thm_GlobalTheory_FlagBundle_nonempty_flagTor
 -- name    : GlobalTheory.FlagBundle.nonempty_flagTor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:21:57.406823+00:00
 -- url     : https://prove2.me/theorems/9064de8b-0201-544a-b899-0a0de255eb2b

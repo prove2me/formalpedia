@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_bf.Thm_GlobalTheory_TransUniq_trans_unique
 -- name    : GlobalTheory.TransUniq.trans_unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:25:53.170672+00:00
 -- url     : https://prove2.me/theorems/17bf89b9-9f99-553f-88e3-61f5369c0bca

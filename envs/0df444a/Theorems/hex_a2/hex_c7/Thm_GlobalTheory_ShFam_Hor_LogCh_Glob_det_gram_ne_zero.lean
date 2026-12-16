@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_c7.Thm_GlobalTheory_ShFam_Hor_LogCh_Glob_det_gram_ne_zero
 -- name    : GlobalTheory.ShFam.Hor.LogCh.Glob.det_gram_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:13:17.519785+00:00
 -- url     : https://prove2.me/theorems/a2c79fbf-abe1-5b45-beb5-33463b5b06be

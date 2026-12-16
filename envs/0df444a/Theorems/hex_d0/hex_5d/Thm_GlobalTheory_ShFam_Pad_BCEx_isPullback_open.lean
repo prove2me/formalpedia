@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_5d.Thm_GlobalTheory_ShFam_Pad_BCEx_isPullback_open
 -- name    : GlobalTheory.ShFam.Pad.BCEx.isPullback_open
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:33:40.244922+00:00
 -- url     : https://prove2.me/theorems/d05d00de-c694-5716-aaff-d2b7d8b2ad23

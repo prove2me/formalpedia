@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_c0.Thm_GlobalTheory_GrNormPos_grNorm_pos
 -- name    : GlobalTheory.GrNormPos.grNorm_pos
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:28:52.926862+00:00
 -- url     : https://prove2.me/theorems/8fc0116e-0990-57d0-af7d-c2e62acd38e7

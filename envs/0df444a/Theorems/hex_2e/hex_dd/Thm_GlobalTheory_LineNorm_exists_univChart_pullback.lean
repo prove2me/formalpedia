@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_dd.Thm_GlobalTheory_LineNorm_exists_univChart_pullback
 -- name    : GlobalTheory.LineNorm.exists_univChart_pullback
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:26:57.88363+00:00
 -- url     : https://prove2.me/theorems/2edd6995-a3e5-59c0-8ea3-36949d2f0ae3

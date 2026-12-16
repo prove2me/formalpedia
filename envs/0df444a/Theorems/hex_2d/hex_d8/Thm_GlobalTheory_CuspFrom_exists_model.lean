@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_d8.Thm_GlobalTheory_CuspFrom_exists_model
 -- name    : GlobalTheory.CuspFrom.exists_model
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:41:30.648372+00:00
 -- url     : https://prove2.me/theorems/2dd831a7-7b9a-5da1-8a99-710b11a621e4

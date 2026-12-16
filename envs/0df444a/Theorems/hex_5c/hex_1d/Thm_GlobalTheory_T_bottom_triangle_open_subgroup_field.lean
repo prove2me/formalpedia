@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_1d.Thm_GlobalTheory_T_bottom_triangle_open_subgroup_field
 -- name    : GlobalTheory.T.bottom_triangle_open_subgroup_field
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:31:30.939691+00:00
 -- url     : https://prove2.me/theorems/5c1ddfe5-1fe5-5383-b7e0-73c1d6d296f4

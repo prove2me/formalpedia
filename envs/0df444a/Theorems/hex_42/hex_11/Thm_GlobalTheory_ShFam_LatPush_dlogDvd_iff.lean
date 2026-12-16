@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_11.Thm_GlobalTheory_ShFam_LatPush_dlogDvd_iff
 -- name    : GlobalTheory.ShFam.LatPush.dlogDvd_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:29:46.645416+00:00
 -- url     : https://prove2.me/theorems/421109f7-69d0-51b4-a4b4-ef4453089ca8

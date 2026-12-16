@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_e2.Thm_QAlgorithms_Papers_Independent_Intakethird100_P51_naimark
 -- name    : QAlgorithms.Papers.Independent.Intakethird100.P51.naimark
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-11-01T05:53:47.297914+00:00
 -- url     : https://prove2.me/theorems/4be28d7e-d6e1-4db0-8960-23d76249dcf4

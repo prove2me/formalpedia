@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_2d.Thm_GlobalTheory_ThetaDerivTriple_orbit
 -- name    : GlobalTheory.ThetaDerivTriple.orbit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:23:04.065806+00:00
 -- url     : https://prove2.me/theorems/dd2d0d06-55a5-5c75-9e4a-eca3e7b9c499

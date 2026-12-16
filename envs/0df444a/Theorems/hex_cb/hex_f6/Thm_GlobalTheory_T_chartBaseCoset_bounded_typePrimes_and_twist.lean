@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_f6.Thm_GlobalTheory_T_chartBaseCoset_bounded_typePrimes_and_twist
 -- name    : GlobalTheory.T.chartBaseCoset_bounded_typePrimes_and_twist
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T17:44:46.843834+00:00
 -- url     : https://prove2.me/theorems/cbf6c6e4-2b9c-5e7a-8b98-5c4d00e4685e

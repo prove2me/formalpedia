@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_c9.Thm_GlobalTheory_LogDescent_dom_mem_nhds
 -- name    : GlobalTheory.LogDescent.dom_mem_nhds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:37:58.896936+00:00
 -- url     : https://prove2.me/theorems/efc9f40c-5fa7-53f3-852b-0d1dd496040c

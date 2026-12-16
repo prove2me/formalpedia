@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_2f.Thm_GlobalTheory_TensBal_triv_span
 -- name    : GlobalTheory.TensBal.triv_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:13:50.591209+00:00
 -- url     : https://prove2.me/theorems/c02f21a9-e252-556f-878f-b401e1a98c1b

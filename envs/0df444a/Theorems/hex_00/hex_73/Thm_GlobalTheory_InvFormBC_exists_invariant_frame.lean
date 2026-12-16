@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_73.Thm_GlobalTheory_InvFormBC_exists_invariant_frame
 -- name    : GlobalTheory.InvFormBC.exists_invariant_frame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:01:44.407816+00:00
 -- url     : https://prove2.me/theorems/00732ac2-9dd8-533c-8851-a0b2820801ae

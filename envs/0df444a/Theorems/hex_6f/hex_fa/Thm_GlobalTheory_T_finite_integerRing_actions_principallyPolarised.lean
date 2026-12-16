@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_fa.Thm_GlobalTheory_T_finite_integerRing_actions_principallyPolarised
 -- name    : GlobalTheory.T.finite_integerRing_actions_principallyPolarised
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:50:34.282482+00:00
 -- url     : https://prove2.me/theorems/6ffa5c3b-da7f-5ddc-83f2-b93f8fd856b4

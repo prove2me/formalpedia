@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_f4.Thm_GlobalTheory_FinDesc_exists_finite_subext_point
 -- name    : GlobalTheory.FinDesc.exists_finite_subext_point
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:44:27.898122+00:00
 -- url     : https://prove2.me/theorems/d0f41d7a-cc2b-571c-a40a-ef183cf69bd8

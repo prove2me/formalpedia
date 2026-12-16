@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_a3.Thm_GlobalTheory_T_uniformisedGroup_galoisMap_unique
 -- name    : GlobalTheory.T.uniformisedGroup_galoisMap_unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:09:10.196163+00:00
 -- url     : https://prove2.me/theorems/6ea366fe-a349-5088-8295-e8e8dadc4770

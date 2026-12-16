@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_ab.Thm_GlobalTheory_ShFam_Hor_Sec_ev_mul_eq
 -- name    : GlobalTheory.ShFam.Hor.Sec.ev_mul_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:43:41.668969+00:00
 -- url     : https://prove2.me/theorems/06ab87d1-773b-5e8c-a6c4-d75b4667ebcb

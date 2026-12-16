@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_da.Thm_GlobalTheory_BdryUnit_ReadDet_val_spec
 -- name    : GlobalTheory.BdryUnit.ReadDet.val_spec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:03:20.299482+00:00
 -- url     : https://prove2.me/theorems/94dac5be-281c-5cb8-b9d3-8570a5142dfb

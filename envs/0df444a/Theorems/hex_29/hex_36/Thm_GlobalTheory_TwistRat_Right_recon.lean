@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_36.Thm_GlobalTheory_TwistRat_Right_recon
 -- name    : GlobalTheory.TwistRat.Right.recon
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:00:42.635202+00:00
 -- url     : https://prove2.me/theorems/2936c8c3-5e9a-526c-9d5c-20f6e7adb0d8

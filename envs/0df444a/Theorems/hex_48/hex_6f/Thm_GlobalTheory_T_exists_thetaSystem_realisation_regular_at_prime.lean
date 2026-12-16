@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_6f.Thm_GlobalTheory_T_exists_thetaSystem_realisation_regular_at_prime
 -- name    : GlobalTheory.T.exists_thetaSystem_realisation_regular_at_prime
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T08:52:38.519706+00:00
 -- url     : https://prove2.me/theorems/486f3d45-54e6-57e7-88bc-6dd15f30c68f

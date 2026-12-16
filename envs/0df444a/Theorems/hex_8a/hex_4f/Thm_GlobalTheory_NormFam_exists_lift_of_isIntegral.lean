@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_4f.Thm_GlobalTheory_NormFam_exists_lift_of_isIntegral
 -- name    : GlobalTheory.NormFam.exists_lift_of_isIntegral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:29:13.561053+00:00
 -- url     : https://prove2.me/theorems/8a4fa98c-045a-54a6-a1d5-79bd5af4cc8d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_80.Thm_GlobalTheory_ShFam_Pad_CoordAt_carried
 -- name    : GlobalTheory.ShFam.Pad.CoordAt.carried
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:24:12.944888+00:00
 -- url     : https://prove2.me/theorems/9f800a78-8e9e-56d4-bc15-6ef340e1a93a

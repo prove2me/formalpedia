@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_f7.Thm_GlobalTheory_LineNorm_isTanBasis_of_chart
 -- name    : GlobalTheory.LineNorm.isTanBasis_of_chart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:25:08.60151+00:00
 -- url     : https://prove2.me/theorems/abf7f608-cf12-5e32-addf-15d5ba9fd9c5

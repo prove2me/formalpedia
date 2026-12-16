@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_ac.Thm_GlobalTheory_T_sabMap_extends_dense
 -- name    : GlobalTheory.T.sabMap_extends_dense
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:23:42.619233+00:00
 -- url     : https://prove2.me/theorems/c5ac2352-6430-5b67-8c5d-c7a1ef73c735

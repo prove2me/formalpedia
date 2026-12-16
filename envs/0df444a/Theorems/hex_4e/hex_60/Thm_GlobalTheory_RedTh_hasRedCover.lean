@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_60.Thm_GlobalTheory_RedTh_hasRedCover
 -- name    : GlobalTheory.RedTh.hasRedCover
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:53:56.169812+00:00
 -- url     : https://prove2.me/theorems/4e604597-ed32-5178-8252-cfad3e0db2b7

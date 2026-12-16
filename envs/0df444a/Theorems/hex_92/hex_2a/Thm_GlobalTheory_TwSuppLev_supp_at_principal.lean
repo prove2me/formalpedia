@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_2a.Thm_GlobalTheory_TwSuppLev_supp_at_principal
 -- name    : GlobalTheory.TwSuppLev.supp_at_principal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:08:43.149631+00:00
 -- url     : https://prove2.me/theorems/922a9065-cfc0-5958-a69f-c66b1c98a5f6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_d7.Thm_GlobalTheory_ScalarCuspTwist_exists_scalar_of_four
 -- name    : GlobalTheory.ScalarCuspTwist.exists_scalar_of_four
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:13:04.875632+00:00
 -- url     : https://prove2.me/theorems/22d7e8b5-7b5a-52a1-8efa-a64d81500d5d

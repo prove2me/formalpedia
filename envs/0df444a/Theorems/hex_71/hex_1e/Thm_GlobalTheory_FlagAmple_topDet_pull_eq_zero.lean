@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_1e.Thm_GlobalTheory_FlagAmple_topDet_pull_eq_zero
 -- name    : GlobalTheory.FlagAmple.topDet_pull_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:52:00.536328+00:00
 -- url     : https://prove2.me/theorems/711e8de7-ba2b-50a2-85a8-d7e80184eb8a

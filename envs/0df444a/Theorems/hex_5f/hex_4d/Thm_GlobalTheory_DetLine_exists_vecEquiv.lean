@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_4d.Thm_GlobalTheory_DetLine_exists_vecEquiv
 -- name    : GlobalTheory.DetLine.exists_vecEquiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:20:05.038895+00:00
 -- url     : https://prove2.me/theorems/5f4ddf67-40bd-5e9e-a39a-e80fb4de5e59

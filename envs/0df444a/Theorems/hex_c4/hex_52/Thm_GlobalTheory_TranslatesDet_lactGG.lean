@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_52.Thm_GlobalTheory_TranslatesDet_lactGG
 -- name    : GlobalTheory.TranslatesDet.lactGG
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:55:54.300189+00:00
 -- url     : https://prove2.me/theorems/c452a5f9-76ae-5f18-98b2-980bebacefad

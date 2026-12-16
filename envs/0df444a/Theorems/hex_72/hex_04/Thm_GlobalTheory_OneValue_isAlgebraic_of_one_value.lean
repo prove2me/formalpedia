@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_04.Thm_GlobalTheory_OneValue_isAlgebraic_of_one_value
 -- name    : GlobalTheory.OneValue.isAlgebraic_of_one_value
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:23:21.287024+00:00
 -- url     : https://prove2.me/theorems/72046444-90bc-52d4-83e1-faffd8ae0441

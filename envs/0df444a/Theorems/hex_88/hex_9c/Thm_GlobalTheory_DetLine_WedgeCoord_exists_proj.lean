@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_9c.Thm_GlobalTheory_DetLine_WedgeCoord_exists_proj
 -- name    : GlobalTheory.DetLine.WedgeCoord.exists_proj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:19:12.007501+00:00
 -- url     : https://prove2.me/theorems/889c8a1a-e11d-5859-8494-dd0789c0253f

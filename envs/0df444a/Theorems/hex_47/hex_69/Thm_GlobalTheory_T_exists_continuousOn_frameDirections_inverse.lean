@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_69.Thm_GlobalTheory_T_exists_continuousOn_frameDirections_inverse
 -- name    : GlobalTheory.T.exists_continuousOn_frameDirections_inverse
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:18:47.329482+00:00
 -- url     : https://prove2.me/theorems/4769530b-85ba-5a1a-a862-98f375de26fe

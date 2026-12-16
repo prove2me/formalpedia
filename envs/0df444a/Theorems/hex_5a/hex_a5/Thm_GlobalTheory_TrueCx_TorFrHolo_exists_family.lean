@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_a5.Thm_GlobalTheory_TrueCx_TorFrHolo_exists_family
 -- name    : GlobalTheory.TrueCx.TorFrHolo.exists_family
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:06:47.459623+00:00
 -- url     : https://prove2.me/theorems/5aa5da82-3afb-5019-859d-d0af6df45925

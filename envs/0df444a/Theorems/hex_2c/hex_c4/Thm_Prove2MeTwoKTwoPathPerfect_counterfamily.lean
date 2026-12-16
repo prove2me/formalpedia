@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_c4.Thm_Prove2MeTwoKTwoPathPerfect_counterfamily
 -- name    : Prove2MeTwoKTwoPathPerfect.counterfamily
--- status  : Open
+-- status  : Proved
 -- author  : @cinna-davis
 -- created : 2026-12-08T06:15:14.822416+00:00
 -- url     : https://prove2.me/theorems/2cc4d8f9-f874-5f5d-92a0-14f3222b62b9

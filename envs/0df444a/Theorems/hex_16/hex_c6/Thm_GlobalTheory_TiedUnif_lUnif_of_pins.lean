@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_c6.Thm_GlobalTheory_TiedUnif_lUnif_of_pins
 -- name    : GlobalTheory.TiedUnif.lUnif_of_pins
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T05:27:27.167793+00:00
 -- url     : https://prove2.me/theorems/16c6fe0f-9f9b-5b06-bd59-c70bd5cbe609

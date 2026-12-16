@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_9f.Thm_GlobalTheory_TwFam_exists_iota
 -- name    : GlobalTheory.TwFam.exists_iota
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:35:55.720383+00:00
 -- url     : https://prove2.me/theorems/999fe88d-1fc1-5a6d-8e03-d4b5b66aa15f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_67.Thm_GlobalTheory_T_torsion_count_through_exponential_lattice_kernel
 -- name    : GlobalTheory.T.torsion_count_through_exponential_lattice_kernel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:41:46.559483+00:00
 -- url     : https://prove2.me/theorems/a86787b5-6f3c-5352-a897-eff7d2d2ba36

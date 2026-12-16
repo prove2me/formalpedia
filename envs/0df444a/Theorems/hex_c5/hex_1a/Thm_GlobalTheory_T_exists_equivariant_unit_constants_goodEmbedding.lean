@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_1a.Thm_GlobalTheory_T_exists_equivariant_unit_constants_goodEmbedding
 -- name    : GlobalTheory.T.exists_equivariant_unit_constants_goodEmbedding
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-09T18:54:09.463262+00:00
 -- url     : https://prove2.me/theorems/c51a11c1-fb56-5dea-9b26-6d9a4274b991

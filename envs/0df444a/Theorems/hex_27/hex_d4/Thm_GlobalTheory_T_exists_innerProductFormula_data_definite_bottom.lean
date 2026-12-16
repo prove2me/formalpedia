@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_d4.Thm_GlobalTheory_T_exists_innerProductFormula_data_definite_bottom
 -- name    : GlobalTheory.T.exists_innerProductFormula_data_definite_bottom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T17:50:42.589073+00:00
 -- url     : https://prove2.me/theorems/27d447a6-f0aa-5678-a22b-665d3569ce1e

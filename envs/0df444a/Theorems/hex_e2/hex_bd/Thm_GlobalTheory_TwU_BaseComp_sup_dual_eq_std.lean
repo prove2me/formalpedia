@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_bd.Thm_GlobalTheory_TwU_BaseComp_sup_dual_eq_std
 -- name    : GlobalTheory.TwU.BaseComp.sup_dual_eq_std
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:09:43.066071+00:00
 -- url     : https://prove2.me/theorems/e2bd15da-9026-5ae3-b6c9-8147745125ef

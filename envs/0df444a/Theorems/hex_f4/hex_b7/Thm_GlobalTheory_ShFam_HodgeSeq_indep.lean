@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_b7.Thm_GlobalTheory_ShFam_HodgeSeq_indep
 -- name    : GlobalTheory.ShFam.HodgeSeq.indep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:35:23.485328+00:00
 -- url     : https://prove2.me/theorems/f4b76a6e-097f-5424-aa9a-a05d3142146e

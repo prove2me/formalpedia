@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_2b.Thm_GlobalTheory_ThK_IndCentre_finite_centre_of_isInd
 -- name    : GlobalTheory.ThK.IndCentre.finite_centre_of_isInd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:45:29.724537+00:00
 -- url     : https://prove2.me/theorems/7b2b43d5-dbb4-5fab-b2f5-f04d2194c938

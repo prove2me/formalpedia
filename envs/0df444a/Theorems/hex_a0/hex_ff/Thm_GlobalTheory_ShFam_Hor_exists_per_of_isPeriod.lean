@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_ff.Thm_GlobalTheory_ShFam_Hor_exists_per_of_isPeriod
 -- name    : GlobalTheory.ShFam.Hor.exists_per_of_isPeriod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:36:21.118916+00:00
 -- url     : https://prove2.me/theorems/a0ffb2ac-a67b-53ee-86b1-23248ed8c942

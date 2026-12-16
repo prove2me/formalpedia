@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_6d.Thm_GlobalTheory_CovTop_BadRep_whit_data
 -- name    : GlobalTheory.CovTop.BadRep.whit_data
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:13:33.465748+00:00
 -- url     : https://prove2.me/theorems/406d290b-aa11-5123-a445-e70b62f0f8c0

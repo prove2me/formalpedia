@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_cc.Thm_GlobalTheory_MumLevel_stdSymp_eq
 -- name    : GlobalTheory.MumLevel.stdSymp_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:04:01.109094+00:00
 -- url     : https://prove2.me/theorems/12cc5176-c2e5-5923-af3d-058f36977d46

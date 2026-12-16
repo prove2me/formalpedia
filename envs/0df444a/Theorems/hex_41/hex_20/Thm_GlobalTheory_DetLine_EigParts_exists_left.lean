@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_20.Thm_GlobalTheory_DetLine_EigParts_exists_left
 -- name    : GlobalTheory.DetLine.EigParts.exists_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:19:26.908846+00:00
 -- url     : https://prove2.me/theorems/41201dcd-1423-55ca-bc66-03923e2cf06f

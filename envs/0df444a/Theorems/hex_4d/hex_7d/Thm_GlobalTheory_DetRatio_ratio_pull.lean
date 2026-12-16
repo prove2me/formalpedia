@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_7d.Thm_GlobalTheory_DetRatio_ratio_pull
 -- name    : GlobalTheory.DetRatio.ratio_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:19:16.903629+00:00
 -- url     : https://prove2.me/theorems/4d7d953d-d942-58ef-98dc-2a5a266fd3ae

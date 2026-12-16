@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_84.Thm_GlobalTheory_TwU_baseCosetRepresentative_bounded_at_bad_primes
 -- name    : GlobalTheory.TwU.baseCosetRepresentative_bounded_at_bad_primes
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:10:31.908018+00:00
 -- url     : https://prove2.me/theorems/31844d6e-2a81-5e6d-9e9b-f80db8be55e3

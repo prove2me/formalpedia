@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_25.Thm_GlobalTheory_TwU_UnderQp_underQ_qp
 -- name    : GlobalTheory.TwU.UnderQp.underQ_qp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:06:36.597485+00:00
 -- url     : https://prove2.me/theorems/f725a488-513f-5063-8893-fcac230a10a5

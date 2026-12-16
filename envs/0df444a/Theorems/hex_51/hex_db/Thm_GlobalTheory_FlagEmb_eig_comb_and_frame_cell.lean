@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_db.Thm_GlobalTheory_FlagEmb_eig_comb_and_frame_cell
 -- name    : GlobalTheory.FlagEmb.eig_comb_and_frame_cell
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:08:49.864964+00:00
 -- url     : https://prove2.me/theorems/51dbde3c-7095-5a61-bc48-f3b91ec0f2e3

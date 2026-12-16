@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_75.Thm_GlobalTheory_OneValue_valR_spMap_fromSpec
 -- name    : GlobalTheory.OneValue.valR_spMap_fromSpec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:25:45.04221+00:00
 -- url     : https://prove2.me/theorems/1f756882-66b5-58a8-b37c-815f5e19b55d

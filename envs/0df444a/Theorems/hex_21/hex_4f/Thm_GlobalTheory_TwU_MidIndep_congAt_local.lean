@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_4f.Thm_GlobalTheory_TwU_MidIndep_congAt_local
 -- name    : GlobalTheory.TwU.MidIndep.congAt_local
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T21:05:15.74398+00:00
 -- url     : https://prove2.me/theorems/214fbcde-25c6-537e-a068-abeb71d804b4

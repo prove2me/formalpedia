@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_ad.Thm_GlobalTheory_Poinc_Sep_SupISymm_neg_mem_supI_of_parity
 -- name    : GlobalTheory.Poinc.Sep.SupISymm.neg_mem_supI_of_parity
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:31:20.67965+00:00
 -- url     : https://prove2.me/theorems/e1ad7466-1dd4-521c-8bd2-6953f738b889

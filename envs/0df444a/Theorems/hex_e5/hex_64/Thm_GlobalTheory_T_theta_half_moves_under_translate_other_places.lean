@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_64.Thm_GlobalTheory_T_theta_half_moves_under_translate_other_places
 -- name    : GlobalTheory.T.theta_half_moves_under_translate_other_places
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:51:27.001204+00:00
 -- url     : https://prove2.me/theorems/e56434a7-3c66-58f4-8f3d-09dc40602522

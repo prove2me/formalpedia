@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_a2.Thm_Moise_common_subdivision_of_eq_polyhedron
 -- name    : Moise.common_subdivision_of_eq_polyhedron
--- status  : Open
+-- status  : Proved
 -- author  : @wojtek_politarczyk
 -- created : 2026-11-24T16:45:53.477736+00:00
 -- url     : https://prove2.me/theorems/9ca2ed5f-f224-4393-912d-759e47dedadb

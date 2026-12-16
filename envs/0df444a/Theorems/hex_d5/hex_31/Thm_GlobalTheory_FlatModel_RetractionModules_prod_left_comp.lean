@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_31.Thm_GlobalTheory_FlatModel_RetractionModules_prod_left_comp
 -- name    : GlobalTheory.FlatModel.RetractionModules.prod_left_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:38:33.761787+00:00
 -- url     : https://prove2.me/theorems/d5313b2f-b440-576f-86e7-e770cd37e3d7

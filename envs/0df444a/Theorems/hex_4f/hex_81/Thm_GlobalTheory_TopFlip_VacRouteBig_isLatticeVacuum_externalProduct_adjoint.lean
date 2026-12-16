@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_81.Thm_GlobalTheory_TopFlip_VacRouteBig_isLatticeVacuum_externalProduct_adjoint
 -- name    : GlobalTheory.TopFlip.VacRouteBig.isLatticeVacuum_externalProduct_adjoint
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:33:18.919248+00:00
 -- url     : https://prove2.me/theorems/4f8102eb-5478-5a8c-b11c-becaaad3ca78

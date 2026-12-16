@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_37.Thm_GlobalTheory_PlaceSum_sum_localDeg_le
 -- name    : GlobalTheory.PlaceSum.sum_localDeg_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:44:01.648109+00:00
 -- url     : https://prove2.me/theorems/c5370a9e-eb77-5b33-b110-6cfb2f2dfb4c

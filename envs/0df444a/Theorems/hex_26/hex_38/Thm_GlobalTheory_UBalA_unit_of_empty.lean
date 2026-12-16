@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_38.Thm_GlobalTheory_UBalA_unit_of_empty
 -- name    : GlobalTheory.UBalA.unit_of_empty
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:52:19.220492+00:00
 -- url     : https://prove2.me/theorems/26386a8e-f374-537e-b260-ce2db27bd53d

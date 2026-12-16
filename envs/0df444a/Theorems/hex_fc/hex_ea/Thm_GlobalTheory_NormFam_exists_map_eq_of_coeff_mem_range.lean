@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_ea.Thm_GlobalTheory_NormFam_exists_map_eq_of_coeff_mem_range
 -- name    : GlobalTheory.NormFam.exists_map_eq_of_coeff_mem_range
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:23:23.781514+00:00
 -- url     : https://prove2.me/theorems/fcea7487-d22d-5d7a-bbca-f7f631230eed

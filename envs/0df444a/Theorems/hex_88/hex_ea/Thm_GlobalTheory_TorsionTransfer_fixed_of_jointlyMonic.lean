@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_ea.Thm_GlobalTheory_TorsionTransfer_fixed_of_jointlyMonic
 -- name    : GlobalTheory.TorsionTransfer.fixed_of_jointlyMonic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:53:56.783487+00:00
 -- url     : https://prove2.me/theorems/88ea6b94-81f1-5b20-943b-033c606dcae2

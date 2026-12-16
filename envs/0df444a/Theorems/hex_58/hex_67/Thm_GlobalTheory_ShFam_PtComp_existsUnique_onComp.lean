@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_67.Thm_GlobalTheory_ShFam_PtComp_existsUnique_onComp
 -- name    : GlobalTheory.ShFam.PtComp.existsUnique_onComp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:03:04.465025+00:00
 -- url     : https://prove2.me/theorems/5867e9c8-9e54-5222-8917-9cde98e02c1f

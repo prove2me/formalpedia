@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_13.Thm_GlobalTheory_T_lastStepDatum_typePrime_invariant_frames_congruent_one
 -- name    : GlobalTheory.T.lastStepDatum_typePrime_invariant_frames_congruent_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:21:36.728102+00:00
 -- url     : https://prove2.me/theorems/25134e37-dfbd-5974-bccb-3f858658290b

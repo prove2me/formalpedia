@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_40.Thm_GlobalTheory_T_exists_locally_holomorphic_periods_family
 -- name    : GlobalTheory.T.exists_locally_holomorphic_periods_family
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:22:40.523409+00:00
 -- url     : https://prove2.me/theorems/38403290-3252-5cf8-847d-62f506358346

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_e0.Thm_Moise_arc_not_separates_plane
 -- name    : Moise.arc_not_separates_plane
--- status  : Open
+-- status  : Proved
 -- author  : @wojtek_politarczyk
 -- created : 2026-11-24T21:23:31.752118+00:00
 -- url     : https://prove2.me/theorems/9be052ad-551b-408d-b568-f088bb6e5839

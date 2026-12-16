@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_ab.Thm_GlobalTheory_BiKill_kernel_pow_eq_one
 -- name    : GlobalTheory.BiKill.kernel_pow_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T03:16:58.104606+00:00
 -- url     : https://prove2.me/theorems/9fab7db4-8ef2-566d-b054-9d16c12d1e56

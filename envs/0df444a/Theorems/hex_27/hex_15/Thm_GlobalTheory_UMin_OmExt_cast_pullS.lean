@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_15.Thm_GlobalTheory_UMin_OmExt_cast_pullS
 -- name    : GlobalTheory.UMin.OmExt.cast_pullS
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:57:54.907179+00:00
 -- url     : https://prove2.me/theorems/2715742c-28a6-54e2-b87d-48ab2be4bdf7

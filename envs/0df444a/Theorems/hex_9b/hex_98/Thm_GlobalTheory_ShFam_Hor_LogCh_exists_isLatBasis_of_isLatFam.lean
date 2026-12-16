@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_98.Thm_GlobalTheory_ShFam_Hor_LogCh_exists_isLatBasis_of_isLatFam
 -- name    : GlobalTheory.ShFam.Hor.LogCh.exists_isLatBasis_of_isLatFam
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:31:55.503558+00:00
 -- url     : https://prove2.me/theorems/9b98ef97-5a4f-5a90-bff3-e1e14ac66e19

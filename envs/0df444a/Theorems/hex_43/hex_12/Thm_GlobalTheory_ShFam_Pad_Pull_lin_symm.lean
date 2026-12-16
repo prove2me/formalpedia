@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_12.Thm_GlobalTheory_ShFam_Pad_Pull_lin_symm
 -- name    : GlobalTheory.ShFam.Pad.Pull.lin_symm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:34:54.544108+00:00
 -- url     : https://prove2.me/theorems/4312c712-5573-5e8a-bc2b-876fa9621e46

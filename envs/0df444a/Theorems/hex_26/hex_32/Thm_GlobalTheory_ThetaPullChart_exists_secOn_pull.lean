@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_32.Thm_GlobalTheory_ThetaPullChart_exists_secOn_pull
 -- name    : GlobalTheory.ThetaPullChart.exists_secOn_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:26:32.036582+00:00
 -- url     : https://prove2.me/theorems/2632b387-90f4-5567-a17e-c035fe76eae2

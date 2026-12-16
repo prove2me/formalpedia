@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_c9.Thm_GlobalTheory_UMin_Model_length_eq
 -- name    : GlobalTheory.UMin.Model.length_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:53:34.832489+00:00
 -- url     : https://prove2.me/theorems/81c90eef-7bf8-51c7-b8fa-02dd6c920aef

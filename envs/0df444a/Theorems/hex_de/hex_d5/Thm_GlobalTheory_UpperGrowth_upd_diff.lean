@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_d5.Thm_GlobalTheory_UpperGrowth_upd_diff
 -- name    : GlobalTheory.UpperGrowth.upd_diff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:26:03.26424+00:00
 -- url     : https://prove2.me/theorems/ded5239f-f1f0-519a-91d3-ed804cf70df2

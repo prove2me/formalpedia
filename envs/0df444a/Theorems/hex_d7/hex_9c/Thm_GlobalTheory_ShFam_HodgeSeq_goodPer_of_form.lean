@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_9c.Thm_GlobalTheory_ShFam_HodgeSeq_goodPer_of_form
 -- name    : GlobalTheory.ShFam.HodgeSeq.goodPer_of_form
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:39:01.251629+00:00
 -- url     : https://prove2.me/theorems/d79ca44f-936d-5f46-b0c4-9f233e17637c

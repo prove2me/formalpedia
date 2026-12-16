@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_94.Thm_GlobalTheory_DetLine_FromGeneric_IsVal_unique
 -- name    : GlobalTheory.DetLine.FromGeneric.IsVal.unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:58:29.0868+00:00
 -- url     : https://prove2.me/theorems/30940bfc-36bb-5eb0-9fc8-ae094aabfe9d

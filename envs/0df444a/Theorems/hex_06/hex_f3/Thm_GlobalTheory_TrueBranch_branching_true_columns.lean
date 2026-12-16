@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_f3.Thm_GlobalTheory_TrueBranch_branching_true_columns
 -- name    : GlobalTheory.TrueBranch.branching_true_columns
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T21:55:05.541436+00:00
 -- url     : https://prove2.me/theorems/06f3a225-d92e-58eb-ad5c-acaca03ced10

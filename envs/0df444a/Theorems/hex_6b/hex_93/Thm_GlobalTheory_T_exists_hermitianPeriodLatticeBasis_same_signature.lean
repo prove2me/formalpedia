@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_93.Thm_GlobalTheory_T_exists_hermitianPeriodLatticeBasis_same_signature
 -- name    : GlobalTheory.T.exists_hermitianPeriodLatticeBasis_same_signature
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:38:33.831221+00:00
 -- url     : https://prove2.me/theorems/6b93fb30-cadf-5fc1-9b44-a9c4b4f1f4f5

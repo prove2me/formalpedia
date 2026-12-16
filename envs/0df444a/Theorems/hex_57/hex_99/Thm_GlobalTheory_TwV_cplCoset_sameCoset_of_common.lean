@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_99.Thm_GlobalTheory_TwV_cplCoset_sameCoset_of_common
 -- name    : GlobalTheory.TwV.cplCoset_sameCoset_of_common
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:42:46.203513+00:00
 -- url     : https://prove2.me/theorems/5799b58c-1dec-5fc4-a41e-16036348d99c

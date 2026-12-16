@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_7a.Thm_GlobalTheory_ShFam_Pad_AdmTest_norm_r
 -- name    : GlobalTheory.ShFam.Pad.AdmTest.norm_r
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:36:22.480718+00:00
 -- url     : https://prove2.me/theorems/e47a9879-0d50-52ab-92fa-46a5e11dc178

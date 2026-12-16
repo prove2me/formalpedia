@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_c5.Thm_GlobalTheory_AdForm_TupEx_stepCh_all
 -- name    : GlobalTheory.AdForm.TupEx.stepCh_all
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:34:32.498598+00:00
 -- url     : https://prove2.me/theorems/2cc5c083-d2ea-50e7-9e86-26e4928f3dc4

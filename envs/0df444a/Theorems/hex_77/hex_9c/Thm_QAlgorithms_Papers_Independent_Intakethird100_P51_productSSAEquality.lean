@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_9c.Thm_QAlgorithms_Papers_Independent_Intakethird100_P51_productSSAEquality
 -- name    : QAlgorithms.Papers.Independent.Intakethird100.P51.productSSAEquality
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-11-01T05:48:04.625685+00:00
 -- url     : https://prove2.me/theorems/779ca50a-f21c-4cc0-ba80-6f26a02571e1

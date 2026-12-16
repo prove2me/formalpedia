@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_13.Thm_GlobalTheory_T_glue_projectiveSpace_maps_of_agree_geometric_points
 -- name    : GlobalTheory.T.glue_projectiveSpace_maps_of_agree_geometric_points
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:56:34.901847+00:00
 -- url     : https://prove2.me/theorems/98134159-2973-5113-92ec-1291f2e7d9f9

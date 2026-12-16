@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_9d.Thm_GlobalTheory_T_godement_summable_height_rpow_representatives
 -- name    : GlobalTheory.T.godement_summable_height_rpow_representatives
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:08:33.855017+00:00
 -- url     : https://prove2.me/theorems/6d9dfa92-0276-591f-b5ad-94ee7648a495

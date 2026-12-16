@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_d4.Thm_GlobalTheory_SeriesTie_LevelInv_apply_eq_castDict
 -- name    : GlobalTheory.SeriesTie.LevelInv.apply_eq_castDict
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:35:33.169488+00:00
 -- url     : https://prove2.me/theorems/4dd49c8b-d4c8-5d6e-ac73-6419c0e90080

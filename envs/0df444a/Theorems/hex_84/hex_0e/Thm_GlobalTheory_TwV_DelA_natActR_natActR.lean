@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_0e.Thm_GlobalTheory_TwV_DelA_natActR_natActR
 -- name    : GlobalTheory.TwV.DelA.natActR_natActR
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:43:41.234027+00:00
 -- url     : https://prove2.me/theorems/840eb8a1-e5af-5139-8c80-f942167bbc3b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_39.Thm_GlobalTheory_TorsionLift_exists_torsion_lift
 -- name    : GlobalTheory.TorsionLift.exists_torsion_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:52:50.354697+00:00
 -- url     : https://prove2.me/theorems/b4390949-c3c2-59e8-96ea-a2d25d8e8643

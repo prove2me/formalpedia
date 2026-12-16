@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_5d.Thm_Prove2MeLargeLurothSum_positive_interval
 -- name    : Prove2MeLargeLurothSum.positive_interval
--- status  : Open
+-- status  : Proved
 -- author  : @cinna-davis
 -- created : 2026-12-08T06:16:57.53247+00:00
 -- url     : https://prove2.me/theorems/0c5d3759-111c-555f-8cf4-a04d4dff84dc

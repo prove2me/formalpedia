@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_f6.Thm_GlobalTheory_Fam_Rebase_pr_mem_of_intAt
 -- name    : GlobalTheory.Fam.Rebase.pr_mem_of_intAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:22:54.800481+00:00
 -- url     : https://prove2.me/theorems/ecf6223d-6945-5875-b5f8-98ac59580fa1

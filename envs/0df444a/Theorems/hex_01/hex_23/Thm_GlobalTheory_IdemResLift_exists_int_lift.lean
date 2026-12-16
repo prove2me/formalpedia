@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_23.Thm_GlobalTheory_IdemResLift_exists_int_lift
 -- name    : GlobalTheory.IdemResLift.exists_int_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:23:00.638627+00:00
 -- url     : https://prove2.me/theorems/0123a3c2-21da-5081-a20e-5acb49987ef2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_94.Thm_GlobalTheory_DetLine_EigParts_basis_iff
 -- name    : GlobalTheory.DetLine.EigParts.basis_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:03:46.504289+00:00
 -- url     : https://prove2.me/theorems/0294bbc2-0b73-5192-871e-1c1a48120e78

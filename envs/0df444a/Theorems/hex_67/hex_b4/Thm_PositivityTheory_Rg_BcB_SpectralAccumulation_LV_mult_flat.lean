@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_b4.Thm_PositivityTheory_Rg_BcB_SpectralAccumulation_LV_mult_flat
 -- name    : PositivityTheory.Rg.BcB.SpectralAccumulation.LV.mult_flat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T05:24:51.712486+00:00
 -- url     : https://prove2.me/theorems/67b4134d-eec5-570c-86bd-f6c4430c1d5c

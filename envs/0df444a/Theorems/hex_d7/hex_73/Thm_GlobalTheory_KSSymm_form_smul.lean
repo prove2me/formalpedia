@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_73.Thm_GlobalTheory_KSSymm_form_smul
 -- name    : GlobalTheory.KSSymm.form_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:41:47.612005+00:00
 -- url     : https://prove2.me/theorems/d77304bb-0cd1-5cf0-b2f2-39845c025ab0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_55.Thm_GlobalTheory_T_finite_doubleCoset_definiteHermitianForm_level
 -- name    : GlobalTheory.T.finite_doubleCoset_definiteHermitianForm_level
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T11:32:13.541754+00:00
 -- url     : https://prove2.me/theorems/a755bf64-eae2-57df-8ac6-4c8091c8682a

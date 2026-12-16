@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_24.Thm_GlobalTheory_T_combinedBound_for_runScalars
 -- name    : GlobalTheory.T.combinedBound_for_runScalars
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T15:05:28.122822+00:00
 -- url     : https://prove2.me/theorems/3a242bab-8a5a-57ff-b669-61d47c496fdd

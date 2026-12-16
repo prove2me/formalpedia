@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_d5.Thm_GlobalTheory_ShFam_Hor_PerBasis_exists_isPerBasis
 -- name    : GlobalTheory.ShFam.Hor.PerBasis.exists_isPerBasis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:27:51.87036+00:00
 -- url     : https://prove2.me/theorems/b5d5b8df-e4db-5bab-912a-58c00a74ffd0

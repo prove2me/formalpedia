@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_46.Thm_GlobalTheory_T_expansion_pullback_formal_endomorphism_termwise
 -- name    : GlobalTheory.T.expansion_pullback_formal_endomorphism_termwise
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:46:26.384484+00:00
 -- url     : https://prove2.me/theorems/2a4690d9-d835-5baf-9e45-d44cb6d329ca

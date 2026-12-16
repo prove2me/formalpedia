@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_9b.Thm_GlobalTheory_ShFam_HolFrames_exists_matrix_det
 -- name    : GlobalTheory.ShFam.HolFrames.exists_matrix_det
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:33:30.541484+00:00
 -- url     : https://prove2.me/theorems/d79bcbaa-842d-5a29-a561-0b47508778bb

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_cc.Thm_GlobalTheory_ProjSpace_comp_genericPoint_specializes
 -- name    : GlobalTheory.ProjSpace.comp_genericPoint_specializes
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:39:04.191487+00:00
 -- url     : https://prove2.me/theorems/49ccbe42-ada4-5d92-9133-7c531ad04915

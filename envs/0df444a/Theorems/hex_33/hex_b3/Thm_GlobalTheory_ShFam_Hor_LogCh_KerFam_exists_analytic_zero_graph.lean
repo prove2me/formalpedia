@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_b3.Thm_GlobalTheory_ShFam_Hor_LogCh_KerFam_exists_analytic_zero_graph
 -- name    : GlobalTheory.ShFam.Hor.LogCh.KerFam.exists_analytic_zero_graph
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:22:07.43379+00:00
 -- url     : https://prove2.me/theorems/33b307a9-b4f3-5f3e-8b8d-75454453f0e7

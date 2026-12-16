@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_31.Thm_GlobalTheory_T_exists_isInternal_free_permuted_thirdPlace
 -- name    : GlobalTheory.T.exists_isInternal_free_permuted_thirdPlace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:17:28.247907+00:00
 -- url     : https://prove2.me/theorems/d131432b-2577-50da-b032-a18d1fa051cd

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_d8.Thm_GlobalTheory_Transport_Entry_MLe_near_mul
 -- name    : GlobalTheory.Transport.Entry.MLe.near_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:56:28.922825+00:00
 -- url     : https://prove2.me/theorems/b4d8f0af-dee7-5495-b3c6-090979ed9010

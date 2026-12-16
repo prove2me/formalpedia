@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_c5.Thm_GlobalTheory_TwFam_texp_pull
 -- name    : GlobalTheory.TwFam.texp_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:12:33.921074+00:00
 -- url     : https://prove2.me/theorems/b2c5af80-77fe-5dfa-8048-4cb5a0d85b8d

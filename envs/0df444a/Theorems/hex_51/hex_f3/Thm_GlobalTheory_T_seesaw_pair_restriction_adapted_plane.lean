@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_f3.Thm_GlobalTheory_T_seesaw_pair_restriction_adapted_plane
 -- name    : GlobalTheory.T.seesaw_pair_restriction_adapted_plane
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:26:29.922426+00:00
 -- url     : https://prove2.me/theorems/51f37439-5db6-5f48-a200-51a317c28f32

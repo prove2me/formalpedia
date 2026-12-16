@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_62.Thm_GlobalTheory_Mum_Two_periods_of_key
 -- name    : GlobalTheory.Mum.Two.periods_of_key
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-14T06:03:50.656319+00:00
 -- url     : https://prove2.me/theorems/0b62fb18-8204-5e18-bce2-fdd13f6ace99

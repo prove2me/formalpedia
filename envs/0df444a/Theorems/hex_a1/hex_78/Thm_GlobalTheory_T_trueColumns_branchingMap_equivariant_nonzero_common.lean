@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_78.Thm_GlobalTheory_T_trueColumns_branchingMap_equivariant_nonzero_common
 -- name    : GlobalTheory.T.trueColumns_branchingMap_equivariant_nonzero_common
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:59:21.757026+00:00
 -- url     : https://prove2.me/theorems/a178b921-8296-5e5e-a294-122cbf103f78

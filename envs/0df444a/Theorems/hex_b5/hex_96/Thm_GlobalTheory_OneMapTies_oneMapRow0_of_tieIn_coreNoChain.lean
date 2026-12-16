@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_96.Thm_GlobalTheory_OneMapTies_oneMapRow0_of_tieIn_coreNoChain
 -- name    : GlobalTheory.OneMapTies.oneMapRow0_of_tieIn_coreNoChain
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-09T00:43:18.377534+00:00
 -- url     : https://prove2.me/theorems/b5961de6-fd69-57a9-9920-94b8fcc988cf

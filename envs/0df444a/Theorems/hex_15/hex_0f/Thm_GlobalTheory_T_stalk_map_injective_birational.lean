@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_0f.Thm_GlobalTheory_T_stalk_map_injective_birational
 -- name    : GlobalTheory.T.stalk_map_injective_birational
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:41:05.783619+00:00
 -- url     : https://prove2.me/theorems/150fcf26-5557-5d8f-a221-67ff403b6002

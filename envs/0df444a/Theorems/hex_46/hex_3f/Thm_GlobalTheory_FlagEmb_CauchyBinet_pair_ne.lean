@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_3f.Thm_GlobalTheory_FlagEmb_CauchyBinet_pair_ne
 -- name    : GlobalTheory.FlagEmb.CauchyBinet.pair_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:18:59.7875+00:00
 -- url     : https://prove2.me/theorems/463f89cd-e964-5dcf-ba35-3da3538c9414

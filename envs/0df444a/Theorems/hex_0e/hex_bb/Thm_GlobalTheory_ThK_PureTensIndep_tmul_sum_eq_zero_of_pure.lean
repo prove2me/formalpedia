@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_bb.Thm_GlobalTheory_ThK_PureTensIndep_tmul_sum_eq_zero_of_pure
 -- name    : GlobalTheory.ThK.PureTensIndep.tmul_sum_eq_zero_of_pure
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:50:41.828739+00:00
 -- url     : https://prove2.me/theorems/0ebbc531-47c6-50df-a890-5920c6253c62

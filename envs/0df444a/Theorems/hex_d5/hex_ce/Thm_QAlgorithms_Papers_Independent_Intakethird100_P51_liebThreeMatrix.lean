@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_ce.Thm_QAlgorithms_Papers_Independent_Intakethird100_P51_liebThreeMatrix
 -- name    : QAlgorithms.Papers.Independent.Intakethird100.P51.liebThreeMatrix
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-11-01T05:46:36.812586+00:00
 -- url     : https://prove2.me/theorems/d5ce4dfa-a83d-403e-a9cf-ae247fb86d34

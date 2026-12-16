@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_6d.Thm_GlobalTheory_TensRos_ros_sig
 -- name    : GlobalTheory.TensRos.ros_sig
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:22:04.17948+00:00
 -- url     : https://prove2.me/theorems/076d2075-89af-50b5-950d-d4a6170c14d8

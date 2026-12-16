@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_28.Thm_GlobalTheory_LevProd_Bwd_mem_level_alt
 -- name    : GlobalTheory.LevProd.Bwd.mem_level_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T03:45:14.417485+00:00
 -- url     : https://prove2.me/theorems/a228673c-f4e9-578e-b8c0-7d70b6568025

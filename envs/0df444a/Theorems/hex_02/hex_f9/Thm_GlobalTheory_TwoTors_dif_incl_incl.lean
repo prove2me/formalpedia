@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_f9.Thm_GlobalTheory_TwoTors_dif_incl_incl
 -- name    : GlobalTheory.TwoTors.dif_incl_incl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:46:45.249489+00:00
 -- url     : https://prove2.me/theorems/02f972fd-f111-559f-a5c1-eb2b6ee58532

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_bc.Thm_GlobalTheory_T_topRankLevel_mem_integralGL_at_twist_prime
 -- name    : GlobalTheory.T.topRankLevel_mem_integralGL_at_twist_prime
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:44:34.338413+00:00
 -- url     : https://prove2.me/theorems/a5bc5192-2ce5-519d-a5cb-a97492817166

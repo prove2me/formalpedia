@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_36.Thm_GlobalTheory_LocM_CommonMod_mem_genO_of_mem_opn
 -- name    : GlobalTheory.LocM.CommonMod.mem_genO_of_mem_opn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:19:12.8082+00:00
 -- url     : https://prove2.me/theorems/fd366a82-8e29-5ddd-b072-b4469b35da2c

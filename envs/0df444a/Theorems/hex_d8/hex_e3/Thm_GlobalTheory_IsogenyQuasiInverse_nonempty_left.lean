@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_e3.Thm_GlobalTheory_IsogenyQuasiInverse_nonempty_left
 -- name    : GlobalTheory.IsogenyQuasiInverse.nonempty_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:30:33.514566+00:00
 -- url     : https://prove2.me/theorems/d8e3c6c9-5a84-5c63-8021-5227cb496f1a

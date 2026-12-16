@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_a4.Thm_GlobalTheory_NormFam_exists_eq_algebraMap_of_fixed
 -- name    : GlobalTheory.NormFam.exists_eq_algebraMap_of_fixed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:28:26.97692+00:00
 -- url     : https://prove2.me/theorems/77a4582c-6590-5daf-90d2-7e614e7931f2

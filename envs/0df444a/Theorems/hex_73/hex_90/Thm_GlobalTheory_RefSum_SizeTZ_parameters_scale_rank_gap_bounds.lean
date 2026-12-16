@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_90.Thm_GlobalTheory_RefSum_SizeTZ_parameters_scale_rank_gap_bounds
 -- name    : GlobalTheory.RefSum.SizeTZ.parameters_scale_rank_gap_bounds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:20:03.047734+00:00
 -- url     : https://prove2.me/theorems/7390a574-e438-5ecf-b423-0134687a1d3f

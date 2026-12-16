@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_f5.Thm_GlobalTheory_T_tensorPreData_cubicalStructure_eq_prod_pulled_back
 -- name    : GlobalTheory.T.tensorPreData_cubicalStructure_eq_prod_pulled_back
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:39:35.662554+00:00
 -- url     : https://prove2.me/theorems/acf5f22a-cfdf-5f3b-ba80-92511d10905b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_f7.Thm_GlobalTheory_FlatModel_mem_range_iff_norm_le
 -- name    : GlobalTheory.FlatModel.mem_range_iff_norm_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:38:57.075597+00:00
 -- url     : https://prove2.me/theorems/21f7a192-f5f9-5241-b865-daed17db34cb

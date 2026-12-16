@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_ed.Thm_GlobalTheory_T_gridRow_zero_basePoint_carriesLattice
 -- name    : GlobalTheory.T.gridRow_zero_basePoint_carriesLattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:04:54.466721+00:00
 -- url     : https://prove2.me/theorems/17ed4bb6-d546-5555-a514-c3d785926ffa

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_ba.Thm_GlobalTheory_ParPt_exists_unique_of_globForm
 -- name    : GlobalTheory.ParPt.exists_unique_of_globForm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T09:33:08.582565+00:00
 -- url     : https://prove2.me/theorems/32ba0fc6-7c11-59ca-8408-b0f91094c86f

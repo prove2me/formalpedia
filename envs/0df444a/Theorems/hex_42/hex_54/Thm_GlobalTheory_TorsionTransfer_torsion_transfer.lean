@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_54.Thm_GlobalTheory_TorsionTransfer_torsion_transfer
 -- name    : GlobalTheory.TorsionTransfer.torsion_transfer
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:53:08.072085+00:00
 -- url     : https://prove2.me/theorems/42542b58-9357-5901-8b87-bdb1ad2d1759

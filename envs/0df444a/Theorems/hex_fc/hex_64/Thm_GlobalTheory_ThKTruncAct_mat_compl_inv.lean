@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_64.Thm_GlobalTheory_ThKTruncAct_mat_compl_inv
 -- name    : GlobalTheory.ThKTruncAct.mat_compl_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:24:35.536762+00:00
 -- url     : https://prove2.me/theorems/fc64394d-2b13-579e-b76b-926409aa0455

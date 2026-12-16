@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_1f.Thm_GlobalTheory_ProjSpace_fnOf_appLE
 -- name    : GlobalTheory.ProjSpace.fnOf_appLE
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:39:03.698935+00:00
 -- url     : https://prove2.me/theorems/aa1f2ec1-4343-5b02-90ae-ea5c26f0e6a9

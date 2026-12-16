@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_ed.Thm_GlobalTheory_CoverDescSpan_exists_descent
 -- name    : GlobalTheory.CoverDescSpan.exists_descent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T03:14:13.909659+00:00
 -- url     : https://prove2.me/theorems/baedda2c-65a2-588d-9548-fd0ac2831442

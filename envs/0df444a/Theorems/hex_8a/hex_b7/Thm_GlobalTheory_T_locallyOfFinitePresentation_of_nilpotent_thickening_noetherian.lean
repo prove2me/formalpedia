@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_b7.Thm_GlobalTheory_T_locallyOfFinitePresentation_of_nilpotent_thickening_noetherian
 -- name    : GlobalTheory.T.locallyOfFinitePresentation_of_nilpotent_thickening_noetherian
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:58:53.249305+00:00
 -- url     : https://prove2.me/theorems/8ab7d47d-1e22-5ee2-9b34-7052fac3ac6c

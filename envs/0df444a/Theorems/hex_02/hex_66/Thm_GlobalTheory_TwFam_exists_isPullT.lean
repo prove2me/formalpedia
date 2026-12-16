@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_66.Thm_GlobalTheory_TwFam_exists_isPullT
 -- name    : GlobalTheory.TwFam.exists_isPullT
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:06:32.30783+00:00
 -- url     : https://prove2.me/theorems/02667a18-3467-55ad-9c60-028545091dc7

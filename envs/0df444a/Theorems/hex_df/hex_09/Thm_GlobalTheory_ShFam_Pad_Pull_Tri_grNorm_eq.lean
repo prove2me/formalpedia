@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_09.Thm_GlobalTheory_ShFam_Pad_Pull_Tri_grNorm_eq
 -- name    : GlobalTheory.ShFam.Pad.Pull.Tri.grNorm_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:28:28.590674+00:00
 -- url     : https://prove2.me/theorems/df0921b6-79a3-5c58-8128-9f4acb7a4809

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_9f.Thm_GlobalTheory_PenChart_good_smul
 -- name    : GlobalTheory.PenChart.good_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:25:53.407881+00:00
 -- url     : https://prove2.me/theorems/cb9f70f6-7265-5a56-9ba4-c701298bc2a8

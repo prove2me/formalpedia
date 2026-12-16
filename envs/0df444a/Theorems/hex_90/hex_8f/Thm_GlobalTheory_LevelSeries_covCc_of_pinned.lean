@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_8f.Thm_GlobalTheory_LevelSeries_covCc_of_pinned
 -- name    : GlobalTheory.LevelSeries.covCc_of_pinned
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T14:38:34.349678+00:00
 -- url     : https://prove2.me/theorems/908f7448-89d0-5edd-b2ff-b63abee09de9

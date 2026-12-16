@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_b1.Thm_GlobalTheory_PointDer_derivation_eq_zero_of_etale
 -- name    : GlobalTheory.PointDer.derivation_eq_zero_of_etale
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:29:41.2777+00:00
 -- url     : https://prove2.me/theorems/11b1885e-f325-5a91-a860-c0b3ea932134

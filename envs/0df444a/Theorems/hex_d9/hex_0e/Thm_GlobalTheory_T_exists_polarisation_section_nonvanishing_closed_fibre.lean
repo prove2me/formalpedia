@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_0e.Thm_GlobalTheory_T_exists_polarisation_section_nonvanishing_closed_fibre
 -- name    : GlobalTheory.T.exists_polarisation_section_nonvanishing_closed_fibre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:35:01.823677+00:00
 -- url     : https://prove2.me/theorems/d90ebca6-6f65-5c2f-91d9-391ae9722d35

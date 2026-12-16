@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_d7.Thm_GlobalTheory_RefSum_SizeTZ_lenT_mul_le_b
 -- name    : GlobalTheory.RefSum.SizeTZ.lenT_mul_le_b
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:49:22.089503+00:00
 -- url     : https://prove2.me/theorems/49d786e1-a19b-5e50-993d-d7111824f886

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_f8.Thm_GlobalTheory_TorusLift_exists_sec_sq_eq_one
 -- name    : GlobalTheory.TorusLift.exists_sec_sq_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:52:39.919695+00:00
 -- url     : https://prove2.me/theorems/64f82389-9688-5c53-9200-97053b09d427

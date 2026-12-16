@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_e5.Thm_GlobalTheory_RgGu_Leib_Hand_leibnizOrd
 -- name    : GlobalTheory.RgGu.Leib.Hand.leibnizOrd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T09:34:11.349592+00:00
 -- url     : https://prove2.me/theorems/39e5ade4-1b2e-5024-a819-dd53c4fd643e

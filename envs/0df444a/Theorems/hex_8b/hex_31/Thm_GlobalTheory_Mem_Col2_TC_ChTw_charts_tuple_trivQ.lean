@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_31.Thm_GlobalTheory_Mem_Col2_TC_ChTw_charts_tuple_trivQ
 -- name    : GlobalTheory.Mem.Col2.TC.ChTw.charts_tuple_trivQ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T05:53:31.946699+00:00
 -- url     : https://prove2.me/theorems/8b315995-e378-5c3d-bfbe-3e36eaf8f0b0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_ca.Thm_QAlgorithms_Papers_Independent_Intakethird100_P51_dataProcessingEquality
 -- name    : QAlgorithms.Papers.Independent.Intakethird100.P51.dataProcessingEquality
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-11-01T06:00:15.064498+00:00
 -- url     : https://prove2.me/theorems/6eca5de9-0373-4bd7-9c20-faa8be59bc8e

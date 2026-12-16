@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_bf.Thm_GlobalTheory_ThK_BotRam_eventually_mem_stab
 -- name    : GlobalTheory.ThK.BotRam.eventually_mem_stab
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:42:02.693247+00:00
 -- url     : https://prove2.me/theorems/17bfcc41-3e7f-56e1-9739-7de297ed5a0e

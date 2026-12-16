@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_46.Thm_GlobalTheory_TwV_DelA_eT_last_pair
 -- name    : GlobalTheory.TwV.DelA.eT_last_pair
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T08:37:49.742292+00:00
 -- url     : https://prove2.me/theorems/bf46d713-26ee-58fb-9fdd-8f437aec4cd2

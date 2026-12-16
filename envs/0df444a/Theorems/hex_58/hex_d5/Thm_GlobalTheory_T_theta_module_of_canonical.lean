@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_d5.Thm_GlobalTheory_T_theta_module_of_canonical
 -- name    : GlobalTheory.T.theta_module_of_canonical
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:49:00.141912+00:00
 -- url     : https://prove2.me/theorems/58d55be7-15b0-55f6-84ca-c545b152411a

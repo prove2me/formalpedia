@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_b3.Thm_GlobalTheory_LocM_locStOf_loc
 -- name    : GlobalTheory.LocM.locStOf_loc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:08:34.146065+00:00
 -- url     : https://prove2.me/theorems/60b37d72-70da-5342-a682-ad90934e9150

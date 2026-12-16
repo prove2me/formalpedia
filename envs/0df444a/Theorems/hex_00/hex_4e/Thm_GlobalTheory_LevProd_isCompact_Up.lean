@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_4e.Thm_GlobalTheory_LevProd_isCompact_Up
 -- name    : GlobalTheory.LevProd.isCompact_Up
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T03:54:51.142625+00:00
 -- url     : https://prove2.me/theorems/004ea769-1e34-5238-9a17-a763f7361942

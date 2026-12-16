@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_49.Thm_GlobalTheory_T_exists_spanning_family_mul_twistingSection
 -- name    : GlobalTheory.T.exists_spanning_family_mul_twistingSection
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:38:14.635498+00:00
 -- url     : https://prove2.me/theorems/6149cfa0-3f9d-5170-bf7b-85a6b4f8c805

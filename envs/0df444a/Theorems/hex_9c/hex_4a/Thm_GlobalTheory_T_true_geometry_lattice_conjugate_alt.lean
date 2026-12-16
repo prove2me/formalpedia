@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_4a.Thm_GlobalTheory_T_true_geometry_lattice_conjugate_alt
 -- name    : GlobalTheory.T.true_geometry_lattice_conjugate_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:56:43.633502+00:00
 -- url     : https://prove2.me/theorems/9c4ac90b-9138-503d-b99d-2a8260235309

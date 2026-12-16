@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_5e.Thm_GlobalTheory_T_thetaKeyValue_two_fibres_local_ring
 -- name    : GlobalTheory.T.thetaKeyValue_two_fibres_local_ring
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:49:44.417486+00:00
 -- url     : https://prove2.me/theorems/f85e79c2-c7e7-5b68-8f7f-c548215226b1

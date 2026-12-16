@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_df.Thm_GlobalTheory_CovTop_HodgeGapBounds_reading_alt
 -- name    : GlobalTheory.CovTop.HodgeGapBounds.reading_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:10:38.452055+00:00
 -- url     : https://prove2.me/theorems/c1df6361-0f28-5550-9c4a-6eafbac30f9b

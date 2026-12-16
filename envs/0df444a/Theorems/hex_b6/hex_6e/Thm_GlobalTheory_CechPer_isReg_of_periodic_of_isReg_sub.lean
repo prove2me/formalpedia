@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_6e.Thm_GlobalTheory_CechPer_isReg_of_periodic_of_isReg_sub
 -- name    : GlobalTheory.CechPer.isReg_of_periodic_of_isReg_sub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T05:28:19.449664+00:00
 -- url     : https://prove2.me/theorems/b66e4d7f-02e2-517a-bd60-61465dcf1243

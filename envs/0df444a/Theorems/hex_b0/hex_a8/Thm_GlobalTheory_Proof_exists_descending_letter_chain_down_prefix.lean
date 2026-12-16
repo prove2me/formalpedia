@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_a8.Thm_GlobalTheory_Proof_exists_descending_letter_chain_down_prefix
 -- name    : GlobalTheory.Proof.exists_descending_letter_chain.down_prefix
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:24:20.07775+00:00
 -- url     : https://prove2.me/theorems/b0a8eb4b-08e3-5bd4-a54a-5d71fda8ddcc

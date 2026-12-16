@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_d4.Thm_GlobalTheory_UpperGrowth_cay_zero
 -- name    : GlobalTheory.UpperGrowth.cay_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:24:16.429587+00:00
 -- url     : https://prove2.me/theorems/e6d4d738-3a3e-5b61-8952-f327e603cfbf

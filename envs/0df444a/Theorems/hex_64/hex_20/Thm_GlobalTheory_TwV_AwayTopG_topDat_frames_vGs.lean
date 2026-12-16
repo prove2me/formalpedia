@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_20.Thm_GlobalTheory_TwV_AwayTopG_topDat_frames_vGs
 -- name    : GlobalTheory.TwV.AwayTopG.topDat_frames_vGs
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-11T05:47:30.453409+00:00
 -- url     : https://prove2.me/theorems/64204391-4cbb-5a56-8cb3-6b02d4741b68

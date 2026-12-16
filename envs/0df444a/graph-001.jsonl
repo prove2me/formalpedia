@@ -99842,10 +99842,10 @@
 {"parent": "BenyOreshkov.AQEC.eq_4", "child": "BenyOreshkov_AQEC_gOp", "via": ["solution", "statement"]}
 {"parent": "BenyOreshkov.AQEC.eq_4", "child": "BenyOreshkov_AQEC_stinespringMap", "via": ["solution", "statement"]}
 {"parent": "BenyOreshkov.AQEC.eq_4", "child": "PeresTerno_kraus_basics", "via": ["solution", "statement"]}
-{"parent": "BenyOreshkov.AQEC.eq_4_reflected", "child": "BenyOreshkov_AQEC_entFid", "via": ["statement"]}
-{"parent": "BenyOreshkov.AQEC.eq_4_reflected", "child": "BenyOreshkov_AQEC_gOp", "via": ["statement"]}
-{"parent": "BenyOreshkov.AQEC.eq_4_reflected", "child": "BenyOreshkov_AQEC_stinespringMap", "via": ["statement"]}
-{"parent": "BenyOreshkov.AQEC.eq_4_reflected", "child": "PeresTerno_kraus_basics", "via": ["statement"]}
+{"parent": "BenyOreshkov.AQEC.eq_4_reflected", "child": "BenyOreshkov_AQEC_entFid", "via": ["solution", "statement"]}
+{"parent": "BenyOreshkov.AQEC.eq_4_reflected", "child": "BenyOreshkov_AQEC_gOp", "via": ["solution", "statement"]}
+{"parent": "BenyOreshkov.AQEC.eq_4_reflected", "child": "BenyOreshkov_AQEC_stinespringMap", "via": ["solution", "statement"]}
+{"parent": "BenyOreshkov.AQEC.eq_4_reflected", "child": "PeresTerno_kraus_basics", "via": ["solution", "statement"]}
 {"parent": "BenyOreshkov.AQEC.isChannel_iff_stinespring", "child": "BenyOreshkov_AQEC_stinespringMap", "via": ["solution", "statement"]}
 {"parent": "BenyOreshkov.AQEC.theorem_1", "child": "BenyOreshkov_AQEC_IsComplementaryPair", "via": ["statement"]}
 {"parent": "BenyOreshkov.AQEC.theorem_1", "child": "BenyOreshkov_AQEC_worstFid", "via": ["statement"]}
@@ -99856,10 +99856,10 @@
 {"parent": "BenyOreshkov.AQEC.traceNorm_dual", "child": "WildeQIT_traceNorm", "via": ["solution", "statement"]}
 {"parent": "BenyOreshkov.AQEC.uhlmann", "child": "QAlgorithms_Defs_QuantumInformation", "via": ["statement"]}
 {"parent": "BenyOreshkov.AQEC.uhlmann", "child": "WildeQIT_partialTrace", "via": ["solution", "statement"]}
-{"parent": "BenyOreshkov.AQEC.unit_ball_relaxation", "child": "BenyOreshkov_AQEC_entFid", "via": ["statement"]}
-{"parent": "BenyOreshkov.AQEC.unit_ball_relaxation", "child": "BenyOreshkov_AQEC_gOp", "via": ["statement"]}
-{"parent": "BenyOreshkov.AQEC.unit_ball_relaxation", "child": "BenyOreshkov_AQEC_stinespringMap", "via": ["statement"]}
-{"parent": "BenyOreshkov.AQEC.unit_ball_relaxation", "child": "PeresTerno_kraus_basics", "via": ["statement"]}
+{"parent": "BenyOreshkov.AQEC.unit_ball_relaxation", "child": "BenyOreshkov_AQEC_entFid", "via": ["solution", "statement"]}
+{"parent": "BenyOreshkov.AQEC.unit_ball_relaxation", "child": "BenyOreshkov_AQEC_gOp", "via": ["solution", "statement"]}
+{"parent": "BenyOreshkov.AQEC.unit_ball_relaxation", "child": "BenyOreshkov_AQEC_stinespringMap", "via": ["solution", "statement"]}
+{"parent": "BenyOreshkov.AQEC.unit_ball_relaxation", "child": "PeresTerno_kraus_basics", "via": ["solution", "statement"]}
 {"parent": "BenyOreshkov_AQEC_IsComplementaryPair", "child": "BenyOreshkov_AQEC_stinespringMap", "via": ["statement"]}
 {"parent": "BenyOreshkov_AQEC_entFid", "child": "BenyOreshkov_AQEC_purif", "via": ["statement"]}
 {"parent": "BenyOreshkov_AQEC_entFid", "child": "QAlgorithms_Defs_Channel", "via": ["statement"]}

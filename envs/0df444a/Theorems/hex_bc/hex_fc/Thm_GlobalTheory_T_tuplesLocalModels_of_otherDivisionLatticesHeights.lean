@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_fc.Thm_GlobalTheory_T_tuplesLocalModels_of_otherDivisionLatticesHeights
 -- name    : GlobalTheory.T.tuplesLocalModels_of_otherDivisionLatticesHeights
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:57:20.414019+00:00
 -- url     : https://prove2.me/theorems/bcfc777a-d3fd-57b3-b272-5bfcd70002b9

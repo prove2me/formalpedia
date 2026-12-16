@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_9c.Thm_GlobalTheory_CuspFrom_growth
 -- name    : GlobalTheory.CuspFrom.growth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:37:32.435115+00:00
 -- url     : https://prove2.me/theorems/009c27bf-b648-5779-8df7-e08df392eb55

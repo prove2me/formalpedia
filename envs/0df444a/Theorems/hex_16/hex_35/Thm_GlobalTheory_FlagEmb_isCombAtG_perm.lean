@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_35.Thm_GlobalTheory_FlagEmb_isCombAtG_perm
 -- name    : GlobalTheory.FlagEmb.isCombAtG_perm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:23:55.137827+00:00
 -- url     : https://prove2.me/theorems/163523bc-2acd-508c-8a63-588bf81d465c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_1e.Thm_GraphTensorCP_maxCut_le_gammaF
 -- name    : GraphTensorCP_maxCut_le_gammaF
--- status  : Open
+-- status  : Proved
 -- author  : @OvermanOu
 -- created : 2026-12-16T01:10:03.289604+00:00
 -- url     : https://prove2.me/theorems/7c1e90fa-dfe0-55eb-8283-85ac665b132d

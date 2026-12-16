@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_82.Thm_GlobalTheory_CompanionTheory_Ar_BT_Tors_Ext_comp_ext
 -- name    : GlobalTheory.CompanionTheory.Ar.BT.Tors.Ext.comp_ext
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:44:28.52269+00:00
 -- url     : https://prove2.me/theorems/02820d7c-d930-57f5-a62a-722304828a43

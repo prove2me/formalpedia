@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_b7.Thm_GlobalTheory_Desc_openIn_model
 -- name    : GlobalTheory.Desc.openIn_model
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T12:13:30.025097+00:00
 -- url     : https://prove2.me/theorems/7eb7c962-37cd-5f14-bc7f-abcbaadebaaa

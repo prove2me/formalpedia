@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_c6.Thm_GlobalTheory_ShFam_HodgeSeq_block
 -- name    : GlobalTheory.ShFam.HodgeSeq.block
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:28:26.110878+00:00
 -- url     : https://prove2.me/theorems/a7c63408-75ae-5803-982d-a57927d0ab6e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_6c.Thm_GlobalTheory_FlagEmb_det_cell_eq_one
 -- name    : GlobalTheory.FlagEmb.det_cell_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:27:06.152759+00:00
 -- url     : https://prove2.me/theorems/e36c0c4b-3cae-59be-af39-dcf1241b65bf

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_cd.Thm_GlobalTheory_FlatTwisting_exists_twSec_of_const
 -- name    : GlobalTheory.FlatTwisting.exists_twSec_of_const
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:12:11.336848+00:00
 -- url     : https://prove2.me/theorems/facd9438-fb44-5374-acb9-95688fa40bc1

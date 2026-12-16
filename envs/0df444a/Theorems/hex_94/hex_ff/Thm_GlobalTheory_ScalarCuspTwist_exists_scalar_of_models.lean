@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_ff.Thm_GlobalTheory_ScalarCuspTwist_exists_scalar_of_models
 -- name    : GlobalTheory.ScalarCuspTwist.exists_scalar_of_models
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:13:06.694823+00:00
 -- url     : https://prove2.me/theorems/94ff0c11-fe97-5e9a-b8e3-efb70a480c96

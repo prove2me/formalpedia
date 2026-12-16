@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_3c.Thm_GlobalTheory_T_exists_constants_theta_comparison_all_tuples
 -- name    : GlobalTheory.T.exists_constants_theta_comparison_all_tuples
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T09:23:00.46239+00:00
 -- url     : https://prove2.me/theorems/f43c0e76-6cf9-5bf1-a9c1-1bbb9e2f069f

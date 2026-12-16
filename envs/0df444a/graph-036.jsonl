@@ -2922,34 +2922,34 @@
 {"parent": "QAlgorithms.Papers.Independent.Intakethird100.P50.xz_capacities_expansion", "child": "QAlgorithms_Papers_Independent_Intakethird100_P50", "via": ["statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Intakethird100.P50.xz_degradability_expansion", "child": "QAlgorithms_Papers_Independent_Intakethird100_P50", "via": ["statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Intakethird100.P50.xz_oneWayKeyRate_expansion", "child": "QAlgorithms_Papers_Independent_Intakethird100_P50", "via": ["statement"]}
-{"parent": "QAlgorithms.Papers.Independent.Intakethird100.P51.classicalSSA", "child": "QAlgorithms_Papers_Independent_Intakethird100_P51", "via": ["statement"]}
-{"parent": "QAlgorithms.Papers.Independent.Intakethird100.P51.dataProcessing", "child": "QAlgorithms_Papers_Independent_Intakethird100_P51", "via": ["statement"]}
-{"parent": "QAlgorithms.Papers.Independent.Intakethird100.P51.dataProcessingEquality", "child": "QAlgorithms_Papers_Independent_Intakethird100_P51", "via": ["statement"]}
-{"parent": "QAlgorithms.Papers.Independent.Intakethird100.P51.ensemblePOVMDuality", "child": "QAlgorithms_Papers_Independent_Intakethird100_P51", "via": ["statement"]}
+{"parent": "QAlgorithms.Papers.Independent.Intakethird100.P51.classicalSSA", "child": "QAlgorithms_Papers_Independent_Intakethird100_P51", "via": ["solution", "statement"]}
+{"parent": "QAlgorithms.Papers.Independent.Intakethird100.P51.dataProcessing", "child": "QAlgorithms_Papers_Independent_Intakethird100_P51", "via": ["solution", "statement"]}
+{"parent": "QAlgorithms.Papers.Independent.Intakethird100.P51.dataProcessingEquality", "child": "QAlgorithms_Papers_Independent_Intakethird100_P51", "via": ["solution", "statement"]}
+{"parent": "QAlgorithms.Papers.Independent.Intakethird100.P51.ensemblePOVMDuality", "child": "QAlgorithms_Papers_Independent_Intakethird100_P51", "via": ["solution", "statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Intakethird100.P51.entropyTriangle", "child": "QAlgorithms_Papers_Independent_Intakethird100_P51", "via": ["solution", "statement"]}
-{"parent": "QAlgorithms.Papers.Independent.Intakethird100.P51.epsteinPick", "child": "QAlgorithms_Papers_Independent_Intakethird100_P51", "via": ["statement"]}
-{"parent": "QAlgorithms.Papers.Independent.Intakethird100.P51.equalityIntertwining", "child": "QAlgorithms_Papers_Independent_Intakethird100_P51", "via": ["statement"]}
-{"parent": "QAlgorithms.Papers.Independent.Intakethird100.P51.goldenThompson", "child": "QAlgorithms_Papers_Independent_Intakethird100_P51", "via": ["statement"]}
-{"parent": "QAlgorithms.Papers.Independent.Intakethird100.P51.hallAttainment", "child": "QAlgorithms_Papers_Independent_Intakethird100_P51", "via": ["statement"]}
-{"parent": "QAlgorithms.Papers.Independent.Intakethird100.P51.hallMeasurementBound", "child": "QAlgorithms_Papers_Independent_Intakethird100_P51", "via": ["statement"]}
-{"parent": "QAlgorithms.Papers.Independent.Intakethird100.P51.holevoAttainment", "child": "QAlgorithms_Papers_Independent_Intakethird100_P51", "via": ["statement"]}
-{"parent": "QAlgorithms.Papers.Independent.Intakethird100.P51.holevoMeasurementBound", "child": "QAlgorithms_Papers_Independent_Intakethird100_P51", "via": ["statement"]}
-{"parent": "QAlgorithms.Papers.Independent.Intakethird100.P51.inequalityEquivalences", "child": "QAlgorithms_Papers_Independent_Intakethird100_P51", "via": ["statement"]}
-{"parent": "QAlgorithms.Papers.Independent.Intakethird100.P51.jointConvexity", "child": "QAlgorithms_Papers_Independent_Intakethird100_P51", "via": ["statement"]}
-{"parent": "QAlgorithms.Papers.Independent.Intakethird100.P51.klein", "child": "QAlgorithms_Papers_Independent_Intakethird100_P51", "via": ["statement"]}
-{"parent": "QAlgorithms.Papers.Independent.Intakethird100.P51.liebConcavity", "child": "QAlgorithms_Papers_Independent_Intakethird100_P51", "via": ["statement"]}
-{"parent": "QAlgorithms.Papers.Independent.Intakethird100.P51.liebThreeMatrix", "child": "QAlgorithms_Papers_Independent_Intakethird100_P51", "via": ["statement"]}
-{"parent": "QAlgorithms.Papers.Independent.Intakethird100.P51.lindbladDilation", "child": "QAlgorithms_Papers_Independent_Intakethird100_P51", "via": ["statement"]}
-{"parent": "QAlgorithms.Papers.Independent.Intakethird100.P51.naimark", "child": "QAlgorithms_Papers_Independent_Intakethird100_P51", "via": ["statement"]}
-{"parent": "QAlgorithms.Papers.Independent.Intakethird100.P51.negativeConditionalEntropyConvex", "child": "QAlgorithms_Papers_Independent_Intakethird100_P51", "via": ["statement"]}
-{"parent": "QAlgorithms.Papers.Independent.Intakethird100.P51.overlappingEntropy", "child": "QAlgorithms_Papers_Independent_Intakethird100_P51", "via": ["statement"]}
-{"parent": "QAlgorithms.Papers.Independent.Intakethird100.P51.partialTraceMonotonicity", "child": "QAlgorithms_Papers_Independent_Intakethird100_P51", "via": ["statement"]}
-{"parent": "QAlgorithms.Papers.Independent.Intakethird100.P51.petzSSA", "child": "QAlgorithms_Papers_Independent_Intakethird100_P51", "via": ["statement"]}
-{"parent": "QAlgorithms.Papers.Independent.Intakethird100.P51.productSSAEquality", "child": "QAlgorithms_Papers_Independent_Intakethird100_P51", "via": ["statement"]}
-{"parent": "QAlgorithms.Papers.Independent.Intakethird100.P51.purification", "child": "QAlgorithms_Papers_Independent_Intakethird100_P51", "via": ["statement"]}
-{"parent": "QAlgorithms.Papers.Independent.Intakethird100.P51.purifiedSSA", "child": "QAlgorithms_Papers_Independent_Intakethird100_P51", "via": ["statement"]}
+{"parent": "QAlgorithms.Papers.Independent.Intakethird100.P51.epsteinPick", "child": "QAlgorithms_Papers_Independent_Intakethird100_P51", "via": ["solution", "statement"]}
+{"parent": "QAlgorithms.Papers.Independent.Intakethird100.P51.equalityIntertwining", "child": "QAlgorithms_Papers_Independent_Intakethird100_P51", "via": ["solution", "statement"]}
+{"parent": "QAlgorithms.Papers.Independent.Intakethird100.P51.goldenThompson", "child": "QAlgorithms_Papers_Independent_Intakethird100_P51", "via": ["solution", "statement"]}
+{"parent": "QAlgorithms.Papers.Independent.Intakethird100.P51.hallAttainment", "child": "QAlgorithms_Papers_Independent_Intakethird100_P51", "via": ["solution", "statement"]}
+{"parent": "QAlgorithms.Papers.Independent.Intakethird100.P51.hallMeasurementBound", "child": "QAlgorithms_Papers_Independent_Intakethird100_P51", "via": ["solution", "statement"]}
+{"parent": "QAlgorithms.Papers.Independent.Intakethird100.P51.holevoAttainment", "child": "QAlgorithms_Papers_Independent_Intakethird100_P51", "via": ["solution", "statement"]}
+{"parent": "QAlgorithms.Papers.Independent.Intakethird100.P51.holevoMeasurementBound", "child": "QAlgorithms_Papers_Independent_Intakethird100_P51", "via": ["solution", "statement"]}
+{"parent": "QAlgorithms.Papers.Independent.Intakethird100.P51.inequalityEquivalences", "child": "QAlgorithms_Papers_Independent_Intakethird100_P51", "via": ["solution", "statement"]}
+{"parent": "QAlgorithms.Papers.Independent.Intakethird100.P51.jointConvexity", "child": "QAlgorithms_Papers_Independent_Intakethird100_P51", "via": ["solution", "statement"]}
+{"parent": "QAlgorithms.Papers.Independent.Intakethird100.P51.klein", "child": "QAlgorithms_Papers_Independent_Intakethird100_P51", "via": ["solution", "statement"]}
+{"parent": "QAlgorithms.Papers.Independent.Intakethird100.P51.liebConcavity", "child": "QAlgorithms_Papers_Independent_Intakethird100_P51", "via": ["solution", "statement"]}
+{"parent": "QAlgorithms.Papers.Independent.Intakethird100.P51.liebThreeMatrix", "child": "QAlgorithms_Papers_Independent_Intakethird100_P51", "via": ["solution", "statement"]}
+{"parent": "QAlgorithms.Papers.Independent.Intakethird100.P51.lindbladDilation", "child": "QAlgorithms_Papers_Independent_Intakethird100_P51", "via": ["solution", "statement"]}
+{"parent": "QAlgorithms.Papers.Independent.Intakethird100.P51.naimark", "child": "QAlgorithms_Papers_Independent_Intakethird100_P51", "via": ["solution", "statement"]}
+{"parent": "QAlgorithms.Papers.Independent.Intakethird100.P51.negativeConditionalEntropyConvex", "child": "QAlgorithms_Papers_Independent_Intakethird100_P51", "via": ["solution", "statement"]}
+{"parent": "QAlgorithms.Papers.Independent.Intakethird100.P51.overlappingEntropy", "child": "QAlgorithms_Papers_Independent_Intakethird100_P51", "via": ["solution", "statement"]}
+{"parent": "QAlgorithms.Papers.Independent.Intakethird100.P51.partialTraceMonotonicity", "child": "QAlgorithms_Papers_Independent_Intakethird100_P51", "via": ["solution", "statement"]}
+{"parent": "QAlgorithms.Papers.Independent.Intakethird100.P51.petzSSA", "child": "QAlgorithms_Papers_Independent_Intakethird100_P51", "via": ["solution", "statement"]}
+{"parent": "QAlgorithms.Papers.Independent.Intakethird100.P51.productSSAEquality", "child": "QAlgorithms_Papers_Independent_Intakethird100_P51", "via": ["solution", "statement"]}
+{"parent": "QAlgorithms.Papers.Independent.Intakethird100.P51.purification", "child": "QAlgorithms_Papers_Independent_Intakethird100_P51", "via": ["solution", "statement"]}
+{"parent": "QAlgorithms.Papers.Independent.Intakethird100.P51.purifiedSSA", "child": "QAlgorithms_Papers_Independent_Intakethird100_P51", "via": ["solution", "statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Intakethird100.P51.strongSubadditivity", "child": "QAlgorithms_Papers_Independent_Intakethird100_P51", "via": ["solution", "statement"]}
-{"parent": "QAlgorithms.Papers.Independent.Intakethird100.P51.subadditivity", "child": "QAlgorithms_Papers_Independent_Intakethird100_P51", "via": ["statement"]}
+{"parent": "QAlgorithms.Papers.Independent.Intakethird100.P51.subadditivity", "child": "QAlgorithms_Papers_Independent_Intakethird100_P51", "via": ["solution", "statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Intakethird100.P52.exponential_trace_bound", "child": "QAlgorithms_Papers_Independent_Intakethird100_P52", "via": ["statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Intakethird100.P52.joint_trace_concavity", "child": "QAlgorithms_Papers_Independent_Intakethird100_P52", "via": ["statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Intakethird100.P52.markov_min_max", "child": "QAlgorithms_Papers_Independent_Intakethird100_P52", "via": ["statement"]}
@@ -3207,7 +3207,7 @@
 {"parent": "QAlgorithms.Papers.Independent.Intakethird100.P83.upperBound", "child": "QAlgorithms_Papers_Independent_Intakethird100_P83", "via": ["statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Intakethird100.P84.classicalEqualityIffMarkov", "child": "QAlgorithms_Papers_Independent_Intakethird100_P84", "via": ["solution", "statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Intakethird100.P84.commutingOutputs", "child": "QAlgorithms_Papers_Independent_Intakethird100_P84", "via": ["statement"]}
-{"parent": "QAlgorithms.Papers.Independent.Intakethird100.P84.equalityInMonotonicity", "child": "QAlgorithms_Papers_Independent_Intakethird100_P84", "via": ["statement"]}
+{"parent": "QAlgorithms.Papers.Independent.Intakethird100.P84.equalityInMonotonicity", "child": "QAlgorithms_Papers_Independent_Intakethird100_P84", "via": ["solution", "statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Intakethird100.P84.equalityInStrongSubadditivity", "child": "QAlgorithms_Papers_Independent_Intakethird100_P84", "via": ["statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Intakethird100.P84.goldenThompsonEquality", "child": "QAlgorithms_Papers_Independent_Intakethird100_P84", "via": ["statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Intakethird100.P84.goldenThompsonTraceFamily", "child": "QAlgorithms_Papers_Independent_Intakethird100_P84", "via": ["statement"]}

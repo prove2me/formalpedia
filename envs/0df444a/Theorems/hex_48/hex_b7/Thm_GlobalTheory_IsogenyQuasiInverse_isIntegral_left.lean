@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_b7.Thm_GlobalTheory_IsogenyQuasiInverse_isIntegral_left
 -- name    : GlobalTheory.IsogenyQuasiInverse.isIntegral_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:23:02.922665+00:00
 -- url     : https://prove2.me/theorems/48b70e79-3957-56d2-a27d-c59c1ade328e

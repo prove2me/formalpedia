@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_12.Thm_GlobalTheory_ShFam_Hor_LogCh_Glob_coord_eq
 -- name    : GlobalTheory.ShFam.Hor.LogCh.Glob.coord_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:32:58.072618+00:00
 -- url     : https://prove2.me/theorems/3412ea5b-5437-5927-92f2-225bd35de29e

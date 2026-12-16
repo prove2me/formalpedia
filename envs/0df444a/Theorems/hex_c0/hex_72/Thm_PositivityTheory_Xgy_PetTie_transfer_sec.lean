@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_72.Thm_PositivityTheory_Xgy_PetTie_transfer_sec
 -- name    : PositivityTheory.Xgy.PetTie.transfer_sec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T00:44:27.519849+00:00
 -- url     : https://prove2.me/theorems/c0720b26-c9e9-587b-88ba-6ebeb5a2511e

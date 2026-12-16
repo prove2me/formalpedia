@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_ae.Thm_GlobalTheory_ThetaTermAdic_terms
 -- name    : GlobalTheory.ThetaTermAdic.terms
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:27:00.696476+00:00
 -- url     : https://prove2.me/theorems/cbae1bba-d975-5499-be9a-96aa88b2e44e

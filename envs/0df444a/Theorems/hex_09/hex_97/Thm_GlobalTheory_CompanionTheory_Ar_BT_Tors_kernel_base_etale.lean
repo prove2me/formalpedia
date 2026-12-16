@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_97.Thm_GlobalTheory_CompanionTheory_Ar_BT_Tors_kernel_base_etale
 -- name    : GlobalTheory.CompanionTheory.Ar.BT.Tors.kernel_base_etale
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:07:19.180685+00:00
 -- url     : https://prove2.me/theorems/09973f05-c2a4-56e0-bec3-c12b7c49fbc7

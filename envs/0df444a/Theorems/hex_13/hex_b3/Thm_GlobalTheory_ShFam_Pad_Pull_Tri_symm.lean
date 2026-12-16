@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_b3.Thm_GlobalTheory_ShFam_Pad_Pull_Tri_symm
 -- name    : GlobalTheory.ShFam.Pad.Pull.Tri.symm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:25:24.343047+00:00
 -- url     : https://prove2.me/theorems/13b3a007-2070-5be1-a093-7b1a84ae75de

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_81.Thm_GlobalTheory_TopFlip_StdLoc_unitChar_eq_prod
 -- name    : GlobalTheory.TopFlip.StdLoc.unitChar_eq_prod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:34:39.219171+00:00
 -- url     : https://prove2.me/theorems/4781723f-bee1-518f-910c-958bb2c1e511

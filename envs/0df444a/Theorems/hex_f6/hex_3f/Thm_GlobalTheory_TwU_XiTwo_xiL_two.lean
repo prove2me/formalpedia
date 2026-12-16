@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_3f.Thm_GlobalTheory_TwU_XiTwo_xiL_two
 -- name    : GlobalTheory.TwU.XiTwo.xiL_two
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:11:52.869749+00:00
 -- url     : https://prove2.me/theorems/f63faa98-9113-5dbc-a7c6-d0dc1ac68ca6

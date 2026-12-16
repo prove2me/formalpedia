@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_94.Thm_GlobalTheory_CompanionTheory_BZPsiPG_Hand_psiPG
 -- name    : GlobalTheory.CompanionTheory.BZPsiPG.Hand.psiPG
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T09:14:20.061744+00:00
 -- url     : https://prove2.me/theorems/a094bc1d-0d56-5ed6-92ab-9809a4453c1e

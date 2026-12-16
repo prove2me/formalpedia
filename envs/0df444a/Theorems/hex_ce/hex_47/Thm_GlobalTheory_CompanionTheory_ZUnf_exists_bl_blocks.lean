@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_47.Thm_GlobalTheory_CompanionTheory_ZUnf_exists_bl_blocks
 -- name    : GlobalTheory.CompanionTheory.ZUnf.exists_bl_blocks
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T11:51:22.947837+00:00
 -- url     : https://prove2.me/theorems/ce473714-2f31-535a-a9e7-b1e3477353f7

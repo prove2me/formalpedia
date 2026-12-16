@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_4d.Thm_GlobalTheory_TwV_fnl_eq_of_away_cpl
 -- name    : GlobalTheory.TwV.fnl_eq_of_away_cpl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:43:27.510329+00:00
 -- url     : https://prove2.me/theorems/d24d2265-9b2c-53b8-b406-5c9572276c24

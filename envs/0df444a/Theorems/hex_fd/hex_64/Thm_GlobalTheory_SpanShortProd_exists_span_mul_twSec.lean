@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_64.Thm_GlobalTheory_SpanShortProd_exists_span_mul_twSec
 -- name    : GlobalTheory.SpanShortProd.exists_span_mul_twSec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:52:19.847391+00:00
 -- url     : https://prove2.me/theorems/fd6405a3-f0df-5539-8a77-0fb67e2cf82e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_e9.Thm_GlobalTheory_ShFam_Hor_LogCh_Glob_continuous_act
 -- name    : GlobalTheory.ShFam.Hor.LogCh.Glob.continuous_act
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:25:41.91066+00:00
 -- url     : https://prove2.me/theorems/fde90640-7351-5a06-8cde-4c5c005e5993

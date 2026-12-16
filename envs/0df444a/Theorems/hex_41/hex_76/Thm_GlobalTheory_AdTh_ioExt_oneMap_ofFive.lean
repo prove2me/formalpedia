@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_76.Thm_GlobalTheory_AdTh_ioExt_oneMap_ofFive
 -- name    : GlobalTheory.AdTh.ioExt_oneMap_ofFive
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T01:12:26.206771+00:00
 -- url     : https://prove2.me/theorems/4176fead-3ba8-505d-8464-18d78e4fef4d

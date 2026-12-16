@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_24.Thm_GlobalTheory_TupleBundle_ev_appLE
 -- name    : GlobalTheory.TupleBundle.ev_appLE
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:04:14.788821+00:00
 -- url     : https://prove2.me/theorems/20246fb6-d144-5483-bc83-8b1e08c610dd

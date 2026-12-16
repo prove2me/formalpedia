@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_42.Thm_GlobalTheory_Fam_Rebase_exists_carry
 -- name    : GlobalTheory.Fam.Rebase.exists_carry
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:20:30.933521+00:00
 -- url     : https://prove2.me/theorems/4042f776-cd4b-5878-961e-ef7dc2970896

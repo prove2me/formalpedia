@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_bf.Thm_GlobalTheory_FlagEmb_CellLU_exists_lower_mul_upper
 -- name    : GlobalTheory.FlagEmb.CellLU.exists_lower_mul_upper
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:22:26.478245+00:00
 -- url     : https://prove2.me/theorems/79bf6b12-9ec1-56e9-9ba1-9362b15fc53b

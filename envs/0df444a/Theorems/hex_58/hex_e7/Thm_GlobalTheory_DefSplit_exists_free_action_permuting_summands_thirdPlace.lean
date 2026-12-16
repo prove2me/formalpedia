@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_e7.Thm_GlobalTheory_DefSplit_exists_free_action_permuting_summands_thirdPlace
 -- name    : GlobalTheory.DefSplit.exists_free_action_permuting_summands_thirdPlace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:08:32.854055+00:00
 -- url     : https://prove2.me/theorems/58e7614a-2db7-5b36-9617-207380303ab1

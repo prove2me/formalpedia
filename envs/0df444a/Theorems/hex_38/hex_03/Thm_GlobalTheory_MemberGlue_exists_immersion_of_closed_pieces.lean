@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_03.Thm_GlobalTheory_MemberGlue_exists_immersion_of_closed_pieces
 -- name    : GlobalTheory.MemberGlue.exists_immersion_of_closed_pieces
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:22:26.850348+00:00
 -- url     : https://prove2.me/theorems/38039aa5-fc74-56f0-92fb-c3eced8aa800

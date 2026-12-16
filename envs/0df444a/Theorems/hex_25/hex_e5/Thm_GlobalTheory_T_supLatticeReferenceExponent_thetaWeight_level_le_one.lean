@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_e5.Thm_GlobalTheory_T_supLatticeReferenceExponent_thetaWeight_level_le_one
 -- name    : GlobalTheory.T.supLatticeReferenceExponent_thetaWeight_level_le_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:37:42.487576+00:00
 -- url     : https://prove2.me/theorems/25e53d7f-e274-53b3-a86f-18fcec1525d7

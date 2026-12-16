@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_ac.Thm_GlobalTheory_Mum_TraitExt_unifTrait_pull
 -- name    : GlobalTheory.Mum.TraitExt.unifTrait_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:40:50.696254+00:00
 -- url     : https://prove2.me/theorems/68ac54c5-0d16-5248-80a0-f1b9e019846d

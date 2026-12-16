@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_0a.Thm_GlobalTheory_T_exists_cmField_traceForm_gram_matrix_posDef
 -- name    : GlobalTheory.T.exists_cmField_traceForm_gram_matrix_posDef
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:05:12.807505+00:00
 -- url     : https://prove2.me/theorems/540aaaa8-d552-55d1-b6ed-5eeb98d81af1

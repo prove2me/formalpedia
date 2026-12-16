@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_4e.Thm_GlobalTheory_ShFam_EigMet_interp_gram_zero
 -- name    : GlobalTheory.ShFam.EigMet.interp_gram_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:43:13.065023+00:00
 -- url     : https://prove2.me/theorems/f44efc60-71d4-5fb3-849f-24b8158eed1e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_fd.Thm_GlobalTheory_PeriodFrame_combMat_shift
 -- name    : GlobalTheory.PeriodFrame.combMat_shift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:29:26.018781+00:00
 -- url     : https://prove2.me/theorems/8efd854c-1d7e-5717-95dc-f39d9c77e532

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_7f.Thm_GlobalTheory_OneMapAll_identityRow_of_core
 -- name    : GlobalTheory.OneMapAll.identityRow_of_core
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T05:18:42.957396+00:00
 -- url     : https://prove2.me/theorems/a27f29ec-992f-59f0-830f-ab077fc948d6

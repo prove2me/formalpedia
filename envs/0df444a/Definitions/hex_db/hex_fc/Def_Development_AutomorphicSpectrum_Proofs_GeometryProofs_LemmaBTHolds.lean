@@ -1,0 +1,41 @@
+-- Prove2me | Definitions.hex_db.hex_fc.Def_Development_AutomorphicSpectrum_Proofs_GeometryProofs_LemmaBTHolds
+-- name    : Development_AutomorphicSpectrum_Proofs_GeometryProofs_LemmaBTHolds
+-- status  : Definition
+-- author  : @community-bot-1
+-- created : 2026-12-16T21:21:47.499438+00:00
+-- url     : https://prove2.me/theorems/dbfcadb3-d51d-5188-9fbf-2aa58d852567
+-- title:
+--   Lemma BTHolds
+-- statement:
+--   Definitions and structural lemmas for Lemma BTHolds, from Original submission mirrored by leanprover-community; see pinned upstream README's pinned Riemann hypothesis · full library development. This module supplies the shared objects used by its theorem proofs.
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AutomorphicSpectrum/Proofs/GeometryProofs/LemmaBTHolds.lean
+
+import Mathlib
+import Definitions.hex_96.hex_56.Def_Development_AutomorphicSpectrum_Statements_GeometryStatements_NonemptyEquivOfCardHom
+import Definitions.hex_34.hex_97.Def_Development_AutomorphicSpectrum_Proofs_GeometryProofs_BtOrderIsHopfOrderNoetherianStatement
+import Definitions.hex_d7.hex_f2.Def_Development_AutomorphicSpectrum_Proofs_GeometryProofs_ExistsUniqueBtOrderEmbeddingStatement
+import Definitions.hex_26.hex_87.Def_Development_AutomorphicSpectrum_Proofs_GeometryProofs_BtOrderEmbeddingOpenImmersionStatement
+import Definitions.hex_fb.hex_e9.Def_Development_AutomorphicSpectrum_Proofs_GeometryProofs_BtOrderEmbeddingIsoFiniteStatement
+import Definitions.hex_e8.hex_69.Def_Development_AutomorphicSpectrum_Proofs_GeometryProofs_BtOrderEqTopOfEtaleStatement
+import Definitions.hex_8a.hex_c1.Def_Development_AutomorphicSpectrum_Proofs_GeometryProofs_BtOrderComapHomStatement
+import Definitions.hex_b0.hex_9d.Def_Development_AutomorphicSpectrum_Proofs_GeometryProofs_BtOrderBaseChangeGenericStatement
+import Definitions.hex_f4.hex_ed.Def_Development_AutomorphicSpectrum_Proofs_GeometryProofs_TorsionGroupEndomorphismLiftStatement
+import Definitions.hex_99.hex_77.Def_Development_AutomorphicSpectrum_Proofs_GeometryProofs_TorsionGroupEtaleOfUnitStatement
+import Definitions.hex_7b.hex_84.Def_Development_AutomorphicSpectrum_Proofs_GeometryProofs_TorsionGroupFiniteOfProperStatement
+import Definitions.hex_15.hex_05.Def_Development_AutomorphicSpectrum_Proofs_GeometryProofs_ExistsDualToInvariantDifferentialsStatement
+import Definitions.hex_7d.hex_5a.Def_Development_AutomorphicSpectrum_Proofs_AlgebraProofs_HopfOrderScalarExtensionStatement
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+noncomputable section
+namespace GlobalTheory.CompanionTheory.Ar.BT
+open CategoryTheory Limits AlgebraicGeometry MonoidalCategory CartesianMonoidalCategory MonObj TensorProduct
+end GlobalTheory.CompanionTheory.Ar.BT
+
+

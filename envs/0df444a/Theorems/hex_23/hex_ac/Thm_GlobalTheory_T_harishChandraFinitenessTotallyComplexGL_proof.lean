@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_ac.Thm_GlobalTheory_T_harishChandraFinitenessTotallyComplexGL_proof
 -- name    : GlobalTheory.T.harishChandraFinitenessTotallyComplexGL_proof
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:57:00.891316+00:00
 -- url     : https://prove2.me/theorems/23ac1c29-f961-53fe-aefa-b59902f0c851

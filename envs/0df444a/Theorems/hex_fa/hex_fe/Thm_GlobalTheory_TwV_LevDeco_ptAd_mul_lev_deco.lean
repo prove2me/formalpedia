@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_fe.Thm_GlobalTheory_TwV_LevDeco_ptAd_mul_lev_deco
 -- name    : GlobalTheory.TwV.LevDeco.ptAd_mul_lev_deco
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:46:37.485936+00:00
 -- url     : https://prove2.me/theorems/fafeeb8d-1cf4-56a5-9551-dd8433c790ae

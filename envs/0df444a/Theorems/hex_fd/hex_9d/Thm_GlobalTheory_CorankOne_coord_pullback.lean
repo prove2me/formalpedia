@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_9d.Thm_GlobalTheory_CorankOne_coord_pullback
 -- name    : GlobalTheory.CorankOne.coord_pullback
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:41:57.991584+00:00
 -- url     : https://prove2.me/theorems/fd9dd14f-073a-5cc3-bd24-184750b5d055

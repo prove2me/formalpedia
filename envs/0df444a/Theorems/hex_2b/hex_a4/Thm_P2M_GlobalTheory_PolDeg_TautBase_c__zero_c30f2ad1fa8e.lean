@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_a4.Thm_P2M_GlobalTheory_PolDeg_TautBase_c__zero_c30f2ad1fa8e
 -- name    : P2M_GlobalTheory_PolDeg_TautBase_c__zero_c30f2ad1fa8e
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:39:11.008192+00:00
 -- url     : https://prove2.me/theorems/2ba4e63f-d037-5e0d-84a2-1a9276ffc0b3

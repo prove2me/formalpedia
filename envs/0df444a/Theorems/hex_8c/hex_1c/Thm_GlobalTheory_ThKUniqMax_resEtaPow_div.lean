@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_1c.Thm_GlobalTheory_ThKUniqMax_resEtaPow_div
 -- name    : GlobalTheory.ThKUniqMax.resEtaPow_div
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:21:20.408716+00:00
 -- url     : https://prove2.me/theorems/8c1c8a3a-3fde-5e30-9f81-9eb5cf894e93

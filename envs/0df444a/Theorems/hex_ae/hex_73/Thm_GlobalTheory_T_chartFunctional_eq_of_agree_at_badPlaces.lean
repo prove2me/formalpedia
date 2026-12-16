@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_73.Thm_GlobalTheory_T_chartFunctional_eq_of_agree_at_badPlaces
 -- name    : GlobalTheory.T.chartFunctional_eq_of_agree_at_badPlaces
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:34:23.583192+00:00
 -- url     : https://prove2.me/theorems/ae73d830-3aa3-5476-b513-3adbceadbda4

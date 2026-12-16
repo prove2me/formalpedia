@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_5c.Thm_GlobalTheory_hermForm_periods_alternating_nondeg
 -- name    : GlobalTheory.hermForm_periods_alternating_nondeg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:17:47.414309+00:00
 -- url     : https://prove2.me/theorems/245c527a-f743-5a54-95b4-ed80eed94dde

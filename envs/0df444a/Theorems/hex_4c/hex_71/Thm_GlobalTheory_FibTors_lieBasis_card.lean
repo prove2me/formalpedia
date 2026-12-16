@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_71.Thm_GlobalTheory_FibTors_lieBasis_card
 -- name    : GlobalTheory.FibTors.lieBasis_card
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:19:32.685578+00:00
 -- url     : https://prove2.me/theorems/4c719c22-b154-513a-ae51-df1a5971ebe2

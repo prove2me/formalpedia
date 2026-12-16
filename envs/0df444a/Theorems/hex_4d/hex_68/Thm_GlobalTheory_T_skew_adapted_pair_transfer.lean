@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_68.Thm_GlobalTheory_T_skew_adapted_pair_transfer
 -- name    : GlobalTheory.T.skew_adapted_pair_transfer
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:31:56.770926+00:00
 -- url     : https://prove2.me/theorems/4d681613-bc1a-54c3-88fa-e012c95d7c36

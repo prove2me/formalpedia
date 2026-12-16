@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_87.Thm_GlobalTheory_T_finite_balanced_cmIntegers_actions_siegelReduced
 -- name    : GlobalTheory.T.finite_balanced_cmIntegers_actions_siegelReduced
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:45:27.24368+00:00
 -- url     : https://prove2.me/theorems/84873ec9-decd-5cea-bd10-b4f0ddd80ca7

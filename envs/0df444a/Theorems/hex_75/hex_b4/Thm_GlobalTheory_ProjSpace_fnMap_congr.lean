@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_b4.Thm_GlobalTheory_ProjSpace_fnMap_congr
 -- name    : GlobalTheory.ProjSpace.fnMap_congr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:39:04.047651+00:00
 -- url     : https://prove2.me/theorems/75b42766-6eb4-55b4-a8fc-9543a4ea46fc

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_39.Thm_GlobalTheory_ThetaSBasis_linearIndependent_of_span
 -- name    : GlobalTheory.ThetaSBasis.linearIndependent_of_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:26:01.217869+00:00
 -- url     : https://prove2.me/theorems/e139dd26-21cd-5f0b-a192-9808ffc6a7b4

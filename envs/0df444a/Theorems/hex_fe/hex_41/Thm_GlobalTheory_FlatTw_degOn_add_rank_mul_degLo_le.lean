@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_41.Thm_GlobalTheory_FlatTw_degOn_add_rank_mul_degLo_le
 -- name    : GlobalTheory.FlatTw.degOn_add_rank_mul_degLo_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:40:41.342624+00:00
 -- url     : https://prove2.me/theorems/fe415775-2b05-5de4-add5-d1a5ca7b65a3

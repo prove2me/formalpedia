@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_54.Thm_GlobalTheory_T_jet_calculus_statement
 -- name    : GlobalTheory.T.jet_calculus_statement
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:22:17.287542+00:00
 -- url     : https://prove2.me/theorems/f4540c25-5e4e-53f4-8dba-3f97d84f4e13

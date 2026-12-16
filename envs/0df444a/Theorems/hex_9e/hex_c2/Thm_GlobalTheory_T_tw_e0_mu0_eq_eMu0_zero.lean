@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_c2.Thm_GlobalTheory_T_tw_e0_mu0_eq_eMu0_zero
 -- name    : GlobalTheory.T.tw_e0_mu0_eq_eMu0_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:56:52.456803+00:00
 -- url     : https://prove2.me/theorems/9ec24eb8-a51a-5ee9-befd-7398d4789200

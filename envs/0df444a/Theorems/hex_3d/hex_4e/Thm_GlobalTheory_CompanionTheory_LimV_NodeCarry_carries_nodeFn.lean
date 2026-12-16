@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_4e.Thm_GlobalTheory_CompanionTheory_LimV_NodeCarry_carries_nodeFn
 -- name    : GlobalTheory.CompanionTheory.LimV.NodeCarry.carries_nodeFn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T05:23:59.883076+00:00
 -- url     : https://prove2.me/theorems/3d4ed0e7-37cc-5360-b8a1-3703490f4a3d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_7e.Thm_GlobalTheory_TermsMove_exists_point
 -- name    : GlobalTheory.TermsMove.exists_point
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:27:07.247483+00:00
 -- url     : https://prove2.me/theorems/447e648d-680c-53fe-bf9b-e2032537c23a

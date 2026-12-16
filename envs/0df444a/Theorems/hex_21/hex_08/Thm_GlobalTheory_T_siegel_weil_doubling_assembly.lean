@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_08.Thm_GlobalTheory_T_siegel_weil_doubling_assembly
 -- name    : GlobalTheory.T.siegel_weil_doubling_assembly
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:45:41.238339+00:00
 -- url     : https://prove2.me/theorems/21083c5e-8edd-53de-9c21-71517684a448

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_5f.Thm_GlobalTheory_HCFGL_coreFiniteGL
 -- name    : GlobalTheory.HCFGL.coreFiniteGL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T12:36:03.982141+00:00
 -- url     : https://prove2.me/theorems/e95f4ceb-2a65-565e-a0bc-789957d58b23

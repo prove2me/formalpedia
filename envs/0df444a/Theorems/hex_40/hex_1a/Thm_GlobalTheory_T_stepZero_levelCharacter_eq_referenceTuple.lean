@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_1a.Thm_GlobalTheory_T_stepZero_levelCharacter_eq_referenceTuple
 -- name    : GlobalTheory.T.stepZero_levelCharacter_eq_referenceTuple
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:41:19.601158+00:00
 -- url     : https://prove2.me/theorems/401aaf81-cbfc-583c-9d06-d19c63e5aa7f

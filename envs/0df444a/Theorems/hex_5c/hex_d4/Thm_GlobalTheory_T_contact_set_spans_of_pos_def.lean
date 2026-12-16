@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_d4.Thm_GlobalTheory_T_contact_set_spans_of_pos_def
 -- name    : GlobalTheory.T.contact_set_spans_of_pos_def
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:46:27.170019+00:00
 -- url     : https://prove2.me/theorems/5cd48f11-e149-5272-a66c-e22dc9720d1f

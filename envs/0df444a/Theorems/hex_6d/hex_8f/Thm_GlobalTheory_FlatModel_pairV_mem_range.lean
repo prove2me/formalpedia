@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_8f.Thm_GlobalTheory_FlatModel_pairV_mem_range
 -- name    : GlobalTheory.FlatModel.pairV_mem_range
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:45:01.679365+00:00
 -- url     : https://prove2.me/theorems/6d8fd6ef-889c-5bc9-bc7c-ef4d9c91a7f4

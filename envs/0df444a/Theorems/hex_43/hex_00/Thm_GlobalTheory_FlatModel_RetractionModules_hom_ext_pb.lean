@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_00.Thm_GlobalTheory_FlatModel_RetractionModules_hom_ext_pb
 -- name    : GlobalTheory.FlatModel.RetractionModules.hom_ext_pb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:37:09.951435+00:00
 -- url     : https://prove2.me/theorems/4300c089-5923-5b34-a4da-dfd6e7b7609a

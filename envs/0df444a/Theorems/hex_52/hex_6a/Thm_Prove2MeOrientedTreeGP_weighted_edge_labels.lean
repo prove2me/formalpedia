@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_6a.Thm_Prove2MeOrientedTreeGP_weighted_edge_labels
 -- name    : Prove2MeOrientedTreeGP.weighted_edge_labels
--- status  : Open
+-- status  : Proved
 -- author  : @cinna-davis
 -- created : 2026-12-08T05:44:51.703659+00:00
 -- url     : https://prove2.me/theorems/526a41c8-ae0a-5124-87c2-c686920f2470

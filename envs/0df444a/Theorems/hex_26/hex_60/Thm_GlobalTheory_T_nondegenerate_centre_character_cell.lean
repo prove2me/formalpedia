@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_60.Thm_GlobalTheory_T_nondegenerate_centre_character_cell
 -- name    : GlobalTheory.T.nondegenerate_centre_character_cell
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:58:36.81224+00:00
 -- url     : https://prove2.me/theorems/26608062-cca2-5249-a5cd-2dc45d9efd99

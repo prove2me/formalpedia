@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_bf.Thm_GlobalTheory_BdryUnit_ReadDet_sameVec_fr
 -- name    : GlobalTheory.BdryUnit.ReadDet.sameVec_fr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:18:32.860323+00:00
 -- url     : https://prove2.me/theorems/d2bf1e39-4436-5038-9263-4bf0a0be4e69

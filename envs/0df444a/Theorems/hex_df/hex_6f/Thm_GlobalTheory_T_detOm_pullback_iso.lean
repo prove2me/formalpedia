@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_6f.Thm_GlobalTheory_T_detOm_pullback_iso
 -- name    : GlobalTheory.T.detOm_pullback_iso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:51:07.334227+00:00
 -- url     : https://prove2.me/theorems/df6fdff8-d230-5625-9c1e-52d6efaf8c3f

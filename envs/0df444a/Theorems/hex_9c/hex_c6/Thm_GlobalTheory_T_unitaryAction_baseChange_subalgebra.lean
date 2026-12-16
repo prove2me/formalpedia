@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_c6.Thm_GlobalTheory_T_unitaryAction_baseChange_subalgebra
 -- name    : GlobalTheory.T.unitaryAction_baseChange_subalgebra
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:07:49.072384+00:00
 -- url     : https://prove2.me/theorems/9cc62c76-2600-53d9-a136-dc5d6cc22087

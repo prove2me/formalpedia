@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_0a.Thm_QAlgorithms_Papers_Independent_Intakethird100_P51_petzSSA
 -- name    : QAlgorithms.Papers.Independent.Intakethird100.P51.petzSSA
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-11-01T05:49:08.279605+00:00
 -- url     : https://prove2.me/theorems/620a18ee-f77f-4df8-b7b7-076e40920beb

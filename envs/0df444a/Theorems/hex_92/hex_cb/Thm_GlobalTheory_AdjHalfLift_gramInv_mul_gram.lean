@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_cb.Thm_GlobalTheory_AdjHalfLift_gramInv_mul_gram
 -- name    : GlobalTheory.AdjHalfLift.gramInv_mul_gram
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:21:28.465911+00:00
 -- url     : https://prove2.me/theorems/92cb20a0-816a-5ad7-b73c-da433aba1e0e

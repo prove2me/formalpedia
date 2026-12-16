@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_c8.Thm_GlobalTheory_DetLine_WedgeCoord_herm_eq_zero_of_mem_span
 -- name    : GlobalTheory.DetLine.WedgeCoord.herm_eq_zero_of_mem_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:06:26.675796+00:00
 -- url     : https://prove2.me/theorems/c5c8e83e-5e51-5394-99e2-a6e8acf9cce2

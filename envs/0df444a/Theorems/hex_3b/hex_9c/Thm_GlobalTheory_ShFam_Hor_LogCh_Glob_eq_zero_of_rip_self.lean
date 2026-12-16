@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_9c.Thm_GlobalTheory_ShFam_Hor_LogCh_Glob_eq_zero_of_rip_self
 -- name    : GlobalTheory.ShFam.Hor.LogCh.Glob.eq_zero_of_rip_self
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:28:00.11633+00:00
 -- url     : https://prove2.me/theorems/3b9ca1cf-1885-54a2-951a-d993b082ab9c

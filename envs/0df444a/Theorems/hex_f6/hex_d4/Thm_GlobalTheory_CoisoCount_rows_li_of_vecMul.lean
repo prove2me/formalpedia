@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_d4.Thm_GlobalTheory_CoisoCount_rows_li_of_vecMul
 -- name    : GlobalTheory.CoisoCount.rows_li_of_vecMul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:17:10.428564+00:00
 -- url     : https://prove2.me/theorems/f6d4fcfb-c3b6-59ea-8b6f-ed95e96b110e

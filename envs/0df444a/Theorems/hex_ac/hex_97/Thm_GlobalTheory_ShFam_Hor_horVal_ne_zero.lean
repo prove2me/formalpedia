@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_97.Thm_GlobalTheory_ShFam_Hor_horVal_ne_zero
 -- name    : GlobalTheory.ShFam.Hor.horVal_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:53:08.654971+00:00
 -- url     : https://prove2.me/theorems/ac97b0da-755a-5113-b87d-6052da7843bf

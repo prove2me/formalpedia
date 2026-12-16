@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_df.Thm_GlobalTheory_T_seeSawUnfolded_support_and_value_at_fixed_level
 -- name    : GlobalTheory.T.seeSawUnfolded_support_and_value_at_fixed_level
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:25:30.116481+00:00
 -- url     : https://prove2.me/theorems/3edf9d6c-9d1c-5d71-ad40-15dbe9cd57a1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_74.Thm_GlobalTheory_TwInputs_JoinModel_gal_of
 -- name    : GlobalTheory.TwInputs.JoinModel.gal_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T17:39:43.855172+00:00
 -- url     : https://prove2.me/theorems/6d749892-fcbf-59bf-9fe1-c3ff7c7396bb

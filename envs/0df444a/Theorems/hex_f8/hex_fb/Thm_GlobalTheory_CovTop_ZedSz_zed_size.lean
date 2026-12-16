@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_fb.Thm_GlobalTheory_CovTop_ZedSz_zed_size
 -- name    : GlobalTheory.CovTop.ZedSz.zed_size
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:43:46.708491+00:00
 -- url     : https://prove2.me/theorems/f8fb5a86-4251-5d2f-8311-53df330f26a0

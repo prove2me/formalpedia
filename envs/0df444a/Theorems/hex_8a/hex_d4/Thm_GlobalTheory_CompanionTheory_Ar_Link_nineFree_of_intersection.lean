@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_d4.Thm_GlobalTheory_CompanionTheory_Ar_Link_nineFree_of_intersection
 -- name    : GlobalTheory.CompanionTheory.Ar.Link.nineFree_of_intersection
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T09:36:41.4706+00:00
 -- url     : https://prove2.me/theorems/8ad4f35c-c753-5618-be76-146f0622178f

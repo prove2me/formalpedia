@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_79.Thm_GlobalTheory_PolFan_StarGens_per_module
 -- name    : GlobalTheory.PolFan.StarGens.per_module
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:43:05.353578+00:00
 -- url     : https://prove2.me/theorems/e979c659-5614-53b8-b95f-b63c0f5f91fb

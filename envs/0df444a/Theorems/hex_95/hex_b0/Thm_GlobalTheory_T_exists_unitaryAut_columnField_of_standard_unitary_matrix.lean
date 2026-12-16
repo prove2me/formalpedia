@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_b0.Thm_GlobalTheory_T_exists_unitaryAut_columnField_of_standard_unitary_matrix
 -- name    : GlobalTheory.T.exists_unitaryAut_columnField_of_standard_unitary_matrix
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T17:35:41.55517+00:00
 -- url     : https://prove2.me/theorems/95b01315-f561-5fff-83ac-141e56560bd6

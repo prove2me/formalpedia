@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_f0.Thm_GlobalTheory_T_divisor_half_generated_of_covers
 -- name    : GlobalTheory.T.divisor_half_generated_of_covers
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:47:01.569809+00:00
 -- url     : https://prove2.me/theorems/e8f00bd4-a1c9-593f-8457-c4d56428b3fd

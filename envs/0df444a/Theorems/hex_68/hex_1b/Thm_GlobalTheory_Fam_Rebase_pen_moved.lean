@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_1b.Thm_GlobalTheory_Fam_Rebase_pen_moved
 -- name    : GlobalTheory.Fam.Rebase.pen_moved
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:22:20.370836+00:00
 -- url     : https://prove2.me/theorems/681b8c3e-6e4e-5047-9b72-19a5a587a379

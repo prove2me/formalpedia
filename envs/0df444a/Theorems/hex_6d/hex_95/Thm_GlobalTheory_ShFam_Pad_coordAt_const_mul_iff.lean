@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_95.Thm_GlobalTheory_ShFam_Pad_coordAt_const_mul_iff
 -- name    : GlobalTheory.ShFam.Pad.coordAt_const_mul_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:35:39.71161+00:00
 -- url     : https://prove2.me/theorems/6d950f69-d52b-56ef-a3c9-9566a019efa4

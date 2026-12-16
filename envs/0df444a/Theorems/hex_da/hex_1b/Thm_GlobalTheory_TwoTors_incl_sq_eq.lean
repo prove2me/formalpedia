@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_1b.Thm_GlobalTheory_TwoTors_incl_sq_eq
 -- name    : GlobalTheory.TwoTors.incl_sq_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:50:57.557746+00:00
 -- url     : https://prove2.me/theorems/da1b3599-4153-5cc4-8c11-0b84d5fb5e8f

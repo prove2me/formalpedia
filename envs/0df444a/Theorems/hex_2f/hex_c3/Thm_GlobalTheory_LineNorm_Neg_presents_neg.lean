@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_c3.Thm_GlobalTheory_LineNorm_Neg_presents_neg
 -- name    : GlobalTheory.LineNorm.Neg.presents_neg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:16:41.81595+00:00
 -- url     : https://prove2.me/theorems/2fc3e6ac-4488-54f3-b4eb-ddb96c87d9b9

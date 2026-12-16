@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_16.Thm_GlobalTheory_CorankOne_fnMap_fnOf_appLE
 -- name    : GlobalTheory.CorankOne.fnMap_fnOf_appLE
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:39:32.828928+00:00
 -- url     : https://prove2.me/theorems/7116a48b-d982-5ad4-b0a2-c21974993e0c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_c6.Thm_GlobalTheory_TwV_PhiTLev_phiT_mul_lev
 -- name    : GlobalTheory.TwV.PhiTLev.phiT_mul_lev
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:50:12.283541+00:00
 -- url     : https://prove2.me/theorems/0ac6b58a-3a99-5372-8349-428953338ae9

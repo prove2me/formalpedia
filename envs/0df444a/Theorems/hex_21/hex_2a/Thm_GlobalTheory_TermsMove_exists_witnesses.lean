@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_2a.Thm_GlobalTheory_TermsMove_exists_witnesses
 -- name    : GlobalTheory.TermsMove.exists_witnesses
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:36:17.132488+00:00
 -- url     : https://prove2.me/theorems/212a6f68-7ab7-5e5b-a4d2-50c80a2f1f69

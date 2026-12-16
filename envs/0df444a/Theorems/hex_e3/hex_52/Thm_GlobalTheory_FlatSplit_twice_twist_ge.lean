@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_52.Thm_GlobalTheory_FlatSplit_twice_twist_ge
 -- name    : GlobalTheory.FlatSplit.twice_twist_ge
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:43:54.830572+00:00
 -- url     : https://prove2.me/theorems/e3527d15-a3ab-5837-a0ff-5322d39a3720

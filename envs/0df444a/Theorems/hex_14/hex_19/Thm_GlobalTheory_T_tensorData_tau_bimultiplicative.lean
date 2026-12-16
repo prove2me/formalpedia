@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_19.Thm_GlobalTheory_T_tensorData_tau_bimultiplicative
 -- name    : GlobalTheory.T.tensorData_tau_bimultiplicative
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:46:31.705481+00:00
 -- url     : https://prove2.me/theorems/141994c2-8977-56de-b3c0-8980912ce612

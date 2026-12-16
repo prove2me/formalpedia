@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_cc.Thm_GlobalTheory_TorsSpec_exists_geomPt_stalk_over
 -- name    : GlobalTheory.TorsSpec.exists_geomPt_stalk_over
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:54:25.29248+00:00
 -- url     : https://prove2.me/theorems/3fccfd6c-ec60-5bf4-8b67-227f8c55af9b

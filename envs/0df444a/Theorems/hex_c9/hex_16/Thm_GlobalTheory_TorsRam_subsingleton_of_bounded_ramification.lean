@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_16.Thm_GlobalTheory_TorsRam_subsingleton_of_bounded_ramification
 -- name    : GlobalTheory.TorsRam.subsingleton_of_bounded_ramification
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:49:42.664256+00:00
 -- url     : https://prove2.me/theorems/c916691e-ceaf-50e5-a51d-c300aa1178a2

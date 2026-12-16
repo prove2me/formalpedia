@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_05.Thm_GlobalTheory_T_projective_chart_coordinate_ratio_mem_model_ring
 -- name    : GlobalTheory.T.projective_chart_coordinate_ratio_mem_model_ring
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:06:56.956597+00:00
 -- url     : https://prove2.me/theorems/5a05f2aa-eb61-53fb-8626-b35b9dc1d001

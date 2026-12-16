@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_48.Thm_GlobalTheory_FlagEmb_Stab_dualMapR_eq
 -- name    : GlobalTheory.FlagEmb.Stab.dualMapR_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:22:59.377576+00:00
 -- url     : https://prove2.me/theorems/66488bcd-97a5-5fe8-bcfd-c313348016e3

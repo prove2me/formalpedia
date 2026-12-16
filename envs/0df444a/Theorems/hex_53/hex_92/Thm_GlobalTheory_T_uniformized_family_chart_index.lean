@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_92.Thm_GlobalTheory_T_uniformized_family_chart_index
 -- name    : GlobalTheory.T.uniformized_family_chart_index
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:40:41.268826+00:00
 -- url     : https://prove2.me/theorems/53922032-f62f-58b2-9bed-49aa901038dd

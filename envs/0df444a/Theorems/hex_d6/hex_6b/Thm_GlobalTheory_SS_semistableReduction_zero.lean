@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_6b.Thm_GlobalTheory_SS_semistableReduction_zero
 -- name    : GlobalTheory.SS.semistableReduction_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T09:11:31.344765+00:00
 -- url     : https://prove2.me/theorems/d66b3f51-5ed0-5166-9ff0-16fab038f719

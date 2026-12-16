@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_c5.Thm_GlobalTheory_FrameGam_gram_lact
 -- name    : GlobalTheory.FrameGam.gram_lact
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:50:19.470486+00:00
 -- url     : https://prove2.me/theorems/24c5506b-001c-52cd-a986-33fa63467447

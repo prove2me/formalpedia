@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_8c.Thm_GlobalTheory_CentralScalar_cA_incA
 -- name    : GlobalTheory.CentralScalar.cA_incA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:29:09.812627+00:00
 -- url     : https://prove2.me/theorems/228c628e-6086-5310-b735-258a936b406c

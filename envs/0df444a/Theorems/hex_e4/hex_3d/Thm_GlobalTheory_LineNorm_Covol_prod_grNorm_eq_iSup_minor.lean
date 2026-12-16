@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_3d.Thm_GlobalTheory_LineNorm_Covol_prod_grNorm_eq_iSup_minor
 -- name    : GlobalTheory.LineNorm.Covol.prod_grNorm_eq_iSup_minor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:40:19.063253+00:00
 -- url     : https://prove2.me/theorems/e43d27d2-3402-5e74-990f-12b7c74c3417

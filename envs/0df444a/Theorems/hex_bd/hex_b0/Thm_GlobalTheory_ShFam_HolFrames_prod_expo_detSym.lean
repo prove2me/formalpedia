@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_b0.Thm_GlobalTheory_ShFam_HolFrames_prod_expo_detSym
 -- name    : GlobalTheory.ShFam.HolFrames.prod_expo_detSym
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:29:55.808824+00:00
 -- url     : https://prove2.me/theorems/bdb032df-3cf2-5c09-9053-69272d737de0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_cf.Thm_GlobalTheory_TwFam_Gen0_exists_cl
 -- name    : GlobalTheory.TwFam.Gen0.exists_cl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:05:04.753436+00:00
 -- url     : https://prove2.me/theorems/4fcf8ec1-5b75-5d68-8079-d60beb8ffb28

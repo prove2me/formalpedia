@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_ec.Thm_GlobalTheory_LogDescent_mem_logDom_of_mem_ball
 -- name    : GlobalTheory.LogDescent.mem_logDom_of_mem_ball
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:24:06.14197+00:00
 -- url     : https://prove2.me/theorems/70ec0ee0-fc66-5602-a2a3-8f699b306233

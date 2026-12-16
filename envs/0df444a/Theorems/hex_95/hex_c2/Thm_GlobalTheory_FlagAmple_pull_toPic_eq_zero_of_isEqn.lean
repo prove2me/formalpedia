@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_c2.Thm_GlobalTheory_FlagAmple_pull_toPic_eq_zero_of_isEqn
 -- name    : GlobalTheory.FlagAmple.pull_toPic_eq_zero_of_isEqn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:48:34.73636+00:00
 -- url     : https://prove2.me/theorems/95c2ddd5-63c3-5ac4-93dc-da9e9154bf64

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_8d.Thm_GlobalTheory_ThKTorus_Scale_tAd_inv_mul
 -- name    : GlobalTheory.ThKTorus.Scale.tAd_inv_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:17:39.842487+00:00
 -- url     : https://prove2.me/theorems/3a8dabcc-3d2a-5ac6-82d5-5249b4126d19

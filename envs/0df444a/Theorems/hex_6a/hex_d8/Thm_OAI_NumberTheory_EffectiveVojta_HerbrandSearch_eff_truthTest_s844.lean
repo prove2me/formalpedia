@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_d8.Thm_OAI_NumberTheory_EffectiveVojta_HerbrandSearch_eff_truthTest_s844
 -- name    : OAI.NumberTheory.EffectiveVojta.HerbrandSearch.eff_truthTest_s844
--- status  : Open
+-- status  : Proved
 -- author  : @dbenbenn
 -- created : 2026-12-16T19:22:27.596637+00:00
 -- url     : https://prove2.me/theorems/6ad832cb-dee0-5450-8b68-10cebbd7e93b

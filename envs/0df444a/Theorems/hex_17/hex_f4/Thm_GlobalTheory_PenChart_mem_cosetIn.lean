@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_f4.Thm_GlobalTheory_PenChart_mem_cosetIn
 -- name    : GlobalTheory.PenChart.mem_cosetIn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:27:48.323759+00:00
 -- url     : https://prove2.me/theorems/17f41e29-dc1c-5cf1-bef4-08afb75166bb

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_72.Thm_GlobalTheory_UMin_IntTheta_thList_of_heq
 -- name    : GlobalTheory.UMin.IntTheta.thList_of_heq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:57:25.317483+00:00
 -- url     : https://prove2.me/theorems/5572fe4d-b3c4-5b34-ac1c-d4a357f28b0f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_5f.Thm_GlobalTheory_UMin_GalConj_coe_mul
 -- name    : GlobalTheory.UMin.GalConj.coe_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:56:21.619155+00:00
 -- url     : https://prove2.me/theorems/b65fc733-b593-5652-8cba-eace9ab73ec0

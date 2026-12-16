@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_ea.Thm_GlobalTheory_UPel_HT_PreEta_exists_clopen_geomAt
 -- name    : GlobalTheory.UPel.HT.PreEta.exists_clopen_geomAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:56:55.062608+00:00
 -- url     : https://prove2.me/theorems/edea24b7-3451-52a4-9f34-c0d15cc9af8b

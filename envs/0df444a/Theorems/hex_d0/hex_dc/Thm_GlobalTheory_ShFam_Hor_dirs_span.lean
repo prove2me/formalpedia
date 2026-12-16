@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_dc.Thm_GlobalTheory_ShFam_Hor_dirs_span
 -- name    : GlobalTheory.ShFam.Hor.dirs_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:37:13.763486+00:00
 -- url     : https://prove2.me/theorems/d0dcba9a-bf31-5d3c-a45d-50973e344522

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_f5.Thm_GlobalTheory_TupleBundle_exists_lb_of_hasDiv
 -- name    : GlobalTheory.TupleBundle.exists_lb_of_hasDiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:04:29.530819+00:00
 -- url     : https://prove2.me/theorems/c4f540ea-f89a-5d22-8fc0-a3b4936bdeb2

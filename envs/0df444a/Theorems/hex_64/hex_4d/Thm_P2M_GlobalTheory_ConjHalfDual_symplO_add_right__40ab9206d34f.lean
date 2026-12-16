@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_4d.Thm_P2M_GlobalTheory_ConjHalfDual_symplO_add_right__40ab9206d34f
 -- name    : P2M_GlobalTheory_ConjHalfDual_symplO_add_right__40ab9206d34f
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:20:02.053482+00:00
 -- url     : https://prove2.me/theorems/644da781-c2a4-546e-935f-bab5bd84fa46

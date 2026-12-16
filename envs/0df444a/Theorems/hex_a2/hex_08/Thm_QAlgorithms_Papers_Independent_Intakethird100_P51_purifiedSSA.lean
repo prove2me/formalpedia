@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_08.Thm_QAlgorithms_Papers_Independent_Intakethird100_P51_purifiedSSA
 -- name    : QAlgorithms.Papers.Independent.Intakethird100.P51.purifiedSSA
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-11-01T05:52:16.495781+00:00
 -- url     : https://prove2.me/theorems/a20848b9-9203-40ce-bd38-d81d77451e10

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_cf.Thm_GlobalTheory_T_true_geometry_tuple_free_level
 -- name    : GlobalTheory.T.true_geometry_tuple_free_level
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:03:39.141529+00:00
 -- url     : https://prove2.me/theorems/f3cfa584-dab3-5cd4-8a38-06266bddc078

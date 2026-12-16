@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_fd.Thm_GlobalTheory_ShFam_Hor_LogCh_Glob_continuous_rip
 -- name    : GlobalTheory.ShFam.Hor.LogCh.Glob.continuous_rip
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:25:42.635409+00:00
 -- url     : https://prove2.me/theorems/fdfdd1e7-aac3-5882-9a5c-eb834793ef16

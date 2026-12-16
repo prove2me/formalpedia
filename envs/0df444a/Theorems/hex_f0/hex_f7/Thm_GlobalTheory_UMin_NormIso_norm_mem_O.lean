@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_f7.Thm_GlobalTheory_UMin_NormIso_norm_mem_O
 -- name    : GlobalTheory.UMin.NormIso.norm_mem_O
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:52:09.720688+00:00
 -- url     : https://prove2.me/theorems/f0f7a574-e382-53fb-a1bf-df1d45916939

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_9c.Thm_GlobalTheory_TwV_MuLawPf_exists_unitaryOne_det_eq_normOneIdele
 -- name    : GlobalTheory.TwV.MuLawPf.exists_unitaryOne_det_eq_normOneIdele
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T05:23:37.259483+00:00
 -- url     : https://prove2.me/theorems/ba9cae66-5da4-5195-adf5-a58f5e5c1650

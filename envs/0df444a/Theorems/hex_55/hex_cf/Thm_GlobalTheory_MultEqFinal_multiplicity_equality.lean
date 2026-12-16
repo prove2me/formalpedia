@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_cf.Thm_GlobalTheory_MultEqFinal_multiplicity_equality
 -- name    : GlobalTheory.MultEqFinal.multiplicity_equality
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:37:33.926689+00:00
 -- url     : https://prove2.me/theorems/55cf44f3-5807-5999-93d3-1ee832457a71

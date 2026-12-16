@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_d0.Thm_GlobalTheory_AdjHalfLift_exists_half_frMapAdj
 -- name    : GlobalTheory.AdjHalfLift.exists_half_frMapAdj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:29:08.257278+00:00
 -- url     : https://prove2.me/theorems/ffd0b695-8212-5f97-b180-893fcfdab28b

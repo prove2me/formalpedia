@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_ee.Thm_GlobalTheory_T_thetaFamily_translatedMembers_leading_times_integral
 -- name    : GlobalTheory.T.thetaFamily_translatedMembers_leading_times_integral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:50:55.55412+00:00
 -- url     : https://prove2.me/theorems/eaee31e4-0b7d-57d2-b128-5a1c76df3b21

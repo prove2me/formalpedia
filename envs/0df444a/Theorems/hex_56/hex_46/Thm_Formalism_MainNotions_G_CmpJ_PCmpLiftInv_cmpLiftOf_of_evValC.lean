@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_46.Thm_Formalism_MainNotions_G_CmpJ_PCmpLiftInv_cmpLiftOf_of_evValC
 -- name    : Formalism.MainNotions.G.CmpJ.PCmpLiftInv.cmpLiftOf_of_evValC
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T11:53:45.47795+00:00
 -- url     : https://prove2.me/theorems/56468e39-77cf-5699-84b5-0e7d802e8e8d

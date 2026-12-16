@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_b7.Thm_GlobalTheory_ShFam_Hor_LogCh_Glob_sum_act_int
 -- name    : GlobalTheory.ShFam.Hor.LogCh.Glob.sum_act_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:34:58.610837+00:00
 -- url     : https://prove2.me/theorems/04b75734-78b1-58e6-b761-798d60a30b5d

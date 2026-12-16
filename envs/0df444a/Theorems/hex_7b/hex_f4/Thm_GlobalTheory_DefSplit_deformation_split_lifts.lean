@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_f4.Thm_GlobalTheory_DefSplit_deformation_split_lifts
 -- name    : GlobalTheory.DefSplit.deformation_split_lifts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:43:16.703395+00:00
 -- url     : https://prove2.me/theorems/7bf48a80-0776-5bf6-88cb-b1b7c337e85d

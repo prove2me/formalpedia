@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_f9.Thm_GlobalTheory_T_finiteDimensional_typed_node
 -- name    : GlobalTheory.T.finiteDimensional_typed_node
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:48:17.03626+00:00
 -- url     : https://prove2.me/theorems/76f9a352-88e8-5486-81e6-b1a2526f0970

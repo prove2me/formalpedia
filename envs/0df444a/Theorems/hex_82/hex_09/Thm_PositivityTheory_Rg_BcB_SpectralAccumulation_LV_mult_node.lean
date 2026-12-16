@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_09.Thm_PositivityTheory_Rg_BcB_SpectralAccumulation_LV_mult_node
 -- name    : PositivityTheory.Rg.BcB.SpectralAccumulation.LV.mult_node
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T05:32:13.571508+00:00
 -- url     : https://prove2.me/theorems/8209fb22-429e-578d-b795-c1f2a2f8c5e9

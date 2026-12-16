@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_0a.Thm_GlobalTheory_DetLine_exists_unif_of_frame
 -- name    : GlobalTheory.DetLine.exists_unif_of_frame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:12:16.350113+00:00
 -- url     : https://prove2.me/theorems/d90a8a8c-b8d1-5a12-b860-2bc31b559ba2

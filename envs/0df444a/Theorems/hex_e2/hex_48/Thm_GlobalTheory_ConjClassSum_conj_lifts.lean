@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_48.Thm_GlobalTheory_ConjClassSum_conj_lifts
 -- name    : GlobalTheory.ConjClassSum.conj_lifts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T13:21:19.021754+00:00
 -- url     : https://prove2.me/theorems/e2480950-4523-54c7-baab-c8cf927bb605

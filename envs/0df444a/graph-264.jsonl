@@ -14152,78 +14152,78 @@
 {"parent": "GlobalTheory.StairCols.col_mem_iff", "child": "Formalism_LocalToGlobal_IndefiniteReal_DoubleCosetOperators_HkSplit", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.StairCols.col_mem_iff", "child": "Formalism.L2.Th1.B.Ph.hs", "via": ["solution", "statement"]}
 {"parent": "FeigeMatrix.list_cauchy_schwarz", "child": "FeigeMatrix_9B98XN", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.BottomIPData.data_exists", "child": "Formalism.BasicNotions.D7.NuFull.rank", "via": ["statement"]}
-{"parent": "GlobalTheory.BottomIPData.data_exists", "child": "Formalism.FourierDecayAlt.P.MAx2.J0.L2.neg", "via": ["statement"]}
-{"parent": "GlobalTheory.BottomIPData.data_exists", "child": "Formalism.FourierDecayAlt.P.Qx6.HatData.Rep.neg", "via": ["statement"]}
-{"parent": "GlobalTheory.BottomIPData.data_exists", "child": "GlobalTheory.IsGradedMap.neg", "via": ["statement"]}
-{"parent": "GlobalTheory.BottomIPData.data_exists", "child": "UpperTheory.MU.neg", "via": ["statement"]}
-{"parent": "GlobalTheory.BottomIPData.data_exists", "child": "Formalism.FourierDecayAlt.P.MAx1.ModelAlgebraRelations.PC.IsPoly.neg", "via": ["statement"]}
-{"parent": "GlobalTheory.BottomIPData.data_exists", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_RatInOfUnit", "via": ["statement"]}
-{"parent": "GlobalTheory.BottomIPData.data_exists", "child": "Formalism.FourierDecayAlt.P.Mx7.IsPoly.neg", "via": ["statement"]}
-{"parent": "GlobalTheory.BottomIPData.data_exists", "child": "GlobalTheory.IndefiniteRowSideFullHecke.SplitPlaceUnitaryEvaluation.SplitRepresentatives.cm", "via": ["statement"]}
-{"parent": "GlobalTheory.BottomIPData.data_exists", "child": "GlobalTheory.ShFam.Amb.cm", "via": ["statement"]}
-{"parent": "GlobalTheory.BottomIPData.data_exists", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_GramAtNegOfGramOne", "via": ["statement"]}
-{"parent": "GlobalTheory.BottomIPData.data_exists", "child": "ReciprocityTheory.MultiplicativeHeights.Closed.gram", "via": ["statement"]}
-{"parent": "GlobalTheory.BottomIPData.data_exists", "child": "Formalism.L2.GlobalTheoryTheory.IntegralLatticeDensity.SO.up", "via": ["statement"]}
-{"parent": "GlobalTheory.BottomIPData.data_exists", "child": "Formalism.L2.Ker.TorS.neg", "via": ["statement"]}
-{"parent": "GlobalTheory.BottomIPData.data_exists", "child": "Formalism.FourierDecayAlt.P.OrbitalIntegralReduction.Sm.neg", "via": ["statement"]}
-{"parent": "GlobalTheory.BottomIPData.data_exists", "child": "GlobalTheory.Cartier.CartierDiv.IsEqn.neg", "via": ["statement"]}
-{"parent": "GlobalTheory.BottomIPData.data_exists", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_UnramifiedInnerProductDataDefiniteBottomLargeGri", "via": ["statement"]}
-{"parent": "GlobalTheory.BottomIPData.data_exists", "child": "Formalism.IndefR.CxPass.LevelOperators.Hyp.up", "via": ["statement"]}
-{"parent": "GlobalTheory.BottomIPData.data_exists", "child": "Formalism.HC.Der.cm", "via": ["statement"]}
-{"parent": "GlobalTheory.BottomIPData.data_exists", "child": "Formalism.FourierDecayAlt.P.MAx2.J0.Bdd.neg", "via": ["statement"]}
-{"parent": "GlobalTheory.BottomIPData.data_exists", "child": "GlobalTheory.Published.HasseNorm.cm", "via": ["statement"]}
-{"parent": "GlobalTheory.BottomIPData.data_exists", "child": "Formalism.FourierDecayAlt.P.Qx2.PolyAt.neg", "via": ["statement"]}
-{"parent": "GlobalTheory.BottomIPData.data_exists", "child": "Formalism.FourierDecayAlt.P.NFx1.TC.CW.neg", "via": ["statement"]}
-{"parent": "GlobalTheory.BottomIPData.data_exists", "child": "Formalism.FourierDecayAlt.P.Mx6.PC.IsPoly.neg", "via": ["statement"]}
-{"parent": "GlobalTheory.BottomIPData.data_exists", "child": "Formalism.L2.Th1.A.IsDer.neg", "via": ["statement"]}
-{"parent": "GlobalTheory.BottomIPData.data_exists", "child": "GlobalTheory.Ex.OneGen.ThG.up", "via": ["statement"]}
-{"parent": "GlobalTheory.BottomIPData.data_exists", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsSatakeParametersConstOneDefiniteBottomStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.BottomIPData.data_exists", "child": "Formalism.FourierDecayAlt.P.LEx1.L2", "via": ["statement"]}
-{"parent": "GlobalTheory.BottomIPData.data_exists", "child": "GlobalTheory.TateIsoFieldExt.up", "via": ["statement"]}
-{"parent": "GlobalTheory.BottomIPData.data_exists", "child": "Formalism.FourierDecayAlt.P.CapelliTwoByTwo.gram", "via": ["statement"]}
-{"parent": "GlobalTheory.BottomIPData.data_exists", "child": "ReciprocityTheory.MultiplicativeHeights.Closed.rank", "via": ["statement"]}
-{"parent": "GlobalTheory.BottomIPData.data_exists", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_DefiniteBottomLocalDoublingIntegralConverges", "via": ["statement"]}
-{"parent": "GlobalTheory.BottomIPData.data_exists", "child": "Formalism.MainNotions.BridgeCSB.Fil.neg", "via": ["statement"]}
-{"parent": "GlobalTheory.BottomIPData.data_exists", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_PartialNormalizingFactorNeZeroDefiniteBottomStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.BottomIPData.data_exists", "child": "Development_AbelianVarietyTheory_BlockTheory_DivisorBase_WeilTensorModels", "via": ["statement"]}
-{"parent": "GlobalTheory.BottomIPData.data_exists", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_IsBottomTriIs", "via": ["statement"]}
-{"parent": "GlobalTheory.BottomIPData.data_exists", "child": "Formalism.L2.Th1.F.EndoZ.T.neg", "via": ["statement"]}
-{"parent": "GlobalTheory.BottomIPData.data_exists", "child": "Formalism.FourierDecayAlt.P.OrbitalIntegralReduction.Bd.neg", "via": ["statement"]}
-{"parent": "GlobalTheory.BottomIPData.data_exists", "child": "Formalism.FourierDecayAlt.P.CapelliAbstractCharacter.IsPol.up", "via": ["statement"]}
-{"parent": "GlobalTheory.BottomIPData.data_exists", "child": "Formalism.FourierDecayAlt.P.AnisotropicColumnSums.gram", "via": ["statement"]}
-{"parent": "GlobalTheory.BottomIPData.data_exists", "child": "GlobalTheory.ThetaBundleSym.HasFactor.neg", "via": ["statement"]}
-{"parent": "GlobalTheory.BottomIPData.data_exists", "child": "Formalism.FourierDecayAlt.P.OperatorRepresentations.Rep.neg", "via": ["statement"]}
-{"parent": "GlobalTheory.BottomIPData.data_exists", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsInnerProductFormulaDataDefiniteBottom", "via": ["statement"]}
-{"parent": "GlobalTheory.BottomIPData.data_exists", "child": "Formalism.MainNotions.Lnk.up", "via": ["statement"]}
-{"parent": "GlobalTheory.BottomIPData.data_exists", "child": "GlobalTheory.StepData.IntM.neg", "via": ["statement"]}
-{"parent": "GlobalTheory.BottomIPData.data_exists", "child": "Formalism.FourierDecayAlt.P.EtaleIntegralityFacts.DB.neg", "via": ["statement"]}
-{"parent": "GlobalTheory.BottomIPData.data_exists", "child": "Development_AbelianVarietyTheory_Definitions_LatticeFrames_IntegrandSZero", "via": ["statement"]}
-{"parent": "GlobalTheory.BottomIPData.data_exists", "child": "Formalism.FourierDecayAlt.P.LEx2.L2", "via": ["statement"]}
-{"parent": "GlobalTheory.BottomIPData.data_exists", "child": "Formalism.FourierDecayAlt.P.Qx6.IntQ.neg", "via": ["statement"]}
-{"parent": "GlobalTheory.BottomIPData.data_exists", "child": "GlobalTheory.ThetaModelGroup.IsLevel.neg", "via": ["statement"]}
-{"parent": "GlobalTheory.BottomIPData.data_exists", "child": "GlobalTheory.StepData.MaxM.neg", "via": ["statement"]}
-{"parent": "GlobalTheory.BottomIPData.data_exists", "child": "GlobalTheory.Mass.UnimodLoc.gram", "via": ["statement"]}
-{"parent": "GlobalTheory.BottomIPData.data_exists", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_DiscreteSeriesHermitianUnique", "via": ["statement"]}
-{"parent": "GlobalTheory.BottomIPData.data_exists", "child": "GlobalTheory.CommonField.HomOf.up", "via": ["statement"]}
-{"parent": "GlobalTheory.BottomIPData.data_exists", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_HermitianWittIndexEqZeroDefiniteBottomStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.BottomIPData.data_exists", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_BottomExistsIntegrable", "via": ["statement"]}
-{"parent": "GlobalTheory.BottomIPData.data_exists", "child": "Formalism.InvariantFactorPaths.GelfandTsetlinBases.Pieri.up", "via": ["statement"]}
-{"parent": "GlobalTheory.BottomIPData.data_exists", "child": "GlobalTheory.DefLift.AllPlus.gram", "via": ["statement"]}
-{"parent": "GlobalTheory.BottomIPData.data_exists", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ConstOneMemCuspFormsDefiniteBottomStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.BottomIPData.data_exists", "child": "Development_AbelianVarietyTheory_Statements_PlaceShiftStatements_NormSmall", "via": ["statement"]}
-{"parent": "GlobalTheory.BottomIPData.data_exists", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_HeckeFormAniso", "via": ["statement"]}
-{"parent": "GlobalTheory.BottomIPData.data_exists", "child": "Formalism.FourierDecayAlt.P.Qx6.IntJ.neg", "via": ["statement"]}
-{"parent": "GlobalTheory.BottomIPData.data_exists", "child": "GlobalTheory.JointHarm.Sph.gram", "via": ["statement"]}
-{"parent": "GlobalTheory.BottomIPData.data_exists", "child": "Formalism.FourierDecayAlt.P.Qx8.Rep.neg", "via": ["statement"]}
-{"parent": "GlobalTheory.BottomIPData.data_exists", "child": "Formalism.FourierDecayAlt.P.StationaryPhaseModel.Sym.neg", "via": ["statement"]}
-{"parent": "GlobalTheory.BottomIPData.data_exists", "child": "GlobalTheory.ProjVar.Var.HasVal.neg", "via": ["statement"]}
-{"parent": "GlobalTheory.BottomIPData.data_exists", "child": "Formalism.L2.Forms.FormsTied.up", "via": ["statement"]}
-{"parent": "GlobalTheory.BottomIPData.data_exists", "child": "ReciprocityTheory.ChartRestriction.G.DVR.HasGen.neg", "via": ["statement"]}
-{"parent": "GlobalTheory.BottomIPData.data_exists", "child": "Formalism.FourierDecayAlt.P.Qx2.LL.neg", "via": ["statement"]}
-{"parent": "GlobalTheory.BottomIPData.data_exists", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_IsPolynomialFockThetaVectorDefiniteBottomStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.BottomIPData.data_exists", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_PartialLFunctionEqNormalizingFactorDefiniteBotto", "via": ["statement"]}
-{"parent": "GlobalTheory.BottomIPData.data_exists", "child": "Formalism.FourierDecayAlt.P.MAx1.D7.IsPoly.neg", "via": ["statement"]}
+{"parent": "GlobalTheory.BottomIPData.data_exists", "child": "Formalism.BasicNotions.D7.NuFull.rank", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.BottomIPData.data_exists", "child": "Formalism.FourierDecayAlt.P.MAx2.J0.L2.neg", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.BottomIPData.data_exists", "child": "Formalism.FourierDecayAlt.P.Qx6.HatData.Rep.neg", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.BottomIPData.data_exists", "child": "GlobalTheory.IsGradedMap.neg", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.BottomIPData.data_exists", "child": "UpperTheory.MU.neg", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.BottomIPData.data_exists", "child": "Formalism.FourierDecayAlt.P.MAx1.ModelAlgebraRelations.PC.IsPoly.neg", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.BottomIPData.data_exists", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_RatInOfUnit", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.BottomIPData.data_exists", "child": "Formalism.FourierDecayAlt.P.Mx7.IsPoly.neg", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.BottomIPData.data_exists", "child": "GlobalTheory.IndefiniteRowSideFullHecke.SplitPlaceUnitaryEvaluation.SplitRepresentatives.cm", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.BottomIPData.data_exists", "child": "GlobalTheory.ShFam.Amb.cm", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.BottomIPData.data_exists", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_GramAtNegOfGramOne", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.BottomIPData.data_exists", "child": "ReciprocityTheory.MultiplicativeHeights.Closed.gram", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.BottomIPData.data_exists", "child": "Formalism.L2.GlobalTheoryTheory.IntegralLatticeDensity.SO.up", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.BottomIPData.data_exists", "child": "Formalism.L2.Ker.TorS.neg", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.BottomIPData.data_exists", "child": "Formalism.FourierDecayAlt.P.OrbitalIntegralReduction.Sm.neg", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.BottomIPData.data_exists", "child": "GlobalTheory.Cartier.CartierDiv.IsEqn.neg", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.BottomIPData.data_exists", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_UnramifiedInnerProductDataDefiniteBottomLargeGri", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.BottomIPData.data_exists", "child": "Formalism.IndefR.CxPass.LevelOperators.Hyp.up", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.BottomIPData.data_exists", "child": "Formalism.HC.Der.cm", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.BottomIPData.data_exists", "child": "Formalism.FourierDecayAlt.P.MAx2.J0.Bdd.neg", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.BottomIPData.data_exists", "child": "GlobalTheory.Published.HasseNorm.cm", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.BottomIPData.data_exists", "child": "Formalism.FourierDecayAlt.P.Qx2.PolyAt.neg", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.BottomIPData.data_exists", "child": "Formalism.FourierDecayAlt.P.NFx1.TC.CW.neg", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.BottomIPData.data_exists", "child": "Formalism.FourierDecayAlt.P.Mx6.PC.IsPoly.neg", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.BottomIPData.data_exists", "child": "Formalism.L2.Th1.A.IsDer.neg", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.BottomIPData.data_exists", "child": "GlobalTheory.Ex.OneGen.ThG.up", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.BottomIPData.data_exists", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsSatakeParametersConstOneDefiniteBottomStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.BottomIPData.data_exists", "child": "Formalism.FourierDecayAlt.P.LEx1.L2", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.BottomIPData.data_exists", "child": "GlobalTheory.TateIsoFieldExt.up", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.BottomIPData.data_exists", "child": "Formalism.FourierDecayAlt.P.CapelliTwoByTwo.gram", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.BottomIPData.data_exists", "child": "ReciprocityTheory.MultiplicativeHeights.Closed.rank", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.BottomIPData.data_exists", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_DefiniteBottomLocalDoublingIntegralConverges", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.BottomIPData.data_exists", "child": "Formalism.MainNotions.BridgeCSB.Fil.neg", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.BottomIPData.data_exists", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_PartialNormalizingFactorNeZeroDefiniteBottomStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.BottomIPData.data_exists", "child": "Development_AbelianVarietyTheory_BlockTheory_DivisorBase_WeilTensorModels", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.BottomIPData.data_exists", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_IsBottomTriIs", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.BottomIPData.data_exists", "child": "Formalism.L2.Th1.F.EndoZ.T.neg", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.BottomIPData.data_exists", "child": "Formalism.FourierDecayAlt.P.OrbitalIntegralReduction.Bd.neg", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.BottomIPData.data_exists", "child": "Formalism.FourierDecayAlt.P.CapelliAbstractCharacter.IsPol.up", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.BottomIPData.data_exists", "child": "Formalism.FourierDecayAlt.P.AnisotropicColumnSums.gram", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.BottomIPData.data_exists", "child": "GlobalTheory.ThetaBundleSym.HasFactor.neg", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.BottomIPData.data_exists", "child": "Formalism.FourierDecayAlt.P.OperatorRepresentations.Rep.neg", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.BottomIPData.data_exists", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsInnerProductFormulaDataDefiniteBottom", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.BottomIPData.data_exists", "child": "Formalism.MainNotions.Lnk.up", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.BottomIPData.data_exists", "child": "GlobalTheory.StepData.IntM.neg", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.BottomIPData.data_exists", "child": "Formalism.FourierDecayAlt.P.EtaleIntegralityFacts.DB.neg", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.BottomIPData.data_exists", "child": "Development_AbelianVarietyTheory_Definitions_LatticeFrames_IntegrandSZero", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.BottomIPData.data_exists", "child": "Formalism.FourierDecayAlt.P.LEx2.L2", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.BottomIPData.data_exists", "child": "Formalism.FourierDecayAlt.P.Qx6.IntQ.neg", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.BottomIPData.data_exists", "child": "GlobalTheory.ThetaModelGroup.IsLevel.neg", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.BottomIPData.data_exists", "child": "GlobalTheory.StepData.MaxM.neg", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.BottomIPData.data_exists", "child": "GlobalTheory.Mass.UnimodLoc.gram", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.BottomIPData.data_exists", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_DiscreteSeriesHermitianUnique", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.BottomIPData.data_exists", "child": "GlobalTheory.CommonField.HomOf.up", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.BottomIPData.data_exists", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_HermitianWittIndexEqZeroDefiniteBottomStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.BottomIPData.data_exists", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_BottomExistsIntegrable", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.BottomIPData.data_exists", "child": "Formalism.InvariantFactorPaths.GelfandTsetlinBases.Pieri.up", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.BottomIPData.data_exists", "child": "GlobalTheory.DefLift.AllPlus.gram", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.BottomIPData.data_exists", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ConstOneMemCuspFormsDefiniteBottomStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.BottomIPData.data_exists", "child": "Development_AbelianVarietyTheory_Statements_PlaceShiftStatements_NormSmall", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.BottomIPData.data_exists", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_HeckeFormAniso", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.BottomIPData.data_exists", "child": "Formalism.FourierDecayAlt.P.Qx6.IntJ.neg", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.BottomIPData.data_exists", "child": "GlobalTheory.JointHarm.Sph.gram", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.BottomIPData.data_exists", "child": "Formalism.FourierDecayAlt.P.Qx8.Rep.neg", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.BottomIPData.data_exists", "child": "Formalism.FourierDecayAlt.P.StationaryPhaseModel.Sym.neg", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.BottomIPData.data_exists", "child": "GlobalTheory.ProjVar.Var.HasVal.neg", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.BottomIPData.data_exists", "child": "Formalism.L2.Forms.FormsTied.up", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.BottomIPData.data_exists", "child": "ReciprocityTheory.ChartRestriction.G.DVR.HasGen.neg", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.BottomIPData.data_exists", "child": "Formalism.FourierDecayAlt.P.Qx2.LL.neg", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.BottomIPData.data_exists", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_IsPolynomialFockThetaVectorDefiniteBottomStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.BottomIPData.data_exists", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_PartialLFunctionEqNormalizingFactorDefiniteBotto", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.BottomIPData.data_exists", "child": "Formalism.FourierDecayAlt.P.MAx1.D7.IsPoly.neg", "via": ["solution", "statement"]}
 {"parent": "GRHPack.AuxPair.lift_auxDatum_eq_lift_modDatum", "child": "GRHPackT332", "via": ["statement"]}
 {"parent": "GlobalTheory.AmpleOverBase.isLB_of_pull", "child": "GlobalTheory.SecRingIso.IsQuot.pull", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.AmpleOverBase.isLB_of_pull", "child": "GlobalTheory.ModFam.IsLev.pull", "via": ["solution", "statement"]}

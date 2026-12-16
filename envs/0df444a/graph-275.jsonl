@@ -1451,18 +1451,18 @@
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsHarrisTaylorObjectMapOfCommonPullback", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_RosatiFor", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_FlatAffineOpenUnitsStatement", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_FlatAffineOpenUnits", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_FlatAffineOpenUnitsStatement", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_Divisors__HilbertKodairaSpencer_8676c4eff2219fde", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.ZUnf.NormalRow.rel_ab", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_UnfoldingHolds", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.ZUnf.NormalRow.rel_ab", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_CosetCellInvariantUnipotent", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.ZUnf.NormalRow.rel_ab", "child": "Formalism.FourierDecayAlt.P.LEx1.L2", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.ZUnf.NormalRow.rel_ab", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_UnitaryBlockInvertibleCriterion", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.ZUnf.NormalRow.rel_ab", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_FundamentalDomainFourierUnfolding", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.ZUnf.NormalRow.rel_ab", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_NondegenerateCharacterCellFactorization", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.ZUnf.NormalRow.rel_ab", "child": "Formalism.FourierDecayAlt.P.LEx2.L2", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.ZUnf.NormalRow.rel_ab", "child": "Formalism.NormUnitaryCountingLemmas.Final.h1", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.ZUnf.NormalRow.rel_ab", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_RowD", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.ZUnf.NormalRow.rel_ab", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_BigCellCosetsHermitianParam", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.ZUnf.NormalRow.rel_ab", "child": "Development_WeilBound_RepresentationTheoryGL_RegularisedSiegelWeil_ThetaIdempotents_HeckeEta", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.ZUnf.NormalRow.rel_ab", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_SiegelEisensteinConvergent", "via": ["statement"]}
+{"parent": "GlobalTheory.CompanionTheory.ZUnf.NormalRow.rel_ab", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_UnfoldingHolds", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.ZUnf.NormalRow.rel_ab", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_CosetCellInvariantUnipotent", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.ZUnf.NormalRow.rel_ab", "child": "Formalism.FourierDecayAlt.P.LEx1.L2", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.ZUnf.NormalRow.rel_ab", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_UnitaryBlockInvertibleCriterion", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.ZUnf.NormalRow.rel_ab", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_FundamentalDomainFourierUnfolding", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.ZUnf.NormalRow.rel_ab", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_NondegenerateCharacterCellFactorization", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.ZUnf.NormalRow.rel_ab", "child": "Formalism.FourierDecayAlt.P.LEx2.L2", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.ZUnf.NormalRow.rel_ab", "child": "Formalism.NormUnitaryCountingLemmas.Final.h1", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.ZUnf.NormalRow.rel_ab", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_RowD", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.ZUnf.NormalRow.rel_ab", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_BigCellCosetsHermitianParam", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.ZUnf.NormalRow.rel_ab", "child": "Development_WeilBound_RepresentationTheoryGL_RegularisedSiegelWeil_ThetaIdempotents_HeckeEta", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.ZUnf.NormalRow.rel_ab", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_SiegelEisensteinConvergent", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CechPer.isReg_fderiv_val", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_AppellHumbertExistsLineBundlePosDefHermitian", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CechPer.isReg_fderiv_val", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_IsRatioCover", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CechPer.isReg_fderiv_val", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_EqZeroOfFderivEqZero", "via": ["solution", "statement"]}

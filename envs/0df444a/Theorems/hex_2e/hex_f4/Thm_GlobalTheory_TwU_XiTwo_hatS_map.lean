@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_f4.Thm_GlobalTheory_TwU_XiTwo_hatS_map
 -- name    : GlobalTheory.TwU.XiTwo.hatS_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:07:57.887396+00:00
 -- url     : https://prove2.me/theorems/2ef491b7-ef8e-5f74-9cf3-1a37977d181f

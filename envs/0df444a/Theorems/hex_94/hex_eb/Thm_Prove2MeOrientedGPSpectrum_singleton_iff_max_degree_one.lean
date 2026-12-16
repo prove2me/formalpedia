@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_eb.Thm_Prove2MeOrientedGPSpectrum_singleton_iff_max_degree_one
 -- name    : Prove2MeOrientedGPSpectrum.singleton_iff_max_degree_one
--- status  : Open
+-- status  : Proved
 -- author  : @cinna-davis
 -- created : 2026-12-08T06:17:05.421163+00:00
 -- url     : https://prove2.me/theorems/94eb76ce-e63b-5aaf-936c-72671ad2e43c

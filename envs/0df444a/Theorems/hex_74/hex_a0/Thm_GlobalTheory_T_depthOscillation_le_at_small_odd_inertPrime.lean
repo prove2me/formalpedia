@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_a0.Thm_GlobalTheory_T_depthOscillation_le_at_small_odd_inertPrime
 -- name    : GlobalTheory.T.depthOscillation_le_at_small_odd_inertPrime
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:55:28.844513+00:00
 -- url     : https://prove2.me/theorems/74a00433-9b10-5788-9da3-2e19d4bc94d6

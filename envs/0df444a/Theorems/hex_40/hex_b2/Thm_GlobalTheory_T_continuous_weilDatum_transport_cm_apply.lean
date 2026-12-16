@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_b2.Thm_GlobalTheory_T_continuous_weilDatum_transport_cm_apply
 -- name    : GlobalTheory.T.continuous_weilDatum_transport_cm_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:48:45.043277+00:00
 -- url     : https://prove2.me/theorems/40b21296-3c4b-5965-9aca-75b520df7000

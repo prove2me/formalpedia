@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_84.Thm_GlobalTheory_CptConst_exists_eq_constFn_compactOf
 -- name    : GlobalTheory.CptConst.exists_eq_constFn_compactOf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:19:52.114521+00:00
 -- url     : https://prove2.me/theorems/1484aef2-c6bf-5722-adc0-daad04c2e684

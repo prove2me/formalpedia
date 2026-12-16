@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_17.Thm_GlobalTheory_T_doubleThetaLiftValue_invariant_middleGL
 -- name    : GlobalTheory.T.doubleThetaLiftValue_invariant_middleGL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:47:56.730191+00:00
 -- url     : https://prove2.me/theorems/35171737-14bc-53bc-ab6c-5b4b2577be7c

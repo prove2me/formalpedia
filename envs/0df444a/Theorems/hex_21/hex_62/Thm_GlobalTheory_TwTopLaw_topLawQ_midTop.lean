@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_62.Thm_GlobalTheory_TwTopLaw_topLawQ_midTop
 -- name    : GlobalTheory.TwTopLaw.topLawQ_midTop
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:07:09.340372+00:00
 -- url     : https://prove2.me/theorems/216257e6-068b-50a6-a6a8-a727418037a1

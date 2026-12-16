@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_17.Thm_GlobalTheory_ShFam_Hor_Sec_holSec_ne_bot
 -- name    : GlobalTheory.ShFam.Hor.Sec.holSec_ne_bot
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:43:50.369168+00:00
 -- url     : https://prove2.me/theorems/a217a3ba-d1f0-5dff-b2b8-7d6aff5c59b8

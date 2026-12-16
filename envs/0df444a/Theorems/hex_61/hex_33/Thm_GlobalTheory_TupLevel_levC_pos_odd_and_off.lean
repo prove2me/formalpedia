@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_33.Thm_GlobalTheory_TupLevel_levC_pos_odd_and_off
 -- name    : GlobalTheory.TupLevel.levC_pos_odd_and_off
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:03:33.922097+00:00
 -- url     : https://prove2.me/theorems/61336057-9433-57fe-8d94-ccecd642f3ef

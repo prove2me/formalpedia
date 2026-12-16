@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_dd.Thm_GlobalTheory_T_dictionaryCharacter_right_invariant_coreLevel
 -- name    : GlobalTheory.T.dictionaryCharacter_right_invariant_coreLevel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:38:57.075479+00:00
 -- url     : https://prove2.me/theorems/52dd7804-39d3-5b65-8f0a-3cd61f2018d0

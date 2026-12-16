@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_6e.Thm_GlobalTheory_T_exists_even_cubicalTriv_translate_order_two
 -- name    : GlobalTheory.T.exists_even_cubicalTriv_translate_order_two
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:14:37.09458+00:00
 -- url     : https://prove2.me/theorems/356e6f06-0dc1-54c4-a902-ecc67dbefe21

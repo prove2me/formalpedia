@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_70.Thm_GlobalTheory_PtDerivSep_exists_ptDer_sep
 -- name    : GlobalTheory.PtDerivSep.exists_ptDer_sep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:28:07.493089+00:00
 -- url     : https://prove2.me/theorems/fe705432-ea38-52c1-a1d5-0dc5b446152e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_b3.Thm_GlobalTheory_T_H0_ne_bot_of_holSec_ne_bot
 -- name    : GlobalTheory.T.H0_ne_bot_of_holSec_ne_bot
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:13:00.618476+00:00
 -- url     : https://prove2.me/theorems/18b300d7-6b1a-5f06-bf21-8e263000606f

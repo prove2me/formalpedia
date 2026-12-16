@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_42.Thm_GlobalTheory_FlatSplit_lrd_le
 -- name    : GlobalTheory.FlatSplit.lrd_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:41:02.963407+00:00
 -- url     : https://prove2.me/theorems/6c42294d-4bf2-581d-83e9-971d3f396e44

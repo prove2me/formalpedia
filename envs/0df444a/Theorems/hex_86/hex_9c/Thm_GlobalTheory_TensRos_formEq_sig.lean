@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_9c.Thm_GlobalTheory_TensRos_formEq_sig
 -- name    : GlobalTheory.TensRos.formEq_sig
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:42:23.927919+00:00
 -- url     : https://prove2.me/theorems/869c8d30-5288-5571-9320-39e50f76cfd4

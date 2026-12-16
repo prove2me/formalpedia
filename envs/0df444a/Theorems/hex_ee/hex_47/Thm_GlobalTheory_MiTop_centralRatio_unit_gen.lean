@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_47.Thm_GlobalTheory_MiTop_centralRatio_unit_gen
 -- name    : GlobalTheory.MiTop.centralRatio_unit_gen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:14:11.23784+00:00
 -- url     : https://prove2.me/theorems/ee4722b9-d738-575b-81ae-35570d10620f

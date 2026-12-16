@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_ab.Thm_GlobalTheory_FixedTorsionTrait_closedPoint_mem_abLocus_of_fixedTorsion
 -- name    : GlobalTheory.FixedTorsionTrait.closedPoint_mem_abLocus_of_fixedTorsion
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T12:48:58.667436+00:00
 -- url     : https://prove2.me/theorems/4dabbfb7-7423-5305-bce3-1199dd8a1156

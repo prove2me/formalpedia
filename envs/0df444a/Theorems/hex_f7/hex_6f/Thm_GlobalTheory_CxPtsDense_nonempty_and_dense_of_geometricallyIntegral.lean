@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_6f.Thm_GlobalTheory_CxPtsDense_nonempty_and_dense_of_geometricallyIntegral
 -- name    : GlobalTheory.CxPtsDense.nonempty_and_dense_of_geometricallyIntegral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:30:44.203479+00:00
 -- url     : https://prove2.me/theorems/f76fb00e-48ec-5502-a47d-c6d0bfba5ea2

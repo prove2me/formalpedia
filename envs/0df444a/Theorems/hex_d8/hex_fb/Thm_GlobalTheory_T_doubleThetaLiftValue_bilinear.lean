@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_fb.Thm_GlobalTheory_T_doubleThetaLiftValue_bilinear
 -- name    : GlobalTheory.T.doubleThetaLiftValue_bilinear
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:54:37.21848+00:00
 -- url     : https://prove2.me/theorems/d8fb96bc-eb07-5993-b541-c20d8c0ad8e5

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_5f.Thm_GlobalTheory_CompanionTheory_BZPsiPG_Hand_core
 -- name    : GlobalTheory.CompanionTheory.BZPsiPG.Hand.core
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T09:04:54.90484+00:00
 -- url     : https://prove2.me/theorems/a15f7b36-9f9f-5b8e-803e-a7af39fac418

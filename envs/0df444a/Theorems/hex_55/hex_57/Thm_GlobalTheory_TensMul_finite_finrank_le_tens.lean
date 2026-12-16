@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_57.Thm_GlobalTheory_TensMul_finite_finrank_le_tens
 -- name    : GlobalTheory.TensMul.finite_finrank_le_tens
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:37:54.30698+00:00
 -- url     : https://prove2.me/theorems/5557e7ce-5a7a-54da-bd92-de9b6a34f5d5

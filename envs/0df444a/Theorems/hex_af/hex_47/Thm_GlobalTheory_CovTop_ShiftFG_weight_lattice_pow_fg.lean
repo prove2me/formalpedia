@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_47.Thm_GlobalTheory_CovTop_ShiftFG_weight_lattice_pow_fg
 -- name    : GlobalTheory.CovTop.ShiftFG.weight_lattice_pow_fg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:45:16.766567+00:00
 -- url     : https://prove2.me/theorems/af4723d1-5a8f-5c41-8a37-2478b8f89f7e

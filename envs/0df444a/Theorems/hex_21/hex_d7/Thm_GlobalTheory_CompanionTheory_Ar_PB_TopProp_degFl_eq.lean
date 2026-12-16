@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_d7.Thm_GlobalTheory_CompanionTheory_Ar_PB_TopProp_degFl_eq
 -- name    : GlobalTheory.CompanionTheory.Ar.PB.TopProp.degFl_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:23:33.609607+00:00
 -- url     : https://prove2.me/theorems/21d7f02c-dff2-5221-a39d-7a6da780308c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_c3.Thm_GlobalTheory_T_locallyIntegralSections_extend_over_finiteModification
 -- name    : GlobalTheory.T.locallyIntegralSections_extend_over_finiteModification
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:47:46.761357+00:00
 -- url     : https://prove2.me/theorems/89c3b129-84e6-58ba-80fa-716908a6e0ba

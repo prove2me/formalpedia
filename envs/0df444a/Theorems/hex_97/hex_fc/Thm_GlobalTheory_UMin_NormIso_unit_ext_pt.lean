@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_fc.Thm_GlobalTheory_UMin_NormIso_unit_ext_pt
 -- name    : GlobalTheory.UMin.NormIso.unit_ext_pt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:56:48.173547+00:00
 -- url     : https://prove2.me/theorems/97fcb150-0764-5305-a154-1b0af08ae147

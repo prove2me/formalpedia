@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_e5.Thm_GlobalTheory_TransAff_isAffineOpen_translates
 -- name    : GlobalTheory.TransAff.isAffineOpen_translates
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:58:02.87874+00:00
 -- url     : https://prove2.me/theorems/2be5e0ae-09f5-53a1-9719-11cbdb5a455d

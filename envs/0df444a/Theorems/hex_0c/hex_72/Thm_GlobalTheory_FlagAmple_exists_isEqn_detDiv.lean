@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_72.Thm_GlobalTheory_FlagAmple_exists_isEqn_detDiv
 -- name    : GlobalTheory.FlagAmple.exists_isEqn_detDiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:49:58.604892+00:00
 -- url     : https://prove2.me/theorems/0c7261d0-8ca0-57ad-8d29-5cfc0f93fc9c

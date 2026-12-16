@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_f9.Thm_GlobalTheory_T_inertPlace_bigCell_stabiliser_of_localRingBigCell_lemma
 -- name    : GlobalTheory.T.inertPlace_bigCell_stabiliser_of_localRingBigCell_lemma
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:11:30.201249+00:00
 -- url     : https://prove2.me/theorems/b0f958b1-a56c-5c3a-b61e-c57872c9ae24

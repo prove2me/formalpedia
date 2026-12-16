@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_66.Thm_QAlgorithms_Papers_Independent_Intakethird100_P51_jointConvexity
 -- name    : QAlgorithms.Papers.Independent.Intakethird100.P51.jointConvexity
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-11-01T05:56:46.902584+00:00
 -- url     : https://prove2.me/theorems/19664f58-9e01-406a-991e-c86ab83be34c

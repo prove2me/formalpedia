@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_ce.Thm_GlobalTheory_TwTopLaw_xiZ_br_inv
 -- name    : GlobalTheory.TwTopLaw.xiZ_br_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:05:18.293685+00:00
 -- url     : https://prove2.me/theorems/fdce28ec-c168-55c3-b266-349e896fda0c

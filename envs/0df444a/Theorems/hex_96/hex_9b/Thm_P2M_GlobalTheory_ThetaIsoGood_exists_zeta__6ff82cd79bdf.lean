@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_9b.Thm_P2M_GlobalTheory_ThetaIsoGood_exists_zeta__6ff82cd79bdf
 -- name    : P2M_GlobalTheory_ThetaIsoGood_exists_zeta__6ff82cd79bdf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T17:09:25.521776+00:00
 -- url     : https://prove2.me/theorems/969b4168-6eba-5271-87dc-77cbb183396c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_31.Thm_GlobalTheory_OneValue_exists_eq_constFn_of_one_value
 -- name    : GlobalTheory.OneValue.exists_eq_constFn_of_one_value
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:23:26.543564+00:00
 -- url     : https://prove2.me/theorems/40316c35-9067-5c53-b025-45fc089cf63f

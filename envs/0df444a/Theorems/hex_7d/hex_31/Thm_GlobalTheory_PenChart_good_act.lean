@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_31.Thm_GlobalTheory_PenChart_good_act
 -- name    : GlobalTheory.PenChart.good_act
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:05:57.696431+00:00
 -- url     : https://prove2.me/theorems/7d31d8aa-3aa6-5718-9e15-afdeb36dd433

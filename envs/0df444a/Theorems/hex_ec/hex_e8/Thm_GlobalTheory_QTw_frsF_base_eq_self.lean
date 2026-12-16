@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_e8.Thm_GlobalTheory_QTw_frsF_base_eq_self
 -- name    : GlobalTheory.QTw.frsF_base_eq_self
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:34:09.80286+00:00
 -- url     : https://prove2.me/theorems/ece83440-8362-5a59-aa75-8dd4b07f3c6c

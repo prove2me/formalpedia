@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_72.Thm_GlobalTheory_PtDerivSep_exists_der_of_rsp
 -- name    : GlobalTheory.PtDerivSep.exists_der_of_rsp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:32:07.97461+00:00
 -- url     : https://prove2.me/theorems/9f7284d9-4463-5a0c-8384-69ea9dd9bed3

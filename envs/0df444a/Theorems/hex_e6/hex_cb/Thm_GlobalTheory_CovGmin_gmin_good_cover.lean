@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_cb.Thm_GlobalTheory_CovGmin_gmin_good_cover
 -- name    : GlobalTheory.CovGmin.gmin_good_cover
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:44:06.221005+00:00
 -- url     : https://prove2.me/theorems/e6cbc0cf-b9da-52a8-9d72-cf2c1759372a

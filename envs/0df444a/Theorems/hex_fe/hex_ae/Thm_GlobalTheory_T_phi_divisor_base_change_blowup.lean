@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_ae.Thm_GlobalTheory_T_phi_divisor_base_change_blowup
 -- name    : GlobalTheory.T.phi_divisor_base_change_blowup
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:08:12.355559+00:00
 -- url     : https://prove2.me/theorems/feaea5ee-85aa-5e3e-988e-fc9cf63c13a2

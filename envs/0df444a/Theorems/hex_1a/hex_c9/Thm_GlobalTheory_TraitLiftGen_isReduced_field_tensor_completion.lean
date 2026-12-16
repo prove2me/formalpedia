@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_c9.Thm_GlobalTheory_TraitLiftGen_isReduced_field_tensor_completion
 -- name    : GlobalTheory.TraitLiftGen.isReduced_field_tensor_completion
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:52:59.032482+00:00
 -- url     : https://prove2.me/theorems/1ac99a00-2859-5157-821e-9f6816375d59

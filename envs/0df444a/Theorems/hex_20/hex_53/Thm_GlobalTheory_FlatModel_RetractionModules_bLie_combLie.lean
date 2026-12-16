@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_53.Thm_GlobalTheory_FlatModel_RetractionModules_bLie_combLie
 -- name    : GlobalTheory.FlatModel.RetractionModules.bLie_combLie
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:43:19.061486+00:00
 -- url     : https://prove2.me/theorems/2053029c-5ff5-5168-822c-3d7bb41446f5

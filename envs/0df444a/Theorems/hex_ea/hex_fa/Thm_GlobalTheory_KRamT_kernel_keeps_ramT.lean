@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_fa.Thm_GlobalTheory_KRamT_kernel_keeps_ramT
 -- name    : GlobalTheory.KRamT.kernel_keeps_ramT
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T03:39:03.949698+00:00
 -- url     : https://prove2.me/theorems/eafa85f4-0b0c-51a4-bdf3-5d06716999a3

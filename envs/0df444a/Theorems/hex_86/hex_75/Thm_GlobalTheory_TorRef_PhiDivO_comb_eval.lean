@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_75.Thm_GlobalTheory_TorRef_PhiDivO_comb_eval
 -- name    : GlobalTheory.TorRef.PhiDivO.comb_eval
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:33:57.812127+00:00
 -- url     : https://prove2.me/theorems/8675f033-92f1-529e-8b74-24e9692f27c7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_f8.Thm_GlobalTheory_BdryUnit_ReadDet_val_eq
 -- name    : GlobalTheory.BdryUnit.ReadDet.val_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:19:50.751162+00:00
 -- url     : https://prove2.me/theorems/a1f8f02f-c13b-5492-a902-3d238ec731dd

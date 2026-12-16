@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_a3.Thm_GlobalTheory_GradedNorm_isLeast_grSq
 -- name    : GlobalTheory.GradedNorm.isLeast_grSq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:39:56.521998+00:00
 -- url     : https://prove2.me/theorems/a9a3aa79-c5bd-5236-95a3-dff8d90acd58

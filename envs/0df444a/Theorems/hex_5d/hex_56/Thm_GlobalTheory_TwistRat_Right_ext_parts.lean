@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_56.Thm_GlobalTheory_TwistRat_Right_ext_parts
 -- name    : GlobalTheory.TwistRat.Right.ext_parts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T17:40:31.881245+00:00
 -- url     : https://prove2.me/theorems/5d56067f-82d3-52ce-87d4-d6666bf43f3e

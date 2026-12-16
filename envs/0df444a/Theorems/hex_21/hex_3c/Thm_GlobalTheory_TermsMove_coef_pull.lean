@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_3c.Thm_GlobalTheory_TermsMove_coef_pull
 -- name    : GlobalTheory.TermsMove.coef_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:35:26.035495+00:00
 -- url     : https://prove2.me/theorems/213c4bc2-e314-58d9-8029-38fb027c8376

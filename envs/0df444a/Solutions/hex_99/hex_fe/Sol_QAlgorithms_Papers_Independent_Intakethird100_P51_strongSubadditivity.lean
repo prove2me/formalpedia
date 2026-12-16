@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for QAlgorithms.Papers.Independent.Intakethird100.P51.strongSubadditivity
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @Max Petersen
 -- created : 2026-12-10T18:13:18.547712+00:00
 -- url     : https://prove2.me/submissions/99af2b87-6f4e-445b-aeb8-f3075b156921
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 /- Copyright (c) 2026 Max Petersen (@mvp593). Released under Apache 2.0 license. -/
 import Definitions.hex_ff.hex_41.Def_QAlgorithms_Papers_Independent_Intakethird100_P51

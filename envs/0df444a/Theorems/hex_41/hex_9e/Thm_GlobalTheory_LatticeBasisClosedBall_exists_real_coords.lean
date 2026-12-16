@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_9e.Thm_GlobalTheory_LatticeBasisClosedBall_exists_real_coords
 -- name    : GlobalTheory.LatticeBasisClosedBall.exists_real_coords
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:24:55.781828+00:00
 -- url     : https://prove2.me/theorems/419ee8bf-b579-550b-9b51-b410c2301c6e

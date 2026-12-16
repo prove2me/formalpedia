@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_2d.Thm_GlobalTheory_TwV_SPull_kerTh_scal
 -- name    : GlobalTheory.TwV.SPull.kerTh_scal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:49:45.200527+00:00
 -- url     : https://prove2.me/theorems/142d96aa-0cbc-5427-be29-7ff1bbaa3e15

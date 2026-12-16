@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_10.Thm_GlobalTheory_CovTop_gram_of_hypotheses
 -- name    : GlobalTheory.CovTop.gram_of_hypotheses
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:50:28.529487+00:00
 -- url     : https://prove2.me/theorems/f6102844-daa6-52ea-bbca-466138584e2c

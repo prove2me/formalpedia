@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_e2.Thm_GlobalTheory_T_weilRep_central_acts_by_dilation_unit
 -- name    : GlobalTheory.T.weilRep_central_acts_by_dilation_unit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:10:55.644162+00:00
 -- url     : https://prove2.me/theorems/07e2aae2-d2f5-5000-a133-b6a79281c677

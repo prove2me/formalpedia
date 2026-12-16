@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_ff.Thm_GlobalTheory_T_toricTorsionMatch_of_characterMap_on_torus
 -- name    : GlobalTheory.T.toricTorsionMatch_of_characterMap_on_torus
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:48:43.214026+00:00
 -- url     : https://prove2.me/theorems/75ffedff-00cc-56cb-88b4-6fa6ce9d9705

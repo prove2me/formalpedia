@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_5d.Thm_GlobalTheory_T_exists_good_cover_at_minimal_level
 -- name    : GlobalTheory.T.exists_good_cover_at_minimal_level
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:46:13.464629+00:00
 -- url     : https://prove2.me/theorems/475d96a4-5da1-56db-95bf-90a485b8b65a

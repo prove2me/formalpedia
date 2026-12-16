@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_60.Thm_GlobalTheory_EquivConst_exists_equivariant_constants
 -- name    : GlobalTheory.EquivConst.exists_equivariant_constants
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-09T18:07:36.343894+00:00
 -- url     : https://prove2.me/theorems/9e607291-4e40-5570-9270-3f753516103b

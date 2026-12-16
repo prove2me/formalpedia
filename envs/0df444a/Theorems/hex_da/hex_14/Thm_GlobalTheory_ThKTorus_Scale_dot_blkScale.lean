@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_14.Thm_GlobalTheory_ThKTorus_Scale_dot_blkScale
 -- name    : GlobalTheory.ThKTorus.Scale.dot_blkScale
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:17:59.382515+00:00
 -- url     : https://prove2.me/theorems/da14afa5-d89d-5215-9894-2a577e9d65f2

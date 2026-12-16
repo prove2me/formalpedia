@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_09.Thm_GlobalTheory_NormFam_gaussNorm_eq_iSup_fin
 -- name    : GlobalTheory.NormFam.gaussNorm_eq_iSup_fin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:28:21.348538+00:00
 -- url     : https://prove2.me/theorems/c609319a-b546-5785-9eb9-c767906a36da

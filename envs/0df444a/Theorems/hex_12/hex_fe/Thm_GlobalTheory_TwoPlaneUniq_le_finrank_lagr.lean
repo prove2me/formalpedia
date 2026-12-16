@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_fe.Thm_GlobalTheory_TwoPlaneUniq_le_finrank_lagr
 -- name    : GlobalTheory.TwoPlaneUniq.le_finrank_lagr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:45:32.546633+00:00
 -- url     : https://prove2.me/theorems/12fe8e0f-7b26-5071-9032-f49b8e7a1a89

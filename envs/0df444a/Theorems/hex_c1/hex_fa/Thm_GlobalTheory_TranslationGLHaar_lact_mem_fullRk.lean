@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_fa.Thm_GlobalTheory_TranslationGLHaar_lact_mem_fullRk
 -- name    : GlobalTheory.TranslationGLHaar.lact_mem_fullRk
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:51:46.480728+00:00
 -- url     : https://prove2.me/theorems/c1fa16fa-23c6-5bce-9aa6-c577f9cea6c2

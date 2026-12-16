@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_86.Thm_Prove2MeCutArithmeticPeriodicity_optimal_period
 -- name    : Prove2MeCutArithmeticPeriodicity.optimal_period
--- status  : Open
+-- status  : Proved
 -- author  : @cinna-davis
 -- created : 2026-12-08T06:17:16.459384+00:00
 -- url     : https://prove2.me/theorems/a486d1ea-35e7-5bf0-bc5f-d3f4a5e6ef1d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_5e.Thm_GlobalTheory_CxConn_exists_algX_eq
 -- name    : GlobalTheory.CxConn.exists_algX_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:18:12.891771+00:00
 -- url     : https://prove2.me/theorems/ec5e268e-b277-56d7-9ed6-b14215df3390

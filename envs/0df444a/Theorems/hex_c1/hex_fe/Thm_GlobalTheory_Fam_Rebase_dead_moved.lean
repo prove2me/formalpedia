@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_fe.Thm_GlobalTheory_Fam_Rebase_dead_moved
 -- name    : GlobalTheory.Fam.Rebase.dead_moved
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:15:45.792275+00:00
 -- url     : https://prove2.me/theorems/c1feb82f-3010-53ed-8b16-b173d8399c8f

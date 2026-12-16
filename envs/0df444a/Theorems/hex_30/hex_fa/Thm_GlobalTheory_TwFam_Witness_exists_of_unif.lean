@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_fa.Thm_GlobalTheory_TwFam_Witness_exists_of_unif
 -- name    : GlobalTheory.TwFam.Witness.exists_of_unif
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:08:35.234617+00:00
 -- url     : https://prove2.me/theorems/30fa99b5-1061-5b4f-9064-2f1d6f8677a4

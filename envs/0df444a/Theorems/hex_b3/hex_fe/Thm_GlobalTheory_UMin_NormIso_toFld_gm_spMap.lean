@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_fe.Thm_GlobalTheory_UMin_NormIso_toFld_gm_spMap
 -- name    : GlobalTheory.UMin.NormIso.toFld_gm_spMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:56:37.209842+00:00
 -- url     : https://prove2.me/theorems/b3fe2731-e229-5dca-902d-139955348221

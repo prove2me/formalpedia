@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_f0.Thm_GlobalTheory_DefClassFin_cover_KHT
 -- name    : GlobalTheory.DefClassFin.cover_KHT
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T11:13:24.213753+00:00
 -- url     : https://prove2.me/theorems/35f044fa-bf2d-573c-8f26-a9961eab97a5

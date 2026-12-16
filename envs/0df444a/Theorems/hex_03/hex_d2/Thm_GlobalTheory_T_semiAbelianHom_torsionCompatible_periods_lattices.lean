@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_d2.Thm_GlobalTheory_T_semiAbelianHom_torsionCompatible_periods_lattices
 -- name    : GlobalTheory.T.semiAbelianHom_torsionCompatible_periods_lattices
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:29:32.777482+00:00
 -- url     : https://prove2.me/theorems/03d2b98e-1162-57e1-b3d0-0646b5ebbd91

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_9b.Thm_GlobalTheory_TruncFix_truncU_mem_KAt
 -- name    : GlobalTheory.TruncFix.truncU_mem_KAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:08:09.017293+00:00
 -- url     : https://prove2.me/theorems/c09bb84c-d43f-55ad-8d2c-8e026dfb0c6f

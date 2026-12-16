@@ -324,19 +324,19 @@
 {"parent": "GlobalTheory.SeeSaw.DenseRel.isContAut_add", "child": "Formalism.MainNotions.Lnk.Mod.hf", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.SeeSaw.DenseRel.isContAut_add", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_BesselPeriodRightTranslateSobolevSepContinuousStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.SeeSaw.DenseRel.isContAut_add", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_PeriodLinearRelationDensityOfUnfoldingSteps", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.EquivConst.exists_equivariant_constants", "child": "Formalism_LocalToGlobal_IndefiniteReal_RhoGeo", "via": ["statement"]}
-{"parent": "GlobalTheory.EquivConst.exists_equivariant_constants", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsFiniteGroupRightActionComponentsStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.EquivConst.exists_equivariant_constants", "child": "Formalism_LocalToGlobal_ProjectiveLattices_ThProps", "via": ["statement"]}
-{"parent": "GlobalTheory.EquivConst.exists_equivariant_constants", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_LevelActionMemCuspFormsOfActionLawsStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.EquivConst.exists_equivariant_constants", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsLevelActionCuspFormRepresentationStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.EquivConst.exists_equivariant_constants", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ResidualCharacterDetValuesMemCoeffFieldStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.EquivConst.exists_equivariant_constants", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_RightTranslationLiftEqLevelMoveUnitConstStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.EquivConst.exists_equivariant_constants", "child": "Formalism_LocalToGlobal_IndefiniteReal_FWExist", "via": ["statement"]}
-{"parent": "GlobalTheory.EquivConst.exists_equivariant_constants", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsEquivariantUnitConstantsGoodEmbedding", "via": ["statement"]}
-{"parent": "GlobalTheory.EquivConst.exists_equivariant_constants", "child": "Formalism_LocalToGlobal_ProjectiveLattices_CuspFormsFiniteDimensionalOf", "via": ["statement"]}
-{"parent": "GlobalTheory.EquivConst.exists_equivariant_constants", "child": "Formalism_LocalToGlobal_ProjectiveLattices_FreeBridge", "via": ["statement"]}
-{"parent": "GlobalTheory.EquivConst.exists_equivariant_constants", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_LevelMoveStabiliserCharacterDetStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.EquivConst.exists_equivariant_constants", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_UnitaryCocycleCoboundaryOfTrivialOnStabilisers", "via": ["statement"]}
+{"parent": "GlobalTheory.EquivConst.exists_equivariant_constants", "child": "Formalism_LocalToGlobal_IndefiniteReal_RhoGeo", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.EquivConst.exists_equivariant_constants", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsFiniteGroupRightActionComponentsStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.EquivConst.exists_equivariant_constants", "child": "Formalism_LocalToGlobal_ProjectiveLattices_ThProps", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.EquivConst.exists_equivariant_constants", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_LevelActionMemCuspFormsOfActionLawsStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.EquivConst.exists_equivariant_constants", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsLevelActionCuspFormRepresentationStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.EquivConst.exists_equivariant_constants", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ResidualCharacterDetValuesMemCoeffFieldStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.EquivConst.exists_equivariant_constants", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_RightTranslationLiftEqLevelMoveUnitConstStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.EquivConst.exists_equivariant_constants", "child": "Formalism_LocalToGlobal_IndefiniteReal_FWExist", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.EquivConst.exists_equivariant_constants", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsEquivariantUnitConstantsGoodEmbedding", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.EquivConst.exists_equivariant_constants", "child": "Formalism_LocalToGlobal_ProjectiveLattices_CuspFormsFiniteDimensionalOf", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.EquivConst.exists_equivariant_constants", "child": "Formalism_LocalToGlobal_ProjectiveLattices_FreeBridge", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.EquivConst.exists_equivariant_constants", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_LevelMoveStabiliserCharacterDetStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.EquivConst.exists_equivariant_constants", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_UnitaryCocycleCoboundaryOfTrivialOnStabilisers", "via": ["solution", "statement"]}
 {"parent": "Dangalchev2026.k3_values", "child": "Dangalchev2026_Defs", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp02_k1091", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.Ker.Cd.IntegralLatticeDensity.AR.Bf_sub_zsmul_left", "child": "Formalism.MainNotions.GL3Theta.TwistedThetaTheorem.mono", "via": ["solution", "statement"]}
@@ -7063,13 +7063,13 @@
 {"parent": "GlobalTheory.UnitCharCong.unitChar_eq_of_natCong", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_SchrodingerIntertwinerSchwartzBruhatIsTheta", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.UnitCharCong.unitChar_eq_of_natCong", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_MemHomLatticeIffFrameStabilizerActMem", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.UnitCharCong.unitChar_eq_of_natCong", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_DiscreteSeriesHermitianUnique", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.T.exists_equivariant_unit_constants_goodEmbedding", "child": "Formalism_LocalToGlobal_IndefiniteReal_RhoGeo", "via": ["statement"]}
-{"parent": "GlobalTheory.T.exists_equivariant_unit_constants_goodEmbedding", "child": "Formalism_LocalToGlobal_ProjectiveLattices_ThProps", "via": ["statement"]}
-{"parent": "GlobalTheory.T.exists_equivariant_unit_constants_goodEmbedding", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsEquivariantUnitConstantsGoodEmbeddingStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.T.exists_equivariant_unit_constants_goodEmbedding", "child": "Formalism_LocalToGlobal_IndefiniteReal_FWExist", "via": ["statement"]}
-{"parent": "GlobalTheory.T.exists_equivariant_unit_constants_goodEmbedding", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsEquivariantUnitConstantsGoodEmbedding", "via": ["statement"]}
-{"parent": "GlobalTheory.T.exists_equivariant_unit_constants_goodEmbedding", "child": "Formalism_LocalToGlobal_ProjectiveLattices_CuspFormsFiniteDimensionalOf", "via": ["statement"]}
-{"parent": "GlobalTheory.T.exists_equivariant_unit_constants_goodEmbedding", "child": "Formalism_LocalToGlobal_ProjectiveLattices_FreeBridge", "via": ["statement"]}
+{"parent": "GlobalTheory.T.exists_equivariant_unit_constants_goodEmbedding", "child": "Formalism_LocalToGlobal_IndefiniteReal_RhoGeo", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.exists_equivariant_unit_constants_goodEmbedding", "child": "Formalism_LocalToGlobal_ProjectiveLattices_ThProps", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.exists_equivariant_unit_constants_goodEmbedding", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsEquivariantUnitConstantsGoodEmbeddingStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.exists_equivariant_unit_constants_goodEmbedding", "child": "Formalism_LocalToGlobal_IndefiniteReal_FWExist", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.exists_equivariant_unit_constants_goodEmbedding", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsEquivariantUnitConstantsGoodEmbedding", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.exists_equivariant_unit_constants_goodEmbedding", "child": "Formalism_LocalToGlobal_ProjectiveLattices_CuspFormsFiniteDimensionalOf", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.exists_equivariant_unit_constants_goodEmbedding", "child": "Formalism_LocalToGlobal_ProjectiveLattices_FreeBridge", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.TransportHeisF.symp_eq_symplOF", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_TransportedWeilDatumCMPreservesSchwartzHeisenber", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.TransportHeisF.symp_eq_symplOF", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ThetaTransformHasLevelCmExtensionStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.TransportHeisF.symp_eq_symplOF", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ContinuousThetaTransformRationalDarbouxCmStatement", "via": ["solution", "statement"]}

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_58.Thm_GlobalTheory_ShFam_Hor_LogCh_IsLatFam_eventually_intComb
 -- name    : GlobalTheory.ShFam.Hor.LogCh.IsLatFam.eventually_intComb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:41:51.895613+00:00
 -- url     : https://prove2.me/theorems/e258027a-45f9-5966-bf45-c9b4c96fb701

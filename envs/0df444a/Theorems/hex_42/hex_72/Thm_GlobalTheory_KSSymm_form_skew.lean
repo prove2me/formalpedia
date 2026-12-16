@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_72.Thm_GlobalTheory_KSSymm_form_skew
 -- name    : GlobalTheory.KSSymm.form_skew
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:41:11.822548+00:00
 -- url     : https://prove2.me/theorems/4272abac-9e9e-54e2-bccd-e3e076c10323

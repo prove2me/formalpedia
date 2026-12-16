@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_ea.Thm_GlobalTheory_CoverDescSpan_descent_comp
 -- name    : GlobalTheory.CoverDescSpan.descent_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T03:10:56.95768+00:00
 -- url     : https://prove2.me/theorems/caeaf3f0-0358-59f8-829f-20fb15ea3c93

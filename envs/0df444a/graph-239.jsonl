@@ -97709,34 +97709,34 @@
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp16_k4625", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp16_k4727", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "CoherenceMaintenanceV2.cert_quasifree_feshbach_and_norm", "child": "CoherenceMaintenanceV2_8RZAPN", "via": ["solution", "statement"]}
-{"parent": "PositivityTheory.Xgy.pet_tie", "child": "Development_AutomorphicSpectrum_Definitions_GlobalGeometry_TwistedDualRegularFormsFiniteCover", "via": ["statement"]}
-{"parent": "PositivityTheory.Xgy.pet_tie", "child": "Development_AbelianVarietyTheory_Proofs_UnitaryExistence_IsProbabilityMeasureAutQuotientNormalized", "via": ["statement"]}
-{"parent": "PositivityTheory.Xgy.pet_tie", "child": "Development_WeilBound_CoreStatements_IntegralTransfer_PetTie", "via": ["statement"]}
-{"parent": "PositivityTheory.Xgy.pet_tie", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_FlagQuotientIntegralEqUniversalConstMulStatement", "via": ["statement"]}
-{"parent": "PositivityTheory.Xgy.pet_tie", "child": "Formalism_LocalToGlobal_IndefiniteForms_IndefiniteTree_RealCubicMeans_LogMeanShares_LogMeanStatements_ShareLow", "via": ["statement"]}
-{"parent": "PositivityTheory.Xgy.pet_tie", "child": "Formalism_LocalToGlobal_ProjectiveLattices_CompHt", "via": ["statement"]}
-{"parent": "PositivityTheory.Xgy.pet_tie", "child": "Development_AutomorphicSpectrum_Definitions_CommutativeAlgebra_OnbMat", "via": ["statement"]}
-{"parent": "PositivityTheory.Xgy.pet_tie", "child": "Development_AutomorphicSpectrum_Statements_MetricStatements_SmallOnTower", "via": ["statement"]}
-{"parent": "PositivityTheory.Xgy.pet_tie", "child": "Development_AbelianVarietyTheory_Counterexamples_UpperHalfSurvey_ExistsFundSetOrth", "via": ["statement"]}
-{"parent": "PositivityTheory.Xgy.pet_tie", "child": "Development_AutomorphicSpectrum_Statements_GeometryStatements_FlatDegree", "via": ["statement"]}
-{"parent": "PositivityTheory.Xgy.pet_tie", "child": "Development_AutomorphicSpectrum_Definitions_GlobalGeometry_CuspOnto", "via": ["statement"]}
-{"parent": "PositivityTheory.Xgy.pet_tie", "child": "Development_AutomorphicSpectrum_Definitions_GlobalGeometry_BcMapBcVec", "via": ["statement"]}
-{"parent": "PositivityTheory.Xgy.pet_tie", "child": "Development_AutomorphicSpectrum_Definitions_DivisibilityTowers_GoodOrigin", "via": ["statement"]}
-{"parent": "PositivityTheory.Xgy.pet_tie", "child": "Development_AutomorphicSpectrum_Definitions_MetricPeriods_RegularFormsIsBundleProjectiveCover", "via": ["statement"]}
-{"parent": "PositivityTheory.Xgy.pet_tie", "child": "Development_AutomorphicSpectrum_Statements_GeometryStatements_LamLevel", "via": ["statement"]}
-{"parent": "PositivityTheory.Xgy.pet_tie", "child": "Development_AutomorphicSpectrum_Definitions_GlobalGeometry_FlatChernWeightEqOfIndependence", "via": ["statement"]}
-{"parent": "PositivityTheory.Xgy.pet_tie", "child": "Development_AutomorphicSpectrum_Proofs_GeometryProofs_CompactificationCompEquiv", "via": ["statement"]}
-{"parent": "PositivityTheory.Xgy.pet_tie", "child": "Development_AutomorphicSpectrum_Statements_MetricStatements_RankBound", "via": ["statement"]}
-{"parent": "PositivityTheory.Xgy.pet_tie", "child": "Formalism_LocalToGlobal_IndefiniteForms_IndefiniteTree_RealCubicMeans_LogMeanShares_LogMeanStatements_LineDegreeClosedFormula", "via": ["statement"]}
-{"parent": "PositivityTheory.Xgy.pet_tie", "child": "Development_AutomorphicSpectrum_Definitions_MetricPeriods_AdelicGLLastRowAndDetModuleUnderLeftMultiplicati", "via": ["statement"]}
-{"parent": "PositivityTheory.Xgy.pet_tie", "child": "Development_AbelianVarietyTheory_Definitions_Foundations_IsProbabilityMeasureMuPart", "via": ["statement"]}
-{"parent": "PositivityTheory.Xgy.pet_tie", "child": "GroundTheory_HeightsAndTheta_Heights_ArithmeticBezout_SpecFirstDetFormNeZero", "via": ["statement"]}
-{"parent": "PositivityTheory.Xgy.pet_tie", "child": "Development_AutomorphicSpectrum_Statements_GeometryStatements_ThmFlatA", "via": ["statement"]}
-{"parent": "PositivityTheory.Xgy.pet_tie", "child": "ReciprocityTheory.L2DbarEstimates.Ck.re", "via": ["statement"]}
-{"parent": "PositivityTheory.Xgy.pet_tie", "child": "Development_AutomorphicSpectrum_Definitions_GlobalGeometry_CInfGood", "via": ["statement"]}
-{"parent": "PositivityTheory.Xgy.pet_tie", "child": "Development_AbelianVarietyTheory_Proofs_HeightProofs_VolPairExAndFinVol", "via": ["statement"]}
-{"parent": "PositivityTheory.Xgy.pet_tie", "child": "Development_AbelianVarietyTheory_Proofs_UnitaryExistence_CuspSquareIntegrableIffUnfolded", "via": ["statement"]}
-{"parent": "PositivityTheory.Xgy.pet_tie", "child": "Formalism_LocalToGlobal_IndefiniteForms_IndefiniteTree_RealCubicMeans_LogMeanShares_LogMeanStatements_HSClaim", "via": ["statement"]}
+{"parent": "PositivityTheory.Xgy.pet_tie", "child": "Development_AutomorphicSpectrum_Definitions_GlobalGeometry_TwistedDualRegularFormsFiniteCover", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.Xgy.pet_tie", "child": "Development_AbelianVarietyTheory_Proofs_UnitaryExistence_IsProbabilityMeasureAutQuotientNormalized", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.Xgy.pet_tie", "child": "Development_WeilBound_CoreStatements_IntegralTransfer_PetTie", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.Xgy.pet_tie", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_FlagQuotientIntegralEqUniversalConstMulStatement", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.Xgy.pet_tie", "child": "Formalism_LocalToGlobal_IndefiniteForms_IndefiniteTree_RealCubicMeans_LogMeanShares_LogMeanStatements_ShareLow", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.Xgy.pet_tie", "child": "Formalism_LocalToGlobal_ProjectiveLattices_CompHt", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.Xgy.pet_tie", "child": "Development_AutomorphicSpectrum_Definitions_CommutativeAlgebra_OnbMat", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.Xgy.pet_tie", "child": "Development_AutomorphicSpectrum_Statements_MetricStatements_SmallOnTower", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.Xgy.pet_tie", "child": "Development_AbelianVarietyTheory_Counterexamples_UpperHalfSurvey_ExistsFundSetOrth", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.Xgy.pet_tie", "child": "Development_AutomorphicSpectrum_Statements_GeometryStatements_FlatDegree", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.Xgy.pet_tie", "child": "Development_AutomorphicSpectrum_Definitions_GlobalGeometry_CuspOnto", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.Xgy.pet_tie", "child": "Development_AutomorphicSpectrum_Definitions_GlobalGeometry_BcMapBcVec", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.Xgy.pet_tie", "child": "Development_AutomorphicSpectrum_Definitions_DivisibilityTowers_GoodOrigin", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.Xgy.pet_tie", "child": "Development_AutomorphicSpectrum_Definitions_MetricPeriods_RegularFormsIsBundleProjectiveCover", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.Xgy.pet_tie", "child": "Development_AutomorphicSpectrum_Statements_GeometryStatements_LamLevel", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.Xgy.pet_tie", "child": "Development_AutomorphicSpectrum_Definitions_GlobalGeometry_FlatChernWeightEqOfIndependence", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.Xgy.pet_tie", "child": "Development_AutomorphicSpectrum_Proofs_GeometryProofs_CompactificationCompEquiv", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.Xgy.pet_tie", "child": "Development_AutomorphicSpectrum_Statements_MetricStatements_RankBound", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.Xgy.pet_tie", "child": "Formalism_LocalToGlobal_IndefiniteForms_IndefiniteTree_RealCubicMeans_LogMeanShares_LogMeanStatements_LineDegreeClosedFormula", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.Xgy.pet_tie", "child": "Development_AutomorphicSpectrum_Definitions_MetricPeriods_AdelicGLLastRowAndDetModuleUnderLeftMultiplicati", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.Xgy.pet_tie", "child": "Development_AbelianVarietyTheory_Definitions_Foundations_IsProbabilityMeasureMuPart", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.Xgy.pet_tie", "child": "GroundTheory_HeightsAndTheta_Heights_ArithmeticBezout_SpecFirstDetFormNeZero", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.Xgy.pet_tie", "child": "Development_AutomorphicSpectrum_Statements_GeometryStatements_ThmFlatA", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.Xgy.pet_tie", "child": "ReciprocityTheory.L2DbarEstimates.Ck.re", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.Xgy.pet_tie", "child": "Development_AutomorphicSpectrum_Definitions_GlobalGeometry_CInfGood", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.Xgy.pet_tie", "child": "Development_AbelianVarietyTheory_Proofs_HeightProofs_VolPairExAndFinVol", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.Xgy.pet_tie", "child": "Development_AbelianVarietyTheory_Proofs_UnitaryExistence_CuspSquareIntegrableIffUnfolded", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.Xgy.pet_tie", "child": "Formalism_LocalToGlobal_IndefiniteForms_IndefiniteTree_RealCubicMeans_LogMeanShares_LogMeanStatements_HSClaim", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp19_k4887", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "PPSLattice.pps_hybrid2_eq_hybrid3_of_valid", "child": "PPSLattice_Params_Valid", "via": ["solution", "statement"]}
 {"parent": "PPSLattice.pps_hybrid2_eq_hybrid3_of_valid", "child": "PPSLattice_Garb_IsBlindGarb", "via": ["solution", "statement"]}

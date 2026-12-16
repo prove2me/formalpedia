@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_7e.Thm_GlobalTheory_TwV_MuLawPf_ideleAsGL1_mem_unitary_of_normOne
 -- name    : GlobalTheory.TwV.MuLawPf.ideleAsGL1_mem_unitary_of_normOne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:43:11.053598+00:00
 -- url     : https://prove2.me/theorems/e77eea5e-c672-5d30-83a1-3ded0ff4aec7

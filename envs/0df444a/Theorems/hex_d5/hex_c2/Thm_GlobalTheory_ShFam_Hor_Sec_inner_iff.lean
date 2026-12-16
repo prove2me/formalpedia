@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_c2.Thm_GlobalTheory_ShFam_Hor_Sec_inner_iff
 -- name    : GlobalTheory.ShFam.Hor.Sec.inner_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:37:46.994491+00:00
 -- url     : https://prove2.me/theorems/d5c229fb-6189-5df5-bee1-0d69f6fe1c38

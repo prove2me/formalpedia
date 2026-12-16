@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_7d.Thm_GlobalTheory_FlatCore_NonzeroCusp_laU_const
 -- name    : GlobalTheory.FlatCore.NonzeroCusp.laU_const
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:18:45.401749+00:00
 -- url     : https://prove2.me/theorems/f07d196a-d5d5-5f73-bd3a-9256b4c6546c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_ca.Thm_GlobalTheory_SmallConst_translates_left_inv
 -- name    : GlobalTheory.SmallConst.translates_left_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:36:34.117934+00:00
 -- url     : https://prove2.me/theorems/19ca6469-ef20-5487-a8c2-3f7d77d8b245

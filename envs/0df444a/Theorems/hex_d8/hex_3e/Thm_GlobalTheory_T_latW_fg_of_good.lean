@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_3e.Thm_GlobalTheory_T_latW_fg_of_good
 -- name    : GlobalTheory.T.latW_fg_of_good
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:13:08.60689+00:00
 -- url     : https://prove2.me/theorems/d83eef2a-a897-506b-bb15-5eb1c6bf1839

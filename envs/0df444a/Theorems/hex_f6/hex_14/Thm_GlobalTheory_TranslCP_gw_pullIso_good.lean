@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_14.Thm_GlobalTheory_TranslCP_gw_pullIso_good
 -- name    : GlobalTheory.TranslCP.gw_pullIso_good
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:56:08.833979+00:00
 -- url     : https://prove2.me/theorems/f614319a-32f3-558e-8c6f-154a742b73d7

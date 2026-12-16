@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_00.Thm_GlobalTheory_HalfAdjInt_frMapAdj_int_of_half
 -- name    : GlobalTheory.HalfAdjInt.frMapAdj_int_of_half
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:31:44.68365+00:00
 -- url     : https://prove2.me/theorems/e800507b-c52e-55f0-98ea-828a1bfbb95c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_28.Thm_GlobalTheory_hermForm_conj_symm_of_isHermitian
 -- name    : GlobalTheory.hermForm_conj_symm_of_isHermitian
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:17:08.648283+00:00
 -- url     : https://prove2.me/theorems/7328bc7c-6623-5237-8960-dde1066b7e65

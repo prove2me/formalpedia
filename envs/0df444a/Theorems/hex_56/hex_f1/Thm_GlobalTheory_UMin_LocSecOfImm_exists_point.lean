@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_f1.Thm_GlobalTheory_UMin_LocSecOfImm_exists_point
 -- name    : GlobalTheory.UMin.LocSecOfImm.exists_point
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:56:50.824827+00:00
 -- url     : https://prove2.me/theorems/56f1e05f-d442-57d0-9de7-76909c607a3c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_b2.Thm_GlobalTheory_LatticeBasisClosedBall_isLatBasis_of_closedBall
 -- name    : GlobalTheory.LatticeBasisClosedBall.isLatBasis_of_closedBall
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:27:27.05206+00:00
 -- url     : https://prove2.me/theorems/eab2a3b6-6cd8-554f-b495-139b68e5bca1

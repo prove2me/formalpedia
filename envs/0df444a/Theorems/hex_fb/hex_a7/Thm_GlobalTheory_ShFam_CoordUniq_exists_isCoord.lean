@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_a7.Thm_GlobalTheory_ShFam_CoordUniq_exists_isCoord
 -- name    : GlobalTheory.ShFam.CoordUniq.exists_isCoord
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:45:14.209474+00:00
 -- url     : https://prove2.me/theorems/fba7a79c-8475-5008-ba91-a6eff76f9026

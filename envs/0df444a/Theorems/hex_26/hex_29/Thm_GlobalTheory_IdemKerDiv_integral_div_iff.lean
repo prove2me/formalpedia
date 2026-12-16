@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_29.Thm_GlobalTheory_IdemKerDiv_integral_div_iff
 -- name    : GlobalTheory.IdemKerDiv.integral_div_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:34:45.198532+00:00
 -- url     : https://prove2.me/theorems/26291e52-26fc-5c4a-84ee-00cecf91ddf0

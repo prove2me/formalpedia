@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_39.Thm_GlobalTheory_DetLine_WedgeCoord_herm_zero_right
 -- name    : GlobalTheory.DetLine.WedgeCoord.herm_zero_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:20:08.848911+00:00
 -- url     : https://prove2.me/theorems/8339dfeb-c95d-5073-9dfc-37aa241569b1

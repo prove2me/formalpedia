@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_33.Thm_GlobalTheory_T_modelPartition_size_extension_firstLast_rows
 -- name    : GlobalTheory.T.modelPartition_size_extension_firstLast_rows
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T08:54:57.082958+00:00
 -- url     : https://prove2.me/theorems/8b33ce04-766a-50ad-b5d9-28bfd4dcdf15

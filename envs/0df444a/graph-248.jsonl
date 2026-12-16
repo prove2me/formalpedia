@@ -91946,21 +91946,21 @@
 {"parent": "GlobalTheory.Core.Rk.IP.unrAt_inv_of_unrAt", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_DoubledThetaVectorFixedUnramifiedStabilizerStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Core.Rk.IP.unrAt_inv_of_unrAt", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_DoublingSphericalFactorizationOfWeilDualPair", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Core.Rk.IP.unrAt_inv_of_unrAt", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_ExistsWeilDatumHermitianSpaceDoubledStatement", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.OneMapCore.oneMapRowR_of_core", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_CuspFormsAgreementContainsFormIndependentFieldsStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.OneMapCore.oneMapRowR_of_core", "child": "Formalism_LocalToGlobal_IndefiniteReal_OneMapT", "via": ["statement"]}
-{"parent": "GlobalTheory.OneMapCore.oneMapRowR_of_core", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ThetaOneMapIdentityEveryNormalisedFamilyStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.OneMapCore.oneMapRowR_of_core", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsNormalisedDataAllTuplesOfBaseTupleStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.OneMapCore.oneMapRowR_of_core", "child": "Formalism_SharpRestriction_Divisibility_GeneratorPowers_ThExprUniqOfChartIndep2", "via": ["statement"]}
-{"parent": "GlobalTheory.OneMapCore.oneMapRowR_of_core", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_OneMapOfOfExtends", "via": ["statement"]}
-{"parent": "GlobalTheory.OneMapCore.oneMapRowR_of_core", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_OneMapRowAllTuplesOfCoreClauses", "via": ["statement"]}
-{"parent": "GlobalTheory.OneMapCore.oneMapRowR_of_core", "child": "P2M_GlobalTheory_UnipotentInvariant_BiInvariant_what__0c48a7516dd9", "via": ["statement"]}
-{"parent": "GlobalTheory.OneMapCore.oneMapRowR_of_core", "child": "Formalism_LocalToGlobal_IndefiniteReal_FWExist", "via": ["statement"]}
-{"parent": "GlobalTheory.OneMapCore.oneMapRowR_of_core", "child": "Formalism_LocalRingCardinality_DataExtra", "via": ["statement"]}
-{"parent": "GlobalTheory.OneMapCore.oneMapRowR_of_core", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_OneMapRowOfBaseTupleIdentityRowSpanStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.OneMapCore.oneMapRowR_of_core", "child": "Development_AbelianVarietyTheory_Definitions_GaloisGeometry_NormalFam", "via": ["statement"]}
-{"parent": "GlobalTheory.OneMapCore.oneMapRowR_of_core", "child": "Formalism_LocalToGlobal_IndefiniteReal_ConcretePkgSpec", "via": ["statement"]}
-{"parent": "GlobalTheory.OneMapCore.oneMapRowR_of_core", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ThetaOneMapBaseTupleOfCharacterisationExtremalStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.OneMapCore.oneMapRowR_of_core", "child": "Formalism_LocalRingCardinality_DataTies", "via": ["statement"]}
+{"parent": "GlobalTheory.OneMapCore.oneMapRowR_of_core", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_CuspFormsAgreementContainsFormIndependentFieldsStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.OneMapCore.oneMapRowR_of_core", "child": "Formalism_LocalToGlobal_IndefiniteReal_OneMapT", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.OneMapCore.oneMapRowR_of_core", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ThetaOneMapIdentityEveryNormalisedFamilyStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.OneMapCore.oneMapRowR_of_core", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsNormalisedDataAllTuplesOfBaseTupleStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.OneMapCore.oneMapRowR_of_core", "child": "Formalism_SharpRestriction_Divisibility_GeneratorPowers_ThExprUniqOfChartIndep2", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.OneMapCore.oneMapRowR_of_core", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_OneMapOfOfExtends", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.OneMapCore.oneMapRowR_of_core", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_OneMapRowAllTuplesOfCoreClauses", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.OneMapCore.oneMapRowR_of_core", "child": "P2M_GlobalTheory_UnipotentInvariant_BiInvariant_what__0c48a7516dd9", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.OneMapCore.oneMapRowR_of_core", "child": "Formalism_LocalToGlobal_IndefiniteReal_FWExist", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.OneMapCore.oneMapRowR_of_core", "child": "Formalism_LocalRingCardinality_DataExtra", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.OneMapCore.oneMapRowR_of_core", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_OneMapRowOfBaseTupleIdentityRowSpanStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.OneMapCore.oneMapRowR_of_core", "child": "Development_AbelianVarietyTheory_Definitions_GaloisGeometry_NormalFam", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.OneMapCore.oneMapRowR_of_core", "child": "Formalism_LocalToGlobal_IndefiniteReal_ConcretePkgSpec", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.OneMapCore.oneMapRowR_of_core", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ThetaOneMapBaseTupleOfCharacterisationExtremalStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.OneMapCore.oneMapRowR_of_core", "child": "Formalism_LocalRingCardinality_DataTies", "via": ["solution", "statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsSectionNonvanishingPoint", "child": "P2M_GlobalTheory_exists_baseChange_surjective_of_dense__a932f7bbd364", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsSectionNonvanishingPoint", "child": "P2M_UpperTheory_Reformulated_B_SelectionLemmas_laurent_T_neg_one_mul_T_one__cb89f582ff5e", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsSectionNonvanishingPoint", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_SupportPushforwardSubschemeSubset", "via": ["statement"]}

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_fe.Thm_QAlgorithms_Papers_Independent_Intakethird100_P51_strongSubadditivity
 -- name    : QAlgorithms.Papers.Independent.Intakethird100.P51.strongSubadditivity
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-11-01T05:43:16.56428+00:00
 -- url     : https://prove2.me/theorems/99fe207b-befc-4d45-a88c-629615d2b5e3

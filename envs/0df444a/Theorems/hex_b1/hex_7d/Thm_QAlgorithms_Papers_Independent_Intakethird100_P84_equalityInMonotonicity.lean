@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_7d.Thm_QAlgorithms_Papers_Independent_Intakethird100_P84_equalityInMonotonicity
 -- name    : QAlgorithms.Papers.Independent.Intakethird100.P84.equalityInMonotonicity
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-11-01T04:05:13.768372+00:00
 -- url     : https://prove2.me/theorems/b17dfc00-9236-4f96-afd9-3608c02e838e

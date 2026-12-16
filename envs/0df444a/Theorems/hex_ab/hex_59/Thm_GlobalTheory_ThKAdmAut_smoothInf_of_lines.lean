@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_59.Thm_GlobalTheory_ThKAdmAut_smoothInf_of_lines
 -- name    : GlobalTheory.ThKAdmAut.smoothInf_of_lines
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T09:06:00.027652+00:00
 -- url     : https://prove2.me/theorems/ab59ce84-faf0-5a8c-b7ce-428f8b320d9d

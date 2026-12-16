@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_a0.Thm_QAlgorithms_Papers_Independent_Intakethird100_P51_liebConcavity
 -- name    : QAlgorithms.Papers.Independent.Intakethird100.P51.liebConcavity
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-11-01T05:44:16.032669+00:00
 -- url     : https://prove2.me/theorems/a1a0582e-ad3d-4b6e-a593-15ffbeb87569

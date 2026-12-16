@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_b5.Thm_GlobalTheory_ShFam_Hor_PerBasis_exists_indep
 -- name    : GlobalTheory.ShFam.Hor.PerBasis.exists_indep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:25:54.248983+00:00
 -- url     : https://prove2.me/theorems/a4b5c8e0-9390-5c65-bc28-826a106dddac

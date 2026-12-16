@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_37.Thm_GlobalTheory_UMin_GalTh_exists_descend
 -- name    : GlobalTheory.UMin.GalTh.exists_descend
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:58:14.130162+00:00
 -- url     : https://prove2.me/theorems/28375bc6-4e3c-5a7b-bdaf-3a3076bc6fd6

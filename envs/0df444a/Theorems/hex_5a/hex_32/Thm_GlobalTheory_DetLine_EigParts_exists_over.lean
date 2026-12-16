@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_32.Thm_GlobalTheory_DetLine_EigParts_exists_over
 -- name    : GlobalTheory.DetLine.EigParts.exists_over
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:21:02.891518+00:00
 -- url     : https://prove2.me/theorems/5a32b9f0-2190-59d0-a6c7-c4da324eb214

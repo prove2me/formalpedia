@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_00.Thm_GlobalTheory_DetLine_WedgePer_herm_sum
 -- name    : GlobalTheory.DetLine.WedgePer.herm_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:40:01.352483+00:00
 -- url     : https://prove2.me/theorems/8500377c-c1b5-56e7-afa4-8c5b6d4ba61e

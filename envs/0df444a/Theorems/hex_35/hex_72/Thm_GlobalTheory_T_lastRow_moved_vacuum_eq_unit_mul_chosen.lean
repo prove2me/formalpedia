@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_72.Thm_GlobalTheory_T_lastRow_moved_vacuum_eq_unit_mul_chosen
 -- name    : GlobalTheory.T.lastRow_moved_vacuum_eq_unit_mul_chosen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:25:35.91221+00:00
 -- url     : https://prove2.me/theorems/35723788-c0c1-568a-947b-fa4408fa36c9

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_34.Thm_GlobalTheory_T_coordinate_divides_on_nonzeroLocus_section
 -- name    : GlobalTheory.T.coordinate_divides_on_nonzeroLocus_section
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:47:59.584337+00:00
 -- url     : https://prove2.me/theorems/13341e9a-ab7e-5866-838a-7d294986b871

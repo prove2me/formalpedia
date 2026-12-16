@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_e4.Thm_GlobalTheory_T_matched_pair_theta_exists_data
 -- name    : GlobalTheory.T.matched_pair_theta_exists_data
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T11:59:03.195024+00:00
 -- url     : https://prove2.me/theorems/69e43fe7-b099-5dfe-9cbe-ed0993d1b0af

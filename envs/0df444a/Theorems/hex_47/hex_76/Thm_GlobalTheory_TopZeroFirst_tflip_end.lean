@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_76.Thm_GlobalTheory_TopZeroFirst_tflip_end
 -- name    : GlobalTheory.TopZeroFirst.tflip_end
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:33:23.123893+00:00
 -- url     : https://prove2.me/theorems/4776afe5-f6a5-5a33-ac47-d339cdc96ff4

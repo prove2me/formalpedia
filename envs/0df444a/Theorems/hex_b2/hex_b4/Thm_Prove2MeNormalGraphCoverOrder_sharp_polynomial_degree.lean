@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_b4.Thm_Prove2MeNormalGraphCoverOrder_sharp_polynomial_degree
 -- name    : Prove2MeNormalGraphCoverOrder.sharp_polynomial_degree
--- status  : Open
+-- status  : Proved
 -- author  : @cinna-davis
 -- created : 2026-12-08T05:38:57.318886+00:00
 -- url     : https://prove2.me/theorems/b2b435ee-82ce-5f9c-a41b-1b9aeebdaf31

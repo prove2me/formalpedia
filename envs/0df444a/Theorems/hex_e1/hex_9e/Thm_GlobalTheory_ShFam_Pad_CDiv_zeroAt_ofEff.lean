@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_9e.Thm_GlobalTheory_ShFam_Pad_CDiv_zeroAt_ofEff
 -- name    : GlobalTheory.ShFam.Pad.CDiv.zeroAt_ofEff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:38:30.67142+00:00
 -- url     : https://prove2.me/theorems/e19ee41c-96a3-5ff4-b2c1-59bc60d29a58

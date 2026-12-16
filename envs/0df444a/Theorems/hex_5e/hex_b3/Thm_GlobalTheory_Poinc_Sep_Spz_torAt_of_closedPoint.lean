@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_b3.Thm_GlobalTheory_Poinc_Sep_Spz_torAt_of_closedPoint
 -- name    : GlobalTheory.Poinc.Sep.Spz.torAt_of_closedPoint
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:30:26.264227+00:00
 -- url     : https://prove2.me/theorems/5eb37ef1-01f7-52dd-be44-e88e54adadc8

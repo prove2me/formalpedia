@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_06.Thm_GlobalTheory_LevelAfterExt_exists_ext_level
 -- name    : GlobalTheory.LevelAfterExt.exists_ext_level
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:42:28.328463+00:00
 -- url     : https://prove2.me/theorems/a0066b18-2888-58a8-8b91-940e1b9f2ba3

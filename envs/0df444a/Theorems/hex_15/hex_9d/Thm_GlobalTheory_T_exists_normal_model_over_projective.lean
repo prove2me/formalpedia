@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_9d.Thm_GlobalTheory_T_exists_normal_model_over_projective
 -- name    : GlobalTheory.T.exists_normal_model_over_projective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:36:13.938969+00:00
 -- url     : https://prove2.me/theorems/159d450a-288a-52eb-a001-a8758359855c

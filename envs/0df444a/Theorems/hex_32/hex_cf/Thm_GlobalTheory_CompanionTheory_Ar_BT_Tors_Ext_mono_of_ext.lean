@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_cf.Thm_GlobalTheory_CompanionTheory_Ar_BT_Tors_Ext_mono_of_ext
 -- name    : GlobalTheory.CompanionTheory.Ar.BT.Tors.Ext.mono_of_ext
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:41:41.524241+00:00
 -- url     : https://prove2.me/theorems/32cf0c9d-b045-56b2-95b0-c952ac8ee89c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_e9.Thm_PositivityTheory_UnitarySelfGeneration_y_val_comp
 -- name    : PositivityTheory.UnitarySelfGeneration.y_val_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T00:43:58.610738+00:00
 -- url     : https://prove2.me/theorems/90e96d53-0ad2-55f5-8fac-aeb1fa848fbc

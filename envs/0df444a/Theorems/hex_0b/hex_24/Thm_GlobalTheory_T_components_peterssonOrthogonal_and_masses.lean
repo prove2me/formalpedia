@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_24.Thm_GlobalTheory_T_components_peterssonOrthogonal_and_masses
 -- name    : GlobalTheory.T.components_peterssonOrthogonal_and_masses
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:39:43.348005+00:00
 -- url     : https://prove2.me/theorems/0b243a00-2998-5f08-b34f-0798f24df3ec

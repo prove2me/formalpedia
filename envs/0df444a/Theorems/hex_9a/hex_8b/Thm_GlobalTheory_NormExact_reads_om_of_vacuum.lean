@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_8b.Thm_GlobalTheory_NormExact_reads_om_of_vacuum
 -- name    : GlobalTheory.NormExact.reads_om_of_vacuum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T09:14:06.246474+00:00
 -- url     : https://prove2.me/theorems/9a8b1107-f18a-5641-ac50-495ce245d209

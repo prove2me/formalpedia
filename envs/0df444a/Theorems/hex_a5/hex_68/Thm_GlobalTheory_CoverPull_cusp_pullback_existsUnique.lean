@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_68.Thm_GlobalTheory_CoverPull_cusp_pullback_existsUnique
 -- name    : GlobalTheory.CoverPull.cusp_pullback_existsUnique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T11:36:49.359766+00:00
 -- url     : https://prove2.me/theorems/a568643e-464a-53e6-956e-89efffc60eb8

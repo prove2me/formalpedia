@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_dd.Thm_GlobalTheory_ShFam_Hor_LogCh_exists_isExpChart_rescale
 -- name    : GlobalTheory.ShFam.Hor.LogCh.exists_isExpChart_rescale
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:35:56.134082+00:00
 -- url     : https://prove2.me/theorems/05dda7a8-b597-5250-9e39-154885eef20f

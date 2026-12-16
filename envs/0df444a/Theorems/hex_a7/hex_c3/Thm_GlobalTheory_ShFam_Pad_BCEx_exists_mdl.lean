@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_c3.Thm_GlobalTheory_ShFam_Pad_BCEx_exists_mdl
 -- name    : GlobalTheory.ShFam.Pad.BCEx.exists_mdl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:26:19.474173+00:00
 -- url     : https://prove2.me/theorems/a7c3841c-f0eb-5026-b108-135741efa4a5

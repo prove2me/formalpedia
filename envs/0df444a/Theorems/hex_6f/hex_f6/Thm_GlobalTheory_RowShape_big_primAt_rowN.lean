@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_f6.Thm_GlobalTheory_RowShape_big_primAt_rowN
 -- name    : GlobalTheory.RowShape.big_primAt_rowN
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T11:19:57.124273+00:00
 -- url     : https://prove2.me/theorems/6ff63ba1-52e3-5c76-b383-aea0734029e3

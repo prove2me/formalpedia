@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_79.Thm_GlobalTheory_DefRead_point_read
 -- name    : GlobalTheory.DefRead.point_read
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:19:55.71324+00:00
 -- url     : https://prove2.me/theorems/437989bd-90cc-515c-a41d-d3a98a8d6fc5

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_46.Thm_GlobalTheory_ThetaIsoGood_exists_map_onto_pairInd
 -- name    : GlobalTheory.ThetaIsoGood.exists_map_onto_pairInd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T17:04:51.278726+00:00
 -- url     : https://prove2.me/theorems/4f467ea4-1398-5d11-9bb8-ff4414537514

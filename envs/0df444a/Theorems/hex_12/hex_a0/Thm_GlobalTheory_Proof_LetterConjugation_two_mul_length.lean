@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_a0.Thm_GlobalTheory_Proof_LetterConjugation_two_mul_length
 -- name    : GlobalTheory.Proof.LetterConjugation.two_mul_length
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:48:40.951482+00:00
 -- url     : https://prove2.me/theorems/12a0e7a9-ac7d-5216-970b-efd3e5a2d616

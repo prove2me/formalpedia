@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_17.Thm_GlobalTheory_T_exists_complete_dvr_local_finite_extension
 -- name    : GlobalTheory.T.exists_complete_dvr_local_finite_extension
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:06:34.661743+00:00
 -- url     : https://prove2.me/theorems/2517bff7-c11b-50ae-ad6a-0cefb6bc0423

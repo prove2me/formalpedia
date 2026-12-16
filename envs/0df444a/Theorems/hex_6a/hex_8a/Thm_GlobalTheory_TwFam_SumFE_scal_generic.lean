@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_8a.Thm_GlobalTheory_TwFam_SumFE_scal_generic
 -- name    : GlobalTheory.TwFam.SumFE.scal_generic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:06:44.242203+00:00
 -- url     : https://prove2.me/theorems/6a8abd43-25fb-5677-b96f-0511a541e885

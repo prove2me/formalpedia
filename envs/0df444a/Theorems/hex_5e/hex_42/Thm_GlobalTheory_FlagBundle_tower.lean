@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_42.Thm_GlobalTheory_FlagBundle_tower
 -- name    : GlobalTheory.FlagBundle.tower
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:00:14.801482+00:00
 -- url     : https://prove2.me/theorems/5e42bcb1-11e7-55c2-ba8f-83de098b7c2d

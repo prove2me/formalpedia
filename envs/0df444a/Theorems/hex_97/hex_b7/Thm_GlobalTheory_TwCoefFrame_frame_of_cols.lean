@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_b7.Thm_GlobalTheory_TwCoefFrame_frame_of_cols
 -- name    : GlobalTheory.TwCoefFrame.frame_of_cols
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:05:45.407577+00:00
 -- url     : https://prove2.me/theorems/97b7624f-af4b-5c0a-821b-edafdf272289

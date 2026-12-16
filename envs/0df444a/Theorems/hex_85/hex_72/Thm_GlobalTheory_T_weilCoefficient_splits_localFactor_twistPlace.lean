@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_72.Thm_GlobalTheory_T_weilCoefficient_splits_localFactor_twistPlace
 -- name    : GlobalTheory.T.weilCoefficient_splits_localFactor_twistPlace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:11:36.507461+00:00
 -- url     : https://prove2.me/theorems/8572340a-176c-5cf6-9b0b-1ccf71818aec

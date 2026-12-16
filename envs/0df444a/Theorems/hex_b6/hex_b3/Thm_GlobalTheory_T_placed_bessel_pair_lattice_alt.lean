@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_b3.Thm_GlobalTheory_T_placed_bessel_pair_lattice_alt
 -- name    : GlobalTheory.T.placed_bessel_pair_lattice_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:09:24.062053+00:00
 -- url     : https://prove2.me/theorems/b6b334b2-61c2-50b5-a6f2-a6b3797421cc

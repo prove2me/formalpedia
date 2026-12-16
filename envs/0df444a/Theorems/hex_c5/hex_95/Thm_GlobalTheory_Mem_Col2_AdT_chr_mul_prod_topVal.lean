@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_95.Thm_GlobalTheory_Mem_Col2_AdT_chr_mul_prod_topVal
 -- name    : GlobalTheory.Mem.Col2.AdT.chr_mul_prod_topVal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T05:48:37.241314+00:00
 -- url     : https://prove2.me/theorems/c5956527-9243-5a14-b56c-2f28abd2c3e5

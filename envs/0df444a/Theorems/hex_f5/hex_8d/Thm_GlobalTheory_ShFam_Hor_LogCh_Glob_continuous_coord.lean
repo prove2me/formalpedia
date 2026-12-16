@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_8d.Thm_GlobalTheory_ShFam_Hor_LogCh_Glob_continuous_coord
 -- name    : GlobalTheory.ShFam.Hor.LogCh.Glob.continuous_coord
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:25:21.786755+00:00
 -- url     : https://prove2.me/theorems/f58d36ad-22b0-58c5-86f3-49fd645e4a09

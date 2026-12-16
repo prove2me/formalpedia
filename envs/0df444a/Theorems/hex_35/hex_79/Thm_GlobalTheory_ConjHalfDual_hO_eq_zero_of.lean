@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_79.Thm_GlobalTheory_ConjHalfDual_hO_eq_zero_of
 -- name    : GlobalTheory.ConjHalfDual.hO_eq_zero_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:25:14.516144+00:00
 -- url     : https://prove2.me/theorems/3579d668-f0d1-5099-89ad-9d0bf68a4ff5

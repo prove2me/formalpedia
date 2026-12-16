@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_2d.Thm_GlobalTheory_TiesTrue_tiesAt_true
 -- name    : GlobalTheory.TiesTrue.tiesAt_true
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:24:38.173482+00:00
 -- url     : https://prove2.me/theorems/172d15a3-7b84-522d-9053-6f14a5f89103

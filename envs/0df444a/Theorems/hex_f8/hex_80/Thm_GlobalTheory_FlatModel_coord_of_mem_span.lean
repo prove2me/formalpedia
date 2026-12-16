@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_80.Thm_GlobalTheory_FlatModel_coord_of_mem_span
 -- name    : GlobalTheory.FlatModel.coord_of_mem_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:41:58.29313+00:00
 -- url     : https://prove2.me/theorems/f8803db7-ff8e-562e-a99a-8d73ebe7ac4d

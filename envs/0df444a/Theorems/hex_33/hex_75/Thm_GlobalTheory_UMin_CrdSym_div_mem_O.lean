@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_75.Thm_GlobalTheory_UMin_CrdSym_div_mem_O
 -- name    : GlobalTheory.UMin.CrdSym.div_mem_O
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:50:34.310538+00:00
 -- url     : https://prove2.me/theorems/337553a3-e81d-53b0-9325-060bcf90e683

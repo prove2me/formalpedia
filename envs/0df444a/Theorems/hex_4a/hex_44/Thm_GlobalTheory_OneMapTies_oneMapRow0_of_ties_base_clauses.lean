@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_44.Thm_GlobalTheory_OneMapTies_oneMapRow0_of_ties_base_clauses
 -- name    : GlobalTheory.OneMapTies.oneMapRow0_of_ties_base_clauses
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-09T00:12:16.404034+00:00
 -- url     : https://prove2.me/theorems/4a44693a-66be-5a0c-b3eb-be415b33e2fe

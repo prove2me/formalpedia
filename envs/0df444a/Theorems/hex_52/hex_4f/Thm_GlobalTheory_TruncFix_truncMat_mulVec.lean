@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_4f.Thm_GlobalTheory_TruncFix_truncMat_mulVec
 -- name    : GlobalTheory.TruncFix.truncMat_mulVec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:09:00.538948+00:00
 -- url     : https://prove2.me/theorems/524fab8a-6ea4-5a51-8ee8-8f18fc213ef8

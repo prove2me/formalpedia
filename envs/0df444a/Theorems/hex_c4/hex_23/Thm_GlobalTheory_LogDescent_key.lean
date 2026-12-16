@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_23.Thm_GlobalTheory_LogDescent_key
 -- name    : GlobalTheory.LogDescent.key
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:22:40.278548+00:00
 -- url     : https://prove2.me/theorems/c4236300-e574-5d33-abb1-96734cb82328

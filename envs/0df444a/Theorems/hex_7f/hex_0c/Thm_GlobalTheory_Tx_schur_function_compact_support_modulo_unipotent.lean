@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_0c.Thm_GlobalTheory_Tx_schur_function_compact_support_modulo_unipotent
 -- name    : GlobalTheory.Tx.schur_function_compact_support_modulo_unipotent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:49:34.367482+00:00
 -- url     : https://prove2.me/theorems/7f0c9b82-85ac-5119-9c40-07143a17c137

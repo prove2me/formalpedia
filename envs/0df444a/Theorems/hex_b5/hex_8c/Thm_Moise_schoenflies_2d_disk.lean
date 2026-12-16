@@ -9,7 +9,7 @@
 -- statement:
 --   Let $\gamma : S^1 \to \mathbb{R}^2$ be a continuous injective map, and let $U \subset \mathbb{R}^2 \setminus \gamma(S^1)$ be its bounded open connected complementary component with frontier $\gamma(S^1)$. Then $\gamma$ extends to a homeomorphism $\varphi : \overline{B}(0,1) \to \overline{U}$.
 -- source:
---   E. E. Moise, Geometric Topology in Dimensions 2 and 3, Springer GTM 47, 1977, Chapter 9 (The Schönflies theorem).
+--   E. E. Moise, Geometric Topology in Dimensions 2 and 3, Springer GTM 47, 1977, Chapter 9, Theorem 6 (The Schönflies theorem, first form), pp. 68–69.
 
 import Mathlib.Analysis.InnerProductSpace.PiL2
 import Mathlib.Topology.Connected.Basic

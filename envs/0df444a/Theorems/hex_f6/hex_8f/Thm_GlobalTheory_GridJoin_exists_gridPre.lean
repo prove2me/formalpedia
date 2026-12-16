@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_8f.Thm_GlobalTheory_GridJoin_exists_gridPre
 -- name    : GlobalTheory.GridJoin.exists_gridPre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:54:48.019506+00:00
 -- url     : https://prove2.me/theorems/f68f3a05-6aa6-5041-9c05-30a5f46585f8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_7b.Thm_GlobalTheory_CompanionTheory_Ar_BT_FinPart_pow_eq_one_iff
 -- name    : GlobalTheory.CompanionTheory.Ar.BT.FinPart.pow_eq_one_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:42:45.201977+00:00
 -- url     : https://prove2.me/theorems/5b7bcbc4-d020-5902-baf1-6755705d2bf4

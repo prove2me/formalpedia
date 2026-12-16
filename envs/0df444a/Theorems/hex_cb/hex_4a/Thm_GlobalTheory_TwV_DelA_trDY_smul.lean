@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_4a.Thm_GlobalTheory_TwV_DelA_trDY_smul
 -- name    : GlobalTheory.TwV.DelA.trDY_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:50:30.343873+00:00
 -- url     : https://prove2.me/theorems/cb4a6dec-7e55-5238-8f86-a2bda779d094

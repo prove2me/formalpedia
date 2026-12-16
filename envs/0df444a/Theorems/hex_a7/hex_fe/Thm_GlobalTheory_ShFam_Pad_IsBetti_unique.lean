@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_fe.Thm_GlobalTheory_ShFam_Pad_IsBetti_unique
 -- name    : GlobalTheory.ShFam.Pad.IsBetti.unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:58:57.482556+00:00
 -- url     : https://prove2.me/theorems/a7fe8aab-ccb1-5e74-8d79-0d1330706147

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_c9.Thm_GlobalTheory_CoverConst_cover_scalar_const
 -- name    : GlobalTheory.CoverConst.cover_scalar_const
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T07:11:58.875941+00:00
 -- url     : https://prove2.me/theorems/07c9be51-6dba-594c-b698-5ad8c1591c73

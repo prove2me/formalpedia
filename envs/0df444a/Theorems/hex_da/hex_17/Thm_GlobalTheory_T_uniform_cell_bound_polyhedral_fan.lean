@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_17.Thm_GlobalTheory_T_uniform_cell_bound_polyhedral_fan
 -- name    : GlobalTheory.T.uniform_cell_bound_polyhedral_fan
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:20:12.257023+00:00
 -- url     : https://prove2.me/theorems/da17c741-b5c6-562a-947c-b2e13d41cc14

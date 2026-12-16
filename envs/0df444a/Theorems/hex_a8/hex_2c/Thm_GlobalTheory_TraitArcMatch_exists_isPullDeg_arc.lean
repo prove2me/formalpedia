@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_2c.Thm_GlobalTheory_TraitArcMatch_exists_isPullDeg_arc
 -- name    : GlobalTheory.TraitArcMatch.exists_isPullDeg_arc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:52:43.773109+00:00
 -- url     : https://prove2.me/theorems/a82c7aae-f03c-5138-b963-9d6f9e26b20c

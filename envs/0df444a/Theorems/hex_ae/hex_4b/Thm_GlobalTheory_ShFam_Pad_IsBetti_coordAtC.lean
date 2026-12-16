@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_4b.Thm_GlobalTheory_ShFam_Pad_IsBetti_coordAtC
 -- name    : GlobalTheory.ShFam.Pad.IsBetti.coordAtC
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:21:23.328628+00:00
 -- url     : https://prove2.me/theorems/ae4bd866-dcb2-5006-ad9a-79770413b85c

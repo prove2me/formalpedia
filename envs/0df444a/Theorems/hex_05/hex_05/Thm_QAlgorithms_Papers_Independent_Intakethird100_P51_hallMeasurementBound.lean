@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_05.Thm_QAlgorithms_Papers_Independent_Intakethird100_P51_hallMeasurementBound
 -- name    : QAlgorithms.Papers.Independent.Intakethird100.P51.hallMeasurementBound
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-11-01T06:04:34.381046+00:00
 -- url     : https://prove2.me/theorems/05051c22-8906-471d-9e75-9b1ea37edeaf

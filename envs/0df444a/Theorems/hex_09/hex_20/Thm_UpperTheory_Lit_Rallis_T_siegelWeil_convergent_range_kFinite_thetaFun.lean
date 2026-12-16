@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_20.Thm_UpperTheory_Lit_Rallis_T_siegelWeil_convergent_range_kFinite_thetaFun
 -- name    : UpperTheory.Lit.Rallis.T.siegelWeil_convergent_range_kFinite_thetaFun
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T01:09:21.550258+00:00
 -- url     : https://prove2.me/theorems/09203e2d-c60b-53da-b293-a63f067731ce

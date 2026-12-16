@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_27.Thm_GlobalTheory_TwU_Rigid_muT_unique
 -- name    : GlobalTheory.TwU.Rigid.muT_unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:06:38.07937+00:00
 -- url     : https://prove2.me/theorems/34271e5d-46f7-5f05-bb65-45d14511c9a9

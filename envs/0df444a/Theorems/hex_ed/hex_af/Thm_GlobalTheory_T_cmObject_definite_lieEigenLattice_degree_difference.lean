@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_af.Thm_GlobalTheory_T_cmObject_definite_lieEigenLattice_degree_difference
 -- name    : GlobalTheory.T.cmObject_definite_lieEigenLattice_degree_difference
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T03:20:28.513615+00:00
 -- url     : https://prove2.me/theorems/edafec98-1c8b-58af-b130-174bedb34216

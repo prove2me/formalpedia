@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_61.Thm_GlobalTheory_ShFam_Hor_per_chg
 -- name    : GlobalTheory.ShFam.Hor.per_chg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:34:51.853516+00:00
 -- url     : https://prove2.me/theorems/3f617144-d9d6-58b6-aed4-1431ba37fee9

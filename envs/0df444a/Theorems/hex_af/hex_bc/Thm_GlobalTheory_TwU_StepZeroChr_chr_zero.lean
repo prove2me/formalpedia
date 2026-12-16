@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_bc.Thm_GlobalTheory_TwU_StepZeroChr_chr_zero
 -- name    : GlobalTheory.TwU.StepZeroChr.chr_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:07:35.060685+00:00
 -- url     : https://prove2.me/theorems/afbc6903-a654-5400-b129-c1fce6f2f415

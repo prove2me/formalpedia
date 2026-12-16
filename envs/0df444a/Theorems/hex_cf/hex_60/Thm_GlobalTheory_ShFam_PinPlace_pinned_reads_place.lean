@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_60.Thm_GlobalTheory_ShFam_PinPlace_pinned_reads_place
 -- name    : GlobalTheory.ShFam.PinPlace.pinned_reads_place
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:13:39.568057+00:00
 -- url     : https://prove2.me/theorems/cf60ceb1-a398-5e1b-8eb2-751f0e44e4cd

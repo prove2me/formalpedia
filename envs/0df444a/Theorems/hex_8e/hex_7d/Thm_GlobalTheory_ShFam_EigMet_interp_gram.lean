@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_7d.Thm_GlobalTheory_ShFam_EigMet_interp_gram
 -- name    : GlobalTheory.ShFam.EigMet.interp_gram
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:35:29.838131+00:00
 -- url     : https://prove2.me/theorems/8e7de44c-0120-5f9f-bb70-c5217471d647

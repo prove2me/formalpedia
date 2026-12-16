@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_22.Thm_GlobalTheory_GenBd_norm_valF_le_one
 -- name    : GlobalTheory.GenBd.norm_valF_le_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:23:20.941488+00:00
 -- url     : https://prove2.me/theorems/f3227dd6-bdb0-5e72-b3a6-4477f43c238d

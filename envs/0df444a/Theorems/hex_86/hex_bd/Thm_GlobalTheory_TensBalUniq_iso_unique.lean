@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_bd.Thm_GlobalTheory_TensBalUniq_iso_unique
 -- name    : GlobalTheory.TensBalUniq.iso_unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:33:16.480021+00:00
 -- url     : https://prove2.me/theorems/86bd0e27-b57e-57da-b9a9-ab949d68a18e

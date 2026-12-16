@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_f5.Thm_GlobalTheory_T_exists_symplecticLevel_after_finiteExtension_base
 -- name    : GlobalTheory.T.exists_symplecticLevel_after_finiteExtension_base
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:54:07.838233+00:00
 -- url     : https://prove2.me/theorems/16f59ebf-0381-51b0-8d43-fc67468e7efb

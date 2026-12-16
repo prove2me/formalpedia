@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_f1.Thm_GlobalTheory_T_adjointFrameMatrix_integral_of_conjugate_half
 -- name    : GlobalTheory.T.adjointFrameMatrix_integral_of_conjugate_half
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:04:42.357484+00:00
 -- url     : https://prove2.me/theorems/08f186df-f84c-5341-8521-78b5df432c7b

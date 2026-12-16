@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_8b.Thm_GlobalTheory_T_jacquetRallis_linear_orbitalIntegral_descent
 -- name    : GlobalTheory.T.jacquetRallis_linear_orbitalIntegral_descent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:26:06.919164+00:00
 -- url     : https://prove2.me/theorems/fb8b302f-84e9-5885-96a1-817779c44933

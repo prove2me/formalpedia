@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_6c.Thm_GlobalTheory_HalfOInt_mem_latO_of_int
 -- name    : GlobalTheory.HalfOInt.mem_latO_of_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:26:04.244863+00:00
 -- url     : https://prove2.me/theorems/2b6c989c-da59-5d0e-bbf9-734bc1fda9a5

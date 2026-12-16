@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_d3.Thm_GlobalTheory_T_thetaLift_generation_at_realPlaces
 -- name    : GlobalTheory.T.thetaLift_generation_at_realPlaces
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T03:49:28.988065+00:00
 -- url     : https://prove2.me/theorems/b1d3b5da-af52-51cd-b587-3290494d1cbf

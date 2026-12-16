@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_a2.Thm_GlobalTheory_Transport_Entry_exists_modulus
 -- name    : GlobalTheory.Transport.Entry.exists_modulus
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T17:52:59.236184+00:00
 -- url     : https://prove2.me/theorems/20a2db51-865c-557a-b7fd-77c337af8e70

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_9c.Thm_UpperTheory_Dv_Thin_cover_transport
 -- name    : UpperTheory.Dv.Thin.cover_transport
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T13:16:55.682905+00:00
 -- url     : https://prove2.me/theorems/539c4441-4cc2-5517-806f-8e48327a6546

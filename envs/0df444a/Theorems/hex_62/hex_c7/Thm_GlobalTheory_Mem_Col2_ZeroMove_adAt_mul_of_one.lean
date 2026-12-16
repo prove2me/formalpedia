@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_c7.Thm_GlobalTheory_Mem_Col2_ZeroMove_adAt_mul_of_one
 -- name    : GlobalTheory.Mem.Col2.ZeroMove.adAt_mul_of_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:49:15.052483+00:00
 -- url     : https://prove2.me/theorems/62c73c34-ba63-54da-a37f-3f1f10105e44

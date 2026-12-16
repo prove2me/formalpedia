@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_fc.Thm_GlobalTheory_DefClassFin_finite_doubleCoset
 -- name    : GlobalTheory.DefClassFin.finite_doubleCoset
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T11:11:58.78739+00:00
 -- url     : https://prove2.me/theorems/cdfc4d62-4a44-58ec-bafe-b78f59ab6954

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_a2.Thm_GlobalTheory_QuotDesc_exists_descent_lam
 -- name    : GlobalTheory.QuotDesc.exists_descent_lam
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:38:19.095591+00:00
 -- url     : https://prove2.me/theorems/f7a27ed4-83c8-5cb6-bf67-f5cb95129ed0

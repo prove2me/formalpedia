@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_1e.Thm_GlobalTheory_TwistRat_Right_infPart_sigR
 -- name    : GlobalTheory.TwistRat.Right.infPart_sigR
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:00:03.633303+00:00
 -- url     : https://prove2.me/theorems/7c1e9a68-0e70-5afc-bee4-7f47ce0622b9

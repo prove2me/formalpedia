@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_14.Thm_GlobalTheory_ThK_ConeIntFac_coneInt_pure
 -- name    : GlobalTheory.ThK.ConeIntFac.coneInt_pure
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:48:07.726234+00:00
 -- url     : https://prove2.me/theorems/f814e69c-1089-533b-bd5c-69910ac99f64

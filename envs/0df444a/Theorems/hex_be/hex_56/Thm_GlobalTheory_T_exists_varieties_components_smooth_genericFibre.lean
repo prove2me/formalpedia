@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_56.Thm_GlobalTheory_T_exists_varieties_components_smooth_genericFibre
 -- name    : GlobalTheory.T.exists_varieties_components_smooth_genericFibre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:28:06.89534+00:00
 -- url     : https://prove2.me/theorems/be56e01e-0bb4-527b-a73c-4c631272ec69

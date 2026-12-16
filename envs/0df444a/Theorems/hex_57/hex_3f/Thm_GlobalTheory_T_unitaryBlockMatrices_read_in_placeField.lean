@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_3f.Thm_GlobalTheory_T_unitaryBlockMatrices_read_in_placeField
 -- name    : GlobalTheory.T.unitaryBlockMatrices_read_in_placeField
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T08:50:23.677951+00:00
 -- url     : https://prove2.me/theorems/573f2211-24ee-55d9-a8c7-7a551dca9025

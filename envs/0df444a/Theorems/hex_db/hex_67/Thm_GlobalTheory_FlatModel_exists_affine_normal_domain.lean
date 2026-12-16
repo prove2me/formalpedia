@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_67.Thm_GlobalTheory_FlatModel_exists_affine_normal_domain
 -- name    : GlobalTheory.FlatModel.exists_affine_normal_domain
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:41:50.816535+00:00
 -- url     : https://prove2.me/theorems/db67b2c1-81e6-5045-8475-ac06319badf4

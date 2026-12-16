@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_c8.Thm_GlobalTheory_T_uniformisedCover_invPhase_constants_normalised_dominant
 -- name    : GlobalTheory.T.uniformisedCover_invPhase_constants_normalised_dominant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T09:22:53.677813+00:00
 -- url     : https://prove2.me/theorems/e9c83a4f-29ac-54bd-92ce-8760631dbe0c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_7c.Thm_GlobalTheory_ThetaQuasiFinite_finite_of_hasTh
 -- name    : GlobalTheory.ThetaQuasiFinite.finite_of_hasTh
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:28:23.92017+00:00
 -- url     : https://prove2.me/theorems/2d7cf901-7206-59f4-b712-70a56bf70e9a

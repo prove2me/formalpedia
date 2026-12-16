@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_aa.Thm_GlobalTheory_TranslateEvenTriv_exists_even_cubTriv
 -- name    : GlobalTheory.TranslateEvenTriv.exists_even_cubTriv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:59:10.027182+00:00
 -- url     : https://prove2.me/theorems/efaa5df7-26ac-5690-b3cf-38ae0c7e5e62

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_36.Thm_GlobalTheory_HolDict_jUnif_and_lUnif_of_tieIn
 -- name    : GlobalTheory.HolDict.jUnif_and_lUnif_of_tieIn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T11:15:56.081625+00:00
 -- url     : https://prove2.me/theorems/5b369226-fd98-59b3-955c-ceaa65bcc921

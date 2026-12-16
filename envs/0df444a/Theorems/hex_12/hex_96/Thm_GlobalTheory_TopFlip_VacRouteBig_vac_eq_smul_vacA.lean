@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_96.Thm_GlobalTheory_TopFlip_VacRouteBig_vac_eq_smul_vacA
 -- name    : GlobalTheory.TopFlip.VacRouteBig.vac_eq_smul_vacA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:33:50.695583+00:00
 -- url     : https://prove2.me/theorems/1296fde2-93ba-5d04-9f0c-71661007aafa

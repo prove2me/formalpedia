@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_c2.Thm_GlobalTheory_LevelIsometry_keeps_cusp_lattice_norm
 -- name    : GlobalTheory.LevelIsometry.keeps_cusp_lattice_norm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T15:42:55.717871+00:00
 -- url     : https://prove2.me/theorems/26c2a898-12ab-5fd9-a382-396e666b5889

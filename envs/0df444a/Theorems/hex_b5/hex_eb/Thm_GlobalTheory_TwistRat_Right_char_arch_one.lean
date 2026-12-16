@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_eb.Thm_GlobalTheory_TwistRat_Right_char_arch_one
 -- name    : GlobalTheory.TwistRat.Right.char_arch_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:45:15.213584+00:00
 -- url     : https://prove2.me/theorems/b5eb6c37-1e19-59aa-b2b9-96b845db45e3

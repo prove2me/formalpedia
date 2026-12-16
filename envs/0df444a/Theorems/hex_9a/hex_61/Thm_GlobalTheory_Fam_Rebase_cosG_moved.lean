@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_61.Thm_GlobalTheory_Fam_Rebase_cosG_moved
 -- name    : GlobalTheory.Fam.Rebase.cosG_moved
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:24:24.725167+00:00
 -- url     : https://prove2.me/theorems/9a61728e-9e2f-5174-80fa-ea7800a6b5e1

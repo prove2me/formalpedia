@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_18.Thm_GlobalTheory_ShFam_Hor_LogCh_pushEx_eq_one_iff
 -- name    : GlobalTheory.ShFam.Hor.LogCh.pushEx_eq_one_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:39:33.954023+00:00
 -- url     : https://prove2.me/theorems/161889ea-19b3-5fa3-bfad-110cce1e3103

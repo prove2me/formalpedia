@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_46.Thm_GlobalTheory_TopDatumTheta_datum_eq
 -- name    : GlobalTheory.TopDatumTheta.datum_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:29:45.232213+00:00
 -- url     : https://prove2.me/theorems/7646833c-7370-52de-b7a5-25fa7446d98c

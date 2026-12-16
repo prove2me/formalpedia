@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_d2.Thm_GlobalTheory_DetLine_FromGeneric_exists_test
 -- name    : GlobalTheory.DetLine.FromGeneric.exists_test
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:03:07.178519+00:00
 -- url     : https://prove2.me/theorems/c5d28dfa-bf91-5672-aa70-71481b2f6314

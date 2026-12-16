@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_9f.Thm_GlobalTheory_T_exists_semiabelian_extension_dvr
 -- name    : GlobalTheory.T.exists_semiabelian_extension_dvr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:32:28.976908+00:00
 -- url     : https://prove2.me/theorems/b19f1876-d274-5f2f-a95f-2c44c733cef8

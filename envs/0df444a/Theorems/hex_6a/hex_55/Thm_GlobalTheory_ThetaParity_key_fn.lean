@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_55.Thm_GlobalTheory_ThetaParity_key_fn
 -- name    : GlobalTheory.ThetaParity.key_fn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:28:09.073461+00:00
 -- url     : https://prove2.me/theorems/6a55ebbc-591e-5e04-9a07-acfe168a8529

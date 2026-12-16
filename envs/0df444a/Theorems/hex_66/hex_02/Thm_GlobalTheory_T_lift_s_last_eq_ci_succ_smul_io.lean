@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_02.Thm_GlobalTheory_T_lift_s_last_eq_ci_succ_smul_io
 -- name    : GlobalTheory.T.lift_s_last_eq_ci_succ_smul_io
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:31:23.134571+00:00
 -- url     : https://prove2.me/theorems/66025b00-8fa4-50d8-984b-a07a9315ba12

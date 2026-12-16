@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_74.Thm_GlobalTheory_ShFam_Hor_LogCh_exp_lattice_torsion_count
 -- name    : GlobalTheory.ShFam.Hor.LogCh.exp_lattice_torsion_count
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:35:17.944211+00:00
 -- url     : https://prove2.me/theorems/80741e48-a2f9-5255-8f8d-775294ebeca0

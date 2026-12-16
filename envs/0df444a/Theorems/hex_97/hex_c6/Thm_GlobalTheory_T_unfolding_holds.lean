@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_c6.Thm_GlobalTheory_T_unfolding_holds
 -- name    : GlobalTheory.T.unfolding_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T09:03:17.190898+00:00
 -- url     : https://prove2.me/theorems/97c64cc2-d1b7-5782-8a31-9f5b8fbcaef1

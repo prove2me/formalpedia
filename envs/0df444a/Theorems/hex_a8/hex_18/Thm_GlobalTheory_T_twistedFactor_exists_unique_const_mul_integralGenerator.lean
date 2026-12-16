@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_18.Thm_GlobalTheory_T_twistedFactor_exists_unique_const_mul_integralGenerator
 -- name    : GlobalTheory.T.twistedFactor_exists_unique_const_mul_integralGenerator
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T09:52:23.764218+00:00
 -- url     : https://prove2.me/theorems/a81862f5-8c7d-50ef-afdc-087cadeeb6ed

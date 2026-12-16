@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_60.Thm_QAlgorithms_Papers_Independent_Intakethird100_P51_negativeConditionalEntropyConvex
 -- name    : QAlgorithms.Papers.Independent.Intakethird100.P51.negativeConditionalEntropyConvex
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-11-01T05:57:27.87979+00:00
 -- url     : https://prove2.me/theorems/fe60c8ff-7a13-4dfa-94c0-0a3f4f7c7e88

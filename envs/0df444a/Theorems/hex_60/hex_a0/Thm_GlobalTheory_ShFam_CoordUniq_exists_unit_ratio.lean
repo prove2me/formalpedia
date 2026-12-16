@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_a0.Thm_GlobalTheory_ShFam_CoordUniq_exists_unit_ratio
 -- name    : GlobalTheory.ShFam.CoordUniq.exists_unit_ratio
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:47:44.045217+00:00
 -- url     : https://prove2.me/theorems/60a02f60-d45a-5281-a82b-8ca84ad1a5b8

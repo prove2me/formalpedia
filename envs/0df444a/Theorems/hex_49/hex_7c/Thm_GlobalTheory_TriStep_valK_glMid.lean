@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_7c.Thm_GlobalTheory_TriStep_valK_glMid
 -- name    : GlobalTheory.TriStep.valK_glMid
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:58:14.8161+00:00
 -- url     : https://prove2.me/theorems/497c852e-40cc-5f47-b422-094aa86916b2

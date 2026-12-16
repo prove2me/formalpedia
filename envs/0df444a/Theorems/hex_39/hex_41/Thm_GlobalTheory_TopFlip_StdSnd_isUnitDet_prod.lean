@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_41.Thm_GlobalTheory_TopFlip_StdSnd_isUnitDet_prod
 -- name    : GlobalTheory.TopFlip.StdSnd.isUnitDet_prod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:35:01.85748+00:00
 -- url     : https://prove2.me/theorems/39418e76-9b9b-5fdd-add8-8eb71cfe98fb

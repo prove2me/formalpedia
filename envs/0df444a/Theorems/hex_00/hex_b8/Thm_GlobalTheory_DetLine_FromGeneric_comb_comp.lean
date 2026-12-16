@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_b8.Thm_GlobalTheory_DetLine_FromGeneric_comb_comp
 -- name    : GlobalTheory.DetLine.FromGeneric.comb_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:20:14.723621+00:00
 -- url     : https://prove2.me/theorems/00b89df3-d1e8-5603-8c53-67be385e974f

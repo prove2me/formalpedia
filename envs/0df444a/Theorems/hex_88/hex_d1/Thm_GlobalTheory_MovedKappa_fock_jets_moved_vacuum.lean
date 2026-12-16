@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_d1.Thm_GlobalTheory_MovedKappa_fock_jets_moved_vacuum
 -- name    : GlobalTheory.MovedKappa.fock_jets_moved_vacuum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T08:50:11.947684+00:00
 -- url     : https://prove2.me/theorems/88d1947b-8cb0-5f07-bcb5-1934c6bfd34d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_59.Thm_GlobalTheory_T_evalModelPolynomialOnStdFrames_injective
 -- name    : GlobalTheory.T.evalModelPolynomialOnStdFrames_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T08:55:02.573565+00:00
 -- url     : https://prove2.me/theorems/eb593459-2c60-50f6-a048-ceb84f59d513

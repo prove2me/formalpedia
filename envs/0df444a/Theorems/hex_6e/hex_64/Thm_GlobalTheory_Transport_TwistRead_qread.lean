@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_64.Thm_GlobalTheory_Transport_TwistRead_qread
 -- name    : GlobalTheory.Transport.TwistRead.qread
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T17:46:57.918194+00:00
 -- url     : https://prove2.me/theorems/6e647c57-a004-5195-823c-3001955a65af

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_bf.Thm_P2M_GlobalTheory_LocM_CommonMod_comp___eq_e0e2bf5c0063
 -- name    : P2M_GlobalTheory_LocM_CommonMod_comp___eq_e0e2bf5c0063
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:05:04.200282+00:00
 -- url     : https://prove2.me/theorems/a0bfa5d0-0795-5385-a3b1-c4b29ae92b84

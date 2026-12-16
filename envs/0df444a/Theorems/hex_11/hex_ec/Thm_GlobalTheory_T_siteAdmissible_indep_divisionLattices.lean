@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_ec.Thm_GlobalTheory_T_siteAdmissible_indep_divisionLattices
 -- name    : GlobalTheory.T.siteAdmissible_indep_divisionLattices
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:36:00.665108+00:00
 -- url     : https://prove2.me/theorems/11ec41ae-e6d7-5a26-9e2a-e1fb987ea4d9

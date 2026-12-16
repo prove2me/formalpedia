@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_9c.Thm_GlobalTheory_TraceLattice_exists_traceForm_matrix
 -- name    : GlobalTheory.TraceLattice.exists_traceForm_matrix
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:54:51.174801+00:00
 -- url     : https://prove2.me/theorems/519c50cb-75c8-5988-ac87-22a7f381ad31

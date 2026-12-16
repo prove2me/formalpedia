@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_7f.Thm_GlobalTheory_TwV_DelA_actC_inv_read
 -- name    : GlobalTheory.TwV.DelA.actC_inv_read
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:15:33.656069+00:00
 -- url     : https://prove2.me/theorems/897fbdb8-a63e-5dd5-b824-cbb2a535a681

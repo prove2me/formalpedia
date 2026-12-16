@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_3f.Thm_GlobalTheory_T_exists_normalisedTwistedIotaGenerator
 -- name    : GlobalTheory.T.exists_normalisedTwistedIotaGenerator
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:28:56.495475+00:00
 -- url     : https://prove2.me/theorems/c83f8b41-f8df-50a9-ae25-5562590008f6

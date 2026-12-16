@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_7c.Thm_QAlgorithms_Papers_Independent_Intakethird100_P51_lindbladDilation
 -- name    : QAlgorithms.Papers.Independent.Intakethird100.P51.lindbladDilation
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-11-01T05:53:09.259432+00:00
 -- url     : https://prove2.me/theorems/f97c46dc-9fd1-487e-9b69-d02d71ddee8e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_9d.Thm_GlobalTheory_FieldPtGlue_exists_unit_of_locally
 -- name    : GlobalTheory.FieldPtGlue.exists_unit_of_locally
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:28:54.937009+00:00
 -- url     : https://prove2.me/theorems/559d3d67-c824-5a71-932b-a9b2ef42397d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_82.Thm_GlobalTheory_CorankOne_isVB_cokernel_ofGeneric
 -- name    : GlobalTheory.CorankOne.isVB_cokernel_ofGeneric
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:37:20.339787+00:00
 -- url     : https://prove2.me/theorems/51823ac3-5670-5b0f-a364-e0992bcb1d2a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_b3.Thm_GlobalTheory_AdjHalfLift_cF_cF
 -- name    : GlobalTheory.AdjHalfLift.cF_cF
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:21:50.382149+00:00
 -- url     : https://prove2.me/theorems/92b30004-fd89-546a-84ed-9d3996b8552a

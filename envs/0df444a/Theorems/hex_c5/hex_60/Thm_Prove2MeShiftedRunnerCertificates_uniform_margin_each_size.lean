@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_60.Thm_Prove2MeShiftedRunnerCertificates_uniform_margin_each_size
 -- name    : Prove2MeShiftedRunnerCertificates.uniform_margin_each_size
--- status  : Open
+-- status  : Proved
 -- author  : @cinna-davis
 -- created : 2026-12-08T04:43:27.413654+00:00
 -- url     : https://prove2.me/theorems/c56006cd-6c7a-553d-adfd-dff1d9411376

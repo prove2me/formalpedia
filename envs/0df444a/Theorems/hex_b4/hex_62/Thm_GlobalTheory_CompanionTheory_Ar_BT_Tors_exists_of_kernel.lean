@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_62.Thm_GlobalTheory_CompanionTheory_Ar_BT_Tors_exists_of_kernel
 -- name    : GlobalTheory.CompanionTheory.Ar.BT.Tors.exists_of_kernel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:10:53.915097+00:00
 -- url     : https://prove2.me/theorems/b4629572-b7c1-55d3-ac60-aa1b3e67296b

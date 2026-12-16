@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_5e.Thm_GlobalTheory_PolFan_StarGens_exists_bounded_gens
 -- name    : GlobalTheory.PolFan.StarGens.exists_bounded_gens
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:42:52.558092+00:00
 -- url     : https://prove2.me/theorems/e95e31ce-df34-5156-8f19-1f1f42af8a98

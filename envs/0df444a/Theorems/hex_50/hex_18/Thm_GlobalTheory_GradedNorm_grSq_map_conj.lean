@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_18.Thm_GlobalTheory_GradedNorm_grSq_map_conj
 -- name    : GlobalTheory.GradedNorm.grSq_map_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:37:32.560979+00:00
 -- url     : https://prove2.me/theorems/5018d13d-55cd-5f2b-8b97-78444b510f45

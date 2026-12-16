@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_bb.Thm_GlobalTheory_T_small_estimate_implies_frame_automorphy
 -- name    : GlobalTheory.T.small_estimate_implies_frame_automorphy
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:33:36.986525+00:00
 -- url     : https://prove2.me/theorems/a6bbcf9b-6e7a-579f-9643-7c4411f6a495

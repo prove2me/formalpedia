@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_d9.Thm_GlobalTheory_T_halfA_signTrace_isInteger
 -- name    : GlobalTheory.T.halfA_signTrace_isInteger
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:01:46.01272+00:00
 -- url     : https://prove2.me/theorems/b9d9f49b-a7ff-5c58-997a-da69aee2bb3c

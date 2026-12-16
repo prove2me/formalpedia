@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_82.Thm_GlobalTheory_TopLevInt_mem_GLint_of_topLev
 -- name    : GlobalTheory.TopLevInt.mem_GLint_of_topLev
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:30:55.79477+00:00
 -- url     : https://prove2.me/theorems/e6829736-ab61-5f78-91f5-091213119779

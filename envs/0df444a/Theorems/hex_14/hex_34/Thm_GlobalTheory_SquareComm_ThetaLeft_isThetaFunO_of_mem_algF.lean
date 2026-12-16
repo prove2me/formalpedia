@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_34.Thm_GlobalTheory_SquareComm_ThetaLeft_isThetaFunO_of_mem_algF
 -- name    : GlobalTheory.SquareComm.ThetaLeft.isThetaFunO_of_mem_algF
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:42:48.930377+00:00
 -- url     : https://prove2.me/theorems/143426c2-a5f0-52f1-9202-58fbaaa4fed0

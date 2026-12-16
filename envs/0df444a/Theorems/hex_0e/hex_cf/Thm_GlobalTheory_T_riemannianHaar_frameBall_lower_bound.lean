@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_cf.Thm_GlobalTheory_T_riemannianHaar_frameBall_lower_bound
 -- name    : GlobalTheory.T.riemannianHaar_frameBall_lower_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:22:25.249838+00:00
 -- url     : https://prove2.me/theorems/0ecfec19-bd90-55bb-b387-4b36628ee257

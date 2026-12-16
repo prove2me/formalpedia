@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_38.Thm_GlobalTheory_T_twistedExpansion_mul_of_memberProducts
 -- name    : GlobalTheory.T.twistedExpansion_mul_of_memberProducts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:09:10.333194+00:00
 -- url     : https://prove2.me/theorems/fc384a38-6e6f-5a50-bac3-fb3e9d29700e

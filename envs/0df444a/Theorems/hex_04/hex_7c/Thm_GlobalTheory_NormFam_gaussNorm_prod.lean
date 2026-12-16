@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_7c.Thm_GlobalTheory_NormFam_gaussNorm_prod
 -- name    : GlobalTheory.NormFam.gaussNorm_prod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:25:54.432156+00:00
 -- url     : https://prove2.me/theorems/047c899e-9cc9-535b-ac36-01c5cacf663c

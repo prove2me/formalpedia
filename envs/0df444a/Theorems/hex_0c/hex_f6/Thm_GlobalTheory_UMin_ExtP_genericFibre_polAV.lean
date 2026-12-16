@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_f6.Thm_GlobalTheory_UMin_ExtP_genericFibre_polAV
 -- name    : GlobalTheory.UMin.ExtP.genericFibre_polAV
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:56:08.551866+00:00
 -- url     : https://prove2.me/theorems/0cf6b3ac-7ef5-5f15-95dc-e6b444746965

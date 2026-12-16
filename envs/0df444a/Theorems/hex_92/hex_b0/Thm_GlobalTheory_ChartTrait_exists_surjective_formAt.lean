@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_b0.Thm_GlobalTheory_ChartTrait_exists_surjective_formAt
 -- name    : GlobalTheory.ChartTrait.exists_surjective_formAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T05:30:25.331404+00:00
 -- url     : https://prove2.me/theorems/92b062b3-cb36-5bec-b3ae-776afd85e8b0

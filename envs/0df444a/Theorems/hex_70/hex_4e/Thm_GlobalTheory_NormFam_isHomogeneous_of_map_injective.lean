@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_4e.Thm_GlobalTheory_NormFam_isHomogeneous_of_map_injective
 -- name    : GlobalTheory.NormFam.isHomogeneous_of_map_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:26:54.07948+00:00
 -- url     : https://prove2.me/theorems/704e93b5-26cb-58c2-b2f5-da383b6efc55

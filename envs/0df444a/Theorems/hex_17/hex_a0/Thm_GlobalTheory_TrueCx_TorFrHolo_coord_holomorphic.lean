@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_a0.Thm_GlobalTheory_TrueCx_TorFrHolo_coord_holomorphic
 -- name    : GlobalTheory.TrueCx.TorFrHolo.coord_holomorphic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:00:47.228092+00:00
 -- url     : https://prove2.me/theorems/17a06f18-af2f-50dc-9f54-1432c8fa26b5

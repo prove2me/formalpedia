@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_d3.Thm_GlobalTheory_TorsRat_torsion_point_rational
 -- name    : GlobalTheory.TorsRat.torsion_point_rational
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:12:54.512467+00:00
 -- url     : https://prove2.me/theorems/f2d3119c-3181-513b-ae0b-89e42c281c7c

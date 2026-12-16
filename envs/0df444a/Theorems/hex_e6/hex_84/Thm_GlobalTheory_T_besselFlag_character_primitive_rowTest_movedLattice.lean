@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_84.Thm_GlobalTheory_T_besselFlag_character_primitive_rowTest_movedLattice
 -- name    : GlobalTheory.T.besselFlag_character_primitive_rowTest_movedLattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:27:54.563132+00:00
 -- url     : https://prove2.me/theorems/e6844d27-09f2-54a5-8e19-4e9cad0731b0

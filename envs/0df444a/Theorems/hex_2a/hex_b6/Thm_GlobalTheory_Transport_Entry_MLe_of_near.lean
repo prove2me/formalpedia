@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_b6.Thm_GlobalTheory_Transport_Entry_MLe_of_near
 -- name    : GlobalTheory.Transport.Entry.MLe.of_near
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T17:26:23.536436+00:00
 -- url     : https://prove2.me/theorems/2ab63f39-a9f5-5427-a9b8-961fdcaa1117

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_48.Thm_GlobalTheory_TwistRank_rkK_eq_of_equiv
 -- name    : GlobalTheory.TwistRank.rkK_eq_of_equiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:45:48.121368+00:00
 -- url     : https://prove2.me/theorems/e948b351-1fcd-5e9d-85e4-db9e53c9be8a

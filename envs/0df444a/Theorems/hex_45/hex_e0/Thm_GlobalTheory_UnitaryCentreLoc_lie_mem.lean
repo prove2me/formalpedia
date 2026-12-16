@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_e0.Thm_GlobalTheory_UnitaryCentreLoc_lie_mem
 -- name    : GlobalTheory.UnitaryCentreLoc.lie_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T17:21:33.08961+00:00
 -- url     : https://prove2.me/theorems/45e03949-db86-5525-96cd-6bc05fe54201

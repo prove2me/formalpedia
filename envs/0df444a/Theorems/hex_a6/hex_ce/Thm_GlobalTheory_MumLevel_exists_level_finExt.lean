@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_ce.Thm_GlobalTheory_MumLevel_exists_level_finExt
 -- name    : GlobalTheory.MumLevel.exists_level_finExt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:05:08.393815+00:00
 -- url     : https://prove2.me/theorems/a6ce4402-baa0-579a-8e04-d87627b7ac3f

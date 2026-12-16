@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_cc.Thm_GlobalTheory_TwistRank_exists_twSec_par
 -- name    : GlobalTheory.TwistRank.exists_twSec_par
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:33:11.99705+00:00
 -- url     : https://prove2.me/theorems/02cc4324-6af9-5685-aa94-228261ff01b8

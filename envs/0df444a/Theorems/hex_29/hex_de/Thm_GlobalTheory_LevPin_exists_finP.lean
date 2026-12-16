@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_de.Thm_GlobalTheory_LevPin_exists_finP
 -- name    : GlobalTheory.LevPin.exists_finP
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:09:53.93749+00:00
 -- url     : https://prove2.me/theorems/29de72a4-8b0b-58ce-a740-11df4256f02d

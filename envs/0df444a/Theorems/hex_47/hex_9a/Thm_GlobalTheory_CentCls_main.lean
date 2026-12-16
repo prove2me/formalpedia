@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_9a.Thm_GlobalTheory_CentCls_main
 -- name    : GlobalTheory.CentCls.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T11:13:17.77219+00:00
 -- url     : https://prove2.me/theorems/479a905a-42b3-556d-aab9-574f2d87187e

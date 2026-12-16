@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_5f.Thm_GlobalTheory_T_exists_polarisedAbelian_semiAbelian_siegelPoint
 -- name    : GlobalTheory.T.exists_polarisedAbelian_semiAbelian_siegelPoint
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:33:07.913838+00:00
 -- url     : https://prove2.me/theorems/7f5faa03-53d4-5eb8-8ca4-564c5fb2b705

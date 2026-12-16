@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_f0.Thm_GlobalTheory_TranslCP_good_pull
 -- name    : GlobalTheory.TranslCP.good_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:55:59.60839+00:00
 -- url     : https://prove2.me/theorems/2cf042b9-ad44-51a4-88c4-2e2b0c266c4a

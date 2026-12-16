@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_fb.Thm_GlobalTheory_LineNorm_Covol_sum_prod_mul_minor
 -- name    : GlobalTheory.LineNorm.Covol.sum_prod_mul_minor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:43:15.821307+00:00
 -- url     : https://prove2.me/theorems/75fb2f7f-689c-5431-9e61-d06233037c42

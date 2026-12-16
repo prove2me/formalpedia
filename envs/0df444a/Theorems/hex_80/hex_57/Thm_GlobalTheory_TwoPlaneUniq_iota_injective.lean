@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_57.Thm_GlobalTheory_TwoPlaneUniq_iota_injective
 -- name    : GlobalTheory.TwoPlaneUniq.iota_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:47:29.015415+00:00
 -- url     : https://prove2.me/theorems/8057e076-907c-5429-984b-ba47986f7cbe

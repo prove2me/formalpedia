@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_60.Thm_GlobalTheory_Proof_componentDegrees_sum_le_total_degree_degOn_sum_le
 -- name    : GlobalTheory.Proof.componentDegrees_sum_le_total_degree.degOn_sum_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:09:25.491136+00:00
 -- url     : https://prove2.me/theorems/af60a3a4-fb28-59b7-b18f-f6a82459e32b

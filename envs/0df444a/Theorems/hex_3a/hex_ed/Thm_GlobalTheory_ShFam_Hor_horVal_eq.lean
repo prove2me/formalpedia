@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_ed.Thm_GlobalTheory_ShFam_Hor_horVal_eq
 -- name    : GlobalTheory.ShFam.Hor.horVal_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:45:44.976703+00:00
 -- url     : https://prove2.me/theorems/3aedaba4-8b75-59b2-aba4-ae43afec70dc

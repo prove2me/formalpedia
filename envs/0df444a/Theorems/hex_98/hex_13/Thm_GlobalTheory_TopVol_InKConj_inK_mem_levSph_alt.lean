@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_13.Thm_GlobalTheory_TopVol_InKConj_inK_mem_levSph_alt
 -- name    : GlobalTheory.TopVol.InKConj.inK_mem_levSph_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:31:54.836403+00:00
 -- url     : https://prove2.me/theorems/9813a00d-bf61-5cea-8614-a8712334b01a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_46.Thm_GlobalTheory_T_starDepth_le_on_centre_cell
 -- name    : GlobalTheory.T.starDepth_le_on_centre_cell
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T08:03:21.337307+00:00
 -- url     : https://prove2.me/theorems/6646e915-235a-5c03-ae07-73388f0a1d58

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_4e.Thm_GlobalTheory_TwBack_exists_intFam
 -- name    : GlobalTheory.TwBack.exists_intFam
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:07:18.646657+00:00
 -- url     : https://prove2.me/theorems/444e75cc-6142-58bd-aa13-fbae47dcb556

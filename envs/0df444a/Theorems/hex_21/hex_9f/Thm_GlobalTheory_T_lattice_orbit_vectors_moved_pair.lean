@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_9f.Thm_GlobalTheory_T_lattice_orbit_vectors_moved_pair
 -- name    : GlobalTheory.T.lattice_orbit_vectors_moved_pair
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T17:07:26.518595+00:00
 -- url     : https://prove2.me/theorems/219fb3be-a1b1-5df2-aca6-65ffb921050b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_7c.Thm_GlobalTheory_T_exists_twoTorsion_section_lift_torusExtension
 -- name    : GlobalTheory.T.exists_twoTorsion_section_lift_torusExtension
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:45:29.340085+00:00
 -- url     : https://prove2.me/theorems/b27cc675-45c1-535d-b2a5-5e27cb7615af

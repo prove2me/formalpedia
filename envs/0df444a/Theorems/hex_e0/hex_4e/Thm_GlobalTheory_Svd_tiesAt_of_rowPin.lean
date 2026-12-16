@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_4e.Thm_GlobalTheory_Svd_tiesAt_of_rowPin
 -- name    : GlobalTheory.Svd.tiesAt_of_rowPin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:17:56.063609+00:00
 -- url     : https://prove2.me/theorems/e04ec407-3e5f-5a19-8eba-ed7226af426a

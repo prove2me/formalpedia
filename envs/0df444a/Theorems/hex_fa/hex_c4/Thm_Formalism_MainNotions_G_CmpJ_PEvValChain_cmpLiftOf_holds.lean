@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_c4.Thm_Formalism_MainNotions_G_CmpJ_PEvValChain_cmpLiftOf_holds
 -- name    : Formalism.MainNotions.G.CmpJ.PEvValChain.cmpLiftOf_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:33:00.818986+00:00
 -- url     : https://prove2.me/theorems/fac46db4-107b-5277-b986-d22d8a65e735

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_75.Thm_GlobalTheory_ShFam_Hor_LogCh_Glob_GLZ_mat_injective
 -- name    : GlobalTheory.ShFam.Hor.LogCh.Glob.GLZ.mat_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:14:39.327454+00:00
 -- url     : https://prove2.me/theorems/60753c16-abc8-51b3-96a1-92211fd7a303

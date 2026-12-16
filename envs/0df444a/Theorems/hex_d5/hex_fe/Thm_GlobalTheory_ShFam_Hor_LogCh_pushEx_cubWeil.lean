@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_fe.Thm_GlobalTheory_ShFam_Hor_LogCh_pushEx_cubWeil
 -- name    : GlobalTheory.ShFam.Hor.LogCh.pushEx_cubWeil
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:37:15.223417+00:00
 -- url     : https://prove2.me/theorems/d5fecbf3-cd9e-5306-8de6-c021e70217bf

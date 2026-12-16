@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_11.Thm_GlobalTheory_T_true_geometry_final_property_alt
 -- name    : GlobalTheory.T.true_geometry_final_property_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:02:53.188478+00:00
 -- url     : https://prove2.me/theorems/32118858-0d64-53c6-8412-d4726b5ba38d

@@ -18117,9 +18117,9 @@
 {"parent": "HopfieldPSpin.Shattering.proposition_4_15", "child": "HopfieldPSpin_Shattering_Model", "via": ["statement"]}
 {"parent": "HopfieldPSpin.Shattering.proposition_4_15", "child": "HopfieldPSpin_Shattering_Shattered", "via": ["statement"]}
 {"parent": "HopfieldPSpin.Shattering.proposition_4_8", "child": "HopfieldPSpin_Shattering_Model", "via": ["statement"]}
-{"parent": "HopfieldPSpin.Shattering.theorem_2_2", "child": "HopfieldPSpin_Shattering_Entropy", "via": ["statement"]}
-{"parent": "HopfieldPSpin.Shattering.theorem_2_2", "child": "HopfieldPSpin_Shattering_Model", "via": ["statement"]}
-{"parent": "HopfieldPSpin.Shattering.theorem_2_2", "child": "HopfieldPSpin_Shattering_Shattered", "via": ["statement"]}
+{"parent": "HopfieldPSpin.Shattering.theorem_2_2", "child": "HopfieldPSpin_Shattering_Entropy", "via": ["solution", "statement"]}
+{"parent": "HopfieldPSpin.Shattering.theorem_2_2", "child": "HopfieldPSpin_Shattering_Model", "via": ["solution", "statement"]}
+{"parent": "HopfieldPSpin.Shattering.theorem_2_2", "child": "HopfieldPSpin_Shattering_Shattered", "via": ["solution", "statement"]}
 {"parent": "HopfieldPSpin.Shattering.theorem_4_10", "child": "HopfieldPSpin_Shattering_Model", "via": ["statement"]}
 {"parent": "HopfieldPSpin.Shattering.theorem_4_9", "child": "HopfieldPSpin_Shattering_Model", "via": ["statement"]}
 {"parent": "HopfieldPSpin.Shattering.theorem_4_9", "child": "HopfieldPSpin_Shattering_Shattered", "via": ["statement"]}

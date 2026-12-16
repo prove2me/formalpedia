@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_6a.Thm_GlobalTheory_LineNorm_Covol_exists_pivot
 -- name    : GlobalTheory.LineNorm.Covol.exists_pivot
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:44:26.724508+00:00
 -- url     : https://prove2.me/theorems/626a2677-8e4a-5621-b71d-094ad098de4c

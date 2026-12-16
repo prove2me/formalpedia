@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_9e.Thm_GlobalTheory_T_exists_pullbackTwistedSection_vanishing
 -- name    : GlobalTheory.T.exists_pullbackTwistedSection_vanishing
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:30:46.215484+00:00
 -- url     : https://prove2.me/theorems/7c9e169f-897a-5f49-bacf-531e5c68bf97

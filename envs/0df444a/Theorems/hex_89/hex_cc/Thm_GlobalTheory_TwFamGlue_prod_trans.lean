@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_cc.Thm_GlobalTheory_TwFamGlue_prod_trans
 -- name    : GlobalTheory.TwFamGlue.prod_trans
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:08:19.956462+00:00
 -- url     : https://prove2.me/theorems/89cc4f6f-1e66-5104-8ecf-b6a911c46ed4

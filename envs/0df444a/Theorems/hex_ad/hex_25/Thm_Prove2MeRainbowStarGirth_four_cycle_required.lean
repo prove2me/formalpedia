@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_25.Thm_Prove2MeRainbowStarGirth_four_cycle_required
 -- name    : Prove2MeRainbowStarGirth.four_cycle_required
--- status  : Open
+-- status  : Proved
 -- author  : @cinna-davis
 -- created : 2026-12-08T04:55:27.644486+00:00
 -- url     : https://prove2.me/theorems/ad25d41a-7188-5d7e-968f-0aee84a381b3

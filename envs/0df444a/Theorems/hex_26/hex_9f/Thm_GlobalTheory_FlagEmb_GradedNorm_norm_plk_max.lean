@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_9f.Thm_GlobalTheory_FlagEmb_GradedNorm_norm_plk_max
 -- name    : GlobalTheory.FlagEmb.GradedNorm.norm_plk_max
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:19:27.363898+00:00
 -- url     : https://prove2.me/theorems/269f3e39-4667-5855-91fe-125d7a69358c

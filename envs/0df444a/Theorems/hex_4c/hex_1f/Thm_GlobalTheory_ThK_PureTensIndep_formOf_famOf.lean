@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_1f.Thm_GlobalTheory_ThK_PureTensIndep_formOf_famOf
 -- name    : GlobalTheory.ThK.PureTensIndep.formOf_famOf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:47:44.702959+00:00
 -- url     : https://prove2.me/theorems/4c1f5162-12c8-5c0b-b742-da0fbd7ff6ff

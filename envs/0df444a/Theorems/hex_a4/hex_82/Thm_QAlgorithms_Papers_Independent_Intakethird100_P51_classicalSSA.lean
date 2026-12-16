@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_82.Thm_QAlgorithms_Papers_Independent_Intakethird100_P51_classicalSSA
 -- name    : QAlgorithms.Papers.Independent.Intakethird100.P51.classicalSSA
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-11-01T05:47:29.084069+00:00
 -- url     : https://prove2.me/theorems/a4822e8c-63f9-4f94-a560-dba62b915c3e

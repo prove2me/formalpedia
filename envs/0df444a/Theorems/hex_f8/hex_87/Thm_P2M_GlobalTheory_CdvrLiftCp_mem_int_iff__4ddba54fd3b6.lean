@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_87.Thm_P2M_GlobalTheory_CdvrLiftCp_mem_int_iff__4ddba54fd3b6
 -- name    : P2M_GlobalTheory_CdvrLiftCp_mem_int_iff__4ddba54fd3b6
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:38:48.883103+00:00
 -- url     : https://prove2.me/theorems/f887e592-aecd-5e85-9895-99eee2a4a6e4

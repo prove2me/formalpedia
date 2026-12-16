@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_77.Thm_GlobalTheory_CompanionTheory_Ar_BT_Tors_exists_kernel_grp
 -- name    : GlobalTheory.CompanionTheory.Ar.BT.Tors.exists_kernel_grp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:02:26.777725+00:00
 -- url     : https://prove2.me/theorems/c277b9a8-c70d-5e03-abcc-56ea3a2ebbc0

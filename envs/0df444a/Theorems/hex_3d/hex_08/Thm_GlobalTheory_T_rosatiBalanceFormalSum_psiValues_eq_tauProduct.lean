@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_08.Thm_GlobalTheory_T_rosatiBalanceFormalSum_psiValues_eq_tauProduct
 -- name    : GlobalTheory.T.rosatiBalanceFormalSum_psiValues_eq_tauProduct
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:25:36.019191+00:00
 -- url     : https://prove2.me/theorems/3d08a9a4-381f-580a-aed2-6cee0ee2d155

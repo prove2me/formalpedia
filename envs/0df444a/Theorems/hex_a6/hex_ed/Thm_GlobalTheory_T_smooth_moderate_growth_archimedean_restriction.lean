@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_ed.Thm_GlobalTheory_T_smooth_moderate_growth_archimedean_restriction
 -- name    : GlobalTheory.T.smooth_moderate_growth_archimedean_restriction
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:32:44.476867+00:00
 -- url     : https://prove2.me/theorems/a6ed5319-0b05-54e3-bc37-0885f91a6b0c

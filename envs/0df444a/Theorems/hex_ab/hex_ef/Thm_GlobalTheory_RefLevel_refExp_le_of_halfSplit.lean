@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_ef.Thm_GlobalTheory_RefLevel_refExp_le_of_halfSplit
 -- name    : GlobalTheory.RefLevel.refExp_le_of_halfSplit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:14:06.627292+00:00
 -- url     : https://prove2.me/theorems/abef1cc0-8385-5283-b079-7a3bd717748c

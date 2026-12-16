@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_e9.Thm_GlobalTheory_T_torus_point_permutation_sign
 -- name    : GlobalTheory.T.torus_point_permutation_sign
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:57:37.602498+00:00
 -- url     : https://prove2.me/theorems/5de9f4f6-f0f8-5341-a981-9069ac7e7cf9

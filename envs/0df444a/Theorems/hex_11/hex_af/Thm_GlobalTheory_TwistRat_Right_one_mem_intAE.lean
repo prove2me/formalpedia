@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_af.Thm_GlobalTheory_TwistRat_Right_one_mem_intAE
 -- name    : GlobalTheory.TwistRat.Right.one_mem_intAE
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:48:30.494641+00:00
 -- url     : https://prove2.me/theorems/11af781b-5c7f-50e6-a637-c46b3dbed1e9

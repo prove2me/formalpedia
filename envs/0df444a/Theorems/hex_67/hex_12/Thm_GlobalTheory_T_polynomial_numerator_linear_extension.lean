@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_12.Thm_GlobalTheory_T_polynomial_numerator_linear_extension
 -- name    : GlobalTheory.T.polynomial_numerator_linear_extension
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:40:56.518726+00:00
 -- url     : https://prove2.me/theorems/67128884-801b-5fdb-88e3-bafed3f24030

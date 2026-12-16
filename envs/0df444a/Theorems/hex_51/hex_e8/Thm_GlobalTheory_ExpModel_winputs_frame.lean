@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_e8.Thm_GlobalTheory_ExpModel_winputs_frame
 -- name    : GlobalTheory.ExpModel.winputs_frame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:50:17.467893+00:00
 -- url     : https://prove2.me/theorems/51e83bea-bdca-53d3-b809-c2f34ef4a40e

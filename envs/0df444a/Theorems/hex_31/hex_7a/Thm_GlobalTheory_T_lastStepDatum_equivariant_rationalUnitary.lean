@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_7a.Thm_GlobalTheory_T_lastStepDatum_equivariant_rationalUnitary
 -- name    : GlobalTheory.T.lastStepDatum_equivariant_rationalUnitary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:14:06.323232+00:00
 -- url     : https://prove2.me/theorems/317abbdb-8a85-5e9f-a7f7-8f71e380fe38

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_d6.Thm_GlobalTheory_T_abs_flat_c1_add_logOm_le_and_logSum_badPrimes_le
 -- name    : GlobalTheory.T.abs_flat_c1_add_logOm_le_and_logSum_badPrimes_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:13:46.811601+00:00
 -- url     : https://prove2.me/theorems/2dd6fbe8-6b04-5ad5-b747-9384b381acae

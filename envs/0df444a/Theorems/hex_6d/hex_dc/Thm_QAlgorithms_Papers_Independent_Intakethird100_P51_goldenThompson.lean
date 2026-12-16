@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_dc.Thm_QAlgorithms_Papers_Independent_Intakethird100_P51_goldenThompson
 -- name    : QAlgorithms.Papers.Independent.Intakethird100.P51.goldenThompson
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-11-01T05:45:46.854789+00:00
 -- url     : https://prove2.me/theorems/6ddc1e94-e3d3-47f6-9976-6a199cc20e1e

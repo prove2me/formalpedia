@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_16.Thm_GlobalTheory_CompanionTheory_ZUnf_ClassRep_siegel_relations
 -- name    : GlobalTheory.CompanionTheory.ZUnf.ClassRep.siegel_relations
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T11:48:16.863639+00:00
 -- url     : https://prove2.me/theorems/771661ec-c53c-5400-9d0f-b12203097d3f

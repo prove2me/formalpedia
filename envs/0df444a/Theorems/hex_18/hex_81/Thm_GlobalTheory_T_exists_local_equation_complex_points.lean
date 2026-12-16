@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_81.Thm_GlobalTheory_T_exists_local_equation_complex_points
 -- name    : GlobalTheory.T.exists_local_equation_complex_points
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:24:41.223489+00:00
 -- url     : https://prove2.me/theorems/18812e37-2611-5a33-849d-37b52afe3aff

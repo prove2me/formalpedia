@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_e4.Thm_GlobalTheory_T_exists_finiteOrder_charts_middle_steps
 -- name    : GlobalTheory.T.exists_finiteOrder_charts_middle_steps
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:13:45.571034+00:00
 -- url     : https://prove2.me/theorems/74e4f128-bf18-5168-93a6-e7a9f64772ed

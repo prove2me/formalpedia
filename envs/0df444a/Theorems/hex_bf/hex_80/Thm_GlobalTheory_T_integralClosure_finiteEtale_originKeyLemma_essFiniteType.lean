@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_80.Thm_GlobalTheory_T_integralClosure_finiteEtale_originKeyLemma_essFiniteType
 -- name    : GlobalTheory.T.integralClosure_finiteEtale_originKeyLemma_essFiniteType
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:09:45.586482+00:00
 -- url     : https://prove2.me/theorems/bf805485-677a-5df2-9d70-0ad79d7dfa99

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_57.Thm_GlobalTheory_LevZeroMem_mem_K_two_iff
 -- name    : GlobalTheory.LevZeroMem.mem_K_two_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:21:37.175997+00:00
 -- url     : https://prove2.me/theorems/075715ba-c1e3-5c1f-849b-a719b2b994c3

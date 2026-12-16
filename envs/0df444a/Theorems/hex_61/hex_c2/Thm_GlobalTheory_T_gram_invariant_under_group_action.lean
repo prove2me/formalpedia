@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_c2.Thm_GlobalTheory_T_gram_invariant_under_group_action
 -- name    : GlobalTheory.T.gram_invariant_under_group_action
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:37:18.634073+00:00
 -- url     : https://prove2.me/theorems/61c23886-fbb5-5a69-a04a-6149b8c2d686

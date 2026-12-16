@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_b4.Thm_GlobalTheory_DetLine_DvrUnit_exists_lift_vec
 -- name    : GlobalTheory.DetLine.DvrUnit.exists_lift_vec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:19:04.373306+00:00
 -- url     : https://prove2.me/theorems/e6b46010-a67e-54d3-abc7-e476cba4b625

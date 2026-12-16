@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_9a.Thm_GlobalTheory_ThK_ConeLocInt_exists_locallyConstant_compact
 -- name    : GlobalTheory.ThK.ConeLocInt.exists_locallyConstant_compact
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:42:03.942832+00:00
 -- url     : https://prove2.me/theorems/2c9ac426-6d87-5a14-a984-d1d35d393edd

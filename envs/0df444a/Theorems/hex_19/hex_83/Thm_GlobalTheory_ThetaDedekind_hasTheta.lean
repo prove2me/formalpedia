@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_83.Thm_GlobalTheory_ThetaDedekind_hasTheta
 -- name    : GlobalTheory.ThetaDedekind.hasTheta
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:20:44.95547+00:00
 -- url     : https://prove2.me/theorems/198314e8-1edc-5499-9219-fa7e4aca2554

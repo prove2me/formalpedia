@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_da.Thm_GlobalTheory_T_half_level_submodule_permutation
 -- name    : GlobalTheory.T.half_level_submodule_permutation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:12:40.561483+00:00
 -- url     : https://prove2.me/theorems/06da0472-6128-52f5-9173-c26f4f23606c

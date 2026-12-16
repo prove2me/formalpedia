@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_d2.Thm_GlobalTheory_CovGminTop_gminAt_of_gens
 -- name    : GlobalTheory.CovGminTop.gminAt_of_gens
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:20:28.268598+00:00
 -- url     : https://prove2.me/theorems/9bd25a6a-2dc3-571c-982d-835c06d5cb5f

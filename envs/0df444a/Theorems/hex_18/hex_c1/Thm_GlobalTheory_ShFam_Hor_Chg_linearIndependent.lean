@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_c1.Thm_GlobalTheory_ShFam_Hor_Chg_linearIndependent
 -- name    : GlobalTheory.ShFam.Hor.Chg.linearIndependent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:32:06.800554+00:00
 -- url     : https://prove2.me/theorems/18c126e9-d1b3-5641-83b9-c74c159b0811

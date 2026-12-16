@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_97.Thm_GlobalTheory_Fam_Rebase_disjoint_vT
 -- name    : GlobalTheory.Fam.Rebase.disjoint_vT
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:20:23.088289+00:00
 -- url     : https://prove2.me/theorems/a497c78f-9a89-53fc-ab35-febc1d6bc845

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_0b.Thm_GlobalTheory_T_isOpenImmersion_to_graded_model_flat_base_change
 -- name    : GlobalTheory.T.isOpenImmersion_to_graded_model_flat_base_change
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:13:50.424594+00:00
 -- url     : https://prove2.me/theorems/e30b9d3e-546b-53d7-91bd-386f3ba180f7

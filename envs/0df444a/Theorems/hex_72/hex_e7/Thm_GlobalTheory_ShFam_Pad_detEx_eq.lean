@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_e7.Thm_GlobalTheory_ShFam_Pad_detEx_eq
 -- name    : GlobalTheory.ShFam.Pad.detEx_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:08:31.06174+00:00
 -- url     : https://prove2.me/theorems/72e77fad-e7ae-5d43-9f4b-1a06d335e78b

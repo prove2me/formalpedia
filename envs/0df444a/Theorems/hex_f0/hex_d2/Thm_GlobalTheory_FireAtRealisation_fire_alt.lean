@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_d2.Thm_GlobalTheory_FireAtRealisation_fire_alt
 -- name    : GlobalTheory.FireAtRealisation.fire_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T06:47:40.702551+00:00
 -- url     : https://prove2.me/theorems/f0d2d637-3a30-51c6-8bcf-c864766280e5

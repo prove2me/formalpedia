@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_d6.Thm_GlobalTheory_TupChars_charUnramAt_xi_under
 -- name    : GlobalTheory.TupChars.charUnramAt_xi_under
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:04:36.547472+00:00
 -- url     : https://prove2.me/theorems/3cd6ca61-5578-5c25-93d4-83c1dda18d0b

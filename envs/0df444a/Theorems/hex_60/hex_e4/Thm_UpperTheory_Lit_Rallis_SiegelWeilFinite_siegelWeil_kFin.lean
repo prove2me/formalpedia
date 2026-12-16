@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_e4.Thm_UpperTheory_Lit_Rallis_SiegelWeilFinite_siegelWeil_kFin
 -- name    : UpperTheory.Lit.Rallis.SiegelWeilFinite.siegelWeil_kFin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T05:45:11.244331+00:00
 -- url     : https://prove2.me/theorems/60e4d388-a434-5689-8cbe-ae08064b1718

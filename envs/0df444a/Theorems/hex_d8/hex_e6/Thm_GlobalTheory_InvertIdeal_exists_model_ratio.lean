@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_e6.Thm_GlobalTheory_InvertIdeal_exists_model_ratio
 -- name    : GlobalTheory.InvertIdeal.exists_model_ratio
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:21:14.181065+00:00
 -- url     : https://prove2.me/theorems/d8e67595-f443-5633-a39a-658c8268c226

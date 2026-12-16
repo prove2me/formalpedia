@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_a8.Thm_GlobalTheory_TwV_DelA_evD_blockMats
 -- name    : GlobalTheory.TwV.DelA.evD_blockMats
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:41:58.314848+00:00
 -- url     : https://prove2.me/theorems/eba800c0-2555-5e66-89f7-2401ebede6e9

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_12.Thm_GlobalTheory_T_exists_generator_off_closedFibre_descended
 -- name    : GlobalTheory.T.exists_generator_off_closedFibre_descended
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:17:54.831151+00:00
 -- url     : https://prove2.me/theorems/5112427e-919e-5192-b0e8-64f5f4d07365

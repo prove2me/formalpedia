@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_33.Thm_GlobalTheory_ShFam_Hor_LogCh_IsLatFam_pullback_analytic
 -- name    : GlobalTheory.ShFam.Hor.LogCh.IsLatFam.pullback_analytic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:05:36.116488+00:00
 -- url     : https://prove2.me/theorems/8d33f25a-afc9-536d-9378-ed4e500dd4af

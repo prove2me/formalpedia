@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_8c.Thm_GlobalTheory_T_isFrame_compose_ringHom_baseChange
 -- name    : GlobalTheory.T.isFrame_compose_ringHom_baseChange
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:59:44.200002+00:00
 -- url     : https://prove2.me/theorems/798ce75d-e5b2-5f30-880b-8c7e198a27a3

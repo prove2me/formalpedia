@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_3e.Thm_GlobalTheory_T_torsion_generator_char_trivial
 -- name    : GlobalTheory.T.torsion_generator_char_trivial
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:55:17.833573+00:00
 -- url     : https://prove2.me/theorems/8a3e7d0e-72e6-5204-96b8-75e8332ecb10

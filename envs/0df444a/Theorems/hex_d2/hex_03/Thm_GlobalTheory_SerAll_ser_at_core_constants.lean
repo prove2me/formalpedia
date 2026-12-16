@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_03.Thm_GlobalTheory_SerAll_ser_at_core_constants
 -- name    : GlobalTheory.SerAll.ser_at_core_constants
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T05:18:16.235654+00:00
 -- url     : https://prove2.me/theorems/d203191e-ea9b-5594-a7dd-a6b6c610264a

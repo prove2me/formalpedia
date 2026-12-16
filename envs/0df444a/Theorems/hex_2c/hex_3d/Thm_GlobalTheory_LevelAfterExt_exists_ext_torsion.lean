@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_3d.Thm_GlobalTheory_LevelAfterExt_exists_ext_torsion
 -- name    : GlobalTheory.LevelAfterExt.exists_ext_torsion
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:35:54.159727+00:00
 -- url     : https://prove2.me/theorems/2c3d6c44-b879-5879-9f94-a89c073b10a1

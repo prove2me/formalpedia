@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_3d.Thm_GlobalTheory_TorRef_BalancedTrait_main
 -- name    : GlobalTheory.TorRef.BalancedTrait.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T21:41:55.721916+00:00
 -- url     : https://prove2.me/theorems/093db861-69ff-5fe1-8d89-f362222e1cff

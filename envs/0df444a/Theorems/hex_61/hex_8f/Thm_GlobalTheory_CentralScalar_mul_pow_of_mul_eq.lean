@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_8f.Thm_GlobalTheory_CentralScalar_mul_pow_of_mul_eq
 -- name    : GlobalTheory.CentralScalar.mul_pow_of_mul_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:25:46.555486+00:00
 -- url     : https://prove2.me/theorems/618f6016-d19b-5ea7-b7bd-137e76cd9130

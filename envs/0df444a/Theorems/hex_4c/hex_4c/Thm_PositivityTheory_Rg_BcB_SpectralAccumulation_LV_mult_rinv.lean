@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_4c.Thm_PositivityTheory_Rg_BcB_SpectralAccumulation_LV_mult_rinv
 -- name    : PositivityTheory.Rg.BcB.SpectralAccumulation.LV.mult_rinv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T05:29:54.574997+00:00
 -- url     : https://prove2.me/theorems/4c4c46fc-0775-5a18-bf9e-5cd5abc58a79

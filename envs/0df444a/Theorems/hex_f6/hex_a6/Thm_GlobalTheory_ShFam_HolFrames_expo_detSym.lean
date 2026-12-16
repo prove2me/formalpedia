@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_a6.Thm_GlobalTheory_ShFam_HolFrames_expo_detSym
 -- name    : GlobalTheory.ShFam.HolFrames.expo_detSym
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:27:38.803262+00:00
 -- url     : https://prove2.me/theorems/f6a6112b-dfd7-5e8a-8df6-616b0643a213

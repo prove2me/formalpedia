@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_1c.Thm_GlobalTheory_T_rallisInnerProduct_convergent_of_weilSiegelFormula
 -- name    : GlobalTheory.T.rallisInnerProduct_convergent_of_weilSiegelFormula
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:25:25.469364+00:00
 -- url     : https://prove2.me/theorems/bf1c58b5-c073-5dc3-9031-7997916e7c56

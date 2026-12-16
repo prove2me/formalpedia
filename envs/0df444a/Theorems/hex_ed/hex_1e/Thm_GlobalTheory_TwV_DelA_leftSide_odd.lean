@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_1e.Thm_GlobalTheory_TwV_DelA_leftSide_odd
 -- name    : GlobalTheory.TwV.DelA.leftSide_odd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:42:29.042492+00:00
 -- url     : https://prove2.me/theorems/ed1e654e-f5e4-5b65-8317-bad5b75cbf7d

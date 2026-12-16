@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_91.Thm_GlobalTheory_TraitPlace_exists_place
 -- name    : GlobalTheory.TraitPlace.exists_place
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:57:35.544769+00:00
 -- url     : https://prove2.me/theorems/87912c8e-82b1-5932-8c75-dc3c314ad365

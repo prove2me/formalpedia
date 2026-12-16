@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_b9.Thm_GraphTensorCP_wt_blockMap_asymptoticRank_le
 -- name    : GraphTensorCP_wt_blockMap_asymptoticRank_le
--- status  : Open
+-- status  : Proved
 -- author  : @OvermanOu
 -- created : 2026-12-16T01:09:46.881565+00:00
 -- url     : https://prove2.me/theorems/adb9575d-a0cc-5bea-aae6-7b45c82d6233

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_dd.Thm_GlobalTheory_RowVac_moved_vac_eq
 -- name    : GlobalTheory.RowVac.moved_vac_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T11:15:12.115477+00:00
 -- url     : https://prove2.me/theorems/c8dd4414-ae84-523a-93e1-09d80653d863

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_12.Thm_GlobalTheory_ModelOver_exists_normal_model
 -- name    : GlobalTheory.ModelOver.exists_normal_model
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:06:06.789301+00:00
 -- url     : https://prove2.me/theorems/6212a54a-bfb7-5628-b861-2b45e270f1bc

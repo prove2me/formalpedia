@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_b5.Thm_GlobalTheory_CentralScalar_exists_scalar
 -- name    : GlobalTheory.CentralScalar.exists_scalar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:19:37.39551+00:00
 -- url     : https://prove2.me/theorems/cdb5f9be-4894-5c10-9bc3-487760c5396c

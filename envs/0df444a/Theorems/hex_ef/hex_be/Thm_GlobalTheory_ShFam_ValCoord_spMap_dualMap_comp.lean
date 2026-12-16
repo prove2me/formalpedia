@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_be.Thm_GlobalTheory_ShFam_ValCoord_spMap_dualMap_comp
 -- name    : GlobalTheory.ShFam.ValCoord.spMap_dualMap_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:31:56.744946+00:00
 -- url     : https://prove2.me/theorems/efbe7445-3c57-5084-9be9-6516979a9745

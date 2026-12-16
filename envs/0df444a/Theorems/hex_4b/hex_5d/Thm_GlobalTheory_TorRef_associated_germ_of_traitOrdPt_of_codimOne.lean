@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_5d.Thm_GlobalTheory_TorRef_associated_germ_of_traitOrdPt_of_codimOne
 -- name    : GlobalTheory.TorRef.associated_germ_of_traitOrdPt_of_codimOne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:32:42.588517+00:00
 -- url     : https://prove2.me/theorems/4b5dc587-c371-5dba-8a84-ca8ac8b71e35

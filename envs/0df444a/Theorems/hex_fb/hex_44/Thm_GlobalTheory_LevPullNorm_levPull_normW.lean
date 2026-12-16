@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_44.Thm_GlobalTheory_LevPullNorm_levPull_normW
 -- name    : GlobalTheory.LevPullNorm.levPull_normW
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T06:53:31.742847+00:00
 -- url     : https://prove2.me/theorems/fb4442cf-9b0a-5547-a730-34088dd26d49

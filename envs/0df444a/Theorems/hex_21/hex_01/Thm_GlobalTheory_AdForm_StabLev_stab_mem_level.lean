@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_01.Thm_GlobalTheory_AdForm_StabLev_stab_mem_level
 -- name    : GlobalTheory.AdForm.StabLev.stab_mem_level
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-14T06:01:19.856691+00:00
 -- url     : https://prove2.me/theorems/2101dd4d-4b70-5da1-bd34-6650287651e8

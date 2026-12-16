@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_24.Thm_GlobalTheory_SmallConst_integral_translates
 -- name    : GlobalTheory.SmallConst.integral_translates
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:36:59.048786+00:00
 -- url     : https://prove2.me/theorems/08248668-9393-5881-a1e1-d3a6224d25b4

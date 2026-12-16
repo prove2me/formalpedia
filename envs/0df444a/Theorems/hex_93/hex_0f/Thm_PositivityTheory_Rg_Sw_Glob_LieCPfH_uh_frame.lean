@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_0f.Thm_PositivityTheory_Rg_Sw_Glob_LieCPfH_uh_frame
 -- name    : PositivityTheory.Rg.Sw.Glob.LieCPfH.uh_frame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T14:10:27.504692+00:00
 -- url     : https://prove2.me/theorems/930fa5cf-d09e-5708-a1f7-eed07e652d14

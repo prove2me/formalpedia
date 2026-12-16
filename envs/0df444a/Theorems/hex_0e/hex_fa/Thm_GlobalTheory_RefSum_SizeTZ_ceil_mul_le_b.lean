@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_fa.Thm_GlobalTheory_RefSum_SizeTZ_ceil_mul_le_b
 -- name    : GlobalTheory.RefSum.SizeTZ.ceil_mul_le_b
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:51:28.182528+00:00
 -- url     : https://prove2.me/theorems/0efadc6b-0bf7-54a6-abc2-1bfac7d364d9

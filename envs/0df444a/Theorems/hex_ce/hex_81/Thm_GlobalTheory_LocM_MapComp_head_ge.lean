@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_81.Thm_GlobalTheory_LocM_MapComp_head_ge
 -- name    : GlobalTheory.LocM.MapComp.head_ge
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:34:48.41376+00:00
 -- url     : https://prove2.me/theorems/ce818d26-cfc2-5749-915a-b1d3a2dcdec7

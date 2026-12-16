@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_f9.Thm_GlobalTheory_ShareOn_Reading_reading_of_runModel
 -- name    : GlobalTheory.ShareOn.Reading.reading_of_runModel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-11T05:37:28.534251+00:00
 -- url     : https://prove2.me/theorems/00f99c88-d6a3-5786-991a-3adbdafdac67

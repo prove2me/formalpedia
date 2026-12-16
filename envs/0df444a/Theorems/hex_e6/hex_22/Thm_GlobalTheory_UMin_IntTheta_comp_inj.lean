@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_22.Thm_GlobalTheory_UMin_IntTheta_comp_inj
 -- name    : GlobalTheory.UMin.IntTheta.comp_inj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:52:21.316657+00:00
 -- url     : https://prove2.me/theorems/e62276e3-a13d-5742-8353-8faf01f7d855

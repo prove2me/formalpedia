@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_44.Thm_GlobalTheory_CompanionTheory_ZUnf_ClassRep_exists_change_rep
 -- name    : GlobalTheory.CompanionTheory.ZUnf.ClassRep.exists_change_rep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T11:46:26.926286+00:00
 -- url     : https://prove2.me/theorems/6b44799b-9d84-5e83-a4b2-b022e328123a

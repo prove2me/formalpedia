@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_1a.Thm_GlobalTheory_T_phi_divisor_arc_blowup
 -- name    : GlobalTheory.T.phi_divisor_arc_blowup
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:08:04.902637+00:00
 -- url     : https://prove2.me/theorems/f21a1200-17af-5de2-85e5-b51f5f57f3e5

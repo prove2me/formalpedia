@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_60.Thm_GlobalTheory_Core_Rk_Exh_Top_downNe_of_hypotheses
 -- name    : GlobalTheory.Core.Rk.Exh.Top.downNe_of_hypotheses
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:34:00.514476+00:00
 -- url     : https://prove2.me/theorems/f260f310-b6df-527e-9352-8352530519b7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_16.Thm_GlobalTheory_TwV_DelA_natActR_one
 -- name    : GlobalTheory.TwV.DelA.natActR_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:52:27.463607+00:00
 -- url     : https://prove2.me/theorems/cf16bd09-474f-5500-8255-a616ae56a4f5

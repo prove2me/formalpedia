@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_1a.Thm_GlobalTheory_T_realisedThetaSystem_section_generates_field_fibres
 -- name    : GlobalTheory.T.realisedThetaSystem_section_generates_field_fibres
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:10:49.715456+00:00
 -- url     : https://prove2.me/theorems/431a551e-fc93-53e4-aac5-f6569a6aa96b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_99.Thm_GlobalTheory_Proof_LetterConjugation_letters_spec
 -- name    : GlobalTheory.Proof.LetterConjugation.letters_spec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:47:01.408487+00:00
 -- url     : https://prove2.me/theorems/d9994440-e249-5c1b-9873-af657ce4f082

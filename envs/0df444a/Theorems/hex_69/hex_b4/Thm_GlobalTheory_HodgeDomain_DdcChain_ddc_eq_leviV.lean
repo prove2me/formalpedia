@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_b4.Thm_GlobalTheory_HodgeDomain_DdcChain_ddc_eq_leviV
 -- name    : GlobalTheory.HodgeDomain.DdcChain.ddc_eq_leviV
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:48:51.29799+00:00
 -- url     : https://prove2.me/theorems/69b47d5e-ff34-536e-bb4d-a516de62fbe5

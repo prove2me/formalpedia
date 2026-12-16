@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_3a.Thm_GlobalTheory_FlagEmb_PlkPt_valF_unit_ne
 -- name    : GlobalTheory.FlagEmb.PlkPt.valF_unit_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:23:37.885479+00:00
 -- url     : https://prove2.me/theorems/b73a1d3b-223d-5476-b8f6-dcf8c370ee3d

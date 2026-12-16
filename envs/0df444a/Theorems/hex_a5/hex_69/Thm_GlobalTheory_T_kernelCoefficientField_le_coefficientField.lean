@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_69.Thm_GlobalTheory_T_kernelCoefficientField_le_coefficientField
 -- name    : GlobalTheory.T.kernelCoefficientField_le_coefficientField
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:20:49.546192+00:00
 -- url     : https://prove2.me/theorems/a5693deb-4491-5723-868b-a624b54dd014

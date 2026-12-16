@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_07.Thm_GlobalTheory_ColVac_isVac_moved
 -- name    : GlobalTheory.ColVac.isVac_moved
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T11:14:43.498378+00:00
 -- url     : https://prove2.me/theorems/86076fe7-523f-508c-b01f-6f01ca9880c3

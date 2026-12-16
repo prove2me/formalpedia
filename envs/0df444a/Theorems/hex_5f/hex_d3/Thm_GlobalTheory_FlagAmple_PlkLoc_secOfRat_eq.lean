@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_d3.Thm_GlobalTheory_FlagAmple_PlkLoc_secOfRat_eq
 -- name    : GlobalTheory.FlagAmple.PlkLoc.secOfRat_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:07:06.472765+00:00
 -- url     : https://prove2.me/theorems/5fd3007c-3bd9-506c-8025-27f6b82cfc0a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_09.Thm_GlobalTheory_HodgeDomain_DdcChain_dAnti_eq
 -- name    : GlobalTheory.HodgeDomain.DdcChain.dAnti_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:49:03.351182+00:00
 -- url     : https://prove2.me/theorems/5409854a-fdfc-5919-bc20-84fe326c13f4

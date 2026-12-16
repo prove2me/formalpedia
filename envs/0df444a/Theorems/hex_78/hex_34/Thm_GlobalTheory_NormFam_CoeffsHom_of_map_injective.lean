@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_34.Thm_GlobalTheory_NormFam_CoeffsHom_of_map_injective
 -- name    : GlobalTheory.NormFam.CoeffsHom.of_map_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:25:47.454258+00:00
 -- url     : https://prove2.me/theorems/78340b2e-5704-5bb4-bac7-921d9443e577

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_5f.Thm_GlobalTheory_PenChart_redV_eN
 -- name    : GlobalTheory.PenChart.redV_eN
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:18:35.578571+00:00
 -- url     : https://prove2.me/theorems/d95f01e6-44d6-50de-9c27-b9cc60828bd4

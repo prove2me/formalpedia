@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_d3.Thm_GlobalTheory_AdForm_Rebase_exists_step
 -- name    : GlobalTheory.AdForm.Rebase.exists_step
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:32:27.215358+00:00
 -- url     : https://prove2.me/theorems/32d322d6-3236-59d5-a4cf-0b479080c9a6

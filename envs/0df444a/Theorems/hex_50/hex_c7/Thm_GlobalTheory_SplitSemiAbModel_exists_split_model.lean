@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_c7.Thm_GlobalTheory_SplitSemiAbModel_exists_split_model
 -- name    : GlobalTheory.SplitSemiAbModel.exists_split_model
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:01:36.897053+00:00
 -- url     : https://prove2.me/theorems/50c780b8-5b8c-5370-b867-2022702f7412

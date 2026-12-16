@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_cb.Thm_GlobalTheory_CompanionTheory_Ar_BT_Tors_Ext_mulN_eq_pow
 -- name    : GlobalTheory.CompanionTheory.Ar.BT.Tors.Ext.mulN_eq_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:40:01.19+00:00
 -- url     : https://prove2.me/theorems/6dcb56a1-81f9-55ab-95cb-e93f43bb6c2c

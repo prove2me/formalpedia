@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_ef.Thm_GlobalTheory_ShFam_Hor_LogCh_Glob_continuous_proj
 -- name    : GlobalTheory.ShFam.Hor.LogCh.Glob.continuous_proj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:27:48.992622+00:00
 -- url     : https://prove2.me/theorems/33ef43b8-fd06-5f5d-836e-df93045c2449

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_a8.Thm_QAlgorithms_Papers_Independent_Intakethird100_P51_hallAttainment
 -- name    : QAlgorithms.Papers.Independent.Intakethird100.P51.hallAttainment
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-11-01T06:05:23.437257+00:00
 -- url     : https://prove2.me/theorems/c4a862b6-c4cd-4b1b-a165-6bb611d017e6

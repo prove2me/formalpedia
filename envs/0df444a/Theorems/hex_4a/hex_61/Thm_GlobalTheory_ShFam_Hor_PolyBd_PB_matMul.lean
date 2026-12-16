@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_61.Thm_GlobalTheory_ShFam_Hor_PolyBd_PB_matMul
 -- name    : GlobalTheory.ShFam.Hor.PolyBd.PB.matMul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:35:51.311343+00:00
 -- url     : https://prove2.me/theorems/4a61a1a6-c9a4-50ab-be2e-ebe3c8aa2f08

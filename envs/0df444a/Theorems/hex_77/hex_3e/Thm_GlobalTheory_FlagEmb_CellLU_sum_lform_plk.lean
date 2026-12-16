@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_3e.Thm_GlobalTheory_FlagEmb_CellLU_sum_lform_plk
 -- name    : GlobalTheory.FlagEmb.CellLU.sum_lform_plk
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:19:44.778481+00:00
 -- url     : https://prove2.me/theorems/773e2019-82e7-581a-ba2d-f1a522e5d06c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_3f.Thm_GlobalTheory_TwistRank_psi_nonempty
 -- name    : GlobalTheory.TwistRank.psi_nonempty
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:50:13.273235+00:00
 -- url     : https://prove2.me/theorems/613f62c5-6af4-539e-bbb4-319c845f6d86

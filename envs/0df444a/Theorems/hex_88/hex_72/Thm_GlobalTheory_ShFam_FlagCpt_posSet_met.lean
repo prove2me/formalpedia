@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_72.Thm_GlobalTheory_ShFam_FlagCpt_posSet_met
 -- name    : GlobalTheory.ShFam.FlagCpt.posSet_met
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:35:29.15115+00:00
 -- url     : https://prove2.me/theorems/88728c98-0f14-5188-b9ab-86ffcc047cdc

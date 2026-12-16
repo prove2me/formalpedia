@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_da.Thm_GlobalTheory_LocM_StepBasis_isComb_corr
 -- name    : GlobalTheory.LocM.StepBasis.isComb_corr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:42:08.513339+00:00
 -- url     : https://prove2.me/theorems/a0da42e8-d46a-56df-ada6-b511b7b85546

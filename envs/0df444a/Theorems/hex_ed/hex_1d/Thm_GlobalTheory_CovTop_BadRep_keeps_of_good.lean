@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_1d.Thm_GlobalTheory_CovTop_BadRep_keeps_of_good
 -- name    : GlobalTheory.CovTop.BadRep.keeps_of_good
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:10:07.718133+00:00
 -- url     : https://prove2.me/theorems/ed1dd86b-4fdc-5b52-aadd-1507523067d4

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_8e.Thm_GlobalTheory_T_abelianScheme_primeToChar_torsion_rational
 -- name    : GlobalTheory.T.abelianScheme_primeToChar_torsion_rational
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:27:56.972737+00:00
 -- url     : https://prove2.me/theorems/f48e6515-3584-554e-919c-d0677c7ae318

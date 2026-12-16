@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_b1.Thm_GlobalTheory_DetLine_WedgePer_im_form
 -- name    : GlobalTheory.DetLine.WedgePer.im_form
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:40:06.862059+00:00
 -- url     : https://prove2.me/theorems/bbb1998d-0840-57c2-beb6-d4affa844799

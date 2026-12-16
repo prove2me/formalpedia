@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_7b.Thm_Prove2MePointDegreeSpectrum_planar_linear_deficit
 -- name    : Prove2MePointDegreeSpectrum.planar_linear_deficit
--- status  : Open
+-- status  : Proved
 -- author  : @cinna-davis
 -- created : 2026-12-08T05:33:50.987246+00:00
 -- url     : https://prove2.me/theorems/497bbdb7-a23c-57f8-b839-44134267ca3e

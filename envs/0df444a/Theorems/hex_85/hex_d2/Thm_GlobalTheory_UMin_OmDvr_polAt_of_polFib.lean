@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_d2.Thm_GlobalTheory_UMin_OmDvr_polAt_of_polFib
 -- name    : GlobalTheory.UMin.OmDvr.polAt_of_polFib
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:59:47.146481+00:00
 -- url     : https://prove2.me/theorems/85d248b1-7e60-5732-be26-efdde4bffff6

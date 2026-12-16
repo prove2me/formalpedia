@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_07.Thm_GlobalTheory_HilbFam_iterD_defSum_eq_jet
 -- name    : GlobalTheory.HilbFam.iterD_defSum_eq_jet
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:29:50.933606+00:00
 -- url     : https://prove2.me/theorems/42075739-fbc4-5d37-b1de-bbe6f87aa2b2

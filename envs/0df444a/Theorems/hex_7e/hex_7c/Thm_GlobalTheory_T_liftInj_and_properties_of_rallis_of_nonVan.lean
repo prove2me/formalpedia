@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_7c.Thm_GlobalTheory_T_liftInj_and_properties_of_rallis_of_nonVan
 -- name    : GlobalTheory.T.liftInj_and_properties_of_rallis_of_nonVan
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:44:01.482694+00:00
 -- url     : https://prove2.me/theorems/7e7c417e-cc2c-5515-bfc3-8d307506bd75

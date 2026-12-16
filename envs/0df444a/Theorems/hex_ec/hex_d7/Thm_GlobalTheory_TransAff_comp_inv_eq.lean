@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_d7.Thm_GlobalTheory_TransAff_comp_inv_eq
 -- name    : GlobalTheory.TransAff.comp_inv_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:58:19.9448+00:00
 -- url     : https://prove2.me/theorems/ecd73b2e-f29e-5be1-af04-468ff1250deb

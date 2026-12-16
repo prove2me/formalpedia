@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_1b.Thm_GlobalTheory_ShFam_HodgeSeq_emb_eq
 -- name    : GlobalTheory.ShFam.HodgeSeq.emb_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:29:26.660212+00:00
 -- url     : https://prove2.me/theorems/fc1b99e6-4007-5b14-9039-218cc2da050d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_5d.Thm_GlobalTheory_DetLine_FromGeneric_locPt_comp_closedPoint
 -- name    : GlobalTheory.DetLine.FromGeneric.locPt_comp_closedPoint
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:04:52.77662+00:00
 -- url     : https://prove2.me/theorems/ad5d2d79-37bf-55b9-a61c-a93ed1acae59

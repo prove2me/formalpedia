@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_6b.Thm_GlobalTheory_ShFam_Hor_LogCh_Glob_rip_comm
 -- name    : GlobalTheory.ShFam.Hor.LogCh.Glob.rip_comm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:18:59.86718+00:00
 -- url     : https://prove2.me/theorems/306b3336-8c1f-5714-bbaa-2926dd0bfe37

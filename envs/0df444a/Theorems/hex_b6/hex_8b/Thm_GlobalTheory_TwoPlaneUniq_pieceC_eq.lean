@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_8b.Thm_GlobalTheory_TwoPlaneUniq_pieceC_eq
 -- name    : GlobalTheory.TwoPlaneUniq.pieceC_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:49:24.935216+00:00
 -- url     : https://prove2.me/theorems/b68bbfc5-e46d-5277-980b-b9a1fb3d1f4e

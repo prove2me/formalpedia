@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_9f.Thm_GlobalTheory_CompanionTheory_ZUnf_rowReduce_lowerC
 -- name    : GlobalTheory.CompanionTheory.ZUnf.rowReduce_lowerC
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T11:51:15.257937+00:00
 -- url     : https://prove2.me/theorems/609fcd17-48ba-594f-960f-21c630741e21

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_7e.Thm_GlobalTheory_ThKDataStab_polData_cpt
 -- name    : GlobalTheory.ThKDataStab.polData_cpt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:49:48.332875+00:00
 -- url     : https://prove2.me/theorems/f37e60ba-dcb4-5506-afe2-4db9e287c86e

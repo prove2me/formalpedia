@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_3c.Thm_PGDRevision20261113_power_series_coefficient_ratios
 -- name    : PGDRevision20261113.power_series_coefficient_ratios
--- status  : Open
+-- status  : Proved
 -- author  : @Somehow
 -- created : 2026-11-13T06:24:21.845878+00:00
 -- url     : https://prove2.me/theorems/4e3c5465-6520-4088-8caf-66cae2bf90ce

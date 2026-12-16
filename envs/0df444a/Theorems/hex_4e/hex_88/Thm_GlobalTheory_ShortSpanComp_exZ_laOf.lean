@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_88.Thm_GlobalTheory_ShortSpanComp_exZ_laOf
 -- name    : GlobalTheory.ShortSpanComp.exZ_laOf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:27:15.624512+00:00
 -- url     : https://prove2.me/theorems/4e88b42f-4886-5848-a1d8-0591cb76b8dd

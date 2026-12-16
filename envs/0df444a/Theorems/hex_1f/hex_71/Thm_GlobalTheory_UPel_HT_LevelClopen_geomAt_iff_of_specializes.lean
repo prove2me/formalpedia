@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_71.Thm_GlobalTheory_UPel_HT_LevelClopen_geomAt_iff_of_specializes
 -- name    : GlobalTheory.UPel.HT.LevelClopen.geomAt_iff_of_specializes
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:58:21.24764+00:00
 -- url     : https://prove2.me/theorems/1f71bbb6-2c6e-52d0-94a9-f02a4eb09d6e

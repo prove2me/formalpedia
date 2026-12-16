@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_6a.Thm_GlobalTheory_T_chartPoint_mul_level_same_decoration
 -- name    : GlobalTheory.T.chartPoint_mul_level_same_decoration
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:30:34.269413+00:00
 -- url     : https://prove2.me/theorems/d76a2777-2b3c-5a1a-a3b5-b9b22b8e2106

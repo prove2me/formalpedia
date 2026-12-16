@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_2c.Thm_GlobalTheory_DownLift_liftRows_injective_and_typeProperties_of_nonvanishing
 -- name    : GlobalTheory.DownLift.liftRows_injective_and_typeProperties_of_nonvanishing
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T03:57:07.448974+00:00
 -- url     : https://prove2.me/theorems/0a2cad70-a7b6-5747-98f9-8c3bf00d8d61

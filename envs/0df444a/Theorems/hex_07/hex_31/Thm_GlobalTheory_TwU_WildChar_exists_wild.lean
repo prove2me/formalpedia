@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_31.Thm_GlobalTheory_TwU_WildChar_exists_wild
 -- name    : GlobalTheory.TwU.WildChar.exists_wild
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:07:15.449483+00:00
 -- url     : https://prove2.me/theorems/07319920-964b-5d90-b974-4057424c7f69

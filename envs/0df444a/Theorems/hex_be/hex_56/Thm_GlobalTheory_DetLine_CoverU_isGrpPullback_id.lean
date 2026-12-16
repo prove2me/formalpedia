@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_56.Thm_GlobalTheory_DetLine_CoverU_isGrpPullback_id
 -- name    : GlobalTheory.DetLine.CoverU.isGrpPullback_id
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:19:04.881221+00:00
 -- url     : https://prove2.me/theorems/be56a42c-79fc-5c83-a42a-c9232d4239af

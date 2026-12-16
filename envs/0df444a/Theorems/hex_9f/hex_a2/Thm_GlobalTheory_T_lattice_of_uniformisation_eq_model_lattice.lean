@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_a2.Thm_GlobalTheory_T_lattice_of_uniformisation_eq_model_lattice
 -- name    : GlobalTheory.T.lattice_of_uniformisation_eq_model_lattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:26:53.191088+00:00
 -- url     : https://prove2.me/theorems/9fa2dae2-274f-573d-9a13-44e4a7c48207

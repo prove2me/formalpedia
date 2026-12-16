@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_44.Thm_GlobalTheory_PenChart_orb_iff
 -- name    : GlobalTheory.PenChart.orb_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:43:51.772395+00:00
 -- url     : https://prove2.me/theorems/3744718f-1506-5bcd-87f8-3efeb0bd37e1

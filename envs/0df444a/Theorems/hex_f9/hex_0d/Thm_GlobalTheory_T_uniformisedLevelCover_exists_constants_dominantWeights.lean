@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_0d.Thm_GlobalTheory_T_uniformisedLevelCover_exists_constants_dominantWeights
 -- name    : GlobalTheory.T.uniformisedLevelCover_exists_constants_dominantWeights
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T15:00:13.09237+00:00
 -- url     : https://prove2.me/theorems/f90d3eea-0de7-5f66-9904-3999c7610c91

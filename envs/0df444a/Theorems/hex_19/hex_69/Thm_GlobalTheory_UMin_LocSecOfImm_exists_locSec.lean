@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_69.Thm_GlobalTheory_UMin_LocSecOfImm_exists_locSec
 -- name    : GlobalTheory.UMin.LocSecOfImm.exists_locSec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:50:54.196877+00:00
 -- url     : https://prove2.me/theorems/1969aebc-0f03-5c1c-b0d2-dce4139c3dde

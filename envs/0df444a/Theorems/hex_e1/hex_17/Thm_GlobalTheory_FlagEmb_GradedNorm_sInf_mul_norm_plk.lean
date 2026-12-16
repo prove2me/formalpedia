@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_17.Thm_GlobalTheory_FlagEmb_GradedNorm_sInf_mul_norm_plk
 -- name    : GlobalTheory.FlagEmb.GradedNorm.sInf_mul_norm_plk
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:19:27.599098+00:00
 -- url     : https://prove2.me/theorems/e11705f6-e72f-5a94-8ce3-772f1e83e7ec

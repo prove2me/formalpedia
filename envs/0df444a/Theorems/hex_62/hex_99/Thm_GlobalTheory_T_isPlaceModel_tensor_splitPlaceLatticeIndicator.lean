@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_99.Thm_GlobalTheory_T_isPlaceModel_tensor_splitPlaceLatticeIndicator
 -- name    : GlobalTheory.T.isPlaceModel_tensor_splitPlaceLatticeIndicator
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:17:28.464825+00:00
 -- url     : https://prove2.me/theorems/62997a17-5ec7-55c9-8729-c76d5184d7f8

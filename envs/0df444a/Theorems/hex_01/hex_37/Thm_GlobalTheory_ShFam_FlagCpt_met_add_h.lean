@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_37.Thm_GlobalTheory_ShFam_FlagCpt_met_add_h
 -- name    : GlobalTheory.ShFam.FlagCpt.met_add_h
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:40:02.824345+00:00
 -- url     : https://prove2.me/theorems/01372cb2-e4cc-51b5-a0b3-067c4dd696c7

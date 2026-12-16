@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_79.Thm_GlobalTheory_CovTop_SupFG_latW_fg
 -- name    : GlobalTheory.CovTop.SupFG.latW_fg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T03:49:55.374138+00:00
 -- url     : https://prove2.me/theorems/76795e5e-dcf5-5174-aeba-cf8925b9d42a

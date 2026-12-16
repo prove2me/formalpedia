@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_cd.Thm_GlobalTheory_T_true_geometry_twist_chain_bound
 -- name    : GlobalTheory.T.true_geometry_twist_chain_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:01:33.949414+00:00
 -- url     : https://prove2.me/theorems/f2cda302-bc0f-5e74-ae1c-29725fbf1449

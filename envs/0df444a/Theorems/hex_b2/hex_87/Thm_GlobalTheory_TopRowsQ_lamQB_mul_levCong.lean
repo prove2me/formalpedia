@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_87.Thm_GlobalTheory_TopRowsQ_lamQB_mul_levCong
 -- name    : GlobalTheory.TopRowsQ.lamQB_mul_levCong
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:30:40.547649+00:00
 -- url     : https://prove2.me/theorems/b287a3fe-81ea-5bcc-bc95-5bb809c7e856

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_8b.Thm_GlobalTheory_T_adelicFiniteDatum_integralOffBadPrimes
 -- name    : GlobalTheory.T.adelicFiniteDatum_integralOffBadPrimes
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:22:44.767481+00:00
 -- url     : https://prove2.me/theorems/d08b29cf-17c3-5291-aa39-34204cc20247

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_ad.Thm_GlobalTheory_SchurExt_Parts_L_equiv
 -- name    : GlobalTheory.SchurExt.Parts.L_equiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T11:31:24.093786+00:00
 -- url     : https://prove2.me/theorems/70add648-0e83-5558-b416-d7a5461822e8

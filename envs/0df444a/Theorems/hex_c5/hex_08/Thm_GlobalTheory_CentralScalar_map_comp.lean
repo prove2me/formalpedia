@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_08.Thm_GlobalTheory_CentralScalar_map_comp
 -- name    : GlobalTheory.CentralScalar.map_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:22:44.532736+00:00
 -- url     : https://prove2.me/theorems/c508c0d8-8097-5796-a438-1045d0698176

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_52.Thm_GlobalTheory_ThK_ConeIntFac_om_pure_of_stab
 -- name    : GlobalTheory.ThK.ConeIntFac.om_pure_of_stab
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:34:37.348096+00:00
 -- url     : https://prove2.me/theorems/e7520814-537a-5d0a-8298-2a59450b7508

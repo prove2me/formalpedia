@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_1b.Thm_GlobalTheory_ShFam_Hor_LogCh_isLatFam_ker
 -- name    : GlobalTheory.ShFam.Hor.LogCh.isLatFam_ker
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:59:02.010056+00:00
 -- url     : https://prove2.me/theorems/441bb7fd-9492-51f4-8f6b-c65b2d856854

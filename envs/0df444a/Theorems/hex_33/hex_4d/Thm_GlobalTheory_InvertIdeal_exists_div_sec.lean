@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_4d.Thm_GlobalTheory_InvertIdeal_exists_div_sec
 -- name    : GlobalTheory.InvertIdeal.exists_div_sec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:20:41.215807+00:00
 -- url     : https://prove2.me/theorems/334d5f96-79b5-5c63-98aa-d54e941c1acc

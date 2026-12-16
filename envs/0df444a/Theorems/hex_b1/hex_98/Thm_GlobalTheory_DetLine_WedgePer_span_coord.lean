@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_98.Thm_GlobalTheory_DetLine_WedgePer_span_coord
 -- name    : GlobalTheory.DetLine.WedgePer.span_coord
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:39:58.662489+00:00
 -- url     : https://prove2.me/theorems/b198e161-fe66-5590-87d3-ed11b210a02e

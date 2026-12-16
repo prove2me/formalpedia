@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_76.Thm_GlobalTheory_TwFam_texp_sum
 -- name    : GlobalTheory.TwFam.texp_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:12:00.307996+00:00
 -- url     : https://prove2.me/theorems/6a7647c2-ae50-5a34-bbad-7ea4e0735fc3

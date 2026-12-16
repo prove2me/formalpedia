@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_0b.Thm_GlobalTheory_JetsCharZero_num_le
 -- name    : GlobalTheory.JetsCharZero.num_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:43:27.596754+00:00
 -- url     : https://prove2.me/theorems/aa0b5a82-d4af-5c9e-84e1-19522beb950f

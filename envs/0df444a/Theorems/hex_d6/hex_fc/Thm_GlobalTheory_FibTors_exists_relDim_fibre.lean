@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_fc.Thm_GlobalTheory_FibTors_exists_relDim_fibre
 -- name    : GlobalTheory.FibTors.exists_relDim_fibre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:23:44.739701+00:00
 -- url     : https://prove2.me/theorems/d6fc52d6-bf52-56c7-93b5-0b1f2eff431e

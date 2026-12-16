@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_4f.Thm_GlobalTheory_CoverPinDom_isPinned_inv_mul
 -- name    : GlobalTheory.CoverPinDom.isPinned_inv_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T06:41:14.855691+00:00
 -- url     : https://prove2.me/theorems/9b4f6e43-5edb-5853-8c8f-2c608c3026ca

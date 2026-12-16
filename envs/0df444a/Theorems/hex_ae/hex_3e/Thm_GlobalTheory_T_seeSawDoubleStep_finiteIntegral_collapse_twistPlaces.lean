@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_3e.Thm_GlobalTheory_T_seeSawDoubleStep_finiteIntegral_collapse_twistPlaces
 -- name    : GlobalTheory.T.seeSawDoubleStep_finiteIntegral_collapse_twistPlaces
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:25:59.736329+00:00
 -- url     : https://prove2.me/theorems/ae3e265e-05fe-5f45-ab1f-85ba59000b5e

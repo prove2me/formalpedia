@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_20.Thm_GlobalTheory_FlagEmb_comb_tan
 -- name    : GlobalTheory.FlagEmb.comb_tan
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:19:35.905677+00:00
 -- url     : https://prove2.me/theorems/b7204553-b664-5923-bc1a-c6a597107ce8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_29.Thm_GlobalTheory_ShFam_Pad_Pull_Tri_comp
 -- name    : GlobalTheory.ShFam.Pad.Pull.Tri.comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:25:00.773507+00:00
 -- url     : https://prove2.me/theorems/8f29d324-28f6-5587-82cf-093d1623038d

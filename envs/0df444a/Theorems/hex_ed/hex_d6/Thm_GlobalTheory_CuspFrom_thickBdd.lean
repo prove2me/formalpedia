@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_d6.Thm_GlobalTheory_CuspFrom_thickBdd
 -- name    : GlobalTheory.CuspFrom.thickBdd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:39:21.005865+00:00
 -- url     : https://prove2.me/theorems/edd65769-53b4-5dab-9718-9661a5779d69

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_91.Thm_GlobalTheory_T_vacuum_scalars_eq_product_edge_factors_row
 -- name    : GlobalTheory.T.vacuum_scalars_eq_product_edge_factors_row
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:15:41.41955+00:00
 -- url     : https://prove2.me/theorems/2a91669d-dba7-5488-bf89-8eed0b8afeb6

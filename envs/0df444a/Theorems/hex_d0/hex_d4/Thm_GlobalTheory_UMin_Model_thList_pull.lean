@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_d4.Thm_GlobalTheory_UMin_Model_thList_pull
 -- name    : GlobalTheory.UMin.Model.thList_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:52:07.26746+00:00
 -- url     : https://prove2.me/theorems/d0d446f0-3c5a-5d88-83e9-40e418489acb

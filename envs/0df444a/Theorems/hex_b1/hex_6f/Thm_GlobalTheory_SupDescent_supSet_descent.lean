@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_6f.Thm_GlobalTheory_SupDescent_supSet_descent
 -- name    : GlobalTheory.SupDescent.supSet_descent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T22:36:01.922398+00:00
 -- url     : https://prove2.me/theorems/b16f766d-7a7d-583b-842e-6978db7e3720

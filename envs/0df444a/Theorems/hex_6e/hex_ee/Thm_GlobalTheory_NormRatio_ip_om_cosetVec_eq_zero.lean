@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_ee.Thm_GlobalTheory_NormRatio_ip_om_cosetVec_eq_zero
 -- name    : GlobalTheory.NormRatio.ip_om_cosetVec_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T09:33:23.432584+00:00
 -- url     : https://prove2.me/theorems/6eee2607-f9b2-5c17-827d-efe2f9b011f8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_f3.Thm_GlobalTheory_Fam_liftS_ptT_eq_cI_smul_ioT
 -- name    : GlobalTheory.Fam.liftS_ptT_eq_cI_smul_ioT
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T12:30:23.110687+00:00
 -- url     : https://prove2.me/theorems/20f38431-7e0e-597d-9884-6974b1613f4a

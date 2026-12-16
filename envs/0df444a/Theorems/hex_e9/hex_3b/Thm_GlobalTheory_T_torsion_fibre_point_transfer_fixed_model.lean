@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_3b.Thm_GlobalTheory_T_torsion_fibre_point_transfer_fixed_model
 -- name    : GlobalTheory.T.torsion_fibre_point_transfer_fixed_model
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:43:30.864604+00:00
 -- url     : https://prove2.me/theorems/e93b659e-7810-5481-a25a-c94588a5c259

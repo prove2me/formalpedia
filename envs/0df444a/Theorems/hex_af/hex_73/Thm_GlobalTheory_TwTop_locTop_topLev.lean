@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_73.Thm_GlobalTheory_TwTop_locTop_topLev
 -- name    : GlobalTheory.TwTop.locTop_topLev
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:07:08.466487+00:00
 -- url     : https://prove2.me/theorems/af736531-e3f3-5641-b7c6-d46a7b04e895

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_3c.Thm_GlobalTheory_InputsAtRecord_exists_gen_eta
 -- name    : GlobalTheory.InputsAtRecord.exists_gen_eta
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-08T17:47:15.752482+00:00
 -- url     : https://prove2.me/theorems/b13cbbc4-05b0-5f99-b010-075cd61f2f47

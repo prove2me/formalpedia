@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_91.Thm_GlobalTheory_RealGeo_RowAll_exists_serOf
 -- name    : GlobalTheory.RealGeo.RowAll.exists_serOf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T05:20:03.358725+00:00
 -- url     : https://prove2.me/theorems/92915639-5d7c-5e4c-bbda-059145c63b66

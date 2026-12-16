@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_8a.Thm_GlobalTheory_LocM_MapComp_flagAt_two
 -- name    : GlobalTheory.LocM.MapComp.flagAt_two
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:25:39.930744+00:00
 -- url     : https://prove2.me/theorems/468aac20-48c5-5e9b-bdd9-2235d8d8b6d6

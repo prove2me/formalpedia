@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_c6.Thm_GlobalTheory_T_exists_free_half_lift_of_neat
 -- name    : GlobalTheory.T.exists_free_half_lift_of_neat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:47:11.092522+00:00
 -- url     : https://prove2.me/theorems/87c618a7-c6ea-5325-b2dd-477132e3d458

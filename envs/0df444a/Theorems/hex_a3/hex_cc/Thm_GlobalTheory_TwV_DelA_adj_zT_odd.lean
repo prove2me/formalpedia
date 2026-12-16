@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_cc.Thm_GlobalTheory_TwV_DelA_adj_zT_odd
 -- name    : GlobalTheory.TwV.DelA.adj_zT_odd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:19:36.000068+00:00
 -- url     : https://prove2.me/theorems/a3cc6147-3499-5422-85a0-194f4797293a

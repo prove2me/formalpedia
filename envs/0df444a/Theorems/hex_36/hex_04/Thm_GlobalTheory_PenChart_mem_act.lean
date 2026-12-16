@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_04.Thm_GlobalTheory_PenChart_mem_act
 -- name    : GlobalTheory.PenChart.mem_act
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:11:32.489605+00:00
 -- url     : https://prove2.me/theorems/36049848-1d16-567f-89e2-8bd1772dd0b2

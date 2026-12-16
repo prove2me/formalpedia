@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_60.Thm_GlobalTheory_ShFam_ValCoord_coordAt_val_iff
 -- name    : GlobalTheory.ShFam.ValCoord.coordAt_val_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:16:08.456248+00:00
 -- url     : https://prove2.me/theorems/7d60bd3c-e71d-5e5a-94af-50d82852bd64

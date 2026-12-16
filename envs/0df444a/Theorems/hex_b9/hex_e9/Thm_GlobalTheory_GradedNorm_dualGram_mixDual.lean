@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_e9.Thm_GlobalTheory_GradedNorm_dualGram_mixDual
 -- name    : GlobalTheory.GradedNorm.dualGram_mixDual
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:44:33.60648+00:00
 -- url     : https://prove2.me/theorems/b9e91d93-f33f-5541-94e7-e05e93aa4c7d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_c1.Thm_GlobalTheory_Fam_Rebase_map_pr_eq
 -- name    : GlobalTheory.Fam.Rebase.map_pr_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:12:49.778107+00:00
 -- url     : https://prove2.me/theorems/3dc1139b-ff11-5109-bbd4-3cc9c295afe6

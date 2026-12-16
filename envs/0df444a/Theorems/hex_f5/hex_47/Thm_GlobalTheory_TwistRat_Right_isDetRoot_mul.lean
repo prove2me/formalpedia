@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_47.Thm_GlobalTheory_TwistRat_Right_isDetRoot_mul
 -- name    : GlobalTheory.TwistRat.Right.isDetRoot_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:01:10.757743+00:00
 -- url     : https://prove2.me/theorems/f547b4a2-c3f3-53ec-b835-7190af2f43c6

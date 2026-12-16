@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_77.Thm_GlobalTheory_TraitArc_exists_input_recovering
 -- name    : GlobalTheory.TraitArc.exists_input_recovering
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:55:49.833606+00:00
 -- url     : https://prove2.me/theorems/077728bf-da0b-5963-a884-89a2a7865aca

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_20.Thm_GlobalTheory_PDForm_CopPoincare_exists_cop_qAt
 -- name    : GlobalTheory.PDForm.CopPoincare.exists_cop_qAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:03:13.16128+00:00
 -- url     : https://prove2.me/theorems/d7206b2f-44de-55d6-8f10-89fca209eb61

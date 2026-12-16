@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_71.Thm_GlobalTheory_CompPetOrth_petAt_muOn_sq
 -- name    : GlobalTheory.CompPetOrth.petAt_muOn_sq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:17:26.449123+00:00
 -- url     : https://prove2.me/theorems/a0713128-8f99-5410-9a43-5c6af3d2fee3

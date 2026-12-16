@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_27.Thm_GlobalTheory_T_deformed_lattice_sum_derivatives_eq_eisenstein_jets
 -- name    : GlobalTheory.T.deformed_lattice_sum_derivatives_eq_eisenstein_jets
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:53:44.194381+00:00
 -- url     : https://prove2.me/theorems/72277aa0-0daf-5bb3-995b-a55ee59d2e6f

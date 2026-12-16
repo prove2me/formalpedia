@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_13.Thm_GlobalTheory_TwU_BaseComp_latCo_one_base
 -- name    : GlobalTheory.TwU.BaseComp.latCo_one_base
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:10:40.900615+00:00
 -- url     : https://prove2.me/theorems/a6134706-d17f-574d-a6cf-a65727faa974

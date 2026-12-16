@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_1b.Thm_GlobalTheory_BigOn_exists_coreTies_of_zeroFreeRegion
 -- name    : GlobalTheory.BigOn.exists_coreTies_of_zeroFreeRegion
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T07:56:53.366436+00:00
 -- url     : https://prove2.me/theorems/f91b5f04-640b-5f08-97c4-b5204a2f6aa6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_5c.Thm_GlobalTheory_FibreFlatGen_flat_and_locallyQuasiFinite_torsion
 -- name    : GlobalTheory.FibreFlatGen.flat_and_locallyQuasiFinite_torsion
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:20:52.096511+00:00
 -- url     : https://prove2.me/theorems/2a5c3467-4cda-5eca-9554-aa053351108a

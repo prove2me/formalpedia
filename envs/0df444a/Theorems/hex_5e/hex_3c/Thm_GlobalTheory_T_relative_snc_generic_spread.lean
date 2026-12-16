@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_3c.Thm_GlobalTheory_T_relative_snc_generic_spread
 -- name    : GlobalTheory.T.relative_snc_generic_spread
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:34:02.435551+00:00
 -- url     : https://prove2.me/theorems/5e3c6be7-6a66-5671-894b-b557fbaa0035

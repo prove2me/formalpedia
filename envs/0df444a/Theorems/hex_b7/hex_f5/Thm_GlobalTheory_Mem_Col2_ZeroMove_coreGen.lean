@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_f5.Thm_GlobalTheory_Mem_Col2_ZeroMove_coreGen
 -- name    : GlobalTheory.Mem.Col2.ZeroMove.coreGen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:48:39.67528+00:00
 -- url     : https://prove2.me/theorems/b7f5ec91-1622-5ec3-9d63-5b66754b9f90

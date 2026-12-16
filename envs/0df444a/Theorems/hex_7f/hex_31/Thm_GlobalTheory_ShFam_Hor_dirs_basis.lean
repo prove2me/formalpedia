@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_31.Thm_GlobalTheory_ShFam_Hor_dirs_basis
 -- name    : GlobalTheory.ShFam.Hor.dirs_basis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:27:18.688598+00:00
 -- url     : https://prove2.me/theorems/7f312656-6939-58bc-9413-66f3e56da8bb

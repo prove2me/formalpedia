@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_5f.Thm_GlobalTheory_FlatTwisting_twSec_of_flat
 -- name    : GlobalTheory.FlatTwisting.twSec_of_flat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:12:10.608542+00:00
 -- url     : https://prove2.me/theorems/775f8990-d40d-5f0b-b941-ce6b4be5eab6

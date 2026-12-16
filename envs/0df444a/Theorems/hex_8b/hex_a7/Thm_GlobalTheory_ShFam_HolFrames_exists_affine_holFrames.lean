@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_a7.Thm_GlobalTheory_ShFam_HolFrames_exists_affine_holFrames
 -- name    : GlobalTheory.ShFam.HolFrames.exists_affine_holFrames
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:20:48.985142+00:00
 -- url     : https://prove2.me/theorems/8ba7a3c1-4c0f-5353-b8c3-d7d1e921c8e6

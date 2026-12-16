@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_53.Thm_GlobalTheory_T_reductionBlockTriangular_iff_mem_parahoricLevel
 -- name    : GlobalTheory.T.reductionBlockTriangular_iff_mem_parahoricLevel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T11:39:10.94063+00:00
 -- url     : https://prove2.me/theorems/955397e9-e00a-5bf2-ae4c-1b465e2b5df0

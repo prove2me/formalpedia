@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_18.Thm_GlobalTheory_TwistRat_castDict_mul
 -- name    : GlobalTheory.TwistRat.castDict_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:48:26.276582+00:00
 -- url     : https://prove2.me/theorems/7818a5dc-1ba6-5beb-9104-8fd520539878

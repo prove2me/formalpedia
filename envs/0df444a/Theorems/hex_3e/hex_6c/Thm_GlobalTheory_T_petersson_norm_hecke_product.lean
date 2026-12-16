@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_6c.Thm_GlobalTheory_T_petersson_norm_hecke_product
 -- name    : GlobalTheory.T.petersson_norm_hecke_product
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:12:12.073124+00:00
 -- url     : https://prove2.me/theorems/3e6cec8b-da7d-5450-a3c2-6f163f86e831

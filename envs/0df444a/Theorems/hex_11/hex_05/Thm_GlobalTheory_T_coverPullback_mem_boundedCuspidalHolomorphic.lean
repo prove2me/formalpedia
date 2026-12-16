@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_05.Thm_GlobalTheory_T_coverPullback_mem_boundedCuspidalHolomorphic
 -- name    : GlobalTheory.T.coverPullback_mem_boundedCuspidalHolomorphic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T07:12:21.351487+00:00
 -- url     : https://prove2.me/theorems/1105e2c7-0fa9-5054-b03b-08b97a01173c

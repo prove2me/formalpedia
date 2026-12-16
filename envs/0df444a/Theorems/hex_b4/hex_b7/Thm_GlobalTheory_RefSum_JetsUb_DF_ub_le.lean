@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_b7.Thm_GlobalTheory_RefSum_JetsUb_DF_ub_le
 -- name    : GlobalTheory.RefSum.JetsUb.DF_ub_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:47:48.525719+00:00
 -- url     : https://prove2.me/theorems/b4b77296-16f3-59cd-ac64-deb63e667002

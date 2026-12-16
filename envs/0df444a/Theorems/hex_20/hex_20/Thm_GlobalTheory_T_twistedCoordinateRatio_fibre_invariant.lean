@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_20.Thm_GlobalTheory_T_twistedCoordinateRatio_fibre_invariant
 -- name    : GlobalTheory.T.twistedCoordinateRatio_fibre_invariant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:06:45.396566+00:00
 -- url     : https://prove2.me/theorems/20208dcb-be71-59f5-8b9f-73e415afbeee

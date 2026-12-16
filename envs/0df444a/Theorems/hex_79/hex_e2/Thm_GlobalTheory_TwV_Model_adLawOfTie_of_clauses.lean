@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_e2.Thm_GlobalTheory_TwV_Model_adLawOfTie_of_clauses
 -- name    : GlobalTheory.TwV.Model.adLawOfTie_of_clauses
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T17:14:11.641042+00:00
 -- url     : https://prove2.me/theorems/79e271fa-c9de-51a2-9e71-be193071f79f

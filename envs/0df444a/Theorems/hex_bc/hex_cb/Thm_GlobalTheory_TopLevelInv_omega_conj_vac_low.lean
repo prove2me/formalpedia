@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_cb.Thm_GlobalTheory_TopLevelInv_omega_conj_vac_low
 -- name    : GlobalTheory.TopLevelInv.omega_conj_vac_low
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:41:00.647482+00:00
 -- url     : https://prove2.me/theorems/bccb3e5f-3c8b-570a-b51c-76410a4b714a

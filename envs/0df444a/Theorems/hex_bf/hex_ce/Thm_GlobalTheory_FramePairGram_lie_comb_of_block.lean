@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_ce.Thm_GlobalTheory_FramePairGram_lie_comb_of_block
 -- name    : GlobalTheory.FramePairGram.lie_comb_of_block
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:27:42.739509+00:00
 -- url     : https://prove2.me/theorems/bfcefcfe-5eef-5ec7-b395-6deddefad087

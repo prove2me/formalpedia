@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_ef.Thm_GlobalTheory_PenChart_exists_orbAt
 -- name    : GlobalTheory.PenChart.exists_orbAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:44:54.375611+00:00
 -- url     : https://prove2.me/theorems/b3efc721-20e0-5394-96e9-1df4076556a9

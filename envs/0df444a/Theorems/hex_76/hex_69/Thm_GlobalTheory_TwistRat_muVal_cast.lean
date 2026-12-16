@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_69.Thm_GlobalTheory_TwistRat_muVal_cast
 -- name    : GlobalTheory.TwistRat.muVal_cast
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:48:27.073361+00:00
 -- url     : https://prove2.me/theorems/76699b05-b445-5305-bc57-300a306c6eec

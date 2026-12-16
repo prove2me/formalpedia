@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_8c.Thm_GlobalTheory_ShFam_Hor_Sec_isHolTo_symm
 -- name    : GlobalTheory.ShFam.Hor.Sec.isHolTo_symm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:40:40.764106+00:00
 -- url     : https://prove2.me/theorems/048ca9f9-c4fa-5f3d-9852-5a75d48c41cc

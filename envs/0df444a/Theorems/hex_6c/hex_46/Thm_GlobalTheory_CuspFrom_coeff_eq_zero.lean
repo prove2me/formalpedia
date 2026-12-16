@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_46.Thm_GlobalTheory_CuspFrom_coeff_eq_zero
 -- name    : GlobalTheory.CuspFrom.coeff_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:40:14.118065+00:00
 -- url     : https://prove2.me/theorems/6c46ed1d-5426-51b2-a1b9-90fdc3a17618

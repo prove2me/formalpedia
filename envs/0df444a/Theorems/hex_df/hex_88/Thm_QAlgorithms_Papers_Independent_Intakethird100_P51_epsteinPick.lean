@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_88.Thm_QAlgorithms_Papers_Independent_Intakethird100_P51_epsteinPick
 -- name    : QAlgorithms.Papers.Independent.Intakethird100.P51.epsteinPick
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-11-01T06:06:17.226692+00:00
 -- url     : https://prove2.me/theorems/df88c2e7-c510-43cc-b1b1-0e11581b0180

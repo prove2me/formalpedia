@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_65.Thm_GlobalTheory_TwU_WildChar_readsK_twist
 -- name    : GlobalTheory.TwU.WildChar.readsK_twist
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:07:32.033637+00:00
 -- url     : https://prove2.me/theorems/9665ebda-a5d6-514b-94b1-5e459257ebdf

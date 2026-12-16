@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_96.Thm_GlobalTheory_TwBack_famFE_of_tfe
 -- name    : GlobalTheory.TwBack.famFE_of_tfe
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:08:10.196771+00:00
 -- url     : https://prove2.me/theorems/6996ff97-95f2-5287-9cb5-01b1e5e4c24b

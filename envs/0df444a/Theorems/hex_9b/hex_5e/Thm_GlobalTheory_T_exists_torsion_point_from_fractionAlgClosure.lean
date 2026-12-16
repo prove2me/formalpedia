@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_5e.Thm_GlobalTheory_T_exists_torsion_point_from_fractionAlgClosure
 -- name    : GlobalTheory.T.exists_torsion_point_from_fractionAlgClosure
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:12:58.582411+00:00
 -- url     : https://prove2.me/theorems/9b5e2ab8-0e60-5e8a-8269-bb31f3b1c347

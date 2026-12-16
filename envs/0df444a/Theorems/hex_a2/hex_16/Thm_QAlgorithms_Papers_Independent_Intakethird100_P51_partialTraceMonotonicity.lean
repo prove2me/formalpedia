@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_16.Thm_QAlgorithms_Papers_Independent_Intakethird100_P51_partialTraceMonotonicity
 -- name    : QAlgorithms.Papers.Independent.Intakethird100.P51.partialTraceMonotonicity
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-11-01T05:55:58.410876+00:00
 -- url     : https://prove2.me/theorems/a2160c46-24f0-4454-bedc-25ccf0ed7f4b

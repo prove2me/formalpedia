@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_68.Thm_GlobalTheory_TwU_XiTwo_xiL_map
 -- name    : GlobalTheory.TwU.XiTwo.xiL_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:06:24.825194+00:00
 -- url     : https://prove2.me/theorems/406899d4-3e49-5cae-8090-5a9d0404f4bc

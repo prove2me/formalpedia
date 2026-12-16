@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_b9.Thm_GlobalTheory_CxConn_eq_of_holoOn_univ
 -- name    : GlobalTheory.CxConn.eq_of_holoOn_univ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:20:39.315045+00:00
 -- url     : https://prove2.me/theorems/33b905ed-fd30-5d74-a553-d434e499bc27

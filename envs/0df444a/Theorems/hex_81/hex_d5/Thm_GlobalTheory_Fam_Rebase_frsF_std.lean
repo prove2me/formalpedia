@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_d5.Thm_GlobalTheory_Fam_Rebase_frsF_std
 -- name    : GlobalTheory.Fam.Rebase.frsF_std
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:22:54.69792+00:00
 -- url     : https://prove2.me/theorems/81d522ea-342f-51c5-abf0-a3d0f77cfaf9

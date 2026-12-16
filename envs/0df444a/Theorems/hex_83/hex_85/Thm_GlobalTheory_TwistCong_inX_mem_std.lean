@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_85.Thm_GlobalTheory_TwistCong_inX_mem_std
 -- name    : GlobalTheory.TwistCong.inX_mem_std
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:44:40.170762+00:00
 -- url     : https://prove2.me/theorems/83854791-fc81-563c-ac86-dd22cd8fe239

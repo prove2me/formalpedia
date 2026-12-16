@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_0a.Thm_GlobalTheory_LocM_MapComp_sameFlag_symm
 -- name    : GlobalTheory.LocM.MapComp.sameFlag_symm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:30:15.469657+00:00
 -- url     : https://prove2.me/theorems/510aa338-8ea6-5c1e-8d77-d8bead8a3e3d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_f5.Thm_GlobalTheory_TwistRat_curveOver_of_rayIn
 -- name    : GlobalTheory.TwistRat.curveOver_of_rayIn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:45:36.374153+00:00
 -- url     : https://prove2.me/theorems/ecf5ff75-460e-523a-903e-22d233bc77b7

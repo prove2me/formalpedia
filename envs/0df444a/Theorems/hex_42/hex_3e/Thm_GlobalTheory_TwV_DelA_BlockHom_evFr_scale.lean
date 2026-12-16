@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_3e.Thm_GlobalTheory_TwV_DelA_BlockHom_evFr_scale
 -- name    : GlobalTheory.TwV.DelA.BlockHom.evFr_scale
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:15:30.076564+00:00
 -- url     : https://prove2.me/theorems/423e815c-2ed7-5103-83b6-a94aef28d29f

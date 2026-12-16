@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_43.Thm_GlobalTheory_T_last_step_local_factor_target_law_top_level
 -- name    : GlobalTheory.T.last_step_local_factor_target_law_top_level
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:26:02.167535+00:00
 -- url     : https://prove2.me/theorems/6d433bf3-5530-5f9a-80ef-f934af0aa75c

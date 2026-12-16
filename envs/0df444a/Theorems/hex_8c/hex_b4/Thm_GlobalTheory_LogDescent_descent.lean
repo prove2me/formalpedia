@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_b4.Thm_GlobalTheory_LogDescent_descent
 -- name    : GlobalTheory.LogDescent.descent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:49:06.909681+00:00
 -- url     : https://prove2.me/theorems/8cb4bc65-3abd-5ed3-ae96-b046bad2c666

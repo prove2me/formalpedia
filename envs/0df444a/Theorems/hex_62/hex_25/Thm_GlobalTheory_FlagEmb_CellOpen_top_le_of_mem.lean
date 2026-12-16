@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_25.Thm_GlobalTheory_FlagEmb_CellOpen_top_le_of_mem
 -- name    : GlobalTheory.FlagEmb.CellOpen.top_le_of_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:21:24.927238+00:00
 -- url     : https://prove2.me/theorems/6225710f-dfdf-58a8-82a4-e53aa48794c8

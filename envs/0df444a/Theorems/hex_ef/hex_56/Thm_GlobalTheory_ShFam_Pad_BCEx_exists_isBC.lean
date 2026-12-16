@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_56.Thm_GlobalTheory_ShFam_Pad_BCEx_exists_isBC
 -- name    : GlobalTheory.ShFam.Pad.BCEx.exists_isBC
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:28:23.934171+00:00
 -- url     : https://prove2.me/theorems/ef5636de-ca06-5a2f-857e-83a36aee06d1

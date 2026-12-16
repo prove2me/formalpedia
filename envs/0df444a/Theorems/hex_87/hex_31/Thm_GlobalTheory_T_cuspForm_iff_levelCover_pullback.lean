@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_31.Thm_GlobalTheory_T_cuspForm_iff_levelCover_pullback
 -- name    : GlobalTheory.T.cuspForm_iff_levelCover_pullback
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T09:37:37.079704+00:00
 -- url     : https://prove2.me/theorems/8731baa3-a115-5c44-b4a7-1df77c432c45

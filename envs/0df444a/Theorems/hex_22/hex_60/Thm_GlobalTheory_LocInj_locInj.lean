@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_60.Thm_GlobalTheory_LocInj_locInj
 -- name    : GlobalTheory.LocInj.locInj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:32:00.531694+00:00
 -- url     : https://prove2.me/theorems/22609cf8-cab4-50dd-843c-01c16f59087d

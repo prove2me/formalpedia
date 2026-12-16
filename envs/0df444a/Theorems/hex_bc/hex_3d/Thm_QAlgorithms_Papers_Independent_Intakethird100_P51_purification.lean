@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_3d.Thm_QAlgorithms_Papers_Independent_Intakethird100_P51_purification
 -- name    : QAlgorithms.Papers.Independent.Intakethird100.P51.purification
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-11-01T05:50:00.407149+00:00
 -- url     : https://prove2.me/theorems/bc3de5eb-6ffa-4a07-8ab1-a2728bb66f6c

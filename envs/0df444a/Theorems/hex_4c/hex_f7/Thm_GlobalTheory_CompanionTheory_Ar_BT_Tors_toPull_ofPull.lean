@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_f7.Thm_GlobalTheory_CompanionTheory_Ar_BT_Tors_toPull_ofPull
 -- name    : GlobalTheory.CompanionTheory.Ar.BT.Tors.toPull_ofPull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:03:00.704024+00:00
 -- url     : https://prove2.me/theorems/4cf7c459-9bc3-584b-b54f-ced45b3d8f8c

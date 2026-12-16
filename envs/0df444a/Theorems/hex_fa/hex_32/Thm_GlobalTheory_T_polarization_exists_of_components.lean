@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_32.Thm_GlobalTheory_T_polarization_exists_of_components
 -- name    : GlobalTheory.T.polarization_exists_of_components
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:07:58.013751+00:00
 -- url     : https://prove2.me/theorems/fa32c495-f792-5cbc-bc82-e7a137818506

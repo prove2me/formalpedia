@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_64.Thm_GlobalTheory_T_exists_coproductThickening_quotient_freeThickening
 -- name    : GlobalTheory.T.exists_coproductThickening_quotient_freeThickening
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:04:44.19348+00:00
 -- url     : https://prove2.me/theorems/1364281a-c426-5bf9-b50d-b7435e762d4f

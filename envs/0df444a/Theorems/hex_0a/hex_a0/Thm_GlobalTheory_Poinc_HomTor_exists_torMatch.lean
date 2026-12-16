@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_a0.Thm_GlobalTheory_Poinc_HomTor_exists_torMatch
 -- name    : GlobalTheory.Poinc.HomTor.exists_torMatch
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T09:04:08.006552+00:00
 -- url     : https://prove2.me/theorems/0aa0f8c5-abff-5c3a-a026-11e870c9083f

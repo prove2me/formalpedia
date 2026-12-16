@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_68.Thm_GlobalTheory_TwistRat_Right_infPart_jI
 -- name    : GlobalTheory.TwistRat.Right.infPart_jI
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:45:14.521485+00:00
 -- url     : https://prove2.me/theorems/3b68eb18-8cb7-5d23-8696-0bf0901639a6

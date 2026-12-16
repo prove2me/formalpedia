@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_7a.Thm_GlobalTheory_FrameRead_reads_rank
 -- name    : GlobalTheory.FrameRead.reads_rank
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T17:20:00.219481+00:00
 -- url     : https://prove2.me/theorems/467aa19c-9670-5a48-b927-436d44bdc94e

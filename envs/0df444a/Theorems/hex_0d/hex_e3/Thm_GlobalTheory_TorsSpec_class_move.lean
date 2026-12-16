@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_e3.Thm_GlobalTheory_TorsSpec_class_move
 -- name    : GlobalTheory.TorsSpec.class_move
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:54:05.182731+00:00
 -- url     : https://prove2.me/theorems/0de3b358-828d-5338-a6ef-806091778393

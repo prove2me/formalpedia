@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_48.Thm_GlobalTheory_DetLine_CoverU_exists_eigBasisAt
 -- name    : GlobalTheory.DetLine.CoverU.exists_eigBasisAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:19:01.835363+00:00
 -- url     : https://prove2.me/theorems/824834b9-dde8-580c-843a-af758dcbe7e0

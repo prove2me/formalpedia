@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_97.Thm_GlobalTheory_ThK_IndCentre_finite_centre_of_isInd_of
 -- name    : GlobalTheory.ThK.IndCentre.finite_centre_of_isInd_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:45:24.363655+00:00
 -- url     : https://prove2.me/theorems/5e97cbd2-3dee-52b3-8a42-06e1f0c89806

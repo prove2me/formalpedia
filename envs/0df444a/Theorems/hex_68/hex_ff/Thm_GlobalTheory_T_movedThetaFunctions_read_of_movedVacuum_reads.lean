@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_ff.Thm_GlobalTheory_T_movedThetaFunctions_read_of_movedVacuum_reads
 -- name    : GlobalTheory.T.movedThetaFunctions_read_of_movedVacuum_reads
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:35:49.132316+00:00
 -- url     : https://prove2.me/theorems/68ffbae7-a3dd-5bac-a9a4-c1df7bf4375f

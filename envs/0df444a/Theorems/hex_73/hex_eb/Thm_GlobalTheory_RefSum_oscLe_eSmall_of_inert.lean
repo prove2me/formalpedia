@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_eb.Thm_GlobalTheory_RefSum_oscLe_eSmall_of_inert
 -- name    : GlobalTheory.RefSum.oscLe_eSmall_of_inert
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:57:13.386094+00:00
 -- url     : https://prove2.me/theorems/73eb38d4-a070-58df-bd3f-662fb90ad981

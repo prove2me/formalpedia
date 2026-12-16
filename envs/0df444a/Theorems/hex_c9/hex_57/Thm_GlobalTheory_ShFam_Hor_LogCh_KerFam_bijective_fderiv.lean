@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_57.Thm_GlobalTheory_ShFam_Hor_LogCh_KerFam_bijective_fderiv
 -- name    : GlobalTheory.ShFam.Hor.LogCh.KerFam.bijective_fderiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:28:17.290295+00:00
 -- url     : https://prove2.me/theorems/c9578e3c-4645-5763-8ee8-789adfc9a26e

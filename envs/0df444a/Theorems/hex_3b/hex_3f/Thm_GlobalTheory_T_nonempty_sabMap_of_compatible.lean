@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_3f.Thm_GlobalTheory_T_nonempty_sabMap_of_compatible
 -- name    : GlobalTheory.T.nonempty_sabMap_of_compatible
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-11T05:29:33.844211+00:00
 -- url     : https://prove2.me/theorems/3b3f34f4-f379-55f5-94a4-f0e6297f9445

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_50.Thm_GlobalTheory_PenChart_mem_cosetIn_smul
 -- name    : GlobalTheory.PenChart.mem_cosetIn_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:25:38.433383+00:00
 -- url     : https://prove2.me/theorems/795009ee-e302-54db-884b-dfedee2023bd

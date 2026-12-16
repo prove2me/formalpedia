@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_b0.Thm_GlobalTheory_Nef_linesLE_zero_of_sub_lie
 -- name    : GlobalTheory.Nef.linesLE_zero_of_sub_lie
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:35:00.727289+00:00
 -- url     : https://prove2.me/theorems/c0b0dcf3-06a7-5e04-804a-64990c9ee8a8

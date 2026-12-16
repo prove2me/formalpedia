@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_32.Thm_GlobalTheory_TopVol_InKConj_conj_mem_levG
 -- name    : GlobalTheory.TopVol.InKConj.conj_mem_levG
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:41:17.662803+00:00
 -- url     : https://prove2.me/theorems/8632420d-e195-5dc6-bf48-4366798d5e6f

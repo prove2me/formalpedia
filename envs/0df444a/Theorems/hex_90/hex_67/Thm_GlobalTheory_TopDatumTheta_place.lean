@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_67.Thm_GlobalTheory_TopDatumTheta_place
 -- name    : GlobalTheory.TopDatumTheta.place
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:25:26.196085+00:00
 -- url     : https://prove2.me/theorems/9067bbec-1944-57f4-8035-f393b738facb

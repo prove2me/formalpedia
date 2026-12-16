@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_a3.Thm_GlobalTheory_FlagEmb_CauchyBinet_lform_plk
 -- name    : GlobalTheory.FlagEmb.CauchyBinet.lform_plk
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:59:46.213469+00:00
 -- url     : https://prove2.me/theorems/daa3f5eb-d3f8-5d7c-b65f-4635a956857e

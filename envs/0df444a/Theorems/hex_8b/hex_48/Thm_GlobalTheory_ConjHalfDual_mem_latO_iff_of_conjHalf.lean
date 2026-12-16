@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_48.Thm_GlobalTheory_ConjHalfDual_mem_latO_iff_of_conjHalf
 -- name    : GlobalTheory.ConjHalfDual.mem_latO_iff_of_conjHalf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:16:14.679137+00:00
 -- url     : https://prove2.me/theorems/8b4841bb-5c18-5770-b9e5-34074fe87e79

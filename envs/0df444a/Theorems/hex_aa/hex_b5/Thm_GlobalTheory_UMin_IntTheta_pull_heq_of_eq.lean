@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_b5.Thm_GlobalTheory_UMin_IntTheta_pull_heq_of_eq
 -- name    : GlobalTheory.UMin.IntTheta.pull_heq_of_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:55:42.309817+00:00
 -- url     : https://prove2.me/theorems/aab5fb62-df4e-5c8f-b44d-3df242021f67

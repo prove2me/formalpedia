@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_b7.Thm_GlobalTheory_TwistCong_conj_extE_cong
 -- name    : GlobalTheory.TwistCong.conj_extE_cong
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:59:07.331381+00:00
 -- url     : https://prove2.me/theorems/ccb74565-c176-5a01-8489-ff27ab2da4dc

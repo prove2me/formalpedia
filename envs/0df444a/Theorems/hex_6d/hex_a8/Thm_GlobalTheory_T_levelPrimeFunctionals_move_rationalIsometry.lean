@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_a8.Thm_GlobalTheory_T_levelPrimeFunctionals_move_rationalIsometry
 -- name    : GlobalTheory.T.levelPrimeFunctionals_move_rationalIsometry
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:27:19.027328+00:00
 -- url     : https://prove2.me/theorems/6da87b02-1b66-59c9-a35c-34260a4b1e41

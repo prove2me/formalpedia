@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_f8.Thm_GlobalTheory_TwV_DelA_blkC_atR_read
 -- name    : GlobalTheory.TwV.DelA.blkC_atR_read
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T08:31:03.473774+00:00
 -- url     : https://prove2.me/theorems/4df86216-67eb-5f48-a84f-6826e9383049

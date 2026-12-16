@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_05.Thm_GlobalTheory_TupLevel_odd_levC
 -- name    : GlobalTheory.TupLevel.odd_levC
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:06:16.972097+00:00
 -- url     : https://prove2.me/theorems/2c05565b-351a-5279-9d60-288f568c2c51

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_fa.Thm_GlobalTheory_SS_potModel_semiAbelian_torusExtension
 -- name    : GlobalTheory.SS.potModel_semiAbelian_torusExtension
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T09:15:27.30189+00:00
 -- url     : https://prove2.me/theorems/7cfa14cb-9334-52b3-9e1e-1a81ce6c9d31

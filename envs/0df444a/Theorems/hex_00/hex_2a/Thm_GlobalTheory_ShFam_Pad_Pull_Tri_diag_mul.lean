@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_2a.Thm_GlobalTheory_ShFam_Pad_Pull_Tri_diag_mul
 -- name    : GlobalTheory.ShFam.Pad.Pull.Tri.diag_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:22:59.838829+00:00
 -- url     : https://prove2.me/theorems/002ac605-0e1b-5daa-b441-fd5bafb5c76f

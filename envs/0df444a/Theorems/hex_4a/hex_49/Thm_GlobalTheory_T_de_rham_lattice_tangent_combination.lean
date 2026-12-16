@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_49.Thm_GlobalTheory_T_de_rham_lattice_tangent_combination
 -- name    : GlobalTheory.T.de_rham_lattice_tangent_combination
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:52:07.394608+00:00
 -- url     : https://prove2.me/theorems/4a4980b0-003d-5d30-bfed-2b9c8966221a

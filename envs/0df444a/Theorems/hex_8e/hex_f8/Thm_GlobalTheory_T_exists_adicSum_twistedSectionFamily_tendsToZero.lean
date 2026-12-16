@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_f8.Thm_GlobalTheory_T_exists_adicSum_twistedSectionFamily_tendsToZero
 -- name    : GlobalTheory.T.exists_adicSum_twistedSectionFamily_tendsToZero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:09:23.297408+00:00
 -- url     : https://prove2.me/theorems/8ef8b553-3345-5a22-a217-b2689c6b2a1c

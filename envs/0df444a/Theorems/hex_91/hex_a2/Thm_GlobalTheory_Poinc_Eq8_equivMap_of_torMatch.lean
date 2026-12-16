@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_a2.Thm_GlobalTheory_Poinc_Eq8_equivMap_of_torMatch
 -- name    : GlobalTheory.Poinc.Eq8.equivMap_of_torMatch
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T11:34:44.263962+00:00
 -- url     : https://prove2.me/theorems/91a2bbfd-d8e5-51ca-a3b9-ed483a6ac219

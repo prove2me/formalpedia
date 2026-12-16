@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_d6.Thm_GlobalTheory_T_heightInequality_definite_liftIndex
 -- name    : GlobalTheory.T.heightInequality_definite_liftIndex
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T04:34:33.373226+00:00
 -- url     : https://prove2.me/theorems/37d62c29-b7ae-561c-a3a6-c8268d27fc9b

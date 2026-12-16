@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_d8.Thm_GlobalTheory_IdemKerDiv_intAt_inv_mul
 -- name    : GlobalTheory.IdemKerDiv.intAt_inv_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:22:46.826769+00:00
 -- url     : https://prove2.me/theorems/c6d8ffc9-b1b3-52e8-9621-b8018ac22901

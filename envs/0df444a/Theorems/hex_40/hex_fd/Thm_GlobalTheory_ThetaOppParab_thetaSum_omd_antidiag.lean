@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_fd.Thm_GlobalTheory_ThetaOppParab_thetaSum_omd_antidiag
 -- name    : GlobalTheory.ThetaOppParab.thetaSum_omd_antidiag
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:21:12.610968+00:00
 -- url     : https://prove2.me/theorems/40fdf33f-63ed-5df8-bf2b-08f297dc2e7d

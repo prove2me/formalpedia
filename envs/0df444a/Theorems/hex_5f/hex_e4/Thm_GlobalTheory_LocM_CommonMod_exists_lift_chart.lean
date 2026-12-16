@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_e4.Thm_GlobalTheory_LocM_CommonMod_exists_lift_chart
 -- name    : GlobalTheory.LocM.CommonMod.exists_lift_chart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:59:51.512754+00:00
 -- url     : https://prove2.me/theorems/5fe4b6d5-fe62-5a6b-a46a-b978f93af7fd

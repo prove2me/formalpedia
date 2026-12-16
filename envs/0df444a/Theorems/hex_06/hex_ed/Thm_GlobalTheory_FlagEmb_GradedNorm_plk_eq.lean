@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_ed.Thm_GlobalTheory_FlagEmb_GradedNorm_plk_eq
 -- name    : GlobalTheory.FlagEmb.GradedNorm.plk_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:21:42.780957+00:00
 -- url     : https://prove2.me/theorems/06eddd78-dbff-53aa-8a17-a2b425ac1b54

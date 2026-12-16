@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_52.Thm_GlobalTheory_T_smooth_generic_of_iso
 -- name    : GlobalTheory.T.smooth_generic_of_iso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:35:47.752327+00:00
 -- url     : https://prove2.me/theorems/79528f59-14d2-5c83-8ad2-570b07b5bbc9

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_9f.Thm_GlobalTheory_ThetaQuasiFinite_finite_theta_fibres
 -- name    : GlobalTheory.ThetaQuasiFinite.finite_theta_fibres
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:26:29.511479+00:00
 -- url     : https://prove2.me/theorems/999f6a2d-1034-582b-921b-1f645a203fa0

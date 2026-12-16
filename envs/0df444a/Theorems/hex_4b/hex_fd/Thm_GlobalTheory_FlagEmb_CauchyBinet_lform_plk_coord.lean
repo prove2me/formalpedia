@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_fd.Thm_GlobalTheory_FlagEmb_CauchyBinet_lform_plk_coord
 -- name    : GlobalTheory.FlagEmb.CauchyBinet.lform_plk_coord
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:18:59.306871+00:00
 -- url     : https://prove2.me/theorems/4bfd46b2-8ac5-59f7-ac25-c2d3ad6cf88d

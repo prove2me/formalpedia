@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_5e.Thm_GlobalTheory_StepSplit_main_alt_alt
 -- name    : GlobalTheory.StepSplit.main_alt_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:21:39.985747+00:00
 -- url     : https://prove2.me/theorems/115e5c5c-89ff-54cc-97d2-18bdd063aa02

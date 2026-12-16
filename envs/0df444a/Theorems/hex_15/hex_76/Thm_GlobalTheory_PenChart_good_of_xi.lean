@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_76.Thm_GlobalTheory_PenChart_good_of_xi
 -- name    : GlobalTheory.PenChart.good_of_xi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:14:39.845379+00:00
 -- url     : https://prove2.me/theorems/1576b46b-a002-5079-b6c6-a254560ce05e

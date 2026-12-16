@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_0e.Thm_GlobalTheory_ThKDerSmall_exists_der
 -- name    : GlobalTheory.ThKDerSmall.exists_der
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:57:41.747849+00:00
 -- url     : https://prove2.me/theorems/e40e365f-2b26-5f23-a869-99aa9486c721

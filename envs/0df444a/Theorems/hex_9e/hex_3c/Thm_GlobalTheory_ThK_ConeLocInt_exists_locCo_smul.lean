@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_3c.Thm_GlobalTheory_ThK_ConeLocInt_exists_locCo_smul
 -- name    : GlobalTheory.ThK.ConeLocInt.exists_locCo_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:40:47.439486+00:00
 -- url     : https://prove2.me/theorems/9e3cb811-d85a-5b62-9a6f-7fa90d0831a7

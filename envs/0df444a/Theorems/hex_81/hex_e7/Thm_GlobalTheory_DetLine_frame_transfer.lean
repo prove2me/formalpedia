@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_e7.Thm_GlobalTheory_DetLine_frame_transfer
 -- name    : GlobalTheory.DetLine.frame_transfer
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:58:57.952594+00:00
 -- url     : https://prove2.me/theorems/81e73f26-107b-5f18-ab4d-3acb56bc0ca6

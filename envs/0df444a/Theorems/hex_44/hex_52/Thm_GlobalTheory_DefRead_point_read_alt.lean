@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_52.Thm_GlobalTheory_DefRead_point_read_alt
 -- name    : GlobalTheory.DefRead.point_read_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:38:45.560699+00:00
 -- url     : https://prove2.me/theorems/4452665d-98c2-5edc-92f0-8b8fe1b73638

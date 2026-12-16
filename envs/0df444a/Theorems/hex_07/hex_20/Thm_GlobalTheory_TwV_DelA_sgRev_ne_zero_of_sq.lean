@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_20.Thm_GlobalTheory_TwV_DelA_sgRev_ne_zero_of_sq
 -- name    : GlobalTheory.TwV.DelA.sgRev_ne_zero_of_sq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:44:24.421772+00:00
 -- url     : https://prove2.me/theorems/0720090d-b604-55f7-a6fc-bc5ddee55d28

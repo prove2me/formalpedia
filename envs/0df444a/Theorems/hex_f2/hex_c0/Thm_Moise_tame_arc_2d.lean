@@ -9,7 +9,7 @@
 -- statement:
 --   Let $\alpha : [0,1] \to \mathbb{R}^2$ be a continuous injective map. Then there exists a homeomorphism $h : \mathbb{R}^2 \to \mathbb{R}^2$ such that $h(\alpha(t)) = (t, 0)$ for all $t \in [0,1]$.
 -- source:
---   E. E. Moise, Geometric Topology in Dimensions 2 and 3, Springer GTM 47, 1977, Chapter 10, pp. 71–76.
+--   E. E. Moise, Geometric Topology in Dimensions 2 and 3, Springer GTM 47, 1977, Chapter 9, Problem 10 (p. 70) and Chapter 10, Theorem 4 (p. 72) & Theorem 8 (p. 76).
 
 import Mathlib.Analysis.InnerProductSpace.PiL2
 

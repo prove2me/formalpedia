@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_a7.Thm_GlobalTheory_UCovSep_uAct_baseChange
 -- name    : GlobalTheory.UCovSep.uAct_baseChange
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:53:09.783863+00:00
 -- url     : https://prove2.me/theorems/d9a7a1e6-e09e-53dd-a23c-6056dea744f3

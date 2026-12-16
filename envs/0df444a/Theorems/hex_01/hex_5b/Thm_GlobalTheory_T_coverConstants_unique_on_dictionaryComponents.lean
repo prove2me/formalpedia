@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_5b.Thm_GlobalTheory_T_coverConstants_unique_on_dictionaryComponents
 -- name    : GlobalTheory.T.coverConstants_unique_on_dictionaryComponents
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T09:00:28.457477+00:00
 -- url     : https://prove2.me/theorems/015b33d7-c503-5d37-8625-2b6136f9e8e0

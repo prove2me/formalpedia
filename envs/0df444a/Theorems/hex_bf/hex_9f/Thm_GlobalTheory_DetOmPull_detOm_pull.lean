@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_9f.Thm_GlobalTheory_DetOmPull_detOm_pull
 -- name    : GlobalTheory.DetOmPull.detOm_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:04:54.522579+00:00
 -- url     : https://prove2.me/theorems/bf9f3eb0-eb39-526b-95b0-3280178c97fd

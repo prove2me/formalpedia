@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_7c.Thm_GlobalTheory_TorusRenumber_isTorusPoint_perm
 -- name    : GlobalTheory.TorusRenumber.isTorusPoint_perm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:50:51.392272+00:00
 -- url     : https://prove2.me/theorems/aa7cbd64-6d44-5764-b060-9ebc7ab28a97

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_d7.Thm_GlobalTheory_ShFam_Hor_LogCh_Glob_act_one
 -- name    : GlobalTheory.ShFam.Hor.LogCh.Glob.act_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:31:50.2748+00:00
 -- url     : https://prove2.me/theorems/09d754d5-bd65-507b-b948-84ef62d26b6c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_59.Thm_GlobalTheory_TwV_FnlAway_fnl_away
 -- name    : GlobalTheory.TwV.FnlAway.fnl_away
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:42:49.260852+00:00
 -- url     : https://prove2.me/theorems/6f59d0ab-e83d-54ec-bdc2-e132d39776f0

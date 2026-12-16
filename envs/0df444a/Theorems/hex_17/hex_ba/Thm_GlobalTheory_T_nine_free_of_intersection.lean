@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_ba.Thm_GlobalTheory_T_nine_free_of_intersection
 -- name    : GlobalTheory.T.nine_free_of_intersection
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T09:40:25.22758+00:00
 -- url     : https://prove2.me/theorems/17baada5-c0ae-5862-b8ab-2257c2984918

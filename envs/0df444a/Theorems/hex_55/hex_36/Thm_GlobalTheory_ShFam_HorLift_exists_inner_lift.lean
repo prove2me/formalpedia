@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_36.Thm_GlobalTheory_ShFam_HorLift_exists_inner_lift
 -- name    : GlobalTheory.ShFam.HorLift.exists_inner_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:36:32.824623+00:00
 -- url     : https://prove2.me/theorems/5536f753-5e72-53c6-bc87-71c42a187da8

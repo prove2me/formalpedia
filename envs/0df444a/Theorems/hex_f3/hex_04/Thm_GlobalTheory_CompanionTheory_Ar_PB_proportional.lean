@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_04.Thm_GlobalTheory_CompanionTheory_Ar_PB_proportional
 -- name    : GlobalTheory.CompanionTheory.Ar.PB.proportional
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:22:41.199368+00:00
 -- url     : https://prove2.me/theorems/f304b926-80f5-5d2e-a100-4c6af2589025

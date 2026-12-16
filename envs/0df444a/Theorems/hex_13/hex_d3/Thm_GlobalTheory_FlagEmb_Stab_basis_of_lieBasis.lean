@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_d3.Thm_GlobalTheory_FlagEmb_Stab_basis_of_lieBasis
 -- name    : GlobalTheory.FlagEmb.Stab.basis_of_lieBasis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:23:03.005793+00:00
 -- url     : https://prove2.me/theorems/13d3f3c1-27df-58f7-9d11-6def50b285c2

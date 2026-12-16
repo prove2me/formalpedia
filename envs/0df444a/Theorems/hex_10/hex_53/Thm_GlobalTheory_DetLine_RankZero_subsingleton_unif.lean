@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_53.Thm_GlobalTheory_DetLine_RankZero_subsingleton_unif
 -- name    : GlobalTheory.DetLine.RankZero.subsingleton_unif
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:20:40.898354+00:00
 -- url     : https://prove2.me/theorems/10538b22-a829-5ad1-8199-e359ffddc783

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_dc.Thm_GlobalTheory_T_frame_function_analytic_norm
 -- name    : GlobalTheory.T.frame_function_analytic_norm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:28:38.026571+00:00
 -- url     : https://prove2.me/theorems/b4dc2f33-0ab0-5d50-8e7e-edc590ff486c

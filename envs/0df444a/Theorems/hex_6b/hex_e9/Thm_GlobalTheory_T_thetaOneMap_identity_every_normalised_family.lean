@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_e9.Thm_GlobalTheory_T_thetaOneMap_identity_every_normalised_family
 -- name    : GlobalTheory.T.thetaOneMap_identity_every_normalised_family
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T09:23:29.102471+00:00
 -- url     : https://prove2.me/theorems/6be93c05-4bf7-5dfc-b502-2dc27b4fa43a

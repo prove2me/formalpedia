@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_04.Thm_GlobalTheory_ShFam_HolFrames_holTan_dualMap
 -- name    : GlobalTheory.ShFam.HolFrames.holTan_dualMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:24:27.144354+00:00
 -- url     : https://prove2.me/theorems/1404d5ba-0e31-5d9d-8b60-f607f62a7903

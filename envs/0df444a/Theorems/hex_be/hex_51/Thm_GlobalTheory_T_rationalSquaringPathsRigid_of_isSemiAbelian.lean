@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_51.Thm_GlobalTheory_T_rationalSquaringPathsRigid_of_isSemiAbelian
 -- name    : GlobalTheory.T.rationalSquaringPathsRigid_of_isSemiAbelian
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:54:05.726857+00:00
 -- url     : https://prove2.me/theorems/be513d67-33f1-50be-818f-b00f2de2d8f8

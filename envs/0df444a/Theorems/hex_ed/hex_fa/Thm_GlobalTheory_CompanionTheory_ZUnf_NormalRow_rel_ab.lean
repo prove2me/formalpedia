@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_fa.Thm_GlobalTheory_CompanionTheory_ZUnf_NormalRow_rel_ab
 -- name    : GlobalTheory.CompanionTheory.ZUnf.NormalRow.rel_ab
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T11:49:23.230611+00:00
 -- url     : https://prove2.me/theorems/edfab9cf-3e7e-5b09-896d-2ec7b98e57ec

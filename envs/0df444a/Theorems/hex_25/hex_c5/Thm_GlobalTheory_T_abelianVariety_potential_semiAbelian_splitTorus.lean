@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_c5.Thm_GlobalTheory_T_abelianVariety_potential_semiAbelian_splitTorus
 -- name    : GlobalTheory.T.abelianVariety_potential_semiAbelian_splitTorus
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T09:17:48.096498+00:00
 -- url     : https://prove2.me/theorems/25c5ec57-e8f4-54a3-9849-707dc4b4c710

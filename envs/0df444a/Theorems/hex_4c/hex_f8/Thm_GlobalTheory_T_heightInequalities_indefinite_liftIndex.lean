@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_f8.Thm_GlobalTheory_T_heightInequalities_indefinite_liftIndex
 -- name    : GlobalTheory.T.heightInequalities_indefinite_liftIndex
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:52:58.743984+00:00
 -- url     : https://prove2.me/theorems/4cf8367c-ffa4-5711-8e4b-3cdf6eed4d4f

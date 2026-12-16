@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_b2.Thm_GlobalTheory_UMin_GalTh_sp_cancel
 -- name    : GlobalTheory.UMin.GalTh.sp_cancel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:56:17.895563+00:00
 -- url     : https://prove2.me/theorems/a8b2aad2-6094-5276-9d0f-130bbf35235b

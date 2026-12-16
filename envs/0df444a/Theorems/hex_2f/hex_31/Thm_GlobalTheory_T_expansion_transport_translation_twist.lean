@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_31.Thm_GlobalTheory_T_expansion_transport_translation_twist
 -- name    : GlobalTheory.T.expansion_transport_translation_twist
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:44:32.581739+00:00
 -- url     : https://prove2.me/theorems/2f3136fa-c3b6-59c7-9844-c513aebfe7e9

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_4f.Thm_GlobalTheory_T_peterssonNorm_eq_of_levelCover_pullback
 -- name    : GlobalTheory.T.peterssonNorm_eq_of_levelCover_pullback
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T09:20:58.255708+00:00
 -- url     : https://prove2.me/theorems/0f4f3598-fbbb-5ed9-a91d-7e077bc539f6

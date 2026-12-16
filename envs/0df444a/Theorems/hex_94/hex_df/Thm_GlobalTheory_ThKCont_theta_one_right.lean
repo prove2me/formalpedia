@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_df.Thm_GlobalTheory_ThKCont_theta_one_right
 -- name    : GlobalTheory.ThKCont.theta_one_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:58:14.301473+00:00
 -- url     : https://prove2.me/theorems/94dfc833-c241-5c4a-9f86-22f0ab0c1648

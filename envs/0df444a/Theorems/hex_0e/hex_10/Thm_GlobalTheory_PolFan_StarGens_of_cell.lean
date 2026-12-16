@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_10.Thm_GlobalTheory_PolFan_StarGens_of_cell
 -- name    : GlobalTheory.PolFan.StarGens.of_cell
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:45:55.620186+00:00
 -- url     : https://prove2.me/theorems/0e104fd8-2fb1-5178-83ff-5c5baf82811e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_e2.Thm_GlobalTheory_TwV_SPull_kerTh_prop
 -- name    : GlobalTheory.TwV.SPull.kerTh_prop
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:44:59.5253+00:00
 -- url     : https://prove2.me/theorems/f9e2b516-49f7-5fc7-a6e8-36d9951a20c3

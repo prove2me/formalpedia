@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_33.Thm_GlobalTheory_Mum_UpExt_torsion_from_closure
 -- name    : GlobalTheory.Mum.UpExt.torsion_from_closure
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:45:01.856967+00:00
 -- url     : https://prove2.me/theorems/9933153d-0ef1-538b-ac53-1dc3918e91eb

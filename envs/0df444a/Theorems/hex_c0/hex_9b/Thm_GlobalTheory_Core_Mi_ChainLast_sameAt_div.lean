@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_9b.Thm_GlobalTheory_Core_Mi_ChainLast_sameAt_div
 -- name    : GlobalTheory.Core.Mi.ChainLast.sameAt_div
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-14T06:02:11.769987+00:00
 -- url     : https://prove2.me/theorems/c09b55bd-cd51-5f7c-995e-292cace67c9e

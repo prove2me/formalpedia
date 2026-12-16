@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_d6.Thm_GlobalTheory_TranslatesDet_ssSum
 -- name    : GlobalTheory.TranslatesDet.ssSum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:54:48.052532+00:00
 -- url     : https://prove2.me/theorems/14d6bc70-5bd6-58f2-ab02-193b18e407cf

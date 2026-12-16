@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_f6.Thm_GlobalTheory_ConjHalfDual_infPart_cA_of_zero
 -- name    : GlobalTheory.ConjHalfDual.infPart_cA_of_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:25:14.420188+00:00
 -- url     : https://prove2.me/theorems/c2f6b626-fb0a-56da-9f64-2ef4f4b54db5

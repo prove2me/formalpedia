@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_ff.Thm_GlobalTheory_FlagEmb_Stab_exists_stabBasis
 -- name    : GlobalTheory.FlagEmb.Stab.exists_stabBasis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:14:21.384932+00:00
 -- url     : https://prove2.me/theorems/44ff6f5c-3534-5e00-961b-4f31e182f25c

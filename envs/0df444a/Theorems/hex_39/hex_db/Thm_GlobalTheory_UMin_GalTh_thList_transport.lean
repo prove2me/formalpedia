@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_db.Thm_GlobalTheory_UMin_GalTh_thList_transport
 -- name    : GlobalTheory.UMin.GalTh.thList_transport
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:53:18.306529+00:00
 -- url     : https://prove2.me/theorems/39db2566-e542-5115-a644-cea5792351fe

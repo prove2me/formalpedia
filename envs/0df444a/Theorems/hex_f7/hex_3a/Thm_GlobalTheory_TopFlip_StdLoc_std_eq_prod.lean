@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_3a.Thm_GlobalTheory_TopFlip_StdLoc_std_eq_prod
 -- name    : GlobalTheory.TopFlip.StdLoc.std_eq_prod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:40:17.105284+00:00
 -- url     : https://prove2.me/theorems/f73a169e-3b1f-5404-8f98-fb47e214a49b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_bd.Thm_GlobalTheory_Mum_unimodLattice
 -- name    : GlobalTheory.Mum.unimodLattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T08:27:31.731526+00:00
 -- url     : https://prove2.me/theorems/90bdbf9f-2c62-5061-adb0-e5a5348e9d55

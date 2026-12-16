@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_2e.Thm_GlobalTheory_PenChart_idx_eq
 -- name    : GlobalTheory.PenChart.idx_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:29:03.991257+00:00
 -- url     : https://prove2.me/theorems/2f2e3816-b300-5cb7-8098-b905623343b6

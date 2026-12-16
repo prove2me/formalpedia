@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_5a.Thm_GlobalTheory_AdForm_Rebase_exists_frames
 -- name    : GlobalTheory.AdForm.Rebase.exists_frames
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:30:32.995667+00:00
 -- url     : https://prove2.me/theorems/135a26ea-488c-5924-8358-357e33925645

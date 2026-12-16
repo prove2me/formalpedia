@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_58.Thm_GlobalTheory_AdForm_Rebase_exists_moved
 -- name    : GlobalTheory.AdForm.Rebase.exists_moved
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:31:00.802353+00:00
 -- url     : https://prove2.me/theorems/3f589fce-d496-5b79-b47c-d4fdc1846a54

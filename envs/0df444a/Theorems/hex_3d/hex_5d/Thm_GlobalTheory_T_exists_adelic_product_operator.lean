@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_5d.Thm_GlobalTheory_T_exists_adelic_product_operator
 -- name    : GlobalTheory.T.exists_adelic_product_operator
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:58:26.800471+00:00
 -- url     : https://prove2.me/theorems/3d5d4a18-292a-54a6-9ad7-3ace5bb73920

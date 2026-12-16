@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_fa.Thm_GlobalTheory_LevelLine_line_moved
 -- name    : GlobalTheory.LevelLine.line_moved
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:06:12.885802+00:00
 -- url     : https://prove2.me/theorems/acfa28bb-040c-5495-bcff-c435988ba0de

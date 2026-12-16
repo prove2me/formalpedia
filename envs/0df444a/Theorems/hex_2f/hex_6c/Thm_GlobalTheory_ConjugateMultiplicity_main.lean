@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_6c.Thm_GlobalTheory_ConjugateMultiplicity_main
 -- name    : GlobalTheory.ConjugateMultiplicity.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:24:16.799286+00:00
 -- url     : https://prove2.me/theorems/2f6c76f7-2afb-5d51-94f2-c9679217c2bf

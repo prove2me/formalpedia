@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_30.Thm_GlobalTheory_T_line_vector_bessel_existence_alt
 -- name    : GlobalTheory.T.line_vector_bessel_existence_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:31:04.116317+00:00
 -- url     : https://prove2.me/theorems/1f301f4b-dce6-5567-a55c-290cf92b80c2

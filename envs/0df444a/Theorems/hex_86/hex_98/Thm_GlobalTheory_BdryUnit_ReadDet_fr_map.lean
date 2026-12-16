@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_98.Thm_GlobalTheory_BdryUnit_ReadDet_fr_map
 -- name    : GlobalTheory.BdryUnit.ReadDet.fr_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:16:59.251379+00:00
 -- url     : https://prove2.me/theorems/8698ef74-685d-5ab4-8b3a-1a6835b25d9e

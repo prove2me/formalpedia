@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_13.Thm_GlobalTheory_T_doubling_integral_local_factorization
 -- name    : GlobalTheory.T.doubling_integral_local_factorization
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:57:19.120097+00:00
 -- url     : https://prove2.me/theorems/b7137a5f-4ec4-5132-ab1a-10908d336464

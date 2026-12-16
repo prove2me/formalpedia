@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_5e.Thm_GlobalTheory_Poinc_HomTorChar_torMatch_of_onTorus
 -- name    : GlobalTheory.Poinc.HomTorChar.torMatch_of_onTorus
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T09:46:40.879488+00:00
 -- url     : https://prove2.me/theorems/935e0b8a-1ecd-5442-88da-d5cbc9719449

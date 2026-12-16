@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_fe.Thm_GlobalTheory_CovGmin_minimal_level_cover_is_good
 -- name    : GlobalTheory.CovGmin.minimal_level_cover_is_good
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:48:11.898795+00:00
 -- url     : https://prove2.me/theorems/b4fe5701-573f-5285-844d-5d542ca8e40e

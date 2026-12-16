@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_82.Thm_GlobalTheory_DetLine_FromGeneric_chg_comp
 -- name    : GlobalTheory.DetLine.FromGeneric.chg_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:14:39.703102+00:00
 -- url     : https://prove2.me/theorems/57829d9b-f194-561b-a13d-ffa2b4967a65

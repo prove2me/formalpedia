@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_74.Thm_GlobalTheory_TensMul_mulLin_injective
 -- name    : GlobalTheory.TensMul.mulLin_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:36:32.620848+00:00
 -- url     : https://prove2.me/theorems/78742b4d-8c43-5420-ab70-d686ef538eb3

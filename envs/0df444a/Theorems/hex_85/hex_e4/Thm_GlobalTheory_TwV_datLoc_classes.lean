@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_e4.Thm_GlobalTheory_TwV_datLoc_classes
 -- name    : GlobalTheory.TwV.datLoc_classes
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:40:50.368562+00:00
 -- url     : https://prove2.me/theorems/85e48591-d012-5403-873c-c115f0cb210d

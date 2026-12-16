@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_de.Thm_GlobalTheory_CompanionTheory_Ar_Flat_FlatFirstTheorem_exists_infNorm_of_rt
 -- name    : GlobalTheory.CompanionTheory.Ar.Flat.FlatFirstTheorem.exists_infNorm_of_rt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T11:34:42.727989+00:00
 -- url     : https://prove2.me/theorems/37de7909-9242-5eb6-a473-5e06e6bae65b

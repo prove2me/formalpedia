@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_3a.Thm_GlobalTheory_ConjRefLift_conjFun_lifts_root
 -- name    : GlobalTheory.ConjRefLift.conjFun_lifts_root
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T09:32:11.184039+00:00
 -- url     : https://prove2.me/theorems/823af725-1074-5655-9ea0-114e15ed4100

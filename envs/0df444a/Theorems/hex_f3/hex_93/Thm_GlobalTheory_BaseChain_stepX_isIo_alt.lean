@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_93.Thm_GlobalTheory_BaseChain_stepX_isIo_alt
 -- name    : GlobalTheory.BaseChain.stepX_isIo_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:17:38.476858+00:00
 -- url     : https://prove2.me/theorems/f3934b74-a225-59cf-90ee-189925b97cc3

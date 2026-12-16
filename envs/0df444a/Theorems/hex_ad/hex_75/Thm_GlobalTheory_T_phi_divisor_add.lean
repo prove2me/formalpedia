@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_75.Thm_GlobalTheory_T_phi_divisor_add
 -- name    : GlobalTheory.T.phi_divisor_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:14:43.729646+00:00
 -- url     : https://prove2.me/theorems/ad7550c1-fb23-5bda-bba5-65c70d2e5659

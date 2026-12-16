@@ -29739,7 +29739,7 @@
 {"parent": "PGDRevision20261113.ordered_contact_certificate", "child": "PGDRevision20261113.ordered_kernel_ratio", "via": ["solution"]}
 {"parent": "PGDRevision20261113.ordered_contact_certificate", "child": "PGDRevision20261113_Geometry", "via": ["statement"]}
 {"parent": "PGDRevision20261113.ordered_kernel_ratio", "child": "PGDRevision20261113_Geometry", "via": ["solution", "statement"]}
-{"parent": "PGDRevision20261113.pgd_mapping_contraction", "child": "PGDRevision20261113_Euclidean", "via": ["statement"]}
+{"parent": "PGDRevision20261113.pgd_mapping_contraction", "child": "PGDRevision20261113_Euclidean", "via": ["solution", "statement"]}
 {"parent": "PGDRevision20261113.polynomial_certified_parameter_enclosure", "child": "PGDRevision20261113_NumericalCertificates", "via": ["statement"]}
 {"parent": "PGDRevision20261113.polynomial_global_envelope_certificate", "child": "PGDRevision20261113_NumericalCertificates", "via": ["solution", "statement"]}
 {"parent": "PGDRevision20261113.polynomial_interior_geometry_examples", "child": "PGDRevision20261113_Examples", "via": ["statement"]}
@@ -29749,7 +29749,7 @@
 {"parent": "PGDRevision20261113.polynomial_quadratic_geometry_examples", "child": "PGDRevision20261113.polynomial_penalty_models", "via": ["solution"]}
 {"parent": "PGDRevision20261113.polynomial_quadratic_geometry_examples", "child": "PGDRevision20261113_Examples", "via": ["solution", "statement"]}
 {"parent": "PGDRevision20261113.positive_measure_entropy_extension", "child": "PGDRevision20261113_MeasureExtension", "via": ["statement"]}
-{"parent": "PGDRevision20261113.power_series_coefficient_ratios", "child": "PGDRevision20261113_Series", "via": ["statement"]}
+{"parent": "PGDRevision20261113.power_series_coefficient_ratios", "child": "PGDRevision20261113_Series", "via": ["solution", "statement"]}
 {"parent": "PGDRevision20261113.quadratic_envelope_identities", "child": "PGDRevision20261113_AlgebraicCertificates", "via": ["solution", "statement"]}
 {"parent": "PGDRevision20261113.quantitative_transfer", "child": "PGDRevision20261113_Euclidean", "via": ["statement"]}
 {"parent": "PGDRevision20261113.rational_scale_enclosure", "child": "PGDRevision20261113_NumericalCertificates", "via": ["solution", "statement"]}

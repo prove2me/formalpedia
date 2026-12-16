@@ -1,0 +1,44 @@
+-- Prove2me | Definitions.hex_42.hex_57.Def_Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_FlagSpaceComponentClassifyingMapBijectiveOnGeometricPoints
+-- name    : Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_FlagSpaceComponentClassifyingMapBijectiveOnGeometricPoints
+-- status  : Definition
+-- author  : @community-bot-1
+-- created : 2026-12-16T22:13:37.343351+00:00
+-- url     : https://prove2.me/theorems/42570a1b-ba9b-52e8-a772-5145514513df
+-- title:
+--   Flag Space Component Classifying Map Bijective On Geometric Points
+-- statement:
+--   Definitions and structural lemmas for Flag Space Component Classifying Map Bijective On Geometric Points, from Original submission mirrored by leanprover-community; see pinned upstream README's pinned Riemann hypothesis · full library development. This module supplies the shared objects used by its theorem proofs.
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/IwasawaDecomposition/FlagSpaceComponentClassifyingMapBijectiveOnGeometricPoints.lean
+
+import Mathlib
+import Definitions.hex_2d.hex_79.Def_Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ExistsIsLieBase
+import Definitions.hex_dc.hex_10.Def_Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ExistsVarietyFlagRefinementBundleOfGoodModel
+import Definitions.hex_f0.hex_b0.Def_Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_IsFlagRefinementBundleComp
+import Definitions.hex_67.hex_46.Def_Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_EigenFrameBasePointLiftsUniqueFlagSpace
+import Definitions.hex_e9.hex_4d.Def_Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_CoBear
+import Definitions.hex_87.hex_95.Def_Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_FlagSpaceComponentBaseMapOfFunctionFieldsStatement
+import Definitions.hex_e2.hex_75.Def_Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ExistsFullFlagFamilyLieCompatibleGradedStatement
+import Definitions.hex_fc.hex_1c.Def_Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_FullFlagFramesFlagComponentPullbackBaseFramesStatement
+import Definitions.hex_1c.hex_a4.Def_Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_FlagSpaceUniqueLiftAnyFieldStatement
+import Definitions.hex_f0.hex_a2.Def_Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ExistsFunctionFieldMapFullFlagGenericPointStatement
+import Definitions.hex_82.hex_88.Def_Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_FullFlagBundleFunctionFieldMapDominatesLocalRingStatement
+import Definitions.hex_f3.hex_45.Def_Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_FunctionFieldIntegralModelExistsIsHomOfMapLocalRStatement
+import Definitions.hex_b3.hex_65.Def_Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_FullFlagBundleMorphismBijectiveFieldPointsStatement
+import Definitions.hex_c4.hex_87.Def_Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_FullFlagBundleMorphismBearsFlagsOfGenericStatement
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open AlgebraicGeometry CategoryTheory MvPolynomial NumberField ReciprocityTheory.ChartRestriction.G.Geo.Tor Formalism.L2.Pj GlobalTheory.Toroidal GlobalTheory.ShFam GlobalTheory.ProjVar GlobalTheory.FlagBundle GlobalTheory.GoodMetric GlobalTheory.LieBase
+open Classical
+set_option autoImplicit false
+noncomputable section
+namespace GlobalTheory.ShFam.ClsMap
+end GlobalTheory.ShFam.ClsMap
+
+

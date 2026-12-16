@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_d4.Thm_GlobalTheory_T_hecke_point_eq_unipotent_frame_change_coset_rep
 -- name    : GlobalTheory.T.hecke_point_eq_unipotent_frame_change_coset_rep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T09:34:52.331876+00:00
 -- url     : https://prove2.me/theorems/2ed49989-9e06-5d92-99ed-91a6a9e51d2d

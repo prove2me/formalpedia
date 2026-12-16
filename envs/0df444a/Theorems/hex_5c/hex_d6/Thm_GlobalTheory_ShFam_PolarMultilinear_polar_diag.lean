@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_d6.Thm_GlobalTheory_ShFam_PolarMultilinear_polar_diag
 -- name    : GlobalTheory.ShFam.PolarMultilinear.polar_diag
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:13:44.077936+00:00
 -- url     : https://prove2.me/theorems/5cd62723-d417-5710-b382-4f7ad880fffe

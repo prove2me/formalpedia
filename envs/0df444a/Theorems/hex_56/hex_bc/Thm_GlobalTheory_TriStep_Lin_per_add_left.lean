@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_bc.Thm_GlobalTheory_TriStep_Lin_per_add_left
 -- name    : GlobalTheory.TriStep.Lin.per_add_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:01:12.417328+00:00
 -- url     : https://prove2.me/theorems/56bcf4ab-d056-5488-844c-e1f5e06532f0

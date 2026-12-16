@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_4d.Thm_GlobalTheory_QuoWt_weights_at_point
 -- name    : GlobalTheory.QuoWt.weights_at_point
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:43:55.919143+00:00
 -- url     : https://prove2.me/theorems/894d09f6-bc60-5d46-80d3-a56595de01cf

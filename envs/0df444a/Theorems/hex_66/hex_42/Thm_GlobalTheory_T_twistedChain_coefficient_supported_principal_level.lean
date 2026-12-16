@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_42.Thm_GlobalTheory_T_twistedChain_coefficient_supported_principal_level
 -- name    : GlobalTheory.T.twistedChain_coefficient_supported_principal_level
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:05:09.91194+00:00
 -- url     : https://prove2.me/theorems/66421e54-c055-5d4c-825f-fa55e323c0f7

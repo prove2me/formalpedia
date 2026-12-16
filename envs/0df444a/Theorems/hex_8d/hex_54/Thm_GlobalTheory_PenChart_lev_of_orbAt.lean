@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_54.Thm_GlobalTheory_PenChart_lev_of_orbAt
 -- name    : GlobalTheory.PenChart.lev_of_orbAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:44:31.666822+00:00
 -- url     : https://prove2.me/theorems/8d5445da-42e8-5f32-8348-823db7598be2

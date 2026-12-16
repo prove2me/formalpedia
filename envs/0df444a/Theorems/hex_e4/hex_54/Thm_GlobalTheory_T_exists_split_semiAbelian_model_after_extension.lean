@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_54.Thm_GlobalTheory_T_exists_split_semiAbelian_model_after_extension
 -- name    : GlobalTheory.T.exists_split_semiAbelian_model_after_extension
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:30:38.914435+00:00
 -- url     : https://prove2.me/theorems/e45433ab-b084-50a2-a28c-8d0c9e709d2c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_1a.Thm_GlobalTheory_TopMove_fock_vac_moved_top_alt
 -- name    : GlobalTheory.TopMove.fock_vac_moved_top_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:29:54.101575+00:00
 -- url     : https://prove2.me/theorems/aa1a1b81-c71d-53ca-bccb-2b07a9393eeb

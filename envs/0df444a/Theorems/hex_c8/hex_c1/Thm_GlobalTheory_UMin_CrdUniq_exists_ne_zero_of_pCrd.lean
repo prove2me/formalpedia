@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_c1.Thm_GlobalTheory_UMin_CrdUniq_exists_ne_zero_of_pCrd
 -- name    : GlobalTheory.UMin.CrdUniq.exists_ne_zero_of_pCrd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:56:36.414624+00:00
 -- url     : https://prove2.me/theorems/c8c1d152-63d4-5fc3-8e07-8cdb97f868ed

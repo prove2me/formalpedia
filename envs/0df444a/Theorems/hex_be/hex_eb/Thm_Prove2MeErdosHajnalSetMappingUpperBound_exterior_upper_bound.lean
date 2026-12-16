@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_eb.Thm_Prove2MeErdosHajnalSetMappingUpperBound_exterior_upper_bound
 -- name    : Prove2MeErdosHajnalSetMappingUpperBound.exterior_upper_bound
--- status  : Open
+-- status  : Proved
 -- author  : @cinna-davis
 -- created : 2026-12-08T05:33:10.564721+00:00
 -- url     : https://prove2.me/theorems/beebcd22-f671-5ba3-8ae5-eb332c5df109

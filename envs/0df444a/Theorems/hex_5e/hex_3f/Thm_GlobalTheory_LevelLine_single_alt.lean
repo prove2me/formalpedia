@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_3f.Thm_GlobalTheory_LevelLine_single_alt
 -- name    : GlobalTheory.LevelLine.single_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:06:03.791424+00:00
 -- url     : https://prove2.me/theorems/5e3fa202-2d46-5838-ac76-dac8240647cf

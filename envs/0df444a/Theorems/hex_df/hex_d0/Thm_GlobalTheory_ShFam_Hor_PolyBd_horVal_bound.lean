@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_d0.Thm_GlobalTheory_ShFam_Hor_PolyBd_horVal_bound
 -- name    : GlobalTheory.ShFam.Hor.PolyBd.horVal_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:35:08.874643+00:00
 -- url     : https://prove2.me/theorems/dfd0dbe4-ba63-5d51-955e-8ff1a77b4916

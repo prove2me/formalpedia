@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_99.Thm_GlobalTheory_T_exists_complexLinear_extension_coefficientMap
 -- name    : GlobalTheory.T.exists_complexLinear_extension_coefficientMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:18:52.364389+00:00
 -- url     : https://prove2.me/theorems/a199c058-83c2-592b-927d-c1cf4851bbc5

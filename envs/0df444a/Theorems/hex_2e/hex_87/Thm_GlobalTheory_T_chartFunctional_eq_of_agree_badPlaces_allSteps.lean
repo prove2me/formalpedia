@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_87.Thm_GlobalTheory_T_chartFunctional_eq_of_agree_badPlaces_allSteps
 -- name    : GlobalTheory.T.chartFunctional_eq_of_agree_badPlaces_allSteps
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:31:34.246396+00:00
 -- url     : https://prove2.me/theorems/2e87b084-38c1-5ddb-adea-788c7beb4592

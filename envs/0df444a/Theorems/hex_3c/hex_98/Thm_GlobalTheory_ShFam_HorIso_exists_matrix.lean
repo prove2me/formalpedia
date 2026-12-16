@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_98.Thm_GlobalTheory_ShFam_HorIso_exists_matrix
 -- name    : GlobalTheory.ShFam.HorIso.exists_matrix
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:29:08.973898+00:00
 -- url     : https://prove2.me/theorems/3c98ddab-4aeb-554e-b0bc-434a5e9c68fd

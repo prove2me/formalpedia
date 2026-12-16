@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_a3.Thm_GlobalTheory_T_lift_torsion_point_nilpotent
 -- name    : GlobalTheory.T.lift_torsion_point_nilpotent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:38:41.331028+00:00
 -- url     : https://prove2.me/theorems/0aa3ddb6-0bc6-56f5-b917-abcbc9a76eca

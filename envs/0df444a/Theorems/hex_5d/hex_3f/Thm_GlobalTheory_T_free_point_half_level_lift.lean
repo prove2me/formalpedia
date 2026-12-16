@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_3f.Thm_GlobalTheory_T_free_point_half_level_lift
 -- name    : GlobalTheory.T.free_point_half_level_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:11:07.091499+00:00
 -- url     : https://prove2.me/theorems/5d3f2b34-4cc0-50ce-a512-8e75f717a008

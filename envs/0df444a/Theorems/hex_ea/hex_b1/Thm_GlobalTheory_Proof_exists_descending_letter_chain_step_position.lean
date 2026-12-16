@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_b1.Thm_GlobalTheory_Proof_exists_descending_letter_chain_step_position
 -- name    : GlobalTheory.Proof.exists_descending_letter_chain.step_position
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:34:08.392978+00:00
 -- url     : https://prove2.me/theorems/eab1d112-4ff0-58f0-9a2d-48b3ff9f445f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_75.Thm_GlobalTheory_T_exists_unimodular_frame_inertPlace
 -- name    : GlobalTheory.T.exists_unimodular_frame_inertPlace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:44:51.755054+00:00
 -- url     : https://prove2.me/theorems/b2752517-5518-5397-91f5-966584e6d9e4

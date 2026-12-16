@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_a1.Thm_GlobalTheory_CptConst_exists_eq_algX
 -- name    : GlobalTheory.CptConst.exists_eq_algX
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:18:16.709839+00:00
 -- url     : https://prove2.me/theorems/30a1cfd9-3378-50aa-8f3a-4c3920859bdb

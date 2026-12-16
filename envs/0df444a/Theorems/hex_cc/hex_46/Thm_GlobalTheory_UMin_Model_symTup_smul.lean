@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_46.Thm_GlobalTheory_UMin_Model_symTup_smul
 -- name    : GlobalTheory.UMin.Model.symTup_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:49:51.364606+00:00
 -- url     : https://prove2.me/theorems/cc46881d-2c2b-5d64-b2b0-7366c4ddc5a8

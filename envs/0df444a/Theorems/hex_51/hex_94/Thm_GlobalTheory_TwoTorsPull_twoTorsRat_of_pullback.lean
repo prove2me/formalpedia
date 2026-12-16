@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_94.Thm_GlobalTheory_TwoTorsPull_twoTorsRat_of_pullback
 -- name    : GlobalTheory.TwoTorsPull.twoTorsRat_of_pullback
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:50:10.492486+00:00
 -- url     : https://prove2.me/theorems/51942fc4-8c3d-5be8-b2f8-a819d3133eb0

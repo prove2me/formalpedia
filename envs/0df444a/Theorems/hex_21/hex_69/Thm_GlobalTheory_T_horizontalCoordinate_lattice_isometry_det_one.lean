@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_69.Thm_GlobalTheory_T_horizontalCoordinate_lattice_isometry_det_one
 -- name    : GlobalTheory.T.horizontalCoordinate_lattice_isometry_det_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:21:29.767626+00:00
 -- url     : https://prove2.me/theorems/21696013-ad52-58bc-a63a-7120519dfa0a

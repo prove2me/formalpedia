@@ -7132,7 +7132,7 @@
 {"parent": "GlobalTheory.T.witt_frame_local_langlands_unitary", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_AutomorphicForms__CuspDiscreteDecompositionGL_cc6f76c3b871ab14", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.witt_frame_local_langlands_unitary", "child": "GlobalTheory.ToricDistribution.Corr.val", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.witt_frame_local_langlands_unitary", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_MeasureFundDomLtTop", "via": ["solution", "statement"]}
-{"parent": "Prove2MeShiftedRunnerCertificates.uniform_margin_each_size", "child": "Prove2MeShiftedRunnerCertificates", "via": ["statement"]}
+{"parent": "Prove2MeShiftedRunnerCertificates.uniform_margin_each_size", "child": "Prove2MeShiftedRunnerCertificates", "via": ["solution", "statement"]}
 {"parent": "Development_WeilBound_RepresentationTheoryGL_ArchimedeanBaseChange_ArchimedeanBaseChangeProof_HeckeFubiniCompatibility_SmoothOfHolds", "child": "Development_WeilBound_RepresentationTheoryGL_ArchimedeanBaseChange_ArchimedeanBaseChangeProof_HeckeFubiniCompatibility_FinHecke", "via": ["statement"]}
 {"parent": "Development_WeilBound_RepresentationTheoryGL_ArchimedeanBaseChange_ArchimedeanBaseChangeProof_HeckeFubiniCompatibility_SmoothOfHolds", "child": "Development_WeilBound_RepresentationTheoryGL_ArchimedeanBaseChange_ArchimedeanBaseChangeProof_HeckeFubiniCompatibility_ActHcsSlice", "via": ["statement"]}
 {"parent": "Development_WeilBound_RepresentationTheoryGL_ArchimedeanBaseChange_ArchimedeanBaseChangeProof_HeckeFubiniCompatibility_SmoothOfHolds", "child": "Development_WeilBound_RepresentationTheoryGL_ArchimedeanBaseChange_ArchimedeanBaseChangeProof_HeckeFubiniCompatibility_ContinuousCoshSqrt", "via": ["statement"]}
@@ -8520,7 +8520,7 @@
 {"parent": "GlobalTheory.CplDead.apply_mem_of_mem_locP", "child": "Formalism_LocalToGlobal_Columns_FiniteSumNonzeroLargeDepth", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CplDead.apply_mem_of_mem_locP", "child": "Formalism.FourierDecayAlt.P.LEx1.L2", "via": ["solution", "statement"]}
 {"parent": "TCS500.Atlas.TCS6534", "child": "TCS500_A_Foundations", "via": ["statement"]}
-{"parent": "Prove2MeTournamentDominationConnectivity.incident_vertices_connected", "child": "Prove2MeTournamentDominationConnectivity", "via": ["statement"]}
+{"parent": "Prove2MeTournamentDominationConnectivity.incident_vertices_connected", "child": "Prove2MeTournamentDominationConnectivity", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.theta_of_heisenberg_intertwiner_bounded_at_zero", "child": "Development_AbelianVarietyTheory_BlockTheory_TwistedDiscreteSeries_TransvectionAction", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.theta_of_heisenberg_intertwiner_bounded_at_zero", "child": "Development_AbelianVarietyTheory_Definitions_LatticeFrames_IsQuasiFam", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.theta_of_heisenberg_intertwiner_bounded_at_zero", "child": "Development_AbelianVarietyTheory_PublishedTheorems_TwistedTraceFormula_UnifModGrowthOfIsUnifModerate", "via": ["solution", "statement"]}

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_b4.Thm_GlobalTheory_T_exists_field_unramified_curve
 -- name    : GlobalTheory.T.exists_field_unramified_curve
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:13:36.174312+00:00
 -- url     : https://prove2.me/theorems/d8b4a966-5e74-5be1-88c6-5a201ebb05b7

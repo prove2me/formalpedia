@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_c1.Thm_GlobalTheory_FireAtRealisation_fire
 -- name    : GlobalTheory.FireAtRealisation.fire
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T05:18:04.882419+00:00
 -- url     : https://prove2.me/theorems/7dc1a632-c2c1-5e1e-80fc-dd0d31613162

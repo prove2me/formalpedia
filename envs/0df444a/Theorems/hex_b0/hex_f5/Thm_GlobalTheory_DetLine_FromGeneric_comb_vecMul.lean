@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_f5.Thm_GlobalTheory_DetLine_FromGeneric_comb_vecMul
 -- name    : GlobalTheory.DetLine.FromGeneric.comb_vecMul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:21:18.675719+00:00
 -- url     : https://prove2.me/theorems/b0f519d3-6855-5b48-9f23-3f07c668ffef

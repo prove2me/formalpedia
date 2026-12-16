@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_b4.Thm_GlobalTheory_T_cusp_section_annihilator
 -- name    : GlobalTheory.T.cusp_section_annihilator
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T05:20:20.642883+00:00
 -- url     : https://prove2.me/theorems/08b42133-18da-5fd1-95f8-79fee7ac94dd

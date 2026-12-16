@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_b4.Thm_GlobalTheory_T_seeSaw_twistPlace_last_two_steps
 -- name    : GlobalTheory.T.seeSaw_twistPlace_last_two_steps
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:29:52.715628+00:00
 -- url     : https://prove2.me/theorems/4ab4f4dc-f198-5145-a910-ea547c0b8f6f

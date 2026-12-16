@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_28.Thm_GlobalTheory_FlatCore_CMDiff0_cmDiff_definite
 -- name    : GlobalTheory.FlatCore.CMDiff0.cmDiff_definite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T03:29:02.606421+00:00
 -- url     : https://prove2.me/theorems/b9281fbd-4b16-575c-9c2a-4f115f0ed243

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_ab.Thm_GlobalTheory_T_exists_vacuumBasePointFamily_every_tuple
 -- name    : GlobalTheory.T.exists_vacuumBasePointFamily_every_tuple
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:43:07.145347+00:00
 -- url     : https://prove2.me/theorems/34ab6e8c-bb0c-5610-8e4e-54f8bece97d5

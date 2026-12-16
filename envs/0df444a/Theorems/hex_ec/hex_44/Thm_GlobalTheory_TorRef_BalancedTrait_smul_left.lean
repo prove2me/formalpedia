@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_44.Thm_GlobalTheory_TorRef_BalancedTrait_smul_left
 -- name    : GlobalTheory.TorRef.BalancedTrait.smul_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T21:44:09.422411+00:00
 -- url     : https://prove2.me/theorems/ec44eee1-c0b5-5801-a234-1c0ee87f3699

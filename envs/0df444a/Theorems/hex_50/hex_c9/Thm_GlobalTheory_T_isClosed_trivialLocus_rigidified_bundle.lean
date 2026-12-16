@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_c9.Thm_GlobalTheory_T_isClosed_trivialLocus_rigidified_bundle
 -- name    : GlobalTheory.T.isClosed_trivialLocus_rigidified_bundle
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:17:56.243247+00:00
 -- url     : https://prove2.me/theorems/50c99f55-28ef-5b3a-9a70-8e7b0315b5a2

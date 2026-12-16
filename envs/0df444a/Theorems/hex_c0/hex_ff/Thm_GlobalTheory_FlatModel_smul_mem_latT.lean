@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_ff.Thm_GlobalTheory_FlatModel_smul_mem_latT
 -- name    : GlobalTheory.FlatModel.smul_mem_latT
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:40:07.911891+00:00
 -- url     : https://prove2.me/theorems/c0fff3e4-67f2-5fc7-9571-c6492169f0f5

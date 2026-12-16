@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_04.Thm_GlobalTheory_TwCoefFrame_exists_frame_core
 -- name    : GlobalTheory.TwCoefFrame.exists_frame_core
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:05:03.375744+00:00
 -- url     : https://prove2.me/theorems/fc04ccb6-a351-5e93-be45-e3c098bba00d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_f0.Thm_GlobalTheory_InvertIdeal_mem_basicOpen_algX
 -- name    : GlobalTheory.InvertIdeal.mem_basicOpen_algX
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:09:04.052811+00:00
 -- url     : https://prove2.me/theorems/cbf04a51-34f5-542b-b4ae-fb3326d542bd

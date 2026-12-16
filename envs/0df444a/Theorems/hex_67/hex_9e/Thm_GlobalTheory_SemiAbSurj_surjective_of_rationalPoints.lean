@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_9e.Thm_GlobalTheory_SemiAbSurj_surjective_of_rationalPoints
 -- name    : GlobalTheory.SemiAbSurj.surjective_of_rationalPoints
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:31:05.971504+00:00
 -- url     : https://prove2.me/theorems/679eea16-b808-53c1-b731-934e38009653

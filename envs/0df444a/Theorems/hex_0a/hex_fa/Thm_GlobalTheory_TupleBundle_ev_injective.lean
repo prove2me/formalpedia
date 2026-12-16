@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_fa.Thm_GlobalTheory_TupleBundle_ev_injective
 -- name    : GlobalTheory.TupleBundle.ev_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:07:12.410355+00:00
 -- url     : https://prove2.me/theorems/0afae560-4956-534f-b79d-1aace0dcf274

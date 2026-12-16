@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_74.Thm_GlobalTheory_CompanionTheory_Relay_valuation_component_unique
 -- name    : GlobalTheory.CompanionTheory.Relay.valuation_component_unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T17:44:06.234505+00:00
 -- url     : https://prove2.me/theorems/197480eb-f649-5f0f-bcfc-d31bfa1cc3a7

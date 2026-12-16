@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_de.Thm_GlobalTheory_T_exists_faithfullyFlat_algHom_etale_height_one
 -- name    : GlobalTheory.T.exists_faithfullyFlat_algHom_etale_height_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:15:45.647882+00:00
 -- url     : https://prove2.me/theorems/dcdea371-7176-5b99-b502-7ada049e94ad

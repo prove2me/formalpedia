@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_fd.Thm_GlobalTheory_FlagEmb_CellOpen_mem_linOpen_iff
 -- name    : GlobalTheory.FlagEmb.CellOpen.mem_linOpen_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:19:49.52149+00:00
 -- url     : https://prove2.me/theorems/d7fd43c6-96cd-5512-b700-94a976f70424

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_25.Thm_Prove2MePermutationDigraphGP_density_bounds
 -- name    : Prove2MePermutationDigraphGP.density_bounds
--- status  : Open
+-- status  : Proved
 -- author  : @cinna-davis
 -- created : 2026-12-08T07:51:45.678025+00:00
 -- url     : https://prove2.me/theorems/122575f5-52c4-5ddd-b935-356019fb0963

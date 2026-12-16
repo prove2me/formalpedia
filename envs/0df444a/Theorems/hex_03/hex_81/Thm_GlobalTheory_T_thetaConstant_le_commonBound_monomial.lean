@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_81.Thm_GlobalTheory_T_thetaConstant_le_commonBound_monomial
 -- name    : GlobalTheory.T.thetaConstant_le_commonBound_monomial
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:47:32.281294+00:00
 -- url     : https://prove2.me/theorems/038137a9-9dd5-582a-8408-b14f149eb9b0

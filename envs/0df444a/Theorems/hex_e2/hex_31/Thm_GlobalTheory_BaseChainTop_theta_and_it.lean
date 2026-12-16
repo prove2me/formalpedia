@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_31.Thm_GlobalTheory_BaseChainTop_theta_and_it
 -- name    : GlobalTheory.BaseChainTop.theta_and_it
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T03:44:56.889163+00:00
 -- url     : https://prove2.me/theorems/e2316156-61e5-5e86-bf5e-88d5e9db009c

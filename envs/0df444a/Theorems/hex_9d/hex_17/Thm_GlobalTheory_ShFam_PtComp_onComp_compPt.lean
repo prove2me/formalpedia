@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_17.Thm_GlobalTheory_ShFam_PtComp_onComp_compPt
 -- name    : GlobalTheory.ShFam.PtComp.onComp_compPt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:08:41.390739+00:00
 -- url     : https://prove2.me/theorems/9d173b16-d349-5e56-8228-88eea4dba9be

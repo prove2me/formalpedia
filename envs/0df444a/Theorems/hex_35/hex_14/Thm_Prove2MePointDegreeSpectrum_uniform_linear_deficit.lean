@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_14.Thm_Prove2MePointDegreeSpectrum_uniform_linear_deficit
 -- name    : Prove2MePointDegreeSpectrum.uniform_linear_deficit
--- status  : Open
+-- status  : Proved
 -- author  : @cinna-davis
 -- created : 2026-12-08T05:32:04.610248+00:00
 -- url     : https://prove2.me/theorems/3514dd85-7f6b-596b-befa-ee86558fdfc3

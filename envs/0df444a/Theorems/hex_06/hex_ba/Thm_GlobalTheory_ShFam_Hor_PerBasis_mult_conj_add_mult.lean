@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_ba.Thm_GlobalTheory_ShFam_Hor_PerBasis_mult_conj_add_mult
 -- name    : GlobalTheory.ShFam.Hor.PerBasis.mult_conj_add_mult
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:10:58.992684+00:00
 -- url     : https://prove2.me/theorems/06ba3d87-13f7-56d9-9527-569100d95f39

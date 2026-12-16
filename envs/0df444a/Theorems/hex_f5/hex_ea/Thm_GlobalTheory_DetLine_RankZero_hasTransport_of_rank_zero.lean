@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_ea.Thm_GlobalTheory_DetLine_RankZero_hasTransport_of_rank_zero
 -- name    : GlobalTheory.DetLine.RankZero.hasTransport_of_rank_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:20:37.183487+00:00
 -- url     : https://prove2.me/theorems/f5ea430b-8370-52e5-a11c-4ff7ab9e9f88

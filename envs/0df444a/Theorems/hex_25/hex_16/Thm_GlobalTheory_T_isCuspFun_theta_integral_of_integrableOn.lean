@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_16.Thm_GlobalTheory_T_isCuspFun_theta_integral_of_integrableOn
 -- name    : GlobalTheory.T.isCuspFun_theta_integral_of_integrableOn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:24:29.982222+00:00
 -- url     : https://prove2.me/theorems/2516ba2b-ac2f-5272-8aca-5e8dc91a03ed

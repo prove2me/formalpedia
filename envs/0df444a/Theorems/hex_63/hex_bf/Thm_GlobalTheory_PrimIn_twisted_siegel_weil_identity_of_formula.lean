@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_bf.Thm_GlobalTheory_PrimIn_twisted_siegel_weil_identity_of_formula
 -- name    : GlobalTheory.PrimIn.twisted_siegel_weil_identity_of_formula
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:37:10.439006+00:00
 -- url     : https://prove2.me/theorems/63bff991-a33d-541a-a401-1f42b73b1442

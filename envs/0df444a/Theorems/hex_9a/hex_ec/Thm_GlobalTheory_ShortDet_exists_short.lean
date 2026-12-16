@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_ec.Thm_GlobalTheory_ShortDet_exists_short
 -- name    : GlobalTheory.ShortDet.exists_short
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:12:09.988211+00:00
 -- url     : https://prove2.me/theorems/9aec1a97-b1f2-5eff-a566-5779b162ddbd

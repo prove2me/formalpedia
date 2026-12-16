@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_bd.Thm_GlobalTheory_CompanionTheory_Ar_BT_Tors_torsion_of_comp
 -- name    : GlobalTheory.CompanionTheory.Ar.BT.Tors.torsion_of_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:00:07.921628+00:00
 -- url     : https://prove2.me/theorems/90bd2ba5-eaba-5668-bf1d-82eb70b6d5c3

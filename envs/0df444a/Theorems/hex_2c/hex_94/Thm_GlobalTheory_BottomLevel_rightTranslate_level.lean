@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_94.Thm_GlobalTheory_BottomLevel_rightTranslate_level
 -- name    : GlobalTheory.BottomLevel.rightTranslate_level
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T05:29:04.051194+00:00
 -- url     : https://prove2.me/theorems/2c94209b-0a37-5693-a900-ce451d193a9f

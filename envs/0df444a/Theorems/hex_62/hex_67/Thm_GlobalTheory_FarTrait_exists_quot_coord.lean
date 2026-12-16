@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_67.Thm_GlobalTheory_FarTrait_exists_quot_coord
 -- name    : GlobalTheory.FarTrait.exists_quot_coord
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:48:48.616991+00:00
 -- url     : https://prove2.me/theorems/626758b1-e357-5b6f-9a76-8aad2baa6474

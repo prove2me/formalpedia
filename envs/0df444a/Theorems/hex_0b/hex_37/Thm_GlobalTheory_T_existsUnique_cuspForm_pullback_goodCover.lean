@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_37.Thm_GlobalTheory_T_existsUnique_cuspForm_pullback_goodCover
 -- name    : GlobalTheory.T.existsUnique_cuspForm_pullback_goodCover
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T13:53:49.417484+00:00
 -- url     : https://prove2.me/theorems/0b37be7e-5834-5740-9bba-9b5367028572

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_2f.Thm_QAlgorithms_Papers_Independent_Intakethird100_P51_subadditivity
 -- name    : QAlgorithms.Papers.Independent.Intakethird100.P51.subadditivity
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-11-01T05:54:28.777201+00:00
 -- url     : https://prove2.me/theorems/fe2f156c-3538-4c34-9cfa-fbcb5a760230

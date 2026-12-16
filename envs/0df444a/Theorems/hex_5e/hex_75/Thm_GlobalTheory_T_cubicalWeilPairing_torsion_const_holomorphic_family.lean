@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_75.Thm_GlobalTheory_T_cubicalWeilPairing_torsion_const_holomorphic_family
 -- name    : GlobalTheory.T.cubicalWeilPairing_torsion_const_holomorphic_family
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:38:34.148555+00:00
 -- url     : https://prove2.me/theorems/5e757544-f329-51b1-98e8-ea03e793b4cb

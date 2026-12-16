@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_31.Thm_GlobalTheory_UMin_CrdUniq_scalar_of_pCrd
 -- name    : GlobalTheory.UMin.CrdUniq.scalar_of_pCrd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:55:08.349484+00:00
 -- url     : https://prove2.me/theorems/4031cdc9-7d63-51fd-8d0d-cade687803a3

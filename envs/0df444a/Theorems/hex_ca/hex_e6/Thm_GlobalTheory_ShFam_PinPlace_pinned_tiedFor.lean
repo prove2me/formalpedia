@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_e6.Thm_GlobalTheory_ShFam_PinPlace_pinned_tiedFor
 -- name    : GlobalTheory.ShFam.PinPlace.pinned_tiedFor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:06:20.706434+00:00
 -- url     : https://prove2.me/theorems/cae60905-50f5-5545-8416-28d9476f941b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_b4.Thm_GlobalTheory_TraitGeneric_range_generic_subset_range_j
 -- name    : GlobalTheory.TraitGeneric.range_generic_subset_range_j
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:53:41.072695+00:00
 -- url     : https://prove2.me/theorems/24b41ffd-05ba-546a-8280-39f8f4c030da

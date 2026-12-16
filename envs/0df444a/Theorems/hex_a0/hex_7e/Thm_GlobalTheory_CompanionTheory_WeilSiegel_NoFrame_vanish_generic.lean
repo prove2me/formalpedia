@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_7e.Thm_GlobalTheory_CompanionTheory_WeilSiegel_NoFrame_vanish_generic
 -- name    : GlobalTheory.CompanionTheory.WeilSiegel.NoFrame.vanish_generic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T11:44:30.834567+00:00
 -- url     : https://prove2.me/theorems/a07e6258-b5f8-50b4-8f08-2633f36f9b80

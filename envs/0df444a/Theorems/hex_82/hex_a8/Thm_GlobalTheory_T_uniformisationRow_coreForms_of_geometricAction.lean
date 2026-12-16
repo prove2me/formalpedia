@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_a8.Thm_GlobalTheory_T_uniformisationRow_coreForms_of_geometricAction
 -- name    : GlobalTheory.T.uniformisationRow_coreForms_of_geometricAction
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T11:13:46.029516+00:00
 -- url     : https://prove2.me/theorems/82a817f7-95dc-5e18-a032-fdf10958a9b7

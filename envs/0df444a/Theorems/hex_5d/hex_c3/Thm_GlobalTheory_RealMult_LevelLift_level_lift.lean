@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_c3.Thm_GlobalTheory_RealMult_LevelLift_level_lift
 -- name    : GlobalTheory.RealMult.LevelLift.level_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:52:09.927594+00:00
 -- url     : https://prove2.me/theorems/5dc3b31a-794b-56bb-9b64-d011c775756e

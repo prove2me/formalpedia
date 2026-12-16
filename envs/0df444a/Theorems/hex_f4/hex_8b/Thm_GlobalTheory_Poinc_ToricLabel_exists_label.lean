@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_8b.Thm_GlobalTheory_Poinc_ToricLabel_exists_label
 -- name    : GlobalTheory.Poinc.ToricLabel.exists_label
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:23:36.476901+00:00
 -- url     : https://prove2.me/theorems/f48b847d-ba20-501f-8dd4-12adad796423

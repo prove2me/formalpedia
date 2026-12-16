@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_17.Thm_GlobalTheory_T_kappa_maps_besselLineLattice_iff_split
 -- name    : GlobalTheory.T.kappa_maps_besselLineLattice_iff_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:24:17.353007+00:00
 -- url     : https://prove2.me/theorems/921784a6-7948-52ee-b3c6-5f48dfda4180

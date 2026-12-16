@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_56.Thm_GlobalTheory_ThFamRead_cube
 -- name    : GlobalTheory.ThFamRead.cube
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:40:26.813923+00:00
 -- url     : https://prove2.me/theorems/f256ee20-1647-5dd0-902e-32f4fd118ddf

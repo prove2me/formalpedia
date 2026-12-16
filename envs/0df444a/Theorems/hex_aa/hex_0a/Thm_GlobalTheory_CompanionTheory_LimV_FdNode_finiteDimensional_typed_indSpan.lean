@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_0a.Thm_GlobalTheory_CompanionTheory_LimV_FdNode_finiteDimensional_typed_indSpan
 -- name    : GlobalTheory.CompanionTheory.LimV.FdNode.finiteDimensional_typed_indSpan
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:25:08.160487+00:00
 -- url     : https://prove2.me/theorems/aa0ae768-00a2-58cf-aab2-22d4d1769b78

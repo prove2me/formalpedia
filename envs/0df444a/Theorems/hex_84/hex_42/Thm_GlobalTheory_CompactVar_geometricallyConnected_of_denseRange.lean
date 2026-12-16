@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_42.Thm_GlobalTheory_CompactVar_geometricallyConnected_of_denseRange
 -- name    : GlobalTheory.CompactVar.geometricallyConnected_of_denseRange
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:15:19.141573+00:00
 -- url     : https://prove2.me/theorems/84420ca8-373f-50fd-9047-1f35af51265c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_24.Thm_P2M_GlobalTheory_ThFamRead_reads__652d89778349
 -- name    : P2M_GlobalTheory_ThFamRead_reads__652d89778349
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:36:56.758509+00:00
 -- url     : https://prove2.me/theorems/60249f6d-3f90-5865-93a2-824885dcb962

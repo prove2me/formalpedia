@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_18.Thm_UpperTheory_Dv_Thin_level_transport
 -- name    : UpperTheory.Dv.Thin.level_transport
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T13:41:43.56921+00:00
 -- url     : https://prove2.me/theorems/811862be-d48f-5a51-ac86-6f0d45ea3900

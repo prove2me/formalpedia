@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_3d.Thm_GlobalTheory_ShFam_Pad_CDiv_posAt_ofEff
 -- name    : GlobalTheory.ShFam.Pad.CDiv.posAt_ofEff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:37:17.121559+00:00
 -- url     : https://prove2.me/theorems/363de109-b5c3-5752-8cdd-3c25291cd7bd

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_ff.Thm_GlobalTheory_T_nonempty_degData_iso_of_galoisDescendedGroup
 -- name    : GlobalTheory.T.nonempty_degData_iso_of_galoisDescendedGroup
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:54:37.880614+00:00
 -- url     : https://prove2.me/theorems/d0ff0905-aefe-5b7a-b13b-a0483eccdb3a

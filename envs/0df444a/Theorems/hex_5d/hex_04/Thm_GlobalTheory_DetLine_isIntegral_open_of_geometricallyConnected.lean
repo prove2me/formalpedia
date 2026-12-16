@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_04.Thm_GlobalTheory_DetLine_isIntegral_open_of_geometricallyConnected
 -- name    : GlobalTheory.DetLine.isIntegral_open_of_geometricallyConnected
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:09:22.776848+00:00
 -- url     : https://prove2.me/theorems/5d04e0e8-7783-5186-8c61-31379f1d98ec

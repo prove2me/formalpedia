@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_ed.Thm_GlobalTheory_ToricTorsionUnif_main
 -- name    : GlobalTheory.ToricTorsionUnif.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:15:33.90741+00:00
 -- url     : https://prove2.me/theorems/d7edd0f0-5fda-5fb7-ada9-fa6ef15d4373

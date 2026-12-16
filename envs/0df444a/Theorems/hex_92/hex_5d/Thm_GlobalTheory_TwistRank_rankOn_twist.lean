@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_5d.Thm_GlobalTheory_TwistRank_rankOn_twist
 -- name    : GlobalTheory.TwistRank.rankOn_twist
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:33:15.151481+00:00
 -- url     : https://prove2.me/theorems/925d852b-cb2e-504f-97e9-acbb7db815ef

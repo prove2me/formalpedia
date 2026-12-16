@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_22.Thm_GlobalTheory_SemiAbSurj_exists_pow_eq_of_torusExtension
 -- name    : GlobalTheory.SemiAbSurj.exists_pow_eq_of_torusExtension
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:29:28.960851+00:00
 -- url     : https://prove2.me/theorems/f322fd8f-071c-56a9-bed8-ca622e6c1388

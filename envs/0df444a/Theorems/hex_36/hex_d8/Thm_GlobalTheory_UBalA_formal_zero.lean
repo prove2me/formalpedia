@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_d8.Thm_GlobalTheory_UBalA_formal_zero
 -- name    : GlobalTheory.UBalA.formal_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:54:14.372875+00:00
 -- url     : https://prove2.me/theorems/36d80dec-e0d8-5b12-bfb7-7b7e08055611

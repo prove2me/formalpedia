@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_f2.Thm_GlobalTheory_UMin_ModelNZ_exists_sec_nz
 -- name    : GlobalTheory.UMin.ModelNZ.exists_sec_nz
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:55:59.239593+00:00
 -- url     : https://prove2.me/theorems/c7f2026c-2e6a-55da-a8c9-8b178c46ca3a

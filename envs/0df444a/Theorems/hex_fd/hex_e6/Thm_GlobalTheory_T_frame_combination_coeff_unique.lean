@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_e6.Thm_GlobalTheory_T_frame_combination_coeff_unique
 -- name    : GlobalTheory.T.frame_combination_coeff_unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:59:40.487884+00:00
 -- url     : https://prove2.me/theorems/fde6f782-69d4-5253-aad0-4d32c6eafff8

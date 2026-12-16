@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_49.Thm_GlobalTheory_T_tmul_sum_eq_zero_of_pureTensor_function_zero
 -- name    : GlobalTheory.T.tmul_sum_eq_zero_of_pureTensor_function_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:27:35.00505+00:00
 -- url     : https://prove2.me/theorems/3049841b-0776-51a3-bed3-dc7c08399827

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_ec.Thm_GlobalTheory_LevelLine_line_indep
 -- name    : GlobalTheory.LevelLine.line_indep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:05:15.718495+00:00
 -- url     : https://prove2.me/theorems/cdecc524-a939-5051-b9a9-13cfd7ee30e7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_c4.Thm_GlobalTheory_RefSum_WFree_two_mul_sum_mult
 -- name    : GlobalTheory.RefSum.WFree.two_mul_sum_mult
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:35:41.670194+00:00
 -- url     : https://prove2.me/theorems/40c4defe-9639-5e86-a09c-15aa85c38eed

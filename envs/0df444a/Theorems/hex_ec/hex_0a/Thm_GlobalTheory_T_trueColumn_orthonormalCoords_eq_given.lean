@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_0a.Thm_GlobalTheory_T_trueColumn_orthonormalCoords_eq_given
 -- name    : GlobalTheory.T.trueColumn_orthonormalCoords_eq_given
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:56:29.709036+00:00
 -- url     : https://prove2.me/theorems/ec0ae224-4db7-5a79-9fbc-463e9719c695

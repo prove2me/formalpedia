@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_ef.Thm_GlobalTheory_BdryUnit_ReadDet_val_map
 -- name    : GlobalTheory.BdryUnit.ReadDet.val_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:19:42.356105+00:00
 -- url     : https://prove2.me/theorems/e5ef7e2f-1be4-572f-a6de-5113f7b0be49

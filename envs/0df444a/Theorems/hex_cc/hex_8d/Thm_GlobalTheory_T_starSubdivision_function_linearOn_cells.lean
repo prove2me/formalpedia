@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_8d.Thm_GlobalTheory_T_starSubdivision_function_linearOn_cells
 -- name    : GlobalTheory.T.starSubdivision_function_linearOn_cells
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:39:37.190167+00:00
 -- url     : https://prove2.me/theorems/cc8d2d50-0da0-594b-b8c2-791d827765c0

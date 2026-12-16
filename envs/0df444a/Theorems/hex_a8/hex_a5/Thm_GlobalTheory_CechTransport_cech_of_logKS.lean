@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_a5.Thm_GlobalTheory_CechTransport_cech_of_logKS
 -- name    : GlobalTheory.CechTransport.cech_of_logKS
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T12:06:23.282759+00:00
 -- url     : https://prove2.me/theorems/a8a51e12-b1cc-5f30-a2f1-b63de9188671

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_ba.Thm_GlobalTheory_Svd_modelsAt_tr
 -- name    : GlobalTheory.Svd.modelsAt_tr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:15:54.690245+00:00
 -- url     : https://prove2.me/theorems/c8ba423a-71fa-5e74-a5a9-b19ea5c1ccbd

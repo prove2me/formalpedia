@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_9d.Thm_GlobalTheory_ConjugateMultiplicity_target
 -- name    : GlobalTheory.ConjugateMultiplicity.target
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:23:43.195794+00:00
 -- url     : https://prove2.me/theorems/899d2d25-d8d7-5b67-931b-cdb6cbc79657

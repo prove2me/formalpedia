@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_bc.Thm_GlobalTheory_CompanionTheory_SwUnf_unfold
 -- name    : GlobalTheory.CompanionTheory.SwUnf.unfold
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:18:52.898987+00:00
 -- url     : https://prove2.me/theorems/8fbcbfa3-2480-5cd8-a4fc-7034c57f142a

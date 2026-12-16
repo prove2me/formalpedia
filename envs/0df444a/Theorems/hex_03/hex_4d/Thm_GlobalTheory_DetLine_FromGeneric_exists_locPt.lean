@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_4d.Thm_GlobalTheory_DetLine_FromGeneric_exists_locPt
 -- name    : GlobalTheory.DetLine.FromGeneric.exists_locPt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:19:58.695295+00:00
 -- url     : https://prove2.me/theorems/034d93e4-ec20-5f66-b526-a35b74885954

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_82.Thm_GlobalTheory_TrueGeo_ExtOfEmb_exists_ext
 -- name    : GlobalTheory.TrueGeo.ExtOfEmb.exists_ext
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:40:59.384276+00:00
 -- url     : https://prove2.me/theorems/8282048f-2708-59fd-ba91-6578a4fbe87d

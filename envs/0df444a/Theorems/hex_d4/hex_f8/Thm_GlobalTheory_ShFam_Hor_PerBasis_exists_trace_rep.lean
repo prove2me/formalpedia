@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_f8.Thm_GlobalTheory_ShFam_Hor_PerBasis_exists_trace_rep
 -- name    : GlobalTheory.ShFam.Hor.PerBasis.exists_trace_rep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:27:51.972482+00:00
 -- url     : https://prove2.me/theorems/d4f86a9c-c3a0-5104-83b3-fb441c7e027f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_92.Thm_GlobalTheory_ShFam_HorLift_exists_hol_per
 -- name    : GlobalTheory.ShFam.HorLift.exists_hol_per
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:43:09.481473+00:00
 -- url     : https://prove2.me/theorems/df92f612-d553-5db4-be16-e00c92468095

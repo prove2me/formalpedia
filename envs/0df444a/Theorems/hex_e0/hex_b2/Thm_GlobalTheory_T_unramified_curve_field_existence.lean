@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_b2.Thm_GlobalTheory_T_unramified_curve_field_existence
 -- name    : GlobalTheory.T.unramified_curve_field_existence
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:14:32.149493+00:00
 -- url     : https://prove2.me/theorems/e0b22141-fc51-5929-bed2-5b9e7b78d63a

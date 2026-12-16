@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_bf.Thm_GlobalTheory_T_low_part_endomorphism_scalar
 -- name    : GlobalTheory.T.low_part_endomorphism_scalar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:36:28.97707+00:00
 -- url     : https://prove2.me/theorems/55bff4fd-1fcc-5190-b197-54322e922def

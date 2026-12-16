@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_05.Thm_GlobalTheory_PenChart_intAt_eN
 -- name    : GlobalTheory.PenChart.intAt_eN
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:11:19.91221+00:00
 -- url     : https://prove2.me/theorems/e4056e28-f4ee-5fe9-82b0-4858b400fb8b

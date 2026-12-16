@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_8b.Thm_GlobalTheory_RowVertexInv_local_prod
 -- name    : GlobalTheory.RowVertexInv.local_prod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T11:29:51.514069+00:00
 -- url     : https://prove2.me/theorems/bd8bc41c-7723-5c84-8354-4a4496b94261

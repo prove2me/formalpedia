@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_61.Thm_GlobalTheory_BigOn_Exp_TwConj_coefFn_map_eq
 -- name    : GlobalTheory.BigOn.Exp.TwConj.coefFn_map_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:26:12.794501+00:00
 -- url     : https://prove2.me/theorems/cd61a9cf-794d-58a5-b1d5-5f9fd42b9ee3

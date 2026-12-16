@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_c1.Thm_GlobalTheory_TwistCoef_coef_split
 -- name    : GlobalTheory.TwistCoef.coef_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:47:28.456755+00:00
 -- url     : https://prove2.me/theorems/75c12822-4788-5657-8639-39205406b146

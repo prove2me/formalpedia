@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_7d.Thm_GlobalTheory_CExtGen_exists_polAV_semiAbelian
 -- name    : GlobalTheory.CExtGen.exists_polAV_semiAbelian
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:27:52.817465+00:00
 -- url     : https://prove2.me/theorems/477d524b-b956-5921-a8b0-26e5f514db16

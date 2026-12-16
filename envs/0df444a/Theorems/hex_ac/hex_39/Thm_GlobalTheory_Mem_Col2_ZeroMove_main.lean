@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_39.Thm_GlobalTheory_Mem_Col2_ZeroMove_main
 -- name    : GlobalTheory.Mem.Col2.ZeroMove.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:49:28.725818+00:00
 -- url     : https://prove2.me/theorems/ac399c3b-7a5f-5eb0-9e2d-c28c6c9de1bf

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_76.Thm_GlobalTheory_CovTop_covering_gram_matrix_of_local_traces
 -- name    : GlobalTheory.CovTop.covering_gram_matrix_of_local_traces
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:28:36.35065+00:00
 -- url     : https://prove2.me/theorems/e67656a9-007a-5639-98f0-7ad8a229ccfc

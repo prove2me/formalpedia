@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_e6.Thm_QAlgorithms_Papers_Independent_Intakethird100_P51_inequalityEquivalences
 -- name    : QAlgorithms.Papers.Independent.Intakethird100.P51.inequalityEquivalences
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-11-01T05:58:14.782528+00:00
 -- url     : https://prove2.me/theorems/4fe6974d-4d1a-4fe5-b8dc-04e47acb823c

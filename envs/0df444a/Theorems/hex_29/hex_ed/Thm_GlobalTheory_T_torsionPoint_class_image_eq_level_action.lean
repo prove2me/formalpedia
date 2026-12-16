@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_ed.Thm_GlobalTheory_T_torsionPoint_class_image_eq_level_action
 -- name    : GlobalTheory.T.torsionPoint_class_image_eq_level_action
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:56:45.985567+00:00
 -- url     : https://prove2.me/theorems/29ed8f25-e4fd-548b-8db6-a4cb2948bc04

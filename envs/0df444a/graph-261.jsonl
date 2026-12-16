@@ -11270,24 +11270,24 @@
 {"parent": "Development_AutomorphicSpectrum_Proofs_GeometryProofs_RootModelFlagHeight", "child": "GlobalTheory.IsBicharacter.map", "via": ["statement"]}
 {"parent": "Development_AutomorphicSpectrum_Proofs_GeometryProofs_RootModelFlagHeight", "child": "GlobalTheory.SqZero.UnitInChart.map", "via": ["statement"]}
 {"parent": "Development_AutomorphicSpectrum_Proofs_GeometryProofs_RootModelFlagHeight", "child": "Development_AutomorphicSpectrum_Proofs_GeometryProofs_LineHeightInvariantScalingStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.TriplesAlong.isOpenImmersion_j", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ExistsIntOfIsIntegral", "via": ["statement"]}
-{"parent": "GlobalTheory.TriplesAlong.isOpenImmersion_j", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_SabExtNormalStOfHomExtNormalSt", "via": ["statement"]}
-{"parent": "GlobalTheory.TriplesAlong.isOpenImmersion_j", "child": "Development_AbelianVarietyTheory_Definitions_AutomorphicMembership_BlowPolSt", "via": ["statement"]}
-{"parent": "GlobalTheory.TriplesAlong.isOpenImmersion_j", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_PullbackModelArcFrame", "via": ["statement"]}
-{"parent": "GlobalTheory.TriplesAlong.isOpenImmersion_j", "child": "Development_AbelianVarietyTheory_Proofs_DegenerationProofs_ModelPointsEqOfSameDegenerationData", "via": ["statement"]}
-{"parent": "GlobalTheory.TriplesAlong.isOpenImmersion_j", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_ExistsSabCancel", "via": ["statement"]}
-{"parent": "GlobalTheory.TriplesAlong.isOpenImmersion_j", "child": "GlobalTheory.LocM.BaseMdl.isOpenImmersion_j", "via": ["statement"]}
-{"parent": "GlobalTheory.TriplesAlong.isOpenImmersion_j", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_LocalSystemBasesNonempty", "via": ["statement"]}
-{"parent": "GlobalTheory.TriplesAlong.isOpenImmersion_j", "child": "GlobalTheory.SS.Ord.isOpenImmersion_j", "via": ["statement"]}
-{"parent": "GlobalTheory.TriplesAlong.isOpenImmersion_j", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_CompactifiedModuliPartOne", "via": ["statement"]}
-{"parent": "GlobalTheory.TriplesAlong.isOpenImmersion_j", "child": "Development_AbelianVarietyTheory_Proofs_ThetaShiftProofs_AdmissibleBasePowerSeriesSpanX", "via": ["statement"]}
-{"parent": "GlobalTheory.TriplesAlong.isOpenImmersion_j", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_PowerSeriesArcAbelianLocus", "via": ["statement"]}
-{"parent": "GlobalTheory.TriplesAlong.isOpenImmersion_j", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_PolarizationTransferModels", "via": ["statement"]}
-{"parent": "GlobalTheory.TriplesAlong.isOpenImmersion_j", "child": "Development_AbelianVarietyTheory_Proofs_ThetaShiftProofs_IsOpenImmersionJKPowerSeries", "via": ["statement"]}
-{"parent": "GlobalTheory.TriplesAlong.isOpenImmersion_j", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_IsOpenImmersionQuasiFiniteLocusOfIsIntegral", "via": ["statement"]}
-{"parent": "GlobalTheory.TriplesAlong.isOpenImmersion_j", "child": "Development_AbelianVarietyTheory_Proofs_HomogeneousIdeals_GenericExistsUniqueOActOfIsGrpPullback", "via": ["statement"]}
-{"parent": "GlobalTheory.TriplesAlong.isOpenImmersion_j", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ExistsPAdicArcBase", "via": ["statement"]}
-{"parent": "GlobalTheory.TriplesAlong.isOpenImmersion_j", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_IntegralPointPullbackComparison", "via": ["statement"]}
+{"parent": "GlobalTheory.TriplesAlong.isOpenImmersion_j", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ExistsIntOfIsIntegral", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.TriplesAlong.isOpenImmersion_j", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_SabExtNormalStOfHomExtNormalSt", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.TriplesAlong.isOpenImmersion_j", "child": "Development_AbelianVarietyTheory_Definitions_AutomorphicMembership_BlowPolSt", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.TriplesAlong.isOpenImmersion_j", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_PullbackModelArcFrame", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.TriplesAlong.isOpenImmersion_j", "child": "Development_AbelianVarietyTheory_Proofs_DegenerationProofs_ModelPointsEqOfSameDegenerationData", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.TriplesAlong.isOpenImmersion_j", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_ExistsSabCancel", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.TriplesAlong.isOpenImmersion_j", "child": "GlobalTheory.LocM.BaseMdl.isOpenImmersion_j", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.TriplesAlong.isOpenImmersion_j", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_LocalSystemBasesNonempty", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.TriplesAlong.isOpenImmersion_j", "child": "GlobalTheory.SS.Ord.isOpenImmersion_j", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.TriplesAlong.isOpenImmersion_j", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_CompactifiedModuliPartOne", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.TriplesAlong.isOpenImmersion_j", "child": "Development_AbelianVarietyTheory_Proofs_ThetaShiftProofs_AdmissibleBasePowerSeriesSpanX", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.TriplesAlong.isOpenImmersion_j", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_PowerSeriesArcAbelianLocus", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.TriplesAlong.isOpenImmersion_j", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_PolarizationTransferModels", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.TriplesAlong.isOpenImmersion_j", "child": "Development_AbelianVarietyTheory_Proofs_ThetaShiftProofs_IsOpenImmersionJKPowerSeries", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.TriplesAlong.isOpenImmersion_j", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_IsOpenImmersionQuasiFiniteLocusOfIsIntegral", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.TriplesAlong.isOpenImmersion_j", "child": "Development_AbelianVarietyTheory_Proofs_HomogeneousIdeals_GenericExistsUniqueOActOfIsGrpPullback", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.TriplesAlong.isOpenImmersion_j", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ExistsPAdicArcBase", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.TriplesAlong.isOpenImmersion_j", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_IntegralPointPullbackComparison", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ArcUniqueGlobal.ringOfIntegers_injective", "child": "Development_AbelianVarietyTheory_Proofs_DegenerationProofs_DegenerationDataIsoOfTwoWitnesses", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ArcUniqueGlobal.ringOfIntegers_injective", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ArcAdmissibleBase", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ArcUniqueGlobal.ringOfIntegers_injective", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ExistsIntOfIsIntegral", "via": ["solution", "statement"]}
@@ -29870,10 +29870,10 @@
 {"parent": "GlobalTheory.Mem.Col2.RatFrPt.adAt_inv", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ExistsIsPtOfOfRat", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Mem.Col2.RatFrPt.adAt_inv", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_LiftsInvOne", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Mem.Col2.RatFrPt.adAt_inv", "child": "Development_AbelianVarietyTheory_Definitions_AutomorphicMembership_MemPrinCongOfSm", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.TorRef.BalancedTrait.smul_left", "child": "Development_AbelianVarietyTheory_Definitions_AutomorphicMembership_BlowPolSt", "via": ["statement"]}
-{"parent": "GlobalTheory.TorRef.BalancedTrait.smul_left", "child": "Development_AbelianVarietyTheory_Proofs_UnitaryExistence_ExistsGoodIntegral", "via": ["statement"]}
+{"parent": "GlobalTheory.TorRef.BalancedTrait.smul_left", "child": "Development_AbelianVarietyTheory_Definitions_AutomorphicMembership_BlowPolSt", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.TorRef.BalancedTrait.smul_left", "child": "Development_AbelianVarietyTheory_Proofs_UnitaryExistence_ExistsGoodIntegral", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.TorRef.BalancedTrait.smul_left", "child": "GlobalTheory.AddLaw.Proportional.smul_left", "via": ["statement"]}
-{"parent": "GlobalTheory.TorRef.BalancedTrait.smul_left", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_LocalOrderBoundaryFormEq", "via": ["statement"]}
+{"parent": "GlobalTheory.TorRef.BalancedTrait.smul_left", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_LocalOrderBoundaryFormEq", "via": ["solution", "statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_PullEqZeroOfChart", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_ExistsUnifOfIsMumfordOf", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_PullEqZeroOfChart", "child": "Development_AbelianVarietyTheory_Proofs_DegenerationProofs_LineBundleIsoExtendOfNormalBase", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_PullEqZeroOfChart", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_ClsLinCombSingle", "via": ["statement"]}
@@ -31598,7 +31598,7 @@
 {"parent": "GlobalTheory.TriplesAlong.main", "child": "GlobalTheory.IntegralMultiples.main", "via": ["statement"]}
 {"parent": "GlobalTheory.TriplesAlong.main", "child": "GlobalTheory.PsiQuadratic.main", "via": ["statement"]}
 {"parent": "GlobalTheory.TriplesAlong.main", "child": "GlobalTheory.KeyOnPol.main", "via": ["statement"]}
-{"parent": "GlobalTheory.TriplesAlong.main", "child": "P2M_ReciprocityTheory_L2DbarEstimates_Y_grow__0127ce8a0150", "via": ["statement"]}
+{"parent": "GlobalTheory.TriplesAlong.main", "child": "P2M_ReciprocityTheory_L2DbarEstimates_Y_grow__0127ce8a0150", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.TriplesAlong.main", "child": "GlobalTheory.FiniteImage.main", "via": ["statement"]}
 {"parent": "GlobalTheory.TriplesAlong.main", "child": "GlobalTheory.NotLeSqSup.main", "via": ["statement"]}
 {"parent": "GlobalTheory.TriplesAlong.main", "child": "GlobalTheory.UT.SymFrame.main", "via": ["statement"]}
@@ -31606,16 +31606,16 @@
 {"parent": "GlobalTheory.TriplesAlong.main", "child": "GlobalTheory.ZH.LabelKernel.main", "via": ["statement"]}
 {"parent": "GlobalTheory.TriplesAlong.main", "child": "GlobalTheory.NatMulMemUnitaryExistence.main", "via": ["statement"]}
 {"parent": "GlobalTheory.TriplesAlong.main", "child": "GlobalTheory.UT.AdicValSum.main", "via": ["statement"]}
-{"parent": "GlobalTheory.TriplesAlong.main", "child": "Formalism.BaseCaseIdentities.OrdGE.X", "via": ["statement"]}
+{"parent": "GlobalTheory.TriplesAlong.main", "child": "Formalism.BaseCaseIdentities.OrdGE.X", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.TriplesAlong.main", "child": "GlobalTheory.RationalIntegralCoordinates.main", "via": ["statement"]}
 {"parent": "GlobalTheory.TriplesAlong.main", "child": "GlobalTheory.Ex.OneGen.main", "via": ["statement"]}
 {"parent": "GlobalTheory.TriplesAlong.main", "child": "GlobalTheory.UU.ExpFUniq.main", "via": ["statement"]}
 {"parent": "GlobalTheory.TriplesAlong.main", "child": "GlobalTheory.UT.PullExp.main", "via": ["statement"]}
 {"parent": "GlobalTheory.TriplesAlong.main", "child": "GlobalTheory.BilinCalc.main", "via": ["statement"]}
 {"parent": "GlobalTheory.TriplesAlong.main", "child": "GlobalTheory.BiextTriv.main", "via": ["statement"]}
-{"parent": "GlobalTheory.TriplesAlong.main", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_CompactifiedModuliPartOne", "via": ["statement"]}
+{"parent": "GlobalTheory.TriplesAlong.main", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_CompactifiedModuliPartOne", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.TriplesAlong.main", "child": "GlobalTheory.TwistBC.main", "via": ["statement"]}
-{"parent": "GlobalTheory.TriplesAlong.main", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_PolarizationTransferModels", "via": ["statement"]}
+{"parent": "GlobalTheory.TriplesAlong.main", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_PolarizationTransferModels", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.TriplesAlong.main", "child": "GlobalTheory.CompRat.Acts.main", "via": ["statement"]}
 {"parent": "GlobalTheory.TriplesAlong.main", "child": "GlobalTheory.UU.Transl.main", "via": ["statement"]}
 {"parent": "GlobalTheory.TriplesAlong.main", "child": "GlobalTheory.UT.TxVal.main", "via": ["statement"]}
@@ -31636,66 +31636,66 @@
 {"parent": "GlobalTheory.TriplesAlong.main", "child": "GlobalTheory.PhiValue.main", "via": ["statement"]}
 {"parent": "GlobalTheory.TriplesAlong.main", "child": "GlobalTheory.SmoothNilLift.main", "via": ["statement"]}
 {"parent": "GlobalTheory.TriplesAlong.main", "child": "GlobalTheory.WeightTwo.main", "via": ["statement"]}
-{"parent": "GlobalTheory.TriplesAlong.main", "child": "P2M_GlobalTheory_generic_freeness__a4725f454720", "via": ["statement"]}
+{"parent": "GlobalTheory.TriplesAlong.main", "child": "P2M_GlobalTheory_generic_freeness__a4725f454720", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.TriplesAlong.main", "child": "GlobalTheory.IntegralExpansion.main", "via": ["statement"]}
 {"parent": "GlobalTheory.TriplesAlong.main", "child": "GlobalTheory.IsoLimit.main", "via": ["statement"]}
-{"parent": "GlobalTheory.TriplesAlong.main", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_PowerSeriesArcAbelianLocus", "via": ["statement"]}
-{"parent": "GlobalTheory.TriplesAlong.main", "child": "Development_AbelianVarietyTheory_Proofs_ThetaShiftProofs_IsOpenImmersionJKPowerSeries", "via": ["statement"]}
-{"parent": "GlobalTheory.TriplesAlong.main", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ExistsPAdicArcBase", "via": ["statement"]}
+{"parent": "GlobalTheory.TriplesAlong.main", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_PowerSeriesArcAbelianLocus", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.TriplesAlong.main", "child": "Development_AbelianVarietyTheory_Proofs_ThetaShiftProofs_IsOpenImmersionJKPowerSeries", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.TriplesAlong.main", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ExistsPAdicArcBase", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.TriplesAlong.main", "child": "GlobalTheory.UU.IntGen.main", "via": ["statement"]}
 {"parent": "GlobalTheory.TriplesAlong.main", "child": "GlobalTheory.GBasis.main", "via": ["statement"]}
 {"parent": "GlobalTheory.TriplesAlong.main", "child": "GlobalTheory.UU.PointImage.main", "via": ["statement"]}
 {"parent": "GlobalTheory.TriplesAlong.main", "child": "GlobalTheory.EighthPower.main", "via": ["statement"]}
-{"parent": "GlobalTheory.TriplesAlong.main", "child": "P2M_UpperTheory_Reformulated_B_Qk17_isPrecomplete_finite_module__f12f74bf6019", "via": ["statement"]}
+{"parent": "GlobalTheory.TriplesAlong.main", "child": "P2M_UpperTheory_Reformulated_B_Qk17_isPrecomplete_finite_module__f12f74bf6019", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.TriplesAlong.main", "child": "GlobalTheory.CharacterSumInverse.main", "via": ["statement"]}
 {"parent": "GlobalTheory.TriplesAlong.main", "child": "GlobalTheory.UT.CoefVal.main", "via": ["statement"]}
 {"parent": "GlobalTheory.TriplesAlong.main", "child": "GlobalTheory.CubeTop.main", "via": ["statement"]}
 {"parent": "GlobalTheory.TriplesAlong.main", "child": "GlobalTheory.RatioVal.main", "via": ["statement"]}
-{"parent": "GlobalTheory.TriplesAlong.main", "child": "P2M_GlobalTheory_exists_baseChange_injective_of_dense__4624a04d1828", "via": ["statement"]}
+{"parent": "GlobalTheory.TriplesAlong.main", "child": "P2M_GlobalTheory_exists_baseChange_injective_of_dense__4624a04d1828", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.TriplesAlong.main", "child": "GlobalTheory.SemiAbelianDescent.main", "via": ["statement"]}
 {"parent": "GlobalTheory.TriplesAlong.main", "child": "GlobalTheory.CubNondeg.main", "via": ["statement"]}
 {"parent": "GlobalTheory.TriplesAlong.main", "child": "GlobalTheory.TorusLift.main", "via": ["statement"]}
 {"parent": "GlobalTheory.TriplesAlong.main", "child": "GlobalTheory.KS.InvField.main", "via": ["statement"]}
 {"parent": "GlobalTheory.TriplesAlong.main", "child": "GlobalTheory.NullExp.main", "via": ["statement"]}
 {"parent": "GlobalTheory.TriplesAlong.main", "child": "GlobalTheory.PsiCoordLocal.main", "via": ["statement"]}
-{"parent": "GlobalTheory.TriplesAlong.main", "child": "P2M_GlobalTheory_exists_baseChange_surjective_of_dense__a932f7bbd364", "via": ["statement"]}
+{"parent": "GlobalTheory.TriplesAlong.main", "child": "P2M_GlobalTheory_exists_baseChange_surjective_of_dense__a932f7bbd364", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.TriplesAlong.main", "child": "GlobalTheory.UU.FESection.main", "via": ["statement"]}
 {"parent": "GlobalTheory.TriplesAlong.main", "child": "GlobalTheory.TorusQuotientGlue.main", "via": ["statement"]}
 {"parent": "GlobalTheory.TriplesAlong.main", "child": "GlobalTheory.FiniteOnePoint.main", "via": ["statement"]}
 {"parent": "GlobalTheory.TriplesAlong.main", "child": "GlobalTheory.KeyVia.main", "via": ["statement"]}
 {"parent": "GlobalTheory.TriplesAlong.main", "child": "GlobalTheory.ZH.SeriesAtPoint.main", "via": ["statement"]}
-{"parent": "GlobalTheory.TriplesAlong.main", "child": "P2M_GlobalTheory_exists_algEquiv_pi_henselianLocalRing__cbd881570b99", "via": ["statement"]}
-{"parent": "GlobalTheory.TriplesAlong.main", "child": "P2M_UpperTheory_Reformulated_B_JumpSetsAlt_sign_action_map_comm__d7dbb2638972", "via": ["statement"]}
+{"parent": "GlobalTheory.TriplesAlong.main", "child": "P2M_GlobalTheory_exists_algEquiv_pi_henselianLocalRing__cbd881570b99", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.TriplesAlong.main", "child": "P2M_UpperTheory_Reformulated_B_JumpSetsAlt_sign_action_map_comm__d7dbb2638972", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.TriplesAlong.main", "child": "GlobalTheory.OneBasis.Calc.main", "via": ["statement"]}
 {"parent": "GlobalTheory.TriplesAlong.main", "child": "GlobalTheory.IrreducibleGeneralizations.main", "via": ["statement"]}
 {"parent": "GlobalTheory.TriplesAlong.main", "child": "GlobalTheory.ThickDiv.main", "via": ["statement"]}
-{"parent": "GlobalTheory.TriplesAlong.main", "child": "Development_AbelianVarietyTheory_Proofs_ThetaShiftProofs_AdmissibleBasePowerSeriesSpanX", "via": ["statement"]}
-{"parent": "GlobalTheory.TriplesAlong.main", "child": "Development_AbelianVarietyTheory_Proofs_HomogeneousIdeals_GenericExistsUniqueOActOfIsGrpPullback", "via": ["statement"]}
+{"parent": "GlobalTheory.TriplesAlong.main", "child": "Development_AbelianVarietyTheory_Proofs_ThetaShiftProofs_AdmissibleBasePowerSeriesSpanX", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.TriplesAlong.main", "child": "Development_AbelianVarietyTheory_Proofs_HomogeneousIdeals_GenericExistsUniqueOActOfIsGrpPullback", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.TriplesAlong.main", "child": "GlobalTheory.ValForm.main", "via": ["statement"]}
-{"parent": "GlobalTheory.TriplesAlong.main", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_IsOpenImmersionQuasiFiniteLocusOfIsIntegral", "via": ["statement"]}
+{"parent": "GlobalTheory.TriplesAlong.main", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_IsOpenImmersionQuasiFiniteLocusOfIsIntegral", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.TriplesAlong.main", "child": "GlobalTheory.LocalWeightUnits.main", "via": ["statement"]}
 {"parent": "GlobalTheory.TriplesAlong.main", "child": "GlobalTheory.UT.SmallZero.main", "via": ["statement"]}
 {"parent": "GlobalTheory.TriplesAlong.main", "child": "GlobalTheory.FiniteDVRValuation.main", "via": ["statement"]}
-{"parent": "GlobalTheory.TriplesAlong.main", "child": "P2M_GlobalTheory_normal_domain_height_one__5612c3bf64ed", "via": ["statement"]}
+{"parent": "GlobalTheory.TriplesAlong.main", "child": "P2M_GlobalTheory_normal_domain_height_one__5612c3bf64ed", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.TriplesAlong.main", "child": "GlobalTheory.GermDiv.main", "via": ["statement"]}
 {"parent": "GlobalTheory.TriplesAlong.main", "child": "GlobalTheory.ZH.WeightZeroUnit.main", "via": ["statement"]}
-{"parent": "GlobalTheory.TriplesAlong.main", "child": "P2M_GlobalTheory_invertible_sheaves_and_modules__69adcfd085e9", "via": ["statement"]}
-{"parent": "GlobalTheory.TriplesAlong.main", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_PullbackModelArcFrame", "via": ["statement"]}
-{"parent": "GlobalTheory.TriplesAlong.main", "child": "Development_AbelianVarietyTheory_Proofs_DegenerationProofs_ModelPointsEqOfSameDegenerationData", "via": ["statement"]}
+{"parent": "GlobalTheory.TriplesAlong.main", "child": "P2M_GlobalTheory_invertible_sheaves_and_modules__69adcfd085e9", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.TriplesAlong.main", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_PullbackModelArcFrame", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.TriplesAlong.main", "child": "Development_AbelianVarietyTheory_Proofs_DegenerationProofs_ModelPointsEqOfSameDegenerationData", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.TriplesAlong.main", "child": "GlobalTheory.LevelOneIdeal.main", "via": ["statement"]}
 {"parent": "GlobalTheory.TriplesAlong.main", "child": "GlobalTheory.LabelsAgree.main", "via": ["statement"]}
 {"parent": "GlobalTheory.TriplesAlong.main", "child": "GlobalTheory.PowerPullback.main", "via": ["statement"]}
 {"parent": "GlobalTheory.TriplesAlong.main", "child": "GlobalTheory.LatticeBoundedAction.main", "via": ["statement"]}
 {"parent": "GlobalTheory.TriplesAlong.main", "child": "GlobalTheory.DenseFibreIso.main", "via": ["statement"]}
 {"parent": "GlobalTheory.TriplesAlong.main", "child": "GlobalTheory.BoxExpansion.main", "via": ["statement"]}
-{"parent": "GlobalTheory.TriplesAlong.main", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_ExistsSabCancel", "via": ["statement"]}
-{"parent": "GlobalTheory.TriplesAlong.main", "child": "P2M_GlobalTheory_augCot_properties__915c04dc6773", "via": ["statement"]}
+{"parent": "GlobalTheory.TriplesAlong.main", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_ExistsSabCancel", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.TriplesAlong.main", "child": "P2M_GlobalTheory_augCot_properties__915c04dc6773", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.TriplesAlong.main", "child": "GlobalTheory.ZH.TorusVal.main", "via": ["statement"]}
 {"parent": "GlobalTheory.TriplesAlong.main", "child": "GlobalTheory.NormValuation.main", "via": ["statement"]}
 {"parent": "GlobalTheory.TriplesAlong.main", "child": "GlobalTheory.ZH.WeightBound.main", "via": ["statement"]}
 {"parent": "GlobalTheory.TriplesAlong.main", "child": "GlobalTheory.UU.ExpExt.main", "via": ["statement"]}
 {"parent": "GlobalTheory.TriplesAlong.main", "child": "GlobalTheory.ZH.ValLat.main", "via": ["statement"]}
-{"parent": "GlobalTheory.TriplesAlong.main", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_LocalSystemBasesNonempty", "via": ["statement"]}
+{"parent": "GlobalTheory.TriplesAlong.main", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_LocalSystemBasesNonempty", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.TriplesAlong.main", "child": "GlobalTheory.NearFibreIso.main", "via": ["statement"]}
 {"parent": "GlobalTheory.TriplesAlong.main", "child": "GlobalTheory.FamDimension.main", "via": ["statement"]}
 {"parent": "GlobalTheory.TriplesAlong.main", "child": "GlobalTheory.NilpotentLift.main", "via": ["statement"]}
@@ -31708,7 +31708,7 @@
 {"parent": "GlobalTheory.TriplesAlong.main", "child": "GlobalTheory.LowerTriangularMul.main", "via": ["statement"]}
 {"parent": "GlobalTheory.TriplesAlong.main", "child": "GlobalTheory.AddClosure.main", "via": ["statement"]}
 {"parent": "GlobalTheory.TriplesAlong.main", "child": "GlobalTheory.NonzeroClosedFibre.main", "via": ["statement"]}
-{"parent": "GlobalTheory.TriplesAlong.main", "child": "P2M_GlobalTheory_flat_spanBaseChange_inf_subspace__a8d93c9fa254", "via": ["statement"]}
+{"parent": "GlobalTheory.TriplesAlong.main", "child": "P2M_GlobalTheory_flat_spanBaseChange_inf_subspace__a8d93c9fa254", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.TriplesAlong.main", "child": "GlobalTheory.FullExtend.main", "via": ["statement"]}
 {"parent": "GlobalTheory.TriplesAlong.main", "child": "GlobalTheory.ClosedPol.main", "via": ["statement"]}
 {"parent": "GlobalTheory.TriplesAlong.main", "child": "GlobalTheory.KS.SquareField.main", "via": ["statement"]}
@@ -31716,26 +31716,26 @@
 {"parent": "GlobalTheory.TriplesAlong.main", "child": "GlobalTheory.QuasiAffineTorus.main", "via": ["statement"]}
 {"parent": "GlobalTheory.TriplesAlong.main", "child": "GlobalTheory.AnalyticLineDerivative.main", "via": ["statement"]}
 {"parent": "GlobalTheory.TriplesAlong.main", "child": "GlobalTheory.MulSupp.main", "via": ["statement"]}
-{"parent": "GlobalTheory.TriplesAlong.main", "child": "P2M_GlobalTheory_pic_groupAlgebra_of_isIntegrallyClosed__4f9bdb8fe068", "via": ["statement"]}
+{"parent": "GlobalTheory.TriplesAlong.main", "child": "P2M_GlobalTheory_pic_groupAlgebra_of_isIntegrallyClosed__4f9bdb8fe068", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.TriplesAlong.main", "child": "GlobalTheory.RedTotal.main", "via": ["statement"]}
 {"parent": "GlobalTheory.TriplesAlong.main", "child": "GlobalTheory.LengthDualFunctional.main", "via": ["statement"]}
 {"parent": "GlobalTheory.TriplesAlong.main", "child": "GlobalTheory.AbelianPartLift.main", "via": ["statement"]}
 {"parent": "GlobalTheory.TriplesAlong.main", "child": "GlobalTheory.SatLin.main", "via": ["statement"]}
 {"parent": "GlobalTheory.TriplesAlong.main", "child": "GlobalTheory.UT.EndTors.main", "via": ["statement"]}
 {"parent": "GlobalTheory.TriplesAlong.main", "child": "GlobalTheory.IotaInj.main", "via": ["statement"]}
-{"parent": "GlobalTheory.TriplesAlong.main", "child": "P2M_UpperTheory_Reformulated_B_JumpSetsAlt_algebra_smulCommClass_complex__5a4bc5fe7431", "via": ["statement"]}
+{"parent": "GlobalTheory.TriplesAlong.main", "child": "P2M_UpperTheory_Reformulated_B_JumpSetsAlt_algebra_smulCommClass_complex__5a4bc5fe7431", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.TriplesAlong.main", "child": "GlobalTheory.BXOf.main", "via": ["statement"]}
 {"parent": "GlobalTheory.TriplesAlong.main", "child": "GlobalTheory.UT.PhiOrder.main", "via": ["statement"]}
 {"parent": "GlobalTheory.TriplesAlong.main", "child": "GlobalTheory.FiniteBirationalNear.main", "via": ["statement"]}
 {"parent": "GlobalTheory.TriplesAlong.main", "child": "GlobalTheory.UT.EndBaseChange.main", "via": ["statement"]}
 {"parent": "GlobalTheory.TriplesAlong.main", "child": "GlobalTheory.ZH.PsiForm.main", "via": ["statement"]}
 {"parent": "GlobalTheory.TriplesAlong.main", "child": "GlobalTheory.GenericExt.main", "via": ["statement"]}
-{"parent": "GlobalTheory.TriplesAlong.main", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ExistsIntOfIsIntegral", "via": ["statement"]}
+{"parent": "GlobalTheory.TriplesAlong.main", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ExistsIntOfIsIntegral", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.TriplesAlong.main", "child": "GlobalTheory.PELOfUnif.main", "via": ["statement"]}
-{"parent": "GlobalTheory.TriplesAlong.main", "child": "P2M_GlobalTheory_exists_etale_lift_of_etale__a24e3223580a", "via": ["statement"]}
-{"parent": "GlobalTheory.TriplesAlong.main", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_SabExtNormalStOfHomExtNormalSt", "via": ["statement"]}
+{"parent": "GlobalTheory.TriplesAlong.main", "child": "P2M_GlobalTheory_exists_etale_lift_of_etale__a24e3223580a", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.TriplesAlong.main", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_SabExtNormalStOfHomExtNormalSt", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.TriplesAlong.main", "child": "GlobalTheory.PullGenG.main", "via": ["statement"]}
-{"parent": "GlobalTheory.TriplesAlong.main", "child": "P2M_GlobalTheory_exists_etale_lift_of_isSeparable__dcb8f7dde308", "via": ["statement"]}
+{"parent": "GlobalTheory.TriplesAlong.main", "child": "P2M_GlobalTheory_exists_etale_lift_of_isSeparable__dcb8f7dde308", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.TriplesAlong.main", "child": "GlobalTheory.KeyIota.main", "via": ["statement"]}
 {"parent": "GlobalTheory.TriplesAlong.main", "child": "GlobalTheory.AddCoeff.main", "via": ["statement"]}
 {"parent": "GlobalTheory.TriplesAlong.main", "child": "GlobalTheory.QBox.main", "via": ["statement"]}
@@ -31745,21 +31745,21 @@
 {"parent": "GlobalTheory.TriplesAlong.main", "child": "GlobalTheory.OneBasis.AdaptedFamily.main", "via": ["statement"]}
 {"parent": "GlobalTheory.TriplesAlong.main", "child": "GlobalTheory.UT.ProdConv.main", "via": ["statement"]}
 {"parent": "GlobalTheory.TriplesAlong.main", "child": "GlobalTheory.LocTriv.main", "via": ["statement"]}
-{"parent": "GlobalTheory.TriplesAlong.main", "child": "Formalism.GradedWeylDivisibility.CoeffHom.algebraMap", "via": ["statement"]}
+{"parent": "GlobalTheory.TriplesAlong.main", "child": "Formalism.GradedWeylDivisibility.CoeffHom.algebraMap", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.TriplesAlong.main", "child": "GlobalTheory.IntegerShiftSingle.main", "via": ["statement"]}
 {"parent": "GlobalTheory.TriplesAlong.main", "child": "GlobalTheory.ThetaLin.main", "via": ["statement"]}
 {"parent": "GlobalTheory.TriplesAlong.main", "child": "GlobalTheory.UT.PrimPull.main", "via": ["statement"]}
 {"parent": "GlobalTheory.TriplesAlong.main", "child": "GlobalTheory.MatchTerm.main", "via": ["statement"]}
-{"parent": "GlobalTheory.TriplesAlong.main", "child": "P2M_GlobalTheory_exists_pow_smul_mem_range_of_surjective_baseChange__8fa7102229f8", "via": ["statement"]}
+{"parent": "GlobalTheory.TriplesAlong.main", "child": "P2M_GlobalTheory_exists_pow_smul_mem_range_of_surjective_baseChange__8fa7102229f8", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.TriplesAlong.main", "child": "GlobalTheory.ValuedPrincipal.main", "via": ["statement"]}
 {"parent": "GlobalTheory.TriplesAlong.main", "child": "GlobalTheory.UT.ThetaConstVal.main", "via": ["statement"]}
-{"parent": "GlobalTheory.TriplesAlong.main", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_IntegralPointPullbackComparison", "via": ["statement"]}
-{"parent": "GlobalTheory.TriplesAlong.main", "child": "P2M_UpperTheory_Reformulated_B_CommonMajorizingLattice_majLattice_common__06b6d465f20d", "via": ["statement"]}
-{"parent": "GlobalTheory.TriplesAlong.main", "child": "Development_AbelianVarietyTheory_Definitions_AutomorphicMembership_BlowPolSt", "via": ["statement"]}
+{"parent": "GlobalTheory.TriplesAlong.main", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_IntegralPointPullbackComparison", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.TriplesAlong.main", "child": "P2M_UpperTheory_Reformulated_B_CommonMajorizingLattice_majLattice_common__06b6d465f20d", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.TriplesAlong.main", "child": "Development_AbelianVarietyTheory_Definitions_AutomorphicMembership_BlowPolSt", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.TriplesAlong.main", "child": "GlobalTheory.CuspFormEvaluationComplement.main", "via": ["statement"]}
-{"parent": "GlobalTheory.TriplesAlong.main", "child": "P2M_GlobalTheory_exists_free_tensor_of_isUnit__5f2cbf569555", "via": ["statement"]}
+{"parent": "GlobalTheory.TriplesAlong.main", "child": "P2M_GlobalTheory_exists_free_tensor_of_isUnit__5f2cbf569555", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.TriplesAlong.main", "child": "GlobalTheory.ThetaIrred.main", "via": ["statement"]}
-{"parent": "GlobalTheory.TriplesAlong.main", "child": "P2M_UpperTheory_Reformulated_B_JumpSetsAlt_complex_normed_instance_compat__9bf716f68154", "via": ["statement"]}
+{"parent": "GlobalTheory.TriplesAlong.main", "child": "P2M_UpperTheory_Reformulated_B_JumpSetsAlt_complex_normed_instance_compat__9bf716f68154", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.TriplesAlong.main", "child": "GlobalTheory.FiniteFlatKilled.main", "via": ["statement"]}
 {"parent": "GlobalTheory.TriplesAlong.main", "child": "GlobalTheory.DiscEval.main", "via": ["statement"]}
 {"parent": "GlobalTheory.TriplesAlong.main", "child": "GlobalTheory.PullbackValuation.main", "via": ["statement"]}

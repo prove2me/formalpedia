@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_c0.Thm_GlobalTheory_T_exists_symplecticLevel_genericFibre_galoisExtension
 -- name    : GlobalTheory.T.exists_symplecticLevel_genericFibre_galoisExtension
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:44:07.398483+00:00
 -- url     : https://prove2.me/theorems/59c0d806-3bd7-5105-aea9-812a90273164

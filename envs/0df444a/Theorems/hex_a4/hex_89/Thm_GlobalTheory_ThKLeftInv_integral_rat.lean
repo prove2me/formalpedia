@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_89.Thm_GlobalTheory_ThKLeftInv_integral_rat
 -- name    : GlobalTheory.ThKLeftInv.integral_rat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:16:07.574583+00:00
 -- url     : https://prove2.me/theorems/a489c345-d623-51b3-a960-e64e37459f17

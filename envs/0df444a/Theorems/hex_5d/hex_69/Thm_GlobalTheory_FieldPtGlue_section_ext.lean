@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_69.Thm_GlobalTheory_FieldPtGlue_section_ext
 -- name    : GlobalTheory.FieldPtGlue.section_ext
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:27:26.888505+00:00
 -- url     : https://prove2.me/theorems/5d696452-afc9-504b-934a-5d16940ab282

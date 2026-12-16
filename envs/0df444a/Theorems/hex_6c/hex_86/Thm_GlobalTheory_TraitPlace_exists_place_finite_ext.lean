@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_86.Thm_GlobalTheory_TraitPlace_exists_place_finite_ext
 -- name    : GlobalTheory.TraitPlace.exists_place_finite_ext
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:58:23.460308+00:00
 -- url     : https://prove2.me/theorems/6c860457-2308-519b-ac4c-52f4b19df1b3
