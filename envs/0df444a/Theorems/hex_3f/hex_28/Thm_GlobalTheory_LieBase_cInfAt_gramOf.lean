@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_28.Thm_GlobalTheory_LieBase_cInfAt_gramOf
 -- name    : GlobalTheory.LieBase.cInfAt_gramOf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T23:03:49.392483+00:00
 -- url     : https://prove2.me/theorems/3f28abc5-96f3-5d2d-bce4-b18220dc17b1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_35.Thm_GlobalTheory_FlagAmple_PlkVal_top_le_pull_pull_U
 -- name    : GlobalTheory.FlagAmple.PlkVal.top_le_pull_pull_U
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T23:58:18.501964+00:00
 -- url     : https://prove2.me/theorems/3e3527dc-7edd-594b-9540-a28384b29f11

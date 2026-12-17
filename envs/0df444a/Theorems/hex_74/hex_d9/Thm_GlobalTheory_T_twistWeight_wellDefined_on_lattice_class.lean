@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_d9.Thm_GlobalTheory_T_twistWeight_wellDefined_on_lattice_class
 -- name    : GlobalTheory.T.twistWeight_wellDefined_on_lattice_class
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T08:03:51.089774+00:00
 -- url     : https://prove2.me/theorems/74d9ae2e-c215-5338-b219-532ca354088f

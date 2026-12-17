@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_78.Thm_GlobalTheory_Schubert_RelKill_roots_conj
 -- name    : GlobalTheory.Schubert.RelKill.roots_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:40:44.448321+00:00
 -- url     : https://prove2.me/theorems/8d7849f8-34c5-5241-8c30-a3967e62e063

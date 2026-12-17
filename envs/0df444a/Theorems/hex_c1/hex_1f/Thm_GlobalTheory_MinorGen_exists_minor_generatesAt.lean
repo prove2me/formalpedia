@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_1f.Thm_GlobalTheory_MinorGen_exists_minor_generatesAt
 -- name    : GlobalTheory.MinorGen.exists_minor_generatesAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T23:33:58.286474+00:00
 -- url     : https://prove2.me/theorems/c11f6c54-be1b-51ef-bbfe-784e32e4b22e

@@ -1,6 +1,6 @@
 -- Prove2me | solution 1 for contractible_homology_vanish
 -- status  : ACCEPTED   (prove)
--- author  : @ytako6706
+-- author  : @soRaX-dot-curiou5
 -- created : 2026-11-29T11:14:44.920118+00:00
 -- url     : https://prove2.me/submissions/12b0451c-4386-46a8-8b45-bb5c439762f9
 

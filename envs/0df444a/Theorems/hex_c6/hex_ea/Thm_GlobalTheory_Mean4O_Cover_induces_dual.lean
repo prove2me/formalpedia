@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_ea.Thm_GlobalTheory_Mean4O_Cover_induces_dual
 -- name    : GlobalTheory.Mean4O.Cover.induces_dual
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:39:35.442392+00:00
 -- url     : https://prove2.me/theorems/c6eaa9d0-2c0b-5f07-9620-58931d4b0c88

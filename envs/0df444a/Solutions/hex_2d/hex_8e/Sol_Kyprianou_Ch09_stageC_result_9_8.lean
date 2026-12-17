@@ -1,6 +1,6 @@
 -- Prove2me | solution 1 for Kyprianou.Ch09.stageC_result_9_8
 -- status  : ACCEPTED   (disprove)
--- author  : @ytako6706
+-- author  : @soRaX-dot-curiou5
 -- created : 2026-11-30T07:00:53.57132+00:00
 -- url     : https://prove2.me/submissions/5b098ce1-2204-4323-9b14-6b2eee766273
 

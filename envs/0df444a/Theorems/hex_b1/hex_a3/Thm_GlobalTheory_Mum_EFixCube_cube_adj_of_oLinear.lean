@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_a3.Thm_GlobalTheory_Mum_EFixCube_cube_adj_of_oLinear
 -- name    : GlobalTheory.Mum.EFixCube.cube_adj_of_oLinear
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:10:14.969626+00:00
 -- url     : https://prove2.me/theorems/b1a31b88-8e0d-5fc2-a9ab-ae6c436f5cf7

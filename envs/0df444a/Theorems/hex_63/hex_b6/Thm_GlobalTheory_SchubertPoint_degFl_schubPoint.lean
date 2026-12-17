@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_b6.Thm_GlobalTheory_SchubertPoint_degFl_schubPoint
 -- name    : GlobalTheory.SchubertPoint.degFl_schubPoint
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:25:02.363989+00:00
 -- url     : https://prove2.me/theorems/63b66b5b-225a-50a6-8141-860821fb571b

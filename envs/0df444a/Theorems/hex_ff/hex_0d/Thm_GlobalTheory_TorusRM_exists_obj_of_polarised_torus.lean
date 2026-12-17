@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_0d.Thm_GlobalTheory_TorusRM_exists_obj_of_polarised_torus
 -- name    : GlobalTheory.TorusRM.exists_obj_of_polarised_torus
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:53:16.341435+00:00
 -- url     : https://prove2.me/theorems/ff0dd716-7b97-5b0a-b522-9c30bf274cd9

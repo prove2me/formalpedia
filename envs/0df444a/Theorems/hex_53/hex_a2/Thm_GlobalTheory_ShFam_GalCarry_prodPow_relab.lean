@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_a2.Thm_GlobalTheory_ShFam_GalCarry_prodPow_relab
 -- name    : GlobalTheory.ShFam.GalCarry.prodPow_relab
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:33:03.091587+00:00
 -- url     : https://prove2.me/theorems/53a2eca0-0c23-538f-9426-5338d1603e52

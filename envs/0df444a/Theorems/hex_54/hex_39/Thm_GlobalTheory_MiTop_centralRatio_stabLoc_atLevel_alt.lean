@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_39.Thm_GlobalTheory_MiTop_centralRatio_stabLoc_atLevel_alt
 -- name    : GlobalTheory.MiTop.centralRatio_stabLoc_atLevel_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:51:42.092732+00:00
 -- url     : https://prove2.me/theorems/54397240-a43d-50f0-a14e-3e403a88e52f

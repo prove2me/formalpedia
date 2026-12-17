@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_dd.Thm_GlobalTheory_SerRefCore_isAlgebraic_of_smallInt
 -- name    : GlobalTheory.SerRefCore.isAlgebraic_of_smallInt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:28:41.231698+00:00
 -- url     : https://prove2.me/theorems/1bdd6844-fd78-59ea-b91e-9bf95f30a698

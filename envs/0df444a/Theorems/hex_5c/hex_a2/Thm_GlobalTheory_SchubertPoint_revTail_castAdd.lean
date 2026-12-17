@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_a2.Thm_GlobalTheory_SchubertPoint_revTail_castAdd
 -- name    : GlobalTheory.SchubertPoint.revTail_castAdd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:39:53.438482+00:00
 -- url     : https://prove2.me/theorems/5ca26266-f938-5503-8ec0-a4bbfed43b0b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_41.Thm_GlobalTheory_AV_AbVar_IsogTate_vmap_nsmul_id
 -- name    : GlobalTheory.AV.AbVar.IsogTate.vmap_nsmul_id
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:10:15.755178+00:00
 -- url     : https://prove2.me/theorems/7341d44b-b108-5209-8bd5-44ffac4d1477

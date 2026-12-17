@@ -1,6 +1,6 @@
 -- Prove2me | solution 1 for KallMayerSLP.CondExp.proposition_4_4
 -- status  : ACCEPTED   (prove)
--- author  : @ytako6706
+-- author  : @soRaX-dot-curiou5
 -- created : 2026-11-25T08:06:36.079928+00:00
 -- url     : https://prove2.me/submissions/25ec1d22-c49a-4fb5-a904-f3a8ddedff4c
 

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_e5.Thm_GlobalTheory_ChartLieFrame_exists_lieFrame
 -- name    : GlobalTheory.ChartLieFrame.exists_lieFrame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T23:21:49.852346+00:00
 -- url     : https://prove2.me/theorems/fce55b1f-84c5-587c-b102-79a4019c59e3

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_a1.Thm_GlobalTheory_CuspAllEmb_mem_cuspA_of_rdU_mem_holSub0
 -- name    : GlobalTheory.CuspAllEmb.mem_cuspA_of_rdU_mem_holSub0
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T20:11:12.712123+00:00
 -- url     : https://prove2.me/theorems/31a170a3-fd36-5b53-a137-b5c5262b486c

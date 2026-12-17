@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_6b.Thm_GlobalTheory_EpsAdd_mergeHom_snd
 -- name    : GlobalTheory.EpsAdd.mergeHom_snd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:09:08.599424+00:00
 -- url     : https://prove2.me/theorems/be6bad7f-aa5d-51df-a525-44aaefc7b277

@@ -1,6 +1,6 @@
 -- Prove2me | solution 1 for MindUploadingTheory.anytime_betting_certificate
 -- status  : ACCEPTED   (prove)
--- author  : @ytako6706
+-- author  : @soRaX-dot-curiou5
 -- created : 2026-12-13T06:22:59.721167+00:00
 -- url     : https://prove2.me/submissions/f88b497e-9bf5-4069-bcf3-3b121c6f759b
 

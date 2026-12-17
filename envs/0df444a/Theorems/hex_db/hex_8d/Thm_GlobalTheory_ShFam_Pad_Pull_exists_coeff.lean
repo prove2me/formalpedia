@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_8d.Thm_GlobalTheory_ShFam_Pad_Pull_exists_coeff
 -- name    : GlobalTheory.ShFam.Pad.Pull.exists_coeff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:20:01.501474+00:00
 -- url     : https://prove2.me/theorems/db8dd4c4-7795-5aff-be2e-47538bd9f588

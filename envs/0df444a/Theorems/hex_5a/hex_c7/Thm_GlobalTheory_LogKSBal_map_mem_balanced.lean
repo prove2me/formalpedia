@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_c7.Thm_GlobalTheory_LogKSBal_map_mem_balanced
 -- name    : GlobalTheory.LogKSBal.map_mem_balanced
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T23:38:13.56182+00:00
 -- url     : https://prove2.me/theorems/5ac7f311-beb1-5c46-971a-964d03d54fc6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_04.Thm_GlobalTheory_T_cuspFormLattice_slope_sq_goodCover_le_core
 -- name    : GlobalTheory.T.cuspFormLattice_slope_sq_goodCover_le_core
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:09:45.100084+00:00
 -- url     : https://prove2.me/theorems/e804e351-a552-57dc-bdd2-d6f74ee207fa

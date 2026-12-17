@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_17.Thm_GlobalTheory_ShFam_Pad_chart_le_gen
 -- name    : GlobalTheory.ShFam.Pad.chart_le_gen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:14:49.138497+00:00
 -- url     : https://prove2.me/theorems/c9175aa1-2994-59ea-a3c7-37e74d83d4f6

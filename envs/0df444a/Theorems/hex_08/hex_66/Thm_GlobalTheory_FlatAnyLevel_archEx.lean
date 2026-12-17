@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_66.Thm_GlobalTheory_FlatAnyLevel_archEx
 -- name    : GlobalTheory.FlatAnyLevel.archEx
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T21:55:17.493016+00:00
 -- url     : https://prove2.me/theorems/08665915-c38d-55a8-9cd3-af0c81876925

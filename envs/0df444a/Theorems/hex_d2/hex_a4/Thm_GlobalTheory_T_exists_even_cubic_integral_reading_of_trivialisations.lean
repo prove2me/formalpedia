@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_a4.Thm_GlobalTheory_T_exists_even_cubic_integral_reading_of_trivialisations
 -- name    : GlobalTheory.T.exists_even_cubic_integral_reading_of_trivialisations
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:15:02.79031+00:00
 -- url     : https://prove2.me/theorems/d2a47cd6-843e-5fdf-b72b-504f7f4460b7

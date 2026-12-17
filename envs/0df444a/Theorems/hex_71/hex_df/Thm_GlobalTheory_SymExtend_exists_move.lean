@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_df.Thm_GlobalTheory_SymExtend_exists_move
 -- name    : GlobalTheory.SymExtend.exists_move
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:28:00.084955+00:00
 -- url     : https://prove2.me/theorems/71df0394-54fe-5def-810c-5e5c7dba0d68

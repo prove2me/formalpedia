@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_91.Thm_GlobalTheory_CMKernel_cokernelBound_patPoint
 -- name    : GlobalTheory.CMKernel.cokernelBound_patPoint
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:55:02.052937+00:00
 -- url     : https://prove2.me/theorems/0a917335-9ff0-58d9-8370-bb6511c16d9b

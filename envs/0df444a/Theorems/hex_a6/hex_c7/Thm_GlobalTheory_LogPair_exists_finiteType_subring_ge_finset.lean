@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_c7.Thm_GlobalTheory_LogPair_exists_finiteType_subring_ge_finset
 -- name    : GlobalTheory.LogPair.exists_finiteType_subring_ge_finset
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:15:16.418487+00:00
 -- url     : https://prove2.me/theorems/a6c7c166-1a56-5337-8d39-2a427b6a702e

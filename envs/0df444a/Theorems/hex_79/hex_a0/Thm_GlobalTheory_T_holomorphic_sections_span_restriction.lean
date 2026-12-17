@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_a0.Thm_GlobalTheory_T_holomorphic_sections_span_restriction
 -- name    : GlobalTheory.T.holomorphic_sections_span_restriction
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:50:57.465507+00:00
 -- url     : https://prove2.me/theorems/79a04573-454f-5ab0-8e80-c27d92f3ab04

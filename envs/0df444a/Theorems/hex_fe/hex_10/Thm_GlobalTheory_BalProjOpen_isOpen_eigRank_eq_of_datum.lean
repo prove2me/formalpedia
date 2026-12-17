@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_10.Thm_GlobalTheory_BalProjOpen_isOpen_eigRank_eq_of_datum
 -- name    : GlobalTheory.BalProjOpen.isOpen_eigRank_eq_of_datum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:30:58.027756+00:00
 -- url     : https://prove2.me/theorems/fe109133-f2d8-5ac5-9648-6ce8e0b5eed2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_8b.Thm_PositivityTheory_PrwZar_evc_one_l
 -- name    : PositivityTheory.PrwZar.evc_one_l
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:02:36.064106+00:00
 -- url     : https://prove2.me/theorems/778b35c5-b490-57c4-a6c0-b32f58355302

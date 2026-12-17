@@ -1,6 +1,6 @@
 -- Prove2me | solution 1 for SP4TauCeti.compressionHyp_of_cellCompressible
 -- status  : ACCEPTED   (prove)
--- author  : @ytako6706
+-- author  : @soRaX-dot-curiou5
 -- created : 2026-11-30T03:04:22.254039+00:00
 -- url     : https://prove2.me/submissions/e5293576-8911-4bb5-a169-f36a893a2b76
 

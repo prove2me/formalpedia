@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_81.Thm_GlobalTheory_Cartier_MultEff_mult_neg
 -- name    : GlobalTheory.Cartier.MultEff.mult_neg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:41:28.219309+00:00
 -- url     : https://prove2.me/theorems/b6816f95-1df3-5238-ab9d-fbc1969a57d9

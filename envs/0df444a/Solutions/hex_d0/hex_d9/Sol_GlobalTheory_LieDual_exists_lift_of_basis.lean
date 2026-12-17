@@ -1,6 +1,6 @@
 -- Prove2me | solution 1 for GlobalTheory.LieDual.exists_lift_of_basis
 -- status  : ACCEPTED   (prove)
--- author  : @ytako6706
+-- author  : @soRaX-dot-curiou5
 -- created : 2026-12-14T08:50:44.335006+00:00
 -- url     : https://prove2.me/submissions/89ae7e1f-8971-42d7-8410-2a6efc0b25eb
 

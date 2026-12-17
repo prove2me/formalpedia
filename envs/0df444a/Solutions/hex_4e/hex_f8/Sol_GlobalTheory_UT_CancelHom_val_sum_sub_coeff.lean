@@ -1,6 +1,6 @@
 -- Prove2me | solution 1 for GlobalTheory.UT.CancelHom.val_sum_sub_coeff
 -- status  : ACCEPTED   (prove)
--- author  : @ytako6706
+-- author  : @soRaX-dot-curiou5
 -- created : 2026-12-14T09:20:12.416602+00:00
 -- url     : https://prove2.me/submissions/a15696b7-6b44-4a56-bce2-25634dcd4ac2
 

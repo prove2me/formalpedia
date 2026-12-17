@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_79.Thm_GlobalTheory_HeatTrans_tr_inv_tr
 -- name    : GlobalTheory.HeatTrans.tr_inv_tr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T23:02:30.662918+00:00
 -- url     : https://prove2.me/theorems/53797830-8ee6-5a59-8882-f21cd94734b9

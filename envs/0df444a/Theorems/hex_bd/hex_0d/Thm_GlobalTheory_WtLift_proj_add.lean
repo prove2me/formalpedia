@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_0d.Thm_GlobalTheory_WtLift_proj_add
 -- name    : GlobalTheory.WtLift.proj_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T23:20:12.596337+00:00
 -- url     : https://prove2.me/theorems/bd0d45c4-83c2-579b-a367-45404c9b76d8

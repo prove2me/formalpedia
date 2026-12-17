@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_a4.Thm_GlobalTheory_Heat_AbConst_abelian_part_const
 -- name    : GlobalTheory.Heat.AbConst.abelian_part_const
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:45:50.955933+00:00
 -- url     : https://prove2.me/theorems/91a44ebb-0149-5765-84d4-dafa749d3857

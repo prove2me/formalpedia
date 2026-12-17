@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_6a.Thm_GlobalTheory_DegChTwo_hasFlag_isLB
 -- name    : GlobalTheory.DegChTwo.hasFlag_isLB
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:25:13.608586+00:00
 -- url     : https://prove2.me/theorems/4b6a1617-b36b-57d5-9f8a-8ae38fd8f86e

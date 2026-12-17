@@ -1,6 +1,6 @@
 -- Prove2me | solution 1 for MindUploadingTheory.MUT_joint_memory_tradeoff_optimum
 -- status  : ACCEPTED   (prove)
--- author  : @ytako6706
+-- author  : @soRaX-dot-curiou5
 -- created : 2026-12-13T08:07:52.871154+00:00
 -- url     : https://prove2.me/submissions/8d5774b8-aaf8-4342-a5f1-29e0dac0eb88
 

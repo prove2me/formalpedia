@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_36.Thm_GlobalTheory_RayEv_Ray_isAffineHom_q
 -- name    : GlobalTheory.RayEv.Ray.isAffineHom_q
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:29:48.466735+00:00
 -- url     : https://prove2.me/theorems/8a36d885-9d62-55de-95f8-6ea746e45b00

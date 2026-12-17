@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_ca.Thm_GlobalTheory_RightArrowCusp_isCuspOfType_iff_isCuspListed
 -- name    : GlobalTheory.RightArrowCusp.isCuspOfType_iff_isCuspListed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T11:07:38.199641+00:00
 -- url     : https://prove2.me/theorems/18cadc67-eebd-5333-b551-349739719c4d

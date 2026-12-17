@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_bb.Thm_GlobalTheory_T_jet_number_upper_weight
 -- name    : GlobalTheory.T.jet_number_upper_weight
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:38:26.547751+00:00
 -- url     : https://prove2.me/theorems/0fbb929f-20ca-5c4b-a715-4317b72653a1

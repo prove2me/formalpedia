@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_8e.Thm_GlobalTheory_UPoinc_USum_cm_mk
 -- name    : GlobalTheory.UPoinc.USum.cm_mk
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:13:39.579535+00:00
 -- url     : https://prove2.me/theorems/368e85fa-3d87-5027-985c-e10b8bc29975

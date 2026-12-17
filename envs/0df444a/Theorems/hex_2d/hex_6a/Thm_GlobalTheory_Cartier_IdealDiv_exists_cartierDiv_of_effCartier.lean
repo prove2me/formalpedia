@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_6a.Thm_GlobalTheory_Cartier_IdealDiv_exists_cartierDiv_of_effCartier
 -- name    : GlobalTheory.Cartier.IdealDiv.exists_cartierDiv_of_effCartier
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:01:05.355622+00:00
 -- url     : https://prove2.me/theorems/2d6af753-f4c8-56d9-99e0-770af3ef86c0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_8e.Thm_GlobalTheory_HeatDefect_scal_zero
 -- name    : GlobalTheory.HeatDefect.scal_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:47:05.341696+00:00
 -- url     : https://prove2.me/theorems/458e9eb8-c9e1-5d31-86b2-c7922193c280

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_a9.Thm_GlobalTheory_HeatConn_chartFree
 -- name    : GlobalTheory.HeatConn.chartFree
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:05:37.14055+00:00
 -- url     : https://prove2.me/theorems/faa99ac5-6e52-537e-8bda-f200e7e84153

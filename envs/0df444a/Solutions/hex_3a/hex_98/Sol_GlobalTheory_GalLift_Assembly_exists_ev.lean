@@ -1,6 +1,6 @@
 -- Prove2me | solution 1 for GlobalTheory.GalLift.Assembly.exists_ev
 -- status  : ACCEPTED   (prove)
--- author  : @ytako6706
+-- author  : @soRaX-dot-curiou5
 -- created : 2026-12-09T04:46:52.485977+00:00
 -- url     : https://prove2.me/submissions/8c409166-2976-4075-92c3-9240f98d936b
 

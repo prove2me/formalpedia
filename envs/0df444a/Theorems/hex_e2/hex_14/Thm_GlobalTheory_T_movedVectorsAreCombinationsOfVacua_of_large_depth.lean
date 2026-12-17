@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_14.Thm_GlobalTheory_T_movedVectorsAreCombinationsOfVacua_of_large_depth
 -- name    : GlobalTheory.T.movedVectorsAreCombinationsOfVacua_of_large_depth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:56:13.251181+00:00
 -- url     : https://prove2.me/theorems/e2146d51-53aa-53e6-9b23-7de55d42262f

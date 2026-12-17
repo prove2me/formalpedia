@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_24.Thm_GlobalTheory_ClosedImmIdeal_ideal_comap_preimage
 -- name    : GlobalTheory.ClosedImmIdeal.ideal_comap_preimage
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:27:17.774197+00:00
 -- url     : https://prove2.me/theorems/5b2409dd-4e16-5ecc-9805-9cd19fb8836d

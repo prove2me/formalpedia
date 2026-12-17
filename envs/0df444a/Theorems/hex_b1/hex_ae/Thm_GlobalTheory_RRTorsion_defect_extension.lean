@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_ae.Thm_GlobalTheory_RRTorsion_defect_extension
 -- name    : GlobalTheory.RRTorsion.defect_extension
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:19:40.596564+00:00
 -- url     : https://prove2.me/theorems/b1ae8c4f-a08c-564e-a4e0-e8032187af34

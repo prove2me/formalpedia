@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_65.Thm_GlobalTheory_T_form_order_birational_pullback
 -- name    : GlobalTheory.T.form_order_birational_pullback
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:17:03.877871+00:00
 -- url     : https://prove2.me/theorems/9665cea9-f5e3-5251-ba13-c6a6e90ceed0

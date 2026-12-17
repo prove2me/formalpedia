@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_f8.Thm_GlobalTheory_SecForm_DdcLoc_contDiffAt_dbar_at
 -- name    : GlobalTheory.SecForm.DdcLoc.contDiffAt_dbar_at
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:44:49.299514+00:00
 -- url     : https://prove2.me/theorems/7ef88981-b8f4-5c77-b606-5ed1b15482ed

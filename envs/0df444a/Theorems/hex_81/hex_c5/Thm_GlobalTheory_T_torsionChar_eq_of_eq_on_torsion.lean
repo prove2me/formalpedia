@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_c5.Thm_GlobalTheory_T_torsionChar_eq_of_eq_on_torsion
 -- name    : GlobalTheory.T.torsionChar_eq_of_eq_on_torsion
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T21:46:09.936323+00:00
 -- url     : https://prove2.me/theorems/81c5a82b-b0d0-5d05-a867-2d2c4c3eb4ad

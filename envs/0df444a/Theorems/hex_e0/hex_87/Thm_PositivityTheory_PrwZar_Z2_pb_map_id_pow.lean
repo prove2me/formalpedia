@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_87.Thm_PositivityTheory_PrwZar_Z2_pb_map_id_pow
 -- name    : PositivityTheory.PrwZar.Z2.pb_map_id_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:07:35.884564+00:00
 -- url     : https://prove2.me/theorems/e0875610-265c-5af8-bdc0-f2cc7b75e227

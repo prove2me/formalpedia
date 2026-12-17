@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_ad.Thm_GlobalTheory_BalProjOpen_isOpen_eigRank_eq
 -- name    : GlobalTheory.BalProjOpen.isOpen_eigRank_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T23:20:47.719018+00:00
 -- url     : https://prove2.me/theorems/62ad478a-7fa1-5b50-844f-ca4efb95def4

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_94.Thm_GlobalTheory_ShareEig_share_eig
 -- name    : GlobalTheory.ShareEig.share_eig
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T11:30:45.627513+00:00
 -- url     : https://prove2.me/theorems/ff9440a0-9cb8-5b89-a174-be63f64c084d

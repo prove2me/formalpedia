@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_78.Thm_GlobalTheory_DenomIdeal_exists_dvd_of_effCartier
 -- name    : GlobalTheory.DenomIdeal.exists_dvd_of_effCartier
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:36:28.217228+00:00
 -- url     : https://prove2.me/theorems/4c786e7e-8b91-581f-a390-90802d8755a4

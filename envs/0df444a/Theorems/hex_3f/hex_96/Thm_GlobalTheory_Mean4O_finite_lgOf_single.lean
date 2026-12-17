@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_96.Thm_GlobalTheory_Mean4O_finite_lgOf_single
 -- name    : GlobalTheory.Mean4O.finite_lgOf_single
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:49:35.950256+00:00
 -- url     : https://prove2.me/theorems/3f966b11-3dae-57df-9e3a-7fb66451160d

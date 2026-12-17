@@ -1,6 +1,6 @@
 -- Prove2me | solution 1 for TIESharp.bsSlotLaw_zero_opt_support
 -- status  : ACCEPTED   (prove)
--- author  : @ytako6706
+-- author  : @soRaX-dot-curiou5
 -- created : 2026-11-30T03:10:14.494275+00:00
 -- url     : https://prove2.me/submissions/0a3443fe-f1be-4949-8b14-143b9b992be3
 

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_15.Thm_RamanujanPetersson_RankinFamily_rankinFamily_pure
 -- name    : RamanujanPetersson.RankinFamily.rankinFamily_pure
--- status  : Open
+-- status  : Proved
 -- author  : @Nickrobbins95
 -- created : 2026-12-17T01:12:23.433557+00:00
 -- url     : https://prove2.me/theorems/c81573c1-15ca-54b7-9a6c-12df8b08fa46

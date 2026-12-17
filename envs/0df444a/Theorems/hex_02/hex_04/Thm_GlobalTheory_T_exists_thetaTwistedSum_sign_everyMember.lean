@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_04.Thm_GlobalTheory_T_exists_thetaTwistedSum_sign_everyMember
 -- name    : GlobalTheory.T.exists_thetaTwistedSum_sign_everyMember
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:43:07.194487+00:00
 -- url     : https://prove2.me/theorems/020409e7-b87b-5fcd-83eb-ce39fb2598d6

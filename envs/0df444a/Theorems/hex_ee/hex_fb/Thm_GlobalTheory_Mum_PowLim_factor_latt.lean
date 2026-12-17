@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_fb.Thm_GlobalTheory_Mum_PowLim_factor_latt
 -- name    : GlobalTheory.Mum.PowLim.factor_latt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T23:56:16.14061+00:00
 -- url     : https://prove2.me/theorems/eefb94ca-e84d-580e-8ac8-607e2cf70203

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_da.Thm_GlobalTheory_HeatRatio_Closed_rem_indep
 -- name    : GlobalTheory.HeatRatio.Closed.rem_indep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:07:00.496304+00:00
 -- url     : https://prove2.me/theorems/6cda5959-38dd-5762-b4c5-597572f6ef0c

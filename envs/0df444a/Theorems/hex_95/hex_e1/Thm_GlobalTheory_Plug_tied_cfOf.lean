@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_e1.Thm_GlobalTheory_Plug_tied_cfOf
 -- name    : GlobalTheory.Plug.tied_cfOf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:12:16.482316+00:00
 -- url     : https://prove2.me/theorems/95e1dfcf-b373-5f28-be51-75b3d72f38b1

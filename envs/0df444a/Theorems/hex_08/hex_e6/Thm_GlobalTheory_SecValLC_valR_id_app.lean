@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_e6.Thm_GlobalTheory_SecValLC_valR_id_app
 -- name    : GlobalTheory.SecValLC.valR_id_app
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:41:11.549967+00:00
 -- url     : https://prove2.me/theorems/08e6bb4b-7f5f-5d91-88cf-c7b5459dc2a4

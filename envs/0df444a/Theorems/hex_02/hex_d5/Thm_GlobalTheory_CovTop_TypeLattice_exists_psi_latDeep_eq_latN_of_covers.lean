@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_d5.Thm_GlobalTheory_CovTop_TypeLattice_exists_psi_latDeep_eq_latN_of_covers
 -- name    : GlobalTheory.CovTop.TypeLattice.exists_psi_latDeep_eq_latN_of_covers
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:32:13.90601+00:00
 -- url     : https://prove2.me/theorems/02d5b9c1-490b-5d70-a061-fa9646320e23

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_8f.Thm_GlobalTheory_Core_Rk_GapAt_bigGap_of_val
 -- name    : GlobalTheory.Core.Rk.GapAt.bigGap_of_val
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T23:52:47.274217+00:00
 -- url     : https://prove2.me/theorems/f78fe053-0f5c-54ae-a669-478dff3c9ab6

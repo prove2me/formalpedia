@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_1d.Thm_GlobalTheory_PointFormSign_topCoeff_prod_det_sqPoly_pow_nonneg
 -- name    : GlobalTheory.PointFormSign.topCoeff_prod_det_sqPoly_pow_nonneg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:22:28.23254+00:00
 -- url     : https://prove2.me/theorems/991d3999-fab3-5193-8390-306dfdc876af

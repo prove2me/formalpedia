@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_43.Thm_GlobalTheory_T_blowup_polarization_degree
 -- name    : GlobalTheory.T.blowup_polarization_degree
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:33:27.823628+00:00
 -- url     : https://prove2.me/theorems/45437a72-ec94-5bd0-a348-f09ba05bca59

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_e7.Thm_GlobalTheory_T_flagSpace_unique_lift_any_field
 -- name    : GlobalTheory.T.flagSpace_unique_lift_any_field
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T21:52:35.13149+00:00
 -- url     : https://prove2.me/theorems/d8e76008-53c3-554e-984b-e42846d19e22

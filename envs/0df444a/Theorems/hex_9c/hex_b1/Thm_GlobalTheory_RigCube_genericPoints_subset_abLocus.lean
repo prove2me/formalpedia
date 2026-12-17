@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_b1.Thm_GlobalTheory_RigCube_genericPoints_subset_abLocus
 -- name    : GlobalTheory.RigCube.genericPoints_subset_abLocus
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:40:23.11463+00:00
 -- url     : https://prove2.me/theorems/9cb12653-4396-5f71-8038-2a72eb750e2c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_ca.Thm_GlobalTheory_ShFam_Hor_LogCh_pow_eq_one_of_map
 -- name    : GlobalTheory.ShFam.Hor.LogCh.pow_eq_one_of_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:22:11.307994+00:00
 -- url     : https://prove2.me/theorems/8ccaa5f5-fb84-5ebe-a02c-9380f8a3a982

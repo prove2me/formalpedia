@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_11.Thm_GlobalTheory_DatumTopAt_comp_list
 -- name    : GlobalTheory.DatumTopAt.comp_list
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T12:48:31.537382+00:00
 -- url     : https://prove2.me/theorems/6211bb3d-93d5-540f-9ff5-56ac3b1d679d

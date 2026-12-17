@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_1a.Thm_GlobalTheory_LgDiff_expo_detSym
 -- name    : GlobalTheory.LgDiff.expo_detSym
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:10:21.00887+00:00
 -- url     : https://prove2.me/theorems/981a125d-cde1-5383-954f-af7a29d612a6

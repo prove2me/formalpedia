@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_77.Thm_GlobalTheory_GrCl_IntPt_main
 -- name    : GlobalTheory.GrCl.IntPt.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:38:22.737274+00:00
 -- url     : https://prove2.me/theorems/487747b0-0ef4-55df-9af4-529a64b1cc84

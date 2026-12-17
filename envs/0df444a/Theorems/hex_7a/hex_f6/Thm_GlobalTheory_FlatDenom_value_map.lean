@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_f6.Thm_GlobalTheory_FlatDenom_value_map
 -- name    : GlobalTheory.FlatDenom.value_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:26:54.423763+00:00
 -- url     : https://prove2.me/theorems/7af63bb2-542c-5cfd-a000-89feac7a6f51

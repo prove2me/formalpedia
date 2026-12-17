@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_b0.Thm_GlobalTheory_BorelParam_series_smooth
 -- name    : GlobalTheory.BorelParam.series_smooth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:02:55.249055+00:00
 -- url     : https://prove2.me/theorems/4bb0e47b-f3ad-555e-8577-f41f5b443332

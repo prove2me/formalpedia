@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_15.Thm_GlobalTheory_MemberRanks_admissible_ranks_at_member
 -- name    : GlobalTheory.MemberRanks.admissible_ranks_at_member
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:13:41.735166+00:00
 -- url     : https://prove2.me/theorems/c1154edc-ed22-58d9-bba2-43cb21944edc

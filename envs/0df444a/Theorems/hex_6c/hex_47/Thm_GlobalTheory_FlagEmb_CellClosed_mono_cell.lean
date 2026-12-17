@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_47.Thm_GlobalTheory_FlagEmb_CellClosed_mono_cell
 -- name    : GlobalTheory.FlagEmb.CellClosed.mono_cell
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T20:19:43.14796+00:00
 -- url     : https://prove2.me/theorems/6c475801-7ff7-5f8c-b6b4-df7577f8b604

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_72.Thm_GlobalTheory_GeomCore_cm_trans
 -- name    : GlobalTheory.GeomCore.cm_trans
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:22:21.00169+00:00
 -- url     : https://prove2.me/theorems/40721666-307d-51a7-a7f9-3d26b39cd322

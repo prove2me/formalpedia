@@ -1,6 +1,6 @@
 -- Prove2me | solution 1 for GlobalTheory.JacLineSplit.map_eig
 -- status  : ACCEPTED   (prove)
--- author  : @ytako6706
+-- author  : @soRaX-dot-curiou5
 -- created : 2026-12-14T05:19:30.00718+00:00
 -- url     : https://prove2.me/submissions/7a462f5b-1c1a-4754-9dea-7077a001cef0
 

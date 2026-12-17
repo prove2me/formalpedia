@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_57.Thm_GlobalTheory_CompanionTheory_Ar_TopHodge_frame_om
 -- name    : GlobalTheory.CompanionTheory.Ar.TopHodge.frame_om
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:41:41.671438+00:00
 -- url     : https://prove2.me/theorems/9757a310-4cbd-5f36-b0d7-f847a085a192

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_25.Thm_GlobalTheory_ChernFrame_dbarAt_congr
 -- name    : GlobalTheory.ChernFrame.dbarAt_congr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:03:46.904372+00:00
 -- url     : https://prove2.me/theorems/b4256e47-cb1a-51c7-b8c7-2ad3f915a42a

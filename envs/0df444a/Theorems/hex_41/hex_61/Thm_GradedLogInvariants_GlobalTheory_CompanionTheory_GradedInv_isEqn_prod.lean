@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_61.Thm_GradedLogInvariants_GlobalTheory_CompanionTheory_GradedInv_isEqn_prod
 -- name    : GradedLogInvariants.GlobalTheory.CompanionTheory.GradedInv.isEqn_prod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:50:53.149325+00:00
 -- url     : https://prove2.me/theorems/41619f50-8a41-5eb1-9945-508228d99f0f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_10.Thm_GlobalTheory_HodgeMin_hodge_pow_iso_pull_pow_of_minimal_compactification
 -- name    : GlobalTheory.HodgeMin.hodge_pow_iso_pull_pow_of_minimal_compactification
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T23:17:21.194994+00:00
 -- url     : https://prove2.me/theorems/71104bad-336c-5360-8dec-403c15203967

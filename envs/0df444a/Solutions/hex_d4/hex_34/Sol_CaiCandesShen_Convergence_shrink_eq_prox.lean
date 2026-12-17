@@ -1,6 +1,6 @@
 -- Prove2me | solution 1 for CaiCandesShen.Convergence.shrink_eq_prox
 -- status  : ACCEPTED   (prove)
--- author  : @ytako6706
+-- author  : @soRaX-dot-curiou5
 -- created : 2026-12-07T10:22:04.579582+00:00
 -- url     : https://prove2.me/submissions/f5733bdd-c12a-45f2-acea-faa3a5e9a9f0
 

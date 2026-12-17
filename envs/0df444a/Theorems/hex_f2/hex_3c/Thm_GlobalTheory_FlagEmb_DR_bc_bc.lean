@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_3c.Thm_GlobalTheory_FlagEmb_DR_bc_bc
 -- name    : GlobalTheory.FlagEmb.DR.bc_bc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:15:49.667488+00:00
 -- url     : https://prove2.me/theorems/f23cbe5d-a3c6-5a1f-8ea6-81a5e4c4a612

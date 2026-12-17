@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_36.Thm_GlobalTheory_FlagAmple_BorelWeil_conjEmb_tauEmb_rt
 -- name    : GlobalTheory.FlagAmple.BorelWeil.conjEmb_tauEmb_rt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:21:36.43882+00:00
 -- url     : https://prove2.me/theorems/24369d0e-b807-51bb-bf1d-92abda4fddd2

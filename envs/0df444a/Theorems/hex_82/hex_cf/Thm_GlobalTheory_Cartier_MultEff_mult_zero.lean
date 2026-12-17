@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_cf.Thm_GlobalTheory_Cartier_MultEff_mult_zero
 -- name    : GlobalTheory.Cartier.MultEff.mult_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:40:23.936826+00:00
 -- url     : https://prove2.me/theorems/82cfa0cc-8d44-5b24-94a2-ad7c42224507

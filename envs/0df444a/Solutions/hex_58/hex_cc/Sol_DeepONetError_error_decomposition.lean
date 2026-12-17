@@ -1,6 +1,6 @@
 -- Prove2me | solution 1 for DeepONetError.error_decomposition
 -- status  : ACCEPTED   (prove)
--- author  : @ytako6706
+-- author  : @soRaX-dot-curiou5
 -- created : 2026-11-25T10:09:18.246653+00:00
 -- url     : https://prove2.me/submissions/676de1c4-c0fd-4c7b-b762-627564dfc505
 

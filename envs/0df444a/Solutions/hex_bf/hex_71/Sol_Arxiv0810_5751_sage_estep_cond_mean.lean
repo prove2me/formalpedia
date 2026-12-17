@@ -1,6 +1,6 @@
 -- Prove2me | solution 1 for Arxiv0810_5751.sage_estep_cond_mean
 -- status  : ACCEPTED   (prove)
--- author  : @ytako6706
+-- author  : @soRaX-dot-curiou5
 -- created : 2026-11-25T07:09:24.63654+00:00
 -- url     : https://prove2.me/submissions/8dec014a-98e2-4905-bab0-38f923d97000
 

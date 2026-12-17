@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_46.Thm_GlobalTheory_ChernReindex_curv_reindex
 -- name    : GlobalTheory.ChernReindex.curv_reindex
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:24:36.077643+00:00
 -- url     : https://prove2.me/theorems/3346b674-f4e1-581f-b097-6e50818fa7fb

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_10.Thm_GlobalTheory_PushIdeal_ratOf_add
 -- name    : GlobalTheory.PushIdeal.ratOf_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:21:17.036835+00:00
 -- url     : https://prove2.me/theorems/99100805-b67b-5e9f-ab1b-4922fcbf42c4

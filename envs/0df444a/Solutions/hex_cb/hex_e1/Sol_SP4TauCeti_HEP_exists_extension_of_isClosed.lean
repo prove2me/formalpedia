@@ -1,6 +1,6 @@
 -- Prove2me | solution 1 for SP4TauCeti.HEP_exists_extension_of_isClosed
 -- status  : ACCEPTED   (prove)
--- author  : @ytako6706
+-- author  : @soRaX-dot-curiou5
 -- created : 2026-11-29T11:29:39.036898+00:00
 -- url     : https://prove2.me/submissions/2aaab425-81a9-4864-b63b-788dde7c26f8
 

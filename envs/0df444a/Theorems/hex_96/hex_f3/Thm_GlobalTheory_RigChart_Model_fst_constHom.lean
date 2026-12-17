@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_f3.Thm_GlobalTheory_RigChart_Model_fst_constHom
 -- name    : GlobalTheory.RigChart.Model.fst_constHom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:37:19.752682+00:00
 -- url     : https://prove2.me/theorems/96f39894-6d37-50c3-82e9-caa9fdc80304

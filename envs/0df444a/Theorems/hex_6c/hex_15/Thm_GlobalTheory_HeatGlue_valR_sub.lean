@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_15.Thm_GlobalTheory_HeatGlue_valR_sub
 -- name    : GlobalTheory.HeatGlue.valR_sub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T23:40:35.429368+00:00
 -- url     : https://prove2.me/theorems/6c15f914-8fb0-570d-9a07-3d7c8ce163cd

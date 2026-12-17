@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_ad.Thm_GlobalTheory_ShFam_Hor_LogCh_Glob_act_injective
 -- name    : GlobalTheory.ShFam.Hor.LogCh.Glob.act_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:18:05.084213+00:00
 -- url     : https://prove2.me/theorems/dcad7dd3-072c-59f7-9aea-094fecd56536

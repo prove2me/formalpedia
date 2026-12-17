@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_11.Thm_GlobalTheory_PointChern_curv_modelGram_lie
 -- name    : GlobalTheory.PointChern.curv_modelGram_lie
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:18:08.044483+00:00
 -- url     : https://prove2.me/theorems/fe116ff0-b5d0-5fb9-b356-60172375a754

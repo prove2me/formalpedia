@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_1c.Thm_GlobalTheory_KeyOriginCut_keyOrigin
 -- name    : GlobalTheory.KeyOriginCut.keyOrigin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T05:46:12.890185+00:00
 -- url     : https://prove2.me/theorems/3d1c4a37-403f-5b1d-b5f5-a5ca54c7b145

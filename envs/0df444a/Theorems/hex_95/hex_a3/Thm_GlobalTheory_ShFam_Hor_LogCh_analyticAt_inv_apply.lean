@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_a3.Thm_GlobalTheory_ShFam_Hor_LogCh_analyticAt_inv_apply
 -- name    : GlobalTheory.ShFam.Hor.LogCh.analyticAt_inv_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T21:22:49.736971+00:00
 -- url     : https://prove2.me/theorems/95a31e42-9997-5b8f-a80c-0308f7c5fb57

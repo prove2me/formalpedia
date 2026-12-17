@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_8b.Thm_GlobalTheory_T_finiteAdelicDatum_rationalInvariance_of_kernelChain
 -- name    : GlobalTheory.T.finiteAdelicDatum_rationalInvariance_of_kernelChain
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:46:57.456664+00:00
 -- url     : https://prove2.me/theorems/3d8b5ee3-cb04-5201-9d15-8ab27369a1b4

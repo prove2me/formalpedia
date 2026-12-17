@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_7e.Thm_GlobalTheory_QFChart_defOver_pow
 -- name    : GlobalTheory.QFChart.defOver_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:21:59.057486+00:00
 -- url     : https://prove2.me/theorems/1b7e59e8-981a-5e95-ad7b-e92e50821c27

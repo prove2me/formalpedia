@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_6e.Thm_GlobalTheory_Mum_TensPol_cpt_add
 -- name    : GlobalTheory.Mum.TensPol.cpt_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:51:37.372223+00:00
 -- url     : https://prove2.me/theorems/636e9a8a-9c2e-5571-ad7b-04c570098f01

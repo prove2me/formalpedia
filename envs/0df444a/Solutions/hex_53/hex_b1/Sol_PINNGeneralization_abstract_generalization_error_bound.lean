@@ -1,6 +1,6 @@
 -- Prove2me | solution 1 for PINNGeneralization.abstract_generalization_error_bound
 -- status  : ACCEPTED   (prove)
--- author  : @ytako6706
+-- author  : @soRaX-dot-curiou5
 -- created : 2026-11-25T10:05:20.706751+00:00
 -- url     : https://prove2.me/submissions/7b869d61-d976-4441-aa83-ad9c160d8be1
 

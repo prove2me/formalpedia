@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_ec.Thm_GlobalTheory_RightArrowCusp_lift_right_of_smooth
 -- name    : GlobalTheory.RightArrowCusp.lift_right_of_smooth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:13:39.847344+00:00
 -- url     : https://prove2.me/theorems/67ec5899-b602-5c8f-8d19-8d08955bf445

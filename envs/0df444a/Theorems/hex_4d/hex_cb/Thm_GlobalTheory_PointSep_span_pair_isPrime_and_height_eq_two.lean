@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_cb.Thm_GlobalTheory_PointSep_span_pair_isPrime_and_height_eq_two
 -- name    : GlobalTheory.PointSep.span_pair_isPrime_and_height_eq_two
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:31:40.610337+00:00
 -- url     : https://prove2.me/theorems/4dcb52ef-0c13-588d-a9ef-453198a5f693

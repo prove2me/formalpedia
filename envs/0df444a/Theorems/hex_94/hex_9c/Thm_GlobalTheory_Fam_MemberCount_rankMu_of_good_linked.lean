@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_9c.Thm_GlobalTheory_Fam_MemberCount_rankMu_of_good_linked
 -- name    : GlobalTheory.Fam.MemberCount.rankMu_of_good_linked
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:26:36.157858+00:00
 -- url     : https://prove2.me/theorems/949c16fe-89e8-5c47-aea7-0da75f7b98a4

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_e2.Thm_GlobalTheory_RiemSmooth_imForm_std
 -- name    : GlobalTheory.RiemSmooth.imForm_std
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:39:39.411047+00:00
 -- url     : https://prove2.me/theorems/d1e2747d-5e07-5460-a287-6548e6b5e183

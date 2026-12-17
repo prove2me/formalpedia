@@ -1,6 +1,6 @@
 -- Prove2me | solution 1 for Gadjev2026Hardy.hardy_strict
 -- status  : ACCEPTED   (prove)
--- author  : @ytako6706
+-- author  : @soRaX-dot-curiou5
 -- created : 2026-12-14T04:56:14.978753+00:00
 -- url     : https://prove2.me/submissions/ccdbe5f2-baba-4ebe-921e-9a21079e86df
 

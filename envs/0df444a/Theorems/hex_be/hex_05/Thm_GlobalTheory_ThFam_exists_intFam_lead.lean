@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_05.Thm_GlobalTheory_ThFam_exists_intFam_lead
 -- name    : GlobalTheory.ThFam.exists_intFam_lead
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:36:23.7311+00:00
 -- url     : https://prove2.me/theorems/be052c93-7181-5923-9d85-a5253b43eb4e

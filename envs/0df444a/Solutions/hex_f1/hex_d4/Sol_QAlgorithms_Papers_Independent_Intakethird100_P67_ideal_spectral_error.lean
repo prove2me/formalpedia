@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for QAlgorithms.Papers.Independent.Intakethird100.P67.ideal_spectral_error
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @Brian Carpenter
 -- created : 2026-12-17T00:54:57.000503+00:00
 -- url     : https://prove2.me/submissions/77a0aad7-cb73-462c-b7f5-4557570a5061
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Theorems.hex_44.hex_35.Thm_QAlgorithms_Papers_Independent_Intakethird100_P67_erasure_survival_bound
 import Theorems.hex_19.hex_8c.Thm_QAlgorithms_Papers_Independent_Intakethird100_P67_ideal_erasure_transfer

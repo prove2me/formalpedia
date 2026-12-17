@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_42.Thm_GlobalTheory_Div_PgTie_pgEq_of_linked
 -- name    : GlobalTheory.Div.PgTie.pgEq_of_linked
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:40:04.134721+00:00
 -- url     : https://prove2.me/theorems/4a42c81a-2521-54d1-b088-7e95fb791594

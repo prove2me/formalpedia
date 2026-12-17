@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_9f.Thm_GlobalTheory_T_canonical_divisor_of_form
 -- name    : GlobalTheory.T.canonical_divisor_of_form
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:20:24.650942+00:00
 -- url     : https://prove2.me/theorems/449f6369-c7ab-5be7-9e3d-18929775bc71

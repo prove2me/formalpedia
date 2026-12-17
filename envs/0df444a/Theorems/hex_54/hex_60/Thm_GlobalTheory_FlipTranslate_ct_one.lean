@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_60.Thm_GlobalTheory_FlipTranslate_ct_one
 -- name    : GlobalTheory.FlipTranslate.ct_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:18:25.024864+00:00
 -- url     : https://prove2.me/theorems/5460683f-d304-5884-9483-a47ac2f1c66a

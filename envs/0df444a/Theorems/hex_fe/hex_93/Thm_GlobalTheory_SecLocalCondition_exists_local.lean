@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_93.Thm_GlobalTheory_SecLocalCondition_exists_local
 -- name    : GlobalTheory.SecLocalCondition.exists_local
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:39:47.020812+00:00
 -- url     : https://prove2.me/theorems/fe93da73-e7e3-5acc-a778-7efe886b88dd

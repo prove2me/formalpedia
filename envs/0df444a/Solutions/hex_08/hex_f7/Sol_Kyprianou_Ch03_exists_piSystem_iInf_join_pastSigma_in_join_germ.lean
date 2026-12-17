@@ -1,6 +1,6 @@
 -- Prove2me | solution 1 for Kyprianou.Ch03.exists_piSystem_iInf_join_pastSigma_in_join_germ
 -- status  : ACCEPTED   (disprove)
--- author  : @ytako6706
+-- author  : @soRaX-dot-curiou5
 -- created : 2026-11-24T06:27:03.97558+00:00
 -- url     : https://prove2.me/submissions/3c4cfc87-c120-4cf0-b267-38ca285721b7
 

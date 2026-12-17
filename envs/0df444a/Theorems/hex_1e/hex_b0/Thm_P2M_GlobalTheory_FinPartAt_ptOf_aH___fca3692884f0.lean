@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_b0.Thm_P2M_GlobalTheory_FinPartAt_ptOf_aH___fca3692884f0
 -- name    : P2M_GlobalTheory_FinPartAt_ptOf_aH___fca3692884f0
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:07:02.372592+00:00
 -- url     : https://prove2.me/theorems/1eb06326-7a5c-567d-905f-832d05f3cadc

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_83.Thm_GlobalTheory_CompanionTheory_FlatFactor_factorThroughFF
 -- name    : GlobalTheory.CompanionTheory.FlatFactor.factorThroughFF
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:40:04.602831+00:00
 -- url     : https://prove2.me/theorems/2483717e-f3e8-5e05-9b7e-7e4f7f18b65e

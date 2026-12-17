@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_dc.Thm_GlobalTheory_PrincipalPolPairing_subsingleton_coker
 -- name    : GlobalTheory.PrincipalPolPairing.subsingleton_coker
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:21:58.681796+00:00
 -- url     : https://prove2.me/theorems/dcdc3817-5c77-5197-99fb-1833a1f627db

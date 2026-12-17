@@ -1,6 +1,6 @@
 -- Prove2me | solution 1 for GlobalTheory.LamPullFrame.prod_four
 -- status  : ACCEPTED   (prove)
--- author  : @ytako6706
+-- author  : @soRaX-dot-curiou5
 -- created : 2026-12-14T05:43:44.395891+00:00
 -- url     : https://prove2.me/submissions/34b15b1c-0bfd-4584-9c1e-cadfe00f3fc7
 

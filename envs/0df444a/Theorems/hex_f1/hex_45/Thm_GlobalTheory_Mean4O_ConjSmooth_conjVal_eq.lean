@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_45.Thm_GlobalTheory_Mean4O_ConjSmooth_conjVal_eq
 -- name    : GlobalTheory.Mean4O.ConjSmooth.conjVal_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:30:15.478906+00:00
 -- url     : https://prove2.me/theorems/f145abb5-0787-5f55-9bf1-f74af99a950b

@@ -1,6 +1,6 @@
 -- Prove2me | solution 1 for DimensionalCollapse.strong_augmentation_vanishing_singular_values
 -- status  : ACCEPTED   (prove)
--- author  : @ytako6706
+-- author  : @soRaX-dot-curiou5
 -- created : 2026-11-25T10:03:35.708984+00:00
 -- url     : https://prove2.me/submissions/668ade7d-4904-45a2-9d61-b30fb55cc17f
 

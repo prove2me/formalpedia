@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_46.Thm_GlobalTheory_RigidEndo_isIso_appTop
 -- name    : GlobalTheory.RigidEndo.isIso_appTop
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:37:37.935137+00:00
 -- url     : https://prove2.me/theorems/7546ccfd-135e-5618-8542-f776504d1f73

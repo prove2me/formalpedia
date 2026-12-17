@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_e1.Thm_GlobalTheory_PeriodFrame_exists_nat_mul_int
 -- name    : GlobalTheory.PeriodFrame.exists_nat_mul_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:19:20.720508+00:00
 -- url     : https://prove2.me/theorems/8be10a5b-cf95-598d-84b7-d23b1c0a5a85

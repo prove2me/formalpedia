@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_fb.Thm_GlobalTheory_CompanionTheory_Ar_Cmp_PairTop_degComb
 -- name    : GlobalTheory.CompanionTheory.Ar.Cmp.PairTop.degComb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:22:16.945041+00:00
 -- url     : https://prove2.me/theorems/92fb54dd-1d29-51a1-be6d-0378f96298b8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_53.Thm_GlobalTheory_RefPull_refines_pull
 -- name    : GlobalTheory.RefPull.refines_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:36:27.626825+00:00
 -- url     : https://prove2.me/theorems/d153c431-355d-555a-b55b-b9ed9951e105

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_75.Thm_GlobalTheory_PointChernScale_posDef_swap
 -- name    : GlobalTheory.PointChernScale.posDef_swap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:31:46.287576+00:00
 -- url     : https://prove2.me/theorems/e0751285-63d9-5791-9a1b-6e996f774cb8

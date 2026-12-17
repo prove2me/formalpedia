@@ -1,6 +1,6 @@
 -- Prove2me | solution 1 for WhenToTrustYourModel.mbpo_performance_bound
 -- status  : ACCEPTED   (prove)
--- author  : @ytako6706
+-- author  : @soRaX-dot-curiou5
 -- created : 2026-11-25T09:52:41.888557+00:00
 -- url     : https://prove2.me/submissions/140b32b1-670a-4612-8d68-c190a52a02ab
 

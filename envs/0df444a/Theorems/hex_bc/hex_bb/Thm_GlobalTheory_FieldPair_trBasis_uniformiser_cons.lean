@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_bb.Thm_GlobalTheory_FieldPair_trBasis_uniformiser_cons
 -- name    : GlobalTheory.FieldPair.trBasis_uniformiser_cons
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:45:23.20148+00:00
 -- url     : https://prove2.me/theorems/bcbb38a9-8dc1-5aa3-861f-69ec90eed8f0

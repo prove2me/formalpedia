@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_0d.Thm_GlobalTheory_PairStep_exists_nbhd_specializes_of_isClosed
 -- name    : GlobalTheory.PairStep.exists_nbhd_specializes_of_isClosed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:33:53.203635+00:00
 -- url     : https://prove2.me/theorems/9a0d8393-9c33-5e18-914c-84bb8893cce0

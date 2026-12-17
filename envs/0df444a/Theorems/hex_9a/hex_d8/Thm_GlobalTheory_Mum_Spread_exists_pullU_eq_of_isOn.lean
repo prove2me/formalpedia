@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_d8.Thm_GlobalTheory_Mum_Spread_exists_pullU_eq_of_isOn
 -- name    : GlobalTheory.Mum.Spread.exists_pullU_eq_of_isOn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:29:35.514528+00:00
 -- url     : https://prove2.me/theorems/9ad849d4-8947-552f-8116-e51b0c8b932d

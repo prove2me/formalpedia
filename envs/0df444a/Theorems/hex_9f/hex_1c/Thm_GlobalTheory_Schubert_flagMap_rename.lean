@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_1c.Thm_GlobalTheory_Schubert_flagMap_rename
 -- name    : GlobalTheory.Schubert.flagMap_rename
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:39:28.162974+00:00
 -- url     : https://prove2.me/theorems/9f1c384d-6599-5523-8e95-46ffcc2b3f38

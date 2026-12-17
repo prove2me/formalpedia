@@ -1,6 +1,6 @@
 -- Prove2me | solution 1 for GlobalTheory.TwV.SeamPer.map_mem_of_span
 -- status  : ACCEPTED   (prove)
--- author  : @ytako6706
+-- author  : @soRaX-dot-curiou5
 -- created : 2026-12-14T05:43:47.070262+00:00
 -- url     : https://prove2.me/submissions/bc842cb5-1e3a-4552-bf60-92bae8263950
 

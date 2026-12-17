@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_aa.Thm_GlobalTheory_Fam_BaseLevel_topLev_datY
 -- name    : GlobalTheory.Fam.BaseLevel.topLev_datY
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:47:22.348265+00:00
 -- url     : https://prove2.me/theorems/36aaff45-8916-5bac-a330-47c57278d366

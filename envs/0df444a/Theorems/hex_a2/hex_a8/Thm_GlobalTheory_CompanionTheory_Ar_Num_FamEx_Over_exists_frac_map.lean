@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_a8.Thm_GlobalTheory_CompanionTheory_Ar_Num_FamEx_Over_exists_frac_map
 -- name    : GlobalTheory.CompanionTheory.Ar.Num.FamEx.Over.exists_frac_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:22:56.244592+00:00
 -- url     : https://prove2.me/theorems/a2a8b414-4e43-5288-ba86-124ee07b6165

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_79.Thm_GlobalTheory_FlagEmb_QuotLine_exists_isLine
 -- name    : GlobalTheory.FlagEmb.QuotLine.exists_isLine
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T20:20:17.033287+00:00
 -- url     : https://prove2.me/theorems/9d79ee0d-c543-50df-a9aa-052888975d72

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_28.Thm_GlobalTheory_FlatDenom_exists_minor_dvd
 -- name    : GlobalTheory.FlatDenom.exists_minor_dvd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:40:53.324486+00:00
 -- url     : https://prove2.me/theorems/05285369-2c02-535e-87c6-3706fdc8afdb

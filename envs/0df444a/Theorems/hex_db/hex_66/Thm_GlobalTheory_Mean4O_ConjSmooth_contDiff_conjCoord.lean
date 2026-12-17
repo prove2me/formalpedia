@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_66.Thm_GlobalTheory_Mean4O_ConjSmooth_contDiff_conjCoord
 -- name    : GlobalTheory.Mean4O.ConjSmooth.contDiff_conjCoord
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:28:32.715822+00:00
 -- url     : https://prove2.me/theorems/db66799a-5eae-5836-8a9b-40bdd1061686

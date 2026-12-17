@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_8a.Thm_GlobalTheory_TChart_Ratio_isoVal_trans
 -- name    : GlobalTheory.TChart.Ratio.isoVal_trans
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T21:32:19.090988+00:00
 -- url     : https://prove2.me/theorems/0c8a3894-c50c-5168-8f97-54e4b8296fe8

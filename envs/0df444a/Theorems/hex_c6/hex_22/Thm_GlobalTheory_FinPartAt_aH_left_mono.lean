@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_22.Thm_GlobalTheory_FinPartAt_aH_left_mono
 -- name    : GlobalTheory.FinPartAt.aH_left_mono
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:38:01.153479+00:00
 -- url     : https://prove2.me/theorems/c622a65a-4e33-5f21-9d78-37c610410f59

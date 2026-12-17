@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_62.Thm_GlobalTheory_CompanionTheory_Ar_HcptFlat_flat_sys
 -- name    : GlobalTheory.CompanionTheory.Ar.HcptFlat.flat_sys
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T23:53:49.888612+00:00
 -- url     : https://prove2.me/theorems/0f62dbe1-8acb-563e-a97e-0341a0775b8d

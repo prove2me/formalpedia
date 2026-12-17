@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_89.Thm_GlobalTheory_PDForm_LevLift_qat_iff
 -- name    : GlobalTheory.PDForm.LevLift.qat_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:29:00.641783+00:00
 -- url     : https://prove2.me/theorems/7c891d65-2433-5018-ad96-2c5df7a65ac6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_4d.Thm_GlobalTheory_OneMeasureAll_oneMeasure
 -- name    : GlobalTheory.OneMeasureAll.oneMeasure
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T09:34:39.54262+00:00
 -- url     : https://prove2.me/theorems/b84d0a47-141a-5f84-8914-0159a1ed5369

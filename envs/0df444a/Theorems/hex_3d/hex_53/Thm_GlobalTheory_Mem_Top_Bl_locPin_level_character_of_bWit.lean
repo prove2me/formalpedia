@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_53.Thm_GlobalTheory_Mem_Top_Bl_locPin_level_character_of_bWit
 -- name    : GlobalTheory.Mem.Top.Bl.locPin_level_character_of_bWit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T23:55:52.74857+00:00
 -- url     : https://prove2.me/theorems/3d535043-c86f-58bb-bd0d-8c3e47dac06f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_f9.Thm_GlobalTheory_HeatOpConst_gs_rsT
 -- name    : GlobalTheory.HeatOpConst.gs_rsT
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:27:58.049541+00:00
 -- url     : https://prove2.me/theorems/2af9a7d9-5963-5be5-9bec-796b37dfbaeb

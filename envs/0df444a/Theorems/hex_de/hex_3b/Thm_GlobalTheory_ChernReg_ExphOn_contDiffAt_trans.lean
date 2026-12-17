@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_3b.Thm_GlobalTheory_ChernReg_ExphOn_contDiffAt_trans
 -- name    : GlobalTheory.ChernReg.ExphOn.contDiffAt_trans
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:22:45.82198+00:00
 -- url     : https://prove2.me/theorems/de3b0bf2-b5ae-51d7-91c4-db402e5081a1

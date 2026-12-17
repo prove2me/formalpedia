@@ -90091,19 +90091,19 @@
 {"parent": "GlobalTheory.KLat.inclE_mem_IA", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_ChartLevelsKeepStandardLattice", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.KLat.inclE_mem_IA", "child": "Formalism.FourierDecayAlt.P.LEx2.L2", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.KLat.inclE_mem_IA", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_StrongApproximationDecomposition", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.OneMapRow3.oneFormMapRow_threeLevel_of_characterisation", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_OneFormMapRowThreeLevelOfCharacterisation", "via": ["statement"]}
-{"parent": "GlobalTheory.OneMapRow3.oneFormMapRow_threeLevel_of_characterisation", "child": "GlobalTheory.Phase.IsMu.ph", "via": ["statement"]}
-{"parent": "GlobalTheory.OneMapRow3.oneFormMapRow_threeLevel_of_characterisation", "child": "Formalism_LocalRingCardinality_DataExtra", "via": ["statement"]}
-{"parent": "GlobalTheory.OneMapRow3.oneFormMapRow_threeLevel_of_characterisation", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_OneMapAllTuplesOverCoreOfRankBoundStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.OneMapRow3.oneFormMapRow_threeLevel_of_characterisation", "child": "Formalism_LocalRingCardinality_DataTies", "via": ["statement"]}
-{"parent": "GlobalTheory.OneMapRow3.oneFormMapRow_threeLevel_of_characterisation", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_HeckeChoiceClausesOfWeakCharacterisationAtFaceAlStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.OneMapRow3.oneFormMapRow_threeLevel_of_characterisation", "child": "P2M_GlobalTheory_UnipotentInvariant_BiInvariant_what__0c48a7516dd9", "via": ["statement"]}
-{"parent": "GlobalTheory.OneMapRow3.oneFormMapRow_threeLevel_of_characterisation", "child": "Development_AbelianVarietyTheory_Definitions_GaloisGeometry_NormalFam", "via": ["statement"]}
-{"parent": "GlobalTheory.OneMapRow3.oneFormMapRow_threeLevel_of_characterisation", "child": "Formalism_LocalToGlobal_IndefiniteReal_ZeroPartEigenvalueConvention", "via": ["statement"]}
-{"parent": "GlobalTheory.OneMapRow3.oneFormMapRow_threeLevel_of_characterisation", "child": "Formalism_LocalToGlobal_IndefiniteReal_FWExist", "via": ["statement"]}
-{"parent": "GlobalTheory.OneMapRow3.oneFormMapRow_threeLevel_of_characterisation", "child": "Formalism_LocalToGlobal_IndefiniteReal_OneMapT", "via": ["statement"]}
-{"parent": "GlobalTheory.OneMapRow3.oneFormMapRow_threeLevel_of_characterisation", "child": "Formalism_LocalToGlobal_IndefiniteReal_ConcretePkgSpec", "via": ["statement"]}
-{"parent": "GlobalTheory.OneMapRow3.oneFormMapRow_threeLevel_of_characterisation", "child": "P2M_GlobalTheory_SW_RecSum_what__64d88fdf33d4", "via": ["statement"]}
+{"parent": "GlobalTheory.OneMapRow3.oneFormMapRow_threeLevel_of_characterisation", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_OneFormMapRowThreeLevelOfCharacterisation", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.OneMapRow3.oneFormMapRow_threeLevel_of_characterisation", "child": "GlobalTheory.Phase.IsMu.ph", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.OneMapRow3.oneFormMapRow_threeLevel_of_characterisation", "child": "Formalism_LocalRingCardinality_DataExtra", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.OneMapRow3.oneFormMapRow_threeLevel_of_characterisation", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_OneMapAllTuplesOverCoreOfRankBoundStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.OneMapRow3.oneFormMapRow_threeLevel_of_characterisation", "child": "Formalism_LocalRingCardinality_DataTies", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.OneMapRow3.oneFormMapRow_threeLevel_of_characterisation", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_HeckeChoiceClausesOfWeakCharacterisationAtFaceAlStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.OneMapRow3.oneFormMapRow_threeLevel_of_characterisation", "child": "P2M_GlobalTheory_UnipotentInvariant_BiInvariant_what__0c48a7516dd9", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.OneMapRow3.oneFormMapRow_threeLevel_of_characterisation", "child": "Development_AbelianVarietyTheory_Definitions_GaloisGeometry_NormalFam", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.OneMapRow3.oneFormMapRow_threeLevel_of_characterisation", "child": "Formalism_LocalToGlobal_IndefiniteReal_ZeroPartEigenvalueConvention", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.OneMapRow3.oneFormMapRow_threeLevel_of_characterisation", "child": "Formalism_LocalToGlobal_IndefiniteReal_FWExist", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.OneMapRow3.oneFormMapRow_threeLevel_of_characterisation", "child": "Formalism_LocalToGlobal_IndefiniteReal_OneMapT", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.OneMapRow3.oneFormMapRow_threeLevel_of_characterisation", "child": "Formalism_LocalToGlobal_IndefiniteReal_ConcretePkgSpec", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.OneMapRow3.oneFormMapRow_threeLevel_of_characterisation", "child": "P2M_GlobalTheory_SW_RecSum_what__64d88fdf33d4", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.SeeSaw.comb_unit", "child": "Formalism.FourierDecayAlt.P.LEx1.L2", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.SeeSaw.comb_unit", "child": "Formalism.NormUnitaryCountingLemmas.NMul.comb", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.SeeSaw.comb_unit", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_TrueColumnSpacesStandardInFrameCoords", "via": ["solution", "statement"]}

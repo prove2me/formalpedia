@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_fd.Thm_GlobalTheory_LgDiff_abs_log_grNorm_DR_HT_le
 -- name    : GlobalTheory.LgDiff.abs_log_grNorm_DR_HT_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:18:52.759151+00:00
 -- url     : https://prove2.me/theorems/dafdbde5-b8db-5216-9ff5-e2d9682eb91d

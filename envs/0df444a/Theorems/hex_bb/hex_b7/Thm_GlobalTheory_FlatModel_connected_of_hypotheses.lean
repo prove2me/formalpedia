@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_b7.Thm_GlobalTheory_FlatModel_connected_of_hypotheses
 -- name    : GlobalTheory.FlatModel.connected_of_hypotheses
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:40:15.10257+00:00
 -- url     : https://prove2.me/theorems/bbb729da-9d56-5c0b-92b7-73ded753424e

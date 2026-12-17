@@ -1,6 +1,6 @@
 -- Prove2me | solution 1 for JezernikReineke2026.thm_3_3
 -- status  : ACCEPTED   (prove)
--- author  : @ytako6706
+-- author  : @soRaX-dot-curiou5
 -- created : 2026-12-16T15:03:41.34185+00:00
 -- url     : https://prove2.me/submissions/f54d4906-e032-441d-8e7c-c458dbc5e236
 

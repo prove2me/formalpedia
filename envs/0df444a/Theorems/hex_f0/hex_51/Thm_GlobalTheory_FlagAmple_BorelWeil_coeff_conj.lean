@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_51.Thm_GlobalTheory_FlagAmple_BorelWeil_coeff_conj
 -- name    : GlobalTheory.FlagAmple.BorelWeil.coeff_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:42:59.552496+00:00
 -- url     : https://prove2.me/theorems/f051563a-e921-5fc0-a132-a7ba260be2b9

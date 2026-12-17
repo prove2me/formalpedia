@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_dc.Thm_GlobalTheory_T_exists_whittaker_bump_extension_schur_complement
 -- name    : GlobalTheory.T.exists_whittaker_bump_extension_schur_complement
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:41:59.251167+00:00
 -- url     : https://prove2.me/theorems/36dc438e-aca0-52f3-8fa7-7b0831ab6274

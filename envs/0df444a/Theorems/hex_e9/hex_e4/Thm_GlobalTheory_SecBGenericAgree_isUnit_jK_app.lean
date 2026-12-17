@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_e4.Thm_GlobalTheory_SecBGenericAgree_isUnit_jK_app
 -- name    : GlobalTheory.SecBGenericAgree.isUnit_jK_app
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:40:07.445644+00:00
 -- url     : https://prove2.me/theorems/e9e445e3-022b-5da1-9ecd-508dca29ef41

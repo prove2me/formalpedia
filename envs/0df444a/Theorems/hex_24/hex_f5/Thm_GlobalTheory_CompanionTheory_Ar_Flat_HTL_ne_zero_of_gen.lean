@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_f5.Thm_GlobalTheory_CompanionTheory_Ar_Flat_HTL_ne_zero_of_gen
 -- name    : GlobalTheory.CompanionTheory.Ar.Flat.HTL.ne_zero_of_gen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:02:47.911808+00:00
 -- url     : https://prove2.me/theorems/24f5aae2-3791-5782-8cd9-a5b245f58ebb

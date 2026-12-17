@@ -1,6 +1,6 @@
 -- Prove2me | solution 1 for KellyLossNetworks.RevisedDual.utilization_wellDefined
 -- status  : ACCEPTED   (prove)
--- author  : @ytako6706
+-- author  : @soRaX-dot-curiou5
 -- created : 2026-12-07T09:58:27.628483+00:00
 -- url     : https://prove2.me/submissions/47fc2a7b-83d7-4fe4-81b6-f0cae7c68c66
 

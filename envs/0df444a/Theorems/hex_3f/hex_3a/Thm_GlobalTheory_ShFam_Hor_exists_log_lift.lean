@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_3a.Thm_GlobalTheory_ShFam_Hor_exists_log_lift
 -- name    : GlobalTheory.ShFam.Hor.exists_log_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:17:48.423328+00:00
 -- url     : https://prove2.me/theorems/3f3a7ae2-f504-5365-a2b2-8f57d417af8f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_3b.Thm_GlobalTheory_PoincAdj_lbIso_adj_of_generic
 -- name    : GlobalTheory.PoincAdj.lbIso_adj_of_generic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:31:56.948921+00:00
 -- url     : https://prove2.me/theorems/463bc1c0-14af-52b4-99bf-ba6a5b042000

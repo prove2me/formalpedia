@@ -14787,16 +14787,16 @@
 {"parent": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_OrbitMajorant", "child": "Development_AbelianVarietyTheory_Proofs_UnitaryExistence_LatHatOpenAndContinuous", "via": ["statement"]}
 {"parent": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_OrbitMajorant", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_FockTranslateSchwartzMajorant", "via": ["statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp03_k3372", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.LocalUniformizerReal.lUnif_realTB", "child": "Formalism.FourierDecayAlt.P.MAx2.R2.hT", "via": ["statement"]}
-{"parent": "GlobalTheory.LocalUniformizerReal.lUnif_realTB", "child": "GlobalTheory.Ex.OneGen.UnivBasis.ex", "via": ["statement"]}
-{"parent": "GlobalTheory.LocalUniformizerReal.lUnif_realTB", "child": "Formalism_LocalToGlobal_IndefiniteReal_RealTB", "via": ["statement"]}
-{"parent": "GlobalTheory.LocalUniformizerReal.lUnif_realTB", "child": "Formalism.FourierDecayAlt.P.LEx2.L2", "via": ["statement"]}
-{"parent": "GlobalTheory.LocalUniformizerReal.lUnif_realTB", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_FiniteVolumeAdelicUnitaryQuotient", "via": ["statement"]}
-{"parent": "GlobalTheory.LocalUniformizerReal.lUnif_realTB", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_IndefiniteScaleThetaBoundLeft", "via": ["statement"]}
-{"parent": "GlobalTheory.LocalUniformizerReal.lUnif_realTB", "child": "Formalism.FourierDecayAlt.P.LEx1.L2", "via": ["statement"]}
-{"parent": "GlobalTheory.LocalUniformizerReal.lUnif_realTB", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_UniformisationEveryEmbeddingThirdKind", "via": ["statement"]}
-{"parent": "GlobalTheory.LocalUniformizerReal.lUnif_realTB", "child": "GlobalTheory.KeyKa.KoszulEx.Resolves.ex", "via": ["statement"]}
-{"parent": "GlobalTheory.LocalUniformizerReal.lUnif_realTB", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_AutomorphicForms__ExistsNormLeHeightPow_a73f111d375ada63", "via": ["statement"]}
+{"parent": "GlobalTheory.LocalUniformizerReal.lUnif_realTB", "child": "Formalism.FourierDecayAlt.P.MAx2.R2.hT", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.LocalUniformizerReal.lUnif_realTB", "child": "GlobalTheory.Ex.OneGen.UnivBasis.ex", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.LocalUniformizerReal.lUnif_realTB", "child": "Formalism_LocalToGlobal_IndefiniteReal_RealTB", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.LocalUniformizerReal.lUnif_realTB", "child": "Formalism.FourierDecayAlt.P.LEx2.L2", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.LocalUniformizerReal.lUnif_realTB", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_FiniteVolumeAdelicUnitaryQuotient", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.LocalUniformizerReal.lUnif_realTB", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_IndefiniteScaleThetaBoundLeft", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.LocalUniformizerReal.lUnif_realTB", "child": "Formalism.FourierDecayAlt.P.LEx1.L2", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.LocalUniformizerReal.lUnif_realTB", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_UniformisationEveryEmbeddingThirdKind", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.LocalUniformizerReal.lUnif_realTB", "child": "GlobalTheory.KeyKa.KoszulEx.Resolves.ex", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.LocalUniformizerReal.lUnif_realTB", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_AutomorphicForms__ExistsNormLeHeightPow_a73f111d375ada63", "via": ["solution", "statement"]}
 {"parent": "Formalism.MainNotions.PairMembershipBlocks.T5.levN_add", "child": "Formalism_SharpRestriction_GrowthBounds_PlaneCoefficients_PlaneCoeffOneTTens", "via": ["solution", "statement"]}
 {"parent": "Formalism.MainNotions.PairMembershipBlocks.T5.levN_add", "child": "Formalism_SharpRestriction_GrowthBounds_PlaneCoefficients_TensZeroRight", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.abelianScheme_crystal_reduces_to_deRham_sqZero", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_Divisors__BijectiveCechDeRhamComparisonDegreeOne_e66aab1df6bb4c3a", "via": ["solution", "statement"]}

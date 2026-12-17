@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_24.Thm_GlobalTheory_T_indefinite_scale_theta_bound_left
 -- name    : GlobalTheory.T.indefinite_scale_theta_bound_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T09:33:29.06201+00:00
 -- url     : https://prove2.me/theorems/e824043d-c874-5cdf-a6be-cea280f0980a

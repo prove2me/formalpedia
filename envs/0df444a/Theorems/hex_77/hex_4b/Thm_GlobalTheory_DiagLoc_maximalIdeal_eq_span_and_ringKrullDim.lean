@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_4b.Thm_GlobalTheory_DiagLoc_maximalIdeal_eq_span_and_ringKrullDim
 -- name    : GlobalTheory.DiagLoc.maximalIdeal_eq_span_and_ringKrullDim
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:12:52.004945+00:00
 -- url     : https://prove2.me/theorems/774bd9c0-8e49-5e31-8bd2-d6839a1df0e5

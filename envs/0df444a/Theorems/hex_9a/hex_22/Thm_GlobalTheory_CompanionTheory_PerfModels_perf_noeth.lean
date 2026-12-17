@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_22.Thm_GlobalTheory_CompanionTheory_PerfModels_perf_noeth
 -- name    : GlobalTheory.CompanionTheory.PerfModels.perf_noeth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:35:39.149402+00:00
 -- url     : https://prove2.me/theorems/9a22afc8-834d-56e0-833e-14144a186a3b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_ed.Thm_GlobalTheory_ShFam_isComb_mbarOf
 -- name    : GlobalTheory.ShFam.isComb_mbarOf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:26:03.753165+00:00
 -- url     : https://prove2.me/theorems/6dedb8f9-7f3c-5d8d-91b6-fcac11bdb67a

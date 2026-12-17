@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_52.Thm_GlobalTheory_ChernConj_chernDens_conj
 -- name    : GlobalTheory.ChernConj.chernDens_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:00:53.148746+00:00
 -- url     : https://prove2.me/theorems/2a52bb26-92b7-5fe6-bef3-452125ada3ed

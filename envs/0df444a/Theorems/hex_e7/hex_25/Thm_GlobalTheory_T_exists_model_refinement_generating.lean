@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_25.Thm_GlobalTheory_T_exists_model_refinement_generating
 -- name    : GlobalTheory.T.exists_model_refinement_generating
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:45:57.681411+00:00
 -- url     : https://prove2.me/theorems/e725ba13-c2ac-5ab7-b323-cff3a2f93357

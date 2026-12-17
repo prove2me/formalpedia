@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_33.Thm_GlobalTheory_Poinc_GalTrans_exists_generic
 -- name    : GlobalTheory.Poinc.GalTrans.exists_generic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:13:11.382788+00:00
 -- url     : https://prove2.me/theorems/31330c45-9b7a-5b7c-bcde-4bb7e63d810d

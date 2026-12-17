@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_8b.Thm_GlobalTheory_DiagLoc_ringKrullDim_loc
 -- name    : GlobalTheory.DiagLoc.ringKrullDim_loc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:22:52.449077+00:00
 -- url     : https://prove2.me/theorems/988bff10-401b-5831-888e-db8251f48e5e

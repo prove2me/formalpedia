@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_ac.Thm_GlobalTheory_HeatGlue_isWt_sum
 -- name    : GlobalTheory.HeatGlue.isWt_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T23:17:56.778406+00:00
 -- url     : https://prove2.me/theorems/f7ac8abe-9c53-5cd7-94fa-fa307dc28133

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_c8.Thm_GlobalTheory_Heat_AbConst_exists_const
 -- name    : GlobalTheory.Heat.AbConst.exists_const
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T23:03:26.127191+00:00
 -- url     : https://prove2.me/theorems/dcc8e16e-bbc4-59ec-af7f-7b95ed6c552c

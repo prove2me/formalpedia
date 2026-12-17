@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_65.Thm_GlobalTheory_KS_TwoPull_pull_const
 -- name    : GlobalTheory.KS.TwoPull.pull_const
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T23:36:53.635619+00:00
 -- url     : https://prove2.me/theorems/4865f7f8-8f92-568c-9548-9c8c5885b5d3

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_57.Thm_PositivityTheory_PrwZar_QiP_mul_dlt_uu
 -- name    : PositivityTheory.PrwZar.QiP.mul_dlt_uu
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:53:34.911633+00:00
 -- url     : https://prove2.me/theorems/0657cf59-d9c7-5f8d-8ef3-1da913ce50e8

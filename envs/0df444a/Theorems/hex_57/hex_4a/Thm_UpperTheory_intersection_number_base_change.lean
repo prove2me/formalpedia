@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_4a.Thm_UpperTheory_intersection_number_base_change
 -- name    : UpperTheory.intersection_number_base_change
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:30:23.023266+00:00
 -- url     : https://prove2.me/theorems/574a2f67-28ae-5848-ad69-bbdce8fd3cf9

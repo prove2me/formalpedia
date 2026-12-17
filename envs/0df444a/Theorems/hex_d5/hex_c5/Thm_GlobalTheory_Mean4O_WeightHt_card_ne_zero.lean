@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_c5.Thm_GlobalTheory_Mean4O_WeightHt_card_ne_zero
 -- name    : GlobalTheory.Mean4O.WeightHt.card_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:28:27.361667+00:00
 -- url     : https://prove2.me/theorems/d5c59f95-f440-59ef-bc34-b4a00cd69d0b

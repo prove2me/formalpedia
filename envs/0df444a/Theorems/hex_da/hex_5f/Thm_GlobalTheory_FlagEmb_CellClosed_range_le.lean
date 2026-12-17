@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_5f.Thm_GlobalTheory_FlagEmb_CellClosed_range_le
 -- name    : GlobalTheory.FlagEmb.CellClosed.range_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T20:18:36.277681+00:00
 -- url     : https://prove2.me/theorems/da5f2326-2d46-58ea-af7e-7bc6e59cd997

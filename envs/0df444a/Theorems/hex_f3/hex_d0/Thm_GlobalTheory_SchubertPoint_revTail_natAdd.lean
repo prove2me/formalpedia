@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_d0.Thm_GlobalTheory_SchubertPoint_revTail_natAdd
 -- name    : GlobalTheory.SchubertPoint.revTail_natAdd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:43:06.883723+00:00
 -- url     : https://prove2.me/theorems/f3d0af09-d694-5ad5-aaeb-e5756c794235

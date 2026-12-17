@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_94.Thm_GlobalTheory_RayInt_isIntegral_H
 -- name    : GlobalTheory.RayInt.isIntegral_H
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:30:25.853668+00:00
 -- url     : https://prove2.me/theorems/8294fe3b-4110-5698-a308-13e91b74dd7d

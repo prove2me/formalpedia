@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_63.Thm_GlobalTheory_FlipTranslate_X_pval
 -- name    : GlobalTheory.FlipTranslate.X_pval
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:14:58.03983+00:00
 -- url     : https://prove2.me/theorems/fa631447-d336-511e-8e42-04ae886e41d6

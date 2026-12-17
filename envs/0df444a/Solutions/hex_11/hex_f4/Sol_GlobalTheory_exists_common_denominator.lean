@@ -1,6 +1,6 @@
 -- Prove2me | solution 1 for GlobalTheory.exists_common_denominator
 -- status  : ACCEPTED   (prove)
--- author  : @ytako6706
+-- author  : @soRaX-dot-curiou5
 -- created : 2026-12-09T04:39:45.419585+00:00
 -- url     : https://prove2.me/submissions/ee0b4d5b-ad5a-40d3-b997-0a159554e722
 

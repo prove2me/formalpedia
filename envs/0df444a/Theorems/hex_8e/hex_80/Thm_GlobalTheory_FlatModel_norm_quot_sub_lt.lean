@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_80.Thm_GlobalTheory_FlatModel_norm_quot_sub_lt
 -- name    : GlobalTheory.FlatModel.norm_quot_sub_lt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:43:48.116007+00:00
 -- url     : https://prove2.me/theorems/8e809ae8-cacf-52fa-8517-2e0ec7a133bf

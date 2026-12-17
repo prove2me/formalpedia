@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_e0.Thm_GlobalTheory_UPoinc_USum_zetaN_pow_cast
 -- name    : GlobalTheory.UPoinc.USum.zetaN_pow_cast
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:03:39.505109+00:00
 -- url     : https://prove2.me/theorems/6ce09bdb-1380-5cf7-9b46-7de397beb32c

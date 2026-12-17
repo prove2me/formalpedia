@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_98.Thm_GlobalTheory_OneMeasureRatio_log_ratio_le
 -- name    : GlobalTheory.OneMeasureRatio.log_ratio_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T09:34:43.346757+00:00
 -- url     : https://prove2.me/theorems/0b987625-121d-5b70-bd6f-d51495ec00ad

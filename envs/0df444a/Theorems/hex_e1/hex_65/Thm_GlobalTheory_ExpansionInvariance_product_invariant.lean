@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_65.Thm_GlobalTheory_ExpansionInvariance_product_invariant
 -- name    : GlobalTheory.ExpansionInvariance.product_invariant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T08:20:53.45563+00:00
 -- url     : https://prove2.me/theorems/e165ce0f-8890-5637-a59d-c3e15bda4978

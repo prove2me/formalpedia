@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_db.Thm_GlobalTheory_CompanionTheory_Ar_Num_FamEx_Over_point_comp
 -- name    : GlobalTheory.CompanionTheory.Ar.Num.FamEx.Over.point_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:18:13.524759+00:00
 -- url     : https://prove2.me/theorems/7adbdd36-fc6e-580a-9b32-4a9101ed48a6

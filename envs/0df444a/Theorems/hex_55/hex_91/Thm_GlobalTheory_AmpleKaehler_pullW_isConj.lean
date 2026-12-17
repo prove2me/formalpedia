@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_91.Thm_GlobalTheory_AmpleKaehler_pullW_isConj
 -- name    : GlobalTheory.AmpleKaehler.pullW_isConj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:50:59.281857+00:00
 -- url     : https://prove2.me/theorems/5591c5ac-dc52-53dc-afa4-51a1e88a6971

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_87.Thm_GlobalTheory_PolNear_exists_near
 -- name    : GlobalTheory.PolNear.exists_near
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:20:01.959248+00:00
 -- url     : https://prove2.me/theorems/c78793c3-9be1-5e25-9f1f-cc0522dbeb72

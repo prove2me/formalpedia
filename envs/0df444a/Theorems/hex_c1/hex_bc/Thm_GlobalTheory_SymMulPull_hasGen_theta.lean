@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_bc.Thm_GlobalTheory_SymMulPull_hasGen_theta
 -- name    : GlobalTheory.SymMulPull.hasGen_theta
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:40:23.035848+00:00
 -- url     : https://prove2.me/theorems/c1bc78e3-1f17-52cf-b860-6298ebfed61b

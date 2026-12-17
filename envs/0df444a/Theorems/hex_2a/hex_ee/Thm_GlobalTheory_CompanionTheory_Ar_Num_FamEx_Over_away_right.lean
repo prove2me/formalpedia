@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_ee.Thm_GlobalTheory_CompanionTheory_Ar_Num_FamEx_Over_away_right
 -- name    : GlobalTheory.CompanionTheory.Ar.Num.FamEx.Over.away_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:16:36.34131+00:00
 -- url     : https://prove2.me/theorems/2aee2157-6505-5d6b-9c22-7e7500737844

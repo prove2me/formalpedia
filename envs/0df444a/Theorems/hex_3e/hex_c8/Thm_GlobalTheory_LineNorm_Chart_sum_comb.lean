@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_c8.Thm_GlobalTheory_LineNorm_Chart_sum_comb
 -- name    : GlobalTheory.LineNorm.Chart.sum_comb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:03:22.743568+00:00
 -- url     : https://prove2.me/theorems/3ec84ffe-ff56-5b9a-9513-94aac93fda1b

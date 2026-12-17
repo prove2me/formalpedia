@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_e1.Thm_GlobalTheory_HTLocWeil_etaA_pow
 -- name    : GlobalTheory.HTLocWeil.etaA_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T23:32:12.203602+00:00
 -- url     : https://prove2.me/theorems/06e134dc-4b0b-52a3-bf86-54a5914b6682

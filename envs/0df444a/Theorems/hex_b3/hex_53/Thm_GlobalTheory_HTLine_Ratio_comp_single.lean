@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_53.Thm_GlobalTheory_HTLine_Ratio_comp_single
 -- name    : GlobalTheory.HTLine.Ratio.comp_single
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:26:04.950993+00:00
 -- url     : https://prove2.me/theorems/b353bf24-1eec-5338-95c8-ca7a27c87d54

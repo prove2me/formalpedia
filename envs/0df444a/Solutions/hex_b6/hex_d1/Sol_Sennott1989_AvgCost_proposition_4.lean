@@ -1,6 +1,6 @@
 -- Prove2me | solution 1 for Sennott1989.AvgCost.proposition_4
 -- status  : ACCEPTED   (prove)
--- author  : @ytako6706
+-- author  : @soRaX-dot-curiou5
 -- created : 2026-12-02T09:56:35.005161+00:00
 -- url     : https://prove2.me/submissions/134d05a3-df10-482b-a3ca-fd00da2d9e09
 

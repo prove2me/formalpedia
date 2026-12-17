@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_26.Thm_GlobalTheory_SkewLevel_heisO_eq_half
 -- name    : GlobalTheory.SkewLevel.heisO_eq_half
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T21:30:04.750207+00:00
 -- url     : https://prove2.me/theorems/00262096-36c9-524c-8212-13d2db07428b

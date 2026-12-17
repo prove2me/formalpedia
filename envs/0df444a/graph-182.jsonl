@@ -15593,20 +15593,20 @@
 {"parent": "Development_AbelianVarietyTheory_Proofs_SatakeParameters_ExistsOpenGaloisSubgroupTraceNeZeroStatement", "child": "GlobalTheory.LocalData.isLocalField", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_SatakeParameters_ExistsOpenGaloisSubgroupTraceNeZeroStatement", "child": "Development_AbelianVarietyTheory_Proofs_SatakeParameters_ExistsOpenGaloisSubgroupTraceNeZero", "via": ["statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp20_k4844", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.BigOn.leafDepth_all_record", "child": "Development_AbelianVarietyTheory_Proofs_FoundationProofs_TraceLatticeLeThetaLatticeAtPlace", "via": ["statement"]}
-{"parent": "GlobalTheory.BigOn.leafDepth_all_record", "child": "Development_AbelianVarietyTheory_Proofs_UnramifiedDepth_UnramifiedCompanionChartCharacters", "via": ["statement"]}
-{"parent": "GlobalTheory.BigOn.leafDepth_all_record", "child": "GlobalTheory.ArcPull.IsFibreIso.base", "via": ["statement"]}
-{"parent": "GlobalTheory.BigOn.leafDepth_all_record", "child": "Formalism_LocalToGlobal_IndefiniteForms_IndefiniteTree_DepthCond", "via": ["statement"]}
-{"parent": "GlobalTheory.BigOn.leafDepth_all_record", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_IsDeltaDelAtOwnAt", "via": ["statement"]}
-{"parent": "GlobalTheory.BigOn.leafDepth_all_record", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_LeafDepthAllRecord", "via": ["statement"]}
-{"parent": "GlobalTheory.BigOn.leafDepth_all_record", "child": "Development_AbelianVarietyTheory_Proofs_UnramifiedDepth_HodgeTateInclusionChartCharacters", "via": ["statement"]}
-{"parent": "GlobalTheory.BigOn.leafDepth_all_record", "child": "GlobalTheory.PtTie.PtTieF.base", "via": ["statement"]}
-{"parent": "GlobalTheory.BigOn.leafDepth_all_record", "child": "Formalism_LocalToGlobal_Divisibility_NumbersLemmas", "via": ["statement"]}
-{"parent": "GlobalTheory.BigOn.leafDepth_all_record", "child": "Development_AbelianVarietyTheory_Proofs_FoundationProofs_GoodLiftOnto", "via": ["statement"]}
-{"parent": "GlobalTheory.BigOn.leafDepth_all_record", "child": "Development_AbelianVarietyTheory_Proofs_JetHarmonics_LeafDepthAllRun", "via": ["statement"]}
-{"parent": "GlobalTheory.BigOn.leafDepth_all_record", "child": "GlobalTheory.PtTie.SecTieF.base", "via": ["statement"]}
-{"parent": "GlobalTheory.BigOn.leafDepth_all_record", "child": "Development_AbelianVarietyTheory_Proofs_UnramifiedDepth_ColengthBoundSplitPlaceChart", "via": ["statement"]}
-{"parent": "GlobalTheory.BigOn.leafDepth_all_record", "child": "GlobalTheory.ArcPull.IsFibreIso.fam", "via": ["statement"]}
+{"parent": "GlobalTheory.BigOn.leafDepth_all_record", "child": "Development_AbelianVarietyTheory_Proofs_FoundationProofs_TraceLatticeLeThetaLatticeAtPlace", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.BigOn.leafDepth_all_record", "child": "Development_AbelianVarietyTheory_Proofs_UnramifiedDepth_UnramifiedCompanionChartCharacters", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.BigOn.leafDepth_all_record", "child": "GlobalTheory.ArcPull.IsFibreIso.base", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.BigOn.leafDepth_all_record", "child": "Formalism_LocalToGlobal_IndefiniteForms_IndefiniteTree_DepthCond", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.BigOn.leafDepth_all_record", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_IsDeltaDelAtOwnAt", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.BigOn.leafDepth_all_record", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_LeafDepthAllRecord", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.BigOn.leafDepth_all_record", "child": "Development_AbelianVarietyTheory_Proofs_UnramifiedDepth_HodgeTateInclusionChartCharacters", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.BigOn.leafDepth_all_record", "child": "GlobalTheory.PtTie.PtTieF.base", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.BigOn.leafDepth_all_record", "child": "Formalism_LocalToGlobal_Divisibility_NumbersLemmas", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.BigOn.leafDepth_all_record", "child": "Development_AbelianVarietyTheory_Proofs_FoundationProofs_GoodLiftOnto", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.BigOn.leafDepth_all_record", "child": "Development_AbelianVarietyTheory_Proofs_JetHarmonics_LeafDepthAllRun", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.BigOn.leafDepth_all_record", "child": "GlobalTheory.PtTie.SecTieF.base", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.BigOn.leafDepth_all_record", "child": "Development_AbelianVarietyTheory_Proofs_UnramifiedDepth_ColengthBoundSplitPlaceChart", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.BigOn.leafDepth_all_record", "child": "GlobalTheory.ArcPull.IsFibreIso.fam", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.weil_line_action_sum", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_WeilLineActionSum", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.weil_line_action_sum", "child": "ReciprocityTheory.L2DbarEstimates.Ck.d", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.weil_line_action_sum", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_WeilLineActionSumStatement", "via": ["solution", "statement"]}

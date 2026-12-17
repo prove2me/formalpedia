@@ -1,6 +1,6 @@
 -- Prove2me | solution 1 for Kyprianou.Ch02.nonnegRVLawEqOfLaplaceV1
 -- status  : ACCEPTED   (prove)
--- author  : @ytako6706
+-- author  : @soRaX-dot-curiou5
 -- created : 2026-11-24T04:25:44.751799+00:00
 -- url     : https://prove2.me/submissions/5122d0e2-f4b3-43a8-9548-4081c69a3113
 

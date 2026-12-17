@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_1c.Thm_GlobalTheory_HeatValues_cstR_id
 -- name    : GlobalTheory.HeatValues.cstR_id
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:13:33.719399+00:00
 -- url     : https://prove2.me/theorems/c21cd734-e0ab-5a9e-b780-a9f5c903447f

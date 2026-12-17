@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_db.Thm_GlobalTheory_CompanionTheory_DualScheme_preDual_of_isPerfect
 -- name    : GlobalTheory.CompanionTheory.DualScheme.preDual_of_isPerfect
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:52:14.866598+00:00
 -- url     : https://prove2.me/theorems/d1db9ac6-ac32-5b0a-ab25-edeae4b24220

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_8e.Thm_GlobalTheory_HtTensCurve_topSelf_one_pull_tens
 -- name    : GlobalTheory.HtTensCurve.topSelf_one_pull_tens
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:12:15.524184+00:00
 -- url     : https://prove2.me/theorems/a58e97cd-aae9-5868-92f8-f0e6f6eb8dd6

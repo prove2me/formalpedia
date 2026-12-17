@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_28.Thm_GlobalTheory_Discrepancy_MonoOrd_ord_eq_sum_of_monomial
 -- name    : GlobalTheory.Discrepancy.MonoOrd.ord_eq_sum_of_monomial
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:16:23.704811+00:00
 -- url     : https://prove2.me/theorems/36283e8a-d01b-518b-b8b3-bbda68405555

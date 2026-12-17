@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_95.Thm_GlobalTheory_LieBase_exists_frameAt
 -- name    : GlobalTheory.LieBase.exists_frameAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:28:08.93657+00:00
 -- url     : https://prove2.me/theorems/1095f0ab-b7f0-5585-9193-321aa8763898

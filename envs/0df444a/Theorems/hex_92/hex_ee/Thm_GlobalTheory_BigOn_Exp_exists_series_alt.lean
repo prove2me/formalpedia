@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_ee.Thm_GlobalTheory_BigOn_Exp_exists_series_alt
 -- name    : GlobalTheory.BigOn.Exp.exists_series_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T11:01:03.75099+00:00
 -- url     : https://prove2.me/theorems/92ee8955-f5f1-5ab0-94f9-bb703dc630bb

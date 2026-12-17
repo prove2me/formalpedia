@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_4b.Thm_GlobalTheory_Core_Rk_GapAt_rowE_bigGap
 -- name    : GlobalTheory.Core.Rk.GapAt.rowE_bigGap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:01:37.071962+00:00
 -- url     : https://prove2.me/theorems/944b6d5a-6115-5976-ad1f-35376ab3b7b9

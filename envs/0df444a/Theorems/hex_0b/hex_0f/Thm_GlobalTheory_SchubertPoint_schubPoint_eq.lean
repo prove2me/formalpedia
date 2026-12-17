@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_0f.Thm_GlobalTheory_SchubertPoint_schubPoint_eq
 -- name    : GlobalTheory.SchubertPoint.schubPoint_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:43:07.933696+00:00
 -- url     : https://prove2.me/theorems/0b0f2076-7a86-53bb-81e8-b00dbca4d3ea

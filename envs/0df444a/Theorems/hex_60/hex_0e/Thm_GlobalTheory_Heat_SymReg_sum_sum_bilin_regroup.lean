@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_0e.Thm_GlobalTheory_Heat_SymReg_sum_sum_bilin_regroup
 -- name    : GlobalTheory.Heat.SymReg.sum_sum_bilin_regroup
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:17:03.970698+00:00
 -- url     : https://prove2.me/theorems/600eb3af-a20d-51c7-8254-80e14fecb04e

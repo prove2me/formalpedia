@@ -1,6 +1,6 @@
 -- Prove2me | solution 1 for GlobalTheory.AdelicSplit.rightInv_of_prod
 -- status  : ACCEPTED   (prove)
--- author  : @ytako6706
+-- author  : @soRaX-dot-curiou5
 -- created : 2026-12-09T06:05:40.701188+00:00
 -- url     : https://prove2.me/submissions/f3aa71ac-1eb8-4145-a94d-e5d01b41fce1
 

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_63.Thm_GlobalTheory_PoincareDescent_descends
 -- name    : GlobalTheory.PoincareDescent.descends
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:24:43.713753+00:00
 -- url     : https://prove2.me/theorems/5463d282-302e-5747-87ed-3b5d069974d9

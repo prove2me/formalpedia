@@ -1,6 +1,6 @@
 -- Prove2me | solution 1 for GlobalTheory.KSSymm.dual_smul_comm
 -- status  : ACCEPTED   (prove)
--- author  : @ytako6706
+-- author  : @soRaX-dot-curiou5
 -- created : 2026-12-14T07:43:28.53839+00:00
 -- url     : https://prove2.me/submissions/b846f38b-fcbe-4a6f-b3e8-37700c1cfae3
 

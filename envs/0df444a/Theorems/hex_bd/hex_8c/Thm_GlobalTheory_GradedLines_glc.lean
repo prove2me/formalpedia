@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_8c.Thm_GlobalTheory_GradedLines_glc
 -- name    : GlobalTheory.GradedLines.glc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:02:03.43049+00:00
 -- url     : https://prove2.me/theorems/bd8cc8ed-e9ce-5b9f-bc4e-7274da453139

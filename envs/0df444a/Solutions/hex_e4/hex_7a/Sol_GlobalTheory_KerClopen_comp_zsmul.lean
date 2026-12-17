@@ -1,6 +1,6 @@
 -- Prove2me | solution 1 for GlobalTheory.KerClopen.comp_zsmul
 -- status  : ACCEPTED   (prove)
--- author  : @ytako6706
+-- author  : @soRaX-dot-curiou5
 -- created : 2026-12-14T07:47:50.929961+00:00
 -- url     : https://prove2.me/submissions/3dcaefd0-82c6-430f-867d-685a98ef7227
 

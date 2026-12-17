@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_e1.Thm_GlobalTheory_SerSmall_exists_root_of_isNorm
 -- name    : GlobalTheory.SerSmall.exists_root_of_isNorm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:34:55.393711+00:00
 -- url     : https://prove2.me/theorems/7ce148a9-8cd0-56e5-95ec-ac532cf6816a

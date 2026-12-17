@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_80.Thm_GlobalTheory_Mean4O_ht_adlOf_eq
 -- name    : GlobalTheory.Mean4O.ht_adlOf_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:17:21.723955+00:00
 -- url     : https://prove2.me/theorems/f9804f2e-41ef-5980-a8d9-40fef41eae8b

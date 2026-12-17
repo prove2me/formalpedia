@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_8b.Thm_GlobalTheory_HeatMod_TorTensor_exists_quad
 -- name    : GlobalTheory.HeatMod.TorTensor.exists_quad
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:04:43.412947+00:00
 -- url     : https://prove2.me/theorems/6e8b57af-6829-5e7a-86dd-49ed09296815

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_5b.Thm_GlobalTheory_SquareSym_lam_mul_left
 -- name    : GlobalTheory.SquareSym.lam_mul_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:17:42.207377+00:00
 -- url     : https://prove2.me/theorems/235bd04f-b868-53bb-a85c-025a4b36e49c

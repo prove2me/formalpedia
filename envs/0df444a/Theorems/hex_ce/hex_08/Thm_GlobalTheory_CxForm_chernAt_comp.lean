@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_08.Thm_GlobalTheory_CxForm_chernAt_comp
 -- name    : GlobalTheory.CxForm.chernAt_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:00:44.557409+00:00
 -- url     : https://prove2.me/theorems/ce081894-8ea8-59b8-846d-30336fd8fbbc

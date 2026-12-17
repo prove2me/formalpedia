@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_0f.Thm_GlobalTheory_RayInt_isIntegral_of_isGt
 -- name    : GlobalTheory.RayInt.isIntegral_of_isGt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:31:33.203905+00:00
 -- url     : https://prove2.me/theorems/fd0fb094-d266-5af5-b9fc-174b649da218

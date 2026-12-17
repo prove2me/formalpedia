@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_02.Thm_GlobalTheory_Mum_Spread_geometricallyIntegral_open
 -- name    : GlobalTheory.Mum.Spread.geometricallyIntegral_open
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:20:09.556486+00:00
 -- url     : https://prove2.me/theorems/4a023ec2-3d46-580b-a513-2467d7f429f2

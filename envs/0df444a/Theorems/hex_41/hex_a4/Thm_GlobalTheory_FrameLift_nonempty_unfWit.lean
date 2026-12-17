@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_a4.Thm_GlobalTheory_FrameLift_nonempty_unfWit
 -- name    : GlobalTheory.FrameLift.nonempty_unfWit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:13:19.183321+00:00
 -- url     : https://prove2.me/theorems/41a45435-2454-59a7-ba8f-101a1c0e2a54

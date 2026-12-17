@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_d4.Thm_GlobalTheory_SemicontLB_nonempty_cechLB_homology_equiv_coh
 -- name    : GlobalTheory.SemicontLB.nonempty_cechLB_homology_equiv_coh
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:43:27.962382+00:00
 -- url     : https://prove2.me/theorems/d4d48c8c-46b3-56d9-926e-1648127603eb

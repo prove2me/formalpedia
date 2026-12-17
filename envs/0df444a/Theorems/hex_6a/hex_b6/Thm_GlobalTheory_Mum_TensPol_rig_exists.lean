@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_b6.Thm_GlobalTheory_Mum_TensPol_rig_exists
 -- name    : GlobalTheory.Mum.TensPol.rig_exists
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:43:20.294844+00:00
 -- url     : https://prove2.me/theorems/6ab6313e-04d6-5eb6-a081-f1034b772d8c

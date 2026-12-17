@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_de.Thm_GlobalTheory_CompanionTheory_Ar_KerFF_kernelFinFlat
 -- name    : GlobalTheory.CompanionTheory.Ar.KerFF.kernelFinFlat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:35:05.88993+00:00
 -- url     : https://prove2.me/theorems/2ede171f-95f3-5dcf-8cda-03a0296bb066

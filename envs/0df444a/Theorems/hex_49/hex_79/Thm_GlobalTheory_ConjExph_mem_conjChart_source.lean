@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_79.Thm_GlobalTheory_ConjExph_mem_conjChart_source
 -- name    : GlobalTheory.ConjExph.mem_conjChart_source
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:06:49.290124+00:00
 -- url     : https://prove2.me/theorems/49791a63-32fe-52f0-b938-1b3b10eae9cd

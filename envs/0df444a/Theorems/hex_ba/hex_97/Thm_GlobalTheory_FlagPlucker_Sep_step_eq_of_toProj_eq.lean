@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_97.Thm_GlobalTheory_FlagPlucker_Sep_step_eq_of_toProj_eq
 -- name    : GlobalTheory.FlagPlucker.Sep.step_eq_of_toProj_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:10:56.150379+00:00
 -- url     : https://prove2.me/theorems/ba974dc0-a7a8-5135-82c5-b76417e914aa

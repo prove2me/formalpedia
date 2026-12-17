@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_19.Thm_GlobalTheory_SchubertPoint_sign_revPerm_real
 -- name    : GlobalTheory.SchubertPoint.sign_revPerm_real
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:40:10.559059+00:00
 -- url     : https://prove2.me/theorems/d319006a-d76f-59c4-9a00-33ae53261fdd

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_c7.Thm_GlobalTheory_LKGeo_GammaUniq_smul_mem
 -- name    : GlobalTheory.LKGeo.GammaUniq.smul_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:45:16.213488+00:00
 -- url     : https://prove2.me/theorems/70c7b581-d87c-5d69-8976-71db583e7e2f

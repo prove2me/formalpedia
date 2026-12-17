@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_50.Thm_GlobalTheory_SecSmul_map_resTop
 -- name    : GlobalTheory.SecSmul.map_resTop
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:41:53.371943+00:00
 -- url     : https://prove2.me/theorems/2250dc33-d7e1-5d1b-89c3-c846c135b1e6

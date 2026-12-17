@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_9b.Thm_GlobalTheory_Mean4O_exists_lgOf_single
 -- name    : GlobalTheory.Mean4O.exists_lgOf_single
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:44:37.897773+00:00
 -- url     : https://prove2.me/theorems/499b10b8-e7f1-5ec7-a16b-85a4e0e7e607

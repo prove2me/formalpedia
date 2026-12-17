@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_e0.Thm_PositivityTheory_PrwZar_eightfold_fst_assoc
 -- name    : PositivityTheory.PrwZar.eightfold_fst_assoc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T23:42:36.060033+00:00
 -- url     : https://prove2.me/theorems/22e0bc04-7fa6-5013-a951-c3de07c099ef

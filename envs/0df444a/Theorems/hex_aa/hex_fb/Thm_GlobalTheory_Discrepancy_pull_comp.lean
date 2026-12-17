@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_fb.Thm_GlobalTheory_Discrepancy_pull_comp
 -- name    : GlobalTheory.Discrepancy.pull_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:24:33.206486+00:00
 -- url     : https://prove2.me/theorems/aafbb385-9e67-50a4-a8db-9e9a8569fbc6

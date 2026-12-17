@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_9a.Thm_GlobalTheory_Mem_Top_Bl_WitTr_divT_setDiv
 -- name    : GlobalTheory.Mem.Top.Bl.WitTr.divT_setDiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T23:47:08.008926+00:00
 -- url     : https://prove2.me/theorems/b39afc3d-078f-5474-9fa3-2ac4f14c5dec

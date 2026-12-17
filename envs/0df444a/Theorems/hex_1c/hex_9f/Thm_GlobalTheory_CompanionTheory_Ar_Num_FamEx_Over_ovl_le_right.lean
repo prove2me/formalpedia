@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_9f.Thm_GlobalTheory_CompanionTheory_Ar_Num_FamEx_Over_ovl_le_right
 -- name    : GlobalTheory.CompanionTheory.Ar.Num.FamEx.Over.ovl_le_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:23:58.685828+00:00
 -- url     : https://prove2.me/theorems/1c9f4f74-cd94-58ac-8dc2-85f4974403da

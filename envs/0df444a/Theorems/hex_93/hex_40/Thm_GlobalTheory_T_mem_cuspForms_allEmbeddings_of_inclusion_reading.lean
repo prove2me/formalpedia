@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_40.Thm_GlobalTheory_T_mem_cuspForms_allEmbeddings_of_inclusion_reading
 -- name    : GlobalTheory.T.mem_cuspForms_allEmbeddings_of_inclusion_reading
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T20:41:58.080586+00:00
 -- url     : https://prove2.me/theorems/93403fda-f02a-5508-940f-71dfbb755469

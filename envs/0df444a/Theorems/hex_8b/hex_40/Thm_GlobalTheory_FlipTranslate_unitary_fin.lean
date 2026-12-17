@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_40.Thm_GlobalTheory_FlipTranslate_unitary_fin
 -- name    : GlobalTheory.FlipTranslate.unitary_fin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:17:26.671552+00:00
 -- url     : https://prove2.me/theorems/8b40c667-ba38-505b-bf3e-e0711503cf05

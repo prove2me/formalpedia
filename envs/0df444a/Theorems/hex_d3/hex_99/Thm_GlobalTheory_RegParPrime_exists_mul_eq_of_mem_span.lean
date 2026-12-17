@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_99.Thm_GlobalTheory_RegParPrime_exists_mul_eq_of_mem_span
 -- name    : GlobalTheory.RegParPrime.exists_mul_eq_of_mem_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:37:14.220649+00:00
 -- url     : https://prove2.me/theorems/d399de32-d1e8-5c64-a6f6-74f48f2b3532

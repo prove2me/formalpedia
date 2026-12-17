@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_32.Thm_GlobalTheory_Schubert_flagPerm_small
 -- name    : GlobalTheory.Schubert.flagPerm_small
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:42:22.296223+00:00
 -- url     : https://prove2.me/theorems/3d32a7a3-6439-5b50-a73d-447861fe8a08

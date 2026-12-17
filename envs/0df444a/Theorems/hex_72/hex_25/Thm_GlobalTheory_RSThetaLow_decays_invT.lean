@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_25.Thm_GlobalTheory_RSThetaLow_decays_invT
 -- name    : GlobalTheory.RSThetaLow.decays_invT
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:38:56.010039+00:00
 -- url     : https://prove2.me/theorems/72251dc2-e76c-5339-b8e0-5a9daa640832

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_e3.Thm_GlobalTheory_HTMap_lift_char
 -- name    : GlobalTheory.HTMap.lift_char
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T23:03:22.326487+00:00
 -- url     : https://prove2.me/theorems/2ee3bae2-eb74-59d2-a24e-54b12c1bfa85

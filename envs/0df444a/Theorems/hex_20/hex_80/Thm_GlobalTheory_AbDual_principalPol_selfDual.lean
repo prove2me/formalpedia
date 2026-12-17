@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_80.Thm_GlobalTheory_AbDual_principalPol_selfDual
 -- name    : GlobalTheory.AbDual.principalPol_selfDual
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:50:40.436167+00:00
 -- url     : https://prove2.me/theorems/2080c12b-2d99-5e9b-80b0-f30b0c9b9fe5

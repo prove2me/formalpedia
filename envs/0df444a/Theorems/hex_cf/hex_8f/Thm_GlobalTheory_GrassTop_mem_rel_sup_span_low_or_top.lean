@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_8f.Thm_GlobalTheory_GrassTop_mem_rel_sup_span_low_or_top
 -- name    : GlobalTheory.GrassTop.mem_rel_sup_span_low_or_top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T23:34:19.234746+00:00
 -- url     : https://prove2.me/theorems/cf8f2df3-5ffd-5252-b28c-f9225a2d6616

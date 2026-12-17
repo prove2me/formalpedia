@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_17.Thm_GlobalTheory_LogKSCoc_iso_pull_intertwines
 -- name    : GlobalTheory.LogKSCoc.iso_pull_intertwines
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T23:37:19.153086+00:00
 -- url     : https://prove2.me/theorems/be1795d7-2502-5d7c-b65c-62bb31116ae7

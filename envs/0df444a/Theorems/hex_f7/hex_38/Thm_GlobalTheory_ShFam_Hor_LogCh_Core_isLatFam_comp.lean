@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_38.Thm_GlobalTheory_ShFam_Hor_LogCh_Core_isLatFam_comp
 -- name    : GlobalTheory.ShFam.Hor.LogCh.Core.isLatFam_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T21:47:43.877413+00:00
 -- url     : https://prove2.me/theorems/f73806bd-25fa-5b7c-b913-f2c0db5fd3f4

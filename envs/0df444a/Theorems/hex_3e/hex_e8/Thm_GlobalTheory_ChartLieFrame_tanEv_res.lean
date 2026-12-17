@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_e8.Thm_GlobalTheory_ChartLieFrame_tanEv_res
 -- name    : GlobalTheory.ChartLieFrame.tanEv_res
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T23:20:59.724738+00:00
 -- url     : https://prove2.me/theorems/3ee82846-0c31-5604-a071-9cc3bbf08b2b

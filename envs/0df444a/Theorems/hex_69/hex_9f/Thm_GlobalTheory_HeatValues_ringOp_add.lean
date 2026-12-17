@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_9f.Thm_GlobalTheory_HeatValues_ringOp_add
 -- name    : GlobalTheory.HeatValues.ringOp_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:12:47.685505+00:00
 -- url     : https://prove2.me/theorems/699f8cd8-61ca-52fa-97f7-f2463334c41f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_30.Thm_GlobalTheory_DualQuot_exists_quotient_lam
 -- name    : GlobalTheory.DualQuot.exists_quotient_lam
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:48:41.715568+00:00
 -- url     : https://prove2.me/theorems/b930dbe8-be23-52bf-8c9e-d1acbde0d078

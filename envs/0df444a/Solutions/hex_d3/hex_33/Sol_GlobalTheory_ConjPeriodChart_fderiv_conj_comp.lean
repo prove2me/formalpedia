@@ -1,6 +1,6 @@
 -- Prove2me | solution 1 for GlobalTheory.ConjPeriodChart.fderiv_conj_comp
 -- status  : ACCEPTED   (prove)
--- author  : @ytako6706
+-- author  : @soRaX-dot-curiou5
 -- created : 2026-12-09T10:10:30.151021+00:00
 -- url     : https://prove2.me/submissions/f5af3a25-1ad1-4d1d-b043-fa49a8cdd82b
 

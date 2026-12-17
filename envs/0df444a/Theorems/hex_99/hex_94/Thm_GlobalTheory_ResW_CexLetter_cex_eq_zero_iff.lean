@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_94.Thm_GlobalTheory_ResW_CexLetter_cex_eq_zero_iff
 -- name    : GlobalTheory.ResW.CexLetter.cex_eq_zero_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T11:00:53.884547+00:00
 -- url     : https://prove2.me/theorems/999440ed-1d3f-50e4-9252-1b0127ad4380

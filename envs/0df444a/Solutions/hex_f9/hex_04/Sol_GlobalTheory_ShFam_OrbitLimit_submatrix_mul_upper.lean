@@ -1,6 +1,6 @@
 -- Prove2me | solution 1 for GlobalTheory.ShFam.OrbitLimit.submatrix_mul_upper
 -- status  : ACCEPTED   (prove)
--- author  : @ytako6706
+-- author  : @soRaX-dot-curiou5
 -- created : 2026-12-09T06:05:44.5487+00:00
 -- url     : https://prove2.me/submissions/4e33ff14-eed9-4729-808d-0181359f23cb
 

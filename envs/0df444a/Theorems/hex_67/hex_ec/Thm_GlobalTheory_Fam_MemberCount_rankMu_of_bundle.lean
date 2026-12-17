@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_ec.Thm_GlobalTheory_Fam_MemberCount_rankMu_of_bundle
 -- name    : GlobalTheory.Fam.MemberCount.rankMu_of_bundle
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:03:57.926609+00:00
 -- url     : https://prove2.me/theorems/67ec6cec-bdc5-5461-bccb-13a405f1db20

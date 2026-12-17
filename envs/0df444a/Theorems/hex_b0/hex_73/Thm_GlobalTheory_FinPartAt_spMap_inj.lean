@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_73.Thm_GlobalTheory_FinPartAt_spMap_inj
 -- name    : GlobalTheory.FinPartAt.spMap_inj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:42:22.034487+00:00
 -- url     : https://prove2.me/theorems/b0730a08-5d03-555d-9195-367e99ccaebb

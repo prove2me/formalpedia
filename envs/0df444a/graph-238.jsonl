@@ -79115,7 +79115,7 @@
 {"parent": "DCPSim_PhasePoly", "child": "DCPSim_Basic", "via": ["statement"]}
 {"parent": "TrotterError.proposition_D_4", "child": "TrotterError_CAR", "via": ["statement"]}
 {"parent": "VojtaConjecture_Arithmetic_CompleteVarieties_Variety_instCharZeroK", "child": "VojtaConjecture_Arithmetic_CompleteVarieties_Variety_K", "via": ["statement"]}
-{"parent": "InteractionPictureSim.lemma_11", "child": "InteractionPictureSim_Dyson", "via": ["statement"]}
+{"parent": "InteractionPictureSim.lemma_11", "child": "InteractionPictureSim_Dyson", "via": ["solution", "statement"]}
 {"parent": "CollectivityEntanglement.proposition_8", "child": "CollectivityEntanglement_Hierarchy", "via": ["statement"]}
 {"parent": "SymBreakQGT.proposition_A_2", "child": "SymBreakQGT_Basic", "via": ["statement"]}
 {"parent": "SymBreakQGT.proposition_A_2", "child": "SymBreakQGT_MetricQGT", "via": ["solution", "statement"]}

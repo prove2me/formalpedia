@@ -1,6 +1,6 @@
 -- Prove2me | solution 1 for GlobalTheory.JetGen.exists_gen_of_basis
 -- status  : ACCEPTED   (prove)
--- author  : @ytako6706
+-- author  : @soRaX-dot-curiou5
 -- created : 2026-12-14T09:24:43.891207+00:00
 -- url     : https://prove2.me/submissions/798c410a-3f9c-490c-9626-7b571e887b0e
 

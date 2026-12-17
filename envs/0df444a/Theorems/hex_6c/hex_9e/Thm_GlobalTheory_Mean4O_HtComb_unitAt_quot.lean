@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_9e.Thm_GlobalTheory_Mean4O_HtComb_unitAt_quot
 -- name    : GlobalTheory.Mean4O.HtComb.unitAt_quot
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:27:09.549484+00:00
 -- url     : https://prove2.me/theorems/6c9e3a85-1317-5088-bea5-8638ef07e077

@@ -1,6 +1,6 @@
 -- Prove2me | solution 1 for GlobalTheory.Mem.Col2.AdT.Opn.tendsto_fact
 -- status  : ACCEPTED   (prove)
--- author  : @ytako6706
+-- author  : @soRaX-dot-curiou5
 -- created : 2026-12-14T09:47:14.137862+00:00
 -- url     : https://prove2.me/submissions/3b00b684-6ac5-45c9-ad37-7a43973dd549
 

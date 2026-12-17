@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_f7.Thm_GlobalTheory_LocM_StepFrame_hasDR_of_allSteps
 -- name    : GlobalTheory.LocM.StepFrame.hasDR_of_allSteps
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T20:58:14.473767+00:00
 -- url     : https://prove2.me/theorems/c4f7f079-cdc5-5797-92ad-7edc6b9e126d

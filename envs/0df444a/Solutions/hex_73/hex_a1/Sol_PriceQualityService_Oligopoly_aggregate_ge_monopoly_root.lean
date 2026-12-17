@@ -1,6 +1,6 @@
 -- Prove2me | solution 1 for PriceQualityService.Oligopoly.aggregate_ge_monopoly_root
 -- status  : ACCEPTED   (prove)
--- author  : @ytako6706
+-- author  : @soRaX-dot-curiou5
 -- created : 2026-12-06T11:16:46.344632+00:00
 -- url     : https://prove2.me/submissions/008c3693-6f34-4310-a2e7-27ed049c31cf
 

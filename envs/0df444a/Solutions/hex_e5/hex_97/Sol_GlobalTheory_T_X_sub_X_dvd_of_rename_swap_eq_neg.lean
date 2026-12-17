@@ -1,6 +1,6 @@
 -- Prove2me | solution 1 for GlobalTheory.T.X_sub_X_dvd_of_rename_swap_eq_neg
 -- status  : ACCEPTED   (prove)
--- author  : @ytako6706
+-- author  : @soRaX-dot-curiou5
 -- created : 2026-12-09T09:39:53.499227+00:00
 -- url     : https://prove2.me/submissions/a13226a3-8c35-4ac5-acf5-351b973d9cc8
 

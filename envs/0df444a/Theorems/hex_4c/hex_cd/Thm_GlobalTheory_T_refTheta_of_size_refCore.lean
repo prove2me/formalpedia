@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_cd.Thm_GlobalTheory_T_refTheta_of_size_refCore
 -- name    : GlobalTheory.T.refTheta_of_size_refCore
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:43:29.11+00:00
 -- url     : https://prove2.me/theorems/4ccd6d2e-dffb-531d-a05a-130d960959fd

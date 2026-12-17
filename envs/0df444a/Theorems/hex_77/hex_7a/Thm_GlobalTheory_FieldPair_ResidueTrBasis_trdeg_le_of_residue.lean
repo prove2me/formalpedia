@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_7a.Thm_GlobalTheory_FieldPair_ResidueTrBasis_trdeg_le_of_residue
 -- name    : GlobalTheory.FieldPair.ResidueTrBasis.trdeg_le_of_residue
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:27:19.423704+00:00
 -- url     : https://prove2.me/theorems/777a7ed4-3088-5cf9-ade7-6eba50c35a0a

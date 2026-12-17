@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_c9.Thm_GlobalTheory_DualOpen_fam_of_triv_mod_eps
 -- name    : GlobalTheory.DualOpen.fam_of_triv_mod_eps
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T23:11:46.079538+00:00
 -- url     : https://prove2.me/theorems/93c97031-2ffc-57fa-8b48-36f76b52d80b

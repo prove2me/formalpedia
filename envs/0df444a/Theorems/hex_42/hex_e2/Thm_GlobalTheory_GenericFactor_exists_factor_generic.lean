@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_e2.Thm_GlobalTheory_GenericFactor_exists_factor_generic
 -- name    : GlobalTheory.GenericFactor.exists_factor_generic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T23:22:50.870662+00:00
 -- url     : https://prove2.me/theorems/42e2feaf-4e17-5241-baeb-3cf7d95707c5

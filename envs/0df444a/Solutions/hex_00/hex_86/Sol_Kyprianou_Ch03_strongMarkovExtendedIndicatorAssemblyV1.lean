@@ -1,6 +1,6 @@
 -- Prove2me | solution 1 for Kyprianou.Ch03.strongMarkovExtendedIndicatorAssemblyV1
 -- status  : ACCEPTED   (prove)
--- author  : @ytako6706
+-- author  : @soRaX-dot-curiou5
 -- created : 2026-11-24T07:20:42.547398+00:00
 -- url     : https://prove2.me/submissions/16cc35a6-cb49-4fb5-ad25-d698063b0af5
 

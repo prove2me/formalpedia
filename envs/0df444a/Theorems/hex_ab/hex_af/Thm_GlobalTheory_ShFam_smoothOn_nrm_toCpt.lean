@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_af.Thm_GlobalTheory_ShFam_smoothOn_nrm_toCpt
 -- name    : GlobalTheory.ShFam.smoothOn_nrm_toCpt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T21:07:34.872595+00:00
 -- url     : https://prove2.me/theorems/abafbc0b-2bf9-5f8c-9b05-32e9889fd9ba

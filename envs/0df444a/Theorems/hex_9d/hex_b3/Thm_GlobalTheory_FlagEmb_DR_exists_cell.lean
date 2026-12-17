@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_b3.Thm_GlobalTheory_FlagEmb_DR_exists_cell
 -- name    : GlobalTheory.FlagEmb.DR.exists_cell
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:17:50.281989+00:00
 -- url     : https://prove2.me/theorems/9db3e5d8-c531-5a2c-8de7-8edb416d124d

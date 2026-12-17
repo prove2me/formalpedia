@@ -1,6 +1,6 @@
 -- Prove2me | solution 1 for GlobalTheory.JetChain.prod_factorial_add_single
 -- status  : ACCEPTED   (prove)
--- author  : @ytako6706
+-- author  : @soRaX-dot-curiou5
 -- created : 2026-12-14T05:35:35.598033+00:00
 -- url     : https://prove2.me/submissions/bcc686a4-8281-4d82-a9bb-130e8accd1e4
 

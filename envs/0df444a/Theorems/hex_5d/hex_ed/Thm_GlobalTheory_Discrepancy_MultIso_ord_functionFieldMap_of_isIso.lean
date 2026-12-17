@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_ed.Thm_GlobalTheory_Discrepancy_MultIso_ord_functionFieldMap_of_isIso
 -- name    : GlobalTheory.Discrepancy.MultIso.ord_functionFieldMap_of_isIso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:01:40.39813+00:00
 -- url     : https://prove2.me/theorems/5dedcfa2-c6af-502b-b206-a6950cdb4f1e

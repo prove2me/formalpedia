@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_97.Thm_GlobalTheory_Fam_BaseLevel_topLev_of_btw
 -- name    : GlobalTheory.Fam.BaseLevel.topLev_of_btw
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:44:13.682104+00:00
 -- url     : https://prove2.me/theorems/a29777ac-d645-5943-bc30-79180fa3bd9e

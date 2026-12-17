@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_21.Thm_GlobalTheory_T_depthTable_goodPrimes_of_chartForm
 -- name    : GlobalTheory.T.depthTable_goodPrimes_of_chartForm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T11:03:48.397367+00:00
 -- url     : https://prove2.me/theorems/e0217ffe-040c-5564-85cc-cda9c1cc8abe

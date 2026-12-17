@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_88.Thm_GlobalTheory_AmpleModelPos_exists_model_strictPos
 -- name    : GlobalTheory.AmpleModelPos.exists_model_strictPos
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:04:44.035906+00:00
 -- url     : https://prove2.me/theorems/5188d925-8a6b-59d7-af68-3476341df11c

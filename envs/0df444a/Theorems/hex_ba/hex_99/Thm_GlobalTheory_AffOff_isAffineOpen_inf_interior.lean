@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_99.Thm_GlobalTheory_AffOff_isAffineOpen_inf_interior
 -- name    : GlobalTheory.AffOff.isAffineOpen_inf_interior
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T21:58:49.172077+00:00
 -- url     : https://prove2.me/theorems/ba99c7f9-5d92-5125-b309-3aa160179697

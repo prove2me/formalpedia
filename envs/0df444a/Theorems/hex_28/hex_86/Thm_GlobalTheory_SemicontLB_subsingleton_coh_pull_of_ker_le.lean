@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_86.Thm_GlobalTheory_SemicontLB_subsingleton_coh_pull_of_ker_le
 -- name    : GlobalTheory.SemicontLB.subsingleton_coh_pull_of_ker_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:43:46.185359+00:00
 -- url     : https://prove2.me/theorems/2886540b-cf68-5f19-9ab8-1a128bed19ea

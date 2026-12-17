@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_f0.Thm_P2M_GlobalTheory_FlipTranslate_redM_mul__710677ea3b60
 -- name    : P2M_GlobalTheory_FlipTranslate_redM_mul__710677ea3b60
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:57:19.187478+00:00
 -- url     : https://prove2.me/theorems/4ff0ae92-f610-52f1-aa38-a8b0522a8ef6

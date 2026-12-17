@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_16.Thm_GlobalTheory_LocRegDesc_exists_unit_one
 -- name    : GlobalTheory.LocRegDesc.exists_unit_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T23:38:01.593766+00:00
 -- url     : https://prove2.me/theorems/7c16e855-005a-5197-a8b1-017fb722cab3

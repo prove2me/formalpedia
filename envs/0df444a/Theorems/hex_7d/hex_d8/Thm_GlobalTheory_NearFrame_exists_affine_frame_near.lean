@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_d8.Thm_GlobalTheory_NearFrame_exists_affine_frame_near
 -- name    : GlobalTheory.NearFrame.exists_affine_frame_near
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:10:19.78072+00:00
 -- url     : https://prove2.me/theorems/7dd8e85a-ca19-5154-b0c2-8e696e05b8d6

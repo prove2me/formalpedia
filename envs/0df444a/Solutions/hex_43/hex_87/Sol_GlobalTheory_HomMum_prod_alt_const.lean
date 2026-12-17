@@ -1,6 +1,6 @@
 -- Prove2me | solution 1 for GlobalTheory.HomMum.prod_alt_const
 -- status  : ACCEPTED   (prove)
--- author  : @ytako6706
+-- author  : @soRaX-dot-curiou5
 -- created : 2026-12-14T05:33:14.223475+00:00
 -- url     : https://prove2.me/submissions/48a9af97-e0c8-4609-9ce9-157549c83142
 

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_aa.Thm_GlobalTheory_HTMap_FP_sep
 -- name    : GlobalTheory.HTMap.FP.sep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:49:25.849345+00:00
 -- url     : https://prove2.me/theorems/0faaad7f-4033-5939-90e3-6cd204cb25be

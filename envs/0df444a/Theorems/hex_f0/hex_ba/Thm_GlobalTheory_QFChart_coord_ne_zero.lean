@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_ba.Thm_GlobalTheory_QFChart_coord_ne_zero
 -- name    : GlobalTheory.QFChart.coord_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:16:49.655269+00:00
 -- url     : https://prove2.me/theorems/f0ba8298-337b-5d6e-a2c4-0baf408d9268

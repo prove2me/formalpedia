@@ -1,6 +1,6 @@
 -- Prove2me | solution 3 for SPGT.Tools.mjoin_compl
 -- status  : ACCEPTED   (prove)
--- author  : @ytako6706
+-- author  : @soRaX-dot-curiou5
 -- created : 2026-11-30T03:12:23.477884+00:00
 -- url     : https://prove2.me/submissions/a122fc93-6482-4521-8c34-b473d2206c98
 

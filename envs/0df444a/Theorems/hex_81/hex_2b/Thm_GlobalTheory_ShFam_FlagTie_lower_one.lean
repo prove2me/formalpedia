@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_2b.Thm_GlobalTheory_ShFam_FlagTie_lower_one
 -- name    : GlobalTheory.ShFam.FlagTie.lower_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:31:48.399836+00:00
 -- url     : https://prove2.me/theorems/812bc2dc-d147-5233-b43a-5e2b73b6eef3

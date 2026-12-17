@@ -1,6 +1,6 @@
 -- Prove2me | solution 1 for GlobalTheory.JR.DenseMatch.finite_not_separable_add_C
 -- status  : ACCEPTED   (prove)
--- author  : @ytako6706
+-- author  : @soRaX-dot-curiou5
 -- created : 2026-12-14T05:34:45.448677+00:00
 -- url     : https://prove2.me/submissions/fefb88bb-6ff1-4d07-859f-0bc8786d82c2
 

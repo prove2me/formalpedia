@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_68.Thm_GlobalTheory_SchubertPoint_flagMap_fibrePoint
 -- name    : GlobalTheory.SchubertPoint.flagMap_fibrePoint
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:25:00.850672+00:00
 -- url     : https://prove2.me/theorems/b46898f8-61f3-5130-96f1-f4c4a04dbfd3

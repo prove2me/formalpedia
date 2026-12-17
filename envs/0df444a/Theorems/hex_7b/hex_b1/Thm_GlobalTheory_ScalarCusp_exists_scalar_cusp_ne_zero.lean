@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_b1.Thm_GlobalTheory_ScalarCusp_exists_scalar_cusp_ne_zero
 -- name    : GlobalTheory.ScalarCusp.exists_scalar_cusp_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:50:24.475776+00:00
 -- url     : https://prove2.me/theorems/7bb124f7-18e8-5570-9ead-81125edaa5e7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_b8.Thm_GlobalTheory_PeriodFrame_frame_hermForm_sum_left
 -- name    : GlobalTheory.PeriodFrame.frame_hermForm_sum_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:18:56.265563+00:00
 -- url     : https://prove2.me/theorems/47b81f6d-50ed-565b-ac04-592d0781e6b7

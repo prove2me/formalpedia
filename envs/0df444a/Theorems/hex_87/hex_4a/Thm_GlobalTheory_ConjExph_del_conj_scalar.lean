@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_4a.Thm_GlobalTheory_ConjExph_del_conj_scalar
 -- name    : GlobalTheory.ConjExph.del_conj_scalar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:08:46.516301+00:00
 -- url     : https://prove2.me/theorems/874a7c22-b27d-5dc1-99f8-860113dbbb05

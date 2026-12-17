@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_62.Thm_GlobalTheory_SecForm_DdcLoc_dbar_dbar_comm
 -- name    : GlobalTheory.SecForm.DdcLoc.dbar_dbar_comm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:44:51.532464+00:00
 -- url     : https://prove2.me/theorems/89624a24-0e40-5fc3-a96f-275e5ff9dcef

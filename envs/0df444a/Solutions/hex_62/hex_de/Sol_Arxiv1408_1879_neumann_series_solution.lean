@@ -1,6 +1,6 @@
 -- Prove2me | solution 1 for Arxiv1408_1879.neumann_series_solution
 -- status  : ACCEPTED   (prove)
--- author  : @ytako6706
+-- author  : @soRaX-dot-curiou5
 -- created : 2026-11-25T09:56:55.844243+00:00
 -- url     : https://prove2.me/submissions/2743b978-3b84-406b-b3ab-a1dee13cdd29
 

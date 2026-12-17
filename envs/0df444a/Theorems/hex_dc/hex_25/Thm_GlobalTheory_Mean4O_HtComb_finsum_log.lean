@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_25.Thm_GlobalTheory_Mean4O_HtComb_finsum_log
 -- name    : GlobalTheory.Mean4O.HtComb.finsum_log
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:32:16.609796+00:00
 -- url     : https://prove2.me/theorems/dc25d450-370d-5094-ad5c-e74b26d26da4

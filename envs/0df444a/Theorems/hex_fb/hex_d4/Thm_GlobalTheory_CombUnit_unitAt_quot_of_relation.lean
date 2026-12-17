@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_d4.Thm_GlobalTheory_CombUnit_unitAt_quot_of_relation
 -- name    : GlobalTheory.CombUnit.unitAt_quot_of_relation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:20:50.350146+00:00
 -- url     : https://prove2.me/theorems/fbd4b5dc-849a-5a4e-9174-ee9cd3bffc81

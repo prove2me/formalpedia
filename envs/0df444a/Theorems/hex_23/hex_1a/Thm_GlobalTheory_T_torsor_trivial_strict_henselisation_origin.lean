@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_1a.Thm_GlobalTheory_T_torsor_trivial_strict_henselisation_origin
 -- name    : GlobalTheory.T.torsor_trivial_strict_henselisation_origin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:59:49.3231+00:00
 -- url     : https://prove2.me/theorems/231a9c7e-05b0-5800-abae-ade8b7fff320

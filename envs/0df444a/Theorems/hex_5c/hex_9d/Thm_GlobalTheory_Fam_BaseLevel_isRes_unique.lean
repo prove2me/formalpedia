@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_9d.Thm_GlobalTheory_Fam_BaseLevel_isRes_unique
 -- name    : GlobalTheory.Fam.BaseLevel.isRes_unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:43:01.792133+00:00
 -- url     : https://prove2.me/theorems/5c9dc274-65fd-5ce5-b98d-44301865acf7

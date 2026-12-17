@@ -1,6 +1,6 @@
 -- Prove2me | solution 1 for GlobalTheory.EtRoot.isRadical_span_prod_X
 -- status  : ACCEPTED   (prove)
--- author  : @ytako6706
+-- author  : @soRaX-dot-curiou5
 -- created : 2026-12-14T05:48:08.20568+00:00
 -- url     : https://prove2.me/submissions/bd17480c-46e6-41b5-a74a-20e16f930393
 

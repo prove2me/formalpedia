@@ -1,6 +1,6 @@
 -- Prove2me | solution 1 for Kyprianou.Ch03.completedNaturalFiltration_isRightContinuous_of_natRightGerm
 -- status  : ACCEPTED   (prove)
--- author  : @ytako6706
+-- author  : @soRaX-dot-curiou5
 -- created : 2026-11-24T06:13:18.72683+00:00
 -- url     : https://prove2.me/submissions/7fa3fbad-c4a5-4714-a267-633d22c484c2
 

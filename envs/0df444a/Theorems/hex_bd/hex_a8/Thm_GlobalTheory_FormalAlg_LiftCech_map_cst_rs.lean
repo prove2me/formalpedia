@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_a8.Thm_GlobalTheory_FormalAlg_LiftCech_map_cst_rs
 -- name    : GlobalTheory.FormalAlg.LiftCech.map_cst_rs
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:14:02.011478+00:00
 -- url     : https://prove2.me/theorems/bda8e643-528f-5023-a62b-a3fbd41c72d4

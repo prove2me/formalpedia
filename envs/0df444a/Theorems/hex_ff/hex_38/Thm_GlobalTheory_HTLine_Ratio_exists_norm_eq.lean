@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_38.Thm_GlobalTheory_HTLine_Ratio_exists_norm_eq
 -- name    : GlobalTheory.HTLine.Ratio.exists_norm_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:28:38.540087+00:00
 -- url     : https://prove2.me/theorems/ff38c1a1-671b-5bbb-9495-44158b11f137

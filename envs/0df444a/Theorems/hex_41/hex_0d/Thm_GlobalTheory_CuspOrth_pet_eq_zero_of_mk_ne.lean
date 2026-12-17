@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_0d.Thm_GlobalTheory_CuspOrth_pet_eq_zero_of_mk_ne
 -- name    : GlobalTheory.CuspOrth.pet_eq_zero_of_mk_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-14T05:55:36.524616+00:00
 -- url     : https://prove2.me/theorems/410dabfa-5e08-50ea-8d40-1b64ffdc074a

@@ -1,6 +1,6 @@
 -- Prove2me | solution 1 for PriceQualityService.Dealer.H_fixed_point
 -- status  : ACCEPTED   (prove)
--- author  : @ytako6706
+-- author  : @soRaX-dot-curiou5
 -- created : 2026-12-08T09:08:35.595801+00:00
 -- url     : https://prove2.me/submissions/705c9249-1aaf-4d4f-a2f6-a7657a514814
 

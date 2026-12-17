@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_93.Thm_GlobalTheory_T_central_adapted_element_value
 -- name    : GlobalTheory.T.central_adapted_element_value
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:29:05.332147+00:00
 -- url     : https://prove2.me/theorems/9e93bfc2-4815-5547-803f-00357c83f77d

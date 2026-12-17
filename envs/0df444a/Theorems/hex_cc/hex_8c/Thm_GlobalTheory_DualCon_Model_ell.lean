@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_8c.Thm_GlobalTheory_DualCon_Model_ell
 -- name    : GlobalTheory.DualCon.Model.ell
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T23:05:39.959743+00:00
 -- url     : https://prove2.me/theorems/cc8cccd2-c205-502b-8bf9-4575bbcc62df

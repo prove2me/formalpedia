@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_32.Thm_GlobalTheory_Mean4O_ConjSmooth_smooth_conjVal
 -- name    : GlobalTheory.Mean4O.ConjSmooth.smooth_conjVal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:30:45.961812+00:00
 -- url     : https://prove2.me/theorems/17325219-94a9-5a1e-8aac-e1bf35006f87

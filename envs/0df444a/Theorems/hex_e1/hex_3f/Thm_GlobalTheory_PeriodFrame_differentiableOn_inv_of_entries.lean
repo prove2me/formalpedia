@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_3f.Thm_GlobalTheory_PeriodFrame_differentiableOn_inv_of_entries
 -- name    : GlobalTheory.PeriodFrame.differentiableOn_inv_of_entries
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:22:48.891226+00:00
 -- url     : https://prove2.me/theorems/e13f77a0-ea0d-5dd9-a6a6-ca674c59335a

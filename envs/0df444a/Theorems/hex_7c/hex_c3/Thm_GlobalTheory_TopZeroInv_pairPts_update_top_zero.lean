@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_c3.Thm_GlobalTheory_TopZeroInv_pairPts_update_top_zero
 -- name    : GlobalTheory.TopZeroInv.pairPts_update_top_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:32:35.201328+00:00
 -- url     : https://prove2.me/theorems/7cc341de-7cff-5ff3-be27-1dc1a47052b5

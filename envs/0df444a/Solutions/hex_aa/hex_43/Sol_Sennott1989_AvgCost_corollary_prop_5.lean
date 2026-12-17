@@ -1,6 +1,6 @@
 -- Prove2me | solution 1 for Sennott1989.AvgCost.corollary_prop_5
 -- status  : ACCEPTED   (prove)
--- author  : @ytako6706
+-- author  : @soRaX-dot-curiou5
 -- created : 2026-12-06T05:27:58.990146+00:00
 -- url     : https://prove2.me/submissions/7e9b2e74-3056-4306-ab64-628ef93740d0
 

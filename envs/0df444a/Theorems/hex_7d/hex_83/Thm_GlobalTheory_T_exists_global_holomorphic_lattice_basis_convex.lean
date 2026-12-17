@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_83.Thm_GlobalTheory_T_exists_global_holomorphic_lattice_basis_convex
 -- name    : GlobalTheory.T.exists_global_holomorphic_lattice_basis_convex
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:44:22.912272+00:00
 -- url     : https://prove2.me/theorems/7d834564-9234-5ef3-ad91-733b0dc55560

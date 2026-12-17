@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_53.Thm_GlobalTheory_LiftClosed_eventually_exists_secPull_eq
 -- name    : GlobalTheory.LiftClosed.eventually_exists_secPull_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:47:18.898565+00:00
 -- url     : https://prove2.me/theorems/1553b50d-7798-59bd-9e0f-a1872e043284

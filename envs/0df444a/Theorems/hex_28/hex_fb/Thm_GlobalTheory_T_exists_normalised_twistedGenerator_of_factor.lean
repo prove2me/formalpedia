@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_fb.Thm_GlobalTheory_T_exists_normalised_twistedGenerator_of_factor
 -- name    : GlobalTheory.T.exists_normalised_twistedGenerator_of_factor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:32:27.853943+00:00
 -- url     : https://prove2.me/theorems/28fbb95d-37ff-5d8e-96b1-3850f8ffcc5e

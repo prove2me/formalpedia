@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_d9.Thm_GlobalTheory_CompanionTheory_KTrivSpread_evc_lam
 -- name    : GlobalTheory.CompanionTheory.KTrivSpread.evc_lam
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:10:01.248415+00:00
 -- url     : https://prove2.me/theorems/7fd995f4-665c-51b0-999a-aa7ef02b3cf4

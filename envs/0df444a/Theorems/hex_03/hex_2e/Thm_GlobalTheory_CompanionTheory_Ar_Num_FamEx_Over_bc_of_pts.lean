@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_2e.Thm_GlobalTheory_CompanionTheory_Ar_Num_FamEx_Over_bc_of_pts
 -- name    : GlobalTheory.CompanionTheory.Ar.Num.FamEx.Over.bc_of_pts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:22:14.535385+00:00
 -- url     : https://prove2.me/theorems/032ee7b1-05fe-5591-bba4-ffc5f2556391

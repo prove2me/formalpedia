@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_e9.Thm_GlobalTheory_ShFam_Pad_IthCheck_capDeg_vp_symm
 -- name    : GlobalTheory.ShFam.Pad.IthCheck.capDeg_vp_symm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:38:40.918916+00:00
 -- url     : https://prove2.me/theorems/4ee9bfb7-6190-54a0-8343-6ca7dfab048b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_cc.Thm_GlobalTheory_RowVertexInv_sum_prod_moveV_eq
 -- name    : GlobalTheory.RowVertexInv.sum_prod_moveV_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T11:26:57.813635+00:00
 -- url     : https://prove2.me/theorems/9ccc4b90-c008-5090-8cea-c4b382eb11b3

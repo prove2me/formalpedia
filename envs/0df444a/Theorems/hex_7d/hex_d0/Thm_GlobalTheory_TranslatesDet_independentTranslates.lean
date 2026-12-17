@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_d0.Thm_GlobalTheory_TranslatesDet_independentTranslates
 -- name    : GlobalTheory.TranslatesDet.independentTranslates
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:57:27.029079+00:00
 -- url     : https://prove2.me/theorems/7dd0b551-1717-53db-9fd3-de4625dad7cf

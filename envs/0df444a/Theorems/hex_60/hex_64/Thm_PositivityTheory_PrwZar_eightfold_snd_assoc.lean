@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_64.Thm_PositivityTheory_PrwZar_eightfold_snd_assoc
 -- name    : PositivityTheory.PrwZar.eightfold_snd_assoc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T23:54:36.397795+00:00
 -- url     : https://prove2.me/theorems/6064f8c4-affa-51b8-b401-fe77e74e8c0f

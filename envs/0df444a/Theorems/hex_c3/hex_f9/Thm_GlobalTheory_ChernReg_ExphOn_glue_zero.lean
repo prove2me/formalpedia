@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_f9.Thm_GlobalTheory_ChernReg_ExphOn_glue_zero
 -- name    : GlobalTheory.ChernReg.ExphOn.glue_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:18:38.839437+00:00
 -- url     : https://prove2.me/theorems/c3f955e8-6df2-5c6e-989e-d68d66cac119

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_e6.Thm_GlobalTheory_T_level_place_frame_exists_alt
 -- name    : GlobalTheory.T.level_place_frame_exists_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:28:53.976615+00:00
 -- url     : https://prove2.me/theorems/bbe6ec7f-03da-503e-abdf-6753b8c74811

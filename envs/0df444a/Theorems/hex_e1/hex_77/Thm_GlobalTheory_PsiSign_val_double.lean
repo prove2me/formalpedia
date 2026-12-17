@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_77.Thm_GlobalTheory_PsiSign_val_double
 -- name    : GlobalTheory.PsiSign.val_double
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:17:38.85555+00:00
 -- url     : https://prove2.me/theorems/e1773bb6-93a6-540d-89c3-ead2aa7c312e

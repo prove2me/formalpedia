@@ -1,6 +1,6 @@
 -- Prove2me | solution 1 for GlobalTheory.Core.Deg.exp_pair_le_six_fifths
 -- status  : ACCEPTED   (prove)
--- author  : @ytako6706
+-- author  : @soRaX-dot-curiou5
 -- created : 2026-12-10T11:30:25.985488+00:00
 -- url     : https://prove2.me/submissions/69f2d71c-c507-4931-a202-16f91f67c1a9
 

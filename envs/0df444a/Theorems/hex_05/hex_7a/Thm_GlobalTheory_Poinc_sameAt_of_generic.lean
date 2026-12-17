@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_7a.Thm_GlobalTheory_Poinc_sameAt_of_generic
 -- name    : GlobalTheory.Poinc.sameAt_of_generic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T23:38:21.682134+00:00
 -- url     : https://prove2.me/theorems/057a881e-2b4d-5d1a-a0f7-ae82b9e50834

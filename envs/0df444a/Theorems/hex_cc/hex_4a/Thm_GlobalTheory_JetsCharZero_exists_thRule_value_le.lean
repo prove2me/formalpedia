@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_4a.Thm_GlobalTheory_JetsCharZero_exists_thRule_value_le
 -- name    : GlobalTheory.JetsCharZero.exists_thRule_value_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:41:40.686269+00:00
 -- url     : https://prove2.me/theorems/cc4a8803-6a2f-5826-8ccf-840b378e0fa1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_2a.Thm_GlobalTheory_HeatDefect_tActs_cast
 -- name    : GlobalTheory.HeatDefect.tActs_cast
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:10:26.154267+00:00
 -- url     : https://prove2.me/theorems/602ae61f-20d1-51ef-bd10-d79184b7e83e

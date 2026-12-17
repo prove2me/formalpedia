@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_f5.Thm_GlobalTheory_PolTensEven_sym_tensP
 -- name    : GlobalTheory.PolTensEven.sym_tensP
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:22:22.980977+00:00
 -- url     : https://prove2.me/theorems/41f5bb2b-d54a-5195-9efa-5946a98ba7b7

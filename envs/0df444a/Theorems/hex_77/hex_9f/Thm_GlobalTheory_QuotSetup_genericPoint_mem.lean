@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_9f.Thm_GlobalTheory_QuotSetup_genericPoint_mem
 -- name    : GlobalTheory.QuotSetup.genericPoint_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:38:05.813483+00:00
 -- url     : https://prove2.me/theorems/779fc019-3c68-597d-a755-81604f221c54

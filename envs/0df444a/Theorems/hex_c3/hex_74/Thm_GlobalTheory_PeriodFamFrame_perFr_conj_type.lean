@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_74.Thm_GlobalTheory_PeriodFamFrame_perFr_conj_type
 -- name    : GlobalTheory.PeriodFamFrame.perFr_conj_type
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:56:23.885873+00:00
 -- url     : https://prove2.me/theorems/c3748dfb-c833-5650-9559-d5d5c029a094

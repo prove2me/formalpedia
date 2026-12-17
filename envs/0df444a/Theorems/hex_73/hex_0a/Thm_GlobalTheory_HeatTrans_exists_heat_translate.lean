@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_0a.Thm_GlobalTheory_HeatTrans_exists_heat_translate
 -- name    : GlobalTheory.HeatTrans.exists_heat_translate
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T23:36:25.760244+00:00
 -- url     : https://prove2.me/theorems/730a2eea-06cc-5310-9a24-2de406fb3da0

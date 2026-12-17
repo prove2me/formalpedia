@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_07.Thm_GlobalTheory_T_fibre_thetaConstants_algebraic_over_completeAlgClosed
 -- name    : GlobalTheory.T.fibre_thetaConstants_algebraic_over_completeAlgClosed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:43:57.825587+00:00
 -- url     : https://prove2.me/theorems/d2078e9a-8486-5088-b52f-d82986b19674

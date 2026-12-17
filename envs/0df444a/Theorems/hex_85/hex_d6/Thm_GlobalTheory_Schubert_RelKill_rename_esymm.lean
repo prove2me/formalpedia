@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_d6.Thm_GlobalTheory_Schubert_RelKill_rename_esymm
 -- name    : GlobalTheory.Schubert.RelKill.rename_esymm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:39:33.536981+00:00
 -- url     : https://prove2.me/theorems/85d6c296-9010-547e-9401-37f000a7de41

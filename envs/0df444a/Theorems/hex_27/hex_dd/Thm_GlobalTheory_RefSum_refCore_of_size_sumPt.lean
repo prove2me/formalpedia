@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_dd.Thm_GlobalTheory_RefSum_refCore_of_size_sumPt
 -- name    : GlobalTheory.RefSum.refCore_of_size_sumPt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:38:15.366564+00:00
 -- url     : https://prove2.me/theorems/27ddba6f-b8be-511d-8e6c-637d0586d22b

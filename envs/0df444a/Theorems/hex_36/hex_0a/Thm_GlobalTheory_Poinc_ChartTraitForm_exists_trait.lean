@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_0a.Thm_GlobalTheory_Poinc_ChartTraitForm_exists_trait
 -- name    : GlobalTheory.Poinc.ChartTraitForm.exists_trait
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:37:14.147369+00:00
 -- url     : https://prove2.me/theorems/360aeefb-67db-54fe-8f47-639d81f4205e

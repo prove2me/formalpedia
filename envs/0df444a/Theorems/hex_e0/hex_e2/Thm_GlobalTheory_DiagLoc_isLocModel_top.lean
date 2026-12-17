@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_e2.Thm_GlobalTheory_DiagLoc_isLocModel_top
 -- name    : GlobalTheory.DiagLoc.isLocModel_top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:15:36.038773+00:00
 -- url     : https://prove2.me/theorems/e0e2f9c2-cd04-5a78-a2f2-f57e8ff153e8

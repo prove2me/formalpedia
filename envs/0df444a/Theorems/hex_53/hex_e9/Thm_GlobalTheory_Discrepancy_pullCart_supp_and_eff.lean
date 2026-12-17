@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_e9.Thm_GlobalTheory_Discrepancy_pullCart_supp_and_eff
 -- name    : GlobalTheory.Discrepancy.pullCart_supp_and_eff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:14:21.746753+00:00
 -- url     : https://prove2.me/theorems/53e924bb-6f31-5216-8ce5-8082bad477a7

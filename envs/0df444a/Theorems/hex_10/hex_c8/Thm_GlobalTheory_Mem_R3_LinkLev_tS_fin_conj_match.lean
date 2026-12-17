@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_c8.Thm_GlobalTheory_Mem_R3_LinkLev_tS_fin_conj_match
 -- name    : GlobalTheory.Mem.R3.LinkLev.tS_fin_conj_match
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T23:50:56.698103+00:00
 -- url     : https://prove2.me/theorems/10c8ca46-4567-5911-91f0-0f8813f44d97

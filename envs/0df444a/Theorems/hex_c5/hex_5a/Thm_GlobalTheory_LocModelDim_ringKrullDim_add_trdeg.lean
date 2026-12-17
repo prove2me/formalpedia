@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_5a.Thm_GlobalTheory_LocModelDim_ringKrullDim_add_trdeg
 -- name    : GlobalTheory.LocModelDim.ringKrullDim_add_trdeg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:56:52.215208+00:00
 -- url     : https://prove2.me/theorems/c55ad248-ab49-516b-b224-549055a51380

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_af.Thm_GlobalTheory_PeriodFamFrame_rep_bwd
 -- name    : GlobalTheory.PeriodFamFrame.rep_bwd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:29:02.867771+00:00
 -- url     : https://prove2.me/theorems/11aff40b-eb27-58f0-8dcd-b04d6db44292

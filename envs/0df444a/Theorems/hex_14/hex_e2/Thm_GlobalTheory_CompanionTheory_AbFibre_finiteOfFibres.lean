@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_e2.Thm_GlobalTheory_CompanionTheory_AbFibre_finiteOfFibres
 -- name    : GlobalTheory.CompanionTheory.AbFibre.finiteOfFibres
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:20:23.962639+00:00
 -- url     : https://prove2.me/theorems/14e2fd4e-6f09-5fde-b469-2ebfdde0350e

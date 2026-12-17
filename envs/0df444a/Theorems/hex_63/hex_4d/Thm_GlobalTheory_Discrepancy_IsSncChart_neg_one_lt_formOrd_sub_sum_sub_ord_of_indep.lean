@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_4d.Thm_GlobalTheory_Discrepancy_IsSncChart_neg_one_lt_formOrd_sub_sum_sub_ord_of_indep
 -- name    : GlobalTheory.Discrepancy.IsSncChart.neg_one_lt_formOrd_sub_sum_sub_ord_of_indep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:24:58.418364+00:00
 -- url     : https://prove2.me/theorems/634d4844-1648-5744-a480-beb592912a09

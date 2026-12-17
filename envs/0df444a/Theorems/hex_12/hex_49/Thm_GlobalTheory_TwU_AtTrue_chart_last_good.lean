@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_49.Thm_GlobalTheory_TwU_AtTrue_chart_last_good
 -- name    : GlobalTheory.TwU.AtTrue.chart_last_good
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:05:51.453492+00:00
 -- url     : https://prove2.me/theorems/1249979e-55ad-53dc-8cf6-1cbdf0383fab

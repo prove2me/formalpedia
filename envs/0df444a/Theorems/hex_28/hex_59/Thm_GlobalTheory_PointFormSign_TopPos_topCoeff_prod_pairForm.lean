@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_59.Thm_GlobalTheory_PointFormSign_TopPos_topCoeff_prod_pairForm
 -- name    : GlobalTheory.PointFormSign.TopPos.topCoeff_prod_pairForm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:19:14.682619+00:00
 -- url     : https://prove2.me/theorems/2859457b-d790-5276-8df7-05e7f723736f

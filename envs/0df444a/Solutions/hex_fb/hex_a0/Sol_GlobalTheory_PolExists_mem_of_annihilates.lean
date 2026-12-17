@@ -1,6 +1,6 @@
 -- Prove2me | solution 1 for GlobalTheory.PolExists.mem_of_annihilates
 -- status  : ACCEPTED   (prove)
--- author  : @ytako6706
+-- author  : @soRaX-dot-curiou5
 -- created : 2026-12-09T09:44:39.530396+00:00
 -- url     : https://prove2.me/submissions/c82a68b2-1135-48f1-819b-a1896b9fe1b1
 

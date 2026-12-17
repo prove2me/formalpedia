@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_05.Thm_GlobalTheory_RefSum_refCore_of_sumPt
 -- name    : GlobalTheory.RefSum.refCore_of_sumPt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:38:44.730913+00:00
 -- url     : https://prove2.me/theorems/e00599ce-fab5-59e0-8d13-6d8804bff7c6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_3a.Thm_GlobalTheory_RigChart_Model_isConstAlong_per_iff
 -- name    : GlobalTheory.RigChart.Model.isConstAlong_per_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T21:45:07.040146+00:00
 -- url     : https://prove2.me/theorems/b33a3848-b816-5d13-88ed-be23d8a1c7c1

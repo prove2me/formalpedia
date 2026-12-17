@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_9a.Thm_GlobalTheory_Cartier_exists_ratOn_twist
 -- name    : GlobalTheory.Cartier.exists_ratOn_twist
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:37:39.850419+00:00
 -- url     : https://prove2.me/theorems/4c9a4f21-1492-522b-90c0-fb2c44574d9c

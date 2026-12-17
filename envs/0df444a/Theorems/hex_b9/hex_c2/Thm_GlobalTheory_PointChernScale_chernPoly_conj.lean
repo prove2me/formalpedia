@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_c2.Thm_GlobalTheory_PointChernScale_chernPoly_conj
 -- name    : GlobalTheory.PointChernScale.chernPoly_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:34:27.645366+00:00
 -- url     : https://prove2.me/theorems/b9c2741d-c92d-5508-933f-d2d1d58940d0

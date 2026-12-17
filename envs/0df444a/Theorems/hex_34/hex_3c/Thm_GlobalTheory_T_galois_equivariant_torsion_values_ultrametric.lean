@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_3c.Thm_GlobalTheory_T_galois_equivariant_torsion_values_ultrametric
 -- name    : GlobalTheory.T.galois_equivariant_torsion_values_ultrametric
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:53:32.008907+00:00
 -- url     : https://prove2.me/theorems/343c398d-abe2-5616-907a-7e3dd63a3c64

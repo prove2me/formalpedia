@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_9b.Thm_PositivityTheory_PrwZar_comp_prod_zpow
 -- name    : PositivityTheory.PrwZar.comp_prod_zpow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:03:16.103329+00:00
 -- url     : https://prove2.me/theorems/bb9b5ffc-a667-5ad0-b96c-f4c155ce0f7a

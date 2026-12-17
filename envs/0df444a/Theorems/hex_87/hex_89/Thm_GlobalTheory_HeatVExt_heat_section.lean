@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_89.Thm_GlobalTheory_HeatVExt_heat_section
 -- name    : GlobalTheory.HeatVExt.heat_section
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T23:36:30.049666+00:00
 -- url     : https://prove2.me/theorems/878990d7-3a81-51cd-be41-a4b7b1c218a0

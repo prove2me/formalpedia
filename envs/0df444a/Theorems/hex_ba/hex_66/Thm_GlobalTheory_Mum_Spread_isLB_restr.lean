@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_66.Thm_GlobalTheory_Mum_Spread_isLB_restr
 -- name    : GlobalTheory.Mum.Spread.isLB_restr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:28:08.663939+00:00
 -- url     : https://prove2.me/theorems/ba6692a0-4396-5d2f-913d-fe47f67dfaa4

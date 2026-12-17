@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_7d.Thm_GlobalTheory_PointChern_modelGram_smooth_isUnit
 -- name    : GlobalTheory.PointChern.modelGram_smooth_isUnit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:20:04.150479+00:00
 -- url     : https://prove2.me/theorems/e17dcaee-395c-5bad-811c-78ab36cbb022

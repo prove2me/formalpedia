@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_12.Thm_GlobalTheory_T_primeDivisorCentre_through_image
 -- name    : GlobalTheory.T.primeDivisorCentre_through_image
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:17:16.089339+00:00
 -- url     : https://prove2.me/theorems/c012dd4d-4ce6-5579-a1a1-a6f850c5d52b

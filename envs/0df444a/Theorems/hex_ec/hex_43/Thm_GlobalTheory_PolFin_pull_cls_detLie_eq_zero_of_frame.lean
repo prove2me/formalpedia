@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_43.Thm_GlobalTheory_PolFin_pull_cls_detLie_eq_zero_of_frame
 -- name    : GlobalTheory.PolFin.pull_cls_detLie_eq_zero_of_frame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T21:01:23.023606+00:00
 -- url     : https://prove2.me/theorems/ec4380ad-1a3c-5a0a-b2ca-48018b773eea

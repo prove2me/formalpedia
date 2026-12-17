@@ -1,6 +1,6 @@
 -- Prove2me | solution 1 for PositivityTheory.SiegelWeilFormula.tweyl.det_weyl_block_ne_zero
 -- status  : ACCEPTED   (prove)
--- author  : @ytako6706
+-- author  : @soRaX-dot-curiou5
 -- created : 2026-12-14T05:49:07.779483+00:00
 -- url     : https://prove2.me/submissions/16780516-8da8-431b-9d1a-e04530978b28
 

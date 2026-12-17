@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_cf.Thm_GlobalTheory_Poinc_GalTrans_lb_comp
 -- name    : GlobalTheory.Poinc.GalTrans.lb_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:21:39.806584+00:00
 -- url     : https://prove2.me/theorems/91cf3c05-0bf7-53b7-83d7-05dfcc6940be

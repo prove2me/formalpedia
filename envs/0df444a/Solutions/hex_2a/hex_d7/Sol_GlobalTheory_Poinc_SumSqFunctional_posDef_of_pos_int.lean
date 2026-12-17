@@ -1,6 +1,6 @@
 -- Prove2me | solution 1 for GlobalTheory.Poinc.SumSqFunctional.posDef_of_pos_int
 -- status  : ACCEPTED   (prove)
--- author  : @ytako6706
+-- author  : @soRaX-dot-curiou5
 -- created : 2026-12-14T09:04:01.91751+00:00
 -- url     : https://prove2.me/submissions/964e9c9f-9a6d-466c-8b8b-54c303ce0cf0
 

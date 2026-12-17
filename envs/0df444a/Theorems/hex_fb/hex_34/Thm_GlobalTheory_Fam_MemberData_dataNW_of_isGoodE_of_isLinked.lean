@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_34.Thm_GlobalTheory_Fam_MemberData_dataNW_of_isGoodE_of_isLinked
 -- name    : GlobalTheory.Fam.MemberData.dataNW_of_isGoodE_of_isLinked
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:28:43.318482+00:00
 -- url     : https://prove2.me/theorems/fb342827-e845-5653-a352-d6b0e0faa2f6

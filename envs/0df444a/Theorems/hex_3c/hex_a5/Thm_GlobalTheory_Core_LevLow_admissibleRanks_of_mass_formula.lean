@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_a5.Thm_GlobalTheory_Core_LevLow_admissibleRanks_of_mass_formula
 -- name    : GlobalTheory.Core.LevLow.admissibleRanks_of_mass_formula
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:42:24.144124+00:00
 -- url     : https://prove2.me/theorems/3ca544c3-6f0c-5078-b4b6-5192c81a7f66

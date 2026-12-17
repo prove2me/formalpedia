@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_72.Thm_P2M_GlobalTheory_CompHS_exists_eigFrame_vecAt__3513c08186a5
 -- name    : P2M_GlobalTheory_CompHS_exists_eigFrame_vecAt__3513c08186a5
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T21:50:36.477665+00:00
 -- url     : https://prove2.me/theorems/6a722939-7c7b-5ab4-a583-5c658b81f0d1

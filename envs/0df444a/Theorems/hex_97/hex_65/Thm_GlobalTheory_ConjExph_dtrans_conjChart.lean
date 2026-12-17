@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_65.Thm_GlobalTheory_ConjExph_dtrans_conjChart
 -- name    : GlobalTheory.ConjExph.dtrans_conjChart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:54:35.074369+00:00
 -- url     : https://prove2.me/theorems/9765bc0e-32e3-5bcf-8574-e8f3a9d123f6

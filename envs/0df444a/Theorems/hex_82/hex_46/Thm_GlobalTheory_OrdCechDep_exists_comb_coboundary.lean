@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_46.Thm_GlobalTheory_OrdCechDep_exists_comb_coboundary
 -- name    : GlobalTheory.OrdCechDep.exists_comb_coboundary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:07:15.007079+00:00
 -- url     : https://prove2.me/theorems/8246aec0-0d88-534d-bf9e-4f30e2f3bb30

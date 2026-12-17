@@ -1,6 +1,6 @@
 -- Prove2me | solution 1 for GlobalTheory.LevZero.mul_div_mem_integer_iff
 -- status  : ACCEPTED   (prove)
--- author  : @ytako6706
+-- author  : @soRaX-dot-curiou5
 -- created : 2026-12-14T05:36:12.963237+00:00
 -- url     : https://prove2.me/submissions/52d34bc0-9d94-4b68-b691-ec3598d1f277
 

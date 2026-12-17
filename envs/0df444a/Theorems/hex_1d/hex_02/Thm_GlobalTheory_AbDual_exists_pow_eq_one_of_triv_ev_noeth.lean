@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_02.Thm_GlobalTheory_AbDual_exists_pow_eq_one_of_triv_ev_noeth
 -- name    : GlobalTheory.AbDual.exists_pow_eq_one_of_triv_ev_noeth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:58:38.349486+00:00
 -- url     : https://prove2.me/theorems/1d02b051-96dc-5e53-9bdf-2667bcd80a2c

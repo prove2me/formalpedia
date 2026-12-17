@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_a9.Thm_GlobalTheory_DownLift_nonVan_of_given_fullP
 -- name    : GlobalTheory.DownLift.nonVan_of_given_fullP
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T05:36:38.253456+00:00
 -- url     : https://prove2.me/theorems/e4a961c8-4748-59a4-a216-d3fdf884094a

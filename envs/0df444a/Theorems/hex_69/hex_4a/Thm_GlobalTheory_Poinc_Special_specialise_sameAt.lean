@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_4a.Thm_GlobalTheory_Poinc_Special_specialise_sameAt
 -- name    : GlobalTheory.Poinc.Special.specialise_sameAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:34:17.610236+00:00
 -- url     : https://prove2.me/theorems/694a407b-e7e1-5fdd-96d5-bfd771440d9d

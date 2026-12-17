@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_4f.Thm_GlobalTheory_RigChart_Model_one_isGen
 -- name    : GlobalTheory.RigChart.Model.one_isGen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:25:31.545693+00:00
 -- url     : https://prove2.me/theorems/af4faee9-f6d2-5169-abd8-ee9a479ac1ed

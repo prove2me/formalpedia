@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_60.Thm_GlobalTheory_Mem_Top_Bl_OXModel_logLam_all
 -- name    : GlobalTheory.Mem.Top.Bl.OXModel.logLam_all
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T23:48:48.106319+00:00
 -- url     : https://prove2.me/theorems/3960adaa-9494-56eb-bb8b-ea480ba3d30a

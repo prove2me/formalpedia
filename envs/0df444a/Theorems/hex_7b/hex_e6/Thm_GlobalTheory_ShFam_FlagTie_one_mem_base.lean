@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_e6.Thm_GlobalTheory_ShFam_FlagTie_one_mem_base
 -- name    : GlobalTheory.ShFam.FlagTie.one_mem_base
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:31:42.235962+00:00
 -- url     : https://prove2.me/theorems/7be6567b-7a45-5c47-a306-14bf1a7a4a00

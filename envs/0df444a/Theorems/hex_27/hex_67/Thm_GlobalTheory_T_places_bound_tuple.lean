@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_67.Thm_GlobalTheory_T_places_bound_tuple
 -- name    : GlobalTheory.T.places_bound_tuple
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T20:50:40.496579+00:00
 -- url     : https://prove2.me/theorems/2767ae46-d25a-5f71-a26d-ed9fa8378c5d

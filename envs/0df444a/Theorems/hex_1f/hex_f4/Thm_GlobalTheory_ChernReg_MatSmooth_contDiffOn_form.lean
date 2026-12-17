@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_f4.Thm_GlobalTheory_ChernReg_MatSmooth_contDiffOn_form
 -- name    : GlobalTheory.ChernReg.MatSmooth.contDiffOn_form
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:23:08.611482+00:00
 -- url     : https://prove2.me/theorems/1ff4add9-100e-5c41-92b5-f955060bb24f

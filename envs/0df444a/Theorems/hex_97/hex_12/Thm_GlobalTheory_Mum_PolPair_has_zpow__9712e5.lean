@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_12.Thm_GlobalTheory_Mum_PolPair_has_zpow__9712e5
 -- name    : GlobalTheory.Mum.PolPair.has_zpow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T23:51:14.596315+00:00
 -- url     : https://prove2.me/theorems/9712e54c-ae1a-5343-b665-7249bfcdb717

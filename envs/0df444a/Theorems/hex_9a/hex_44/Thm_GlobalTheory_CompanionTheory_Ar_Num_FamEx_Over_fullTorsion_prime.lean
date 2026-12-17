@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_44.Thm_GlobalTheory_CompanionTheory_Ar_Num_FamEx_Over_fullTorsion_prime
 -- name    : GlobalTheory.CompanionTheory.Ar.Num.FamEx.Over.fullTorsion_prime
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:22:56.002402+00:00
 -- url     : https://prove2.me/theorems/9a448416-8882-5027-8e22-b63beeba8ea8

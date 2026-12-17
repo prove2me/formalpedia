@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_ac.Thm_GlobalTheory_CompanionTheory_Ar_SegreChart_Chart_SegreChartIntegral
 -- name    : GlobalTheory.CompanionTheory.Ar.SegreChart.Chart.SegreChartIntegral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:22:02.382515+00:00
 -- url     : https://prove2.me/theorems/a8ac802c-2a03-51a0-8f99-07cabee6c1fb

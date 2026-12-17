@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_5f.Thm_GlobalTheory_PointFormSign_TopPos_topCoeff_prod_det_nonneg
 -- name    : GlobalTheory.PointFormSign.TopPos.topCoeff_prod_det_nonneg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:05:32.345087+00:00
 -- url     : https://prove2.me/theorems/c35ffcd3-2add-5959-adf9-29d2e22dc1ce

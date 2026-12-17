@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_a4.Thm_GlobalTheory_ShFam_GalCarry_Tw_expo_sym
 -- name    : GlobalTheory.ShFam.GalCarry.Tw.expo_sym
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T21:30:14.520656+00:00
 -- url     : https://prove2.me/theorems/d4a46213-c8a1-59e2-bd3c-bb0862cfce5c

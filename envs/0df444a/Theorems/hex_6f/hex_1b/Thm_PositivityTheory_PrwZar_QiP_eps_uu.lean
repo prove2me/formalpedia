@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_1b.Thm_PositivityTheory_PrwZar_QiP_eps_uu
 -- name    : PositivityTheory.PrwZar.QiP.eps_uu
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:57:04.401566+00:00
 -- url     : https://prove2.me/theorems/6f1b196e-1b33-5dd7-aeba-d8edc1699f9b

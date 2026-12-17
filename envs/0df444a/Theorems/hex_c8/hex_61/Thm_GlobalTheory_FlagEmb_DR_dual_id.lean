@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_61.Thm_GlobalTheory_FlagEmb_DR_dual_id
 -- name    : GlobalTheory.FlagEmb.DR.dual_id
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:13:44.316064+00:00
 -- url     : https://prove2.me/theorems/c861bea4-382e-5772-9937-d670847e2ad6

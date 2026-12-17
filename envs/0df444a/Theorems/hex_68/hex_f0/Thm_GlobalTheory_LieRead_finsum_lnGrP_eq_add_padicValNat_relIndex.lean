@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_f0.Thm_GlobalTheory_LieRead_finsum_lnGrP_eq_add_padicValNat_relIndex
 -- name    : GlobalTheory.LieRead.finsum_lnGrP_eq_add_padicValNat_relIndex
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T23:40:31.484764+00:00
 -- url     : https://prove2.me/theorems/68f08c39-f4c9-503b-ad3c-1a79a400c8f4

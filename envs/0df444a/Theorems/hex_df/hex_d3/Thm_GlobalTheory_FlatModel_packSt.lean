@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_d3.Thm_GlobalTheory_FlatModel_packSt
 -- name    : GlobalTheory.FlatModel.packSt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:58:01.270892+00:00
 -- url     : https://prove2.me/theorems/dfd36c0c-cb30-5864-9d2d-d2385c803571

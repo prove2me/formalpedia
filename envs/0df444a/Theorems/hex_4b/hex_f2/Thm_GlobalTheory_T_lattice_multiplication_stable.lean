@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_f2.Thm_GlobalTheory_T_lattice_multiplication_stable
 -- name    : GlobalTheory.T.lattice_multiplication_stable
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:28:28.076708+00:00
 -- url     : https://prove2.me/theorems/4bf2bfe0-9f00-5934-b202-47ff47a43bbd

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_b4.Thm_GlobalTheory_T_twistedFunctionalEquation_of_adicSum_termwise
 -- name    : GlobalTheory.T.twistedFunctionalEquation_of_adicSum_termwise
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:50:17.162322+00:00
 -- url     : https://prove2.me/theorems/c5b45059-9dff-54db-85a2-8e858df4855a

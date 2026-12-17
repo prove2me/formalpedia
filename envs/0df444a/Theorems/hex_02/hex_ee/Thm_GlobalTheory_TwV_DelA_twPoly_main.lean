@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_ee.Thm_GlobalTheory_TwV_DelA_twPoly_main
 -- name    : GlobalTheory.TwV.DelA.twPoly_main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:44:02.752688+00:00
 -- url     : https://prove2.me/theorems/02ee9ae9-db3f-5c5b-a20a-6a40b949b390

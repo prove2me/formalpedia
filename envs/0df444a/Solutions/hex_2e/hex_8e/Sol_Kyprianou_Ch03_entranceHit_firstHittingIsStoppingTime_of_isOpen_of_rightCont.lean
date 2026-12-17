@@ -1,6 +1,6 @@
 -- Prove2me | solution 1 for Kyprianou.Ch03.entranceHit_firstHittingIsStoppingTime_of_isOpen_of_rightCont
 -- status  : ACCEPTED   (prove)
--- author  : @ytako6706
+-- author  : @soRaX-dot-curiou5
 -- created : 2026-11-24T06:20:21.059811+00:00
 -- url     : https://prove2.me/submissions/f9841636-29ab-4a2d-a2b5-a814d0316d72
 

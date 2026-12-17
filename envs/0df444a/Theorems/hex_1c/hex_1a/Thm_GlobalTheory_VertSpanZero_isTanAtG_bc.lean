@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_1a.Thm_GlobalTheory_VertSpanZero_isTanAtG_bc
 -- name    : GlobalTheory.VertSpanZero.isTanAtG_bc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:01:49.415166+00:00
 -- url     : https://prove2.me/theorems/1c1ae7f4-2fd5-5bec-9772-8e82c0da5720

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_2d.Thm_GlobalTheory_Mum_TensPol_cpt_zero
 -- name    : GlobalTheory.Mum.TensPol.cpt_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:51:02.150995+00:00
 -- url     : https://prove2.me/theorems/dc2d9d9f-05ca-5731-8f4a-d2d8d93e452d

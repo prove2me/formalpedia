@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_2b.Thm_GlobalTheory_LogKS_isField_glue
 -- name    : GlobalTheory.LogKS.isField_glue
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T23:41:47.433482+00:00
 -- url     : https://prove2.me/theorems/802b437c-5031-53e4-9d6f-b764afce9e1d

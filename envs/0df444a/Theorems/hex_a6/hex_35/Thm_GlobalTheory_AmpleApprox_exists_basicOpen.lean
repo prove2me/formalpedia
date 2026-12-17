@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_35.Thm_GlobalTheory_AmpleApprox_exists_basicOpen
 -- name    : GlobalTheory.AmpleApprox.exists_basicOpen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T21:49:40.635027+00:00
 -- url     : https://prove2.me/theorems/a6355207-a9ae-517b-ac34-523dd28c67e0

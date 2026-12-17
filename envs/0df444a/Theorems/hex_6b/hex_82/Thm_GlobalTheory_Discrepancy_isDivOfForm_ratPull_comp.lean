@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_82.Thm_GlobalTheory_Discrepancy_isDivOfForm_ratPull_comp
 -- name    : GlobalTheory.Discrepancy.isDivOfForm_ratPull_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:40:00.686486+00:00
 -- url     : https://prove2.me/theorems/6b82d8eb-02b8-5831-a2f8-f3124a418d50

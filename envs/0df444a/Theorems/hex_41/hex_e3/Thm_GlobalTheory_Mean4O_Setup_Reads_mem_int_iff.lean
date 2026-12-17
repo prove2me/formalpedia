@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_e3.Thm_GlobalTheory_Mean4O_Setup_Reads_mem_int_iff
 -- name    : GlobalTheory.Mean4O.Setup.Reads.mem_int_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:04:47.653501+00:00
 -- url     : https://prove2.me/theorems/41e3d2e4-af55-5347-9ad9-b2a67de24951

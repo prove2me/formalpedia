@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_b1.Thm_GlobalTheory_AbDual_memKL_of_triv_ev_left
 -- name    : GlobalTheory.AbDual.memKL_of_triv_ev_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:37:38.812121+00:00
 -- url     : https://prove2.me/theorems/50b18b7f-1511-511a-9604-78e0b1d58c4e

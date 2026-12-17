@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_05.Thm_GlobalTheory_SerSmall_SmallComb_add
 -- name    : GlobalTheory.SerSmall.SmallComb.add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T23:25:22.994479+00:00
 -- url     : https://prove2.me/theorems/5305c3bc-a185-5243-8145-2832497b9c08

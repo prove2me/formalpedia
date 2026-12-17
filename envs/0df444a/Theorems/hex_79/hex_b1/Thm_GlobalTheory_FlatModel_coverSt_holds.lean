@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_b1.Thm_GlobalTheory_FlatModel_coverSt_holds
 -- name    : GlobalTheory.FlatModel.coverSt_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T20:54:31.641915+00:00
 -- url     : https://prove2.me/theorems/79b1b7bc-6862-5c17-83a5-e459990bf072

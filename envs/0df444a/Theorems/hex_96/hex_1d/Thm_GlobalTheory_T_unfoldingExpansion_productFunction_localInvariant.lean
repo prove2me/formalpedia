@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_1d.Thm_GlobalTheory_T_unfoldingExpansion_productFunction_localInvariant
 -- name    : GlobalTheory.T.unfoldingExpansion_productFunction_localInvariant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:14:02.172309+00:00
 -- url     : https://prove2.me/theorems/961d1d11-f66b-5a8f-88b5-b60ef3d74cb6

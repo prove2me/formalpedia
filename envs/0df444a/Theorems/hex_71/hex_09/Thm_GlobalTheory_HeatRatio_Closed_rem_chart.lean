@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_09.Thm_GlobalTheory_HeatRatio_Closed_rem_chart
 -- name    : GlobalTheory.HeatRatio.Closed.rem_chart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:02:55.161881+00:00
 -- url     : https://prove2.me/theorems/7109cfcd-aaa7-506d-85cf-ceabbe3f0e6d

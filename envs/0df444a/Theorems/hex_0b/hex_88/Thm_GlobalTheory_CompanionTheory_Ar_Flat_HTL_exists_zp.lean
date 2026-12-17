@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_88.Thm_GlobalTheory_CompanionTheory_Ar_Flat_HTL_exists_zp
 -- name    : GlobalTheory.CompanionTheory.Ar.Flat.HTL.exists_zp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:08:15.241853+00:00
 -- url     : https://prove2.me/theorems/0b88c999-7223-5d21-9c10-0c988f2c5707

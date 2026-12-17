@@ -1,6 +1,6 @@
 -- Prove2me | solution 1 for CaiCandesShen.Convergence.shrink_well_defined
 -- status  : ACCEPTED   (prove)
--- author  : @ytako6706
+-- author  : @soRaX-dot-curiou5
 -- created : 2026-12-07T10:21:02.240664+00:00
 -- url     : https://prove2.me/submissions/842abe38-f378-4670-8287-620012fd4a5f
 

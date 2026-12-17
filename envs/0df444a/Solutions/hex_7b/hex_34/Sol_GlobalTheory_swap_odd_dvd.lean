@@ -1,6 +1,6 @@
 -- Prove2me | solution 1 for GlobalTheory.swap_odd_dvd
 -- status  : ACCEPTED   (prove)
--- author  : @ytako6706
+-- author  : @soRaX-dot-curiou5
 -- created : 2026-12-09T09:39:52.41695+00:00
 -- url     : https://prove2.me/submissions/6001535e-7728-458e-83bf-b430ac5533b5
 

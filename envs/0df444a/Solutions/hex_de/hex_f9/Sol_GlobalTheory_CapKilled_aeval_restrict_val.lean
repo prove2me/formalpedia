@@ -1,6 +1,6 @@
 -- Prove2me | solution 1 for GlobalTheory.CapKilled.aeval_restrict_val
 -- status  : ACCEPTED   (prove)
--- author  : @ytako6706
+-- author  : @soRaX-dot-curiou5
 -- created : 2026-12-09T09:39:54.738164+00:00
 -- url     : https://prove2.me/submissions/1210197a-6ca6-43ac-96e7-f0da81654331
 

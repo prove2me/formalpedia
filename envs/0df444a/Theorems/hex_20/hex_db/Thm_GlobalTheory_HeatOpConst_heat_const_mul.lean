@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_db.Thm_GlobalTheory_HeatOpConst_heat_const_mul
 -- name    : GlobalTheory.HeatOpConst.heat_const_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:28:31.703119+00:00
 -- url     : https://prove2.me/theorems/20db7190-9caa-57ba-b93f-bfeacabdc71c

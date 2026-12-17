@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_a9.Thm_GlobalTheory_FlatDenom_Cover_exists_lift_frPt
 -- name    : GlobalTheory.FlatDenom.Cover.exists_lift_frPt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:53:37.758506+00:00
 -- url     : https://prove2.me/theorems/caa9103a-7730-5dc4-bf3c-0cd358bfb4c6

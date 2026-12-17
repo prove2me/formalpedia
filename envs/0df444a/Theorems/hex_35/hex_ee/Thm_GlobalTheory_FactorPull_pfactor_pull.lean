@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_ee.Thm_GlobalTheory_FactorPull_pfactor_pull
 -- name    : GlobalTheory.FactorPull.pfactor_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:52:35.404042+00:00
 -- url     : https://prove2.me/theorems/35eeb5f5-dc72-5bd8-a40a-07132b45ff90

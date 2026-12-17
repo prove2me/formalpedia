@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_9b.Thm_GlobalTheory_HTMap_FP_toK_inj
 -- name    : GlobalTheory.HTMap.FP.toK_inj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:48:27.430877+00:00
 -- url     : https://prove2.me/theorems/5f9bb36c-51d3-5a69-822d-cd9ef98b1972

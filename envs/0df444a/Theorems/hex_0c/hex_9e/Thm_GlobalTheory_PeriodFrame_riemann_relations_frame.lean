@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_9e.Thm_GlobalTheory_PeriodFrame_riemann_relations_frame
 -- name    : GlobalTheory.PeriodFrame.riemann_relations_frame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:29:57.530484+00:00
 -- url     : https://prove2.me/theorems/0c9e7aaf-ff6c-5f6c-a7c1-34e3d05ca620

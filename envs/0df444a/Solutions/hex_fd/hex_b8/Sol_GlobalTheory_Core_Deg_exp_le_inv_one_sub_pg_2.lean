@@ -1,6 +1,6 @@
 -- Prove2me | solution 2 for GlobalTheory.Core.Deg.exp_le_inv_one_sub_pg
 -- status  : ACCEPTED   (prove)
--- author  : @ytako6706
+-- author  : @soRaX-dot-curiou5
 -- created : 2026-12-10T11:30:24.404199+00:00
 -- url     : https://prove2.me/submissions/410d28b1-2434-4add-b0f9-d60573c7ea80
 

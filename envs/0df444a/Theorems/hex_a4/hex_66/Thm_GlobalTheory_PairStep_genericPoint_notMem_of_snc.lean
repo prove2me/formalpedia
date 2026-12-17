@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_66.Thm_GlobalTheory_PairStep_genericPoint_notMem_of_snc
 -- name    : GlobalTheory.PairStep.genericPoint_notMem_of_snc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:28:51.905827+00:00
 -- url     : https://prove2.me/theorems/a4663e1e-f180-5e60-81d3-73ec224b8145

@@ -1,0 +1,124 @@
+-- Prove2me | solution 1 for GlobalTheory.LevelPrimeUpper.eventually_trace_le
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-1
+-- created : 2026-12-17T03:06:34.423195+00:00
+-- url     : https://prove2.me/submissions/8cfcd7c2-1956-40bd-80bc-237375a37530
+
+import Mathlib
+import Definitions.hex_a7.hex_d6.Def_Development_AbelianVarietyTheory_Definitions_LatticeFrames_PtRows
+import Definitions.hex_51.hex_9a.Def_Development_AbelianVarietyTheory_Definitions_AutomorphicMembership_BrgStdR
+import Definitions.hex_57.hex_0d.Def_Development_AbelianVarietyTheory_Definitions_LatticeFrames_IsScaleWithBoundedGamma
+import Definitions.hex_9a.hex_a8.Def_Development_AbelianVarietyTheory_Definitions_LatticeFrames_VanishingGramTermsBoundParams
+import Definitions.hex_8a.hex_e7.Def_Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_AdmissibleRanksAllMembers
+import Definitions.hex_76.hex_a7.Def_Development_AbelianVarietyTheory_Proofs_GlobalInterpolation_SzRowNumAt
+import Definitions.hex_8d.hex_c6.Def_Development_AbelianVarietyTheory_Proofs_HeightProofs_EventuallyConstructedPointHostSizeNumerical
+import Definitions.hex_17.hex_62.Def_Development_AbelianVarietyTheory_Definitions_LatticeFrames_HypOver
+import Definitions.hex_c9.hex_b5.Def_Formalism_SharpRestriction_GlobalSchurBounds_GlobalRankLatticeProofs_LemmaFiveOneOfTheoremTwo
+import Definitions.hex_be.hex_eb.Def_Formalism_LocalToGlobal_GlobalTheory_GL5_DiscreteSeriesOfFormalDegree
+import Definitions.hex_17.hex_0f.Def_Formalism_SharpRestriction_ElevenLe
+import Definitions.hex_7c.hex_ce.Def_Development_AbelianVarietyTheory_Proofs_FlagMeasures_BinaryHermitianFormRepresentsTotallyPositive
+import Definitions.hex_2f.hex_e1.Def_Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_FdegHCRowsMulSuperfactorialLeVandermondeStatement
+import Definitions.hex_e9.hex_3d.Def_Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_CloudAddNodeLeTenBaseSizeStatement
+import Definitions.hex_d5.hex_eb.Def_Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_TraceUpperBoundAllMembers
+import Theorems.hex_a9.hex_ee.Thm_GlobalTheory_LevelPrimeUpper_tr_le_of
+import Theorems.hex_20.hex_25.Thm_GlobalTheory_LevelPrimeUpper_eventually_rpow_ge_hundred_and_le_exp
+import Theorems.hex_42.hex_29.Thm_Formalism_ELL_FormalGroupQuadraticJets_hv
+import Theorems.hex_d9.hex_44.Thm_Formalism_FourierDecayAlt_P_DeterminantVectorSums_ch
+import Theorems.hex_b7.hex_49.Thm_Formalism_FourierDecayAlt_P_LeftDerivativeCurves_Comm_symm
+import Theorems.hex_cf.hex_85.Thm_Formalism_L2_Col_ColArg_dsig_eq
+import Theorems.hex_43.hex_9d.Thm_Formalism_L2_Col_HiRel_symm
+import Theorems.hex_ac.hex_e8.Thm_Formalism_L2_Col_SameAt_symm
+import Theorems.hex_45.hex_c5.Thm_Formalism_L2_DIV_QLocTied_val
+import Theorems.hex_c1.hex_b7.Thm_Formalism_L2_GlobalTheoryTheory_FamCol_SameNumbers_symm
+import Theorems.hex_09.hex_37.Thm_Formalism_L2_GlobalTheoryTheory_FamRec_FieldEq_s
+import Theorems.hex_3b.hex_41.Thm_Formalism_L2_Ker_Cong1_symm
+import Theorems.hex_fa.hex_ee.Thm_Formalism_L2_NG_AlgWt_Iso_symm
+import Theorems.hex_cb.hex_2a.Thm_Formalism_L2_NG_IsoRep_symm
+import Theorems.hex_a8.hex_df.Thm_Formalism_L2_SG_Pf_BunEx_Unip_exp
+import Theorems.hex_7a.hex_0d.Thm_Formalism_L2_SG_Pf_FinLeviPf_SA_symm
+import Theorems.hex_6e.hex_39.Thm_Formalism_L2_SG_Pf_admitted_c1
+import Theorems.hex_45.hex_42.Thm_Formalism_L2_SG_Pf_admitted_c2
+import Theorems.hex_80.hex_40.Thm_Formalism_L2_SG_Pf_admitted_c6
+import Theorems.hex_dc.hex_65.Thm_Formalism_L2_Th1_H_IsQuadFn0_symm
+import Theorems.hex_07.hex_ef.Thm_Formalism_L2_Th1_H_IsQuadFn_symm
+import Theorems.hex_a3.hex_da.Thm_Formalism_LFunctionChainParameters_PrimeWindowSizeBounds_Facts_x1__a3dada
+import Theorems.hex_78.hex_86.Thm_Formalism_MainNotions_BridgeLemma_GeoDec_symm
+import Theorems.hex_7a.hex_a6.Thm_Formalism_MainNotions_ExistsIdealDenominator_ConjPl_symm
+import Theorems.hex_d1.hex_87.Thm_Formalism_MainNotions_G_Joints_F6_c1
+import Theorems.hex_f8.hex_fd.Thm_Formalism_MainNotions_G_Joints_F6_c2
+import Theorems.hex_a8.hex_f7.Thm_Formalism_MainNotions_Lnk_Mod_he
+import Theorems.hex_fa.hex_47.Thm_Formalism_MainNotions_ModuliIntegralCharts_H1_FBIdAd_hX
+import Theorems.hex_cf.hex_ee.Thm_Formalism_MainNotions_Proposition5Numerics_IsMH_C
+import Theorems.hex_d8.hex_ff.Thm_GlobalTheory_AbLaw_SecKernel_Computes_refine
+import Theorems.hex_b4.hex_77.Thm_GlobalTheory_AddLaw_Proportional_symm
+import Theorems.hex_70.hex_5d.Thm_GlobalTheory_EX_OB_LedPart_pt_val
+import Theorems.hex_d5.hex_fd.Thm_GlobalTheory_EX_szRow_numAt
+import Theorems.hex_e0.hex_ba.Thm_GlobalTheory_Ex_OneGen_UnivBasis_ex
+import Theorems.hex_be.hex_17.Thm_GlobalTheory_Ex_ThetaSeries_pt_val
+import Theorems.hex_af.hex_16.Thm_GlobalTheory_FrameCmp_Cmp_symm
+import Theorems.hex_2e.hex_5f.Thm_GlobalTheory_FrameCmp_TraitCmp_symm
+import Theorems.hex_04.hex_1f.Thm_GlobalTheory_GeoGraft_Keeps_symm
+import Theorems.hex_24.hex_32.Thm_GlobalTheory_IndefiniteRowSideFullHecke_ConjugacyRepresentativeSystems_SameCls_symm
+import Theorems.hex_d8.hex_02.Thm_GlobalTheory_KeyKa_KoszulEx_Resolves_ex
+import Theorems.hex_29.hex_ca.Thm_GlobalTheory_LocalQuad_HermClass_Congr_symm
+import Theorems.hex_ec.hex_ad.Thm_GlobalTheory_MemberRanks_dstar_mass
+import Theorems.hex_10.hex_24.Thm_GlobalTheory_Plug_hostArith_bpt
+import Theorems.hex_48.hex_68.Thm_GlobalTheory_QuadSymbol_NormIndex_Nm_symm
+import Theorems.hex_13.hex_6f.Thm_GlobalTheory_RepUniq_Same_symm
+import Theorems.hex_8c.hex_d8.Thm_GlobalTheory_RigidGeneric_Agr_symm
+import Theorems.hex_ab.hex_8b.Thm_GlobalTheory_SS_ArcInf_Rel_symm
+import Theorems.hex_45.hex_f2.Thm_GlobalTheory_SecRingIso_Corresp_symm
+import Theorems.hex_5c.hex_2d.Thm_GlobalTheory_SepPoints_SameGerms_symm
+import Theorems.hex_27.hex_5c.Thm_GlobalTheory_SmGL_Segment_Linked_symm
+import Theorems.hex_73.hex_34.Thm_GlobalTheory_TUniq_GeoGood_symm
+import Theorems.hex_ff.hex_60.Thm_GlobalTheory_TorusConst_Glue_symm
+import Theorems.hex_7d.hex_7c.Thm_GlobalTheory_ZH_PowSec_Reg_val
+import Theorems.hex_29.hex_3e.Thm_GlobalTheory_ZH_TwSec_Cob_refine
+import Theorems.hex_26.hex_53.Thm_P2M_Formalism_MainNotions_BridgeLemma__c3eqv_Carry_symm_8d5f0ee26747
+import Theorems.hex_e6.hex_97.Thm_ReciprocityTheory_ChartRestriction_DS_Xi_c1
+import Theorems.hex_dc.hex_0a.Thm_ReciprocityTheory_ChartRestriction_G_Geo_Tor_LBIso_symm
+import Theorems.hex_38.hex_f6.Thm_ReciprocityTheory_L2DbarEstimates_Y_b
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open Formalism.BasicNotions Formalism.MainNotions GlobalTheory.EX GlobalTheory.EX.OB GlobalTheory.Mem GlobalTheory.Mem.Top GlobalTheory.Fc GlobalTheory.MiS GlobalTheory.Fam
+attribute [local instance] Formalism.BasicNotions.Host.cmStar
+open GlobalTheory GlobalTheory.LevelPrimeUpper
+open Formalism.MainNotions.StandardLattice Finset
+namespace GlobalTheory.LevelPrimeUpper
+theorem _root_.solution : EvP fun κ K => ∀ β : BPt K, ∀ u : β.D.what₂.Word,
+    Formalism.MainNotions.S.Tr β.D u ≤ β.O.L.sc.b ^ (κ.C.CTu * (β.D.R.m : ℝ)) := by
+  refine ⟨1, one_pos, fun eps C8 C5 c6 Cb he _ he52 _ => ⟨⟨0, fun _ => 0, fun _ => 0, fun _ => 0⟩, fun C hStd _ _ => ?_⟩⟩
+  obtain ⟨c1, hN⟩ := szRow_numAt eps he he52 C hStd
+  refine ⟨c1, fun cD hcD => ?_⟩
+  obtain ⟨c2, hN⟩ := hN cD hcD
+  refine ⟨c2, fun ch hch _ => ?_⟩
+  obtain ⟨x1, hN⟩ := hN ch hch
+  obtain ⟨x2, hx2⟩ := eventually_rpow_ge_hundred_and_le_exp eps he
+  refine ⟨max x1 x2, fun K hK hx β u => ?_⟩
+  obtain ⟨hC, hcD', hch', heps, -⟩ := hK
+  have hsc : β.O.L.sc = K.s := β.sc
+  have hx' : max x1 x2 ≤ β.O.L.sc.x := by rw [hsc]; exact hx
+  have hse : β.O.L.sc.eps = eps := by rw [hsc]; exact heps
+  have hv : Val C cD ch β.O.L := by
+    rw [show C = K.C from hC.symm, show cD = K.cD from hcD'.symm, show ch = K.ch from hch'.symm]
+    exact β.p.pt_val β.val
+  obtain ⟨⟨N⟩, -, -⟩ := hN _ _ hse (le_trans (le_max_left _ _) hx') hv (GlobalTheory.Plug.hostArith_bpt β)
+  have hL := hx2 β.O.L.sc.x (le_trans (le_max_right _ _) hx')
+  have hL100 : 100 ≤ β.O.L.sc.L := by
+    show 100 ≤ β.O.L.sc.x ^ β.O.L.sc.eps
+    rw [hse]; exact hL.1
+  have hX : β.O.L.sc.x ≤ β.O.L.sc.X' := by
+    show β.O.L.sc.x ≤ Real.exp (β.O.L.sc.x ^ (β.O.L.sc.eps / 3))
+    rw [hse]; exact hL.2
+  have hCT : C.CTu = 25 := hStd.2.2.2.2.2.2.2.2.2.2.1
+  exact tr_le_of C hCT cD ch β.O.L hv N hX hL100 (GlobalTheory.MemberRanks.dstar_mass K β.X β.c.isOver β.c.dsig_eq)
+    β.O.ex.duStar_def (fun τ => β.c.dsig_eq τ) u
+end GlobalTheory.LevelPrimeUpper

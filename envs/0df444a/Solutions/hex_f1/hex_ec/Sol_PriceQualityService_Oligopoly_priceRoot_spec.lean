@@ -1,6 +1,6 @@
 -- Prove2me | solution 1 for PriceQualityService.Oligopoly.priceRoot_spec
 -- status  : ACCEPTED   (prove)
--- author  : @ytako6706
+-- author  : @soRaX-dot-curiou5
 -- created : 2026-12-06T11:11:42.029696+00:00
 -- url     : https://prove2.me/submissions/750f18b4-1f3e-4c30-9b98-5d859184ffae
 

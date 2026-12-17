@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_90.Thm_GlobalTheory_ChernReg_MatCompat_eq_zero_of_diag
 -- name    : GlobalTheory.ChernReg.MatCompat.eq_zero_of_diag
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:20:53.399353+00:00
 -- url     : https://prove2.me/theorems/e5904a98-4a8e-5c44-b9ec-38e0cd2dd318

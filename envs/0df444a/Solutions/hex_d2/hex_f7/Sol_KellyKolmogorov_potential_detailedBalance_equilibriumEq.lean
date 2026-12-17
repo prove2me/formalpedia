@@ -1,6 +1,6 @@
 -- Prove2me | solution 1 for KellyKolmogorov.potential_detailedBalance_equilibriumEq
 -- status  : ACCEPTED   (prove)
--- author  : @ytako6706
+-- author  : @soRaX-dot-curiou5
 -- created : 2026-12-06T07:36:43.834882+00:00
 -- url     : https://prove2.me/submissions/dfd36438-6ba8-48cc-a20a-dad550602a3a
 

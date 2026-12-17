@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_60.Thm_GlobalTheory_CoefBound_coef_lt_of_large
 -- name    : GlobalTheory.CoefBound.coef_lt_of_large
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:07:25.754757+00:00
 -- url     : https://prove2.me/theorems/456028d2-0514-5a8c-ac9b-ebc5aa6414f8

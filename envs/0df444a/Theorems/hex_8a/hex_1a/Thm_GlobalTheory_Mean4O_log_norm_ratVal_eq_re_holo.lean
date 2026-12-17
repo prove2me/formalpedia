@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_1a.Thm_GlobalTheory_Mean4O_log_norm_ratVal_eq_re_holo
 -- name    : GlobalTheory.Mean4O.log_norm_ratVal_eq_re_holo
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:07:30.22981+00:00
 -- url     : https://prove2.me/theorems/8a1a8dc8-7eef-58e2-9028-c9c33235a23c

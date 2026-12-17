@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_5c.Thm_GlobalTheory_RiemSmooth_std_eq_sum
 -- name    : GlobalTheory.RiemSmooth.std_eq_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:37:58.947461+00:00
 -- url     : https://prove2.me/theorems/845c2349-01ef-5877-b39a-936c8eaad5a5

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_71.Thm_GlobalTheory_CompanionTheory_Ar_Num_FamEx_Over_ovl_charZero
 -- name    : GlobalTheory.CompanionTheory.Ar.Num.FamEx.Over.ovl_charZero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:24:23.630306+00:00
 -- url     : https://prove2.me/theorems/e371d266-8784-5d06-8871-1b6e8c3fc2bd

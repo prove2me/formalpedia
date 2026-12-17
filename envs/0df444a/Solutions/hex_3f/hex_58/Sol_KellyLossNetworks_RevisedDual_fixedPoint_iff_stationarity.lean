@@ -1,6 +1,6 @@
 -- Prove2me | solution 1 for KellyLossNetworks.RevisedDual.fixedPoint_iff_stationarity
 -- status  : ACCEPTED   (prove)
--- author  : @ytako6706
+-- author  : @soRaX-dot-curiou5
 -- created : 2026-12-07T10:01:07.180642+00:00
 -- url     : https://prove2.me/submissions/30600cf2-b8a5-46ef-ad0d-b351a9b9b953
 

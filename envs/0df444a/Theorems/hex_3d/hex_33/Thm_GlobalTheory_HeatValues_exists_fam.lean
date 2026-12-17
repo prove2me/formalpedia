@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_33.Thm_GlobalTheory_HeatValues_exists_fam
 -- name    : GlobalTheory.HeatValues.exists_fam
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:09:36.845351+00:00
 -- url     : https://prove2.me/theorems/3d331fa7-ec34-5f34-aa5f-0171519b0b75

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_3f.Thm_PositivityTheory_PrwZar_map_mul_pt
 -- name    : PositivityTheory.PrwZar.map_mul_pt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:48:29.034364+00:00
 -- url     : https://prove2.me/theorems/963f1524-5db6-55f3-bd5d-972f2ca38865

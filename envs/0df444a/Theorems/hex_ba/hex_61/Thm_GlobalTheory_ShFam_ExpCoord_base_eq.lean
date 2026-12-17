@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_61.Thm_GlobalTheory_ShFam_ExpCoord_base_eq
 -- name    : GlobalTheory.ShFam.ExpCoord.base_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:30:40.209611+00:00
 -- url     : https://prove2.me/theorems/ba61ae19-9de2-59f5-8c6a-3522960411a1

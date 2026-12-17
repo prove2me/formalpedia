@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_4c.Thm_GlobalTheory_ShFam_PolDat_exists_intRel_bd_ab_roots
 -- name    : GlobalTheory.ShFam.PolDat.exists_intRel_bd_ab_roots
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:58:20.919028+00:00
 -- url     : https://prove2.me/theorems/904cfc97-f5dd-5f7e-9487-464b0b01a95b

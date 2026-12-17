@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_78.Thm_GlobalTheory_ChartCob_chart_isCob
 -- name    : GlobalTheory.ChartCob.chart_isCob
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T23:20:57.328912+00:00
 -- url     : https://prove2.me/theorems/be781a2c-26ba-5153-a498-62d8e4007bad

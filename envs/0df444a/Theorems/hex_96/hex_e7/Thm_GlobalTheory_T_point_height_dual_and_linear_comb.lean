@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_e7.Thm_GlobalTheory_T_point_height_dual_and_linear_comb
 -- name    : GlobalTheory.T.point_height_dual_and_linear_comb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:16:53.596362+00:00
 -- url     : https://prove2.me/theorems/96e7f744-20d1-5046-91f1-b40087c087c8

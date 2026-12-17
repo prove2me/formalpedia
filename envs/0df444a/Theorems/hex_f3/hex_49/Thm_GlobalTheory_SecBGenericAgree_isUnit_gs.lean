@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_49.Thm_GlobalTheory_SecBGenericAgree_isUnit_gs
 -- name    : GlobalTheory.SecBGenericAgree.isUnit_gs
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:26:52.632335+00:00
 -- url     : https://prove2.me/theorems/f349e7a2-bfed-56bd-b7ab-d9d17c0b72f1

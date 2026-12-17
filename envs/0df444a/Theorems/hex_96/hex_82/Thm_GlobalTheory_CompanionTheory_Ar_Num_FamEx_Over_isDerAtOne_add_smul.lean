@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_82.Thm_GlobalTheory_CompanionTheory_Ar_Num_FamEx_Over_isDerAtOne_add_smul
 -- name    : GlobalTheory.CompanionTheory.Ar.Num.FamEx.Over.isDerAtOne_add_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:22:56.625139+00:00
 -- url     : https://prove2.me/theorems/96821515-9e38-58cc-b54c-e785047eff93

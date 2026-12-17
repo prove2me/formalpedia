@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_29.Thm_GlobalTheory_TwFam_SumFE_tfe_of_isSum
 -- name    : GlobalTheory.TwFam.SumFE.tfe_of_isSum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:11:03.92048+00:00
 -- url     : https://prove2.me/theorems/2f290403-7da8-5d4e-b663-63d58e58ca15

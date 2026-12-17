@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_c7.Thm_GlobalTheory_T_exists_starSubdivision_invariant_polyhedral_fan
 -- name    : GlobalTheory.T.exists_starSubdivision_invariant_polyhedral_fan
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:13:03.896501+00:00
 -- url     : https://prove2.me/theorems/efc7e5d6-25ec-5e09-aec6-46ca63140604

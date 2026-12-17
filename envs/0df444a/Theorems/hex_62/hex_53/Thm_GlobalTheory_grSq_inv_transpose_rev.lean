@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_53.Thm_GlobalTheory_grSq_inv_transpose_rev
 -- name    : GlobalTheory.grSq_inv_transpose_rev
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T21:47:58.878133+00:00
 -- url     : https://prove2.me/theorems/6253b9bf-dce1-5504-a8b1-19f4924e5bd0

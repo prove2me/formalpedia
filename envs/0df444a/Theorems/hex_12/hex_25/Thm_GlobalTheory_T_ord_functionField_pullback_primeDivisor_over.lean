@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_25.Thm_GlobalTheory_T_ord_functionField_pullback_primeDivisor_over
 -- name    : GlobalTheory.T.ord_functionField_pullback_primeDivisor_over
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:08:24.390349+00:00
 -- url     : https://prove2.me/theorems/12256eaf-3c52-53ea-b2a4-1931ea557d75

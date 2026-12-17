@@ -1,6 +1,6 @@
 -- Prove2me | solution 1 for PriceQualityService.Oligopoly.equilibrium_price_le
 -- status  : ACCEPTED   (prove)
--- author  : @ytako6706
+-- author  : @soRaX-dot-curiou5
 -- created : 2026-12-06T11:15:20.071232+00:00
 -- url     : https://prove2.me/submissions/619707ab-1484-46d7-903a-76a0875a8b11
 

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_b1.Thm_GlobalTheory_ProperFinite_relAmple_of_geometricFibres
 -- name    : GlobalTheory.ProperFinite.relAmple_of_geometricFibres
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T21:19:35.92564+00:00
 -- url     : https://prove2.me/theorems/e7b1e194-21ec-5863-85c3-339f7e77b005

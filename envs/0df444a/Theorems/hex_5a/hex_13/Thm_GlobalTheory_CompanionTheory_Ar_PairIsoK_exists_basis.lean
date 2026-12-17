@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_13.Thm_GlobalTheory_CompanionTheory_Ar_PairIsoK_exists_basis
 -- name    : GlobalTheory.CompanionTheory.Ar.PairIsoK.exists_basis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:40:24.644433+00:00
 -- url     : https://prove2.me/theorems/5a13925e-d31c-5b18-9c47-788e53882dca

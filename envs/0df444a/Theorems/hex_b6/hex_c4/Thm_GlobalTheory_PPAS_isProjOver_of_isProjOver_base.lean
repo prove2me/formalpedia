@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_c4.Thm_GlobalTheory_PPAS_isProjOver_of_isProjOver_base
 -- name    : GlobalTheory.PPAS.isProjOver_of_isProjOver_base
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:11:17.864366+00:00
 -- url     : https://prove2.me/theorems/b6c44835-280e-5530-98c3-20beb0b7b336

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_83.Thm_GlobalTheory_CompanionTheory_Ar_OrLinked_isVB_tr
 -- name    : GlobalTheory.CompanionTheory.Ar.OrLinked.isVB_tr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:37:31.479599+00:00
 -- url     : https://prove2.me/theorems/6883dd61-1cca-50e6-ad75-c9c61404a867

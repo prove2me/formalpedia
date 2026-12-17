@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_70.Thm_GlobalTheory_Mean4O_exists_lgOf_eq
 -- name    : GlobalTheory.Mean4O.exists_lgOf_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:46:31.24315+00:00
 -- url     : https://prove2.me/theorems/f8707dfa-4197-59a7-9fb5-ad935ca1ff9a

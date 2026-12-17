@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_b7.Thm_GlobalTheory_DiagLoc_ennreal_volume_ratio_step_cancel
 -- name    : GlobalTheory.DiagLoc.ennreal_volume_ratio_step_cancel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:21:03.679844+00:00
 -- url     : https://prove2.me/theorems/80b754ed-b7d9-58e3-828f-073968bc9f5a

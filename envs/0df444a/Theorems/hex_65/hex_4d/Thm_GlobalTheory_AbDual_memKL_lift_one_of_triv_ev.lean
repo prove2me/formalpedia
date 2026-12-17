@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_4d.Thm_GlobalTheory_AbDual_memKL_lift_one_of_triv_ev
 -- name    : GlobalTheory.AbDual.memKL_lift_one_of_triv_ev
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:27:05.19657+00:00
 -- url     : https://prove2.me/theorems/654ddd41-547f-5f20-a64c-df54184fd606

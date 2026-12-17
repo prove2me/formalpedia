@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_0c.Thm_GlobalTheory_CompanionTheory_Ar_PairIsoK_finrank_congr
 -- name    : GlobalTheory.CompanionTheory.Ar.PairIsoK.finrank_congr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:40:21.955655+00:00
 -- url     : https://prove2.me/theorems/650c56ae-18af-51cb-b0b7-f71775956d0e

@@ -1,6 +1,6 @@
 -- Prove2me | solution 2 for WeilConjectures.exists_mapped_bases_of_snf_preimage_family
 -- status  : ACCEPTED   (prove)
--- author  : @ytako6706
+-- author  : @soRaX-dot-curiou5
 -- created : 2026-11-24T05:07:33.468714+00:00
 -- url     : https://prove2.me/submissions/eb479b50-3a86-4c0c-8aec-ed4b47ff3abc
 

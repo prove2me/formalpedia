@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_e8.Thm_GlobalTheory_PrincipalPolPairing_ext_corr
 -- name    : GlobalTheory.PrincipalPolPairing.ext_corr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T21:51:00.663706+00:00
 -- url     : https://prove2.me/theorems/aae86cb4-756c-562a-8230-c4d290cf73c8

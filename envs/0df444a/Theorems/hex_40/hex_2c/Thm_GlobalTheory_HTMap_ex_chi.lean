@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_2c.Thm_GlobalTheory_HTMap_ex_chi
 -- name    : GlobalTheory.HTMap.ex_chi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T23:03:28.478484+00:00
 -- url     : https://prove2.me/theorems/402cec62-f952-5847-a55a-b922327102be

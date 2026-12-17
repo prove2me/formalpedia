@@ -50027,13 +50027,13 @@
 {"parent": "Kyprianou.Ch10.ProgenyClock.finite_lower_progeny_exit_iff_total_finite_and_no_upper_exit", "child": "Kyprianou_Ch10_ProgenyExitRepairV3", "via": ["solution", "statement"]}
 {"parent": "Development_WeilBound_CoreStatements_AutomorphicKernels_SiegelWeilFormula_SiegelWeilActions_DMEqDiag", "child": "Development_WeilBound_CoreStatements_AutomorphicKernels_SiegelWeilFormula_SiegelWeilActions_FrameDil", "via": ["statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp20_k1669", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.RunDepth.leafDepth_all_run", "child": "Development_AbelianVarietyTheory_Proofs_JetHarmonics_LeafDepth2Run", "via": ["statement"]}
-{"parent": "GlobalTheory.RunDepth.leafDepth_all_run", "child": "Development_AbelianVarietyTheory_Proofs_JetHarmonics_DepthTableGoodPrimesOfChartFormStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.RunDepth.leafDepth_all_run", "child": "Development_AbelianVarietyTheory_Definitions_Jets_CmQuadraticFormEqAlternatingForm", "via": ["statement"]}
-{"parent": "GlobalTheory.RunDepth.leafDepth_all_run", "child": "Development_AbelianVarietyTheory_Proofs_JetHarmonics_LeafDepthLevelRun", "via": ["statement"]}
-{"parent": "GlobalTheory.RunDepth.leafDepth_all_run", "child": "Development_AbelianVarietyTheory_Definitions_Jets_TwoPlaces", "via": ["statement"]}
-{"parent": "GlobalTheory.RunDepth.leafDepth_all_run", "child": "Development_AbelianVarietyTheory_Proofs_JetHarmonics_LeafDepthAllRun", "via": ["statement"]}
-{"parent": "GlobalTheory.RunDepth.leafDepth_all_run", "child": "Development_AbelianVarietyTheory_Proofs_JetHarmonics_KLeSubOneOfLt", "via": ["statement"]}
+{"parent": "GlobalTheory.RunDepth.leafDepth_all_run", "child": "Development_AbelianVarietyTheory_Proofs_JetHarmonics_LeafDepth2Run", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.RunDepth.leafDepth_all_run", "child": "Development_AbelianVarietyTheory_Proofs_JetHarmonics_DepthTableGoodPrimesOfChartFormStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.RunDepth.leafDepth_all_run", "child": "Development_AbelianVarietyTheory_Definitions_Jets_CmQuadraticFormEqAlternatingForm", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.RunDepth.leafDepth_all_run", "child": "Development_AbelianVarietyTheory_Proofs_JetHarmonics_LeafDepthLevelRun", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.RunDepth.leafDepth_all_run", "child": "Development_AbelianVarietyTheory_Definitions_Jets_TwoPlaces", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.RunDepth.leafDepth_all_run", "child": "Development_AbelianVarietyTheory_Proofs_JetHarmonics_LeafDepthAllRun", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.RunDepth.leafDepth_all_run", "child": "Development_AbelianVarietyTheory_Proofs_JetHarmonics_KLeSubOneOfLt", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp20_k0689", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.Unfolding.represents_transfer_one_one", "child": "PositivityTheory_AutomorphicForms_PublishedInputs_CuspidalContinuity_ArchimedeanCuspidal_StripEstimates_FaceMapCompSuccAboveCastSucc", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.Unfolding.represents_transfer_one_one", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_RepresentsTransferOneOne", "via": ["solution", "statement"]}

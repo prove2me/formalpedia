@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_47.Thm_GlobalTheory_ChernPull_curvPoly_comp
 -- name    : GlobalTheory.ChernPull.curvPoly_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T23:10:26.972606+00:00
 -- url     : https://prove2.me/theorems/25477746-2ba0-5d89-9187-f30803d34394

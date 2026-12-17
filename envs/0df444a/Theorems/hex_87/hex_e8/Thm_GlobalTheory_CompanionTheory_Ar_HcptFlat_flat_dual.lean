@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_e8.Thm_GlobalTheory_CompanionTheory_Ar_HcptFlat_flat_dual
 -- name    : GlobalTheory.CompanionTheory.Ar.HcptFlat.flat_dual
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:01:34.093704+00:00
 -- url     : https://prove2.me/theorems/87e8ea05-dbaa-56c0-9cb1-73b25c657b27

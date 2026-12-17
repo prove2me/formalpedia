@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_5c.Thm_GlobalTheory_ConjExph_jet_conj
 -- name    : GlobalTheory.ConjExph.jet_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:05:27.81209+00:00
 -- url     : https://prove2.me/theorems/cf5cca1b-cf56-5946-b11e-6eaa25883819

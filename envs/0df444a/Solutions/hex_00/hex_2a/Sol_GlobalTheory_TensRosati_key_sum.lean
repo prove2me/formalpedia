@@ -1,6 +1,6 @@
 -- Prove2me | solution 1 for GlobalTheory.TensRosati.key_sum
 -- status  : ACCEPTED   (prove)
--- author  : @ytako6706
+-- author  : @soRaX-dot-curiou5
 -- created : 2026-12-14T06:22:52.686364+00:00
 -- url     : https://prove2.me/submissions/42ad5d71-fc79-453a-8f3a-e4f1f9acd2f6
 

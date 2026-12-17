@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_6f.Thm_GlobalTheory_Mem_Top_Bl_rowLocPin_twArgs
 -- name    : GlobalTheory.Mem.Top.Bl.rowLocPin_twArgs
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:01:12.246479+00:00
 -- url     : https://prove2.me/theorems/286f7494-ec35-5039-8a3c-e2835fa1f6d1

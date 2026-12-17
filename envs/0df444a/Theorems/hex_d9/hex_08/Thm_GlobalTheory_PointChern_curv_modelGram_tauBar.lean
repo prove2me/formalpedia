@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_08.Thm_GlobalTheory_PointChern_curv_modelGram_tauBar
 -- name    : GlobalTheory.PointChern.curv_modelGram_tauBar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:17:43.951591+00:00
 -- url     : https://prove2.me/theorems/d9089b57-3bb4-53b1-8508-890b0d9b0ada

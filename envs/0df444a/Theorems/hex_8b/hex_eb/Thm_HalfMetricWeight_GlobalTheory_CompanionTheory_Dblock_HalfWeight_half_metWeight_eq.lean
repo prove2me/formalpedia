@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_eb.Thm_HalfMetricWeight_GlobalTheory_CompanionTheory_Dblock_HalfWeight_half_metWeight_eq
 -- name    : HalfMetricWeight.GlobalTheory.CompanionTheory.Dblock.HalfWeight.half_metWeight_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:16:53.371937+00:00
 -- url     : https://prove2.me/theorems/8beb5e08-6897-5775-a14c-713f61e3b24e

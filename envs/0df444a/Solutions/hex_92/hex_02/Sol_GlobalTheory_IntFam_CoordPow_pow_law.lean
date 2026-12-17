@@ -1,6 +1,6 @@
 -- Prove2me | solution 1 for GlobalTheory.IntFam.CoordPow.pow_law
 -- status  : ACCEPTED   (prove)
--- author  : @ytako6706
+-- author  : @soRaX-dot-curiou5
 -- created : 2026-12-09T09:37:31.560426+00:00
 -- url     : https://prove2.me/submissions/cb5ead94-b643-4787-afd2-cc0dfd356f5a
 

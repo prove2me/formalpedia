@@ -74709,21 +74709,21 @@
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsMemFiberIsAlgebraicResidueFieldOfLft", "child": "GlobalTheory.ZH.TwSec.Fam.move", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsMemFiberIsAlgebraicResidueFieldOfLft", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_GapGeSubKapBase", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsMemFiberIsAlgebraicResidueFieldOfLft", "child": "GlobalTheory.Ex.OneGen.ThG.move", "via": ["statement"]}
-{"parent": "GlobalTheory.T.exists_geometricHalf_phase_one_over_lawful_core", "child": "Formalism_LocalToGlobal_UnitaryNorms_CharTied", "via": ["statement"]}
-{"parent": "GlobalTheory.T.exists_geometricHalf_phase_one_over_lawful_core", "child": "Formalism_LocalToGlobal_ProjectiveLattices_HasDataCondition", "via": ["statement"]}
-{"parent": "GlobalTheory.T.exists_geometricHalf_phase_one_over_lawful_core", "child": "Formalism_LocalRingCardinality_DataKap", "via": ["statement"]}
-{"parent": "GlobalTheory.T.exists_geometricHalf_phase_one_over_lawful_core", "child": "Formalism_LocalToGlobal_ProjectiveLattices_ExistsParameterConditions", "via": ["statement"]}
-{"parent": "GlobalTheory.T.exists_geometricHalf_phase_one_over_lawful_core", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_AutomorphicForms__ExistsNormLeHeightPow_a73f111d375ada63", "via": ["statement"]}
-{"parent": "GlobalTheory.T.exists_geometricHalf_phase_one_over_lawful_core", "child": "Formalism_SharpRestriction_Divisibility_GeneratorPowers_ThExprUniqOfChartIndep2", "via": ["statement"]}
-{"parent": "GlobalTheory.T.exists_geometricHalf_phase_one_over_lawful_core", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ExistsGeometricHalfPhaseOneOverLawfulCore", "via": ["statement"]}
-{"parent": "GlobalTheory.T.exists_geometricHalf_phase_one_over_lawful_core", "child": "P2M_GlobalTheory_SW_RecSum_what__64d88fdf33d4", "via": ["statement"]}
-{"parent": "GlobalTheory.T.exists_geometricHalf_phase_one_over_lawful_core", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_AutomorphicForms__DsExistsOfDiscreteSeriesExists_0140fb83f6ff0c4c", "via": ["statement"]}
-{"parent": "GlobalTheory.T.exists_geometricHalf_phase_one_over_lawful_core", "child": "P2M_GlobalTheory_UnipotentInvariant_BiInvariant_what__0c48a7516dd9", "via": ["statement"]}
-{"parent": "GlobalTheory.T.exists_geometricHalf_phase_one_over_lawful_core", "child": "UpperTheory.MUQ.mu", "via": ["statement"]}
-{"parent": "GlobalTheory.T.exists_geometricHalf_phase_one_over_lawful_core", "child": "Formalism_LocalToGlobal_ProjectiveLattices_RecCond", "via": ["statement"]}
-{"parent": "GlobalTheory.T.exists_geometricHalf_phase_one_over_lawful_core", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ExistsGeometricHalfPhaseOneOverLawfulCoreStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.T.exists_geometricHalf_phase_one_over_lawful_core", "child": "Development_AbelianVarietyTheory_Definitions_AutomorphicMembership_JEvExists", "via": ["statement"]}
-{"parent": "GlobalTheory.T.exists_geometricHalf_phase_one_over_lawful_core", "child": "Formalism_LocalToGlobal_ProjectiveLattices_ParCanon", "via": ["statement"]}
+{"parent": "GlobalTheory.T.exists_geometricHalf_phase_one_over_lawful_core", "child": "Formalism_LocalToGlobal_UnitaryNorms_CharTied", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.exists_geometricHalf_phase_one_over_lawful_core", "child": "Formalism_LocalToGlobal_ProjectiveLattices_HasDataCondition", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.exists_geometricHalf_phase_one_over_lawful_core", "child": "Formalism_LocalRingCardinality_DataKap", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.exists_geometricHalf_phase_one_over_lawful_core", "child": "Formalism_LocalToGlobal_ProjectiveLattices_ExistsParameterConditions", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.exists_geometricHalf_phase_one_over_lawful_core", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_AutomorphicForms__ExistsNormLeHeightPow_a73f111d375ada63", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.exists_geometricHalf_phase_one_over_lawful_core", "child": "Formalism_SharpRestriction_Divisibility_GeneratorPowers_ThExprUniqOfChartIndep2", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.exists_geometricHalf_phase_one_over_lawful_core", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ExistsGeometricHalfPhaseOneOverLawfulCore", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.exists_geometricHalf_phase_one_over_lawful_core", "child": "P2M_GlobalTheory_SW_RecSum_what__64d88fdf33d4", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.exists_geometricHalf_phase_one_over_lawful_core", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_AutomorphicForms__DsExistsOfDiscreteSeriesExists_0140fb83f6ff0c4c", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.exists_geometricHalf_phase_one_over_lawful_core", "child": "P2M_GlobalTheory_UnipotentInvariant_BiInvariant_what__0c48a7516dd9", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.exists_geometricHalf_phase_one_over_lawful_core", "child": "UpperTheory.MUQ.mu", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.exists_geometricHalf_phase_one_over_lawful_core", "child": "Formalism_LocalToGlobal_ProjectiveLattices_RecCond", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.exists_geometricHalf_phase_one_over_lawful_core", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ExistsGeometricHalfPhaseOneOverLawfulCoreStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.exists_geometricHalf_phase_one_over_lawful_core", "child": "Development_AbelianVarietyTheory_Definitions_AutomorphicMembership_JEvExists", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.exists_geometricHalf_phase_one_over_lawful_core", "child": "Formalism_LocalToGlobal_ProjectiveLattices_ParCanon", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Mem.Col2.TC.twIdx_ok_of_ok", "child": "Development_AbelianVarietyTheory_Definitions_AutomorphicMembership_LatAtLattice", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Mem.Col2.TC.twIdx_ok_of_ok", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_NotMemVGsOfMemQE", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Mem.Col2.TC.twIdx_ok_of_ok", "child": "Development_AbelianVarietyTheory_Definitions_AutomorphicMembership_IsTwIffCanonEq", "via": ["solution", "statement"]}

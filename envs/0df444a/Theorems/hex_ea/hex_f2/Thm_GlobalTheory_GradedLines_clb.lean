@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_f2.Thm_GlobalTheory_GradedLines_clb
 -- name    : GlobalTheory.GradedLines.clb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:02:04.658262+00:00
 -- url     : https://prove2.me/theorems/eaf2881a-efef-54d0-9306-cda959927d10

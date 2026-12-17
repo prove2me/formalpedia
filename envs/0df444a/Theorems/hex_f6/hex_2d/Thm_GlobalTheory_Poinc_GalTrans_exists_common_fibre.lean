@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_2d.Thm_GlobalTheory_Poinc_GalTrans_exists_common_fibre
 -- name    : GlobalTheory.Poinc.GalTrans.exists_common_fibre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:46:10.163975+00:00
 -- url     : https://prove2.me/theorems/f62d29c4-d59b-59ec-aa69-2609cb0175be

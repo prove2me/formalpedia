@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_1e.Thm_GlobalTheory_AbCoh_cup_self_eq_zero_of_prim
 -- name    : GlobalTheory.AbCoh.cup_self_eq_zero_of_prim
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:05:52.543008+00:00
 -- url     : https://prove2.me/theorems/da1ef25c-f526-5ad2-9aef-f5afdeddd1a4

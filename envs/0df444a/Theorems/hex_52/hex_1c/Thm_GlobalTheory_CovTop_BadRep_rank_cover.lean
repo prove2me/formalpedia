@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_1c.Thm_GlobalTheory_CovTop_BadRep_rank_cover
 -- name    : GlobalTheory.CovTop.BadRep.rank_cover
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:50:19.173482+00:00
 -- url     : https://prove2.me/theorems/521c6887-f7ec-5d4b-ad3e-3a83837ff7ce

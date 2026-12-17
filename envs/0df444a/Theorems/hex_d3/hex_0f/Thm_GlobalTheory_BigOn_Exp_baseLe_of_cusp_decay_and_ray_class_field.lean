@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_0f.Thm_GlobalTheory_BigOn_Exp_baseLe_of_cusp_decay_and_ray_class_field
 -- name    : GlobalTheory.BigOn.Exp.baseLe_of_cusp_decay_and_ray_class_field
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:58:32.834564+00:00
 -- url     : https://prove2.me/theorems/d30f1bbc-596e-5b0b-9fcd-8b9a05d06d91

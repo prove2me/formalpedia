@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_dc.Thm_GlobalTheory_RegCodimOne_regularAt_iff_forall_specializes
 -- name    : GlobalTheory.RegCodimOne.regularAt_iff_forall_specializes
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:38:16.004024+00:00
 -- url     : https://prove2.me/theorems/79dccd90-9f3c-5994-8feb-8aa23c2f3ffc

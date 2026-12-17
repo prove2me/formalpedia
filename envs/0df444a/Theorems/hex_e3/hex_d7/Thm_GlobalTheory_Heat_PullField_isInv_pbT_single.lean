@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_d7.Thm_GlobalTheory_Heat_PullField_isInv_pbT_single
 -- name    : GlobalTheory.Heat.PullField.isInv_pbT_single
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T23:34:15.297177+00:00
 -- url     : https://prove2.me/theorems/e3d7bd3f-52b7-5c40-80ea-b8a71850394e

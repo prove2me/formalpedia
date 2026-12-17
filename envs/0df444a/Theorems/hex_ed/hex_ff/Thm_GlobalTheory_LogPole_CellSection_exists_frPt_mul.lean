@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_ff.Thm_GlobalTheory_LogPole_CellSection_exists_frPt_mul
 -- name    : GlobalTheory.LogPole.CellSection.exists_frPt_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T23:40:09.570613+00:00
 -- url     : https://prove2.me/theorems/edff70d1-9b79-5318-854a-e440ecf93ff3

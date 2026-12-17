@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_8b.Thm_GlobalTheory_ShFam_Pad_gen_eq_basicOpen
 -- name    : GlobalTheory.ShFam.Pad.gen_eq_basicOpen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:13:33.019341+00:00
 -- url     : https://prove2.me/theorems/3f8bf328-521c-55f4-8cab-45685a583ee4

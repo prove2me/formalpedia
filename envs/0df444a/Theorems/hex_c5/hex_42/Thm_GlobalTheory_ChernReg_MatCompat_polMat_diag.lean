@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_42.Thm_GlobalTheory_ChernReg_MatCompat_polMat_diag
 -- name    : GlobalTheory.ChernReg.MatCompat.polMat_diag
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:20:33.986509+00:00
 -- url     : https://prove2.me/theorems/c542bf46-80c5-57d5-8078-9d615a0ae515

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_40.Thm_GlobalTheory_T_cover_function_field_map_eq
 -- name    : GlobalTheory.T.cover_function_field_map_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:15:40.360269+00:00
 -- url     : https://prove2.me/theorems/744071a9-b5be-55cc-986a-7fc03ca73817

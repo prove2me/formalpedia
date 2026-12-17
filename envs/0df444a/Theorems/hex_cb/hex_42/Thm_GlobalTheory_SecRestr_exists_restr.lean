@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_42.Thm_GlobalTheory_SecRestr_exists_restr
 -- name    : GlobalTheory.SecRestr.exists_restr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:40:37.46024+00:00
 -- url     : https://prove2.me/theorems/cb425b65-a564-5b31-87e8-e040ee25100c

@@ -1,6 +1,6 @@
 -- Prove2me | solution 1 for MindUploadingTheory.MUT_approximate_classical_task_closure
 -- status  : ACCEPTED   (prove)
--- author  : @ytako6706
+-- author  : @soRaX-dot-curiou5
 -- created : 2026-12-13T08:44:59.648873+00:00
 -- url     : https://prove2.me/submissions/409feec4-2d55-4a81-8222-f2600b30e275
 

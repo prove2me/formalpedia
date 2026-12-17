@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_2b.Thm_GlobalTheory_ScaleInt_vLa_eq_zero_of_not_mem
 -- name    : GlobalTheory.ScaleInt.vLa_eq_zero_of_not_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:39:53.218095+00:00
 -- url     : https://prove2.me/theorems/5c2bc2bf-41d1-5b2c-a651-f832f520d290

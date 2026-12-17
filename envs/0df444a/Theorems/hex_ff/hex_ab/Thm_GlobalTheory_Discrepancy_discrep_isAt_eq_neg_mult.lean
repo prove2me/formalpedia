@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_ab.Thm_GlobalTheory_Discrepancy_discrep_isAt_eq_neg_mult
 -- name    : GlobalTheory.Discrepancy.discrep_isAt_eq_neg_mult
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:41:18.118716+00:00
 -- url     : https://prove2.me/theorems/ffab1117-7f6a-52b8-8f88-9cb9beb360f8

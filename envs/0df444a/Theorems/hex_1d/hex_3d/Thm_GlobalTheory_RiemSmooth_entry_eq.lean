@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_3d.Thm_GlobalTheory_RiemSmooth_entry_eq
 -- name    : GlobalTheory.RiemSmooth.entry_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:36:32.547785+00:00
 -- url     : https://prove2.me/theorems/1d3d96b2-962e-5a81-8220-71462c7babbd

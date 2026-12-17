@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_e8.Thm_GlobalTheory_ShFam_CombCurv_mem_nbhd
 -- name    : GlobalTheory.ShFam.CombCurv.mem_nbhd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:39:14.312101+00:00
 -- url     : https://prove2.me/theorems/73e8b1ef-ee27-54a0-bb44-0dc61b296035

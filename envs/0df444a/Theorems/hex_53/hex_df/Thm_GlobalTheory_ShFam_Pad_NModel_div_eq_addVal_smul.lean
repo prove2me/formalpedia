@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_df.Thm_GlobalTheory_ShFam_Pad_NModel_div_eq_addVal_smul
 -- name    : GlobalTheory.ShFam.Pad.NModel.div_eq_addVal_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T21:05:15.588483+00:00
 -- url     : https://prove2.me/theorems/53df142d-04eb-5bd2-b76a-1ce9c2af185d

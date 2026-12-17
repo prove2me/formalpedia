@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_be.Thm_GlobalTheory_T_fourierTerm_identity_descends_genericFibre
 -- name    : GlobalTheory.T.fourierTerm_identity_descends_genericFibre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:40:47.886269+00:00
 -- url     : https://prove2.me/theorems/d6be9a2d-c6a1-56ec-bdb3-31366468b260

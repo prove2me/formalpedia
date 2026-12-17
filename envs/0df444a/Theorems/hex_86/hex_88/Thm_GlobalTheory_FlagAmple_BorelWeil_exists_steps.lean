@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_88.Thm_GlobalTheory_FlagAmple_BorelWeil_exists_steps
 -- name    : GlobalTheory.FlagAmple.BorelWeil.exists_steps
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:39:56.19159+00:00
 -- url     : https://prove2.me/theorems/8688aa74-cb02-5f84-aa11-282658060fbe

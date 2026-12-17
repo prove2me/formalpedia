@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_c0.Thm_GlobalTheory_CompanionTheory_Ar_HcVb_natAbs_discr_mem_different
 -- name    : GlobalTheory.CompanionTheory.Ar.HcVb.natAbs_discr_mem_different
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:23:43.594587+00:00
 -- url     : https://prove2.me/theorems/3bc0e0dd-b42a-52d8-bd20-cdfba1eee963

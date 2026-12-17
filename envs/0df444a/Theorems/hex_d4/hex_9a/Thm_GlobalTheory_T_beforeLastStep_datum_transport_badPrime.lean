@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_9a.Thm_GlobalTheory_T_beforeLastStep_datum_transport_badPrime
 -- name    : GlobalTheory.T.beforeLastStep_datum_transport_badPrime
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:25:08.712407+00:00
 -- url     : https://prove2.me/theorems/d49a8f88-aed5-5859-8b33-7158a58658d8

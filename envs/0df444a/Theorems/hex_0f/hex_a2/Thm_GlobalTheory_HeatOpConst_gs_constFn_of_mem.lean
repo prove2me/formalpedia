@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_a2.Thm_GlobalTheory_HeatOpConst_gs_constFn_of_mem
 -- name    : GlobalTheory.HeatOpConst.gs_constFn_of_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:27:56.520211+00:00
 -- url     : https://prove2.me/theorems/0fa2fe4a-a422-5757-b26e-fc08ce51f974

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_10.Thm_GlobalTheory_ShFam_Pad_Pull_lnStep_tri
 -- name    : GlobalTheory.ShFam.Pad.Pull.lnStep_tri
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:24:35.104689+00:00
 -- url     : https://prove2.me/theorems/67102280-012b-50f9-a5fa-c1d95f9cdd99

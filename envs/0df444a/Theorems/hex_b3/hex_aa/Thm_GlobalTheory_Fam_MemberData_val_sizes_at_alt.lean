@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_aa.Thm_GlobalTheory_Fam_MemberData_val_sizes_at_alt
 -- name    : GlobalTheory.Fam.MemberData.val_sizes_at_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:36:40.333242+00:00
 -- url     : https://prove2.me/theorems/b3aaa695-c0b3-517b-93dc-926c089310b2

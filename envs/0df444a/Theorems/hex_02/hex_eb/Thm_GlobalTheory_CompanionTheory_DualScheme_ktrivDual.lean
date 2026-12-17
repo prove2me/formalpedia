@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_eb.Thm_GlobalTheory_CompanionTheory_DualScheme_ktrivDual
 -- name    : GlobalTheory.CompanionTheory.DualScheme.ktrivDual
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:59:52.519248+00:00
 -- url     : https://prove2.me/theorems/02eb03b2-8b74-5b55-adf7-ea04552b7a44

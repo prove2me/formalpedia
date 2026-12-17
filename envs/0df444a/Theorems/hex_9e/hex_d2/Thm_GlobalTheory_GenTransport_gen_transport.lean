@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_d2.Thm_GlobalTheory_GenTransport_gen_transport
 -- name    : GlobalTheory.GenTransport.gen_transport
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:15:23.738931+00:00
 -- url     : https://prove2.me/theorems/9ed209b7-40d5-53e1-8a32-d3f779ebe0ef

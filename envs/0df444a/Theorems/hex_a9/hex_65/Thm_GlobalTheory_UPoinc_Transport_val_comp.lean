@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_65.Thm_GlobalTheory_UPoinc_Transport_val_comp
 -- name    : GlobalTheory.UPoinc.Transport.val_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:31:52.101074+00:00
 -- url     : https://prove2.me/theorems/a9650ba3-586f-51e7-a9e9-712ea84e2014

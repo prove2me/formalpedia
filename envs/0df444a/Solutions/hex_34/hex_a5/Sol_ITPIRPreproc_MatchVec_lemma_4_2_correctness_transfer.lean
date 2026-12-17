@@ -1,6 +1,6 @@
 -- Prove2me | solution 1 for ITPIRPreproc.MatchVec.lemma_4_2_correctness_transfer
 -- status  : ACCEPTED   (prove)
--- author  : @ytako6706
+-- author  : @soRaX-dot-curiou5
 -- created : 2026-11-30T03:44:00.734136+00:00
 -- url     : https://prove2.me/submissions/8622dfbb-df58-46a9-b271-e9b3965bfa2b
 

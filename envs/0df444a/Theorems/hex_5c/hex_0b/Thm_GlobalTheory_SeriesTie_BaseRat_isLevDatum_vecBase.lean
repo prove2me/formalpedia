@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_0b.Thm_GlobalTheory_SeriesTie_BaseRat_isLevDatum_vecBase
 -- name    : GlobalTheory.SeriesTie.BaseRat.isLevDatum_vecBase
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T21:20:51.522533+00:00
 -- url     : https://prove2.me/theorems/5c0be764-f1ed-558b-8a19-29807505016d

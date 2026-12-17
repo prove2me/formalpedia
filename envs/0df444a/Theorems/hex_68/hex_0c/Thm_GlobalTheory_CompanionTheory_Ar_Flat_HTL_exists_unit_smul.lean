@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_0c.Thm_GlobalTheory_CompanionTheory_Ar_Flat_HTL_exists_unit_smul
 -- name    : GlobalTheory.CompanionTheory.Ar.Flat.HTL.exists_unit_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:12:13.727772+00:00
 -- url     : https://prove2.me/theorems/680c6c15-337c-5e3a-99c6-b0d99cfe5973

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_0a.Thm_GlobalTheory_CompanionTheory_CubePerf_cube
 -- name    : GlobalTheory.CompanionTheory.CubePerf.cube
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:47:44.270585+00:00
 -- url     : https://prove2.me/theorems/cb0a3dad-4ccf-591e-9f12-aece9e5caa46

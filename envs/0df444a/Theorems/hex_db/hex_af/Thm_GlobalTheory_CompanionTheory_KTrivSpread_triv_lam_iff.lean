@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_af.Thm_GlobalTheory_CompanionTheory_KTrivSpread_triv_lam_iff
 -- name    : GlobalTheory.CompanionTheory.KTrivSpread.triv_lam_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:22:58.497923+00:00
 -- url     : https://prove2.me/theorems/dbaf0e0c-df0b-53ef-a448-66e959945099

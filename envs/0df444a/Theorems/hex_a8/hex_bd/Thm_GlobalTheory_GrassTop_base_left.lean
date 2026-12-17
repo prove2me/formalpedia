@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_bd.Thm_GlobalTheory_GrassTop_base_left
 -- name    : GlobalTheory.GrassTop.base_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T23:34:45.118738+00:00
 -- url     : https://prove2.me/theorems/a8bdc958-f03a-5286-9f01-7ee4ed3605cb

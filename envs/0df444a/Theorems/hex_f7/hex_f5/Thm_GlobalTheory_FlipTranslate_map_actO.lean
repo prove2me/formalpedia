@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_f5.Thm_GlobalTheory_FlipTranslate_map_actO
 -- name    : GlobalTheory.FlipTranslate.map_actO
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:00:04.613922+00:00
 -- url     : https://prove2.me/theorems/f7f5f06e-10d2-57b8-a143-b8e08048132a

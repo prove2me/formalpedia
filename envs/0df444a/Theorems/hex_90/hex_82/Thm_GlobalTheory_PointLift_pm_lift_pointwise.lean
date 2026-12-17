@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_82.Thm_GlobalTheory_PointLift_pm_lift_pointwise
 -- name    : GlobalTheory.PointLift.pm_lift_pointwise
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:31:45.531841+00:00
 -- url     : https://prove2.me/theorems/90824437-389a-5d27-8b08-2616c8900943

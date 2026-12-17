@@ -1,6 +1,6 @@
 -- Prove2me | solution 1 for Kyprianou.Ch02.locallySummableTimeRepresentationActualJumpsV1
 -- status  : ACCEPTED   (prove)
--- author  : @ytako6706
+-- author  : @soRaX-dot-curiou5
 -- created : 2026-11-24T04:32:20.70157+00:00
 -- url     : https://prove2.me/submissions/c6e1e9fe-7500-4ff0-8dac-472cb1c88ce7
 

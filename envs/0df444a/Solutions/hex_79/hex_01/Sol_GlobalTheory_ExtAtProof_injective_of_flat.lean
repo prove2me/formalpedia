@@ -1,6 +1,6 @@
 -- Prove2me | solution 1 for GlobalTheory.ExtAtProof.injective_of_flat
 -- status  : ACCEPTED   (prove)
--- author  : @ytako6706
+-- author  : @soRaX-dot-curiou5
 -- created : 2026-12-09T06:05:37.672005+00:00
 -- url     : https://prove2.me/submissions/46fcd336-c5d2-4388-9548-d901b39befff
 

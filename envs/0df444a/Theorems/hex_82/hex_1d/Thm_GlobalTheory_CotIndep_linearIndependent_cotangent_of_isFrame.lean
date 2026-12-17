@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_1d.Thm_GlobalTheory_CotIndep_linearIndependent_cotangent_of_isFrame
 -- name    : GlobalTheory.CotIndep.linearIndependent_cotangent_of_isFrame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:06:07.930355+00:00
 -- url     : https://prove2.me/theorems/821d2c72-769c-581c-9305-d9e49b8bed5b

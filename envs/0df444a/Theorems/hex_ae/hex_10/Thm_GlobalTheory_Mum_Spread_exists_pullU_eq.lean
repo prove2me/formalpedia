@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_10.Thm_GlobalTheory_Mum_Spread_exists_pullU_eq
 -- name    : GlobalTheory.Mum.Spread.exists_pullU_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:28:55.417071+00:00
 -- url     : https://prove2.me/theorems/ae107ff6-a729-50f6-a766-9bf63eb3963b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_5d.Thm_GlobalTheory_T_finite_codim_one_points_closed
 -- name    : GlobalTheory.T.finite_codim_one_points_closed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:17:35.959886+00:00
 -- url     : https://prove2.me/theorems/445d37e1-d202-566f-b2bc-7320e181faba

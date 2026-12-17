@@ -1,6 +1,6 @@
 -- Prove2me | solution 1 for Kyprianou.Ch08.StageB.p2m87_qpos_factor_measurable_reward
 -- status  : ACCEPTED   (prove)
--- author  : @ytako6706
+-- author  : @soRaX-dot-curiou5
 -- created : 2026-11-24T06:01:50.611057+00:00
 -- url     : https://prove2.me/submissions/e468bc2a-6185-4126-8a6b-ea44ab968b6d
 

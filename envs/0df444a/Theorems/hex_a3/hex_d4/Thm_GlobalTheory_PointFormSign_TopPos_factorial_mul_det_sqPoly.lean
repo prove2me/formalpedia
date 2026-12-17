@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_d4.Thm_GlobalTheory_PointFormSign_TopPos_factorial_mul_det_sqPoly
 -- name    : GlobalTheory.PointFormSign.TopPos.factorial_mul_det_sqPoly
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:19:08.062486+00:00
 -- url     : https://prove2.me/theorems/a3d4a35f-a144-5bf0-9385-93a469a5920c

@@ -1,6 +1,6 @@
 -- Prove2me | solution 1 for GlobalTheory.EtRoot.prod_X_dvd_of_dvd_pow
 -- status  : ACCEPTED   (prove)
--- author  : @ytako6706
+-- author  : @soRaX-dot-curiou5
 -- created : 2026-12-14T05:38:51.499064+00:00
 -- url     : https://prove2.me/submissions/c080ec8f-e201-490e-be40-eb07bb88f3f4
 

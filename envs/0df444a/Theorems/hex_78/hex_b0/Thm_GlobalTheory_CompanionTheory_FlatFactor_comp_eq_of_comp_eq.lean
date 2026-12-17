@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_b0.Thm_GlobalTheory_CompanionTheory_FlatFactor_comp_eq_of_comp_eq
 -- name    : GlobalTheory.CompanionTheory.FlatFactor.comp_eq_of_comp_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:40:16.320975+00:00
 -- url     : https://prove2.me/theorems/78b0e615-b4cd-5ac5-b90f-78e7d4bc87cc

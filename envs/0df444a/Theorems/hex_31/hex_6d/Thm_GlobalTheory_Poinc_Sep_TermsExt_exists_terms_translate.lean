@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_6d.Thm_GlobalTheory_Poinc_Sep_TermsExt_exists_terms_translate
 -- name    : GlobalTheory.Poinc.Sep.TermsExt.exists_terms_translate
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:06:45.394567+00:00
 -- url     : https://prove2.me/theorems/316d5942-2ba4-5a39-8b3d-f9fc0d796380

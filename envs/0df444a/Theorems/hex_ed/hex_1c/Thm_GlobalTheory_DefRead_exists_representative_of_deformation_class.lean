@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_1c.Thm_GlobalTheory_DefRead_exists_representative_of_deformation_class
 -- name    : GlobalTheory.DefRead.exists_representative_of_deformation_class
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:38:30.648551+00:00
 -- url     : https://prove2.me/theorems/ed1ccde7-aad7-5584-985a-12ab485be356

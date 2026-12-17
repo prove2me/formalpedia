@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_3d.Thm_GlobalTheory_FlagAmple_BorelWeil_lmu_div_eq
 -- name    : GlobalTheory.FlagAmple.BorelWeil.lmu_div_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:28:08.784738+00:00
 -- url     : https://prove2.me/theorems/053df0d7-60c0-57b1-9bc5-c44d2796dbb9

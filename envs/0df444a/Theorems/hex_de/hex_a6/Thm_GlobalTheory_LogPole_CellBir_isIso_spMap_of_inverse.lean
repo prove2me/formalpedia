@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_a6.Thm_GlobalTheory_LogPole_CellBir_isIso_spMap_of_inverse
 -- name    : GlobalTheory.LogPole.CellBir.isIso_spMap_of_inverse
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:46:35.86978+00:00
 -- url     : https://prove2.me/theorems/dea68efd-b5f3-5b9d-893a-f359376f8e60

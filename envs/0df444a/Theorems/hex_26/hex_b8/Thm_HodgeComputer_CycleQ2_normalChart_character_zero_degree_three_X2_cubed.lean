@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_b8.Thm_HodgeComputer_CycleQ2_normalChart_character_zero_degree_three_X2_cubed
 -- name    : HodgeComputer.CycleQ2.normalChart_character_zero_degree_three_X2_cubed
--- status  : Open
+-- status  : Disproved
 -- author  : @pageman
 -- created : 2026-11-24T14:17:25.468004+00:00
 -- url     : https://prove2.me/theorems/26b82810-966d-465a-92ab-8c5860e9dc0c

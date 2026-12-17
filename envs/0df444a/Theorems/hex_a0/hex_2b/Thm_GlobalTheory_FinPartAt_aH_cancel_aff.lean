@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_2b.Thm_GlobalTheory_FinPartAt_aH_cancel_aff
 -- name    : GlobalTheory.FinPartAt.aH_cancel_aff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:42:23.921001+00:00
 -- url     : https://prove2.me/theorems/a02b97c8-80d5-50de-92fa-692aafe83ab4

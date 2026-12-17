@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_a5.Thm_GlobalTheory_T_theorem_of_square_cechPicard_translates
 -- name    : GlobalTheory.T.theorem_of_square_cechPicard_translates
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:56:28.226301+00:00
 -- url     : https://prove2.me/theorems/dda5b91e-c3a8-5a7a-82e7-cabc9e55fd2e

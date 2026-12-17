@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_ea.Thm_GlobalTheory_LineNorm_Chart_comb_comb
 -- name    : GlobalTheory.LineNorm.Chart.comb_comb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:00:51.231484+00:00
 -- url     : https://prove2.me/theorems/74ea54b6-4007-5efe-b918-ed07d0cb60b6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_a9.Thm_GlobalTheory_InvCoefUniq_coef_eq_zero
 -- name    : GlobalTheory.InvCoefUniq.coef_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T23:38:50.832354+00:00
 -- url     : https://prove2.me/theorems/47a928fd-31db-5a51-83da-e3f80f17583b

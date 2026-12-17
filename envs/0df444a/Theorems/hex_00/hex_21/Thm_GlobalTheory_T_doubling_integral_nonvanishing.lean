@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_21.Thm_GlobalTheory_T_doubling_integral_nonvanishing
 -- name    : GlobalTheory.T.doubling_integral_nonvanishing
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:52:25.950063+00:00
 -- url     : https://prove2.me/theorems/00212bed-674c-580f-9cfd-40917013cc8d

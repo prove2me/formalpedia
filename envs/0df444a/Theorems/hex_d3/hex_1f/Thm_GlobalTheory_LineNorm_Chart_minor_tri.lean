@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_1f.Thm_GlobalTheory_LineNorm_Chart_minor_tri
 -- name    : GlobalTheory.LineNorm.Chart.minor_tri
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:57:29.447864+00:00
 -- url     : https://prove2.me/theorems/d31f78fd-0fd3-515f-b82f-9e815a09da54

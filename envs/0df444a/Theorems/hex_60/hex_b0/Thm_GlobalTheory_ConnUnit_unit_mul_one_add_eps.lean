@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_b0.Thm_GlobalTheory_ConnUnit_unit_mul_one_add_eps
 -- name    : GlobalTheory.ConnUnit.unit_mul_one_add_eps
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:33:00.802613+00:00
 -- url     : https://prove2.me/theorems/60b00211-ad4a-5618-ae1c-3af917f241ef

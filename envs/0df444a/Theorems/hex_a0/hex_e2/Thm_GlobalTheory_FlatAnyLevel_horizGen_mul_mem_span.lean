@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_e2.Thm_GlobalTheory_FlatAnyLevel_horizGen_mul_mem_span
 -- name    : GlobalTheory.FlatAnyLevel.horizGen_mul_mem_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T23:08:12.469943+00:00
 -- url     : https://prove2.me/theorems/a0e20cc5-5a5e-5fae-b9c1-18d008ef4adc

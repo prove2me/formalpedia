@@ -1,6 +1,6 @@
 -- Prove2me | solution 1 for GlobalTheory.LocalInverseProduct.exists_equiv_fst_prod
 -- status  : ACCEPTED   (prove)
--- author  : @ytako6706
+-- author  : @soRaX-dot-curiou5
 -- created : 2026-12-09T10:10:31.338187+00:00
 -- url     : https://prove2.me/submissions/9791c5f7-0d69-49a8-a22d-93bf88e7e076
 

@@ -1,6 +1,6 @@
 -- Prove2me | solution 2 for GlobalTheory.HilbFam.AdeleDen.val_nat_le
 -- status  : ACCEPTED   (prove)
--- author  : @ytako6706
+-- author  : @soRaX-dot-curiou5
 -- created : 2026-12-14T05:39:19.336906+00:00
 -- url     : https://prove2.me/submissions/62596987-48c2-4f11-a8fe-b3bff411a408
 

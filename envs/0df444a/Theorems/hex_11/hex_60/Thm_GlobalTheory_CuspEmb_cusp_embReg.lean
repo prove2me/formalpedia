@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_60.Thm_GlobalTheory_CuspEmb_cusp_embReg
 -- name    : GlobalTheory.CuspEmb.cusp_embReg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T11:56:24.469248+00:00
 -- url     : https://prove2.me/theorems/116015c8-ffdf-5ecf-b4f8-d44dfde0130d

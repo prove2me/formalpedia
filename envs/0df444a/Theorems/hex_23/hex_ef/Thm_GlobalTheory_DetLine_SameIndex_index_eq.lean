@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_ef.Thm_GlobalTheory_DetLine_SameIndex_index_eq
 -- name    : GlobalTheory.DetLine.SameIndex.index_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T20:18:40.585574+00:00
 -- url     : https://prove2.me/theorems/23ef509e-e14b-5b6d-b694-f89887e614be

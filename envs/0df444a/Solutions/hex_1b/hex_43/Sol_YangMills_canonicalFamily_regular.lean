@@ -1,6 +1,6 @@
 -- Prove2me | solution 1 for YangMills.canonicalFamily_regular
 -- status  : ACCEPTED   (prove)
--- author  : @ytako6706
+-- author  : @soRaX-dot-curiou5
 -- created : 2026-11-30T06:18:00.604834+00:00
 -- url     : https://prove2.me/submissions/d3863840-f8b0-429e-8429-f284e2bab483
 

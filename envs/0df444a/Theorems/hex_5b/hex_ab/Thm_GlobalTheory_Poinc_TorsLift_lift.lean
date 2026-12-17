@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_ab.Thm_GlobalTheory_Poinc_TorsLift_lift
 -- name    : GlobalTheory.Poinc.TorsLift.lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T23:18:23.020484+00:00
 -- url     : https://prove2.me/theorems/5bab2b82-b4d6-5a7c-b71f-b023ab50f906

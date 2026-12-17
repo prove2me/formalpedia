@@ -1,6 +1,6 @@
 -- Prove2me | solution 1 for GlobalTheory.T.isolated_in_fibre_of_etale_restriction
 -- status  : ACCEPTED   (prove)
--- author  : @ytako6706
+-- author  : @soRaX-dot-curiou5
 -- created : 2026-12-14T09:30:37.396339+00:00
 -- url     : https://prove2.me/submissions/497610d1-09b0-48c0-83b8-8edfe29894b6
 

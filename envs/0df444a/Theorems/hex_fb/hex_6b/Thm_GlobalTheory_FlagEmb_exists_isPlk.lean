@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_6b.Thm_GlobalTheory_FlagEmb_exists_isPlk
 -- name    : GlobalTheory.FlagEmb.exists_isPlk
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T20:24:57.373297+00:00
 -- url     : https://prove2.me/theorems/fb6bd1ab-6cf1-5261-8999-5c8c0beb098a

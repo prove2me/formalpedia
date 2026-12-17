@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_2e.Thm_GlobalTheory_FormalAlg_baseIdeal_calculus
 -- name    : GlobalTheory.FormalAlg.baseIdeal_calculus
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:49:08.895889+00:00
 -- url     : https://prove2.me/theorems/962e69cb-8b3c-59b0-b9b2-d05998137342

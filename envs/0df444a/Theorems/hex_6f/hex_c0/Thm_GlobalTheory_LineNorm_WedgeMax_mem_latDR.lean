@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_c0.Thm_GlobalTheory_LineNorm_WedgeMax_mem_latDR
 -- name    : GlobalTheory.LineNorm.WedgeMax.mem_latDR
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:08:49.753488+00:00
 -- url     : https://prove2.me/theorems/6fc07734-a35e-5f4c-9cbc-0d9250854ea0

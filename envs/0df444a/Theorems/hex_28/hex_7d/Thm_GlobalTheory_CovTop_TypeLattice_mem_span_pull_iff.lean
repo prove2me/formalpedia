@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_7d.Thm_GlobalTheory_CovTop_TypeLattice_mem_span_pull_iff
 -- name    : GlobalTheory.CovTop.TypeLattice.mem_span_pull_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:39:15.876735+00:00
 -- url     : https://prove2.me/theorems/287d30da-451e-5d0c-8c78-8ede7ff7bbee

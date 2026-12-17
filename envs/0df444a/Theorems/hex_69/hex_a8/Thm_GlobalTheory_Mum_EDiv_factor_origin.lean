@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_a8.Thm_GlobalTheory_Mum_EDiv_factor_origin
 -- name    : GlobalTheory.Mum.EDiv.factor_origin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T23:45:22.33773+00:00
 -- url     : https://prove2.me/theorems/69a8c102-8953-559d-aa6e-b80fa3a881ea

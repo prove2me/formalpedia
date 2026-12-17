@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_b0.Thm_GlobalTheory_ShFam_CarriesAt_tri_of_carries
 -- name    : GlobalTheory.ShFam.CarriesAt.tri_of_carries
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T21:14:50.370868+00:00
 -- url     : https://prove2.me/theorems/1fb00b68-8744-50c2-9f78-ec28ed764133

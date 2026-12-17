@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_45.Thm_GlobalTheory_PushIdeal_ratOf_smul
 -- name    : GlobalTheory.PushIdeal.ratOf_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:36:34.385483+00:00
 -- url     : https://prove2.me/theorems/6645b8da-6bd0-500b-a99d-7397eecb1a96

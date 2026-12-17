@@ -1,6 +1,6 @@
 -- Prove2me | solution 2 for Kyprianou.Ch03.measurableSet_of_mem_iInf_join_pastSigma
 -- status  : ACCEPTED   (disprove)
--- author  : @ytako6706
+-- author  : @soRaX-dot-curiou5
 -- created : 2026-11-24T06:33:10.518799+00:00
 -- url     : https://prove2.me/submissions/60880567-ed49-4928-9bba-29821e2d3c61
 

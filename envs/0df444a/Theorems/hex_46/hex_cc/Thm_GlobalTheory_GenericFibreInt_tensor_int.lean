@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_cc.Thm_GlobalTheory_GenericFibreInt_tensor_int
 -- name    : GlobalTheory.GenericFibreInt.tensor_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:14:03.532908+00:00
 -- url     : https://prove2.me/theorems/46cc4ac2-af72-510f-add2-0a525f7a5f07

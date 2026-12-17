@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_d9.Thm_GlobalTheory_Mean4O_CoverHt_card_emb
 -- name    : GlobalTheory.Mean4O.CoverHt.card_emb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:19:40.115105+00:00
 -- url     : https://prove2.me/theorems/ebd978ef-3a37-5cc0-a2f1-47390f2a4059

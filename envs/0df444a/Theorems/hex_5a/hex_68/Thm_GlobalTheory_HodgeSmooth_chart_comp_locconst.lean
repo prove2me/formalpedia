@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_68.Thm_GlobalTheory_HodgeSmooth_chart_comp_locconst
 -- name    : GlobalTheory.HodgeSmooth.chart_comp_locconst
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:26:46.489022+00:00
 -- url     : https://prove2.me/theorems/5a68b4b3-9286-523b-8c0b-57fdb2bff1d8

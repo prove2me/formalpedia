@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_7e.Thm_GlobalTheory_SecQuot_extend_part
 -- name    : GlobalTheory.SecQuot.extend_part
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:38:29.828001+00:00
 -- url     : https://prove2.me/theorems/557ebd3a-7fde-50b4-8b98-b27b3a2e2d05

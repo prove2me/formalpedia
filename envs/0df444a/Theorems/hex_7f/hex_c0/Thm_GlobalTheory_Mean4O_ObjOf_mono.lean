@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_c0.Thm_GlobalTheory_Mean4O_ObjOf_mono
 -- name    : GlobalTheory.Mean4O.ObjOf.mono
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T23:59:26.966737+00:00
 -- url     : https://prove2.me/theorems/7fc001aa-bc18-5961-b0e3-fe57552fea9e

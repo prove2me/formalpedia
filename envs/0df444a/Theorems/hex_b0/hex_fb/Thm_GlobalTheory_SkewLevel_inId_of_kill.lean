@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_fb.Thm_GlobalTheory_SkewLevel_inId_of_kill
 -- name    : GlobalTheory.SkewLevel.inId_of_kill
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T21:11:17.959411+00:00
 -- url     : https://prove2.me/theorems/b0fbca00-8c6d-5af8-8ba9-06374583754a

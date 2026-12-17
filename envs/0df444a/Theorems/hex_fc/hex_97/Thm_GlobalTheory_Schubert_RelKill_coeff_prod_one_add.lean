@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_97.Thm_GlobalTheory_Schubert_RelKill_coeff_prod_one_add
 -- name    : GlobalTheory.Schubert.RelKill.coeff_prod_one_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:40:09.670723+00:00
 -- url     : https://prove2.me/theorems/fc978af4-cc84-5ee4-ba75-013eebb1805a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_18.Thm_GlobalTheory_CompanionTheory_KTrivSpread_exists_fg_fst_eq
 -- name    : GlobalTheory.CompanionTheory.KTrivSpread.exists_fg_fst_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:23:42.474993+00:00
 -- url     : https://prove2.me/theorems/6b184c5f-dea2-5714-9a93-443f21ac2670

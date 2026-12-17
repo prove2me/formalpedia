@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_39.Thm_GlobalTheory_NormPeriods_exists_family
 -- name    : GlobalTheory.NormPeriods.exists_family
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T20:26:26.474872+00:00
 -- url     : https://prove2.me/theorems/26393e42-5bc6-53ab-83db-c6e4a3600229

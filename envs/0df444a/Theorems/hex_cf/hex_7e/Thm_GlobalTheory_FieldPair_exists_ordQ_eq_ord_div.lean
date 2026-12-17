@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_7e.Thm_GlobalTheory_FieldPair_exists_ordQ_eq_ord_div
 -- name    : GlobalTheory.FieldPair.exists_ordQ_eq_ord_div
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:18:56.07033+00:00
 -- url     : https://prove2.me/theorems/cf7e98f4-413e-590a-90af-ee1ad0c8dda5

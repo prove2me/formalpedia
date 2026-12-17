@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_c2.Thm_GlobalTheory_Mum_PolTens_triv_span
 -- name    : GlobalTheory.Mum.PolTens.triv_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T23:45:32.427429+00:00
 -- url     : https://prove2.me/theorems/2bc24593-9768-5530-a03b-b1bfc9b5d5e9

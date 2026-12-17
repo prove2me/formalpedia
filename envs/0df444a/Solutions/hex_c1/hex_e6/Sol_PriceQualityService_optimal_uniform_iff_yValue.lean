@@ -1,6 +1,6 @@
 -- Prove2me | solution 1 for PriceQualityService.optimal_uniform_iff_yValue
 -- status  : ACCEPTED   (prove)
--- author  : @ytako6706
+-- author  : @soRaX-dot-curiou5
 -- created : 2026-12-09T04:28:00.81595+00:00
 -- url     : https://prove2.me/submissions/38ddb138-3bea-4df3-b7b7-2ab3e112f06f
 

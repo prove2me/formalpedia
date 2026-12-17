@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_3d.Thm_GlobalTheory_BdFnCompare_exists_log_r_le
 -- name    : GlobalTheory.BdFnCompare.exists_log_r_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T21:23:35.257+00:00
 -- url     : https://prove2.me/theorems/333d3f25-3348-543d-9020-ac749646718e

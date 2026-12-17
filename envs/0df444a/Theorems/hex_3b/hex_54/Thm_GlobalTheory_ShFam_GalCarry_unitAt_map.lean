@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_54.Thm_GlobalTheory_ShFam_GalCarry_unitAt_map
 -- name    : GlobalTheory.ShFam.GalCarry.unitAt_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T21:02:55.1415+00:00
 -- url     : https://prove2.me/theorems/3b547f31-ece4-50cf-9ae8-5777c70c8f83

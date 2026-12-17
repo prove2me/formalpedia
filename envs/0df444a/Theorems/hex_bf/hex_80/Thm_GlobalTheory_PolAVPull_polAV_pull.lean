@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_80.Thm_GlobalTheory_PolAVPull_polAV_pull
 -- name    : GlobalTheory.PolAVPull.polAV_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:07:07.1128+00:00
 -- url     : https://prove2.me/theorems/bf80200d-7773-5b37-85da-9fe7669bf4e3

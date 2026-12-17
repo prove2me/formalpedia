@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_ca.Thm_GlobalTheory_LogPole_exists_section_of_away
 -- name    : GlobalTheory.LogPole.exists_section_of_away
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:45:44.499851+00:00
 -- url     : https://prove2.me/theorems/c0ca63b6-6f71-58c9-9f76-cb2774fce3b7

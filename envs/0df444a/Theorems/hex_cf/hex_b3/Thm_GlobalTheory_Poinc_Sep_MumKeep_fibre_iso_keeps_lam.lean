@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_b3.Thm_GlobalTheory_Poinc_Sep_MumKeep_fibre_iso_keeps_lam
 -- name    : GlobalTheory.Poinc.Sep.MumKeep.fibre_iso_keeps_lam
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:19:33.19725+00:00
 -- url     : https://prove2.me/theorems/cfb3aabd-5db6-5c8e-ae94-3848584a0550

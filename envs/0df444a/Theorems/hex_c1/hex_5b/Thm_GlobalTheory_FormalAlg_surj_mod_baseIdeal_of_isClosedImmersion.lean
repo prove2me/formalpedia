@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_5b.Thm_GlobalTheory_FormalAlg_surj_mod_baseIdeal_of_isClosedImmersion
 -- name    : GlobalTheory.FormalAlg.surj_mod_baseIdeal_of_isClosedImmersion
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:49:14.539013+00:00
 -- url     : https://prove2.me/theorems/c15ba97d-d41a-541b-8632-f7119f24da35

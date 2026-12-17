@@ -1,6 +1,6 @@
 -- Prove2me | solution 2 for Kyprianou.Ch08.StageB.p2m87_qpos_two_sided_occupation_sections_measurable_for_bridge
 -- status  : ACCEPTED   (prove)
--- author  : @ytako6706
+-- author  : @soRaX-dot-curiou5
 -- created : 2026-11-24T04:41:23.013208+00:00
 -- url     : https://prove2.me/submissions/5ae235f8-3d72-4a8e-8940-39f83aba4e19
 

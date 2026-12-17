@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_47.Thm_GlobalTheory_WtLift_dec_zero
 -- name    : GlobalTheory.WtLift.dec_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:12:49.177794+00:00
 -- url     : https://prove2.me/theorems/ba476820-a1d7-58ac-aa4b-f80a995c3067

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_70.Thm_GlobalTheory_ChernReg_MatCompat_matIn_trans
 -- name    : GlobalTheory.ChernReg.MatCompat.matIn_trans
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:21:06.119368+00:00
 -- url     : https://prove2.me/theorems/f4706d3a-b1d8-55f6-9c19-289111be85db

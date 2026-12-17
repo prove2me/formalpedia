@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_b3.Thm_GlobalTheory_FrameLift_eventually_regAt
 -- name    : GlobalTheory.FrameLift.eventually_regAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:12:29.575777+00:00
 -- url     : https://prove2.me/theorems/1fb33113-a955-5ea5-be7e-4ba2004fdb42

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_d9.Thm_GlobalTheory_PotIso_constFn_comp_spMap_c
 -- name    : GlobalTheory.PotIso.constFn_comp_spMap_c
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:30:36.803666+00:00
 -- url     : https://prove2.me/theorems/90d9d5a8-8fcb-5580-87a8-f658a7389548

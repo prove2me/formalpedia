@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_0c.Thm_GlobalTheory_Mean4O_ChernInv_chernOn_of_numOn
 -- name    : GlobalTheory.Mean4O.ChernInv.chernOn_of_numOn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:27:31.170868+00:00
 -- url     : https://prove2.me/theorems/2f0c9fce-276b-5718-ba81-36bd6bc72b27

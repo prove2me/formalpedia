@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_ee.Thm_GlobalTheory_KSRelSymm_ksRel_symm
 -- name    : GlobalTheory.KSRelSymm.ksRel_symm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T23:28:36.157859+00:00
 -- url     : https://prove2.me/theorems/11eea0d7-b36c-5f15-a498-bb8c39696e4c

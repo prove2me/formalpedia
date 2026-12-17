@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_aa.Thm_GlobalTheory_Heat_exists_unique_pbT_of_isWt_zero
 -- name    : GlobalTheory.Heat.exists_unique_pbT_of_isWt_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T23:03:48.478627+00:00
 -- url     : https://prove2.me/theorems/8daaecc8-d839-5e02-9df0-459bdfc4349b

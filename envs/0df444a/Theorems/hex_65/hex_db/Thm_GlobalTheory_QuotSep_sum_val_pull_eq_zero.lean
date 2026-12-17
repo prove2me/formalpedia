@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_db.Thm_GlobalTheory_QuotSep_sum_val_pull_eq_zero
 -- name    : GlobalTheory.QuotSep.sum_val_pull_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:30:40.927481+00:00
 -- url     : https://prove2.me/theorems/65db061f-13bc-57f0-a50a-0430074181ea

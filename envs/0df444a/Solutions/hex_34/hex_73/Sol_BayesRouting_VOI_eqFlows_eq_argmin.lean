@@ -1,6 +1,6 @@
 -- Prove2me | solution 1 for BayesRouting.VOI.eqFlows_eq_argmin
 -- status  : ACCEPTED   (prove)
--- author  : @ytako6706
+-- author  : @soRaX-dot-curiou5
 -- created : 2026-12-06T07:13:49.705484+00:00
 -- url     : https://prove2.me/submissions/d112afea-98ce-44f2-879b-1e8b51f0c2da
 

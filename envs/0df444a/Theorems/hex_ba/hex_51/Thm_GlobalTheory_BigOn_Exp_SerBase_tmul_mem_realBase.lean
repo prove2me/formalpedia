@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_51.Thm_GlobalTheory_BigOn_Exp_SerBase_tmul_mem_realBase
 -- name    : GlobalTheory.BigOn.Exp.SerBase.tmul_mem_realBase
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:30:34.848387+00:00
 -- url     : https://prove2.me/theorems/ba5113e0-cf9d-5689-b643-9b0e5fd8546f

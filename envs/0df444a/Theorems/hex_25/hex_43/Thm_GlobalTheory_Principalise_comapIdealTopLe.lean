@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_43.Thm_GlobalTheory_Principalise_comapIdealTopLe
 -- name    : GlobalTheory.Principalise.comapIdealTopLe
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:18:52.795525+00:00
 -- url     : https://prove2.me/theorems/254303b4-ebee-5716-85c4-0dfc018d0594

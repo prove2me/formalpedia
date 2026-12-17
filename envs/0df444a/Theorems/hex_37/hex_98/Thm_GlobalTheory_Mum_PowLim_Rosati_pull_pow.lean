@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_98.Thm_GlobalTheory_Mum_PowLim_Rosati_pull_pow
 -- name    : GlobalTheory.Mum.PowLim.Rosati.pull_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:09:21.04174+00:00
 -- url     : https://prove2.me/theorems/3798742c-acdb-5edd-8192-2a01d43948af

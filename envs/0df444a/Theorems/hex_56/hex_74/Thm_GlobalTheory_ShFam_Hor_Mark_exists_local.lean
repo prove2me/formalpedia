@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_74.Thm_GlobalTheory_ShFam_Hor_Mark_exists_local
 -- name    : GlobalTheory.ShFam.Hor.Mark.exists_local
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T20:59:46.870862+00:00
 -- url     : https://prove2.me/theorems/56744f60-3a59-54b8-bb21-c7d7505fc45a

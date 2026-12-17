@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_e2.Thm_GlobalTheory_HTLine_Ratio_lnStep_inr
 -- name    : GlobalTheory.HTLine.Ratio.lnStep_inr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:28:01.380488+00:00
 -- url     : https://prove2.me/theorems/f7e2e378-ac57-5ff3-8562-3638f45a9bd7

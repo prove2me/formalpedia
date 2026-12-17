@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_22.Thm_GlobalTheory_ShFam_GalCarry_Tw_exists_pull
 -- name    : GlobalTheory.ShFam.GalCarry.Tw.exists_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T21:17:56.989914+00:00
 -- url     : https://prove2.me/theorems/f122e9c6-6ebe-58fa-913b-86f6d7f950e7

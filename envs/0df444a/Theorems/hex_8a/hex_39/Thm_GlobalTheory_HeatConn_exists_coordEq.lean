@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_39.Thm_GlobalTheory_HeatConn_exists_coordEq
 -- name    : GlobalTheory.HeatConn.exists_coordEq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:13:14.112291+00:00
 -- url     : https://prove2.me/theorems/8a39f54c-fd06-5afd-aae1-7fb40b7eb97f

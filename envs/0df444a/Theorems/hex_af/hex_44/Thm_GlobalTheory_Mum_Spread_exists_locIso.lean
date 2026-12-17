@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_44.Thm_GlobalTheory_Mum_Spread_exists_locIso
 -- name    : GlobalTheory.Mum.Spread.exists_locIso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:32:07.303918+00:00
 -- url     : https://prove2.me/theorems/af447e4a-d72b-57ee-83a5-21f3899a5bf8

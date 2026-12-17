@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_9f.Thm_GlobalTheory_T_adelic_metric_finitely_many_places
 -- name    : GlobalTheory.T.adelic_metric_finitely_many_places
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:41:38.592575+00:00
 -- url     : https://prove2.me/theorems/cb9f5304-38a1-552a-bc8c-8a77b093c679

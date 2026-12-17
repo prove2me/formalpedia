@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_0e.Thm_GlobalTheory_RosatiFormAdj_lbIso_pull_iff_adjoint
 -- name    : GlobalTheory.RosatiFormAdj.lbIso_pull_iff_adjoint
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:37:00.969723+00:00
 -- url     : https://prove2.me/theorems/9f0ebb8e-7867-5cbf-a009-532335b312e8

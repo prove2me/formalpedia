@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_95.Thm_GlobalTheory_QuotSep_etale_restrict_of_isPullback
 -- name    : GlobalTheory.QuotSep.etale_restrict_of_isPullback
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:34:18.777764+00:00
 -- url     : https://prove2.me/theorems/149543e0-5b6d-5c1a-983c-9b4f45919209

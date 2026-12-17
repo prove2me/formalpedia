@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_b4.Thm_GlobalTheory_CompanionTheory_Sections_exists_section
 -- name    : GlobalTheory.CompanionTheory.Sections.exists_section
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T23:29:32.566488+00:00
 -- url     : https://prove2.me/theorems/26b406a7-c595-5fed-bab8-b2435f6a4cc0

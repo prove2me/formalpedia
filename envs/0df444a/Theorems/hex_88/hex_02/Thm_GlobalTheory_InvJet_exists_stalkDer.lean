@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_02.Thm_GlobalTheory_InvJet_exists_stalkDer
 -- name    : GlobalTheory.InvJet.exists_stalkDer
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:15:07.051286+00:00
 -- url     : https://prove2.me/theorems/880209b0-ccfd-598b-af57-4ffead8bd2ea

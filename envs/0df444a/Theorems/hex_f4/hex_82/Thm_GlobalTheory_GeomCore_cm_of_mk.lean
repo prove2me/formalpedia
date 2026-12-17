@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_82.Thm_GlobalTheory_GeomCore_cm_of_mk
 -- name    : GlobalTheory.GeomCore.cm_of_mk
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:29:07.979012+00:00
 -- url     : https://prove2.me/theorems/f482a063-4430-5c34-9071-5d5e61e1e68c

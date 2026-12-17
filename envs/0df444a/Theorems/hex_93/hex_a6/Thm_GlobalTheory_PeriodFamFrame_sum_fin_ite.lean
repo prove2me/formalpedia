@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_a6.Thm_GlobalTheory_PeriodFamFrame_sum_fin_ite
 -- name    : GlobalTheory.PeriodFamFrame.sum_fin_ite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:28:53.459143+00:00
 -- url     : https://prove2.me/theorems/93a6add3-5a0f-5b57-b4df-8934d319d284

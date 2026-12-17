@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_85.Thm_GlobalTheory_Heat_FormalDer_main
 -- name    : GlobalTheory.Heat.FormalDer.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:50:47.10333+00:00
 -- url     : https://prove2.me/theorems/a8852438-a688-5a60-b7a1-8fdba33c57db

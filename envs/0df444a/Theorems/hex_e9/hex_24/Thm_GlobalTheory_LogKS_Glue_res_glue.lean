@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_24.Thm_GlobalTheory_LogKS_Glue_res_glue
 -- name    : GlobalTheory.LogKS.Glue.res_glue
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T23:42:52.773871+00:00
 -- url     : https://prove2.me/theorems/e924b661-4a4d-5e9c-a15f-c6ec71b2cbf3

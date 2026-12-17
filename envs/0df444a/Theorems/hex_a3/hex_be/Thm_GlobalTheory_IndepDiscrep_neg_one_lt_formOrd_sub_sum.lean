@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_be.Thm_GlobalTheory_IndepDiscrep_neg_one_lt_formOrd_sub_sum
 -- name    : GlobalTheory.IndepDiscrep.neg_one_lt_formOrd_sub_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:16:26.285651+00:00
 -- url     : https://prove2.me/theorems/a3be15e6-01ff-51c0-8170-2a43e7241e9b

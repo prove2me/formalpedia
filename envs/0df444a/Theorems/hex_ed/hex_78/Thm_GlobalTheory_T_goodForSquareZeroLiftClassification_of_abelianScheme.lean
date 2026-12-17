@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_78.Thm_GlobalTheory_T_goodForSquareZeroLiftClassification_of_abelianScheme
 -- name    : GlobalTheory.T.goodForSquareZeroLiftClassification_of_abelianScheme
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:55:47.211489+00:00
 -- url     : https://prove2.me/theorems/ed781945-d72f-5e07-a0b5-bbb12f8b494c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_31.Thm_GlobalTheory_ParamFrame_exists_frame_of_rsp
 -- name    : GlobalTheory.ParamFrame.exists_frame_of_rsp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:29:54.669985+00:00
 -- url     : https://prove2.me/theorems/9c31ec81-7613-567e-a8e0-904291ded023

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_81.Thm_GlobalTheory_PeriodPull_periods_pull
 -- name    : GlobalTheory.PeriodPull.periods_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:11:24.203476+00:00
 -- url     : https://prove2.me/theorems/518150aa-bb21-59d7-acc8-a81c4bed354f

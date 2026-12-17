@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_66.Thm_GlobalTheory_PsiSign_pull_val
 -- name    : GlobalTheory.PsiSign.pull_val
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:21:47.450221+00:00
 -- url     : https://prove2.me/theorems/ce66b48c-3c23-5b0a-b5b2-e250f85f92dd

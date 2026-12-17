@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_9e.Thm_GlobalTheory_Poinc_Sep_twistAtEach_exists
 -- name    : GlobalTheory.Poinc.Sep.twistAtEach_exists
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:32:55.915342+00:00
 -- url     : https://prove2.me/theorems/709e9e4a-c301-562b-8806-377fff7c05fe

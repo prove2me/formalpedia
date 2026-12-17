@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_ba.Thm_GlobalTheory_T_oddTwistedFrameDetFunction_mul_det_pow_polynomial
 -- name    : GlobalTheory.T.oddTwistedFrameDetFunction_mul_det_pow_polynomial
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:04:37.588361+00:00
 -- url     : https://prove2.me/theorems/13baa4d8-8ebf-5164-8012-549a18b08a33

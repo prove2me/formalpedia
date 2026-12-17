@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_1b.Thm_GlobalTheory_Mean4O_mean_listed_eq_cover
 -- name    : GlobalTheory.Mean4O.mean_listed_eq_cover
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:29:02.924602+00:00
 -- url     : https://prove2.me/theorems/0e1b65d5-dc5f-50c0-ae72-832d3894a8ae

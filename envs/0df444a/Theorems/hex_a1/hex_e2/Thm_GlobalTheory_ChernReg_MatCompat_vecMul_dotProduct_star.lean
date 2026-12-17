@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_e2.Thm_GlobalTheory_ChernReg_MatCompat_vecMul_dotProduct_star
 -- name    : GlobalTheory.ChernReg.MatCompat.vecMul_dotProduct_star
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:19:51.675615+00:00
 -- url     : https://prove2.me/theorems/a1e2d0e6-f87d-5e41-914d-a667d60f17e0

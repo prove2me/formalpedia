@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_97.Thm_GlobalTheory_FlatDenom_Cover_comp_eq_of_lift
 -- name    : GlobalTheory.FlatDenom.Cover.comp_eq_of_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:53:44.107437+00:00
 -- url     : https://prove2.me/theorems/ec97136e-e974-5807-bcc3-c52f784eb0df

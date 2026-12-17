@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_37.Thm_GlobalTheory_PushIdeal_ratOf_injective
 -- name    : GlobalTheory.PushIdeal.ratOf_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:31:46.404182+00:00
 -- url     : https://prove2.me/theorems/ad37209b-9316-5b00-9508-4395e7e3c358

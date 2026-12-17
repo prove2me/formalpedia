@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_43.Thm_GlobalTheory_FlagAmple_BorelWeil_exists_tauEmb
 -- name    : GlobalTheory.FlagAmple.BorelWeil.exists_tauEmb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:41:47.211469+00:00
 -- url     : https://prove2.me/theorems/3b4361cf-7026-54e6-ae17-b9046abc2967

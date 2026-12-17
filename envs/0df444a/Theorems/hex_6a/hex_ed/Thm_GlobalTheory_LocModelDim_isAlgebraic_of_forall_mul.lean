@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_ed.Thm_GlobalTheory_LocModelDim_isAlgebraic_of_forall_mul
 -- name    : GlobalTheory.LocModelDim.isAlgebraic_of_forall_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:12:21.285353+00:00
 -- url     : https://prove2.me/theorems/6aedae10-8fe9-530f-85b9-3cd5f63b9a2d

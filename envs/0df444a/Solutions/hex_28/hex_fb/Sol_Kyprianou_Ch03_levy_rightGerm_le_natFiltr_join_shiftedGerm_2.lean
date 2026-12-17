@@ -1,6 +1,6 @@
 -- Prove2me | solution 2 for Kyprianou.Ch03.levy_rightGerm_le_natFiltr_join_shiftedGerm
 -- status  : ACCEPTED   (disprove)
--- author  : @ytako6706
+-- author  : @soRaX-dot-curiou5
 -- created : 2026-11-24T06:40:10.318563+00:00
 -- url     : https://prove2.me/submissions/bcebf9f8-2afe-4daa-afcf-f88e1eef76bb
 

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_fb.Thm_GlobalTheory_ScaleInt_exists_avoid
 -- name    : GlobalTheory.ScaleInt.exists_avoid
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:22:49.063189+00:00
 -- url     : https://prove2.me/theorems/cafb97ec-4322-575c-bd8f-9f4c4b88ca8e

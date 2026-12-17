@@ -19163,46 +19163,46 @@
 {"parent": "GlobalTheory.T.poincareApprox_values_at_point_of_elements", "child": "ReciprocityTheory.L2DbarEstimates.Ck.d", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.poincareApprox_values_at_point_of_elements", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_PoincareApproxValuesAtPointOfElementsStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.poincareApprox_values_at_point_of_elements", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_PoincareApproxValuesAtPointOfElements", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.T.twoLevelFlagDomain_eigenspace_share", "child": "GlobalTheory.HasLogGrowth.sub", "via": ["statement"]}
-{"parent": "GlobalTheory.T.twoLevelFlagDomain_eigenspace_share", "child": "Formalism.FourierDecayAlt.P.OperatorRepresentations.Rep.sub", "via": ["statement"]}
-{"parent": "GlobalTheory.T.twoLevelFlagDomain_eigenspace_share", "child": "Formalism.FourierDecayAlt.P.StationaryPhaseModel.Sym.sub", "via": ["statement"]}
-{"parent": "GlobalTheory.T.twoLevelFlagDomain_eigenspace_share", "child": "Formalism.FourierDecayAlt.Q.QRR.lam", "via": ["statement"]}
-{"parent": "GlobalTheory.T.twoLevelFlagDomain_eigenspace_share", "child": "Formalism.FG.InjVAux.HasOrd.sub", "via": ["statement"]}
-{"parent": "GlobalTheory.T.twoLevelFlagDomain_eigenspace_share", "child": "GlobalTheory.ThetaTrace.IsRepsModTors.card", "via": ["statement"]}
-{"parent": "GlobalTheory.T.twoLevelFlagDomain_eigenspace_share", "child": "Formalism.MainNotions.S.LevR.Ctx.IsEePM.sub", "via": ["statement"]}
-{"parent": "GlobalTheory.T.twoLevelFlagDomain_eigenspace_share", "child": "Formalism.GM.gammaIntegralityLemmas.IsIntP.sub", "via": ["statement"]}
-{"parent": "GlobalTheory.T.twoLevelFlagDomain_eigenspace_share", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_TwoLevelFlagDomainEigenspaceShare", "via": ["statement"]}
-{"parent": "GlobalTheory.T.twoLevelFlagDomain_eigenspace_share", "child": "Formalism.FourierDecayAlt.P.EtaleIntegralityFacts.DB.sub", "via": ["statement"]}
-{"parent": "GlobalTheory.T.twoLevelFlagDomain_eigenspace_share", "child": "Formalism.MainNotions.BridgeCSB.Fil.sub", "via": ["statement"]}
-{"parent": "GlobalTheory.T.twoLevelFlagDomain_eigenspace_share", "child": "Formalism.FourierDecayAlt.P.Qx6.IntJ.sub", "via": ["statement"]}
-{"parent": "GlobalTheory.T.twoLevelFlagDomain_eigenspace_share", "child": "GlobalTheory.AffineThickening.Lifts.sub", "via": ["statement"]}
-{"parent": "GlobalTheory.T.twoLevelFlagDomain_eigenspace_share", "child": "ReciprocityTheory.ChartRestriction.DS.Xi.sub", "via": ["statement"]}
-{"parent": "GlobalTheory.T.twoLevelFlagDomain_eigenspace_share", "child": "GlobalTheory.KS.Sym.Der.sub", "via": ["statement"]}
-{"parent": "GlobalTheory.T.twoLevelFlagDomain_eigenspace_share", "child": "PI.TermsAtPtFiniteW.IntE.sub", "via": ["statement"]}
-{"parent": "GlobalTheory.T.twoLevelFlagDomain_eigenspace_share", "child": "ReciprocityTheory.L2DbarEstimates.Ck.sub", "via": ["statement"]}
-{"parent": "GlobalTheory.T.twoLevelFlagDomain_eigenspace_share", "child": "PI.UnitaryCorollaryDerivatives.LatticeLocalGlobalTheory.Good.sub", "via": ["statement"]}
-{"parent": "GlobalTheory.T.twoLevelFlagDomain_eigenspace_share", "child": "Formalism.FourierDecayAlt.P.OrbitalIntegralReduction.Sm.sub", "via": ["statement"]}
-{"parent": "GlobalTheory.T.twoLevelFlagDomain_eigenspace_share", "child": "Formalism.FourierDecayAlt.P.OrbitalIntegralReduction.Bd.sub", "via": ["statement"]}
-{"parent": "GlobalTheory.T.twoLevelFlagDomain_eigenspace_share", "child": "Formalism.MainNotions.Pk.Closed.sub", "via": ["statement"]}
-{"parent": "GlobalTheory.T.twoLevelFlagDomain_eigenspace_share", "child": "ReciprocityTheory.ChartRestriction.G.DVR.HasGen.sub", "via": ["statement"]}
-{"parent": "GlobalTheory.T.twoLevelFlagDomain_eigenspace_share", "child": "GlobalTheory.HasQExpansion.sub", "via": ["statement"]}
-{"parent": "GlobalTheory.T.twoLevelFlagDomain_eigenspace_share", "child": "Development_AbelianVarietyTheory_BlockTheory_PoincareCuspForms_SmallUnipotentElements", "via": ["statement"]}
-{"parent": "GlobalTheory.T.twoLevelFlagDomain_eigenspace_share", "child": "Formalism.L2.Col.IsFrameMod.sub", "via": ["statement"]}
-{"parent": "GlobalTheory.T.twoLevelFlagDomain_eigenspace_share", "child": "Formalism.FourierDecayAlt.P.Mx7.IsPoly.sub", "via": ["statement"]}
-{"parent": "GlobalTheory.T.twoLevelFlagDomain_eigenspace_share", "child": "Formalism.MainNotions.WeightFamilies.PacketAlongFamilyInClass.lam", "via": ["statement"]}
-{"parent": "GlobalTheory.T.twoLevelFlagDomain_eigenspace_share", "child": "Formalism.FourierDecayAlt.P.Qx6.IntQ.sub", "via": ["statement"]}
-{"parent": "GlobalTheory.T.twoLevelFlagDomain_eigenspace_share", "child": "GlobalTheory.KS.IsCob.sub", "via": ["statement"]}
-{"parent": "GlobalTheory.T.twoLevelFlagDomain_eigenspace_share", "child": "Formalism.FourierDecayAlt.P.Mx6.PC.IsPoly.sub", "via": ["statement"]}
-{"parent": "GlobalTheory.T.twoLevelFlagDomain_eigenspace_share", "child": "Formalism.FourierDecayAlt.P.Qx6.HatData.Rep.sub", "via": ["statement"]}
-{"parent": "GlobalTheory.T.twoLevelFlagDomain_eigenspace_share", "child": "Formalism.GM.gammaIntegralityLemmas.AllMono.sub", "via": ["statement"]}
-{"parent": "GlobalTheory.T.twoLevelFlagDomain_eigenspace_share", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_TwoLevelFlagDomainEigenspaceShareStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.T.twoLevelFlagDomain_eigenspace_share", "child": "Formalism.MainNotions.LatticeVariant.AdmQ.sub", "via": ["statement"]}
-{"parent": "GlobalTheory.T.twoLevelFlagDomain_eigenspace_share", "child": "ReciprocityTheory.L2DbarEstimates.Holo.sub", "via": ["statement"]}
-{"parent": "GlobalTheory.T.twoLevelFlagDomain_eigenspace_share", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_ExistsArchOne", "via": ["statement"]}
-{"parent": "GlobalTheory.T.twoLevelFlagDomain_eigenspace_share", "child": "ReciprocityTheory.L2DbarEstimates.WeakAdj.sub", "via": ["statement"]}
-{"parent": "GlobalTheory.T.twoLevelFlagDomain_eigenspace_share", "child": "Formalism.FourierDecayAlt.P.Mx6.PC.IsPolyS.sub", "via": ["statement"]}
-{"parent": "GlobalTheory.T.twoLevelFlagDomain_eigenspace_share", "child": "Formalism.PairingDivisionLocalBalance.GeV.sub", "via": ["statement"]}
-{"parent": "GlobalTheory.T.twoLevelFlagDomain_eigenspace_share", "child": "ReciprocityTheory.L2DbarEstimates.Smooth.sub", "via": ["statement"]}
+{"parent": "GlobalTheory.T.twoLevelFlagDomain_eigenspace_share", "child": "GlobalTheory.HasLogGrowth.sub", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.twoLevelFlagDomain_eigenspace_share", "child": "Formalism.FourierDecayAlt.P.OperatorRepresentations.Rep.sub", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.twoLevelFlagDomain_eigenspace_share", "child": "Formalism.FourierDecayAlt.P.StationaryPhaseModel.Sym.sub", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.twoLevelFlagDomain_eigenspace_share", "child": "Formalism.FourierDecayAlt.Q.QRR.lam", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.twoLevelFlagDomain_eigenspace_share", "child": "Formalism.FG.InjVAux.HasOrd.sub", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.twoLevelFlagDomain_eigenspace_share", "child": "GlobalTheory.ThetaTrace.IsRepsModTors.card", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.twoLevelFlagDomain_eigenspace_share", "child": "Formalism.MainNotions.S.LevR.Ctx.IsEePM.sub", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.twoLevelFlagDomain_eigenspace_share", "child": "Formalism.GM.gammaIntegralityLemmas.IsIntP.sub", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.twoLevelFlagDomain_eigenspace_share", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_TwoLevelFlagDomainEigenspaceShare", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.twoLevelFlagDomain_eigenspace_share", "child": "Formalism.FourierDecayAlt.P.EtaleIntegralityFacts.DB.sub", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.twoLevelFlagDomain_eigenspace_share", "child": "Formalism.MainNotions.BridgeCSB.Fil.sub", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.twoLevelFlagDomain_eigenspace_share", "child": "Formalism.FourierDecayAlt.P.Qx6.IntJ.sub", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.twoLevelFlagDomain_eigenspace_share", "child": "GlobalTheory.AffineThickening.Lifts.sub", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.twoLevelFlagDomain_eigenspace_share", "child": "ReciprocityTheory.ChartRestriction.DS.Xi.sub", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.twoLevelFlagDomain_eigenspace_share", "child": "GlobalTheory.KS.Sym.Der.sub", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.twoLevelFlagDomain_eigenspace_share", "child": "PI.TermsAtPtFiniteW.IntE.sub", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.twoLevelFlagDomain_eigenspace_share", "child": "ReciprocityTheory.L2DbarEstimates.Ck.sub", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.twoLevelFlagDomain_eigenspace_share", "child": "PI.UnitaryCorollaryDerivatives.LatticeLocalGlobalTheory.Good.sub", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.twoLevelFlagDomain_eigenspace_share", "child": "Formalism.FourierDecayAlt.P.OrbitalIntegralReduction.Sm.sub", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.twoLevelFlagDomain_eigenspace_share", "child": "Formalism.FourierDecayAlt.P.OrbitalIntegralReduction.Bd.sub", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.twoLevelFlagDomain_eigenspace_share", "child": "Formalism.MainNotions.Pk.Closed.sub", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.twoLevelFlagDomain_eigenspace_share", "child": "ReciprocityTheory.ChartRestriction.G.DVR.HasGen.sub", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.twoLevelFlagDomain_eigenspace_share", "child": "GlobalTheory.HasQExpansion.sub", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.twoLevelFlagDomain_eigenspace_share", "child": "Development_AbelianVarietyTheory_BlockTheory_PoincareCuspForms_SmallUnipotentElements", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.twoLevelFlagDomain_eigenspace_share", "child": "Formalism.L2.Col.IsFrameMod.sub", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.twoLevelFlagDomain_eigenspace_share", "child": "Formalism.FourierDecayAlt.P.Mx7.IsPoly.sub", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.twoLevelFlagDomain_eigenspace_share", "child": "Formalism.MainNotions.WeightFamilies.PacketAlongFamilyInClass.lam", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.twoLevelFlagDomain_eigenspace_share", "child": "Formalism.FourierDecayAlt.P.Qx6.IntQ.sub", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.twoLevelFlagDomain_eigenspace_share", "child": "GlobalTheory.KS.IsCob.sub", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.twoLevelFlagDomain_eigenspace_share", "child": "Formalism.FourierDecayAlt.P.Mx6.PC.IsPoly.sub", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.twoLevelFlagDomain_eigenspace_share", "child": "Formalism.FourierDecayAlt.P.Qx6.HatData.Rep.sub", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.twoLevelFlagDomain_eigenspace_share", "child": "Formalism.GM.gammaIntegralityLemmas.AllMono.sub", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.twoLevelFlagDomain_eigenspace_share", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_TwoLevelFlagDomainEigenspaceShareStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.twoLevelFlagDomain_eigenspace_share", "child": "Formalism.MainNotions.LatticeVariant.AdmQ.sub", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.twoLevelFlagDomain_eigenspace_share", "child": "ReciprocityTheory.L2DbarEstimates.Holo.sub", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.twoLevelFlagDomain_eigenspace_share", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_ExistsArchOne", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.twoLevelFlagDomain_eigenspace_share", "child": "ReciprocityTheory.L2DbarEstimates.WeakAdj.sub", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.twoLevelFlagDomain_eigenspace_share", "child": "Formalism.FourierDecayAlt.P.Mx6.PC.IsPolyS.sub", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.twoLevelFlagDomain_eigenspace_share", "child": "Formalism.PairingDivisionLocalBalance.GeV.sub", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.twoLevelFlagDomain_eigenspace_share", "child": "ReciprocityTheory.L2DbarEstimates.Smooth.sub", "via": ["solution", "statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_AlternatingPairingOnLatticeStatement", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_JetAnalytic", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_AlternatingPairingOnLatticeStatement", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_AlternatingPairingOnLattice", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_IndexZeroLevelCharacterEqBesselCharacterStatement", "child": "Formalism.FourierDecayAlt.P.LEx1.L2", "via": ["statement"]}

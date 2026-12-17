@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_d6.Thm_GlobalTheory_Mean4O_finite_log_ext_ne_zero
 -- name    : GlobalTheory.Mean4O.finite_log_ext_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:44:02.720143+00:00
 -- url     : https://prove2.me/theorems/4bd63326-2b5d-5392-8568-cf42b2191817

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_4e.Thm_GlobalTheory_LogKSLin_exists_translate
 -- name    : GlobalTheory.LogKSLin.exists_translate
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T23:39:11.473051+00:00
 -- url     : https://prove2.me/theorems/ea4e3bff-2d9d-5b54-bbef-fe5d59166b69

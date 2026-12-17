@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_b3.Thm_GlobalTheory_PolTensEven_box_uniqueG
 -- name    : GlobalTheory.PolTensEven.box_uniqueG
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:22:01.972599+00:00
 -- url     : https://prove2.me/theorems/05b33029-b997-5315-99dc-aa3e92aafdde

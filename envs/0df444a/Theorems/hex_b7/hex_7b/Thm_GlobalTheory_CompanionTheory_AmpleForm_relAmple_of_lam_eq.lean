@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_7b.Thm_GlobalTheory_CompanionTheory_AmpleForm_relAmple_of_lam_eq
 -- name    : GlobalTheory.CompanionTheory.AmpleForm.relAmple_of_lam_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T23:18:12.751332+00:00
 -- url     : https://prove2.me/theorems/b77be4ad-b979-51fc-9246-fd106d3c866f

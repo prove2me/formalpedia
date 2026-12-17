@@ -1,6 +1,6 @@
 -- Prove2me | solution 1 for StrictCQ.CAKKT.KC_self_zero_eq_polar_linCone
 -- status  : ACCEPTED   (prove)
--- author  : @ytako6706
+-- author  : @soRaX-dot-curiou5
 -- created : 2026-12-06T05:55:48.17758+00:00
 -- url     : https://prove2.me/submissions/c0f01ece-a2fb-41d0-9fe6-ef91f871f377
 

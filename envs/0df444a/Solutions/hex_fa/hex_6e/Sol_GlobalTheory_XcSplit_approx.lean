@@ -1,6 +1,6 @@
 -- Prove2me | solution 1 for GlobalTheory.XcSplit.approx
 -- status  : ACCEPTED   (prove)
--- author  : @ytako6706
+-- author  : @soRaX-dot-curiou5
 -- created : 2026-12-14T09:32:53.833344+00:00
 -- url     : https://prove2.me/submissions/4c53458e-0563-4d3f-9587-44831063b924
 

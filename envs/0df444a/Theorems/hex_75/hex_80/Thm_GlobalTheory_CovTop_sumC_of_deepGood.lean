@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_80.Thm_GlobalTheory_CovTop_sumC_of_deepGood
 -- name    : GlobalTheory.CovTop.sumC_of_deepGood
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:49:45.007566+00:00
 -- url     : https://prove2.me/theorems/75806fd6-4b0f-5a46-ba85-2b2e3b617778

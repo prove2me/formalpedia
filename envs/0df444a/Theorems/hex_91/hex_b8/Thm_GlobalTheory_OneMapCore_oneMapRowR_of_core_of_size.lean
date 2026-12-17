@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_b8.Thm_GlobalTheory_OneMapCore_oneMapRowR_of_core_of_size
 -- name    : GlobalTheory.OneMapCore.oneMapRowR_of_core_of_size
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T12:08:14.254486+00:00
 -- url     : https://prove2.me/theorems/91b87922-2b53-5328-88c1-6079a9ea0563

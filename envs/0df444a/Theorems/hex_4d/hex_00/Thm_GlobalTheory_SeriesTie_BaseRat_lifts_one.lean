@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_00.Thm_GlobalTheory_SeriesTie_BaseRat_lifts_one
 -- name    : GlobalTheory.SeriesTie.BaseRat.lifts_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T21:26:18.967573+00:00
 -- url     : https://prove2.me/theorems/4d009e11-3a68-585c-baab-bcb9eff56a52

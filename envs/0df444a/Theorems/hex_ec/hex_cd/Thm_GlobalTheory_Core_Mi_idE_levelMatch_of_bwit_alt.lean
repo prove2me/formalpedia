@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_cd.Thm_GlobalTheory_Core_Mi_idE_levelMatch_of_bwit_alt
 -- name    : GlobalTheory.Core.Mi.idE_levelMatch_of_bwit_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:45:06.420809+00:00
 -- url     : https://prove2.me/theorems/eccdc5c3-ee06-555a-81d2-af0e20b7855a

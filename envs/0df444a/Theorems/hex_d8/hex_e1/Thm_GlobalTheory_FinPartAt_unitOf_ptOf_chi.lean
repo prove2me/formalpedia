@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_e1.Thm_GlobalTheory_FinPartAt_unitOf_ptOf_chi
 -- name    : GlobalTheory.FinPartAt.unitOf_ptOf_chi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:06:57.539485+00:00
 -- url     : https://prove2.me/theorems/d8e1c2ab-63df-5e86-983a-dac0d48962a3

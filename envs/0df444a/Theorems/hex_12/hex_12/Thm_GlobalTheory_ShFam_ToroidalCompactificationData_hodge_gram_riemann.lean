@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_12.Thm_GlobalTheory_ShFam_ToroidalCompactificationData_hodge_gram_riemann
 -- name    : GlobalTheory.ShFam.ToroidalCompactificationData.hodge_gram_riemann
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T21:04:46.01389+00:00
 -- url     : https://prove2.me/theorems/121212cc-7c76-5bf2-a4e7-efb2841e87b1

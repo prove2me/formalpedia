@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_d9.Thm_GlobalTheory_ResW_CexLetter_exists_scalar
 -- name    : GlobalTheory.ResW.CexLetter.exists_scalar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:54:58.551209+00:00
 -- url     : https://prove2.me/theorems/89d93585-c84f-5085-bec3-2623a19d4f86

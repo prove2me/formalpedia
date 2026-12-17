@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_0a.Thm_GlobalTheory_FlagEmb_CellClosed_exists_lift
 -- name    : GlobalTheory.FlagEmb.CellClosed.exists_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T20:01:48.431344+00:00
 -- url     : https://prove2.me/theorems/900ae983-6311-55bb-b3a0-e88f3275f497

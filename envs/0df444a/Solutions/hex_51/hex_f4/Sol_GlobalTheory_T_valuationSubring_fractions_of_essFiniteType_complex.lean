@@ -1,6 +1,6 @@
 -- Prove2me | solution 1 for GlobalTheory.T.valuationSubring_fractions_of_essFiniteType_complex
 -- status  : ACCEPTED   (prove)
--- author  : @ytako6706
+-- author  : @soRaX-dot-curiou5
 -- created : 2026-12-14T09:37:09.444286+00:00
 -- url     : https://prove2.me/submissions/d307ad8d-5152-42b7-bba2-4140d44e56c6
 

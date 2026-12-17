@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_11.Thm_GlobalTheory_SecSmul_exists_smul
 -- name    : GlobalTheory.SecSmul.exists_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:42:39.673477+00:00
 -- url     : https://prove2.me/theorems/f6113b64-756b-5b49-a122-56a84aa69b8c

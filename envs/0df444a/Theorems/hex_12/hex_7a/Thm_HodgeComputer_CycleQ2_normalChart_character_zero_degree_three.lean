@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_7a.Thm_HodgeComputer_CycleQ2_normalChart_character_zero_degree_three
 -- name    : HodgeComputer.CycleQ2.normalChart_character_zero_degree_three
--- status  : Open
+-- status  : Disproved
 -- author  : @pageman
 -- created : 2026-11-24T13:36:52.184877+00:00
 -- url     : https://prove2.me/theorems/127a2775-eb46-4bc2-ba17-a4373cc73077

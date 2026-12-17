@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_89.Thm_GlobalTheory_ConjExph_apply_symm_conjPts
 -- name    : GlobalTheory.ConjExph.apply_symm_conjPts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:54:36.345465+00:00
 -- url     : https://prove2.me/theorems/88899d42-e044-5426-b855-33b18db8cd4a

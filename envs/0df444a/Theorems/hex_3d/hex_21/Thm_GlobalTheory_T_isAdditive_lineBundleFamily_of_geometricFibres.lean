@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_21.Thm_GlobalTheory_T_isAdditive_lineBundleFamily_of_geometricFibres
 -- name    : GlobalTheory.T.isAdditive_lineBundleFamily_of_geometricFibres
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:49:55.61784+00:00
 -- url     : https://prove2.me/theorems/3d2194a1-50cb-59cc-a1af-05b286fcccb4

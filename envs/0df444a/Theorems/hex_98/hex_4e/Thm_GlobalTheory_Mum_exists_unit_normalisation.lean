@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_4e.Thm_GlobalTheory_Mum_exists_unit_normalisation
 -- name    : GlobalTheory.Mum.exists_unit_normalisation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T08:14:15.249145+00:00
 -- url     : https://prove2.me/theorems/984e8832-d940-5109-97fa-8d4ff11fdff2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_7e.Thm_GlobalTheory_PushIdeal_ratOf_res
 -- name    : GlobalTheory.PushIdeal.ratOf_res
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:21:23.697597+00:00
 -- url     : https://prove2.me/theorems/657e0856-8092-5ebc-b0a9-f87808050d02

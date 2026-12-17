@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_85.Thm_GlobalTheory_FlagEmb_DR_bc_id
 -- name    : GlobalTheory.FlagEmb.DR.bc_id
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:54:16.067486+00:00
 -- url     : https://prove2.me/theorems/a985e97e-85ad-5128-a5aa-44d24c763fee

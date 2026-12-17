@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_12.Thm_GlobalTheory_EpsAdd_mergeHom_fst
 -- name    : GlobalTheory.EpsAdd.mergeHom_fst
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:06:03.577575+00:00
 -- url     : https://prove2.me/theorems/89123998-216d-56cd-9a35-31226e9d73a4

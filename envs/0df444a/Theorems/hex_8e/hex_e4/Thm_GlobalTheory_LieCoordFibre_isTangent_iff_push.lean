@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_e4.Thm_GlobalTheory_LieCoordFibre_isTangent_iff_push
 -- name    : GlobalTheory.LieCoordFibre.isTangent_iff_push
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:49:22.737262+00:00
 -- url     : https://prove2.me/theorems/8ee414d3-5603-54da-a5c1-e067b93d7c9a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_9f.Thm_GlobalTheory_LieBase_frameAt_v_eq
 -- name    : GlobalTheory.LieBase.frameAt_v_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T23:20:05.482965+00:00
 -- url     : https://prove2.me/theorems/089f969f-98db-5b11-9d9d-c14e249d0bbf

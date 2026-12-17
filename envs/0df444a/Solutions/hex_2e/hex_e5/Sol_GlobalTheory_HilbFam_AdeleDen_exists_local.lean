@@ -1,6 +1,6 @@
 -- Prove2me | solution 1 for GlobalTheory.HilbFam.AdeleDen.exists_local
 -- status  : ACCEPTED   (prove)
--- author  : @ytako6706
+-- author  : @soRaX-dot-curiou5
 -- created : 2026-12-14T08:02:49.008727+00:00
 -- url     : https://prove2.me/submissions/d96547f6-2585-493e-b23d-325c8b3fc82c
 

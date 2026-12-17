@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_b5.Thm_GlobalTheory_AbCoh_cup_add_cup_swap
 -- name    : GlobalTheory.AbCoh.cup_add_cup_swap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:05:53.025145+00:00
 -- url     : https://prove2.me/theorems/48b5ab15-2070-5310-a237-265e87346d32

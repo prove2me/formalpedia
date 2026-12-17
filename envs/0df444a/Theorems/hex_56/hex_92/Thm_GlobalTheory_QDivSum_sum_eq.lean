@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_92.Thm_GlobalTheory_QDivSum_sum_eq
 -- name    : GlobalTheory.QDivSum.sum_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:25:13.327774+00:00
 -- url     : https://prove2.me/theorems/56924473-905e-50af-91ec-461f77cd2c5a

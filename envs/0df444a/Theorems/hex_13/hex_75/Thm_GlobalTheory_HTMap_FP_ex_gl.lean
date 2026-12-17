@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_75.Thm_GlobalTheory_HTMap_FP_ex_gl
 -- name    : GlobalTheory.HTMap.FP.ex_gl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:56:05.561307+00:00
 -- url     : https://prove2.me/theorems/137536c4-4f2e-53a6-886e-cfa94b48112d

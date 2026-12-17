@@ -1,6 +1,6 @@
 -- Prove2me | solution 1 for PriceQualityService.Oligopoly.eq_EC_3
 -- status  : ACCEPTED   (prove)
--- author  : @ytako6706
+-- author  : @soRaX-dot-curiou5
 -- created : 2026-12-07T09:54:08.996839+00:00
 -- url     : https://prove2.me/submissions/0d2a3a3f-886f-4b07-825b-505c9fadff58
 

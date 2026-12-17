@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_a6.Thm_GlobalTheory_RiemSmooth_exists_riem_contDiffOn
 -- name    : GlobalTheory.RiemSmooth.exists_riem_contDiffOn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T21:27:35.243381+00:00
 -- url     : https://prove2.me/theorems/52a69325-58d6-5397-8688-cc861883743e

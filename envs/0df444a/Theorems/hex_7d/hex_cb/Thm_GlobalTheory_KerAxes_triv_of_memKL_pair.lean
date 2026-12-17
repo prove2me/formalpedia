@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_cb.Thm_GlobalTheory_KerAxes_triv_of_memKL_pair
 -- name    : GlobalTheory.KerAxes.triv_of_memKL_pair
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T23:17:50.582111+00:00
 -- url     : https://prove2.me/theorems/7dcb85c8-5580-5bf2-ab7d-d4634f040262

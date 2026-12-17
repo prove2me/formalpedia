@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_40.Thm_GlobalTheory_T_strict_star_function_bounds
 -- name    : GlobalTheory.T.strict_star_function_bounds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:46:08.793599+00:00
 -- url     : https://prove2.me/theorems/a840d349-4a01-575f-b02b-8ade0c9d4e63

@@ -1,6 +1,6 @@
 -- Prove2me | solution 1 for GlobalTheory.GlueRat.unit_eq_of_germ
 -- status  : ACCEPTED   (prove)
--- author  : @ytako6706
+-- author  : @soRaX-dot-curiou5
 -- created : 2026-12-14T06:29:28.700839+00:00
 -- url     : https://prove2.me/submissions/d4e106b3-2060-4d36-80ec-5649cc5f5a14
 

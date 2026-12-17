@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_3b.Thm_GlobalTheory_DualInj_inj_of_fibInj
 -- name    : GlobalTheory.DualInj.inj_of_fibInj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T23:02:16.763186+00:00
 -- url     : https://prove2.me/theorems/4f3bdbde-3c6b-50ff-b7ad-fb292b8d21b1

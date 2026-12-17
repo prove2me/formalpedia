@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_90.Thm_GlobalTheory_T_eigenframe_base_change_local_rings
 -- name    : GlobalTheory.T.eigenframe_base_change_local_rings
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:24:30.270375+00:00
 -- url     : https://prove2.me/theorems/0390c6b4-2480-584f-9dee-62401b06790f

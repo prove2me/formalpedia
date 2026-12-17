@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_8d.Thm_GlobalTheory_T_lUnif_of_nV_ge
 -- name    : GlobalTheory.T.lUnif_of_nV_ge
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T10:27:27.531586+00:00
 -- url     : https://prove2.me/theorems/e58d0b30-3e31-5c9c-ab28-f46111defb84

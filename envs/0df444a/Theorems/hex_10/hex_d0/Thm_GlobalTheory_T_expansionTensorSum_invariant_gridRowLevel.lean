@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_d0.Thm_GlobalTheory_T_expansionTensorSum_invariant_gridRowLevel
 -- name    : GlobalTheory.T.expansionTensorSum_invariant_gridRowLevel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:50:32.347409+00:00
 -- url     : https://prove2.me/theorems/10d08bc0-c29f-59c1-8820-7bf365d4fbd8

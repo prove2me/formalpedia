@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_48.Thm_GlobalTheory_BorelParam_norm_iteratedFDeriv_scale_snd
 -- name    : GlobalTheory.BorelParam.norm_iteratedFDeriv_scale_snd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:06:35.650478+00:00
 -- url     : https://prove2.me/theorems/4948186e-dab7-58c6-b2ab-d70f0ff036d2

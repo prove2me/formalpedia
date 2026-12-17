@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_31.Thm_GlobalTheory_SecQuot_exists_secM_of_pow
 -- name    : GlobalTheory.SecQuot.exists_secM_of_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:39:37.307409+00:00
 -- url     : https://prove2.me/theorems/b431a80f-fb57-51f0-ac38-c7a36e0f672f

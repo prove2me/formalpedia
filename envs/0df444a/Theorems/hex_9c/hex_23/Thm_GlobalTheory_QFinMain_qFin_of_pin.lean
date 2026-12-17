@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_23.Thm_GlobalTheory_QFinMain_qFin_of_pin
 -- name    : GlobalTheory.QFinMain.qFin_of_pin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:26:44.931515+00:00
 -- url     : https://prove2.me/theorems/9c23b3c3-dc2d-50b1-997f-604fd8ba8f4f

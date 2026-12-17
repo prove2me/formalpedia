@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_6a.Thm_GlobalTheory_SecAff_rsT_eq_rs
 -- name    : GlobalTheory.SecAff.rsT_eq_rs
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:38:46.826206+00:00
 -- url     : https://prove2.me/theorems/826a0ca0-02bc-5e71-9a68-94359c404414

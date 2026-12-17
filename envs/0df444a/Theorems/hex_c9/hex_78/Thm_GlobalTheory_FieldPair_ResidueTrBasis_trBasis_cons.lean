@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_78.Thm_GlobalTheory_FieldPair_ResidueTrBasis_trBasis_cons
 -- name    : GlobalTheory.FieldPair.ResidueTrBasis.trBasis_cons
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:32:24.051286+00:00
 -- url     : https://prove2.me/theorems/c9788144-b92c-5c11-b241-b30835a31b49

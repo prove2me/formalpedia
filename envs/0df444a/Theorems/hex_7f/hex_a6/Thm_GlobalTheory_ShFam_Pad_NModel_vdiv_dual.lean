@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_a6.Thm_GlobalTheory_ShFam_Pad_NModel_vdiv_dual
 -- name    : GlobalTheory.ShFam.Pad.NModel.vdiv_dual
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:16:28.15662+00:00
 -- url     : https://prove2.me/theorems/7fa69a68-dbd0-5e30-9190-d825eb29e9dc

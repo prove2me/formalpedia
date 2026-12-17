@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_6a.Thm_GlobalTheory_RigidEndo_exists_factor_of_range_subset
 -- name    : GlobalTheory.RigidEndo.exists_factor_of_range_subset
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:36:05.593767+00:00
 -- url     : https://prove2.me/theorems/e06a1f9c-f1e3-5262-95c7-54f1c0bf4535

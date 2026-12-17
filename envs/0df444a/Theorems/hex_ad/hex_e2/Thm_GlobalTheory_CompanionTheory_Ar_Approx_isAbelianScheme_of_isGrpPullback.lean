@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_e2.Thm_GlobalTheory_CompanionTheory_Ar_Approx_isAbelianScheme_of_isGrpPullback
 -- name    : GlobalTheory.CompanionTheory.Ar.Approx.isAbelianScheme_of_isGrpPullback
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:41:25.753552+00:00
 -- url     : https://prove2.me/theorems/ade2b94f-3617-5593-899c-33bf55a15ca5

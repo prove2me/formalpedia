@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_c5.Thm_GlobalTheory_Poinc_special_transport
 -- name    : GlobalTheory.Poinc.special_transport
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:32:37.156341+00:00
 -- url     : https://prove2.me/theorems/53c5ea82-5c47-59cc-ad77-93982c430341

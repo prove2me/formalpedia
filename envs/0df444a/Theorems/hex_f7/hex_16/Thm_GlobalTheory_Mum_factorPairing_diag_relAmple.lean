@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_16.Thm_GlobalTheory_Mum_factorPairing_diag_relAmple
 -- name    : GlobalTheory.Mum.factorPairing_diag_relAmple
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T23:59:22.662113+00:00
 -- url     : https://prove2.me/theorems/f7164806-1365-5982-8b11-5b7d06a7124b

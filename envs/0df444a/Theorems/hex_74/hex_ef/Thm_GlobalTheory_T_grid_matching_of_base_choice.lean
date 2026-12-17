@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_ef.Thm_GlobalTheory_T_grid_matching_of_base_choice
 -- name    : GlobalTheory.T.grid_matching_of_base_choice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:01:00.240116+00:00
 -- url     : https://prove2.me/theorems/74ef329a-a9cd-58e6-a57f-41fae9b845d6

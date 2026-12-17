@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_8d.Thm_GlobalTheory_HTIndex_index_points
 -- name    : GlobalTheory.HTIndex.index_points
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:44:02.066989+00:00
 -- url     : https://prove2.me/theorems/af8d4bbb-a195-5d5f-bf61-9d278a81896f

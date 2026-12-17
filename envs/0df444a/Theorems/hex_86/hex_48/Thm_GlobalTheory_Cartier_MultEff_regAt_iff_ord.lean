@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_48.Thm_GlobalTheory_Cartier_MultEff_regAt_iff_ord
 -- name    : GlobalTheory.Cartier.MultEff.regAt_iff_ord
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:42:38.098711+00:00
 -- url     : https://prove2.me/theorems/86482250-35f3-5da0-8151-3dcfa18ed1f5

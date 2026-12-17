@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_5a.Thm_GlobalTheory_FlagAmple_BorelWeil_rootEx_apply
 -- name    : GlobalTheory.FlagAmple.BorelWeil.rootEx_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:24:15.613513+00:00
 -- url     : https://prove2.me/theorems/8b5a91ca-3bac-550c-b048-45b1055118c6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_80.Thm_GlobalTheory_ShFam_GalCarry_Deg_eq_pullback_add
 -- name    : GlobalTheory.ShFam.GalCarry.Deg.eq_pullback_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:35:45.852369+00:00
 -- url     : https://prove2.me/theorems/4480ce9e-cad7-5981-ae62-a6d13c6aca0f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_bd.Thm_GlobalTheory_TwistRat_twist_mul_right
 -- name    : GlobalTheory.TwistRat.twist_mul_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:48:49.145713+00:00
 -- url     : https://prove2.me/theorems/59bd0259-d840-5167-a8cb-edf151a80008

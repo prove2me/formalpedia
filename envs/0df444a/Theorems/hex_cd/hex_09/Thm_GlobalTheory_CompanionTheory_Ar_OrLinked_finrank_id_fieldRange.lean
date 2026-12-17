@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_09.Thm_GlobalTheory_CompanionTheory_Ar_OrLinked_finrank_id_fieldRange
 -- name    : GlobalTheory.CompanionTheory.Ar.OrLinked.finrank_id_fieldRange
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:38:24.553472+00:00
 -- url     : https://prove2.me/theorems/cd094769-59bb-5c3e-8a7f-ab7e8ce9b4b6

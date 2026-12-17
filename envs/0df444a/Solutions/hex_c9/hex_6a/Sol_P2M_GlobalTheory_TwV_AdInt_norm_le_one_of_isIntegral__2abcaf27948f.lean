@@ -1,6 +1,6 @@
 -- Prove2me | solution 1 for P2M_GlobalTheory_TwV_AdInt_norm_le_one_of_isIntegral__2abcaf27948f
 -- status  : ACCEPTED   (prove)
--- author  : @ytako6706
+-- author  : @soRaX-dot-curiou5
 -- created : 2026-12-14T05:39:05.276204+00:00
 -- url     : https://prove2.me/submissions/2b4699ee-89b8-4cde-98ef-6cefe93d2224
 

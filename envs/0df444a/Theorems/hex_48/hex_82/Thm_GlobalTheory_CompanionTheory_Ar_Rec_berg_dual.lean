@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_82.Thm_GlobalTheory_CompanionTheory_Ar_Rec_berg_dual
 -- name    : GlobalTheory.CompanionTheory.Ar.Rec.berg_dual
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T21:08:51.457324+00:00
 -- url     : https://prove2.me/theorems/48827fd2-5238-5d04-a3e5-c99da6d7e02a

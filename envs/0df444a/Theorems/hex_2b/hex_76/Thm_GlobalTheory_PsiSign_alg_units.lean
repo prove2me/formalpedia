@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_76.Thm_GlobalTheory_PsiSign_alg_units
 -- name    : GlobalTheory.PsiSign.alg_units
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:18:26.82615+00:00
 -- url     : https://prove2.me/theorems/2b76723d-4221-5ccd-a648-e533e1f22f31

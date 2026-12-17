@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_77.Thm_GlobalTheory_Poinc_Sep_TorPt_exists_torus_char
 -- name    : GlobalTheory.Poinc.Sep.TorPt.exists_torus_char
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T09:56:54.607514+00:00
 -- url     : https://prove2.me/theorems/ca77d680-4a22-516e-9c3c-c697fa9d1df7

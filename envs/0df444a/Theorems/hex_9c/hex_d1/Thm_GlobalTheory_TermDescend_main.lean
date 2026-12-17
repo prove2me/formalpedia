@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_d1.Thm_GlobalTheory_TermDescend_main
 -- name    : GlobalTheory.TermDescend.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:19:18.463695+00:00
 -- url     : https://prove2.me/theorems/9cd1bd43-9dd2-5b38-8afd-21823b2b8d91

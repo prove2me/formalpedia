@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_de.Thm_GlobalTheory_ShFam_Hor_LogCh_Glob_isCoveringMap_proj
 -- name    : GlobalTheory.ShFam.Hor.LogCh.Glob.isCoveringMap_proj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:25:04.232647+00:00
 -- url     : https://prove2.me/theorems/5edeeadd-049b-501b-8086-b5433e02e9d6

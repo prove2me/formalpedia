@@ -1,6 +1,6 @@
 -- Prove2me | solution 1 for P2M_GlobalTheory_T_posSemidef_det_le_prod_diag__67146fd2a554
 -- status  : ACCEPTED   (prove)
--- author  : @ytako6706
+-- author  : @soRaX-dot-curiou5
 -- created : 2026-12-14T06:21:33.569381+00:00
 -- url     : https://prove2.me/submissions/ee76cff2-d4f1-488f-ad35-2d3c627f692c
 

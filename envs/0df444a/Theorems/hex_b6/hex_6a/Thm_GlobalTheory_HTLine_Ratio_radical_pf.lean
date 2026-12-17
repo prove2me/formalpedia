@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_6a.Thm_GlobalTheory_HTLine_Ratio_radical_pf
 -- name    : GlobalTheory.HTLine.Ratio.radical_pf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:26:06.641823+00:00
 -- url     : https://prove2.me/theorems/b66a2720-3ca8-508e-adf8-b35950fa14b5

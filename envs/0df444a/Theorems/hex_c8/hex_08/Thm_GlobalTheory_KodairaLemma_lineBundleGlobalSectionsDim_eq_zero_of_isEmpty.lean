@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_08.Thm_GlobalTheory_KodairaLemma_lineBundleGlobalSectionsDim_eq_zero_of_isEmpty
 -- name    : GlobalTheory.KodairaLemma.lineBundleGlobalSectionsDim_eq_zero_of_isEmpty
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:26:24.356613+00:00
 -- url     : https://prove2.me/theorems/c80818f0-acc5-5cb0-a6f4-0b7bfb2013d6

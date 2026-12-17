@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_c5.Thm_GlobalTheory_FlipRun_flipAt_of
 -- name    : GlobalTheory.FlipRun.flipAt_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:56:43.895484+00:00
 -- url     : https://prove2.me/theorems/c2c549b4-2023-51c4-b845-bbe5767d4d14

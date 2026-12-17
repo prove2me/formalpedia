@@ -1,6 +1,6 @@
 -- Prove2me | solution 1 for GlobalTheory.FrameLog.graph_eq
 -- status  : ACCEPTED   (prove)
--- author  : @ytako6706
+-- author  : @soRaX-dot-curiou5
 -- created : 2026-12-09T06:05:35.374591+00:00
 -- url     : https://prove2.me/submissions/75e864af-6287-40fd-b0b7-0a99f38d258e
 

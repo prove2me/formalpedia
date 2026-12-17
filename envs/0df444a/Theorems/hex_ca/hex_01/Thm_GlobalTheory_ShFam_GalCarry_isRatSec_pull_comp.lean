@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_01.Thm_GlobalTheory_ShFam_GalCarry_isRatSec_pull_comp
 -- name    : GlobalTheory.ShFam.GalCarry.isRatSec_pull_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:35:45.943492+00:00
 -- url     : https://prove2.me/theorems/ca016261-969d-51f4-bb90-55509bae542b

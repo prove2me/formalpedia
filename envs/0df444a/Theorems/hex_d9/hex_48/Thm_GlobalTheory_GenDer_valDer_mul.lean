@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_48.Thm_GlobalTheory_GenDer_valDer_mul
 -- name    : GlobalTheory.GenDer.valDer_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:43:43.180393+00:00
 -- url     : https://prove2.me/theorems/d948d7d4-54e0-53ce-b917-d4fb28d0a2a8

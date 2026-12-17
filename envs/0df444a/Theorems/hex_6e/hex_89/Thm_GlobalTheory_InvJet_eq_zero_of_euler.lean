@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_89.Thm_GlobalTheory_InvJet_eq_zero_of_euler
 -- name    : GlobalTheory.InvJet.eq_zero_of_euler
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:16:54.716615+00:00
 -- url     : https://prove2.me/theorems/6e89370e-2c0e-5acf-9014-58cbb986b9c4

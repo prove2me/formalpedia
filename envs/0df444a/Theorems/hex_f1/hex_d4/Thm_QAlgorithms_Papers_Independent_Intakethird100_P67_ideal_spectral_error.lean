@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_d4.Thm_QAlgorithms_Papers_Independent_Intakethird100_P67_ideal_spectral_error
 -- name    : QAlgorithms.Papers.Independent.Intakethird100.P67.ideal_spectral_error
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-11-01T08:55:13.788486+00:00
 -- url     : https://prove2.me/theorems/f1d4c0ad-6486-4ca3-b4a4-051d0d248d8a

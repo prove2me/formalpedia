@@ -47085,13 +47085,13 @@
 {"parent": "GlobalTheory.PrincClassSum.right_inv", "child": "Formalism.L2.Col.HiRel.symm", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.PrincClassSum.right_inv", "child": "GlobalTheory.SecRingIso.Corresp.symm", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.PrincClassSum.right_inv", "child": "GlobalTheory.QuadSymbol.NormIndex.Nm.symm", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.RunDepth.leafDepth_all_run_unconditional", "child": "Development_AbelianVarietyTheory_Proofs_UnramifiedDepth_UnramifiedCompanionChartCharacters", "via": ["statement"]}
-{"parent": "GlobalTheory.RunDepth.leafDepth_all_run_unconditional", "child": "Development_AbelianVarietyTheory_Definitions_Jets_CmQuadraticFormEqAlternatingForm", "via": ["statement"]}
-{"parent": "GlobalTheory.RunDepth.leafDepth_all_run_unconditional", "child": "Development_AbelianVarietyTheory_Proofs_UnramifiedDepth_HodgeTateInclusionChartCharacters", "via": ["statement"]}
-{"parent": "GlobalTheory.RunDepth.leafDepth_all_run_unconditional", "child": "Development_AbelianVarietyTheory_Definitions_Jets_TwoPlaces", "via": ["statement"]}
-{"parent": "GlobalTheory.RunDepth.leafDepth_all_run_unconditional", "child": "Development_AbelianVarietyTheory_Proofs_JetHarmonics_LeafDepthAllRun", "via": ["statement"]}
-{"parent": "GlobalTheory.RunDepth.leafDepth_all_run_unconditional", "child": "Development_AbelianVarietyTheory_Proofs_HeightProofs_LeafDepthAllRunUnconditional", "via": ["statement"]}
-{"parent": "GlobalTheory.RunDepth.leafDepth_all_run_unconditional", "child": "Development_AbelianVarietyTheory_Proofs_UnramifiedDepth_ColengthBoundSplitPlaceChart", "via": ["statement"]}
+{"parent": "GlobalTheory.RunDepth.leafDepth_all_run_unconditional", "child": "Development_AbelianVarietyTheory_Proofs_UnramifiedDepth_UnramifiedCompanionChartCharacters", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.RunDepth.leafDepth_all_run_unconditional", "child": "Development_AbelianVarietyTheory_Definitions_Jets_CmQuadraticFormEqAlternatingForm", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.RunDepth.leafDepth_all_run_unconditional", "child": "Development_AbelianVarietyTheory_Proofs_UnramifiedDepth_HodgeTateInclusionChartCharacters", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.RunDepth.leafDepth_all_run_unconditional", "child": "Development_AbelianVarietyTheory_Definitions_Jets_TwoPlaces", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.RunDepth.leafDepth_all_run_unconditional", "child": "Development_AbelianVarietyTheory_Proofs_JetHarmonics_LeafDepthAllRun", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.RunDepth.leafDepth_all_run_unconditional", "child": "Development_AbelianVarietyTheory_Proofs_HeightProofs_LeafDepthAllRunUnconditional", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.RunDepth.leafDepth_all_run_unconditional", "child": "Development_AbelianVarietyTheory_Proofs_UnramifiedDepth_ColengthBoundSplitPlaceChart", "via": ["solution", "statement"]}
 {"parent": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_LambdaInvolutionNeg", "child": "GroundTheory_AutomorphicForms_AnisotropicHeight", "via": ["statement"]}
 {"parent": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_LambdaInvolutionNeg", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_DegreePairingIdentity", "via": ["statement"]}
 {"parent": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_LambdaInvolutionNeg", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_MulEqOfRangeLe", "via": ["statement"]}
@@ -75400,12 +75400,12 @@
 {"parent": "GlobalTheory.T.isUnit_delta_of_prism_ideal_eq_span", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_IsUnitDeltaOfPrismIdealEqSpan", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.isUnit_delta_of_prism_ideal_eq_span", "child": "Development_AbelianVarietyTheory_Definitions_NonGaloisDescent_IsStratHom", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.isUnit_delta_of_prism_ideal_eq_span", "child": "Development_AbelianVarietyTheory_Definitions_NonGaloisDescent_DeltaStructureOfWittLengthTwoSection", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.T.depthTable_goodPrimes_of_chartForm", "child": "Formalism_LocalRingCardinality_RankBoundMonotoneInDimension", "via": ["statement"]}
-{"parent": "GlobalTheory.T.depthTable_goodPrimes_of_chartForm", "child": "Development_AbelianVarietyTheory_Proofs_JetHarmonics_DepthTableGoodPrimesOfChartFormStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.T.depthTable_goodPrimes_of_chartForm", "child": "Development_AbelianVarietyTheory_Proofs_JetHarmonics_DepthTableGoodPrimesOfChartForm", "via": ["statement"]}
-{"parent": "GlobalTheory.T.depthTable_goodPrimes_of_chartForm", "child": "Development_AbelianVarietyTheory_Definitions_Jets_CmQuadraticFormEqAlternatingForm", "via": ["statement"]}
-{"parent": "GlobalTheory.T.depthTable_goodPrimes_of_chartForm", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_PlaceDivisors_StChartF", "via": ["statement"]}
-{"parent": "GlobalTheory.T.depthTable_goodPrimes_of_chartForm", "child": "Development_AbelianVarietyTheory_Definitions_Jets_DepthNumbersThresholdEq", "via": ["statement"]}
+{"parent": "GlobalTheory.T.depthTable_goodPrimes_of_chartForm", "child": "Formalism_LocalRingCardinality_RankBoundMonotoneInDimension", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.depthTable_goodPrimes_of_chartForm", "child": "Development_AbelianVarietyTheory_Proofs_JetHarmonics_DepthTableGoodPrimesOfChartFormStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.depthTable_goodPrimes_of_chartForm", "child": "Development_AbelianVarietyTheory_Proofs_JetHarmonics_DepthTableGoodPrimesOfChartForm", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.depthTable_goodPrimes_of_chartForm", "child": "Development_AbelianVarietyTheory_Definitions_Jets_CmQuadraticFormEqAlternatingForm", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.depthTable_goodPrimes_of_chartForm", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_PlaceDivisors_StChartF", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.depthTable_goodPrimes_of_chartForm", "child": "Development_AbelianVarietyTheory_Definitions_Jets_DepthNumbersThresholdEq", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp20_k0818", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp20_k1622", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.WhittakerCentral.mp_one_left", "child": "PositivityTheory_AutomorphicForms_PublishedInputs_CuspidalContinuity_ArchimedeanCuspidal_SquareIntegrable_SSmooth", "via": ["solution", "statement"]}

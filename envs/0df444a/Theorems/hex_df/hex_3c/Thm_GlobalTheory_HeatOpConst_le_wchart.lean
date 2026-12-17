@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_3c.Thm_GlobalTheory_HeatOpConst_le_wchart
 -- name    : GlobalTheory.HeatOpConst.le_wchart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:32:53.939477+00:00
 -- url     : https://prove2.me/theorems/df3ce57b-f0af-507e-84f8-14bd2ce7dfe5

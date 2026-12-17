@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_29.Thm_GlobalTheory_QuotSep_exists_etale_restrict
 -- name    : GlobalTheory.QuotSep.exists_etale_restrict
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:21:44.573317+00:00
 -- url     : https://prove2.me/theorems/e8290906-872c-56b7-92ad-0a06ed68c084

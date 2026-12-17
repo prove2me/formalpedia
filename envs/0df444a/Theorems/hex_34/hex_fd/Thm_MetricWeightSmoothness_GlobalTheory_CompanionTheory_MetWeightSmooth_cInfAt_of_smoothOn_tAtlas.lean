@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_fd.Thm_MetricWeightSmoothness_GlobalTheory_CompanionTheory_MetWeightSmooth_cInfAt_of_smoothOn_tAtlas
 -- name    : MetricWeightSmoothness.GlobalTheory.CompanionTheory.MetWeightSmooth.cInfAt_of_smoothOn_tAtlas
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:58:12.296837+00:00
 -- url     : https://prove2.me/theorems/34fd0120-8961-5a65-9b6d-b30c68e9c448

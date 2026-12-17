@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_03.Thm_GlobalTheory_LocAcyc_torsor_trivial
 -- name    : GlobalTheory.LocAcyc.torsor_trivial
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:15:59.1451+00:00
 -- url     : https://prove2.me/theorems/490316d2-83db-55da-9573-f74758af33dc

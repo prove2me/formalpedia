@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_50.Thm_GlobalTheory_LiftClassSumPrinc_lev_eq_of
 -- name    : GlobalTheory.LiftClassSumPrinc.lev_eq_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:00:14.952483+00:00
 -- url     : https://prove2.me/theorems/f6504c03-bc08-5dcc-930b-0bd358fc4dec

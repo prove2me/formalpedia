@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_2a.Thm_GlobalTheory_ConjExph_conjV_conjV
 -- name    : GlobalTheory.ConjExph.conjV_conjV
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:39:37.287489+00:00
 -- url     : https://prove2.me/theorems/782a22bb-adf1-5fbf-8ef1-05b2a86e0057

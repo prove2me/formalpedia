@@ -1,6 +1,6 @@
 -- Prove2me | solution 1 for WeilConjectures.exists_unit_cob_of_toMatrix_diagonal
 -- status  : ACCEPTED   (prove)
--- author  : @ytako6706
+-- author  : @soRaX-dot-curiou5
 -- created : 2026-11-24T04:51:08.726272+00:00
 -- url     : https://prove2.me/submissions/438d2006-7677-4cdb-8a30-5cb040966049
 

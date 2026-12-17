@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_37.Thm_GlobalTheory_OrdCechDep_coc_tri
 -- name    : GlobalTheory.OrdCechDep.coc_tri
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:00:00.033813+00:00
 -- url     : https://prove2.me/theorems/87370a5f-c573-5181-93e5-a8490f80f1f5

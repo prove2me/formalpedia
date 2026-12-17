@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_96.Thm_GlobalTheory_AmpleModelPos_pull_fsO1_ptMap
 -- name    : GlobalTheory.AmpleModelPos.pull_fsO1_ptMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:17:36.290477+00:00
 -- url     : https://prove2.me/theorems/d696c31b-943f-533b-b014-8a7b2e8db411

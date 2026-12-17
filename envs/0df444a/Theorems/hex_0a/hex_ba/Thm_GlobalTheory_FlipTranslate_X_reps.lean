@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_ba.Thm_GlobalTheory_FlipTranslate_X_reps
 -- name    : GlobalTheory.FlipTranslate.X_reps
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:18:11.795581+00:00
 -- url     : https://prove2.me/theorems/0aba11c7-a0ec-5141-b27b-64fcb889be23

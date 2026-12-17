@@ -1,6 +1,6 @@
 -- Prove2me | solution 1 for GlobalTheory.LocalInverseProduct.fderiv_partial_eq
 -- status  : ACCEPTED   (prove)
--- author  : @ytako6706
+-- author  : @soRaX-dot-curiou5
 -- created : 2026-12-09T04:46:51.189007+00:00
 -- url     : https://prove2.me/submissions/600db65c-35b3-4578-adf2-75e0022c978d
 

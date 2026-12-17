@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_3d.Thm_GlobalTheory_DarbImage_pure_add
 -- name    : GlobalTheory.DarbImage.pure_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:26:02.790841+00:00
 -- url     : https://prove2.me/theorems/fc3d073a-0d48-5511-9387-61025da4f7c4

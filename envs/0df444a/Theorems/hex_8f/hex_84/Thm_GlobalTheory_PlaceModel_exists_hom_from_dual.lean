@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_84.Thm_GlobalTheory_PlaceModel_exists_hom_from_dual
 -- name    : GlobalTheory.PlaceModel.exists_hom_from_dual
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T20:25:44.412483+00:00
 -- url     : https://prove2.me/theorems/8f84de1e-2537-5bf5-bb06-18a3a1a46344

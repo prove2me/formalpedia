@@ -22323,25 +22323,25 @@
 {"parent": "GlobalTheory.CompanionTheory.FinitePart.mem_of_toL2_mem_irreducible", "child": "GroundTheory.Automorphic.UnitaryRep.IsInvariant.topologicalClosure", "via": ["statement"]}
 {"parent": "GlobalTheory.CompanionTheory.FinitePart.mem_of_toL2_mem_irreducible", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_NormalisedCuspFormL2Bounded", "via": ["statement"]}
 {"parent": "GlobalTheory.CompanionTheory.FinitePart.mem_of_toL2_mem_irreducible", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_ExistsNonnegBump", "via": ["statement"]}
-{"parent": "GlobalTheory.T.center_adelicUnitaryGroup_scalar_at_finitePlace", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_DatumLevelHyperspecialOffFinitePlaces", "via": ["statement"]}
-{"parent": "GlobalTheory.T.center_adelicUnitaryGroup_scalar_at_finitePlace", "child": "PI.TermsAtPtFiniteW.LeviW.gram", "via": ["statement"]}
-{"parent": "GlobalTheory.T.center_adelicUnitaryGroup_scalar_at_finitePlace", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_AutomorphicForms__ExistsNormLeHeightPow_a73f111d375ada63", "via": ["statement"]}
-{"parent": "GlobalTheory.T.center_adelicUnitaryGroup_scalar_at_finitePlace", "child": "Formalism.BasicNotions.D7.NuFull.rank", "via": ["statement"]}
-{"parent": "GlobalTheory.T.center_adelicUnitaryGroup_scalar_at_finitePlace", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_CenterAdelicUnitaryGroupScalarAtFinitePlace", "via": ["statement"]}
-{"parent": "GlobalTheory.T.center_adelicUnitaryGroup_scalar_at_finitePlace", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_SelfDualLatticeFrameChainStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.T.center_adelicUnitaryGroup_scalar_at_finitePlace", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_FinitePartMemFrameStabilizerIffLocalStabilizer", "via": ["statement"]}
-{"parent": "GlobalTheory.T.center_adelicUnitaryGroup_scalar_at_finitePlace", "child": "Formalism.FourierDecayAlt.P.AnisotropicColumnSums.gram", "via": ["statement"]}
-{"parent": "GlobalTheory.T.center_adelicUnitaryGroup_scalar_at_finitePlace", "child": "GlobalTheory.Published.HasseNorm.cm", "via": ["statement"]}
-{"parent": "GlobalTheory.T.center_adelicUnitaryGroup_scalar_at_finitePlace", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_DiscreteSeriesUnitary__DiscreteSeriesClassificationIff_9075060b63dba916", "via": ["statement"]}
-{"parent": "GlobalTheory.T.center_adelicUnitaryGroup_scalar_at_finitePlace", "child": "Formalism.FourierDecayAlt.P.CapelliTwoByTwo.gram", "via": ["statement"]}
-{"parent": "GlobalTheory.T.center_adelicUnitaryGroup_scalar_at_finitePlace", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_LocalFrameHermitianIdeal", "via": ["statement"]}
-{"parent": "GlobalTheory.T.center_adelicUnitaryGroup_scalar_at_finitePlace", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_FlagStabilizerTensors_ThmSOwn", "via": ["statement"]}
-{"parent": "GlobalTheory.T.center_adelicUnitaryGroup_scalar_at_finitePlace", "child": "Formalism.IndefR.LatticeTransfer.Lat.Tr.rank", "via": ["statement"]}
-{"parent": "GlobalTheory.T.center_adelicUnitaryGroup_scalar_at_finitePlace", "child": "Development_AbelianVarietyTheory_Definitions_LatticeFrames_Placed", "via": ["statement"]}
-{"parent": "GlobalTheory.T.center_adelicUnitaryGroup_scalar_at_finitePlace", "child": "Formalism.L2.GlobalTheoryTheory.IntegralLatticeDensity.FS.PLat.proj", "via": ["statement"]}
-{"parent": "GlobalTheory.T.center_adelicUnitaryGroup_scalar_at_finitePlace", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_CenterAdelicUnitaryGroupScalarAtFinitePlaceStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.T.center_adelicUnitaryGroup_scalar_at_finitePlace", "child": "Formalism.FourierDecayAlt.P.LEx2.L2", "via": ["statement"]}
-{"parent": "GlobalTheory.T.center_adelicUnitaryGroup_scalar_at_finitePlace", "child": "Formalism.FourierDecayAlt.P.LEx1.L2", "via": ["statement"]}
+{"parent": "GlobalTheory.T.center_adelicUnitaryGroup_scalar_at_finitePlace", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_DatumLevelHyperspecialOffFinitePlaces", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.center_adelicUnitaryGroup_scalar_at_finitePlace", "child": "PI.TermsAtPtFiniteW.LeviW.gram", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.center_adelicUnitaryGroup_scalar_at_finitePlace", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_AutomorphicForms__ExistsNormLeHeightPow_a73f111d375ada63", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.center_adelicUnitaryGroup_scalar_at_finitePlace", "child": "Formalism.BasicNotions.D7.NuFull.rank", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.center_adelicUnitaryGroup_scalar_at_finitePlace", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_CenterAdelicUnitaryGroupScalarAtFinitePlace", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.center_adelicUnitaryGroup_scalar_at_finitePlace", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_SelfDualLatticeFrameChainStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.center_adelicUnitaryGroup_scalar_at_finitePlace", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_FinitePartMemFrameStabilizerIffLocalStabilizer", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.center_adelicUnitaryGroup_scalar_at_finitePlace", "child": "Formalism.FourierDecayAlt.P.AnisotropicColumnSums.gram", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.center_adelicUnitaryGroup_scalar_at_finitePlace", "child": "GlobalTheory.Published.HasseNorm.cm", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.center_adelicUnitaryGroup_scalar_at_finitePlace", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_DiscreteSeriesUnitary__DiscreteSeriesClassificationIff_9075060b63dba916", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.center_adelicUnitaryGroup_scalar_at_finitePlace", "child": "Formalism.FourierDecayAlt.P.CapelliTwoByTwo.gram", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.center_adelicUnitaryGroup_scalar_at_finitePlace", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_LocalFrameHermitianIdeal", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.center_adelicUnitaryGroup_scalar_at_finitePlace", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_FlagStabilizerTensors_ThmSOwn", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.center_adelicUnitaryGroup_scalar_at_finitePlace", "child": "Formalism.IndefR.LatticeTransfer.Lat.Tr.rank", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.center_adelicUnitaryGroup_scalar_at_finitePlace", "child": "Development_AbelianVarietyTheory_Definitions_LatticeFrames_Placed", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.center_adelicUnitaryGroup_scalar_at_finitePlace", "child": "Formalism.L2.GlobalTheoryTheory.IntegralLatticeDensity.FS.PLat.proj", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.center_adelicUnitaryGroup_scalar_at_finitePlace", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_CenterAdelicUnitaryGroupScalarAtFinitePlaceStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.center_adelicUnitaryGroup_scalar_at_finitePlace", "child": "Formalism.FourierDecayAlt.P.LEx2.L2", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.center_adelicUnitaryGroup_scalar_at_finitePlace", "child": "Formalism.FourierDecayAlt.P.LEx1.L2", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CubeSeries.blinHom_apply", "child": "Development_AbelianVarietyTheory_Proofs_CovolumeBounds_FormalLogEqSumOfMultiplicativeParam", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CubeSeries.blinHom_apply", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_CubeRatio", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CubeSeries.blinHom_apply", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_EqOfPderivOfBlinKill", "via": ["solution", "statement"]}

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_ee.Thm_GlobalTheory_Mean4O_ChernInv_icls_fnB_congr
 -- name    : GlobalTheory.Mean4O.ChernInv.icls_fnB_congr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:29:06.67075+00:00
 -- url     : https://prove2.me/theorems/63ee8556-5bcd-5c48-9ff2-2c431917a1f7

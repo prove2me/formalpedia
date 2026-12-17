@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_2b.Thm_GlobalTheory_FlagAmple_BorelWeil_exists_conjEmb
 -- name    : GlobalTheory.FlagAmple.BorelWeil.exists_conjEmb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:39:41.152574+00:00
 -- url     : https://prove2.me/theorems/6b2b07a2-e07c-5a2d-b180-330dd9f4cd18

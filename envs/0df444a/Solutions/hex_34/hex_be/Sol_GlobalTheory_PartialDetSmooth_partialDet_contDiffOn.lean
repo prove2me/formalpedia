@@ -1,6 +1,6 @@
 -- Prove2me | solution 1 for GlobalTheory.PartialDetSmooth.partialDet_contDiffOn
 -- status  : ACCEPTED   (prove)
--- author  : @ytako6706
+-- author  : @soRaX-dot-curiou5
 -- created : 2026-12-09T11:29:22.033568+00:00
 -- url     : https://prove2.me/submissions/4d19b699-8526-4ec2-8898-7ea852783c1f
 

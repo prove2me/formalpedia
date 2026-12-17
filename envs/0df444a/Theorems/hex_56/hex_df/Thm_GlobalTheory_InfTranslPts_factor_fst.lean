@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_df.Thm_GlobalTheory_InfTranslPts_factor_fst
 -- name    : GlobalTheory.InfTranslPts.factor_fst
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:30:51.429485+00:00
 -- url     : https://prove2.me/theorems/56df85d2-42f2-59fd-bed8-b436e29ad965

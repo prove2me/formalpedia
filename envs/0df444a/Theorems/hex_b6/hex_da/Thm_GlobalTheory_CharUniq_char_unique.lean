@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_da.Thm_GlobalTheory_CharUniq_char_unique
 -- name    : GlobalTheory.CharUniq.char_unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T21:19:36.447077+00:00
 -- url     : https://prove2.me/theorems/b6da09a9-bdf3-5aa2-9346-f123f6ebd12d

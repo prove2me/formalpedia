@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_47.Thm_GlobalTheory_Mum_pullData_refines
 -- name    : GlobalTheory.Mum.pullData_refines
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:12:02.129958+00:00
 -- url     : https://prove2.me/theorems/b347e269-e82c-5afc-adb4-60b73c5bcbd2

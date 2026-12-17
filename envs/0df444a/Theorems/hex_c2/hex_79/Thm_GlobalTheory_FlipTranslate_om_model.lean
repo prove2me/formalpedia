@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_79.Thm_GlobalTheory_FlipTranslate_om_model
 -- name    : GlobalTheory.FlipTranslate.om_model
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:17:34.467808+00:00
 -- url     : https://prove2.me/theorems/c2794b22-1817-5fc3-b1d9-1c732111e5a1

@@ -1,6 +1,6 @@
 -- Prove2me | solution 1 for P2M_GlobalTheory_T_one_add_strictLower_mem_closure_transvection__9268489a7327
 -- status  : ACCEPTED   (prove)
--- author  : @ytako6706
+-- author  : @soRaX-dot-curiou5
 -- created : 2026-12-14T09:08:52.544473+00:00
 -- url     : https://prove2.me/submissions/c3e0ce2c-7cc1-4587-b33c-97729180f78d
 

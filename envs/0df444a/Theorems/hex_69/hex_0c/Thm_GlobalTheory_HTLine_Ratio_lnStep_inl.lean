@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_0c.Thm_GlobalTheory_HTLine_Ratio_lnStep_inl
 -- name    : GlobalTheory.HTLine.Ratio.lnStep_inl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:16:26.769536+00:00
 -- url     : https://prove2.me/theorems/690c5548-e939-5213-9fe9-9cf32d94b8a9

@@ -1,6 +1,6 @@
 -- Prove2me | solution 1 for PositivityTheory.Rg.BcB.SpectralAccumulation.Untw.prod_cancel
 -- status  : ACCEPTED   (prove)
--- author  : @ytako6706
+-- author  : @soRaX-dot-curiou5
 -- created : 2026-12-09T04:46:48.553311+00:00
 -- url     : https://prove2.me/submissions/e4cebd0b-6c43-4b75-82b4-456ef6f8383a
 

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_86.Thm_GlobalTheory_Poinc_Sep_MumKeep_lam_eq_zero_of_unimodular
 -- name    : GlobalTheory.Poinc.Sep.MumKeep.lam_eq_zero_of_unimodular
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:20:36.410868+00:00
 -- url     : https://prove2.me/theorems/bb8612f5-285b-5f71-9a65-bff827574348

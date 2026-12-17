@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_ac.Thm_GlobalTheory_PDForm_levLift_resMap_bij__16ac27
 -- name    : GlobalTheory.PDForm.levLift_resMap_bij
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:36:10.399302+00:00
 -- url     : https://prove2.me/theorems/16ac277a-bba8-59ca-9268-4331ed4638a3

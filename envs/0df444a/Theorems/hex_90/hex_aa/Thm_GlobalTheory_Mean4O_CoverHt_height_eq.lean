@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_aa.Thm_GlobalTheory_Mean4O_CoverHt_height_eq
 -- name    : GlobalTheory.Mean4O.CoverHt.height_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:22:51.603491+00:00
 -- url     : https://prove2.me/theorems/90aa645d-9427-5b10-a7b3-f87caedab854

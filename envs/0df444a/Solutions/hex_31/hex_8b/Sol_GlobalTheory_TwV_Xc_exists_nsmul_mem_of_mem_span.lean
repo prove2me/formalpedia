@@ -1,6 +1,6 @@
 -- Prove2me | solution 1 for GlobalTheory.TwV.Xc.exists_nsmul_mem_of_mem_span
 -- status  : ACCEPTED   (prove)
--- author  : @ytako6706
+-- author  : @soRaX-dot-curiou5
 -- created : 2026-12-14T05:55:59.166666+00:00
 -- url     : https://prove2.me/submissions/7eb43b53-f411-49b4-ac68-7bdb4dc9fbd3
 

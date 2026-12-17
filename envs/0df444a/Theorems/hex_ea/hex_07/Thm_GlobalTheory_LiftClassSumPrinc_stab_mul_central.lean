@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_07.Thm_GlobalTheory_LiftClassSumPrinc_stab_mul_central
 -- name    : GlobalTheory.LiftClassSumPrinc.stab_mul_central
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:24:42.09789+00:00
 -- url     : https://prove2.me/theorems/ea0711ec-5c8a-5e2b-99a2-86ed43bb114d

@@ -1,6 +1,6 @@
 -- Prove2me | solution 1 for MindUploadingTheory.MUT_sharp_task_broadcast_criterion
 -- status  : ACCEPTED   (prove)
--- author  : @ytako6706
+-- author  : @soRaX-dot-curiou5
 -- created : 2026-12-13T09:19:56.914237+00:00
 -- url     : https://prove2.me/submissions/4cc769c3-4ba1-4e45-9e2c-42db117b9815
 

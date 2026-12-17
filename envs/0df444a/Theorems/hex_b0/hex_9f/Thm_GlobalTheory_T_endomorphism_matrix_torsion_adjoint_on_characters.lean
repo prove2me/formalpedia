@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_9f.Thm_GlobalTheory_T_endomorphism_matrix_torsion_adjoint_on_characters
 -- name    : GlobalTheory.T.endomorphism_matrix_torsion_adjoint_on_characters
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:55:27.321812+00:00
 -- url     : https://prove2.me/theorems/b09f79c2-1228-5875-a6af-52eab841c927

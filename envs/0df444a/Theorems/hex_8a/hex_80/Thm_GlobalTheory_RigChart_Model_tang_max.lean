@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_80.Thm_GlobalTheory_RigChart_Model_tang_max
 -- name    : GlobalTheory.RigChart.Model.tang_max
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:37:33.923564+00:00
 -- url     : https://prove2.me/theorems/8a802e67-011b-590d-9185-c4ecaccb9ae4

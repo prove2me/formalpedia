@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_23.Thm_GlobalTheory_T_hodge_tate_scheme_finite
 -- name    : GlobalTheory.T.hodge_tate_scheme_finite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:01:37.046325+00:00
 -- url     : https://prove2.me/theorems/7723f456-7a5a-553d-89bd-f6a9b4da6518

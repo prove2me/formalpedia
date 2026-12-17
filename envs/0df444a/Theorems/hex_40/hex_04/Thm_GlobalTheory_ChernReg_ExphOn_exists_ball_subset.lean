@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_04.Thm_GlobalTheory_ChernReg_ExphOn_exists_ball_subset
 -- name    : GlobalTheory.ChernReg.ExphOn.exists_ball_subset
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:19:49.432711+00:00
 -- url     : https://prove2.me/theorems/40048d49-5c82-5bef-8bd4-85ba9866781f

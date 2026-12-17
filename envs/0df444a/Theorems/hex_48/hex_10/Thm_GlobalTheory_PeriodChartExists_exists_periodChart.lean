@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_10.Thm_GlobalTheory_PeriodChartExists_exists_periodChart
 -- name    : GlobalTheory.PeriodChartExists.exists_periodChart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:15:45.618719+00:00
 -- url     : https://prove2.me/theorems/4810faf5-b772-5634-9022-d5c29fc6972d

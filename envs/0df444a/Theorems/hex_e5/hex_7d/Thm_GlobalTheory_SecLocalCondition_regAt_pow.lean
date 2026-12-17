@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_7d.Thm_GlobalTheory_SecLocalCondition_regAt_pow
 -- name    : GlobalTheory.SecLocalCondition.regAt_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:42:37.785582+00:00
 -- url     : https://prove2.me/theorems/e57dace1-3903-5932-bd4c-89676a7a3d81

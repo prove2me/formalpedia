@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_a5.Thm_GlobalTheory_T_cartierDivisorPullback_support_and_effective
 -- name    : GlobalTheory.T.cartierDivisorPullback_support_and_effective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:17:11.732324+00:00
 -- url     : https://prove2.me/theorems/79a50e4c-f3ea-584f-ad21-94ba215adeaa

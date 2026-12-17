@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_b3.Thm_GlobalTheory_FlagEmb_DR_map_cell
 -- name    : GlobalTheory.FlagEmb.DR.map_cell
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:12:37.188056+00:00
 -- url     : https://prove2.me/theorems/07b3dd7f-8a2f-5049-a760-8ccdaf9aba2c

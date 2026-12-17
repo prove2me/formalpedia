@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_23.Thm_GlobalTheory_LevSpread_l1
 -- name    : GlobalTheory.LevSpread.l1
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T21:49:23.416362+00:00
 -- url     : https://prove2.me/theorems/12231df1-ab44-501c-84fb-d236e21bbeb8

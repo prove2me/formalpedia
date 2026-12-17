@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_10.Thm_GlobalTheory_RiemSmooth_contDiffOn_inv_entry
 -- name    : GlobalTheory.RiemSmooth.contDiffOn_inv_entry
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:36:27.806777+00:00
 -- url     : https://prove2.me/theorems/b110551b-bce0-578f-b72d-3778bf430414

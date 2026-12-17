@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_77.Thm_GlobalTheory_SecScalVal_val_of_secScal
 -- name    : GlobalTheory.SecScalVal.val_of_secScal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:40:53.061577+00:00
 -- url     : https://prove2.me/theorems/a6771fd9-8e55-58a4-9c0b-e5881c489138

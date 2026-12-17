@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_d3.Thm_CompanionTheory_PfDual_exists_closed_locTriv_noeth
 -- name    : CompanionTheory.PfDual.exists_closed_locTriv_noeth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:57:00.14548+00:00
 -- url     : https://prove2.me/theorems/2cd3afdf-ed5b-5643-a492-db0536084ba9

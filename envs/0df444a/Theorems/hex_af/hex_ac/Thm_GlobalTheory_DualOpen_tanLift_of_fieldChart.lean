@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_ac.Thm_GlobalTheory_DualOpen_tanLift_of_fieldChart
 -- name    : GlobalTheory.DualOpen.tanLift_of_fieldChart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T23:21:34.747634+00:00
 -- url     : https://prove2.me/theorems/afacff66-88e1-5296-be1e-5ca0da76b5dd

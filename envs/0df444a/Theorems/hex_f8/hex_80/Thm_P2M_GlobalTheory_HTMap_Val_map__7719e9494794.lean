@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_80.Thm_P2M_GlobalTheory_HTMap_Val_map__7719e9494794
 -- name    : P2M_GlobalTheory_HTMap_Val_map__7719e9494794
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:57:31.087263+00:00
 -- url     : https://prove2.me/theorems/f880e49f-e6d7-532c-a4e2-eb4df48fad8f

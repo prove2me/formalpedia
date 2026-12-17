@@ -1,6 +1,6 @@
 -- Prove2me | solution 1 for PositivityTheory.Rg.Rs.SatakeHermitian.herm_of_star
 -- status  : ACCEPTED   (prove)
--- author  : @ytako6706
+-- author  : @soRaX-dot-curiou5
 -- created : 2026-12-09T04:46:40.245355+00:00
 -- url     : https://prove2.me/submissions/dca96949-ec2e-48ab-8674-4e06e2c36355
 

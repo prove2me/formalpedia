@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_15.Thm_GlobalTheory_InteriorKS_exists_isConstK
 -- name    : GlobalTheory.InteriorKS.exists_isConstK
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T23:15:03.485701+00:00
 -- url     : https://prove2.me/theorems/321570a9-6305-586c-9d0a-c6f73e2e217e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_93.Thm_UpperTheory_functionField_essFiniteType_int
 -- name    : UpperTheory.functionField_essFiniteType_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:38:26.447512+00:00
 -- url     : https://prove2.me/theorems/6a939005-9ed5-5a5c-9efe-e24045b3a7d6

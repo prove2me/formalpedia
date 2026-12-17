@@ -1,6 +1,6 @@
 -- Prove2me | solution 1 for GlobalTheory.TanLiftPull.one_left_eq
 -- status  : ACCEPTED   (prove)
--- author  : @ytako6706
+-- author  : @soRaX-dot-curiou5
 -- created : 2026-12-14T05:17:45.999991+00:00
 -- url     : https://prove2.me/submissions/3f6432ed-0a33-4d67-af1f-933375f988f1
 

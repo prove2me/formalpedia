@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_4e.Thm_P2M_GlobalTheory_T_rational_estimate_statement__9d3d8a1dd1bd
 -- name    : P2M_GlobalTheory_T_rational_estimate_statement__9d3d8a1dd1bd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T17:58:30.769957+00:00
 -- url     : https://prove2.me/theorems/c74eb23c-7482-59aa-8a6c-80d81c9faea6

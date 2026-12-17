@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_71.Thm_GlobalTheory_AmpleApprox_relAmple_spread_subring
 -- name    : GlobalTheory.AmpleApprox.relAmple_spread_subring
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T21:59:18.993478+00:00
 -- url     : https://prove2.me/theorems/9a71819d-94a0-5fe4-9732-68cce224cf34

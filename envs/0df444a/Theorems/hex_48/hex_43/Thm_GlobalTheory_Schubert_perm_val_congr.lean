@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_43.Thm_GlobalTheory_Schubert_perm_val_congr
 -- name    : GlobalTheory.Schubert.perm_val_congr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:40:05.688049+00:00
 -- url     : https://prove2.me/theorems/4843a7eb-dbea-5745-ab18-e78425e2b917

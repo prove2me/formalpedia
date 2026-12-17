@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_0a.Thm_GlobalTheory_PointChernScale_curv_tau
 -- name    : GlobalTheory.PointChernScale.curv_tau
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:33:37.992031+00:00
 -- url     : https://prove2.me/theorems/2d0ab84d-a5a2-5cf3-a1a9-5a999b7d152a

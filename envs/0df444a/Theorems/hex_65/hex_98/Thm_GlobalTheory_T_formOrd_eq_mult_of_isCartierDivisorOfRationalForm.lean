@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_98.Thm_GlobalTheory_T_formOrd_eq_mult_of_isCartierDivisorOfRationalForm
 -- name    : GlobalTheory.T.formOrd_eq_mult_of_isCartierDivisorOfRationalForm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:24:19.507488+00:00
 -- url     : https://prove2.me/theorems/659847d2-578e-5b17-8d1e-fdf08827d57c

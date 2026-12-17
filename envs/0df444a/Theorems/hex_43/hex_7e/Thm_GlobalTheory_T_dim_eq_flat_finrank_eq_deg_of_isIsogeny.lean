@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_7e.Thm_GlobalTheory_T_dim_eq_flat_finrank_eq_deg_of_isIsogeny
 -- name    : GlobalTheory.T.dim_eq_flat_finrank_eq_deg_of_isIsogeny
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T20:03:20.136408+00:00
 -- url     : https://prove2.me/theorems/437ec7bd-ac71-50bd-96f4-89fee9d40a1c

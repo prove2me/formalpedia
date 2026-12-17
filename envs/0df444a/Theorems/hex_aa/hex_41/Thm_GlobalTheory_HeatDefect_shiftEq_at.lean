@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_41.Thm_GlobalTheory_HeatDefect_shiftEq_at
 -- name    : GlobalTheory.HeatDefect.shiftEq_at
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:50:04.164135+00:00
 -- url     : https://prove2.me/theorems/aa418a17-b46e-5e0f-801d-fffd75c8d983

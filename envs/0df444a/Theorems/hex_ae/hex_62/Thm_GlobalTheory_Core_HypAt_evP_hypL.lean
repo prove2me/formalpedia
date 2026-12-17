@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_62.Thm_GlobalTheory_Core_HypAt_evP_hypL
 -- name    : GlobalTheory.Core.HypAt.evP_hypL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:30:12.25714+00:00
 -- url     : https://prove2.me/theorems/ae62550c-9c5a-589f-b40a-aa86afbf5b55

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_3a.Thm_GlobalTheory_Mum_PolPair_exists_comb
 -- name    : GlobalTheory.Mum.PolPair.exists_comb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T23:51:47.546679+00:00
 -- url     : https://prove2.me/theorems/093a407a-bf42-5c04-b0bc-2c13435aaa09

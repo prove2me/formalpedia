@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_2f.Thm_GlobalTheory_CoefBound_cartierDivisor_mult_nsmul_eq_natCast_mul
 -- name    : GlobalTheory.CoefBound.cartierDivisor_mult_nsmul_eq_natCast_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:07:02.814658+00:00
 -- url     : https://prove2.me/theorems/5c2fb86e-97b2-572a-985c-3dd998e2d71b

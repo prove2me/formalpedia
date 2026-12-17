@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_34.Thm_GlobalTheory_SecQuot_quot_part
 -- name    : GlobalTheory.SecQuot.quot_part
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:26:44.476265+00:00
 -- url     : https://prove2.me/theorems/c034297f-9c6d-5464-af4d-16128bed955e

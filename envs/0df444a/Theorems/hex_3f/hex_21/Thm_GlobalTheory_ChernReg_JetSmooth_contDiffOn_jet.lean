@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_21.Thm_GlobalTheory_ChernReg_JetSmooth_contDiffOn_jet
 -- name    : GlobalTheory.ChernReg.JetSmooth.contDiffOn_jet
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:42:43.517621+00:00
 -- url     : https://prove2.me/theorems/3f21447a-292c-574f-98a2-71911ede06f6

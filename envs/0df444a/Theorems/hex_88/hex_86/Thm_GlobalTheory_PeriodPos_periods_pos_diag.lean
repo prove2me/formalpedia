@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_86.Thm_GlobalTheory_PeriodPos_periods_pos_diag
 -- name    : GlobalTheory.PeriodPos.periods_pos_diag
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:10:49.64333+00:00
 -- url     : https://prove2.me/theorems/8886578b-96bc-5969-9862-912b0da37554

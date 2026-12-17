@@ -1,6 +1,6 @@
 -- Prove2me | solution 1 for GlobalTheory.GalLift.Assembly.read_sum
 -- status  : ACCEPTED   (prove)
--- author  : @ytako6706
+-- author  : @soRaX-dot-curiou5
 -- created : 2026-12-09T09:44:40.607348+00:00
 -- url     : https://prove2.me/submissions/ae7a0bad-7b8c-46c5-aa6a-8e6e452750cb
 

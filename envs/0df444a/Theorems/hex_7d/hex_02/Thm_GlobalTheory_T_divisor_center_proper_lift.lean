@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_02.Thm_GlobalTheory_T_divisor_center_proper_lift
 -- name    : GlobalTheory.T.divisor_center_proper_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:14:18.59278+00:00
 -- url     : https://prove2.me/theorems/7d021b65-d54a-5234-b815-ed2cc03a1e02

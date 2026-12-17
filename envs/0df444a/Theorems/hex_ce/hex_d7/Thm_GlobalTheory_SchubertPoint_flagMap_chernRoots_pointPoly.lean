@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_d7.Thm_GlobalTheory_SchubertPoint_flagMap_chernRoots_pointPoly
 -- name    : GlobalTheory.SchubertPoint.flagMap_chernRoots_pointPoly
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:40:23.051429+00:00
 -- url     : https://prove2.me/theorems/ced7884f-d1c5-5fa3-8b25-6c34514c548a

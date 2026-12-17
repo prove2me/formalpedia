@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_bc.Thm_GlobalTheory_QuotSetup_surjective_of_isProjOver
 -- name    : GlobalTheory.QuotSetup.surjective_of_isProjOver
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:34:00.714482+00:00
 -- url     : https://prove2.me/theorems/b6bc6467-7698-53d7-8551-1922af2a85db

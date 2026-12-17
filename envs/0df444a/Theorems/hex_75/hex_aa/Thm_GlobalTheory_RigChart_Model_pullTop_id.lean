@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_aa.Thm_GlobalTheory_RigChart_Model_pullTop_id
 -- name    : GlobalTheory.RigChart.Model.pullTop_id
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:36:23.673481+00:00
 -- url     : https://prove2.me/theorems/75aa8c97-829c-5637-82a0-9a89cbe9143d

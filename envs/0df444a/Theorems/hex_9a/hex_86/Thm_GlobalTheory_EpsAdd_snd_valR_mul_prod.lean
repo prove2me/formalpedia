@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_86.Thm_GlobalTheory_EpsAdd_snd_valR_mul_prod
 -- name    : GlobalTheory.EpsAdd.snd_valR_mul_prod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:04:23.544706+00:00
 -- url     : https://prove2.me/theorems/9a867a18-d6f1-56e0-91c3-e9c5c475fc0f

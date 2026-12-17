@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_e1.Thm_GlobalTheory_LeviRelation_relFun_local
 -- name    : GlobalTheory.LeviRelation.relFun_local
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:46:50.668721+00:00
 -- url     : https://prove2.me/theorems/5de1ece8-f2c2-5866-a91d-3a8e281e136d

@@ -1,6 +1,6 @@
 -- Prove2me | solution 1 for BookProof.SqSumOuterFamily.SqFamily.truncHam_symmetricOn
 -- status  : ACCEPTED   (prove)
--- author  : @ytako6706
+-- author  : @soRaX-dot-curiou5
 -- created : 2026-12-06T06:58:51.693774+00:00
 -- url     : https://prove2.me/submissions/20d4a5cd-7322-46a7-9589-49b702933576
 

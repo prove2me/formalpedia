@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_75.Thm_GlobalTheory_UPoinc_USum_zetaN_neg_mul
 -- name    : GlobalTheory.UPoinc.USum.zetaN_neg_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:01:31.530411+00:00
 -- url     : https://prove2.me/theorems/4a7583b4-e75c-5ff9-b4b7-36a5be703525

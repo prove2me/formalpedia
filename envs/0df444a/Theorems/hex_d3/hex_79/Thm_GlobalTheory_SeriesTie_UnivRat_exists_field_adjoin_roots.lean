@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_79.Thm_GlobalTheory_SeriesTie_UnivRat_exists_field_adjoin_roots
 -- name    : GlobalTheory.SeriesTie.UnivRat.exists_field_adjoin_roots
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T21:30:04.441629+00:00
 -- url     : https://prove2.me/theorems/d379a144-78f1-58f7-a70e-2e2f3a32c36e

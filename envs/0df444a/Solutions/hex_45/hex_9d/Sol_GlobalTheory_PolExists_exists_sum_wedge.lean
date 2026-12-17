@@ -1,6 +1,6 @@
 -- Prove2me | solution 1 for GlobalTheory.PolExists.exists_sum_wedge
 -- status  : ACCEPTED   (prove)
--- author  : @ytako6706
+-- author  : @soRaX-dot-curiou5
 -- created : 2026-12-09T09:54:59.577229+00:00
 -- url     : https://prove2.me/submissions/ef5ed165-460f-4e1c-9834-861e48699207
 

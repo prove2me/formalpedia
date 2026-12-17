@@ -1,6 +1,6 @@
 -- Prove2me | solution 1 for GlobalTheory.LogKSDiv.D_notMem_smul_top
 -- status  : ACCEPTED   (prove)
--- author  : @ytako6706
+-- author  : @soRaX-dot-curiou5
 -- created : 2026-12-14T09:26:44.110701+00:00
 -- url     : https://prove2.me/submissions/38a7330b-633e-4a41-b2cd-5fae0742919a
 

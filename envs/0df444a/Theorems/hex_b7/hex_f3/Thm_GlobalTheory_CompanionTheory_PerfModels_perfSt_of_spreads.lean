@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_f3.Thm_GlobalTheory_CompanionTheory_PerfModels_perfSt_of_spreads
 -- name    : GlobalTheory.CompanionTheory.PerfModels.perfSt_of_spreads
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:35:28.887222+00:00
 -- url     : https://prove2.me/theorems/b7f3528b-9f52-5cc0-8b46-b4f9e0358e7f

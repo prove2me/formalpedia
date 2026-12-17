@@ -1,6 +1,6 @@
 -- Prove2me | solution 1 for MindUploadingTheory.mut29_viability_and_reachability_preserved
 -- status  : ACCEPTED   (prove)
--- author  : @ytako6706
+-- author  : @soRaX-dot-curiou5
 -- created : 2026-12-13T06:18:56.36466+00:00
 -- url     : https://prove2.me/submissions/51efdc99-1818-49b1-85e8-aab4b7b087a2
 

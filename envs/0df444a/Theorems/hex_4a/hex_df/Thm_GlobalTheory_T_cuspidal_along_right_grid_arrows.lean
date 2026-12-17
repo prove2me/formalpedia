@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_df.Thm_GlobalTheory_T_cuspidal_along_right_grid_arrows
 -- name    : GlobalTheory.T.cuspidal_along_right_grid_arrows
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:51:00.645224+00:00
 -- url     : https://prove2.me/theorems/4adf2361-4573-5a71-b0bd-1c79751d6024

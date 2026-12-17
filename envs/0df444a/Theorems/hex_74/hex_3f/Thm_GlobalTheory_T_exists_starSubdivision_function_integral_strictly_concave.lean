@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_3f.Thm_GlobalTheory_T_exists_starSubdivision_function_integral_strictly_concave
 -- name    : GlobalTheory.T.exists_starSubdivision_function_integral_strictly_concave
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:36:48.851338+00:00
 -- url     : https://prove2.me/theorems/743f98d3-1ebb-536d-a9c1-cc6003234195

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_3a.Thm_GlobalTheory_Mean4O_CoverHt_main
 -- name    : GlobalTheory.Mean4O.CoverHt.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:22:38.035939+00:00
 -- url     : https://prove2.me/theorems/e53a1f89-f3e0-5b61-937c-af1fd61748af

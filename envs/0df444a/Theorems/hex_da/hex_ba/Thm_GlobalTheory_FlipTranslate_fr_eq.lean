@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_ba.Thm_GlobalTheory_FlipTranslate_fr_eq
 -- name    : GlobalTheory.FlipTranslate.fr_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:18:42.56284+00:00
 -- url     : https://prove2.me/theorems/daba8753-423a-50a7-9dcd-4ad9aefcca68

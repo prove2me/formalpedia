@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_87.Thm_GlobalTheory_T_exists_flagBundle_point_carrying_of_local
 -- name    : GlobalTheory.T.exists_flagBundle_point_carrying_of_local
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T21:51:17.690262+00:00
 -- url     : https://prove2.me/theorems/b6874a5e-a49d-5c99-bec0-d8139d83193f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_15.Thm_GlobalTheory_Schubert_sign_perm_congr
 -- name    : GlobalTheory.Schubert.sign_perm_congr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:39:35.22702+00:00
 -- url     : https://prove2.me/theorems/3a157386-3e1e-5d39-a6cb-dc0b5acc5a56

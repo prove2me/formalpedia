@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_f8.Thm_GlobalTheory_Heat_AbConst_exists_locDerK
 -- name    : GlobalTheory.Heat.AbConst.exists_locDerK
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T23:00:09.957577+00:00
 -- url     : https://prove2.me/theorems/63f8618a-9ca9-5a78-8fff-b27103cc12be

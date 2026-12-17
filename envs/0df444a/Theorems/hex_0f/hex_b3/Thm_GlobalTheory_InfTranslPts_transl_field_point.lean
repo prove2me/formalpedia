@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_b3.Thm_GlobalTheory_InfTranslPts_transl_field_point
 -- name    : GlobalTheory.InfTranslPts.transl_field_point
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:26:52.535548+00:00
 -- url     : https://prove2.me/theorems/0fb33f67-b14e-5907-96f9-7bd6376c6033

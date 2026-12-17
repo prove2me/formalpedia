@@ -1,6 +1,6 @@
 -- Prove2me | solution 1 for GlobalTheory.ShFam.Spread.exists_affine_germs
 -- status  : ACCEPTED   (prove)
--- author  : @ytako6706
+-- author  : @soRaX-dot-curiou5
 -- created : 2026-12-09T11:41:55.840544+00:00
 -- url     : https://prove2.me/submissions/6d6a7554-dba7-43b7-b29f-ba9128ae5f68
 

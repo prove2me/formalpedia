@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_02.Thm_GlobalTheory_SecBGenericAgree_f_eq
 -- name    : GlobalTheory.SecBGenericAgree.f_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:40:07.063117+00:00
 -- url     : https://prove2.me/theorems/740213c0-491c-5822-b5b1-7c056b204bd4

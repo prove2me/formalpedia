@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_37.Thm_GlobalTheory_Schubert_RelKill_esymm_cons_succ
 -- name    : GlobalTheory.Schubert.RelKill.esymm_cons_succ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:39:58.194646+00:00
 -- url     : https://prove2.me/theorems/e237f3ea-bebc-5b6c-a0e9-9309c8dd05fa

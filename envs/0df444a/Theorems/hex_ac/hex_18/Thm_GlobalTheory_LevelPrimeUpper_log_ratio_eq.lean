@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_18.Thm_GlobalTheory_LevelPrimeUpper_log_ratio_eq
 -- name    : GlobalTheory.LevelPrimeUpper.log_ratio_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:51:49.975034+00:00
 -- url     : https://prove2.me/theorems/ac1898e1-b60f-5f8a-a71d-a91d689bc22f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_8e.Thm_GlobalTheory_Mem_Top_DivRec_lamAre_of_eq
 -- name    : GlobalTheory.Mem.Top.DivRec.lamAre_of_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T21:54:39.843761+00:00
 -- url     : https://prove2.me/theorems/988e9262-2227-5579-9516-b5e0735c9951

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_98.Thm_GlobalTheory_PeriodFrame_differentiableOn_combMat_of_entries
 -- name    : GlobalTheory.PeriodFrame.differentiableOn_combMat_of_entries
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:28:34.016789+00:00
 -- url     : https://prove2.me/theorems/5d981bfe-7c16-590e-b11b-b8abc0c3cafa

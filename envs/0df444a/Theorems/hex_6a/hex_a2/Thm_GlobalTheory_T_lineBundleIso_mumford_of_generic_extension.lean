@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_a2.Thm_GlobalTheory_T_lineBundleIso_mumford_of_generic_extension
 -- name    : GlobalTheory.T.lineBundleIso_mumford_of_generic_extension
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:00:16.511484+00:00
 -- url     : https://prove2.me/theorems/6aa216f0-b182-5c56-9ea7-6ee88682e62d

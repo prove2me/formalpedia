@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_91.Thm_GlobalTheory_PDForm_LevLift_qat_map_id
 -- name    : GlobalTheory.PDForm.LevLift.qat_map_id
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:23:59.372453+00:00
 -- url     : https://prove2.me/theorems/9291f799-6fdf-57c4-99c8-080f3c86c6d4

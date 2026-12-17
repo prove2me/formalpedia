@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_7c.Thm_GlobalTheory_FlipTranslate_X_pint
 -- name    : GlobalTheory.FlipTranslate.X_pint
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:17:30.159628+00:00
 -- url     : https://prove2.me/theorems/0b7c1176-12a3-5a83-b19e-a09918f90c80

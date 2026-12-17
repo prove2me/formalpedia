@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_7e.Thm_GlobalTheory_PerfectDual_isDual_of_isPerfect_of_additive
 -- name    : GlobalTheory.PerfectDual.isDual_of_isPerfect_of_additive
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:14:05.923646+00:00
 -- url     : https://prove2.me/theorems/9a7efa17-470c-517e-bfa5-8bdc2046b287

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_5e.Thm_GlobalTheory_Schubert_RelKill_flagMap_chernRoots_X
 -- name    : GlobalTheory.Schubert.RelKill.flagMap_chernRoots_X
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:39:33.377418+00:00
 -- url     : https://prove2.me/theorems/535e83c8-c38c-50bf-aafb-f479b3e7d5f9

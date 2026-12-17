@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_7d.Thm_GlobalTheory_FlipTranslate_redM_diagW
 -- name    : GlobalTheory.FlipTranslate.redM_diagW
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:05:51.370648+00:00
 -- url     : https://prove2.me/theorems/857d655b-8bc9-5442-b968-13e648583b08

@@ -1,6 +1,6 @@
 -- Prove2me | solution 1 for GlobalTheory.LieDual.exists_eq_comp
 -- status  : ACCEPTED   (prove)
--- author  : @ytako6706
+-- author  : @soRaX-dot-curiou5
 -- created : 2026-12-14T08:50:42.897735+00:00
 -- url     : https://prove2.me/submissions/7c8d63b7-da66-4082-9d53-3cb21817a9fa
 

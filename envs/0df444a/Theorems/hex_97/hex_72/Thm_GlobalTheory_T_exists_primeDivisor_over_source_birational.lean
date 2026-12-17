@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_72.Thm_GlobalTheory_T_exists_primeDivisor_over_source_birational
 -- name    : GlobalTheory.T.exists_primeDivisor_over_source_birational
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:17:47.829097+00:00
 -- url     : https://prove2.me/theorems/97726ade-aac0-51ea-8943-7473da44ed01

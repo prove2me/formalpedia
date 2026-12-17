@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_d1.Thm_GlobalTheory_Mean4O_CoverHt_finsum_lifts
 -- name    : GlobalTheory.Mean4O.CoverHt.finsum_lifts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:18:41.906201+00:00
 -- url     : https://prove2.me/theorems/72d1ea24-4cc6-57ca-89f2-a232f67b1e5e

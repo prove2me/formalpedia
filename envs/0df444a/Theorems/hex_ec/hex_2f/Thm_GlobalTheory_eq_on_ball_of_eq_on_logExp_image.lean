@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_2f.Thm_GlobalTheory_eq_on_ball_of_eq_on_logExp_image
 -- name    : GlobalTheory.eq_on_ball_of_eq_on_logExp_image
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:18:24.25305+00:00
 -- url     : https://prove2.me/theorems/ec2f551b-8234-53d5-b241-54246ee76818

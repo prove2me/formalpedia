@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_66.Thm_GlobalTheory_T_columnFieldKernel_pushforward_eq_hostKernelFunction
 -- name    : GlobalTheory.T.columnFieldKernel_pushforward_eq_hostKernelFunction
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:38:07.55221+00:00
 -- url     : https://prove2.me/theorems/c7662709-01be-5311-8332-7704bb0643db

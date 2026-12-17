@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_06.Thm_GlobalTheory_GrCl_Normal_mem_cell
 -- name    : GlobalTheory.GrCl.Normal.mem_cell
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T20:58:25.035833+00:00
 -- url     : https://prove2.me/theorems/4a06fe51-abb2-50ad-90bb-a14b599e915f

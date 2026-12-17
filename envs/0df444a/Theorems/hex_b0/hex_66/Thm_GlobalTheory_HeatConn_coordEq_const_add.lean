@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_66.Thm_GlobalTheory_HeatConn_coordEq_const_add
 -- name    : GlobalTheory.HeatConn.coordEq_const_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:03:12.569858+00:00
 -- url     : https://prove2.me/theorems/b0667ebe-6830-5df2-a863-25109836f705

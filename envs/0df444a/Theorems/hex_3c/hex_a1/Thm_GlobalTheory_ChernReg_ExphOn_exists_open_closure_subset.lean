@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_a1.Thm_GlobalTheory_ChernReg_ExphOn_exists_open_closure_subset
 -- name    : GlobalTheory.ChernReg.ExphOn.exists_open_closure_subset
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:19:01.176845+00:00
 -- url     : https://prove2.me/theorems/3ca18baf-5d58-5eb7-95dd-c7f15c74acaf

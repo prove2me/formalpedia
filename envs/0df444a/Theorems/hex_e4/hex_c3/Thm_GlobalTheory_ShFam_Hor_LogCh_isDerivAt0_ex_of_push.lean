@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_c3.Thm_GlobalTheory_ShFam_Hor_LogCh_isDerivAt0_ex_of_push
 -- name    : GlobalTheory.ShFam.Hor.LogCh.isDerivAt0_ex_of_push
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T21:17:40.946095+00:00
 -- url     : https://prove2.me/theorems/e4c3ca9b-3123-5456-9bb3-5536cbea3fc7

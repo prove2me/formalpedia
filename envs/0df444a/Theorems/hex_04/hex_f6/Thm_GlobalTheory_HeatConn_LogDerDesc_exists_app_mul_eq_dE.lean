@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_f6.Thm_GlobalTheory_HeatConn_LogDerDesc_exists_app_mul_eq_dE
 -- name    : GlobalTheory.HeatConn.LogDerDesc.exists_app_mul_eq_dE
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:03:32.389195+00:00
 -- url     : https://prove2.me/theorems/04f60967-e0c6-56dc-901e-90edd93fece6

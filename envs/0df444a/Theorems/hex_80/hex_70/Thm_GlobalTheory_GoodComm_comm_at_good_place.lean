@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_70.Thm_GlobalTheory_GoodComm_comm_at_good_place
 -- name    : GlobalTheory.GoodComm.comm_at_good_place
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:08:38.80577+00:00
 -- url     : https://prove2.me/theorems/8070c8fd-a92c-581f-8e53-d7f88d995dfc

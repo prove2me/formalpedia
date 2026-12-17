@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_4a.Thm_GlobalTheory_ResW_CexLetter_cex_spec
 -- name    : GlobalTheory.ResW.CexLetter.cex_spec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T02:48:56.156997+00:00
 -- url     : https://prove2.me/theorems/ba4a22f7-c591-511d-bbcf-1697b612bade

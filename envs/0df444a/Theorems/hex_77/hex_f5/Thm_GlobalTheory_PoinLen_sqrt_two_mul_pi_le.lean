@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_f5.Thm_GlobalTheory_PoinLen_sqrt_two_mul_pi_le
 -- name    : GlobalTheory.PoinLen.sqrt_two_mul_pi_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:12:16.951411+00:00
 -- url     : https://prove2.me/theorems/77f50d6e-908d-5059-aed5-e93f24d6585b

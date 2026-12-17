@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_0a.Thm_GlobalTheory_LKGeo_GammaUniq_isIntAf_repr
 -- name    : GlobalTheory.LKGeo.GammaUniq.isIntAf_repr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:42:54.904613+00:00
 -- url     : https://prove2.me/theorems/120add43-7098-5012-ae90-f34919e61ebb

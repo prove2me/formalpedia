@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_ed.Thm_GlobalTheory_Cartier_ratOn_res
 -- name    : GlobalTheory.Cartier.ratOn_res
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:36:28.921795+00:00
 -- url     : https://prove2.me/theorems/e5ede970-9cb6-5223-9d5c-01ffdb992ea8

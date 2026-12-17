@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_03.Thm_GlobalTheory_InvFactor_exists_basis_pull_matrix
 -- name    : GlobalTheory.InvFactor.exists_basis_pull_matrix
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:45:25.349785+00:00
 -- url     : https://prove2.me/theorems/d103406a-d24b-5018-97a7-87d4a2a86f0e

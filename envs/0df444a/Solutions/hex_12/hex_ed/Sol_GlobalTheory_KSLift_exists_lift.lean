@@ -1,6 +1,6 @@
 -- Prove2me | solution 1 for GlobalTheory.KSLift.exists_lift
 -- status  : ACCEPTED   (prove)
--- author  : @ytako6706
+-- author  : @soRaX-dot-curiou5
 -- created : 2026-12-14T09:10:11.171501+00:00
 -- url     : https://prove2.me/submissions/875175fd-a58b-4ab4-8c86-7c2c40b4e3ab
 

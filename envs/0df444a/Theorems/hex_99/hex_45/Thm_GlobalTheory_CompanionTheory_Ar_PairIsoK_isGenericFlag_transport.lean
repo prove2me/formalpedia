@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_45.Thm_GlobalTheory_CompanionTheory_Ar_PairIsoK_isGenericFlag_transport
 -- name    : GlobalTheory.CompanionTheory.Ar.PairIsoK.isGenericFlag_transport
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:29:01.792966+00:00
 -- url     : https://prove2.me/theorems/994525b7-6638-5864-b9a6-b55e48d695cd

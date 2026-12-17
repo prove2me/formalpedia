@@ -1,6 +1,6 @@
 -- Prove2me | solution 1 for GlobalTheory.InvGlue.bijective_localized
 -- status  : ACCEPTED   (prove)
--- author  : @ytako6706
+-- author  : @soRaX-dot-curiou5
 -- created : 2026-12-14T09:03:05.912626+00:00
 -- url     : https://prove2.me/submissions/d624b798-ec81-4a54-845a-d9714c48db58
 

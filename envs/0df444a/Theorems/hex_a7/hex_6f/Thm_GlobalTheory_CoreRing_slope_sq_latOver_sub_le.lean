@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_6f.Thm_GlobalTheory_CoreRing_slope_sq_latOver_sub_le
 -- name    : GlobalTheory.CoreRing.slope_sq_latOver_sub_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:43:08.954693+00:00
 -- url     : https://prove2.me/theorems/a76f0701-79f7-5163-91e4-6a1786dff173

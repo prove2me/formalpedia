@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_9f.Thm_GlobalTheory_T_diag_form_two_smul_and_ker_alt
 -- name    : GlobalTheory.T.diag_form_two_smul_and_ker_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:28:01.56946+00:00
 -- url     : https://prove2.me/theorems/249f6031-f712-5033-add2-e2835dc92928

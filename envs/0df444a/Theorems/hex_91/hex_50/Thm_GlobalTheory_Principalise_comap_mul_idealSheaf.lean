@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_50.Thm_GlobalTheory_Principalise_comap_mul_idealSheaf
 -- name    : GlobalTheory.Principalise.comap_mul_idealSheaf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:05:03.041527+00:00
 -- url     : https://prove2.me/theorems/9150389c-a79a-5978-b3f6-366ff6fe4bf8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_7e.Thm_GlobalTheory_ChartLieFrame_tanLin_res
 -- name    : GlobalTheory.ChartLieFrame.tanLin_res
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T23:18:17.589313+00:00
 -- url     : https://prove2.me/theorems/097e44ad-7725-5a4b-8c8c-49f8d68e8f23

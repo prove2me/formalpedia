@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_f1.Thm_GlobalTheory_ShFam_GalCarry_Corr_mem_range_of_forall_dominatesStalk
 -- name    : GlobalTheory.ShFam.GalCarry.Corr.mem_range_of_forall_dominatesStalk
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:29:55.162322+00:00
 -- url     : https://prove2.me/theorems/57f1ec4a-3ee0-58d6-a5cd-a4eb211e0d06

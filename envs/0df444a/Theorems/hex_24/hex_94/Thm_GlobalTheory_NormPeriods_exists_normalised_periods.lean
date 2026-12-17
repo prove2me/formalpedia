@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_94.Thm_GlobalTheory_NormPeriods_exists_normalised_periods
 -- name    : GlobalTheory.NormPeriods.exists_normalised_periods
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T20:37:00.697242+00:00
 -- url     : https://prove2.me/theorems/2494d3c1-b2a6-5d6c-96c7-889fb2219835

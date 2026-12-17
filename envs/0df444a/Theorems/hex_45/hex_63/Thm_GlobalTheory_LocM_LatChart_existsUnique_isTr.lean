@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_63.Thm_GlobalTheory_LocM_LatChart_existsUnique_isTr
 -- name    : GlobalTheory.LocM.LatChart.existsUnique_isTr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T23:25:17.676026+00:00
 -- url     : https://prove2.me/theorems/4563f1d1-002a-50f2-a7b3-28983a384477

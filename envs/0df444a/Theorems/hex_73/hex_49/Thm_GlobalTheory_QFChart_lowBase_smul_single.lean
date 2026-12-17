@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_49.Thm_GlobalTheory_QFChart_lowBase_smul_single
 -- name    : GlobalTheory.QFChart.lowBase_smul_single
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:20:55.968807+00:00
 -- url     : https://prove2.me/theorems/7349c16d-1ad9-52f2-bce0-bdd6e2e23277

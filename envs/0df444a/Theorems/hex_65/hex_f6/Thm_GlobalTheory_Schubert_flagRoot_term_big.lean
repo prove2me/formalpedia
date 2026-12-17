@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_f6.Thm_GlobalTheory_Schubert_flagRoot_term_big
 -- name    : GlobalTheory.Schubert.flagRoot_term_big
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:39:44.047663+00:00
 -- url     : https://prove2.me/theorems/65f6af8d-4e31-5f8f-b824-e8532140ecda

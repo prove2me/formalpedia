@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_46.Thm_GlobalTheory_RigChart_Model_isUnitTau_iff
 -- name    : GlobalTheory.RigChart.Model.isUnitTau_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T21:54:55.910489+00:00
 -- url     : https://prove2.me/theorems/48464a3e-c993-5abd-8248-d1e6a45f0de6

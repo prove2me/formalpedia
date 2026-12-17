@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_85.Thm_GlobalTheory_T_charts_rebased_one_off_levelPrime_killed
 -- name    : GlobalTheory.T.charts_rebased_one_off_levelPrime_killed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T05:43:11.353798+00:00
 -- url     : https://prove2.me/theorems/6585baad-85ec-594a-add7-d862092836b0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_b8.Thm_GlobalTheory_BorelParam_borel_param
 -- name    : GlobalTheory.BorelParam.borel_param
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:54:10.228483+00:00
 -- url     : https://prove2.me/theorems/1db80d43-fc3d-5a64-b251-338294fd77e5

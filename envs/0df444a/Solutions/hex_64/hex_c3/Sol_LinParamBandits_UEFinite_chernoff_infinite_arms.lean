@@ -1,6 +1,6 @@
 -- Prove2me | solution 1 for LinParamBandits.UEFinite.chernoff_infinite_arms
 -- status  : ACCEPTED   (prove)
--- author  : @ytako6706
+-- author  : @soRaX-dot-curiou5
 -- created : 2026-11-30T07:21:20.584732+00:00
 -- url     : https://prove2.me/submissions/daf4d11a-6fcd-4783-ae93-7af17a8dfe22
 

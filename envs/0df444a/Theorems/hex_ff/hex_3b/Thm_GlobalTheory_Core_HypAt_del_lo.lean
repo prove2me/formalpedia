@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_3b.Thm_GlobalTheory_Core_HypAt_del_lo
 -- name    : GlobalTheory.Core.HypAt.del_lo
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:34:05.944484+00:00
 -- url     : https://prove2.me/theorems/ff3bbf00-199d-5804-b6eb-73b261519439

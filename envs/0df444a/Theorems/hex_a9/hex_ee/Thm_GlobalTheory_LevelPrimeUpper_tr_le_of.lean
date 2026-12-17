@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_ee.Thm_GlobalTheory_LevelPrimeUpper_tr_le_of
 -- name    : GlobalTheory.LevelPrimeUpper.tr_le_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:51:52.817571+00:00
 -- url     : https://prove2.me/theorems/a9ee0a0e-1cce-5c35-98e6-fd7c51e383ef

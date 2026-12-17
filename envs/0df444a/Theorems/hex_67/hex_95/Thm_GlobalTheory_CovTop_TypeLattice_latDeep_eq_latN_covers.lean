@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_95.Thm_GlobalTheory_CovTop_TypeLattice_latDeep_eq_latN_covers
 -- name    : GlobalTheory.CovTop.TypeLattice.latDeep_eq_latN_covers
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:42:15.10155+00:00
 -- url     : https://prove2.me/theorems/6795383e-f10c-5926-a518-1f8af69c1819

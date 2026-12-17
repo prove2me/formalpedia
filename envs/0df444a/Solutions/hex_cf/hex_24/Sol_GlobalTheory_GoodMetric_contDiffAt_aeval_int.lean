@@ -1,6 +1,6 @@
 -- Prove2me | solution 1 for GlobalTheory.GoodMetric.contDiffAt_aeval_int
 -- status  : ACCEPTED   (prove)
--- author  : @ytako6706
+-- author  : @soRaX-dot-curiou5
 -- created : 2026-12-09T06:07:45.838779+00:00
 -- url     : https://prove2.me/submissions/85f2e300-3a29-452b-9f47-9f313b6af611
 

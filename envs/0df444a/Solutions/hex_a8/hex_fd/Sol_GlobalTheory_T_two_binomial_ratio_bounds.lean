@@ -1,6 +1,6 @@
 -- Prove2me | solution 1 for GlobalTheory.T.two_binomial_ratio_bounds
 -- status  : ACCEPTED   (prove)
--- author  : @ytako6706
+-- author  : @soRaX-dot-curiou5
 -- created : 2026-12-14T07:52:23.432184+00:00
 -- url     : https://prove2.me/submissions/0fa2ecd4-2d31-4901-816d-690131a26d87
 

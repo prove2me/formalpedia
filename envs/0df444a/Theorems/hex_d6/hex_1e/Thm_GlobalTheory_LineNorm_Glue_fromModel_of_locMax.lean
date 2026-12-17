@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_1e.Thm_GlobalTheory_LineNorm_Glue_fromModel_of_locMax
 -- name    : GlobalTheory.LineNorm.Glue.fromModel_of_locMax
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T20:33:48.958973+00:00
 -- url     : https://prove2.me/theorems/d61e3fe8-e85a-51de-9055-321897c38693

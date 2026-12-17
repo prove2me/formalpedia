@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_51.Thm_GlobalTheory_FlipTranslate_base_facts
 -- name    : GlobalTheory.FlipTranslate.base_facts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:17:31.617058+00:00
 -- url     : https://prove2.me/theorems/c051fa90-48e5-5e7f-bf77-ccbfc897a050

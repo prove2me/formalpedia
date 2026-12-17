@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_ca.Thm_GlobalTheory_BcUnique_DdcTrace_loc_bcFld
 -- name    : GlobalTheory.BcUnique.DdcTrace.loc_bcFld
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T23:28:02.482504+00:00
 -- url     : https://prove2.me/theorems/eacae551-490a-5464-9b6a-6ae15de29d8f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_5b.Thm_GlobalTheory_CMKernel_hasSigFrames_of_isGram
 -- name    : GlobalTheory.CMKernel.hasSigFrames_of_isGram
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:56:11.912327+00:00
 -- url     : https://prove2.me/theorems/8f5b1d46-c8ea-518b-b85c-0b68dafa9ed9

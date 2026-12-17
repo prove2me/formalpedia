@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_66.Thm_GlobalTheory_PDForm_LevLift_qat_rr
 -- name    : GlobalTheory.PDForm.LevLift.qat_rr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:29:58.569354+00:00
 -- url     : https://prove2.me/theorems/ff668a6d-6ad8-509a-8b35-c0ae4ae17ca9

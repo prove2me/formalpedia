@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_35.Thm_GlobalTheory_ShFam_Pad_Pull_exists_unit
 -- name    : GlobalTheory.ShFam.Pad.Pull.exists_unit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:18:58.016863+00:00
 -- url     : https://prove2.me/theorems/2335261e-7f16-5297-a9d7-a51df6473da5

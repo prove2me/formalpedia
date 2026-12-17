@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_60.Thm_GlobalTheory_CompanionTheory_Ar_HcptFlat_eigSp_eq_iInf
 -- name    : GlobalTheory.CompanionTheory.Ar.HcptFlat.eigSp_eq_iInf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:00:39.764265+00:00
 -- url     : https://prove2.me/theorems/15605ff9-1985-57d1-b7b6-ec3aeff9d022

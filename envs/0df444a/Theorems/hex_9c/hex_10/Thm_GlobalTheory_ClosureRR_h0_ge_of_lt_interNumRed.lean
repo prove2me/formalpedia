@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_10.Thm_GlobalTheory_ClosureRR_h0_ge_of_lt_interNumRed
 -- name    : GlobalTheory.ClosureRR.h0_ge_of_lt_interNumRed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:06:36.094975+00:00
 -- url     : https://prove2.me/theorems/9c10b049-a2e2-5400-931f-decca2b835ff

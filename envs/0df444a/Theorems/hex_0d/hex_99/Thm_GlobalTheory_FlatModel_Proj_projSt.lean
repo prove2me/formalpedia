@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_99.Thm_GlobalTheory_FlatModel_Proj_projSt
 -- name    : GlobalTheory.FlatModel.Proj.projSt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T23:27:24.910494+00:00
 -- url     : https://prove2.me/theorems/0d991393-7867-540c-b9a1-0822255d4c5f

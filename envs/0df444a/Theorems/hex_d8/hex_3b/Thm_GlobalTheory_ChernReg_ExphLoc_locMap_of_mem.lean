@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_3b.Thm_GlobalTheory_ChernReg_ExphLoc_locMap_of_mem
 -- name    : GlobalTheory.ChernReg.ExphLoc.locMap_of_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:17:01.663349+00:00
 -- url     : https://prove2.me/theorems/d83bb54a-f762-53fe-80ac-9519676a8c81

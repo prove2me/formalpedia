@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_21.Thm_GlobalTheory_Poinc_Sep_MumKeep_exists_fibre_point
 -- name    : GlobalTheory.Poinc.Sep.MumKeep.exists_fibre_point
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:46:25.564571+00:00
 -- url     : https://prove2.me/theorems/ea2153a7-586d-5f53-bd3c-c3644071247a

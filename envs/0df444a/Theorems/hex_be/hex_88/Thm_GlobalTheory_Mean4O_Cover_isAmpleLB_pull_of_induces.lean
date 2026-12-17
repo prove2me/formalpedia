@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_88.Thm_GlobalTheory_Mean4O_Cover_isAmpleLB_pull_of_induces
 -- name    : GlobalTheory.Mean4O.Cover.isAmpleLB_pull_of_induces
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:28:29.949061+00:00
 -- url     : https://prove2.me/theorems/be888c3e-6737-5e72-8dec-d721ff5f0610

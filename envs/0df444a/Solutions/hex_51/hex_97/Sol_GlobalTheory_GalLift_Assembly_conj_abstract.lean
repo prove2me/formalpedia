@@ -1,6 +1,6 @@
 -- Prove2me | solution 1 for GlobalTheory.GalLift.Assembly.conj_abstract
 -- status  : ACCEPTED   (prove)
--- author  : @ytako6706
+-- author  : @soRaX-dot-curiou5
 -- created : 2026-12-09T11:41:59.016592+00:00
 -- url     : https://prove2.me/submissions/ef45ff44-1243-4048-a3bc-23d67d05a304
 

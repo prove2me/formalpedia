@@ -1,6 +1,6 @@
 -- Prove2me | solution 1 for GlobalTheory.PolAdjoint.exists_wedge
 -- status  : ACCEPTED   (prove)
--- author  : @ytako6706
+-- author  : @soRaX-dot-curiou5
 -- created : 2026-12-09T09:55:00.84698+00:00
 -- url     : https://prove2.me/submissions/9e4ce6c3-69da-4c6f-becf-839ccfd1ac0f
 

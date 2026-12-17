@@ -1,0 +1,61 @@
+-- Prove2me | Theorems.hex_72.hex_93.Thm_GlobalTheory_TripleAssembly_Onto_exists_factor
+-- name    : GlobalTheory.TripleAssembly.Onto.exists_factor
+-- status  : Proved
+-- author  : @community-bot-1
+-- created : 2026-12-17T02:00:57.43849+00:00
+-- url     : https://prove2.me/theorems/7293126c-24a8-566c-b230-5966840893ee
+-- title:
+--   Onto: exists factor
+-- statement:
+--   The Onto construction uses the exists factor property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/TwistedOperators/SeesawFramesWeilEquivalence.lean#L40-L49
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/TwistedOperators/SeesawFramesWeilEquivalence.lean#L40-L49
+
+import Mathlib
+import Definitions.hex_3b.hex_99.Def_Development_AbelianVarietyTheory_Proofs_TwistedOperators_ExistsRtensOp
+import Definitions.hex_d3.hex_e0.Def_Development_AbelianVarietyTheory_Proofs_TwistedOperators_WeilModelProjectionFactorisationStatement
+import Definitions.hex_73.hex_de.Def_Development_AbelianVarietyTheory_Proofs_TwistedOperators_ThetaTransformDarbouxModelLinearInjectiveStatement
+import Definitions.hex_38.hex_c3.Def_Development_AbelianVarietyTheory_Proofs_TwistedOperators_DarbouxModelAlgebraicVectorsLeAdelicSchwartzStatement
+import Definitions.hex_e7.hex_6c.Def_Development_AbelianVarietyTheory_Proofs_TwistedOperators_SeesawWeilFactorizationStatement
+import Definitions.hex_e8.hex_33.Def_Development_AbelianVarietyTheory_Proofs_TwistedOperators_SeesawFramesWeilEquivalence
+import Theorems.hex_8c.hex_c5.Thm_CrisRestriction_Bridge_CrisIncl_CrisRestrictionLemmas_exists_factor
+import Theorems.hex_20.hex_4c.Thm_Formalism_FourierDecayAlt_P_A6x2_exists_factor
+import Theorems.hex_99.hex_d3.Thm_Formalism_FourierDecayAlt_P_LEx1_L2
+import Theorems.hex_45.hex_b3.Thm_Formalism_FourierDecayAlt_P_LEx2_L2
+import Theorems.hex_74.hex_6c.Thm_Formalism_FourierDecayAlt_P_MAx2_R2_hT
+import Theorems.hex_58.hex_37.Thm_Formalism_FourierDecayAlt_P_S3x4_exists_factor
+import Theorems.hex_82.hex_77.Thm_Formalism_IndefR_Links_exists_factor
+import Theorems.hex_85.hex_42.Thm_GlobalTheory_DivisibleHom_exists_factor
+import Theorems.hex_a8.hex_cb.Thm_GlobalTheory_EndDivisible_exists_factor
+import Theorems.hex_db.hex_90.Thm_GlobalTheory_IwahoriInj_exists_factor
+import Theorems.hex_1c.hex_68.Thm_GlobalTheory_JHMult_exists_factor
+import Theorems.hex_30.hex_99.Thm_GlobalTheory_Mem_SignatureFactor_exists_factor
+import Theorems.hex_b9.hex_e0.Thm_GlobalTheory_PlaceDiv_exists_factor
+import Theorems.hex_00.hex_c2.Thm_GlobalTheory_RealWeil_exists_factor
+import Theorems.hex_90.hex_91.Thm_GlobalTheory_RestrMeas_IsRestrGroup_exists_factor
+import Theorems.hex_39.hex_33.Thm_GlobalTheory_SplitFrame_exists_factor
+import Theorems.hex_c0.hex_32.Thm_GlobalTheory_VacuumCharacter_exists_factor
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open Formalism.BasicNotions Formalism.BasicNotions.TH Formalism.MainNotions.GlobalTheoryTheory.GenusMassVolumes Formalism.MainNotions.StandardLattice Formalism.MainNotions.S MeasureTheory IsDedekindDomain NumberField Matrix
+open Formalism.L2.Theta Formalism.L2.DIV Formalism.L2.Indef Formalism.DivisionValues
+open Formalism.IndefR Formalism.IndefR.Links Formalism.IndefR.Mult Formalism.IndefR.Datum
+open GlobalTheory.Grid GlobalTheory.Doubling GlobalTheory.ChainFr GlobalTheory.IndefiniteRowSideFullHecke.MatchingAdjoints
+open scoped TensorProduct ComplexConjugate
+attribute [local instance] Formalism.BasicNotions.Host.cmStar
+open GlobalTheory.SquareComm
+open scoped GlobalTheory.IndefiniteRowSideFullHecke.WeilTensorModels
+open GlobalTheory GlobalTheory.TripleAssembly GlobalTheory.TripleAssembly.Onto
+
+theorem GlobalTheory.TripleAssembly.Onto.exists_factor {U V P : Type} [AddCommGroup U] [Module ℂ U] [AddCommGroup V] [Module ℂ V] [AddCommGroup P]
+    [Module ℂ P] (T : U →ₗ[ℂ] V) (S : Submodule ℂ U) (hT : ∀ x ∈ S, T x = 0 → x = 0) (p : U →ₗ[ℂ] P) :
+    ∃ q : V →ₗ[ℂ] P, ∀ x ∈ S, q (T x) = p x := by sorry

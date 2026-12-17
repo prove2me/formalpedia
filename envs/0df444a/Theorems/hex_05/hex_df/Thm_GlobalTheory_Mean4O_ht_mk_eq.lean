@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_df.Thm_GlobalTheory_Mean4O_ht_mk_eq
 -- name    : GlobalTheory.Mean4O.ht_mk_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:45:44.802562+00:00
 -- url     : https://prove2.me/theorems/05df4271-dca6-5959-b6ae-ecef90c5f257

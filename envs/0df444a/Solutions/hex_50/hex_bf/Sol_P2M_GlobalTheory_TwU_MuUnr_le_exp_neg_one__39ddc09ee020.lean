@@ -1,6 +1,6 @@
 -- Prove2me | solution 1 for P2M_GlobalTheory_TwU_MuUnr_le_exp_neg_one__39ddc09ee020
 -- status  : ACCEPTED   (prove)
--- author  : @ytako6706
+-- author  : @soRaX-dot-curiou5
 -- created : 2026-12-14T06:10:34.729083+00:00
 -- url     : https://prove2.me/submissions/168a706c-7733-49f1-8353-fa4ee946329d
 

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_4c.Thm_GlobalTheory_Mem_R3_LinkLev_levels_of_twArgs
 -- name    : GlobalTheory.Mem.R3.LinkLev.levels_of_twArgs
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:33:24.532229+00:00
 -- url     : https://prove2.me/theorems/ae4ca0c7-dc1e-5902-8dec-e68e7f6fb3d0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_fd.Thm_GlobalTheory_GenDer_valDer_add
 -- name    : GlobalTheory.GenDer.valDer_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:47:31.305094+00:00
 -- url     : https://prove2.me/theorems/f4fd0098-4576-5c8c-ab76-d2e2badf9bd6

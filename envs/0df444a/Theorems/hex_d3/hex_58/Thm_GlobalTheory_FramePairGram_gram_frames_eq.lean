@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_58.Thm_GlobalTheory_FramePairGram_gram_frames_eq
 -- name    : GlobalTheory.FramePairGram.gram_frames_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:58:15.568058+00:00
 -- url     : https://prove2.me/theorems/d358cc2b-7ecc-59a6-9078-2a3990c2dfe4

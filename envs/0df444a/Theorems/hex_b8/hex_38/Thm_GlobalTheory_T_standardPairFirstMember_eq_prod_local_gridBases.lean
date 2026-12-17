@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_38.Thm_GlobalTheory_T_standardPairFirstMember_eq_prod_local_gridBases
 -- name    : GlobalTheory.T.standardPairFirstMember_eq_prod_local_gridBases
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:46:37.897387+00:00
 -- url     : https://prove2.me/theorems/b83811ad-32cc-596a-97bc-b89385e97fab

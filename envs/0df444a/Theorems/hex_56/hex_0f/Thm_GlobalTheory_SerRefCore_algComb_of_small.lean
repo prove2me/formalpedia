@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_0f.Thm_GlobalTheory_SerRefCore_algComb_of_small
 -- name    : GlobalTheory.SerRefCore.algComb_of_small
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:42:22.774026+00:00
 -- url     : https://prove2.me/theorems/560f467e-1d6d-5ff3-b9e3-18805fdfc457

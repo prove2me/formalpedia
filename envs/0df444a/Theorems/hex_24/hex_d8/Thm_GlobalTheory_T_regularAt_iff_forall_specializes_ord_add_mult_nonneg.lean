@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_d8.Thm_GlobalTheory_T_regularAt_iff_forall_specializes_ord_add_mult_nonneg
 -- name    : GlobalTheory.T.regularAt_iff_forall_specializes_ord_add_mult_nonneg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:58:31.457946+00:00
 -- url     : https://prove2.me/theorems/24d86823-efd0-5de1-be5d-b8c8589b61a8

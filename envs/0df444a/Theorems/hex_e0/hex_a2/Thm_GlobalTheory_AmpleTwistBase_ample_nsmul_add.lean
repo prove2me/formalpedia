@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_a2.Thm_GlobalTheory_AmpleTwistBase_ample_nsmul_add
 -- name    : GlobalTheory.AmpleTwistBase.ample_nsmul_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:24:46.657482+00:00
 -- url     : https://prove2.me/theorems/e0a2ec50-7fde-52a3-af10-31862e4d2718

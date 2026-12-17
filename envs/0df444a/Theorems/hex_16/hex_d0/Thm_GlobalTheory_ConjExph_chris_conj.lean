@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_d0.Thm_GlobalTheory_ConjExph_chris_conj
 -- name    : GlobalTheory.ConjExph.chris_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:07:31.065727+00:00
 -- url     : https://prove2.me/theorems/16d08e33-9198-59fb-825b-2e6dc474349d

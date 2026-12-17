@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_a2.Thm_GlobalTheory_DblVac_eigen_eq_one
 -- name    : GlobalTheory.DblVac.eigen_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T08:52:04.994964+00:00
 -- url     : https://prove2.me/theorems/60a26454-940a-51b5-bf91-7ed94d38fe31

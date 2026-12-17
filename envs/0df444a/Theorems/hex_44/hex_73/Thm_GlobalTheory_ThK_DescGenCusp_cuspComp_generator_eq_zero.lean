@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_73.Thm_GlobalTheory_ThK_DescGenCusp_cuspComp_generator_eq_zero
 -- name    : GlobalTheory.ThK.DescGenCusp.cuspComp_generator_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:45:43.406712+00:00
 -- url     : https://prove2.me/theorems/447378cc-21ce-5db4-bc76-184c58797988

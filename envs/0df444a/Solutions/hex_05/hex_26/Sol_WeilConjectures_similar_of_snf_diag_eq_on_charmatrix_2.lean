@@ -1,6 +1,6 @@
 -- Prove2me | solution 2 for WeilConjectures.similar_of_snf_diag_eq_on_charmatrix
 -- status  : ACCEPTED   (prove)
--- author  : @ytako6706
+-- author  : @soRaX-dot-curiou5
 -- created : 2026-11-24T05:28:44.558713+00:00
 -- url     : https://prove2.me/submissions/f938700b-c840-4e2f-8c4c-be5c7de1c28a
 

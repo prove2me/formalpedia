@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_14.Thm_GlobalTheory_PotIso_constFn_one_c
 -- name    : GlobalTheory.PotIso.constFn_one_c
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:32:18.927636+00:00
 -- url     : https://prove2.me/theorems/2114e6a8-0957-5b27-bac1-a5ecf628b542

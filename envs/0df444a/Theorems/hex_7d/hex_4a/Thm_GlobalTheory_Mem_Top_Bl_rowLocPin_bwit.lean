@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_4a.Thm_GlobalTheory_Mem_Top_Bl_rowLocPin_bwit
 -- name    : GlobalTheory.Mem.Top.Bl.rowLocPin_bwit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T23:51:29.79408+00:00
 -- url     : https://prove2.me/theorems/7d4a0360-7d01-59c6-a1be-84e929e7519f

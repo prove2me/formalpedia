@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_51.Thm_GlobalTheory_KerPhase_exists_adForm_eq_phase_smul
 -- name    : GlobalTheory.KerPhase.exists_adForm_eq_phase_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T23:17:35.141485+00:00
 -- url     : https://prove2.me/theorems/0e517b71-ab70-5b2a-b4f6-178a9d6db362

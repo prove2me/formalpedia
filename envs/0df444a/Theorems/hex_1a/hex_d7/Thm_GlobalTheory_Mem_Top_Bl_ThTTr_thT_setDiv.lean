@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_d7.Thm_GlobalTheory_Mem_Top_Bl_ThTTr_thT_setDiv
 -- name    : GlobalTheory.Mem.Top.Bl.ThTTr.thT_setDiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T23:50:38.327811+00:00
 -- url     : https://prove2.me/theorems/1ad7b32f-fd47-5a66-85d2-bc56acbc7abe

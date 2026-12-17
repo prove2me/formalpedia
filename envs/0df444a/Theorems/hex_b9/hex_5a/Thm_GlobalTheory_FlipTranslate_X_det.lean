@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_5a.Thm_GlobalTheory_FlipTranslate_X_det
 -- name    : GlobalTheory.FlipTranslate.X_det
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:17:35.634542+00:00
 -- url     : https://prove2.me/theorems/b95a2efb-bac6-5fed-90f2-16048f157b12

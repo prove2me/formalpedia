@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_46.Thm_GlobalTheory_PolTensEven_pt_negQ
 -- name    : GlobalTheory.PolTensEven.pt_negQ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:18:59.998478+00:00
 -- url     : https://prove2.me/theorems/84461cdb-a40a-5794-9470-9fd2e02e29fa

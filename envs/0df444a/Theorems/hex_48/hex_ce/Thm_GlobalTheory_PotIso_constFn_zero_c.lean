@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_ce.Thm_GlobalTheory_PotIso_constFn_zero_c
 -- name    : GlobalTheory.PotIso.constFn_zero_c
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:33:34.339621+00:00
 -- url     : https://prove2.me/theorems/48ce8ffc-8255-5644-af7b-d8294cdae978

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_47.Thm_GlobalTheory_ShFam_Pad_NModel_capDeg_vp_eq_sum
 -- name    : GlobalTheory.ShFam.Pad.NModel.capDeg_vp_eq_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:16:40.848943+00:00
 -- url     : https://prove2.me/theorems/3b47ce87-ba40-59ff-81f5-2f271c884976

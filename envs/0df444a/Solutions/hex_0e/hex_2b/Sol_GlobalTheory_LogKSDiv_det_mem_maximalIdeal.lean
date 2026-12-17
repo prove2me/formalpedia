@@ -1,6 +1,6 @@
 -- Prove2me | solution 1 for GlobalTheory.LogKSDiv.det_mem_maximalIdeal
 -- status  : ACCEPTED   (prove)
--- author  : @ytako6706
+-- author  : @soRaX-dot-curiou5
 -- created : 2026-12-14T09:18:59.508546+00:00
 -- url     : https://prove2.me/submissions/bcae2c1b-67cd-460a-8ef2-55775e682708
 

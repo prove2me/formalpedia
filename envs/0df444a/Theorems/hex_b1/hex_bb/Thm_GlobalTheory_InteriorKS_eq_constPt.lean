@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_bb.Thm_GlobalTheory_InteriorKS_eq_constPt
 -- name    : GlobalTheory.InteriorKS.eq_constPt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T23:14:47.740075+00:00
 -- url     : https://prove2.me/theorems/b1bbc509-875a-5da8-984d-ad6ad17522c1

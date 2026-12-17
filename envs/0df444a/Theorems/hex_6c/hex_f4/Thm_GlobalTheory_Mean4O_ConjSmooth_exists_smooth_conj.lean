@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_f4.Thm_GlobalTheory_Mean4O_ConjSmooth_exists_smooth_conj
 -- name    : GlobalTheory.Mean4O.ConjSmooth.exists_smooth_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:18:58.299478+00:00
 -- url     : https://prove2.me/theorems/6cf46740-f567-5146-95ef-65be90bbbcd4

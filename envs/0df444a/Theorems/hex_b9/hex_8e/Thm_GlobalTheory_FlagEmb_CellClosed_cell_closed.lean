@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_8e.Thm_GlobalTheory_FlagEmb_CellClosed_cell_closed
 -- name    : GlobalTheory.FlagEmb.CellClosed.cell_closed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T20:18:35.581709+00:00
 -- url     : https://prove2.me/theorems/b98e656b-1bb6-5c34-998f-fd8ed3d3ad35

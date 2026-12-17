@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_48.Thm_GlobalTheory_Cartier_ratOn_regularAt
 -- name    : GlobalTheory.Cartier.ratOn_regularAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:37:51.216828+00:00
 -- url     : https://prove2.me/theorems/324846f6-335e-586a-89cb-e70587a8c83f

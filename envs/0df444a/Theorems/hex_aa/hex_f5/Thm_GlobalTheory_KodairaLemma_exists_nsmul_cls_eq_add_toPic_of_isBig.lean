@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_f5.Thm_GlobalTheory_KodairaLemma_exists_nsmul_cls_eq_add_toPic_of_isBig
 -- name    : GlobalTheory.KodairaLemma.exists_nsmul_cls_eq_add_toPic_of_isBig
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:23:49.200646+00:00
 -- url     : https://prove2.me/theorems/aaf55326-350b-555e-adf4-4658d0025b73

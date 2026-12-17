@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_6c.Thm_GlobalTheory_T_oneMap_all_tuples_over_core_of_rankBound
 -- name    : GlobalTheory.T.oneMap_all_tuples_over_core_of_rankBound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T14:13:06.255587+00:00
 -- url     : https://prove2.me/theorems/e86c6bf1-6558-5818-b237-314586de0f13

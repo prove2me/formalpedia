@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_28.Thm_GlobalTheory_PotIso_isPullback_pr
 -- name    : GlobalTheory.PotIso.isPullback_pr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:34:53.09337+00:00
 -- url     : https://prove2.me/theorems/ee287231-2e33-5a47-9aad-69fc144a5296

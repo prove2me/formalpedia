@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_c4.Thm_GlobalTheory_ShFam_GalCarry_map_alg
 -- name    : GlobalTheory.ShFam.GalCarry.map_alg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T21:14:39.417848+00:00
 -- url     : https://prove2.me/theorems/45c4a1c6-14cd-5c97-a219-1ec008b31329

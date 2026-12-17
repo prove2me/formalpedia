@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_33.Thm_GlobalTheory_TwistRat_isRat_twist
 -- name    : GlobalTheory.TwistRat.isRat_twist
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:48:51.788926+00:00
 -- url     : https://prove2.me/theorems/72332e30-90af-5efe-bad2-b2b4f7eaf654

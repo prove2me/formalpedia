@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_2c.Thm_GlobalTheory_HodgeGramGen_gram_orth
 -- name    : GlobalTheory.HodgeGramGen.gram_orth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:13:31.75043+00:00
 -- url     : https://prove2.me/theorems/ed2cd63b-530e-58ab-88d3-4c66cf2295c6

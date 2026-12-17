@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_76.Thm_GlobalTheory_T_rank_condition_all_members
 -- name    : GlobalTheory.T.rank_condition_all_members
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:32:22.089594+00:00
 -- url     : https://prove2.me/theorems/9776580b-32fa-5977-aa4e-1f51abeaa67f

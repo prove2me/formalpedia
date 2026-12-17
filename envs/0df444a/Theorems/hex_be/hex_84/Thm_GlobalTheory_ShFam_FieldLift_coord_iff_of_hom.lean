@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_84.Thm_GlobalTheory_ShFam_FieldLift_coord_iff_of_hom
 -- name    : GlobalTheory.ShFam.FieldLift.coord_iff_of_hom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:32:03.922534+00:00
 -- url     : https://prove2.me/theorems/be840e5f-270a-5d45-8c1e-8581e6b7d005

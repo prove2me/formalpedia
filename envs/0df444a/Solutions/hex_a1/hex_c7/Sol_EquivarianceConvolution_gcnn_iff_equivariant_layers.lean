@@ -1,6 +1,6 @@
 -- Prove2me | solution 1 for EquivarianceConvolution.gcnn_iff_equivariant_layers
 -- status  : ACCEPTED   (prove)
--- author  : @ytako6706
+-- author  : @soRaX-dot-curiou5
 -- created : 2026-11-24T07:00:50.043065+00:00
 -- url     : https://prove2.me/submissions/d866f4f7-d9b4-42c2-83d1-ab496b522c12
 

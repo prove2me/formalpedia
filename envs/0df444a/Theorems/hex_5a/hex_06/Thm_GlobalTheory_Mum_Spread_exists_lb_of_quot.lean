@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_06.Thm_GlobalTheory_Mum_Spread_exists_lb_of_quot
 -- name    : GlobalTheory.Mum.Spread.exists_lb_of_quot
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:31:45.585331+00:00
 -- url     : https://prove2.me/theorems/5a06adac-b86a-5750-975d-977d7b624765

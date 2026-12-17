@@ -1,6 +1,6 @@
 -- Prove2me | solution 1 for GlobalTheory.LastVertexLoc.block_of_sum
 -- status  : ACCEPTED   (prove)
--- author  : @ytako6706
+-- author  : @soRaX-dot-curiou5
 -- created : 2026-12-14T08:50:46.007762+00:00
 -- url     : https://prove2.me/submissions/fe548ce7-c682-4c5a-aec7-b39d75c98ff8
 

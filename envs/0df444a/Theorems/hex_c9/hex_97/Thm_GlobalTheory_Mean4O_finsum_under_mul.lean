@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_97.Thm_GlobalTheory_Mean4O_finsum_under_mul
 -- name    : GlobalTheory.Mean4O.finsum_under_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:21:26.063486+00:00
 -- url     : https://prove2.me/theorems/c9971a5c-380b-5122-97da-6329b55d1e95

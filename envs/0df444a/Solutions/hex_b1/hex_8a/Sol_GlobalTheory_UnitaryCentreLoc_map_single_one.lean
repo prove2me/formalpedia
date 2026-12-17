@@ -1,6 +1,6 @@
 -- Prove2me | solution 1 for GlobalTheory.UnitaryCentreLoc.map_single_one
 -- status  : ACCEPTED   (prove)
--- author  : @ytako6706
+-- author  : @soRaX-dot-curiou5
 -- created : 2026-12-14T05:19:26.067985+00:00
 -- url     : https://prove2.me/submissions/f6c7bc28-1fb8-40a1-ad93-8e9abdc9aefa
 

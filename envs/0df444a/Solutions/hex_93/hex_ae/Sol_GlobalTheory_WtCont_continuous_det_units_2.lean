@@ -1,6 +1,6 @@
 -- Prove2me | solution 2 for GlobalTheory.WtCont.continuous_det_units
 -- status  : ACCEPTED   (prove)
--- author  : @ytako6706
+-- author  : @soRaX-dot-curiou5
 -- created : 2026-12-10T11:58:23.360637+00:00
 -- url     : https://prove2.me/submissions/b0b7ff5f-1673-47ab-afb9-22fbb46c44c4
 

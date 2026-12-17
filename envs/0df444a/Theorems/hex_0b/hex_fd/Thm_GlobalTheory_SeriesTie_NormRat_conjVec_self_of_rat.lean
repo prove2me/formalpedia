@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_fd.Thm_GlobalTheory_SeriesTie_NormRat_conjVec_self_of_rat
 -- name    : GlobalTheory.SeriesTie.NormRat.conjVec_self_of_rat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:39:07.702065+00:00
 -- url     : https://prove2.me/theorems/0bfd6000-3a03-56a2-93a6-2059db9d5401

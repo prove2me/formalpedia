@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_4e.Thm_GlobalTheory_PushIdeal_mem_ideal_of
 -- name    : GlobalTheory.PushIdeal.mem_ideal_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:36:11.474883+00:00
 -- url     : https://prove2.me/theorems/1f4e383e-e72a-5cc9-b62b-ff9b942fe0c3

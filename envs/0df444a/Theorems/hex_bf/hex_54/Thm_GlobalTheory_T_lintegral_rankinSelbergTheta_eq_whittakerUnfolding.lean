@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_54.Thm_GlobalTheory_T_lintegral_rankinSelbergTheta_eq_whittakerUnfolding
 -- name    : GlobalTheory.T.lintegral_rankinSelbergTheta_eq_whittakerUnfolding
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:34:50.133313+00:00
 -- url     : https://prove2.me/theorems/bf54cc95-e5cb-56be-a133-9b328c29feb4

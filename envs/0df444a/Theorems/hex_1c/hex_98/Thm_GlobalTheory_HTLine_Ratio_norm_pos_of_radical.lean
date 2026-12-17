@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_98.Thm_GlobalTheory_HTLine_Ratio_norm_pos_of_radical
 -- name    : GlobalTheory.HTLine.Ratio.norm_pos_of_radical
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:26:43.358401+00:00
 -- url     : https://prove2.me/theorems/1c9802b2-79ba-53ee-af97-2eeabdde67e4

@@ -1,6 +1,6 @@
 -- Prove2me | solution 1 for MBRLGuarantees.meta_algorithm_monotone
 -- status  : ACCEPTED   (prove)
--- author  : @ytako6706
+-- author  : @soRaX-dot-curiou5
 -- created : 2026-11-25T09:48:55.084809+00:00
 -- url     : https://prove2.me/submissions/641599b6-0ae2-45d9-a58a-9540baa4dc74
 

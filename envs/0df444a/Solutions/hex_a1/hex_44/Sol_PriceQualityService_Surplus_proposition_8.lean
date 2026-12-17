@@ -1,6 +1,6 @@
 -- Prove2me | solution 1 for PriceQualityService.Surplus.proposition_8
 -- status  : ACCEPTED   (prove)
--- author  : @ytako6706
+-- author  : @soRaX-dot-curiou5
 -- created : 2026-12-09T04:32:04.614018+00:00
 -- url     : https://prove2.me/submissions/761d02ee-7dad-400f-8106-ac9f9e01c416
 

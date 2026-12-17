@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_26.Thm_GlobalTheory_ChartDerBd_deriv_bdParam_mem_span
 -- name    : GlobalTheory.ChartDerBd.deriv_bdParam_mem_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:04:24.498714+00:00
 -- url     : https://prove2.me/theorems/cb2612c3-68e5-5cde-80cc-27ce651e9905

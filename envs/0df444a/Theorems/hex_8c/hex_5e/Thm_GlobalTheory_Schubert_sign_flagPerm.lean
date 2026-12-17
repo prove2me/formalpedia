@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_5e.Thm_GlobalTheory_Schubert_sign_flagPerm
 -- name    : GlobalTheory.Schubert.sign_flagPerm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:42:24.773956+00:00
 -- url     : https://prove2.me/theorems/8c5e46d1-462e-5489-8f0b-9b19a2e84fa6

@@ -1,6 +1,6 @@
 -- Prove2me | solution 1 for GlobalTheory.KeyUnitGood.exists_unit_of_map
 -- status  : ACCEPTED   (prove)
--- author  : @ytako6706
+-- author  : @soRaX-dot-curiou5
 -- created : 2026-12-14T08:53:23.144131+00:00
 -- url     : https://prove2.me/submissions/c646b466-ff05-4d27-83dc-87396542aab2
 

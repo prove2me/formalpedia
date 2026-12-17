@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_25.Thm_GlobalTheory_LevelPrimeUpper_eventually_rpow_ge_hundred_and_le_exp
 -- name    : GlobalTheory.LevelPrimeUpper.eventually_rpow_ge_hundred_and_le_exp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:51:30.886394+00:00
 -- url     : https://prove2.me/theorems/2025ca8b-6332-5670-bf80-0da30841c053

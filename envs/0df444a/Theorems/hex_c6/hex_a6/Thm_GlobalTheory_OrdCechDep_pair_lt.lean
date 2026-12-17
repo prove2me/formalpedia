@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_a6.Thm_GlobalTheory_OrdCechDep_pair_lt
 -- name    : GlobalTheory.OrdCechDep.pair_lt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T23:59:54.536479+00:00
 -- url     : https://prove2.me/theorems/c6a6ed5b-5ee2-554c-90f9-cb3f15c2218c

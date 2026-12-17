@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_f2.Thm_GlobalTheory_T_deformation_class_has_representative
 -- name    : GlobalTheory.T.deformation_class_has_representative
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:38:00.582283+00:00
 -- url     : https://prove2.me/theorems/08f2acf6-520d-5aed-8620-b49ef11c3b54

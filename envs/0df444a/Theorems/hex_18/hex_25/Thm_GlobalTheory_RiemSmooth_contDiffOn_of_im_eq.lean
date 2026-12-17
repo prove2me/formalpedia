@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_25.Thm_GlobalTheory_RiemSmooth_contDiffOn_of_im_eq
 -- name    : GlobalTheory.RiemSmooth.contDiffOn_of_im_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:34:20.14129+00:00
 -- url     : https://prove2.me/theorems/1825e424-d07f-5042-bfd1-226758f16e78

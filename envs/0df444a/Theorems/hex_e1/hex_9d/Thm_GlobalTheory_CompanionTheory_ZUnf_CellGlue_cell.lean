@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_9d.Thm_GlobalTheory_CompanionTheory_ZUnf_CellGlue_cell
 -- name    : GlobalTheory.CompanionTheory.ZUnf.CellGlue.cell
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T11:43:10.116082+00:00
 -- url     : https://prove2.me/theorems/e19d3e1d-b372-5b29-9442-56cd4041bbd4

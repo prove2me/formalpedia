@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_ae.Thm_GlobalTheory_T_unfoldingExpansion_productFunction_fixed_by_Kplus
 -- name    : GlobalTheory.T.unfoldingExpansion_productFunction_fixed_by_Kplus
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:44:43.865+00:00
 -- url     : https://prove2.me/theorems/faaec0e8-ce19-52e3-b05b-a97df5503941

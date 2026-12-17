@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_88.Thm_GlobalTheory_ShFam_pn_metsOf_none
 -- name    : GlobalTheory.ShFam.pn_metsOf_none
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T20:51:18.507633+00:00
 -- url     : https://prove2.me/theorems/75884318-1b36-58cd-97c5-4e485e85a2f0

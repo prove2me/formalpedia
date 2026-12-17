@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_56.Thm_GlobalTheory_RootSum_divOf_root
 -- name    : GlobalTheory.RootSum.divOf_root
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:39:25.108506+00:00
 -- url     : https://prove2.me/theorems/6b565843-b2a1-55e8-8941-56557e83b34c

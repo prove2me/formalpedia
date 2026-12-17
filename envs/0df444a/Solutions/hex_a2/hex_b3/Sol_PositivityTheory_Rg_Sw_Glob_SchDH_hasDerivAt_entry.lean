@@ -1,6 +1,6 @@
 -- Prove2me | solution 1 for PositivityTheory.Rg.Sw.Glob.SchDH.hasDerivAt_entry
 -- status  : ACCEPTED   (prove)
--- author  : @ytako6706
+-- author  : @soRaX-dot-curiou5
 -- created : 2026-12-14T05:58:07.940027+00:00
 -- url     : https://prove2.me/submissions/1e3b76ca-7abd-4303-a354-ad94655143be
 

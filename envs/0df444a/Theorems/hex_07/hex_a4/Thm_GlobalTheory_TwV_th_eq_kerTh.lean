@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_a4.Thm_GlobalTheory_TwV_th_eq_kerTh
 -- name    : GlobalTheory.TwV.th_eq_kerTh
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:45:56.340383+00:00
 -- url     : https://prove2.me/theorems/07a46e57-924f-5670-a057-76359beb9369

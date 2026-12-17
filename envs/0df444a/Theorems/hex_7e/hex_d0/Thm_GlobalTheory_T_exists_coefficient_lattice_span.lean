@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_d0.Thm_GlobalTheory_T_exists_coefficient_lattice_span
 -- name    : GlobalTheory.T.exists_coefficient_lattice_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:06:35.831241+00:00
 -- url     : https://prove2.me/theorems/7ed068c4-9ad6-5c4c-94ae-04a1d675d78f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_bd.Thm_GlobalTheory_T_log_measure_ratio_le
 -- name    : GlobalTheory.T.log_measure_ratio_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:39:56.183939+00:00
 -- url     : https://prove2.me/theorems/dfbd4591-c9e0-50c3-8ebd-1a2edb08f808

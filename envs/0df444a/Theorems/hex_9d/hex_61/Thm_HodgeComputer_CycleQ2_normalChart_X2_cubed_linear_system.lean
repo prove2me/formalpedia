@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_61.Thm_HodgeComputer_CycleQ2_normalChart_X2_cubed_linear_system
 -- name    : HodgeComputer.CycleQ2.normalChart_X2_cubed_linear_system
--- status  : Open
+-- status  : Disproved
 -- author  : @pageman
 -- created : 2026-11-24T17:01:26.747627+00:00
 -- url     : https://prove2.me/theorems/9d61a7a7-7131-42df-99dc-7b9dc57a83d2

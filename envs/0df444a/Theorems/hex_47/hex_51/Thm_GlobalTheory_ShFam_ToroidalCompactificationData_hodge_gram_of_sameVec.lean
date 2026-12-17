@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_51.Thm_GlobalTheory_ShFam_ToroidalCompactificationData_hodge_gram_of_sameVec
 -- name    : GlobalTheory.ShFam.ToroidalCompactificationData.hodge_gram_of_sameVec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T21:28:21.189418+00:00
 -- url     : https://prove2.me/theorems/47512db1-181c-5d42-8049-d81d465c1822

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_c9.Thm_GlobalTheory_HodgeMin_exists_nsmul_eq_zero
 -- name    : GlobalTheory.HodgeMin.exists_nsmul_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T23:16:02.316558+00:00
 -- url     : https://prove2.me/theorems/e2c90aae-a86c-5752-91c1-37c454f0d9eb

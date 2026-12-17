@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_46.Thm_NewTensor_G_eq_christoffel_antisymm
 -- name    : NewTensor.G_eq_christoffel_antisymm
--- status  : Open
+-- status  : Proved
 -- author  : @LG
 -- created : 2026-12-16T17:26:36.274327+00:00
 -- url     : https://prove2.me/theorems/ab46d6e5-850f-5603-b920-b497e0703ed4

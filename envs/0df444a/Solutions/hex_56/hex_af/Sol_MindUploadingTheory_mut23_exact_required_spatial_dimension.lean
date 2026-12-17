@@ -1,6 +1,6 @@
 -- Prove2me | solution 1 for MindUploadingTheory.mut23_exact_required_spatial_dimension
 -- status  : ACCEPTED   (prove)
--- author  : @ytako6706
+-- author  : @soRaX-dot-curiou5
 -- created : 2026-12-13T06:39:28.597301+00:00
 -- url     : https://prove2.me/submissions/0f8c1326-ab4b-4cfa-89cb-850f22d6ffc8
 

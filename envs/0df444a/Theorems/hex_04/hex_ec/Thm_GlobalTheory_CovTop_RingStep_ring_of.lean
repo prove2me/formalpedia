@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_ec.Thm_GlobalTheory_CovTop_RingStep_ring_of
 -- name    : GlobalTheory.CovTop.RingStep.ring_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:51:06.333948+00:00
 -- url     : https://prove2.me/theorems/04ecc080-d857-590b-979e-c28b53b9a5dc

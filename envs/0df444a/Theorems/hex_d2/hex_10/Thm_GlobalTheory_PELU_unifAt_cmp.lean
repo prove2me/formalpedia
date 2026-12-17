@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_10.Thm_GlobalTheory_PELU_unifAt_cmp
 -- name    : GlobalTheory.PELU.unifAt_cmp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:13:29.260896+00:00
 -- url     : https://prove2.me/theorems/d210767e-753f-57ad-8efe-7fb3e3141b52

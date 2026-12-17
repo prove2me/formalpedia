@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_1a.Thm_GlobalTheory_Mem_R3_GeoExProof_geoExV_of_top
 -- name    : GlobalTheory.Mem.R3.GeoExProof.geoExV_of_top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T12:12:42.28167+00:00
 -- url     : https://prove2.me/theorems/fa1af426-a563-5d3f-a8fd-09eda2d16c59

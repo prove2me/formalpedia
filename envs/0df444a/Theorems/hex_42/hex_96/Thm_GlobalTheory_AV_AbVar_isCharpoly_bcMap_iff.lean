@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_96.Thm_GlobalTheory_AV_AbVar_isCharpoly_bcMap_iff
 -- name    : GlobalTheory.AV.AbVar.isCharpoly_bcMap_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T21:23:43.395626+00:00
 -- url     : https://prove2.me/theorems/42964830-0222-5aa7-8ce2-e92438a84f36

@@ -75913,11 +75913,11 @@
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsFractionConstantPeriodRatioPolarised", "child": "P2M_GlobalTheory_exists_free_tensor_of_isUnit__5f2cbf569555", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsFractionConstantPeriodRatioPolarised", "child": "P2M_UpperTheory_Reformulated_B_CommonMajorizingLattice_majLattice_common__06b6d465f20d", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsFractionConstantPeriodRatioPolarised", "child": "P2M_GlobalTheory_exists_etale_lift_of_isSeparable__dcb8f7dde308", "via": ["statement"]}
-{"parent": "GlobalTheory.T.rational_estimate_statement", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_RationalEstimateStatementStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.T.rational_estimate_statement", "child": "Formalism.FourierDecayAlt.P.LEx2.L2", "via": ["statement"]}
-{"parent": "GlobalTheory.T.rational_estimate_statement", "child": "Formalism.FourierDecayAlt.P.LEx1.L2", "via": ["statement"]}
-{"parent": "GlobalTheory.T.rational_estimate_statement", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_RationalEstimateStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.T.rational_estimate_statement", "child": "Development_AbelianVarietyTheory_Statements_PlaceShiftStatements_SingleIndexPlacesAreTwisted", "via": ["statement"]}
+{"parent": "GlobalTheory.T.rational_estimate_statement", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_RationalEstimateStatementStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.rational_estimate_statement", "child": "Formalism.FourierDecayAlt.P.LEx2.L2", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.rational_estimate_statement", "child": "Formalism.FourierDecayAlt.P.LEx1.L2", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.rational_estimate_statement", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_RationalEstimateStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.rational_estimate_statement", "child": "Development_AbelianVarietyTheory_Statements_PlaceShiftStatements_SingleIndexPlacesAreTwisted", "via": ["solution", "statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_IsFreeGenWedgeFormOfFormallyEtaleMvPolynomial", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_IsTopFormFrameBaseCoordinatesAddVariablesEtale", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_IsFreeGenWedgeFormOfFormallyEtaleMvPolynomial", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_ExistsAlgHomOfIsBaseChange", "via": ["statement"]}
 {"parent": "GlobalTheory.CharRankZ.finrank_int_le_min", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_HasLinForms", "via": ["solution", "statement"]}

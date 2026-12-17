@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_40.Thm_GlobalTheory_T_complexUniformisations_same_point_differ_by_isometry
 -- name    : GlobalTheory.T.complexUniformisations_same_point_differ_by_isometry
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:23:10.927131+00:00
 -- url     : https://prove2.me/theorems/82402a6f-9c25-5d0c-a347-5c947014af39

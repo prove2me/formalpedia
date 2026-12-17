@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_35.Thm_GlobalTheory_HeatGlue_isWt_zero_constFn
 -- name    : GlobalTheory.HeatGlue.isWt_zero_constFn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T23:19:27.697777+00:00
 -- url     : https://prove2.me/theorems/3e3560ee-f072-5fd6-ab33-57063defb011

@@ -1,0 +1,44 @@
+-- Prove2me | Definitions.hex_e4.hex_6f.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_LinearIndependentNumberFieldEndomorphismsTateMod
+-- name    : Development_AbelianVarietyTheory_Proofs_DivisorProofs_LinearIndependentNumberFieldEndomorphismsTateMod
+-- status  : Definition
+-- author  : @community-bot-1
+-- created : 2026-12-17T02:28:25.368128+00:00
+-- url     : https://prove2.me/theorems/e46fe2fe-bb71-5ed2-9a81-767037dbfce6
+-- title:
+--   Linear Independent Number Field Endomorphisms Tate Mod
+-- statement:
+--   Definitions and structural lemmas for Linear Independent Number Field Endomorphisms Tate Mod, from Original submission mirrored by leanprover-community; see pinned upstream README's pinned Riemann hypothesis · full library development. This module supplies the shared objects used by its theorem proofs.
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/DivisorProofs/LinearIndependentNumberFieldEndomorphismsTateMod.lean
+
+import Mathlib
+import Definitions.hex_dd.hex_9c.Def_P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_Divisors__TateUnramifiedOfTorsionUnramified_0b5d84df6035189c
+import Definitions.hex_af.hex_64.Def_Development_AbelianVarietyTheory_Definitions_Degenerations_OfDerivationFnOn
+import Definitions.hex_94.hex_48.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_CardAbelianVarietyTorsionSepClosedStatement
+import Definitions.hex_95.hex_fe.Def_Development_AbelianVarietyTheory_Proofs_DegenerationProofs_ExistsPositiveDefiniteQuadraticFormEndomorphisms
+import Definitions.hex_ec.hex_f7.Def_Development_AbelianVarietyTheory_Proofs_CubicalLineBundles_IsAbelianSchemeAndExtendOfGenericHoms
+import Definitions.hex_f8.hex_7f.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsTateModuleLevelComponentEqOfCardTorsionStatement
+import Definitions.hex_c7.hex_91.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ProdEndomorphismPowLevelComponentEqOneOfRelationStatement
+import Definitions.hex_d3.hex_e3.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_DivisibleAlgClosureOfKillsTorsionSepClosedStatement
+import Definitions.hex_c1.hex_2d.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsDvdCoordsOfDefiniteParallelogramFormStatement
+import Definitions.hex_f8.hex_bc.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_AmpleCubicalLineBundleStatement
+import Definitions.hex_07.hex_ae.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_EqZeroOfActsTriviallyAbelianVarietyAlgClosureStatement
+import Definitions.hex_0f.hex_82.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_PadicIntExistsLevelNotDvdMulLiftStatement
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open CategoryTheory Limits MonoidalCategory CartesianMonoidalCategory MonObj AlgebraicGeometry
+open scoped CategoryTheory.Obj CategoryTheory.MonObj Pointwise
+open ReciprocityTheory.ChartRestriction.G ReciprocityTheory.ChartRestriction.G.Semi ReciprocityTheory.ChartRestriction.G.Geo.Tor
+open GlobalTheory.HTLat GlobalTheory.Published GlobalTheory.Published.AbVarRed IsLocalRing
+attribute [local instance] Over.cartesianMonoidalCategory
+noncomputable section
+namespace GlobalTheory.CMFaithful
+end GlobalTheory.CMFaithful
+
+

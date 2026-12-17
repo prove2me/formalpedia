@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_20.Thm_GlobalTheory_PartFlat_lift_part
 -- name    : GlobalTheory.PartFlat.lift_part
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:51:31.732874+00:00
 -- url     : https://prove2.me/theorems/55201f46-43fb-5cd1-8232-2eec8d2db312

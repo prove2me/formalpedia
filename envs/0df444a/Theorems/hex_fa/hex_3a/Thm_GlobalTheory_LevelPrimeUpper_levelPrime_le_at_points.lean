@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_3a.Thm_GlobalTheory_LevelPrimeUpper_levelPrime_le_at_points
 -- name    : GlobalTheory.LevelPrimeUpper.levelPrime_le_at_points
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:47:08.054706+00:00
 -- url     : https://prove2.me/theorems/fa3ab06f-fb3a-5d6c-945f-41fde7ea0181

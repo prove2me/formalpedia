@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_af.Thm_GlobalTheory_HodgeGramGen_cast_cols_map
 -- name    : GlobalTheory.HodgeGramGen.cast_cols_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:16:05.78607+00:00
 -- url     : https://prove2.me/theorems/b4af6483-aa05-5855-aed3-35ad6db7aa08

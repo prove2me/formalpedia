@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_04.Thm_GlobalTheory_Principalise_comapIdealAffine
 -- name    : GlobalTheory.Principalise.comapIdealAffine
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T21:45:15.59249+00:00
 -- url     : https://prove2.me/theorems/1e04303f-e7c7-53fd-942d-863816e0f4d6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_7a.Thm_GlobalTheory_HTLine_exists_small_chart
 -- name    : GlobalTheory.HTLine.exists_small_chart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T23:01:34.909229+00:00
 -- url     : https://prove2.me/theorems/af7a4968-5f81-5b20-b8a6-913f0e255c81

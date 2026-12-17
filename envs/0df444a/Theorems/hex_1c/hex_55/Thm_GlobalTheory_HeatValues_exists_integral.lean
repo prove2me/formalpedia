@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_55.Thm_GlobalTheory_HeatValues_exists_integral
 -- name    : GlobalTheory.HeatValues.exists_integral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:14:13.065025+00:00
 -- url     : https://prove2.me/theorems/1c55e119-1416-5f18-95b4-0719a325e946

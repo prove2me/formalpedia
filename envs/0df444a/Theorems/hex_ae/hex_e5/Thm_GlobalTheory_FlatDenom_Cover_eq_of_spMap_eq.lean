@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_e5.Thm_GlobalTheory_FlatDenom_Cover_eq_of_spMap_eq
 -- name    : GlobalTheory.FlatDenom.Cover.eq_of_spMap_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:15:31.907483+00:00
 -- url     : https://prove2.me/theorems/aee54601-deaa-51ef-98b5-2fb7a4765155

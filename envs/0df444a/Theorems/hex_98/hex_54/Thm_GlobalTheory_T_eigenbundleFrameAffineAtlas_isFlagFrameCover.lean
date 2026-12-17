@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_54.Thm_GlobalTheory_T_eigenbundleFrameAffineAtlas_isFlagFrameCover
 -- name    : GlobalTheory.T.eigenbundleFrameAffineAtlas_isFlagFrameCover
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T21:58:45.012848+00:00
 -- url     : https://prove2.me/theorems/98542e25-276f-536c-bff4-ac1ea45f39e1

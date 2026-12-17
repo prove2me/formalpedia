@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_61.Thm_GlobalTheory_HTLine_Ratio_pf_pair
 -- name    : GlobalTheory.HTLine.Ratio.pf_pair
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:07:26.962667+00:00
 -- url     : https://prove2.me/theorems/3e61c9ec-e1d7-50b4-a566-1f62778720f4

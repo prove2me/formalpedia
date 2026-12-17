@@ -1,6 +1,6 @@
 -- Prove2me | solution 1 for GlobalTheory.GalLift.Assembly.norm_of_pow
 -- status  : ACCEPTED   (prove)
--- author  : @ytako6706
+-- author  : @soRaX-dot-curiou5
 -- created : 2026-12-09T04:46:39.084348+00:00
 -- url     : https://prove2.me/submissions/3df30f9e-4bb6-4598-a718-225610b4632c
 

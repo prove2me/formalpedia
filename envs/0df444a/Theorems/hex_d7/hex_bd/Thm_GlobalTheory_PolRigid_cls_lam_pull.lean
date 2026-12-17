@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_bd.Thm_GlobalTheory_PolRigid_cls_lam_pull
 -- name    : GlobalTheory.PolRigid.cls_lam_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:40:18.413685+00:00
 -- url     : https://prove2.me/theorems/d7bd846c-af53-5907-9c29-6f955a296ade

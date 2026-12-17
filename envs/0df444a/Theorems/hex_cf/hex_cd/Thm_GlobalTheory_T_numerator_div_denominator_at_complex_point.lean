@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_cd.Thm_GlobalTheory_T_numerator_div_denominator_at_complex_point
 -- name    : GlobalTheory.T.numerator_div_denominator_at_complex_point
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:04:02.994928+00:00
 -- url     : https://prove2.me/theorems/cfcd3b39-ceb3-5c8d-a298-87f6b4ff3737

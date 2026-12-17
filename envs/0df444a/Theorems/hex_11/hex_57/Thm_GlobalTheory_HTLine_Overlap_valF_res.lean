@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_57.Thm_GlobalTheory_HTLine_Overlap_valF_res
 -- name    : GlobalTheory.HTLine.Overlap.valF_res
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:15:41.66849+00:00
 -- url     : https://prove2.me/theorems/11579766-6ee8-53f4-b5c3-a9772ad1bf12

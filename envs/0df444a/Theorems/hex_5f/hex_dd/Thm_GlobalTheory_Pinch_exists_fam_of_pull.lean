@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_dd.Thm_GlobalTheory_Pinch_exists_fam_of_pull
 -- name    : GlobalTheory.Pinch.exists_fam_of_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:13:20.426391+00:00
 -- url     : https://prove2.me/theorems/5fdd9190-60f6-58a1-9da2-9a8f744b8846

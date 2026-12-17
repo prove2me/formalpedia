@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_d4.Thm_GlobalTheory_ChartLieFrame_rep_of_cover
 -- name    : GlobalTheory.ChartLieFrame.rep_of_cover
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T23:27:34.471791+00:00
 -- url     : https://prove2.me/theorems/69d44a1f-d714-5313-badc-326c570c3155

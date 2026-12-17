@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_33.Thm_GlobalTheory_T_realising_polynomial_blockwise_homogeneous
 -- name    : GlobalTheory.T.realising_polynomial_blockwise_homogeneous
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T09:33:04.369596+00:00
 -- url     : https://prove2.me/theorems/ad3370f1-d20b-5c00-bb01-e81972e1d0f2

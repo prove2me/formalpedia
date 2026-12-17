@@ -1,6 +1,6 @@
 -- Prove2me | solution 1 for GlobalTheory.TorsConst.eq_zeroScale_of_pow_eq_one_of_affine_fieldAction
 -- status  : ACCEPTED   (prove)
--- author  : @ytako6706
+-- author  : @soRaX-dot-curiou5
 -- created : 2026-12-09T10:10:32.717154+00:00
 -- url     : https://prove2.me/submissions/2882ea61-26fe-4b93-95b7-d8da53fdae15
 

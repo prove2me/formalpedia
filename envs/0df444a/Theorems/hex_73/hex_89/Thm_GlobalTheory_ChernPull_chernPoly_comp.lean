@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_89.Thm_GlobalTheory_ChernPull_chernPoly_comp
 -- name    : GlobalTheory.ChernPull.chernPoly_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T23:09:37.099487+00:00
 -- url     : https://prove2.me/theorems/7389ab73-5ee1-51f3-a138-afb4dc5210ee

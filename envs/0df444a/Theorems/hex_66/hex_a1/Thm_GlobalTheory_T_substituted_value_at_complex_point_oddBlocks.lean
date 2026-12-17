@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_a1.Thm_GlobalTheory_T_substituted_value_at_complex_point_oddBlocks
 -- name    : GlobalTheory.T.substituted_value_at_complex_point_oddBlocks
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:41:24.715875+00:00
 -- url     : https://prove2.me/theorems/66a16faa-c788-5b07-83b5-d4c5b2022f86

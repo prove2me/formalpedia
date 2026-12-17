@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_37.Thm_GlobalTheory_T_arith_variety_hodge_prime_degree
 -- name    : GlobalTheory.T.arith_variety_hodge_prime_degree
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:16:45.640667+00:00
 -- url     : https://prove2.me/theorems/b537aa99-1165-5fa1-95f6-f0088c37aa50

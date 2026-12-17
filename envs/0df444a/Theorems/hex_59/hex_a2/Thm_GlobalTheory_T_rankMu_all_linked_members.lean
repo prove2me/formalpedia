@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_a2.Thm_GlobalTheory_T_rankMu_all_linked_members
 -- name    : GlobalTheory.T.rankMu_all_linked_members
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:07:22.008494+00:00
 -- url     : https://prove2.me/theorems/59a263fe-dd56-5825-96a3-ab426d399d09

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_ff.Thm_GlobalTheory_PsiSign_exists_gam
 -- name    : GlobalTheory.PsiSign.exists_gam
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:18:42.918481+00:00
 -- url     : https://prove2.me/theorems/53ffd62d-3a96-595c-a9d8-1ee436dfc03c

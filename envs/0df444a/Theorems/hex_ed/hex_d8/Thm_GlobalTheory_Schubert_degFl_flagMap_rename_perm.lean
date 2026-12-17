@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_d8.Thm_GlobalTheory_Schubert_degFl_flagMap_rename_perm
 -- name    : GlobalTheory.Schubert.degFl_flagMap_rename_perm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:40:09.495488+00:00
 -- url     : https://prove2.me/theorems/edd84a0b-0553-5e0c-b538-5e14a333a259

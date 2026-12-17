@@ -1,6 +1,6 @@
 -- Prove2me | solution 1 for Kyprianou.Ch08.StageB.p2m87_qpos_factor_halfline_reward_expectation
 -- status  : ACCEPTED   (prove)
--- author  : @ytako6706
+-- author  : @soRaX-dot-curiou5
 -- created : 2026-11-24T06:05:24.403617+00:00
 -- url     : https://prove2.me/submissions/88110f91-c4e8-40db-9b65-489948a06873
 

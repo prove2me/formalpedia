@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_d9.Thm_GlobalTheory_HeatDefect_gs_scal
 -- name    : GlobalTheory.HeatDefect.gs_scal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:13:56.295572+00:00
 -- url     : https://prove2.me/theorems/e2d9252a-3908-51d5-9600-a03461349693

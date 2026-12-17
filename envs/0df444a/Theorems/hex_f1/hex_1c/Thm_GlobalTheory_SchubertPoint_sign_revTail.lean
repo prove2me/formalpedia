@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_1c.Thm_GlobalTheory_SchubertPoint_sign_revTail
 -- name    : GlobalTheory.SchubertPoint.sign_revTail
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:43:08.530779+00:00
 -- url     : https://prove2.me/theorems/f11c957d-5c02-559d-9fe9-f21c6ce67cc6

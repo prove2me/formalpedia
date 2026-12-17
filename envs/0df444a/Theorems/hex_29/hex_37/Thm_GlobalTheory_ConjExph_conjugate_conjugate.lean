@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_37.Thm_GlobalTheory_ConjExph_conjugate_conjugate
 -- name    : GlobalTheory.ConjExph.conjugate_conjugate
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:08:29.243148+00:00
 -- url     : https://prove2.me/theorems/29371e90-f710-5c5c-a126-3a2347362fb3

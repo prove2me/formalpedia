@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_3d.Thm_GlobalTheory_RightArrowCusp_cuspStep_right
 -- name    : GlobalTheory.RightArrowCusp.cuspStep_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T11:00:24.632484+00:00
 -- url     : https://prove2.me/theorems/813df8fb-3e8f-5552-ab41-b033717bcc5c

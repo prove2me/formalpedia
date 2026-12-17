@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_e9.Thm_GlobalTheory_BigOn_Exp_realBase_le_baseLat_of_fit_can
 -- name    : GlobalTheory.BigOn.Exp.realBase_le_baseLat_of_fit_can
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T11:11:18.160724+00:00
 -- url     : https://prove2.me/theorems/73e97662-8d51-5d9c-b917-ec4bfda5c9e7

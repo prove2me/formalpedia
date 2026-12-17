@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_3d.Thm_GlobalTheory_CovTop_TypeLattice_deep_lattice_eq_level_lattice_of_covers
 -- name    : GlobalTheory.CovTop.TypeLattice.deep_lattice_eq_level_lattice_of_covers
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:50:58.786354+00:00
 -- url     : https://prove2.me/theorems/073de7b3-6af8-5775-b3dc-4d20848df7c8

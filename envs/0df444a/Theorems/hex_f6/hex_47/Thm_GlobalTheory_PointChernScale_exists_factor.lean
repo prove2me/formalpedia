@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_47.Thm_GlobalTheory_PointChernScale_exists_factor
 -- name    : GlobalTheory.PointChernScale.exists_factor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:31:33.796429+00:00
 -- url     : https://prove2.me/theorems/f6476242-2a8b-50c7-b660-826d976f02d0

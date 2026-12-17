@@ -1,6 +1,6 @@
 -- Prove2me | solution 1 for OverlapRouting.lemma_1
 -- status  : ACCEPTED   (prove)
--- author  : @ytako6706
+-- author  : @soRaX-dot-curiou5
 -- created : 2026-12-02T06:31:53.81126+00:00
 -- url     : https://prove2.me/submissions/868cde35-c5a7-4a4a-ae07-9d4ad14ca72a
 

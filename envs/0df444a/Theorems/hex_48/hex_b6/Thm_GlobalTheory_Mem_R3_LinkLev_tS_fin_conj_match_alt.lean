@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_b6.Thm_GlobalTheory_Mem_R3_LinkLev_tS_fin_conj_match_alt
 -- name    : GlobalTheory.Mem.R3.LinkLev.tS_fin_conj_match_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:03:20.330615+00:00
 -- url     : https://prove2.me/theorems/48b6553a-a9a7-53ff-a76c-f521b13e63ea

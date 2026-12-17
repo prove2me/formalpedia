@@ -1,6 +1,6 @@
 -- Prove2me | solution 1 for ITPIRPreproc.MatchVec.lemma_4_2_privacy_transfer
 -- status  : ACCEPTED   (prove)
--- author  : @ytako6706
+-- author  : @soRaX-dot-curiou5
 -- created : 2026-11-30T03:46:46.311926+00:00
 -- url     : https://prove2.me/submissions/784b0c91-bcbd-4b91-a95f-0593964ab808
 

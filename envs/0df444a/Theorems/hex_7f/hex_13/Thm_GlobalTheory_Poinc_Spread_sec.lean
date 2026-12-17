@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_13.Thm_GlobalTheory_Poinc_Spread_sec
 -- name    : GlobalTheory.Poinc.Spread.sec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:30:38.542428+00:00
 -- url     : https://prove2.me/theorems/7f136d39-1486-5ebf-9035-dee61e01e6cd

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_b1.Thm_GlobalTheory_CuspOrth_exists_equivariant_proj
 -- name    : GlobalTheory.CuspOrth.exists_equivariant_proj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-14T05:58:48.858708+00:00
 -- url     : https://prove2.me/theorems/b5b17895-d664-52b7-940c-9ef26b292a87

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_e3.Thm_GlobalTheory_ShFam_GalCarry_Tw_eig_iff
 -- name    : GlobalTheory.ShFam.GalCarry.Tw.eig_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T21:28:44.891384+00:00
 -- url     : https://prove2.me/theorems/c1e3e207-17b4-505d-bcb9-061f0016a003

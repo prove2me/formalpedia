@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_a1.Thm_GlobalTheory_RigidEndo_eq_translate
 -- name    : GlobalTheory.RigidEndo.eq_translate
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:31:37.633094+00:00
 -- url     : https://prove2.me/theorems/ada15f6c-b202-5a57-9d9a-9cf99af6d245

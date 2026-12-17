@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_3c.Thm_GlobalTheory_Fam_MemberCount_member_rankMu
 -- name    : GlobalTheory.Fam.MemberCount.member_rankMu
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T23:58:12.901296+00:00
 -- url     : https://prove2.me/theorems/703c8815-8dc4-515c-815e-25d619e5f9f5

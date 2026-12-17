@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_33.Thm_GlobalTheory_SeriesTie_UnivRat_exists_auxiliary_squarefree_level_twistPlaces
 -- name    : GlobalTheory.SeriesTie.UnivRat.exists_auxiliary_squarefree_level_twistPlaces
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T21:20:11.486512+00:00
 -- url     : https://prove2.me/theorems/9433616b-3d6a-57f7-b206-716ce629e7b6

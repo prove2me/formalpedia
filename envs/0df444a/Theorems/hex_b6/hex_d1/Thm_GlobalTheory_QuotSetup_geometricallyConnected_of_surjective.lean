@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_d1.Thm_GlobalTheory_QuotSetup_geometricallyConnected_of_surjective
 -- name    : GlobalTheory.QuotSetup.geometricallyConnected_of_surjective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:39:21.009851+00:00
 -- url     : https://prove2.me/theorems/b6d10320-4bd1-5f06-bbef-419db0aa5e9a

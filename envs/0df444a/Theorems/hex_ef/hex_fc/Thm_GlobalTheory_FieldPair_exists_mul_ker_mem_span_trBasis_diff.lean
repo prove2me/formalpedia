@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_fc.Thm_GlobalTheory_FieldPair_exists_mul_ker_mem_span_trBasis_diff
 -- name    : GlobalTheory.FieldPair.exists_mul_ker_mem_span_trBasis_diff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:15:48.112094+00:00
 -- url     : https://prove2.me/theorems/effcbe14-4f9c-5f81-8dbe-c27d7e3a41bb

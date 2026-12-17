@@ -1,6 +1,6 @@
 -- Prove2me | solution 1 for HumanAIComp.Bound.sup_nonneg
 -- status  : ACCEPTED   (prove)
--- author  : @ytako6706
+-- author  : @soRaX-dot-curiou5
 -- created : 2026-12-06T05:48:21.584959+00:00
 -- url     : https://prove2.me/submissions/34904406-f809-42e0-b37e-ff06e8e5f0df
 

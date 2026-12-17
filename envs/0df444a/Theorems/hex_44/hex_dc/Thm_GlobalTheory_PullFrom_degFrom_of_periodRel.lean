@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_dc.Thm_GlobalTheory_PullFrom_degFrom_of_periodRel
 -- name    : GlobalTheory.PullFrom.degFrom_of_periodRel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:22:07.179981+00:00
 -- url     : https://prove2.me/theorems/44dc44f8-eb00-5bb9-a9e6-9916d673f17a

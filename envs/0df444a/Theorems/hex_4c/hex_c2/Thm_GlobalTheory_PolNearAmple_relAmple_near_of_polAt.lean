@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_c2.Thm_GlobalTheory_PolNearAmple_relAmple_near_of_polAt
 -- name    : GlobalTheory.PolNearAmple.relAmple_near_of_polAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:00:25.481491+00:00
 -- url     : https://prove2.me/theorems/4cc20c41-f336-5e8a-8d8d-c7d2daedd176

@@ -1,6 +1,6 @@
 -- Prove2me | solution 1 for GlobalTheory.Mem.Col2.ChEx.row_small_of_mul_eq_one
 -- status  : ACCEPTED   (prove)
--- author  : @ytako6706
+-- author  : @soRaX-dot-curiou5
 -- created : 2026-12-14T08:38:15.215803+00:00
 -- url     : https://prove2.me/submissions/878d36f9-d317-489e-ae2e-eb6e606718f7
 

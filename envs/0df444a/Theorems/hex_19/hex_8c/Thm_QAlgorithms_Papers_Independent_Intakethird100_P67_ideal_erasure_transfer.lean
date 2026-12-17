@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_8c.Thm_QAlgorithms_Papers_Independent_Intakethird100_P67_ideal_erasure_transfer
 -- name    : QAlgorithms.Papers.Independent.Intakethird100.P67.ideal_erasure_transfer
--- status  : Open
+-- status  : Proved
 -- author  : @Brian Carpenter
 -- created : 2026-12-17T00:54:51.190233+00:00
 -- url     : https://prove2.me/theorems/198c74f3-f4cd-519b-8b7d-5829b1d249e1

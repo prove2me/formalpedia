@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_d8.Thm_GlobalTheory_SecLower_ev_secToPow_one
 -- name    : GlobalTheory.SecLower.ev_secToPow_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:43:10.262577+00:00
 -- url     : https://prove2.me/theorems/51d8cc36-37f4-5a35-903d-0209ef70b739

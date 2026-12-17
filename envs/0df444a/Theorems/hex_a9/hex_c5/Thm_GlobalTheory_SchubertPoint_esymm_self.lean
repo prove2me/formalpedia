@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_c5.Thm_GlobalTheory_SchubertPoint_esymm_self
 -- name    : GlobalTheory.SchubertPoint.esymm_self
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:39:55.755743+00:00
 -- url     : https://prove2.me/theorems/a9c523c2-a111-5a59-9975-39356e72f594

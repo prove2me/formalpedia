@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_6c.Thm_GlobalTheory_T_bad_at_top_level
 -- name    : GlobalTheory.T.bad_at_top_level
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:29:04.772934+00:00
 -- url     : https://prove2.me/theorems/eb6c2e13-d147-5f26-9c4b-9f42e8dc102d

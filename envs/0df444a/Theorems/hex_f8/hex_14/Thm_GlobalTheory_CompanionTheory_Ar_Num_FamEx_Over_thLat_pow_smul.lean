@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_14.Thm_GlobalTheory_CompanionTheory_Ar_Num_FamEx_Over_thLat_pow_smul
 -- name    : GlobalTheory.CompanionTheory.Ar.Num.FamEx.Over.thLat_pow_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:25:18.571907+00:00
 -- url     : https://prove2.me/theorems/f81481ca-b0f9-5692-85d9-0a7a6ec8fc41

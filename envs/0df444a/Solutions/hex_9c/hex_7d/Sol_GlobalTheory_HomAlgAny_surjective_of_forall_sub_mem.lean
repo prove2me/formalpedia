@@ -1,6 +1,6 @@
 -- Prove2me | solution 1 for GlobalTheory.HomAlgAny.surjective_of_forall_sub_mem
 -- status  : ACCEPTED   (prove)
--- author  : @ytako6706
+-- author  : @soRaX-dot-curiou5
 -- created : 2026-12-14T07:56:01.412755+00:00
 -- url     : https://prove2.me/submissions/70995e4d-10c4-4590-b8d8-ba59d5c81ba2
 

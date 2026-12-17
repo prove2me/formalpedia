@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_13.Thm_GlobalTheory_T_hyperbolic_plane_complement_third
 -- name    : GlobalTheory.T.hyperbolic_plane_complement_third
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:21:08.800681+00:00
 -- url     : https://prove2.me/theorems/fe13a324-7de2-599f-82e5-7ef40e201d6c

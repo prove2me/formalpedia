@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_ac.Thm_GlobalTheory_CotIndep_linearIndependent_toCotangent
 -- name    : GlobalTheory.CotIndep.linearIndependent_toCotangent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:09:17.151908+00:00
 -- url     : https://prove2.me/theorems/13acc6d7-f444-58ef-b098-20de3d108a21

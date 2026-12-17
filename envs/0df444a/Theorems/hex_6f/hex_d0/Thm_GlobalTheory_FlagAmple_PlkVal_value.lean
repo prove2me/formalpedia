@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_d0.Thm_GlobalTheory_FlagAmple_PlkVal_value
 -- name    : GlobalTheory.FlagAmple.PlkVal.value
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:00:37.710482+00:00
 -- url     : https://prove2.me/theorems/6fd0ce94-d6c7-510d-b7ec-f7023b4fea07

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_94.Thm_GlobalTheory_DetLine_ExtendNormal_exists_extension
 -- name    : GlobalTheory.DetLine.ExtendNormal.exists_extension
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:45:01.588487+00:00
 -- url     : https://prove2.me/theorems/9a94568e-b666-537f-806b-144252636429

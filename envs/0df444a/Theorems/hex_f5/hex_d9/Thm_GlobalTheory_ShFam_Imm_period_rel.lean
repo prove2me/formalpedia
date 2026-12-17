@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_d9.Thm_GlobalTheory_ShFam_Imm_period_rel
 -- name    : GlobalTheory.ShFam.Imm.period_rel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T20:33:54.210617+00:00
 -- url     : https://prove2.me/theorems/f5d90ae6-0a90-5208-9b87-8de33e0cd1c6

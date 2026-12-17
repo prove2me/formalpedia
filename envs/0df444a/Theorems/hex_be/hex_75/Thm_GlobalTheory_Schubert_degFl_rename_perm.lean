@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_75.Thm_GlobalTheory_Schubert_degFl_rename_perm
 -- name    : GlobalTheory.Schubert.degFl_rename_perm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:40:10.222743+00:00
 -- url     : https://prove2.me/theorems/be755720-da91-594b-9730-1630c7e69f1d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_3c.Thm_GlobalTheory_CompanionTheory_Ar_HcVb_unitAt_discr
 -- name    : GlobalTheory.CompanionTheory.Ar.HcVb.unitAt_discr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T23:58:44.886608+00:00
 -- url     : https://prove2.me/theorems/f63c264f-e8f2-53a4-a688-3654618a93e4

@@ -1,6 +1,6 @@
 -- Prove2me | solution 1 for GlobalTheory.ResLine.exists_equiv_reps
 -- status  : ACCEPTED   (prove)
--- author  : @ytako6706
+-- author  : @soRaX-dot-curiou5
 -- created : 2026-12-09T09:44:38.267178+00:00
 -- url     : https://prove2.me/submissions/bc30f754-239a-4974-9da6-a9638318ce15
 

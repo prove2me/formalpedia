@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_a7.Thm_GlobalTheory_FlipTranslate_adj_eq
 -- name    : GlobalTheory.FlipTranslate.adj_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:56:48.660858+00:00
 -- url     : https://prove2.me/theorems/51a713b8-003c-5da8-9dc7-4dc6dd47ac81

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_90.Thm_GlobalTheory_DescLoc_desc_loc
 -- name    : GlobalTheory.DescLoc.desc_loc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T21:37:44.358139+00:00
 -- url     : https://prove2.me/theorems/56908723-7e92-59b5-8c68-5c0d2ae636fa

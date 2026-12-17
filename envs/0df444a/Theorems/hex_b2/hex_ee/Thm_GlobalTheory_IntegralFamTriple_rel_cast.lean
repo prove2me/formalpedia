@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_ee.Thm_GlobalTheory_IntegralFamTriple_rel_cast
 -- name    : GlobalTheory.IntegralFamTriple.rel_cast
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T23:18:22.138487+00:00
 -- url     : https://prove2.me/theorems/b2eedd96-0ea5-5712-ae88-43423a7bd759

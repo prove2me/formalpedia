@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_1a.Thm_GlobalTheory_SeriesTie_TwistRat_mu_mem_small
 -- name    : GlobalTheory.SeriesTie.TwistRat.mu_mem_small
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:38:23.169583+00:00
 -- url     : https://prove2.me/theorems/9d1a7317-afe7-5760-bf1c-337dcc8264ec

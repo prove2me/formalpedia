@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_b6.Thm_GlobalTheory_ThetaSquareIntegrable_form_ofWeight
 -- name    : GlobalTheory.ThetaSquareIntegrable.form_ofWeight
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:36:06.914176+00:00
 -- url     : https://prove2.me/theorems/4db6ab0e-98ec-5e4b-8a8c-4da46089c58c

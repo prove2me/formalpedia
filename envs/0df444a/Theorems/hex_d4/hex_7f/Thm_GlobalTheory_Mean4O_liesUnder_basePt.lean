@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_7f.Thm_GlobalTheory_Mean4O_liesUnder_basePt
 -- name    : GlobalTheory.Mean4O.liesUnder_basePt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T23:51:20.100243+00:00
 -- url     : https://prove2.me/theorems/d47f0e6e-c516-57ae-8e1e-bc953ad4138c

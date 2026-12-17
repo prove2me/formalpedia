@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_8c.Thm_GlobalTheory_DomDensInv_unflat_zero
 -- name    : GlobalTheory.DomDensInv.unflat_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T23:57:36.362576+00:00
 -- url     : https://prove2.me/theorems/bc8c65e1-4a6a-5e68-a5d9-f16cd6c656da

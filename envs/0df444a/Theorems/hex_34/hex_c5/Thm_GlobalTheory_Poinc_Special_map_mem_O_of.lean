@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_c5.Thm_GlobalTheory_Poinc_Special_map_mem_O_of
 -- name    : GlobalTheory.Poinc.Special.map_mem_O_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:44:57.547559+00:00
 -- url     : https://prove2.me/theorems/34c54d04-222d-5ee3-8db2-8f50924d007e

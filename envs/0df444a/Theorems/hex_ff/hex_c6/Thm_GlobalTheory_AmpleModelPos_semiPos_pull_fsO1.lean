@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_c6.Thm_GlobalTheory_AmpleModelPos_semiPos_pull_fsO1
 -- name    : GlobalTheory.AmpleModelPos.semiPos_pull_fsO1
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:17:36.392066+00:00
 -- url     : https://prove2.me/theorems/ffc60413-165d-5a8d-ab83-0f6add1bcfef

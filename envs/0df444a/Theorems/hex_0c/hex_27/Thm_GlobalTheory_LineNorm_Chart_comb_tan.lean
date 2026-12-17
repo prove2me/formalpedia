@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_27.Thm_GlobalTheory_LineNorm_Chart_comb_tan
 -- name    : GlobalTheory.LineNorm.Chart.comb_tan
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:58:20.815914+00:00
 -- url     : https://prove2.me/theorems/0c27aaa0-1963-55fb-b0a3-b3b02a50ba92

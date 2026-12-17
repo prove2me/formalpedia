@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_3e.Thm_GlobalTheory_CompanionTheory_CubePerf_cubeTheorem_of_perfAll
 -- name    : GlobalTheory.CompanionTheory.CubePerf.cubeTheorem_of_perfAll
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T23:00:42.996817+00:00
 -- url     : https://prove2.me/theorems/133ead47-456e-52ee-a144-357ea4225413

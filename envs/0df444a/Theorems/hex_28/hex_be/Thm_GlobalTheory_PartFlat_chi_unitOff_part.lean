@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_be.Thm_GlobalTheory_PartFlat_chi_unitOff_part
 -- name    : GlobalTheory.PartFlat.chi_unitOff_part
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:50:18.667602+00:00
 -- url     : https://prove2.me/theorems/28be1e27-d21e-52cd-ab4c-590564f63e78

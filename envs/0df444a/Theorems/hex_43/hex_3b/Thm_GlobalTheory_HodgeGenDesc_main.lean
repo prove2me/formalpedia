@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_3b.Thm_GlobalTheory_HodgeGenDesc_main
 -- name    : GlobalTheory.HodgeGenDesc.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T23:54:25.018787+00:00
 -- url     : https://prove2.me/theorems/433b223d-cc14-5c4e-a52f-5a843845f525

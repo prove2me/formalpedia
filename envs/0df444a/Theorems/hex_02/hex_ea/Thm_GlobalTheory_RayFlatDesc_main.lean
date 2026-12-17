@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_ea.Thm_GlobalTheory_RayFlatDesc_main
 -- name    : GlobalTheory.RayFlatDesc.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:48:39.561388+00:00
 -- url     : https://prove2.me/theorems/02ea02f7-0225-5f70-96b5-868f19a711c9

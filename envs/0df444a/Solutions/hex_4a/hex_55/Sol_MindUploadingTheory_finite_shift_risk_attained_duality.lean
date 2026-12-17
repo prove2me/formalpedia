@@ -1,6 +1,6 @@
 -- Prove2me | solution 1 for MindUploadingTheory.finite_shift_risk_attained_duality
 -- status  : ACCEPTED   (prove)
--- author  : @ytako6706
+-- author  : @soRaX-dot-curiou5
 -- created : 2026-12-13T07:30:27.080176+00:00
 -- url     : https://prove2.me/submissions/ba94b233-c9de-4010-8d64-319a6608d4d1
 

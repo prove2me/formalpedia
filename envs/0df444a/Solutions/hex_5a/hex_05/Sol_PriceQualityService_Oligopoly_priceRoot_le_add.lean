@@ -1,6 +1,6 @@
 -- Prove2me | solution 1 for PriceQualityService.Oligopoly.priceRoot_le_add
 -- status  : ACCEPTED   (prove)
--- author  : @ytako6706
+-- author  : @soRaX-dot-curiou5
 -- created : 2026-12-06T11:08:58.493317+00:00
 -- url     : https://prove2.me/submissions/ed3fb014-1851-4dfd-ab06-21afc2d0027f
 

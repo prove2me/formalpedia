@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_92.Thm_GlobalTheory_LocRegDesc_descent
 -- name    : GlobalTheory.LocRegDesc.descent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T23:26:06.935777+00:00
 -- url     : https://prove2.me/theorems/78927298-3940-5e51-97de-dd1b391f8b9b

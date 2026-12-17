@@ -1,6 +1,6 @@
 -- Prove2me | solution 1 for WeilConjectures.exists_unit_equiv_of_snf_diag_eq
 -- status  : ACCEPTED   (prove)
--- author  : @ytako6706
+-- author  : @soRaX-dot-curiou5
 -- created : 2026-11-24T05:31:40.393179+00:00
 -- url     : https://prove2.me/submissions/c564dc00-6ed2-4d82-b1a7-8963d72db52f
 

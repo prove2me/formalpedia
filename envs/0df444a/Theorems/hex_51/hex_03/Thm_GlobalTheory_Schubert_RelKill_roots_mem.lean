@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_03.Thm_GlobalTheory_Schubert_RelKill_roots_mem
 -- name    : GlobalTheory.Schubert.RelKill.roots_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:40:40.263606+00:00
 -- url     : https://prove2.me/theorems/51033289-e3c1-510d-b981-6621c44558c2

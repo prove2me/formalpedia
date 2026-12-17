@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_56.Thm_GlobalTheory_SymExtend_cl_ne_zero
 -- name    : GlobalTheory.SymExtend.cl_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:30:41.587857+00:00
 -- url     : https://prove2.me/theorems/0956634b-0767-5427-8f2a-2ed7ac419bb4

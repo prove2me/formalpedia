@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_f9.Thm_GlobalTheory_PoinLen_gnorm_mul_poinWt_le_five
 -- name    : GlobalTheory.PoinLen.gnorm_mul_poinWt_le_five
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:09:06.650492+00:00
 -- url     : https://prove2.me/theorems/09f9f2f2-0c16-5b26-9c71-5f005b43cf42

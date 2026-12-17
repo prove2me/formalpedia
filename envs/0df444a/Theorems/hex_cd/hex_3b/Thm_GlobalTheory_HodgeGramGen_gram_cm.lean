@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_3b.Thm_GlobalTheory_HodgeGramGen_gram_cm
 -- name    : GlobalTheory.HodgeGramGen.gram_cm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:12:38.398121+00:00
 -- url     : https://prove2.me/theorems/cd3b5c99-ceb8-5715-aaad-b744dc24e11d

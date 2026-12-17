@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_30.Thm_GlobalTheory_FlipTranslate_det_topL_conj
 -- name    : GlobalTheory.FlipTranslate.det_topL_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:15:15.809121+00:00
 -- url     : https://prove2.me/theorems/7f305b9a-9997-58ea-944c-56a915c95f6e

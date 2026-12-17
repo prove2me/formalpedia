@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_19.Thm_GlobalTheory_BigOn_leafDepth_all_record
 -- name    : GlobalTheory.BigOn.leafDepth_all_record
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T13:26:08.564989+00:00
 -- url     : https://prove2.me/theorems/0b19d5ab-85ae-55d5-9150-e303be1e0467

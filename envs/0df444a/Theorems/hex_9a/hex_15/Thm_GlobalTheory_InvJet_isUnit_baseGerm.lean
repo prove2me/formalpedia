@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_15.Thm_GlobalTheory_InvJet_isUnit_baseGerm
 -- name    : GlobalTheory.InvJet.isUnit_baseGerm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:14:27.132491+00:00
 -- url     : https://prove2.me/theorems/9a15e393-5e4e-5a1e-8af0-f05a0e52b5c8

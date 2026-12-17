@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_58.Thm_GlobalTheory_FlipTranslate_exists_flip
 -- name    : GlobalTheory.FlipTranslate.exists_flip
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:17:02.099097+00:00
 -- url     : https://prove2.me/theorems/8e58da20-8ff2-54cd-a216-dc128a92e4b1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_ea.Thm_GlobalTheory_HTFrame_existsUnique_ext
 -- name    : GlobalTheory.HTFrame.existsUnique_ext
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T23:46:03.598484+00:00
 -- url     : https://prove2.me/theorems/16eab461-5742-55cb-96d7-6f6d80754408

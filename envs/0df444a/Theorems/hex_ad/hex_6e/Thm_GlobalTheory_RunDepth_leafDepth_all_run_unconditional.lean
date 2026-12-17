@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_6e.Thm_GlobalTheory_RunDepth_leafDepth_all_run_unconditional
 -- name    : GlobalTheory.RunDepth.leafDepth_all_run_unconditional
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T13:24:41.439996+00:00
 -- url     : https://prove2.me/theorems/ad6ebf0a-ca58-522b-9832-c4187c1e0965

@@ -1,6 +1,6 @@
 -- Prove2me | solution 2 for WeilConjectures.exists_mapped_bases_of_on_range_src_and_ker_basis
 -- status  : ACCEPTED   (disprove)
--- author  : @ytako6706
+-- author  : @soRaX-dot-curiou5
 -- created : 2026-11-24T04:59:44.122811+00:00
 -- url     : https://prove2.me/submissions/01720e58-f118-4933-92d1-31bf399d7426
 

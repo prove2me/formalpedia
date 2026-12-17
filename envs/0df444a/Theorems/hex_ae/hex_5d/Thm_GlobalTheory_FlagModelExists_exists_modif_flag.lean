@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_5d.Thm_GlobalTheory_FlagModelExists_exists_modif_flag
 -- name    : GlobalTheory.FlagModelExists.exists_modif_flag
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T20:56:30.31717+00:00
 -- url     : https://prove2.me/theorems/ae5d6f52-358d-571f-aae5-e8bf4e21d471

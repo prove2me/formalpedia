@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_44.Thm_GlobalTheory_Mean4O_CompModel_exists_isCompModel
 -- name    : GlobalTheory.Mean4O.CompModel.exists_isCompModel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:49:05.034482+00:00
 -- url     : https://prove2.me/theorems/4644604e-e319-55b2-b133-64f8ed7c909b

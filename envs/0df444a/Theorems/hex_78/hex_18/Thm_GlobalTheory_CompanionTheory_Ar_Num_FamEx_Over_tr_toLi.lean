@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_18.Thm_GlobalTheory_CompanionTheory_Ar_Num_FamEx_Over_tr_toLi
 -- name    : GlobalTheory.CompanionTheory.Ar.Num.FamEx.Over.tr_toLi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:25:01.11796+00:00
 -- url     : https://prove2.me/theorems/781899ab-88ca-5fd5-a570-5de887c4a5d6

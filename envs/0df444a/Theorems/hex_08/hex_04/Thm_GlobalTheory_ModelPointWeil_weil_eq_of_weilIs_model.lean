@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_04.Thm_GlobalTheory_ModelPointWeil_weil_eq_of_weilIs_model
 -- name    : GlobalTheory.ModelPointWeil.weil_eq_of_weilIs_model
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T23:47:58.8152+00:00
 -- url     : https://prove2.me/theorems/0804ffeb-c6fb-5d37-a60c-c9462239c4b6

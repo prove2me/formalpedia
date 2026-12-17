@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_f5.Thm_GlobalTheory_ConjExph_ddcForm_comp_conjPts
 -- name    : GlobalTheory.ConjExph.ddcForm_comp_conjPts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:05:08.884755+00:00
 -- url     : https://prove2.me/theorems/0ef5d596-d080-5d7f-9a54-dd919972be4a

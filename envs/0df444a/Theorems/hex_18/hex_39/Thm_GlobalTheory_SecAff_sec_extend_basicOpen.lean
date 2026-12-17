@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_39.Thm_GlobalTheory_SecAff_sec_extend_basicOpen
 -- name    : GlobalTheory.SecAff.sec_extend_basicOpen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:40:18.973663+00:00
 -- url     : https://prove2.me/theorems/1839265e-feda-578b-aac8-604794020f54

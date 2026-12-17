@@ -1,6 +1,6 @@
 -- Prove2me | solution 1 for CorrelatedAuctionComplexity.Main.utilityQ_eq_tie_dp
 -- status  : ACCEPTED   (disprove)
--- author  : @ytako6706
+-- author  : @soRaX-dot-curiou5
 -- created : 2026-11-25T07:01:09.665401+00:00
 -- url     : https://prove2.me/submissions/93128c1d-0f9b-4ea1-b234-86d705f2b837
 

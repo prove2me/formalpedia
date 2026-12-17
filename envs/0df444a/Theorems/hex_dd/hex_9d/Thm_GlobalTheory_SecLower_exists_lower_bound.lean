@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_9d.Thm_GlobalTheory_SecLower_exists_lower_bound
 -- name    : GlobalTheory.SecLower.exists_lower_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:43:10.021699+00:00
 -- url     : https://prove2.me/theorems/dd9dc63f-5dd4-56b1-a083-37782d2e39e8

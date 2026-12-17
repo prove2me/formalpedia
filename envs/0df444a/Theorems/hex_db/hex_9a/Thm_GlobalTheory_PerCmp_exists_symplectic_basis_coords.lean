@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_9a.Thm_GlobalTheory_PerCmp_exists_symplectic_basis_coords
 -- name    : GlobalTheory.PerCmp.exists_symplectic_basis_coords
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:31:19.160167+00:00
 -- url     : https://prove2.me/theorems/db9a7f54-9538-54de-a287-4599bb9a618d

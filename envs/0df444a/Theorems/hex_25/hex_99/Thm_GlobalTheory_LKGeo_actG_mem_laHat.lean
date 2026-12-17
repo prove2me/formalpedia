@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_99.Thm_GlobalTheory_LKGeo_actG_mem_laHat
 -- name    : GlobalTheory.LKGeo.actG_mem_laHat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:14:24.898075+00:00
 -- url     : https://prove2.me/theorems/2599c271-7215-5aa0-88c7-a103a4e2b743

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_8c.Thm_GlobalTheory_Mum_PolTens_ros_pr
 -- name    : GlobalTheory.Mum.PolTens.ros_pr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T23:50:58.380966+00:00
 -- url     : https://prove2.me/theorems/a08cf9b0-099e-57b3-925f-ce9977394dc2

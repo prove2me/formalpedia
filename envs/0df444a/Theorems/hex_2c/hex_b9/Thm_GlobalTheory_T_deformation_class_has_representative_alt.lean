@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_b9.Thm_GlobalTheory_T_deformation_class_has_representative_alt
 -- name    : GlobalTheory.T.deformation_class_has_representative_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:25:25.526188+00:00
 -- url     : https://prove2.me/theorems/2cb9485f-de91-5f7c-97e7-0ac560772a8d

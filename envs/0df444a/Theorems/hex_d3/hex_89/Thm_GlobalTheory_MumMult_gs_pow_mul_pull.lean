@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_89.Thm_GlobalTheory_MumMult_gs_pow_mul_pull
 -- name    : GlobalTheory.MumMult.gs_pow_mul_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:42:57.039025+00:00
 -- url     : https://prove2.me/theorems/d389a4d4-2c15-5c35-baf6-d615da4953d6

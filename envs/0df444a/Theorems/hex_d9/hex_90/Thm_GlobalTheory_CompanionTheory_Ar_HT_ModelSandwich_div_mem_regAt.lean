@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_90.Thm_GlobalTheory_CompanionTheory_Ar_HT_ModelSandwich_div_mem_regAt
 -- name    : GlobalTheory.CompanionTheory.Ar.HT.ModelSandwich.div_mem_regAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:17:31.748383+00:00
 -- url     : https://prove2.me/theorems/d990bf5f-5a48-5b36-9517-1014ac296ada

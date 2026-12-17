@@ -1,6 +1,6 @@
 -- Prove2me | solution 1 for GlobalTheory.PlaceSplitPt.mem_integer_iff_of_equiv
 -- status  : ACCEPTED   (prove)
--- author  : @ytako6706
+-- author  : @soRaX-dot-curiou5
 -- created : 2026-12-14T09:15:19.012992+00:00
 -- url     : https://prove2.me/submissions/e49eb07b-9ee1-410a-ac7c-042cf3fd003a
 

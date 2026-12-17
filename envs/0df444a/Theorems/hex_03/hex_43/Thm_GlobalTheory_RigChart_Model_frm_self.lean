@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_43.Thm_GlobalTheory_RigChart_Model_frm_self
 -- name    : GlobalTheory.RigChart.Model.frm_self
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:37:06.568575+00:00
 -- url     : https://prove2.me/theorems/03434666-4270-5d9f-b6bc-223267478102

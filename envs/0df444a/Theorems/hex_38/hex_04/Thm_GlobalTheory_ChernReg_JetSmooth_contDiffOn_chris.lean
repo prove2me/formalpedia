@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_04.Thm_GlobalTheory_ChernReg_JetSmooth_contDiffOn_chris
 -- name    : GlobalTheory.ChernReg.JetSmooth.contDiffOn_chris
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:51:03.414618+00:00
 -- url     : https://prove2.me/theorems/3804bc60-8297-5787-b16a-61daad9bb1d1

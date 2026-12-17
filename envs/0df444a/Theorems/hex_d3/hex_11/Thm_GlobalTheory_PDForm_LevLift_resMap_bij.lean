@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_11.Thm_GlobalTheory_PDForm_LevLift_resMap_bij
 -- name    : GlobalTheory.PDForm.LevLift.resMap_bij
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:29:02.821402+00:00
 -- url     : https://prove2.me/theorems/d311a81a-788f-5ccc-bec2-4240eefa05b6

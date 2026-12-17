@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_62.Thm_GlobalTheory_PointChern_chernTop_changeFrame
 -- name    : GlobalTheory.PointChern.chernTop_changeFrame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:08:42.089656+00:00
 -- url     : https://prove2.me/theorems/bf62b39d-7323-5c46-86e7-0c552d71af5a

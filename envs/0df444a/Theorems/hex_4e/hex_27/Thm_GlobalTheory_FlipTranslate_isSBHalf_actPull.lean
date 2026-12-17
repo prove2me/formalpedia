@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_27.Thm_GlobalTheory_FlipTranslate_isSBHalf_actPull
 -- name    : GlobalTheory.FlipTranslate.isSBHalf_actPull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:17:03.40382+00:00
 -- url     : https://prove2.me/theorems/4e276954-4146-5dc8-9f2f-85b14f04f332

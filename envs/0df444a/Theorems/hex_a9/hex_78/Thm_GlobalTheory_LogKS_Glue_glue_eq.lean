@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_78.Thm_GlobalTheory_LogKS_Glue_glue_eq
 -- name    : GlobalTheory.LogKS.Glue.glue_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T21:49:34.832194+00:00
 -- url     : https://prove2.me/theorems/a978013e-d9e4-55a5-a2ac-0e44edd61f47

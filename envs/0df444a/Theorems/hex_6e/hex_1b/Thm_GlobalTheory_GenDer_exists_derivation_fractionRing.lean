@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_1b.Thm_GlobalTheory_GenDer_exists_derivation_fractionRing
 -- name    : GlobalTheory.GenDer.exists_derivation_fractionRing
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:43:48.895483+00:00
 -- url     : https://prove2.me/theorems/6e1ba5b3-0c6b-507c-bba5-d516ede7eb66

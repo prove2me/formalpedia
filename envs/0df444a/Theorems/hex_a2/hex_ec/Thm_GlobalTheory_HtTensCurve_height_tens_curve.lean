@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_ec.Thm_GlobalTheory_HtTensCurve_height_tens_curve
 -- name    : GlobalTheory.HtTensCurve.height_tens_curve
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:21:54.806339+00:00
 -- url     : https://prove2.me/theorems/a2ec58aa-b945-5988-bdbe-5b02c22a8126

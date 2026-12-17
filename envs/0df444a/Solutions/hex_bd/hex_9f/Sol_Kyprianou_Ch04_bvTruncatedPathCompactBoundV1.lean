@@ -1,6 +1,6 @@
 -- Prove2me | solution 1 for Kyprianou.Ch04.bvTruncatedPathCompactBoundV1
 -- status  : ACCEPTED   (prove)
--- author  : @ytako6706
+-- author  : @soRaX-dot-curiou5
 -- created : 2026-11-25T06:46:45.408146+00:00
 -- url     : https://prove2.me/submissions/6f4aef42-87da-4938-9d6f-3afbf6f1d415
 

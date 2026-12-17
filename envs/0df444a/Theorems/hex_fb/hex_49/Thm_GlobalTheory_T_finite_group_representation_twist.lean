@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_49.Thm_GlobalTheory_T_finite_group_representation_twist
 -- name    : GlobalTheory.T.finite_group_representation_twist
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:51:22.823273+00:00
 -- url     : https://prove2.me/theorems/fb49753b-7a5e-5f17-87ea-5e87f5a540bc

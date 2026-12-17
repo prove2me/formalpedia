@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_00.Thm_GlobalTheory_PushIdeal_funOf_add
 -- name    : GlobalTheory.PushIdeal.funOf_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:35:36.2745+00:00
 -- url     : https://prove2.me/theorems/e00091da-815b-5e50-9160-2d73197eb88a

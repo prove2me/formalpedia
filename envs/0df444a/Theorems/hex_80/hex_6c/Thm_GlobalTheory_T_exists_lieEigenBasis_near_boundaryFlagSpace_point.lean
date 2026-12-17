@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_6c.Thm_GlobalTheory_T_exists_lieEigenBasis_near_boundaryFlagSpace_point
 -- name    : GlobalTheory.T.exists_lieEigenBasis_near_boundaryFlagSpace_point
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T21:56:18.542591+00:00
 -- url     : https://prove2.me/theorems/806c191d-c163-5133-85fc-d31382c92598

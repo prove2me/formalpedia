@@ -1,6 +1,6 @@
 -- Prove2me | solution 1 for KellyLossNetworks.RevisedDual.utilization_strictMono
 -- status  : ACCEPTED   (prove)
--- author  : @ytako6706
+-- author  : @soRaX-dot-curiou5
 -- created : 2026-12-07T09:57:40.076262+00:00
 -- url     : https://prove2.me/submissions/422a3758-54bf-4a5c-af2c-d1130154bcd0
 

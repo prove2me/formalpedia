@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_49.Thm_GlobalTheory_Fam_BaseLevel_levFn_congr
 -- name    : GlobalTheory.Fam.BaseLevel.levFn_congr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:47:39.690865+00:00
 -- url     : https://prove2.me/theorems/404990a5-f8f1-5552-b57e-1c855dde10a7

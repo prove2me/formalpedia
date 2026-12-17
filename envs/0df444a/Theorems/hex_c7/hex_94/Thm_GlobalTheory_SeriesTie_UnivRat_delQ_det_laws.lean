@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_94.Thm_GlobalTheory_SeriesTie_UnivRat_delQ_det_laws
 -- name    : GlobalTheory.SeriesTie.UnivRat.delQ_det_laws
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T21:28:44.801539+00:00
 -- url     : https://prove2.me/theorems/c7945c09-b9dc-5872-964a-fe9346696542

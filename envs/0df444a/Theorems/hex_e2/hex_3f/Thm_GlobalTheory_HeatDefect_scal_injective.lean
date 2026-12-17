@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_3f.Thm_GlobalTheory_HeatDefect_scal_injective
 -- name    : GlobalTheory.HeatDefect.scal_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:11:33.575805+00:00
 -- url     : https://prove2.me/theorems/e23f6ce2-9bf5-5bf5-9400-668e9d7b869b

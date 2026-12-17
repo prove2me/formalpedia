@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_c0.Thm_GlobalTheory_GrassTopDim_relIdeal_isHomogeneous
 -- name    : GlobalTheory.GrassTopDim.relIdeal_isHomogeneous
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:28:41.937401+00:00
 -- url     : https://prove2.me/theorems/54c09046-c62e-5da2-b5bf-87f05b3f5268

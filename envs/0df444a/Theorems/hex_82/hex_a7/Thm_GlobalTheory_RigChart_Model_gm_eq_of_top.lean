@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_a7.Thm_GlobalTheory_RigChart_Model_gm_eq_of_top
 -- name    : GlobalTheory.RigChart.Model.gm_eq_of_top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:32:22.967672+00:00
 -- url     : https://prove2.me/theorems/82a7e572-e5b8-5895-8ab8-ac7fe88efd6e

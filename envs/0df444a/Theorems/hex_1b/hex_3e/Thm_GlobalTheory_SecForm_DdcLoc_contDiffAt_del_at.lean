@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_3e.Thm_GlobalTheory_SecForm_DdcLoc_contDiffAt_del_at
 -- name    : GlobalTheory.SecForm.DdcLoc.contDiffAt_del_at
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:43:14.716565+00:00
 -- url     : https://prove2.me/theorems/1b3e90c1-be3f-5934-88cf-4e66734ae4e3

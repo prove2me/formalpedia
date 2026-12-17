@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_cf.Thm_GlobalTheory_SeriesTie_BaseRat_mu_level
 -- name    : GlobalTheory.SeriesTie.BaseRat.mu_level
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:37:51.712386+00:00
 -- url     : https://prove2.me/theorems/cbcf24a8-2949-5cfd-bbe5-3234373a816f

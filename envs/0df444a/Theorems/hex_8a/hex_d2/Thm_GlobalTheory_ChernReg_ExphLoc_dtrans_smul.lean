@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_d2.Thm_GlobalTheory_ChernReg_ExphLoc_dtrans_smul
 -- name    : GlobalTheory.ChernReg.ExphLoc.dtrans_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:18:23.440864+00:00
 -- url     : https://prove2.me/theorems/8ad2459d-4fba-5e51-af34-be9dc0d27203

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_dc.Thm_GlobalTheory_Discrepancy_DivOver_exists_over_complex
 -- name    : GlobalTheory.Discrepancy.DivOver.exists_over_complex
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:18:49.162584+00:00
 -- url     : https://prove2.me/theorems/22dca44b-34ee-5fc1-81a1-542f6d824c66

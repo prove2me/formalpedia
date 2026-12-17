@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_40.Thm_GlobalTheory_DegChTwo_degCh2_of_isZero
 -- name    : GlobalTheory.DegChTwo.degCh2_of_isZero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:23:10.629499+00:00
 -- url     : https://prove2.me/theorems/084088e3-02ac-5499-ab14-93523fa3cf07

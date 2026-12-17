@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_88.Thm_GlobalTheory_LogPole_CellSection_exists_carries
 -- name    : GlobalTheory.LogPole.CellSection.exists_carries
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T23:30:38.361439+00:00
 -- url     : https://prove2.me/theorems/41883001-95e7-5b7f-873a-f8c946712c92

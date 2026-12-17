@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_b4.Thm_GlobalTheory_LKGeo_GammaUniq_actG_injective
 -- name    : GlobalTheory.LKGeo.GammaUniq.actG_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:47:01.841046+00:00
 -- url     : https://prove2.me/theorems/a3b4667e-0b46-5515-93bd-92a4df0b3a37

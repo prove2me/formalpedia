@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_ae.Thm_GlobalTheory_GenFibreSecs_exists_secs_of_isGenerated
 -- name    : GlobalTheory.GenFibreSecs.exists_secs_of_isGenerated
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:16:20.273956+00:00
 -- url     : https://prove2.me/theorems/0cae45ab-1c3e-5d83-aa17-0793b953bdcf

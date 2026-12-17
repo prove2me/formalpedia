@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_f5.Thm_PositivityTheory_PrwZar_Z2_isFinite_mu_fibre
 -- name    : PositivityTheory.PrwZar.Z2.isFinite_mu_fibre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:55:40.110897+00:00
 -- url     : https://prove2.me/theorems/a2f5ab33-af2d-5930-95cd-c586042b26d1

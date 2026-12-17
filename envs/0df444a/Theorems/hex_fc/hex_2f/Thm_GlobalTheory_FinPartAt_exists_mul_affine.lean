@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_2f.Thm_GlobalTheory_FinPartAt_exists_mul_affine
 -- name    : GlobalTheory.FinPartAt.exists_mul_affine
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:18:18.492693+00:00
 -- url     : https://prove2.me/theorems/fc2f788d-ecab-5d6d-a8c4-ae621cd15bda

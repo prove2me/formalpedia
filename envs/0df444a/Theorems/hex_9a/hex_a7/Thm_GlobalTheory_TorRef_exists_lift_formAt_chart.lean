@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_a7.Thm_GlobalTheory_TorRef_exists_lift_formAt_chart
 -- name    : GlobalTheory.TorRef.exists_lift_formAt_chart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:35:42.726044+00:00
 -- url     : https://prove2.me/theorems/9aa7a297-f94d-51fd-a804-14702d7cbfca

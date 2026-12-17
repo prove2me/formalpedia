@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_86.Thm_GlobalTheory_Schubert_flagRoot_term_small
 -- name    : GlobalTheory.Schubert.flagRoot_term_small
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:39:57.004485+00:00
 -- url     : https://prove2.me/theorems/458695b7-ca36-55b5-b5d2-2494b31d49d2

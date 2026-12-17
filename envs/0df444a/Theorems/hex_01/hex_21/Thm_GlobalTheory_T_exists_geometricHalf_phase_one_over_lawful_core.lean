@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_21.Thm_GlobalTheory_T_exists_geometricHalf_phase_one_over_lawful_core
 -- name    : GlobalTheory.T.exists_geometricHalf_phase_one_over_lawful_core
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T10:23:44.59327+00:00
 -- url     : https://prove2.me/theorems/0121e08a-d191-5941-a070-c361e38d90d2

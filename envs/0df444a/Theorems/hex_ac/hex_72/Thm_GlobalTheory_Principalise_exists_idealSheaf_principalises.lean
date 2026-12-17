@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_72.Thm_GlobalTheory_Principalise_exists_idealSheaf_principalises
 -- name    : GlobalTheory.Principalise.exists_idealSheaf_principalises
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T21:52:30.378521+00:00
 -- url     : https://prove2.me/theorems/ac723a40-622e-5550-b6b4-980f9b60c7b4

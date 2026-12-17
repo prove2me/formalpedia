@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_ac.Thm_GlobalTheory_GenTransport_exists_unnest
 -- name    : GlobalTheory.GenTransport.exists_unnest
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:15:41.243278+00:00
 -- url     : https://prove2.me/theorems/caac83c0-6042-5e70-ad7c-76018192104c

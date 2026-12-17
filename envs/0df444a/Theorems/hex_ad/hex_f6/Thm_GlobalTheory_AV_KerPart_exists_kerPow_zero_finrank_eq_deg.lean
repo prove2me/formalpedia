@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_f6.Thm_GlobalTheory_AV_KerPart_exists_kerPow_zero_finrank_eq_deg
 -- name    : GlobalTheory.AV.KerPart.exists_kerPow_zero_finrank_eq_deg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T20:08:09.871428+00:00
 -- url     : https://prove2.me/theorems/adf631c7-7ff0-5d18-ad0b-388c19864c20

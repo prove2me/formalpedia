@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_7a.Thm_GlobalTheory_PolTensEven_c_negQ
 -- name    : GlobalTheory.PolTensEven.c_negQ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:18:42.778323+00:00
 -- url     : https://prove2.me/theorems/277a5c4e-a21e-5111-b600-3e9c7be605b5

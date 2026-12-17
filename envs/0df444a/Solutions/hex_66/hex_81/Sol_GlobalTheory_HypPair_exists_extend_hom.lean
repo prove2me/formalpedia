@@ -1,6 +1,6 @@
 -- Prove2me | solution 1 for GlobalTheory.HypPair.exists_extend_hom
 -- status  : ACCEPTED   (prove)
--- author  : @ytako6706
+-- author  : @soRaX-dot-curiou5
 -- created : 2026-12-09T06:05:39.130531+00:00
 -- url     : https://prove2.me/submissions/ba7dc1ff-6cbb-4467-bd20-14276313b928
 

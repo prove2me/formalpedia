@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_7b.Thm_GlobalTheory_Heat_CoeffWt_exists_tangent
 -- name    : GlobalTheory.Heat.CoeffWt.exists_tangent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:59:18.48024+00:00
 -- url     : https://prove2.me/theorems/2f7ba0b1-b44d-5ed0-becf-f435a148a26a

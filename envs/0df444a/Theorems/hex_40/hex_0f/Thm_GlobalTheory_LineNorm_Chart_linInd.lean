@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_0f.Thm_GlobalTheory_LineNorm_Chart_linInd
 -- name    : GlobalTheory.LineNorm.Chart.linInd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:58:49.576689+00:00
 -- url     : https://prove2.me/theorems/400f4341-0bde-5eed-8106-392c4c33c793

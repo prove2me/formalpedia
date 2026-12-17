@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_83.Thm_GlobalTheory_KaeLaws_inv_and_bound
 -- name    : GlobalTheory.KaeLaws.inv_and_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T20:58:20.323214+00:00
 -- url     : https://prove2.me/theorems/bc8327ea-1e23-57c2-8012-1947578afd20

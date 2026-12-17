@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_63.Thm_GlobalTheory_HodgeGramGen_gram_conj
 -- name    : GlobalTheory.HodgeGramGen.gram_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:12:57.410396+00:00
 -- url     : https://prove2.me/theorems/a063b408-f52a-5ab8-8973-1cad73c023c3

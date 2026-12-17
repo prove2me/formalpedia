@@ -1,6 +1,6 @@
 -- Prove2me | solution 1 for MindUploadingTheory.noisy_random_access_storage_bound
 -- status  : ACCEPTED   (prove)
--- author  : @ytako6706
+-- author  : @soRaX-dot-curiou5
 -- created : 2026-12-13T07:13:15.879478+00:00
 -- url     : https://prove2.me/submissions/86f73cd3-2e1c-42a7-9058-df18339b6ae4
 

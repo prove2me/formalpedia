@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_61.Thm_GlobalTheory_SeriesTie_BaseRat_exists_sum_evW
 -- name    : GlobalTheory.SeriesTie.BaseRat.exists_sum_evW
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T21:25:53.187637+00:00
 -- url     : https://prove2.me/theorems/9861e55a-f590-52e5-95bb-b0764a1e983a

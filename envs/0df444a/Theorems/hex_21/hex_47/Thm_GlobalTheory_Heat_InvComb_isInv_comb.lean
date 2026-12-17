@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_47.Thm_GlobalTheory_Heat_InvComb_isInv_comb
 -- name    : GlobalTheory.Heat.InvComb.isInv_comb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T23:00:18.065807+00:00
 -- url     : https://prove2.me/theorems/2147d074-1d23-5a2d-82c6-65b756c3a8ff

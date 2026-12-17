@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_a6.Thm_GlobalTheory_FlipTranslate_det_eq
 -- name    : GlobalTheory.FlipTranslate.det_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:18:37.153573+00:00
 -- url     : https://prove2.me/theorems/71a62c4e-6c73-59ce-8415-3efd5488d15e

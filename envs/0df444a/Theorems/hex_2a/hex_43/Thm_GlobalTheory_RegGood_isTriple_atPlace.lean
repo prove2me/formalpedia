@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_43.Thm_GlobalTheory_RegGood_isTriple_atPlace
 -- name    : GlobalTheory.RegGood.isTriple_atPlace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:03:12.690799+00:00
 -- url     : https://prove2.me/theorems/2a434357-0c33-5f2f-a670-d13e1bcf96db

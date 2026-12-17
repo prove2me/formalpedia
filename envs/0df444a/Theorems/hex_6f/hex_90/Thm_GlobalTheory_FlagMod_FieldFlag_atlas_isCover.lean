@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_90.Thm_GlobalTheory_FlagMod_FieldFlag_atlas_isCover
 -- name    : GlobalTheory.FlagMod.FieldFlag.atlas_isCover
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T21:45:22.463581+00:00
 -- url     : https://prove2.me/theorems/6f901cf3-3bd8-5910-9718-3b8ac64bf03e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_d8.Thm_GlobalTheory_Mean4O_htWt_rootH_eq
 -- name    : GlobalTheory.Mean4O.htWt_rootH_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:44:29.718339+00:00
 -- url     : https://prove2.me/theorems/fad88fe0-20f8-5d32-8efe-25878dbe2a94

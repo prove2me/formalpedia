@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_af.Thm_GlobalTheory_PtHtComb_height_tens
 -- name    : GlobalTheory.PtHtComb.height_tens
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:47:07.354024+00:00
 -- url     : https://prove2.me/theorems/a1af1598-cf60-526d-b91c-aecd2a4f096d

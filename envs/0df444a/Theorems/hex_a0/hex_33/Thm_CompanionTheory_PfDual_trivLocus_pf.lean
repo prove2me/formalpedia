@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_33.Thm_CompanionTheory_PfDual_trivLocus_pf
 -- name    : CompanionTheory.PfDual.trivLocus_pf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:59:02.489323+00:00
 -- url     : https://prove2.me/theorems/a0339258-3858-5c47-a00d-a5dbb7b9a21b

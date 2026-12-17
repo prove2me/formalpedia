@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_e6.Thm_GlobalTheory_T_weilRep_commute_at_good_places_algebraic_vectors
 -- name    : GlobalTheory.T.weilRep_commute_at_good_places_algebraic_vectors
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:34:07.98048+00:00
 -- url     : https://prove2.me/theorems/d8e606d4-1f64-57a0-a1db-d6851c9df2f8

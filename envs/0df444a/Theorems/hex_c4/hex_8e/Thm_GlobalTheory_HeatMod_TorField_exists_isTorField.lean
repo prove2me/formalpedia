@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_8e.Thm_GlobalTheory_HeatMod_TorField_exists_isTorField
 -- name    : GlobalTheory.HeatMod.TorField.exists_isTorField
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T23:01:16.868087+00:00
 -- url     : https://prove2.me/theorems/c48e4310-4991-51da-820e-cad3b4099e9e

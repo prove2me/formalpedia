@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_d6.Thm_GlobalTheory_HeatRatio_Closed_exists_term_germ
 -- name    : GlobalTheory.HeatRatio.Closed.exists_term_germ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:01:10.069924+00:00
 -- url     : https://prove2.me/theorems/89d60f23-46c9-57ce-9d5e-5a2730c6508e

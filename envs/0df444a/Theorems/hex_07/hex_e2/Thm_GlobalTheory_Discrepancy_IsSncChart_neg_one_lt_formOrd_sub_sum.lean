@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_e2.Thm_GlobalTheory_Discrepancy_IsSncChart_neg_one_lt_formOrd_sub_sum
 -- name    : GlobalTheory.Discrepancy.IsSncChart.neg_one_lt_formOrd_sub_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:20:05.201856+00:00
 -- url     : https://prove2.me/theorems/07e254e5-6c80-5514-8b1d-ecce39e9d30e

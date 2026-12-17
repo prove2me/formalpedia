@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_f3.Thm_GlobalTheory_InvJet_span_of_parts
 -- name    : GlobalTheory.InvJet.span_of_parts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:14:29.594477+00:00
 -- url     : https://prove2.me/theorems/13f33d50-e933-57b1-8dab-a34041676b59

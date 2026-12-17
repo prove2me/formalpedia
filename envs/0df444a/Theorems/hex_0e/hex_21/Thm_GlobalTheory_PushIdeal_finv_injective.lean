@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_21.Thm_GlobalTheory_PushIdeal_finv_injective
 -- name    : GlobalTheory.PushIdeal.finv_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:35:49.383715+00:00
 -- url     : https://prove2.me/theorems/0e21f08c-bb41-52fb-9557-a75a3c4c3152

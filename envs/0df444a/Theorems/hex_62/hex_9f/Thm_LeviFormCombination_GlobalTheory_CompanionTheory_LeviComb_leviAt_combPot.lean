@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_9f.Thm_LeviFormCombination_GlobalTheory_CompanionTheory_LeviComb_leviAt_combPot
 -- name    : LeviFormCombination.GlobalTheory.CompanionTheory.LeviComb.leviAt_combPot
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:03:51.655587+00:00
 -- url     : https://prove2.me/theorems/629fa7b7-7e39-54c1-81de-cdcbf4e22e22

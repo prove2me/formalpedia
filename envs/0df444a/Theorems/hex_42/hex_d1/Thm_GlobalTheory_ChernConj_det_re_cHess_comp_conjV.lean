@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_d1.Thm_GlobalTheory_ChernConj_det_re_cHess_comp_conjV
 -- name    : GlobalTheory.ChernConj.det_re_cHess_comp_conjV
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:56:49.441486+00:00
 -- url     : https://prove2.me/theorems/42d1241b-e201-5e0e-8a50-0067aeded19e

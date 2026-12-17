@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_fa.Thm_GlobalTheory_CompanionTheory_Ar_OrLinked_isFlagVB_tr
 -- name    : GlobalTheory.CompanionTheory.Ar.OrLinked.isFlagVB_tr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:39:12.92766+00:00
 -- url     : https://prove2.me/theorems/9cfac786-6ab4-5220-8c19-5d7f9eaf8b7d

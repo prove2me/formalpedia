@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_b4.Thm_GlobalTheory_RigidifyTwist_rigidified_sym_lam_twist
 -- name    : GlobalTheory.RigidifyTwist.rigidified_sym_lam_twist
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:42:26.58968+00:00
 -- url     : https://prove2.me/theorems/a0b44b96-739b-59b5-bc5a-1048a90e70fa

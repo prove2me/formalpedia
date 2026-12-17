@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_dd.Thm_GlobalTheory_FlagEmb_DR_sp_comp_assoc
 -- name    : GlobalTheory.FlagEmb.DR.sp_comp_assoc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:40:22.883484+00:00
 -- url     : https://prove2.me/theorems/3ddd3bb8-bd8d-5a55-9d3e-0248c160e826

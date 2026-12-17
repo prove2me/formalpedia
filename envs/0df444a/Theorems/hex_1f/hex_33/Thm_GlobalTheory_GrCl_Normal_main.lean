@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_33.Thm_GlobalTheory_GrCl_Normal_main
 -- name    : GlobalTheory.GrCl.Normal.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:02:06.66448+00:00
 -- url     : https://prove2.me/theorems/1f333439-85d6-5a58-b798-1a1539ef8c1d

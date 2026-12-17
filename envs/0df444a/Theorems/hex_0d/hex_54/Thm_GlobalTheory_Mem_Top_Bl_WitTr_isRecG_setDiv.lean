@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_54.Thm_GlobalTheory_Mem_Top_Bl_WitTr_isRecG_setDiv
 -- name    : GlobalTheory.Mem.Top.Bl.WitTr.isRecG_setDiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T23:42:44.471732+00:00
 -- url     : https://prove2.me/theorems/0d549087-98af-5d6d-a29c-3ee2581a9c99

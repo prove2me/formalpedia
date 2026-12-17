@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_ab.Thm_GlobalTheory_RunDepth_leafDepth_all_run
 -- name    : GlobalTheory.RunDepth.leafDepth_all_run
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T13:02:06.132181+00:00
 -- url     : https://prove2.me/theorems/a5abb77b-3850-597b-9444-1cc2f5940b12

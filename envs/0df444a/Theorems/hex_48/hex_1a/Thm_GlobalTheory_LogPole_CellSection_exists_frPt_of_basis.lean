@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_1a.Thm_GlobalTheory_LogPole_CellSection_exists_frPt_of_basis
 -- name    : GlobalTheory.LogPole.CellSection.exists_frPt_of_basis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T23:45:04.804161+00:00
 -- url     : https://prove2.me/theorems/481a2b68-a254-586d-8193-f94c519edc34

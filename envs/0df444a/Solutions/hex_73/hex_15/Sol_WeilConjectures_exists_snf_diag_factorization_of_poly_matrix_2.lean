@@ -1,6 +1,6 @@
 -- Prove2me | solution 2 for WeilConjectures.exists_snf_diag_factorization_of_poly_matrix
 -- status  : ACCEPTED   (prove)
--- author  : @ytako6706
+-- author  : @soRaX-dot-curiou5
 -- created : 2026-11-24T05:13:44.394556+00:00
 -- url     : https://prove2.me/submissions/4ce10f23-3ba3-4e55-8ddf-1f4cff3414a2
 

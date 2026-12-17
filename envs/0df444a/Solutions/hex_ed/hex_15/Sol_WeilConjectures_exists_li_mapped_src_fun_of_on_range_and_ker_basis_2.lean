@@ -1,6 +1,6 @@
 -- Prove2me | solution 2 for WeilConjectures.exists_li_mapped_src_fun_of_on_range_and_ker_basis
 -- status  : ACCEPTED   (disprove)
--- author  : @ytako6706
+-- author  : @soRaX-dot-curiou5
 -- created : 2026-11-24T04:58:27.659801+00:00
 -- url     : https://prove2.me/submissions/6a8b9fd3-7e93-441f-9a7a-4cc2460b0e8d
 

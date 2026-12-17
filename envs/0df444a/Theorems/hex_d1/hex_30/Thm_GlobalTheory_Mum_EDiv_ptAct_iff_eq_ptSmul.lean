@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_30.Thm_GlobalTheory_Mum_EDiv_ptAct_iff_eq_ptSmul
 -- name    : GlobalTheory.Mum.EDiv.ptAct_iff_eq_ptSmul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T23:47:40.659421+00:00
 -- url     : https://prove2.me/theorems/d130c1a2-4d66-5651-9987-01f2e1a35c33

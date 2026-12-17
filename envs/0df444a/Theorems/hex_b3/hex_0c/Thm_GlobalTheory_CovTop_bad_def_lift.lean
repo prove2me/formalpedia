@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_0c.Thm_GlobalTheory_CovTop_bad_def_lift
 -- name    : GlobalTheory.CovTop.bad_def_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:33:13.943614+00:00
 -- url     : https://prove2.me/theorems/b30cc70b-c2bc-50ca-aa52-2da83e3b3be0

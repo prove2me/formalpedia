@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_1a.Thm_GlobalTheory_Mum_TensPolScal_scalars_tens
 -- name    : GlobalTheory.Mum.TensPolScal.scalars_tens
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:11:21.942662+00:00
 -- url     : https://prove2.me/theorems/4f1a1746-ca1a-5c44-ac2b-ced9a9a94c5b

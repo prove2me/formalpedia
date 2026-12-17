@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_cc.Thm_GlobalTheory_ConjExph_symm_conjChart
 -- name    : GlobalTheory.ConjExph.symm_conjChart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:53:11.619641+00:00
 -- url     : https://prove2.me/theorems/56cc24c3-34bb-598a-987d-4a134601190d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_ca.Thm_GlobalTheory_FlatDenom_comb_vecMul
 -- name    : GlobalTheory.FlatDenom.comb_vecMul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:23:54.288586+00:00
 -- url     : https://prove2.me/theorems/2cca22a4-4b10-5585-ae9d-202586e2bf1f

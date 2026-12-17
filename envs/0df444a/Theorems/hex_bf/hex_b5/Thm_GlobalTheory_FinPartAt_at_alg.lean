@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_b5.Thm_GlobalTheory_FinPartAt_at_alg
 -- name    : GlobalTheory.FinPartAt.at_alg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:14:32.012992+00:00
 -- url     : https://prove2.me/theorems/bfb5537e-7771-5922-b381-2479e89daf93

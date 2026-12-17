@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_89.Thm_GlobalTheory_KodairaLemma_isEmpty_zeroScheme
 -- name    : GlobalTheory.KodairaLemma.isEmpty_zeroScheme
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:25:52.22098+00:00
 -- url     : https://prove2.me/theorems/32893756-6b92-5826-b230-f0c3761975c5

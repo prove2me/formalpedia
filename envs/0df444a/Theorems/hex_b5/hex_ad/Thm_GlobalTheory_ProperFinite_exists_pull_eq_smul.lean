@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_ad.Thm_GlobalTheory_ProperFinite_exists_pull_eq_smul
 -- name    : GlobalTheory.ProperFinite.exists_pull_eq_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:19:08.7567+00:00
 -- url     : https://prove2.me/theorems/b5ada2f6-b6e9-517c-bfdd-c761085fc192

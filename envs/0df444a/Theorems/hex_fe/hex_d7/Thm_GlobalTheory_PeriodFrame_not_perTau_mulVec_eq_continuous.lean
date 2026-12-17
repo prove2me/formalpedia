@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_d7.Thm_GlobalTheory_PeriodFrame_not_perTau_mulVec_eq_continuous
 -- name    : GlobalTheory.PeriodFrame.not_perTau_mulVec_eq_continuous
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:36:17.757493+00:00
 -- url     : https://prove2.me/theorems/fed7b20f-1989-5fee-8163-d948c78fbcb4

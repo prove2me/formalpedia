@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_89.Thm_GlobalTheory_Heat_sval_eq_of_localIdentity
 -- name    : GlobalTheory.Heat.sval_eq_of_localIdentity
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:03:59.054811+00:00
 -- url     : https://prove2.me/theorems/0c8987db-df0b-5c8d-b3bd-f0f64fb569ae

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_b7.Thm_GlobalTheory_SecQuot_nonzeroLocus_toPow
 -- name    : GlobalTheory.SecQuot.nonzeroLocus_toPow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:26:50.150175+00:00
 -- url     : https://prove2.me/theorems/69b7b04a-ef5c-52ea-a4a6-5434af7468b6

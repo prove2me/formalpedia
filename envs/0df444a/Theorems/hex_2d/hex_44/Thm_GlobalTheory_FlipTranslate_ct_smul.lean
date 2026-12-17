@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_44.Thm_GlobalTheory_FlipTranslate_ct_smul
 -- name    : GlobalTheory.FlipTranslate.ct_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:14:33.417831+00:00
 -- url     : https://prove2.me/theorems/2d44f083-ac75-5fd8-9c09-6d69397bc928

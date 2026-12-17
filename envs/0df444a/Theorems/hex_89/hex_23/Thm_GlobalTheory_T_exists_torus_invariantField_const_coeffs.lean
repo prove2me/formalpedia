@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_23.Thm_GlobalTheory_T_exists_torus_invariantField_const_coeffs
 -- name    : GlobalTheory.T.exists_torus_invariantField_const_coeffs
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T23:20:03.159875+00:00
 -- url     : https://prove2.me/theorems/8923b8fb-31ad-597d-9afe-f3ac67e9ff5b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_62.Thm_GlobalTheory_LogKSBal_ksClass_mem_balanced
 -- name    : GlobalTheory.LogKSBal.ksClass_mem_balanced
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T23:37:33.245024+00:00
 -- url     : https://prove2.me/theorems/2d624f45-2a35-5109-b8d1-631001600f81

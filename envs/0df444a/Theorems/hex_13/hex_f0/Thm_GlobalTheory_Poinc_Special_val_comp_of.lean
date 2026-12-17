@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_f0.Thm_GlobalTheory_Poinc_Special_val_comp_of
 -- name    : GlobalTheory.Poinc.Special.val_comp_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:45:55.983602+00:00
 -- url     : https://prove2.me/theorems/13f0af5f-4760-5bc1-a59d-9a1dfae95cb3

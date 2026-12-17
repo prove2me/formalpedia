@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_10.Thm_GlobalTheory_RealMult_nonempty_level_of_isAlgClosed
 -- name    : GlobalTheory.RealMult.nonempty_level_of_isAlgClosed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:53:54.83767+00:00
 -- url     : https://prove2.me/theorems/3510eb2e-a94b-55be-acb2-edef4e652bf2

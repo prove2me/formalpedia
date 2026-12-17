@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_ce.Thm_GlobalTheory_Mum_PolTens_isTrivialMumfordFormalSumLattice_additivityRelation
 -- name    : GlobalTheory.Mum.PolTens.isTrivialMumfordFormalSumLattice_additivityRelation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T23:47:15.223118+00:00
 -- url     : https://prove2.me/theorems/9bceb6e4-a397-5c3e-bb2e-972077276d60

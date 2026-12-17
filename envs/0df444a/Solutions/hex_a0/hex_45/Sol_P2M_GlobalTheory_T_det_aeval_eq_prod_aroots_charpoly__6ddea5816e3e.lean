@@ -1,6 +1,6 @@
 -- Prove2me | solution 1 for P2M_GlobalTheory_T_det_aeval_eq_prod_aroots_charpoly__6ddea5816e3e
 -- status  : ACCEPTED   (prove)
--- author  : @ytako6706
+-- author  : @soRaX-dot-curiou5
 -- created : 2026-12-14T07:39:13.040665+00:00
 -- url     : https://prove2.me/submissions/3b3262af-7f27-4107-975a-5fd98ad25254
 

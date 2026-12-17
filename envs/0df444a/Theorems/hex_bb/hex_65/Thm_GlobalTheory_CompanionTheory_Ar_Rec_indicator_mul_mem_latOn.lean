@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_65.Thm_GlobalTheory_CompanionTheory_Ar_Rec_indicator_mul_mem_latOn
 -- name    : GlobalTheory.CompanionTheory.Ar.Rec.indicator_mul_mem_latOn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T21:06:21.250054+00:00
 -- url     : https://prove2.me/theorems/bb65895d-248a-597a-bfb1-e44fca4c7c1c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_75.Thm_GlobalTheory_PotIso_pull_g_val
 -- name    : GlobalTheory.PotIso.pull_g_val
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:33:59.201575+00:00
 -- url     : https://prove2.me/theorems/40755c5f-d393-5097-ad76-113580fba33b

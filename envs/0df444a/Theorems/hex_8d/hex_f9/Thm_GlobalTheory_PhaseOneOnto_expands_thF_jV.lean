@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_f9.Thm_GlobalTheory_PhaseOneOnto_expands_thF_jV
 -- name    : GlobalTheory.PhaseOneOnto.expands_thF_jV
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:12:05.368636+00:00
 -- url     : https://prove2.me/theorems/8df93a75-cf27-5d74-87b0-98549f3900fe

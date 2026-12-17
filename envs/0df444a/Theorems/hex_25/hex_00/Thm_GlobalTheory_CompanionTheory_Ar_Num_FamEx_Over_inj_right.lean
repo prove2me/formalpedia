@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_00.Thm_GlobalTheory_CompanionTheory_Ar_Num_FamEx_Over_inj_right
 -- name    : GlobalTheory.CompanionTheory.Ar.Num.FamEx.Over.inj_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:21:59.014586+00:00
 -- url     : https://prove2.me/theorems/2500a575-71c1-510f-9242-b8e0ae425249

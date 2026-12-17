@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_85.Thm_GlobalTheory_TiedUnif_uniformisation_every_embedding_thirdKind
 -- name    : GlobalTheory.TiedUnif.uniformisation_every_embedding_thirdKind
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T01:12:18.884552+00:00
 -- url     : https://prove2.me/theorems/728553cd-a8ea-5d3b-a191-6879aaea4391

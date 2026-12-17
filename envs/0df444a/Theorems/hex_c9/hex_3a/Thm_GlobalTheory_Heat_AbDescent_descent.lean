@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_3a.Thm_GlobalTheory_Heat_AbDescent_descent
 -- name    : GlobalTheory.Heat.AbDescent.descent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T23:32:15.049485+00:00
 -- url     : https://prove2.me/theorems/c93a0c68-7cbe-5dd4-b306-c98b95668e1c

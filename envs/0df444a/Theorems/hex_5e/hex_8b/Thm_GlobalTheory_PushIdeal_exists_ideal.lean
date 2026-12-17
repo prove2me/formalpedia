@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_8b.Thm_GlobalTheory_PushIdeal_exists_ideal
 -- name    : GlobalTheory.PushIdeal.exists_ideal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:35:18.323616+00:00
 -- url     : https://prove2.me/theorems/5e8b95e7-7258-5b55-8c53-b1ab587541bd

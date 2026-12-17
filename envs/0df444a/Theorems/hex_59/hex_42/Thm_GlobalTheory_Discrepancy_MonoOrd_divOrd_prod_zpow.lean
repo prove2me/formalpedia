@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_42.Thm_GlobalTheory_Discrepancy_MonoOrd_divOrd_prod_zpow
 -- name    : GlobalTheory.Discrepancy.MonoOrd.divOrd_prod_zpow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:13:34.208489+00:00
 -- url     : https://prove2.me/theorems/5942e7a7-fdee-50d2-9b00-23c77e981cd9

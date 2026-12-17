@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_b9.Thm_GlobalTheory_LgDiff_abs_lnStep_sub_le
 -- name    : GlobalTheory.LgDiff.abs_lnStep_sub_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:19:58.921477+00:00
 -- url     : https://prove2.me/theorems/4fb9fcfe-0227-552b-94a1-f8c4c5ba5317

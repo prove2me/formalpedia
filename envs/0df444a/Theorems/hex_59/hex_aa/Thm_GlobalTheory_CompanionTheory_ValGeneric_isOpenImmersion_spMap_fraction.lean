@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_aa.Thm_GlobalTheory_CompanionTheory_ValGeneric_isOpenImmersion_spMap_fraction
 -- name    : GlobalTheory.CompanionTheory.ValGeneric.isOpenImmersion_spMap_fraction
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T23:32:11.392651+00:00
 -- url     : https://prove2.me/theorems/59aadebe-a6d8-5db2-bd0e-6044b3cbe0b7

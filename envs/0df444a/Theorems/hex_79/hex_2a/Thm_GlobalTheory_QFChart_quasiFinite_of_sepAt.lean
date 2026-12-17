@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_2a.Thm_GlobalTheory_QFChart_quasiFinite_of_sepAt
 -- name    : GlobalTheory.QFChart.quasiFinite_of_sepAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:19:19.065585+00:00
 -- url     : https://prove2.me/theorems/792ac642-5d7e-5c16-86a8-b887985f0903

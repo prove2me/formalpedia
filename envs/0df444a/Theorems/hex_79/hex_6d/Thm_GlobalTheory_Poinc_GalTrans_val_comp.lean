@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_6d.Thm_GlobalTheory_Poinc_GalTrans_val_comp
 -- name    : GlobalTheory.Poinc.GalTrans.val_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:21:42.324423+00:00
 -- url     : https://prove2.me/theorems/796dd146-f9cb-5015-b242-61e4907063e1

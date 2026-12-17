@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_61.Thm_GlobalTheory_FinPartAt_flat_Hs
 -- name    : GlobalTheory.FinPartAt.flat_Hs
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:42:39.217729+00:00
 -- url     : https://prove2.me/theorems/e3614b69-7cd3-5f06-bfd3-1d18c43a4e53

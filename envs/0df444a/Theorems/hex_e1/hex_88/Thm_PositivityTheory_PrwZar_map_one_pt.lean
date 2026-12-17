@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_88.Thm_PositivityTheory_PrwZar_map_one_pt
 -- name    : PositivityTheory.PrwZar.map_one_pt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:48:47.38489+00:00
 -- url     : https://prove2.me/theorems/e188504b-852c-5ef6-91b8-4389caf0f0f3

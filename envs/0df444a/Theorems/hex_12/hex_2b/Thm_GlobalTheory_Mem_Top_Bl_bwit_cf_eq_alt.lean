@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_2b.Thm_GlobalTheory_Mem_Top_Bl_bwit_cf_eq_alt
 -- name    : GlobalTheory.Mem.Top.Bl.bwit_cf_eq_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:51:25.242882+00:00
 -- url     : https://prove2.me/theorems/122b3cb6-97ec-59ba-b0be-6f0da2453482

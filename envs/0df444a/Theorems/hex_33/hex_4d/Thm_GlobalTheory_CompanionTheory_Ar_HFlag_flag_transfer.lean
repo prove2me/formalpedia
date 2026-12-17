@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_4d.Thm_GlobalTheory_CompanionTheory_Ar_HFlag_flag_transfer
 -- name    : GlobalTheory.CompanionTheory.Ar.HFlag.flag_transfer
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T23:32:56.34349+00:00
 -- url     : https://prove2.me/theorems/334ddd79-07da-52bc-ae3b-795f3045335d

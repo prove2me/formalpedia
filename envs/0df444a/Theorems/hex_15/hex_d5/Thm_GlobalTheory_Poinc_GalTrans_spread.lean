@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_d5.Thm_GlobalTheory_Poinc_GalTrans_spread
 -- name    : GlobalTheory.Poinc.GalTrans.spread
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:15:58.508842+00:00
 -- url     : https://prove2.me/theorems/15d517ca-37e7-526f-822b-da12c9e80665

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_61.Thm_GlobalTheory_Fam_BaseLevel_topLev_levPOf
 -- name    : GlobalTheory.Fam.BaseLevel.topLev_levPOf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:32:03.24156+00:00
 -- url     : https://prove2.me/theorems/0d61a65b-a6a9-5d52-94a3-c8523be089a3

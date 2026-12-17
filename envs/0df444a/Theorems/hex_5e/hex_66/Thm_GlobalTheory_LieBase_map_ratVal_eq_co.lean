@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_66.Thm_GlobalTheory_LieBase_map_ratVal_eq_co
 -- name    : GlobalTheory.LieBase.map_ratVal_eq_co
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:25:58.955216+00:00
 -- url     : https://prove2.me/theorems/5e66ab36-e333-506e-8ccd-ef7e7dc31680

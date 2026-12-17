@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_64.Thm_GlobalTheory_Mean4O_isClosed_below_algebraic
 -- name    : GlobalTheory.Mean4O.isClosed_below_algebraic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:22:36.367641+00:00
 -- url     : https://prove2.me/theorems/52642e0f-f08d-53ab-b243-81f1b0e74728

@@ -1,6 +1,6 @@
 -- Prove2me | solution 1 for GlobalTheory.TwV.AwayLat.exists_of_mem_span_image
 -- status  : ACCEPTED   (prove)
--- author  : @ytako6706
+-- author  : @soRaX-dot-curiou5
 -- created : 2026-12-14T07:45:56.982815+00:00
 -- url     : https://prove2.me/submissions/f4562680-2cbc-4bcf-a606-1b039b72ab99
 

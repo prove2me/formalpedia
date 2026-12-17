@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_3d.Thm_GlobalTheory_ChernReg_JetSmooth_jet_smul
 -- name    : GlobalTheory.ChernReg.JetSmooth.jet_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:04:46.009489+00:00
 -- url     : https://prove2.me/theorems/803dd3d0-6c2a-507a-b3f6-d651ab543026

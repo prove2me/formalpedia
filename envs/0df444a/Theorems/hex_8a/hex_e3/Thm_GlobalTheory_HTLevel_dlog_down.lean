@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_e3.Thm_GlobalTheory_HTLevel_dlog_down
 -- name    : GlobalTheory.HTLevel.dlog_down
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T23:08:35.388783+00:00
 -- url     : https://prove2.me/theorems/8ae3a2dd-dfe6-593a-81d6-81e80f2ac538

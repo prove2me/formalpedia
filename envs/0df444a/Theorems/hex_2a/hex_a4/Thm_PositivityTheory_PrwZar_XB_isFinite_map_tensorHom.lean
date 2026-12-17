@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_a4.Thm_PositivityTheory_PrwZar_XB_isFinite_map_tensorHom
 -- name    : PositivityTheory.PrwZar.XB.isFinite_map_tensorHom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:04:00.50149+00:00
 -- url     : https://prove2.me/theorems/2aa4b57d-1d55-592a-80ea-9ddc293e946f

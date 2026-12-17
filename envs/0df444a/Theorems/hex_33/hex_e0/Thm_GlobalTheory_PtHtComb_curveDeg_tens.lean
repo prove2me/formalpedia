@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_e0.Thm_GlobalTheory_PtHtComb_curveDeg_tens
 -- name    : GlobalTheory.PtHtComb.curveDeg_tens
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:36:33.100245+00:00
 -- url     : https://prove2.me/theorems/33e0ff11-4c0d-53f4-bafe-4b2cd839f87a

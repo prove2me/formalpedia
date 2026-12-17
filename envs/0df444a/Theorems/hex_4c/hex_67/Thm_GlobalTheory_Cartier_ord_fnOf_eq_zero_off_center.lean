@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_67.Thm_GlobalTheory_Cartier_ord_fnOf_eq_zero_off_center
 -- name    : GlobalTheory.Cartier.ord_fnOf_eq_zero_off_center
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:07:27.020943+00:00
 -- url     : https://prove2.me/theorems/4c67ded2-5e16-5b78-91f3-fe4c7ac84335

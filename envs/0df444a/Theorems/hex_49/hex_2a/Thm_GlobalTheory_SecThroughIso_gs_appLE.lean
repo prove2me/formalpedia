@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_2a.Thm_GlobalTheory_SecThroughIso_gs_appLE
 -- name    : GlobalTheory.SecThroughIso.gs_appLE
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:27:04.298906+00:00
 -- url     : https://prove2.me/theorems/492a54ec-5356-5157-9758-59768b84bf38

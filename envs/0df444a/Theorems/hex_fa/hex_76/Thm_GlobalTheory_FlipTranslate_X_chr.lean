@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_76.Thm_GlobalTheory_FlipTranslate_X_chr
 -- name    : GlobalTheory.FlipTranslate.X_chr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:15:27.07548+00:00
 -- url     : https://prove2.me/theorems/fa760259-b122-5898-9133-3a36ad25f8aa

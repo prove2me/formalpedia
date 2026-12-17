@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_08.Thm_GlobalTheory_ShFam_Pad_GenId_valF_natCast
 -- name    : GlobalTheory.ShFam.Pad.GenId.valF_natCast
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:40:59.165996+00:00
 -- url     : https://prove2.me/theorems/6108efff-5645-5ef6-bc23-9990cdf33589

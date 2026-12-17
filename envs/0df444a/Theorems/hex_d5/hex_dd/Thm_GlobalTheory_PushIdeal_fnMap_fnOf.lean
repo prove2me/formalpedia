@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_dd.Thm_GlobalTheory_PushIdeal_fnMap_fnOf
 -- name    : GlobalTheory.PushIdeal.fnMap_fnOf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:34:11.096656+00:00
 -- url     : https://prove2.me/theorems/d5dd4e98-5413-51ff-b9cc-6694feee4530

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_30.Thm_GlobalTheory_Mum_GenExt_grp
 -- name    : GlobalTheory.Mum.GenExt.grp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:31:19.212658+00:00
 -- url     : https://prove2.me/theorems/8430ddbf-29d9-5a7d-98d0-98233d47daf1

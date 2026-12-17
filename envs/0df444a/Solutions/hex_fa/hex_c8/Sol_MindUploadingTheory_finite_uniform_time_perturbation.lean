@@ -1,6 +1,6 @@
 -- Prove2me | solution 1 for MindUploadingTheory.finite_uniform_time_perturbation
 -- status  : ACCEPTED   (prove)
--- author  : @ytako6706
+-- author  : @soRaX-dot-curiou5
 -- created : 2026-12-13T05:08:50.97731+00:00
 -- url     : https://prove2.me/submissions/eb75f171-b191-43b8-962e-acd89a0d6318
 

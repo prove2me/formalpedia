@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_60.Thm_GlobalTheory_HeatDescend_exists_lift
 -- name    : GlobalTheory.HeatDescend.exists_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:05:42.129245+00:00
 -- url     : https://prove2.me/theorems/9f600775-05d1-5ef1-8489-9681f499d98d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_b2.Thm_GlobalTheory_HodgeSmooth_EigOrth_riemConst_pos
 -- name    : GlobalTheory.HodgeSmooth.EigOrth.riemConst_pos
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:12:43.075661+00:00
 -- url     : https://prove2.me/theorems/e7b2b6f4-0ec4-599f-abc8-8cea16e10edf

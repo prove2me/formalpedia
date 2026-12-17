@@ -1,6 +1,6 @@
 -- Prove2me | solution 1 for WeilConjectures.similar_of_charmatrix_unit_equiv
 -- status  : ACCEPTED   (prove)
--- author  : @ytako6706
+-- author  : @soRaX-dot-curiou5
 -- created : 2026-11-24T05:32:27.363047+00:00
 -- url     : https://prove2.me/submissions/7cdf9283-fe15-4fec-aba7-dd8061be6175
 

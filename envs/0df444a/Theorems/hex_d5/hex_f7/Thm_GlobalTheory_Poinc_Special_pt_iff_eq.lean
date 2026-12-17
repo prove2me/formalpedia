@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_f7.Thm_GlobalTheory_Poinc_Special_pt_iff_eq
 -- name    : GlobalTheory.Poinc.Special.pt_iff_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:45:16.190735+00:00
 -- url     : https://prove2.me/theorems/d5f7a859-2360-57b2-a0a6-48e09a4662aa

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_57.Thm_GlobalTheory_T_howe_unramified_lift
 -- name    : GlobalTheory.T.howe_unramified_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:17:45.03768+00:00
 -- url     : https://prove2.me/theorems/fa57b76d-0ad0-5a1e-9454-369300903619

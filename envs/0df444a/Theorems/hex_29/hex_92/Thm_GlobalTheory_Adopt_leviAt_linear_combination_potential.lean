@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_92.Thm_GlobalTheory_Adopt_leviAt_linear_combination_potential
 -- name    : GlobalTheory.Adopt.leviAt_linear_combination_potential
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:14:06.113817+00:00
 -- url     : https://prove2.me/theorems/2992e2a8-cd20-586d-b3dd-b4d52579f206

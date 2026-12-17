@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_52.Thm_GlobalTheory_T_matched_maps_triple_factor
 -- name    : GlobalTheory.T.matched_maps_triple_factor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:13:05.360355+00:00
 -- url     : https://prove2.me/theorems/1e529823-9d7a-5e74-873c-8fc896391494

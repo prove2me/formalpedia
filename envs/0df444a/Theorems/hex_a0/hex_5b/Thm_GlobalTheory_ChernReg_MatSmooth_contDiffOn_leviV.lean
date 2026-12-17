@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_5b.Thm_GlobalTheory_ChernReg_MatSmooth_contDiffOn_leviV
 -- name    : GlobalTheory.ChernReg.MatSmooth.contDiffOn_leviV
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:19:32.251313+00:00
 -- url     : https://prove2.me/theorems/a05b8378-ad2c-5976-8c6f-b210054477eb

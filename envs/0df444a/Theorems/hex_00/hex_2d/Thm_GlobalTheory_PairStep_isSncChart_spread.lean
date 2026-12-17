@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_2d.Thm_GlobalTheory_PairStep_isSncChart_spread
 -- name    : GlobalTheory.PairStep.isSncChart_spread
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:30:14.385706+00:00
 -- url     : https://prove2.me/theorems/002daab5-1ab2-5950-a9f7-78b68a2a3980

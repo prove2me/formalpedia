@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_79.Thm_GlobalTheory_HeatMod_rsT_resG_constFn
 -- name    : GlobalTheory.HeatMod.rsT_resG_constFn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:17:29.203397+00:00
 -- url     : https://prove2.me/theorems/e679b080-c8e8-5a43-9bed-79924488e03b

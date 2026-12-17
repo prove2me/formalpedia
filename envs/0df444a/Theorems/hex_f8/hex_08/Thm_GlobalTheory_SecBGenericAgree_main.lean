@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_08.Thm_GlobalTheory_SecBGenericAgree_main
 -- name    : GlobalTheory.SecBGenericAgree.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:21:59.226109+00:00
 -- url     : https://prove2.me/theorems/f8082da2-0ed4-5b4a-a2a7-5b23acb196f9

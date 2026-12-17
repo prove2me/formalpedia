@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_42.Thm_GlobalTheory_CovTop_TypeLattice_latDeep_eq_latN
 -- name    : GlobalTheory.CovTop.TypeLattice.latDeep_eq_latN
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:44:23.903549+00:00
 -- url     : https://prove2.me/theorems/e3429123-f0b3-55d0-9738-78fed68f8f4a

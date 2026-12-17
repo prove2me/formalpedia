@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_e9.Thm_GlobalTheory_Poinc_E8Endomorphism_endU_lattice_adjoint
 -- name    : GlobalTheory.Poinc.E8Endomorphism.endU_lattice_adjoint
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T09:46:21.898425+00:00
 -- url     : https://prove2.me/theorems/f3e9bd17-e226-5aac-8b5c-e5f77d8d6c5a

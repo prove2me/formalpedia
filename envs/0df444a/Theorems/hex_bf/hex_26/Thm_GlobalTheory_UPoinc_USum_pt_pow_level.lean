@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_26.Thm_GlobalTheory_UPoinc_USum_pt_pow_level
 -- name    : GlobalTheory.UPoinc.USum.pt_pow_level
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:01:34.054844+00:00
 -- url     : https://prove2.me/theorems/bf2668ab-aac1-50d7-980d-63b3589bc29e

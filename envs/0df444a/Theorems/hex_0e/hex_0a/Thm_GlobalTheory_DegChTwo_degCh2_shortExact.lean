@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_0a.Thm_GlobalTheory_DegChTwo_degCh2_shortExact
 -- name    : GlobalTheory.DegChTwo.degCh2_shortExact
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:23:00.342281+00:00
 -- url     : https://prove2.me/theorems/0e0a276c-da6b-57e1-b6cb-5e9ae58d8d93

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_b0.Thm_GlobalTheory_PeriodFamFrame_exists_fam
 -- name    : GlobalTheory.PeriodFamFrame.exists_fam
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:36:29.915993+00:00
 -- url     : https://prove2.me/theorems/bdb01214-b7cf-573f-aa19-8a983ea2ea0a

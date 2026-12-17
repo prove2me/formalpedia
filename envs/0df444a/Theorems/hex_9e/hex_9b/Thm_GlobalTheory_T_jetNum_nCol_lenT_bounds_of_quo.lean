@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_9b.Thm_GlobalTheory_T_jetNum_nCol_lenT_bounds_of_quo
 -- name    : GlobalTheory.T.jetNum_nCol_lenT_bounds_of_quo
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:40:27.875813+00:00
 -- url     : https://prove2.me/theorems/9e9b8e8b-d58f-5e26-ac2f-d480da89dd43

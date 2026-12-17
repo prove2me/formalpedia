@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_9c.Thm_GlobalTheory_TwNorm_exists_gen_fac
 -- name    : GlobalTheory.TwNorm.exists_gen_fac
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:10:21.465668+00:00
 -- url     : https://prove2.me/theorems/779ce9c7-9e7a-5669-9932-8b4e3c600fb8

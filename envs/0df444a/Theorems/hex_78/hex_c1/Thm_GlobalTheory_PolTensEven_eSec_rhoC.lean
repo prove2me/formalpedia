@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_c1.Thm_GlobalTheory_PolTensEven_eSec_rhoC
 -- name    : GlobalTheory.PolTensEven.eSec_rhoC
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:17:43.599557+00:00
 -- url     : https://prove2.me/theorems/78c1c027-01da-53db-8e33-ccffcf7735fe

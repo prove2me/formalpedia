@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_89.Thm_GlobalTheory_T_eighth_power_endomorphism_lattice_adjoint
 -- name    : GlobalTheory.T.eighth_power_endomorphism_lattice_adjoint
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:53:33.667166+00:00
 -- url     : https://prove2.me/theorems/8b89a886-c4e9-5973-8309-97095627b1b1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_9a.Thm_GlobalTheory_ClosedImmIdeal_comap_map_eq
 -- name    : GlobalTheory.ClosedImmIdeal.comap_map_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:27:54.937486+00:00
 -- url     : https://prove2.me/theorems/9e9ae1c0-642c-52c3-af1e-931b78146ebd

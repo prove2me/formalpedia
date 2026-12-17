@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_c9.Thm_GlobalTheory_LocalUniformizerReal_lUnif_of_nV_ge_of_bundle
 -- name    : GlobalTheory.LocalUniformizerReal.lUnif_of_nV_ge_of_bundle
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T08:58:37.687831+00:00
 -- url     : https://prove2.me/theorems/e5c99265-6bb3-5ee8-b16c-9f776807feac

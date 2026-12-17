@@ -1,6 +1,6 @@
 -- Prove2me | solution 1 for WeilConjectures.ker_off_range_li_span
 -- status  : ACCEPTED   (disprove)
--- author  : @ytako6706
+-- author  : @soRaX-dot-curiou5
 -- created : 2026-11-24T04:55:27.725914+00:00
 -- url     : https://prove2.me/submissions/875ed384-3dd1-4dfd-b231-65d65de8b713
 

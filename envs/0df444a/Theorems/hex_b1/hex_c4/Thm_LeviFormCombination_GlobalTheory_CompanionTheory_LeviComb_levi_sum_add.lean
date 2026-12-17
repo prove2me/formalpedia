@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_c4.Thm_LeviFormCombination_GlobalTheory_CompanionTheory_LeviComb_levi_sum_add
 -- name    : LeviFormCombination.GlobalTheory.CompanionTheory.LeviComb.levi_sum_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:16:46.768176+00:00
 -- url     : https://prove2.me/theorems/b1c4cda3-b4c6-5907-a4a7-9515f44bf026

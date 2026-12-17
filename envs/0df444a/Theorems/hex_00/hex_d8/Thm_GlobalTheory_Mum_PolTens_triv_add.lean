@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_d8.Thm_GlobalTheory_Mum_PolTens_triv_add
 -- name    : GlobalTheory.Mum.PolTens.triv_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T23:52:07.890759+00:00
 -- url     : https://prove2.me/theorems/00d835fb-9caa-53a6-81c8-812b6278215a

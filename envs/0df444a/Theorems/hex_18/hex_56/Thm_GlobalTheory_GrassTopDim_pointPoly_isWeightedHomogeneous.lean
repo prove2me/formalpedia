@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_56.Thm_GlobalTheory_GrassTopDim_pointPoly_isWeightedHomogeneous
 -- name    : GlobalTheory.GrassTopDim.pointPoly_isWeightedHomogeneous
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:23:52.410629+00:00
 -- url     : https://prove2.me/theorems/18567158-328a-51f2-b623-527460494826

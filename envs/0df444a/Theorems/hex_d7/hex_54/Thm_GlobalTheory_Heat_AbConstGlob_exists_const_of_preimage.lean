@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_54.Thm_GlobalTheory_Heat_AbConstGlob_exists_const_of_preimage
 -- name    : GlobalTheory.Heat.AbConstGlob.exists_const_of_preimage
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T23:33:42.595171+00:00
 -- url     : https://prove2.me/theorems/d7546274-e4dc-5b8e-b142-92c9b652932b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_cf.Thm_GlobalTheory_RayFlatDesc_gs_sub_of
 -- name    : GlobalTheory.RayFlatDesc.gs_sub_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:31:13.189222+00:00
 -- url     : https://prove2.me/theorems/81cf8b66-2d69-5653-a6ac-1dd60e803dca

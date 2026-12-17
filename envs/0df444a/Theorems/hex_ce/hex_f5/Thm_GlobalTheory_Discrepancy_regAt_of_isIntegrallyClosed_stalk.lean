@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_f5.Thm_GlobalTheory_Discrepancy_regAt_of_isIntegrallyClosed_stalk
 -- name    : GlobalTheory.Discrepancy.regAt_of_isIntegrallyClosed_stalk
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:14:49.982167+00:00
 -- url     : https://prove2.me/theorems/cef51d97-209d-5069-899d-ecf05e45cf50

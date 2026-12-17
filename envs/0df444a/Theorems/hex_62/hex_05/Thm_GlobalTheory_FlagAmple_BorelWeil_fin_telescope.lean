@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_05.Thm_GlobalTheory_FlagAmple_BorelWeil_fin_telescope
 -- name    : GlobalTheory.FlagAmple.BorelWeil.fin_telescope
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:38:42.524905+00:00
 -- url     : https://prove2.me/theorems/62059bcd-4127-57f8-8254-66efc39ae072

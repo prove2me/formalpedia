@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_a8.Thm_P2M_GlobalTheory_T_isDominant_of_isIso_restrict__f084e8124acb
 -- name    : P2M_GlobalTheory_T_isDominant_of_isIso_restrict__f084e8124acb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:18:18.618484+00:00
 -- url     : https://prove2.me/theorems/d3a868c5-ce3f-5c98-9fa3-c6322a7180a6

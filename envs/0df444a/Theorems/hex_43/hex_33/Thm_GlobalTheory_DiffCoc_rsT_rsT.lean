@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_33.Thm_GlobalTheory_DiffCoc_rsT_rsT
 -- name    : GlobalTheory.DiffCoc.rsT_rsT
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:22:32.830783+00:00
 -- url     : https://prove2.me/theorems/43333277-0544-5a58-a7ca-3bfab98d406a

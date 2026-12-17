@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_d9.Thm_GlobalTheory_Mean4O_Cover_exists_lift_cx
 -- name    : GlobalTheory.Mean4O.Cover.exists_lift_cx
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:28:18.235636+00:00
 -- url     : https://prove2.me/theorems/1fd92660-6cfd-5b50-a134-35ae868055cc

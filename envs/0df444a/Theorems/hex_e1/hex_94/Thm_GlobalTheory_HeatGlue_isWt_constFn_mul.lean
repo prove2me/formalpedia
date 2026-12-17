@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_94.Thm_GlobalTheory_HeatGlue_isWt_constFn_mul
 -- name    : GlobalTheory.HeatGlue.isWt_constFn_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T23:20:32.429485+00:00
 -- url     : https://prove2.me/theorems/e194a2bd-7ab4-56bb-83ff-e0bcff838357

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_6c.Thm_GlobalTheory_CompanionTheory_Ar_Rec_FinRd_Roots_OnLie_vV_prime
 -- name    : GlobalTheory.CompanionTheory.Ar.Rec.FinRd.Roots.OnLie.vV_prime
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:40:48.486494+00:00
 -- url     : https://prove2.me/theorems/c46c877d-8378-5c9e-ab82-b365205c2d4a

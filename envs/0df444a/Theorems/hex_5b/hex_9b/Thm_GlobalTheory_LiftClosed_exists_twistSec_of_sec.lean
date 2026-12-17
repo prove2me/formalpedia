@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_9b.Thm_GlobalTheory_LiftClosed_exists_twistSec_of_sec
 -- name    : GlobalTheory.LiftClosed.exists_twistSec_of_sec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:51:44.208515+00:00
 -- url     : https://prove2.me/theorems/5b9b78ee-d723-5101-8a27-5f01afdb681e

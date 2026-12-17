@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_2d.Thm_GlobalTheory_Poinc_GalTrans_exists_iso
 -- name    : GlobalTheory.Poinc.GalTrans.exists_iso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:25:10.546748+00:00
 -- url     : https://prove2.me/theorems/e52d4fe8-7d34-59ac-b642-4d0b44f346f6

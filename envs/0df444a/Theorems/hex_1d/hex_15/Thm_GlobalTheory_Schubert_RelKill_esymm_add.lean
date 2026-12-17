@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_15.Thm_GlobalTheory_Schubert_RelKill_esymm_add
 -- name    : GlobalTheory.Schubert.RelKill.esymm_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:40:47.802083+00:00
 -- url     : https://prove2.me/theorems/1d154ce9-04e7-5c41-ad06-06cc3accbdaf

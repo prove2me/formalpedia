@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_db.Thm_GlobalTheory_CompanionTheory_Ar_Approx_exists_proper_qproj_cover
 -- name    : GlobalTheory.CompanionTheory.Ar.Approx.exists_proper_qproj_cover
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T21:38:22.328476+00:00
 -- url     : https://prove2.me/theorems/1cdb571f-77ae-592a-ada8-2309ac5b6dd1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_ba.Thm_GlobalTheory_ShFam_Hor_LogCh_IsLatBasis_inv_mulVec
 -- name    : GlobalTheory.ShFam.Hor.LogCh.IsLatBasis.inv_mulVec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T21:27:36.416222+00:00
 -- url     : https://prove2.me/theorems/3cba3029-2fa1-5625-aed8-58449b05bd31

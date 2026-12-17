@@ -1,6 +1,6 @@
 -- Prove2me | solution 1 for KellyLossNetworks.RevisedDual.stationarity_iff_optimum
 -- status  : ACCEPTED   (prove)
--- author  : @ytako6706
+-- author  : @soRaX-dot-curiou5
 -- created : 2026-12-07T10:02:19.645847+00:00
 -- url     : https://prove2.me/submissions/ddccc0ea-bfca-4f2c-add8-da271a9430a5
 

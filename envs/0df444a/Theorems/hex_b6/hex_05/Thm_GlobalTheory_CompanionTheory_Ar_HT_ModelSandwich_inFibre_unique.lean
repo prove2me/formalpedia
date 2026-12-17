@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_05.Thm_GlobalTheory_CompanionTheory_Ar_HT_ModelSandwich_inFibre_unique
 -- name    : GlobalTheory.CompanionTheory.Ar.HT.ModelSandwich.inFibre_unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:24:42.063961+00:00
 -- url     : https://prove2.me/theorems/b605685b-958d-5506-b9db-022cd621cc46

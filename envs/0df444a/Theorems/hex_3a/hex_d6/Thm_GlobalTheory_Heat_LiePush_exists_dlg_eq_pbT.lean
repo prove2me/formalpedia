@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_d6.Thm_GlobalTheory_Heat_LiePush_exists_dlg_eq_pbT
 -- name    : GlobalTheory.Heat.LiePush.exists_dlg_eq_pbT
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T23:00:43.941076+00:00
 -- url     : https://prove2.me/theorems/3ad61ae5-f47a-546d-8f13-191a56c59340

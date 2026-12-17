@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_28.Thm_GlobalTheory_LocM_LatChart_valR_diagFn
 -- name    : GlobalTheory.LocM.LatChart.valR_diagFn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T21:20:04.769782+00:00
 -- url     : https://prove2.me/theorems/01280ec9-be32-5300-af55-0ec2cdab8f19

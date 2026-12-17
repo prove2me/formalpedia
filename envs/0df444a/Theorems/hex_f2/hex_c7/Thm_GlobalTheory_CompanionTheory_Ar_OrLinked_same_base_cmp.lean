@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_c7.Thm_GlobalTheory_CompanionTheory_Ar_OrLinked_same_base_cmp
 -- name    : GlobalTheory.CompanionTheory.Ar.OrLinked.same_base_cmp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:28:04.802383+00:00
 -- url     : https://prove2.me/theorems/f2c7de18-6175-5ac3-8574-769d22a7b624

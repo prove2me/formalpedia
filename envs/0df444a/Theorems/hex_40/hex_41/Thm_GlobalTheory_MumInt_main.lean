@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_41.Thm_GlobalTheory_MumInt_main
 -- name    : GlobalTheory.MumInt.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:48:44.498992+00:00
 -- url     : https://prove2.me/theorems/4041339f-5bb0-5838-8cf2-01d86a4c8a65

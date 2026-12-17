@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_87.Thm_GlobalTheory_PointChern_curv_inv_one_sub_gram
 -- name    : GlobalTheory.PointChern.curv_inv_one_sub_gram
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:18:55.962435+00:00
 -- url     : https://prove2.me/theorems/9487b48d-6db2-55d6-a46a-650525dc1800

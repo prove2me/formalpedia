@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_ed.Thm_GlobalTheory_FlatDenom_Cover_exists_local
 -- name    : GlobalTheory.FlatDenom.Cover.exists_local
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:12:46.394482+00:00
 -- url     : https://prove2.me/theorems/45ed2aa8-4817-50c4-a323-9dfdce3e73f3

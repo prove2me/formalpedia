@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_49.Thm_GlobalTheory_SchubertPoint_sum_tail
 -- name    : GlobalTheory.SchubertPoint.sum_tail
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:40:20.491955+00:00
 -- url     : https://prove2.me/theorems/4d49659e-c173-553e-9ab9-162316b48d93

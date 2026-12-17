@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_52.Thm_GlobalTheory_T_lattice_intersection_at_place
 -- name    : GlobalTheory.T.lattice_intersection_at_place
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:32:37.252957+00:00
 -- url     : https://prove2.me/theorems/51529749-82e1-50c8-95c8-1159c5663e94

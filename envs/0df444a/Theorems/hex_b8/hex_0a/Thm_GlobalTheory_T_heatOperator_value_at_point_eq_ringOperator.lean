@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_0a.Thm_GlobalTheory_T_heatOperator_value_at_point_eq_ringOperator
 -- name    : GlobalTheory.T.heatOperator_value_at_point_eq_ringOperator
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:29:09.248596+00:00
 -- url     : https://prove2.me/theorems/b80ab426-2528-572e-91ab-b1caf77117be

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_05.Thm_GlobalTheory_CompanionTheory_Ar_Num_FamEx_Over_algR_coe
 -- name    : GlobalTheory.CompanionTheory.Ar.Num.FamEx.Over.algR_coe
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:17:13.818267+00:00
 -- url     : https://prove2.me/theorems/fa0544e5-c560-5659-9bd0-b03662635c10

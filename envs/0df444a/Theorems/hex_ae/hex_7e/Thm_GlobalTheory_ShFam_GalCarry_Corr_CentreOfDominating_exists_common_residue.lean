@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_7e.Thm_GlobalTheory_ShFam_GalCarry_Corr_CentreOfDominating_exists_common_residue
 -- name    : GlobalTheory.ShFam.GalCarry.Corr.CentreOfDominating.exists_common_residue
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:30:40.352502+00:00
 -- url     : https://prove2.me/theorems/ae7e2afa-c224-5f84-aebf-0177a5b936fe

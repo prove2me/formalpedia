@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_f7.Thm_GlobalTheory_InteriorKS_objMap_const
 -- name    : GlobalTheory.InteriorKS.objMap_const
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T23:18:19.510656+00:00
 -- url     : https://prove2.me/theorems/0bf7cac0-2e4f-541a-af90-9ac480e6d9e6

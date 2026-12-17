@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_db.Thm_GlobalTheory_HeatConn_exists_const_of_glue
 -- name    : GlobalTheory.HeatConn.exists_const_of_glue
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:13:17.182281+00:00
 -- url     : https://prove2.me/theorems/0fdb6820-0768-5b47-8a5c-9f76f2faccf8

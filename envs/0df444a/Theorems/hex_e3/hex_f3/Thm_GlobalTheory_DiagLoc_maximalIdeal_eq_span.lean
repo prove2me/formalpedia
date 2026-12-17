@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_f3.Thm_GlobalTheory_DiagLoc_maximalIdeal_eq_span
 -- name    : GlobalTheory.DiagLoc.maximalIdeal_eq_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:22:31.301858+00:00
 -- url     : https://prove2.me/theorems/e3f34da9-611d-5047-86fe-da2540bd2392

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_d4.Thm_GlobalTheory_CompanionTheory_PolSpread_span_good
 -- name    : GlobalTheory.CompanionTheory.PolSpread.span_good
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:41:00.24814+00:00
 -- url     : https://prove2.me/theorems/9ed45d1d-fc51-5021-bab1-74a4c40ca608

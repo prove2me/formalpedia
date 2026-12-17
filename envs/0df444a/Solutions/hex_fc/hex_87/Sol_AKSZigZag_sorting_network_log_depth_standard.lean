@@ -1,6 +1,6 @@
 -- Prove2me | solution 1 for AKSZigZag.sorting_network_log_depth_standard
 -- status  : ACCEPTED   (prove)
--- author  : @ytako6706
+-- author  : @soRaX-dot-curiou5
 -- created : 2026-11-30T06:47:12.419616+00:00
 -- url     : https://prove2.me/submissions/7c4b54b8-61f6-492c-8ded-a4a60bab9ae6
 

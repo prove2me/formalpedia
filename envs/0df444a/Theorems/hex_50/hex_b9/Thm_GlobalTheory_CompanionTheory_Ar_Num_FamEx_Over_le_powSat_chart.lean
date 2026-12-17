@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_b9.Thm_GlobalTheory_CompanionTheory_Ar_Num_FamEx_Over_le_powSat_chart
 -- name    : GlobalTheory.CompanionTheory.Ar.Num.FamEx.Over.le_powSat_chart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:18:06.027699+00:00
 -- url     : https://prove2.me/theorems/50b929f1-d262-502c-b47b-63da273b04b0

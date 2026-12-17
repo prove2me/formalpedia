@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_f1.Thm_GlobalTheory_KSRelSymm_cechData
 -- name    : GlobalTheory.KSRelSymm.cechData
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T23:37:52.036637+00:00
 -- url     : https://prove2.me/theorems/88f1ecd5-fbf5-562e-acd3-1b3e22a4c566

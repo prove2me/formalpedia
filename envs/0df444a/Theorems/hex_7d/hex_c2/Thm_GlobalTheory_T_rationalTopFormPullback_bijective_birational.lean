@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_c2.Thm_GlobalTheory_T_rationalTopFormPullback_bijective_birational
 -- name    : GlobalTheory.T.rationalTopFormPullback_bijective_birational
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:49:04.470363+00:00
 -- url     : https://prove2.me/theorems/7dc2d252-8006-5ced-8bff-a64490c7d5c4

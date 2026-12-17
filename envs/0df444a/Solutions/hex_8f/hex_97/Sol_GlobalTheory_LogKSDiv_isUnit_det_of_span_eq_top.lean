@@ -1,6 +1,6 @@
 -- Prove2me | solution 1 for GlobalTheory.LogKSDiv.isUnit_det_of_span_eq_top
 -- status  : ACCEPTED   (prove)
--- author  : @ytako6706
+-- author  : @soRaX-dot-curiou5
 -- created : 2026-12-14T08:47:05.57362+00:00
 -- url     : https://prove2.me/submissions/4368883d-c8ca-421e-87e2-61ccac2cfd0a
 

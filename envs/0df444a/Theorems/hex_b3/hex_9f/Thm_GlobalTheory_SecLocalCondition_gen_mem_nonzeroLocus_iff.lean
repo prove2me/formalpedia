@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_9f.Thm_GlobalTheory_SecLocalCondition_gen_mem_nonzeroLocus_iff
 -- name    : GlobalTheory.SecLocalCondition.gen_mem_nonzeroLocus_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:40:15.722686+00:00
 -- url     : https://prove2.me/theorems/b39fc1a4-7e58-53b9-8444-4687a3f7910b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_bd.Thm_GlobalTheory_ResW_CexLetter_cex_unique
 -- name    : GlobalTheory.ResW.CexLetter.cex_unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T02:49:26.762636+00:00
 -- url     : https://prove2.me/theorems/debde458-87af-50ae-993e-278ce2c6b112

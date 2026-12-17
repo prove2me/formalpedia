@@ -1,6 +1,6 @@
 -- Prove2me | solution 2 for Kyprianou.Ch03.iInf_join_pastSigma_le_join_germSigma
 -- status  : ACCEPTED   (disprove)
--- author  : @ytako6706
+-- author  : @soRaX-dot-curiou5
 -- created : 2026-11-24T06:37:03.033198+00:00
 -- url     : https://prove2.me/submissions/5bb5d7b4-4f7e-45eb-9089-8e53bec7773a
 

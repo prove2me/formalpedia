@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_ed.Thm_GlobalTheory_AbCoh_pO1_toUnit_comp
 -- name    : GlobalTheory.AbCoh.pO1_toUnit_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:04:53.18848+00:00
 -- url     : https://prove2.me/theorems/c4ed5ec0-22b2-51ef-90e8-a640f3549f30

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_fd.Thm_GlobalTheory_UPoinc_USum_cm_map
 -- name    : GlobalTheory.UPoinc.USum.cm_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:17:01.190301+00:00
 -- url     : https://prove2.me/theorems/05fd987d-665b-5423-8929-10e1552f4771

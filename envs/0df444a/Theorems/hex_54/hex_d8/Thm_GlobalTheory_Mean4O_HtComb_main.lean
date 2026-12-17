@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_d8.Thm_GlobalTheory_Mean4O_HtComb_main
 -- name    : GlobalTheory.Mean4O.HtComb.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:13:31.196065+00:00
 -- url     : https://prove2.me/theorems/54d80332-8a2f-5055-9384-7daa0acbdae7

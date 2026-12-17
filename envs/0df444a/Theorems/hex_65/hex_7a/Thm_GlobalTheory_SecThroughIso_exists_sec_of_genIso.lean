@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_7a.Thm_GlobalTheory_SecThroughIso_exists_sec_of_genIso
 -- name    : GlobalTheory.SecThroughIso.exists_sec_of_genIso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:26:58.504475+00:00
 -- url     : https://prove2.me/theorems/657ad7a4-a3bc-5df5-b5f7-08d0e31b44ef

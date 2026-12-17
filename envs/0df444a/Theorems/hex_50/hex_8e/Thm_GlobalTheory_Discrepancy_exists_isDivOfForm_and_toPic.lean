@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_8e.Thm_GlobalTheory_Discrepancy_exists_isDivOfForm_and_toPic
 -- name    : GlobalTheory.Discrepancy.exists_isDivOfForm_and_toPic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:56:01.181845+00:00
 -- url     : https://prove2.me/theorems/508edb04-bc11-5e51-a46c-7af2b7615e77

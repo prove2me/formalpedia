@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_ad.Thm_GlobalTheory_T_conjugate_tuples_twisted_thetaSeries_conjugate
 -- name    : GlobalTheory.T.conjugate_tuples_twisted_thetaSeries_conjugate
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:51:14.566927+00:00
 -- url     : https://prove2.me/theorems/2bad1db8-53ac-562f-a5fe-928f826e10e4

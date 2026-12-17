@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_ea.Thm_GlobalTheory_Mum_PolTens_ros_lam
 -- name    : GlobalTheory.Mum.PolTens.ros_lam
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T23:51:47.888124+00:00
 -- url     : https://prove2.me/theorems/05ead499-983a-5ea8-87e7-3a8eafb05ff8

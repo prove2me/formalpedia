@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_f1.Thm_PositivityTheory_PrwZar_QiP_pw_uu
 -- name    : PositivityTheory.PrwZar.QiP.pw_uu
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:54:00.38929+00:00
 -- url     : https://prove2.me/theorems/36f14a2b-fee2-5078-aeab-9f00598063c6

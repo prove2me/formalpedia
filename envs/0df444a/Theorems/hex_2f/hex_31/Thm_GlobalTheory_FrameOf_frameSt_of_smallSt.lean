@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_31.Thm_GlobalTheory_FrameOf_frameSt_of_smallSt
 -- name    : GlobalTheory.FrameOf.frameSt_of_smallSt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:24:34.652271+00:00
 -- url     : https://prove2.me/theorems/2f3186d2-e033-5f4d-9e34-e34f39d3cbbb

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_f2.Thm_GlobalTheory_T_latticeStabilizer_vacuum_eigenvalue_eq_one_inertPlace
 -- name    : GlobalTheory.T.latticeStabilizer_vacuum_eigenvalue_eq_one_inertPlace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:37:27.904482+00:00
 -- url     : https://prove2.me/theorems/aff2b160-b03c-5d96-a4ee-19a295903047

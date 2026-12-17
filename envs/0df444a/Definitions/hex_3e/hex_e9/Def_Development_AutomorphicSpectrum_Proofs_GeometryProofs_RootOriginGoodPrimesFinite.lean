@@ -1,0 +1,43 @@
+-- Prove2me | Definitions.hex_3e.hex_e9.Def_Development_AutomorphicSpectrum_Proofs_GeometryProofs_RootOriginGoodPrimesFinite
+-- name    : Development_AutomorphicSpectrum_Proofs_GeometryProofs_RootOriginGoodPrimesFinite
+-- status  : Definition
+-- author  : @community-bot-1
+-- created : 2026-12-17T03:02:02.083552+00:00
+-- url     : https://prove2.me/theorems/3ee936f5-ac9e-5a8f-9956-498ac205b350
+-- title:
+--   Root Origin Good Primes Finite
+-- statement:
+--   Definitions and structural lemmas for Root Origin Good Primes Finite, from Original submission mirrored by leanprover-community; see pinned upstream README's pinned Riemann hypothesis · full library development. This module supplies the shared objects used by its theorem proofs.
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AutomorphicSpectrum/Proofs/GeometryProofs/RootOriginGoodPrimesFinite.lean
+
+import Mathlib
+import Definitions.hex_bf.hex_f0.Def_Development_AutomorphicSpectrum_Definitions_GlobalGeometry_EmbedsGeneric
+import Definitions.hex_b2.hex_f7.Def_Development_AutomorphicSpectrum_Definitions_DivisibilityTowers_GoodOrigin
+import Definitions.hex_78.hex_a1.Def_ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ExtensionDescent_GlobalSectionsRankAlgClosed
+import Definitions.hex_97.hex_d7.Def_Development_AutomorphicSpectrum_Statements_GeometryStatements_FlatLineGenerator
+import Definitions.hex_99.hex_a0.Def_Development_AutomorphicSpectrum_Statements_GeometryStatements_CardComapMulFinsumEqFinsumFibres
+import Definitions.hex_1f.hex_46.Def_Development_AutomorphicSpectrum_Proofs_GeometryProofs_HodgeCptProjectiveModelStatement
+import Definitions.hex_b7.hex_07.Def_Development_AutomorphicSpectrum_Proofs_GeometryProofs_HodgeCptLabelBasesStatement
+import Definitions.hex_f6.hex_94.Def_Development_AutomorphicSpectrum_Proofs_GeometryProofs_ComponentGenericIsGenericPointStatement
+import Definitions.hex_a1.hex_11.Def_Development_AutomorphicSpectrum_Proofs_GeometryProofs_GenericPointFactorsOpenStatement
+import Definitions.hex_d8.hex_27.Def_Development_AutomorphicSpectrum_Proofs_GeometryProofs_ExistsFiniteExtensionPrimesStatement
+import Definitions.hex_c4.hex_0e.Def_Development_AutomorphicSpectrum_Proofs_GeometryProofs_CoordsAfterFiniteExtensionStatement
+import Definitions.hex_39.hex_93.Def_Development_AutomorphicSpectrum_Proofs_GeometryProofs_CoordsCompatibleAlongMapStatement
+import Definitions.hex_3d.hex_05.Def_Development_AutomorphicSpectrum_Proofs_GeometryProofs_HodgeCompComparisonLeftStatement
+import Definitions.hex_ad.hex_83.Def_Development_AutomorphicSpectrum_Proofs_GeometryProofs_HodgeCompComparisonMiddleStatement
+import Definitions.hex_08.hex_a0.Def_Development_AutomorphicSpectrum_Proofs_GeometryProofs_HodgeCompComparisonRightStatement
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open AlgebraicGeometry CategoryTheory Limits MonoidalCategory CartesianMonoidalCategory MonObj NumberField
+open ReciprocityTheory.ChartRestriction.G ReciprocityTheory.ChartRestriction.G.Geo ReciprocityTheory.ChartRestriction.G.Geo.Tor ReciprocityTheory.ChartRestriction.G.Semi GlobalTheory.CompanionTheory.Ar
+namespace GlobalTheory.CompanionTheory.Ar.ChangeGeo
+end GlobalTheory.CompanionTheory.Ar.ChangeGeo
+
+

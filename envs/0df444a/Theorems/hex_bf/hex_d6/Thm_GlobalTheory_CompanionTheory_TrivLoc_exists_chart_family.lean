@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_d6.Thm_GlobalTheory_CompanionTheory_TrivLoc_exists_chart_family
 -- name    : GlobalTheory.CompanionTheory.TrivLoc.exists_chart_family
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:32:54.451605+00:00
 -- url     : https://prove2.me/theorems/bfd6e1b7-0682-55d8-a519-0bd15e4a0843

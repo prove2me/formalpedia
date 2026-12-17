@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_16.Thm_GlobalTheory_T_exists_integralThetaFamily_prescribed_leadingTerm
 -- name    : GlobalTheory.T.exists_integralThetaFamily_prescribed_leadingTerm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T11:13:58.375289+00:00
 -- url     : https://prove2.me/theorems/a7164c9d-a938-5a8a-bc6d-0a16648973c8

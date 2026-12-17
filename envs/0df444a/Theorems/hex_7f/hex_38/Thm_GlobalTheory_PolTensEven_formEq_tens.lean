@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_38.Thm_GlobalTheory_PolTensEven_formEq_tens
 -- name    : GlobalTheory.PolTensEven.formEq_tens
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:18:36.404138+00:00
 -- url     : https://prove2.me/theorems/7f38182e-1a8e-5f2f-bb55-d156a233bbc1

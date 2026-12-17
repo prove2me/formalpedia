@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_ef.Thm_GlobalTheory_Mum_TensPol_exists_psi
 -- name    : GlobalTheory.Mum.TensPol.exists_psi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:47:08.343176+00:00
 -- url     : https://prove2.me/theorems/fcef8f04-3c45-5cd7-9b69-bb0d562c6d85

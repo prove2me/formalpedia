@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_3f.Thm_GlobalTheory_FlatPlace_big_latP
 -- name    : GlobalTheory.FlatPlace.big_latP
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T20:05:01.806922+00:00
 -- url     : https://prove2.me/theorems/473f2798-3dff-5ef5-9dd2-c197d03a49f7

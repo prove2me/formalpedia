@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_dc.Thm_GlobalTheory_Poinc_Sep_MumKeep_lbIso_lam_of_lam_sub
 -- name    : GlobalTheory.Poinc.Sep.MumKeep.lbIso_lam_of_lam_sub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:23:47.492571+00:00
 -- url     : https://prove2.me/theorems/0ddc31e4-89a8-5cce-a333-ffce939bc70a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_cb.Thm_GlobalTheory_Mum_TensPow_exists_pow_data_polAV
 -- name    : GlobalTheory.Mum.TensPow.exists_pow_data_polAV
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:05:28.65312+00:00
 -- url     : https://prove2.me/theorems/9ecbd2b8-693c-5546-af3d-98ded940a572

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_ef.Thm_GlobalTheory_RSnm_mem_goodFns
 -- name    : GlobalTheory.RSnm.mem_goodFns
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:45:00.519906+00:00
 -- url     : https://prove2.me/theorems/5bef9a79-f3d2-58e3-8270-95c6eeeec77e

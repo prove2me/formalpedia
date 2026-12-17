@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_a0.Thm_GlobalTheory_Schubert_chernRootSubstitution_weightLineBundle_eq_linRoot
 -- name    : GlobalTheory.Schubert.chernRootSubstitution_weightLineBundle_eq_linRoot
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:38:20.852199+00:00
 -- url     : https://prove2.me/theorems/4ea0d8ea-e30f-5cd3-acea-7b2b616e143c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_a9.Thm_GlobalTheory_Mean4O_finsum_under_add
 -- name    : GlobalTheory.Mean4O.finsum_under_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:24:53.320274+00:00
 -- url     : https://prove2.me/theorems/efa9ff1f-931f-538d-9256-061f43222270

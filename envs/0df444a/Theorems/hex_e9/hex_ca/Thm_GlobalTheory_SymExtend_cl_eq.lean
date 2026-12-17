@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_ca.Thm_GlobalTheory_SymExtend_cl_eq
 -- name    : GlobalTheory.SymExtend.cl_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:20:17.62437+00:00
 -- url     : https://prove2.me/theorems/e9ca42ad-38dd-56e8-9ae6-237bdd9ee540

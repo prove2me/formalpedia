@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_1d.Thm_GlobalTheory_HeatVAlg_exists_heatV
 -- name    : GlobalTheory.HeatVAlg.exists_heatV
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:04:17.677692+00:00
 -- url     : https://prove2.me/theorems/a31d51ce-e34c-55e0-bc6d-3fa907b4b20c

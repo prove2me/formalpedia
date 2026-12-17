@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_5a.Thm_GlobalTheory_Mum_Trait_exp_transfer
 -- name    : GlobalTheory.Mum.Trait.exp_transfer
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:09:21.426952+00:00
 -- url     : https://prove2.me/theorems/525ae06b-9420-587b-affa-9b016ea85abf

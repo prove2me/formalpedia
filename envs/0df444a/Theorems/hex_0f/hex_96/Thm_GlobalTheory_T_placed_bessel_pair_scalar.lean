@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_96.Thm_GlobalTheory_T_placed_bessel_pair_scalar
 -- name    : GlobalTheory.T.placed_bessel_pair_scalar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:08:54.921998+00:00
 -- url     : https://prove2.me/theorems/0f964072-b9d1-5b39-865e-b0f55018941b

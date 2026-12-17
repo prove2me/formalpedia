@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_72.Thm_GlobalTheory_T_descent_top_step_vector
 -- name    : GlobalTheory.T.descent_top_step_vector
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:55:17.287973+00:00
 -- url     : https://prove2.me/theorems/e272b2c9-8f63-50ff-98bd-c1d16d0165a3

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_94.Thm_InteractionPictureSim_lemma_11
 -- name    : InteractionPictureSim.lemma_11
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T09:13:22.400573+00:00
 -- url     : https://prove2.me/theorems/5e9482f3-4a31-5907-84d8-61b4fdb4c05a

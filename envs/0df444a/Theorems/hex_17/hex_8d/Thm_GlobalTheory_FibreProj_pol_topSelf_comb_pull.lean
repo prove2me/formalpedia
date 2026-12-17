@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_8d.Thm_GlobalTheory_FibreProj_pol_topSelf_comb_pull
 -- name    : GlobalTheory.FibreProj.pol_topSelf_comb_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:22:58.784022+00:00
 -- url     : https://prove2.me/theorems/178dad6b-7aef-554f-af73-f18b0b1a33f6

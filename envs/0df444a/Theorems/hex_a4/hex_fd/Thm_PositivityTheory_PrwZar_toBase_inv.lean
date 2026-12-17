@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_fd.Thm_PositivityTheory_PrwZar_toBase_inv
 -- name    : PositivityTheory.PrwZar.toBase_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:21:47.768601+00:00
 -- url     : https://prove2.me/theorems/a4fd0e41-dc84-581e-9cac-283fb273ddb6

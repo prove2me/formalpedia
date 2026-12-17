@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_cd.Thm_GlobalTheory_NormalBaseChange_stalks_of_ring_statement_charZero
 -- name    : GlobalTheory.NormalBaseChange.stalks_of_ring_statement_charZero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:01:24.481129+00:00
 -- url     : https://prove2.me/theorems/fbcddcc4-033b-554f-a87c-ff9100e230d4

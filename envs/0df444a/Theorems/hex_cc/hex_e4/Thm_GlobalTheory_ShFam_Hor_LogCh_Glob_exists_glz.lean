@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_e4.Thm_GlobalTheory_ShFam_Hor_LogCh_Glob_exists_glz
 -- name    : GlobalTheory.ShFam.Hor.LogCh.Glob.exists_glz
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:18:20.068959+00:00
 -- url     : https://prove2.me/theorems/cce43d91-1302-5abc-8574-4daf25a682cd

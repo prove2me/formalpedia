@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_aa.Thm_GlobalTheory_PELU_unifAt_exp_unique
 -- name    : GlobalTheory.PELU.unifAt_exp_unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:20:10.868836+00:00
 -- url     : https://prove2.me/theorems/5daa771b-4ef8-52e3-9f03-d1c73a94dbaa

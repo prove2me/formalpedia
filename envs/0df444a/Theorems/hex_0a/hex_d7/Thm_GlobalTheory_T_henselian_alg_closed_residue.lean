@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_d7.Thm_GlobalTheory_T_henselian_alg_closed_residue
 -- name    : GlobalTheory.T.henselian_alg_closed_residue
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T23:58:19.334719+00:00
 -- url     : https://prove2.me/theorems/0ad70b71-9c0b-54be-b0d1-b7d629763f4d

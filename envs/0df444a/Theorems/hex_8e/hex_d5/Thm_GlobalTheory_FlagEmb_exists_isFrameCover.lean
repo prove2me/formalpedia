@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_d5.Thm_GlobalTheory_FlagEmb_exists_isFrameCover
 -- name    : GlobalTheory.FlagEmb.exists_isFrameCover
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T21:38:55.442017+00:00
 -- url     : https://prove2.me/theorems/8ed5b84e-9f9b-5813-8d37-9fa083364b73

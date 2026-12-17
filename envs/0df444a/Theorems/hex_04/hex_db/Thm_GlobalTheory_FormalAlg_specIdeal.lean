@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_db.Thm_GlobalTheory_FormalAlg_specIdeal
 -- name    : GlobalTheory.FormalAlg.specIdeal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:44:58.087578+00:00
 -- url     : https://prove2.me/theorems/04dbb4e6-9a7e-5834-8ead-a038b4ec7c7d

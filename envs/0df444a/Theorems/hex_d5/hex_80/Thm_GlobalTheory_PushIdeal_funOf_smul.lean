@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_80.Thm_GlobalTheory_PushIdeal_funOf_smul
 -- name    : GlobalTheory.PushIdeal.funOf_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:36:07.284483+00:00
 -- url     : https://prove2.me/theorems/d5809e1d-ebe5-5c58-a96d-de4179c99726

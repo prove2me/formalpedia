@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_91.Thm_GlobalTheory_FibreAbDim_isAbelianScheme_and_relDim
 -- name    : GlobalTheory.FibreAbDim.isAbelianScheme_and_relDim
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:34:13.285091+00:00
 -- url     : https://prove2.me/theorems/e89129d1-acd7-5ead-aee6-d3f889143d54

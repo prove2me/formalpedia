@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_3c.Thm_GlobalTheory_AV_AbVar_IsogTate_tmap_injective_of_finite_ker
 -- name    : GlobalTheory.AV.AbVar.IsogTate.tmap_injective_of_finite_ker
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:20:16.515483+00:00
 -- url     : https://prove2.me/theorems/c83c23ab-3841-56a9-a908-6969f40e3ed4

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_02.Thm_GlobalTheory_Poinc_GalTrans_exists_factor
 -- name    : GlobalTheory.Poinc.GalTrans.exists_factor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:21:23.450653+00:00
 -- url     : https://prove2.me/theorems/0802c161-3409-5492-b2c2-5abe0a00b332

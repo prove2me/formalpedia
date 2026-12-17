@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_55.Thm_GlobalTheory_PtHtComb_isPtHt_dual_comb
 -- name    : GlobalTheory.PtHtComb.isPtHt_dual_comb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:33:20.176292+00:00
 -- url     : https://prove2.me/theorems/155579a3-77f9-58bc-b47c-77923acc400e

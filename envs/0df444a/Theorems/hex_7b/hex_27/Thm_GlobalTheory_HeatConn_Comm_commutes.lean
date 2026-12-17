@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_27.Thm_GlobalTheory_HeatConn_Comm_commutes
 -- name    : GlobalTheory.HeatConn.Comm.commutes
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:03:49.133546+00:00
 -- url     : https://prove2.me/theorems/7b278729-f6f5-5407-bab2-a7ab4ebd38db

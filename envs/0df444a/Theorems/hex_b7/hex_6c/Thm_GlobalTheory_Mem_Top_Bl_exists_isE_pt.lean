@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_6c.Thm_GlobalTheory_Mem_Top_Bl_exists_isE_pt
 -- name    : GlobalTheory.Mem.Top.Bl.exists_isE_pt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T23:47:41.231054+00:00
 -- url     : https://prove2.me/theorems/b76c24dc-b4cb-55c3-8e0b-3a15b8d779ee

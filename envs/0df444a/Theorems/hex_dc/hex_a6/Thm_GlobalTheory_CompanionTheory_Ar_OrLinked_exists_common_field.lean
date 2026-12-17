@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_a6.Thm_GlobalTheory_CompanionTheory_Ar_OrLinked_exists_common_field
 -- name    : GlobalTheory.CompanionTheory.Ar.OrLinked.exists_common_field
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:39:24.128802+00:00
 -- url     : https://prove2.me/theorems/dca61b1c-ae33-55a3-bdfd-eccc36fa38b1

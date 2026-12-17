@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_07.Thm_GlobalTheory_T_family_link_onto
 -- name    : GlobalTheory.T.family_link_onto
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:50:52.201819+00:00
 -- url     : https://prove2.me/theorems/49072b82-53e6-5746-b5f8-66d7f4117137

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_26.Thm_GlobalTheory_T_FrameStatement
 -- name    : GlobalTheory.T.FrameStatement
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:24:33.445909+00:00
 -- url     : https://prove2.me/theorems/7826cf5a-4d8f-53aa-bfdd-b0a9f5b0564b

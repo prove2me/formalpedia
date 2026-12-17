@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_e7.Thm_GlobalTheory_FinPartAt_lift_of_residue
 -- name    : GlobalTheory.FinPartAt.lift_of_residue
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:38:22.088223+00:00
 -- url     : https://prove2.me/theorems/a8e70e1b-72b8-57c8-ac90-65551893a55b

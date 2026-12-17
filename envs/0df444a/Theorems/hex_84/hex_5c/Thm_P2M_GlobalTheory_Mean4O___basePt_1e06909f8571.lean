@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_5c.Thm_P2M_GlobalTheory_Mean4O___basePt_1e06909f8571
 -- name    : P2M_GlobalTheory_Mean4O___basePt_1e06909f8571
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T23:51:13.461787+00:00
 -- url     : https://prove2.me/theorems/845cae3e-9058-5f78-9bcb-4eb310353682

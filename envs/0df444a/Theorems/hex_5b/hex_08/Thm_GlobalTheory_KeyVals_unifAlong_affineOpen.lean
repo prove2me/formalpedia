@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_08.Thm_GlobalTheory_KeyVals_unifAlong_affineOpen
 -- name    : GlobalTheory.KeyVals.unifAlong_affineOpen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T23:05:48.349575+00:00
 -- url     : https://prove2.me/theorems/5b085cac-08b7-5a7e-ba87-a9217e8aec73

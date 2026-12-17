@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_d6.Thm_GlobalTheory_T_rationalForms_detTwist_mul_rational
 -- name    : GlobalTheory.T.rationalForms_detTwist_mul_rational
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:17:40.080509+00:00
 -- url     : https://prove2.me/theorems/cfd6f1c5-48ca-5d42-87b8-8381a2fddd43

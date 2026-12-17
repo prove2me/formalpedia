@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_9c.Thm_GlobalTheory_PolFan_exists_starSubdivision
 -- name    : GlobalTheory.PolFan.exists_starSubdivision
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:45:41.60637+00:00
 -- url     : https://prove2.me/theorems/089ccfc6-fe86-53e9-9fb4-b501f67fd269

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_fc.Thm_GlobalTheory_LKGeo_GammaUniq_eq_zero_of_dvd_laHat
 -- name    : GlobalTheory.LKGeo.GammaUniq.eq_zero_of_dvd_laHat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:29:30.681057+00:00
 -- url     : https://prove2.me/theorems/b1fc0fa6-8567-5cc3-a753-8edd08a82bef

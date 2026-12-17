@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_2a.Thm_GlobalTheory_RosatiFormAdj_real_eq_of_exp
 -- name    : GlobalTheory.RosatiFormAdj.real_eq_of_exp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:27:35.594307+00:00
 -- url     : https://prove2.me/theorems/a12ad7d9-3ad6-5998-b4b9-13211831d3e6

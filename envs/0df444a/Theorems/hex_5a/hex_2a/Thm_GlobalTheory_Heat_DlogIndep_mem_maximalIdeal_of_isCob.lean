@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_2a.Thm_GlobalTheory_Heat_DlogIndep_mem_maximalIdeal_of_isCob
 -- name    : GlobalTheory.Heat.DlogIndep.mem_maximalIdeal_of_isCob
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T23:03:49.712566+00:00
 -- url     : https://prove2.me/theorems/5a2a5014-954f-5451-bd30-a7a7f71ea74d

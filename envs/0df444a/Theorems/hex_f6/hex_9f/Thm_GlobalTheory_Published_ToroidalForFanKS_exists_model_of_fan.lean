@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_9f.Thm_GlobalTheory_Published_ToroidalForFanKS_exists_model_of_fan
 -- name    : GlobalTheory.Published.ToroidalForFanKS.exists_model_of_fan
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T20:49:09.642797+00:00
 -- url     : https://prove2.me/theorems/f69fe8d0-a67b-5076-8a35-c8cb04d47a07

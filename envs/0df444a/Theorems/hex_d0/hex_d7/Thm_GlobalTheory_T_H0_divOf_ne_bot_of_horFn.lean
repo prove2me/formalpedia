@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_d7.Thm_GlobalTheory_T_H0_divOf_ne_bot_of_horFn
 -- name    : GlobalTheory.T.H0_divOf_ne_bot_of_horFn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T21:02:01.103748+00:00
 -- url     : https://prove2.me/theorems/d0d7d303-9c68-560b-b161-e258431f5fe9

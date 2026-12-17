@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_8f.Thm_GlobalTheory_PrincipalPolPairing_perfect
 -- name    : GlobalTheory.PrincipalPolPairing.perfect
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T21:45:08.26688+00:00
 -- url     : https://prove2.me/theorems/9a8f189f-11cd-53c6-9e1c-373aa449e565

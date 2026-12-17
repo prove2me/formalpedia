@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_3d.Thm_GlobalTheory_InvJet_euler_of_span
 -- name    : GlobalTheory.InvJet.euler_of_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:14:27.533313+00:00
 -- url     : https://prove2.me/theorems/203d5b83-7e8e-5804-84c8-aa8d2ce07721

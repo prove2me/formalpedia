@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_2b.Thm_GlobalTheory_Mean4O_Cover_pn_pow_conj
 -- name    : GlobalTheory.Mean4O.Cover.pn_pow_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:55:29.998024+00:00
 -- url     : https://prove2.me/theorems/182b0148-987f-5985-9b85-d14326c385ec

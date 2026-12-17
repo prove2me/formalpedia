@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_8a.Thm_GlobalTheory_T_firstVariable_support_finite_cells_at_twist_places
 -- name    : GlobalTheory.T.firstVariable_support_finite_cells_at_twist_places
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:56:21.006798+00:00
 -- url     : https://prove2.me/theorems/8a8ac4ea-6546-5a47-83f6-3e9b03d129cf

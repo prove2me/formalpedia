@@ -1,6 +1,6 @@
 -- Prove2me | solution 1 for KallMayerSLP.SimpleRecourse.theorem_2_8
 -- status  : ACCEPTED   (prove)
--- author  : @ytako6706
+-- author  : @soRaX-dot-curiou5
 -- created : 2026-11-25T08:29:39.369064+00:00
 -- url     : https://prove2.me/submissions/10f06e14-ddf4-4ac9-addd-c769e65eb68f
 

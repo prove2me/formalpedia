@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_6f.Thm_GlobalTheory_ChernReg_MatSmooth_contDiffOn_wirt
 -- name    : GlobalTheory.ChernReg.MatSmooth.contDiffOn_wirt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:19:23.354+00:00
 -- url     : https://prove2.me/theorems/bc6f1b90-a1fc-5c8f-9c88-343ffe479756

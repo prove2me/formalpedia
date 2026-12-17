@@ -1,6 +1,6 @@
 -- Prove2me | solution 1 for Sennott1989.AvgCost.theorem_i
 -- status  : ACCEPTED   (prove)
--- author  : @ytako6706
+-- author  : @soRaX-dot-curiou5
 -- created : 2026-12-02T11:07:00.631057+00:00
 -- url     : https://prove2.me/submissions/776602a7-ebed-427c-b0f9-fe501f118f12
 

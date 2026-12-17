@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_4e.Thm_GlobalTheory_HTMap_ex_full
 -- name    : GlobalTheory.HTMap.ex_full
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:49:25.865592+00:00
 -- url     : https://prove2.me/theorems/284e958d-69a4-56ba-942e-f2dfe90e1d86

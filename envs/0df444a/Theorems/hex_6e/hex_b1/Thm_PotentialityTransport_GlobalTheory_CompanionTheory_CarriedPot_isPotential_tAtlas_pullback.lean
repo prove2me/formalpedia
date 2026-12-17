@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_b1.Thm_PotentialityTransport_GlobalTheory_CompanionTheory_CarriedPot_isPotential_tAtlas_pullback
 -- name    : PotentialityTransport.GlobalTheory.CompanionTheory.CarriedPot.isPotential_tAtlas_pullback
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:16:00.473474+00:00
 -- url     : https://prove2.me/theorems/6eb125b7-a19b-5575-ba59-6f3d8eabe231

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_1d.Thm_GlobalTheory_HodgeGramGen_one_sub_submatrix
 -- name    : GlobalTheory.HodgeGramGen.one_sub_submatrix
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:12:59.775899+00:00
 -- url     : https://prove2.me/theorems/6f1d1aa2-2b0f-544a-a049-c0aeae33c368

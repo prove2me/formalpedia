@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_3d.Thm_GlobalTheory_LiftClassSumPrinc_twist_good_of
 -- name    : GlobalTheory.LiftClassSumPrinc.twist_good_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:16:01.063831+00:00
 -- url     : https://prove2.me/theorems/a33dcd6f-879a-5dec-87f4-7dc0c92b0a42

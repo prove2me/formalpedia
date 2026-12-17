@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_c2.Thm_GlobalTheory_PolDeg_SymPol_exists_half
 -- name    : GlobalTheory.PolDeg.SymPol.exists_half
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:18:12.593497+00:00
 -- url     : https://prove2.me/theorems/56c2312a-d146-5ab7-a403-ec8c31cc9a69

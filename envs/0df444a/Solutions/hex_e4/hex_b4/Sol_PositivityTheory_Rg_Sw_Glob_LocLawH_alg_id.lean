@@ -1,6 +1,6 @@
 -- Prove2me | solution 1 for PositivityTheory.Rg.Sw.Glob.LocLawH.alg_id
 -- status  : ACCEPTED   (prove)
--- author  : @ytako6706
+-- author  : @soRaX-dot-curiou5
 -- created : 2026-12-14T05:54:32.6429+00:00
 -- url     : https://prove2.me/submissions/247af55f-63ca-4618-8ead-3a2919f51bb0
 

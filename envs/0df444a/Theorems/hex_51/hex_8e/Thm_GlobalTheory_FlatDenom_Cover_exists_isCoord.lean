@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_8e.Thm_GlobalTheory_FlatDenom_Cover_exists_isCoord
 -- name    : GlobalTheory.FlatDenom.Cover.exists_isCoord
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:08:58.241479+00:00
 -- url     : https://prove2.me/theorems/518e3a73-04c6-58e8-87ae-9611630ac138

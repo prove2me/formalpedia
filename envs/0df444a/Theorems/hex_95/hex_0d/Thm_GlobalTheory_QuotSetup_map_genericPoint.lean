@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_0d.Thm_GlobalTheory_QuotSetup_map_genericPoint
 -- name    : GlobalTheory.QuotSetup.map_genericPoint
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:37:44.301587+00:00
 -- url     : https://prove2.me/theorems/950d2346-8510-586f-b44f-fdb9024c6754

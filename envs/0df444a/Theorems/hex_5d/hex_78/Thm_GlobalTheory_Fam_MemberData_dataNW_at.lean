@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_78.Thm_GlobalTheory_Fam_MemberData_dataNW_at
 -- name    : GlobalTheory.Fam.MemberData.dataNW_at
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:44:35.479821+00:00
 -- url     : https://prove2.me/theorems/5d780fc4-efb1-572a-a6f6-3dd9a2c3a170

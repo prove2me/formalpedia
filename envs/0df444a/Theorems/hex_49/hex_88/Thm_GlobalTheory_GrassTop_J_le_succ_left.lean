@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_88.Thm_GlobalTheory_GrassTop_J_le_succ_left
 -- name    : GlobalTheory.GrassTop.J_le_succ_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T23:22:44.774573+00:00
 -- url     : https://prove2.me/theorems/498817f2-45b3-5834-b91a-345d66802fae

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_4f.Thm_GlobalTheory_RayBasis_real_partR
 -- name    : GlobalTheory.RayBasis.real_partR
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:35:37.790275+00:00
 -- url     : https://prove2.me/theorems/a84f90e1-1852-5ebb-9c29-f2914b8121e0

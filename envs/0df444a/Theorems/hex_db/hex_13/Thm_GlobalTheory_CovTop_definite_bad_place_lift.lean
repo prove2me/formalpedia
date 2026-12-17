@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_13.Thm_GlobalTheory_CovTop_definite_bad_place_lift
 -- name    : GlobalTheory.CovTop.definite_bad_place_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:59:42.585184+00:00
 -- url     : https://prove2.me/theorems/db13286a-a53e-59ea-88d3-58c9fb01a526

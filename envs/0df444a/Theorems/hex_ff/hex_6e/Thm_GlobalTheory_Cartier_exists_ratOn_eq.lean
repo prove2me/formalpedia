@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_6e.Thm_GlobalTheory_Cartier_exists_ratOn_eq
 -- name    : GlobalTheory.Cartier.exists_ratOn_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:35:56.907927+00:00
 -- url     : https://prove2.me/theorems/ff6e7e28-647b-5aac-aa7f-cfa103a38bd4

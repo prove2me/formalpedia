@@ -1,6 +1,6 @@
 -- Prove2me | solution 1 for GlobalTheory.JetCalcPf.card_count_mul
 -- status  : ACCEPTED   (prove)
--- author  : @ytako6706
+-- author  : @soRaX-dot-curiou5
 -- created : 2026-12-14T07:35:46.056398+00:00
 -- url     : https://prove2.me/submissions/b69cd400-d7cf-4b15-a474-9140c4d938a4
 

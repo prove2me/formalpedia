@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_07.Thm_GlobalTheory_RayBasis_exists_basis_isInv
 -- name    : GlobalTheory.RayBasis.exists_basis_isInv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T21:48:20.89946+00:00
 -- url     : https://prove2.me/theorems/1f07e723-b80e-535a-99df-cf44dfd1c960

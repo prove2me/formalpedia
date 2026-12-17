@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_1f.Thm_GlobalTheory_Mem_Top_Bl_ThTTr_weilTiedEq_tr
 -- name    : GlobalTheory.Mem.Top.Bl.ThTTr.weilTiedEq_tr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T23:55:43.259137+00:00
 -- url     : https://prove2.me/theorems/2b1fffeb-22c9-5449-b53c-ea9c8062afa7

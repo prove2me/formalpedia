@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_6e.Thm_GlobalTheory_Mean4O_ConjSmooth_spMap_conj_conj
 -- name    : GlobalTheory.Mean4O.ConjSmooth.spMap_conj_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:33:19.370412+00:00
 -- url     : https://prove2.me/theorems/e66e9095-3395-5818-9011-b1a646c02ed9

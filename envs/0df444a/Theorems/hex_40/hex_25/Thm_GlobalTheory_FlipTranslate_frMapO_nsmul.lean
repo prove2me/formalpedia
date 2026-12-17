@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_25.Thm_GlobalTheory_FlipTranslate_frMapO_nsmul
 -- name    : GlobalTheory.FlipTranslate.frMapO_nsmul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:17:43.399788+00:00
 -- url     : https://prove2.me/theorems/40259c18-da94-5a29-9b16-bdd3c86a9b40

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_ba.Thm_GlobalTheory_LineNorm_Glue_fromModel_of_charts
 -- name    : GlobalTheory.LineNorm.Glue.fromModel_of_charts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T20:27:04.991436+00:00
 -- url     : https://prove2.me/theorems/96ba08ac-b5ac-5c58-b3fc-02bbf9b52b3a

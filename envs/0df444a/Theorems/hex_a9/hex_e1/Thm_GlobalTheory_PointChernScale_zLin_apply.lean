@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_e1.Thm_GlobalTheory_PointChernScale_zLin_apply
 -- name    : GlobalTheory.PointChernScale.zLin_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:32:28.73207+00:00
 -- url     : https://prove2.me/theorems/a9e1d3d4-e724-59c9-b7de-241d01bc1aa7

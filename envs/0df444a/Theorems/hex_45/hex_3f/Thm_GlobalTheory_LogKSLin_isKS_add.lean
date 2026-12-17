@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_3f.Thm_GlobalTheory_LogKSLin_isKS_add
 -- name    : GlobalTheory.LogKSLin.isKS_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T23:38:19.814357+00:00
 -- url     : https://prove2.me/theorems/453fb827-4f28-5d6b-b54f-fd2d1461dc25

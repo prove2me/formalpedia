@@ -1,6 +1,6 @@
 -- Prove2me | solution 1 for PriceQualityService.Dealer.optimal_level_sets
 -- status  : ACCEPTED   (prove)
--- author  : @ytako6706
+-- author  : @soRaX-dot-curiou5
 -- created : 2026-12-08T09:39:25.852361+00:00
 -- url     : https://prove2.me/submissions/11d3b74e-b665-40f0-9627-8368ddd959cf
 

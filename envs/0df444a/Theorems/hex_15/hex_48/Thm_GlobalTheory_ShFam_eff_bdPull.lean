@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_48.Thm_GlobalTheory_ShFam_eff_bdPull
 -- name    : GlobalTheory.ShFam.eff_bdPull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:15:57.812342+00:00
 -- url     : https://prove2.me/theorems/154857b5-5fd1-5a81-9118-958b74475cb7

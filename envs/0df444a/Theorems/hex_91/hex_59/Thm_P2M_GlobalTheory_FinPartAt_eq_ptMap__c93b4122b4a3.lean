@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_59.Thm_P2M_GlobalTheory_FinPartAt_eq_ptMap__c93b4122b4a3
 -- name    : P2M_GlobalTheory_FinPartAt_eq_ptMap__c93b4122b4a3
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:22:55.051519+00:00
 -- url     : https://prove2.me/theorems/91592237-6985-5668-89b8-460fb4c999c0

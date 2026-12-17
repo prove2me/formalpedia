@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_6b.Thm_GlobalTheory_ArtinGlue_lem_ab
 -- name    : GlobalTheory.ArtinGlue.lem_ab
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T23:22:00.574233+00:00
 -- url     : https://prove2.me/theorems/226bf121-cec4-5f24-b8f9-09e1567ba1d6

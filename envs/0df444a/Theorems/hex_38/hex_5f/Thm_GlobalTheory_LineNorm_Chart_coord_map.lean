@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_5f.Thm_GlobalTheory_LineNorm_Chart_coord_map
 -- name    : GlobalTheory.LineNorm.Chart.coord_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:59:56.44585+00:00
 -- url     : https://prove2.me/theorems/385ff3e1-2638-5f38-92c1-ea92dee3f265

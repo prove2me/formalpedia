@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_15.Thm_GlobalTheory_PeriodFrame_combMat_mulVec_eq_sum
 -- name    : GlobalTheory.PeriodFrame.combMat_mulVec_eq_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:30:29.222614+00:00
 -- url     : https://prove2.me/theorems/6015375c-3fae-5f8b-b898-ad4411f43cce

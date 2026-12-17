@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_c0.Thm_GlobalTheory_T_existsUnique_pullback_of_raynaudTorusWeight_zero
 -- name    : GlobalTheory.T.existsUnique_pullback_of_raynaudTorusWeight_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T23:22:58.554043+00:00
 -- url     : https://prove2.me/theorems/a0c00946-1ce6-5ed3-b00b-4ef566af86b5

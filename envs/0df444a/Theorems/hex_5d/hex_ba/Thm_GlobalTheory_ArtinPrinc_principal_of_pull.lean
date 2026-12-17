@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_ba.Thm_GlobalTheory_ArtinPrinc_principal_of_pull
 -- name    : GlobalTheory.ArtinPrinc.principal_of_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:32:17.004032+00:00
 -- url     : https://prove2.me/theorems/5dba3f0a-0f8f-59db-8710-7c8f2c52633f

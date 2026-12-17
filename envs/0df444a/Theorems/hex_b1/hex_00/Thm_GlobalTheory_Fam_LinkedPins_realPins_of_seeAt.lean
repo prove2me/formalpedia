@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_00.Thm_GlobalTheory_Fam_LinkedPins_realPins_of_seeAt
 -- name    : GlobalTheory.Fam.LinkedPins.realPins_of_seeAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:23:24.678482+00:00
 -- url     : https://prove2.me/theorems/b1006c69-fbd3-58ba-a379-c0a08951e309

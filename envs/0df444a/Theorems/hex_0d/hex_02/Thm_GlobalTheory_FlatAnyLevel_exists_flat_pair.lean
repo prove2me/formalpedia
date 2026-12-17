@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_02.Thm_GlobalTheory_FlatAnyLevel_exists_flat_pair
 -- name    : GlobalTheory.FlatAnyLevel.exists_flat_pair
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:09:55.338657+00:00
 -- url     : https://prove2.me/theorems/0d027b99-5d72-53e8-baea-811ffbf4ba9f

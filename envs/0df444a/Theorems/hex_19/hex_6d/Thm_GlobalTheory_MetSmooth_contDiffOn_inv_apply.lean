@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_6d.Thm_GlobalTheory_MetSmooth_contDiffOn_inv_apply
 -- name    : GlobalTheory.MetSmooth.contDiffOn_inv_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T23:47:37.805475+00:00
 -- url     : https://prove2.me/theorems/196d8020-3fbe-5c68-b70c-7563a6cbea3e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_65.Thm_GlobalTheory_MumSymPull_lbIso_swap
 -- name    : GlobalTheory.MumSymPull.lbIso_swap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:01:02.441714+00:00
 -- url     : https://prove2.me/theorems/f465bab4-85f4-593f-a5ac-2f8f77b924be

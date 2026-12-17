@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_f3.Thm_GlobalTheory_FrameLift_eventually_mem
 -- name    : GlobalTheory.FrameLift.eventually_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:47:02.151241+00:00
 -- url     : https://prove2.me/theorems/22f30d11-d9bf-50f9-868d-790f3e915a8d

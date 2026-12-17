@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_a2.Thm_GlobalTheory_LocalUniformizerReal_lUnif_realTB
 -- name    : GlobalTheory.LocalUniformizerReal.lUnif_realTB
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T05:15:01.525507+00:00
 -- url     : https://prove2.me/theorems/9fa21694-5eea-577e-8a16-a6f388d3265c

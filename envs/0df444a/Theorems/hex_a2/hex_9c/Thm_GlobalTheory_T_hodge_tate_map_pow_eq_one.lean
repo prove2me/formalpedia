@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_9c.Thm_GlobalTheory_T_hodge_tate_map_pow_eq_one
 -- name    : GlobalTheory.T.hodge_tate_map_pow_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:01:27.658086+00:00
 -- url     : https://prove2.me/theorems/a29c5b3e-5dc9-5047-9fa8-69f9952c4416

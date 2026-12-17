@@ -1,6 +1,6 @@
 -- Prove2me | solution 2 for GlobalTheory.Pinch.alg_swap
 -- status  : ACCEPTED   (prove)
--- author  : @ytako6706
+-- author  : @soRaX-dot-curiou5
 -- created : 2026-12-10T11:30:27.278872+00:00
 -- url     : https://prove2.me/submissions/56504c52-7877-4809-bd3a-07eff970bec0
 

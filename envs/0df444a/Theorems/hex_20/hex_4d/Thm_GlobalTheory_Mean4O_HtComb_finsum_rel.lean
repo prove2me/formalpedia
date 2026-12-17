@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_4d.Thm_GlobalTheory_Mean4O_HtComb_finsum_rel
 -- name    : GlobalTheory.Mean4O.HtComb.finsum_rel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:28:19.537725+00:00
 -- url     : https://prove2.me/theorems/204dffe9-dc6e-55c3-a4d6-07a6bc92cd8d

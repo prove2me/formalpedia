@@ -1,6 +1,6 @@
 -- Prove2me | solution 1 for WeilConjectures.exists_vconj_of_conj_dual
 -- status  : ACCEPTED   (prove)
--- author  : @ytako6706
+-- author  : @soRaX-dot-curiou5
 -- created : 2026-11-30T06:35:34.134982+00:00
 -- url     : https://prove2.me/submissions/eb86507d-621c-4a63-807f-d53ec5d89372
 

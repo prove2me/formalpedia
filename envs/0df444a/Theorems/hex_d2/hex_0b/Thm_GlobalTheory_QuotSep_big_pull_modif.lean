@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_0b.Thm_GlobalTheory_QuotSep_big_pull_modif
 -- name    : GlobalTheory.QuotSep.big_pull_modif
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:32:17.558314+00:00
 -- url     : https://prove2.me/theorems/d20bdd38-4c72-5c10-818f-f4be9998115e

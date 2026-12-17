@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_31.Thm_GlobalTheory_CMKernel_hasSigFrames_of_isotropic
 -- name    : GlobalTheory.CMKernel.hasSigFrames_of_isotropic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:58:18.172282+00:00
 -- url     : https://prove2.me/theorems/6031c550-58c0-56f1-9dff-631f141f7141

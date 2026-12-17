@@ -1,6 +1,6 @@
 -- Prove2me | solution 1 for KellyLossNetworks.RevisedDual.revisedDual_existsUnique_optimum
 -- status  : ACCEPTED   (prove)
--- author  : @ytako6706
+-- author  : @soRaX-dot-curiou5
 -- created : 2026-12-07T09:59:14.077111+00:00
 -- url     : https://prove2.me/submissions/c45e985e-e300-45ea-98a0-ec4857bfa782
 

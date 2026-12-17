@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_5f.Thm_GlobalTheory_FlagAmple_PlkVal_unitAt_chart
 -- name    : GlobalTheory.FlagAmple.PlkVal.unitAt_chart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:00:46.524793+00:00
 -- url     : https://prove2.me/theorems/8c5fb085-b205-55d0-8d15-9bfccaad4707

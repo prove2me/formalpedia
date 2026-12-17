@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_55.Thm_GlobalTheory_HTPres_isTanBasis_map
 -- name    : GlobalTheory.HTPres.isTanBasis_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:20:46.566579+00:00
 -- url     : https://prove2.me/theorems/a7553663-33d7-5b49-8454-1ce0d5aa1fbb

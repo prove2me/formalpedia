@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_97.Thm_GlobalTheory_HeatValues_sval_secAdd
 -- name    : GlobalTheory.HeatValues.sval_secAdd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:12:48.375333+00:00
 -- url     : https://prove2.me/theorems/fc97130f-9109-5405-9b7f-76f3b8f564d8

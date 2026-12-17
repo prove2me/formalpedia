@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_0f.Thm_GlobalTheory_T_characters_eightfold_product_eq_eighthPower
 -- name    : GlobalTheory.T.characters_eightfold_product_eq_eighthPower
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:31:39.443168+00:00
 -- url     : https://prove2.me/theorems/cd0f0237-8ca5-5745-9924-a382eeb85e4e

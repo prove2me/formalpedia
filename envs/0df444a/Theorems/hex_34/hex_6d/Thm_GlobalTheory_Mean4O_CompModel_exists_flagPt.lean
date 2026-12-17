@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_6d.Thm_GlobalTheory_Mean4O_CompModel_exists_flagPt
 -- name    : GlobalTheory.Mean4O.CompModel.exists_flagPt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:10:40.525298+00:00
 -- url     : https://prove2.me/theorems/346d71bf-b888-527c-8a21-312f70cc0622

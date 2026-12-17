@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_79.Thm_GlobalTheory_Discrepancy_DivOver_exists_over_of_bijective_complex
 -- name    : GlobalTheory.Discrepancy.DivOver.exists_over_of_bijective_complex
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:26:43.889478+00:00
 -- url     : https://prove2.me/theorems/b379038a-c88b-5ba4-af23-3a211902616b

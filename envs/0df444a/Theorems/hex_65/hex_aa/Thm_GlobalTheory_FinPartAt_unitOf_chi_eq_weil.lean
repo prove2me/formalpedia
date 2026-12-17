@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_aa.Thm_GlobalTheory_FinPartAt_unitOf_chi_eq_weil
 -- name    : GlobalTheory.FinPartAt.unitOf_chi_eq_weil
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:30:41.474184+00:00
 -- url     : https://prove2.me/theorems/65aa70e7-ff21-5656-9cd5-1f15d0acd686

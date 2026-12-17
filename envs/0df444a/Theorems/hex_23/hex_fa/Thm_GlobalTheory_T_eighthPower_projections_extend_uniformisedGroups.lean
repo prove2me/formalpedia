@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_fa.Thm_GlobalTheory_T_eighthPower_projections_extend_uniformisedGroups
 -- name    : GlobalTheory.T.eighthPower_projections_extend_uniformisedGroups
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:53:06.88402+00:00
 -- url     : https://prove2.me/theorems/23fa8fca-0bb6-5a80-93af-b168ffcd8cc0

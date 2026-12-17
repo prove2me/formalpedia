@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_45.Thm_GlobalTheory_DownLift_AtReal_main
 -- name    : GlobalTheory.DownLift.AtReal.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:18:29.248205+00:00
 -- url     : https://prove2.me/theorems/b1454af6-e996-5a6d-920a-f64387652efe

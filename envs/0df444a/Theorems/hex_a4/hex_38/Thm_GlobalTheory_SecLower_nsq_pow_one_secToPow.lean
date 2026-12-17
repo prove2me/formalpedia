@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_38.Thm_GlobalTheory_SecLower_nsq_pow_one_secToPow
 -- name    : GlobalTheory.SecLower.nsq_pow_one_secToPow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:42:46.798059+00:00
 -- url     : https://prove2.me/theorems/a4385975-9a1c-5a0a-9ec5-18e5fff9fe01

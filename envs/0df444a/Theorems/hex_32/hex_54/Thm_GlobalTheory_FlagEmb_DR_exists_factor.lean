@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_54.Thm_GlobalTheory_FlagEmb_DR_exists_factor
 -- name    : GlobalTheory.FlagEmb.DR.exists_factor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:52:37.936261+00:00
 -- url     : https://prove2.me/theorems/32540271-c6b7-5f15-85f3-54c60051ba5e

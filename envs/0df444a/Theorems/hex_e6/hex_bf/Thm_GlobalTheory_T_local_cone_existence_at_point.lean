@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_bf.Thm_GlobalTheory_T_local_cone_existence_at_point
 -- name    : GlobalTheory.T.local_cone_existence_at_point
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:30:40.139751+00:00
 -- url     : https://prove2.me/theorems/e6bfa064-ab00-576a-9eb4-ba987f3348d2

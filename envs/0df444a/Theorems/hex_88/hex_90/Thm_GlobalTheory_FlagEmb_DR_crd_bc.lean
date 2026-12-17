@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_90.Thm_GlobalTheory_FlagEmb_DR_crd_bc
 -- name    : GlobalTheory.FlagEmb.DR.crd_bc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:44:58.260485+00:00
 -- url     : https://prove2.me/theorems/8890660c-0963-50b3-af62-3cbd3dd38c5b

@@ -1,6 +1,6 @@
 -- Prove2me | solution 1 for WeilConjectures.snf_diag_eq_transpose_of_unit_equiv
 -- status  : ACCEPTED   (disprove)
--- author  : @ytako6706
+-- author  : @soRaX-dot-curiou5
 -- created : 2026-11-24T05:11:14.2978+00:00
 -- url     : https://prove2.me/submissions/f38c2364-1333-4749-9dcc-96339df321af
 

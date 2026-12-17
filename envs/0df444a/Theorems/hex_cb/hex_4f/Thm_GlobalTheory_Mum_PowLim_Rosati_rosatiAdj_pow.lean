@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_4f.Thm_GlobalTheory_Mum_PowLim_Rosati_rosatiAdj_pow
 -- name    : GlobalTheory.Mum.PowLim.Rosati.rosatiAdj_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:10:44.949434+00:00
 -- url     : https://prove2.me/theorems/cb4fdc21-b37d-5330-bc97-ba8ede968ba0

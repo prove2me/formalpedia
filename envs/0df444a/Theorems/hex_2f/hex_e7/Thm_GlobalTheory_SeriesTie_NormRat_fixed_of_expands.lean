@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_e7.Thm_GlobalTheory_SeriesTie_NormRat_fixed_of_expands
 -- name    : GlobalTheory.SeriesTie.NormRat.fixed_of_expands
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:39:14.415379+00:00
 -- url     : https://prove2.me/theorems/2fe7045f-8e61-5aff-8e1e-7b1049d6015e

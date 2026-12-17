@@ -1,6 +1,6 @@
 -- Prove2me | solution 1 for GlobalTheory.XGeoPlace.exists_prime_mem_pl
 -- status  : ACCEPTED   (prove)
--- author  : @ytako6706
+-- author  : @soRaX-dot-curiou5
 -- created : 2026-12-14T05:47:49.366605+00:00
 -- url     : https://prove2.me/submissions/8a624f91-cb95-456d-9a86-cff3b5301cb7
 

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_18.Thm_GlobalTheory_Schubert_prod_sign_eq
 -- name    : GlobalTheory.Schubert.prod_sign_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:39:14.534211+00:00
 -- url     : https://prove2.me/theorems/05188e9a-8d85-5025-aa4d-5c68aa42fac2

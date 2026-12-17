@@ -1,6 +1,6 @@
 -- Prove2me | solution 1 for GlobalTheory.LineDerivSplit.sum_listSum
 -- status  : ACCEPTED   (prove)
--- author  : @ytako6706
+-- author  : @soRaX-dot-curiou5
 -- created : 2026-12-09T04:46:44.226132+00:00
 -- url     : https://prove2.me/submissions/fb8e907a-5736-4fb1-9534-55387a5e007b
 

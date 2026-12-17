@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_42.Thm_GlobalTheory_Mum_PolTens_triv_theta
 -- name    : GlobalTheory.Mum.PolTens.triv_theta
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T23:47:08.081832+00:00
 -- url     : https://prove2.me/theorems/ca42d47a-db40-5924-8ea1-283cd9eab843

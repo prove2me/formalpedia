@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_39.Thm_GlobalTheory_CutOutSections_eventually_exists_secs_cutting_out
 -- name    : GlobalTheory.CutOutSections.eventually_exists_secs_cutting_out
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:39:59.969385+00:00
 -- url     : https://prove2.me/theorems/ab39649e-4465-5553-ae7c-bb629e2c06b8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_01.Thm_GlobalTheory_CompanionTheory_Ar_HodgeExists_fullTorsion_push
 -- name    : GlobalTheory.CompanionTheory.Ar.HodgeExists.fullTorsion_push
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:41:58.486039+00:00
 -- url     : https://prove2.me/theorems/5301daaf-a9a0-59bb-9b5b-8a7d2a0fafbb

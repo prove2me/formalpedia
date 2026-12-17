@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_a2.Thm_GlobalTheory_ScaleInt_smul_mem_baseInt
 -- name    : GlobalTheory.ScaleInt.smul_mem_baseInt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:41:50.969588+00:00
 -- url     : https://prove2.me/theorems/e8a29ebd-d5ee-5409-9ea4-0d9453af0647

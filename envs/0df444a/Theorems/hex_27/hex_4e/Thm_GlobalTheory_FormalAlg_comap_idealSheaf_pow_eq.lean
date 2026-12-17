@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_4e.Thm_GlobalTheory_FormalAlg_comap_idealSheaf_pow_eq
 -- name    : GlobalTheory.FormalAlg.comap_idealSheaf_pow_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:17:00.63018+00:00
 -- url     : https://prove2.me/theorems/274e4736-27a4-5464-8b20-57d96e0c2688

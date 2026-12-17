@@ -1,6 +1,6 @@
 -- Prove2me | solution 1 for GlobalTheory.T.fractions_unitDenominators_replace_generators
 -- status  : ACCEPTED   (prove)
--- author  : @ytako6706
+-- author  : @soRaX-dot-curiou5
 -- created : 2026-12-14T09:16:55.516498+00:00
 -- url     : https://prove2.me/submissions/d9d5cfec-a1fc-477e-a335-2d022e3a9fbe
 

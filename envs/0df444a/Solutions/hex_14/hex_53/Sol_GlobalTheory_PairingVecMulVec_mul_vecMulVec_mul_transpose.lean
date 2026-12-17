@@ -1,6 +1,6 @@
 -- Prove2me | solution 1 for GlobalTheory.PairingVecMulVec.mul_vecMulVec_mul_transpose
 -- status  : ACCEPTED   (prove)
--- author  : @ytako6706
+-- author  : @soRaX-dot-curiou5
 -- created : 2026-12-09T04:46:47.4053+00:00
 -- url     : https://prove2.me/submissions/7b27cc4a-68cc-410f-9943-cd84003bc6d1
 

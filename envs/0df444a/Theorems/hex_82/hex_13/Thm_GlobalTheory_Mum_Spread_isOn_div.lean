@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_13.Thm_GlobalTheory_Mum_Spread_isOn_div
 -- name    : GlobalTheory.Mum.Spread.isOn_div
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:31:52.2785+00:00
 -- url     : https://prove2.me/theorems/82133af0-8bdc-5763-a532-1458ca9feb11

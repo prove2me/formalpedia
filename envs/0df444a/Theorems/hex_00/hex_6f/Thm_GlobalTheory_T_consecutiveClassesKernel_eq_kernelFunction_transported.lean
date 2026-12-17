@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_6f.Thm_GlobalTheory_T_consecutiveClassesKernel_eq_kernelFunction_transported
 -- name    : GlobalTheory.T.consecutiveClassesKernel_eq_kernelFunction_transported
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:48:14.335007+00:00
 -- url     : https://prove2.me/theorems/006f274f-1ca7-50e6-a15e-a8f7ceb49318

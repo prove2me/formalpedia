@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_28.Thm_GlobalTheory_Mum_ETors_corr_pullGen_of_torsion
 -- name    : GlobalTheory.Mum.ETors.corr_pullGen_of_torsion
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T23:47:49.582513+00:00
 -- url     : https://prove2.me/theorems/352886bd-194f-5781-a787-8ab971b1ef5d

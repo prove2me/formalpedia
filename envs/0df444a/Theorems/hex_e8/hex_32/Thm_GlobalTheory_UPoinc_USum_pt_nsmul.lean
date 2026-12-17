@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_32.Thm_GlobalTheory_UPoinc_USum_pt_nsmul
 -- name    : GlobalTheory.UPoinc.USum.pt_nsmul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:47:36.191185+00:00
 -- url     : https://prove2.me/theorems/e832164e-21ab-5ca5-9da1-e1bb2813b263

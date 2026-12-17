@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_5f.Thm_GlobalTheory_SecLocalCondition_exists_prod
 -- name    : GlobalTheory.SecLocalCondition.exists_prod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:39:32.157491+00:00
 -- url     : https://prove2.me/theorems/265fcc1a-8db4-542e-b8cf-4650fca7966b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_dc.Thm_GlobalTheory_RigChart_Model_not_isRigid_of
 -- name    : GlobalTheory.RigChart.Model.not_isRigid_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T21:55:16.865882+00:00
 -- url     : https://prove2.me/theorems/5edc3081-26d5-58f4-ba18-5da5741ebdbf

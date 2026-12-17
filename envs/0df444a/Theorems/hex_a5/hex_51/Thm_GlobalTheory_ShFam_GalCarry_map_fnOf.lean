@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_51.Thm_GlobalTheory_ShFam_GalCarry_map_fnOf
 -- name    : GlobalTheory.ShFam.GalCarry.map_fnOf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T21:53:36.940253+00:00
 -- url     : https://prove2.me/theorems/a551267b-474a-57ed-991d-c927bb3ae684

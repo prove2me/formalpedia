@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_01.Thm_GlobalTheory_ClosureRR_eventually_le_of_abs_sub_le
 -- name    : GlobalTheory.ClosureRR.eventually_le_of_abs_sub_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:06:44.225038+00:00
 -- url     : https://prove2.me/theorems/89013ff9-32fc-5050-8edb-4240c570df19

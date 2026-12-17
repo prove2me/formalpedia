@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_f1.Thm_GlobalTheory_PeriodFrame_differentiableOn_det_of_entries
 -- name    : GlobalTheory.PeriodFrame.differentiableOn_det_of_entries
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:28:34.728104+00:00
 -- url     : https://prove2.me/theorems/86f1b6ab-c005-5014-85f2-ec093b347264

@@ -1,6 +1,6 @@
 -- Prove2me | solution 1 for MindUploadingTheory.mut29_exact_bounded_actuator_reachability
 -- status  : ACCEPTED   (prove)
--- author  : @ytako6706
+-- author  : @soRaX-dot-curiou5
 -- created : 2026-12-13T05:05:28.421866+00:00
 -- url     : https://prove2.me/submissions/4578b17f-51c9-4d13-bc44-6366fdaf768e
 

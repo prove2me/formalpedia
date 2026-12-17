@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_70.Thm_GlobalTheory_HTConst_const_main
 -- name    : GlobalTheory.HTConst.const_main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:44:55.673499+00:00
 -- url     : https://prove2.me/theorems/907014a0-cd2d-5738-a2dd-51d19218c556

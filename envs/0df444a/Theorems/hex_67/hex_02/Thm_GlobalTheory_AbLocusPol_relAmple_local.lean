@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_02.Thm_GlobalTheory_AbLocusPol_relAmple_local
 -- name    : GlobalTheory.AbLocusPol.relAmple_local
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:14:32.529586+00:00
 -- url     : https://prove2.me/theorems/67029a2e-291f-5bb9-ac7f-8460224777b1

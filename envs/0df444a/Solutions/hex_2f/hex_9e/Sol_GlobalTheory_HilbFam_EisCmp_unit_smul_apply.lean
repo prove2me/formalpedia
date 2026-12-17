@@ -1,6 +1,6 @@
 -- Prove2me | solution 1 for GlobalTheory.HilbFam.EisCmp.unit_smul_apply
 -- status  : ACCEPTED   (prove)
--- author  : @ytako6706
+-- author  : @soRaX-dot-curiou5
 -- created : 2026-12-14T05:19:27.457579+00:00
 -- url     : https://prove2.me/submissions/dac384ce-a989-4c4e-ab6d-a8ea15c6f868
 

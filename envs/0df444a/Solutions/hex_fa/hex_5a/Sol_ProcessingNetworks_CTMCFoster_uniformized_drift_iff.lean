@@ -1,6 +1,6 @@
 -- Prove2me | solution 1 for ProcessingNetworks.CTMCFoster.uniformized_drift_iff
 -- status  : ACCEPTED   (prove)
--- author  : @ytako6706
+-- author  : @soRaX-dot-curiou5
 -- created : 2026-12-06T05:14:19.685846+00:00
 -- url     : https://prove2.me/submissions/bb2a432b-9983-44d3-9d1a-e071d6373674
 

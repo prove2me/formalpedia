@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_ec.Thm_GlobalTheory_ShFam_mem_supp_bdPull
 -- name    : GlobalTheory.ShFam.mem_supp_bdPull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:27:02.120584+00:00
 -- url     : https://prove2.me/theorems/88ecaa47-cb13-5c09-80d7-b6ac12746798

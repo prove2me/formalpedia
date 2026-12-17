@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_b6.Thm_GlobalTheory_HeatConn_heat_term_fibre
 -- name    : GlobalTheory.HeatConn.heat_term_fibre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:03:31.622785+00:00
 -- url     : https://prove2.me/theorems/3fb6cf68-4ef0-5ddb-8b10-8294df927fe7

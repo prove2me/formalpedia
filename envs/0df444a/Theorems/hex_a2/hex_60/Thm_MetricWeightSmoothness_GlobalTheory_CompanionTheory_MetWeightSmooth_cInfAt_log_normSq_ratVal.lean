@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_60.Thm_MetricWeightSmoothness_GlobalTheory_CompanionTheory_MetWeightSmooth_cInfAt_log_normSq_ratVal
 -- name    : MetricWeightSmoothness.GlobalTheory.CompanionTheory.MetWeightSmooth.cInfAt_log_normSq_ratVal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:05:34.761562+00:00
 -- url     : https://prove2.me/theorems/a2603312-15b1-5625-90fe-a53720a6b71f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_40.Thm_GlobalTheory_T_exists_goodCover_levelOne_over_smallField
 -- name    : GlobalTheory.T.exists_goodCover_levelOne_over_smallField
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:38:59.810484+00:00
 -- url     : https://prove2.me/theorems/074047d7-c263-5367-b8a9-2d54ba141680

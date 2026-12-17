@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_93.Thm_GlobalTheory_UPoinc_USum_cm_symm
 -- name    : GlobalTheory.UPoinc.USum.cm_symm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:14:01.128656+00:00
 -- url     : https://prove2.me/theorems/6a93ee53-d3a8-5e40-940d-bca96a326bea

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_5a.Thm_GlobalTheory_OneMapRow3_oneFormMapRow_threeLevel_of_characterisation
 -- name    : GlobalTheory.OneMapRow3.oneFormMapRow_threeLevel_of_characterisation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T16:01:35.780291+00:00
 -- url     : https://prove2.me/theorems/b05a14da-c9ba-5ab3-96f1-7dd94ab1952a

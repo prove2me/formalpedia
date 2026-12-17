@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_a0.Thm_GlobalTheory_BigOn_Exp_levelTraced_series_rational
 -- name    : GlobalTheory.BigOn.Exp.levelTraced_series_rational
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:27:01.27602+00:00
 -- url     : https://prove2.me/theorems/faa0fa9f-fdb5-542e-8ad8-e86fa1d388cf

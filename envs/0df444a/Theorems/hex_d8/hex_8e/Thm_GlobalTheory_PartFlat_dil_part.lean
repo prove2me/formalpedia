@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_8e.Thm_GlobalTheory_PartFlat_dil_part
 -- name    : GlobalTheory.PartFlat.dil_part
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:51:25.861226+00:00
 -- url     : https://prove2.me/theorems/d88efb70-395f-5e62-9966-55d0c6eb7637

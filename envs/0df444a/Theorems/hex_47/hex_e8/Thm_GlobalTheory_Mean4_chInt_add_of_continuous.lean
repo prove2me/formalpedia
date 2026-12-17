@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_e8.Thm_GlobalTheory_Mean4_chInt_add_of_continuous
 -- name    : GlobalTheory.Mean4.chInt_add_of_continuous
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:20:25.661901+00:00
 -- url     : https://prove2.me/theorems/47e8130e-d013-5d19-b4e0-dd490546f62f

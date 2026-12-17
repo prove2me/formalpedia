@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_ff.Thm_GlobalTheory_CompanionTheory_Ar_Cmp_PairTop_combLine_equiv
 -- name    : GlobalTheory.CompanionTheory.Ar.Cmp.PairTop.combLine_equiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:39:07.505888+00:00
 -- url     : https://prove2.me/theorems/57fff80f-8de1-544a-b79f-4244184849ee

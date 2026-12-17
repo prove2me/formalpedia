@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_a0.Thm_GlobalTheory_LineNorm_Chart_isUnit_natCast
 -- name    : GlobalTheory.LineNorm.Chart.isUnit_natCast
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:59:01.181067+00:00
 -- url     : https://prove2.me/theorems/88a00879-c887-557c-923b-0d6a51f4a10e

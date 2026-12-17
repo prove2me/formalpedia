@@ -1,6 +1,6 @@
 -- Prove2me | solution 1 for P2M_GlobalTheory_TanBaseChange_list_prod_comp__d44cb3e9f561
 -- status  : ACCEPTED   (prove)
--- author  : @ytako6706
+-- author  : @soRaX-dot-curiou5
 -- created : 2026-12-14T06:10:32.309767+00:00
 -- url     : https://prove2.me/submissions/af7c7bcc-c432-4729-9a08-43fbb1970c58
 

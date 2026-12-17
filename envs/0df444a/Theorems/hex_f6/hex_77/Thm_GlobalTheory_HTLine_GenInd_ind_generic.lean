@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_77.Thm_GlobalTheory_HTLine_GenInd_ind_generic
 -- name    : GlobalTheory.HTLine.GenInd.ind_generic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:01:39.877517+00:00
 -- url     : https://prove2.me/theorems/f67759d3-121a-517f-b40b-519e165ab937

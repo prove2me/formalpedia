@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_e8.Thm_GlobalTheory_ConjExph_del_conj_prod
 -- name    : GlobalTheory.ConjExph.del_conj_prod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:11:05.963623+00:00
 -- url     : https://prove2.me/theorems/9ae8c575-0817-5f44-9d1b-76979bb18375

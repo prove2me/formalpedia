@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_4c.Thm_GlobalTheory_AbDual_memKL_diag_of_triv_ev_of_symm
 -- name    : GlobalTheory.AbDual.memKL_diag_of_triv_ev_of_symm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:28:07.156229+00:00
 -- url     : https://prove2.me/theorems/f14cbc40-b3df-58ae-bfc8-e748b90f4d33

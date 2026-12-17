@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_19.Thm_GlobalTheory_T_reference_core_of_sum_point
 -- name    : GlobalTheory.T.reference_core_of_sum_point
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:21:11.961629+00:00
 -- url     : https://prove2.me/theorems/a819263f-b5f8-5eb0-989c-a495ef214656

@@ -1,6 +1,6 @@
 -- Prove2me | solution 1 for GlobalTheory.PartialDetSmooth.contDiff_clm_det
 -- status  : ACCEPTED   (prove)
--- author  : @ytako6706
+-- author  : @soRaX-dot-curiou5
 -- created : 2026-12-09T06:05:41.853692+00:00
 -- url     : https://prove2.me/submissions/ebd53900-bc1f-406d-94f9-1e0d03ae32cb
 

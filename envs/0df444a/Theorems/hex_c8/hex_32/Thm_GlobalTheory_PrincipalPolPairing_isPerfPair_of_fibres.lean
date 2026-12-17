@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_32.Thm_GlobalTheory_PrincipalPolPairing_isPerfPair_of_fibres
 -- name    : GlobalTheory.PrincipalPolPairing.isPerfPair_of_fibres
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:18:33.550016+00:00
 -- url     : https://prove2.me/theorems/c8329382-91f2-5c1f-8bc8-629910836cc0

@@ -1,6 +1,6 @@
 -- Prove2me | solution 1 for PositivityTheory.Xgy.PetTie.integral_transfer
 -- status  : ACCEPTED   (prove)
--- author  : @ytako6706
+-- author  : @soRaX-dot-curiou5
 -- created : 2026-12-09T11:29:23.305295+00:00
 -- url     : https://prove2.me/submissions/aa67a09c-fd8b-40dd-9686-649da8076267
 

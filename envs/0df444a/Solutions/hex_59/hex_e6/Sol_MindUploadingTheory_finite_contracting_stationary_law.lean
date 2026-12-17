@@ -1,6 +1,6 @@
 -- Prove2me | solution 1 for MindUploadingTheory.finite_contracting_stationary_law
 -- status  : ACCEPTED   (prove)
--- author  : @ytako6706
+-- author  : @soRaX-dot-curiou5
 -- created : 2026-12-13T05:10:07.79694+00:00
 -- url     : https://prove2.me/submissions/fe5d2d16-2bfb-4ef9-90e2-feb588579df9
 

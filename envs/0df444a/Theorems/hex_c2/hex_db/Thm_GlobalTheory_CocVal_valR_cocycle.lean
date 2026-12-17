@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_db.Thm_GlobalTheory_CocVal_valR_cocycle
 -- name    : GlobalTheory.CocVal.valR_cocycle
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:36:55.29426+00:00
 -- url     : https://prove2.me/theorems/c2dbd6d2-088b-5bd7-a61e-45e240554550

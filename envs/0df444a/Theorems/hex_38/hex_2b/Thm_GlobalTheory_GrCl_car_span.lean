@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_2b.Thm_GlobalTheory_GrCl_car_span
 -- name    : GlobalTheory.GrCl.car_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T21:50:38.256536+00:00
 -- url     : https://prove2.me/theorems/382be672-783a-5e07-bc63-e459ae107529

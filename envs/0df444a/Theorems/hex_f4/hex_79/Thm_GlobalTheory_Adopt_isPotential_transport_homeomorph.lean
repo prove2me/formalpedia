@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_79.Thm_GlobalTheory_Adopt_isPotential_transport_homeomorph
 -- name    : GlobalTheory.Adopt.isPotential_transport_homeomorph
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:15:37.332085+00:00
 -- url     : https://prove2.me/theorems/f479377d-a7c3-5538-8156-5b52cba8dc7f

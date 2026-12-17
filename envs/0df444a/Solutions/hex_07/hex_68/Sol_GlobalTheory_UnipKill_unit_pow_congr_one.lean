@@ -1,6 +1,6 @@
 -- Prove2me | solution 1 for GlobalTheory.UnipKill.unit_pow_congr_one
 -- status  : ACCEPTED   (prove)
--- author  : @ytako6706
+-- author  : @soRaX-dot-curiou5
 -- created : 2026-12-09T04:39:44.7238+00:00
 -- url     : https://prove2.me/submissions/2274e76e-6593-41e2-9609-43c8efe74122
 

@@ -1,6 +1,6 @@
 -- Prove2me | solution 1 for MITMSynthesis.sortC_spec
 -- status  : ACCEPTED   (prove)
--- author  : @ytako6706
+-- author  : @soRaX-dot-curiou5
 -- created : 2026-12-06T07:25:06.012551+00:00
 -- url     : https://prove2.me/submissions/c0abddc3-ee5e-4016-88c2-8cfa30b7866b
 

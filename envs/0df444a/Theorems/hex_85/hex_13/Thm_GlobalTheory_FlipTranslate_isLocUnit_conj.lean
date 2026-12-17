@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_13.Thm_GlobalTheory_FlipTranslate_isLocUnit_conj
 -- name    : GlobalTheory.FlipTranslate.isLocUnit_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:18:33.126475+00:00
 -- url     : https://prove2.me/theorems/8513040b-7a1b-5649-92a2-0656f0fcefcb

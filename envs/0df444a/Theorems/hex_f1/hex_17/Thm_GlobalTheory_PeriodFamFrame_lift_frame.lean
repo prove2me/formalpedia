@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_17.Thm_GlobalTheory_PeriodFamFrame_lift_frame
 -- name    : GlobalTheory.PeriodFamFrame.lift_frame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:28:43.58834+00:00
 -- url     : https://prove2.me/theorems/f1179088-5c53-5943-8552-3e664dfb6e03

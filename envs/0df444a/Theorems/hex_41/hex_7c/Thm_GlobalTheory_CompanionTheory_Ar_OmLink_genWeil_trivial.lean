@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_7c.Thm_GlobalTheory_CompanionTheory_Ar_OmLink_genWeil_trivial
 -- name    : GlobalTheory.CompanionTheory.Ar.OmLink.genWeil_trivial
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T21:26:52.930532+00:00
 -- url     : https://prove2.me/theorems/417cbaf1-91bc-50ea-9878-78d82de4f7c9

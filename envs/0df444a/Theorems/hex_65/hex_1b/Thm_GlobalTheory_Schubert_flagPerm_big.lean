@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_1b.Thm_GlobalTheory_Schubert_flagPerm_big
 -- name    : GlobalTheory.Schubert.flagPerm_big
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:40:03.026003+00:00
 -- url     : https://prove2.me/theorems/651ba4b8-14ac-5288-a634-51e25e49b292

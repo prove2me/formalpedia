@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_0b.Thm_GlobalTheory_T_inertPlace_lattice_stabiliser_generated_diag_antidiag
 -- name    : GlobalTheory.T.inertPlace_lattice_stabiliser_generated_diag_antidiag
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:11:44.409601+00:00
 -- url     : https://prove2.me/theorems/e50b02e9-536a-51c1-acc8-344afc159a13

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_5a.Thm_GlobalTheory_Mum_PolPair_has_comb
 -- name    : GlobalTheory.Mum.PolPair.has_comb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T23:33:50.868681+00:00
 -- url     : https://prove2.me/theorems/e45a3f49-91ba-5aae-91b1-36b7ec4f344c

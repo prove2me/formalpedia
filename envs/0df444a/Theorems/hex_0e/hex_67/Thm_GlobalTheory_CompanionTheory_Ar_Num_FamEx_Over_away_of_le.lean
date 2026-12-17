@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_67.Thm_GlobalTheory_CompanionTheory_Ar_Num_FamEx_Over_away_of_le
 -- name    : GlobalTheory.CompanionTheory.Ar.Num.FamEx.Over.away_of_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:05:41.492707+00:00
 -- url     : https://prove2.me/theorems/0e67c94c-93cb-560e-8ee5-c1edb49ad249

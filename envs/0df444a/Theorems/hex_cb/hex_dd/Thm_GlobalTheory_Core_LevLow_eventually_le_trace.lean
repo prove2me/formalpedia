@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_dd.Thm_GlobalTheory_Core_LevLow_eventually_le_trace
 -- name    : GlobalTheory.Core.LevLow.eventually_le_trace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:29:22.436485+00:00
 -- url     : https://prove2.me/theorems/cbdd4c70-61bd-5e2f-950a-21dc2efdec30

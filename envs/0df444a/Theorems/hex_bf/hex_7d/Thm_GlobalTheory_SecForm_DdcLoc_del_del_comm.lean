@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_7d.Thm_GlobalTheory_SecForm_DdcLoc_del_del_comm
 -- name    : GlobalTheory.SecForm.DdcLoc.del_del_comm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:41:58.088483+00:00
 -- url     : https://prove2.me/theorems/bf7d4afa-cfa0-57f2-8744-a0a587234ec5

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_85.Thm_GlobalTheory_FlagAmple_BorelWeil_coeff_cm
 -- name    : GlobalTheory.FlagAmple.BorelWeil.coeff_cm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:41:09.967941+00:00
 -- url     : https://prove2.me/theorems/ea858220-3446-5c01-a7b7-a532d4481332

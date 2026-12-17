@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_79.Thm_GlobalTheory_CuspOrth_exists_proj
 -- name    : GlobalTheory.CuspOrth.exists_proj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-14T05:57:06.217202+00:00
 -- url     : https://prove2.me/theorems/2f79a95a-e365-55d5-8040-82a597d06b31

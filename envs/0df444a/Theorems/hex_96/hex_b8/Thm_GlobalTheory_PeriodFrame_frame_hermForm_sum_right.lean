@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_b8.Thm_GlobalTheory_PeriodFrame_frame_hermForm_sum_right
 -- name    : GlobalTheory.PeriodFrame.frame_hermForm_sum_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:18:32.775723+00:00
 -- url     : https://prove2.me/theorems/96b81647-9236-54cd-afdf-6cc8a58b2b8b

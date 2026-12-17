@@ -1,6 +1,6 @@
 -- Prove2me | solution 1 for KellyLossNetworks.RevisedDual.revisedDual_strictConvex
 -- status  : ACCEPTED   (prove)
--- author  : @ytako6706
+-- author  : @soRaX-dot-curiou5
 -- created : 2026-12-07T10:07:30.228487+00:00
 -- url     : https://prove2.me/submissions/d2725a21-88dd-433b-b936-7cf104b36350
 

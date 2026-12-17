@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_b3.Thm_GlobalTheory_Schubert_RelKill_range_reflect
 -- name    : GlobalTheory.Schubert.RelKill.range_reflect
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:44:20.431888+00:00
 -- url     : https://prove2.me/theorems/11b3ce64-54f3-5223-86a2-3a4511b19ef7

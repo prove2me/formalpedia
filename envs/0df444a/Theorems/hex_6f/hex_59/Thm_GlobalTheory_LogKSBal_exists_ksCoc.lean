@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_59.Thm_GlobalTheory_LogKSBal_exists_ksCoc
 -- name    : GlobalTheory.LogKSBal.exists_ksCoc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T21:55:34.108593+00:00
 -- url     : https://prove2.me/theorems/6f59e078-8124-59ab-a6b2-4afbb5a1969e

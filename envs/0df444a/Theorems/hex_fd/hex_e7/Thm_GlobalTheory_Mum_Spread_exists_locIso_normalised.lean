@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_e7.Thm_GlobalTheory_Mum_Spread_exists_locIso_normalised
 -- name    : GlobalTheory.Mum.Spread.exists_locIso_normalised
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:29:13.312607+00:00
 -- url     : https://prove2.me/theorems/fde75914-689a-5303-a60d-836db9f6af99

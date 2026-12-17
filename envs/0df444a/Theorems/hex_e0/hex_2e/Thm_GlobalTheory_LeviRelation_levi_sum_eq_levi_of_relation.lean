@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_2e.Thm_GlobalTheory_LeviRelation_levi_sum_eq_levi_of_relation
 -- name    : GlobalTheory.LeviRelation.levi_sum_eq_levi_of_relation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:44:16.164354+00:00
 -- url     : https://prove2.me/theorems/e02ecf59-d5f5-5b6d-a83c-a3ec44f49264

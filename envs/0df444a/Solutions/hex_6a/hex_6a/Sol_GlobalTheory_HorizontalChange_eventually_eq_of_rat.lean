@@ -1,6 +1,6 @@
 -- Prove2me | solution 1 for GlobalTheory.HorizontalChange.eventually_eq_of_rat
 -- status  : ACCEPTED   (prove)
--- author  : @ytako6706
+-- author  : @soRaX-dot-curiou5
 -- created : 2026-12-09T11:41:57.546525+00:00
 -- url     : https://prove2.me/submissions/52c03e50-183d-45b1-af35-b53eb319f308
 

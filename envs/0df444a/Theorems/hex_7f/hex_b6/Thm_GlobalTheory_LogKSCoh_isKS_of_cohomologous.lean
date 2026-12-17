@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_b6.Thm_GlobalTheory_LogKSCoh_isKS_of_cohomologous
 -- name    : GlobalTheory.LogKSCoh.isKS_of_cohomologous
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T23:38:43.24643+00:00
 -- url     : https://prove2.me/theorems/7fb66660-4467-5b55-bc7e-0d58e5f1362b

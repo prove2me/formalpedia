@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_25.Thm_GlobalTheory_LieBase_HodgeChart_periodChart_rescale_ball
 -- name    : GlobalTheory.LieBase.HodgeChart.periodChart_rescale_ball
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:25:52.430373+00:00
 -- url     : https://prove2.me/theorems/53256918-123b-5782-bb3d-6b7abf6e4cfe

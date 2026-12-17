@@ -1,6 +1,6 @@
 -- Prove2me | solution 1 for MindUploadingTheory.lif_first_spike
 -- status  : ACCEPTED   (prove)
--- author  : @ytako6706
+-- author  : @soRaX-dot-curiou5
 -- created : 2026-12-13T05:05:27.148307+00:00
 -- url     : https://prove2.me/submissions/aee28ce4-8c70-418f-a35d-a27d8db91bb8
 

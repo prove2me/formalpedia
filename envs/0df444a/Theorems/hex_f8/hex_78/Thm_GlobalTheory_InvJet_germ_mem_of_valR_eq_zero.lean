@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_78.Thm_GlobalTheory_InvJet_germ_mem_of_valR_eq_zero
 -- name    : GlobalTheory.InvJet.germ_mem_of_valR_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:12:52.008985+00:00
 -- url     : https://prove2.me/theorems/f878f57c-57a9-52d4-bf33-a4b11c7be8a0

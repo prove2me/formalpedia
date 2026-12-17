@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_1b.Thm_GlobalTheory_FlatForm_scalar_identity
 -- name    : GlobalTheory.FlatForm.scalar_identity
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:47:27.655925+00:00
 -- url     : https://prove2.me/theorems/a01baf75-fa71-5193-a593-137c317d7484

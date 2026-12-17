@@ -1,6 +1,6 @@
 -- Prove2me | solution 1 for GlobalTheory.UnipKill.exists_nat_mul_isIntegral_iwasawa_decomposition
 -- status  : ACCEPTED   (prove)
--- author  : @ytako6706
+-- author  : @soRaX-dot-curiou5
 -- created : 2026-12-09T04:46:42.984627+00:00
 -- url     : https://prove2.me/submissions/686b65a2-c705-41cf-b66e-a11911ebd70e
 

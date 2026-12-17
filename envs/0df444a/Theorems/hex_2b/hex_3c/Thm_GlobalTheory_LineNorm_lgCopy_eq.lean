@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_3c.Thm_GlobalTheory_LineNorm_lgCopy_eq
 -- name    : GlobalTheory.LineNorm.lgCopy_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:45:03.655487+00:00
 -- url     : https://prove2.me/theorems/2b3c8a7b-2717-520b-a7da-999ad73ae351

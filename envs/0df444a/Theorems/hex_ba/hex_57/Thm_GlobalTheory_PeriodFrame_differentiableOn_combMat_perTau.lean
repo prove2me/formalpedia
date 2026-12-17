@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_57.Thm_GlobalTheory_PeriodFrame_differentiableOn_combMat_perTau
 -- name    : GlobalTheory.PeriodFrame.differentiableOn_combMat_perTau
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:27:55.730904+00:00
 -- url     : https://prove2.me/theorems/ba573b1d-b67d-5e28-bfa2-601ee69b6956

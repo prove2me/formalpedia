@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_de.Thm_GlobalTheory_QuotSep_ampleAt_generic
 -- name    : GlobalTheory.QuotSep.ampleAt_generic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:38:33.439544+00:00
 -- url     : https://prove2.me/theorems/9fdecff9-6a42-55c0-8966-1755fd719eca

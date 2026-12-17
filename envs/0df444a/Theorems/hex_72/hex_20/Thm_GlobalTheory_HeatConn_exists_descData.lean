@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_20.Thm_GlobalTheory_HeatConn_exists_descData
 -- name    : GlobalTheory.HeatConn.exists_descData
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:03:23.465878+00:00
 -- url     : https://prove2.me/theorems/72209145-8146-5db9-9712-1cf366b384cc

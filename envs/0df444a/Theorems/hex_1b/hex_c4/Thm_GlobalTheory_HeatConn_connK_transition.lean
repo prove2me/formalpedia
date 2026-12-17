@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_c4.Thm_GlobalTheory_HeatConn_connK_transition
 -- name    : GlobalTheory.HeatConn.connK_transition
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:05:08.992602+00:00
 -- url     : https://prove2.me/theorems/1bc4a804-fa0c-549e-abb4-555b95e5a913

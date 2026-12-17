@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_51.Thm_GlobalTheory_CompanionTheory_PerfIso_perf_of_iso
 -- name    : GlobalTheory.CompanionTheory.PerfIso.perf_of_iso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:12:51.635542+00:00
 -- url     : https://prove2.me/theorems/f751ceb8-7be9-5f81-ad6d-5735535d1cf1

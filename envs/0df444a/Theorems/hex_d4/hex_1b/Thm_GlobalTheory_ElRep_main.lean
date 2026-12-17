@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_1b.Thm_GlobalTheory_ElRep_main
 -- name    : GlobalTheory.ElRep.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T23:22:34.254482+00:00
 -- url     : https://prove2.me/theorems/d41bcc2e-9a90-570c-9a37-b51643a27f32

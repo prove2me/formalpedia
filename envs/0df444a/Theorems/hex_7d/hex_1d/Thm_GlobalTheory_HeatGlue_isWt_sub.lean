@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_1d.Thm_GlobalTheory_HeatGlue_isWt_sub
 -- name    : GlobalTheory.HeatGlue.isWt_sub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T23:16:50.466247+00:00
 -- url     : https://prove2.me/theorems/7d1defc4-69b8-59db-85b6-1e7f8c49c720

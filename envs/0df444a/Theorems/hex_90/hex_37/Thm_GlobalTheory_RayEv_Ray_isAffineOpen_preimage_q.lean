@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_37.Thm_GlobalTheory_RayEv_Ray_isAffineOpen_preimage_q
 -- name    : GlobalTheory.RayEv.Ray.isAffineOpen_preimage_q
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:35:13.464259+00:00
 -- url     : https://prove2.me/theorems/9037510f-fa05-5f02-ade6-c45d75e34e0c

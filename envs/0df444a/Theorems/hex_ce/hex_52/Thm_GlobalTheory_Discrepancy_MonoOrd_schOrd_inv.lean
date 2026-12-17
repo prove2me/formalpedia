@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_52.Thm_GlobalTheory_Discrepancy_MonoOrd_schOrd_inv
 -- name    : GlobalTheory.Discrepancy.MonoOrd.schOrd_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:12:24.865197+00:00
 -- url     : https://prove2.me/theorems/ce52bce6-6f94-5c95-87ae-4443365a1130

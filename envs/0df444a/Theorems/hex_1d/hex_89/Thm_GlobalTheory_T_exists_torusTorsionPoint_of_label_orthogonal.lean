@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_89.Thm_GlobalTheory_T_exists_torusTorsionPoint_of_label_orthogonal
 -- name    : GlobalTheory.T.exists_torusTorsionPoint_of_label_orthogonal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T08:02:57.266646+00:00
 -- url     : https://prove2.me/theorems/1d8945e5-55b6-5735-965f-7523e433ce4c

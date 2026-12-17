@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_6d.Thm_GlobalTheory_HeatDefect_sval_comp_stalk
 -- name    : GlobalTheory.HeatDefect.sval_comp_stalk
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:50:09.453272+00:00
 -- url     : https://prove2.me/theorems/546dd109-5b35-53b1-a488-2a704ecb5145

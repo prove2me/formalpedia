@@ -1,6 +1,6 @@
 -- Prove2me | solution 1 for GlobalTheory.HomMum.add_right_two
 -- status  : ACCEPTED   (prove)
--- author  : @ytako6706
+-- author  : @soRaX-dot-curiou5
 -- created : 2026-12-14T08:56:33.08185+00:00
 -- url     : https://prove2.me/submissions/507868ff-b998-4b39-a512-5f331ee9cc8c
 

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_eb.Thm_GlobalTheory_FlipTranslate_smul_ct_frMapO
 -- name    : GlobalTheory.FlipTranslate.smul_ct_frMapO
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:57:04.216452+00:00
 -- url     : https://prove2.me/theorems/0aeb6b6d-a6d6-5c7a-95a6-26c974ccaa11

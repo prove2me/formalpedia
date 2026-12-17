@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_ae.Thm_GlobalTheory_Mum_PolTens_formEq_sig
 -- name    : GlobalTheory.Mum.PolTens.formEq_sig
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T23:48:17.857997+00:00
 -- url     : https://prove2.me/theorems/71ae3bb6-2047-564e-afbb-5e03cca82a70

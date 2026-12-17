@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_8a.Thm_GlobalTheory_FlipTranslate_exists_idF_of_fixed
 -- name    : GlobalTheory.FlipTranslate.exists_idF_of_fixed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:05:50.386218+00:00
 -- url     : https://prove2.me/theorems/398a59f9-b6ec-52cb-9d7d-6a8ef4b699a8

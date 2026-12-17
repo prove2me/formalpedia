@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_f9.Thm_PositivityTheory_PrwZar_Z2_isAbelianScheme_pb
 -- name    : PositivityTheory.PrwZar.Z2.isAbelianScheme_pb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:04:51.240295+00:00
 -- url     : https://prove2.me/theorems/29f9340b-cac2-5293-832b-ccc69c74d4f9

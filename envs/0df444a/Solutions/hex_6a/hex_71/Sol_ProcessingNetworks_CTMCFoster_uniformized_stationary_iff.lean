@@ -1,6 +1,6 @@
 -- Prove2me | solution 1 for ProcessingNetworks.CTMCFoster.uniformized_stationary_iff
 -- status  : ACCEPTED   (prove)
--- author  : @ytako6706
+-- author  : @soRaX-dot-curiou5
 -- created : 2026-12-06T05:32:29.943727+00:00
 -- url     : https://prove2.me/submissions/73fa802c-6658-4c4d-aea3-260c623c2f16
 

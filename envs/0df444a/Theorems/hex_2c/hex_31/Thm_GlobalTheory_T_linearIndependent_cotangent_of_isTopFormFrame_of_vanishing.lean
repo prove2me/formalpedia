@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_31.Thm_GlobalTheory_T_linearIndependent_cotangent_of_isTopFormFrame_of_vanishing
 -- name    : GlobalTheory.T.linearIndependent_cotangent_of_isTopFormFrame_of_vanishing
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:23:49.343637+00:00
 -- url     : https://prove2.me/theorems/2c314bcc-543b-507e-84bb-da81e849e251

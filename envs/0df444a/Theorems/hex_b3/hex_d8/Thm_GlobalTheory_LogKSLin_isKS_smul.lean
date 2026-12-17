@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_d8.Thm_GlobalTheory_LogKSLin_isKS_smul
 -- name    : GlobalTheory.LogKSLin.isKS_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T23:38:54.95821+00:00
 -- url     : https://prove2.me/theorems/b3d819d4-e303-51fb-96cb-f14e0775a8cd

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_f9.Thm_GlobalTheory_ShFam_Hor_LogCh_isDerivAt0_liftEx
 -- name    : GlobalTheory.ShFam.Hor.LogCh.isDerivAt0_liftEx
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T21:32:11.339483+00:00
 -- url     : https://prove2.me/theorems/83f9314e-2c7a-52f5-8cda-9000870d1db1

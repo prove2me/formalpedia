@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_11.Thm_GlobalTheory_ScaleInt_exists_prime_mem
 -- name    : GlobalTheory.ScaleInt.exists_prime_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:30:58.019483+00:00
 -- url     : https://prove2.me/theorems/3511ab7b-ca64-5dd9-a1ed-8955b5b15282

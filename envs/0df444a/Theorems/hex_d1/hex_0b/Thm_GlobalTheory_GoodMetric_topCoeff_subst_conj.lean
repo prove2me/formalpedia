@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_0b.Thm_GlobalTheory_GoodMetric_topCoeff_subst_conj
 -- name    : GlobalTheory.GoodMetric.topCoeff_subst_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:27:10.93456+00:00
 -- url     : https://prove2.me/theorems/d10b5b94-cc28-5a92-8a66-84e5a2f8ece1

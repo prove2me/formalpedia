@@ -1,6 +1,6 @@
 -- Prove2me | solution 1 for GlobalTheory.ZariskiDescent.mem_of_nonunits_of_localization
 -- status  : ACCEPTED   (prove)
--- author  : @ytako6706
+-- author  : @soRaX-dot-curiou5
 -- created : 2026-12-14T09:14:28.020935+00:00
 -- url     : https://prove2.me/submissions/f6338bc5-57c9-4a2f-8ef4-50e7adf2f3a3
 

@@ -1,6 +1,6 @@
 -- Prove2me | solution 1 for ProcessingNetworks.CTMCFoster.uniformized_irreducible
 -- status  : ACCEPTED   (prove)
--- author  : @ytako6706
+-- author  : @soRaX-dot-curiou5
 -- created : 2026-12-06T05:15:21.949898+00:00
 -- url     : https://prove2.me/submissions/fc9a1afc-54a7-4e34-aa3a-98fd0391cd54
 

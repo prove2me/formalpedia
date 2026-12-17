@@ -1,6 +1,6 @@
 -- Prove2me | solution 1 for GlobalTheory.LKTorus.cover_of_label
 -- status  : ACCEPTED   (prove)
--- author  : @ytako6706
+-- author  : @soRaX-dot-curiou5
 -- created : 2026-12-14T08:38:16.705353+00:00
 -- url     : https://prove2.me/submissions/f3681a7a-c059-4bf7-97d7-a0540d816fb0
 

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_64.Thm_GlobalTheory_PeriodFrame_frame_im_hermForm
 -- name    : GlobalTheory.PeriodFrame.frame_im_hermForm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:22:48.203167+00:00
 -- url     : https://prove2.me/theorems/4964fad0-7adb-5617-a2c7-1f3f342a49ac

@@ -1,6 +1,6 @@
 -- Prove2me | solution 1 for GlobalTheory.HorizontalChange.rat_iff
 -- status  : ACCEPTED   (prove)
--- author  : @ytako6706
+-- author  : @soRaX-dot-curiou5
 -- created : 2026-12-09T06:05:34.185259+00:00
 -- url     : https://prove2.me/submissions/66eb1e26-a05e-43f6-9cbf-a7439978fe2e
 

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_c7.Thm_GlobalTheory_PerfectDual_isDual_of_isPerfect
 -- name    : GlobalTheory.PerfectDual.isDual_of_isPerfect
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:08:10.803274+00:00
 -- url     : https://prove2.me/theorems/00c7502b-3a8c-5a6f-bfb9-2044de383c27

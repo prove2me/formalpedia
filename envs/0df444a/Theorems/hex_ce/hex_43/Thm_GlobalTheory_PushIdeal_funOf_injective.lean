@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_43.Thm_GlobalTheory_PushIdeal_funOf_injective
 -- name    : GlobalTheory.PushIdeal.funOf_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:31:34.75968+00:00
 -- url     : https://prove2.me/theorems/ce43c6bd-19ea-53f8-99c5-a2f0d7e245aa

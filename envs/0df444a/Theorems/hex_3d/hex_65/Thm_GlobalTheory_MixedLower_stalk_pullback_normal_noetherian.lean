@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_65.Thm_GlobalTheory_MixedLower_stalk_pullback_normal_noetherian
 -- name    : GlobalTheory.MixedLower.stalk_pullback_normal_noetherian
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T23:49:04.717415+00:00
 -- url     : https://prove2.me/theorems/3d65da95-93de-57cd-8670-51ca0c280d98

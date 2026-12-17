@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_f4.Thm_GlobalTheory_SeriesTie_UnivRat_prod_split_primes_isAuxiliarySplitSquarefreeLevel
 -- name    : GlobalTheory.SeriesTie.UnivRat.prod_split_primes_isAuxiliarySplitSquarefreeLevel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:37:57.212597+00:00
 -- url     : https://prove2.me/theorems/d4f4ae0d-6b72-551f-93b6-7cca7d3c9cd0

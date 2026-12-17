@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_e4.Thm_GlobalTheory_FieldPair_PrimeElementPlace_main
 -- name    : GlobalTheory.FieldPair.PrimeElementPlace.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:16:06.130274+00:00
 -- url     : https://prove2.me/theorems/69e48f0d-16ca-57f7-be7f-15a894bf67a7

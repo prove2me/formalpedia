@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_c5.Thm_GlobalTheory_FlatDenom_Cover_coord_integral
 -- name    : GlobalTheory.FlatDenom.Cover.coord_integral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:13:01.350483+00:00
 -- url     : https://prove2.me/theorems/92c50e34-dd6d-5c4a-b527-a1c977413fe1

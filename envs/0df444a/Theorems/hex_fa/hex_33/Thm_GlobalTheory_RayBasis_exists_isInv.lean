@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_33.Thm_GlobalTheory_RayBasis_exists_isInv
 -- name    : GlobalTheory.RayBasis.exists_isInv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T21:43:17.942839+00:00
 -- url     : https://prove2.me/theorems/fa3347ec-ceef-5020-8d0e-1104d42c7807

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_27.Thm_GlobalTheory_AbCoh_primO1_of_axesO1
 -- name    : GlobalTheory.AbCoh.primO1_of_axesO1
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:58:32.150107+00:00
 -- url     : https://prove2.me/theorems/0b2788b0-b0aa-5884-9e48-b93ad0a42433

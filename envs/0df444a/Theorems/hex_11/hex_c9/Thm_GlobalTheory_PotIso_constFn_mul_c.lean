@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_c9.Thm_GlobalTheory_PotIso_constFn_mul_c
 -- name    : GlobalTheory.PotIso.constFn_mul_c
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:32:29.846838+00:00
 -- url     : https://prove2.me/theorems/11c9610a-a5ab-5d1b-927a-8e13e4fe9271

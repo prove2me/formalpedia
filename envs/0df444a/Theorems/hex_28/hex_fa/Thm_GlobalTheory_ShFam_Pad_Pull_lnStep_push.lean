@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_fa.Thm_GlobalTheory_ShFam_Pad_Pull_lnStep_push
 -- name    : GlobalTheory.ShFam.Pad.Pull.lnStep_push
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:25:32.9116+00:00
 -- url     : https://prove2.me/theorems/28fabb3c-5350-50cf-8a1e-604929701206

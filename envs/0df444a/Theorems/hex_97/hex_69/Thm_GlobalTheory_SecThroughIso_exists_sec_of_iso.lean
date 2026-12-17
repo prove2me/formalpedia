@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_69.Thm_GlobalTheory_SecThroughIso_exists_sec_of_iso
 -- name    : GlobalTheory.SecThroughIso.exists_sec_of_iso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:26:59.099551+00:00
 -- url     : https://prove2.me/theorems/976908e8-a3f5-501e-b64b-42c46bbad2af

@@ -1,6 +1,6 @@
 -- Prove2me | solution 1 for GlobalTheory.ThetaIsoGood.map_eq_top_of_irr
 -- status  : ACCEPTED   (prove)
--- author  : @ytako6706
+-- author  : @soRaX-dot-curiou5
 -- created : 2026-12-14T08:50:41.662079+00:00
 -- url     : https://prove2.me/submissions/8664a00d-f60e-4581-9f72-38bb02c8fdf0
 

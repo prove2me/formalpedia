@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_a6.Thm_GlobalTheory_AV_AbVar_isIso_iff_deg_eq_one
 -- name    : GlobalTheory.AV.AbVar.isIso_iff_deg_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T20:41:03.479423+00:00
 -- url     : https://prove2.me/theorems/10a603f3-f973-50bb-9e6d-581a81d6a4cf

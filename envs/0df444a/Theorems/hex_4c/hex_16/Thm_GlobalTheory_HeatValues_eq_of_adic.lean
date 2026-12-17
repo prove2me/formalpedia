@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_16.Thm_GlobalTheory_HeatValues_eq_of_adic
 -- name    : GlobalTheory.HeatValues.eq_of_adic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:12:46.527949+00:00
 -- url     : https://prove2.me/theorems/4c1688ef-a49c-50d2-9517-11ad1580ef2f

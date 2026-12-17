@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_9a.Thm_GlobalTheory_Discrepancy_MultIso_ord_ringEquiv
 -- name    : GlobalTheory.Discrepancy.MultIso.ord_ringEquiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:15:14.960061+00:00
 -- url     : https://prove2.me/theorems/d09a4e7d-501d-58dc-b0e7-ba67e8b30197

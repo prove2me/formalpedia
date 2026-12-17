@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_9c.Thm_GlobalTheory_ShFam_Pad_vdiv_dual
 -- name    : GlobalTheory.ShFam.Pad.vdiv_dual
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:17:13.600142+00:00
 -- url     : https://prove2.me/theorems/8a9cccba-95dc-5acf-9fdc-0aee2e5f4608

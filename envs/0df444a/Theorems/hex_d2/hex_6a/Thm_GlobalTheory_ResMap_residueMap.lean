@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_6a.Thm_GlobalTheory_ResMap_residueMap
 -- name    : GlobalTheory.ResMap.residueMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:44:22.910721+00:00
 -- url     : https://prove2.me/theorems/d26a3a86-6844-5770-a792-bca260d83a2e

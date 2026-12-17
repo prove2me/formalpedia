@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_a9.Thm_GlobalTheory_T_exists_primeDivisor_over_target_birational
 -- name    : GlobalTheory.T.exists_primeDivisor_over_target_birational
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:18:19.577926+00:00
 -- url     : https://prove2.me/theorems/aea9f9c0-97d6-5061-b869-54230d94de6e

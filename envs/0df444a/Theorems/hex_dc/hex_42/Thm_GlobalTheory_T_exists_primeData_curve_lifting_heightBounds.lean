@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_42.Thm_GlobalTheory_T_exists_primeData_curve_lifting_heightBounds
 -- name    : GlobalTheory.T.exists_primeData_curve_lifting_heightBounds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T13:01:01.344966+00:00
 -- url     : https://prove2.me/theorems/dc426544-c205-5ca1-833c-7c8ba8db12f2

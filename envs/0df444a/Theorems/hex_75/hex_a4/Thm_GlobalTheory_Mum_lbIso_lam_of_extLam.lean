@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_a4.Thm_GlobalTheory_Mum_lbIso_lam_of_extLam
 -- name    : GlobalTheory.Mum.lbIso_lam_of_extLam
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:28:36.118281+00:00
 -- url     : https://prove2.me/theorems/75a41c88-1f9d-522e-8da6-6acbf5696c78

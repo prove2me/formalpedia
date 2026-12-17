@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_2e.Thm_GlobalTheory_HodgeGenDesc_isGenerated_of_isGenerated
 -- name    : GlobalTheory.HodgeGenDesc.isGenerated_of_isGenerated
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T23:20:51.208609+00:00
 -- url     : https://prove2.me/theorems/d62ef595-1504-510f-9f27-6ffffa721ac6

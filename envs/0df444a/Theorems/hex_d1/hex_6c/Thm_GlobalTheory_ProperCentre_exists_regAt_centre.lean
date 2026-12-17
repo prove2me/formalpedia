@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_6c.Thm_GlobalTheory_ProperCentre_exists_regAt_centre
 -- name    : GlobalTheory.ProperCentre.exists_regAt_centre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:37:04.168485+00:00
 -- url     : https://prove2.me/theorems/d16c6f5d-0353-543e-8e80-b622013b41bb

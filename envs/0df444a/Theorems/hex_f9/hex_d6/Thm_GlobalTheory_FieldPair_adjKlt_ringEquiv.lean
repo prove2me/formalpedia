@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_d6.Thm_GlobalTheory_FieldPair_adjKlt_ringEquiv
 -- name    : GlobalTheory.FieldPair.adjKlt_ringEquiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:20:08.665214+00:00
 -- url     : https://prove2.me/theorems/f9d66b75-4dda-57e9-b196-ee440b6a84c7

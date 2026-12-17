@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_42.Thm_GlobalTheory_ChartLieFrame_rep_locSec
 -- name    : GlobalTheory.ChartLieFrame.rep_locSec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T23:28:40.984569+00:00
 -- url     : https://prove2.me/theorems/9c4206c9-f723-5b04-ad41-3f510d3917d4

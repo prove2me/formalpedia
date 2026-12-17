@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_8b.Thm_GlobalTheory_EtaleKlt_ratPull_bijective_of_birational
 -- name    : GlobalTheory.EtaleKlt.ratPull_bijective_of_birational
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:27:44.581974+00:00
 -- url     : https://prove2.me/theorems/1e8b4e02-417b-5f9b-83d8-21375e24e007

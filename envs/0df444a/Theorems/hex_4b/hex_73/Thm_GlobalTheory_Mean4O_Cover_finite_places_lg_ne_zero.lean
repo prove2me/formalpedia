@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_73.Thm_GlobalTheory_Mean4O_Cover_finite_places_lg_ne_zero
 -- name    : GlobalTheory.Mean4O.Cover.finite_places_lg_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:22:35.6757+00:00
 -- url     : https://prove2.me/theorems/4b732d7f-1d51-59cf-ab5c-330b06c6a88b

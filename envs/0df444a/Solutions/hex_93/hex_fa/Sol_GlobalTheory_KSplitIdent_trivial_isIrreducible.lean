@@ -1,6 +1,6 @@
 -- Prove2me | solution 1 for GlobalTheory.KSplitIdent.trivial_isIrreducible
 -- status  : ACCEPTED   (prove)
--- author  : @ytako6706
+-- author  : @soRaX-dot-curiou5
 -- created : 2026-12-14T05:37:11.371485+00:00
 -- url     : https://prove2.me/submissions/e8bd9f36-0e46-42db-b2d9-87b00a1bf366
 

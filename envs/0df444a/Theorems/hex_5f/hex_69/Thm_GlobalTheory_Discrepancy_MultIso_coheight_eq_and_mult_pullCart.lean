@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_69.Thm_GlobalTheory_Discrepancy_MultIso_coheight_eq_and_mult_pullCart
 -- name    : GlobalTheory.Discrepancy.MultIso.coheight_eq_and_mult_pullCart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:13:19.445582+00:00
 -- url     : https://prove2.me/theorems/5f69e5e7-a150-5b8b-bc9b-d83528f64934

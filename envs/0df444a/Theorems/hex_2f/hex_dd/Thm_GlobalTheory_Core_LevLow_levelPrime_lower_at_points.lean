@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_dd.Thm_GlobalTheory_Core_LevLow_levelPrime_lower_at_points
 -- name    : GlobalTheory.Core.LevLow.levelPrime_lower_at_points
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:44:41.589648+00:00
 -- url     : https://prove2.me/theorems/2fdd1f6d-42b4-5a11-96cf-89daafa4d16e

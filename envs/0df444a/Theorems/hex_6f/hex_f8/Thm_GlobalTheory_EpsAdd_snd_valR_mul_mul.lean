@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_f8.Thm_GlobalTheory_EpsAdd_snd_valR_mul_mul
 -- name    : GlobalTheory.EpsAdd.snd_valR_mul_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:01:57.009348+00:00
 -- url     : https://prove2.me/theorems/6ff8d8ed-8560-51de-8b5c-8e3c2c4b08e7

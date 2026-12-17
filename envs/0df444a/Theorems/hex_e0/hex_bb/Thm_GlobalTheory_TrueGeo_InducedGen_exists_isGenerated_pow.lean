@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_bb.Thm_GlobalTheory_TrueGeo_InducedGen_exists_isGenerated_pow
 -- name    : GlobalTheory.TrueGeo.InducedGen.exists_isGenerated_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:17:24.233672+00:00
 -- url     : https://prove2.me/theorems/e0bb5a01-d430-57ce-a815-3f0bb9e03907

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_66.Thm_GlobalTheory_LogKSLin_exists_invField
 -- name    : GlobalTheory.LogKSLin.exists_invField
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T21:51:45.282714+00:00
 -- url     : https://prove2.me/theorems/b7668144-77ce-5a3f-b318-71fdcce64a8d

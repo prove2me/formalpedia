@@ -1,6 +1,6 @@
 -- Prove2me | solution 2 for Kyprianou.Ch03.piSystem_iInf_join_subset_join_germSigma
 -- status  : ACCEPTED   (disprove)
--- author  : @ytako6706
+-- author  : @soRaX-dot-curiou5
 -- created : 2026-11-24T06:35:18.678797+00:00
 -- url     : https://prove2.me/submissions/47f72098-d4dc-49a5-9d73-a55c63acf69f
 

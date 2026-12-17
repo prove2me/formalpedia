@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_a1.Thm_GlobalTheory_CompanionTheory_Ar_TopHodge_lat_stable
 -- name    : GlobalTheory.CompanionTheory.Ar.TopHodge.lat_stable
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:04:48.737792+00:00
 -- url     : https://prove2.me/theorems/37a17a8b-3723-5aa6-bac1-ddbb1b8505d2

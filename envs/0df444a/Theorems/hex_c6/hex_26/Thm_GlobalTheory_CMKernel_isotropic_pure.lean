@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_26.Thm_GlobalTheory_CMKernel_isotropic_pure
 -- name    : GlobalTheory.CMKernel.isotropic_pure
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T23:00:11.453087+00:00
 -- url     : https://prove2.me/theorems/c626f05f-3b5e-587d-9419-3ee8c3220bd7

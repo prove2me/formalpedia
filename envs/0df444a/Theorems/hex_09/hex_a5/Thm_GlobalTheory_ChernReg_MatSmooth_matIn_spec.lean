@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_a5.Thm_GlobalTheory_ChernReg_MatSmooth_matIn_spec
 -- name    : GlobalTheory.ChernReg.MatSmooth.matIn_spec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:20:25.666079+00:00
 -- url     : https://prove2.me/theorems/09a5f8d7-2a01-5401-8bdf-8ecda43d4daf

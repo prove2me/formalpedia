@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_aa.Thm_GlobalTheory_CMIdeal_ideal_eq_of_map_eq
 -- name    : GlobalTheory.CMIdeal.ideal_eq_of_map_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T23:13:53.753983+00:00
 -- url     : https://prove2.me/theorems/94aa63b4-4a62-5a2d-b0a4-1e5de82c0317

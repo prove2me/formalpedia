@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_46.Thm_GlobalTheory_PrincipalPolPairing_inverse_bc
 -- name    : GlobalTheory.PrincipalPolPairing.inverse_bc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T21:52:35.083311+00:00
 -- url     : https://prove2.me/theorems/7846d5f1-e3f6-5b60-bcbc-0f6d7edb43f9

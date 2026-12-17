@@ -1,6 +1,6 @@
 -- Prove2me | solution 1 for MindUploadingTheory.memory_kernel_perturbation_bound
 -- status  : ACCEPTED   (prove)
--- author  : @ytako6706
+-- author  : @soRaX-dot-curiou5
 -- created : 2026-12-13T06:51:39.211669+00:00
 -- url     : https://prove2.me/submissions/7d7649a2-e6de-4b7c-bab7-a29dcd3da563
 

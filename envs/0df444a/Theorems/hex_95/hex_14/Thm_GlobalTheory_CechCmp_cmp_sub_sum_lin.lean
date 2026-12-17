@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_14.Thm_GlobalTheory_CechCmp_cmp_sub_sum_lin
 -- name    : GlobalTheory.CechCmp.cmp_sub_sum_lin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:57:30.278331+00:00
 -- url     : https://prove2.me/theorems/951400fe-bdf8-57e4-a8a4-04526839062f

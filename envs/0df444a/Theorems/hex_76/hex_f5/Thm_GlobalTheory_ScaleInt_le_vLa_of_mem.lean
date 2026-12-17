@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_f5.Thm_GlobalTheory_ScaleInt_le_vLa_of_mem
 -- name    : GlobalTheory.ScaleInt.le_vLa_of_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:45:12.916393+00:00
 -- url     : https://prove2.me/theorems/76f52b7c-60ce-55b0-9e1b-9a02c62ae708

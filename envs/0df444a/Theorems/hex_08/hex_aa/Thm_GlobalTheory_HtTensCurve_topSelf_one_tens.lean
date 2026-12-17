@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_aa.Thm_GlobalTheory_HtTensCurve_topSelf_one_tens
 -- name    : GlobalTheory.HtTensCurve.topSelf_one_tens
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:24:49.908489+00:00
 -- url     : https://prove2.me/theorems/08aa752e-e3aa-5f93-88db-1f545415fc42

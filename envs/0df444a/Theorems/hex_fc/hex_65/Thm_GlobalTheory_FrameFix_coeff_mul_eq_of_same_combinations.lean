@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_65.Thm_GlobalTheory_FrameFix_coeff_mul_eq_of_same_combinations
 -- name    : GlobalTheory.FrameFix.coeff_mul_eq_of_same_combinations
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:27:47.960745+00:00
 -- url     : https://prove2.me/theorems/fc652c22-a530-569e-a922-8fdff1769cf5

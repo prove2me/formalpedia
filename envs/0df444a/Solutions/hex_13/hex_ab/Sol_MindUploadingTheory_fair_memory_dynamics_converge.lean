@@ -1,6 +1,6 @@
 -- Prove2me | solution 1 for MindUploadingTheory.fair_memory_dynamics_converge
 -- status  : ACCEPTED   (prove)
--- author  : @ytako6706
+-- author  : @soRaX-dot-curiou5
 -- created : 2026-12-13T06:17:46.406147+00:00
 -- url     : https://prove2.me/submissions/1dc6f90e-6b21-426d-9261-4d8d5d8149d7
 

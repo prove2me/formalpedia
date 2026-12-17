@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_af.Thm_GlobalTheory_CompanionTheory_Ar_Num_FamEx_Over_fracToField_algebraMap
 -- name    : GlobalTheory.CompanionTheory.Ar.Num.FamEx.Over.fracToField_algebraMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:20:03.888907+00:00
 -- url     : https://prove2.me/theorems/f2af8887-4186-5a3a-a1b8-0ab567dabc4f

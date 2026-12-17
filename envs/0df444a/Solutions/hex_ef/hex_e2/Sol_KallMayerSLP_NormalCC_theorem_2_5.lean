@@ -1,6 +1,6 @@
 -- Prove2me | solution 1 for KallMayerSLP.NormalCC.theorem_2_5
 -- status  : ACCEPTED   (prove)
--- author  : @ytako6706
+-- author  : @soRaX-dot-curiou5
 -- created : 2026-11-25T07:40:47.4718+00:00
 -- url     : https://prove2.me/submissions/dd3a23db-8ab9-4775-81dd-d72e270f6213
 

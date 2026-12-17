@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_4b.Thm_GlobalTheory_T_exists_generator_transport_mumfordBundleIso
 -- name    : GlobalTheory.T.exists_generator_transport_mumfordBundleIso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:31:44.177834+00:00
 -- url     : https://prove2.me/theorems/0a4bd0cd-2554-5ae4-9071-97c7878f8d7b

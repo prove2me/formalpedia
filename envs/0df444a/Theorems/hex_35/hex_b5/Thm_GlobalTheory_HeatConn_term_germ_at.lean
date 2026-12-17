@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_b5.Thm_GlobalTheory_HeatConn_term_germ_at
 -- name    : GlobalTheory.HeatConn.term_germ_at
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:08:05.417958+00:00
 -- url     : https://prove2.me/theorems/35b5d1cd-7f91-5804-8a60-1734b5e91f35

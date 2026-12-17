@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_c2.Thm_GlobalTheory_HeatValues_ringOp_mem
 -- name    : GlobalTheory.HeatValues.ringOp_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:15:02.567921+00:00
 -- url     : https://prove2.me/theorems/22c26060-eeec-59d5-a359-a95506f1834f

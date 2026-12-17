@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_10.Thm_GlobalTheory_DegChTwo_flagLaw
 -- name    : GlobalTheory.DegChTwo.flagLaw
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:12:01.573958+00:00
 -- url     : https://prove2.me/theorems/21106055-5f43-58d1-b81d-e9267f671fc7

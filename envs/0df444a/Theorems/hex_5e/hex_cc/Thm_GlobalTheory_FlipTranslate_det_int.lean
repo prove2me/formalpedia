@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_cc.Thm_GlobalTheory_FlipTranslate_det_int
 -- name    : GlobalTheory.FlipTranslate.det_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:14:55.392224+00:00
 -- url     : https://prove2.me/theorems/5ecc56df-063f-54dd-846f-945fcf1066ce

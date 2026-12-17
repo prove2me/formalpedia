@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_19.Thm_GlobalTheory_FlatDenom_Cover_exists_intFr_lift
 -- name    : GlobalTheory.FlatDenom.Cover.exists_intFr_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:12:11.983011+00:00
 -- url     : https://prove2.me/theorems/6619ff9e-8d76-5c99-aab9-0ab9b3d39dfd

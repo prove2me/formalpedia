@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_0b.Thm_GlobalTheory_Mum_PolTens_span_sigP
 -- name    : GlobalTheory.Mum.PolTens.span_sigP
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T23:47:24.775362+00:00
 -- url     : https://prove2.me/theorems/d50bc9f6-bb5a-5cb0-8154-3cbfe4baf2b3

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_10.Thm_GlobalTheory_PeriodFrame_frame_col
 -- name    : GlobalTheory.PeriodFrame.frame_col
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:31:04.810329+00:00
 -- url     : https://prove2.me/theorems/94104ba2-7ad9-5067-ae8a-dfae50feeaa3

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_89.Thm_GlobalTheory_AV_AbVar_isIsogeny_bcMap_iff_and_deg_bcMap
 -- name    : GlobalTheory.AV.AbVar.isIsogeny_bcMap_iff_and_deg_bcMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T20:41:56.138175+00:00
 -- url     : https://prove2.me/theorems/a7896568-3b53-5906-ba8d-c9783f1c611f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_62.Thm_GlobalTheory_RealGram_curv_inv_of_real
 -- name    : GlobalTheory.RealGram.curv_inv_of_real
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:35:25.776483+00:00
 -- url     : https://prove2.me/theorems/b8622d8e-128d-5c80-8013-385a4351d34d

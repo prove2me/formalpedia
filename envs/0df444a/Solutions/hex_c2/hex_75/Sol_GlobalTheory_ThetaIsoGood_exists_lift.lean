@@ -1,6 +1,6 @@
 -- Prove2me | solution 1 for GlobalTheory.ThetaIsoGood.exists_lift
 -- status  : ACCEPTED   (prove)
--- author  : @ytako6706
+-- author  : @soRaX-dot-curiou5
 -- created : 2026-12-14T08:41:00.495792+00:00
 -- url     : https://prove2.me/submissions/73dfac6c-a702-4edb-a06e-4488fef337c7
 

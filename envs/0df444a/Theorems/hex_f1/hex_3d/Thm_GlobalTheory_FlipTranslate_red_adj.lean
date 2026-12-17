@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_3d.Thm_GlobalTheory_FlipTranslate_red_adj
 -- name    : GlobalTheory.FlipTranslate.red_adj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:22:42.32587+00:00
 -- url     : https://prove2.me/theorems/f13d75df-d7a3-5272-b324-3cce3d312f8b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_04.Thm_GlobalTheory_PushIdeal_exists_ratOf_eq
 -- name    : GlobalTheory.PushIdeal.exists_ratOf_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:35:18.11123+00:00
 -- url     : https://prove2.me/theorems/4604e5f2-0982-5a8b-885c-0ec4ded5530a

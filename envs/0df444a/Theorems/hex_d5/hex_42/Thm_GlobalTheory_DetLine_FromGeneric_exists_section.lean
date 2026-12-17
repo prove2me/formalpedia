@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_42.Thm_GlobalTheory_DetLine_FromGeneric_exists_section
 -- name    : GlobalTheory.DetLine.FromGeneric.exists_section
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:58:25.535269+00:00
 -- url     : https://prove2.me/theorems/d542b212-4fc8-5f05-9094-4f708d1d427b

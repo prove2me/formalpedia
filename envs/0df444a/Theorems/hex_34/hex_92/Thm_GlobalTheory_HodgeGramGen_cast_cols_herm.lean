@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_92.Thm_GlobalTheory_HodgeGramGen_cast_cols_herm
 -- name    : GlobalTheory.HodgeGramGen.cast_cols_herm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:12:36.584956+00:00
 -- url     : https://prove2.me/theorems/3492b150-7f88-52dc-a5c8-2f5f0c07f822

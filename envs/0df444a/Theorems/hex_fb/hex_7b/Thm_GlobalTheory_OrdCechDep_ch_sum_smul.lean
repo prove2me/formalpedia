@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_7b.Thm_GlobalTheory_OrdCechDep_ch_sum_smul
 -- name    : GlobalTheory.OrdCechDep.ch_sum_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:12:06.593886+00:00
 -- url     : https://prove2.me/theorems/fb7bc9e0-9f9e-5d87-b557-fde481e2dee4

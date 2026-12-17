@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_cb.Thm_GlobalTheory_LiftClassSumPrinc_isReps_mul_central
 -- name    : GlobalTheory.LiftClassSumPrinc.isReps_mul_central
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:57:07.274275+00:00
 -- url     : https://prove2.me/theorems/06cb357b-c67c-5927-9e10-32296f258eb5

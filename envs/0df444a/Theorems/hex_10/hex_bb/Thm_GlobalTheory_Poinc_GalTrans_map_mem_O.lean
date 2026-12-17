@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_bb.Thm_GlobalTheory_Poinc_GalTrans_map_mem_O
 -- name    : GlobalTheory.Poinc.GalTrans.map_mem_O
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:29:39.205042+00:00
 -- url     : https://prove2.me/theorems/10bbb844-235a-5993-8393-d79648855176

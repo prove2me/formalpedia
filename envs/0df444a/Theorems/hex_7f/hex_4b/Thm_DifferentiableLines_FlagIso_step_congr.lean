@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_4b.Thm_DifferentiableLines_FlagIso_step_congr
 -- name    : DifferentiableLines.FlagIso.step_congr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:58:04.753308+00:00
 -- url     : https://prove2.me/theorems/7f4b90b1-b239-53f6-95e6-ab8f8fd19322

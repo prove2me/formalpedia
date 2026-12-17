@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_14.Thm_GlobalTheory_T_isAffineOpen_preimage_projection_abelianPart
 -- name    : GlobalTheory.T.isAffineOpen_preimage_projection_abelianPart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:28:24.571478+00:00
 -- url     : https://prove2.me/theorems/08141b1c-532f-5c68-82a2-e25bc44a6d2c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_a3.Thm_GlobalTheory_PartFlat_flat_eq_unit_smul_om_part
 -- name    : GlobalTheory.PartFlat.flat_eq_unit_smul_om_part
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:51:25.516624+00:00
 -- url     : https://prove2.me/theorems/34a391c5-700f-5da3-a87f-367c79c63244

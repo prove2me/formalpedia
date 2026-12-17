@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_14.Thm_GlobalTheory_RayBasis_decompR
 -- name    : GlobalTheory.RayBasis.decompR
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:21:51.261654+00:00
 -- url     : https://prove2.me/theorems/67143d4b-2d47-5fe8-8a7b-e59b15bceae6

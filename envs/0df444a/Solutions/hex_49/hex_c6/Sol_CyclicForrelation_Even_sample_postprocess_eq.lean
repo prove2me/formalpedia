@@ -1,6 +1,6 @@
 -- Prove2me | solution 1 for CyclicForrelation.Even.sample_postprocess_eq
 -- status  : ACCEPTED   (prove)
--- author  : @ytako6706
+-- author  : @soRaX-dot-curiou5
 -- created : 2026-12-06T10:06:22.78153+00:00
 -- url     : https://prove2.me/submissions/c5427b09-b83a-48fb-abed-1f1a43b39371
 

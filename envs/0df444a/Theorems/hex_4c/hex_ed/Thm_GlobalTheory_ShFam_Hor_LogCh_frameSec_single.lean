@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_ed.Thm_GlobalTheory_ShFam_Hor_LogCh_frameSec_single
 -- name    : GlobalTheory.ShFam.Hor.LogCh.frameSec_single
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T21:26:16.658864+00:00
 -- url     : https://prove2.me/theorems/4ced908d-6397-54aa-ab89-9bccb0f71019

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_4a.Thm_GlobalTheory_RefSum_JetsUb_jetNum_ub_alt
 -- name    : GlobalTheory.RefSum.JetsUb.jetNum_ub_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:32:29.505365+00:00
 -- url     : https://prove2.me/theorems/fc4a2b8a-4872-562e-a77c-4b4f43b606e0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_7b.Thm_GlobalTheory_Mum_PolTens_tv_sigP
 -- name    : GlobalTheory.Mum.PolTens.tv_sigP
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T23:49:30.310503+00:00
 -- url     : https://prove2.me/theorems/e17bc319-096c-5d43-96fc-dc25fa677753

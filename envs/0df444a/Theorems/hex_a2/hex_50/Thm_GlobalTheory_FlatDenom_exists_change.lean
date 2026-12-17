@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_50.Thm_GlobalTheory_FlatDenom_exists_change
 -- name    : GlobalTheory.FlatDenom.exists_change
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:21:28.259011+00:00
 -- url     : https://prove2.me/theorems/a2504f08-aa28-5b11-8a94-b4540aa97df6

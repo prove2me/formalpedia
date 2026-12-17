@@ -1,6 +1,6 @@
 -- Prove2me | solution 1 for PositivityTheory.Rg.BcB.SpectralAccumulation.Untw.im_sum_of
 -- status  : ACCEPTED   (prove)
--- author  : @ytako6706
+-- author  : @soRaX-dot-curiou5
 -- created : 2026-12-09T04:46:41.605184+00:00
 -- url     : https://prove2.me/submissions/31f10f51-0f62-42f9-8180-17cf6ed487d2
 

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_a3.Thm_GlobalTheory_HTLine_Overlap_valF_pow_natCast
 -- name    : GlobalTheory.HTLine.Overlap.valF_pow_natCast
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:12:02.252034+00:00
 -- url     : https://prove2.me/theorems/caa366de-0599-5061-9fb7-7096d0225a8c

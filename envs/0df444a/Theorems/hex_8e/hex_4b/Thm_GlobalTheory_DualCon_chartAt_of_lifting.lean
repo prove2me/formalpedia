@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_4b.Thm_GlobalTheory_DualCon_chartAt_of_lifting
 -- name    : GlobalTheory.DualCon.chartAt_of_lifting
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:00:28.597702+00:00
 -- url     : https://prove2.me/theorems/8e4bd5a6-6d6e-5509-9c62-6ff4af4239f1

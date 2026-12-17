@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_3f.Thm_GlobalTheory_Mem_Top_Bl_OXModel_geoOf_set
 -- name    : GlobalTheory.Mem.Top.Bl.OXModel.geoOf_set
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T23:51:45.602087+00:00
 -- url     : https://prove2.me/theorems/503f9577-e934-57bc-ae26-a066a117f7a9

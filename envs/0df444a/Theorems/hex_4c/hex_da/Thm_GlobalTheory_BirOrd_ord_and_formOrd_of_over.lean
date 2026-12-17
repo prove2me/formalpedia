@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_da.Thm_GlobalTheory_BirOrd_ord_and_formOrd_of_over
 -- name    : GlobalTheory.BirOrd.ord_and_formOrd_of_over
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:29:23.701465+00:00
 -- url     : https://prove2.me/theorems/4cda46c1-b8fd-533b-a601-237e404d2f27

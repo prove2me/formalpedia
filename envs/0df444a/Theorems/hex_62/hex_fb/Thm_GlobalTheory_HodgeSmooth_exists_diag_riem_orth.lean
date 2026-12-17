@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_fb.Thm_GlobalTheory_HodgeSmooth_exists_diag_riem_orth
 -- name    : GlobalTheory.HodgeSmooth.exists_diag_riem_orth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:11:28.576246+00:00
 -- url     : https://prove2.me/theorems/62fb98de-fa06-57b3-b9fa-1b09219e2ff6

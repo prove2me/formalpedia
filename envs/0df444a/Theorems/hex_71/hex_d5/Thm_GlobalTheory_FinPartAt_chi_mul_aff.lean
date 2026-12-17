@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_d5.Thm_GlobalTheory_FinPartAt_chi_mul_aff
 -- name    : GlobalTheory.FinPartAt.chi_mul_aff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:27:22.69436+00:00
 -- url     : https://prove2.me/theorems/71d5ad82-994f-53e7-870e-23ecca0d120b

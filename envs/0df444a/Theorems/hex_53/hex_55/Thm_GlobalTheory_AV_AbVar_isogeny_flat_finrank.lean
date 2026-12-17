@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_55.Thm_GlobalTheory_AV_AbVar_isogeny_flat_finrank
 -- name    : GlobalTheory.AV.AbVar.isogeny_flat_finrank
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:40:10.889487+00:00
 -- url     : https://prove2.me/theorems/5355b34f-2b84-564d-a222-02b988a3e967

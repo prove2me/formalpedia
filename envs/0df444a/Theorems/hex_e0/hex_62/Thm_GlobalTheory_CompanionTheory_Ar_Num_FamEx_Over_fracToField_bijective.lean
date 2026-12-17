@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_62.Thm_GlobalTheory_CompanionTheory_Ar_Num_FamEx_Over_fracToField_bijective
 -- name    : GlobalTheory.CompanionTheory.Ar.Num.FamEx.Over.fracToField_bijective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:20:58.117556+00:00
 -- url     : https://prove2.me/theorems/e06247e3-5a69-5c5a-8600-cb81b996784c

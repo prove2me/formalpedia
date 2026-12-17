@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_43.Thm_GlobalTheory_CompanionTheory_Ar_HT_ModelSandwich_isCp_dvd
 -- name    : GlobalTheory.CompanionTheory.Ar.HT.ModelSandwich.isCp_dvd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:24:52.063156+00:00
 -- url     : https://prove2.me/theorems/794309d6-cc87-54c2-bfef-d4ea4d9a98f4

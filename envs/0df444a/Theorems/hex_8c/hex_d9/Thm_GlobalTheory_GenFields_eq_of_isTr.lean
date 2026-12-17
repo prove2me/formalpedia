@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_d9.Thm_GlobalTheory_GenFields_eq_of_isTr
 -- name    : GlobalTheory.GenFields.eq_of_isTr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T23:27:19.389394+00:00
 -- url     : https://prove2.me/theorems/8cd9a7aa-6007-5e27-89fa-cbb1ff12d9a3

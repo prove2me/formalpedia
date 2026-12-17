@@ -1,6 +1,6 @@
 -- Prove2me | solution 1 for GlobalTheory.Mem.Col2.AdT.AdelicValuationDictionary.exists_clear
 -- status  : ACCEPTED   (prove)
--- author  : @ytako6706
+-- author  : @soRaX-dot-curiou5
 -- created : 2026-12-14T08:57:05.927857+00:00
 -- url     : https://prove2.me/submissions/ccd3103f-8f64-4500-9227-c892ad123c2b
 
