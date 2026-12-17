@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_09.Thm_GlobalTheory_DblVac_exists_diag_mul_bigCell
 -- name    : GlobalTheory.DblVac.exists_diag_mul_bigCell
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:57:37.162487+00:00
 -- url     : https://prove2.me/theorems/fd0971d0-2515-5f67-a4c6-1b77b256e83c

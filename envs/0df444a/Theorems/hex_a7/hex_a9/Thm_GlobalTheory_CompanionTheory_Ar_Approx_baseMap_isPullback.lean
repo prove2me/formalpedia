@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_a9.Thm_GlobalTheory_CompanionTheory_Ar_Approx_baseMap_isPullback
 -- name    : GlobalTheory.CompanionTheory.Ar.Approx.baseMap_isPullback
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:30:24.052214+00:00
 -- url     : https://prove2.me/theorems/a7a9c271-33d0-5681-b99c-f4cf6735bc71

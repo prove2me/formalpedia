@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_d6.Thm_GlobalTheory_FlagMod_Frames_lies_of_chart_tri
 -- name    : GlobalTheory.FlagMod.Frames.lies_of_chart_tri
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:16:54.252161+00:00
 -- url     : https://prove2.me/theorems/4ed656bd-838d-53a1-a29c-29eb35b36c8a

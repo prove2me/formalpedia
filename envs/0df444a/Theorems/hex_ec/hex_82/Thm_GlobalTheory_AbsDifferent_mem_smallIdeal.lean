@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_82.Thm_GlobalTheory_AbsDifferent_mem_smallIdeal
 -- name    : GlobalTheory.AbsDifferent.mem_smallIdeal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:16:57.732487+00:00
 -- url     : https://prove2.me/theorems/ec820564-76e6-5f04-87d1-5b76a3c4cb3d

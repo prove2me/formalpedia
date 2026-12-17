@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_54.Thm_GlobalTheory_FixBaseSmall_fixBase_of_fixes
 -- name    : GlobalTheory.FixBaseSmall.fixBase_of_fixes
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:59:42.4817+00:00
 -- url     : https://prove2.me/theorems/9e546897-dd91-5834-b5b8-5c4ef1b5be29

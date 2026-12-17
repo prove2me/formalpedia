@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_fb.Thm_GlobalTheory_CuspMulUnit_eq_of_mem_secZ
 -- name    : GlobalTheory.CuspMulUnit.eq_of_mem_secZ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:27:42.624905+00:00
 -- url     : https://prove2.me/theorems/15fbabbc-7428-5cc2-a25c-a80d83b6fe39

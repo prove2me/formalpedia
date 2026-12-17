@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_bf.Thm_GlobalTheory_LocReg_BasisPull_exists_basis_pull
 -- name    : GlobalTheory.LocReg.BasisPull.exists_basis_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:26:51.002818+00:00
 -- url     : https://prove2.me/theorems/68bff663-7236-568a-95e9-400aa53f8662

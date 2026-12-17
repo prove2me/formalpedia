@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_1a.Thm_GlobalTheory_T_exists_eigenChart_affineOpen_within
 -- name    : GlobalTheory.T.exists_eigenChart_affineOpen_within
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:01:39.161873+00:00
 -- url     : https://prove2.me/theorems/f91a9134-29e5-5077-b93c-5685934bd722

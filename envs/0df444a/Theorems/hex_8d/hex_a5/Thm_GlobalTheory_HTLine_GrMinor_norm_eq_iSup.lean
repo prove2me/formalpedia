@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_a5.Thm_GlobalTheory_HTLine_GrMinor_norm_eq_iSup
 -- name    : GlobalTheory.HTLine.GrMinor.norm_eq_iSup
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:44:31.486698+00:00
 -- url     : https://prove2.me/theorems/8da538fa-d01e-5fd0-a521-d87c1a379a44

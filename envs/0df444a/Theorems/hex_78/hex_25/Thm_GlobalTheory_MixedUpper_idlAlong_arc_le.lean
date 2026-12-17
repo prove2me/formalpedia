@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_25.Thm_GlobalTheory_MixedUpper_idlAlong_arc_le
 -- name    : GlobalTheory.MixedUpper.idlAlong_arc_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:06:51.901482+00:00
 -- url     : https://prove2.me/theorems/7825f2e1-36cf-5e39-999d-62e14652e8e7

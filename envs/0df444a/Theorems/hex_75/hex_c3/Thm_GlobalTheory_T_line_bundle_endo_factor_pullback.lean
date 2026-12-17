@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_c3.Thm_GlobalTheory_T_line_bundle_endo_factor_pullback
 -- name    : GlobalTheory.T.line_bundle_endo_factor_pullback
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:37:37.974455+00:00
 -- url     : https://prove2.me/theorems/75c33d79-3829-5cc5-8fdb-a09297a4ea9d

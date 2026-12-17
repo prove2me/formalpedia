@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_53.Thm_GlobalTheory_TorusRM_comp_eq_one_of_lam_triv_of_pull_pos
 -- name    : GlobalTheory.TorusRM.comp_eq_one_of_lam_triv_of_pull_pos
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:54:37.924301+00:00
 -- url     : https://prove2.me/theorems/51535ea9-9ba6-5ecd-8183-59b2717a6c52

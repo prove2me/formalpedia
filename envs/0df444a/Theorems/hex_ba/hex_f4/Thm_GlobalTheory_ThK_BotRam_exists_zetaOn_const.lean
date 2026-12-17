@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_f4.Thm_GlobalTheory_ThK_BotRam_exists_zetaOn_const
 -- name    : GlobalTheory.ThK.BotRam.exists_zetaOn_const
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:35:23.182487+00:00
 -- url     : https://prove2.me/theorems/baf41c7d-f7e2-5f71-a941-a1129c10cfa5

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_cb.Thm_GlobalTheory_ShFam_Pad_Pull_val_ne
 -- name    : GlobalTheory.ShFam.Pad.Pull.val_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:24:27.467602+00:00
 -- url     : https://prove2.me/theorems/f9cba08b-6d68-5207-9699-d89ceb97aa7c

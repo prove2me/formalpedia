@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_87.Thm_GlobalTheory_FlagEmb_EigSpread_exists_stable_eigFrame
 -- name    : GlobalTheory.FlagEmb.EigSpread.exists_stable_eigFrame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T20:10:12.201599+00:00
 -- url     : https://prove2.me/theorems/828777e2-dfc1-52cb-a0f7-e1d9b6657714

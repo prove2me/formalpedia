@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_01.Thm_GlobalTheory_SkewLevel_isCoprime_conj
 -- name    : GlobalTheory.SkewLevel.isCoprime_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T20:25:05.539087+00:00
 -- url     : https://prove2.me/theorems/3201d93d-9acd-590c-80b7-7241bf3f0570

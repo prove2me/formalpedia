@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_e2.Thm_GlobalTheory_HeatMod_gs_constFn_eq_germConstHom
 -- name    : GlobalTheory.HeatMod.gs_constFn_eq_germConstHom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:18:47.152715+00:00
 -- url     : https://prove2.me/theorems/05e24e1d-07ae-5d26-9d22-5e1b5fca82b2

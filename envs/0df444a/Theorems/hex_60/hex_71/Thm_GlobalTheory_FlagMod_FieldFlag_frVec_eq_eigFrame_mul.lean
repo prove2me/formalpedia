@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_71.Thm_GlobalTheory_FlagMod_FieldFlag_frVec_eq_eigFrame_mul
 -- name    : GlobalTheory.FlagMod.FieldFlag.frVec_eq_eigFrame_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:45:04.351155+00:00
 -- url     : https://prove2.me/theorems/6071b57f-f985-551d-9113-a1a123859a81

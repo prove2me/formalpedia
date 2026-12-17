@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_ca.Thm_GlobalTheory_Mum_PowLim_c_smul
 -- name    : GlobalTheory.Mum.PowLim.c_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T21:17:05.07927+00:00
 -- url     : https://prove2.me/theorems/f2ca1fc2-7366-51a8-93a9-39836dc38771

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_89.Thm_GlobalTheory_FrameRead_reads_of_small_alt
 -- name    : GlobalTheory.FrameRead.reads_of_small_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:54:10.708514+00:00
 -- url     : https://prove2.me/theorems/4a89a13a-e5f2-5c3a-80cf-58344709d930

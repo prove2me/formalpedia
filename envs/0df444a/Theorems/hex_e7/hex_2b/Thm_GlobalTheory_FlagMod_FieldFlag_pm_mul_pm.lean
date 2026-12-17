@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_2b.Thm_GlobalTheory_FlagMod_FieldFlag_pm_mul_pm
 -- name    : GlobalTheory.FlagMod.FieldFlag.pm_mul_pm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:15:30.208063+00:00
 -- url     : https://prove2.me/theorems/e72b2988-5625-505c-8519-1526bc624691

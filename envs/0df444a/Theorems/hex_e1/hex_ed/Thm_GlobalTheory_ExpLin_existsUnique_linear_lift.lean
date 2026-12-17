@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_ed.Thm_GlobalTheory_ExpLin_existsUnique_linear_lift
 -- name    : GlobalTheory.ExpLin.existsUnique_linear_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T20:55:39.910077+00:00
 -- url     : https://prove2.me/theorems/e1ed27f7-ee89-5429-9ce2-18c35419e004

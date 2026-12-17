@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_44.Thm_GlobalTheory_Heat_Adjust_valR_const
 -- name    : GlobalTheory.Heat.Adjust.valR_const
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:16:47.96495+00:00
 -- url     : https://prove2.me/theorems/e24456e1-82a1-5357-b0a1-d6e2067d383a

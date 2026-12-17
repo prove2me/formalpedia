@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_99.Thm_GlobalTheory_CompanionTheory_LBLimit_exists_iso_pull
 -- name    : GlobalTheory.CompanionTheory.LBLimit.exists_iso_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:05:54.359233+00:00
 -- url     : https://prove2.me/theorems/1299a449-186a-58dd-ba72-6798fadbc9cb

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_89.Thm_GlobalTheory_OrdCechDep_resG_cst
 -- name    : GlobalTheory.OrdCechDep.resG_cst
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:16:50.161468+00:00
 -- url     : https://prove2.me/theorems/878957e4-a133-57a4-b227-33d47f74ad26

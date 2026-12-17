@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_85.Thm_GlobalTheory_DualGraph_exists_mono_same
 -- name    : GlobalTheory.DualGraph.exists_mono_same
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:34:41.457367+00:00
 -- url     : https://prove2.me/theorems/3285afad-e0b6-5f83-a461-6ba5a4ca8c5b

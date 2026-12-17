@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_2d.Thm_GlobalTheory_EqvTrans_exists_trv_eq
 -- name    : GlobalTheory.EqvTrans.exists_trv_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:06:40.379424+00:00
 -- url     : https://prove2.me/theorems/6d2df1ef-e93c-50f0-af35-4cd0adadd15a

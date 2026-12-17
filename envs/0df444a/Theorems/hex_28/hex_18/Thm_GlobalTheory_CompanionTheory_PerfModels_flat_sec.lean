@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_18.Thm_GlobalTheory_CompanionTheory_PerfModels_flat_sec
 -- name    : GlobalTheory.CompanionTheory.PerfModels.flat_sec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:37:58.308962+00:00
 -- url     : https://prove2.me/theorems/28187076-352a-5879-8754-abdafec2bf2f

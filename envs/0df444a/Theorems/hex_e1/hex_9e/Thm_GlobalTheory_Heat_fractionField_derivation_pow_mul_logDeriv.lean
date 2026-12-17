@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_9e.Thm_GlobalTheory_Heat_fractionField_derivation_pow_mul_logDeriv
 -- name    : GlobalTheory.Heat.fractionField_derivation_pow_mul_logDeriv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T21:46:00.212414+00:00
 -- url     : https://prove2.me/theorems/e19efe05-fa16-5369-8039-bd425d6f8bd8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_df.Thm_GlobalTheory_FlagChain_Same_trans
 -- name    : GlobalTheory.FlagChain.Same.trans
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:44:39.384905+00:00
 -- url     : https://prove2.me/theorems/0bdf743f-20bd-5a9c-ac75-b07534f19ffa

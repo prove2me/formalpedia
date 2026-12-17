@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_39.Thm_GlobalTheory_EpsPoint_snd_valR
 -- name    : GlobalTheory.EpsPoint.snd_valR
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:31:34.181639+00:00
 -- url     : https://prove2.me/theorems/2d392d80-3dee-53a3-abe0-a192c540bf69

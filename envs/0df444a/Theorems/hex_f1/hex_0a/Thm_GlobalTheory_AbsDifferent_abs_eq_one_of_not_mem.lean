@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_0a.Thm_GlobalTheory_AbsDifferent_abs_eq_one_of_not_mem
 -- name    : GlobalTheory.AbsDifferent.abs_eq_one_of_not_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:19:49.75155+00:00
 -- url     : https://prove2.me/theorems/f10aecf6-985b-591d-93de-9282c6f80bab

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_78.Thm_GlobalTheory_HTIndex_exists_block_basis
 -- name    : GlobalTheory.HTIndex.exists_block_basis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:44:14.846694+00:00
 -- url     : https://prove2.me/theorems/50789d36-6682-5832-918e-82635af97bf1

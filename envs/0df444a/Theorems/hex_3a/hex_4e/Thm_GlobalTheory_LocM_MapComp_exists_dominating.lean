@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_4e.Thm_GlobalTheory_LocM_MapComp_exists_dominating
 -- name    : GlobalTheory.LocM.MapComp.exists_dominating
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:31:57.746659+00:00
 -- url     : https://prove2.me/theorems/3a4ea775-5734-590d-861d-ed2ca4a895ff

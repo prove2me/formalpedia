@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_3c.Thm_GlobalTheory_GrCl_normal_sp_mvPolynomial
 -- name    : GlobalTheory.GrCl.normal_sp_mvPolynomial
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:44:59.909123+00:00
 -- url     : https://prove2.me/theorems/f13c7a5b-d4e5-5eed-8914-8d0c1b4b60d8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_2b.Thm_GlobalTheory_T_finite_dim_K_stable_continuous_invariant
 -- name    : GlobalTheory.T.finite_dim_K_stable_continuous_invariant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T11:33:34.125881+00:00
 -- url     : https://prove2.me/theorems/2b2b714e-8dca-5786-983d-5d15af13d77c

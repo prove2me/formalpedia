@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_0f.Thm_GlobalTheory_ChartDerivation_main
 -- name    : GlobalTheory.ChartDerivation.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T21:49:06.857745+00:00
 -- url     : https://prove2.me/theorems/e50fa57d-e9f6-5ea6-a059-e20df32af074

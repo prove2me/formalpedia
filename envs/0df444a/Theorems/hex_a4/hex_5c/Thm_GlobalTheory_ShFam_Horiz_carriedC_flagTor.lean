@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_5c.Thm_GlobalTheory_ShFam_Horiz_carriedC_flagTor
 -- name    : GlobalTheory.ShFam.Horiz.carriedC_flagTor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T20:59:56.794467+00:00
 -- url     : https://prove2.me/theorems/a45c75b1-6df9-5929-8a77-793dc696e750

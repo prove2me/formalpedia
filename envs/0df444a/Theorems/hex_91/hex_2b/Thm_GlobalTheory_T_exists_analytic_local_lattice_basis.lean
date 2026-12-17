@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_2b.Thm_GlobalTheory_T_exists_analytic_local_lattice_basis
 -- name    : GlobalTheory.T.exists_analytic_local_lattice_basis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T20:14:55.340216+00:00
 -- url     : https://prove2.me/theorems/912b786c-6ff7-598d-9e9b-7a684182aed3

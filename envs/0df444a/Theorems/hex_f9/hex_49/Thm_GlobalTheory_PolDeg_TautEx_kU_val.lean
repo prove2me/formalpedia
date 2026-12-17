@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_49.Thm_GlobalTheory_PolDeg_TautEx_kU_val
 -- name    : GlobalTheory.PolDeg.TautEx.kU_val
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:21:42.395738+00:00
 -- url     : https://prove2.me/theorems/f94911ee-d85a-5e18-88e1-794d90e756da

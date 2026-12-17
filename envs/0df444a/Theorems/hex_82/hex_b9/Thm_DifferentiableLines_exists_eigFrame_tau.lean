@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_b9.Thm_DifferentiableLines_exists_eigFrame_tau
 -- name    : DifferentiableLines.exists_eigFrame_tau
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T21:22:16.821306+00:00
 -- url     : https://prove2.me/theorems/82b976a0-9577-58df-a4ee-be1f15817111

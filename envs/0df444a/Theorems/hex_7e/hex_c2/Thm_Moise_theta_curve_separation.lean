@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_c2.Thm_Moise_theta_curve_separation
 -- name    : Moise.theta_curve_separation
--- status  : Open
+-- status  : Proved
 -- author  : @wojtek_politarczyk
 -- created : 2026-11-24T21:34:50.645803+00:00
 -- url     : https://prove2.me/theorems/7ec20926-2f7e-418a-9b56-f840f3f1543f

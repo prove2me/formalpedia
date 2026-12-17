@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_4f.Thm_GlobalTheory_T_closedPoint_mem_abelianLocus_of_fixedTorsion
 -- name    : GlobalTheory.T.closedPoint_mem_abelianLocus_of_fixedTorsion
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:34:57.313001+00:00
 -- url     : https://prove2.me/theorems/4b4fcd58-ba2a-5be5-9b58-5c3dc280bc1d

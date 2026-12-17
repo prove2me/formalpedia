@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_d6.Thm_GlobalTheory_ShFam_Pad_Pull_chart_tri
 -- name    : GlobalTheory.ShFam.Pad.Pull.chart_tri
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:22:29.992361+00:00
 -- url     : https://prove2.me/theorems/0cd69590-db84-513c-8a39-422c390a0b0d

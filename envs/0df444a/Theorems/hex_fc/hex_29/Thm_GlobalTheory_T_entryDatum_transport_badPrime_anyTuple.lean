@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_29.Thm_GlobalTheory_T_entryDatum_transport_badPrime_anyTuple
 -- name    : GlobalTheory.T.entryDatum_transport_badPrime_anyTuple
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:59:51.589094+00:00
 -- url     : https://prove2.me/theorems/fc29b0d5-9009-5e66-96bb-6c56c770bcda

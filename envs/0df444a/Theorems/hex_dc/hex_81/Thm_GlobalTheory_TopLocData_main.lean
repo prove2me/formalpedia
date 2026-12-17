@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_81.Thm_GlobalTheory_TopLocData_main
 -- name    : GlobalTheory.TopLocData.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T11:30:46.815581+00:00
 -- url     : https://prove2.me/theorems/dc811d33-2b66-5a2a-98b2-0b4e438bd52b

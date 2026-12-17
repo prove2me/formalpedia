@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_22.Thm_GlobalTheory_ConnUnit_preimage_le_of_eps
 -- name    : GlobalTheory.ConnUnit.preimage_le_of_eps
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:25:19.045488+00:00
 -- url     : https://prove2.me/theorems/cf22c563-91ea-5743-a38b-dbca047b306f

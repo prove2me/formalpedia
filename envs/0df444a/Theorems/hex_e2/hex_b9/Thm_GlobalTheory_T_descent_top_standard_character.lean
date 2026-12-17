@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_b9.Thm_GlobalTheory_T_descent_top_standard_character
 -- name    : GlobalTheory.T.descent_top_standard_character
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:54:46.054478+00:00
 -- url     : https://prove2.me/theorems/e2b92a93-055d-5c12-bae0-dfa04014e1fa

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_37.Thm_GlobalTheory_FlatModel_boundSt
 -- name    : GlobalTheory.FlatModel.boundSt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:57:08.005487+00:00
 -- url     : https://prove2.me/theorems/e9377a37-a801-5e30-ac97-c6e139970ba9

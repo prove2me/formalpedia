@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_89.Thm_GlobalTheory_GlueOver_exists_glue
 -- name    : GlobalTheory.GlueOver.exists_glue
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:44:49.698388+00:00
 -- url     : https://prove2.me/theorems/bd89b095-ee52-55b0-b36d-93c48f4dfbea

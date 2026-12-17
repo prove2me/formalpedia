@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_d3.Thm_GlobalTheory_T_star_function_off_cell
 -- name    : GlobalTheory.T.star_function_off_cell
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:40:43.977427+00:00
 -- url     : https://prove2.me/theorems/5fd3dcb9-b21e-5e75-8f6a-5693ff945eaf

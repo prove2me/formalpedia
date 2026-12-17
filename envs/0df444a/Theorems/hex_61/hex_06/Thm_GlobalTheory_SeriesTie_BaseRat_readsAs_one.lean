@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_06.Thm_GlobalTheory_SeriesTie_BaseRat_readsAs_one
 -- name    : GlobalTheory.SeriesTie.BaseRat.readsAs_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T21:25:26.017619+00:00
 -- url     : https://prove2.me/theorems/6106d259-6572-5cd9-9453-284938659610

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_59.Thm_GlobalTheory_GoodMetric_LinSubst_topCoeff_subst_prod
 -- name    : GlobalTheory.GoodMetric.LinSubst.topCoeff_subst_prod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:43:56.533505+00:00
 -- url     : https://prove2.me/theorems/9059738c-8294-5585-9c8e-61fdaf1d0269

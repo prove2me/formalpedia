@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_99.Thm_GlobalTheory_T_cuspidalRep_endomorphism_scalar_schur
 -- name    : GlobalTheory.T.cuspidalRep_endomorphism_scalar_schur
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:52:29.743486+00:00
 -- url     : https://prove2.me/theorems/3899b7f5-20d9-51c1-8005-b410f8c35979

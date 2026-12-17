@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_1e.Thm_GlobalTheory_GlueAb_main
 -- name    : GlobalTheory.GlueAb.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T05:06:57.497818+00:00
 -- url     : https://prove2.me/theorems/e61e6143-8096-5844-abab-b0dab594f94f

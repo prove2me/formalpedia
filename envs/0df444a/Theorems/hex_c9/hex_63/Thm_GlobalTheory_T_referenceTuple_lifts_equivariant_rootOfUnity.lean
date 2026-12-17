@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_63.Thm_GlobalTheory_T_referenceTuple_lifts_equivariant_rootOfUnity
 -- name    : GlobalTheory.T.referenceTuple_lifts_equivariant_rootOfUnity
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T11:10:12.217484+00:00
 -- url     : https://prove2.me/theorems/c9631475-f6ff-5461-8257-b9d879831e02

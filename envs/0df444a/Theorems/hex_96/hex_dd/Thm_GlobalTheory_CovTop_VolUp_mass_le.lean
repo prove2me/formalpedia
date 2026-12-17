@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_dd.Thm_GlobalTheory_CovTop_VolUp_mass_le
 -- name    : GlobalTheory.CovTop.VolUp.mass_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T12:00:12.821478+00:00
 -- url     : https://prove2.me/theorems/96dd7b2d-f9ab-5a58-9db2-1eb7f684f844

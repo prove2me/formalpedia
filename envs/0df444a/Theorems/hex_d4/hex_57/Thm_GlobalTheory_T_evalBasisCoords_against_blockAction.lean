@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_57.Thm_GlobalTheory_T_evalBasisCoords_against_blockAction
 -- name    : GlobalTheory.T.evalBasisCoords_against_blockAction
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:03:00.775802+00:00
 -- url     : https://prove2.me/theorems/d457a146-10c2-5ea4-b064-c09ed8820e29

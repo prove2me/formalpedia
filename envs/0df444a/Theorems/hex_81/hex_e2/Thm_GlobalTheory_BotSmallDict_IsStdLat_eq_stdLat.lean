@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_e2.Thm_GlobalTheory_BotSmallDict_IsStdLat_eq_stdLat
 -- name    : GlobalTheory.BotSmallDict.IsStdLat.eq_stdLat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:38:51.91434+00:00
 -- url     : https://prove2.me/theorems/81e261cb-59ac-5da5-92d7-1b84be4d2ab8

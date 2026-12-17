@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_39.Thm_GlobalTheory_ExpLin_exists_ringHom_matrix_lift
 -- name    : GlobalTheory.ExpLin.exists_ringHom_matrix_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:13:52.66798+00:00
 -- url     : https://prove2.me/theorems/8b39908a-b3b2-58e8-ba7a-85545278cc06

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_03.Thm_GlobalTheory_T_star_depth_bounded_denominator
 -- name    : GlobalTheory.T.star_depth_bounded_denominator
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:39:23.412771+00:00
 -- url     : https://prove2.me/theorems/ca033a68-1310-5d7d-bb3f-d2000e24af23

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_3a.Thm_GlobalTheory_SecQuot_mem_of_top_le
 -- name    : GlobalTheory.SecQuot.mem_of_top_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:16:19.797901+00:00
 -- url     : https://prove2.me/theorems/fa3afdf5-d991-5279-b3e2-9d444b23d6ee

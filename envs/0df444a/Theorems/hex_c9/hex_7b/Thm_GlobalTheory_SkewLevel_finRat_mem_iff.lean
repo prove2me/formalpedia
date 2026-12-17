@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_7b.Thm_GlobalTheory_SkewLevel_finRat_mem_iff
 -- name    : GlobalTheory.SkewLevel.finRat_mem_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T20:21:55.123649+00:00
 -- url     : https://prove2.me/theorems/c97bbb16-a062-5366-afbf-0fc9bd3dec33

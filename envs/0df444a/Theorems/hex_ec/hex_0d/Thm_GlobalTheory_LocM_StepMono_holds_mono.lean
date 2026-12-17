@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_0d.Thm_GlobalTheory_LocM_StepMono_holds_mono
 -- name    : GlobalTheory.LocM.StepMono.holds_mono
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T20:28:23.227286+00:00
 -- url     : https://prove2.me/theorems/ec0d28b7-a33f-5f98-8f6e-379d66b9695a

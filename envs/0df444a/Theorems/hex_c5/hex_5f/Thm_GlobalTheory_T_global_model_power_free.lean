@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_5f.Thm_GlobalTheory_T_global_model_power_free
 -- name    : GlobalTheory.T.global_model_power_free
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T20:14:18.842469+00:00
 -- url     : https://prove2.me/theorems/c55fec04-03d4-5d4f-8be9-20c356046e77

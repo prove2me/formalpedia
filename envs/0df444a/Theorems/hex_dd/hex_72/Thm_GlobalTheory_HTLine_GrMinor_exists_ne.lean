@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_72.Thm_GlobalTheory_HTLine_GrMinor_exists_ne
 -- name    : GlobalTheory.HTLine.GrMinor.exists_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:44:18.280062+00:00
 -- url     : https://prove2.me/theorems/dd72f222-9abf-57b2-b880-4769899566aa

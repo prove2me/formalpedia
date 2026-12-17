@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_e8.Thm_GlobalTheory_AbsDifferent_abs_traceDual
 -- name    : GlobalTheory.AbsDifferent.abs_traceDual
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:33:26.417483+00:00
 -- url     : https://prove2.me/theorems/68e8bdcc-05fe-55b4-b5d0-767d85bff3ce

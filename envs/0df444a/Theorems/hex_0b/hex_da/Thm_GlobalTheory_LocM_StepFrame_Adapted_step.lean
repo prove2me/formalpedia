@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_da.Thm_GlobalTheory_LocM_StepFrame_Adapted_step
 -- name    : GlobalTheory.LocM.StepFrame.Adapted.step
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T20:41:01.029557+00:00
 -- url     : https://prove2.me/theorems/0bdad4bb-b80c-5b5e-9b50-e8b15a1b8221

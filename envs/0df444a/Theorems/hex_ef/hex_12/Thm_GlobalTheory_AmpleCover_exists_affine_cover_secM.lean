@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_12.Thm_GlobalTheory_AmpleCover_exists_affine_cover_secM
 -- name    : GlobalTheory.AmpleCover.exists_affine_cover_secM
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:30:07.122503+00:00
 -- url     : https://prove2.me/theorems/ef121f14-1e9b-5465-a6c4-d007599a1cea

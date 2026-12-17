@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_7b.Thm_GlobalTheory_ThFamRead_exists_reading
 -- name    : GlobalTheory.ThFamRead.exists_reading
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:30:05.576815+00:00
 -- url     : https://prove2.me/theorems/f47b56c1-f375-537d-bcef-8ea8709a3d47

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_bd.Thm_GlobalTheory_PolDeg_TautBaseModel_prod_lamPts_symm
 -- name    : GlobalTheory.PolDeg.TautBaseModel.prod_lamPts_symm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T20:35:22.418611+00:00
 -- url     : https://prove2.me/theorems/b1bd224a-43f6-5a97-a034-a9fbfbe431c5

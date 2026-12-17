@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_63.Thm_GlobalTheory_CompanionTheory_CubeModels_hasModel_of_spreads
 -- name    : GlobalTheory.CompanionTheory.CubeModels.hasModel_of_spreads
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T21:50:32.806048+00:00
 -- url     : https://prove2.me/theorems/1c63859a-5d80-5b5e-87dd-77414420d409

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_cd.Thm_GlobalTheory_JR_fourierMatch_of_weilField
 -- name    : GlobalTheory.JR.fourierMatch_of_weilField
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:12:08.712849+00:00
 -- url     : https://prove2.me/theorems/91cdd485-9357-586b-8e43-89996a4d9174

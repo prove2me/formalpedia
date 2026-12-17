@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_fa.Thm_GlobalTheory_CompanionTheory_WhitAdd_whitTAdd
 -- name    : GlobalTheory.CompanionTheory.WhitAdd.whitTAdd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T11:43:53.719804+00:00
 -- url     : https://prove2.me/theorems/41fa8c2e-4a52-55bb-b2cc-ff1f9b47ef4c

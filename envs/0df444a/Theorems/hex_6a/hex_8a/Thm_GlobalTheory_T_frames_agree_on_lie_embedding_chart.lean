@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_8a.Thm_GlobalTheory_T_frames_agree_on_lie_embedding_chart
 -- name    : GlobalTheory.T.frames_agree_on_lie_embedding_chart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T20:03:48.323546+00:00
 -- url     : https://prove2.me/theorems/6a8a2718-3bf7-5c6a-8d03-798be2252172

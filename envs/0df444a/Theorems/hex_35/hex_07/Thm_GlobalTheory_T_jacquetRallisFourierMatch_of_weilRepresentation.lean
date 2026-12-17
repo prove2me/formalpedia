@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_07.Thm_GlobalTheory_T_jacquetRallisFourierMatch_of_weilRepresentation
 -- name    : GlobalTheory.T.jacquetRallisFourierMatch_of_weilRepresentation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:22:12.653481+00:00
 -- url     : https://prove2.me/theorems/3507e711-240f-5dcd-91e5-cbc294497503

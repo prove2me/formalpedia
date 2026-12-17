@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_e2.Thm_GlobalTheory_T_jet_number_quotient_bounds
 -- name    : GlobalTheory.T.jet_number_quotient_bounds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:50:28.502736+00:00
 -- url     : https://prove2.me/theorems/91e2f1d9-8001-583f-94ac-7c0490370a94

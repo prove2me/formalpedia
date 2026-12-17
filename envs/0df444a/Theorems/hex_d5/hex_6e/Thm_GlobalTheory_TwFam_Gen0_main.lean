@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_6e.Thm_GlobalTheory_TwFam_Gen0_main
 -- name    : GlobalTheory.TwFam.Gen0.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T09:54:49.778163+00:00
 -- url     : https://prove2.me/theorems/d56e8f25-e74e-563e-960b-7f64140e89c7

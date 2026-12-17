@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_c8.Thm_GlobalTheory_ShFam_Pad_NModel_vDivZ_ext
 -- name    : GlobalTheory.ShFam.Pad.NModel.vDivZ_ext
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T21:08:12.974419+00:00
 -- url     : https://prove2.me/theorems/d7c8d355-b543-5cd5-9ee2-0da21924aaf3

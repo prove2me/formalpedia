@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_59.Thm_GlobalTheory_CompanionTheory_LimV_treeflat
 -- name    : GlobalTheory.CompanionTheory.LimV.treeflat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:48:58.2332+00:00
 -- url     : https://prove2.me/theorems/2859a1e6-2903-5ee1-a2cb-166107a5c71c

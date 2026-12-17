@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_be.Thm_GlobalTheory_T_torsionLabels_constant_completedLocalRing_closedPoint
 -- name    : GlobalTheory.T.torsionLabels_constant_completedLocalRing_closedPoint
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:55:24.19857+00:00
 -- url     : https://prove2.me/theorems/40beddb3-a2a0-56ec-b304-76c707f8b4e6

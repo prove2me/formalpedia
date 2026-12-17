@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_ff.Thm_GlobalTheory_BigOn_twistedRational_at
 -- name    : GlobalTheory.BigOn.twistedRational_at
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T22:20:02.741508+00:00
 -- url     : https://prove2.me/theorems/f6ffc0ee-34db-5567-8cf1-f8264f0bf27a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_62.Thm_GlobalTheory_T_boundary_form_nonlocal_dvr
 -- name    : GlobalTheory.T.boundary_form_nonlocal_dvr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:29:32.427501+00:00
 -- url     : https://prove2.me/theorems/6962c5e3-3151-56d5-87c0-6e3edfd98a88

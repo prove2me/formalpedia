@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_79.Thm_GlobalTheory_PenChart_chart_ext
 -- name    : GlobalTheory.PenChart.chart_ext
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:20:06.996129+00:00
 -- url     : https://prove2.me/theorems/42790477-640a-5b8a-97b7-0c525e64bc9d

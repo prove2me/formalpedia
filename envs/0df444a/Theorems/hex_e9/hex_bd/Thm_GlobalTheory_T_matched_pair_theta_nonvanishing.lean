@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_bd.Thm_GlobalTheory_T_matched_pair_theta_nonvanishing
 -- name    : GlobalTheory.T.matched_pair_theta_nonvanishing
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:43:00.106479+00:00
 -- url     : https://prove2.me/theorems/e9bd58a9-2b8e-5075-890e-e931f3f44573

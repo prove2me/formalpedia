@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_01.Thm_GlobalTheory_Heat_CoeffWt_eq_of_valR
 -- name    : GlobalTheory.Heat.CoeffWt.eq_of_valR
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:25:28.786142+00:00
 -- url     : https://prove2.me/theorems/f70104cb-2321-5c0f-bddd-f4bc2a7f7501

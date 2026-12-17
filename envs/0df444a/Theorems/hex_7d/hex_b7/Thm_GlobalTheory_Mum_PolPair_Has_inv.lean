@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_b7.Thm_GlobalTheory_Mum_PolPair_Has_inv
 -- name    : GlobalTheory.Mum.PolPair.Has.inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T21:35:32.170479+00:00
 -- url     : https://prove2.me/theorems/7db7aa19-0980-5543-a62d-479b8db311e7

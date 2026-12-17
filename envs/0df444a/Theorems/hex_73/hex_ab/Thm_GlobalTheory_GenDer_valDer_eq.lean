@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_ab.Thm_GlobalTheory_GenDer_valDer_eq
 -- name    : GlobalTheory.GenDer.valDer_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:18:49.570982+00:00
 -- url     : https://prove2.me/theorems/73ab984a-5a1d-5ff0-94cb-ebaecadb4101

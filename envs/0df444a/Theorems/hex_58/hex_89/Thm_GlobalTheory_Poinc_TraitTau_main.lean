@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_89.Thm_GlobalTheory_Poinc_TraitTau_main
 -- name    : GlobalTheory.Poinc.TraitTau.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T20:58:36.473074+00:00
 -- url     : https://prove2.me/theorems/5889f195-2c22-5050-9784-cb55c2716358

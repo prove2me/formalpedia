@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_ac.Thm_GlobalTheory_FlagEmb_sameFlag_iff_tri_crd
 -- name    : GlobalTheory.FlagEmb.sameFlag_iff_tri_crd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:57:53.902837+00:00
 -- url     : https://prove2.me/theorems/eeacf7a5-2182-5577-adb6-7d25b7fbb9ae

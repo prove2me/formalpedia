@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_09.Thm_GlobalTheory_CompanionTheory_Ar_CmpBundK_patch_comap_equiv
 -- name    : GlobalTheory.CompanionTheory.Ar.CmpBundK.patch_comap_equiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:21:15.573588+00:00
 -- url     : https://prove2.me/theorems/1b092823-15c6-5132-aeee-553b6c37202e

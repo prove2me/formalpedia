@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_05.Thm_GlobalTheory_T_existsUnique_add_eps_mul_on_dualNumber_thickening
 -- name    : GlobalTheory.T.existsUnique_add_eps_mul_on_dualNumber_thickening
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:42:23.402846+00:00
 -- url     : https://prove2.me/theorems/ea05af92-183e-5852-a9bd-44c7b009db4f

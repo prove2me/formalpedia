@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_c8.Thm_GlobalTheory_BotSmallDict_IsStdLat_eq_colLat
 -- name    : GlobalTheory.BotSmallDict.IsStdLat.eq_colLat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:42:28.765485+00:00
 -- url     : https://prove2.me/theorems/89c89a79-fe53-5610-bcd8-544a8443ff9f

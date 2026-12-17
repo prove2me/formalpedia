@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_14.Thm_GlobalTheory_CxConn_isPreconnected_ptsIn_of_isProjOver
 -- name    : GlobalTheory.CxConn.isPreconnected_ptsIn_of_isProjOver
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:19:13.760423+00:00
 -- url     : https://prove2.me/theorems/5f1486a0-17dd-59ab-a4bb-f19f4a4b510c

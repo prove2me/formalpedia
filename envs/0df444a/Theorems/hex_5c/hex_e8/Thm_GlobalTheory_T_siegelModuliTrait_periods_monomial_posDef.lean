@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_e8.Thm_GlobalTheory_T_siegelModuliTrait_periods_monomial_posDef
 -- name    : GlobalTheory.T.siegelModuliTrait_periods_monomial_posDef
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T21:22:18.498832+00:00
 -- url     : https://prove2.me/theorems/5ce8cb79-a87c-51dc-a8dc-179bd0188be7

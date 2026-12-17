@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_fa.Thm_GlobalTheory_LineAtG_line_atG
 -- name    : GlobalTheory.LineAtG.line_atG
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:13:52.358724+00:00
 -- url     : https://prove2.me/theorems/56fa2692-f1b9-55c8-91bc-a1add1bcc3e3

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_0c.Thm_GlobalTheory_FlatModel_exists_iTie
 -- name    : GlobalTheory.FlatModel.exists_iTie
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:16:02.979689+00:00
 -- url     : https://prove2.me/theorems/530c8131-35f6-5cce-b44a-806b8a851604

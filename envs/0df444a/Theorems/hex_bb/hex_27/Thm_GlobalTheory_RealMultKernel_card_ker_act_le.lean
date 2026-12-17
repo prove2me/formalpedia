@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_27.Thm_GlobalTheory_RealMultKernel_card_ker_act_le
 -- name    : GlobalTheory.RealMultKernel.card_ker_act_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:51:53.113417+00:00
 -- url     : https://prove2.me/theorems/bb27dfb6-e226-5e30-9834-5d5dc0cc0975

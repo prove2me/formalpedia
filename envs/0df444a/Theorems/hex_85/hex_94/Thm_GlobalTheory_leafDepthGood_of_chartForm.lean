@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_94.Thm_GlobalTheory_leafDepthGood_of_chartForm
 -- name    : GlobalTheory.leafDepthGood_of_chartForm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T11:02:19.875856+00:00
 -- url     : https://prove2.me/theorems/85940d97-0698-5613-8424-8ea8d7bf80f8

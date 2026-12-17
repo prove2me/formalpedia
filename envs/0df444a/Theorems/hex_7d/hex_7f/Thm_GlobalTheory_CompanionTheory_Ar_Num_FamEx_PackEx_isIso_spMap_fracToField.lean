@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_7f.Thm_GlobalTheory_CompanionTheory_Ar_Num_FamEx_PackEx_isIso_spMap_fracToField
 -- name    : GlobalTheory.CompanionTheory.Ar.Num.FamEx.PackEx.isIso_spMap_fracToField
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:09:39.567619+00:00
 -- url     : https://prove2.me/theorems/7d7f3205-8924-5e0e-b7a2-1fb8cc2857e2

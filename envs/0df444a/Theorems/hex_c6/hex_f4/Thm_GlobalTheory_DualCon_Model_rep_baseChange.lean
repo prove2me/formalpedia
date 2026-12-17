@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_f4.Thm_GlobalTheory_DualCon_Model_rep_baseChange
 -- name    : GlobalTheory.DualCon.Model.rep_baseChange
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:42:14.795396+00:00
 -- url     : https://prove2.me/theorems/c6f49b3b-3283-5e08-bffe-a36e923b2510

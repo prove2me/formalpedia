@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_40.Thm_GlobalTheory_OrdCechDep_ch_d
 -- name    : GlobalTheory.OrdCechDep.ch_d
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:19:02.838571+00:00
 -- url     : https://prove2.me/theorems/9c407eb4-b851-54cb-b708-a32f2ca50642

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_e3.Thm_Moise_polygonal_schoenflies_2d_disk
 -- name    : Moise.polygonal_schoenflies_2d_disk
--- status  : Open
+-- status  : Proved
 -- author  : @wojtek_politarczyk
 -- created : 2026-11-24T21:15:57.092639+00:00
 -- url     : https://prove2.me/theorems/3fe38805-b05a-4de3-87f2-e614e5d7b7e9

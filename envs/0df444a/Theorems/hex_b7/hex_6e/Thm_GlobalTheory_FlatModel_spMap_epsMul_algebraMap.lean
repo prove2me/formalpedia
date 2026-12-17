@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_6e.Thm_GlobalTheory_FlatModel_spMap_epsMul_algebraMap
 -- name    : GlobalTheory.FlatModel.spMap_epsMul_algebraMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:17:41.837963+00:00
 -- url     : https://prove2.me/theorems/b76ec83e-9787-5fc9-8133-b6fb22aee5f7

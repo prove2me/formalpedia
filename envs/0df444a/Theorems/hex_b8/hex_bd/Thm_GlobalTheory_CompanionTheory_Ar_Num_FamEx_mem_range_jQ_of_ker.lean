@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_bd.Thm_GlobalTheory_CompanionTheory_Ar_Num_FamEx_mem_range_jQ_of_ker
 -- name    : GlobalTheory.CompanionTheory.Ar.Num.FamEx.mem_range_jQ_of_ker
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:04:47.576495+00:00
 -- url     : https://prove2.me/theorems/b8bd7bbc-7623-5e74-85fd-94bf8d8a30a5

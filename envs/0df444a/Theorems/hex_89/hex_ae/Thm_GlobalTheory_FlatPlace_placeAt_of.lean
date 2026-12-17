@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_ae.Thm_GlobalTheory_FlatPlace_placeAt_of
 -- name    : GlobalTheory.FlatPlace.placeAt_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T21:02:02.408043+00:00
 -- url     : https://prove2.me/theorems/89ae2908-76e8-5334-a2fe-0718c07d329d

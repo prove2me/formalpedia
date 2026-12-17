@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_04.Thm_GlobalTheory_Mum_PowLim_comp_act_pr
 -- name    : GlobalTheory.Mum.PowLim.comp_act_pr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T21:15:14.838483+00:00
 -- url     : https://prove2.me/theorems/4804c9e5-5f98-5adb-93da-44e87da577ee

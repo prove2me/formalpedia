@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_a3.Thm_GlobalTheory_RSUnfold_lintegral_theta_eq_whit
 -- name    : GlobalTheory.RSUnfold.lintegral_theta_eq_whit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:39:00.320929+00:00
 -- url     : https://prove2.me/theorems/2ea3b26e-058b-5240-9eeb-7e1b423a4a7c

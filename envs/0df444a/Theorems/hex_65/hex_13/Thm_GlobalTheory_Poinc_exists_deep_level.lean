@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_13.Thm_GlobalTheory_Poinc_exists_deep_level
 -- name    : GlobalTheory.Poinc.exists_deep_level
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:37:18.143646+00:00
 -- url     : https://prove2.me/theorems/6513a9a0-da8f-55fe-88de-0147f94ff077

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_88.Thm_GlobalTheory_TwV_DelA_eval_zT
 -- name    : GlobalTheory.TwV.DelA.eval_zT
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:44:06.058986+00:00
 -- url     : https://prove2.me/theorems/c688ef54-a6eb-52ca-962f-2c15373ca8fb

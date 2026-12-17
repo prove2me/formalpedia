@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_cf.Thm_GlobalTheory_CompanionTheory_PerfIso_swap_rel
 -- name    : GlobalTheory.CompanionTheory.PerfIso.swap_rel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:11:06.080882+00:00
 -- url     : https://prove2.me/theorems/f0cfa262-3563-5518-a101-f62dce5c0e90

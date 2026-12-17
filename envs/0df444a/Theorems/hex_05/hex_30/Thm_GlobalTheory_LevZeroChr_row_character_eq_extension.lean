@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_30.Thm_GlobalTheory_LevZeroChr_row_character_eq_extension
 -- name    : GlobalTheory.LevZeroChr.row_character_eq_extension
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T03:52:58.92061+00:00
 -- url     : https://prove2.me/theorems/053098f1-d909-5816-9f19-b40a4d7dfabe

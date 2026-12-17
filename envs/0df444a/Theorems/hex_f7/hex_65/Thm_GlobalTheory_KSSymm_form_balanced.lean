@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_65.Thm_GlobalTheory_KSSymm_form_balanced
 -- name    : GlobalTheory.KSSymm.form_balanced
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:56:17.803487+00:00
 -- url     : https://prove2.me/theorems/f765cb2e-c51a-5b32-918c-c7658f8296cb

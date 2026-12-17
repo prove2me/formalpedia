@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_4e.Thm_GlobalTheory_GlueAb_main_of_nontrivial
 -- name    : GlobalTheory.GlueAb.main_of_nontrivial
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T12:35:26.45353+00:00
 -- url     : https://prove2.me/theorems/634e1428-07a9-5a4a-8362-ce0502961e5c

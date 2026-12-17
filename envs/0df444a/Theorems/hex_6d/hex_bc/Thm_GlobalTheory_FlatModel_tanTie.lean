@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_bc.Thm_GlobalTheory_FlatModel_tanTie
 -- name    : GlobalTheory.FlatModel.tanTie
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:57:57.912672+00:00
 -- url     : https://prove2.me/theorems/6dbcbc47-cd28-5206-8705-b6b16b90c1e9

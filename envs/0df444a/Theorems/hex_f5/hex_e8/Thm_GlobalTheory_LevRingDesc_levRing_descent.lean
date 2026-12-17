@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_e8.Thm_GlobalTheory_LevRingDesc_levRing_descent
 -- name    : GlobalTheory.LevRingDesc.levRing_descent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:43:00.926499+00:00
 -- url     : https://prove2.me/theorems/f5e88648-fb0e-5249-89fc-4a9cf6a70231

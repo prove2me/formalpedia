@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_62.Thm_GlobalTheory_LogKSDiv_spread_genFrame
 -- name    : GlobalTheory.LogKSDiv.spread_genFrame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T20:58:43.817013+00:00
 -- url     : https://prove2.me/theorems/a862506d-0495-51df-8ea9-dfc8226da0ed

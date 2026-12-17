@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_3f.Thm_GlobalTheory_RealMult_torsion_free_rank_two
 -- name    : GlobalTheory.RealMult.torsion_free_rank_two
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:05:47.417111+00:00
 -- url     : https://prove2.me/theorems/bc3fc7c6-bc05-5141-98f4-6d51812b9600

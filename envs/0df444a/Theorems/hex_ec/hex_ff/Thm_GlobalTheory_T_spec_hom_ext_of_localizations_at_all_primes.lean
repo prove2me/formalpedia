@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_ff.Thm_GlobalTheory_T_spec_hom_ext_of_localizations_at_all_primes
 -- name    : GlobalTheory.T.spec_hom_ext_of_localizations_at_all_primes
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:44:41.88118+00:00
 -- url     : https://prove2.me/theorems/ecff1ecc-58fa-54fe-94e3-ae3de6104b0f

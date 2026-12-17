@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_4e.Thm_GlobalTheory_DetLine_perVal_mul_wedgeCoord
 -- name    : GlobalTheory.DetLine.perVal_mul_wedgeCoord
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:53:47.404891+00:00
 -- url     : https://prove2.me/theorems/e64ed7a8-4dd3-5c65-89c1-b4dc50a49b17

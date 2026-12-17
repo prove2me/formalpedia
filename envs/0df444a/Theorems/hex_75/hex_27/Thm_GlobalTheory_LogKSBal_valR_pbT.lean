@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_27.Thm_GlobalTheory_LogKSBal_valR_pbT
 -- name    : GlobalTheory.LogKSBal.valR_pbT
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T21:43:33.122765+00:00
 -- url     : https://prove2.me/theorems/75271dc2-93ec-56da-92a1-0e067e0f9347

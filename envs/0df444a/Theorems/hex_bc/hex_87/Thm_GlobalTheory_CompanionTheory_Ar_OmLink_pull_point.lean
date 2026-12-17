@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_87.Thm_GlobalTheory_CompanionTheory_Ar_OmLink_pull_point
 -- name    : GlobalTheory.CompanionTheory.Ar.OmLink.pull_point
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T21:20:21.34249+00:00
 -- url     : https://prove2.me/theorems/bc873dad-fe71-5cc3-b4b5-8638afebf083

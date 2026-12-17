@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_c5.Thm_GlobalTheory_GrCl_Normal_pr_sum
 -- name    : GlobalTheory.GrCl.Normal.pr_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T20:57:21.795375+00:00
 -- url     : https://prove2.me/theorems/9cc5b449-b07a-5fdc-b305-a7029c7121c6

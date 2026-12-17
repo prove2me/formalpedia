@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_a3.Thm_GlobalTheory_ShFam_GalCarry_triEqn
 -- name    : GlobalTheory.ShFam.GalCarry.triEqn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T21:47:04.883307+00:00
 -- url     : https://prove2.me/theorems/d9a3b27e-0eef-504d-b6a3-ba22abae5d39

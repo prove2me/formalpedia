@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_66.Thm_GlobalTheory_FlatGL_evR_flat_chg
 -- name    : GlobalTheory.FlatGL.evR_flat_chg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T20:07:51.520078+00:00
 -- url     : https://prove2.me/theorems/87660ac2-e0ae-5f7b-8614-307baa8dc0eb

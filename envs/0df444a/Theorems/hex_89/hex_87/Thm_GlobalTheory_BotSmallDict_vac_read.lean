@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_87.Thm_GlobalTheory_BotSmallDict_vac_read
 -- name    : GlobalTheory.BotSmallDict.vac_read
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:43:13.068856+00:00
 -- url     : https://prove2.me/theorems/898794f9-fad5-57a9-aee4-16ec933715f6

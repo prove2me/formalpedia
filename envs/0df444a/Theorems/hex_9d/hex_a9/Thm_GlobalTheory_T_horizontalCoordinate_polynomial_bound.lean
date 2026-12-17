@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_a9.Thm_GlobalTheory_T_horizontalCoordinate_polynomial_bound
 -- name    : GlobalTheory.T.horizontalCoordinate_polynomial_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:22:35.774527+00:00
 -- url     : https://prove2.me/theorems/9da900aa-d5e7-5fed-b9ad-1bde53ea621d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_09.Thm_GlobalTheory_FlatModel_TieComb_prod_push
 -- name    : GlobalTheory.FlatModel.TieComb.prod_push
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:13:40.103591+00:00
 -- url     : https://prove2.me/theorems/5d09e609-b05d-545e-98ea-9f647e5268f9

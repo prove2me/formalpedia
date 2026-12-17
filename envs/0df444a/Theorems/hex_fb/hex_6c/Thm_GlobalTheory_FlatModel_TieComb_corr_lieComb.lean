@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_6c.Thm_GlobalTheory_FlatModel_TieComb_corr_lieComb
 -- name    : GlobalTheory.FlatModel.TieComb.corr_lieComb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:17:25.619637+00:00
 -- url     : https://prove2.me/theorems/fb6c408d-e798-5ab3-b337-dfd3de849e3a

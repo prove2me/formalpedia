@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_ca.Thm_GlobalTheory_FlagEmb_Valu_indep_cellVec
 -- name    : GlobalTheory.FlagEmb.Valu.indep_cellVec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T21:43:03.36625+00:00
 -- url     : https://prove2.me/theorems/c2ca9fd0-7b97-50ba-a879-ed103ee80d3c

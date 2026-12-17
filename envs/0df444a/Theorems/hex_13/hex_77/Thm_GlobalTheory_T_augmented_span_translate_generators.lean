@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_77.Thm_GlobalTheory_T_augmented_span_translate_generators
 -- name    : GlobalTheory.T.augmented_span_translate_generators
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:25:50.607003+00:00
 -- url     : https://prove2.me/theorems/1377c7f6-84a9-5a1b-8208-28e1aad3bfd4

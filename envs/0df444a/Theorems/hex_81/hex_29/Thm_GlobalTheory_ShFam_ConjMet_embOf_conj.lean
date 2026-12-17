@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_29.Thm_GlobalTheory_ShFam_ConjMet_embOf_conj
 -- name    : GlobalTheory.ShFam.ConjMet.embOf_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:24:53.147252+00:00
 -- url     : https://prove2.me/theorems/8129fb64-ad73-5c83-8733-594b164f2f9f

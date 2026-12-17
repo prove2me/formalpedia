@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_29.Thm_GlobalTheory_ChartDer_resEps_snd
 -- name    : GlobalTheory.ChartDer.resEps_snd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T21:47:36.050558+00:00
 -- url     : https://prove2.me/theorems/5c295623-6943-55dc-a3b3-3e4104a27cb2

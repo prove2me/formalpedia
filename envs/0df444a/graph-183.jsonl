@@ -48336,13 +48336,13 @@
 {"parent": "GlobalTheory.ConjCartan.conj_cartan_arch", "child": "GlobalTheory.RestrMeas.IsHaarProd.map", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ConjCartan.conj_cartan_arch", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_CTSmallCone", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ConjCartan.conj_cartan_arch", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_RealPlaceComponentAdeleConjugationEqComplexConjStatement", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.leafDepthGood_of_chartForm", "child": "Formalism_LocalRingCardinality_RankBoundMonotoneInDimension", "via": ["statement"]}
-{"parent": "GlobalTheory.leafDepthGood_of_chartForm", "child": "Development_AbelianVarietyTheory_Proofs_JetHarmonics_DepthTableGoodPrimesOfChartForm", "via": ["statement"]}
-{"parent": "GlobalTheory.leafDepthGood_of_chartForm", "child": "Development_AbelianVarietyTheory_Definitions_Jets_CmQuadraticFormEqAlternatingForm", "via": ["statement"]}
-{"parent": "GlobalTheory.leafDepthGood_of_chartForm", "child": "Development_AbelianVarietyTheory_Proofs_JetHarmonics_DepthLeafGoodPrimesOfPointDataStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.leafDepthGood_of_chartForm", "child": "Development_AbelianVarietyTheory_Proofs_JetHarmonics_AllGoodPrimeDepthDataExistProofStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.leafDepthGood_of_chartForm", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_PlaceDivisors_StChartF", "via": ["statement"]}
-{"parent": "GlobalTheory.leafDepthGood_of_chartForm", "child": "Development_AbelianVarietyTheory_Definitions_Jets_DepthNumbersThresholdEq", "via": ["statement"]}
+{"parent": "GlobalTheory.leafDepthGood_of_chartForm", "child": "Formalism_LocalRingCardinality_RankBoundMonotoneInDimension", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.leafDepthGood_of_chartForm", "child": "Development_AbelianVarietyTheory_Proofs_JetHarmonics_DepthTableGoodPrimesOfChartForm", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.leafDepthGood_of_chartForm", "child": "Development_AbelianVarietyTheory_Definitions_Jets_CmQuadraticFormEqAlternatingForm", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.leafDepthGood_of_chartForm", "child": "Development_AbelianVarietyTheory_Proofs_JetHarmonics_DepthLeafGoodPrimesOfPointDataStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.leafDepthGood_of_chartForm", "child": "Development_AbelianVarietyTheory_Proofs_JetHarmonics_AllGoodPrimeDepthDataExistProofStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.leafDepthGood_of_chartForm", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_PlaceDivisors_StChartF", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.leafDepthGood_of_chartForm", "child": "Development_AbelianVarietyTheory_Definitions_Jets_DepthNumbersThresholdEq", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.HeckeUnrExt.prod_type", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_IdeleCharacterTrivialOnLocalUnits", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.HeckeUnrExt.prod_type", "child": "Development_AbelianVarietyTheory_Proofs_AdelicLatticeProofs_ContinuousInfiniteAdeleMap", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.HeckeUnrExt.prod_type", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ModFFiniteIdeleUpToExtension", "via": ["solution", "statement"]}

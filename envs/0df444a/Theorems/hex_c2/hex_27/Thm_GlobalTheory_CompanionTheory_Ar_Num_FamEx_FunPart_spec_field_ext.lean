@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_27.Thm_GlobalTheory_CompanionTheory_Ar_Num_FamEx_FunPart_spec_field_ext
 -- name    : GlobalTheory.CompanionTheory.Ar.Num.FamEx.FunPart.spec_field_ext
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:40:28.050306+00:00
 -- url     : https://prove2.me/theorems/c227fd3a-6843-51e8-9971-fdd26880b2dc

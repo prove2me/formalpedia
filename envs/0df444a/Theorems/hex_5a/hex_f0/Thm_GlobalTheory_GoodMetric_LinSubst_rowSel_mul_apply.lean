@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_f0.Thm_GlobalTheory_GoodMetric_LinSubst_rowSel_mul_apply
 -- name    : GlobalTheory.GoodMetric.LinSubst.rowSel_mul_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:45:16.844115+00:00
 -- url     : https://prove2.me/theorems/5af03a01-cd2e-5467-979c-cf2d35bc37ea

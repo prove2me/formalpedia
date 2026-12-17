@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_42.Thm_GlobalTheory_CechFin_fv_d0
 -- name    : GlobalTheory.CechFin.fv_d0
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:31:10.976999+00:00
 -- url     : https://prove2.me/theorems/8a42e1a5-9970-5180-bbf3-8beb138acfb4

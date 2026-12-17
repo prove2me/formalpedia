@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_cb.Thm_GlobalTheory_T_splitTors_of_generic_level
 -- name    : GlobalTheory.T.splitTors_of_generic_level
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:28:54.515006+00:00
 -- url     : https://prove2.me/theorems/16cb648c-1a72-58c6-a51a-bff2189101b1

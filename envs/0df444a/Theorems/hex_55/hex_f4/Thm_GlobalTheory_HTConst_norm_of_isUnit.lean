@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_f4.Thm_GlobalTheory_HTConst_norm_of_isUnit
 -- name    : GlobalTheory.HTConst.norm_of_isUnit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:44:59.723455+00:00
 -- url     : https://prove2.me/theorems/55f4d1f8-7669-5c25-b273-3d65e56fd9e5

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_7a.Thm_GlobalTheory_LocRegDesc_res_res
 -- name    : GlobalTheory.LocRegDesc.res_res
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:25:27.573211+00:00
 -- url     : https://prove2.me/theorems/9b7a4bd9-ce9b-5045-b440-c977e8d914b5

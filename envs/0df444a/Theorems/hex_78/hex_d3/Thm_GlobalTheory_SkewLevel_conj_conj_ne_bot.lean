@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_d3.Thm_GlobalTheory_SkewLevel_conj_conj_ne_bot
 -- name    : GlobalTheory.SkewLevel.conj_conj_ne_bot
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:01:21.971592+00:00
 -- url     : https://prove2.me/theorems/78d3ce1a-5048-5f71-9927-967f359e2090

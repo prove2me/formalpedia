@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_f7.Thm_GlobalTheory_PlaceModel_exists_factor_isogeny
 -- name    : GlobalTheory.PlaceModel.exists_factor_isogeny
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T20:28:26.672206+00:00
 -- url     : https://prove2.me/theorems/45f783d8-eb49-5fa9-8b13-cf34627d55ec

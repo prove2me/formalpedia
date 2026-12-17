@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_24.Thm_GlobalTheory_LieBase_GramSmooth_CxInf_sum
 -- name    : GlobalTheory.LieBase.GramSmooth.CxInf.sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:38:18.64401+00:00
 -- url     : https://prove2.me/theorems/4c247f7e-e72d-5344-b876-899f0dc11da3

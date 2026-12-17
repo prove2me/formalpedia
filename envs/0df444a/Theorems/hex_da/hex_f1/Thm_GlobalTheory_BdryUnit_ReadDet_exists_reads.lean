@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_f1.Thm_GlobalTheory_BdryUnit_ReadDet_exists_reads
 -- name    : GlobalTheory.BdryUnit.ReadDet.exists_reads
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:03:03.152488+00:00
 -- url     : https://prove2.me/theorems/daf1cb51-cfd8-59e2-8d99-12ce59447369

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_0f.Thm_GlobalTheory_Heat_WtAlg_isWt_natCast
 -- name    : GlobalTheory.Heat.WtAlg.isWt_natCast
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:45:23.218283+00:00
 -- url     : https://prove2.me/theorems/640ff662-9515-5cb3-914b-81ed6f59a1da

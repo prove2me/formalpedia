@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_37.Thm_GlobalTheory_LieEmb_trM_val
 -- name    : GlobalTheory.LieEmb.trM_val
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T20:25:49.013478+00:00
 -- url     : https://prove2.me/theorems/fe376960-5463-5b2a-8c4a-129d83c496d5

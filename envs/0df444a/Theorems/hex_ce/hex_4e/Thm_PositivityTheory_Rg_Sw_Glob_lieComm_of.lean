@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_4e.Thm_PositivityTheory_Rg_Sw_Glob_lieComm_of
 -- name    : PositivityTheory.Rg.Sw.Glob.lieComm_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T14:12:28.852907+00:00
 -- url     : https://prove2.me/theorems/ce4e4f73-c878-54a5-8b22-fd163ad0b51e

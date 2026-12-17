@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_cb.Thm_GlobalTheory_T_isRaynaudTorusWeightFunction_invariantField
 -- name    : GlobalTheory.T.isRaynaudTorusWeightFunction_invariantField
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:00:46.259484+00:00
 -- url     : https://prove2.me/theorems/e1cbf2d4-c831-550c-acfc-5674eb002038

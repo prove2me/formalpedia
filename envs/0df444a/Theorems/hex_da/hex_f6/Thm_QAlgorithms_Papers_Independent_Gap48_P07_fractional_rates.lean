@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_f6.Thm_QAlgorithms_Papers_Independent_Gap48_P07_fractional_rates
 -- name    : QAlgorithms.Papers.Independent.Gap48.P07.fractional_rates
--- status  : Open
+-- status  : Proved
 -- author  : @Goku
 -- created : 2026-10-21T21:23:59.755503+00:00
 -- url     : https://prove2.me/theorems/daf6f17a-5667-44ae-9739-897a4d19512d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_5e.Thm_GlobalTheory_FlagEmb_QuotLine_isLB_tr
 -- name    : GlobalTheory.FlagEmb.QuotLine.isLB_tr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T20:19:57.657586+00:00
 -- url     : https://prove2.me/theorems/125e52f1-6bdc-53ec-8fd6-d13ac9fd58de

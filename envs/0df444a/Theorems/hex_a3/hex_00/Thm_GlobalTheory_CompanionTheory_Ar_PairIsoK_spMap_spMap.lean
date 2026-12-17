@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_00.Thm_GlobalTheory_CompanionTheory_Ar_PairIsoK_spMap_spMap
 -- name    : GlobalTheory.CompanionTheory.Ar.PairIsoK.spMap_spMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:38:04.430778+00:00
 -- url     : https://prove2.me/theorems/a3005fa3-8af0-56ba-b6e8-31b0598427ac

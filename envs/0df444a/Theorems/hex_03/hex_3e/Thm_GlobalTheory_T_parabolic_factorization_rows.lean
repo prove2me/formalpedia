@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_3e.Thm_GlobalTheory_T_parabolic_factorization_rows
 -- name    : GlobalTheory.T.parabolic_factorization_rows
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:04:48.794784+00:00
 -- url     : https://prove2.me/theorems/033e527b-2ab7-55f6-9290-e11e63de138a

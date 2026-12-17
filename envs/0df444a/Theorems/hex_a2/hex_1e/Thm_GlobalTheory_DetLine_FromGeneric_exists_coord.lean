@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_1e.Thm_GlobalTheory_DetLine_FromGeneric_exists_coord
 -- name    : GlobalTheory.DetLine.FromGeneric.exists_coord
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:20:02.164714+00:00
 -- url     : https://prove2.me/theorems/a21ebb04-1a75-5602-9637-4bd3ca465b6f

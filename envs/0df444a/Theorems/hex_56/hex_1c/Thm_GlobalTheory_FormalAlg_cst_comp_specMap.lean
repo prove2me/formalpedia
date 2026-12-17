@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_1c.Thm_GlobalTheory_FormalAlg_cst_comp_specMap
 -- name    : GlobalTheory.FormalAlg.cst_comp_specMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:45:05.870207+00:00
 -- url     : https://prove2.me/theorems/561c20e1-1113-5ad5-93ba-581c7fba683b

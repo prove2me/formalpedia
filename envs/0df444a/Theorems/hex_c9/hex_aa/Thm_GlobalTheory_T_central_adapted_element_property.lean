@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_aa.Thm_GlobalTheory_T_central_adapted_element_property
 -- name    : GlobalTheory.T.central_adapted_element_property
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-14T05:48:13.092986+00:00
 -- url     : https://prove2.me/theorems/c9aaf39e-b5f0-54fb-a83c-a5f9ac2d6c81

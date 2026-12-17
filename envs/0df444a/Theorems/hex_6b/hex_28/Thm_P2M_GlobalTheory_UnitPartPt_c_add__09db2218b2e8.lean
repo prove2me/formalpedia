@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_28.Thm_P2M_GlobalTheory_UnitPartPt_c_add__09db2218b2e8
 -- name    : P2M_GlobalTheory_UnitPartPt_c_add__09db2218b2e8
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T21:50:11.220771+00:00
 -- url     : https://prove2.me/theorems/6b28ec5c-c293-5fa9-b47a-3bbc7eda1d62

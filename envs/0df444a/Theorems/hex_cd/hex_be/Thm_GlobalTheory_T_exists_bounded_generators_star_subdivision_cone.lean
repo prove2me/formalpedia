@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_be.Thm_GlobalTheory_T_exists_bounded_generators_star_subdivision_cone
 -- name    : GlobalTheory.T.exists_bounded_generators_star_subdivision_cone
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:02:16.528017+00:00
 -- url     : https://prove2.me/theorems/cdbe241d-0a0c-57de-b848-fd8b06ded550

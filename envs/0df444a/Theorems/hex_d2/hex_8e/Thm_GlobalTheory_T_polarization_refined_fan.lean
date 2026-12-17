@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_8e.Thm_GlobalTheory_T_polarization_refined_fan
 -- name    : GlobalTheory.T.polarization_refined_fan
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:07:58.960162+00:00
 -- url     : https://prove2.me/theorems/d28eef38-5428-5e7c-a5d9-fd2c5a14f46c

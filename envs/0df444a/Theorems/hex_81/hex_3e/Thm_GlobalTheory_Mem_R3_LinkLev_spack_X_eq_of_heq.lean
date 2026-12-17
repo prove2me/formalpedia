@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_3e.Thm_GlobalTheory_Mem_R3_LinkLev_spack_X_eq_of_heq
 -- name    : GlobalTheory.Mem.R3.LinkLev.spack_X_eq_of_heq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:36:17.269628+00:00
 -- url     : https://prove2.me/theorems/813ebba5-7f31-57c0-a6c9-2fb81b235144

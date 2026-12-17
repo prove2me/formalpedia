@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_bf.Thm_GlobalTheory_T_polynomialMatch_zero_iff_pureTensor_image_zero
 -- name    : GlobalTheory.T.polynomialMatch_zero_iff_pureTensor_image_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T05:27:53.17073+00:00
 -- url     : https://prove2.me/theorems/59bf22a1-5fa6-5596-92eb-357011c0c2f4

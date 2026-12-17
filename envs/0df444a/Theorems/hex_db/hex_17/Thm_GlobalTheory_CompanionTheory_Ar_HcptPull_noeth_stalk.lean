@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_17.Thm_GlobalTheory_CompanionTheory_Ar_HcptPull_noeth_stalk
 -- name    : GlobalTheory.CompanionTheory.Ar.HcptPull.noeth_stalk
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:17:57.198489+00:00
 -- url     : https://prove2.me/theorems/db17c589-ce13-5f51-bec5-29888a54f10f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_ea.Thm_GlobalTheory_CompanionTheory_Ar_HcptPull_pull_eq
 -- name    : GlobalTheory.CompanionTheory.Ar.HcptPull.pull_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:15:24.922501+00:00
 -- url     : https://prove2.me/theorems/19ea6fde-e6d4-53c5-8bb8-7d3db6d97b11

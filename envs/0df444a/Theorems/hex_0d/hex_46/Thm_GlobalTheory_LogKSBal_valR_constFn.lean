@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_46.Thm_GlobalTheory_LogKSBal_valR_constFn
 -- name    : GlobalTheory.LogKSBal.valR_constFn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T21:45:36.507357+00:00
 -- url     : https://prove2.me/theorems/0d46f5bf-4101-5ff0-a3ea-5050a1d1f49b

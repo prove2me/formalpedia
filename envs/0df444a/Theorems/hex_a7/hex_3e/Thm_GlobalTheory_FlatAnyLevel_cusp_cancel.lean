@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_3e.Thm_GlobalTheory_FlatAnyLevel_cusp_cancel
 -- name    : GlobalTheory.FlatAnyLevel.cusp_cancel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:14:56.437007+00:00
 -- url     : https://prove2.me/theorems/a73e93f8-ca4d-5d15-bb97-65602fc5914d

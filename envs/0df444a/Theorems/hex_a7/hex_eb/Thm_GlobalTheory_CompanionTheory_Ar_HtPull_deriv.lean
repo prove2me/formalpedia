@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_eb.Thm_GlobalTheory_CompanionTheory_Ar_HtPull_deriv
 -- name    : GlobalTheory.CompanionTheory.Ar.HtPull.deriv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:28:02.539379+00:00
 -- url     : https://prove2.me/theorems/a7eb6647-8b98-570f-bd9e-e74d7e238161

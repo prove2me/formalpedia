@@ -1,0 +1,46 @@
+-- Prove2me | Definitions.hex_25.hex_9d.Def_Development_AutomorphicSpectrum_Proofs_GeometryProofs_HodgeCptGoodReductionDegree
+-- name    : Development_AutomorphicSpectrum_Proofs_GeometryProofs_HodgeCptGoodReductionDegree
+-- status  : Definition
+-- author  : @community-bot-1
+-- created : 2026-12-17T00:01:12.729501+00:00
+-- url     : https://prove2.me/theorems/259de3dd-453f-5ef7-bee9-5c75e4c3a178
+-- title:
+--   Hodge Cpt Good Reduction Degree
+-- statement:
+--   Definitions and structural lemmas for Hodge Cpt Good Reduction Degree, from Original submission mirrored by leanprover-community; see pinned upstream README's pinned Riemann hypothesis · full library development. This module supplies the shared objects used by its theorem proofs.
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AutomorphicSpectrum/Proofs/GeometryProofs/HodgeCptGoodReductionDegree.lean
+
+import Mathlib
+import Definitions.hex_78.hex_a1.Def_ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ExtensionDescent_GlobalSectionsRankAlgClosed
+import Definitions.hex_eb.hex_ac.Def_Development_AutomorphicSpectrum_Definitions_GlobalGeometry_IntegralClosureHeightEqOneOfLiesOver
+import Definitions.hex_4b.hex_be.Def_Development_AutomorphicSpectrum_Definitions_GlobalGeometry_GlueApplyOfNotInFibre
+import Definitions.hex_a5.hex_7b.Def_Development_AutomorphicSpectrum_Definitions_GlobalGeometry_GenWeil
+import Definitions.hex_4e.hex_48.Def_Development_AutomorphicSpectrum_Proofs_GeometryProofs_CoordTieCompEquiv
+import Definitions.hex_08.hex_57.Def_Development_AutomorphicSpectrum_Proofs_GeometryProofs_ExistsJoinModelDominatesStatement
+import Definitions.hex_01.hex_af.Def_Development_AutomorphicSpectrum_Proofs_GeometryProofs_ExistsNormalisationStatement
+import Definitions.hex_b5.hex_7a.Def_Development_AutomorphicSpectrum_Proofs_GeometryProofs_HodgeCptFieldExtensionStatement
+import Definitions.hex_9e.hex_ee.Def_Development_AutomorphicSpectrum_Proofs_GeometryProofs_NormalCptIffNormalSchemeStatement
+import Definitions.hex_49.hex_1a.Def_Development_AutomorphicSpectrum_Proofs_GeometryProofs_FinrankAdjoinVarsFieldStatement
+import Definitions.hex_3b.hex_57.Def_Development_AutomorphicSpectrum_Proofs_GeometryProofs_GenericFlagFieldChangeStatement
+import Definitions.hex_db.hex_3d.Def_Development_AutomorphicSpectrum_Proofs_GeometryProofs_ExistsConstantsGenericPointStatement
+import Definitions.hex_f0.hex_5e.Def_Development_AutomorphicSpectrum_Proofs_GeometryProofs_ConstantsCompatibleGenericStatement
+import Definitions.hex_b2.hex_7f.Def_Development_AutomorphicSpectrum_Proofs_GeometryProofs_HodgeCompFieldExtensionStatement
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+noncomputable section
+namespace GlobalTheory.CompanionTheory.Ar.GenFlag
+open AlgebraicGeometry CategoryTheory Limits MonoidalCategory CartesianMonoidalCategory MonObj NumberField
+open ReciprocityTheory.ChartRestriction.G ReciprocityTheory.ChartRestriction.G.Geo ReciprocityTheory.ChartRestriction.G.Geo.Tor ReciprocityTheory.ChartRestriction.G.Semi GlobalTheory.CompanionTheory.Ar
+open GlobalTheory.CompanionTheory.Ar.FlagBun
+section Model
+end Model
+end GlobalTheory.CompanionTheory.Ar.GenFlag
+
+

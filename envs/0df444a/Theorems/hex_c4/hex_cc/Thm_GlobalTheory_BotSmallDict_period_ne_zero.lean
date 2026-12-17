@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_cc.Thm_GlobalTheory_BotSmallDict_period_ne_zero
 -- name    : GlobalTheory.BotSmallDict.period_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:33:47.383924+00:00
 -- url     : https://prove2.me/theorems/c4cca68e-c47c-59b8-a488-7a2922cdbad2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_9d.Thm_GlobalTheory_JSWPos_mspan_le_bddForms
 -- name    : GlobalTheory.JSWPos.mspan_le_bddForms
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T03:37:48.599414+00:00
 -- url     : https://prove2.me/theorems/a59d5cf9-19a5-5140-9650-0a7344f5bb90

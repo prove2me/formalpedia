@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_b7.Thm_GlobalTheory_IsogenyQuasiInverse_flat_fibre
 -- name    : GlobalTheory.IsogenyQuasiInverse.flat_fibre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:07:38.639017+00:00
 -- url     : https://prove2.me/theorems/fab7893e-bb5f-5896-966d-cff6b550d000

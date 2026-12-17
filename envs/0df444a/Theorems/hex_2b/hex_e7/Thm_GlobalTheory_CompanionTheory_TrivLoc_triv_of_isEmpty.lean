@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_e7.Thm_GlobalTheory_CompanionTheory_TrivLoc_triv_of_isEmpty
 -- name    : GlobalTheory.CompanionTheory.TrivLoc.triv_of_isEmpty
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:34:36.485078+00:00
 -- url     : https://prove2.me/theorems/2be7f36d-e99a-57e1-bc06-0072f3dae50e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_8e.Thm_GlobalTheory_CovSum_sum_deg_div_le_mu
 -- name    : GlobalTheory.CovSum.sum_deg_div_le_mu
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:30:20.881963+00:00
 -- url     : https://prove2.me/theorems/178e53b6-e39b-5d7e-9d62-58590187d983

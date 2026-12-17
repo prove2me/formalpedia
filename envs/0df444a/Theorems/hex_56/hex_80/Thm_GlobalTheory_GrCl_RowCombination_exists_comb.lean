@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_80.Thm_GlobalTheory_GrCl_RowCombination_exists_comb
 -- name    : GlobalTheory.GrCl.RowCombination.exists_comb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T20:38:15.663673+00:00
 -- url     : https://prove2.me/theorems/56809efa-2cd4-5773-9f30-e6746e1ceff2

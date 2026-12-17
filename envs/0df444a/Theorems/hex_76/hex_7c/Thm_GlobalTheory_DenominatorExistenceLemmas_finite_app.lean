@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_7c.Thm_GlobalTheory_DenominatorExistenceLemmas_finite_app
 -- name    : GlobalTheory.DenominatorExistenceLemmas.finite_app
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:38:04.43306+00:00
 -- url     : https://prove2.me/theorems/767cd35a-2fa5-5552-9579-404a870e46e4

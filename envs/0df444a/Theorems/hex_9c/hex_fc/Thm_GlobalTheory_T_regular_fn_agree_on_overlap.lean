@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_fc.Thm_GlobalTheory_T_regular_fn_agree_on_overlap
 -- name    : GlobalTheory.T.regular_fn_agree_on_overlap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:23:11.906328+00:00
 -- url     : https://prove2.me/theorems/9cfc504f-fbd5-510e-af9b-426846d0c2d9

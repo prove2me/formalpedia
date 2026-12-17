@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_25.Thm_GlobalTheory_CompanionTheory_PerfIso_rs_pullIso
 -- name    : GlobalTheory.CompanionTheory.PerfIso.rs_pullIso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:06:58.149896+00:00
 -- url     : https://prove2.me/theorems/ab257d83-3820-55a5-b0fc-a1d4fd2afe36

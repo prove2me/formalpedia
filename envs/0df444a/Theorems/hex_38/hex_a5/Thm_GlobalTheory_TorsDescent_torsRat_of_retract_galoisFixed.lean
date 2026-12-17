@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_a5.Thm_GlobalTheory_TorsDescent_torsRat_of_retract_galoisFixed
 -- name    : GlobalTheory.TorsDescent.torsRat_of_retract_galoisFixed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T21:32:53.238731+00:00
 -- url     : https://prove2.me/theorems/38a54fa1-cf5f-5160-a280-f6ba2e5c321d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_04.Thm_GlobalTheory_LocM_StepOfFrame_exists_full
 -- name    : GlobalTheory.LocM.StepOfFrame.exists_full
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T20:27:16.194607+00:00
 -- url     : https://prove2.me/theorems/d90445f5-cc01-50f5-abbb-ddc26ad02fdc

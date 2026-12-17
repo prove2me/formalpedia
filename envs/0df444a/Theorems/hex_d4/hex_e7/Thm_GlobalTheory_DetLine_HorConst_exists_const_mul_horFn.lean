@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_e7.Thm_GlobalTheory_DetLine_HorConst_exists_const_mul_horFn
 -- name    : GlobalTheory.DetLine.HorConst.exists_const_mul_horFn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T20:15:19.368602+00:00
 -- url     : https://prove2.me/theorems/d4e7e9e3-b88a-5b61-b779-37bf0f943006

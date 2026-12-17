@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_b5.Thm_GlobalTheory_JSW_pet_rt_eq_zero
 -- name    : GlobalTheory.JSW.pet_rt_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T03:37:14.319693+00:00
 -- url     : https://prove2.me/theorems/67b5f63e-0c0d-5240-abde-3785523f475e

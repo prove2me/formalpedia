@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_35.Thm_GlobalTheory_CentreCusp_interior_closure_zeros
 -- name    : GlobalTheory.CentreCusp.interior_closure_zeros
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:00:50.504464+00:00
 -- url     : https://prove2.me/theorems/3e35d004-1c94-5da9-a298-42278e9df8ba

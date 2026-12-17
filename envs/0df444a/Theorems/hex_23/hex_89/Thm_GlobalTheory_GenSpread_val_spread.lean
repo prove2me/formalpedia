@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_89.Thm_GlobalTheory_GenSpread_val_spread
 -- name    : GlobalTheory.GenSpread.val_spread
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:15:25.532151+00:00
 -- url     : https://prove2.me/theorems/2389e71b-4d34-5df0-bdcd-017328cd62eb

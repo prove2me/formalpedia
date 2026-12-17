@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_2b.Thm_GlobalTheory_FlatInf_map_eq_baseChange
 -- name    : GlobalTheory.FlatInf.map_eq_baseChange
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:45:06.385078+00:00
 -- url     : https://prove2.me/theorems/eb2be686-098e-5bc0-8129-ca4a18cbe768

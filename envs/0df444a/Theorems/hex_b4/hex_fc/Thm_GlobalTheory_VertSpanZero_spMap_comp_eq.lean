@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_fc.Thm_GlobalTheory_VertSpanZero_spMap_comp_eq
 -- name    : GlobalTheory.VertSpanZero.spMap_comp_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:26:01.024693+00:00
 -- url     : https://prove2.me/theorems/b4fca45e-9ac9-5c47-afa3-b384d22014d0

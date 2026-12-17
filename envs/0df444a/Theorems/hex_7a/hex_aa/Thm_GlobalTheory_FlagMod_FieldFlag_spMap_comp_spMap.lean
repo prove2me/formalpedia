@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_aa.Thm_GlobalTheory_FlagMod_FieldFlag_spMap_comp_spMap
 -- name    : GlobalTheory.FlagMod.FieldFlag.spMap_comp_spMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:15:23.817602+00:00
 -- url     : https://prove2.me/theorems/7aaaa166-f473-5e89-98d2-ecb03e224037

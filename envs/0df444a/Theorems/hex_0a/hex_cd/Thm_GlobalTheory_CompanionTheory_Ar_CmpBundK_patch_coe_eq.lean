@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_cd.Thm_GlobalTheory_CompanionTheory_Ar_CmpBundK_patch_coe_eq
 -- name    : GlobalTheory.CompanionTheory.Ar.CmpBundK.patch_coe_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:18:50.704417+00:00
 -- url     : https://prove2.me/theorems/0acd182e-ae4d-58a6-9839-d01e3cdbcd5f

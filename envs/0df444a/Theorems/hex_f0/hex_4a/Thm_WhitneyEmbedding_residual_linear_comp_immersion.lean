@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_4a.Thm_WhitneyEmbedding_residual_linear_comp_immersion
 -- name    : WhitneyEmbedding.residual_linear_comp_immersion
--- status  : Open
+-- status  : Proved
 -- author  : @wojtek_politarczyk
 -- created : 2026-12-16T21:38:18.535537+00:00
 -- url     : https://prove2.me/theorems/f04a51af-a277-5d39-b504-bf5ea98a29c6

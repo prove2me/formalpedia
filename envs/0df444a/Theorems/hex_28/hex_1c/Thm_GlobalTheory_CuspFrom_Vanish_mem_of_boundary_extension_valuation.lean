@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_1c.Thm_GlobalTheory_CuspFrom_Vanish_mem_of_boundary_extension_valuation
 -- name    : GlobalTheory.CuspFrom.Vanish.mem_of_boundary_extension_valuation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:32:00.68148+00:00
 -- url     : https://prove2.me/theorems/281c6ecb-25ed-5b82-96d2-8d0b7453403c

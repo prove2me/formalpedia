@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_c4.Thm_GlobalTheory_KerPoincare_exists_pow_eq_one_of_kernel
 -- name    : GlobalTheory.KerPoincare.exists_pow_eq_one_of_kernel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T20:24:37.970982+00:00
 -- url     : https://prove2.me/theorems/cbc4d253-1837-5c92-af70-ade982b211c9

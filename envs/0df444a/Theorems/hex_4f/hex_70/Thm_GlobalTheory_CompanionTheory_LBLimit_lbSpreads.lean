@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_70.Thm_GlobalTheory_CompanionTheory_LBLimit_lbSpreads
 -- name    : GlobalTheory.CompanionTheory.LBLimit.lbSpreads
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:11:27.469045+00:00
 -- url     : https://prove2.me/theorems/4f700d30-3219-52ff-a0aa-f1cb6b51f237

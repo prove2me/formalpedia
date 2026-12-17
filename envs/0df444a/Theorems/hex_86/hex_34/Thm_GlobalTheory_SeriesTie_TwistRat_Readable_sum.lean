@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_34.Thm_GlobalTheory_SeriesTie_TwistRat_Readable_sum
 -- name    : GlobalTheory.SeriesTie.TwistRat.Readable.sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T21:50:58.978483+00:00
 -- url     : https://prove2.me/theorems/8634c50b-39b9-5c91-8409-86f5c9e86470

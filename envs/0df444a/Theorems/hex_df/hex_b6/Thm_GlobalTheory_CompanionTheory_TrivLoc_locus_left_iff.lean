@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_b6.Thm_GlobalTheory_CompanionTheory_TrivLoc_locus_left_iff
 -- name    : GlobalTheory.CompanionTheory.TrivLoc.locus_left_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:06:22.698606+00:00
 -- url     : https://prove2.me/theorems/dfb61a2d-6575-517f-9ccb-8593be856f53

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_b9.Thm_GlobalTheory_T_splitTors_algClosed_fraction_field
 -- name    : GlobalTheory.T.splitTors_algClosed_fraction_field
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T20:47:38.105532+00:00
 -- url     : https://prove2.me/theorems/8fb93dee-ba19-5133-8d21-2497aa3669e8

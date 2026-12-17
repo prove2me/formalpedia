@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_b0.Thm_GlobalTheory_TopDatumTheta_moved_top_datum
 -- name    : GlobalTheory.TopDatumTheta.moved_top_datum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:29:52.792475+00:00
 -- url     : https://prove2.me/theorems/0bb085a6-55ac-565d-8c0b-29590ab54766

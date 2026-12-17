@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_6a.Thm_GlobalTheory_GenericVal_valR_generic
 -- name    : GlobalTheory.GenericVal.valR_generic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:44:25.127484+00:00
 -- url     : https://prove2.me/theorems/016a9a43-c673-555b-a26e-5884da3ce58e

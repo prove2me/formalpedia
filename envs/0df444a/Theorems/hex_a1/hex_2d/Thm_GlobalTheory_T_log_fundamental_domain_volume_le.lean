@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_2d.Thm_GlobalTheory_T_log_fundamental_domain_volume_le
 -- name    : GlobalTheory.T.log_fundamental_domain_volume_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:36:02.502533+00:00
 -- url     : https://prove2.me/theorems/a12d1622-2541-5723-9867-d2b2b45b2796

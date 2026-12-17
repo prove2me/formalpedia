@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_13.Thm_GlobalTheory_DualCon_Model_fam_ev
 -- name    : GlobalTheory.DualCon.Model.fam_ev
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:38:45.605372+00:00
 -- url     : https://prove2.me/theorems/1d13b364-aba9-5e51-9818-30bfb6bf098e

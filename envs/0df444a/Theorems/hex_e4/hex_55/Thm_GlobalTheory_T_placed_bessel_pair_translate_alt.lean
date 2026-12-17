@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_55.Thm_GlobalTheory_T_placed_bessel_pair_translate_alt
 -- name    : GlobalTheory.T.placed_bessel_pair_translate_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:17:18.792921+00:00
 -- url     : https://prove2.me/theorems/e455d177-9b0d-5bd9-aa24-deea2887f9bf

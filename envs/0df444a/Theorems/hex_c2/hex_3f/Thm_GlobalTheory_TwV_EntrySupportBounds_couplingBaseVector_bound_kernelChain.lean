@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_3f.Thm_GlobalTheory_TwV_EntrySupportBounds_couplingBaseVector_bound_kernelChain
 -- name    : GlobalTheory.TwV.EntrySupportBounds.couplingBaseVector_bound_kernelChain
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:41:01.294394+00:00
 -- url     : https://prove2.me/theorems/c23fca3f-0561-5f53-b819-ce868856d8c6

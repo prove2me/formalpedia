@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_7d.Thm_GlobalTheory_T_unitVacuum_eq_smul_arrowVacua_product
 -- name    : GlobalTheory.T.unitVacuum_eq_smul_arrowVacua_product
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:07:43.100814+00:00
 -- url     : https://prove2.me/theorems/207dfbca-9eb4-5aac-833f-938b176c0da6

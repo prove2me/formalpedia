@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_8c.Thm_GlobalTheory_T_chartsReadingStep_moveBasePoints_one_offLevelPrime
 -- name    : GlobalTheory.T.chartsReadingStep_moveBasePoints_one_offLevelPrime
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:30:15.043703+00:00
 -- url     : https://prove2.me/theorems/f78c6e00-4a6d-5f61-b741-ed6c4b1bbb90

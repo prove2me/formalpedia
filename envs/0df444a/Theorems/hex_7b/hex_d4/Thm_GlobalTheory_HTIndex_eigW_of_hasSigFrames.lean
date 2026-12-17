@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_d4.Thm_GlobalTheory_HTIndex_eigW_of_hasSigFrames
 -- name    : GlobalTheory.HTIndex.eigW_of_hasSigFrames
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:44:08.911488+00:00
 -- url     : https://prove2.me/theorems/7bd48857-203c-5bd4-9636-0164d37d0818

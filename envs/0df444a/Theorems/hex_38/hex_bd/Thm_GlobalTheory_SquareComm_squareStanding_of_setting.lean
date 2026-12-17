@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_bd.Thm_GlobalTheory_SquareComm_squareStanding_of_setting
 -- name    : GlobalTheory.SquareComm.squareStanding_of_setting
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T20:55:51.654214+00:00
 -- url     : https://prove2.me/theorems/38bd76db-2bca-5406-9c94-0a55070e9030

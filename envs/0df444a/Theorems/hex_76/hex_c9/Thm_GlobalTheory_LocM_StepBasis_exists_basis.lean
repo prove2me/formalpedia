@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_c9.Thm_GlobalTheory_LocM_StepBasis_exists_basis
 -- name    : GlobalTheory.LocM.StepBasis.exists_basis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:48:01.710104+00:00
 -- url     : https://prove2.me/theorems/76c95417-138a-534c-b809-9cb355204e45

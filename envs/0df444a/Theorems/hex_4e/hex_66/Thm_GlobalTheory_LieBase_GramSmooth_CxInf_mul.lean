@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_66.Thm_GlobalTheory_LieBase_GramSmooth_CxInf_mul
 -- name    : GlobalTheory.LieBase.GramSmooth.CxInf.mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:35:08.55526+00:00
 -- url     : https://prove2.me/theorems/4e66686e-0cca-5ca4-8f11-d945a5431ac0

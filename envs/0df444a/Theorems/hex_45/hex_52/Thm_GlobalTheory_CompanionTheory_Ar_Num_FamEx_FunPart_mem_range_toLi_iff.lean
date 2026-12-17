@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_52.Thm_GlobalTheory_CompanionTheory_Ar_Num_FamEx_FunPart_mem_range_toLi_iff
 -- name    : GlobalTheory.CompanionTheory.Ar.Num.FamEx.FunPart.mem_range_toLi_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:41:12.022485+00:00
 -- url     : https://prove2.me/theorems/4552f4c9-592a-5e67-bd15-b166daff0571

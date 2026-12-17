@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_13.Thm_GlobalTheory_ShFam_GalCarry_Corr_exists_spec_stalk_of_closedPoint
 -- name    : GlobalTheory.ShFam.GalCarry.Corr.exists_spec_stalk_of_closedPoint
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:17:09.485299+00:00
 -- url     : https://prove2.me/theorems/da13780d-0c4d-5a13-a5ad-36c2e92fdf49

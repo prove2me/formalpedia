@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_3f.Thm_UpperTheory_Lit_Rallis_T_petersson_normSq_thetaKernel_moderateGrowth
 -- name    : UpperTheory.Lit.Rallis.T.petersson_normSq_thetaKernel_moderateGrowth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T01:09:10.221536+00:00
 -- url     : https://prove2.me/theorems/953fdae2-9f7b-5303-8324-d11a01bb6c51

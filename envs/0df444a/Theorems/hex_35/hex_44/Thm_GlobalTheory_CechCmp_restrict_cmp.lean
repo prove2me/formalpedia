@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_44.Thm_GlobalTheory_CechCmp_restrict_cmp
 -- name    : GlobalTheory.CechCmp.restrict_cmp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:16:56.660517+00:00
 -- url     : https://prove2.me/theorems/354484f7-52b2-5eb2-84df-e0d6e6627309

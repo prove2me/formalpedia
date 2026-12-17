@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_c7.Thm_GlobalTheory_FlatAnyLevel_rdU_cancel
 -- name    : GlobalTheory.FlatAnyLevel.rdU_cancel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:14:48.910602+00:00
 -- url     : https://prove2.me/theorems/c1c70773-3f7b-5c6d-acec-1226ed02a229

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_82.Thm_GlobalTheory_GoodMetric_FrameChange_goodBound_changeFrame
 -- name    : GlobalTheory.GoodMetric.FrameChange.goodBound_changeFrame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:16:34.273017+00:00
 -- url     : https://prove2.me/theorems/fd828b97-c7a9-513c-af29-613c9280dcc5

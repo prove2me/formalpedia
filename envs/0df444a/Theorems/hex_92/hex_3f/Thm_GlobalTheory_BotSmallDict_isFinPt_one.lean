@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_3f.Thm_GlobalTheory_BotSmallDict_isFinPt_one
 -- name    : GlobalTheory.BotSmallDict.isFinPt_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:34:01.110662+00:00
 -- url     : https://prove2.me/theorems/923fdbbd-505e-589e-8438-32abb0e186b7

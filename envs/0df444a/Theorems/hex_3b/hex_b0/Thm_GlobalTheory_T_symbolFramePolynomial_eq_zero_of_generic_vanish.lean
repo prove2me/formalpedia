@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_b0.Thm_GlobalTheory_T_symbolFramePolynomial_eq_zero_of_generic_vanish
 -- name    : GlobalTheory.T.symbolFramePolynomial_eq_zero_of_generic_vanish
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:43:21.995479+00:00
 -- url     : https://prove2.me/theorems/3bb07803-487a-5b98-b906-8a7922e00fd5

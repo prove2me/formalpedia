@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_c4.Thm_GlobalTheory_BotSmallDict_finE_mem_St
 -- name    : GlobalTheory.BotSmallDict.finE_mem_St
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:31:45.626913+00:00
 -- url     : https://prove2.me/theorems/a7c41100-9ae6-57d2-87bb-d8eec88c81fa

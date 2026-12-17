@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_f8.Thm_GlobalTheory_FlagMod_FieldFlag_trC_mul_trA
 -- name    : GlobalTheory.FlagMod.FieldFlag.trC_mul_trA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:15:58.088485+00:00
 -- url     : https://prove2.me/theorems/c1f8528c-112f-5d46-8b66-531a09bdcacf

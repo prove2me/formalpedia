@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_d4.Thm_GlobalTheory_SkewLevel_approx
 -- name    : GlobalTheory.SkewLevel.approx
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T21:15:40.17569+00:00
 -- url     : https://prove2.me/theorems/abd44318-c63b-5b53-8247-bd066c4f5896

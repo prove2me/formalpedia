@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_bb.Thm_GlobalTheory_AdForm_realOf_is
 -- name    : GlobalTheory.AdForm.realOf_is
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:21:59.738305+00:00
 -- url     : https://prove2.me/theorems/bfbbac85-f708-5bb0-b084-5193485f70af

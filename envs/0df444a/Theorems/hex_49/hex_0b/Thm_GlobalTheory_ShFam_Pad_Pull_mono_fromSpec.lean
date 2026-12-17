@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_0b.Thm_GlobalTheory_ShFam_Pad_Pull_mono_fromSpec
 -- name    : GlobalTheory.ShFam.Pad.Pull.mono_fromSpec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:27:56.745924+00:00
 -- url     : https://prove2.me/theorems/490bb698-e183-5e01-ba76-a791b17f4ee0

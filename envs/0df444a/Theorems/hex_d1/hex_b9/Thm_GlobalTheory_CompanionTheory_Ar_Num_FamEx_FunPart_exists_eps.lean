@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_b9.Thm_GlobalTheory_CompanionTheory_Ar_Num_FamEx_FunPart_exists_eps
 -- name    : GlobalTheory.CompanionTheory.Ar.Num.FamEx.FunPart.exists_eps
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:40:39.231347+00:00
 -- url     : https://prove2.me/theorems/d1b97691-d17d-5af8-a9d8-c8d0c5c47208

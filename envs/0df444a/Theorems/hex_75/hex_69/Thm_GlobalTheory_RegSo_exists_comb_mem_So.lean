@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_69.Thm_GlobalTheory_RegSo_exists_comb_mem_So
 -- name    : GlobalTheory.RegSo.exists_comb_mem_So
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T21:10:09.712283+00:00
 -- url     : https://prove2.me/theorems/75698cd7-d9d3-543b-8ed0-ba98db0df000

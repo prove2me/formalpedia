@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_59.Thm_GlobalTheory_CompanionTheory_Ar_Approx_baseMap_snd
 -- name    : GlobalTheory.CompanionTheory.Ar.Approx.baseMap_snd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:25:15.766484+00:00
 -- url     : https://prove2.me/theorems/3259ef01-d854-533a-aa31-da27fccd99ff

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_50.Thm_GlobalTheory_ShFam_Pad_Pull_push_frame
 -- name    : GlobalTheory.ShFam.Pad.Pull.push_frame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:19:58.841197+00:00
 -- url     : https://prove2.me/theorems/a1504c2b-7ba2-5b94-8449-00d748085760

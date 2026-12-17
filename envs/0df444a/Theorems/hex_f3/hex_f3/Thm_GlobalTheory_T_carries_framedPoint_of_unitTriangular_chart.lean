@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_f3.Thm_GlobalTheory_T_carries_framedPoint_of_unitTriangular_chart
 -- name    : GlobalTheory.T.carries_framedPoint_of_unitTriangular_chart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T21:58:40.800914+00:00
 -- url     : https://prove2.me/theorems/f3f344a1-5499-5edf-b1ea-9951999dc950

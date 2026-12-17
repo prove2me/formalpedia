@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_2e.Thm_GlobalTheory_RefSum_JetsUb_jetNum_ub
 -- name    : GlobalTheory.RefSum.JetsUb.jetNum_ub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:50:30.4093+00:00
 -- url     : https://prove2.me/theorems/182e41da-bc44-532c-984f-61a611efcd23

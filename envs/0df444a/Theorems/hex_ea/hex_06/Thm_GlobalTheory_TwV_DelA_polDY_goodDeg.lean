@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_06.Thm_GlobalTheory_TwV_DelA_polDY_goodDeg
 -- name    : GlobalTheory.TwV.DelA.polDY_goodDeg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:44:07.387477+00:00
 -- url     : https://prove2.me/theorems/ea06ea80-e9ed-5008-8243-a3fb546f78df

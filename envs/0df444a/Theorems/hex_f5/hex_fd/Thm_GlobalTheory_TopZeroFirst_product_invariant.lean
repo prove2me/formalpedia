@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_fd.Thm_GlobalTheory_TopZeroFirst_product_invariant
 -- name    : GlobalTheory.TopZeroFirst.product_invariant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:36:09.462481+00:00
 -- url     : https://prove2.me/theorems/f5fd362a-5162-51b9-a4e0-32bb0fe8e51f

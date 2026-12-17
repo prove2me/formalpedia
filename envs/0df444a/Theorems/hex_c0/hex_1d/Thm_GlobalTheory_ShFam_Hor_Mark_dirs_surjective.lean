@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_1d.Thm_GlobalTheory_ShFam_Hor_Mark_dirs_surjective
 -- name    : GlobalTheory.ShFam.Hor.Mark.dirs_surjective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T20:27:20.966746+00:00
 -- url     : https://prove2.me/theorems/c01d08d3-1164-5a46-a6c4-3994eb613c37

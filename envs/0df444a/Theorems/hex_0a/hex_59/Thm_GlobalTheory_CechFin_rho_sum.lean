@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_59.Thm_GlobalTheory_CechFin_rho_sum
 -- name    : GlobalTheory.CechFin.rho_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:29:59.053638+00:00
 -- url     : https://prove2.me/theorems/0a594f23-4767-5c50-81ef-9e55b96be37a

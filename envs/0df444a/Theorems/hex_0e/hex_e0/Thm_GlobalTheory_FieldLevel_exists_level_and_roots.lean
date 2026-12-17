@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_e0.Thm_GlobalTheory_FieldLevel_exists_level_and_roots
 -- name    : GlobalTheory.FieldLevel.exists_level_and_roots
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T21:48:14.821544+00:00
 -- url     : https://prove2.me/theorems/0ee02257-85e1-52c2-92c2-7c18868cad91

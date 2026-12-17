@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_af.Thm_GlobalTheory_CompanionTheory_Ar_PairIsoK_flagStep_rows
 -- name    : GlobalTheory.CompanionTheory.Ar.PairIsoK.flagStep_rows
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:28:20.494954+00:00
 -- url     : https://prove2.me/theorems/88affb9a-176a-5632-9a99-f719642b8631

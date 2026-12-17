@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_e5.Thm_GlobalTheory_CMKernel_actV_mem
 -- name    : GlobalTheory.CMKernel.actV_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:42:44.712378+00:00
 -- url     : https://prove2.me/theorems/50e54163-fafb-510a-af21-65dd057df56a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_48.Thm_GlobalTheory_FlatPlace_flatTensor_phiM
 -- name    : GlobalTheory.FlatPlace.flatTensor_phiM
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T21:03:29.93275+00:00
 -- url     : https://prove2.me/theorems/9f485849-fd6b-5d86-80d8-db785c374612

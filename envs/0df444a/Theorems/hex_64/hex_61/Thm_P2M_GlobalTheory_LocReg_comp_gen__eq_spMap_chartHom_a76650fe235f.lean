@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_61.Thm_P2M_GlobalTheory_LocReg_comp_gen__eq_spMap_chartHom_a76650fe235f
 -- name    : P2M_GlobalTheory_LocReg_comp_gen__eq_spMap_chartHom_a76650fe235f
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:29:14.579731+00:00
 -- url     : https://prove2.me/theorems/64611edb-fc46-5517-a4b4-3201a4b03c70

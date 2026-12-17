@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_eb.Thm_GlobalTheory_PeriodPos_gm_spMap_unitOn
 -- name    : GlobalTheory.PeriodPos.gm_spMap_unitOn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:28:59.509548+00:00
 -- url     : https://prove2.me/theorems/98eb546d-2bb5-5fe7-8e4f-9bc14e4dc99e

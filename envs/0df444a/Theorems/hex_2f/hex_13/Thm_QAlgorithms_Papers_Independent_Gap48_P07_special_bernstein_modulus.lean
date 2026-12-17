@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_13.Thm_QAlgorithms_Papers_Independent_Gap48_P07_special_bernstein_modulus
 -- name    : QAlgorithms.Papers.Independent.Gap48.P07.special_bernstein_modulus
--- status  : Open
+-- status  : Proved
 -- author  : @Goku
 -- created : 2026-10-21T21:17:18.613541+00:00
 -- url     : https://prove2.me/theorems/2f132099-b5fc-4ba5-b407-9bf6fe92cbd5

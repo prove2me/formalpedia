@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_01.Thm_GlobalTheory_CompanionTheory_FlagMod_cells_smooth_proj
 -- name    : GlobalTheory.CompanionTheory.FlagMod.cells_smooth_proj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T21:34:52.906477+00:00
 -- url     : https://prove2.me/theorems/f501a9f4-167b-56c7-9269-1775c3d0bfe1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_20.Thm_GlobalTheory_Cartier_PullCount_presents_pull
 -- name    : GlobalTheory.Cartier.PullCount.presents_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T21:36:12.670574+00:00
 -- url     : https://prove2.me/theorems/9120944b-2f1b-56b3-b0d2-40ac72f7d1ed

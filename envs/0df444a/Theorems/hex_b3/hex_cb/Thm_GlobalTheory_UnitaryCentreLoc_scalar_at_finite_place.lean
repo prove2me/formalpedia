@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_cb.Thm_GlobalTheory_UnitaryCentreLoc_scalar_at_finite_place
 -- name    : GlobalTheory.UnitaryCentreLoc.scalar_at_finite_place
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T17:25:07.341579+00:00
 -- url     : https://prove2.me/theorems/b3cb45e1-07fe-5657-a81b-a8c873a78bab

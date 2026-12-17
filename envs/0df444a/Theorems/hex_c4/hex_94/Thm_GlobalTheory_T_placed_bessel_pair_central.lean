@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_94.Thm_GlobalTheory_T_placed_bessel_pair_central
 -- name    : GlobalTheory.T.placed_bessel_pair_central
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:07:33.000482+00:00
 -- url     : https://prove2.me/theorems/c494f32b-3684-5e1a-b8f7-5eb9747e42f5

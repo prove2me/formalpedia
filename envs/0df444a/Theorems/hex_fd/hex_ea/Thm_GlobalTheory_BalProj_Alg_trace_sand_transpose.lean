@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_ea.Thm_GlobalTheory_BalProj_Alg_trace_sand_transpose
 -- name    : GlobalTheory.BalProj.Alg.trace_sand_transpose
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:23:12.404791+00:00
 -- url     : https://prove2.me/theorems/fdea0a37-47ea-563e-9c83-6af08d7be153

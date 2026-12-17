@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_5b.Thm_GlobalTheory_T_ddc_composition_levi_form
 -- name    : GlobalTheory.T.ddc_composition_levi_form
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:39:33.679892+00:00
 -- url     : https://prove2.me/theorems/1d5b887b-f3f9-5172-8310-502980b15465

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_f4.Thm_GlobalTheory_FlatAnyLevel_NeatUnf_onto
 -- name    : GlobalTheory.FlatAnyLevel.NeatUnf.onto
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T21:51:29.519253+00:00
 -- url     : https://prove2.me/theorems/65f46893-ada9-5308-a627-abec07fdd047

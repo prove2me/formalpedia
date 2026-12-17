@@ -7873,12 +7873,12 @@
 {"parent": "GlobalTheory.T.nonsplit_place_norm_centraliser", "child": "Formalism.GradedWeylDivisibility.CoeffHom.algebraMap", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.nonsplit_place_norm_centraliser", "child": "GlobalTheory.LocalData.isLocalField", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.nonsplit_place_norm_centraliser", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_CTUnitsLeft", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.T.coverForm_levelInvariant_mem_span_baseForms", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_CoverFormLevelInvariantMemSpanBaseFormsStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.T.coverForm_levelInvariant_mem_span_baseForms", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_CoverFormLevelInvariantMemSpanBaseForms", "via": ["statement"]}
-{"parent": "GlobalTheory.T.coverForm_levelInvariant_mem_span_baseForms", "child": "Development_AbelianVarietyTheory_Definitions_NonGaloisDescent_IntFormsSubset", "via": ["statement"]}
-{"parent": "GlobalTheory.T.coverForm_levelInvariant_mem_span_baseForms", "child": "Development_AbelianVarietyTheory_Definitions_HeightFunctions_XiValIffXiAt", "via": ["statement"]}
-{"parent": "GlobalTheory.T.coverForm_levelInvariant_mem_span_baseForms", "child": "Development_AbelianVarietyTheory_Definitions_ExistenceOfLattices_CoeSelfDualLatticeInFrameCoordinatesEq", "via": ["statement"]}
-{"parent": "GlobalTheory.T.coverForm_levelInvariant_mem_span_baseForms", "child": "UpperTheory.MUQ.mu", "via": ["statement"]}
+{"parent": "GlobalTheory.T.coverForm_levelInvariant_mem_span_baseForms", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_CoverFormLevelInvariantMemSpanBaseFormsStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.coverForm_levelInvariant_mem_span_baseForms", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_CoverFormLevelInvariantMemSpanBaseForms", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.coverForm_levelInvariant_mem_span_baseForms", "child": "Development_AbelianVarietyTheory_Definitions_NonGaloisDescent_IntFormsSubset", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.coverForm_levelInvariant_mem_span_baseForms", "child": "Development_AbelianVarietyTheory_Definitions_HeightFunctions_XiValIffXiAt", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.coverForm_levelInvariant_mem_span_baseForms", "child": "Development_AbelianVarietyTheory_Definitions_ExistenceOfLattices_CoeSelfDualLatticeInFrameCoordinatesEq", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.coverForm_levelInvariant_mem_span_baseForms", "child": "UpperTheory.MUQ.mu", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.SiegelValGood.at_det_sub_one", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_DiscreteSeriesHermitianUnique", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.SiegelValGood.at_det_sub_one", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_LocalCharacterNormOneUnit", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.SiegelValGood.at_det_sub_one", "child": "GlobalTheory.LocalQuad.HermClass.Congr.det", "via": ["solution", "statement"]}

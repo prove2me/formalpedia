@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_2f.Thm_GlobalTheory_BigOn_Exp_exists_series
 -- name    : GlobalTheory.BigOn.Exp.exists_series
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:58:21.281012+00:00
 -- url     : https://prove2.me/theorems/002f81b8-6251-5a1c-a893-ea0b621505c9

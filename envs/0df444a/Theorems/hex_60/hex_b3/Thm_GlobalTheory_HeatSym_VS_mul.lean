@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_b3.Thm_GlobalTheory_HeatSym_VS_mul
 -- name    : GlobalTheory.HeatSym.VS.mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:39:12.612405+00:00
 -- url     : https://prove2.me/theorems/60b3f4f5-4e56-504b-a363-00eb4d3c21b9

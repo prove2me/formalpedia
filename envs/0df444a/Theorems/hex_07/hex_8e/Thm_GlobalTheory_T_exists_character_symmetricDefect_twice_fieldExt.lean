@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_8e.Thm_GlobalTheory_T_exists_character_symmetricDefect_twice_fieldExt
 -- name    : GlobalTheory.T.exists_character_symmetricDefect_twice_fieldExt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:02:37.783272+00:00
 -- url     : https://prove2.me/theorems/078ec162-3771-5bf2-8cd0-5cbca5e177f6

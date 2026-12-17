@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_69.Thm_Kahana2026_realize_turns
 -- name    : Kahana2026.realize_turns
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-16T22:06:22.133475+00:00
 -- url     : https://prove2.me/theorems/1369fdae-bdee-5342-bdee-184106bdc28c

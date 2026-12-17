@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_79.Thm_GlobalTheory_BalProjOpen_exists_datum
 -- name    : GlobalTheory.BalProjOpen.exists_datum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:26:21.276239+00:00
 -- url     : https://prove2.me/theorems/c6798d74-3edf-50c8-aa0f-489eb78feb90

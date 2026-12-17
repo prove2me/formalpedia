@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_3e.Thm_GlobalTheory_TranslatesDet_detNeAt
 -- name    : GlobalTheory.TranslatesDet.detNeAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:56:08.43348+00:00
 -- url     : https://prove2.me/theorems/843eb0e5-5831-5159-858d-09271712b37a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_69.Thm_GlobalTheory_CompanionTheory_Ar_SegreChart_Chart_PtsIntegralSegreChartProj
 -- name    : GlobalTheory.CompanionTheory.Ar.SegreChart.Chart.PtsIntegralSegreChartProj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:18:18.81188+00:00
 -- url     : https://prove2.me/theorems/b869fc2f-b31e-5a39-b7f1-24e58d8eaef4

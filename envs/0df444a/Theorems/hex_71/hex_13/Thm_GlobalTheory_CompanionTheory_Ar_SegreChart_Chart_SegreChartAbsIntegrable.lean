@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_13.Thm_GlobalTheory_CompanionTheory_Ar_SegreChart_Chart_SegreChartAbsIntegrable
 -- name    : GlobalTheory.CompanionTheory.Ar.SegreChart.Chart.SegreChartAbsIntegrable
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:22:47.641412+00:00
 -- url     : https://prove2.me/theorems/71136e3f-d116-52bb-97e7-0dc862b0b879

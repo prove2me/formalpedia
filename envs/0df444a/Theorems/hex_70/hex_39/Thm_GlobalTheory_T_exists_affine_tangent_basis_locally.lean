@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_39.Thm_GlobalTheory_T_exists_affine_tangent_basis_locally
 -- name    : GlobalTheory.T.exists_affine_tangent_basis_locally
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:36:45.657787+00:00
 -- url     : https://prove2.me/theorems/7039cbc2-86b7-521a-92bd-4eac9464fe06

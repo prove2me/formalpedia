@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_2f.Thm_GlobalTheory_PenChart_cosetIn_eq_of_mem
 -- name    : GlobalTheory.PenChart.cosetIn_eq_of_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:25:05.633323+00:00
 -- url     : https://prove2.me/theorems/442fc848-23d0-5682-ae48-f1e61c60b6a4

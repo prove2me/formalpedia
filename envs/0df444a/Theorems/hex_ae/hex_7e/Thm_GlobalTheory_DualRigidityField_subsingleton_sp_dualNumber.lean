@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_7e.Thm_GlobalTheory_DualRigidityField_subsingleton_sp_dualNumber
 -- name    : GlobalTheory.DualRigidityField.subsingleton_sp_dualNumber
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:09:14.246492+00:00
 -- url     : https://prove2.me/theorems/ae7eda46-e997-528e-b8d0-fc6fafe480db

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_a0.Thm_GlobalTheory_CompanionTheory_Ar_OmLinkK_tors_trivial
 -- name    : GlobalTheory.CompanionTheory.Ar.OmLinkK.tors_trivial
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T21:40:18.205547+00:00
 -- url     : https://prove2.me/theorems/e8a006a4-8daf-500e-82d7-59a02871c5b6

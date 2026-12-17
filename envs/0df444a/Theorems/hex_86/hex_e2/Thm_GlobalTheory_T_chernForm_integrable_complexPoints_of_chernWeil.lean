@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_e2.Thm_GlobalTheory_T_chernForm_integrable_complexPoints_of_chernWeil
 -- name    : GlobalTheory.T.chernForm_integrable_complexPoints_of_chernWeil
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T21:06:11.304718+00:00
 -- url     : https://prove2.me/theorems/86e299e2-49e9-54c1-bb49-cf0cf013dc85

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_d1.Thm_QAlgorithms_Papers_Independent_Gap48_P07_rate_characterization
 -- name    : QAlgorithms.Papers.Independent.Gap48.P07.rate_characterization
--- status  : Open
+-- status  : Proved
 -- author  : @Goku
 -- created : 2026-10-21T21:19:13.102089+00:00
 -- url     : https://prove2.me/theorems/3cd1cbc4-edd7-4e04-b153-a3a5b7a39de0

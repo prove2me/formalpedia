@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_00.Thm_GlobalTheory_CubeModel_cube_of_isLocallyNoetherian
 -- name    : GlobalTheory.CubeModel.cube_of_isLocallyNoetherian
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:39:34.265231+00:00
 -- url     : https://prove2.me/theorems/7a009247-89b3-5775-a7c3-a4a16c71b23d

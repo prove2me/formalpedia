@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_99.Thm_GlobalTheory_HTStable_latHT_comb_act
 -- name    : GlobalTheory.HTStable.latHT_comb_act
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T21:17:43.88986+00:00
 -- url     : https://prove2.me/theorems/339949c7-4bcb-5c13-8003-fce6ca97b70c

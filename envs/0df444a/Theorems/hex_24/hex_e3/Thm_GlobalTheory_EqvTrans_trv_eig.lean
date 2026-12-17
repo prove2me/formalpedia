@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_e3.Thm_GlobalTheory_EqvTrans_trv_eig
 -- name    : GlobalTheory.EqvTrans.trv_eig
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:06:27.530482+00:00
 -- url     : https://prove2.me/theorems/24e35a3f-7eea-5c46-88ce-b3d3cd92e397

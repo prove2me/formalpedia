@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_3b.Thm_GlobalTheory_PolKer_polMatch_zero_thetaSub
 -- name    : GlobalTheory.PolKer.polMatch_zero_thetaSub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:17:22.595722+00:00
 -- url     : https://prove2.me/theorems/b73bf673-9daf-56a1-9663-95eecbfa7a54

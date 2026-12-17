@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_ca.Thm_GlobalTheory_DetLine_FromGeneric_factor_comp
 -- name    : GlobalTheory.DetLine.FromGeneric.factor_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:08:41.592283+00:00
 -- url     : https://prove2.me/theorems/58cab40d-f79e-595c-af33-53ddd5bd3dfd

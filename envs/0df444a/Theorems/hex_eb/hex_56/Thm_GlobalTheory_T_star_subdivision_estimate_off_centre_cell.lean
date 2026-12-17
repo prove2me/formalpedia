@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_56.Thm_GlobalTheory_T_star_subdivision_estimate_off_centre_cell
 -- name    : GlobalTheory.T.star_subdivision_estimate_off_centre_cell
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:42:11.785582+00:00
 -- url     : https://prove2.me/theorems/eb561447-0e12-53b7-b82f-3322f7d55929

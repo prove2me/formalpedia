@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_7e.Thm_GlobalTheory_FlatModel_isTest_comp
 -- name    : GlobalTheory.FlatModel.isTest_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:16:03.713086+00:00
 -- url     : https://prove2.me/theorems/9f7ee084-01ba-5c0a-b812-44f1ca840f52

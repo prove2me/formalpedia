@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_47.Thm_GlobalTheory_BdFnCompare_exists_r_le_at
 -- name    : GlobalTheory.BdFnCompare.exists_r_le_at
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T21:25:52.52949+00:00
 -- url     : https://prove2.me/theorems/e3478525-fc54-54fd-bb39-6a971f150aeb

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_44.Thm_GlobalTheory_CompanionTheory_LBLimit_isLB_of_germs
 -- name    : GlobalTheory.CompanionTheory.LBLimit.isLB_of_germs
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:06:35.373264+00:00
 -- url     : https://prove2.me/theorems/6e448a7f-67e5-53b5-88fc-c0fb8d7b6e6c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_a2.Thm_GlobalTheory_CuspAllEmb_mul_detU_mem
 -- name    : GlobalTheory.CuspAllEmb.mul_detU_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T20:16:41.222389+00:00
 -- url     : https://prove2.me/theorems/06a24e93-ca5a-567b-b738-5e6fab8fc376

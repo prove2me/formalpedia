@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_95.Thm_GlobalTheory_BigOn_Exp_baseLe
 -- name    : GlobalTheory.BigOn.Exp.baseLe
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:57:23.932144+00:00
 -- url     : https://prove2.me/theorems/b495fe01-0909-5320-b422-49174fdad1b0

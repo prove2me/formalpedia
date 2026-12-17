@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_58.Thm_GlobalTheory_ConnUnit_constFn_mul
 -- name    : GlobalTheory.ConnUnit.constFn_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:36:21.30238+00:00
 -- url     : https://prove2.me/theorems/f45848d6-8635-5857-8ce9-1c6a04eb14d9

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_e0.Thm_GlobalTheory_ConjRefTup_conjFun_base_root
 -- name    : GlobalTheory.ConjRefTup.conjFun_base_root
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T12:30:38.805303+00:00
 -- url     : https://prove2.me/theorems/ffe07582-46a4-525d-8865-2b88240c7d9e

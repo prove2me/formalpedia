@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_b3.Thm_GlobalTheory_CuspDescent_descent
 -- name    : GlobalTheory.CuspDescent.descent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T20:55:12.048678+00:00
 -- url     : https://prove2.me/theorems/64b30779-e0e6-5512-b433-880d2b4fe82d

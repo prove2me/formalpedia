@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_77.Thm_GlobalTheory_FibreScalar_fibre_scalar_zero
 -- name    : GlobalTheory.FibreScalar.fibre_scalar_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:42:49.114199+00:00
 -- url     : https://prove2.me/theorems/02770978-fc0e-5760-ab72-d553d7d8a311

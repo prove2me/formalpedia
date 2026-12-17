@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_b9.Thm_GlobalTheory_GenFrame_isMap_id
 -- name    : GlobalTheory.GenFrame.isMap_id
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:14:32.406572+00:00
 -- url     : https://prove2.me/theorems/4eb928e0-2c52-584c-b856-0761c3ea04d4

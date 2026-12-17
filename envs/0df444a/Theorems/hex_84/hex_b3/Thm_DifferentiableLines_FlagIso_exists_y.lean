@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_b3.Thm_DifferentiableLines_FlagIso_exists_y
 -- name    : DifferentiableLines.FlagIso.exists_y
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:20:53.242683+00:00
 -- url     : https://prove2.me/theorems/84b39142-1c07-5c20-be8f-f6641c7f0ca4

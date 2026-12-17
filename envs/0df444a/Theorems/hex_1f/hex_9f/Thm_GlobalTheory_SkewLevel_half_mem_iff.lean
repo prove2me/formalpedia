@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_9f.Thm_GlobalTheory_SkewLevel_half_mem_iff
 -- name    : GlobalTheory.SkewLevel.half_mem_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T20:24:46.377382+00:00
 -- url     : https://prove2.me/theorems/1f9f3bbb-1f8a-5397-9c6e-ade16ef20823

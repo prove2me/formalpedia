@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_08.Thm_GlobalTheory_BalProj_Alg_embR_sep
 -- name    : GlobalTheory.BalProj.Alg.embR_sep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:30:38.621717+00:00
 -- url     : https://prove2.me/theorems/ad08acb9-e335-571a-94f3-2b5a9b657b0e

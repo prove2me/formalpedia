@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_b1.Thm_GlobalTheory_GrCl_gvec_of_ge
 -- name    : GlobalTheory.GrCl.gvec_of_ge
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T20:57:29.069581+00:00
 -- url     : https://prove2.me/theorems/d1b1f17e-de7d-57a0-bb06-fb60af0cd92d

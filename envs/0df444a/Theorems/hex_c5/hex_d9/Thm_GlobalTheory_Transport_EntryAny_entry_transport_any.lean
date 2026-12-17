@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_d9.Thm_GlobalTheory_Transport_EntryAny_entry_transport_any
 -- name    : GlobalTheory.Transport.EntryAny.entry_transport_any
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:58:11.996544+00:00
 -- url     : https://prove2.me/theorems/c5d91029-d0cd-5407-a52b-c2e3e536f584

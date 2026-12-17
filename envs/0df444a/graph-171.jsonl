@@ -39073,7 +39073,7 @@
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp11_k3986", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.runHypotheses_formsScalars_of_parameterConditions", "child": "Development_AbelianVarietyTheory_Definitions_HeightFunctions_GrowthConstantBoundGcR", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.runHypotheses_formsScalars_of_parameterConditions", "child": "Formalism_LocalToGlobal_ProjectiveLattices_CombAlgOfCombBound", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.T.runHypotheses_formsScalars_of_parameterConditions", "child": "P2M_GlobalTheory_SW_RecSum_what__64d88fdf33d4", "via": ["statement"]}
+{"parent": "GlobalTheory.T.runHypotheses_formsScalars_of_parameterConditions", "child": "P2M_GlobalTheory_SW_RecSum_what__64d88fdf33d4", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.runHypotheses_formsScalars_of_parameterConditions", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_PullbackSections_NoCommonZeroSt", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.runHypotheses_formsScalars_of_parameterConditions", "child": "Development_AbelianVarietyTheory_Proofs_CuspFormEvaluations_RunHypothesesFormsScalarsOfParameterConditions", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.runHypotheses_formsScalars_of_parameterConditions", "child": "Development_AbelianVarietyTheory_Definitions_ArchimedeanThetaValues_CarchAt", "via": ["solution", "statement"]}
@@ -39085,7 +39085,7 @@
 {"parent": "GlobalTheory.T.runHypotheses_formsScalars_of_parameterConditions", "child": "Development_AbelianVarietyTheory_Definitions_ThetaValues_Generic", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.runHypotheses_formsScalars_of_parameterConditions", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_PullbackSections_SupBoundPageRows", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.runHypotheses_formsScalars_of_parameterConditions", "child": "Development_AbelianVarietyTheory_Proofs_CuspFormEvaluations_RunHypothesesFormsScalarsOfParameterConditionsStatement", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.T.runHypotheses_formsScalars_of_parameterConditions", "child": "P2M_GlobalTheory_UnipotentInvariant_BiInvariant_what__0c48a7516dd9", "via": ["statement"]}
+{"parent": "GlobalTheory.T.runHypotheses_formsScalars_of_parameterConditions", "child": "P2M_GlobalTheory_UnipotentInvariant_BiInvariant_what__0c48a7516dd9", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.runHypotheses_formsScalars_of_parameterConditions", "child": "Formalism_SharpRestriction_Divisibility_GeneratorPowers_ThExprUniqOfChartIndep2", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.runHypotheses_formsScalars_of_parameterConditions", "child": "Formalism_LocalToGlobal_ProjectiveLattices_FullExists", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.runHypotheses_formsScalars_of_parameterConditions", "child": "Development_AbelianVarietyTheory_Definitions_ThetaValues_GamAt", "via": ["solution", "statement"]}

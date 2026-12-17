@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_35.Thm_GlobalTheory_Mum_EFix_endU_of_oLinear
 -- name    : GlobalTheory.Mum.EFix.endU_of_oLinear
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T21:43:27.925548+00:00
 -- url     : https://prove2.me/theorems/fe3590b8-77da-59c0-9956-4f67bb6c62fd

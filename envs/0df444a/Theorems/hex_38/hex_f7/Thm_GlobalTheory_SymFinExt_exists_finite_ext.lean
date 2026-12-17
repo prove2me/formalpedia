@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_f7.Thm_GlobalTheory_SymFinExt_exists_finite_ext
 -- name    : GlobalTheory.SymFinExt.exists_finite_ext
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:18:56.779368+00:00
 -- url     : https://prove2.me/theorems/38f756b4-3d6c-5bdc-a705-cef3edcf7fd7

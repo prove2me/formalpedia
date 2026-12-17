@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_50.Thm_GlobalTheory_CompanionTheory_TrivLoc_Glue_ideal_eq_of_le_ker_iff
 -- name    : GlobalTheory.CompanionTheory.TrivLoc.Glue.ideal_eq_of_le_ker_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:33:40.578217+00:00
 -- url     : https://prove2.me/theorems/bc50d280-aa8e-545d-a8fa-9f7a5b781752

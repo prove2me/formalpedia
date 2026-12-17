@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_c5.Thm_GlobalTheory_CompanionTheory_Ar_Approx_mem_range_baseMap
 -- name    : GlobalTheory.CompanionTheory.Ar.Approx.mem_range_baseMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:45:06.983552+00:00
 -- url     : https://prove2.me/theorems/8ac5ac47-5eef-53d3-b5dd-6dd76c1ac2c6

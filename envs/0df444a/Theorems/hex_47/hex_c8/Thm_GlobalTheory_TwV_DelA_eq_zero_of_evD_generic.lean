@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_c8.Thm_GlobalTheory_TwV_DelA_eq_zero_of_evD_generic
 -- name    : GlobalTheory.TwV.DelA.eq_zero_of_evD_generic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:41:56.151619+00:00
 -- url     : https://prove2.me/theorems/47c83621-7d1d-5868-88be-b2dbfd1d40eb

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_c6.Thm_GlobalTheory_T_hodge_cpt_global_nef_bound
 -- name    : GlobalTheory.T.hodge_cpt_global_nef_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T21:30:29.304359+00:00
 -- url     : https://prove2.me/theorems/3fc6ff2b-4cc7-5dbf-bf45-d2be95d476a3

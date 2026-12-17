@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_cc.Thm_GlobalTheory_T_exists_periods_in_frame_off_boundary
 -- name    : GlobalTheory.T.exists_periods_in_frame_off_boundary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:03:52.735552+00:00
 -- url     : https://prove2.me/theorems/4acc1e55-c5fc-56fd-92a8-56d15712d3c4

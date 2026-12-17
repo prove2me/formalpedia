@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_68.Thm_GlobalTheory_AbsDifferent_abs_different
 -- name    : GlobalTheory.AbsDifferent.abs_different
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:31:51.790418+00:00
 -- url     : https://prove2.me/theorems/ea688a1d-7945-503b-a0f8-5ac1ee7eb3b9

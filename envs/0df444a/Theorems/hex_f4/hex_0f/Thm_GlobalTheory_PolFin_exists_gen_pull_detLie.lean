@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_0f.Thm_GlobalTheory_PolFin_exists_gen_pull_detLie
 -- name    : GlobalTheory.PolFin.exists_gen_pull_detLie
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T20:58:38.848295+00:00
 -- url     : https://prove2.me/theorems/f40fa373-4936-5766-a613-f06b75217d37

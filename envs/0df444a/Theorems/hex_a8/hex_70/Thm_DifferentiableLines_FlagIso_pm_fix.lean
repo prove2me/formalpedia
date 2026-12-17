@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_70.Thm_DifferentiableLines_FlagIso_pm_fix
 -- name    : DifferentiableLines.FlagIso.pm_fix
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:29:49.94576+00:00
 -- url     : https://prove2.me/theorems/a870a318-89e4-592f-8480-f4f23c92ebf9

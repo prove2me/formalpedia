@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_c3.Thm_GlobalTheory_TwistCong_cong_mem_prCat_twist
 -- name    : GlobalTheory.TwistCong.cong_mem_prCat_twist
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:58:03.618522+00:00
 -- url     : https://prove2.me/theorems/d4c3e77e-def9-5d05-a426-f301cec87f05

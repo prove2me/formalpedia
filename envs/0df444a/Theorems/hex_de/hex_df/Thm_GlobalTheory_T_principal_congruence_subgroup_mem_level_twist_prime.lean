@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_df.Thm_GlobalTheory_T_principal_congruence_subgroup_mem_level_twist_prime
 -- name    : GlobalTheory.T.principal_congruence_subgroup_mem_level_twist_prime
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:09:10.053344+00:00
 -- url     : https://prove2.me/theorems/dedf0f74-1b8c-5611-b110-2d6a517603ea

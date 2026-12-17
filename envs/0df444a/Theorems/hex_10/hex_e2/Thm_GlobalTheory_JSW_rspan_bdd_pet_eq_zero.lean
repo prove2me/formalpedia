@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_e2.Thm_GlobalTheory_JSW_rspan_bdd_pet_eq_zero
 -- name    : GlobalTheory.JSW.rspan_bdd_pet_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T03:37:14.542562+00:00
 -- url     : https://prove2.me/theorems/10e2bb3b-648b-5984-affb-9bfb49f3f8c7

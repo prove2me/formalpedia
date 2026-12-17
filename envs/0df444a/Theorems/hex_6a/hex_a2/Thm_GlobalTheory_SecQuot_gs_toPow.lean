@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_a2.Thm_GlobalTheory_SecQuot_gs_toPow
 -- name    : GlobalTheory.SecQuot.gs_toPow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:18:17.979238+00:00
 -- url     : https://prove2.me/theorems/6aa27be3-a4c7-5b26-ba6b-2b4a096d5a03

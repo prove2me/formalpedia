@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_c4.Thm_GlobalTheory_TwV_DelA_twF_mul_bor
 -- name    : GlobalTheory.TwV.DelA.twF_mul_bor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:54:51.058731+00:00
 -- url     : https://prove2.me/theorems/2fc4bc4c-3834-52ae-b084-4c1a968f240d

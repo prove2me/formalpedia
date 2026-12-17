@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_ce.Thm_GlobalTheory_ConstDefSym_lbIso_pull_of_const
 -- name    : GlobalTheory.ConstDefSym.lbIso_pull_of_const
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:09:42.79165+00:00
 -- url     : https://prove2.me/theorems/f3cebb99-4e44-5507-a9d9-ba38509b90e8

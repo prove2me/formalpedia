@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_3f.Thm_GlobalTheory_Mum_PowLim_act_isMonHom
 -- name    : GlobalTheory.Mum.PowLim.act_isMonHom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T21:19:23.525825+00:00
 -- url     : https://prove2.me/theorems/fd3f7a37-0fe7-5e01-bae1-1068ee38dff7

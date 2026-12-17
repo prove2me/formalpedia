@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_da.Thm_GlobalTheory_T_baseLocusExponent_le_oscillation_nonTypePrime
 -- name    : GlobalTheory.T.baseLocusExponent_le_oscillation_nonTypePrime
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:55:03.621473+00:00
 -- url     : https://prove2.me/theorems/bcdadac1-e79d-5785-a1b6-009ad5f44ae5

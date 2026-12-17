@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_c3.Thm_GlobalTheory_GrCl_PlanarMap_planar_of_generic
 -- name    : GlobalTheory.GrCl.PlanarMap.planar_of_generic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T20:59:02.304998+00:00
 -- url     : https://prove2.me/theorems/f4c303d7-2e89-5757-ae32-d1828595218d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_0c.Thm_GlobalTheory_CentreCusp_laws_good
 -- name    : GlobalTheory.CentreCusp.laws_good
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:05:57.337831+00:00
 -- url     : https://prove2.me/theorems/e30ce052-8940-504e-bd8a-de3c70e163da

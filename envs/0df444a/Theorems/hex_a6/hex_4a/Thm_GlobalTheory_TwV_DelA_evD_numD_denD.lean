@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_4a.Thm_GlobalTheory_TwV_DelA_evD_numD_denD
 -- name    : GlobalTheory.TwV.DelA.evD_numD_denD
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:42:11.633209+00:00
 -- url     : https://prove2.me/theorems/a64a1f2e-a51f-5391-b07e-f51914b829ea

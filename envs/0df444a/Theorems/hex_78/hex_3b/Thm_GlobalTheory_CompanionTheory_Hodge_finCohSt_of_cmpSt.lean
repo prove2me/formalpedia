@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_3b.Thm_GlobalTheory_CompanionTheory_Hodge_finCohSt_of_cmpSt
 -- name    : GlobalTheory.CompanionTheory.Hodge.finCohSt_of_cmpSt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:08:29.225482+00:00
 -- url     : https://prove2.me/theorems/783bf452-1ec2-540b-b9de-d4335de1081d

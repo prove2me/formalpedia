@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_32.Thm_GlobalTheory_DualLocus_exists_closed_locTriv_noeth
 -- name    : GlobalTheory.DualLocus.exists_closed_locTriv_noeth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T21:56:13.548863+00:00
 -- url     : https://prove2.me/theorems/5032e8c7-7e09-5ac7-92f8-b55d40f6fa55

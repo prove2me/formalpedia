@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_d8.Thm_GlobalTheory_ShFam_Hor_goodPer_of_per
 -- name    : GlobalTheory.ShFam.Hor.goodPer_of_per
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:29:42.495508+00:00
 -- url     : https://prove2.me/theorems/dcd8f4af-a0ac-5dbd-8cbc-0106df7c8f73

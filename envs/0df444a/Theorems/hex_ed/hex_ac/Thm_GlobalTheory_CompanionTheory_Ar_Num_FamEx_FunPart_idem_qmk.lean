@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_ac.Thm_GlobalTheory_CompanionTheory_Ar_Num_FamEx_FunPart_idem_qmk
 -- name    : GlobalTheory.CompanionTheory.Ar.Num.FamEx.FunPart.idem_qmk
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:24:20.570803+00:00
 -- url     : https://prove2.me/theorems/edac776e-0f18-5b71-8068-875b3268365d

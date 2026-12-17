@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_f7.Thm_GlobalTheory_FibreScalar_spMap_chart_appLE_top
 -- name    : GlobalTheory.FibreScalar.spMap_chart_appLE_top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:31:42.019785+00:00
 -- url     : https://prove2.me/theorems/a4f71385-cbbe-5c68-98fe-34acbc82f9ff

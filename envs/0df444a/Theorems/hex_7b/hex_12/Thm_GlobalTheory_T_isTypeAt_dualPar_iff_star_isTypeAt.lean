@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_12.Thm_GlobalTheory_T_isTypeAt_dualPar_iff_star_isTypeAt
 -- name    : GlobalTheory.T.isTypeAt_dualPar_iff_star_isTypeAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:21:21.451559+00:00
 -- url     : https://prove2.me/theorems/7b1204f1-698a-5870-9350-53d6f16ee351

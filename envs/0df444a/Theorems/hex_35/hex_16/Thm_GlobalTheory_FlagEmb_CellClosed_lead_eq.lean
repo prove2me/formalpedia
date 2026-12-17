@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_16.Thm_GlobalTheory_FlagEmb_CellClosed_lead_eq
 -- name    : GlobalTheory.FlagEmb.CellClosed.lead_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T20:11:26.44951+00:00
 -- url     : https://prove2.me/theorems/3516ff30-8445-5fcb-9094-477b69f2e0ad

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_96.Thm_GlobalTheory_SeriesTie_UnivRat_isLevDatum_vecAt
 -- name    : GlobalTheory.SeriesTie.UnivRat.isLevDatum_vecAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T21:28:44.549883+00:00
 -- url     : https://prove2.me/theorems/42961ffb-763f-57f7-9d37-99e545aa3d26

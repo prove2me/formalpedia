@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_17.Thm_GlobalTheory_CuspOrth_cuspFormsBounded
 -- name    : GlobalTheory.CuspOrth.cuspFormsBounded
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-14T05:43:54.597665+00:00
 -- url     : https://prove2.me/theorems/6a17155b-a2e3-5e2b-9f23-317af9038204

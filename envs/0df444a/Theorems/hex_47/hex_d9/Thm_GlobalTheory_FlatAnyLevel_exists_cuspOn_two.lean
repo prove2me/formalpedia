@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_d9.Thm_GlobalTheory_FlatAnyLevel_exists_cuspOn_two
 -- name    : GlobalTheory.FlatAnyLevel.exists_cuspOn_two
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T21:51:57.571911+00:00
 -- url     : https://prove2.me/theorems/47d9ed48-8b49-5eb5-a94d-a838a32d5ede

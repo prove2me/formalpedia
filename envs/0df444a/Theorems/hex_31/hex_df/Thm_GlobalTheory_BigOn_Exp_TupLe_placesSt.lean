@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_df.Thm_GlobalTheory_BigOn_Exp_TupLe_placesSt
 -- name    : GlobalTheory.BigOn.Exp.TupLe.placesSt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T20:18:22.549525+00:00
 -- url     : https://prove2.me/theorems/31df82ef-e5af-5919-9870-5c1efa5fc2ed

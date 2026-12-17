@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_05.Thm_GlobalTheory_ShFam_smoothOn_toCpt_ddc
 -- name    : GlobalTheory.ShFam.smoothOn_toCpt_ddc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T21:05:35.834865+00:00
 -- url     : https://prove2.me/theorems/440554fd-3f63-5c4f-976b-337bde651397

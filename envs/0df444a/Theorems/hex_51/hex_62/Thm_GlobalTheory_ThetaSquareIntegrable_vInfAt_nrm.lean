@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_62.Thm_GlobalTheory_ThetaSquareIntegrable_vInfAt_nrm
 -- name    : GlobalTheory.ThetaSquareIntegrable.vInfAt_nrm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:19:43.649032+00:00
 -- url     : https://prove2.me/theorems/51620f33-f06a-5241-adec-4236e9048c37

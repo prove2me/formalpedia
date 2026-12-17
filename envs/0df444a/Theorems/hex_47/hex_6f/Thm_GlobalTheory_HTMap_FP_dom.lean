@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_6f.Thm_GlobalTheory_HTMap_FP_dom
 -- name    : GlobalTheory.HTMap.FP.dom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:44:13.308643+00:00
 -- url     : https://prove2.me/theorems/476fcb87-7d1b-57f4-b7a7-d9ff5ecfaca6

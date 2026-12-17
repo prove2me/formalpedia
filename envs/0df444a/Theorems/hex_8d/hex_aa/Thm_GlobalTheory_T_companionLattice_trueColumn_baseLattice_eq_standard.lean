@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_aa.Thm_GlobalTheory_T_companionLattice_trueColumn_baseLattice_eq_standard
 -- name    : GlobalTheory.T.companionLattice_trueColumn_baseLattice_eq_standard
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:37:00.818927+00:00
 -- url     : https://prove2.me/theorems/8daa974e-c0f8-50ce-bfdf-ef2d62567d29

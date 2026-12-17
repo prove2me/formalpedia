@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_5a.Thm_GlobalTheory_GenDer_resG_resG
 -- name    : GlobalTheory.GenDer.resG_resG
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:07:55.320232+00:00
 -- url     : https://prove2.me/theorems/8b5ab565-1bca-550b-ad0b-4ae92a4471bc

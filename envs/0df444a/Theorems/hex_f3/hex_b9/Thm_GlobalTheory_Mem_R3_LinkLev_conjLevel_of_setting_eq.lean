@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_b9.Thm_GlobalTheory_Mem_R3_LinkLev_conjLevel_of_setting_eq
 -- name    : GlobalTheory.Mem.R3.LinkLev.conjLevel_of_setting_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:30:52.633653+00:00
 -- url     : https://prove2.me/theorems/f3b98c66-8105-5d9d-9bab-2e57885111f9

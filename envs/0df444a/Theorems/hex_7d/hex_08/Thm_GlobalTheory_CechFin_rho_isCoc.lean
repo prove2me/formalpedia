@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_08.Thm_GlobalTheory_CechFin_rho_isCoc
 -- name    : GlobalTheory.CechFin.rho_isCoc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:28:31.666976+00:00
 -- url     : https://prove2.me/theorems/7d0814c8-a8a3-5c5f-a983-69ecf911bcc3

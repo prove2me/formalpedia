@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_f7.Thm_GlobalTheory_CompanionTheory_Ar_OmLink_tors_trivial
 -- name    : GlobalTheory.CompanionTheory.Ar.OmLink.tors_trivial
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T21:25:52.433468+00:00
 -- url     : https://prove2.me/theorems/42f7a3a5-acf6-5451-81ec-a13c3f01ae51

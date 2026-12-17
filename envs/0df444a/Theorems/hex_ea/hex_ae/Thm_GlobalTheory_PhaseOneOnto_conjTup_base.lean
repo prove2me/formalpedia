@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_ae.Thm_GlobalTheory_PhaseOneOnto_conjTup_base
 -- name    : GlobalTheory.PhaseOneOnto.conjTup_base
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:33:14.792485+00:00
 -- url     : https://prove2.me/theorems/eaae08fc-c41d-54e7-bd2b-3f7ed8af258f

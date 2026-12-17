@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_57.Thm_GlobalTheory_GrCl_gvec_frame
 -- name    : GlobalTheory.GrCl.gvec_frame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T20:42:23.826414+00:00
 -- url     : https://prove2.me/theorems/7957185f-3635-51d2-b7ea-7ca455fd0a16

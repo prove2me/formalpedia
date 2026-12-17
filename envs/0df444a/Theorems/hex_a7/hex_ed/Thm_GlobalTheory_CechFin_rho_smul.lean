@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_ed.Thm_GlobalTheory_CechFin_rho_smul
 -- name    : GlobalTheory.CechFin.rho_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:34:01.101408+00:00
 -- url     : https://prove2.me/theorems/a7edff89-ac66-5d7a-acf7-16a760ef444b

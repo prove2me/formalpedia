@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_c0.Thm_GlobalTheory_T_smooth_pullback_to_frame_domain
 -- name    : GlobalTheory.T.smooth_pullback_to_frame_domain
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T20:04:26.293323+00:00
 -- url     : https://prove2.me/theorems/e3c0cfd9-18f8-50ed-9358-15d9c21df3fc

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_52.Thm_DifferentiableLines_FlagIso_T_bc
 -- name    : DifferentiableLines.FlagIso.T_bc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:17:56.635078+00:00
 -- url     : https://prove2.me/theorems/1752f566-e995-5e89-b0c4-70153aa60625

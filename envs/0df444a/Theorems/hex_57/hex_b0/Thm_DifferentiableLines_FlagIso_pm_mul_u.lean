@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_b0.Thm_DifferentiableLines_FlagIso_pm_mul_u
 -- name    : DifferentiableLines.FlagIso.pm_mul_u
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:37:19.866039+00:00
 -- url     : https://prove2.me/theorems/57b00401-65a3-55bc-b59a-b1c03b29396d

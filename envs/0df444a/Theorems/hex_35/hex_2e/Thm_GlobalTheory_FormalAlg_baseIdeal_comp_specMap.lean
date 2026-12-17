@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_2e.Thm_GlobalTheory_FormalAlg_baseIdeal_comp_specMap
 -- name    : GlobalTheory.FormalAlg.baseIdeal_comp_specMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:44:57.148724+00:00
 -- url     : https://prove2.me/theorems/352e615b-6b80-5888-9825-3a9af235c4e5

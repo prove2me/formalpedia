@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_84.Thm_GlobalTheory_IsogenyQuasiInverse_flat_surjective_geomFibre
 -- name    : GlobalTheory.IsogenyQuasiInverse.flat_surjective_geomFibre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:05:40.844483+00:00
 -- url     : https://prove2.me/theorems/9a845147-39f0-5aa2-888b-9315d95eceee

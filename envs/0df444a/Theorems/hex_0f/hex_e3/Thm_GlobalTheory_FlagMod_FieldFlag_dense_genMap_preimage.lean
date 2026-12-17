@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_e3.Thm_GlobalTheory_FlagMod_FieldFlag_dense_genMap_preimage
 -- name    : GlobalTheory.FlagMod.FieldFlag.dense_genMap_preimage
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T21:41:09.025191+00:00
 -- url     : https://prove2.me/theorems/0fe329ab-b595-53a6-bcba-626c65ef6d16

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_4c.Thm_GlobalTheory_ClearSecB_exists_clear
 -- name    : GlobalTheory.ClearSecB.exists_clear
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:04:54.753667+00:00
 -- url     : https://prove2.me/theorems/394c76ca-0f90-5029-91bc-edae2d909256

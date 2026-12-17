@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_0b.Thm_GlobalTheory_AbsDifferent_one_mem_mul
 -- name    : GlobalTheory.AbsDifferent.one_mem_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:32:41.866488+00:00
 -- url     : https://prove2.me/theorems/be0bae8b-aa92-5618-a7ab-834ce2f0b57b

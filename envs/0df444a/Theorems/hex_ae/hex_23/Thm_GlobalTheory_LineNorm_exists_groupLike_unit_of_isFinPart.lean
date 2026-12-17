@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_23.Thm_GlobalTheory_LineNorm_exists_groupLike_unit_of_isFinPart
 -- name    : GlobalTheory.LineNorm.exists_groupLike_unit_of_isFinPart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:59:31.371626+00:00
 -- url     : https://prove2.me/theorems/ae235a42-f9f7-5e10-92bd-80de330c8cfe

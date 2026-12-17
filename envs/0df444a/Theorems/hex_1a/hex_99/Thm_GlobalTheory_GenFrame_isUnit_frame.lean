@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_99.Thm_GlobalTheory_GenFrame_isUnit_frame
 -- name    : GlobalTheory.GenFrame.isUnit_frame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T21:00:59.4108+00:00
 -- url     : https://prove2.me/theorems/1a9911ed-02af-5dfd-8d6c-723944b11c1c

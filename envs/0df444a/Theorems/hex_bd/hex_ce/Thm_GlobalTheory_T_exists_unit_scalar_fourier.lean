@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_ce.Thm_GlobalTheory_T_exists_unit_scalar_fourier
 -- name    : GlobalTheory.T.exists_unit_scalar_fourier
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:45:37.903548+00:00
 -- url     : https://prove2.me/theorems/bdce6c3c-1833-5edf-a269-7f6a8e30a8c7

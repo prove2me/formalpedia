@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_16.Thm_GlobalTheory_T_unitary_cell_block_normal_form
 -- name    : GlobalTheory.T.unitary_cell_block_normal_form
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:12:27.478171+00:00
 -- url     : https://prove2.me/theorems/421660dc-ef4e-5a87-be97-d1d9ffc07bab

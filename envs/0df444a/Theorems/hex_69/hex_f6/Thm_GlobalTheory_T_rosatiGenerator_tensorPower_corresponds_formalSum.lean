@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_f6.Thm_GlobalTheory_T_rosatiGenerator_tensorPower_corresponds_formalSum
 -- name    : GlobalTheory.T.rosatiGenerator_tensorPower_corresponds_formalSum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:24:48.452156+00:00
 -- url     : https://prove2.me/theorems/69f6b6ea-a5ca-5437-b1a7-dfa8a9f951c2

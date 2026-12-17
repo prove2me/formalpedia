@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_3a.Thm_GlobalTheory_ShFam_Pad_Pull_alg_eq
 -- name    : GlobalTheory.ShFam.Pad.Pull.alg_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:26:32.938298+00:00
 -- url     : https://prove2.me/theorems/543a2a02-d733-5511-a532-8e9b2c406a34

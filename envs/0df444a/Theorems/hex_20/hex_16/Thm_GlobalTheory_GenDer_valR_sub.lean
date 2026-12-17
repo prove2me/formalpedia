@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_16.Thm_GlobalTheory_GenDer_valR_sub
 -- name    : GlobalTheory.GenDer.valR_sub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:43:51.704488+00:00
 -- url     : https://prove2.me/theorems/20165674-4021-53e4-b5f9-0988ebf901ce

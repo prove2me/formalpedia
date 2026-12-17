@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_27.Thm_GlobalTheory_GenericAmpleDvr_triv_theta
 -- name    : GlobalTheory.GenericAmpleDvr.triv_theta
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:20:55.079116+00:00
 -- url     : https://prove2.me/theorems/3f272936-0a52-5491-a2f8-dc64f1b9e9ce

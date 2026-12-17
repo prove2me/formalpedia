@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_8b.Thm_WhitneyEmbedding_immersion_bad_linear_maps_lower_dim_cover
 -- name    : WhitneyEmbedding.immersion_bad_linear_maps_lower_dim_cover
--- status  : Open
+-- status  : Proved
 -- author  : @wojtek_politarczyk
 -- created : 2026-12-16T21:47:10.205583+00:00
 -- url     : https://prove2.me/theorems/aa8bf23a-73f0-54fd-a668-43b0a24f51e0

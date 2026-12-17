@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_82.Thm_GlobalTheory_T_arc_base_uniformizer
 -- name    : GlobalTheory.T.arc_base_uniformizer
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:23:25.957196+00:00
 -- url     : https://prove2.me/theorems/5082e15a-6cd9-5618-b4ed-f3827741258e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_4f.Thm_GlobalTheory_T_stepCharacterLaws_normOneIdeles_of_kernelChain
 -- name    : GlobalTheory.T.stepCharacterLaws_normOneIdeles_of_kernelChain
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:39:35.545653+00:00
 -- url     : https://prove2.me/theorems/2a4fc1b6-dcce-51c1-b5c8-4323ef951784

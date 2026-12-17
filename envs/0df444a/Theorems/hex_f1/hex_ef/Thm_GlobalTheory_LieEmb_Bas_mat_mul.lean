@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_ef.Thm_GlobalTheory_LieEmb_Bas_mat_mul
 -- name    : GlobalTheory.LieEmb.Bas.mat_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T20:24:02.112208+00:00
 -- url     : https://prove2.me/theorems/f1efa75f-ca12-5af3-9b00-4dbd9adb6627

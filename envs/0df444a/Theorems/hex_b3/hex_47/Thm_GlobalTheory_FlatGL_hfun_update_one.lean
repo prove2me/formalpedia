@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_47.Thm_GlobalTheory_FlatGL_hfun_update_one
 -- name    : GlobalTheory.FlatGL.hfun_update_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T20:21:34.716799+00:00
 -- url     : https://prove2.me/theorems/b3472be1-b401-5489-9305-71956829ac3f

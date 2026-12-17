@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_75.Thm_GlobalTheory_ShFam_hodge_gram_eq_riemann
 -- name    : GlobalTheory.ShFam.hodge_gram_eq_riemann
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T20:30:14.313429+00:00
 -- url     : https://prove2.me/theorems/e375a9f9-d3dc-52f9-8d2e-dadec66e77ab

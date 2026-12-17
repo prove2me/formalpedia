@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_30.Thm_GlobalTheory_GrCl_LCrd_frvec_emb_injective
 -- name    : GlobalTheory.GrCl.LCrd.frvec_emb_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:44:13.895689+00:00
 -- url     : https://prove2.me/theorems/8630d93e-f98d-5ee1-b072-4998441eb96f

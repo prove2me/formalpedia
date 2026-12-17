@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_5d.Thm_GlobalTheory_TensorDevissage_of_fg
 -- name    : GlobalTheory.TensorDevissage.of_fg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:23:37.325712+00:00
 -- url     : https://prove2.me/theorems/df5dce97-eb5a-5eb9-af16-e470352ec4de

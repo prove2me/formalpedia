@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_7b.Thm_GlobalTheory_Poinc_LabConst_main
 -- name    : GlobalTheory.Poinc.LabConst.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T21:51:12.009172+00:00
 -- url     : https://prove2.me/theorems/9a7b08e3-af72-5cc1-8747-01d2b246def8

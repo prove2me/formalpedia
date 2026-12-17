@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_91.Thm_GlobalTheory_GoodMetric_LinSubst_topCoeff_C_mul
 -- name    : GlobalTheory.GoodMetric.LinSubst.topCoeff_C_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:23:09.864513+00:00
 -- url     : https://prove2.me/theorems/0d915836-a644-5b6e-bacd-5c0e1ce222b2

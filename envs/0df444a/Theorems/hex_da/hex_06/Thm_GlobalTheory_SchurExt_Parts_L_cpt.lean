@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_06.Thm_GlobalTheory_SchurExt_Parts_L_cpt
 -- name    : GlobalTheory.SchurExt.Parts.L_cpt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T11:26:37.570103+00:00
 -- url     : https://prove2.me/theorems/da0689c4-be6f-58ba-ac07-ce9ef7bef7e0

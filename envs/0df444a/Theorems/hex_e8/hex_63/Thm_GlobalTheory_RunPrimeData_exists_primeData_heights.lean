@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_63.Thm_GlobalTheory_RunPrimeData_exists_primeData_heights
 -- name    : GlobalTheory.RunPrimeData.exists_primeData_heights
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T12:38:27.561394+00:00
 -- url     : https://prove2.me/theorems/e8639c6c-fb98-55c3-a0f0-683980dcc05d

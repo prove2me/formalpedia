@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_53.Thm_GlobalTheory_T_fixes_untwistedTupleData_of_fixes_smallField
 -- name    : GlobalTheory.T.fixes_untwistedTupleData_of_fixes_smallField
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T20:16:42.593815+00:00
 -- url     : https://prove2.me/theorems/3953fffd-2007-576d-9993-39e1160a02a0

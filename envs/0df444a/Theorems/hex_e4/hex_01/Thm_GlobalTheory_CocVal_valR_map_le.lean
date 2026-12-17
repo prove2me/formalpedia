@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_01.Thm_GlobalTheory_CocVal_valR_map_le
 -- name    : GlobalTheory.CocVal.valR_map_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:35:42.670479+00:00
 -- url     : https://prove2.me/theorems/e4012b37-603f-561d-9061-8b27aa06d066

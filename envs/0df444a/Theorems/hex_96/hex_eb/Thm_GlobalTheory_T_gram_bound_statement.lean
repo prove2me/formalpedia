@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_eb.Thm_GlobalTheory_T_gram_bound_statement
 -- name    : GlobalTheory.T.gram_bound_statement
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:42:48.382014+00:00
 -- url     : https://prove2.me/theorems/96eb3940-1260-5749-9bc9-15935fd9d671

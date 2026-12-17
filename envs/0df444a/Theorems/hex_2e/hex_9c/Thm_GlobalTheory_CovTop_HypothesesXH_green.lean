@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_9c.Thm_GlobalTheory_CovTop_HypothesesXH_green
 -- name    : GlobalTheory.CovTop.HypothesesXH.green
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:10:45.185484+00:00
 -- url     : https://prove2.me/theorems/2e9c2ee1-70bc-5936-9cef-24ab14a8d2a7

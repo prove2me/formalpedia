@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_7d.Thm_GlobalTheory_TorRef_hasCones_of_map
 -- name    : GlobalTheory.TorRef.hasCones_of_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:31:50.790143+00:00
 -- url     : https://prove2.me/theorems/cd7db2c7-baa0-5ac0-a1af-d5d7fd07d74b

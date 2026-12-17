@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_78.Thm_GlobalTheory_GoodMetric_LinSubst_topCoeff_prod_X_of_ne
 -- name    : GlobalTheory.GoodMetric.LinSubst.topCoeff_prod_X_of_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:26:39.526277+00:00
 -- url     : https://prove2.me/theorems/9f7884b5-670c-5bd5-bc7a-79f3e73ea023

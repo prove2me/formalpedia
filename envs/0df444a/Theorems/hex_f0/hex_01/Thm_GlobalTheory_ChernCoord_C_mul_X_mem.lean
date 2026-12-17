@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_01.Thm_GlobalTheory_ChernCoord_C_mul_X_mem
 -- name    : GlobalTheory.ChernCoord.C_mul_X_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:27:01.015417+00:00
 -- url     : https://prove2.me/theorems/f0013863-5b28-5a9b-8562-265d25452e7d

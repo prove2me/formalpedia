@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_16.Thm_GlobalTheory_RefSum_refTheta_of_refCore_alt
 -- name    : GlobalTheory.RefSum.refTheta_of_refCore_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:58:37.526247+00:00
 -- url     : https://prove2.me/theorems/3e1695d2-be40-5e9f-b8e6-b441e97f18ad

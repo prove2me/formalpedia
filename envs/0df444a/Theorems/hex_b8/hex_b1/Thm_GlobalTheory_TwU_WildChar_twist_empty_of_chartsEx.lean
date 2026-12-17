@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_b1.Thm_GlobalTheory_TwU_WildChar_twist_empty_of_chartsEx
 -- name    : GlobalTheory.TwU.WildChar.twist_empty_of_chartsEx
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:55:03.645611+00:00
 -- url     : https://prove2.me/theorems/b8b19742-78d5-5297-b48d-bc6eeec21da9

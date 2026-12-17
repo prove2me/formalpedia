@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_27.Thm_GlobalTheory_CompanionTheory_TrivLoc_Rep_isUnit_res_of_le
 -- name    : GlobalTheory.CompanionTheory.TrivLoc.Rep.isUnit_res_of_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:34:05.193498+00:00
 -- url     : https://prove2.me/theorems/65277d12-c0b4-556e-b43d-2d75f5d6ce9b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_5d.Thm_GlobalTheory_T_exists_lieDeterminantLine_ratio_function
 -- name    : GlobalTheory.T.exists_lieDeterminantLine_ratio_function
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:48:33.825962+00:00
 -- url     : https://prove2.me/theorems/405dbc2b-4112-5fb7-86e5-84ecebfd52e7

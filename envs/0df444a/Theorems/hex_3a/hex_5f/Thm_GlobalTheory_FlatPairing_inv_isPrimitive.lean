@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_5f.Thm_GlobalTheory_FlatPairing_inv_isPrimitive
 -- name    : GlobalTheory.FlatPairing.inv_isPrimitive
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:19:59.427099+00:00
 -- url     : https://prove2.me/theorems/3a5f78b2-e6c8-5473-bd1b-faacc61ec38a

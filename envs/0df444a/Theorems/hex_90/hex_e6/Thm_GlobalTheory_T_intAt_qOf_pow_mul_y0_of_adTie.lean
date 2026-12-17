@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_e6.Thm_GlobalTheory_T_intAt_qOf_pow_mul_y0_of_adTie
 -- name    : GlobalTheory.T.intAt_qOf_pow_mul_y0_of_adTie
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:07:01.209487+00:00
 -- url     : https://prove2.me/theorems/90e6e141-ecaa-5e2c-b2d4-43ba2c33137f

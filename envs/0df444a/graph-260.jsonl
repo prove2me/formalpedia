@@ -86561,12 +86561,12 @@
 {"parent": "DynApproxIdx_Main_NativeErrataRoutedWalkStart", "child": "DynApproxIdx_Main_NativeErrataDepthPassSetup", "via": ["statement"]}
 {"parent": "DynApproxIdx_Main_NativeErrataRoutedWalkStart", "child": "DynApproxIdx_Main_NativeErrataJobScatter", "via": ["statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp04_k1732", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.BigOn.ratSt", "child": "Development_AbelianVarietyTheory_Statements_PlaceShiftStatements_SingleIndexPlacesAreTwisted", "via": ["statement"]}
-{"parent": "GlobalTheory.BigOn.ratSt", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_SecondLinkOfWeightRowsStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.BigOn.ratSt", "child": "Formalism.FourierDecayAlt.P.LEx2.L2", "via": ["statement"]}
-{"parent": "GlobalTheory.BigOn.ratSt", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_RationalEstimateStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.BigOn.ratSt", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_TwistedClassSumsRationalOfRayClassFieldsStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.BigOn.ratSt", "child": "Formalism.FourierDecayAlt.P.LEx1.L2", "via": ["statement"]}
+{"parent": "GlobalTheory.BigOn.ratSt", "child": "Development_AbelianVarietyTheory_Statements_PlaceShiftStatements_SingleIndexPlacesAreTwisted", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.BigOn.ratSt", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_SecondLinkOfWeightRowsStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.BigOn.ratSt", "child": "Formalism.FourierDecayAlt.P.LEx2.L2", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.BigOn.ratSt", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_RationalEstimateStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.BigOn.ratSt", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_TwistedClassSumsRationalOfRayClassFieldsStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.BigOn.ratSt", "child": "Formalism.FourierDecayAlt.P.LEx1.L2", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Mem.Col2.AdT.Opn.val_inv_le", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_StepLevelContainsDeepCongruenceAtBadPrime", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Mem.Col2.AdT.Opn.val_inv_le", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_TrueColumnSpacesStandardInFrameCoords", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Mem.Col2.AdT.Opn.val_inv_le", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_LiftsInvOne", "via": ["solution", "statement"]}

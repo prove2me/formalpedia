@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_8c.Thm_GlobalTheory_T_lineBundleIso_pow_multiple_degree_descends_normal
 -- name    : GlobalTheory.T.lineBundleIso_pow_multiple_degree_descends_normal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:26:01.813916+00:00
 -- url     : https://prove2.me/theorems/258c6e55-5921-52d1-9ba5-f26291104606

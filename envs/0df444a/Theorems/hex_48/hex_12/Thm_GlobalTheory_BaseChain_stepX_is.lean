@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_12.Thm_GlobalTheory_BaseChain_stepX_is
 -- name    : GlobalTheory.BaseChain.stepX_is
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:57:59.975488+00:00
 -- url     : https://prove2.me/theorems/4812f2b8-b93e-5184-a897-5dc3fe978778

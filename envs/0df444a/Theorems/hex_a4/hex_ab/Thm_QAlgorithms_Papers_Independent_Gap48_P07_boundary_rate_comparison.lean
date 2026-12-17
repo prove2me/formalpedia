@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_ab.Thm_QAlgorithms_Papers_Independent_Gap48_P07_boundary_rate_comparison
 -- name    : QAlgorithms.Papers.Independent.Gap48.P07.boundary_rate_comparison
--- status  : Open
+-- status  : Proved
 -- author  : @Goku
 -- created : 2026-10-21T21:21:34.348443+00:00
 -- url     : https://prove2.me/theorems/a4ab90b1-8e55-4505-a86a-e1b285f6ad2a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_74.Thm_GlobalTheory_ShFam_Pad_Pull_frame_push
 -- name    : GlobalTheory.ShFam.Pad.Pull.frame_push
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:20:53.43231+00:00
 -- url     : https://prove2.me/theorems/8d742907-4612-502e-9871-df26d3d5eff2

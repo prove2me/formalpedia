@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_19.Thm_PositivityTheory_Xgn_FunctionFamilyIdempotent_mulT_qmk
 -- name    : PositivityTheory.Xgn.FunctionFamilyIdempotent.mulT_qmk
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:38:29.261149+00:00
 -- url     : https://prove2.me/theorems/4f198d02-ad4e-58fb-9c02-54d5941b41ee

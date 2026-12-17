@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_cf.Thm_GlobalTheory_T_exists_holomorphic_descent_punctPolydisc_logCover
 -- name    : GlobalTheory.T.exists_holomorphic_descent_punctPolydisc_logCover
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:35:32.435125+00:00
 -- url     : https://prove2.me/theorems/ebcfd0f5-43dc-51bb-9909-85c547383e40

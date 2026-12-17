@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_89.Thm_GlobalTheory_FlagChain_exists_update
 -- name    : GlobalTheory.FlagChain.exists_update
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:37:12.998394+00:00
 -- url     : https://prove2.me/theorems/1589e8c0-fc19-511a-8a1b-62943173280d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_a7.Thm_GlobalTheory_T_skew_plane_levi_action_formula
 -- name    : GlobalTheory.T.skew_plane_levi_action_formula
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:30:26.241628+00:00
 -- url     : https://prove2.me/theorems/49a74a6e-38f7-56ba-8fcf-c4147a034059

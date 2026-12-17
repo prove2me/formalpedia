@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_ae.Thm_GlobalTheory_GenSpread_gs_res_fn
 -- name    : GlobalTheory.GenSpread.gs_res_fn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:15:23.438135+00:00
 -- url     : https://prove2.me/theorems/e6ae1b33-7f27-52d8-b3c3-82a6d122639d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_39.Thm_GlobalTheory_MinorBound_norm_det_sub_det_le
 -- name    : GlobalTheory.MinorBound.norm_det_sub_det_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T20:25:09.102947+00:00
 -- url     : https://prove2.me/theorems/af3937fe-6b7c-5708-a08b-1151d05ab76d

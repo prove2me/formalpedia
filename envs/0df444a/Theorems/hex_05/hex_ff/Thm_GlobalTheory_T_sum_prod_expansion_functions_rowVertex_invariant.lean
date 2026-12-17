@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_ff.Thm_GlobalTheory_T_sum_prod_expansion_functions_rowVertex_invariant
 -- name    : GlobalTheory.T.sum_prod_expansion_functions_rowVertex_invariant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:50:37.385905+00:00
 -- url     : https://prove2.me/theorems/05ff1446-21a5-5856-a0c4-37b1d187e08a

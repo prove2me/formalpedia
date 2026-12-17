@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_f0.Thm_GlobalTheory_GrCl_Normal_eq_gvec
 -- name    : GlobalTheory.GrCl.Normal.eq_gvec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T20:58:01.018107+00:00
 -- url     : https://prove2.me/theorems/23f0c9ea-f74b-58f6-98e3-df50ba66673e

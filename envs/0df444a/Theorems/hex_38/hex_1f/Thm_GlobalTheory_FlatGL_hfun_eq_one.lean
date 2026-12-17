@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_1f.Thm_GlobalTheory_FlatGL_hfun_eq_one
 -- name    : GlobalTheory.FlatGL.hfun_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T20:21:34.182483+00:00
 -- url     : https://prove2.me/theorems/381f4982-559d-5601-aa86-c35a9bad06d0

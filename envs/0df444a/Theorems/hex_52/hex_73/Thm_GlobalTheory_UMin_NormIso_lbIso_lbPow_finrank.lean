@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_73.Thm_GlobalTheory_UMin_NormIso_lbIso_lbPow_finrank
 -- name    : GlobalTheory.UMin.NormIso.lbIso_lbPow_finrank
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:52:51.969952+00:00
 -- url     : https://prove2.me/theorems/5273bb3a-e1e7-587d-8922-e9b01dac0e77

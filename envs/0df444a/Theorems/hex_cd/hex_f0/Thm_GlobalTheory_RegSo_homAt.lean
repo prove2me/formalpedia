@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_f0.Thm_GlobalTheory_RegSo_homAt
 -- name    : GlobalTheory.RegSo.homAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T20:56:07.179138+00:00
 -- url     : https://prove2.me/theorems/cdf07359-6ed8-5fea-842f-58b64ed7706e

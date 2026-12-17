@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_d4.Thm_GlobalTheory_GradedNorm_Comparable_graded_log_bound
 -- name    : GlobalTheory.GradedNorm.Comparable.graded_log_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T20:11:19.502634+00:00
 -- url     : https://prove2.me/theorems/0cd4e443-783f-5d4e-852c-09c469da21c7

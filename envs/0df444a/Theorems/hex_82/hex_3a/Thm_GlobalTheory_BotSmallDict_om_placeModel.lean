@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_3a.Thm_GlobalTheory_BotSmallDict_om_placeModel
 -- name    : GlobalTheory.BotSmallDict.om_placeModel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:37:44.29071+00:00
 -- url     : https://prove2.me/theorems/823ab0b3-d266-5b5a-a3c8-c05d67188bfa

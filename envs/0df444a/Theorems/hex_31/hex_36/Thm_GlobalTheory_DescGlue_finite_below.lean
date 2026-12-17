@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_36.Thm_GlobalTheory_DescGlue_finite_below
 -- name    : GlobalTheory.DescGlue.finite_below
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:37:15.310588+00:00
 -- url     : https://prove2.me/theorems/3136e2e0-83b6-54c3-b695-73ffcf0d22f5

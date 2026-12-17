@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_e7.Thm_GlobalTheory_InvertIdeal_main
 -- name    : GlobalTheory.InvertIdeal.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:58:34.83868+00:00
 -- url     : https://prove2.me/theorems/36e71720-43c9-5021-8385-6e865caa218a

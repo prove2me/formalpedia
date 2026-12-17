@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_33.Thm_GlobalTheory_GenFrame_exists_generic_frame
 -- name    : GlobalTheory.GenFrame.exists_generic_frame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:14:31.547958+00:00
 -- url     : https://prove2.me/theorems/6e330f53-03dc-5da7-b2fd-c4fdd9fec8dc

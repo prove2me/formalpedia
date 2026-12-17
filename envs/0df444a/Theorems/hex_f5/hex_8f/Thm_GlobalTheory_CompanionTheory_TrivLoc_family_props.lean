@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_8f.Thm_GlobalTheory_CompanionTheory_TrivLoc_family_props
 -- name    : GlobalTheory.CompanionTheory.TrivLoc.family_props
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:37:29.589717+00:00
 -- url     : https://prove2.me/theorems/f58f1607-ee43-57f0-b0bd-873f1bf0ac71

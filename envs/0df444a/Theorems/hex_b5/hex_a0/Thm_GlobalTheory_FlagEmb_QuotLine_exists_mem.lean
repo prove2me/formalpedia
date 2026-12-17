@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_a0.Thm_GlobalTheory_FlagEmb_QuotLine_exists_mem
 -- name    : GlobalTheory.FlagEmb.QuotLine.exists_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T20:21:07.126938+00:00
 -- url     : https://prove2.me/theorems/b5a09fc2-7141-5eb8-87a5-151567f85d42

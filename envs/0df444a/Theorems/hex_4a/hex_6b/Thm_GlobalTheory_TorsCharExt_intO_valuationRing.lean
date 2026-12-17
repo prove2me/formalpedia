@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_6b.Thm_GlobalTheory_TorsCharExt_intO_valuationRing
 -- name    : GlobalTheory.TorsCharExt.intO_valuationRing
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:20:04.757174+00:00
 -- url     : https://prove2.me/theorems/4a6bb1ea-331b-5e91-bd07-049e7e384ca1

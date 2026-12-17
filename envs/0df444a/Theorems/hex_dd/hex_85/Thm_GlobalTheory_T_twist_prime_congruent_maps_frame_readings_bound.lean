@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_85.Thm_GlobalTheory_T_twist_prime_congruent_maps_frame_readings_bound
 -- name    : GlobalTheory.T.twist_prime_congruent_maps_frame_readings_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:08:09.076711+00:00
 -- url     : https://prove2.me/theorems/dd854d3a-8035-5623-a946-b9016be1f3c3

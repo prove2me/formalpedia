@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_bb.Thm_GlobalTheory_CentreCusp_exists_ne_zero_key
 -- name    : GlobalTheory.CentreCusp.exists_ne_zero_key
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T21:49:24.696732+00:00
 -- url     : https://prove2.me/theorems/c5bbb2d1-c566-5805-8705-37ce4a890085

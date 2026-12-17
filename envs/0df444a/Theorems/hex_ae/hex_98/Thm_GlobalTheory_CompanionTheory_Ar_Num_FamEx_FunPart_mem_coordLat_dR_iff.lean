@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_98.Thm_GlobalTheory_CompanionTheory_Ar_Num_FamEx_FunPart_mem_coordLat_dR_iff
 -- name    : GlobalTheory.CompanionTheory.Ar.Num.FamEx.FunPart.mem_coordLat_dR_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:10:06.402966+00:00
 -- url     : https://prove2.me/theorems/ae985063-2e6f-56bc-bfb9-b62a866addb1

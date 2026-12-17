@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_77.Thm_GlobalTheory_ShFam_Pad_Pull_push_tri
 -- name    : GlobalTheory.ShFam.Pad.Pull.push_tri
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:21:59.214379+00:00
 -- url     : https://prove2.me/theorems/e077e041-00d5-58e3-892d-ea9d056a6097

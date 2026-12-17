@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_71.Thm_GlobalTheory_T_placed_bessel_pair_central_alt
 -- name    : GlobalTheory.T.placed_bessel_pair_central_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:10:39.698577+00:00
 -- url     : https://prove2.me/theorems/ca718083-dfe1-50ad-9892-fb0cb14fda53

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_59.Thm_GlobalTheory_CubeNoeth_triv_of_faces
 -- name    : GlobalTheory.CubeNoeth.triv_of_faces
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T21:45:30.968691+00:00
 -- url     : https://prove2.me/theorems/2b59a135-3df9-5180-9f88-9cc9443911aa

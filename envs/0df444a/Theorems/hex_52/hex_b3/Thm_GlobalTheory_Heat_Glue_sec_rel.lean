@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_b3.Thm_GlobalTheory_Heat_Glue_sec_rel
 -- name    : GlobalTheory.Heat.Glue.sec_rel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T21:49:35.450372+00:00
 -- url     : https://prove2.me/theorems/52b3af43-73c1-5c4a-8e67-8f115d6b6126

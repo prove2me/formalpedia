@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_82.Thm_GlobalTheory_T_last_step_character_inverse_type_at_lifts
 -- name    : GlobalTheory.T.last_step_character_inverse_type_at_lifts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:22:32.856378+00:00
 -- url     : https://prove2.me/theorems/6b82681f-a8d2-5190-97eb-aa683a1d3652

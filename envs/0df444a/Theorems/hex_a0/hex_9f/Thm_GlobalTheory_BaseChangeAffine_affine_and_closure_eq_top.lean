@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_9f.Thm_GlobalTheory_BaseChangeAffine_affine_and_closure_eq_top
 -- name    : GlobalTheory.BaseChangeAffine.affine_and_closure_eq_top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T21:59:55.597282+00:00
 -- url     : https://prove2.me/theorems/a09fc92a-fff0-5edc-bf2d-2aa1642f86d9

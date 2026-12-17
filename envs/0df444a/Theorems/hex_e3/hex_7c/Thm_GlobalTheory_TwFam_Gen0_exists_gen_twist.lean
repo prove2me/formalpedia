@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_7c.Thm_GlobalTheory_TwFam_Gen0_exists_gen_twist
 -- name    : GlobalTheory.TwFam.Gen0.exists_gen_twist
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:03:07.224224+00:00
 -- url     : https://prove2.me/theorems/e37cfb13-beb8-5a3f-9c60-0a204ba3422c

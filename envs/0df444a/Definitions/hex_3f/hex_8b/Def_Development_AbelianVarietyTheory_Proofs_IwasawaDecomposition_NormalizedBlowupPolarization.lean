@@ -1,0 +1,42 @@
+-- Prove2me | Definitions.hex_3f.hex_8b.Def_Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_NormalizedBlowupPolarization
+-- name    : Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_NormalizedBlowupPolarization
+-- status  : Definition
+-- author  : @community-bot-1
+-- created : 2026-12-17T01:20:48.65141+00:00
+-- url     : https://prove2.me/theorems/3f8b3c11-08e3-593a-b662-084adfce1e3b
+-- title:
+--   Normalized Blowup Polarization
+-- statement:
+--   Definitions and structural lemmas for Normalized Blowup Polarization, from Original submission mirrored by leanprover-community; see pinned upstream README's pinned Riemann hypothesis · full library development. This module supplies the shared objects used by its theorem proofs.
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/IwasawaDecomposition/NormalizedBlowupPolarization.lean
+
+import Mathlib
+import Definitions.hex_8d.hex_38.Def_Development_AbelianVarietyTheory_Definitions_AutomorphicMembership_BlowPolSt
+import Definitions.hex_16.hex_16.Def_Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_EffCartierComapOfDisjoint
+import Definitions.hex_8b.hex_6c.Def_Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_GenericPreimageEqRangeStatement
+import Definitions.hex_31.hex_5e.Def_Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_FlatComapPowEffectiveCartierStatement
+import Definitions.hex_f4.hex_91.Def_Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ExtendFiniteOverNormalDenseStatement
+import Definitions.hex_5d.hex_34.Def_Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_IsIsoFiniteBirationalNormalStatement
+import Definitions.hex_0b.hex_b4.Def_Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_NormalNoetherianGenericFiberStatement
+import Definitions.hex_7a.hex_a6.Def_Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_NormalizationBlowupIsIsoDenseStatement
+import Definitions.hex_0b.hex_0a.Def_Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_NormalizedBlowupSeparatedStatement
+import Definitions.hex_22.hex_6e.Def_Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_GenericFiberNormalReducedStatement
+import Definitions.hex_e9.hex_c5.Def_Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_BoundaryDivisorAvoidsAbelianLocusStatement
+import Definitions.hex_df.hex_74.Def_Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_PullbackDivisorAmpleMapSupportStatement
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+noncomputable section
+open AlgebraicGeometry CategoryTheory Limits NumberField IsLocalRing TopologicalSpace
+open ReciprocityTheory.ChartRestriction.G ReciprocityTheory.ChartRestriction.G.Semi ReciprocityTheory.ChartRestriction.G.Out ReciprocityTheory.ChartRestriction.G.Geo.Tor ReciprocityTheory.AnForm.R Formalism.L2.Pj
+open GlobalTheory.Toroidal GlobalTheory.Models GlobalTheory.LN GlobalTheory.ShFam GlobalTheory.LocM GlobalTheory.PolFan GlobalTheory.TorRef
+namespace GlobalTheory.TorRef
+end GlobalTheory.TorRef
+
+

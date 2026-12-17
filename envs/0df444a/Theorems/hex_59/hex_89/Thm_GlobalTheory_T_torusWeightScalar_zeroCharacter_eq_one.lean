@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_89.Thm_GlobalTheory_T_torusWeightScalar_zeroCharacter_eq_one
 -- name    : GlobalTheory.T.torusWeightScalar_zeroCharacter_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:34:30.471484+00:00
 -- url     : https://prove2.me/theorems/598949d0-cce7-5527-abc7-4653710c2f42

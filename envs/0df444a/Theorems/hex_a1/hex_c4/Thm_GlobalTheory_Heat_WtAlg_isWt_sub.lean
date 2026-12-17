@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_c4.Thm_GlobalTheory_Heat_WtAlg_isWt_sub
 -- name    : GlobalTheory.Heat.WtAlg.isWt_sub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T21:42:35.196884+00:00
 -- url     : https://prove2.me/theorems/a1c4bf53-7d6d-5098-b004-05f13b271869

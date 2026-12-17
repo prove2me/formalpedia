@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_be.Thm_GlobalTheory_ShFam_MetLaws_co_mul
 -- name    : GlobalTheory.ShFam.MetLaws.co_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T20:59:56.111006+00:00
 -- url     : https://prove2.me/theorems/d5be28b3-b1c3-5fad-b94f-b38ceed382ef

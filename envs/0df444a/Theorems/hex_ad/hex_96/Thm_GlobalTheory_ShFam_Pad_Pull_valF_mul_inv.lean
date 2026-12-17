@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_96.Thm_GlobalTheory_ShFam_Pad_Pull_valF_mul_inv
 -- name    : GlobalTheory.ShFam.Pad.Pull.valF_mul_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:13:03.03123+00:00
 -- url     : https://prove2.me/theorems/ad960c66-b8c9-54e1-955a-b5e27d89bd4c

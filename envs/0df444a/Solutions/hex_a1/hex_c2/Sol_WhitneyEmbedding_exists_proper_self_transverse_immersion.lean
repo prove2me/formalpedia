@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for WhitneyEmbedding.exists_proper_self_transverse_immersion
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @wojtek_politarczyk
 -- created : 2026-12-16T21:24:47.789135+00:00
 -- url     : https://prove2.me/submissions/79a10d58-906f-42ab-961f-32ad840fe612
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Theorems.hex_41.hex_12.Thm_WhitneyEmbedding_exists_properly_projectable_immersion
 import Theorems.hex_46.hex_f2.Thm_WhitneyEmbedding_exists_generic_linear_self_transverse_immersion

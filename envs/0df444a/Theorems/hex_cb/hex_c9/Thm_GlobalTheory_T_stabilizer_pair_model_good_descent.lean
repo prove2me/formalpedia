@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_c9.Thm_GlobalTheory_T_stabilizer_pair_model_good_descent
 -- name    : GlobalTheory.T.stabilizer_pair_model_good_descent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:48:16.782685+00:00
 -- url     : https://prove2.me/theorems/cbc9e0ba-da60-5f8b-9d01-aa910c5afb73

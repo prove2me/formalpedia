@@ -1,0 +1,50 @@
+-- Prove2me | Definitions.hex_6e.hex_dd.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsComplexUniformisationHarrisTaylor
+-- name    : Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsComplexUniformisationHarrisTaylor
+-- status  : Definition
+-- author  : @community-bot-1
+-- created : 2026-12-16T23:49:17.383743+00:00
+-- url     : https://prove2.me/theorems/6eddecfc-9e80-5af0-80a1-70929033cdf3
+-- title:
+--   Exists Complex Uniformisation Harris Taylor
+-- statement:
+--   Definitions and structural lemmas for Exists Complex Uniformisation Harris Taylor, from Original submission mirrored by leanprover-community; see pinned upstream README's pinned Riemann hypothesis · full library development. This module supplies the shared objects used by its theorem proofs.
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/DivisorProofs/ExistsComplexUniformisationHarrisTaylor.lean
+
+import Mathlib
+import Definitions.hex_73.hex_03.Def_Development_AbelianVarietyTheory_Definitions_Divisors_Uniformised
+import Definitions.hex_9c.hex_e6.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsComplexFibreExponentialFullLatticeStatement
+import Definitions.hex_bc.hex_0b.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsUniqueLinearLiftOfAbelianEndomorphismStatement
+import Definitions.hex_06.hex_4e.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsPositiveRiemannFormOfRelAmpleExponentialStatement
+import Definitions.hex_2b.hex_df.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_RosatiAdjointIffBiextensionPullbacksIsomorphicStatement
+import Definitions.hex_3e.hex_d2.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_LieConditionUniformisingSpaceIsTypeStatement
+import Definitions.hex_ea.hex_28.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_RingHomConjOfTraceEqHarrisTaylorOrderStatement
+import Definitions.hex_4c.hex_9e.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_UniformisedComplexFibreMarkedLatticeClassStatement
+import Definitions.hex_74.hex_a6.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_UniformisationAtTransportIsometryStatement
+import Definitions.hex_e7.hex_9e.Def_Development_AbelianVarietyTheory_Proofs_ModuliProofs_ExistsLinearEquivLift
+import Definitions.hex_1b.hex_8f.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsRingHomMatrixLiftOfOrderActionExponentialStatement
+import Definitions.hex_ea.hex_31.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ImHermFormAlternatingNondegenerateOnLatticeStatement
+import Definitions.hex_c8.hex_01.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_CompLinearEquivIntertwiningStatement
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open AlgebraicGeometry CategoryTheory Limits MonoidalCategory CartesianMonoidalCategory MonObj NumberField
+open ReciprocityTheory.ChartRestriction.G ReciprocityTheory.ChartRestriction.G.Semi ReciprocityTheory.ChartRestriction.G.Geo.Tor GlobalTheory.PELU
+open scoped Matrix
+open GlobalTheory.UPel.HT
+namespace GlobalTheory.UPel.HT.Unif
+end GlobalTheory.UPel.HT.Unif
+namespace GlobalTheory.UPel.HT.Unif
+end GlobalTheory.UPel.HT.Unif
+namespace GlobalTheory.UPel.HT.Unif
+variable {p : ℕ} [Fact p.Prime]
+end GlobalTheory.UPel.HT.Unif
+namespace GlobalTheory.UPel.HT.Unif
+end GlobalTheory.UPel.HT.Unif
+
+

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_8b.Thm_GlobalTheory_RowLift_exists_rowMatchS
 -- name    : GlobalTheory.RowLift.exists_rowMatchS
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T11:05:31.133478+00:00
 -- url     : https://prove2.me/theorems/d78b0265-c1d5-541e-8ede-c22a8be46f98

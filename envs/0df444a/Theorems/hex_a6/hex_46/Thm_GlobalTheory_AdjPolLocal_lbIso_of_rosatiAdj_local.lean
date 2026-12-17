@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_46.Thm_GlobalTheory_AdjPolLocal_lbIso_of_rosatiAdj_local
 -- name    : GlobalTheory.AdjPolLocal.lbIso_of_rosatiAdj_local
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T21:47:56.839694+00:00
 -- url     : https://prove2.me/theorems/a6467c8c-c8e6-5df3-bc45-3adba2cd1bc6

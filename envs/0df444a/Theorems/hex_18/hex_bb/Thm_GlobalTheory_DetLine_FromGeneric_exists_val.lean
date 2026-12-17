@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_bb.Thm_GlobalTheory_DetLine_FromGeneric_exists_val
 -- name    : GlobalTheory.DetLine.FromGeneric.exists_val
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:19:46.176285+00:00
 -- url     : https://prove2.me/theorems/18bbe619-f19c-5c0c-b8e9-487bb40b7a08

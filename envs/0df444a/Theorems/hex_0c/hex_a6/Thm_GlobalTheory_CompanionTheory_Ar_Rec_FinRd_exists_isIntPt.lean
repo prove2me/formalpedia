@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_a6.Thm_GlobalTheory_CompanionTheory_Ar_Rec_FinRd_exists_isIntPt
 -- name    : GlobalTheory.CompanionTheory.Ar.Rec.FinRd.exists_isIntPt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T20:49:53.234489+00:00
 -- url     : https://prove2.me/theorems/0ca67c6d-3012-5dad-aa2a-9c5ce16dec30

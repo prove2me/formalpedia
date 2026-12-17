@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_01.Thm_P2M_GlobalTheory_CompanionTheory_CubeModels_model_refine__2dcd438405b8
 -- name    : P2M_GlobalTheory_CompanionTheory_CubeModels_model_refine__2dcd438405b8
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T21:48:38.735601+00:00
 -- url     : https://prove2.me/theorems/48014de3-3778-52a8-88c5-7ac755c95b9f

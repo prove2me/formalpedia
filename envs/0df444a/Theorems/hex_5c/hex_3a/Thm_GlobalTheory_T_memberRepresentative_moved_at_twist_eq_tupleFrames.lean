@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_3a.Thm_GlobalTheory_T_memberRepresentative_moved_at_twist_eq_tupleFrames
 -- name    : GlobalTheory.T.memberRepresentative_moved_at_twist_eq_tupleFrames
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:41:59.722548+00:00
 -- url     : https://prove2.me/theorems/5c3a114d-acf8-545b-b24c-31d85562dabd

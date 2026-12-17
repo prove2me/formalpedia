@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_6b.Thm_GlobalTheory_ThetaFacInf_pure_mem_of_realKer
 -- name    : GlobalTheory.ThetaFacInf.pure_mem_of_realKer
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:24:24.190587+00:00
 -- url     : https://prove2.me/theorems/136b020b-aa4b-56b3-87c9-a4d0f3341407

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_55.Thm_GlobalTheory_OneMapCore_oneMapRowR_of_core
 -- name    : GlobalTheory.OneMapCore.oneMapRowR_of_core
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T08:48:17.60198+00:00
 -- url     : https://prove2.me/theorems/3955c34a-721d-557b-af0a-5b27b334e290

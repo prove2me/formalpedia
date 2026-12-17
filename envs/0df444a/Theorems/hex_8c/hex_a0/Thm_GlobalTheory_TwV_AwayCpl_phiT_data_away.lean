@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_a0.Thm_GlobalTheory_TwV_AwayCpl_phiT_data_away
 -- name    : GlobalTheory.TwV.AwayCpl.phiT_data_away
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:13:29.832667+00:00
 -- url     : https://prove2.me/theorems/8ca0a7c6-e1f4-535f-868d-3f3e242de065

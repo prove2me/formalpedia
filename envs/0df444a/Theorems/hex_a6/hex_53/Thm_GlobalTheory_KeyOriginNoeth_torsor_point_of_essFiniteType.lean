@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_53.Thm_GlobalTheory_KeyOriginNoeth_torsor_point_of_essFiniteType
 -- name    : GlobalTheory.KeyOriginNoeth.torsor_point_of_essFiniteType
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T03:53:01.933156+00:00
 -- url     : https://prove2.me/theorems/a653416f-d31d-5e9a-9571-f2a6d21c0c8a

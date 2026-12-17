@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_9a.Thm_GlobalTheory_Cartier_exists_pullback_cartierDiv
 -- name    : GlobalTheory.Cartier.exists_pullback_cartierDiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T20:40:09.441912+00:00
 -- url     : https://prove2.me/theorems/ce9a6dd3-cfee-526c-862c-bf1a43ae9b89

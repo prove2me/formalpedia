@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_ab.Thm_GlobalTheory_ThK_CuspTransfer_exists_cuspOn_transfer
 -- name    : GlobalTheory.ThK.CuspTransfer.exists_cuspOn_transfer
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:44:54.421039+00:00
 -- url     : https://prove2.me/theorems/dfab01c8-84d6-583f-93b8-4ccca572c93c

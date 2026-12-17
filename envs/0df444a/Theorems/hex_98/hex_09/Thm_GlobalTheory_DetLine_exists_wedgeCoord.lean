@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_09.Thm_GlobalTheory_DetLine_exists_wedgeCoord
 -- name    : GlobalTheory.DetLine.exists_wedgeCoord
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:18:54.915807+00:00
 -- url     : https://prove2.me/theorems/98095893-f725-5468-9f1d-604527270a4e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_ea.Thm_GlobalTheory_CompanionTheory_Ar_Fan_RadicalConeComparison_per_module
 -- name    : GlobalTheory.CompanionTheory.Ar.Fan.RadicalConeComparison.per_module
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:06:06.499909+00:00
 -- url     : https://prove2.me/theorems/d3ea8003-b7b7-5676-a032-b3745c8bc8f9

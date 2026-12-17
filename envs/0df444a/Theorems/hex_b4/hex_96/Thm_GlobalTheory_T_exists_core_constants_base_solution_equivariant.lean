@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_96.Thm_GlobalTheory_T_exists_core_constants_base_solution_equivariant
 -- name    : GlobalTheory.T.exists_core_constants_base_solution_equivariant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T05:28:28.341627+00:00
 -- url     : https://prove2.me/theorems/b496851b-66f6-50df-b485-28540d19f8e4

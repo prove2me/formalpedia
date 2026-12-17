@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_57.Thm_GlobalTheory_HTConst_exists_primitiveRoot
 -- name    : GlobalTheory.HTConst.exists_primitiveRoot
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:44:18.324477+00:00
 -- url     : https://prove2.me/theorems/14579934-e23d-502e-9fbc-75c8c9313b56

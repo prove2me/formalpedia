@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_bc.Thm_GlobalTheory_DualLocus_exists_closed_same
 -- name    : GlobalTheory.DualLocus.exists_closed_same
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T21:48:09.871375+00:00
 -- url     : https://prove2.me/theorems/10bc9e77-3218-531d-bb29-8038e78b042e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_76.Thm_GlobalTheory_AddFib_exists_chart
 -- name    : GlobalTheory.AddFib.exists_chart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:21:54.768655+00:00
 -- url     : https://prove2.me/theorems/0376e92a-f27d-5176-a4ca-178c01c3ef96

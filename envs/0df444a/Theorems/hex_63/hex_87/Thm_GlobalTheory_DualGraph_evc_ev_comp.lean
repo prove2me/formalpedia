@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_87.Thm_GlobalTheory_DualGraph_evc_ev_comp
 -- name    : GlobalTheory.DualGraph.evc_ev_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:30:52.907212+00:00
 -- url     : https://prove2.me/theorems/6387ca3d-beb4-5a24-8236-078c4384119b

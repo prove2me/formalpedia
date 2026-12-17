@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_7c.Thm_GlobalTheory_FlatModel_EigSpan_le_span_of_casimir
 -- name    : GlobalTheory.FlatModel.EigSpan.le_span_of_casimir
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T20:55:01.729795+00:00
 -- url     : https://prove2.me/theorems/337c3288-127a-573f-aafb-00a7f7657756

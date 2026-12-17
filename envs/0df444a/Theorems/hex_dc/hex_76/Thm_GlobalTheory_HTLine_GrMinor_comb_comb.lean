@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_76.Thm_GlobalTheory_HTLine_GrMinor_comb_comb
 -- name    : GlobalTheory.HTLine.GrMinor.comb_comb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T21:52:26.869917+00:00
 -- url     : https://prove2.me/theorems/dc7677a3-f01c-5d28-b81f-6e8dae98b60b

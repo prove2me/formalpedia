@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_6c.Thm_GlobalTheory_LiftTrans_isLift_trans
 -- name    : GlobalTheory.LiftTrans.isLift_trans
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:12:37.345416+00:00
 -- url     : https://prove2.me/theorems/b86c4d23-ddc3-5187-a1fd-8ce43feea2b8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_89.Thm_GlobalTheory_FracPt_valR_spMap_const
 -- name    : GlobalTheory.FracPt.valR_spMap_const
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:44:42.410006+00:00
 -- url     : https://prove2.me/theorems/4c8974c6-f9bc-5fe3-92ca-3b68df0151dc

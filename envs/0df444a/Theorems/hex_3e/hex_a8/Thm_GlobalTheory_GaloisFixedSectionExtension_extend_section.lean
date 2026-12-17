@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_a8.Thm_GlobalTheory_GaloisFixedSectionExtension_extend_section
 -- name    : GlobalTheory.GaloisFixedSectionExtension.extend_section
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:13:09.407482+00:00
 -- url     : https://prove2.me/theorems/3ea8b4d5-8f5a-5492-a5e8-5a24767cf8f0

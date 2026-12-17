@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_16.Thm_GlobalTheory_ShFam_Pad_Pull_exists_open_lift
 -- name    : GlobalTheory.ShFam.Pad.Pull.exists_open_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:21:46.81779+00:00
 -- url     : https://prove2.me/theorems/79165521-d42e-5070-b9b0-be9d1c7b0220

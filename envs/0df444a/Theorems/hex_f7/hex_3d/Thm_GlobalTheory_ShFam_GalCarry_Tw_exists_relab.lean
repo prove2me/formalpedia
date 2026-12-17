@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_3d.Thm_GlobalTheory_ShFam_GalCarry_Tw_exists_relab
 -- name    : GlobalTheory.ShFam.GalCarry.Tw.exists_relab
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T21:24:45.291785+00:00
 -- url     : https://prove2.me/theorems/f73db0a7-6b03-5daa-9577-183bc354d780

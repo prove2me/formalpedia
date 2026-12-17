@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_34.Thm_GlobalTheory_DiagWeil_weilIs_diag_lam
 -- name    : GlobalTheory.DiagWeil.weilIs_diag_lam
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:33:46.396904+00:00
 -- url     : https://prove2.me/theorems/343459ba-bb2d-5be4-a7fc-691db4cbda41

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_c1.Thm_GlobalTheory_FlatModel_unitChartAt_of_dvd
 -- name    : GlobalTheory.FlatModel.unitChartAt_of_dvd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T20:27:02.591567+00:00
 -- url     : https://prove2.me/theorems/bfc1cbd6-d3c2-5c03-9c34-8a330fcab6cd

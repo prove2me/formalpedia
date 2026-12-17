@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_25.Thm_GlobalTheory_HTIndex_iSup_map_span
 -- name    : GlobalTheory.HTIndex.iSup_map_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:22:02.547461+00:00
 -- url     : https://prove2.me/theorems/34258af3-40b1-5893-81c0-e8ea58d37d23

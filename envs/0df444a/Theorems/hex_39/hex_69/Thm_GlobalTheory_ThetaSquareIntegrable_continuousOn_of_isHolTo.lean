@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_69.Thm_GlobalTheory_ThetaSquareIntegrable_continuousOn_of_isHolTo
 -- name    : GlobalTheory.ThetaSquareIntegrable.continuousOn_of_isHolTo
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:31:09.004076+00:00
 -- url     : https://prove2.me/theorems/396971aa-df6b-54a7-8173-443348cde5ec

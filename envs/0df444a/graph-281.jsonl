@@ -24174,15 +24174,15 @@
 {"parent": "FourCubes.Minimum.linear_intersection_missing_slot", "child": "FourCubesMinimum_FourCubes_Forward", "via": ["solution", "statement"]}
 {"parent": "FourCubes.Minimum.linear_intersection_missing_slot", "child": "FourCubesMinimum_FourCubes_MinimumIntersection", "via": ["solution", "statement"]}
 {"parent": "FourCubes.Minimum.linear_intersection_missing_slot", "child": "FourCubes.Minimum.missing_slot_forces_vanishing", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.DefiniteBC.GoodModel.cuspReadG_iff_cuspReadT", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ClsLocEqOfIsLocComp", "via": ["statement"]}
-{"parent": "GlobalTheory.DefiniteBC.GoodModel.cuspReadG_iff_cuspReadT", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_GaloisCohomology__NotIsComplementaryProductAbsPow_fc185338c5a132da", "via": ["statement"]}
-{"parent": "GlobalTheory.DefiniteBC.GoodModel.cuspReadG_iff_cuspReadT", "child": "Development_AbelianVarietyTheory_Definitions_NonGaloisDescent_DivisibleGroupTowerCompatibility", "via": ["statement"]}
-{"parent": "GlobalTheory.DefiniteBC.GoodModel.cuspReadG_iff_cuspReadT", "child": "GlobalTheory.LocalData.isLocalField", "via": ["statement"]}
-{"parent": "GlobalTheory.DefiniteBC.GoodModel.cuspReadG_iff_cuspReadT", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ExistsIsLocCompAndIsLocLoc", "via": ["statement"]}
-{"parent": "GlobalTheory.DefiniteBC.GoodModel.cuspReadG_iff_cuspReadT", "child": "Development_AbelianVarietyTheory_Definitions_NonGaloisDescent_CGTrueT", "via": ["statement"]}
-{"parent": "GlobalTheory.DefiniteBC.GoodModel.cuspReadG_iff_cuspReadT", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_AutomorphicFormsFiniteGL", "via": ["statement"]}
-{"parent": "GlobalTheory.DefiniteBC.GoodModel.cuspReadG_iff_cuspReadT", "child": "Development_AbelianVarietyTheory_Definitions_NonGaloisDescent_CuspReadGIffCuspReadT", "via": ["statement"]}
-{"parent": "GlobalTheory.DefiniteBC.GoodModel.cuspReadG_iff_cuspReadT", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_CuspReadTOfCuspRead", "via": ["statement"]}
+{"parent": "GlobalTheory.DefiniteBC.GoodModel.cuspReadG_iff_cuspReadT", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ClsLocEqOfIsLocComp", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.DefiniteBC.GoodModel.cuspReadG_iff_cuspReadT", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_GaloisCohomology__NotIsComplementaryProductAbsPow_fc185338c5a132da", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.DefiniteBC.GoodModel.cuspReadG_iff_cuspReadT", "child": "Development_AbelianVarietyTheory_Definitions_NonGaloisDescent_DivisibleGroupTowerCompatibility", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.DefiniteBC.GoodModel.cuspReadG_iff_cuspReadT", "child": "GlobalTheory.LocalData.isLocalField", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.DefiniteBC.GoodModel.cuspReadG_iff_cuspReadT", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ExistsIsLocCompAndIsLocLoc", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.DefiniteBC.GoodModel.cuspReadG_iff_cuspReadT", "child": "Development_AbelianVarietyTheory_Definitions_NonGaloisDescent_CGTrueT", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.DefiniteBC.GoodModel.cuspReadG_iff_cuspReadT", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_AutomorphicFormsFiniteGL", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.DefiniteBC.GoodModel.cuspReadG_iff_cuspReadT", "child": "Development_AbelianVarietyTheory_Definitions_NonGaloisDescent_CuspReadGIffCuspReadT", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.DefiniteBC.GoodModel.cuspReadG_iff_cuspReadT", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_CuspReadTOfCuspRead", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp15_k3830", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp15_k3623", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_RTensorEqZeroOfRestrictAffineInf", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_NormalFibresCharUnitStatement", "via": ["statement"]}
@@ -26455,16 +26455,16 @@
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp15_k2850", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp15_k3262", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp19_k2892", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.T.cuspForm_sqIntegrable_and_isDiscrete_splitCentre", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_CuspFormSqIntegrableAndIsDiscreteSplitCentreStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.T.cuspForm_sqIntegrable_and_isDiscrete_splitCentre", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_GaloisCohomology__SquareIntegrableSegment_bbefeb6d10c2f3c2", "via": ["statement"]}
-{"parent": "GlobalTheory.T.cuspForm_sqIntegrable_and_isDiscrete_splitCentre", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_CuspFormSqIntegrableAndIsDiscreteSplitCentre", "via": ["statement"]}
-{"parent": "GlobalTheory.T.cuspForm_sqIntegrable_and_isDiscrete_splitCentre", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_GaloisCohomology__LanglandsMultisegments_3817ea712472a9cc", "via": ["statement"]}
-{"parent": "GlobalTheory.T.cuspForm_sqIntegrable_and_isDiscrete_splitCentre", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_GaloisCohomology__IsComplementaryProductOfIsCuspidal_082c08aa1e1eebec", "via": ["statement"]}
-{"parent": "GlobalTheory.T.cuspForm_sqIntegrable_and_isDiscrete_splitCentre", "child": "GlobalTheory.LocalData.isLocalField", "via": ["statement"]}
-{"parent": "GlobalTheory.T.cuspForm_sqIntegrable_and_isDiscrete_splitCentre", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_GaloisCohomology__CuspidalMultiplicityOne_80fc95ebdfa5d9f7", "via": ["statement"]}
-{"parent": "GlobalTheory.T.cuspForm_sqIntegrable_and_isDiscrete_splitCentre", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_OfIsBaseChange", "via": ["statement"]}
-{"parent": "GlobalTheory.T.cuspForm_sqIntegrable_and_isDiscrete_splitCentre", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_IsSquareIntegrableAutomorphicSpace", "via": ["statement"]}
-{"parent": "GlobalTheory.T.cuspForm_sqIntegrable_and_isDiscrete_splitCentre", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_GaloisCohomology__StandardCosocleGL_b40d423be58a90da", "via": ["statement"]}
+{"parent": "GlobalTheory.T.cuspForm_sqIntegrable_and_isDiscrete_splitCentre", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_CuspFormSqIntegrableAndIsDiscreteSplitCentreStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.cuspForm_sqIntegrable_and_isDiscrete_splitCentre", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_GaloisCohomology__SquareIntegrableSegment_bbefeb6d10c2f3c2", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.cuspForm_sqIntegrable_and_isDiscrete_splitCentre", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_CuspFormSqIntegrableAndIsDiscreteSplitCentre", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.cuspForm_sqIntegrable_and_isDiscrete_splitCentre", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_GaloisCohomology__LanglandsMultisegments_3817ea712472a9cc", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.cuspForm_sqIntegrable_and_isDiscrete_splitCentre", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_GaloisCohomology__IsComplementaryProductOfIsCuspidal_082c08aa1e1eebec", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.cuspForm_sqIntegrable_and_isDiscrete_splitCentre", "child": "GlobalTheory.LocalData.isLocalField", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.cuspForm_sqIntegrable_and_isDiscrete_splitCentre", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_GaloisCohomology__CuspidalMultiplicityOne_80fc95ebdfa5d9f7", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.cuspForm_sqIntegrable_and_isDiscrete_splitCentre", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_OfIsBaseChange", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.cuspForm_sqIntegrable_and_isDiscrete_splitCentre", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_IsSquareIntegrableAutomorphicSpace", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.cuspForm_sqIntegrable_and_isDiscrete_splitCentre", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_GaloisCohomology__StandardCosocleGL_b40d423be58a90da", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp19_k2446", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp19_k1792", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp19_k3432", "child": "GoldbachSieve", "via": ["solution", "statement"]}
@@ -28698,16 +28698,16 @@
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_KeyValueUnitTraitsOfUniformisedTraits", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsIsoCancelPulledBundlesGermsStatement", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_KeyValueUnitTraitsOfUniformisedTraits", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsRescaledIsoPreservingRigidificationStatement", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_KeyValueUnitTraitsOfUniformisedTraits", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_ValCalc", "via": ["statement"]}
-{"parent": "GlobalTheory.CuspSchur.schur", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_CuspidalRepEndomorphismScalarSchur", "via": ["statement"]}
-{"parent": "GlobalTheory.CuspSchur.schur", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_GaloisCohomology__SquareIntegrableSegment_bbefeb6d10c2f3c2", "via": ["statement"]}
-{"parent": "GlobalTheory.CuspSchur.schur", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_GaloisCohomology__LanglandsMultisegments_3817ea712472a9cc", "via": ["statement"]}
-{"parent": "GlobalTheory.CuspSchur.schur", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_GaloisCohomology__IsComplementaryProductOfIsCuspidal_082c08aa1e1eebec", "via": ["statement"]}
-{"parent": "GlobalTheory.CuspSchur.schur", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ExistsIsLocCompAndIsLocLoc", "via": ["statement"]}
-{"parent": "GlobalTheory.CuspSchur.schur", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_AutomorphicFormsFiniteGL", "via": ["statement"]}
-{"parent": "GlobalTheory.CuspSchur.schur", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_OfIsBaseChange", "via": ["statement"]}
-{"parent": "GlobalTheory.CuspSchur.schur", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_IsSquareIntegrableAutomorphicSpace", "via": ["statement"]}
-{"parent": "GlobalTheory.CuspSchur.schur", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_GaloisCohomology__CuspidalMultiplicityOne_80fc95ebdfa5d9f7", "via": ["statement"]}
-{"parent": "GlobalTheory.CuspSchur.schur", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_GaloisCohomology__StandardCosocleGL_b40d423be58a90da", "via": ["statement"]}
+{"parent": "GlobalTheory.CuspSchur.schur", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_CuspidalRepEndomorphismScalarSchur", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CuspSchur.schur", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_GaloisCohomology__SquareIntegrableSegment_bbefeb6d10c2f3c2", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CuspSchur.schur", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_GaloisCohomology__LanglandsMultisegments_3817ea712472a9cc", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CuspSchur.schur", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_GaloisCohomology__IsComplementaryProductOfIsCuspidal_082c08aa1e1eebec", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CuspSchur.schur", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ExistsIsLocCompAndIsLocLoc", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CuspSchur.schur", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_AutomorphicFormsFiniteGL", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CuspSchur.schur", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_OfIsBaseChange", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CuspSchur.schur", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_IsSquareIntegrableAutomorphicSpace", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CuspSchur.schur", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_GaloisCohomology__CuspidalMultiplicityOne_80fc95ebdfa5d9f7", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CuspSchur.schur", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_GaloisCohomology__StandardCosocleGL_b40d423be58a90da", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp15_k3169", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp19_k2316", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "POLY.MvPolynomial.WeakHilbertProperty.holdsOnSubprogressions_forall_not_isRoot_of_irreducible", "child": "TauCeti_NumberTheory_ArithmeticDirichletSeries_NaturalDensity", "via": ["solution", "statement"]}
@@ -29735,13 +29735,13 @@
 {"parent": "RamanujanLostNotebook.PartI.entry_6_2_2", "child": "RamanujanLostNotebook_PartI_shared_qPochInf", "via": ["solution", "statement"]}
 {"parent": "RamanujanLostNotebook.PartI.entry_6_2_2", "child": "RamanujanLostNotebook_PartI_ch06_ch6Term", "via": ["solution", "statement"]}
 {"parent": "RamanujanLostNotebook.PartI.entry_6_2_2", "child": "RamanujanLostNotebook_PartI_ch06_ch6G", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.T.central_adapted_element_property", "child": "Formalism.FourierDecayAlt.P.MAx2.R2.hT", "via": ["statement"]}
-{"parent": "GlobalTheory.T.central_adapted_element_property", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_CentralAdaptedElementPropertyStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.T.central_adapted_element_property", "child": "Formalism.L2.Forms.Frames.IsON.tr", "via": ["statement"]}
-{"parent": "GlobalTheory.T.central_adapted_element_property", "child": "Development_AbelianVarietyTheory_Definitions_LatticeFrames_PlacedBy", "via": ["statement"]}
-{"parent": "GlobalTheory.T.central_adapted_element_property", "child": "Formalism.FourierDecayAlt.P.LEx2.L2", "via": ["statement"]}
-{"parent": "GlobalTheory.T.central_adapted_element_property", "child": "Formalism.FourierDecayAlt.P.LEx1.L2", "via": ["statement"]}
-{"parent": "GlobalTheory.T.central_adapted_element_property", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_CentralAdaptedElementProperty", "via": ["statement"]}
+{"parent": "GlobalTheory.T.central_adapted_element_property", "child": "Formalism.FourierDecayAlt.P.MAx2.R2.hT", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.central_adapted_element_property", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_CentralAdaptedElementPropertyStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.central_adapted_element_property", "child": "Formalism.L2.Forms.Frames.IsON.tr", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.central_adapted_element_property", "child": "Development_AbelianVarietyTheory_Definitions_LatticeFrames_PlacedBy", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.central_adapted_element_property", "child": "Formalism.FourierDecayAlt.P.LEx2.L2", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.central_adapted_element_property", "child": "Formalism.FourierDecayAlt.P.LEx1.L2", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.central_adapted_element_property", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_CentralAdaptedElementProperty", "via": ["solution", "statement"]}
 {"parent": "ABCleanBridgeV2", "child": "TG16_SecondNumerics", "via": ["statement"]}
 {"parent": "ABCleanBridgeV2", "child": "Helfgott_ArcCounting", "via": ["statement"]}
 {"parent": "ABCleanBridgeV2", "child": "TG27C3Pub", "via": ["statement"]}

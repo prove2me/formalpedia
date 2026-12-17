@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_de.Thm_GlobalTheory_HodgeCech_isLB_detAff
 -- name    : GlobalTheory.HodgeCech.isLB_detAff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:43:13.942428+00:00
 -- url     : https://prove2.me/theorems/76de09b2-5b38-512e-b8ea-af49c2852dd2

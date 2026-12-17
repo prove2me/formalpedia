@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_6e.Thm_GlobalTheory_CompanionTheory_PerfModels_exists_sys
 -- name    : GlobalTheory.CompanionTheory.PerfModels.exists_sys
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:37:09.790479+00:00
 -- url     : https://prove2.me/theorems/d66e4dc9-838c-52f5-b2cb-08b89342bc42

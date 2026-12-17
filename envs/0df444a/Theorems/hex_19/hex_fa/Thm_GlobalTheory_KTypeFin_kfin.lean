@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_fa.Thm_GlobalTheory_KTypeFin_kfin
 -- name    : GlobalTheory.KTypeFin.kfin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T03:39:03.542215+00:00
 -- url     : https://prove2.me/theorems/19fa2f17-a6d3-507e-afd4-946aac1daf30

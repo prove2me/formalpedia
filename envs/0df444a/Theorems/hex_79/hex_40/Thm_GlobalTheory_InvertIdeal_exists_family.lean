@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_40.Thm_GlobalTheory_InvertIdeal_exists_family
 -- name    : GlobalTheory.InvertIdeal.exists_family
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:06:05.344193+00:00
 -- url     : https://prove2.me/theorems/7940749e-7d66-5a2e-9903-7fadc43e86e7

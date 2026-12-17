@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_9b.Thm_GlobalTheory_T_abelianScheme_oneFormFrame_and_primitiveOneForms
 -- name    : GlobalTheory.T.abelianScheme_oneFormFrame_and_primitiveOneForms
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:25:55.036555+00:00
 -- url     : https://prove2.me/theorems/089b3fd2-a05f-53d2-9307-fda809f4a7f2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_bb.Thm_GlobalTheory_T_trueColumns_realData_spec
 -- name    : GlobalTheory.T.trueColumns_realData_spec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:14:57.282185+00:00
 -- url     : https://prove2.me/theorems/e4bb0d56-bf0f-5482-b495-eddd269f39fd

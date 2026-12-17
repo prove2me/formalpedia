@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_ab.Thm_GlobalTheory_KerPhase_small_le_bigF
 -- name    : GlobalTheory.KerPhase.small_le_bigF
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:01:15.681814+00:00
 -- url     : https://prove2.me/theorems/18abe93d-4a4b-509a-be4d-d646b44507e5

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_d3.Thm_GlobalTheory_GrassKernel_mk_liftChern_truncChern
 -- name    : GlobalTheory.GrassKernel.mk_liftChern_truncChern
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:43:33.271415+00:00
 -- url     : https://prove2.me/theorems/6dd30b3e-a0c3-50e4-9de5-0b76238fe53e

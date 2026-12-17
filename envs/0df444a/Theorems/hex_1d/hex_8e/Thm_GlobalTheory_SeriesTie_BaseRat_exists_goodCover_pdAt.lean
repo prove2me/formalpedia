@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_8e.Thm_GlobalTheory_SeriesTie_BaseRat_exists_goodCover_pdAt
 -- name    : GlobalTheory.SeriesTie.BaseRat.exists_goodCover_pdAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T21:20:53.616483+00:00
 -- url     : https://prove2.me/theorems/1d8ebad6-592b-55bb-b27e-aa378390f7ca

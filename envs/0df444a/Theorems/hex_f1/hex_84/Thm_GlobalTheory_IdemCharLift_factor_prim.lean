@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_84.Thm_GlobalTheory_IdemCharLift_factor_prim
 -- name    : GlobalTheory.IdemCharLift.factor_prim
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T21:00:22.845913+00:00
 -- url     : https://prove2.me/theorems/f1849288-a5a7-5466-af64-cc25d9c10fc8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_f8.Thm_GlobalTheory_T_birigidified_bundle_kernel_killed_of_complex_points
 -- name    : GlobalTheory.T.birigidified_bundle_kernel_killed_of_complex_points
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:31:51.364+00:00
 -- url     : https://prove2.me/theorems/25f894bd-b61f-5e1e-b886-ffe870c113d3

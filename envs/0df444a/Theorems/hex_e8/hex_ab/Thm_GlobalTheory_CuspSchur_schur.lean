@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_ab.Thm_GlobalTheory_CuspSchur_schur
 -- name    : GlobalTheory.CuspSchur.schur
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-14T05:48:04.843815+00:00
 -- url     : https://prove2.me/theorems/e8ab476d-43ae-503c-a7c7-723416a78ae3

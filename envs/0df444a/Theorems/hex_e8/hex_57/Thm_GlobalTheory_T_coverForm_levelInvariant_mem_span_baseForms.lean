@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_57.Thm_GlobalTheory_T_coverForm_levelInvariant_mem_span_baseForms
 -- name    : GlobalTheory.T.coverForm_levelInvariant_mem_span_baseForms
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T03:31:04.143182+00:00
 -- url     : https://prove2.me/theorems/e857e378-b407-5785-9794-231a9138511d

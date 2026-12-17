@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_5b.Thm_GlobalTheory_BalProj_actMat_ringHom
 -- name    : GlobalTheory.BalProj.actMat_ringHom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:36:12.784785+00:00
 -- url     : https://prove2.me/theorems/ac5b4b3a-f7ab-52e3-be9c-879407c8cbb7

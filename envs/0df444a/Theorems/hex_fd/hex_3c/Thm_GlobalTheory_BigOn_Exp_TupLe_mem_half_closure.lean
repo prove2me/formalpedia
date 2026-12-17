@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_3c.Thm_GlobalTheory_BigOn_Exp_TupLe_mem_half_closure
 -- name    : GlobalTheory.BigOn.Exp.TupLe.mem_half_closure
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T20:25:12.067006+00:00
 -- url     : https://prove2.me/theorems/fd3c3e93-e191-5607-83dc-8f132969ff89

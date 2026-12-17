@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_67.Thm_GlobalTheory_GenDer_germ_resG
 -- name    : GlobalTheory.GenDer.germ_resG
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:43:38.474803+00:00
 -- url     : https://prove2.me/theorems/d067287f-53a6-5044-a252-73258e930d04

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_ab.Thm_GlobalTheory_FlatAnyLevel_holSub0_le_span_cusp_upto
 -- name    : GlobalTheory.FlatAnyLevel.holSub0_le_span_cusp_upto
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:14:23.504437+00:00
 -- url     : https://prove2.me/theorems/67ab3fc0-ec11-5bc8-80ea-78ec3cce682e

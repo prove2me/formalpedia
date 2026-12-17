@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_d0.Thm_GlobalTheory_ShFam_Pad_NModel_picSymPull_mem_symDeg
 -- name    : GlobalTheory.ShFam.Pad.NModel.picSymPull_mem_symDeg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T20:45:38.665337+00:00
 -- url     : https://prove2.me/theorems/86d05af6-bb95-5dfd-baf6-21580cb7fa9e

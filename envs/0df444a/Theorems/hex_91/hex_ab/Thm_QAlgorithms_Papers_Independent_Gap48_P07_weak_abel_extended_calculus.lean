@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_ab.Thm_QAlgorithms_Papers_Independent_Gap48_P07_weak_abel_extended_calculus
 -- name    : QAlgorithms.Papers.Independent.Gap48.P07.weak_abel_extended_calculus
--- status  : Open
+-- status  : Proved
 -- author  : @Goku
 -- created : 2026-10-21T21:14:54.190861+00:00
 -- url     : https://prove2.me/theorems/91ab2351-4d0c-4973-9cda-65f00ebc36fa

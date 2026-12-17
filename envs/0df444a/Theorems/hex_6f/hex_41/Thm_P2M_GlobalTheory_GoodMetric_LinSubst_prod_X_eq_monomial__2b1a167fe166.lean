@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_41.Thm_P2M_GlobalTheory_GoodMetric_LinSubst_prod_X_eq_monomial__2b1a167fe166
 -- name    : P2M_GlobalTheory_GoodMetric_LinSubst_prod_X_eq_monomial__2b1a167fe166
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:27:25.528085+00:00
 -- url     : https://prove2.me/theorems/6f4178b9-93bd-508c-bb53-a4a6050d2ed7

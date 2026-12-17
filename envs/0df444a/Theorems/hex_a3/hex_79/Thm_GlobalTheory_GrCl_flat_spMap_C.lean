@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_79.Thm_GlobalTheory_GrCl_flat_spMap_C
 -- name    : GlobalTheory.GrCl.flat_spMap_C
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:44:31.577461+00:00
 -- url     : https://prove2.me/theorems/a3798e86-88b3-5369-9d9e-1deac4fb7966

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_85.Thm_GlobalTheory_T_norm_tauLineBundleCoordinate_eq_exp
 -- name    : GlobalTheory.T.norm_tauLineBundleCoordinate_eq_exp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:19:06.039816+00:00
 -- url     : https://prove2.me/theorems/ae85bf4f-8209-55f3-a00d-ecddb2869e4f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_c2.Thm_GlobalTheory_CompanionTheory_Ar_Num_FamEx_FunPart_exists_qmk
 -- name    : GlobalTheory.CompanionTheory.Ar.Num.FamEx.FunPart.exists_qmk
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:41:00.389958+00:00
 -- url     : https://prove2.me/theorems/4bc2687a-9101-52ea-9e95-2d006003eec3

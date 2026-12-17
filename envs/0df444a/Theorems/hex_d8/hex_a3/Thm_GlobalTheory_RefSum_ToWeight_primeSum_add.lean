@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_a3.Thm_GlobalTheory_RefSum_ToWeight_primeSum_add
 -- name    : GlobalTheory.RefSum.ToWeight.primeSum_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:40:14.842602+00:00
 -- url     : https://prove2.me/theorems/d8a3aeb1-a82f-5a49-9723-85bfacd86a7c

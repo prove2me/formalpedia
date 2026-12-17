@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_32.Thm_GlobalTheory_LieEmb_co_vAt_map
 -- name    : GlobalTheory.LieEmb.co_vAt_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T20:14:23.064113+00:00
 -- url     : https://prove2.me/theorems/70325b1a-af54-5c54-972f-72b7e7464a60

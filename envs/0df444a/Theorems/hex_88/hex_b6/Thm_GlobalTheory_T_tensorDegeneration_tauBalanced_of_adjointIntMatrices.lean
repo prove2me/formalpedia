@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_b6.Thm_GlobalTheory_T_tensorDegeneration_tauBalanced_of_adjointIntMatrices
 -- name    : GlobalTheory.T.tensorDegeneration_tauBalanced_of_adjointIntMatrices
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-14T06:04:49.032632+00:00
 -- url     : https://prove2.me/theorems/88b65b95-6bb3-54c5-923c-b4051ca02ca1

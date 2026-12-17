@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_0c.Thm_GlobalTheory_DblVac_gen_diag_anti
 -- name    : GlobalTheory.DblVac.gen_diag_anti
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T08:08:24.286746+00:00
 -- url     : https://prove2.me/theorems/510c841d-1699-52f5-ac7d-2ee1e7d5caf1

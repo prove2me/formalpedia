@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_d2.Thm_GlobalTheory_GrCl_gvec_initSpan
 -- name    : GlobalTheory.GrCl.gvec_initSpan
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T21:02:00.802692+00:00
 -- url     : https://prove2.me/theorems/18d2055b-e413-5d61-bb0d-1e30bafa25ec

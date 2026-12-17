@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_33.Thm_GlobalTheory_ChernCoord_chernPoly_isHomogeneous
 -- name    : GlobalTheory.ChernCoord.chernPoly_isHomogeneous
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:35:54.37158+00:00
 -- url     : https://prove2.me/theorems/7f333348-80a9-528f-b20b-70289c44fb93

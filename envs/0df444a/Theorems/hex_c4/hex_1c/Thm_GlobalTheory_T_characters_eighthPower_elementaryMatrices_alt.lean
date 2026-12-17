@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_1c.Thm_GlobalTheory_T_characters_eighthPower_elementaryMatrices_alt
 -- name    : GlobalTheory.T.characters_eighthPower_elementaryMatrices_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:33:56.375525+00:00
 -- url     : https://prove2.me/theorems/c41ccfd4-46b6-5c4f-9add-794ecb1d3d5a

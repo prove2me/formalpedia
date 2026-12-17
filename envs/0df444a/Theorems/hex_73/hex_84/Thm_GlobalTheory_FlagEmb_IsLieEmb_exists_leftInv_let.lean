@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_84.Thm_GlobalTheory_FlagEmb_IsLieEmb_exists_leftInv_let
 -- name    : GlobalTheory.FlagEmb.IsLieEmb.exists_leftInv_let
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T21:28:18.041289+00:00
 -- url     : https://prove2.me/theorems/7384261b-9938-5ccc-8a60-5e0b2088c6a3

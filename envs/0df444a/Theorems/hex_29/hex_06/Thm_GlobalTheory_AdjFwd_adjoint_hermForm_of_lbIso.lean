@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_06.Thm_GlobalTheory_AdjFwd_adjoint_hermForm_of_lbIso
 -- name    : GlobalTheory.AdjFwd.adjoint_hermForm_of_lbIso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:36:21.044493+00:00
 -- url     : https://prove2.me/theorems/29061085-e574-583d-8a63-6bcaf80694de

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_d4.Thm_GlobalTheory_T_pullback_model_arc_integral
 -- name    : GlobalTheory.T.pullback_model_arc_integral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:19:13.301471+00:00
 -- url     : https://prove2.me/theorems/b0d40f08-f132-5291-951a-77a54ffa01c9

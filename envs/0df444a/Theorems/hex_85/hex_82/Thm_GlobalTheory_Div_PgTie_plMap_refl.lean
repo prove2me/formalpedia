@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_82.Thm_GlobalTheory_Div_PgTie_plMap_refl
 -- name    : GlobalTheory.Div.PgTie.plMap_refl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:44:11.780103+00:00
 -- url     : https://prove2.me/theorems/85825ed0-71cc-56e6-bad9-fb8d41c92373

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_e7.Thm_GlobalTheory_TwistRat_Right_exists_root_one
 -- name    : GlobalTheory.TwistRat.Right.exists_root_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:45:44.469655+00:00
 -- url     : https://prove2.me/theorems/99e703fb-832a-5a47-9045-d3fed8a69598

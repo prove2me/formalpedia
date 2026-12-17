@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_b6.Thm_GlobalTheory_FlatModel_eq_one_of_isGrpPullback
 -- name    : GlobalTheory.FlatModel.eq_one_of_isGrpPullback
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:15:59.375947+00:00
 -- url     : https://prove2.me/theorems/efb632a3-57cd-5a0c-af1d-d8cf52d44d5e

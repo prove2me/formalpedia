@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_b5.Thm_GlobalTheory_DescGlue_finite_of_overPrime
 -- name    : GlobalTheory.DescGlue.finite_of_overPrime
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:43:58.03982+00:00
 -- url     : https://prove2.me/theorems/f8b53872-aa88-5125-b2bc-3e7e1ff3ad34

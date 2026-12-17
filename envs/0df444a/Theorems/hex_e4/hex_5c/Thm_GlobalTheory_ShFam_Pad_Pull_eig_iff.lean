@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_5c.Thm_GlobalTheory_ShFam_Pad_Pull_eig_iff
 -- name    : GlobalTheory.ShFam.Pad.Pull.eig_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:09:02.986168+00:00
 -- url     : https://prove2.me/theorems/e45c76aa-1f17-5304-9add-1f17724304ee

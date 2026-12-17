@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_44.Thm_GlobalTheory_FlatModel_cmpSt_holds
 -- name    : GlobalTheory.FlatModel.cmpSt_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:55:56.013921+00:00
 -- url     : https://prove2.me/theorems/8244ca09-e1df-5521-98c2-651419720037

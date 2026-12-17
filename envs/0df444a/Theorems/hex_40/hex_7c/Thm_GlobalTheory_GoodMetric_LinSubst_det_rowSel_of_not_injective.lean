@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_7c.Thm_GlobalTheory_GoodMetric_LinSubst_det_rowSel_of_not_injective
 -- name    : GlobalTheory.GoodMetric.LinSubst.det_rowSel_of_not_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:27:13.31848+00:00
 -- url     : https://prove2.me/theorems/407cdaf2-eb78-53d8-b395-4be090e2e75a

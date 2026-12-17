@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_28.Thm_GlobalTheory_FlagMod_FieldFlag_isOpenMap_cbase
 -- name    : GlobalTheory.FlagMod.FieldFlag.isOpenMap_cbase
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:12:10.3525+00:00
 -- url     : https://prove2.me/theorems/ed28c0bd-41b5-5cc4-a3b5-e6ecfcff0aa6

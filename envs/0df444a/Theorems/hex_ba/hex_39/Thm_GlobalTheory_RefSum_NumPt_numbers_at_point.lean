@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_39.Thm_GlobalTheory_RefSum_NumPt_numbers_at_point
 -- name    : GlobalTheory.RefSum.NumPt.numbers_at_point
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:10:16.167283+00:00
 -- url     : https://prove2.me/theorems/ba3957c0-5fbc-526e-8ca1-12c90f037d48

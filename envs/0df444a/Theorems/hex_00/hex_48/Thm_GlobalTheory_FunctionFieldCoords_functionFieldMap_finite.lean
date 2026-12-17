@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_48.Thm_GlobalTheory_FunctionFieldCoords_functionFieldMap_finite
 -- name    : GlobalTheory.FunctionFieldCoords.functionFieldMap_finite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:16:20.542565+00:00
 -- url     : https://prove2.me/theorems/00487dbd-7070-58b0-acf0-f8886889587a

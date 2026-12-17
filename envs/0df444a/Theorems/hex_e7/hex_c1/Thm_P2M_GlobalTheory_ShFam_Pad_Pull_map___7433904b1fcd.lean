@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_c1.Thm_P2M_GlobalTheory_ShFam_Pad_Pull_map___7433904b1fcd
 -- name    : P2M_GlobalTheory_ShFam_Pad_Pull_map___7433904b1fcd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:20:39.079743+00:00
 -- url     : https://prove2.me/theorems/e7c1a876-ad67-5430-a684-3a4527aef434

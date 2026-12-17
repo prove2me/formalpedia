@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_3c.Thm_GlobalTheory_Heat_IsInv_isWt
 -- name    : GlobalTheory.Heat.IsInv.isWt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T21:43:31.94659+00:00
 -- url     : https://prove2.me/theorems/833c9e02-b499-5b91-99b5-cfb369b13c51

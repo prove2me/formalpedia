@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_b6.Thm_GlobalTheory_TypeConj_isTypeAt_dualPar_iff
 -- name    : GlobalTheory.TypeConj.isTypeAt_dualPar_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:51:45.554715+00:00
 -- url     : https://prove2.me/theorems/3fb6b5be-809d-5a5f-9301-2a40ed5d47fc

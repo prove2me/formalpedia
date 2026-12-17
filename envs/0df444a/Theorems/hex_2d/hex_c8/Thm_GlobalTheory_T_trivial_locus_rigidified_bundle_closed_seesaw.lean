@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_c8.Thm_GlobalTheory_T_trivial_locus_rigidified_bundle_closed_seesaw
 -- name    : GlobalTheory.T.trivial_locus_rigidified_bundle_closed_seesaw
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:41:24.823173+00:00
 -- url     : https://prove2.me/theorems/2dc84fad-4822-5e87-9694-61d2604697f5

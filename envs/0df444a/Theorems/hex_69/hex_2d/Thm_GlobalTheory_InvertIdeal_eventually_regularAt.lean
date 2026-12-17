@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_2d.Thm_GlobalTheory_InvertIdeal_eventually_regularAt
 -- name    : GlobalTheory.InvertIdeal.eventually_regularAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:22:23.04402+00:00
 -- url     : https://prove2.me/theorems/692d9933-2577-5658-94fd-3a80892bd63b

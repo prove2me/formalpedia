@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_62.Thm_GlobalTheory_CompanionTheory_Ar_BT_Tors_Ext_exists_isPullback_cover
 -- name    : GlobalTheory.CompanionTheory.Ar.BT.Tors.Ext.exists_isPullback_cover
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T20:53:50.811498+00:00
 -- url     : https://prove2.me/theorems/5162a7f2-a592-59d2-86c3-ced476a1390e

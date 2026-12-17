@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_8b.Thm_GlobalTheory_FlagPush_exists_isPull
 -- name    : GlobalTheory.FlagPush.exists_isPull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T21:58:44.946612+00:00
 -- url     : https://prove2.me/theorems/fb8b904f-490b-5622-bb4c-7ed8244525df

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_97.Thm_GlobalTheory_FourierDescent_values_identity
 -- name    : GlobalTheory.FourierDescent.values_identity
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:16:04.772483+00:00
 -- url     : https://prove2.me/theorems/ec97dad0-7f5f-5e2e-84e9-ed8b4c833cde

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_9e.Thm_GlobalTheory_CompanionTheory_Ar_PairIsoK_twTan_pre
 -- name    : GlobalTheory.CompanionTheory.Ar.PairIsoK.twTan_pre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:36:48.734818+00:00
 -- url     : https://prove2.me/theorems/bb9ec7ec-cae1-5793-bb0c-3b1e0f813bef

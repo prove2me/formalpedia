@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_1c.Thm_GlobalTheory_CompanionTheory_ZUnf_NormalRow_normal_form
 -- name    : GlobalTheory.CompanionTheory.ZUnf.NormalRow.normal_form
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T11:54:29.143481+00:00
 -- url     : https://prove2.me/theorems/371cdc02-0424-5863-a348-174942cbc3c8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_45.Thm_GlobalTheory_ThK_ConeEuler_coneInf_schwartz_pol
 -- name    : GlobalTheory.ThK.ConeEuler.coneInf_schwartz_pol
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:37:32.377629+00:00
 -- url     : https://prove2.me/theorems/5745f7f4-fb85-5b04-9e11-573dc1ff7a9c

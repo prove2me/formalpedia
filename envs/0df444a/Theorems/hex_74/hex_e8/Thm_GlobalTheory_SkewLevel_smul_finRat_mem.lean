@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_e8.Thm_GlobalTheory_SkewLevel_smul_finRat_mem
 -- name    : GlobalTheory.SkewLevel.smul_finRat_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T20:52:46.924193+00:00
 -- url     : https://prove2.me/theorems/74e8198c-219c-5fd3-a6ab-93379ea1bde2

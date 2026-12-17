@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_85.Thm_GlobalTheory_T_complexPoints_nonempty_dense_variety
 -- name    : GlobalTheory.T.complexPoints_nonempty_dense_variety
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:05:43.055631+00:00
 -- url     : https://prove2.me/theorems/9b85e723-a88d-5f48-a21b-698c68067ecc

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_d1.Thm_GlobalTheory_CechFin_rho_zero
 -- name    : GlobalTheory.CechFin.rho_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:34:42.816478+00:00
 -- url     : https://prove2.me/theorems/e3d1917d-e971-52c8-a4d5-1bde4bdb5c61

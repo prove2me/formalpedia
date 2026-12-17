@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_15.Thm_GlobalTheory_ConnUnit_constFn_eps_sq
 -- name    : GlobalTheory.ConnUnit.constFn_eps_sq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:10:59.031985+00:00
 -- url     : https://prove2.me/theorems/a215392a-6a84-557b-b21a-c34f07da18ce

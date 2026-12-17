@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_a6.Thm_GlobalTheory_ShFam_Pad_Pull_affineOpenChart_comp_structure_eq_spMap
 -- name    : GlobalTheory.ShFam.Pad.Pull.affineOpenChart_comp_structure_eq_spMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:19:34.753999+00:00
 -- url     : https://prove2.me/theorems/f5a67790-99d3-5036-b87b-7b365b3deb36

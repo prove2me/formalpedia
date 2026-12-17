@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_f6.Thm_GlobalTheory_T_periodLinearAlgebra_hodgeSequence_exact
 -- name    : GlobalTheory.T.periodLinearAlgebra_hodgeSequence_exact
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:59:05.045388+00:00
 -- url     : https://prove2.me/theorems/06f67cf0-7677-577e-8a6d-0407807a20ba

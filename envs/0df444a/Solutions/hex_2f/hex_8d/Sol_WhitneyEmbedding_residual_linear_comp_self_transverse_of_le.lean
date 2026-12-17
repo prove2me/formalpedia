@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for WhitneyEmbedding.residual_linear_comp_self_transverse_of_le
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @wojtek_politarczyk
 -- created : 2026-12-16T22:13:32.134727+00:00
 -- url     : https://prove2.me/submissions/27eaa40b-f15b-4338-9cca-be1c03448e9a
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Theorems.hex_2d.hex_b1.Thm_WhitneyEmbedding_self_transverse_bad_linear_maps_critical_value_cover
 import Theorems.hex_d3.hex_f5.Thm_WhitneyEmbedding_residual_regular_value_of_equidim

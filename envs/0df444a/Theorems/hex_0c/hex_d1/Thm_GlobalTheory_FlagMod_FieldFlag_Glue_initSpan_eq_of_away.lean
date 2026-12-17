@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_d1.Thm_GlobalTheory_FlagMod_FieldFlag_Glue_initSpan_eq_of_away
 -- name    : GlobalTheory.FlagMod.FieldFlag.Glue.initSpan_eq_of_away
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T21:43:33.57653+00:00
 -- url     : https://prove2.me/theorems/0cd1abe2-09fd-5b89-8a60-52deee4543e6

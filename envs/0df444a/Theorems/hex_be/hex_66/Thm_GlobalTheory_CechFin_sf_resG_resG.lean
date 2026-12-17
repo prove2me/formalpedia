@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_66.Thm_GlobalTheory_CechFin_sf_resG_resG
 -- name    : GlobalTheory.CechFin.sf_resG_resG
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:44:01.712618+00:00
 -- url     : https://prove2.me/theorems/be66c923-d8c7-54d8-bc68-e161aa1614a7

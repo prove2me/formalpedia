@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_42.Thm_GlobalTheory_CovTop_VolUp_log_mass_le
 -- name    : GlobalTheory.CovTop.VolUp.log_mass_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T12:03:22.391323+00:00
 -- url     : https://prove2.me/theorems/bc4298d6-64f3-5a9b-adef-bc469240f454

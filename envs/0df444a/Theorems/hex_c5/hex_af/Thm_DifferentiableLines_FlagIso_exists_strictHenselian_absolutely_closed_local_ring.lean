@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_af.Thm_DifferentiableLines_FlagIso_exists_strictHenselian_absolutely_closed_local_ring
 -- name    : DifferentiableLines.FlagIso.exists_strictHenselian_absolutely_closed_local_ring
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:31:44.180433+00:00
 -- url     : https://prove2.me/theorems/c5af2385-fa29-54bf-8527-d4f14765517a

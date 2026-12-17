@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_06.Thm_GlobalTheory_DetLine_frameCover_univ
 -- name    : GlobalTheory.DetLine.frameCover_univ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:10:00.73891+00:00
 -- url     : https://prove2.me/theorems/1606f557-5469-592a-99fb-10d4289b8583

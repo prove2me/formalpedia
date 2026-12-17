@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_e1.Thm_GlobalTheory_FlagMod_FieldFlag_map_valF_eq_ev
 -- name    : GlobalTheory.FlagMod.FieldFlag.map_valF_eq_ev
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T21:58:41.763482+00:00
 -- url     : https://prove2.me/theorems/c2e1e301-7a29-55a8-809a-36dff45a91a8

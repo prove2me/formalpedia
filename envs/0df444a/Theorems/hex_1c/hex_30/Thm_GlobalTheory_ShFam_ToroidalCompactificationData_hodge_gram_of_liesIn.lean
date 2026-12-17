@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_30.Thm_GlobalTheory_ShFam_ToroidalCompactificationData_hodge_gram_of_liesIn
 -- name    : GlobalTheory.ShFam.ToroidalCompactificationData.hodge_gram_of_liesIn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T20:38:56.279201+00:00
 -- url     : https://prove2.me/theorems/1c30684d-3e24-57ee-bfb8-88daa1e8b15c

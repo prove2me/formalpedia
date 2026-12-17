@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_c2.Thm_GlobalTheory_CompanionTheory_TrivLoc_Rep_exists_ideal_on_basicOpen
 -- name    : GlobalTheory.CompanionTheory.TrivLoc.Rep.exists_ideal_on_basicOpen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:37:10.335942+00:00
 -- url     : https://prove2.me/theorems/4fc28c39-fde2-524b-a0bb-e369342e6f84

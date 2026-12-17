@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_89.Thm_GlobalTheory_ResW_exists_satFam_of_isDiscrete
 -- name    : GlobalTheory.ResW.exists_satFam_of_isDiscrete
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-14T05:46:37.762505+00:00
 -- url     : https://prove2.me/theorems/2d89763e-95df-574e-b09f-a73700b09718

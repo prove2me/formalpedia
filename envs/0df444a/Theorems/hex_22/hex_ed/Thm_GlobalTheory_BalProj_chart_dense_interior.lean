@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_ed.Thm_GlobalTheory_BalProj_chart_dense_interior
 -- name    : GlobalTheory.BalProj.chart_dense_interior
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:36:24.36298+00:00
 -- url     : https://prove2.me/theorems/22ed1132-ced5-54c2-a46c-04a3fce0512c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_11.Thm_GlobalTheory_ThetaSquareIntegrable_ofReal_re_nrm
 -- name    : GlobalTheory.ThetaSquareIntegrable.ofReal_re_nrm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:21:35.591114+00:00
 -- url     : https://prove2.me/theorems/ab11185b-f2ca-5069-972a-d5d0dc9b12e7

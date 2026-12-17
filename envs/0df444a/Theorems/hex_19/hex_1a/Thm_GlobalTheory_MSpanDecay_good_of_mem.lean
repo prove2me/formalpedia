@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_1a.Thm_GlobalTheory_MSpanDecay_good_of_mem
 -- name    : GlobalTheory.MSpanDecay.good_of_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-14T06:05:37.49967+00:00
 -- url     : https://prove2.me/theorems/191aac4b-9a6e-509c-baba-7732b6e4556b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_b4.Thm_GlobalTheory_CechCmp_cmp_of_isCocycle
 -- name    : GlobalTheory.CechCmp.cmp_of_isCocycle
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:17:42.963676+00:00
 -- url     : https://prove2.me/theorems/45b4ce39-b409-5b25-842d-7ea71dd2d243

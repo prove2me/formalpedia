@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_3d.Thm_GlobalTheory_Mem_Top_Bl_WPt_extraTied_col
 -- name    : GlobalTheory.Mem.Top.Bl.WPt.extraTied_col
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:10:42.709978+00:00
 -- url     : https://prove2.me/theorems/3d3d0e60-3831-5536-9696-6d1015e1d339

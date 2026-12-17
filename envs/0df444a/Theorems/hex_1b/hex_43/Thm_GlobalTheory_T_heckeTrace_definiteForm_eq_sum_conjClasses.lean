@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_43.Thm_GlobalTheory_T_heckeTrace_definiteForm_eq_sum_conjClasses
 -- name    : GlobalTheory.T.heckeTrace_definiteForm_eq_sum_conjClasses
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:03:51.255381+00:00
 -- url     : https://prove2.me/theorems/1b434fdd-a5fa-5f80-aa9c-52bf4f6dfb5c

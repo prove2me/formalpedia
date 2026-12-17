@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_56.Thm_GlobalTheory_CompanionTheory_TrivLoc_Rep_exists_basicOpen_le
 -- name    : GlobalTheory.CompanionTheory.TrivLoc.Rep.exists_basicOpen_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:27:28.878275+00:00
 -- url     : https://prove2.me/theorems/f856914f-8934-5e9a-859a-d433133e9c64

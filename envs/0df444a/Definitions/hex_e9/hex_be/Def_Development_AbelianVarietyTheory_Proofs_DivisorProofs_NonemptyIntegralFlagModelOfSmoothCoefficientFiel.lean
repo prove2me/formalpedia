@@ -1,0 +1,43 @@
+-- Prove2me | Definitions.hex_e9.hex_be.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_NonemptyIntegralFlagModelOfSmoothCoefficientFiel
+-- name    : Development_AbelianVarietyTheory_Proofs_DivisorProofs_NonemptyIntegralFlagModelOfSmoothCoefficientFiel
+-- status  : Definition
+-- author  : @community-bot-1
+-- created : 2026-12-17T00:21:43.89843+00:00
+-- url     : https://prove2.me/theorems/e9be6d3b-612b-5eba-9ed7-1d9bf81ccda0
+-- title:
+--   Nonempty Integral Flag Model Of Smooth Coefficient Fiel
+-- statement:
+--   Definitions and structural lemmas for Nonempty Integral Flag Model Of Smooth Coefficient Fiel, from Original submission mirrored by leanprover-community; see pinned upstream README's pinned Riemann hypothesis · full library development. This module supplies the shared objects used by its theorem proofs.
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/DivisorProofs/NonemptyIntegralFlagModelOfSmoothCoefficientFiel.lean
+
+import Mathlib
+import Definitions.hex_7a.hex_71.Def_Development_AbelianVarietyTheory_Definitions_Divisors_NonemptyCuspFrame
+import Definitions.hex_f3.hex_0b.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_EqSpMapEv
+import Definitions.hex_74.hex_9f.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsEigenChartAffineOpenWithinStatement
+import Definitions.hex_42.hex_af.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsEigenbundleFrameAffineAtlasStatement
+import Definitions.hex_01.hex_7f.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_EigenbundleFrameAffineAtlasIsFlagFrameCoverStatement
+import Definitions.hex_11.hex_68.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsProperNormalFlagSchemeOfAffineCoverStatement
+import Definitions.hex_a4.hex_20.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_FlagCellsFramesTriangularStatement
+import Definitions.hex_52.hex_a5.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_FlagCellFramesLastStepEigenmodulesStatement
+import Definitions.hex_45.hex_ea.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_DenseFlagBundlePreimageModuliStatement
+import Definitions.hex_07.hex_50.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_FlagBundlePointsEqOfSameStepsLocalRingStatement
+import Definitions.hex_45.hex_28.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_SpecHomExtOfLocalizationsAtAllPrimesStatement
+import Definitions.hex_6a.hex_31.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsFlagCellContainingFramedPointStatement
+import Definitions.hex_8a.hex_44.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsFlagBundlePointCarryingOfLocalStatement
+import Definitions.hex_47.hex_e2.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_FlatToSpecFieldStatement
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open AlgebraicGeometry CategoryTheory TopologicalSpace Limits NumberField ReciprocityTheory.ChartRestriction.G ReciprocityTheory.ChartRestriction.G.Semi ReciprocityTheory.ChartRestriction.G.Geo.Tor Formalism.L2.Pj GlobalTheory.Reg GlobalTheory.FlagEmb GlobalTheory.ProjSpace GlobalTheory.FlagMod GlobalTheory.FlagMod.FieldFlag
+open GlobalTheory.FlagMod.LowRank (ECh Proj str)
+noncomputable section
+namespace GlobalTheory.FlagMod.FieldFlag
+end GlobalTheory.FlagMod.FieldFlag
+
+

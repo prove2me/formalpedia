@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_98.Thm_GlobalTheory_FlatPairing_resS_trace_mul
 -- name    : GlobalTheory.FlatPairing.resS_trace_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:21:26.784949+00:00
 -- url     : https://prove2.me/theorems/9f989e2f-45cf-5175-a9f7-5c0d1fe349e6

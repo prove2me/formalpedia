@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_dd.Thm_GlobalTheory_Heat_CoeffWt_exists_isLieBasis
 -- name    : GlobalTheory.Heat.CoeffWt.exists_isLieBasis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:21:28.259488+00:00
 -- url     : https://prove2.me/theorems/4ddd86ec-e8b0-595c-b971-528d35a43ae9

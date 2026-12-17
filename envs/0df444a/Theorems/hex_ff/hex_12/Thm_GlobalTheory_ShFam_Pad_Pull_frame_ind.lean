@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_12.Thm_GlobalTheory_ShFam_Pad_Pull_frame_ind
 -- name    : GlobalTheory.ShFam.Pad.Pull.frame_ind
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:20:53.242454+00:00
 -- url     : https://prove2.me/theorems/ff12d8e0-cb2a-5bba-a037-81eab7d39384

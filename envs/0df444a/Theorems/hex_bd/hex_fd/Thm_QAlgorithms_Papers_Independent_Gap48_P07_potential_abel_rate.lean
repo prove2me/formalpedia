@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_fd.Thm_QAlgorithms_Papers_Independent_Gap48_P07_potential_abel_rate
 -- name    : QAlgorithms.Papers.Independent.Gap48.P07.potential_abel_rate
--- status  : Open
+-- status  : Proved
 -- author  : @Goku
 -- created : 2026-10-21T21:22:04.550341+00:00
 -- url     : https://prove2.me/theorems/bdfd0ca8-61c8-45d5-97a7-7034ddc0b42d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_8d.Thm_GlobalTheory_FlagEmb_span_plk_uvec_eq_top
 -- name    : GlobalTheory.FlagEmb.span_plk_uvec_eq_top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T20:21:47.530024+00:00
 -- url     : https://prove2.me/theorems/a88d2636-3c7a-5a99-873d-261e2a745e30

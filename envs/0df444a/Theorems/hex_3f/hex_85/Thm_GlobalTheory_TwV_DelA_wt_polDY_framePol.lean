@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_85.Thm_GlobalTheory_TwV_DelA_wt_polDY_framePol
 -- name    : GlobalTheory.TwV.DelA.wt_polDY_framePol
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T08:31:35.377199+00:00
 -- url     : https://prove2.me/theorems/3f8556cd-bac3-587d-92d8-b9d0b22a4e6f

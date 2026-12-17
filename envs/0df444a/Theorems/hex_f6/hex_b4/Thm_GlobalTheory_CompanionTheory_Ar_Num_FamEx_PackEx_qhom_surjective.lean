@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_b4.Thm_GlobalTheory_CompanionTheory_Ar_Num_FamEx_PackEx_qhom_surjective
 -- name    : GlobalTheory.CompanionTheory.Ar.Num.FamEx.PackEx.qhom_surjective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:07:50.350267+00:00
 -- url     : https://prove2.me/theorems/f6b49935-06ca-5461-be66-72ac1dec8125

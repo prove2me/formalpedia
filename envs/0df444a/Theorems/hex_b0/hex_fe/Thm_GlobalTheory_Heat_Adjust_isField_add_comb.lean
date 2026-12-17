@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_fe.Thm_GlobalTheory_Heat_Adjust_isField_add_comb
 -- name    : GlobalTheory.Heat.Adjust.isField_add_comb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:17:45.809714+00:00
 -- url     : https://prove2.me/theorems/b0fe06e1-30aa-5379-bfcb-56a80d96d574

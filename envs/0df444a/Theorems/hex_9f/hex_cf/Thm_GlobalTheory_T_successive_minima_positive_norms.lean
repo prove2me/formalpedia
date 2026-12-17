@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_cf.Thm_GlobalTheory_T_successive_minima_positive_norms
 -- name    : GlobalTheory.T.successive_minima_positive_norms
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T20:05:24.477631+00:00
 -- url     : https://prove2.me/theorems/9fcf868a-016b-5ae3-be75-596110421e97

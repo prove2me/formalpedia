@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_98.Thm_GlobalTheory_LocM_StepFrame_exists_select
 -- name    : GlobalTheory.LocM.StepFrame.exists_select
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T20:59:54.020486+00:00
 -- url     : https://prove2.me/theorems/db986b58-922f-5419-9e37-4ba7a087096e

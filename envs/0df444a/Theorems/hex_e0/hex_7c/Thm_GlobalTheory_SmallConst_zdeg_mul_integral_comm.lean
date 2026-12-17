@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_7c.Thm_GlobalTheory_SmallConst_zdeg_mul_integral_comm
 -- name    : GlobalTheory.SmallConst.zdeg_mul_integral_comm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:11:16.869583+00:00
 -- url     : https://prove2.me/theorems/e07c7ace-69a7-5582-ab6b-72e57c75c332

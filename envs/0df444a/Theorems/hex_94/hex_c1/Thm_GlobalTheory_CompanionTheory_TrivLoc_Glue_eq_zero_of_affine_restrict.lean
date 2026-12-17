@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_c1.Thm_GlobalTheory_CompanionTheory_TrivLoc_Glue_eq_zero_of_affine_restrict
 -- name    : GlobalTheory.CompanionTheory.TrivLoc.Glue.eq_zero_of_affine_restrict
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:38:53.869467+00:00
 -- url     : https://prove2.me/theorems/94c12c1f-d5c4-56ba-8b88-4d0bae88e929

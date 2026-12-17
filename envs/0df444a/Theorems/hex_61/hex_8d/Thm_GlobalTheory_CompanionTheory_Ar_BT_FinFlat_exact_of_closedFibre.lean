@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_8d.Thm_GlobalTheory_CompanionTheory_Ar_BT_FinFlat_exact_of_closedFibre
 -- name    : GlobalTheory.CompanionTheory.Ar.BT.FinFlat.exact_of_closedFibre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:55:10.697476+00:00
 -- url     : https://prove2.me/theorems/618d06be-be28-5dd2-b6b0-c59994d88141

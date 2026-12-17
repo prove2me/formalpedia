@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_79.Thm_GlobalTheory_RigChart_Model_polar_per
 -- name    : GlobalTheory.RigChart.Model.polar_per
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T21:56:02.984706+00:00
 -- url     : https://prove2.me/theorems/60791806-4ef3-5ab3-8eda-a584503d2d69

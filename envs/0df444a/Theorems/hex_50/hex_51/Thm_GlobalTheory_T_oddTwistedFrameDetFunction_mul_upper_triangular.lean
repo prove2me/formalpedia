@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_51.Thm_GlobalTheory_T_oddTwistedFrameDetFunction_mul_upper_triangular
 -- name    : GlobalTheory.T.oddTwistedFrameDetFunction_mul_upper_triangular
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:10:25.579672+00:00
 -- url     : https://prove2.me/theorems/50519d2a-7ece-55a4-9ae5-152b21446eaf

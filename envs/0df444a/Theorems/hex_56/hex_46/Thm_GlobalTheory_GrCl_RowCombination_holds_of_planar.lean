@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_46.Thm_GlobalTheory_GrCl_RowCombination_holds_of_planar
 -- name    : GlobalTheory.GrCl.RowCombination.holds_of_planar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T20:57:05.713387+00:00
 -- url     : https://prove2.me/theorems/5646be89-e004-5621-93e5-7ff1a64d1f2c

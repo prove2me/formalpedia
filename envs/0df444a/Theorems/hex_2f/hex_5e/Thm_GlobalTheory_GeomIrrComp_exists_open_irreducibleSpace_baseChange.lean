@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_5e.Thm_GlobalTheory_GeomIrrComp_exists_open_irreducibleSpace_baseChange
 -- name    : GlobalTheory.GeomIrrComp.exists_open_irreducibleSpace_baseChange
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:38:31.633189+00:00
 -- url     : https://prove2.me/theorems/2f5e6bae-2a10-59d1-a937-c8457dfe5866

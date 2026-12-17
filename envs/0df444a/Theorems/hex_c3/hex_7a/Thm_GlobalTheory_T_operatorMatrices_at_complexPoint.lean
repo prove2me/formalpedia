@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_7a.Thm_GlobalTheory_T_operatorMatrices_at_complexPoint
 -- name    : GlobalTheory.T.operatorMatrices_at_complexPoint
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T08:54:45.770482+00:00
 -- url     : https://prove2.me/theorems/c37a743c-11dc-5bb8-a173-047e116a9f83

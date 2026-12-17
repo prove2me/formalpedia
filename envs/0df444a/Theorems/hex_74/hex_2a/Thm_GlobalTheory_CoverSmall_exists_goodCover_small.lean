@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_2a.Thm_GlobalTheory_CoverSmall_exists_goodCover_small
 -- name    : GlobalTheory.CoverSmall.exists_goodCover_small
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:32:50.219213+00:00
 -- url     : https://prove2.me/theorems/742ad32a-2e1b-56a7-be2d-ca01db165421

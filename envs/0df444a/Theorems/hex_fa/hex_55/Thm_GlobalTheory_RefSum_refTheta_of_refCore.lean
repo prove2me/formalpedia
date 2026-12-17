@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_55.Thm_GlobalTheory_RefSum_refTheta_of_refCore
 -- name    : GlobalTheory.RefSum.refTheta_of_refCore
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:13:57.553196+00:00
 -- url     : https://prove2.me/theorems/fa558f6b-08f2-57fe-8f43-2b2558671acc

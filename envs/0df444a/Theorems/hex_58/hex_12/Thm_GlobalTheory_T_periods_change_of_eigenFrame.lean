@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_12.Thm_GlobalTheory_T_periods_change_of_eigenFrame
 -- name    : GlobalTheory.T.periods_change_of_eigenFrame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:14:13.965478+00:00
 -- url     : https://prove2.me/theorems/5812dd82-6b66-5876-923a-e335367aec3d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_b7.Thm_GlobalTheory_GoodMetric_FrameChange_EntryLe_mono
 -- name    : GlobalTheory.GoodMetric.FrameChange.EntryLe.mono
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T21:14:06.456533+00:00
 -- url     : https://prove2.me/theorems/26b7cc61-b3f0-5cc7-b670-005680850a91

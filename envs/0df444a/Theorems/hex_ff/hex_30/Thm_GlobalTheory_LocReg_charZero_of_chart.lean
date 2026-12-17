@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_30.Thm_GlobalTheory_LocReg_charZero_of_chart
 -- name    : GlobalTheory.LocReg.charZero_of_chart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:18:58.287543+00:00
 -- url     : https://prove2.me/theorems/ff303ea3-f798-52d7-9a6b-7d6840b3f8c1

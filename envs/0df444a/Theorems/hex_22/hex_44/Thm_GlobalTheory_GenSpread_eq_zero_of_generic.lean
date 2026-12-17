@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_44.Thm_GlobalTheory_GenSpread_eq_zero_of_generic
 -- name    : GlobalTheory.GenSpread.eq_zero_of_generic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:16:51.329416+00:00
 -- url     : https://prove2.me/theorems/2244ab97-bde4-559b-bfe7-8a96ab7f5409

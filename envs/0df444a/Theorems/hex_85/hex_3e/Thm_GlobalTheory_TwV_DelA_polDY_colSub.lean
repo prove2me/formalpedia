@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_3e.Thm_GlobalTheory_TwV_DelA_polDY_colSub
 -- name    : GlobalTheory.TwV.DelA.polDY_colSub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:43:27.470293+00:00
 -- url     : https://prove2.me/theorems/853e68ac-a594-5fd3-9777-3829aab16448

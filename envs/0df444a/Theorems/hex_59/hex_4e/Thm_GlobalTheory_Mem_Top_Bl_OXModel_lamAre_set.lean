@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_4e.Thm_GlobalTheory_Mem_Top_Bl_OXModel_lamAre_set
 -- name    : GlobalTheory.Mem.Top.Bl.OXModel.lamAre_set
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T21:23:47.29148+00:00
 -- url     : https://prove2.me/theorems/594e7335-3888-51e9-a378-b037d281df13

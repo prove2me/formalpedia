@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_d3.Thm_GlobalTheory_GrCl_exists_spMap_fac
 -- name    : GlobalTheory.GrCl.exists_spMap_fac
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:44:31.084153+00:00
 -- url     : https://prove2.me/theorems/8fd32ee7-09d1-5b5b-a5b2-b7e362b7b8d8

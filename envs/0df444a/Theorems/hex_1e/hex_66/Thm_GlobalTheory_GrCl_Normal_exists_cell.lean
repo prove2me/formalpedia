@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_66.Thm_GlobalTheory_GrCl_Normal_exists_cell
 -- name    : GlobalTheory.GrCl.Normal.exists_cell
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T20:42:09.538589+00:00
 -- url     : https://prove2.me/theorems/1e66d17b-323e-5c63-8450-e4a8fd9301c5

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_3d.Thm_GlobalTheory_ShFam_Pad_Pull_isReduced_model
 -- name    : GlobalTheory.ShFam.Pad.Pull.isReduced_model
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:10:53.436938+00:00
 -- url     : https://prove2.me/theorems/3f3d42b5-4b15-507e-aa99-ab3b8bc8e8e8

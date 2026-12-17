@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_ea.Thm_GlobalTheory_HalfUniInt_half_int_iff
 -- name    : GlobalTheory.HalfUniInt.half_int_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T21:03:24.878394+00:00
 -- url     : https://prove2.me/theorems/a2ea1ffb-b432-5c88-a28c-2e70cb0636c2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_4b.Thm_GlobalTheory_SncIso_snc_vanishingIdeal_of_isIso
 -- name    : GlobalTheory.SncIso.snc_vanishingIdeal_of_isIso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T20:01:40.359579+00:00
 -- url     : https://prove2.me/theorems/0e4b39ab-02b3-5a93-8e42-d436770856c4

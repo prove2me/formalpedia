@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_1f.Thm_GlobalTheory_DetLine_Restrict_exists_restriction
 -- name    : GlobalTheory.DetLine.Restrict.exists_restriction
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:08:49.366049+00:00
 -- url     : https://prove2.me/theorems/2f1f42c3-e0c1-5ec8-b244-ce4aa5bc7ebe

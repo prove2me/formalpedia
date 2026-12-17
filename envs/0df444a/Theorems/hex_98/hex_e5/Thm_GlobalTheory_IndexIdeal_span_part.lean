@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_e5.Thm_GlobalTheory_IndexIdeal_span_part
 -- name    : GlobalTheory.IndexIdeal.span_part
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T21:52:58.349891+00:00
 -- url     : https://prove2.me/theorems/98e58a43-ef10-5e86-9e06-e252669cd385

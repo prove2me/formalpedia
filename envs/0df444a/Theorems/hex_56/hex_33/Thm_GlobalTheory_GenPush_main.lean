@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_33.Thm_GlobalTheory_GenPush_main
 -- name    : GlobalTheory.GenPush.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T20:00:50.612812+00:00
 -- url     : https://prove2.me/theorems/56331926-c0c6-5e6e-831f-29455e1a0ae6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_66.Thm_GlobalTheory_VertSpanZero_fst_comp_epsMul
 -- name    : GlobalTheory.VertSpanZero.fst_comp_epsMul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:23:51.684518+00:00
 -- url     : https://prove2.me/theorems/e466f18f-b081-50be-8b04-4cba1810f9db

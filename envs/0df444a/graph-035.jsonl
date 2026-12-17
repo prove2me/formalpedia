@@ -97125,7 +97125,7 @@
 {"parent": "QAlgorithms.Papers.Independent.Extend50.P40.cerf_qudit", "child": "QAlgorithms_Papers_Independent_Extend50_P40", "via": ["statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Extend50.P40.collective_rate", "child": "QAlgorithms_Papers_Independent_Extend50_P40", "via": ["statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Extend50.P40.economic_information", "child": "QAlgorithms_Papers_Independent_Extend50_P40", "via": ["statement"]}
-{"parent": "QAlgorithms.Papers.Independent.Extend50.P40.economic_phase_cloner", "child": "QAlgorithms_Papers_Independent_Extend50_P40", "via": ["statement"]}
+{"parent": "QAlgorithms.Papers.Independent.Extend50.P40.economic_phase_cloner", "child": "QAlgorithms_Papers_Independent_Extend50_P40", "via": ["solution", "statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Extend50.P40.estimation_limit", "child": "QAlgorithms_Papers_Independent_Extend50_P40", "via": ["statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Extend50.P40.finite_prior", "child": "QAlgorithms_Papers_Independent_Extend50_P40", "via": ["statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Extend50.P40.gaussian_fidelity", "child": "QAlgorithms_Papers_Independent_Extend50_P40", "via": ["statement"]}
@@ -97935,33 +97935,33 @@
 {"parent": "QAlgorithms.Papers.Independent.Gap48.P07.bernstein_decomposition", "child": "QAlgorithms_Papers_Independent_Gap48_P07", "via": ["solution", "statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Gap48.P07.bernstein_hp", "child": "QAlgorithms_Papers_Independent_Gap48_P07", "via": ["solution", "statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Gap48.P07.bernstein_rate_bounds", "child": "QAlgorithms_Papers_Independent_Gap48_P07", "via": ["solution", "statement"]}
-{"parent": "QAlgorithms.Papers.Independent.Gap48.P07.boundary_rate_comparison", "child": "QAlgorithms_Papers_Independent_Gap48_P07", "via": ["statement"]}
-{"parent": "QAlgorithms.Papers.Independent.Gap48.P07.cesaro_bernstein_norm", "child": "QAlgorithms_Papers_Independent_Gap48_P07", "via": ["statement"]}
+{"parent": "QAlgorithms.Papers.Independent.Gap48.P07.boundary_rate_comparison", "child": "QAlgorithms_Papers_Independent_Gap48_P07", "via": ["solution", "statement"]}
+{"parent": "QAlgorithms.Papers.Independent.Gap48.P07.cesaro_bernstein_norm", "child": "QAlgorithms_Papers_Independent_Gap48_P07", "via": ["solution", "statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Gap48.P07.complete_rate_characterization", "child": "QAlgorithms_Papers_Independent_Gap48_P07", "via": ["solution", "statement"]}
-{"parent": "QAlgorithms.Papers.Independent.Gap48.P07.fractional_rates", "child": "QAlgorithms_Papers_Independent_Gap48_P07", "via": ["statement"]}
-{"parent": "QAlgorithms.Papers.Independent.Gap48.P07.general_rate", "child": "QAlgorithms_Papers_Independent_Gap48_P07", "via": ["statement"]}
-{"parent": "QAlgorithms.Papers.Independent.Gap48.P07.general_rate_sharpness", "child": "QAlgorithms_Papers_Independent_Gap48_P07", "via": ["statement"]}
-{"parent": "QAlgorithms.Papers.Independent.Gap48.P07.hp_bounded_factor_product", "child": "QAlgorithms_Papers_Independent_Gap48_P07", "via": ["statement"]}
-{"parent": "QAlgorithms.Papers.Independent.Gap48.P07.hp_extension", "child": "QAlgorithms_Papers_Independent_Gap48_P07", "via": ["statement"]}
-{"parent": "QAlgorithms.Papers.Independent.Gap48.P07.hp_smooth_core", "child": "QAlgorithms_Papers_Independent_Gap48_P07", "via": ["statement"]}
-{"parent": "QAlgorithms.Papers.Independent.Gap48.P07.hp_strong_integral", "child": "QAlgorithms_Papers_Independent_Gap48_P07", "via": ["statement"]}
+{"parent": "QAlgorithms.Papers.Independent.Gap48.P07.fractional_rates", "child": "QAlgorithms_Papers_Independent_Gap48_P07", "via": ["solution", "statement"]}
+{"parent": "QAlgorithms.Papers.Independent.Gap48.P07.general_rate", "child": "QAlgorithms_Papers_Independent_Gap48_P07", "via": ["solution", "statement"]}
+{"parent": "QAlgorithms.Papers.Independent.Gap48.P07.general_rate_sharpness", "child": "QAlgorithms_Papers_Independent_Gap48_P07", "via": ["solution", "statement"]}
+{"parent": "QAlgorithms.Papers.Independent.Gap48.P07.hp_bounded_factor_product", "child": "QAlgorithms_Papers_Independent_Gap48_P07", "via": ["solution", "statement"]}
+{"parent": "QAlgorithms.Papers.Independent.Gap48.P07.hp_extension", "child": "QAlgorithms_Papers_Independent_Gap48_P07", "via": ["solution", "statement"]}
+{"parent": "QAlgorithms.Papers.Independent.Gap48.P07.hp_smooth_core", "child": "QAlgorithms_Papers_Independent_Gap48_P07", "via": ["solution", "statement"]}
+{"parent": "QAlgorithms.Papers.Independent.Gap48.P07.hp_strong_integral", "child": "QAlgorithms_Papers_Independent_Gap48_P07", "via": ["solution", "statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Gap48.P07.interior_rate_comparison", "child": "QAlgorithms_Papers_Independent_Gap48_P07", "via": ["solution", "statement"]}
-{"parent": "QAlgorithms.Papers.Independent.Gap48.P07.logarithm_domain_rates", "child": "QAlgorithms_Papers_Independent_Gap48_P07", "via": ["statement"]}
-{"parent": "QAlgorithms.Papers.Independent.Gap48.P07.logarithm_regularizer", "child": "QAlgorithms_Papers_Independent_Gap48_P07", "via": ["statement"]}
-{"parent": "QAlgorithms.Papers.Independent.Gap48.P07.logarithmic_range_rate", "child": "QAlgorithms_Papers_Independent_Gap48_P07", "via": ["statement"]}
+{"parent": "QAlgorithms.Papers.Independent.Gap48.P07.logarithm_domain_rates", "child": "QAlgorithms_Papers_Independent_Gap48_P07", "via": ["solution", "statement"]}
+{"parent": "QAlgorithms.Papers.Independent.Gap48.P07.logarithm_regularizer", "child": "QAlgorithms_Papers_Independent_Gap48_P07", "via": ["solution", "statement"]}
+{"parent": "QAlgorithms.Papers.Independent.Gap48.P07.logarithmic_range_rate", "child": "QAlgorithms_Papers_Independent_Gap48_P07", "via": ["solution", "statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Gap48.P07.logarithmic_stieltjes", "child": "QAlgorithms_Papers_Independent_Gap48_P07", "via": ["solution", "statement"]}
-{"parent": "QAlgorithms.Papers.Independent.Gap48.P07.potential_abel_rate", "child": "QAlgorithms_Papers_Independent_Gap48_P07", "via": ["statement"]}
+{"parent": "QAlgorithms.Papers.Independent.Gap48.P07.potential_abel_rate", "child": "QAlgorithms_Papers_Independent_Gap48_P07", "via": ["solution", "statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Gap48.P07.prescribed_rate", "child": "QAlgorithms_Papers_Independent_Gap48_P07", "via": ["solution", "statement"]}
-{"parent": "QAlgorithms.Papers.Independent.Gap48.P07.rate_characterization", "child": "QAlgorithms_Papers_Independent_Gap48_P07", "via": ["statement"]}
+{"parent": "QAlgorithms.Papers.Independent.Gap48.P07.rate_characterization", "child": "QAlgorithms_Papers_Independent_Gap48_P07", "via": ["solution", "statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Gap48.P07.rate_laplace_transform", "child": "QAlgorithms_Papers_Independent_Gap48_P07", "via": ["solution", "statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Gap48.P07.sharpness_denominator", "child": "QAlgorithms_Papers_Independent_Gap48_P07", "via": ["solution", "statement"]}
-{"parent": "QAlgorithms.Papers.Independent.Gap48.P07.smooth_common_rate_invertible", "child": "QAlgorithms_Papers_Independent_Gap48_P07", "via": ["statement"]}
-{"parent": "QAlgorithms.Papers.Independent.Gap48.P07.special_bernstein_modulus", "child": "QAlgorithms_Papers_Independent_Gap48_P07", "via": ["statement"]}
-{"parent": "QAlgorithms.Papers.Independent.Gap48.P07.special_rate_sharpness", "child": "QAlgorithms_Papers_Independent_Gap48_P07", "via": ["statement"]}
+{"parent": "QAlgorithms.Papers.Independent.Gap48.P07.smooth_common_rate_invertible", "child": "QAlgorithms_Papers_Independent_Gap48_P07", "via": ["solution", "statement"]}
+{"parent": "QAlgorithms.Papers.Independent.Gap48.P07.special_bernstein_modulus", "child": "QAlgorithms_Papers_Independent_Gap48_P07", "via": ["solution", "statement"]}
+{"parent": "QAlgorithms.Papers.Independent.Gap48.P07.special_rate_sharpness", "child": "QAlgorithms_Papers_Independent_Gap48_P07", "via": ["solution", "statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Gap48.P07.vanishing_rate_laplace_transform", "child": "QAlgorithms_Papers_Independent_Gap48_P07", "via": ["solution", "statement"]}
-{"parent": "QAlgorithms.Papers.Independent.Gap48.P07.weak_abel_calculus", "child": "QAlgorithms_Papers_Independent_Gap48_P07", "via": ["statement"]}
+{"parent": "QAlgorithms.Papers.Independent.Gap48.P07.weak_abel_calculus", "child": "QAlgorithms_Papers_Independent_Gap48_P07", "via": ["solution", "statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Gap48.P07.weak_abel_comparison", "child": "QAlgorithms_Papers_Independent_Gap48_P07", "via": ["solution", "statement"]}
-{"parent": "QAlgorithms.Papers.Independent.Gap48.P07.weak_abel_extended_calculus", "child": "QAlgorithms_Papers_Independent_Gap48_P07", "via": ["statement"]}
+{"parent": "QAlgorithms.Papers.Independent.Gap48.P07.weak_abel_extended_calculus", "child": "QAlgorithms_Papers_Independent_Gap48_P07", "via": ["solution", "statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Gap48.P08.boundedVectorDensity", "child": "QAlgorithms_Papers_Independent_Gap48_P08", "via": ["statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Gap48.P10.axis_commutations_and_rewriting", "child": "QAlgorithms.Papers.Independent.Gap48.P10.e_order_and_basis_cycle", "via": ["solution"]}
 {"parent": "QAlgorithms.Papers.Independent.Gap48.P10.axis_commutations_and_rewriting", "child": "QAlgorithms.Papers.Independent.Gap48.P10.et_normal_form", "via": ["solution"]}

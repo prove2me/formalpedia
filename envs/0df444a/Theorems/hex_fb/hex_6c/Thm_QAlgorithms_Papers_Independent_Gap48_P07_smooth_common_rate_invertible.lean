@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_6c.Thm_QAlgorithms_Papers_Independent_Gap48_P07_smooth_common_rate_invertible
 -- name    : QAlgorithms.Papers.Independent.Gap48.P07.smooth_common_rate_invertible
--- status  : Open
+-- status  : Proved
 -- author  : @Goku
 -- created : 2026-10-21T21:26:20.820184+00:00
 -- url     : https://prove2.me/theorems/fb6c348a-26cf-4ac4-956c-ee3a26e0afa7

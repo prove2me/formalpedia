@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_e4.Thm_GlobalTheory_GoodMetric_FrameChange_entryLe_antisymm_del
 -- name    : GlobalTheory.GoodMetric.FrameChange.entryLe_antisymm_del
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:13:51.6192+00:00
 -- url     : https://prove2.me/theorems/2ae4894c-bdb5-5cdd-a5bd-064edcf63c2e

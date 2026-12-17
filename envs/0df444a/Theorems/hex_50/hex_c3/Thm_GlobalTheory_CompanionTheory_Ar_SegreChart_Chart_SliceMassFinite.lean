@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_c3.Thm_GlobalTheory_CompanionTheory_Ar_SegreChart_Chart_SliceMassFinite
 -- name    : GlobalTheory.CompanionTheory.Ar.SegreChart.Chart.SliceMassFinite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:22:30.865304+00:00
 -- url     : https://prove2.me/theorems/50c3ce34-9091-545c-8791-1e1236dd95b9

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_d5.Thm_PositivityTheory_Xgy_pet_tie
 -- name    : PositivityTheory.Xgy.pet_tie
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-09T00:45:30.315295+00:00
 -- url     : https://prove2.me/theorems/00d53ee9-b00b-5b4a-8ff5-fa6d5cfaaa02

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_94.Thm_GlobalTheory_PolDeg_TautBaseModel_not_exists_data_of_not_symm
 -- name    : GlobalTheory.PolDeg.TautBaseModel.not_exists_data_of_not_symm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T20:25:37.096016+00:00
 -- url     : https://prove2.me/theorems/fc94569a-d670-5712-beeb-ff53e1ca68b3

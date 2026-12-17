@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_77.Thm_GlobalTheory_GrCl_exists_cellCl
 -- name    : GlobalTheory.GrCl.exists_cellCl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:44:18.799615+00:00
 -- url     : https://prove2.me/theorems/b0776b14-3a87-51a1-906d-faa798eee6bf

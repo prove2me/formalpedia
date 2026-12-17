@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_f6.Thm_GlobalTheory_GrCl_CellGen_lform_gxi_var
 -- name    : GlobalTheory.GrCl.CellGen.lform_gxi_var
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T21:00:50.645197+00:00
 -- url     : https://prove2.me/theorems/59f67278-344d-5c04-a910-6daa6fe48025

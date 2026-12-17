@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_16.Thm_GlobalTheory_T_characterMap_of_integral_matrix_action
 -- name    : GlobalTheory.T.characterMap_of_integral_matrix_action
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T12:19:22.656569+00:00
 -- url     : https://prove2.me/theorems/7216e0dd-0818-5130-b60e-54681cb926a0

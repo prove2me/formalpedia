@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_a0.Thm_GlobalTheory_T_exists_flatWeight_rule_reads_nonvanishing_detSection
 -- name    : GlobalTheory.T.exists_flatWeight_rule_reads_nonvanishing_detSection
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:46:01.533093+00:00
 -- url     : https://prove2.me/theorems/bca0c2f5-352a-58d1-8e70-b963c442f940

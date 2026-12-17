@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_9f.Thm_GlobalTheory_FlagPlucker_Sep_initSpan_cols_eq
 -- name    : GlobalTheory.FlagPlucker.Sep.initSpan_cols_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:15:16.77121+00:00
 -- url     : https://prove2.me/theorems/ae9f7a66-5da6-568d-b9f7-8a072788c325

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_dc.Thm_GlobalTheory_T_adapted_real_frame_twisted_coeffs
 -- name    : GlobalTheory.T.adapted_real_frame_twisted_coeffs
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:30:35.363901+00:00
 -- url     : https://prove2.me/theorems/ebdcd3d5-0d2f-53e7-b9d1-adbfdb884b84

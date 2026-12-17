@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_00.Thm_GlobalTheory_BigOn_Exp_TupLe_placesSt_alt
 -- name    : GlobalTheory.BigOn.Exp.TupLe.placesSt_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T20:54:23.487477+00:00
 -- url     : https://prove2.me/theorems/0100ba9d-07de-5bd4-bd95-fbc4921849c3

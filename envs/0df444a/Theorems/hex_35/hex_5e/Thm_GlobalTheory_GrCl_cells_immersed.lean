@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_5e.Thm_GlobalTheory_GrCl_cells_immersed
 -- name    : GlobalTheory.GrCl.cells_immersed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T20:57:28.26828+00:00
 -- url     : https://prove2.me/theorems/355eb3a0-5487-5c90-9ccd-e063f6506003

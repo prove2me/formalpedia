@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_cc.Thm_GlobalTheory_T_indefinite_scale_theta_equality_alt
 -- name    : GlobalTheory.T.indefinite_scale_theta_equality_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T08:29:03.875368+00:00
 -- url     : https://prove2.me/theorems/e1cc3ca4-f0f3-5c26-8778-65117713e629

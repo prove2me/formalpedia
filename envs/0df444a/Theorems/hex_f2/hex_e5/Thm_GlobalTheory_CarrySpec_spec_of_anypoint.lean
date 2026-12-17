@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_e5.Thm_GlobalTheory_CarrySpec_spec_of_anypoint
 -- name    : GlobalTheory.CarrySpec.spec_of_anypoint
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T21:23:29.343327+00:00
 -- url     : https://prove2.me/theorems/f2e52a72-275d-5283-a87d-39572ac88e58

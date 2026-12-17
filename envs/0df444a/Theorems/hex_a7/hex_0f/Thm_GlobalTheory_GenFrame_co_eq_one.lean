@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_0f.Thm_GlobalTheory_GenFrame_co_eq_one
 -- name    : GlobalTheory.GenFrame.co_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:17:18.821544+00:00
 -- url     : https://prove2.me/theorems/a70fa9ba-025a-503d-88cb-74b3abf31825

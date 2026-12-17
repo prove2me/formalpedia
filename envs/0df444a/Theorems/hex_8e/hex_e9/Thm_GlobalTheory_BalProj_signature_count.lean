@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_e9.Thm_GlobalTheory_BalProj_signature_count
 -- name    : GlobalTheory.BalProj.signature_count
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:32:02.363504+00:00
 -- url     : https://prove2.me/theorems/8ee909c2-1ed2-5e58-8507-323634d46e14

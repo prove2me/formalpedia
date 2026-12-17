@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_a2.Thm_GlobalTheory_ExpUnifAH_exists_unif_isFactorAH_of_isExp
 -- name    : GlobalTheory.ExpUnifAH.exists_unif_isFactorAH_of_isExp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T21:07:06.29522+00:00
 -- url     : https://prove2.me/theorems/76a2ff09-6413-59ea-ae58-24e84ff54151

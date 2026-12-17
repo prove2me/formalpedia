@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_19.Thm_GlobalTheory_T_matched_triple_adapted_factor
 -- name    : GlobalTheory.T.matched_triple_adapted_factor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:38:14.178065+00:00
 -- url     : https://prove2.me/theorems/bf19b929-76f4-51c6-8648-c090d982dc89

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_7b.Thm_GlobalTheory_T_centralScalar_inverse_uniformisers_idempotent_sum
 -- name    : GlobalTheory.T.centralScalar_inverse_uniformisers_idempotent_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T21:31:38.858334+00:00
 -- url     : https://prove2.me/theorems/e77b855a-1948-55dd-87ce-56865e6f1fa5

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_dc.Thm_GlobalTheory_AffinePreimageFibre_isAffineOpen_preimage_fibre
 -- name    : GlobalTheory.AffinePreimageFibre.isAffineOpen_preimage_fibre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:30:59.204815+00:00
 -- url     : https://prove2.me/theorems/e1dce4d2-b2ec-584c-ab5f-e50be5ca892d

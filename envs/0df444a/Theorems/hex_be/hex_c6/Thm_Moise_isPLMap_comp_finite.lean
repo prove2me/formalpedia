@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_c6.Thm_Moise_isPLMap_comp_finite
 -- name    : Moise.isPLMap_comp_finite
--- status  : Open
+-- status  : Proved
 -- author  : @wojtek_politarczyk
 -- created : 2026-12-16T16:42:03.22249+00:00
 -- url     : https://prove2.me/theorems/bec6926f-38fa-501d-9d8c-0149e3cea8a7

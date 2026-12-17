@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_fd.Thm_GlobalTheory_T_thetaLabel_class_zero_of_divides_all_thetaConstants
 -- name    : GlobalTheory.T.thetaLabel_class_zero_of_divides_all_thetaConstants
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:49:30.621671+00:00
 -- url     : https://prove2.me/theorems/5afd7408-a379-5281-a191-c684ea50755d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_99.Thm_GlobalTheory_T_etale_stalk_boundary_unif
 -- name    : GlobalTheory.T.etale_stalk_boundary_unif
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:57:16.046524+00:00
 -- url     : https://prove2.me/theorems/f8992955-2fa3-5f33-b122-7b5d0ddef28e

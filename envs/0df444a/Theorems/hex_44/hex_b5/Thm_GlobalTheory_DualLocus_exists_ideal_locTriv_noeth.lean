@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_b5.Thm_GlobalTheory_DualLocus_exists_ideal_locTriv_noeth
 -- name    : GlobalTheory.DualLocus.exists_ideal_locTriv_noeth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:11:58.516019+00:00
 -- url     : https://prove2.me/theorems/44b5f7d9-47c4-5365-bb9d-851fcd69dcc1

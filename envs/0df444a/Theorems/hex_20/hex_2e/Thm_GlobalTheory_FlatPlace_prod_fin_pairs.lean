@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_2e.Thm_GlobalTheory_FlatPlace_prod_fin_pairs
 -- name    : GlobalTheory.FlatPlace.prod_fin_pairs
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T21:02:04.593486+00:00
 -- url     : https://prove2.me/theorems/202eabd4-1e16-53f2-b172-5277cde66e47

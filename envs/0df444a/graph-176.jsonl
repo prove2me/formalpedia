@@ -956,12 +956,12 @@
 {"parent": "PositivityTheory.SiegelWeilFormula.Act.C5.JC.conj_eq", "child": "Development_WeilBound_CoreStatements_AutomorphicKernels_SiegelWeilFormula_SiegelWeilActions_ProjectedBlockUpperSum", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.SiegelWeilFormula.Act.C5.JC.pad_col", "child": "Development_WeilBound_CoreStatements_AutomorphicKernels_SiegelWeilFormula_SiegelWeilActions_HomExtensionByZeroOrthDecompRational", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.SiegelWeilFormula.Act.C5.JC.pad_col", "child": "Development_WeilBound_CoreStatements_AutomorphicKernels_SiegelWeilFormula_SiegelWeilActions_ProjectedBlockUpperSum", "via": ["solution", "statement"]}
-{"parent": "P2M_GlobalTheory_T_antisymmetry__2a7c455e59e3", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_StatementsFibreLocal", "via": ["statement"]}
-{"parent": "P2M_GlobalTheory_T_antisymmetry__2a7c455e59e3", "child": "Development_AutomorphicSpectrum_Statements_MetricStatements_AgreementIffGuarded", "via": ["statement"]}
-{"parent": "P2M_GlobalTheory_T_antisymmetry__2a7c455e59e3", "child": "Development_AutomorphicSpectrum_Proofs_MetricProofs_Antisymmetry", "via": ["statement"]}
-{"parent": "P2M_GlobalTheory_T_antisymmetry__2a7c455e59e3", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArithmeticIntersection_TsgPolyVolPolyCoeffEven", "via": ["statement"]}
-{"parent": "P2M_GlobalTheory_T_antisymmetry__2a7c455e59e3", "child": "Development_AutomorphicSpectrum_Proofs_MetricProofs_AntisymmetryStatement", "via": ["statement"]}
-{"parent": "P2M_GlobalTheory_T_antisymmetry__2a7c455e59e3", "child": "Development_AutomorphicSpectrum_Definitions_MetricPeriods_Pull1", "via": ["statement"]}
+{"parent": "P2M_GlobalTheory_T_antisymmetry__2a7c455e59e3", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_StatementsFibreLocal", "via": ["solution", "statement"]}
+{"parent": "P2M_GlobalTheory_T_antisymmetry__2a7c455e59e3", "child": "Development_AutomorphicSpectrum_Statements_MetricStatements_AgreementIffGuarded", "via": ["solution", "statement"]}
+{"parent": "P2M_GlobalTheory_T_antisymmetry__2a7c455e59e3", "child": "Development_AutomorphicSpectrum_Proofs_MetricProofs_Antisymmetry", "via": ["solution", "statement"]}
+{"parent": "P2M_GlobalTheory_T_antisymmetry__2a7c455e59e3", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArithmeticIntersection_TsgPolyVolPolyCoeffEven", "via": ["solution", "statement"]}
+{"parent": "P2M_GlobalTheory_T_antisymmetry__2a7c455e59e3", "child": "Development_AutomorphicSpectrum_Proofs_MetricProofs_AntisymmetryStatement", "via": ["solution", "statement"]}
+{"parent": "P2M_GlobalTheory_T_antisymmetry__2a7c455e59e3", "child": "Development_AutomorphicSpectrum_Definitions_MetricPeriods_Pull1", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.DblVacSiegelAny.piE_locIdele_ne", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_OneMemKAt", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.DblVacSiegelAny.piE_locIdele_ne", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_DoubledVacuumEigenvalueEqOneSplitPlace", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.DblVacSiegelAny.piE_locIdele_ne", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_IsFinMapsOfForall", "via": ["solution", "statement"]}
@@ -18105,20 +18105,20 @@
 {"parent": "GlobalTheory.TwistIsom.EF_right", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_HeckeKer", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.TwistIsom.EF_right", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_HermitianLatticeBasisModNStatement", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp14_k3915", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.PB.Top.antisymmetry", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_StatementsFibreLocal", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.PB.Top.antisymmetry", "child": "Development_AutomorphicSpectrum_Statements_MetricStatements_AgreementIffGuarded", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.PB.Top.antisymmetry", "child": "Development_AutomorphicSpectrum_Proofs_MetricProofs_Antisymmetry", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.PB.Top.antisymmetry", "child": "Development_AutomorphicSpectrum_Proofs_MetricProofs_FlagHeightPolynomialWeightForm", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.PB.Top.antisymmetry", "child": "Development_AutomorphicSpectrum_Proofs_MetricProofs_RealisationPotentialDegreeCompatibilityStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.PB.Top.antisymmetry", "child": "Development_AutomorphicSpectrum_Proofs_MetricProofs_WeightTransformInjectiveLinearStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.PB.Top.antisymmetry", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArithmeticIntersection_TsgPolyVolPolyCoeffEven", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.PB.Top.antisymmetry", "child": "Development_AutomorphicSpectrum_Proofs_MetricProofs_EtaleLocalizationAtPrimeTensorOfEtaleAway", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.PB.Top.antisymmetry", "child": "Development_AutomorphicSpectrum_Proofs_MetricProofs_AdjacentSwapHeightPolynomialRelationStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.PB.Top.antisymmetry", "child": "Development_AutomorphicSpectrum_Proofs_MetricProofs_FormPolyIsHomogeneousAndEval", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.PB.Top.antisymmetry", "child": "Development_AutomorphicSpectrum_Proofs_MetricProofs_ProportionalStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.PB.Top.antisymmetry", "child": "Development_AutomorphicSpectrum_Definitions_MetricPeriods_Pull1", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.PB.Top.antisymmetry", "child": "Development_AutomorphicSpectrum_Proofs_MetricProofs_FlagVarietyAnalyticSystemExistsStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.PB.Top.antisymmetry", "child": "Development_AutomorphicSpectrum_Proofs_MetricProofs_GapEqWeightSubNextStatement", "via": ["statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.PB.Top.antisymmetry", "child": "GroundTheory_HeightsAndTheta_Heights_Intersections_StatementsFibreLocal", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.PB.Top.antisymmetry", "child": "Development_AutomorphicSpectrum_Statements_MetricStatements_AgreementIffGuarded", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.PB.Top.antisymmetry", "child": "Development_AutomorphicSpectrum_Proofs_MetricProofs_Antisymmetry", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.PB.Top.antisymmetry", "child": "Development_AutomorphicSpectrum_Proofs_MetricProofs_FlagHeightPolynomialWeightForm", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.PB.Top.antisymmetry", "child": "Development_AutomorphicSpectrum_Proofs_MetricProofs_RealisationPotentialDegreeCompatibilityStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.PB.Top.antisymmetry", "child": "Development_AutomorphicSpectrum_Proofs_MetricProofs_WeightTransformInjectiveLinearStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.PB.Top.antisymmetry", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArithmeticIntersection_TsgPolyVolPolyCoeffEven", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.PB.Top.antisymmetry", "child": "Development_AutomorphicSpectrum_Proofs_MetricProofs_EtaleLocalizationAtPrimeTensorOfEtaleAway", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.PB.Top.antisymmetry", "child": "Development_AutomorphicSpectrum_Proofs_MetricProofs_AdjacentSwapHeightPolynomialRelationStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.PB.Top.antisymmetry", "child": "Development_AutomorphicSpectrum_Proofs_MetricProofs_FormPolyIsHomogeneousAndEval", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.PB.Top.antisymmetry", "child": "Development_AutomorphicSpectrum_Proofs_MetricProofs_ProportionalStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.PB.Top.antisymmetry", "child": "Development_AutomorphicSpectrum_Definitions_MetricPeriods_Pull1", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.PB.Top.antisymmetry", "child": "Development_AutomorphicSpectrum_Proofs_MetricProofs_FlagVarietyAnalyticSystemExistsStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.PB.Top.antisymmetry", "child": "Development_AutomorphicSpectrum_Proofs_MetricProofs_GapEqWeightSubNextStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.pullback_point_residue_nonzero", "child": "P2M_UpperTheory_Reformulated_B_JumpSetsAlt_sign_action_map_comm__d7dbb2638972", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.pullback_point_residue_nonzero", "child": "P2M_UpperTheory_Reformulated_B_Qk17_isPrecomplete_finite_module__f12f74bf6019", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.pullback_point_residue_nonzero", "child": "GlobalTheory.VB.IsVB.pullback", "via": ["solution", "statement"]}

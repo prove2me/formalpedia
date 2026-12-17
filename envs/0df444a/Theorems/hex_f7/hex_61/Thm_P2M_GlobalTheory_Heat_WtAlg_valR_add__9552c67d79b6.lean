@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_61.Thm_P2M_GlobalTheory_Heat_WtAlg_valR_add__9552c67d79b6
 -- name    : P2M_GlobalTheory_Heat_WtAlg_valR_add__9552c67d79b6
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T21:40:12.27233+00:00
 -- url     : https://prove2.me/theorems/f761bb57-aa9e-509e-9b6c-4ff0e0932fb7

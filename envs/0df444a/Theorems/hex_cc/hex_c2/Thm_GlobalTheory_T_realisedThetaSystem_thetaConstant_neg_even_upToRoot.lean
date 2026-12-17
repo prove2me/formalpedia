@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_c2.Thm_GlobalTheory_T_realisedThetaSystem_thetaConstant_neg_even_upToRoot
 -- name    : GlobalTheory.T.realisedThetaSystem_thetaConstant_neg_even_upToRoot
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:20:04.275854+00:00
 -- url     : https://prove2.me/theorems/ccc25679-be3e-5231-99a3-043e970b4141

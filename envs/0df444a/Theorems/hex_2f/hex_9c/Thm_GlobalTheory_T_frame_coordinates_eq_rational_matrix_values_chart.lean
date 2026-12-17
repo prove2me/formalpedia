@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_9c.Thm_GlobalTheory_T_frame_coordinates_eq_rational_matrix_values_chart
 -- name    : GlobalTheory.T.frame_coordinates_eq_rational_matrix_values_chart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:18:45.636108+00:00
 -- url     : https://prove2.me/theorems/2f9c3f77-c008-5ef9-a021-b91d75456001

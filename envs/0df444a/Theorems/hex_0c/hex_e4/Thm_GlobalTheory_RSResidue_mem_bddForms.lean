@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_e4.Thm_GlobalTheory_RSResidue_mem_bddForms
 -- name    : GlobalTheory.RSResidue.mem_bddForms
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:49:01.149179+00:00
 -- url     : https://prove2.me/theorems/0ce4acc6-5386-586a-a7de-adf508a8c9cc

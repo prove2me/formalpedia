@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_1f.Thm_GlobalTheory_AbCoh_FDimField_cechLB_triv_finite_finrank_one_le
 -- name    : GlobalTheory.AbCoh.FDimField.cechLB_triv_finite_finrank_one_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:32:03.379496+00:00
 -- url     : https://prove2.me/theorems/b51fe862-0d5c-5f2f-9af2-b33fdd20b837

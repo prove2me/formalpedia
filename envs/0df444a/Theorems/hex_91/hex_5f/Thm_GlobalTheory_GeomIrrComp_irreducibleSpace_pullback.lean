@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_5f.Thm_GlobalTheory_GeomIrrComp_irreducibleSpace_pullback
 -- name    : GlobalTheory.GeomIrrComp.irreducibleSpace_pullback
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:58:38.568295+00:00
 -- url     : https://prove2.me/theorems/915fd909-3ba1-5ef7-8416-adb00840c383

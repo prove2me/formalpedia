@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_75.Thm_GlobalTheory_AddFib_formal_quad
 -- name    : GlobalTheory.AddFib.formal_quad
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:31:51.89037+00:00
 -- url     : https://prove2.me/theorems/e975039b-d78f-5b85-822f-d41f29c36b31

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_ec.Thm_GlobalTheory_BalProj_Alg_orth
 -- name    : GlobalTheory.BalProj.Alg.orth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:34:07.022969+00:00
 -- url     : https://prove2.me/theorems/c4ec7759-96da-5d56-9b53-9bfa93ddbff0

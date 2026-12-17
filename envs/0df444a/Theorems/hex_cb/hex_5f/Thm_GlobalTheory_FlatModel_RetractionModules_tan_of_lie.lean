@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_5f.Thm_GlobalTheory_FlatModel_RetractionModules_tan_of_lie
 -- name    : GlobalTheory.FlatModel.RetractionModules.tan_of_lie
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:55:24.446993+00:00
 -- url     : https://prove2.me/theorems/cb5fa83d-66a0-54b5-b71b-3038b5cf959e

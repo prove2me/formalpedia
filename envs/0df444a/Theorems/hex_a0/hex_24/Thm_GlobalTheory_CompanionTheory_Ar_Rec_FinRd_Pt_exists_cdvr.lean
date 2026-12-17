@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_24.Thm_GlobalTheory_CompanionTheory_Ar_Rec_FinRd_Pt_exists_cdvr
 -- name    : GlobalTheory.CompanionTheory.Ar.Rec.FinRd.Pt.exists_cdvr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T20:42:56.05506+00:00
 -- url     : https://prove2.me/theorems/a0244cf7-05a8-561c-8888-bbc148f792c8

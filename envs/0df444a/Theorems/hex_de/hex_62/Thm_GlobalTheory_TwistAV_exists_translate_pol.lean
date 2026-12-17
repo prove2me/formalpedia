@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_62.Thm_GlobalTheory_TwistAV_exists_translate_pol
 -- name    : GlobalTheory.TwistAV.exists_translate_pol
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:43:02.211483+00:00
 -- url     : https://prove2.me/theorems/de62e228-695f-5a39-a9ca-6b6fe91737a6

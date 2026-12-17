@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_0c.Thm_GlobalTheory_InvDerBridge_isInvDer_of_isInv
 -- name    : GlobalTheory.InvDerBridge.isInvDer_of_isInv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:25:53.378922+00:00
 -- url     : https://prove2.me/theorems/5f0c1b1b-3b45-51e3-81e0-318b029cea6a

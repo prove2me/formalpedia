@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_80.Thm_GlobalTheory_FlatModel_secValAt_unique_generic
 -- name    : GlobalTheory.FlatModel.secValAt_unique_generic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T20:29:22.666281+00:00
 -- url     : https://prove2.me/theorems/77801532-8bcb-5ccb-b1c6-f0322389e83e

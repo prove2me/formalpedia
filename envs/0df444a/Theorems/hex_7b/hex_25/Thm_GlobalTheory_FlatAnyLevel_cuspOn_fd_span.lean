@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_25.Thm_GlobalTheory_FlatAnyLevel_cuspOn_fd_span
 -- name    : GlobalTheory.FlatAnyLevel.cuspOn_fd_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T21:39:24.456612+00:00
 -- url     : https://prove2.me/theorems/7b253f47-8a51-5746-bdca-eb838a06d60c

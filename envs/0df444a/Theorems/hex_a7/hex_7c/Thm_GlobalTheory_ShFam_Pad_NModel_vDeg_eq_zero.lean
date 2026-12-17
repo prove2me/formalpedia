@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_7c.Thm_GlobalTheory_ShFam_Pad_NModel_vDeg_eq_zero
 -- name    : GlobalTheory.ShFam.Pad.NModel.vDeg_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T21:08:09.748868+00:00
 -- url     : https://prove2.me/theorems/a77c69be-389b-5d74-9e78-8e2ab888035a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_f1.Thm_GlobalTheory_GenFrame_tanPull_vecBasis
 -- name    : GlobalTheory.GenFrame.tanPull_vecBasis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T20:57:47.617847+00:00
 -- url     : https://prove2.me/theorems/b4f1273d-d12e-5740-9977-3c9ecb04cfff

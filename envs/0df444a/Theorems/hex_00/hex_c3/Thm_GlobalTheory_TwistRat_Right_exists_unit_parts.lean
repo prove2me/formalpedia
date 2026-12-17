@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_c3.Thm_GlobalTheory_TwistRat_Right_exists_unit_parts
 -- name    : GlobalTheory.TwistRat.Right.exists_unit_parts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:50:48.997298+00:00
 -- url     : https://prove2.me/theorems/00c3b403-8d01-56da-b05a-e1427891d76a

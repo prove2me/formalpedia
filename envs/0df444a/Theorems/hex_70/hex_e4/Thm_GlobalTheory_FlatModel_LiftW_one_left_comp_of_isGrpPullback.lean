@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_e4.Thm_GlobalTheory_FlatModel_LiftW_one_left_comp_of_isGrpPullback
 -- name    : GlobalTheory.FlatModel.LiftW.one_left_comp_of_isGrpPullback
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:19:19.560874+00:00
 -- url     : https://prove2.me/theorems/70e4d906-b371-5da9-a407-66ad9b4289aa

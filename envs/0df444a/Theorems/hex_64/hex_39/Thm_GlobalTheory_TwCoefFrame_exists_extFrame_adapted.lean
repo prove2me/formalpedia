@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_39.Thm_GlobalTheory_TwCoefFrame_exists_extFrame_adapted
 -- name    : GlobalTheory.TwCoefFrame.exists_extFrame_adapted
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:08:11.622998+00:00
 -- url     : https://prove2.me/theorems/6439b3ef-a208-5023-8d68-3f221522a3a9

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_85.Thm_GlobalTheory_Mum_ThetaSer_theta_series_algebraic
 -- name    : GlobalTheory.Mum.ThetaSer.theta_series_algebraic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:48:49.451296+00:00
 -- url     : https://prove2.me/theorems/cb8558d9-c2af-5025-b3a9-2cd5349a5ebc

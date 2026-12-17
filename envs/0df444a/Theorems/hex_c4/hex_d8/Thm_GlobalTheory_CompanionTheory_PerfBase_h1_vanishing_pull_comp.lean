@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_d8.Thm_GlobalTheory_CompanionTheory_PerfBase_h1_vanishing_pull_comp
 -- name    : GlobalTheory.CompanionTheory.PerfBase.h1_vanishing_pull_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:05:38.418289+00:00
 -- url     : https://prove2.me/theorems/c4d81e70-f886-521f-a507-773c7e7c1953

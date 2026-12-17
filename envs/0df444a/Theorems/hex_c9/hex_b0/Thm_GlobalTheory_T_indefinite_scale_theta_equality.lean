@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_b0.Thm_GlobalTheory_T_indefinite_scale_theta_equality
 -- name    : GlobalTheory.T.indefinite_scale_theta_equality
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T06:21:38.858388+00:00
 -- url     : https://prove2.me/theorems/c9b06f26-5926-59f7-8c7c-0111021c0cd6

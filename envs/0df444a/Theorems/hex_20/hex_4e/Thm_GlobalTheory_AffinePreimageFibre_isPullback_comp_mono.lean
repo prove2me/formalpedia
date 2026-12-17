@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_4e.Thm_GlobalTheory_AffinePreimageFibre_isPullback_comp_mono
 -- name    : GlobalTheory.AffinePreimageFibre.isPullback_comp_mono
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:28:57.839684+00:00
 -- url     : https://prove2.me/theorems/204e159f-7327-5f0c-a4c9-55428e4fa8e5

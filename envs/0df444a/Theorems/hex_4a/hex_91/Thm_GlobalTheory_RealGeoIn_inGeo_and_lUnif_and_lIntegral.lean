@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_91.Thm_GlobalTheory_RealGeoIn_inGeo_and_lUnif_and_lIntegral
 -- name    : GlobalTheory.RealGeoIn.inGeo_and_lUnif_and_lIntegral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T01:11:26.219685+00:00
 -- url     : https://prove2.me/theorems/4a914e7b-71a9-523d-ab6c-cefb1619c770

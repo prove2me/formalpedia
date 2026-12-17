@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_65.Thm_GlobalTheory_CarrySpec_tri_spec
 -- name    : GlobalTheory.CarrySpec.tri_spec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T21:31:46.920811+00:00
 -- url     : https://prove2.me/theorems/2065d8b7-6f2b-5483-b8f8-beff820530da

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_f2.Thm_GlobalTheory_HTConst_embed_mem
 -- name    : GlobalTheory.HTConst.embed_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:30:45.507709+00:00
 -- url     : https://prove2.me/theorems/f1f2d9fe-8884-5ac4-a32a-7c20fcf5c102

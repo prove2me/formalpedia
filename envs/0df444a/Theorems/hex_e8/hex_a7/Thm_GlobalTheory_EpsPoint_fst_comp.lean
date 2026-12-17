@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_a7.Thm_GlobalTheory_EpsPoint_fst_comp
 -- name    : GlobalTheory.EpsPoint.fst_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:10:57.697185+00:00
 -- url     : https://prove2.me/theorems/e8a7f092-462b-50ef-a34f-a04cb1a03058

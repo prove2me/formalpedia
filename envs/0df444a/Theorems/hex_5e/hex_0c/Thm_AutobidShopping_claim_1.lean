@@ -1,0 +1,43 @@
+-- Prove2me | Theorems.hex_5e.hex_0c.Thm_AutobidShopping_claim_1
+-- name    : AutobidShopping.claim_1
+-- status  : Open
+-- author  : @Shuze Chen
+-- created : 2026-12-16T20:20:02.639178+00:00
+-- url     : https://prove2.me/theorems/5e0c2a29-c196-5c29-af6a-130c19cbb8b9
+-- title:
+--   Claim 1 — smoothed value and payment are continuous in the multipliers
+-- statement:
+--   For every instance, cap $A$, noise level $\varepsilon>0$, payment rule $M\in\{GSP,VCG\}$ and bidder $i$, the smoothed value $V^\varepsilon_i(\alpha)$ and the smoothed payment $P^{M,\varepsilon}_i(\alpha)$ are continuous functions of $\alpha$ on $[1,A]^n$.
+--
+--   Differences from the source:
+--   - encoding: bidders [n], items [m], ranks 1..nm; Ω = the permutations of the nm items; π a probability distribution over Ω → 0-based Fin n, Fin m and ranks Fin (n*m); Alloc n m = Fin (n*m) ≃ Fin n × Fin m; π : Alloc n m → ℝ with π ≥ 0 and Σ π = 1; reason: Lean convention; the same objects (Ω is finite, so a distribution is a nonnegative weight function summing to 1)
+--   - generalization: n, m, K ≥ 1 and implicitly K ≤ nm (a(k) is only defined for k ≤ nm) → any n, m, K ∈ ℕ; the click-through rate of a rank beyond K is 0 (ctr); reason: for n, m, K ≥ 1 and K ≤ nm the model is exactly the paper's; the extra instances are degenerate (no bidders or items, unusable slots)
+--   - reading: c_1 ≥ ⋯ ≥ c_K with c_1 ≤ 1 (WLOG, p. 5); c_K ≥ 0 left implicit → Antitone c and 0 ≤ c_k ≤ 1 for every k (IsInstance); reason: click-through rates are nonnegative; Lemma 2's layered sums use c_k − c_{k+1} ≥ 0 with c_{K+1} = 0; with monotonicity this is c_1 ≤ 1 and c_K ≥ 0
+--   - generalization: the cap A is 'a sufficiently large number relative to the instance parameters' (p. 8) → every cap A (A ≥ 1 where existence is claimed); reason: the arguments never use the size of A; every sufficiently large cap is covered
+--   - encoding: E_ξ over ξ ∼ U[0,ε]^{nm}; the valid allocation under b̃ is unique with probability 1 → (ε^{nm})⁻¹ ∫ over the box [0,ε]^{nm} (Lebesgue measure), with the valid allocation sortedAlloc b̃ chosen by a fixed deterministic tie-break; reason: ties lie on finitely many hyperplanes, a null set (pp. 9–10), so the tie-break changes no expectation
+-- source:
+--   Dütting, Li, Paes Leme, Spendlove and Teng, Autobidding Equilibria in Sponsored Shopping, arXiv:2602.21966v2, Claim 1, p. 10
+
+import Mathlib
+import Definitions.hex_3d.hex_d2.Def_AutobidShopping_Model
+import Definitions.hex_b8.hex_47.Def_AutobidShopping_Payments
+import Definitions.hex_b1.hex_89.Def_AutobidShopping_Smoothed
+
+namespace AutobidShopping
+
+/-- **Claim 1** (Dütting, Li, Paes Leme, Spendlove and Teng, Autobidding Equilibria in Sponsored
+Shopping, arXiv:2602.21966v2, Claim 1, p. 10). `V^ε_i(α)` and `P^{M,ε}_i(α)` are continuous
+functions for `α ∈ [1, A]^n`.
+
+**Formalization Note.** For every instance, cap `A`, noise level `ε > 0`, payment rule `M` and
+bidder `i`, both maps are continuous on `[1, A]^n` (`ContinuousOn` the set
+`{α | ∀ j, α j ∈ [1, A]}`). The expectations are over `ξ ∼ U[0, ε]^{nm}` with a fixed
+deterministic tie-break inside the integral (ties are a null set). -/
+theorem claim_1 {n m K : ℕ} (v : Item n m → ℝ) (c : Fin K → ℝ) (hI : IsInstance v c)
+    (A : ℝ) (M : Mechanism) (ε : ℝ) (hε : 0 < ε) (i : Fin n) :
+    ContinuousOn (fun α : Fin n → ℝ => smoothedValue v c ε α i)
+        {α : Fin n → ℝ | ∀ j, α j ∈ Set.Icc 1 A} ∧
+      ContinuousOn (fun α : Fin n → ℝ => smoothedPayment M v c ε α i)
+        {α : Fin n → ℝ | ∀ j, α j ∈ Set.Icc 1 A} := by sorry
+
+end AutobidShopping

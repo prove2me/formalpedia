@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_ab.Thm_P2M_GlobalTheory_InvFieldBase_valR_of__20f8bb8a2d0d
 -- name    : P2M_GlobalTheory_InvFieldBase_valR_of__20f8bb8a2d0d
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:43:23.30664+00:00
 -- url     : https://prove2.me/theorems/1eab947d-7ad9-5eab-b23f-8ccaa0d5b821

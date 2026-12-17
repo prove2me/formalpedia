@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_29.Thm_GlobalTheory_BotSmallDict_weil_snd
 -- name    : GlobalTheory.BotSmallDict.weil_snd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:31:10.895313+00:00
 -- url     : https://prove2.me/theorems/b229d83f-b98a-5528-8cf1-7cbbb0533d13

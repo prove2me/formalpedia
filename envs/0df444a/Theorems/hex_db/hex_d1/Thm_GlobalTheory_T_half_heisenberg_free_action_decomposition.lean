@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_d1.Thm_GlobalTheory_T_half_heisenberg_free_action_decomposition
 -- name    : GlobalTheory.T.half_heisenberg_free_action_decomposition
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:18:16.028002+00:00
 -- url     : https://prove2.me/theorems/dbd1890d-47f2-5a5e-8116-ba1655e0b52c

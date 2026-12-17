@@ -79874,23 +79874,23 @@
 {"parent": "GlobalTheory.CechKS.EpsDiff.top_le_preimage_of_epsFibreSnd_comp", "child": "P2M_UpperTheory_Reformulated_B_CommonMajorizingLattice_majLattice_common__06b6d465f20d", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CechKS.EpsDiff.top_le_preimage_of_epsFibreSnd_comp", "child": "P2M_GlobalTheory_pic_groupAlgebra_of_isIntegrallyClosed__4f9bdb8fe068", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CechKS.EpsDiff.top_le_preimage_of_epsFibreSnd_comp", "child": "GlobalTheory.EvenTriv.Compat.ev", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.FrameRead.reads_of_small", "child": "Formalism.FourierDecayAlt.P.LEx1.L2", "via": ["statement"]}
-{"parent": "GlobalTheory.FrameRead.reads_of_small", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_MemLocalisedStandardWeylOfLiftMemStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.FrameRead.reads_of_small", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_IntermediateFieldPadicIntegersEqNormLeOneStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.FrameRead.reads_of_small", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_LocalBasisDualBasisEmbeddedLatticeStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.FrameRead.reads_of_small", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_AdelicPointIntegralRelativeLocalBasisStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.FrameRead.reads_of_small", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_DualWeylTensorLiftEquivariantStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.FrameRead.reads_of_small", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_UnimodularMatricesPreserveFrameLatticesStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.FrameRead.reads_of_small", "child": "Development_AbelianVarietyTheory_Proofs_FoundationProofs_SplitOffBadOfSuppSplitOff", "via": ["statement"]}
-{"parent": "GlobalTheory.FrameRead.reads_of_small", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_MapEqOneOfIsLocEnv", "via": ["statement"]}
-{"parent": "GlobalTheory.FrameRead.reads_of_small", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_NormLeOneIffIntegralAtPadicEmbeddingPlaceStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.FrameRead.reads_of_small", "child": "Development_AbelianVarietyTheory_Proofs_FoundationProofs_TransportedLatticeLocalizationFreeLeCoefficientS", "via": ["statement"]}
-{"parent": "GlobalTheory.FrameRead.reads_of_small", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ReadsAtSmallPlace", "via": ["statement"]}
-{"parent": "GlobalTheory.FrameRead.reads_of_small", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsDualWeylTensorLiftCoefficientSpaceStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.FrameRead.reads_of_small", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_LocalBasisIntegralRelativeAdelicPointStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.FrameRead.reads_of_small", "child": "Formalism.FourierDecayAlt.P.LEx2.L2", "via": ["statement"]}
-{"parent": "GlobalTheory.FrameRead.reads_of_small", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_IsPhiOfFrameInjectiveShiftStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.FrameRead.reads_of_small", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_LinIndOfBasis", "via": ["statement"]}
+{"parent": "GlobalTheory.FrameRead.reads_of_small", "child": "Formalism.FourierDecayAlt.P.LEx1.L2", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FrameRead.reads_of_small", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_MemLocalisedStandardWeylOfLiftMemStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FrameRead.reads_of_small", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_IntermediateFieldPadicIntegersEqNormLeOneStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FrameRead.reads_of_small", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_LocalBasisDualBasisEmbeddedLatticeStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FrameRead.reads_of_small", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_AdelicPointIntegralRelativeLocalBasisStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FrameRead.reads_of_small", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_DualWeylTensorLiftEquivariantStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FrameRead.reads_of_small", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_UnimodularMatricesPreserveFrameLatticesStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FrameRead.reads_of_small", "child": "Development_AbelianVarietyTheory_Proofs_FoundationProofs_SplitOffBadOfSuppSplitOff", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FrameRead.reads_of_small", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_MapEqOneOfIsLocEnv", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FrameRead.reads_of_small", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_NormLeOneIffIntegralAtPadicEmbeddingPlaceStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FrameRead.reads_of_small", "child": "Development_AbelianVarietyTheory_Proofs_FoundationProofs_TransportedLatticeLocalizationFreeLeCoefficientS", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FrameRead.reads_of_small", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ReadsAtSmallPlace", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FrameRead.reads_of_small", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsDualWeylTensorLiftCoefficientSpaceStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FrameRead.reads_of_small", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_LocalBasisIntegralRelativeAdelicPointStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FrameRead.reads_of_small", "child": "Formalism.FourierDecayAlt.P.LEx2.L2", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FrameRead.reads_of_small", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_IsPhiOfFrameInjectiveShiftStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.FrameRead.reads_of_small", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_LinIndOfBasis", "via": ["solution", "statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_UniformisedPointOverLabelPowRNEqOneStatement", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_LabRange", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_UniformisedPointOverLabelPowRNEqOneStatement", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_UniformisedPointOverLabelPowRNEqOne", "via": ["statement"]}
 {"parent": "GlobalTheory.ChartBir.stalkMap_birational", "child": "GlobalTheory.UnifPullRig.RigAlong.stalk", "via": ["solution", "statement"]}

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_6c.Thm_GlobalTheory_CompanionTheory_TrivLoc_Rep_local_on_affine
 -- name    : GlobalTheory.CompanionTheory.TrivLoc.Rep.local_on_affine
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:37:01.733733+00:00
 -- url     : https://prove2.me/theorems/826cf6ae-af41-5fa0-a068-2e962eae4260

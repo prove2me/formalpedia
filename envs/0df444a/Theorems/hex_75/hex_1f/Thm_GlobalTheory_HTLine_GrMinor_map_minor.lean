@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_1f.Thm_GlobalTheory_HTLine_GrMinor_map_minor
 -- name    : GlobalTheory.HTLine.GrMinor.map_minor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:32:11.229303+00:00
 -- url     : https://prove2.me/theorems/751f7ae1-503f-5e50-9467-738f4b706aea

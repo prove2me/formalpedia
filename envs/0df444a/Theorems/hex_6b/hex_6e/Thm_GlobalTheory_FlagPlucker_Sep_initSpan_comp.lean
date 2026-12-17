@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_6e.Thm_GlobalTheory_FlagPlucker_Sep_initSpan_comp
 -- name    : GlobalTheory.FlagPlucker.Sep.initSpan_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:15:04.009381+00:00
 -- url     : https://prove2.me/theorems/6b6edf68-5be9-597e-a68c-fa5effda009e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_60.Thm_GlobalTheory_T_free_half_of_deformation_space
 -- name    : GlobalTheory.T.free_half_of_deformation_space
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:44:02.921223+00:00
 -- url     : https://prove2.me/theorems/fa605019-e360-5122-bc56-c140ef1cb02c

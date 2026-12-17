@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_da.Thm_GlobalTheory_ConnUnit_constFn_top_appTop
 -- name    : GlobalTheory.ConnUnit.constFn_top_appTop
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:36:23.288898+00:00
 -- url     : https://prove2.me/theorems/bcdad791-65c7-5f13-9776-50d03be2ef32

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_df.Thm_GlobalTheory_DlogCocycle_res_val
 -- name    : GlobalTheory.DlogCocycle.res_val
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:29:02.464971+00:00
 -- url     : https://prove2.me/theorems/bbdfaaa9-435d-5b07-8852-2225bb4ecf54

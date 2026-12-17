@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_f9.Thm_GlobalTheory_T_exists_principal_polarisation_genericFibre_twoTorsion_translate
 -- name    : GlobalTheory.T.exists_principal_polarisation_genericFibre_twoTorsion_translate
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:31:15.953006+00:00
 -- url     : https://prove2.me/theorems/6cf9d4a8-0861-5be7-bf31-9df971a65065

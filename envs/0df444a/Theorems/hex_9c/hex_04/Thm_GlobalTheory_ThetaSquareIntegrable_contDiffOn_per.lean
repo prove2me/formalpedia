@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_04.Thm_GlobalTheory_ThetaSquareIntegrable_contDiffOn_per
 -- name    : GlobalTheory.ThetaSquareIntegrable.contDiffOn_per
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:34:14.075178+00:00
 -- url     : https://prove2.me/theorems/9c0433b6-90fe-5634-8654-3bce7c0bea17

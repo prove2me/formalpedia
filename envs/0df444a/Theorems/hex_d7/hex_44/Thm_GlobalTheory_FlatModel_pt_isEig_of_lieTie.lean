@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_44.Thm_GlobalTheory_FlatModel_pt_isEig_of_lieTie
 -- name    : GlobalTheory.FlatModel.pt_isEig_of_lieTie
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:15:43.774626+00:00
 -- url     : https://prove2.me/theorems/d7443b21-acb7-5c38-8059-bbdc2b8cc31b

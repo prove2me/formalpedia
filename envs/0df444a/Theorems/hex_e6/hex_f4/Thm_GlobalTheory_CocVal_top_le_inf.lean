@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_f4.Thm_GlobalTheory_CocVal_top_le_inf
 -- name    : GlobalTheory.CocVal.top_le_inf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:27:51.60034+00:00
 -- url     : https://prove2.me/theorems/e6f46482-fb30-5008-983e-442af9c1caaa

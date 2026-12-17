@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_84.Thm_GlobalTheory_SkewLevel_conj_conj_smul
 -- name    : GlobalTheory.SkewLevel.conj_conj_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T20:24:44.956748+00:00
 -- url     : https://prove2.me/theorems/ab8447bd-434a-5c6d-b002-89088537ed6b

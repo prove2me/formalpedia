@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_c3.Thm_GlobalTheory_LabelTransfer_main
 -- name    : GlobalTheory.LabelTransfer.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T21:29:10.917117+00:00
 -- url     : https://prove2.me/theorems/b4c3c4f2-f184-5474-9a80-d7b0601605ab

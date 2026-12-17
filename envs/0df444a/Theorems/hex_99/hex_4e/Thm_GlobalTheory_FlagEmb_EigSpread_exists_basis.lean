@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_4e.Thm_GlobalTheory_FlagEmb_EigSpread_exists_basis
 -- name    : GlobalTheory.FlagEmb.EigSpread.exists_basis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T20:20:48.521852+00:00
 -- url     : https://prove2.me/theorems/994e373c-be55-5a62-8d36-97ade25c99c1

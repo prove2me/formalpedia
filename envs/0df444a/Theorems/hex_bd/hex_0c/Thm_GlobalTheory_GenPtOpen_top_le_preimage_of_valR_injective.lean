@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_0c.Thm_GlobalTheory_GenPtOpen_top_le_preimage_of_valR_injective
 -- name    : GlobalTheory.GenPtOpen.top_le_preimage_of_valR_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:44:47.316618+00:00
 -- url     : https://prove2.me/theorems/bd0cdafb-eb96-51a7-9280-aeb60059c999

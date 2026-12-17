@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_64.Thm_GlobalTheory_BasisPull_tanBasis_pull
 -- name    : GlobalTheory.BasisPull.tanBasis_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:35:32.530481+00:00
 -- url     : https://prove2.me/theorems/4864309e-6648-5489-a335-1b5380d73fdc

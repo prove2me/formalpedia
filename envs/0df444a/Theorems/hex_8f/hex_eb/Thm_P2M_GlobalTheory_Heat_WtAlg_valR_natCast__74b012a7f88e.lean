@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_eb.Thm_P2M_GlobalTheory_Heat_WtAlg_valR_natCast__74b012a7f88e
 -- name    : P2M_GlobalTheory_Heat_WtAlg_valR_natCast__74b012a7f88e
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T21:46:22.359439+00:00
 -- url     : https://prove2.me/theorems/8feb0b7b-0e3c-5087-9ff5-b6cc01936c5f

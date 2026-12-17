@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_f1.Thm_GlobalTheory_GrassKernel_split_blockEsymm
 -- name    : GlobalTheory.GrassKernel.split_blockEsymm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:43:54.967518+00:00
 -- url     : https://prove2.me/theorems/b9f11049-fa6e-5673-935f-7be61c433fd3

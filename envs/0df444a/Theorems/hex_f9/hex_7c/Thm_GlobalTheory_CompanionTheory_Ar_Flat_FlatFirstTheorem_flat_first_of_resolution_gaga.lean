@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_7c.Thm_GlobalTheory_CompanionTheory_Ar_Flat_FlatFirstTheorem_flat_first_of_resolution_gaga
 -- name    : GlobalTheory.CompanionTheory.Ar.Flat.FlatFirstTheorem.flat_first_of_resolution_gaga
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T11:33:24.252239+00:00
 -- url     : https://prove2.me/theorems/f97cfed6-162c-55da-9ae3-11e446775541

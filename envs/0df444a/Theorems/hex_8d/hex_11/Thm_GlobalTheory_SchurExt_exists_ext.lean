@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_11.Thm_GlobalTheory_SchurExt_exists_ext
 -- name    : GlobalTheory.SchurExt.exists_ext
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T11:30:21.478515+00:00
 -- url     : https://prove2.me/theorems/8d114b61-273e-5efd-9032-eadeea7915c1

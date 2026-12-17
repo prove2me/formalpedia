@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_e6.Thm_GlobalTheory_T_chart_ratio_on_overlap
 -- name    : GlobalTheory.T.chart_ratio_on_overlap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T21:10:03.517514+00:00
 -- url     : https://prove2.me/theorems/bce60fa0-44df-5870-bb07-84f1a6481874

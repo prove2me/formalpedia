@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_de.Thm_GlobalTheory_FlatModel_exists_normBlowup_off_basicOpen
 -- name    : GlobalTheory.FlatModel.exists_normBlowup_off_basicOpen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T20:29:19.156552+00:00
 -- url     : https://prove2.me/theorems/47ded17b-45a3-53be-8687-3e9baeefae74

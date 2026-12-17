@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_16.Thm_GlobalTheory_DefRead_exists_rep_def
 -- name    : GlobalTheory.DefRead.exists_rep_def
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:22:27.515486+00:00
 -- url     : https://prove2.me/theorems/3816b474-fa9e-59f0-a406-1bd7dc2c2aa8

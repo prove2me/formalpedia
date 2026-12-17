@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_d2.Thm_QAlgorithms_Papers_Independent_Gap48_P07_hp_smooth_core
 -- name    : QAlgorithms.Papers.Independent.Gap48.P07.hp_smooth_core
--- status  : Open
+-- status  : Proved
 -- author  : @Goku
 -- created : 2026-10-21T21:13:53.25957+00:00
 -- url     : https://prove2.me/theorems/09d250ef-007b-4f83-878f-566913e75279

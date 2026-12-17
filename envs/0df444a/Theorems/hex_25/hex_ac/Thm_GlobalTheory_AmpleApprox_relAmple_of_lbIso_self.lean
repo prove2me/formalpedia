@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_ac.Thm_GlobalTheory_AmpleApprox_relAmple_of_lbIso_self
 -- name    : GlobalTheory.AmpleApprox.relAmple_of_lbIso_self
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:42:09.687785+00:00
 -- url     : https://prove2.me/theorems/25acf45e-443b-5396-a97c-ff7f6f48cc90

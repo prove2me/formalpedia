@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_1f.Thm_GlobalTheory_T_lattice_padic_grading_det
 -- name    : GlobalTheory.T.lattice_padic_grading_det
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T20:47:12.136611+00:00
 -- url     : https://prove2.me/theorems/7d1f6dd0-8718-5b91-b424-cc3bc0249fdc

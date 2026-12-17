@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_96.Thm_GlobalTheory_GrCl_CellGlue_span_comp_castLE
 -- name    : GlobalTheory.GrCl.CellGlue.span_comp_castLE
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:44:49.340053+00:00
 -- url     : https://prove2.me/theorems/59969eb4-223a-569d-9d19-42ece3d57411

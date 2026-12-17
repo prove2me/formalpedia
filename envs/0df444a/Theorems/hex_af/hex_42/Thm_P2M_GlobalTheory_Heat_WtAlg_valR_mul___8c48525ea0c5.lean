@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_42.Thm_P2M_GlobalTheory_Heat_WtAlg_valR_mul___8c48525ea0c5
 -- name    : P2M_GlobalTheory_Heat_WtAlg_valR_mul___8c48525ea0c5
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T21:43:26.327812+00:00
 -- url     : https://prove2.me/theorems/af426458-bac1-5455-a217-8fe82be21724

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_e5.Thm_GlobalTheory_CompanionTheory_Ar_PairIsoK_flagStep_cast
 -- name    : GlobalTheory.CompanionTheory.Ar.PairIsoK.flagStep_cast
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:40:48.288585+00:00
 -- url     : https://prove2.me/theorems/01e5094c-12bc-523e-83f7-06e0a2e68813

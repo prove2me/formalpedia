@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_60.Thm_GlobalTheory_CuspFrom_Vanish_mem_of_bdExt
 -- name    : GlobalTheory.CuspFrom.Vanish.mem_of_bdExt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:38:24.325528+00:00
 -- url     : https://prove2.me/theorems/98609c20-5d64-59e3-a60f-24d7735e2c6f

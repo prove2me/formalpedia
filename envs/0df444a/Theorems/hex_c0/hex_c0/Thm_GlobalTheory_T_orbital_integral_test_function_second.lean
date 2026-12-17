@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_c0.Thm_GlobalTheory_T_orbital_integral_test_function_second
 -- name    : GlobalTheory.T.orbital_integral_test_function_second
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:06:28.511793+00:00
 -- url     : https://prove2.me/theorems/c0c0615e-c7b1-5acc-99c6-01fbb70f5ea4

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_54.Thm_GlobalTheory_BigOn_Exp_TupLe_isConjPl_conjPl_divisor
 -- name    : GlobalTheory.BigOn.Exp.TupLe.isConjPl_conjPl_divisor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T20:20:29.06742+00:00
 -- url     : https://prove2.me/theorems/6b54bcbe-c208-5906-8a84-841af648089e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_bb.Thm_GlobalTheory_DetLine_FromGeneric_IsVal_isUnit
 -- name    : GlobalTheory.DetLine.FromGeneric.IsVal.isUnit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:59:20.215615+00:00
 -- url     : https://prove2.me/theorems/b8bbaeee-fd29-55a5-91bd-64901aa8a672

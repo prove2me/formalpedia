@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_d4.Thm_P2M_GlobalTheory_CuspMulUnit_pow_mem_secZ__5e898d31f518
 -- name    : P2M_GlobalTheory_CuspMulUnit_pow_mem_secZ__5e898d31f518
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:32:47.86763+00:00
 -- url     : https://prove2.me/theorems/1cd4cc59-86d5-5214-9b53-e23ec58405d5

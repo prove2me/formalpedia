@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_0c.Thm_GlobalTheory_FrameRead_reads_of_small
 -- name    : GlobalTheory.FrameRead.reads_of_small
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:13:19.074017+00:00
 -- url     : https://prove2.me/theorems/360c186a-30a5-5d4b-bf75-0bff6dc2ba1f

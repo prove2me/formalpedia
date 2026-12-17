@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_ae.Thm_GlobalTheory_ActFin_qHyp_pull_of_isGrpPullback
 -- name    : GlobalTheory.ActFin.qHyp_pull_of_isGrpPullback
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:32:22.541621+00:00
 -- url     : https://prove2.me/theorems/d1ae1282-1e8b-5176-9dc4-7f96f2be48c3

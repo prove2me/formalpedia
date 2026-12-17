@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_17.Thm_GlobalTheory_Heat_Adjust_inv_constFn
 -- name    : GlobalTheory.Heat.Adjust.inv_constFn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:15:48.332944+00:00
 -- url     : https://prove2.me/theorems/411794eb-7b90-52ee-a4d7-a6a494761215

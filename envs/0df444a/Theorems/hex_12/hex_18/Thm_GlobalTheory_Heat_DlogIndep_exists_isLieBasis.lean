@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_18.Thm_GlobalTheory_Heat_DlogIndep_exists_isLieBasis
 -- name    : GlobalTheory.Heat.DlogIndep.exists_isLieBasis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T21:54:47.043709+00:00
 -- url     : https://prove2.me/theorems/12189a04-75be-5ba5-a4f6-3cab9317b3e9

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_a6.Thm_GlobalTheory_FlatModel_bLie_lieComb
 -- name    : GlobalTheory.FlatModel.bLie_lieComb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T21:36:41.721835+00:00
 -- url     : https://prove2.me/theorems/d5a65bb7-febd-54a6-a6c4-ccc7bc1e0bd6

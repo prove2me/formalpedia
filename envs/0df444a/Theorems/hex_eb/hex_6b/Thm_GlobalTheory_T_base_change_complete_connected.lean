@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_6b.Thm_GlobalTheory_T_base_change_complete_connected
 -- name    : GlobalTheory.T.base_change_complete_connected
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T21:00:08.551789+00:00
 -- url     : https://prove2.me/theorems/eb6b0b17-a87f-5ada-b817-bf1817dccff4

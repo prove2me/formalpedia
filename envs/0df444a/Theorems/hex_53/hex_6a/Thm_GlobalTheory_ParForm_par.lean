@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_6a.Thm_GlobalTheory_ParForm_par
 -- name    : GlobalTheory.ParForm.par
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T03:13:24.951483+00:00
 -- url     : https://prove2.me/theorems/536adf0b-63c3-549b-8664-81d2146693b4

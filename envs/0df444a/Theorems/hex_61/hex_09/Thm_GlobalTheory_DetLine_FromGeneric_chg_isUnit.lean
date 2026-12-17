@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_09.Thm_GlobalTheory_DetLine_FromGeneric_chg_isUnit
 -- name    : GlobalTheory.DetLine.FromGeneric.chg_isUnit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:59:17.333621+00:00
 -- url     : https://prove2.me/theorems/61093069-4de1-523b-80e1-15919f189bf5

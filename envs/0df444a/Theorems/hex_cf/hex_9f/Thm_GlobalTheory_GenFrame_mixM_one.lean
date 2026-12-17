@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_9f.Thm_GlobalTheory_GenFrame_mixM_one
 -- name    : GlobalTheory.GenFrame.mixM_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:13:56.666549+00:00
 -- url     : https://prove2.me/theorems/cf9f2fd0-8c1f-5fa6-b44f-04e00c8cf37d

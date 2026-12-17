@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_c3.Thm_P2M_GlobalTheory_PsiSignRel_act_add__72a7288e820a
 -- name    : P2M_GlobalTheory_PsiSignRel_act_add__72a7288e820a
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:07:41.411227+00:00
 -- url     : https://prove2.me/theorems/d6c30908-30fa-5249-acfe-55957bfc9c27

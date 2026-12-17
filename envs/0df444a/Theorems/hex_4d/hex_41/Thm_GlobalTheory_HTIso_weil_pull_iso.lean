@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_41.Thm_GlobalTheory_HTIso_weil_pull_iso
 -- name    : GlobalTheory.HTIso.weil_pull_iso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:45:20.344703+00:00
 -- url     : https://prove2.me/theorems/4d41f594-5382-5019-bc4a-a714574012bd

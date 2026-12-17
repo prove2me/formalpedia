@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_15.Thm_QAlgorithms_Papers_Independent_Gap48_P07_weak_abel_calculus
 -- name    : QAlgorithms.Papers.Independent.Gap48.P07.weak_abel_calculus
--- status  : Open
+-- status  : Proved
 -- author  : @Goku
 -- created : 2026-10-21T21:14:29.508399+00:00
 -- url     : https://prove2.me/theorems/39153a3b-76b2-4a36-a246-44c3d5be9261

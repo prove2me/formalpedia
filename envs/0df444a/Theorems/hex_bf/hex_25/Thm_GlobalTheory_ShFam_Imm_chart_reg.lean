@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_25.Thm_GlobalTheory_ShFam_Imm_chart_reg
 -- name    : GlobalTheory.ShFam.Imm.chart_reg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T20:29:35.494469+00:00
 -- url     : https://prove2.me/theorems/bf2567b9-c4f3-5521-bc0f-886adcc55ff8

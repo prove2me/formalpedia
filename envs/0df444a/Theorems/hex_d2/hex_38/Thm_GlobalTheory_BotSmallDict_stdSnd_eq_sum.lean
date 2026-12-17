@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_38.Thm_GlobalTheory_BotSmallDict_stdSnd_eq_sum
 -- name    : GlobalTheory.BotSmallDict.stdSnd_eq_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:35:48.996373+00:00
 -- url     : https://prove2.me/theorems/d238f698-6065-5a86-9e2d-c271e85633bc

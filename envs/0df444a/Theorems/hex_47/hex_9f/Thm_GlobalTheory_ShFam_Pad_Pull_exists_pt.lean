@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_9f.Thm_GlobalTheory_ShFam_Pad_Pull_exists_pt
 -- name    : GlobalTheory.ShFam.Pad.Pull.exists_pt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:20:07.103374+00:00
 -- url     : https://prove2.me/theorems/479f3eed-8bc1-5094-b047-2e7fbc780892

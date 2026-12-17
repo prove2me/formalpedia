@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_ea.Thm_GlobalTheory_LogKSLin_isField_smul
 -- name    : GlobalTheory.LogKSLin.isField_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T21:40:33.751243+00:00
 -- url     : https://prove2.me/theorems/a3eaf385-644e-5acb-9634-e619a500cdef

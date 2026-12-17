@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_73.Thm_GlobalTheory_CuspAllEmb_ss_mul
 -- name    : GlobalTheory.CuspAllEmb.ss_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T20:05:03.878986+00:00
 -- url     : https://prove2.me/theorems/0e73de4f-3fdf-5b0f-ab61-46b0d34947b5

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_09.Thm_GlobalTheory_CompanionTheory_Ar_CmpBundK_sabMap_congr_base
 -- name    : GlobalTheory.CompanionTheory.Ar.CmpBundK.sabMap_congr_base
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:24:14.139767+00:00
 -- url     : https://prove2.me/theorems/b2099952-33b5-5f10-8abd-1f3dff716297

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_2e.Thm_GlobalTheory_FlagMod_FieldFlag_idem_minors
 -- name    : GlobalTheory.FlagMod.FieldFlag.idem_minors
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:14:48.94653+00:00
 -- url     : https://prove2.me/theorems/112eb288-5f7d-5f8f-b122-424181b3af7f

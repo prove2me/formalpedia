@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_f0.Thm_GlobalTheory_ThetaSquareIntegrable_continuous_par
 -- name    : GlobalTheory.ThetaSquareIntegrable.continuous_par
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:35:23.414074+00:00
 -- url     : https://prove2.me/theorems/11f05bcc-0d22-5b5d-ad6d-89d89ccb5ef5

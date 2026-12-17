@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_7c.Thm_UpperTheory_Lit_rallisInnerProductConvergent
 -- name    : UpperTheory.Lit.rallisInnerProductConvergent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T05:44:02.974165+00:00
 -- url     : https://prove2.me/theorems/f27c7d73-f9d7-5158-8ccb-a40249aa0198

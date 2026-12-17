@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_41.Thm_GlobalTheory_T_exists_local_finite_torsion_splitting
 -- name    : GlobalTheory.T.exists_local_finite_torsion_splitting
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T20:41:09.17349+00:00
 -- url     : https://prove2.me/theorems/c2411039-86b5-5343-8d71-05a0d0b42cd3

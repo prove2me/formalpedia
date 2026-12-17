@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_55.Thm_GlobalTheory_T_exists_toricTorsion_label_closed_point
 -- name    : GlobalTheory.T.exists_toricTorsion_label_closed_point
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:47:37.29519+00:00
 -- url     : https://prove2.me/theorems/25550ba6-a806-51d5-b8de-014bd7d1e90e

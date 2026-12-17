@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_aa.Thm_GlobalTheory_T_boundary_etale_stalk_forms
 -- name    : GlobalTheory.T.boundary_etale_stalk_forms
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T05:21:16.5329+00:00
 -- url     : https://prove2.me/theorems/8eaa9e81-7047-5b74-99ba-1a783eabc555

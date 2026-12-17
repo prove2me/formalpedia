@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_b0.Thm_Nishibuchi2026_E_mul_O_ne
 -- name    : Nishibuchi2026.E_mul_O_ne
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-16T22:28:30.813482+00:00
 -- url     : https://prove2.me/theorems/9ab0d768-1b2b-59b8-9f0c-97acd47b8984

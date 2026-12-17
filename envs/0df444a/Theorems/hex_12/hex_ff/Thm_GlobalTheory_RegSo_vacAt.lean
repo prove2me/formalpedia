@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_ff.Thm_GlobalTheory_RegSo_vacAt
 -- name    : GlobalTheory.RegSo.vacAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T21:09:22.440217+00:00
 -- url     : https://prove2.me/theorems/12ffa19b-b48e-5bd1-9ca2-ee173329b91b

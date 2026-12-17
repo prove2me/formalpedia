@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_3e.Thm_GlobalTheory_FlatAnyLevel_exists_model_cusp
 -- name    : GlobalTheory.FlatAnyLevel.exists_model_cusp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:17:05.23999+00:00
 -- url     : https://prove2.me/theorems/7e3efa0c-8e97-5fa6-acfe-120b880a10cd

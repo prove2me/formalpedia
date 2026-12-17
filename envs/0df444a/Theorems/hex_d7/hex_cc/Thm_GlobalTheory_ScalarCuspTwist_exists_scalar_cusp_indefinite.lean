@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_cc.Thm_GlobalTheory_ScalarCuspTwist_exists_scalar_cusp_indefinite
 -- name    : GlobalTheory.ScalarCuspTwist.exists_scalar_cusp_indefinite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:45:08.025484+00:00
 -- url     : https://prove2.me/theorems/d7cc5db3-a23f-57c0-9ef8-1b656ddbf856

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_41.Thm_GlobalTheory_GrCl_Normal_coord
 -- name    : GlobalTheory.GrCl.Normal.coord
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T20:45:12.378484+00:00
 -- url     : https://prove2.me/theorems/7b4116a0-5799-533f-be34-1a594c2d3a13

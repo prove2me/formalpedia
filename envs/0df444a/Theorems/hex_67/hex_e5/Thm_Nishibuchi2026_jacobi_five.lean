@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_e5.Thm_Nishibuchi2026_jacobi_five
 -- name    : Nishibuchi2026.jacobi_five
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-16T22:26:47.953002+00:00
 -- url     : https://prove2.me/theorems/67e52fe2-89c8-5cf3-b1b0-1b6893e7dbe6

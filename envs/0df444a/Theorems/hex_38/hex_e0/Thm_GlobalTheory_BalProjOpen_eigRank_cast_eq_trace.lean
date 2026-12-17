@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_e0.Thm_GlobalTheory_BalProjOpen_eigRank_cast_eq_trace
 -- name    : GlobalTheory.BalProjOpen.eigRank_cast_eq_trace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:32:21.830256+00:00
 -- url     : https://prove2.me/theorems/38e02e2d-f0b4-559b-a9bf-6e17eafc12a5

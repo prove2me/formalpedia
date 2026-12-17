@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_95.Thm_GlobalTheory_T_hasPolyhedralCover_balancedForms_CMField
 -- name    : GlobalTheory.T.hasPolyhedralCover_balancedForms_CMField
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:45:31.331823+00:00
 -- url     : https://prove2.me/theorems/939558eb-2027-5f2b-b57a-4e17d3941121

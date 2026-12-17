@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_ea.Thm_GlobalTheory_T_operatorOnFrame_and_classSummand_polynomial
 -- name    : GlobalTheory.T.operatorOnFrame_and_classSummand_polynomial
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:06:56.437222+00:00
 -- url     : https://prove2.me/theorems/2feab100-e0e3-5775-bd36-f01dee402da2

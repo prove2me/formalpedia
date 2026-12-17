@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_e3.Thm_GlobalTheory_GoodMetric_LinSubst_sum_prod_mul_det_rowSel
 -- name    : GlobalTheory.GoodMetric.LinSubst.sum_prod_mul_det_rowSel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:24:29.931094+00:00
 -- url     : https://prove2.me/theorems/d7e3bf00-1783-50ee-b6d2-737a332c43e2

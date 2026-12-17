@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_af.Thm_GlobalTheory_EtUniq_sub_mem_pow_succ
 -- name    : GlobalTheory.EtUniq.sub_mem_pow_succ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T20:55:08.184329+00:00
 -- url     : https://prove2.me/theorems/38af3337-43fe-56db-a434-cb8c5be34702

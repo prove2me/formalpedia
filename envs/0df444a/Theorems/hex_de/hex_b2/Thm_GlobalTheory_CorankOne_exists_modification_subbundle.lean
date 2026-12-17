@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_b2.Thm_GlobalTheory_CorankOne_exists_modification_subbundle
 -- name    : GlobalTheory.CorankOne.exists_modification_subbundle
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:45:26.244025+00:00
 -- url     : https://prove2.me/theorems/deb20301-2cde-5e13-aa29-1ab45619836b

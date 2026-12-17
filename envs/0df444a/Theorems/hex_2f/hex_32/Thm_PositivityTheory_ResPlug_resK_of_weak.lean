@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_32.Thm_PositivityTheory_ResPlug_resK_of_weak
 -- name    : PositivityTheory.ResPlug.resK_of_weak
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:19:40.658699+00:00
 -- url     : https://prove2.me/theorems/2f32c6da-66ea-5c6d-98b4-8d0e77f7c53a

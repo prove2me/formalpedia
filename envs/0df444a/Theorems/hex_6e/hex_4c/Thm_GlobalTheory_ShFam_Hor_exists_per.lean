@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_4c.Thm_GlobalTheory_ShFam_Hor_exists_per
 -- name    : GlobalTheory.ShFam.Hor.exists_per
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:30:10.881133+00:00
 -- url     : https://prove2.me/theorems/6e4cb0ad-9af9-5fc6-86fc-a5a68784cf7b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_60.Thm_GlobalTheory_T_exists_determinantLine_section_restriction
 -- name    : GlobalTheory.T.exists_determinantLine_section_restriction
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:27:53.177627+00:00
 -- url     : https://prove2.me/theorems/d860646f-60b3-58a2-a6a0-5dee8a9a55ec

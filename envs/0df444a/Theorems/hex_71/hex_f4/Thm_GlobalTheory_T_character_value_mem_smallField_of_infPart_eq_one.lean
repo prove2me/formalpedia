@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_f4.Thm_GlobalTheory_T_character_value_mem_smallField_of_infPart_eq_one
 -- name    : GlobalTheory.T.character_value_mem_smallField_of_infPart_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T21:03:26.843018+00:00
 -- url     : https://prove2.me/theorems/71f4aed5-b1a0-5614-a4ab-fb41827b33de

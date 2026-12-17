@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_a4.Thm_GlobalTheory_GenericVal_exists_affine_le_preimage
 -- name    : GlobalTheory.GenericVal.exists_affine_le_preimage
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:43:57.958744+00:00
 -- url     : https://prove2.me/theorems/55a4dc54-3cfc-5f6b-8570-c89e7b457646

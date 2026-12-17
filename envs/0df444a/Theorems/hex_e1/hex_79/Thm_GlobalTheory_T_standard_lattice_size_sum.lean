@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_79.Thm_GlobalTheory_T_standard_lattice_size_sum
 -- name    : GlobalTheory.T.standard_lattice_size_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:45:27.24392+00:00
 -- url     : https://prove2.me/theorems/e179229e-4b5c-5566-804b-b37a0ee812fd

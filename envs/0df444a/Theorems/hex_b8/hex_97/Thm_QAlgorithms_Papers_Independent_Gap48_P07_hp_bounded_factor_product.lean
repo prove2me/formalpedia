@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_97.Thm_QAlgorithms_Papers_Independent_Gap48_P07_hp_bounded_factor_product
 -- name    : QAlgorithms.Papers.Independent.Gap48.P07.hp_bounded_factor_product
--- status  : Open
+-- status  : Proved
 -- author  : @Goku
 -- created : 2026-10-21T21:13:26.282995+00:00
 -- url     : https://prove2.me/theorems/b897eb9e-6bc2-47cd-a0bd-aab4b2656b17

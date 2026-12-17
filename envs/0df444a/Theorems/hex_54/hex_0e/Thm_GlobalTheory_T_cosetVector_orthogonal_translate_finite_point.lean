@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_0e.Thm_GlobalTheory_T_cosetVector_orthogonal_translate_finite_point
 -- name    : GlobalTheory.T.cosetVector_orthogonal_translate_finite_point
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:50:02.371715+00:00
 -- url     : https://prove2.me/theorems/540e1538-aa9c-596d-885b-9e40f697f989

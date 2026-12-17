@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_4a.Thm_GlobalTheory_TwFamGlue_glue
 -- name    : GlobalTheory.TwFamGlue.glue
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:30:35.386047+00:00
 -- url     : https://prove2.me/theorems/da4a2fd7-f45c-53e5-ba25-d2b9e2230b50

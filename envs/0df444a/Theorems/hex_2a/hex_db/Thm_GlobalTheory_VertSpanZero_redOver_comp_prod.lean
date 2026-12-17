@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_db.Thm_GlobalTheory_VertSpanZero_redOver_comp_prod
 -- name    : GlobalTheory.VertSpanZero.redOver_comp_prod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:21:01.613023+00:00
 -- url     : https://prove2.me/theorems/2adb6085-18eb-52ab-89fe-1f2ffffe2c4c

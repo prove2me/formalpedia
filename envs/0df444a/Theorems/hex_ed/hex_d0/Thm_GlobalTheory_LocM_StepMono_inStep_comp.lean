@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_d0.Thm_GlobalTheory_LocM_StepMono_inStep_comp
 -- name    : GlobalTheory.LocM.StepMono.inStep_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T20:26:05.928091+00:00
 -- url     : https://prove2.me/theorems/edd0b00f-fa33-50a1-989f-ae14e87b7bc9

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_66.Thm_GlobalTheory_TInj_val_tau_zero_zero
 -- name    : GlobalTheory.TInj.val_tau_zero_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T21:31:54.42448+00:00
 -- url     : https://prove2.me/theorems/c0665a94-05c3-5841-904c-379bcaf8616f

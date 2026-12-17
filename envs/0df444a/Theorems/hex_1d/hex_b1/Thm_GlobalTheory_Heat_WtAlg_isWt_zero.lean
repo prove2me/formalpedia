@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_b1.Thm_GlobalTheory_Heat_WtAlg_isWt_zero
 -- name    : GlobalTheory.Heat.WtAlg.isWt_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T21:44:46.499535+00:00
 -- url     : https://prove2.me/theorems/1db1251e-1237-53c1-8011-3945e6702e0a

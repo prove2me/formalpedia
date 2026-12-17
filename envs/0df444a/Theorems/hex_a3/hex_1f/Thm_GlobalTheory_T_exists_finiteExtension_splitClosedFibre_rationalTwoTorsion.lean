@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_1f.Thm_GlobalTheory_T_exists_finiteExtension_splitClosedFibre_rationalTwoTorsion
 -- name    : GlobalTheory.T.exists_finiteExtension_splitClosedFibre_rationalTwoTorsion
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:43:14.771483+00:00
 -- url     : https://prove2.me/theorems/a31f09d1-5fc6-5fad-bf82-bbd5b781c5ec

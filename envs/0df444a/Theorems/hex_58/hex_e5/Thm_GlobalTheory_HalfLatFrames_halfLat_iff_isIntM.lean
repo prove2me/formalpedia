@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_e5.Thm_GlobalTheory_HalfLatFrames_halfLat_iff_isIntM
 -- name    : GlobalTheory.HalfLatFrames.halfLat_iff_isIntM
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T20:04:27.283484+00:00
 -- url     : https://prove2.me/theorems/58e527b8-0441-5a70-8b9a-00f54d357dd5

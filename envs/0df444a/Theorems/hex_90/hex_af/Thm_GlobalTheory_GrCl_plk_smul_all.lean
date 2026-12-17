@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_af.Thm_GlobalTheory_GrCl_plk_smul_all
 -- name    : GlobalTheory.GrCl.plk_smul_all
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:44:30.358324+00:00
 -- url     : https://prove2.me/theorems/90af6088-1bef-52ce-8ad9-6b4cee856d9f

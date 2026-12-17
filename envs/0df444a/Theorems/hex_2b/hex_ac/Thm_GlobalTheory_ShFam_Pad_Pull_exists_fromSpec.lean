@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_ac.Thm_GlobalTheory_ShFam_Pad_Pull_exists_fromSpec
 -- name    : GlobalTheory.ShFam.Pad.Pull.exists_fromSpec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:19:57.117291+00:00
 -- url     : https://prove2.me/theorems/2bacc355-d1c7-56dc-80f5-420a160f8ef6

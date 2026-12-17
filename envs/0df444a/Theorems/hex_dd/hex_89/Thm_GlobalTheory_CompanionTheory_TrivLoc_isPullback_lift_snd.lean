@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_89.Thm_GlobalTheory_CompanionTheory_TrivLoc_isPullback_lift_snd
 -- name    : GlobalTheory.CompanionTheory.TrivLoc.isPullback_lift_snd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:25:28.938811+00:00
 -- url     : https://prove2.me/theorems/dd89a878-8054-5ac2-aabe-bb665c87358e

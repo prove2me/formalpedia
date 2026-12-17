@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_78.Thm_GlobalTheory_GrCl_gvec_span
 -- name    : GlobalTheory.GrCl.gvec_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T20:59:13.727304+00:00
 -- url     : https://prove2.me/theorems/ad784cd4-bde0-5ef4-a0cf-8f38ff129986

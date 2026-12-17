@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_14.Thm_GlobalTheory_CompanionTheory_Ar_OmLinkK_fullTorsion_frac
 -- name    : GlobalTheory.CompanionTheory.Ar.OmLinkK.fullTorsion_frac
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T21:43:10.231771+00:00
 -- url     : https://prove2.me/theorems/78145565-6cb5-5157-834f-0ea92ad2a84b

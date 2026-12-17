@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_d3.Thm_GlobalTheory_detLine_exists_ratio
 -- name    : GlobalTheory.detLine_exists_ratio
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:18:16.230604+00:00
 -- url     : https://prove2.me/theorems/09d34c8a-8761-5a34-9cf4-2b5d471921fa

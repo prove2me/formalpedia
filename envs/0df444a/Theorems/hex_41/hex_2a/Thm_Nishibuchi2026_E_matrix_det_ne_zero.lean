@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_2a.Thm_Nishibuchi2026_E_matrix_det_ne_zero
 -- name    : Nishibuchi2026.E_matrix_det_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-16T22:40:00.368701+00:00
 -- url     : https://prove2.me/theorems/412a3456-c722-5f69-b25b-08a7703df3e0

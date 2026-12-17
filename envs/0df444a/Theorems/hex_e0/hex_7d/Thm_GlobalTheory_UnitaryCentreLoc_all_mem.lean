@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_7d.Thm_GlobalTheory_UnitaryCentreLoc_all_mem
 -- name    : GlobalTheory.UnitaryCentreLoc.all_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T17:17:50.227238+00:00
 -- url     : https://prove2.me/theorems/e07d3fd4-aa94-566a-af77-aa1e426d5b80

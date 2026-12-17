@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_eb.Thm_GlobalTheory_GrCl_CellGlue_map_gell
 -- name    : GlobalTheory.GrCl.CellGlue.map_gell
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:16:10.765469+00:00
 -- url     : https://prove2.me/theorems/9deb221b-de2c-574e-b0e2-90fbe4e56891

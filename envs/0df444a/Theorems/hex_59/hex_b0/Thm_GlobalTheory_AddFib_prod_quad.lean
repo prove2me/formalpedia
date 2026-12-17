@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_b0.Thm_GlobalTheory_AddFib_prod_quad
 -- name    : GlobalTheory.AddFib.prod_quad
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:19:24.309657+00:00
 -- url     : https://prove2.me/theorems/59b0b353-5d98-5f3b-85ee-6a5c9c073b88

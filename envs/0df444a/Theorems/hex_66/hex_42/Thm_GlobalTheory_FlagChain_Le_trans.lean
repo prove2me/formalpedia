@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_42.Thm_GlobalTheory_FlagChain_Le_trans
 -- name    : GlobalTheory.FlagChain.Le.trans
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:44:43.774477+00:00
 -- url     : https://prove2.me/theorems/6642d5c1-c197-5332-ba79-59f0bc535108

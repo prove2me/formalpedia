@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_34.Thm_GlobalTheory_T_sum_component_degrees_div_le_latticeSlope
 -- name    : GlobalTheory.T.sum_component_degrees_div_le_latticeSlope
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:15:39.937486+00:00
 -- url     : https://prove2.me/theorems/9534168a-1397-5b40-911d-8b29cb1752b1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_d0.Thm_GlobalTheory_RatPt_xiPt_smul
 -- name    : GlobalTheory.RatPt.xiPt_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:43:02.674933+00:00
 -- url     : https://prove2.me/theorems/62d0cd01-6d0d-5400-852b-35eb4d5e990a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_d6.Thm_GlobalTheory_TopFlip_stdFst_eq_prodA
 -- name    : GlobalTheory.TopFlip.stdFst_eq_prodA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:37:21.169518+00:00
 -- url     : https://prove2.me/theorems/17d69a35-b970-5fa7-a1cc-d27c2cd8cc15

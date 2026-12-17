@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_dd.Thm_GlobalTheory_FlagMod_FieldFlag_eCh_w_mul_u
 -- name    : GlobalTheory.FlagMod.FieldFlag.eCh_w_mul_u
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T21:41:03.401893+00:00
 -- url     : https://prove2.me/theorems/e8dd7e4d-4ce1-5541-aeca-a693cd4c9cad

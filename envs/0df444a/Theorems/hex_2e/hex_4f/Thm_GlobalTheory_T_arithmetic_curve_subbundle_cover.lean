@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_4f.Thm_GlobalTheory_T_arithmetic_curve_subbundle_cover
 -- name    : GlobalTheory.T.arithmetic_curve_subbundle_cover
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T20:59:56.12783+00:00
 -- url     : https://prove2.me/theorems/2e4f7df0-c1af-5d9a-9907-0b0557611eeb

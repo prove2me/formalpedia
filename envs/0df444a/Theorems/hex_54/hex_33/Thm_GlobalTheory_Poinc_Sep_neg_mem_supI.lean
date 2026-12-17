@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_33.Thm_GlobalTheory_Poinc_Sep_neg_mem_supI
 -- name    : GlobalTheory.Poinc.Sep.neg_mem_supI
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T09:57:03.721965+00:00
 -- url     : https://prove2.me/theorems/54332b26-c954-5349-bf47-52d86265b2e1

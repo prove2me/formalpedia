@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_a3.Thm_GlobalTheory_T_fullFlagFrames_flagComponent_pullback_baseFrames
 -- name    : GlobalTheory.T.fullFlagFrames_flagComponent_pullback_baseFrames
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T21:57:02.249614+00:00
 -- url     : https://prove2.me/theorems/4aa313fc-8045-5b71-b1e5-e7aa4ff9c262

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_0b.Thm_GlobalTheory_DualRigidityField_eq_of_eq_closedFibre
 -- name    : GlobalTheory.DualRigidityField.eq_of_eq_closedFibre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:05:13.587737+00:00
 -- url     : https://prove2.me/theorems/fe0bc5fb-1939-57fb-ba73-751a4e27a0b4

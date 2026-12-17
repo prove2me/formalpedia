@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_6a.Thm_GlobalTheory_PointChern_mdel_linMat
 -- name    : GlobalTheory.PointChern.mdel_linMat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:27:35.850559+00:00
 -- url     : https://prove2.me/theorems/116a9b8b-9091-52f8-81b8-72c523f15d36

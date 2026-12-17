@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_66.Thm_GlobalTheory_Fam_Rebase_exists_moves
 -- name    : GlobalTheory.Fam.Rebase.exists_moves
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:22:43.14948+00:00
 -- url     : https://prove2.me/theorems/a2666156-1691-5054-bab3-9936e9f540f9

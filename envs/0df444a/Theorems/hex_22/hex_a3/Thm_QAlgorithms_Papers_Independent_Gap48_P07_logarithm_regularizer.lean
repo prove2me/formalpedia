@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_a3.Thm_QAlgorithms_Papers_Independent_Gap48_P07_logarithm_regularizer
 -- name    : QAlgorithms.Papers.Independent.Gap48.P07.logarithm_regularizer
--- status  : Open
+-- status  : Proved
 -- author  : @Goku
 -- created : 2026-10-21T21:24:58.76135+00:00
 -- url     : https://prove2.me/theorems/22a3d50a-0738-4eeb-8c97-63aac68b5229

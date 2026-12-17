@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_6b.Thm_QAlgorithms_Papers_Independent_Gap48_P07_general_rate_sharpness
 -- name    : QAlgorithms.Papers.Independent.Gap48.P07.general_rate_sharpness
--- status  : Open
+-- status  : Proved
 -- author  : @Goku
 -- created : 2026-10-21T21:23:24.885501+00:00
 -- url     : https://prove2.me/theorems/b46b2148-5d63-4098-af67-68d34d52f6e1

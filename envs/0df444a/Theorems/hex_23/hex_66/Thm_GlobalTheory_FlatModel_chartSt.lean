@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_66.Thm_GlobalTheory_FlatModel_chartSt
 -- name    : GlobalTheory.FlatModel.chartSt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:56:41.555387+00:00
 -- url     : https://prove2.me/theorems/2366dc38-5832-52c5-aa1c-f521c8837528

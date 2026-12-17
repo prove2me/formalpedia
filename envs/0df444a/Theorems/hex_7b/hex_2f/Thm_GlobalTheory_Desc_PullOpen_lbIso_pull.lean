@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_2f.Thm_GlobalTheory_Desc_PullOpen_lbIso_pull
 -- name    : GlobalTheory.Desc.PullOpen.lbIso_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T21:20:48.544253+00:00
 -- url     : https://prove2.me/theorems/7b2fca88-9ba4-554f-be19-2e67f3609b63

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_e9.Thm_GlobalTheory_FormalAlg_appLE_comp_cst
 -- name    : GlobalTheory.FormalAlg.appLE_comp_cst
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:44:56.597582+00:00
 -- url     : https://prove2.me/theorems/19e918dc-baa8-5620-9184-30d616b9c056

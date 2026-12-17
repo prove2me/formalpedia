@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_ce.Thm_PositivityTheory_UnitarySelfGeneration_VuOnto_isSec_mul
 -- name    : PositivityTheory.UnitarySelfGeneration.VuOnto.isSec_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:33:45.559163+00:00
 -- url     : https://prove2.me/theorems/08cedc41-ac41-51bd-8fa1-b49e8f90ee26

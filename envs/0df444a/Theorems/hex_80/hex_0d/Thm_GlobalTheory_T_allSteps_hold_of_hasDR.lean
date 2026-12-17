@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_0d.Thm_GlobalTheory_T_allSteps_hold_of_hasDR
 -- name    : GlobalTheory.T.allSteps_hold_of_hasDR
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T20:59:49.011026+00:00
 -- url     : https://prove2.me/theorems/800d8112-55a7-55b4-a88c-a63a226a84c0

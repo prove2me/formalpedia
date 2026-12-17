@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_40.Thm_GlobalTheory_Schubert_schubGam_apply
 -- name    : GlobalTheory.Schubert.schubGam_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:17:29.790483+00:00
 -- url     : https://prove2.me/theorems/f240cd88-d7d2-5a08-b89a-661bcf9eddbe

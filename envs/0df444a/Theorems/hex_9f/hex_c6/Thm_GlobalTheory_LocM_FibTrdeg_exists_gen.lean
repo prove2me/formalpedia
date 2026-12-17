@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_c6.Thm_GlobalTheory_LocM_FibTrdeg_exists_gen
 -- name    : GlobalTheory.LocM.FibTrdeg.exists_gen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T20:00:53.791656+00:00
 -- url     : https://prove2.me/theorems/9fc626e7-d0af-5819-9338-e4f76fa5afa3

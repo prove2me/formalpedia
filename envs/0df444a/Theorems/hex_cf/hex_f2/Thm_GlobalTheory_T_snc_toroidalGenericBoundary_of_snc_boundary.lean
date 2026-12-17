@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_f2.Thm_GlobalTheory_T_snc_toroidalGenericBoundary_of_snc_boundary
 -- name    : GlobalTheory.T.snc_toroidalGenericBoundary_of_snc_boundary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T20:38:49.963334+00:00
 -- url     : https://prove2.me/theorems/cff293ab-9214-5c9c-868a-20f3ae74409c

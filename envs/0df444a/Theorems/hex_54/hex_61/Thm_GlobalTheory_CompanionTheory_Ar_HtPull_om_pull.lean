@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_61.Thm_GlobalTheory_CompanionTheory_Ar_HtPull_om_pull
 -- name    : GlobalTheory.CompanionTheory.Ar.HtPull.om_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:30:31.540397+00:00
 -- url     : https://prove2.me/theorems/54619c09-f00b-52e4-a7a9-f847d7cd3dd6

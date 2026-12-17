@@ -4483,20 +4483,20 @@
 {"parent": "GlobalTheory.IntWtRead.cuspW_eq_zero_of_reading", "child": "Formalism_LocalToGlobal_ProjectiveLattices_ReadLeaves", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.IntWtRead.cuspW_eq_zero_of_reading", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_Divisors__IsLogCanonicalMultipleCanonical_ba147a4b1805030e", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.IntWtRead.cuspW_eq_zero_of_reading", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_CuspIso", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.ConjRefTup.conjFun_base_root", "child": "GlobalTheory.Phase.IsMu.ph", "via": ["statement"]}
-{"parent": "GlobalTheory.ConjRefTup.conjFun_base_root", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_GenReads", "via": ["statement"]}
-{"parent": "GlobalTheory.ConjRefTup.conjFun_base_root", "child": "Development_AbelianVarietyTheory_Definitions_NonGaloisDescent_ConjTupRefl", "via": ["statement"]}
-{"parent": "GlobalTheory.ConjRefTup.conjFun_base_root", "child": "P2M_GlobalTheory_UnipotentInvariant_BiInvariant_what__0c48a7516dd9", "via": ["statement"]}
-{"parent": "GlobalTheory.ConjRefTup.conjFun_base_root", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_ConjFunBaseRoot", "via": ["statement"]}
-{"parent": "GlobalTheory.ConjRefTup.conjFun_base_root", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_ReferenceTupleLiftsEquivariantRootOfUnityStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.ConjRefTup.conjFun_base_root", "child": "Formalism_SharpRestriction_Divisibility_GeneratorPowers_ThExprUniqOfChartIndep2", "via": ["statement"]}
-{"parent": "GlobalTheory.ConjRefTup.conjFun_base_root", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_ExistsRootOfUnityCoverFunctionReferenceTupleStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.ConjRefTup.conjFun_base_root", "child": "P2M_GlobalTheory_SW_RecSum_what__64d88fdf33d4", "via": ["statement"]}
-{"parent": "GlobalTheory.ConjRefTup.conjFun_base_root", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_OneMapOfOfExtends", "via": ["statement"]}
-{"parent": "GlobalTheory.ConjRefTup.conjFun_base_root", "child": "Development_AbelianVarietyTheory_Definitions_ThetaValues_ExistsRootNotMem", "via": ["statement"]}
-{"parent": "GlobalTheory.ConjRefTup.conjFun_base_root", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_ExistsNormalisedDataNormalCoefficientFieldStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.ConjRefTup.conjFun_base_root", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_ConjugateDefiniteFormsDescendNumberFieldStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.ConjRefTup.conjFun_base_root", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_HeckeCharacterIdeleCharacterMatchUnique", "via": ["statement"]}
+{"parent": "GlobalTheory.ConjRefTup.conjFun_base_root", "child": "GlobalTheory.Phase.IsMu.ph", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ConjRefTup.conjFun_base_root", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_GenReads", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ConjRefTup.conjFun_base_root", "child": "Development_AbelianVarietyTheory_Definitions_NonGaloisDescent_ConjTupRefl", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ConjRefTup.conjFun_base_root", "child": "P2M_GlobalTheory_UnipotentInvariant_BiInvariant_what__0c48a7516dd9", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ConjRefTup.conjFun_base_root", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_ConjFunBaseRoot", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ConjRefTup.conjFun_base_root", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_ReferenceTupleLiftsEquivariantRootOfUnityStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ConjRefTup.conjFun_base_root", "child": "Formalism_SharpRestriction_Divisibility_GeneratorPowers_ThExprUniqOfChartIndep2", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ConjRefTup.conjFun_base_root", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_ExistsRootOfUnityCoverFunctionReferenceTupleStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ConjRefTup.conjFun_base_root", "child": "P2M_GlobalTheory_SW_RecSum_what__64d88fdf33d4", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ConjRefTup.conjFun_base_root", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_OneMapOfOfExtends", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ConjRefTup.conjFun_base_root", "child": "Development_AbelianVarietyTheory_Definitions_ThetaValues_ExistsRootNotMem", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ConjRefTup.conjFun_base_root", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_ExistsNormalisedDataNormalCoefficientFieldStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ConjRefTup.conjFun_base_root", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_ConjugateDefiniteFormsDescendNumberFieldStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ConjRefTup.conjFun_base_root", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_HeckeCharacterIdeleCharacterMatchUnique", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.VacScalar.vac_eigen", "child": "Development_AbelianVarietyTheory_Definitions_LatticeFrames_ProdDat", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.VacScalar.vac_eigen", "child": "Formalism.FourierDecayAlt.P.LEx2.L2", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.VacScalar.vac_eigen", "child": "Development_AbelianVarietyTheory_Proofs_AdelicLatticeProofs_SelfDualLatticePairingDual", "via": ["solution", "statement"]}

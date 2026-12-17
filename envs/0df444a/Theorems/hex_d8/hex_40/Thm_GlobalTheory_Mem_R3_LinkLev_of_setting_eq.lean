@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_40.Thm_GlobalTheory_Mem_R3_LinkLev_of_setting_eq
 -- name    : GlobalTheory.Mem.R3.LinkLev.of_setting_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:33:57.911012+00:00
 -- url     : https://prove2.me/theorems/d840ce56-e420-5440-80dd-495edad826b5

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_f6.Thm_GlobalTheory_SquareAgree_SchDeriv_exists_mem_algF_deriv
 -- name    : GlobalTheory.SquareAgree.SchDeriv.exists_mem_algF_deriv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T21:28:42.209265+00:00
 -- url     : https://prove2.me/theorems/b9f63182-a99c-57bf-ac24-e34892dc56bb

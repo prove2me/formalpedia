@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_57.Thm_GlobalTheory_GrassTop_rootDiscr_isHomogeneous_sum
 -- name    : GlobalTheory.GrassTop.rootDiscr_isHomogeneous_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:43:15.658694+00:00
 -- url     : https://prove2.me/theorems/65574577-5b63-5dd1-88a7-787e60db3a56

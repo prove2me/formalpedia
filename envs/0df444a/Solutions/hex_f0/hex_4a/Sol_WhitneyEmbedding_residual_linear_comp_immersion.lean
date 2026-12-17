@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for WhitneyEmbedding.residual_linear_comp_immersion
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @wojtek_politarczyk
 -- created : 2026-12-16T21:48:01.585872+00:00
 -- url     : https://prove2.me/submissions/63c667f7-3b07-4e4e-bd4e-b7ebe1b1f26b
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Theorems.hex_aa.hex_8b.Thm_WhitneyEmbedding_immersion_bad_linear_maps_lower_dim_cover
 import Theorems.hex_32.hex_42.Thm_WhitneyEmbedding_residual_compl_iUnion_image_of_finrank_lt

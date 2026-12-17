@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_ab.Thm_GlobalTheory_LiftSys_good_of_isAbelianScheme
 -- name    : GlobalTheory.LiftSys.good_of_isAbelianScheme
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:54:39.166825+00:00
 -- url     : https://prove2.me/theorems/89abe0e5-6b2b-56d8-95bc-e9af93b54c11

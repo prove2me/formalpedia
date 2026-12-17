@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_51.Thm_GlobalTheory_CompanionTheory_Ar_OmLinkK_pull_point
 -- name    : GlobalTheory.CompanionTheory.Ar.OmLinkK.pull_point
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T21:43:02.658265+00:00
 -- url     : https://prove2.me/theorems/6c51b962-fb2f-51fa-909b-c99e22f3a5d0

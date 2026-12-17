@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_2d.Thm_GlobalTheory_ProperFinite_nonempty_perf_of_isProper
 -- name    : GlobalTheory.ProperFinite.nonempty_perf_of_isProper
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T21:15:47.547479+00:00
 -- url     : https://prove2.me/theorems/9c2d3c53-a62e-5a5c-acf2-b7aa1723d33a

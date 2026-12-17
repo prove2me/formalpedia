@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_69.Thm_GlobalTheory_Heat_CoeffWt_valR_translate
 -- name    : GlobalTheory.Heat.CoeffWt.valR_translate
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:18:11.204905+00:00
 -- url     : https://prove2.me/theorems/ff690797-0189-5048-92fb-e5fe1c55559d

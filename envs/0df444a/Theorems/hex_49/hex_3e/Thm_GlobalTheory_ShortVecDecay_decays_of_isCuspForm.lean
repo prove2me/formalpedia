@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_3e.Thm_GlobalTheory_ShortVecDecay_decays_of_isCuspForm
 -- name    : GlobalTheory.ShortVecDecay.decays_of_isCuspForm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T11:37:03.373693+00:00
 -- url     : https://prove2.me/theorems/493e02bb-a8c6-59a6-8ff3-ca26aca580fc

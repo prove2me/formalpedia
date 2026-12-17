@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_98.Thm_GlobalTheory_PolFan_StarKey_OffCell_off_cell
 -- name    : GlobalTheory.PolFan.StarKey.OffCell.off_cell
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T08:30:22.568215+00:00
 -- url     : https://prove2.me/theorems/ef98d6a7-e859-5883-9570-f6b0e98806a2

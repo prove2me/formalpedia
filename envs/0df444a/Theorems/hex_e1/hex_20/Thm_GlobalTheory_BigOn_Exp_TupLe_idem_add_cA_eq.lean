@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_20.Thm_GlobalTheory_BigOn_Exp_TupLe_idem_add_cA_eq
 -- name    : GlobalTheory.BigOn.Exp.TupLe.idem_add_cA_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T20:17:27.98661+00:00
 -- url     : https://prove2.me/theorems/e12087a5-d3d8-5481-b526-a68f1b7c0f6c

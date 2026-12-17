@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_0c.Thm_GlobalTheory_T_exists_scalar_cuspForm_indefinite_unitaryShimura
 -- name    : GlobalTheory.T.exists_scalar_cuspForm_indefinite_unitaryShimura
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:13:07.260049+00:00
 -- url     : https://prove2.me/theorems/6f0c750d-c2f4-55ae-97e7-a7addca2c85a

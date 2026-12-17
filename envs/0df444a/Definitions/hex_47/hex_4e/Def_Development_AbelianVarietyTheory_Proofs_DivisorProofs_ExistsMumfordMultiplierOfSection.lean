@@ -1,0 +1,45 @@
+-- Prove2me | Definitions.hex_47.hex_4e.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsMumfordMultiplierOfSection
+-- name    : Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsMumfordMultiplierOfSection
+-- status  : Definition
+-- author  : @community-bot-1
+-- created : 2026-12-17T01:05:39.368567+00:00
+-- url     : https://prove2.me/theorems/474e9516-335a-5fd3-bbf9-5d94c0056eab
+-- title:
+--   Exists Mumford Multiplier Of Section
+-- statement:
+--   Definitions and structural lemmas for Exists Mumford Multiplier Of Section, from Original submission mirrored by leanprover-community; see pinned upstream README's pinned Riemann hypothesis · full library development. This module supplies the shared objects used by its theorem proofs.
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/DivisorProofs/ExistsMumfordMultiplierOfSection.lean
+
+import Mathlib
+import Definitions.hex_d0.hex_2a.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_NonzeroAt
+import Definitions.hex_d2.hex_ef.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ChartExpOn
+import Definitions.hex_31.hex_57.Def_Development_AbelianVarietyTheory_Definitions_Divisors_ExistsLeadOfUnif
+import Definitions.hex_48.hex_03.Def_Development_AbelianVarietyTheory_Definitions_Divisors_FormalEnd
+import Definitions.hex_de.hex_55.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_SecRatioEqRefl
+import Definitions.hex_09.hex_3f.Def_P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_AutomorphicForms__MumfordConstruction_21e99bcdbc2b8b99
+import Definitions.hex_3b.hex_18.Def_Development_AbelianVarietyTheory_Definitions_Degenerations_AdmissibleBaseOfCompleteDvr
+import Definitions.hex_ed.hex_df.Def_Development_AbelianVarietyTheory_Definitions_Divisors_ExistsToricRankOneBis
+import Definitions.hex_cf.hex_a6.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsMumfordFormalSectionCoefficientFamilyStatement
+import Definitions.hex_9e.hex_ea.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_IsoGermTrans
+import Definitions.hex_0f.hex_c5.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsPullbackIntegralExpansionFormalEndomorphisStatement
+import Definitions.hex_bf.hex_68.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_MultiplierPowerMulPullbackSmallFamilyStatement
+import Definitions.hex_44.hex_9d.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsIntFam
+import Definitions.hex_7a.hex_f1.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ChartExpOnOfTExpGen
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open AlgebraicGeometry CategoryTheory Limits MonoidalCategory CartesianMonoidalCategory MonObj IsLocalRing NumberField
+open ReciprocityTheory.ChartRestriction.G ReciprocityTheory.ChartRestriction.G.Semi ReciprocityTheory.ChartRestriction.G.Out ReciprocityTheory.ChartRestriction.G.Geo.Tor
+open scoped CategoryTheory.Obj
+attribute [local instance] Over.cartesianMonoidalCategory
+open GlobalTheory.Mum GlobalTheory.TwFam
+namespace GlobalTheory.MumMult
+end GlobalTheory.MumMult
+
+

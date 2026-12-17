@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_dc.Thm_GlobalTheory_ThetaSquareIntegrable_form_self_nonneg
 -- name    : GlobalTheory.ThetaSquareIntegrable.form_self_nonneg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:32:37.585935+00:00
 -- url     : https://prove2.me/theorems/76dc7ccc-8ab9-51aa-9bc8-3a6a374249b9

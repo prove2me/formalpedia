@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_ab.Thm_GlobalTheory_T_exists_tupleChain_adelicData
 -- name    : GlobalTheory.T.exists_tupleChain_adelicData
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:56:57.122488+00:00
 -- url     : https://prove2.me/theorems/48abc8b1-027e-542e-931e-9f2ca8117681

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_fa.Thm_GlobalTheory_PolFan_StarKey_exists_starFun_strict
 -- name    : GlobalTheory.PolFan.StarKey.exists_starFun_strict
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:52:46.057479+00:00
 -- url     : https://prove2.me/theorems/14fa2201-97cd-5fd3-8d86-ceaaacad4da2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_19.Thm_GlobalTheory_T_matched_triple_local_invariance
 -- name    : GlobalTheory.T.matched_triple_local_invariance
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:42:08.961591+00:00
 -- url     : https://prove2.me/theorems/c61981cf-d970-529f-9fef-cea7214de5e7

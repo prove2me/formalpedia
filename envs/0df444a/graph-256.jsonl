@@ -28279,16 +28279,16 @@
 {"parent": "GlobalTheory.AwayScale.scalarFam", "child": "Formalism.GradedWeylDivisibility.CoeffHom.algebraMap", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.AwayScale.scalarFam", "child": "Development_AbelianVarietyTheory_Proofs_AdelicLatticeProofs_ExistsUniqueIdeleOfLinearEquivQuotientLocal", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.AwayScale.scalarFam", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsLatticeBasisHermitianSpace", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.T.conjugate_thetaLifts_isConjugateCuspExpansion", "child": "GlobalTheory.Phase.IsMu.ph", "via": ["statement"]}
-{"parent": "GlobalTheory.T.conjugate_thetaLifts_isConjugateCuspExpansion", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_ConjugateThetaLiftsIsConjugateCuspExpansionStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.T.conjugate_thetaLifts_isConjugateCuspExpansion", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_ConjugateThetaLiftsIsConjugateCuspExpansion", "via": ["statement"]}
-{"parent": "GlobalTheory.T.conjugate_thetaLifts_isConjugateCuspExpansion", "child": "Development_AbelianVarietyTheory_Definitions_NonGaloisDescent_ConjTupRefl", "via": ["statement"]}
-{"parent": "GlobalTheory.T.conjugate_thetaLifts_isConjugateCuspExpansion", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_OneMapOfOfExtends", "via": ["statement"]}
-{"parent": "GlobalTheory.T.conjugate_thetaLifts_isConjugateCuspExpansion", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_GenReads", "via": ["statement"]}
-{"parent": "GlobalTheory.T.conjugate_thetaLifts_isConjugateCuspExpansion", "child": "Formalism_SharpRestriction_Divisibility_GeneratorPowers_ThExprUniqOfChartIndep2", "via": ["statement"]}
-{"parent": "GlobalTheory.T.conjugate_thetaLifts_isConjugateCuspExpansion", "child": "P2M_GlobalTheory_UnipotentInvariant_BiInvariant_what__0c48a7516dd9", "via": ["statement"]}
-{"parent": "GlobalTheory.T.conjugate_thetaLifts_isConjugateCuspExpansion", "child": "Development_AbelianVarietyTheory_Definitions_ThetaValues_ExistsRootNotMem", "via": ["statement"]}
-{"parent": "GlobalTheory.T.conjugate_thetaLifts_isConjugateCuspExpansion", "child": "P2M_GlobalTheory_SW_RecSum_what__64d88fdf33d4", "via": ["statement"]}
+{"parent": "GlobalTheory.T.conjugate_thetaLifts_isConjugateCuspExpansion", "child": "GlobalTheory.Phase.IsMu.ph", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.conjugate_thetaLifts_isConjugateCuspExpansion", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_ConjugateThetaLiftsIsConjugateCuspExpansionStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.conjugate_thetaLifts_isConjugateCuspExpansion", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_ConjugateThetaLiftsIsConjugateCuspExpansion", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.conjugate_thetaLifts_isConjugateCuspExpansion", "child": "Development_AbelianVarietyTheory_Definitions_NonGaloisDescent_ConjTupRefl", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.conjugate_thetaLifts_isConjugateCuspExpansion", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_OneMapOfOfExtends", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.conjugate_thetaLifts_isConjugateCuspExpansion", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_GenReads", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.conjugate_thetaLifts_isConjugateCuspExpansion", "child": "Formalism_SharpRestriction_Divisibility_GeneratorPowers_ThExprUniqOfChartIndep2", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.conjugate_thetaLifts_isConjugateCuspExpansion", "child": "P2M_GlobalTheory_UnipotentInvariant_BiInvariant_what__0c48a7516dd9", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.conjugate_thetaLifts_isConjugateCuspExpansion", "child": "Development_AbelianVarietyTheory_Definitions_ThetaValues_ExistsRootNotMem", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.conjugate_thetaLifts_isConjugateCuspExpansion", "child": "P2M_GlobalTheory_SW_RecSum_what__64d88fdf33d4", "via": ["solution", "statement"]}
 {"parent": "P2M_PositivityTheory_Rg_Sw_Glob_mat_mul__d3102a9a2bb8", "child": "Development_WeilBound_RepresentationTheoryGL_SiegelWeilProof_HolomorphicContinuation_GlobalGaussLaws_SplitA", "via": ["solution", "statement"]}
 {"parent": "P2M_PositivityTheory_Rg_Sw_Glob_mat_mul__d3102a9a2bb8", "child": "Formalism.FourierDecayAlt.P.LEx1.L2", "via": ["solution", "statement"]}
 {"parent": "P2M_PositivityTheory_Rg_Sw_Glob_mat_mul__d3102a9a2bb8", "child": "ReciprocityTheory.L2DbarEstimates.Y.b", "via": ["solution", "statement"]}
@@ -35514,8 +35514,8 @@
 {"parent": "GlobalTheory.AdForm.StabMove.isMov_of_intG", "child": "Formalism.BasicNotions.D7.NuFull.rank", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.AdForm.StabMove.isMov_of_intG", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_StandardPairAlongChain", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.AdForm.StabMove.isMov_of_intG", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ExistsFinUnitIsDetRoot", "via": ["solution", "statement"]}
-{"parent": "PositivityTheory.Rg.Sw.Glob.lieComm_of", "child": "Development_WeilBound_RepresentationTheoryGL_SiegelWeilProof_HolomorphicContinuation_GlobalGaussLaws_AwayFact", "via": ["statement"]}
-{"parent": "PositivityTheory.Rg.Sw.Glob.lieComm_of", "child": "Development_WeilBound_RepresentationTheoryGL_SiegelWeilProof_HolomorphicContinuation_GlobalGaussLaws_LieCPf", "via": ["statement"]}
+{"parent": "PositivityTheory.Rg.Sw.Glob.lieComm_of", "child": "Development_WeilBound_RepresentationTheoryGL_SiegelWeilProof_HolomorphicContinuation_GlobalGaussLaws_AwayFact", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.Rg.Sw.Glob.lieComm_of", "child": "Development_WeilBound_RepresentationTheoryGL_SiegelWeilProof_HolomorphicContinuation_GlobalGaussLaws_LieCPf", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.small_place_block_bound", "child": "Formalism.FourierDecayAlt.P.MAx2.R2.hT", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.small_place_block_bound", "child": "Formalism.FourierDecayAlt.P.LEx1.L2", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.small_place_block_bound", "child": "Formalism.DivisionValues.W5.blk", "via": ["solution", "statement"]}

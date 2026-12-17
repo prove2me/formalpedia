@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_d4.Thm_GlobalTheory_BdFnCompare_exists_sq_le
 -- name    : GlobalTheory.BdFnCompare.exists_sq_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T21:32:52.711223+00:00
 -- url     : https://prove2.me/theorems/cbd4e6c1-f52a-524f-90dc-055543324a25

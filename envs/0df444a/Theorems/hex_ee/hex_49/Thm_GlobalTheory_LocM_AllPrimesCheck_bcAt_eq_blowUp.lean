@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_49.Thm_GlobalTheory_LocM_AllPrimesCheck_bcAt_eq_blowUp
 -- name    : GlobalTheory.LocM.AllPrimesCheck.bcAt_eq_blowUp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T21:00:24.289709+00:00
 -- url     : https://prove2.me/theorems/ee494100-d617-53c4-93ed-57824052b349

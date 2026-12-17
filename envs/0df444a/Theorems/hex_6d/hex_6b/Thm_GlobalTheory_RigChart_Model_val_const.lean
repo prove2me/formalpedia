@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_6b.Thm_GlobalTheory_RigChart_Model_val_const
 -- name    : GlobalTheory.RigChart.Model.val_const
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T21:40:03.057951+00:00
 -- url     : https://prove2.me/theorems/6d6b75ff-7fd9-5f25-b576-e0fb328f974c

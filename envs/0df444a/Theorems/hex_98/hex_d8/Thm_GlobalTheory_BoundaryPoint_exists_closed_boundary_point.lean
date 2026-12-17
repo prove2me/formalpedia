@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_d8.Thm_GlobalTheory_BoundaryPoint_exists_closed_boundary_point
 -- name    : GlobalTheory.BoundaryPoint.exists_closed_boundary_point
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:34:05.68266+00:00
 -- url     : https://prove2.me/theorems/98d8a776-9dd6-578f-be75-71cd565e25a3

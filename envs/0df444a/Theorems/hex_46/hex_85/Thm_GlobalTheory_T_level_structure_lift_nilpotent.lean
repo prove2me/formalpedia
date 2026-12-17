@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_85.Thm_GlobalTheory_T_level_structure_lift_nilpotent
 -- name    : GlobalTheory.T.level_structure_lift_nilpotent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:30:23.113727+00:00
 -- url     : https://prove2.me/theorems/4685b96b-dee3-5d49-a7de-25385ff455a5

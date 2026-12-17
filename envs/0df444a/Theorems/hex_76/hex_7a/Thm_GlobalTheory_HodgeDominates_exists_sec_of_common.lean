@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_7a.Thm_GlobalTheory_HodgeDominates_exists_sec_of_common
 -- name    : GlobalTheory.HodgeDominates.exists_sec_of_common
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T20:58:38.153878+00:00
 -- url     : https://prove2.me/theorems/767a44f0-9230-531c-a392-920b4e4e4be4

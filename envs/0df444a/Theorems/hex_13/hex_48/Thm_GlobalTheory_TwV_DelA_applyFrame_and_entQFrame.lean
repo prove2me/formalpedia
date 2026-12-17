@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_48.Thm_GlobalTheory_TwV_DelA_applyFrame_and_entQFrame
 -- name    : GlobalTheory.TwV.DelA.applyFrame_and_entQFrame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:11:39.543267+00:00
 -- url     : https://prove2.me/theorems/1348b5cf-7210-51b1-ad14-6e37382d9ed6

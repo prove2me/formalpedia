@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_f4.Thm_GlobalTheory_FlagMod_FieldFlag_Glue_lies_of_local
 -- name    : GlobalTheory.FlagMod.FieldFlag.Glue.lies_of_local
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T21:41:30.092911+00:00
 -- url     : https://prove2.me/theorems/82f47e15-2a1c-5148-aff0-c8b2bb1431cb

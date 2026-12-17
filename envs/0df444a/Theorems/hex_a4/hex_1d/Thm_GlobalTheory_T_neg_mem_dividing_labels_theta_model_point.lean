@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_1d.Thm_GlobalTheory_T_neg_mem_dividing_labels_theta_model_point
 -- name    : GlobalTheory.T.neg_mem_dividing_labels_theta_model_point
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:55:05.74452+00:00
 -- url     : https://prove2.me/theorems/a41de0b5-ad14-5854-b0e7-24e9ba4e1556

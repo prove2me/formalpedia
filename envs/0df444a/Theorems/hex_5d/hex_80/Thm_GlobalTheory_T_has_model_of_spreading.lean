@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_80.Thm_GlobalTheory_T_has_model_of_spreading
 -- name    : GlobalTheory.T.has_model_of_spreading
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:30:13.334414+00:00
 -- url     : https://prove2.me/theorems/5d80d425-efec-540a-a510-e4185046dcc2

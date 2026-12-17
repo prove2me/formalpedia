@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_25.Thm_GlobalTheory_GrCl_PlanarMap_exists_mat
 -- name    : GlobalTheory.GrCl.PlanarMap.exists_mat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T20:58:27.107489+00:00
 -- url     : https://prove2.me/theorems/4e25a693-d324-5fb7-9951-61d912f9e97b

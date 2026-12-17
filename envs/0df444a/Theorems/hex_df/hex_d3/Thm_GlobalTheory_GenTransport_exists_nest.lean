@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_d3.Thm_GlobalTheory_GenTransport_exists_nest
 -- name    : GlobalTheory.GenTransport.exists_nest
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:18:34.591577+00:00
 -- url     : https://prove2.me/theorems/dfd3c2ef-171e-5b77-a1e6-16f47f06f3e1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_ef.Thm_GlobalTheory_automorphicFormsFiniteGL
 -- name    : GlobalTheory.automorphicFormsFiniteGL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:22:28.667611+00:00
 -- url     : https://prove2.me/theorems/8defefb8-f6ac-54a5-a922-310b433e1164

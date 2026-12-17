@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_eb.Thm_GlobalTheory_FlagMod_FieldFlag_pm_minors
 -- name    : GlobalTheory.FlagMod.FieldFlag.pm_minors
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T21:54:56.007122+00:00
 -- url     : https://prove2.me/theorems/f5eb324b-34ae-5218-b5e6-67a3ae08740b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_a3.Thm_Nishibuchi2026_card_Itheta
 -- name    : Nishibuchi2026.card_Itheta
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-16T22:35:41.182331+00:00
 -- url     : https://prove2.me/theorems/12a3c9c0-6c0a-59fb-82a1-bd97c7ed5ace

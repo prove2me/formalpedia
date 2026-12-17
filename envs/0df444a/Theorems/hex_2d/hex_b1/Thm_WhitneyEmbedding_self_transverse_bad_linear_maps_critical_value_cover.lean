@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_b1.Thm_WhitneyEmbedding_self_transverse_bad_linear_maps_critical_value_cover
 -- name    : WhitneyEmbedding.self_transverse_bad_linear_maps_critical_value_cover
--- status  : Open
+-- status  : Proved
 -- author  : @wojtek_politarczyk
 -- created : 2026-12-16T22:11:59.45068+00:00
 -- url     : https://prove2.me/theorems/2db11a4e-9bc8-5672-81a5-961d72e5fa25

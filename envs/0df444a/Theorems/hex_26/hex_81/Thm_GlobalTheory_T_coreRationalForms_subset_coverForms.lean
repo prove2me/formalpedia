@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_81.Thm_GlobalTheory_T_coreRationalForms_subset_coverForms
 -- name    : GlobalTheory.T.coreRationalForms_subset_coverForms
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:44:41.484492+00:00
 -- url     : https://prove2.me/theorems/26816568-1686-500d-8db6-d03801dbb152

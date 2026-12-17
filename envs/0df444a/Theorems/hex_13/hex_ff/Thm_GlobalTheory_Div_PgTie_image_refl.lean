@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_ff.Thm_GlobalTheory_Div_PgTie_image_refl
 -- name    : GlobalTheory.Div.PgTie.image_refl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:33:24.662471+00:00
 -- url     : https://prove2.me/theorems/13ffb0d1-bcfc-5dc8-8512-e808d7c12440

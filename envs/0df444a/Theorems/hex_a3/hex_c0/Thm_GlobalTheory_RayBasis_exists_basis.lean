@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_c0.Thm_GlobalTheory_RayBasis_exists_basis
 -- name    : GlobalTheory.RayBasis.exists_basis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T21:47:53.78481+00:00
 -- url     : https://prove2.me/theorems/a3c06de4-5465-5623-9b88-569c2fdb56fb

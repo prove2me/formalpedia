@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_93.Thm_GlobalTheory_GoodMetric_ChernSpan_topCoeff_real_smul
 -- name    : GlobalTheory.GoodMetric.ChernSpan.topCoeff_real_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:45:15.599462+00:00
 -- url     : https://prove2.me/theorems/609373c1-8d59-5ec7-86cf-2b76ee3da89e

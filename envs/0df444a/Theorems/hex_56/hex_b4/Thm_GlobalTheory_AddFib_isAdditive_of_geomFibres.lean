@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_b4.Thm_GlobalTheory_AddFib_isAdditive_of_geomFibres
 -- name    : GlobalTheory.AddFib.isAdditive_of_geomFibres
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:36:16.941328+00:00
 -- url     : https://prove2.me/theorems/56b4d1fa-6cea-599e-b726-eaab7fa12e85

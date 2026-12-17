@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_46.Thm_GlobalTheory_Mum_Recog_recognition_core
 -- name    : GlobalTheory.Mum.Recog.recognition_core
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:25:54.969594+00:00
 -- url     : https://prove2.me/theorems/ce46ab73-e264-5abc-b595-6e5eb0c8f0e5

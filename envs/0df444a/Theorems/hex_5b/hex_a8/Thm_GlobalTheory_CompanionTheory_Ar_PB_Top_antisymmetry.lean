@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_a8.Thm_GlobalTheory_CompanionTheory_Ar_PB_Top_antisymmetry
 -- name    : GlobalTheory.CompanionTheory.Ar.PB.Top.antisymmetry
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T04:45:42.273657+00:00
 -- url     : https://prove2.me/theorems/5ba81a67-e38c-5272-b93a-39269e22e7b2

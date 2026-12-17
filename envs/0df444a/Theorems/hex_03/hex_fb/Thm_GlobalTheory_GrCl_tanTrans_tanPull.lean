@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_fb.Thm_GlobalTheory_GrCl_tanTrans_tanPull
 -- name    : GlobalTheory.GrCl.tanTrans_tanPull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T20:58:25.846479+00:00
 -- url     : https://prove2.me/theorems/03fbec25-f696-59aa-a6e8-62d16d5afb69

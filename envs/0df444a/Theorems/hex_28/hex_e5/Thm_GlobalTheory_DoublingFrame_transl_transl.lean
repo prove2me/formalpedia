@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_e5.Thm_GlobalTheory_DoublingFrame_transl_transl
 -- name    : GlobalTheory.DoublingFrame.transl_transl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:37:51.249679+00:00
 -- url     : https://prove2.me/theorems/28e51a0d-cda3-568b-8cd0-1f1a1df3e091

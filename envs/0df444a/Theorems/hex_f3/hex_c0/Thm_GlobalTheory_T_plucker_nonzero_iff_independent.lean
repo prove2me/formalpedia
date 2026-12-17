@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_c0.Thm_GlobalTheory_T_plucker_nonzero_iff_independent
 -- name    : GlobalTheory.T.plucker_nonzero_iff_independent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T21:29:51.61478+00:00
 -- url     : https://prove2.me/theorems/f3c02d34-4e33-5085-97c1-8b97f5c4c1ba

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_31.Thm_P2M_GlobalTheory_PolNear_spMap_comp__d9f2980c1670
 -- name    : P2M_GlobalTheory_PolNear_spMap_comp__d9f2980c1670
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:38:32.8743+00:00
 -- url     : https://prove2.me/theorems/be318209-d2c1-5911-b9bb-9c9cd4b5f5a7

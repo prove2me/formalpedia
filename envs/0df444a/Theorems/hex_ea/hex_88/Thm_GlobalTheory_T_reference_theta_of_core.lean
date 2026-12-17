@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_88.Thm_GlobalTheory_T_reference_theta_of_core
 -- name    : GlobalTheory.T.reference_theta_of_core
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:53:43.612187+00:00
 -- url     : https://prove2.me/theorems/ea88e906-73ea-5700-b29d-711466b9e0f3

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_a5.Thm_GlobalTheory_CompanionTheory_Ar_CmpBundK_labels_side
 -- name    : GlobalTheory.CompanionTheory.Ar.CmpBundK.labels_side
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:19:34.76367+00:00
 -- url     : https://prove2.me/theorems/8da5604c-386f-5cc4-951e-946b2ecad233

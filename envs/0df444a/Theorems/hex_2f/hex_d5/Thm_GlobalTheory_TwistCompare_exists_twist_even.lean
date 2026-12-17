@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_d5.Thm_GlobalTheory_TwistCompare_exists_twist_even
 -- name    : GlobalTheory.TwistCompare.exists_twist_even
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:59:42.685472+00:00
 -- url     : https://prove2.me/theorems/2fd51dba-fa0b-5915-8ab7-31decd7f6e0c

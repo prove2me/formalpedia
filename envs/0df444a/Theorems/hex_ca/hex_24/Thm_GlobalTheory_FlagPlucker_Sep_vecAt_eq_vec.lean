@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_24.Thm_GlobalTheory_FlagPlucker_Sep_vecAt_eq_vec
 -- name    : GlobalTheory.FlagPlucker.Sep.vecAt_eq_vec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:13:22.76234+00:00
 -- url     : https://prove2.me/theorems/ca24beb3-76ad-5e05-a224-0cc1681c9df5

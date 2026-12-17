@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_53.Thm_GlobalTheory_ShFam_Pad_Pull_tri_of_sameFlag
 -- name    : GlobalTheory.ShFam.Pad.Pull.tri_of_sameFlag
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:19:58.516437+00:00
 -- url     : https://prove2.me/theorems/21534789-5a12-5281-aead-e7f1ac3f963f

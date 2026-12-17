@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_eb.Thm_GlobalTheory_GrCl_Annih_annih
 -- name    : GlobalTheory.GrCl.Annih.annih
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:15:07.200268+00:00
 -- url     : https://prove2.me/theorems/dfeb42d1-8253-527f-aa1c-6febe9f8f082

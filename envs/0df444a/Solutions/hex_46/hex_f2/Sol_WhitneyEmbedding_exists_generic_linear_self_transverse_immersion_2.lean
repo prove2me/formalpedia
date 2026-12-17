@@ -1,10 +1,8 @@
 -- Prove2me | solution 2 for WhitneyEmbedding.exists_generic_linear_self_transverse_immersion
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @wojtek_politarczyk
 -- created : 2026-12-16T22:13:37.335238+00:00
 -- url     : https://prove2.me/submissions/5d988fed-297e-4e21-96b0-96442d5cc8d8
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Theorems.hex_f0.hex_4a.Thm_WhitneyEmbedding_residual_linear_comp_immersion
 import Theorems.hex_2f.hex_8d.Thm_WhitneyEmbedding_residual_linear_comp_self_transverse_of_le

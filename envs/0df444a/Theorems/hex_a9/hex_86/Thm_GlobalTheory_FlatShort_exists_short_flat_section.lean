@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_86.Thm_GlobalTheory_FlatShort_exists_short_flat_section
 -- name    : GlobalTheory.FlatShort.exists_short_flat_section
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:52:48.881976+00:00
 -- url     : https://prove2.me/theorems/a98635c4-8b67-5fee-a04a-64fcc41e7165

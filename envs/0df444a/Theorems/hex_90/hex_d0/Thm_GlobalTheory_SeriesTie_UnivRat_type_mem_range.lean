@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_d0.Thm_GlobalTheory_SeriesTie_UnivRat_type_mem_range
 -- name    : GlobalTheory.SeriesTie.UnivRat.type_mem_range
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T21:26:16.773635+00:00
 -- url     : https://prove2.me/theorems/90d01e9e-9607-5546-b7d3-4fa47b17a8a2

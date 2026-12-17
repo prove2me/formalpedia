@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_f4.Thm_GlobalTheory_GrCl_CellLin_det_eq_zero_of_ge
 -- name    : GlobalTheory.GrCl.CellLin.det_eq_zero_of_ge
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T20:58:14.884575+00:00
 -- url     : https://prove2.me/theorems/bff442f5-486a-5d3e-8217-e26cf7c814b6

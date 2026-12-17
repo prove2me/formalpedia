@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_cd.Thm_GlobalTheory_LogKS_Glue_glue_ex
 -- name    : GlobalTheory.LogKS.Glue.glue_ex
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T21:51:37.273995+00:00
 -- url     : https://prove2.me/theorems/97cdda4f-d94f-5e19-9074-ba7cb906262f

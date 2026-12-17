@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_73.Thm_GlobalTheory_ClosedImmIdeal_iSup_preimage_affineOpens
 -- name    : GlobalTheory.ClosedImmIdeal.iSup_preimage_affineOpens
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:38:07.981831+00:00
 -- url     : https://prove2.me/theorems/3c7397e0-5ad8-54d2-bf36-01d58fb6472d

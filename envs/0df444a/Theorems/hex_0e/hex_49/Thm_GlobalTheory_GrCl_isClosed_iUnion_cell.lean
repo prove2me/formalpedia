@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_49.Thm_GlobalTheory_GrCl_isClosed_iUnion_cell
 -- name    : GlobalTheory.GrCl.isClosed_iUnion_cell
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T20:57:07.34949+00:00
 -- url     : https://prove2.me/theorems/0e4923e9-5ea7-5a18-b4cd-e0a3d211f41b

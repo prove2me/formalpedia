@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_09.Thm_GlobalTheory_OrdCechDep_coc_pair
 -- name    : GlobalTheory.OrdCechDep.coc_pair
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:11:10.98554+00:00
 -- url     : https://prove2.me/theorems/7509ad6f-b83b-545b-b649-15ee3c183297

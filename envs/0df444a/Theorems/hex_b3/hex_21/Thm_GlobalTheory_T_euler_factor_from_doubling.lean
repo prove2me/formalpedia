@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_21.Thm_GlobalTheory_T_euler_factor_from_doubling
 -- name    : GlobalTheory.T.euler_factor_from_doubling
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:08:19.165477+00:00
 -- url     : https://prove2.me/theorems/b3218cd9-0b41-51a5-a417-0d2477e7dee5

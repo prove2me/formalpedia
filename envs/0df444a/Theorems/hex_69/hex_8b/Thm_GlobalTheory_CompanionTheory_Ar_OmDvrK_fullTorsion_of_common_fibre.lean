@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_8b.Thm_GlobalTheory_CompanionTheory_Ar_OmDvrK_fullTorsion_of_common_fibre
 -- name    : GlobalTheory.CompanionTheory.Ar.OmDvrK.fullTorsion_of_common_fibre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T21:48:15.932639+00:00
 -- url     : https://prove2.me/theorems/698b0713-e3ec-56a5-823e-1d92d37b110f

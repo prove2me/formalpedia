@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_20.Thm_GlobalTheory_BigOn_ratSt
 -- name    : GlobalTheory.BigOn.ratSt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T22:10:28.218244+00:00
 -- url     : https://prove2.me/theorems/322048ca-97a2-5b36-8a87-c29046cdaf63

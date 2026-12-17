@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_33.Thm_GlobalTheory_ShFam_Pad_HTBound_pow_eq_one
 -- name    : GlobalTheory.ShFam.Pad.HTBound.pow_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T20:40:02.381045+00:00
 -- url     : https://prove2.me/theorems/41337d56-bfb8-5f94-ba16-05e4fe69b897

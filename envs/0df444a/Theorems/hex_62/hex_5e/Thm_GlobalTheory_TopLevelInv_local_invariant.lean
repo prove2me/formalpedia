@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_5e.Thm_GlobalTheory_TopLevelInv_local_invariant
 -- name    : GlobalTheory.TopLevelInv.local_invariant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:38:03.023166+00:00
 -- url     : https://prove2.me/theorems/625eb252-faec-5c6b-80d6-6cecc7b188c7

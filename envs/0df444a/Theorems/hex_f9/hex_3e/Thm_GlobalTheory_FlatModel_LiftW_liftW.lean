@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_3e.Thm_GlobalTheory_FlatModel_LiftW_liftW
 -- name    : GlobalTheory.FlatModel.LiftW.liftW
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:45:15.94746+00:00
 -- url     : https://prove2.me/theorems/f93e49f5-558c-5d57-83af-625f51596843

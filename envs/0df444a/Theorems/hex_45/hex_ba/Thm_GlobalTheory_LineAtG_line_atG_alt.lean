@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_ba.Thm_GlobalTheory_LineAtG_line_atG_alt
 -- name    : GlobalTheory.LineAtG.line_atG_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:15:17.864305+00:00
 -- url     : https://prove2.me/theorems/45baf915-2dad-573b-a81d-721a7df17148

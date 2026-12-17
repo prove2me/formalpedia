@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_f4.Thm_GlobalTheory_TensorDevissage_of_all
 -- name    : GlobalTheory.TensorDevissage.of_all
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:39:51.886129+00:00
 -- url     : https://prove2.me/theorems/4af4bad4-e9bd-5b5c-91a0-984868fe2fb3

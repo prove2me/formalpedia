@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_af.Thm_GlobalTheory_ShFam_Pad_Pull_comb_push
 -- name    : GlobalTheory.ShFam.Pad.Pull.comb_push
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:23:14.228636+00:00
 -- url     : https://prove2.me/theorems/75af0555-b6c2-559f-a3d5-a2394c852454

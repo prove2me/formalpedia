@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_2a.Thm_GlobalTheory_CharUniq_isFinPart_of_equiv
 -- name    : GlobalTheory.CharUniq.isFinPart_of_equiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T21:23:42.595487+00:00
 -- url     : https://prove2.me/theorems/ba2ae024-c237-5a64-848f-7dd2deb13234

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_5f.Thm_GlobalTheory_T_geometricHalf_coreForms_uniformisation_integral
 -- name    : GlobalTheory.T.geometricHalf_coreForms_uniformisation_integral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T05:18:44.964904+00:00
 -- url     : https://prove2.me/theorems/4a5f7f3e-0c20-5c06-bf6b-4b6f0eb3805e

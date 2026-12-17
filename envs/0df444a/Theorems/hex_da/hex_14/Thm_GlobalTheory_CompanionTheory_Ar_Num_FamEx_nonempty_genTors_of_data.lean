@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_14.Thm_GlobalTheory_CompanionTheory_Ar_Num_FamEx_nonempty_genTors_of_data
 -- name    : GlobalTheory.CompanionTheory.Ar.Num.FamEx.nonempty_genTors_of_data
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:02:01.788936+00:00
 -- url     : https://prove2.me/theorems/da141a3c-8d6f-5a93-a4f7-7e8b4bb0621f

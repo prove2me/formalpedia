@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_89.Thm_GlobalTheory_LieRead_CovolBasis_sum_lnGrP_eq_neg_log_norm_det
 -- name    : GlobalTheory.LieRead.CovolBasis.sum_lnGrP_eq_neg_log_norm_det
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T20:25:22.274975+00:00
 -- url     : https://prove2.me/theorems/3d89ac7a-0a5a-514f-886f-0fe94bc7cb3b

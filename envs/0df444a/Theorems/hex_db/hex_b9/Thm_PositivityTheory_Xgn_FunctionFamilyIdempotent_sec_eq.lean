@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_b9.Thm_PositivityTheory_Xgn_FunctionFamilyIdempotent_sec_eq
 -- name    : PositivityTheory.Xgn.FunctionFamilyIdempotent.sec_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:43:42.18208+00:00
 -- url     : https://prove2.me/theorems/dbb90a8b-d3fc-58e8-9ad7-aec3d9540b9e

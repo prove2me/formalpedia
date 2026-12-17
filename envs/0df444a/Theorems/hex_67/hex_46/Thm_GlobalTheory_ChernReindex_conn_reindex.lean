@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_46.Thm_GlobalTheory_ChernReindex_conn_reindex
 -- name    : GlobalTheory.ChernReindex.conn_reindex
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:24:28.092491+00:00
 -- url     : https://prove2.me/theorems/6746e920-88f8-5f71-96b6-caac5565edbf

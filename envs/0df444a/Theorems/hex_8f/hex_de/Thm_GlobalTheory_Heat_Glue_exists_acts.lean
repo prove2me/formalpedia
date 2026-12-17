@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_de.Thm_GlobalTheory_Heat_Glue_exists_acts
 -- name    : GlobalTheory.Heat.Glue.exists_acts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T21:46:53.525211+00:00
 -- url     : https://prove2.me/theorems/8fdea42d-810b-570c-b4d1-08ba7ced9b62

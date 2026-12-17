@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_f4.Thm_GlobalTheory_CuspSchur_finiteDimensional_imgPart
 -- name    : GlobalTheory.CuspSchur.finiteDimensional_imgPart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-14T05:57:41.173743+00:00
 -- url     : https://prove2.me/theorems/66f4f820-25b1-5c0b-9652-9156fefd930d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_7a.Thm_GlobalTheory_HalfOInt_frMapO_int_of_half
 -- name    : GlobalTheory.HalfOInt.frMapO_int_of_half
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:35:02.296566+00:00
 -- url     : https://prove2.me/theorems/9e7a1fda-f8ec-557d-afb6-74a37e532756

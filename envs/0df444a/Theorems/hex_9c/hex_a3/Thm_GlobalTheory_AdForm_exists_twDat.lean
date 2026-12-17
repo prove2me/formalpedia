@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_a3.Thm_GlobalTheory_AdForm_exists_twDat
 -- name    : GlobalTheory.AdForm.exists_twDat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:35:38.936042+00:00
 -- url     : https://prove2.me/theorems/9ca3f6d3-9a30-51a8-84e7-6e92849d4ec1

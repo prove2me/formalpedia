@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_53.Thm_GlobalTheory_IsogenyQuasiInverse_flat_surjective_of_field
 -- name    : GlobalTheory.IsogenyQuasiInverse.flat_surjective_of_field
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:07:11.82418+00:00
 -- url     : https://prove2.me/theorems/c053523f-85dc-5d6f-bec3-f8bbe01f1727

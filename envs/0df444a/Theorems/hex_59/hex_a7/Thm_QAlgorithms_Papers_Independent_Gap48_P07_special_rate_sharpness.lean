@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_a7.Thm_QAlgorithms_Papers_Independent_Gap48_P07_special_rate_sharpness
 -- name    : QAlgorithms.Papers.Independent.Gap48.P07.special_rate_sharpness
--- status  : Open
+-- status  : Proved
 -- author  : @Goku
 -- created : 2026-10-21T21:22:28.716291+00:00
 -- url     : https://prove2.me/theorems/59a75442-5a0e-4078-922a-aca77f8b3ca6

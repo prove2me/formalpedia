@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_f4.Thm_GlobalTheory_T_period_relabel_matrix
 -- name    : GlobalTheory.T.period_relabel_matrix
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T20:15:25.560339+00:00
 -- url     : https://prove2.me/theorems/31f4f869-98d8-532e-ba94-4c4f071c61b2

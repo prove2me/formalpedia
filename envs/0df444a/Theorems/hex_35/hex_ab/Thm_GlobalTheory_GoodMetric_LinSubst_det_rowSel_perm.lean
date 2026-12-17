@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_ab.Thm_GlobalTheory_GoodMetric_LinSubst_det_rowSel_perm
 -- name    : GlobalTheory.GoodMetric.LinSubst.det_rowSel_perm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:26:19.43789+00:00
 -- url     : https://prove2.me/theorems/35ab1479-8bf6-5e70-b18d-32718bce5a5b

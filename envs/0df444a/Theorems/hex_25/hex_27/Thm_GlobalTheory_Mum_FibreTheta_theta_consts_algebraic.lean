@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_27.Thm_GlobalTheory_Mum_FibreTheta_theta_consts_algebraic
 -- name    : GlobalTheory.Mum.FibreTheta.theta_consts_algebraic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:51:45.008803+00:00
 -- url     : https://prove2.me/theorems/252747db-a658-5125-8070-a1c6fd0f76e4

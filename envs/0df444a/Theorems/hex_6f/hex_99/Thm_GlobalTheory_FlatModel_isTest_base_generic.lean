@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_99.Thm_GlobalTheory_FlatModel_isTest_base_generic
 -- name    : GlobalTheory.FlatModel.isTest_base_generic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:17:33.974314+00:00
 -- url     : https://prove2.me/theorems/6f99e7c6-bf80-57df-bd97-66321eb5e15d

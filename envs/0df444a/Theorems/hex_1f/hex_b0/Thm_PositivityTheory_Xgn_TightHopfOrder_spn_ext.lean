@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_b0.Thm_PositivityTheory_Xgn_TightHopfOrder_spn_ext
 -- name    : PositivityTheory.Xgn.TightHopfOrder.spn_ext
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T21:27:26.957489+00:00
 -- url     : https://prove2.me/theorems/1fb0b9f5-d41b-5555-a87e-d4acabcffc6a

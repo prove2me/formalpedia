@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_a9.Thm_GlobalTheory_HalfOInt_mem_latO_iff_frMapO_int
 -- name    : GlobalTheory.HalfOInt.mem_latO_iff_frMapO_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:11:20.101179+00:00
 -- url     : https://prove2.me/theorems/8ca9f79f-935e-5e29-a19b-a9769ff52071

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_8b.Thm_GlobalTheory_T_xiL_two_alt
 -- name    : GlobalTheory.T.xiL_two_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:10:47.667594+00:00
 -- url     : https://prove2.me/theorems/1f8bd994-7c81-5c76-a6c4-6f54c42433db

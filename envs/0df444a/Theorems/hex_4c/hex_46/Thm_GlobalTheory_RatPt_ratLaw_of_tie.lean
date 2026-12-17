@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_46.Thm_GlobalTheory_RatPt_ratLaw_of_tie
 -- name    : GlobalTheory.RatPt.ratLaw_of_tie
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:47:15.984172+00:00
 -- url     : https://prove2.me/theorems/4c460aca-4ed0-5a0d-a842-eb44569a17f2

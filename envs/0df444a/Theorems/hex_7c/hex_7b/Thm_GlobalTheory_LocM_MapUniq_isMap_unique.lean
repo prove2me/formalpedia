@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_7b.Thm_GlobalTheory_LocM_MapUniq_isMap_unique
 -- name    : GlobalTheory.LocM.MapUniq.isMap_unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T20:39:11.188481+00:00
 -- url     : https://prove2.me/theorems/7c7b293e-d3b1-565b-9d7b-aa4c36c0dc62

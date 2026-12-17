@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_3b.Thm_GlobalTheory_T_torsion_character_cocycle_descent
 -- name    : GlobalTheory.T.torsion_character_cocycle_descent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T20:19:31.574823+00:00
 -- url     : https://prove2.me/theorems/e33b2d50-1d19-5e1e-b61e-1ceb52347b74

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_84.Thm_GlobalTheory_GermVal_valR_linComb_germ
 -- name    : GlobalTheory.GermVal.valR_linComb_germ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:44:04.101698+00:00
 -- url     : https://prove2.me/theorems/8484432f-6a9a-57a2-8667-920d3720b428

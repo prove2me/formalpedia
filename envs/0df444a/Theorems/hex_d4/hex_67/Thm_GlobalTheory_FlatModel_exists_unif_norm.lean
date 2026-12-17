@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_67.Thm_GlobalTheory_FlatModel_exists_unif_norm
 -- name    : GlobalTheory.FlatModel.exists_unif_norm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:59:01.001565+00:00
 -- url     : https://prove2.me/theorems/d467a8c4-0b29-5df1-b5dd-36e69230c6c1

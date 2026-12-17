@@ -10735,14 +10735,14 @@
 {"parent": "GlobalTheory.CechInv.deriv_cocycle_isCoboundary", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_DerivativeCechCocycleInvariantVectorFieldIsCobou", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CechInv.deriv_cocycle_isCoboundary", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_DualMapCompDualMap", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CechInv.deriv_cocycle_isCoboundary", "child": "ReciprocityTheory.L2DbarEstimates.Y.b", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.BigOn.bigOn_ratSt", "child": "Development_AutomorphicArithmetic_ThetaCorrespondence_ThetaPairLifts_ThirdPlaceSeries_ExtremalVectorsSplitPart", "via": ["statement"]}
-{"parent": "GlobalTheory.BigOn.bigOn_ratSt", "child": "Development_AutomorphicArithmetic_ThetaCorrespondence_ThetaPairLifts_ThirdPlaceSeries_Links2OfRowsStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.BigOn.bigOn_ratSt", "child": "Formalism.FourierDecayAlt.P.LEx2.L2", "via": ["statement"]}
-{"parent": "GlobalTheory.BigOn.bigOn_ratSt", "child": "Formalism.FourierDecayAlt.P.LEx1.L2", "via": ["statement"]}
-{"parent": "GlobalTheory.BigOn.bigOn_ratSt", "child": "Development_AutomorphicArithmetic_ThetaCorrespondence_ThetaPairLifts_ThirdPlaceSeries_CohomologicalCsdTempered", "via": ["statement"]}
-{"parent": "GlobalTheory.BigOn.bigOn_ratSt", "child": "Development_AutomorphicArithmetic_ThetaCorrespondence_ThetaPairLifts_ThirdPlaceSeries_ExportSt", "via": ["statement"]}
-{"parent": "GlobalTheory.BigOn.bigOn_ratSt", "child": "Development_AutomorphicArithmetic_ThetaCorrespondence_ThetaPairLifts_ThirdPlaceSeries_Realised", "via": ["statement"]}
-{"parent": "GlobalTheory.BigOn.bigOn_ratSt", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_RationalEstimateStatement", "via": ["statement"]}
+{"parent": "GlobalTheory.BigOn.bigOn_ratSt", "child": "Development_AutomorphicArithmetic_ThetaCorrespondence_ThetaPairLifts_ThirdPlaceSeries_ExtremalVectorsSplitPart", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.BigOn.bigOn_ratSt", "child": "Development_AutomorphicArithmetic_ThetaCorrespondence_ThetaPairLifts_ThirdPlaceSeries_Links2OfRowsStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.BigOn.bigOn_ratSt", "child": "Formalism.FourierDecayAlt.P.LEx2.L2", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.BigOn.bigOn_ratSt", "child": "Formalism.FourierDecayAlt.P.LEx1.L2", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.BigOn.bigOn_ratSt", "child": "Development_AutomorphicArithmetic_ThetaCorrespondence_ThetaPairLifts_ThirdPlaceSeries_CohomologicalCsdTempered", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.BigOn.bigOn_ratSt", "child": "Development_AutomorphicArithmetic_ThetaCorrespondence_ThetaPairLifts_ThirdPlaceSeries_ExportSt", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.BigOn.bigOn_ratSt", "child": "Development_AutomorphicArithmetic_ThetaCorrespondence_ThetaPairLifts_ThirdPlaceSeries_Realised", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.BigOn.bigOn_ratSt", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_RationalEstimateStatement", "via": ["solution", "statement"]}
 {"parent": "FeigeMatrix.weighted_inc_sum_ge", "child": "FeigeMatrix_9B98XN", "via": ["solution", "statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ConeConditionsCoverModelsStatement", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_IsChartOf", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ConeConditionsCoverModelsStatement", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ConeConditionsCoverModels", "via": ["statement"]}

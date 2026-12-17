@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_b4.Thm_GlobalTheory_Fam_readsOfStd_alt
 -- name    : GlobalTheory.Fam.readsOfStd_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:55:14.911465+00:00
 -- url     : https://prove2.me/theorems/24b49caa-0487-5a0e-ac17-a7e86f1e2834

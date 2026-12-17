@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_90.Thm_GlobalTheory_GoodMetric_FrameChange_EntryLe_of_smul
 -- name    : GlobalTheory.GoodMetric.FrameChange.EntryLe.of_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:17:33.311214+00:00
 -- url     : https://prove2.me/theorems/4490b78f-69dc-5a05-a226-57ce25611109

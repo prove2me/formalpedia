@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_c9.Thm_GlobalTheory_GradedLogDeriv_deriv_log_grSq_ratio
 -- name    : GlobalTheory.GradedLogDeriv.deriv_log_grSq_ratio
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T20:30:55.640198+00:00
 -- url     : https://prove2.me/theorems/1bc999c7-8a0a-5e9b-97e5-84a59219c947

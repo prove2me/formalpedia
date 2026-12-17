@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_93.Thm_GlobalTheory_FlagChain_IsCov_comp
 -- name    : GlobalTheory.FlagChain.IsCov.comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:42:52.032677+00:00
 -- url     : https://prove2.me/theorems/80936ea7-407e-55ef-9392-ba9c04a35626

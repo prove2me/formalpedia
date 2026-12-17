@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_9d.Thm_GlobalTheory_T_uniformisedTangentBasis_of_raynaudBasis
 -- name    : GlobalTheory.T.uniformisedTangentBasis_of_raynaudBasis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:30:53.040283+00:00
 -- url     : https://prove2.me/theorems/c69d029a-3ee6-5ba4-9bd2-f961d0815e7b

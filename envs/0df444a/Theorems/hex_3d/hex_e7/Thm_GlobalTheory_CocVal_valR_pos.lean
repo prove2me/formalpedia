@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_e7.Thm_GlobalTheory_CocVal_valR_pos
 -- name    : GlobalTheory.CocVal.valR_pos
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:25:47.871095+00:00
 -- url     : https://prove2.me/theorems/3de77d97-4637-5744-b13c-514954af0bc9

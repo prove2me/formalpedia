@@ -616,20 +616,20 @@
 {"parent": "Mata2024.Bridges.constantBandInsideCashComparison", "child": "Noba2021_DoubleBarrier_Model", "via": ["statement"]}
 {"parent": "Mata2024.Bridges.constantBandInsideCashComparison", "child": "Kyprianou_Ch08_StorageSkorokhodCore", "via": ["solution", "statement"]}
 {"parent": "Mata2024.Bridges.constantBandInsideCashComparison", "child": "LeanLevy_Processes_Cadlag", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.ConjTwist.conjFun_ser", "child": "P2M_GlobalTheory_SW_RecSum_what__64d88fdf33d4", "via": ["statement"]}
-{"parent": "GlobalTheory.ConjTwist.conjFun_ser", "child": "Formalism_SharpRestriction_Divisibility_GeneratorPowers_ThExprUniqOfChartIndep2", "via": ["statement"]}
-{"parent": "GlobalTheory.ConjTwist.conjFun_ser", "child": "Development_AbelianVarietyTheory_Definitions_NonGaloisDescent_ConjTupRefl", "via": ["statement"]}
-{"parent": "GlobalTheory.ConjTwist.conjFun_ser", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_ConjugateThetaLiftsIsConjugateCuspExpansionStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.ConjTwist.conjFun_ser", "child": "Development_AbelianVarietyTheory_Definitions_ThetaValues_ExistsRootNotMem", "via": ["statement"]}
-{"parent": "GlobalTheory.ConjTwist.conjFun_ser", "child": "GlobalTheory.FockCompare.Chart.sm", "via": ["statement"]}
-{"parent": "GlobalTheory.ConjTwist.conjFun_ser", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_ConjugateTuplesTwistedThetaSeriesConjugate", "via": ["statement"]}
-{"parent": "GlobalTheory.ConjTwist.conjFun_ser", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_GenReads", "via": ["statement"]}
-{"parent": "GlobalTheory.ConjTwist.conjFun_ser", "child": "GlobalTheory.Phase.IsMu.ph", "via": ["statement"]}
-{"parent": "GlobalTheory.ConjTwist.conjFun_ser", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_OneMapOfOfExtends", "via": ["statement"]}
-{"parent": "GlobalTheory.ConjTwist.conjFun_ser", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_ExistsConjugateFormsThetaLiftEqThetaSeriesStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.ConjTwist.conjFun_ser", "child": "GlobalTheory.RealWeil.Good.sm", "via": ["statement"]}
-{"parent": "GlobalTheory.ConjTwist.conjFun_ser", "child": "Formalism.ELL.FormalGroupPointsParam.sm", "via": ["statement"]}
-{"parent": "GlobalTheory.ConjTwist.conjFun_ser", "child": "P2M_GlobalTheory_UnipotentInvariant_BiInvariant_what__0c48a7516dd9", "via": ["statement"]}
+{"parent": "GlobalTheory.ConjTwist.conjFun_ser", "child": "P2M_GlobalTheory_SW_RecSum_what__64d88fdf33d4", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ConjTwist.conjFun_ser", "child": "Formalism_SharpRestriction_Divisibility_GeneratorPowers_ThExprUniqOfChartIndep2", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ConjTwist.conjFun_ser", "child": "Development_AbelianVarietyTheory_Definitions_NonGaloisDescent_ConjTupRefl", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ConjTwist.conjFun_ser", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_ConjugateThetaLiftsIsConjugateCuspExpansionStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ConjTwist.conjFun_ser", "child": "Development_AbelianVarietyTheory_Definitions_ThetaValues_ExistsRootNotMem", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ConjTwist.conjFun_ser", "child": "GlobalTheory.FockCompare.Chart.sm", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ConjTwist.conjFun_ser", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_ConjugateTuplesTwistedThetaSeriesConjugate", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ConjTwist.conjFun_ser", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_GenReads", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ConjTwist.conjFun_ser", "child": "GlobalTheory.Phase.IsMu.ph", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ConjTwist.conjFun_ser", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_OneMapOfOfExtends", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ConjTwist.conjFun_ser", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_ExistsConjugateFormsThetaLiftEqThetaSeriesStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ConjTwist.conjFun_ser", "child": "GlobalTheory.RealWeil.Good.sm", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ConjTwist.conjFun_ser", "child": "Formalism.ELL.FormalGroupPointsParam.sm", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ConjTwist.conjFun_ser", "child": "P2M_GlobalTheory_UnipotentInvariant_BiInvariant_what__0c48a7516dd9", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp04_k1672", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp04_k1853", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.BaseFn.fn_eq", "child": "Development_AbelianVarietyTheory_PublishedTheorems_TwistedTraceFormula_NotIsCompactUnivFv", "via": ["solution", "statement"]}
@@ -26085,14 +26085,14 @@
 {"parent": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ExistsFunctionCuttingDivisorStatement", "child": "Development_AbelianVarietyTheory_Definitions_AutomorphicMembership_BlowPolSt", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ExistsFunctionCuttingDivisorStatement", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ExistsFunctionCuttingDivisor", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ExistsFunctionCuttingDivisorStatement", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_PolarizationBaseChangeModels", "via": ["statement"]}
-{"parent": "GlobalTheory.BigOn.twistedRational_at", "child": "Formalism.FourierDecayAlt.P.MAx2.R2.hT", "via": ["statement"]}
-{"parent": "GlobalTheory.BigOn.twistedRational_at", "child": "Development_AbelianVarietyTheory_Statements_PlaceShiftStatements_SingleIndexPlacesAreTwisted", "via": ["statement"]}
-{"parent": "GlobalTheory.BigOn.twistedRational_at", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_SecondLinkOfWeightRowsStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.BigOn.twistedRational_at", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_RationalEstimateStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.BigOn.twistedRational_at", "child": "Formalism.MainNotions.Lnk.Mod.hm", "via": ["statement"]}
-{"parent": "GlobalTheory.BigOn.twistedRational_at", "child": "Formalism.FourierDecayAlt.P.LEx2.L2", "via": ["statement"]}
-{"parent": "GlobalTheory.BigOn.twistedRational_at", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_TwistedClassSumsRationalOfRayClassFieldsStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.BigOn.twistedRational_at", "child": "Formalism.FourierDecayAlt.P.LEx1.L2", "via": ["statement"]}
+{"parent": "GlobalTheory.BigOn.twistedRational_at", "child": "Formalism.FourierDecayAlt.P.MAx2.R2.hT", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.BigOn.twistedRational_at", "child": "Development_AbelianVarietyTheory_Statements_PlaceShiftStatements_SingleIndexPlacesAreTwisted", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.BigOn.twistedRational_at", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_SecondLinkOfWeightRowsStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.BigOn.twistedRational_at", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_RationalEstimateStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.BigOn.twistedRational_at", "child": "Formalism.MainNotions.Lnk.Mod.hm", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.BigOn.twistedRational_at", "child": "Formalism.FourierDecayAlt.P.LEx2.L2", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.BigOn.twistedRational_at", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_TwistedClassSumsRationalOfRayClassFieldsStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.BigOn.twistedRational_at", "child": "Formalism.FourierDecayAlt.P.LEx1.L2", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ChainTw.UpQProof.seg_eq_segL", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_LowerBlockParameterTransferInvariantPairingStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ChainTw.UpQProof.seg_eq_segL", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_AutomorphicForms__ExistsNormLeHeightPow_a73f111d375ada63", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ChainTw.UpQProof.seg_eq_segL", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_ChainThetaLiftUpLowerBlockParameterProof", "via": ["solution", "statement"]}

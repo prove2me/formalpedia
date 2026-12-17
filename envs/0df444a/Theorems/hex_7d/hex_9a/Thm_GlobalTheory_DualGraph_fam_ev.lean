@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_9a.Thm_GlobalTheory_DualGraph_fam_ev
 -- name    : GlobalTheory.DualGraph.fam_ev
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:24:38.986763+00:00
 -- url     : https://prove2.me/theorems/7d9accdd-9ed8-5fae-93f0-5011a2ae6577

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_2a.Thm_GlobalTheory_LocM_StepFrame_exists_intFrame
 -- name    : GlobalTheory.LocM.StepFrame.exists_intFrame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T21:01:07.24999+00:00
 -- url     : https://prove2.me/theorems/5a2a0587-4368-59b5-8d66-f08ade75a7df

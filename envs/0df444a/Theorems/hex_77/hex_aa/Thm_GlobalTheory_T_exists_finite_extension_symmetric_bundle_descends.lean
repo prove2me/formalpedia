@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_aa.Thm_GlobalTheory_T_exists_finite_extension_symmetric_bundle_descends
 -- name    : GlobalTheory.T.exists_finite_extension_symmetric_bundle_descends
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:17:07.330867+00:00
 -- url     : https://prove2.me/theorems/77aa0d18-d1da-5062-b5dc-b687e43c90c3

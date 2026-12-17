@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_f5.Thm_P2M_GlobalTheory_T_antisymmetry__2a7c455e59e3
 -- name    : P2M_GlobalTheory_T_antisymmetry__2a7c455e59e3
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:49:27.142479+00:00
 -- url     : https://prove2.me/theorems/12f53ac1-ba4c-5bdf-bd9c-102442505428

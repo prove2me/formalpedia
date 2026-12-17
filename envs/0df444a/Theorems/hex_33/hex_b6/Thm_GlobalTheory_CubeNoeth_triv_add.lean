@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_b6.Thm_GlobalTheory_CubeNoeth_triv_add
 -- name    : GlobalTheory.CubeNoeth.triv_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T21:33:55.216006+00:00
 -- url     : https://prove2.me/theorems/33b6c87a-c9c7-55d1-a174-449dcf58e4f3

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_9b.Thm_GlobalTheory_CoisoCount_coisotropic_of_torsion_count
 -- name    : GlobalTheory.CoisoCount.coisotropic_of_torsion_count
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:01:28.336504+00:00
 -- url     : https://prove2.me/theorems/1a9bff12-c90c-5e3a-8152-a3b4273ee5d5

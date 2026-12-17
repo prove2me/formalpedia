@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_ce.Thm_GlobalTheory_T_exists_theta_witnesses_baseChange_member
 -- name    : GlobalTheory.T.exists_theta_witnesses_baseChange_member
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:43:09.211684+00:00
 -- url     : https://prove2.me/theorems/1cceab82-8502-58b2-9b03-f6fb0ed487b2

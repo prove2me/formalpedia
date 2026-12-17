@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_f6.Thm_GlobalTheory_RSThetaLow_continuous_bounded
 -- name    : GlobalTheory.RSThetaLow.continuous_bounded
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T02:46:19.533493+00:00
 -- url     : https://prove2.me/theorems/5bf6baa2-5bb7-5b29-a289-d97248757f90

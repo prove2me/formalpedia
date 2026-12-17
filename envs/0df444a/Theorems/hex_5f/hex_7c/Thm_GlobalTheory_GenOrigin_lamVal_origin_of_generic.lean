@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_7c.Thm_GlobalTheory_GenOrigin_lamVal_origin_of_generic
 -- name    : GlobalTheory.GenOrigin.lamVal_origin_of_generic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T21:16:58.934483+00:00
 -- url     : https://prove2.me/theorems/5f7cf158-0927-592f-ade8-6e023ac85e4e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_6b.Thm_GlobalTheory_CompanionTheory_Ar_Num_FamEx_FunPart_mem_chart_of_forall
 -- name    : GlobalTheory.CompanionTheory.Ar.Num.FamEx.FunPart.mem_chart_of_forall
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:41:17.622582+00:00
 -- url     : https://prove2.me/theorems/286b4143-ea18-5735-8a2a-6437e712bac6

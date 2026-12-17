@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_25.Thm_GlobalTheory_Heat_WtDec_cv_act
 -- name    : GlobalTheory.Heat.WtDec.cv_act
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:27:45.308915+00:00
 -- url     : https://prove2.me/theorems/762509cc-0f6a-5636-9041-a842d036e39d

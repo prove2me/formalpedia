@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_d5.Thm_GlobalTheory_T_tangentTransport_equivariant_cartesian_preserves_comb
 -- name    : GlobalTheory.T.tangentTransport_equivariant_cartesian_preserves_comb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T21:32:46.794913+00:00
 -- url     : https://prove2.me/theorems/c7d53820-88ef-59a1-a187-53d8ee0985d4

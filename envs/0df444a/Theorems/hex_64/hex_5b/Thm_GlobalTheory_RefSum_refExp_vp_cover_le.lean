@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_5b.Thm_GlobalTheory_RefSum_refExp_vp_cover_le
 -- name    : GlobalTheory.RefSum.refExp_vp_cover_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:43:50.03154+00:00
 -- url     : https://prove2.me/theorems/645b077d-f418-5719-ade5-8f5ac73d79a1

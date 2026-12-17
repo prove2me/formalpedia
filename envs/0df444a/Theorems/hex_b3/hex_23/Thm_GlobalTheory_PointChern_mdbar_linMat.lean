@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_23.Thm_GlobalTheory_PointChern_mdbar_linMat
 -- name    : GlobalTheory.PointChern.mdbar_linMat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:27:37.862562+00:00
 -- url     : https://prove2.me/theorems/b323e962-0c4d-5c09-b4f1-3d27070cb45c

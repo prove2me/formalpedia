@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_54.Thm_GlobalTheory_T_even_domain_weight_bound
 -- name    : GlobalTheory.T.even_domain_weight_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:13:14.044364+00:00
 -- url     : https://prove2.me/theorems/0f546d93-0ae9-5606-9d11-4320a4700142

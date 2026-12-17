@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_3e.Thm_GlobalTheory_LocM_MapComp_isMap_comp
 -- name    : GlobalTheory.LocM.MapComp.isMap_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:25:37.454157+00:00
 -- url     : https://prove2.me/theorems/453e24b9-2e92-5e39-ac04-c8fce37e9ba2

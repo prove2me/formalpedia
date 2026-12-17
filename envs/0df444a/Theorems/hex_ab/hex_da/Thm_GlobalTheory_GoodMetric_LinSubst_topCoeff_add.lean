@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_da.Thm_GlobalTheory_GoodMetric_LinSubst_topCoeff_add
 -- name    : GlobalTheory.GoodMetric.LinSubst.topCoeff_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:44:00.523483+00:00
 -- url     : https://prove2.me/theorems/abdada12-6c38-53ac-b0ee-74bab93ef9ac

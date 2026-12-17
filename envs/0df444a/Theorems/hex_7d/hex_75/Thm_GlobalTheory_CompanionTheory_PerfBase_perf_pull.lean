@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_75.Thm_GlobalTheory_CompanionTheory_PerfBase_perf_pull
 -- name    : GlobalTheory.CompanionTheory.PerfBase.perf_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:09:23.292123+00:00
 -- url     : https://prove2.me/theorems/7d755be4-ecda-5258-9117-b3413c18f833

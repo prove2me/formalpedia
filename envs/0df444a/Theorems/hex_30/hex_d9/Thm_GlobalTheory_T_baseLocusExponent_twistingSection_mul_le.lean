@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_d9.Thm_GlobalTheory_T_baseLocusExponent_twistingSection_mul_le
 -- name    : GlobalTheory.T.baseLocusExponent_twistingSection_mul_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:57:54.953486+00:00
 -- url     : https://prove2.me/theorems/30d94de8-a3ee-54f5-a71c-17b61faf8450

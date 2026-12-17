@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_79.Thm_GlobalTheory_CuspFrom_Vanish_exists_mem_maximalIdeal_evR
 -- name    : GlobalTheory.CuspFrom.Vanish.exists_mem_maximalIdeal_evR
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:37:01.828164+00:00
 -- url     : https://prove2.me/theorems/77794b57-f149-5183-949f-7dbf845a7cc5

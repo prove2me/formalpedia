@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_7a.Thm_GlobalTheory_DualRigidityField_pullback_eq
 -- name    : GlobalTheory.DualRigidityField.pullback_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T21:57:28.511891+00:00
 -- url     : https://prove2.me/theorems/d67a6c50-f9cb-5fd8-a537-71e56c5d053b

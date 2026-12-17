@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_10.Thm_GlobalTheory_T_degenerationThetaSeries_algebraic_over_fractionField
 -- name    : GlobalTheory.T.degenerationThetaSeries_algebraic_over_fractionField
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:33:39.910514+00:00
 -- url     : https://prove2.me/theorems/43105a1e-c0ee-5ab9-8d29-f5d9be1d64e9

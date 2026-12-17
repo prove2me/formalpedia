@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_2a.Thm_GlobalTheory_GrCl_gvec_linearIndependent
 -- name    : GlobalTheory.GrCl.gvec_linearIndependent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T20:59:13.375104+00:00
 -- url     : https://prove2.me/theorems/272af7f5-7689-59a2-9c40-165215858475

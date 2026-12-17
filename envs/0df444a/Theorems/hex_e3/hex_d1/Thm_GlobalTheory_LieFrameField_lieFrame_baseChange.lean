@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_d1.Thm_GlobalTheory_LieFrameField_lieFrame_baseChange
 -- name    : GlobalTheory.LieFrameField.lieFrame_baseChange
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T21:05:21.253489+00:00
 -- url     : https://prove2.me/theorems/e3d10182-89b4-51b4-99c9-9eac327ae96f

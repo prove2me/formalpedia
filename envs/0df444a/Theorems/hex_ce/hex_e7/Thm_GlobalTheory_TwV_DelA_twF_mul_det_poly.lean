@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_e7.Thm_GlobalTheory_TwV_DelA_twF_mul_det_poly
 -- name    : GlobalTheory.TwV.DelA.twF_mul_det_poly
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:55:02.214797+00:00
 -- url     : https://prove2.me/theorems/cee7e076-5cf4-579d-b6f8-ba03b5a5269a

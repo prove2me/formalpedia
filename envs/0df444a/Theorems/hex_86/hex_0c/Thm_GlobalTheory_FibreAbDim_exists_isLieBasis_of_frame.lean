@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_0c.Thm_GlobalTheory_FibreAbDim_exists_isLieBasis_of_frame
 -- name    : GlobalTheory.FibreAbDim.exists_isLieBasis_of_frame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:44:28.822815+00:00
 -- url     : https://prove2.me/theorems/860cf8b0-470a-5fbf-b7b9-b4c63cad4854

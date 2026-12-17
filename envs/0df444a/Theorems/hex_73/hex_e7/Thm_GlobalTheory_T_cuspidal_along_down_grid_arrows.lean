@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_e7.Thm_GlobalTheory_T_cuspidal_along_down_grid_arrows
 -- name    : GlobalTheory.T.cuspidal_along_down_grid_arrows
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:52:19.745577+00:00
 -- url     : https://prove2.me/theorems/73e733ec-6d35-5f13-a4c1-f10941b449b4

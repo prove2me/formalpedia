@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_59.Thm_GlobalTheory_DiagWeil_lbIso_lam_diag
 -- name    : GlobalTheory.DiagWeil.lbIso_lam_diag
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:37:25.417175+00:00
 -- url     : https://prove2.me/theorems/aa5949a0-651a-5e7d-8b2e-934be14fc8d2

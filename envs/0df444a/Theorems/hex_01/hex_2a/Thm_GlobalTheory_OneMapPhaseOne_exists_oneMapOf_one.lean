@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_2a.Thm_GlobalTheory_OneMapPhaseOne_exists_oneMapOf_one
 -- name    : GlobalTheory.OneMapPhaseOne.exists_oneMapOf_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T05:46:06.400437+00:00
 -- url     : https://prove2.me/theorems/012a3cf5-3851-5a2f-be56-46d31e81904a

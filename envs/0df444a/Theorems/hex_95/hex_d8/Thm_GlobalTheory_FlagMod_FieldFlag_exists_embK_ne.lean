@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_d8.Thm_GlobalTheory_FlagMod_FieldFlag_exists_embK_ne
 -- name    : GlobalTheory.FlagMod.FieldFlag.exists_embK_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:12:45.025038+00:00
 -- url     : https://prove2.me/theorems/95d89738-8f18-52cd-92b8-02f946046a0c

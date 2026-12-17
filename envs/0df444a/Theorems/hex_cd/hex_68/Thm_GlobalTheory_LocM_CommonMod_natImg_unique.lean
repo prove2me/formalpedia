@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_68.Thm_GlobalTheory_LocM_CommonMod_natImg_unique
 -- name    : GlobalTheory.LocM.CommonMod.natImg_unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:24:03.938349+00:00
 -- url     : https://prove2.me/theorems/cd680fee-ec6a-53eb-b7cd-a714099a03a2

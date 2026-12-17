@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_ef.Thm_GlobalTheory_FunctionFieldCoords_map_genericPoint_eq
 -- name    : GlobalTheory.FunctionFieldCoords.map_genericPoint_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:18:01.711465+00:00
 -- url     : https://prove2.me/theorems/4aef3a2e-da7e-5425-aed3-5409ca840340

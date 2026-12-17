@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_be.Thm_GlobalTheory_T_exists_columnUnitVacuaFamily_moved
 -- name    : GlobalTheory.T.exists_columnUnitVacuaFamily_moved
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:03:55.974071+00:00
 -- url     : https://prove2.me/theorems/48be1a58-ecb9-5797-b36a-0d29a5fab616

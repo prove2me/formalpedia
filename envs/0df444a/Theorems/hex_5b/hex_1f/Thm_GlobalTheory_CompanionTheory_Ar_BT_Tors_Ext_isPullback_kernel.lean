@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_1f.Thm_GlobalTheory_CompanionTheory_Ar_BT_Tors_Ext_isPullback_kernel
 -- name    : GlobalTheory.CompanionTheory.Ar.BT.Tors.Ext.isPullback_kernel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T20:53:52.475652+00:00
 -- url     : https://prove2.me/theorems/5b1fdaa3-e5b4-510a-9f55-ec88d482e5d7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_16.Thm_GlobalTheory_T_dense_flagBundle_preimage_moduli
 -- name    : GlobalTheory.T.dense_flagBundle_preimage_moduli
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T21:54:16.436048+00:00
 -- url     : https://prove2.me/theorems/05165909-24b1-5fcd-a7a9-83b991dfacc1

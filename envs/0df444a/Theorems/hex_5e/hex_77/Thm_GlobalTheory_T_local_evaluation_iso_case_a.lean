@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_77.Thm_GlobalTheory_T_local_evaluation_iso_case_a
 -- name    : GlobalTheory.T.local_evaluation_iso_case_a
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T03:12:31.243667+00:00
 -- url     : https://prove2.me/theorems/5e778457-ed1a-517f-8c13-504b0a74cbb9

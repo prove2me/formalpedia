@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_a9.Thm_GlobalTheory_SubQuotCurv_chernOne_add
 -- name    : GlobalTheory.SubQuotCurv.chernOne_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:40:52.256475+00:00
 -- url     : https://prove2.me/theorems/d9a9259b-b4c6-55e9-bb0f-83709f96baeb

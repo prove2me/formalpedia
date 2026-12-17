@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_36.Thm_GlobalTheory_DualKernel_evc_ker_one
 -- name    : GlobalTheory.DualKernel.evc_ker_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:27:38.628808+00:00
 -- url     : https://prove2.me/theorems/183637e9-c982-5883-89ea-27b20bc145ed

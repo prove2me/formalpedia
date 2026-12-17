@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_9d.Thm_GlobalTheory_FlatPairing_exists_primitive
 -- name    : GlobalTheory.FlatPairing.exists_primitive
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:22:20.978418+00:00
 -- url     : https://prove2.me/theorems/0c9d04e2-ed25-5796-b843-c961c9352bf1

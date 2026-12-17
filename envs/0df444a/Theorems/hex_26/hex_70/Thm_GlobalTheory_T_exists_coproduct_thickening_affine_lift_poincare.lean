@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_70.Thm_GlobalTheory_T_exists_coproduct_thickening_affine_lift_poincare
 -- name    : GlobalTheory.T.exists_coproduct_thickening_affine_lift_poincare
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:05:18.434226+00:00
 -- url     : https://prove2.me/theorems/26707457-818b-5e8c-8b26-d8f2c97469de

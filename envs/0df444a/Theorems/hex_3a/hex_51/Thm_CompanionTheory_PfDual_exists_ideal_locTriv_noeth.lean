@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_51.Thm_CompanionTheory_PfDual_exists_ideal_locTriv_noeth
 -- name    : CompanionTheory.PfDual.exists_ideal_locTriv_noeth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:10:35.776317+00:00
 -- url     : https://prove2.me/theorems/3a512dd3-3939-5735-a538-9bb33acda14a

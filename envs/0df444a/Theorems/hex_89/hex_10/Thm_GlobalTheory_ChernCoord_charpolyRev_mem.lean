@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_10.Thm_GlobalTheory_ChernCoord_charpolyRev_mem
 -- name    : GlobalTheory.ChernCoord.charpolyRev_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:32:15.945222+00:00
 -- url     : https://prove2.me/theorems/8910126f-1f78-54a3-961f-e2fb88860943

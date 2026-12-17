@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_cc.Thm_QAlgorithms_Papers_Independent_Gap48_P07_cesaro_bernstein_norm
 -- name    : QAlgorithms.Papers.Independent.Gap48.P07.cesaro_bernstein_norm
--- status  : Open
+-- status  : Proved
 -- author  : @Goku
 -- created : 2026-10-21T21:18:35.065898+00:00
 -- url     : https://prove2.me/theorems/3fccb0eb-b7fb-4b83-8f91-be9e50025156

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_91.Thm_GlobalTheory_PolDeg_TautBaseModel_tauCoord_symm
 -- name    : GlobalTheory.PolDeg.TautBaseModel.tauCoord_symm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T20:28:17.302883+00:00
 -- url     : https://prove2.me/theorems/1c91c803-1ff1-5f62-abb4-a103e3b7dfea

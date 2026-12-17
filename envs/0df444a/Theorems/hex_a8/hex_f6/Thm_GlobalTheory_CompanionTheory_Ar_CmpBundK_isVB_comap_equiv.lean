@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_f6.Thm_GlobalTheory_CompanionTheory_Ar_CmpBundK_isVB_comap_equiv
 -- name    : GlobalTheory.CompanionTheory.Ar.CmpBundK.isVB_comap_equiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:19:22.160579+00:00
 -- url     : https://prove2.me/theorems/a8f6bdab-4703-5dd4-bfee-76350daf59e4

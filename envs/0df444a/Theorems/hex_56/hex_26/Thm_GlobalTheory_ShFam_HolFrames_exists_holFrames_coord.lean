@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_26.Thm_GlobalTheory_ShFam_HolFrames_exists_holFrames_coord
 -- name    : GlobalTheory.ShFam.HolFrames.exists_holFrames_coord
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T20:29:28.68096+00:00
 -- url     : https://prove2.me/theorems/5626915c-b485-5f67-a32d-6e26dd116b29

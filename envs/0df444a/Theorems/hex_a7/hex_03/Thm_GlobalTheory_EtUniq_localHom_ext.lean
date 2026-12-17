@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_03.Thm_GlobalTheory_EtUniq_localHom_ext
 -- name    : GlobalTheory.EtUniq.localHom_ext
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T20:57:24.313815+00:00
 -- url     : https://prove2.me/theorems/a70336ff-bfd7-55d8-b317-aa30e741c943

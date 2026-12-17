@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_09.Thm_GlobalTheory_CompanionTheory_TrivLoc_triv_pull_iff_locus
 -- name    : GlobalTheory.CompanionTheory.TrivLoc.triv_pull_iff_locus
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:25:29.030213+00:00
 -- url     : https://prove2.me/theorems/e9090f63-6f58-5df8-8c19-5dd47d4d84d1

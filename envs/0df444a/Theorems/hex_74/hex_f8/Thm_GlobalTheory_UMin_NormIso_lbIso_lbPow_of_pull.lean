@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_f8.Thm_GlobalTheory_UMin_NormIso_lbIso_lbPow_of_pull
 -- name    : GlobalTheory.UMin.NormIso.lbIso_lbPow_of_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:54:41.475811+00:00
 -- url     : https://prove2.me/theorems/74f86444-4c94-51eb-918d-0215c674c84c

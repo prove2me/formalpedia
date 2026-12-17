@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_cf.Thm_P2M_GlobalTheory_PsiSignRel_act_zero__f51821921c16
 -- name    : P2M_GlobalTheory_PsiSignRel_act_zero__f51821921c16
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:10:56.177164+00:00
 -- url     : https://prove2.me/theorems/bccf1fec-a4c7-574a-b3d0-df540b31f7d4

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_00.Thm_GlobalTheory_T_twistedClassSums_rational_of_rayClassFields
 -- name    : GlobalTheory.T.twistedClassSums_rational_of_rayClassFields
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T08:20:19.760113+00:00
 -- url     : https://prove2.me/theorems/d200e2d4-51d7-5049-a51d-63ef82ca40eb

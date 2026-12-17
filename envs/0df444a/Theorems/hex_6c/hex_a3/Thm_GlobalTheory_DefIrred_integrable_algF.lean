@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_a3.Thm_GlobalTheory_DefIrred_integrable_algF
 -- name    : GlobalTheory.DefIrred.integrable_algF
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:05:28.202974+00:00
 -- url     : https://prove2.me/theorems/6ca316bd-9617-5b7e-ae83-950ccbc6f10d

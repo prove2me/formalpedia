@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_99.Thm_GlobalTheory_CompanionTheory_Ar_Num_FamEx_exists_genPts
 -- name    : GlobalTheory.CompanionTheory.Ar.Num.FamEx.exists_genPts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T21:53:28.728566+00:00
 -- url     : https://prove2.me/theorems/0b996664-a551-5388-8100-137d74c2804a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_07.Thm_GlobalTheory_T_cauchyBinet_plucker_and_cellCoordinates
 -- name    : GlobalTheory.T.cauchyBinet_plucker_and_cellCoordinates
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:38:23.300066+00:00
 -- url     : https://prove2.me/theorems/750710b3-deeb-5648-b8b9-585fbb5a58b0

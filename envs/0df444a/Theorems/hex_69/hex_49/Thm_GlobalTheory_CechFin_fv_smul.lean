@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_49.Thm_GlobalTheory_CechFin_fv_smul
 -- name    : GlobalTheory.CechFin.fv_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:37:20.015122+00:00
 -- url     : https://prove2.me/theorems/694915cd-4168-5ab0-81e2-d64f2563814d

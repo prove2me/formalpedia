@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_16.Thm_GlobalTheory_ShortVecDecay_decays_of_mem
 -- name    : GlobalTheory.ShortVecDecay.decays_of_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-14T05:43:38.255086+00:00
 -- url     : https://prove2.me/theorems/0416565b-b4f7-5353-ba59-d4ed22f0ca54

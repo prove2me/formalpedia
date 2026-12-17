@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_48.Thm_GlobalTheory_TraitLiftGen_exists_lift_of_specializes
 -- name    : GlobalTheory.TraitLiftGen.exists_lift_of_specializes
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:52:19.058972+00:00
 -- url     : https://prove2.me/theorems/3448187d-8178-59cf-b5ca-6eb9ed699c2e

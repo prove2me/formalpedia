@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_9b.Thm_GlobalTheory_GrassKernel_chernRoots_eq_comp
 -- name    : GlobalTheory.GrassKernel.chernRoots_eq_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:44:09.562033+00:00
 -- url     : https://prove2.me/theorems/ec9ba373-d0e0-5765-b513-8ae2e8d7c2b0

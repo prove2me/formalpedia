@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_69.Thm_GlobalTheory_GoodMetric_FrameChange_mdel_conn_changeFrame
 -- name    : GlobalTheory.GoodMetric.FrameChange.mdel_conn_changeFrame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:14:43.70938+00:00
 -- url     : https://prove2.me/theorems/0b69c15a-c9cb-51ca-9b68-07bb7941b2b1

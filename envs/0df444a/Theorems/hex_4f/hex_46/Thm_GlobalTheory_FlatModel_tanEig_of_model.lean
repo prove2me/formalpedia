@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_46.Thm_GlobalTheory_FlatModel_tanEig_of_model
 -- name    : GlobalTheory.FlatModel.tanEig_of_model
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:16:54.9219+00:00
 -- url     : https://prove2.me/theorems/4f46e708-4362-57eb-b6ec-5af27e41bf5c

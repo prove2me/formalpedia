@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_a5.Thm_GlobalTheory_CuspMulUnit_pow_mul_mem_cusp
 -- name    : GlobalTheory.CuspMulUnit.pow_mul_mem_cusp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:35:13.397547+00:00
 -- url     : https://prove2.me/theorems/d0a50e7d-c1e3-53a7-8766-748cc7eaacd8

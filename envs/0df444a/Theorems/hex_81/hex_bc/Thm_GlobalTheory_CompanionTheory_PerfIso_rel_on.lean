@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_bc.Thm_GlobalTheory_CompanionTheory_PerfIso_rel_on
 -- name    : GlobalTheory.CompanionTheory.PerfIso.rel_on
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:05:36.882087+00:00
 -- url     : https://prove2.me/theorems/81bc408a-e8dc-50b5-a525-26fdef42c625

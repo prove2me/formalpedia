@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_fb.Thm_GlobalTheory_HTIndex_indep_comb
 -- name    : GlobalTheory.HTIndex.indep_comb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:31:17.732106+00:00
 -- url     : https://prove2.me/theorems/f8fb5115-abcd-59b7-a89a-6a52a47536a2

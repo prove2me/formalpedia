@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_1a.Thm_GlobalTheory_FibSym_square_fibre_affine_opens_grp
 -- name    : GlobalTheory.FibSym.square_fibre_affine_opens_grp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:43:23.815646+00:00
 -- url     : https://prove2.me/theorems/f91ab885-e33c-5bf1-a663-ee374fabcfba

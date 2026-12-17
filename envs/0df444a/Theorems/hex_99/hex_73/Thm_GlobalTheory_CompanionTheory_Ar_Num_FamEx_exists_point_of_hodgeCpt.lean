@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_73.Thm_GlobalTheory_CompanionTheory_Ar_Num_FamEx_exists_point_of_hodgeCpt
 -- name    : GlobalTheory.CompanionTheory.Ar.Num.FamEx.exists_point_of_hodgeCpt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:04:47.201219+00:00
 -- url     : https://prove2.me/theorems/997316d7-5598-58f3-9148-c4337b0da8fd

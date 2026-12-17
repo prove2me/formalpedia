@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_81.Thm_GlobalTheory_ShFam_Pad_exists_dominating_model
 -- name    : GlobalTheory.ShFam.Pad.exists_dominating_model
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:33:10.776574+00:00
 -- url     : https://prove2.me/theorems/83816cad-a398-525a-9b14-bdcc7ce170ce

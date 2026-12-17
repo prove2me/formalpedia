@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_71.Thm_GlobalTheory_ShFam_Hor_Sec_H0_ne_bot_of_horFn
 -- name    : GlobalTheory.ShFam.Hor.Sec.H0_ne_bot_of_horFn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T20:59:43.732949+00:00
 -- url     : https://prove2.me/theorems/98714cd7-f366-59d7-9cab-06953fe5a43d

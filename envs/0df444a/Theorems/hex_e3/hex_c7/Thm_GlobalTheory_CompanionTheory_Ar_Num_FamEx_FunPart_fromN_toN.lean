@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_c7.Thm_GlobalTheory_CompanionTheory_Ar_Num_FamEx_FunPart_fromN_toN
 -- name    : GlobalTheory.CompanionTheory.Ar.Num.FamEx.FunPart.fromN_toN
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:39:26.381528+00:00
 -- url     : https://prove2.me/theorems/e3c70d8e-f888-5a09-b48d-cd6e7ccc8744

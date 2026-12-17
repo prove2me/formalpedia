@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_35.Thm_UpperTheory_Lit_Rallis_RallisIPProof_rallis_of_dm
 -- name    : UpperTheory.Lit.Rallis.RallisIPProof.rallis_of_dm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T09:19:43.30433+00:00
 -- url     : https://prove2.me/theorems/9e355d12-2a07-55ce-ab2b-4050bfaa56d6

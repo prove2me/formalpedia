@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_97.Thm_GlobalTheory_Transport_LastTw_locTop_transport_tw
 -- name    : GlobalTheory.Transport.LastTw.locTop_transport_tw
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:59:04.099992+00:00
 -- url     : https://prove2.me/theorems/a5978025-6477-528b-962c-213fc1ea6b54

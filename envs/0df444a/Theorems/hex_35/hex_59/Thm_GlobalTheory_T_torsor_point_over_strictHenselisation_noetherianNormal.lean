@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_59.Thm_GlobalTheory_T_torsor_point_over_strictHenselisation_noetherianNormal
 -- name    : GlobalTheory.T.torsor_point_over_strictHenselisation_noetherianNormal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:55:51.207146+00:00
 -- url     : https://prove2.me/theorems/35590283-a495-5904-919e-67103183f7ac

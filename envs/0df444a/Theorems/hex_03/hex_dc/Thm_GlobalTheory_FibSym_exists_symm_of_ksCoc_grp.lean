@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_dc.Thm_GlobalTheory_FibSym_exists_symm_of_ksCoc_grp
 -- name    : GlobalTheory.FibSym.exists_symm_of_ksCoc_grp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:44:47.581333+00:00
 -- url     : https://prove2.me/theorems/03dcc5e9-75fd-5bb2-919c-bb4613cc1fa8

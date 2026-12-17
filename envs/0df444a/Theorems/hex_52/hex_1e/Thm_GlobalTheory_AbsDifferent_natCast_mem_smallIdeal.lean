@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_1e.Thm_GlobalTheory_AbsDifferent_natCast_mem_smallIdeal
 -- name    : GlobalTheory.AbsDifferent.natCast_mem_smallIdeal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:34:02.974338+00:00
 -- url     : https://prove2.me/theorems/521ef85c-7bfb-57af-acbf-b3457739f854

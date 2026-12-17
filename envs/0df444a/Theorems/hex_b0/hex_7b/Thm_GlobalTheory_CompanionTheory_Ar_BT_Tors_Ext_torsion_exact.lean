@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_7b.Thm_GlobalTheory_CompanionTheory_Ar_BT_Tors_Ext_torsion_exact
 -- name    : GlobalTheory.CompanionTheory.Ar.BT.Tors.Ext.torsion_exact
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:52:56.514481+00:00
 -- url     : https://prove2.me/theorems/b07bfe6e-c6e2-55f7-ac6a-cba3d19ba365

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_5e.Thm_GlobalTheory_HTIndex_val_det_frame
 -- name    : GlobalTheory.HTIndex.val_det_frame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:43:13.497782+00:00
 -- url     : https://prove2.me/theorems/d45ef21b-1497-51d7-a644-db12b7837c74

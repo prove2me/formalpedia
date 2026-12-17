@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_8a.Thm_GlobalTheory_CompanionTheory_Ar_Approx_isProper_snd_comp
 -- name    : GlobalTheory.CompanionTheory.Ar.Approx.isProper_snd_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:23:51.691294+00:00
 -- url     : https://prove2.me/theorems/c68a8485-3943-5c59-a6e7-2f67077a2ddf

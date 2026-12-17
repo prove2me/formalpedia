@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_f8.Thm_GlobalTheory_HeckeTrace_dform_trace_eq
 -- name    : GlobalTheory.HeckeTrace.dform_trace_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:10:35.809089+00:00
 -- url     : https://prove2.me/theorems/72f8ca6e-900f-5eca-832e-676b6184aea0

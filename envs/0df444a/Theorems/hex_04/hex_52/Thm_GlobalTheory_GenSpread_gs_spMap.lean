@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_52.Thm_GlobalTheory_GenSpread_gs_spMap
 -- name    : GlobalTheory.GenSpread.gs_spMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:18:34.603499+00:00
 -- url     : https://prove2.me/theorems/0452583d-2dd8-5a9c-9706-782bf9cdb1bc

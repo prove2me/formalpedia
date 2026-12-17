@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_b0.Thm_GlobalTheory_EqvTrans_trv_comb
 -- name    : GlobalTheory.EqvTrans.trv_comb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T20:56:53.35451+00:00
 -- url     : https://prove2.me/theorems/43b0edf3-d15c-5cc1-a21c-9fd288587e66

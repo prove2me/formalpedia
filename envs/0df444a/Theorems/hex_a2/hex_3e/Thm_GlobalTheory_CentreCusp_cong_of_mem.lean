@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_3e.Thm_GlobalTheory_CentreCusp_cong_of_mem
 -- name    : GlobalTheory.CentreCusp.cong_of_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T21:58:44.08246+00:00
 -- url     : https://prove2.me/theorems/a23eed9f-0cde-5c8b-894c-0c34bd45ea3c

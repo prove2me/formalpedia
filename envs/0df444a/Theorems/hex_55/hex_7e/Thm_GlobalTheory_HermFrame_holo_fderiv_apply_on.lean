@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_7e.Thm_GlobalTheory_HermFrame_holo_fderiv_apply_on
 -- name    : GlobalTheory.HermFrame.holo_fderiv_apply_on
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T21:22:11.969778+00:00
 -- url     : https://prove2.me/theorems/557e116d-e3f7-5920-b6ba-c2ad76aa8369

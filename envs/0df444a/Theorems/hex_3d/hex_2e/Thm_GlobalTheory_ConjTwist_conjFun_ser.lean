@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_2e.Thm_GlobalTheory_ConjTwist_conjFun_ser
 -- name    : GlobalTheory.ConjTwist.conjFun_ser
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T22:28:58.557748+00:00
 -- url     : https://prove2.me/theorems/3d2e5692-f272-513d-a3d6-3e3b3328aece

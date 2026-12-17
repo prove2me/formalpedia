@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_10.Thm_GlobalTheory_GoodMetric_FrameChange_EntryLe_norm_det_le
 -- name    : GlobalTheory.GoodMetric.FrameChange.EntryLe.norm_det_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:14:42.387484+00:00
 -- url     : https://prove2.me/theorems/201065dd-6749-5ac8-a260-dc4ca54d33ef

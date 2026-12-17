@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_1e.Thm_GlobalTheory_TwV_DelA_evD_ySub
 -- name    : GlobalTheory.TwV.DelA.evD_ySub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:43:42.674467+00:00
 -- url     : https://prove2.me/theorems/401ea818-11a2-53c4-a2ab-b3b42a0c5ccf

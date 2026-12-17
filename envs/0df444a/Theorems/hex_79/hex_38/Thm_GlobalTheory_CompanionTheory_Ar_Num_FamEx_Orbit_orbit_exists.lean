@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_38.Thm_GlobalTheory_CompanionTheory_Ar_Num_FamEx_Orbit_orbit_exists
 -- name    : GlobalTheory.CompanionTheory.Ar.Num.FamEx.Orbit.orbit_exists
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:08:47.316797+00:00
 -- url     : https://prove2.me/theorems/79381f02-d014-5e40-ba81-db538cc56b69

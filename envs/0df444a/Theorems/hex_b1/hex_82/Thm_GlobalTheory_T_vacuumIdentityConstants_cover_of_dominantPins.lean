@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_82.Thm_GlobalTheory_T_vacuumIdentityConstants_cover_of_dominantPins
 -- name    : GlobalTheory.T.vacuumIdentityConstants_cover_of_dominantPins
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T16:55:42.975306+00:00
 -- url     : https://prove2.me/theorems/b18254c8-4b63-5b08-a544-8e3e0731a91d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_a4.Thm_GlobalTheory_DenominatorExistenceLemmas_exists_local_denominator
 -- name    : GlobalTheory.DenominatorExistenceLemmas.exists_local_denominator
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T21:28:44.233488+00:00
 -- url     : https://prove2.me/theorems/6ba44a73-15e4-58d0-b1f1-7800f0c7e1d8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_49.Thm_GlobalTheory_ThFamRead_even
 -- name    : GlobalTheory.ThFamRead.even
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:32:57.213894+00:00
 -- url     : https://prove2.me/theorems/d449e4cb-5f92-5902-9c3d-fff2920eb069

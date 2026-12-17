@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_ad.Thm_GlobalTheory_InteriorKS_appLE_eq_constFn
 -- name    : GlobalTheory.InteriorKS.appLE_eq_constFn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:19:43.8631+00:00
 -- url     : https://prove2.me/theorems/39ad5860-3e13-5409-b5b2-7100a5deb5b8

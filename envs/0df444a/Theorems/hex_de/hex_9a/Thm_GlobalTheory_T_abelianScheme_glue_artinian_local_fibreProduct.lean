@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_9a.Thm_GlobalTheory_T_abelianScheme_glue_artinian_local_fibreProduct
 -- name    : GlobalTheory.T.abelianScheme_glue_artinian_local_fibreProduct
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:53:51.322997+00:00
 -- url     : https://prove2.me/theorems/de9ae240-de16-58fa-9f16-c71d7f919226

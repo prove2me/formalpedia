@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_5a.Thm_GlobalTheory_BigOn_Exp_TwConj_fixAt_holds_alt
 -- name    : GlobalTheory.BigOn.Exp.TwConj.fixAt_holds_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T21:40:07.263029+00:00
 -- url     : https://prove2.me/theorems/cd5a6859-5685-5b26-806d-1e2526ac9e0a

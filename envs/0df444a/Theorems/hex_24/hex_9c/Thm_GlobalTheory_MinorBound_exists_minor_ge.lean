@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_9c.Thm_GlobalTheory_MinorBound_exists_minor_ge
 -- name    : GlobalTheory.MinorBound.exists_minor_ge
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T20:28:02.292475+00:00
 -- url     : https://prove2.me/theorems/249cb38e-3219-51b4-8421-9d240ef6e99a

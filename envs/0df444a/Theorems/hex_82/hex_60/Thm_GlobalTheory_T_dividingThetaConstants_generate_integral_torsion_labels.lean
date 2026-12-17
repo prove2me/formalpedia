@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_60.Thm_GlobalTheory_T_dividingThetaConstants_generate_integral_torsion_labels
 -- name    : GlobalTheory.T.dividingThetaConstants_generate_integral_torsion_labels
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:58:06.654897+00:00
 -- url     : https://prove2.me/theorems/82601ba4-2264-5045-9b9f-145013a08fbf

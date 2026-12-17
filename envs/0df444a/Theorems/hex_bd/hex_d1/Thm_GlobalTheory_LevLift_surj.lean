@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_d1.Thm_GlobalTheory_LevLift_surj
 -- name    : GlobalTheory.LevLift.surj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:25:26.883554+00:00
 -- url     : https://prove2.me/theorems/bdd18998-d51d-527d-8200-ff58db25085a

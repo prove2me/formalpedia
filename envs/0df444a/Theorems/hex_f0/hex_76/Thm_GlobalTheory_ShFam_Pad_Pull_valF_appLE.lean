@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_76.Thm_GlobalTheory_ShFam_Pad_Pull_valF_appLE
 -- name    : GlobalTheory.ShFam.Pad.Pull.valF_appLE
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:18:50.024577+00:00
 -- url     : https://prove2.me/theorems/f07630d5-48a2-52d6-a34b-d7338c08f2a5

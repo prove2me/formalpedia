@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_38.Thm_GlobalTheory_T_mem_completedLattice_conjugateHalf_iff_dual
 -- name    : GlobalTheory.T.mem_completedLattice_conjugateHalf_iff_dual
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:50:03.821732+00:00
 -- url     : https://prove2.me/theorems/53389663-86ad-5d78-b712-657f5254addf

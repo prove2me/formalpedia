@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_4a.Thm_GlobalTheory_CuspOnTor_evalPt_mem_maximalIdeal
 -- name    : GlobalTheory.CuspOnTor.evalPt_mem_maximalIdeal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T21:37:56.846851+00:00
 -- url     : https://prove2.me/theorems/c34a3a25-c2c7-5e31-880c-10658a3e428d

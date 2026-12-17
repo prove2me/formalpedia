@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_7f.Thm_GlobalTheory_BotSmallDict_setup
 -- name    : GlobalTheory.BotSmallDict.setup
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:27:12.878562+00:00
 -- url     : https://prove2.me/theorems/887f996a-5a11-5105-adf6-7ad365e10f1a

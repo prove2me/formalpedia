@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_a1.Thm_GlobalTheory_FlagMod_FieldFlag_exists_eCh_le
 -- name    : GlobalTheory.FlagMod.FieldFlag.exists_eCh_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:15:58.065562+00:00
 -- url     : https://prove2.me/theorems/74a1d592-f235-5d9b-8006-8ace8ae39494

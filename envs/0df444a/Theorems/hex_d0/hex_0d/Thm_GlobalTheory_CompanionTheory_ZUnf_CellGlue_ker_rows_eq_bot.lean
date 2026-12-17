@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_0d.Thm_GlobalTheory_CompanionTheory_ZUnf_CellGlue_ker_rows_eq_bot
 -- name    : GlobalTheory.CompanionTheory.ZUnf.CellGlue.ker_rows_eq_bot
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T11:51:40.767495+00:00
 -- url     : https://prove2.me/theorems/d00d9094-03d5-52c0-ac04-207a1f582f6b

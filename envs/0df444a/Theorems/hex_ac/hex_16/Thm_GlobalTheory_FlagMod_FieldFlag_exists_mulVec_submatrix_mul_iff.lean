@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_16.Thm_GlobalTheory_FlagMod_FieldFlag_exists_mulVec_submatrix_mul_iff
 -- name    : GlobalTheory.FlagMod.FieldFlag.exists_mulVec_submatrix_mul_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:15:47.663355+00:00
 -- url     : https://prove2.me/theorems/ac16c158-f7f3-5609-ae97-af16101fa648

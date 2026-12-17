@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_df.Thm_GlobalTheory_CompanionTheory_Ar_OmLinkK_desc
 -- name    : GlobalTheory.CompanionTheory.Ar.OmLinkK.desc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T21:41:16.070192+00:00
 -- url     : https://prove2.me/theorems/0ddf6ee5-e32c-5b16-913d-450f266417fa

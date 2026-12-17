@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_45.Thm_GlobalTheory_T_famCh_is_and_tuples_is_of_colOK
 -- name    : GlobalTheory.T.famCh_is_and_tuples_is_of_colOK
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:00:56.060477+00:00
 -- url     : https://prove2.me/theorems/e245a245-3fc4-5cdf-bfce-bb20eaa83c86

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_03.Thm_GlobalTheory_CechCobGlue_resG_comp
 -- name    : GlobalTheory.CechCobGlue.resG_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:31:09.337487+00:00
 -- url     : https://prove2.me/theorems/f3038884-9846-5059-820b-a845d9884eab

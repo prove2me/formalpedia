@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_31.Thm_GlobalTheory_T_reads_at_small_place
 -- name    : GlobalTheory.T.reads_at_small_place
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:25:36.516614+00:00
 -- url     : https://prove2.me/theorems/e2318906-6cef-5a25-8edd-e660312369a4

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_80.Thm_GlobalTheory_T_operatorPolynomial_coeffs_weight_extended_by_zero
 -- name    : GlobalTheory.T.operatorPolynomial_coeffs_weight_extended_by_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:59:43.198889+00:00
 -- url     : https://prove2.me/theorems/3e80176b-1295-54fc-8a20-96a6a43b4f63

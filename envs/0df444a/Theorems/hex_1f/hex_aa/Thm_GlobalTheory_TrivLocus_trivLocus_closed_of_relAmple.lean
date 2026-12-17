@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_aa.Thm_GlobalTheory_TrivLocus_trivLocus_closed_of_relAmple
 -- name    : GlobalTheory.TrivLocus.trivLocus_closed_of_relAmple
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:09:04.82959+00:00
 -- url     : https://prove2.me/theorems/1faa6fb9-9126-5b7b-9260-427f6988ca2b

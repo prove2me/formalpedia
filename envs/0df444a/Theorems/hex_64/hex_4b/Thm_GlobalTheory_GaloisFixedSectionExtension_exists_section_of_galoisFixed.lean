@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_4b.Thm_GlobalTheory_GaloisFixedSectionExtension_exists_section_of_galoisFixed
 -- name    : GlobalTheory.GaloisFixedSectionExtension.exists_section_of_galoisFixed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:12:55.314481+00:00
 -- url     : https://prove2.me/theorems/644b7187-59c8-525c-8fe3-b7fc150d06ad

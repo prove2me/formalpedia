@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_b3.Thm_GlobalTheory_VertCoeffRing_existsUnique_coeff_affine_ring
 -- name    : GlobalTheory.VertCoeffRing.existsUnique_coeff_affine_ring
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:11:41.366472+00:00
 -- url     : https://prove2.me/theorems/18b35cf2-adc1-5dce-8c2f-57b7788e0399

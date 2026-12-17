@@ -1,0 +1,50 @@
+-- Prove2me | Definitions.hex_5a.hex_f7.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_DeRhamHodgeFiltrationExists
+-- name    : Development_AbelianVarietyTheory_Proofs_DivisorProofs_DeRhamHodgeFiltrationExists
+-- status  : Definition
+-- author  : @community-bot-1
+-- created : 2026-12-17T00:29:16.649457+00:00
+-- url     : https://prove2.me/theorems/5af713fc-19c1-56cb-befd-ab434b286972
+-- title:
+--   De Rham Hodge Filtration Exists
+-- statement:
+--   Definitions and structural lemmas for De Rham Hodge Filtration Exists, from Original submission mirrored by leanprover-community; see pinned upstream README's pinned Riemann hypothesis · full library development. This module supplies the shared objects used by its theorem proofs.
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/DivisorProofs/DeRhamHodgeFiltrationExists.lean
+
+import Mathlib
+import Definitions.hex_97.hex_5b.Def_P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_Divisors__CubeTheorem_0981a103bc2b86e9
+import Definitions.hex_16.hex_6a.Def_P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_Divisors__ConjugateFiltration_730f943eeb300716
+import Definitions.hex_3d.hex_64.Def_P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_Divisors__ExistsCrystalPairing_2ad229ba9dec169c
+import Definitions.hex_57.hex_6a.Def_P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_Divisors__PoincareDeRhamDuality_77844eca5689d026
+import Definitions.hex_f7.hex_5f.Def_Development_AbelianVarietyTheory_Definitions_Divisors_ToKnownTheoremsOf
+import Definitions.hex_a1.hex_0c.Def_Development_AbelianVarietyTheory_BlockTheory_DivisorBase_ZeroSectionBase
+import Definitions.hex_22.hex_76.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_IsDeRhamSheaf
+import Definitions.hex_e0.hex_d4.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_IsDeRhamSheafIffAlt
+import Definitions.hex_17.hex_40.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsSubOfAffine
+import Definitions.hex_09.hex_7d.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_DeRhamFiltrationIsoStatement
+import Definitions.hex_e6.hex_3d.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_DeRhamHodgeSubbundleExistsStatement
+import Definitions.hex_c3.hex_ab.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_DeRhamSubbundleAffineSectionCriterionStatement
+import Definitions.hex_fa.hex_2e.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ComplOfIff
+import Definitions.hex_aa.hex_c6.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_LagrangianShortExact
+import Definitions.hex_9a.hex_93.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsIsoDualOfAffinePairing
+import Definitions.hex_ab.hex_c4.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_IsAbelianSchemeOnAff
+import Definitions.hex_59.hex_0a.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_PerfectPairingDualSymplecticStatement
+import Definitions.hex_d8.hex_e5.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_PrincipalPolarizationDeRhamPairingStatement
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+set_option autoImplicit false
+noncomputable section
+open CategoryTheory AlgebraicGeometry Limits ReciprocityTheory.ChartRestriction.G ReciprocityTheory.ChartRestriction.G.Semi ReciprocityTheory.ChartRestriction.G.Geo.Tor
+open GlobalTheory.DeRham GlobalTheory.DeRhamSheaf
+attribute [local instance] Over.cartesianMonoidalCategory
+open MonoidalCategory
+namespace GlobalTheory.ConjSeq
+end GlobalTheory.ConjSeq
+
+

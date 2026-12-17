@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_70.Thm_GlobalTheory_FracPt_chart_eq_value_mul_pow
 -- name    : GlobalTheory.FracPt.chart_eq_value_mul_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:44:05.206742+00:00
 -- url     : https://prove2.me/theorems/367051c0-5d8c-5f30-a9d7-86a5a0f52b03

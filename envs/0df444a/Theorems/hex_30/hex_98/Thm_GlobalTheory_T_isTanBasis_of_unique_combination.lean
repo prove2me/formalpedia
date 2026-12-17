@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_98.Thm_GlobalTheory_T_isTanBasis_of_unique_combination
 -- name    : GlobalTheory.T.isTanBasis_of_unique_combination
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T21:56:05.097791+00:00
 -- url     : https://prove2.me/theorems/3098c4ac-45f4-5ca5-b7ae-c8b46f954260

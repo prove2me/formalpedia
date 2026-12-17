@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_77.Thm_GlobalTheory_FlagMod_FieldFlag_isReduced_of_cells
 -- name    : GlobalTheory.FlagMod.FieldFlag.isReduced_of_cells
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:09:44.131205+00:00
 -- url     : https://prove2.me/theorems/8877d0cf-2689-53df-b2b5-e2c18bdee7fc

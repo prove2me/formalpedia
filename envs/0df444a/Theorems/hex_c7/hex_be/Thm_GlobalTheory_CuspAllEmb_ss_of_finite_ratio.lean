@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_be.Thm_GlobalTheory_CuspAllEmb_ss_of_finite_ratio
 -- name    : GlobalTheory.CuspAllEmb.ss_of_finite_ratio
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T20:16:48.70369+00:00
 -- url     : https://prove2.me/theorems/c7be337b-7247-5c76-a0a4-c5d73467ec37

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_52.Thm_GlobalTheory_HTIndex_index_mul_gram
 -- name    : GlobalTheory.HTIndex.index_mul_gram
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:44:31.026155+00:00
 -- url     : https://prove2.me/theorems/e8520681-e1de-52c2-b321-93ce008c8512

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_69.Thm_GlobalTheory_T_flagSpaceComponent_baseMap_of_functionFields
 -- name    : GlobalTheory.T.flagSpaceComponent_baseMap_of_functionFields
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T21:55:00.50549+00:00
 -- url     : https://prove2.me/theorems/48697396-a6f9-59b2-91fd-f96a3874a505

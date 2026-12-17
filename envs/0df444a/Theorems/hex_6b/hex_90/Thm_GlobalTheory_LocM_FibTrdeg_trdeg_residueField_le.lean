@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_90.Thm_GlobalTheory_LocM_FibTrdeg_trdeg_residueField_le
 -- name    : GlobalTheory.LocM.FibTrdeg.trdeg_residueField_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T20:00:13.741556+00:00
 -- url     : https://prove2.me/theorems/6b90260a-45ef-583a-b5c8-f3522caec8df

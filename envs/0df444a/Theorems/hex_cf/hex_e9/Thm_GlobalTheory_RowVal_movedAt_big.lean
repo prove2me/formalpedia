@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_e9.Thm_GlobalTheory_RowVal_movedAt_big
 -- name    : GlobalTheory.RowVal.movedAt_big
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T11:24:56.272635+00:00
 -- url     : https://prove2.me/theorems/cfe90473-6e94-5644-9178-9ce11ced36b2

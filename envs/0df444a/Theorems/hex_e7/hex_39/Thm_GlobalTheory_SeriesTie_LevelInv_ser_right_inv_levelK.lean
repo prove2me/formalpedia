@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_39.Thm_GlobalTheory_SeriesTie_LevelInv_ser_right_inv_levelK
 -- name    : GlobalTheory.SeriesTie.LevelInv.ser_right_inv_levelK
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:37:29.151015+00:00
 -- url     : https://prove2.me/theorems/e7396c54-404e-59f7-b761-df832abcb593

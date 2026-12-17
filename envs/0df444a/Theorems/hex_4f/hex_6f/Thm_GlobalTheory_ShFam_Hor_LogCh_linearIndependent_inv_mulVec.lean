@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_6f.Thm_GlobalTheory_ShFam_Hor_LogCh_linearIndependent_inv_mulVec
 -- name    : GlobalTheory.ShFam.Hor.LogCh.linearIndependent_inv_mulVec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T21:23:44.740488+00:00
 -- url     : https://prove2.me/theorems/4f6f5941-4944-5eac-bf80-c21967543797

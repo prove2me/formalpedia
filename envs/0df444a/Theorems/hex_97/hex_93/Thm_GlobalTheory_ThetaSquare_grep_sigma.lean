@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_93.Thm_GlobalTheory_ThetaSquare_grep_sigma
 -- name    : GlobalTheory.ThetaSquare.grep_sigma
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:30:48.077665+00:00
 -- url     : https://prove2.me/theorems/9793a3f0-011c-5a25-bab4-1324f4c018fa

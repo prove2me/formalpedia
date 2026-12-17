@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_6d.Thm_GlobalTheory_ShFam_Pad_Pull_valF_fromSpec
 -- name    : GlobalTheory.ShFam.Pad.Pull.valF_fromSpec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:15:54.898785+00:00
 -- url     : https://prove2.me/theorems/7d6dcde4-5e81-568d-9a41-643515aed4d2

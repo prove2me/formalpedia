@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_37.Thm_GlobalTheory_T_fibreProduct_affineOpen_closure_legs_eq_top
 -- name    : GlobalTheory.T.fibreProduct_affineOpen_closure_legs_eq_top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:00:12.026679+00:00
 -- url     : https://prove2.me/theorems/12376776-5852-55ca-b3b5-9eb8e214af28

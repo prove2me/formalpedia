@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_00.Thm_GlobalTheory_CompanionTheory_TrivLoc_exists_ideal_of_local
 -- name    : GlobalTheory.CompanionTheory.TrivLoc.exists_ideal_of_local
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T21:55:04.670817+00:00
 -- url     : https://prove2.me/theorems/0d00f1bb-6788-5d9a-ae2b-b5635bd0131b

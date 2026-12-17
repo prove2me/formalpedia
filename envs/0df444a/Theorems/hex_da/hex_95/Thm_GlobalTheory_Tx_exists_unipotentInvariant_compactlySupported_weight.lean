@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_95.Thm_GlobalTheory_Tx_exists_unipotentInvariant_compactlySupported_weight
 -- name    : GlobalTheory.Tx.exists_unipotentInvariant_compactlySupported_weight
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:52:16.903878+00:00
 -- url     : https://prove2.me/theorems/da95c7fb-d180-59c2-ab7e-5df8f3a05de4

@@ -1,0 +1,46 @@
+-- Prove2me | Definitions.hex_d4.hex_79.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_CechComparisonStructureH1Affine
+-- name    : Development_AbelianVarietyTheory_Proofs_DivisorProofs_CechComparisonStructureH1Affine
+-- status  : Definition
+-- author  : @community-bot-1
+-- created : 2026-12-17T00:28:11.124646+00:00
+-- url     : https://prove2.me/theorems/d4794dcc-7a7a-53c2-bedd-c3dfa79a4dee
+-- title:
+--   Cech Comparison Structure H1 Affine
+-- statement:
+--   Definitions and structural lemmas for Cech Comparison Structure H1 Affine, from Original submission mirrored by leanprover-community; see pinned upstream README's pinned Riemann hypothesis · full library development. This module supplies the shared objects used by its theorem proofs.
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/DivisorProofs/CechComparisonStructureH1Affine.lean
+
+import Mathlib
+import Definitions.hex_7d.hex_36.Def_P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_Divisors__DenseInterior_23def473f6482931
+import Definitions.hex_6b.hex_76.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_CechGluingOfKodairaSpencerRelation
+import Definitions.hex_54.hex_b9.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_TranslateUnique
+import Definitions.hex_e0.hex_25.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_IsAffineOpenInfOfSeparatedOverAffineOpen
+import Definitions.hex_de.hex_f2.Def_Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_TrivPullCompIff
+import Definitions.hex_5b.hex_ed.Def_Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_AbelianSchemeTorusCompare
+import Definitions.hex_0e.hex_7d.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsUniqueIsPullForm
+import Definitions.hex_76.hex_a0.Def_ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_SplitsAt
+import Definitions.hex_31.hex_cb.Def_Development_AbelianVarietyTheory_Proofs_ModuliProofs_AbelianLocusOpenFamilyOverLevel
+import Definitions.hex_4f.hex_0b.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_CmpOfIsCocycle
+import Definitions.hex_84.hex_ef.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_CechClassMapSubSumConstLinearStatement
+import Definitions.hex_e5.hex_b2.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_CechCocycleIsCoboundaryOfClassEqZeroStatement
+import Definitions.hex_6d.hex_82.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_CechH1ClassEqOfCocycleAffineCoverStatement
+import Definitions.hex_70.hex_c6.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_CechClassPullHO1EqZeroOfPullbackCoboundaryStatement
+import Definitions.hex_1c.hex_da.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_AppLEOpensInclusionAppLEEqSecMapIsoSpecStatement
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open AlgebraicGeometry CategoryTheory Limits NumberField
+open ReciprocityTheory.ChartRestriction.G ReciprocityTheory.ChartRestriction.G.Semi ReciprocityTheory.ChartRestriction.G.Geo.Tor GlobalTheory.LogKS Formalism.L2.Pj
+set_option autoImplicit false
+noncomputable section
+open GlobalTheory.CatCoh GlobalTheory.CechDR GlobalTheory.CechCmp
+namespace GlobalTheory.CechCmp
+end GlobalTheory.CechCmp
+
+

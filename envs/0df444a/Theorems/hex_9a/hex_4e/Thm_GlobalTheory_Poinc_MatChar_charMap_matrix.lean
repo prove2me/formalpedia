@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_4e.Thm_GlobalTheory_Poinc_MatChar_charMap_matrix
 -- name    : GlobalTheory.Poinc.MatChar.charMap_matrix
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T09:52:32.963344+00:00
 -- url     : https://prove2.me/theorems/9a4ebd07-933b-568a-88a1-4f9574f409c6

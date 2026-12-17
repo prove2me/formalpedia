@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_34.Thm_GlobalTheory_LieFrameField_exists_lieFrame
 -- name    : GlobalTheory.LieFrameField.exists_lieFrame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T21:01:57.642522+00:00
 -- url     : https://prove2.me/theorems/7b3445ca-eb39-57b6-8996-199a01e64ae1

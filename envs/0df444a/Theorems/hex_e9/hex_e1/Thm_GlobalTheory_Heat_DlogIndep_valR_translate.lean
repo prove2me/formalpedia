@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_e1.Thm_GlobalTheory_Heat_DlogIndep_valR_translate
 -- name    : GlobalTheory.Heat.DlogIndep.valR_translate
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T21:38:37.451437+00:00
 -- url     : https://prove2.me/theorems/e9e1cbee-26fb-53fe-ab9a-43532ccd0430

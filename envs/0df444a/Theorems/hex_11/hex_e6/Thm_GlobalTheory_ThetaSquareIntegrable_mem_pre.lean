@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_e6.Thm_GlobalTheory_ThetaSquareIntegrable_mem_pre
 -- name    : GlobalTheory.ThetaSquareIntegrable.mem_pre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:25:22.718768+00:00
 -- url     : https://prove2.me/theorems/11e6f1a4-22c4-5b3d-a72c-cfdf1c129523

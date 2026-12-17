@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_a5.Thm_GlobalTheory_T_twistedFunctionalEquation_bundle_trivial_abelianPart
 -- name    : GlobalTheory.T.twistedFunctionalEquation_bundle_trivial_abelianPart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:09:27.780267+00:00
 -- url     : https://prove2.me/theorems/b1a5f68a-d11d-50ad-8ffb-25507c7d7099

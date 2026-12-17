@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_41.Thm_GlobalTheory_HodgeDominates_exists_common_modification
 -- name    : GlobalTheory.HodgeDominates.exists_common_modification
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T20:44:18.403608+00:00
 -- url     : https://prove2.me/theorems/734109ef-6e17-56a2-a743-576ad35baac7

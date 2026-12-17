@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_b6.Thm_GlobalTheory_CompanionTheory_PerfIso_exists_secEquiv
 -- name    : GlobalTheory.CompanionTheory.PerfIso.exists_secEquiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:13:03.595566+00:00
 -- url     : https://prove2.me/theorems/70b67c54-82ed-507e-af46-79212099c894

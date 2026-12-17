@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_f5.Thm_GlobalTheory_PenChart_rep_congr
 -- name    : GlobalTheory.PenChart.rep_congr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:32:06.067245+00:00
 -- url     : https://prove2.me/theorems/26f5976b-48d5-5f07-80b1-4ebb2f280ea4

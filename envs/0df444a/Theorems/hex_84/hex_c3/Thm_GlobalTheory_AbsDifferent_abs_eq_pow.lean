@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_c3.Thm_GlobalTheory_AbsDifferent_abs_eq_pow
 -- name    : GlobalTheory.AbsDifferent.abs_eq_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:34:35.321154+00:00
 -- url     : https://prove2.me/theorems/84c303ed-5af2-531f-8cd1-86ecf0048395

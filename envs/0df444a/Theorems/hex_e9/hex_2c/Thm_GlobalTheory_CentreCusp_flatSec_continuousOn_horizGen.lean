@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_2c.Thm_GlobalTheory_CentreCusp_flatSec_continuousOn_horizGen
 -- name    : GlobalTheory.CentreCusp.flatSec_continuousOn_horizGen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:02:28.747487+00:00
 -- url     : https://prove2.me/theorems/e92cb93f-31c4-524c-a22a-59ac6685f1bf

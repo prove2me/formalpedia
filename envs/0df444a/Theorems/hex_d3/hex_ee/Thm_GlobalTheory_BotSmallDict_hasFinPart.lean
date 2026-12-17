@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_ee.Thm_GlobalTheory_BotSmallDict_hasFinPart
 -- name    : GlobalTheory.BotSmallDict.hasFinPart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:31:57.657476+00:00
 -- url     : https://prove2.me/theorems/d3eeb221-f756-56da-8755-a2761dd5df8d

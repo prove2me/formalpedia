@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_f6.Thm_GlobalTheory_T_cone_conditions_product
 -- name    : GlobalTheory.T.cone_conditions_product
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:42:43.637476+00:00
 -- url     : https://prove2.me/theorems/96f6c1de-cb3c-5a97-87a3-4f14f6b402a7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_d1.Thm_GlobalTheory_GrassKernel_blockEsymm_injective
 -- name    : GlobalTheory.GrassKernel.blockEsymm_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:43:32.410485+00:00
 -- url     : https://prove2.me/theorems/16d1da1d-ffb2-54f5-9f27-90cd9afcf189

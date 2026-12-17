@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_00.Thm_GlobalTheory_HTIndex_eq_inv_comb
 -- name    : GlobalTheory.HTIndex.eq_inv_comb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:22:02.637536+00:00
 -- url     : https://prove2.me/theorems/f3001472-b102-5cae-ad6c-de41533a8c9d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_0d.Thm_GlobalTheory_BdFnCompare_exists_r_le
 -- name    : GlobalTheory.BdFnCompare.exists_r_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T21:34:02.414924+00:00
 -- url     : https://prove2.me/theorems/f60df0fa-884f-5185-8060-27921e522375

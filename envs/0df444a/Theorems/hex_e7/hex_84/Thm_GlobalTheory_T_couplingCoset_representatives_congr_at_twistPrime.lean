@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_84.Thm_GlobalTheory_T_couplingCoset_representatives_congr_at_twistPrime
 -- name    : GlobalTheory.T.couplingCoset_representatives_congr_at_twistPrime
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:42:55.917479+00:00
 -- url     : https://prove2.me/theorems/e784a6c1-ccfc-54f2-8bac-5673da3509ca

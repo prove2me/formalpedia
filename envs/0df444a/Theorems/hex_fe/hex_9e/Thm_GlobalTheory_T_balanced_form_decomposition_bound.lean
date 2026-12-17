@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_9e.Thm_GlobalTheory_T_balanced_form_decomposition_bound
 -- name    : GlobalTheory.T.balanced_form_decomposition_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:26:54.227284+00:00
 -- url     : https://prove2.me/theorems/fe9ed407-33ef-5613-80fa-e14d03e40062

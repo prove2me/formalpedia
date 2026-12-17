@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_1b.Thm_GlobalTheory_CompanionTheory_Ar_SegreChart_Chart_PtsPosDensIntegrable
 -- name    : GlobalTheory.CompanionTheory.Ar.SegreChart.Chart.PtsPosDensIntegrable
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:22:40.286959+00:00
 -- url     : https://prove2.me/theorems/621b8b77-58e5-5c3e-9a2b-bc0f7345a6b9

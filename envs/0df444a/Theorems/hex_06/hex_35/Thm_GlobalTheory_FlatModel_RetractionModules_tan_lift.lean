@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_35.Thm_GlobalTheory_FlatModel_RetractionModules_tan_lift
 -- name    : GlobalTheory.FlatModel.RetractionModules.tan_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:38:12.473546+00:00
 -- url     : https://prove2.me/theorems/0635c9f6-9c7c-5767-81f6-28a35886eb1a

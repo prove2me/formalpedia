@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_82.Thm_GlobalTheory_CompanionTheory_PerfIso_isoRel_of_inv
 -- name    : GlobalTheory.CompanionTheory.PerfIso.isoRel_of_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T21:55:16.81602+00:00
 -- url     : https://prove2.me/theorems/3082b2db-7627-5395-9679-cf75dfd94b2f

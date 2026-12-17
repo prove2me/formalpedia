@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_55.Thm_GlobalTheory_CompanionTheory_Ar_Num_FamEx_PackEx_qhom_eq_one_iff
 -- name    : GlobalTheory.CompanionTheory.Ar.Num.FamEx.PackEx.qhom_eq_one_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:07:51.114501+00:00
 -- url     : https://prove2.me/theorems/9f55bc3a-4291-5b75-a479-9738efc88689

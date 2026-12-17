@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_f4.Thm_GlobalTheory_CompanionTheory_TrivLoc_Glue_exists_closed_subscheme
 -- name    : GlobalTheory.CompanionTheory.TrivLoc.Glue.exists_closed_subscheme
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:35:22.876813+00:00
 -- url     : https://prove2.me/theorems/83f40c68-f2d9-5586-9060-c855ac23191b

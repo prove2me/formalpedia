@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_e2.Thm_GlobalTheory_ConnUnit_rsT_pull_g
 -- name    : GlobalTheory.ConnUnit.rsT_pull_g
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:25:12.074513+00:00
 -- url     : https://prove2.me/theorems/3ae230a5-556f-5936-bd43-30c0122a2f42

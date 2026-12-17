@@ -3092,19 +3092,19 @@
 {"parent": "GlobalTheory.LiftSys.Glue.presents_hom", "child": "P2M_GlobalTheory_exists_algEquiv_pi_henselianLocalRing__cbd881570b99", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.LiftSys.Glue.presents_hom", "child": "P2M_UpperTheory_Reformulated_B_SelectionLemmas_aux1__46bcffb5dcdc", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.LiftSys.Glue.presents_hom", "child": "P2M_UpperTheory_Reformulated_B_JumpSetsAlt_complex_normed_instance_compat__9bf716f68154", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.TwistedRatBase.twistedRational_of_rayField", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_CoverFieldOfContainsRayField", "via": ["statement"]}
-{"parent": "GlobalTheory.TwistedRatBase.twistedRational_of_rayField", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsTieCoordBase", "via": ["statement"]}
-{"parent": "GlobalTheory.TwistedRatBase.twistedRational_of_rayField", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_TwistedRationalOfOneMapOverL", "via": ["statement"]}
-{"parent": "GlobalTheory.TwistedRatBase.twistedRational_of_rayField", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_OneMapOfOfExtends", "via": ["statement"]}
-{"parent": "GlobalTheory.TwistedRatBase.twistedRational_of_rayField", "child": "P2M_GlobalTheory_UnipotentInvariant_BiInvariant_what__0c48a7516dd9", "via": ["statement"]}
-{"parent": "GlobalTheory.TwistedRatBase.twistedRational_of_rayField", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_KerDatTuple", "via": ["statement"]}
-{"parent": "GlobalTheory.TwistedRatBase.twistedRational_of_rayField", "child": "Formalism_LocalToGlobal_IndefiniteReal_FWExist", "via": ["statement"]}
-{"parent": "GlobalTheory.TwistedRatBase.twistedRational_of_rayField", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_GenReads", "via": ["statement"]}
-{"parent": "GlobalTheory.TwistedRatBase.twistedRational_of_rayField", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_IsDeltaDelAtOwnAt", "via": ["statement"]}
-{"parent": "GlobalTheory.TwistedRatBase.twistedRational_of_rayField", "child": "Development_AbelianVarietyTheory_Definitions_GaloisGeometry_NormalFam", "via": ["statement"]}
-{"parent": "GlobalTheory.TwistedRatBase.twistedRational_of_rayField", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_TwistedClassSumsRationalOfRayClassFields", "via": ["statement"]}
-{"parent": "GlobalTheory.TwistedRatBase.twistedRational_of_rayField", "child": "Formalism_LocalToGlobal_IndefiniteReal_RhoGeo", "via": ["statement"]}
-{"parent": "GlobalTheory.TwistedRatBase.twistedRational_of_rayField", "child": "Development_AbelianVarietyTheory_BlockTheory_TwistedDiscreteSeries_RayFieldTheta", "via": ["statement"]}
+{"parent": "GlobalTheory.TwistedRatBase.twistedRational_of_rayField", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_CoverFieldOfContainsRayField", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.TwistedRatBase.twistedRational_of_rayField", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsTieCoordBase", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.TwistedRatBase.twistedRational_of_rayField", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_TwistedRationalOfOneMapOverL", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.TwistedRatBase.twistedRational_of_rayField", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_OneMapOfOfExtends", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.TwistedRatBase.twistedRational_of_rayField", "child": "P2M_GlobalTheory_UnipotentInvariant_BiInvariant_what__0c48a7516dd9", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.TwistedRatBase.twistedRational_of_rayField", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_KerDatTuple", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.TwistedRatBase.twistedRational_of_rayField", "child": "Formalism_LocalToGlobal_IndefiniteReal_FWExist", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.TwistedRatBase.twistedRational_of_rayField", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_GenReads", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.TwistedRatBase.twistedRational_of_rayField", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_IsDeltaDelAtOwnAt", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.TwistedRatBase.twistedRational_of_rayField", "child": "Development_AbelianVarietyTheory_Definitions_GaloisGeometry_NormalFam", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.TwistedRatBase.twistedRational_of_rayField", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_TwistedClassSumsRationalOfRayClassFields", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.TwistedRatBase.twistedRational_of_rayField", "child": "Formalism_LocalToGlobal_IndefiniteReal_RhoGeo", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.TwistedRatBase.twistedRational_of_rayField", "child": "Development_AbelianVarietyTheory_BlockTheory_TwistedDiscreteSeries_RayFieldTheta", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.residueClassProduct_invariant_K1Depth_twiceM", "child": "Development_AbelianVarietyTheory_Proofs_SatakeParameters_LastStepDatumLawK1DepthTwiceM", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.residueClassProduct_invariant_K1Depth_twiceM", "child": "Formalism.L2.Col.SameAt.symm", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.residueClassProduct_invariant_K1Depth_twiceM", "child": "Formalism_LocalToGlobal_Columns_ChainTopLawB", "via": ["solution", "statement"]}
@@ -34753,9 +34753,9 @@
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsDegreeOneObstructionClassStatement", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_PrimitiveStructureSheafDegTwoVanish", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsDegreeOneObstructionClassStatement", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_Divisors__AbelianHodgeDeRham_0e03413a4fcf6a02", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsDegreeOneObstructionClassStatement", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsDegreeOneObstructionClass", "via": ["statement"]}
-{"parent": "UpperTheory.Lit.Rallis.RallisIPProof.rallis_of_dm", "child": "Development_WeilBound_RepresentationTheoryGL_EisensteinResidues_AnisotropicGlobalForms_DmOfHyp", "via": ["statement"]}
-{"parent": "UpperTheory.Lit.Rallis.RallisIPProof.rallis_of_dm", "child": "Development_AutomorphicArithmetic_ThetaCorrespondence_RallisInnerProduct_GraphRelationExtendsFromFockVectorsToKFinite", "via": ["statement"]}
-{"parent": "UpperTheory.Lit.Rallis.RallisIPProof.rallis_of_dm", "child": "Development_AutomorphicArithmetic_ThetaCorrespondence_FockModels_RallisDM", "via": ["statement"]}
+{"parent": "UpperTheory.Lit.Rallis.RallisIPProof.rallis_of_dm", "child": "Development_WeilBound_RepresentationTheoryGL_EisensteinResidues_AnisotropicGlobalForms_DmOfHyp", "via": ["solution", "statement"]}
+{"parent": "UpperTheory.Lit.Rallis.RallisIPProof.rallis_of_dm", "child": "Development_AutomorphicArithmetic_ThetaCorrespondence_RallisInnerProduct_GraphRelationExtendsFromFockVectorsToKFinite", "via": ["solution", "statement"]}
+{"parent": "UpperTheory.Lit.Rallis.RallisIPProof.rallis_of_dm", "child": "Development_AutomorphicArithmetic_ThetaCorrespondence_FockModels_RallisDM", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.mem_preimage_sup_of_stalk_krullDim_le_one_flat", "child": "P2M_GlobalTheory_exists_baseChange_surjective_of_dense__a932f7bbd364", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.mem_preimage_sup_of_stalk_krullDim_le_one_flat", "child": "P2M_UpperTheory_Reformulated_B_SelectionLemmas_laurent_T_neg_one_mul_T_one__cb89f582ff5e", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.mem_preimage_sup_of_stalk_krullDim_le_one_flat", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_MemPreimageSupOfStalkKrullDimLeOneFlat", "via": ["solution", "statement"]}
@@ -41749,17 +41749,17 @@
 {"parent": "GlobalTheory.CompanionTheory.IwaAd.halfTr_add", "child": "Development_WeilBound_CoreStatements_PublishedTheorems_SiegelWeilSchrodinger_SiegelWeilUnitarySchrodingerLit", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.IwaAd.halfTr_add", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_SiegelParabolicUnnMatrixBlockUpperTriangular", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.IwaAd.halfTr_add", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_DiagonalThetaIntegralSiegelRuleDoubledWeil", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.T.twistedClassSums_rational_of_rayClassFields", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_OneMapOfOfExtends", "via": ["statement"]}
-{"parent": "GlobalTheory.T.twistedClassSums_rational_of_rayClassFields", "child": "P2M_GlobalTheory_UnipotentInvariant_BiInvariant_what__0c48a7516dd9", "via": ["statement"]}
-{"parent": "GlobalTheory.T.twistedClassSums_rational_of_rayClassFields", "child": "Formalism_LocalToGlobal_IndefiniteReal_FWExist", "via": ["statement"]}
-{"parent": "GlobalTheory.T.twistedClassSums_rational_of_rayClassFields", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_GenReads", "via": ["statement"]}
-{"parent": "GlobalTheory.T.twistedClassSums_rational_of_rayClassFields", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_IsDeltaDelAtOwnAt", "via": ["statement"]}
-{"parent": "GlobalTheory.T.twistedClassSums_rational_of_rayClassFields", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_KerDatTuple", "via": ["statement"]}
-{"parent": "GlobalTheory.T.twistedClassSums_rational_of_rayClassFields", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_TwistedClassSumsRationalOfRayClassFields", "via": ["statement"]}
-{"parent": "GlobalTheory.T.twistedClassSums_rational_of_rayClassFields", "child": "Formalism_LocalToGlobal_IndefiniteReal_RhoGeo", "via": ["statement"]}
-{"parent": "GlobalTheory.T.twistedClassSums_rational_of_rayClassFields", "child": "Development_AbelianVarietyTheory_BlockTheory_TwistedDiscreteSeries_RayFieldTheta", "via": ["statement"]}
-{"parent": "GlobalTheory.T.twistedClassSums_rational_of_rayClassFields", "child": "Development_AbelianVarietyTheory_Definitions_GaloisGeometry_NormalFam", "via": ["statement"]}
-{"parent": "GlobalTheory.T.twistedClassSums_rational_of_rayClassFields", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_TwistedClassSumsRationalOfRayClassFieldsStatement", "via": ["statement"]}
+{"parent": "GlobalTheory.T.twistedClassSums_rational_of_rayClassFields", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_OneMapOfOfExtends", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.twistedClassSums_rational_of_rayClassFields", "child": "P2M_GlobalTheory_UnipotentInvariant_BiInvariant_what__0c48a7516dd9", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.twistedClassSums_rational_of_rayClassFields", "child": "Formalism_LocalToGlobal_IndefiniteReal_FWExist", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.twistedClassSums_rational_of_rayClassFields", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_GenReads", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.twistedClassSums_rational_of_rayClassFields", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_IsDeltaDelAtOwnAt", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.twistedClassSums_rational_of_rayClassFields", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_KerDatTuple", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.twistedClassSums_rational_of_rayClassFields", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_TwistedClassSumsRationalOfRayClassFields", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.twistedClassSums_rational_of_rayClassFields", "child": "Formalism_LocalToGlobal_IndefiniteReal_RhoGeo", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.twistedClassSums_rational_of_rayClassFields", "child": "Development_AbelianVarietyTheory_BlockTheory_TwistedDiscreteSeries_RayFieldTheta", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.twistedClassSums_rational_of_rayClassFields", "child": "Development_AbelianVarietyTheory_Definitions_GaloisGeometry_NormalFam", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.twistedClassSums_rational_of_rayClassFields", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_TwistedClassSumsRationalOfRayClassFieldsStatement", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp03_k3473", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_TranslationDifferenceTrivialBaseChangeIffOverAStatement", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_BcR", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_TranslationDifferenceTrivialBaseChangeIffOverAStatement", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_TranslationDifferenceTrivialBaseChangeIffOverA", "via": ["statement"]}
@@ -41823,19 +41823,19 @@
 {"parent": "Formalism_SharpRestriction_GrowthBounds_StandardPolynomials_RestAssumptionsOfThreeInterfaces", "child": "Formalism_SharpRestriction_GrowthBounds_StandardPolynomials_PreDef", "via": ["statement"]}
 {"parent": "Formalism_SharpRestriction_GrowthBounds_StandardPolynomials_RestAssumptionsOfThreeInterfaces", "child": "Formalism_SharpRestriction_GrowthBounds_StandardPolynomials_LatticeLeSpanPsiImage", "via": ["statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp03_k3446", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.T.indefinite_scale_theta_equality_alt", "child": "Development_AutomorphicArithmetic_ThetaCorrespondence_ThetaPairLifts_ThirdPlaceSeries_IndefRRealTB", "via": ["statement"]}
-{"parent": "GlobalTheory.T.indefinite_scale_theta_equality_alt", "child": "Formalism.FourierDecayAlt.P.LEx1.L2", "via": ["statement"]}
-{"parent": "GlobalTheory.T.indefinite_scale_theta_equality_alt", "child": "Development_AutomorphicArithmetic_ThetaCorrespondence_ThetaPairLifts_ThirdPlaceSeries_FireStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.T.indefinite_scale_theta_equality_alt", "child": "Formalism.FourierDecayAlt.P.MAx2.R2.hT", "via": ["statement"]}
-{"parent": "GlobalTheory.T.indefinite_scale_theta_equality_alt", "child": "GlobalTheory.Ex.OneGen.UnivBasis.ex", "via": ["statement"]}
-{"parent": "GlobalTheory.T.indefinite_scale_theta_equality_alt", "child": "GlobalTheory.KeyKa.KoszulEx.Resolves.ex", "via": ["statement"]}
-{"parent": "GlobalTheory.T.indefinite_scale_theta_equality_alt", "child": "Development_AutomorphicArithmetic_ThetaCorrespondence_ThetaPairLifts_ThirdPlaceSeries_LayerTwoFamilyClass", "via": ["statement"]}
-{"parent": "GlobalTheory.T.indefinite_scale_theta_equality_alt", "child": "Development_AutomorphicArithmetic_ThetaCorrespondence_ThetaPairLifts_ThirdPlaceSeries_IndefRRealT", "via": ["statement"]}
-{"parent": "GlobalTheory.T.indefinite_scale_theta_equality_alt", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_IndefiniteScaleThetaEqualityStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.T.indefinite_scale_theta_equality_alt", "child": "Development_AutomorphicArithmetic_ThetaCorrespondence_ThetaPairLifts_ThirdPlaceSeries_CohomologicalCsdTempered", "via": ["statement"]}
-{"parent": "GlobalTheory.T.indefinite_scale_theta_equality_alt", "child": "Formalism.FourierDecayAlt.P.LEx2.L2", "via": ["statement"]}
-{"parent": "GlobalTheory.T.indefinite_scale_theta_equality_alt", "child": "Development_AutomorphicArithmetic_ThetaCorrespondence_ThetaPairLifts_ThirdPlaceSeries_Fire", "via": ["statement"]}
-{"parent": "GlobalTheory.T.indefinite_scale_theta_equality_alt", "child": "Development_AutomorphicArithmetic_ThetaCorrespondence_ThetaPairLifts_ThirdPlaceSeries_STiesR", "via": ["statement"]}
+{"parent": "GlobalTheory.T.indefinite_scale_theta_equality_alt", "child": "Development_AutomorphicArithmetic_ThetaCorrespondence_ThetaPairLifts_ThirdPlaceSeries_IndefRRealTB", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.indefinite_scale_theta_equality_alt", "child": "Formalism.FourierDecayAlt.P.LEx1.L2", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.indefinite_scale_theta_equality_alt", "child": "Development_AutomorphicArithmetic_ThetaCorrespondence_ThetaPairLifts_ThirdPlaceSeries_FireStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.indefinite_scale_theta_equality_alt", "child": "Formalism.FourierDecayAlt.P.MAx2.R2.hT", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.indefinite_scale_theta_equality_alt", "child": "GlobalTheory.Ex.OneGen.UnivBasis.ex", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.indefinite_scale_theta_equality_alt", "child": "GlobalTheory.KeyKa.KoszulEx.Resolves.ex", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.indefinite_scale_theta_equality_alt", "child": "Development_AutomorphicArithmetic_ThetaCorrespondence_ThetaPairLifts_ThirdPlaceSeries_LayerTwoFamilyClass", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.indefinite_scale_theta_equality_alt", "child": "Development_AutomorphicArithmetic_ThetaCorrespondence_ThetaPairLifts_ThirdPlaceSeries_IndefRRealT", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.indefinite_scale_theta_equality_alt", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_IndefiniteScaleThetaEqualityStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.indefinite_scale_theta_equality_alt", "child": "Development_AutomorphicArithmetic_ThetaCorrespondence_ThetaPairLifts_ThirdPlaceSeries_CohomologicalCsdTempered", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.indefinite_scale_theta_equality_alt", "child": "Formalism.FourierDecayAlt.P.LEx2.L2", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.indefinite_scale_theta_equality_alt", "child": "Development_AutomorphicArithmetic_ThetaCorrespondence_ThetaPairLifts_ThirdPlaceSeries_Fire", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.indefinite_scale_theta_equality_alt", "child": "Development_AutomorphicArithmetic_ThetaCorrespondence_ThetaPairLifts_ThirdPlaceSeries_STiesR", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.Ar.Flat.BdryChart.hodgeGram_iff", "child": "Development_AutomorphicSpectrum_Proofs_GeometryProofs_BoundaryChartFrameGrowth", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.Ar.Flat.BdryChart.hodgeGram_iff", "child": "Development_AutomorphicSpectrum_Definitions_GlobalGeometry_BdryChart", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.Ar.Flat.BdryChart.hodgeGram_iff", "child": "Development_AutomorphicSpectrum_Proofs_GeometryProofs_HodgeGramPullbackIff", "via": ["solution", "statement"]}
@@ -58068,17 +58068,17 @@
 {"parent": "Formalism.L2.Col.twInit_snoc", "child": "Formalism_LocalToGlobal_Columns_KOneCharacterTrivialNearOne", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.Col.twInit_snoc", "child": "Formalism_LocalToGlobal_Columns_ChainInstY", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.Col.twInit_snoc", "child": "Formalism_LocalToGlobal_Columns_ChainTwTopQ", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.T.oneMapRow_all_tuples_of_core_clauses", "child": "Formalism_LocalToGlobal_IndefiniteReal_OneMapT", "via": ["statement"]}
-{"parent": "GlobalTheory.T.oneMapRow_all_tuples_of_core_clauses", "child": "Formalism_SharpRestriction_Divisibility_GeneratorPowers_ThExprUniqOfChartIndep2", "via": ["statement"]}
-{"parent": "GlobalTheory.T.oneMapRow_all_tuples_of_core_clauses", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_OneMapOfOfExtends", "via": ["statement"]}
-{"parent": "GlobalTheory.T.oneMapRow_all_tuples_of_core_clauses", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_OneMapRowAllTuplesOfCoreClauses", "via": ["statement"]}
-{"parent": "GlobalTheory.T.oneMapRow_all_tuples_of_core_clauses", "child": "P2M_GlobalTheory_UnipotentInvariant_BiInvariant_what__0c48a7516dd9", "via": ["statement"]}
-{"parent": "GlobalTheory.T.oneMapRow_all_tuples_of_core_clauses", "child": "Formalism_LocalToGlobal_IndefiniteReal_FWExist", "via": ["statement"]}
-{"parent": "GlobalTheory.T.oneMapRow_all_tuples_of_core_clauses", "child": "Formalism_LocalToGlobal_IndefiniteReal_ConcretePkgSpec", "via": ["statement"]}
-{"parent": "GlobalTheory.T.oneMapRow_all_tuples_of_core_clauses", "child": "Formalism_LocalRingCardinality_DataExtra", "via": ["statement"]}
-{"parent": "GlobalTheory.T.oneMapRow_all_tuples_of_core_clauses", "child": "Development_AbelianVarietyTheory_Definitions_GaloisGeometry_NormalFam", "via": ["statement"]}
-{"parent": "GlobalTheory.T.oneMapRow_all_tuples_of_core_clauses", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_OneMapRowAllTuplesOfCoreClausesStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.T.oneMapRow_all_tuples_of_core_clauses", "child": "Formalism_LocalRingCardinality_DataTies", "via": ["statement"]}
+{"parent": "GlobalTheory.T.oneMapRow_all_tuples_of_core_clauses", "child": "Formalism_LocalToGlobal_IndefiniteReal_OneMapT", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.oneMapRow_all_tuples_of_core_clauses", "child": "Formalism_SharpRestriction_Divisibility_GeneratorPowers_ThExprUniqOfChartIndep2", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.oneMapRow_all_tuples_of_core_clauses", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_OneMapOfOfExtends", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.oneMapRow_all_tuples_of_core_clauses", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_OneMapRowAllTuplesOfCoreClauses", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.oneMapRow_all_tuples_of_core_clauses", "child": "P2M_GlobalTheory_UnipotentInvariant_BiInvariant_what__0c48a7516dd9", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.oneMapRow_all_tuples_of_core_clauses", "child": "Formalism_LocalToGlobal_IndefiniteReal_FWExist", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.oneMapRow_all_tuples_of_core_clauses", "child": "Formalism_LocalToGlobal_IndefiniteReal_ConcretePkgSpec", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.oneMapRow_all_tuples_of_core_clauses", "child": "Formalism_LocalRingCardinality_DataExtra", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.oneMapRow_all_tuples_of_core_clauses", "child": "Development_AbelianVarietyTheory_Definitions_GaloisGeometry_NormalFam", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.oneMapRow_all_tuples_of_core_clauses", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_OneMapRowAllTuplesOfCoreClausesStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.oneMapRow_all_tuples_of_core_clauses", "child": "Formalism_LocalRingCardinality_DataTies", "via": ["solution", "statement"]}
 {"parent": "SharedBregman20261210.interior_one_scale", "child": "SharedBregman20261210_Curvature", "via": ["statement"]}
 {"parent": "Formalism.MainNotions.LetterSubstitution.phExp_zero", "child": "Formalism_SharpRestriction_GrowthBounds_AevalValuation_PlDefs", "via": ["solution", "statement"]}
 {"parent": "Formalism.MainNotions.LetterSubstitution.phExp_zero", "child": "Formalism_SharpRestriction_GrowthBounds_MonomialSupport_PhMonomialMul", "via": ["solution", "statement"]}

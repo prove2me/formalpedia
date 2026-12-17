@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_cc.Thm_GlobalTheory_T_topLevelDatum_transform_at_twist_prime_under_levels
 -- name    : GlobalTheory.T.topLevelDatum_transform_at_twist_prime_under_levels
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:46:53.956268+00:00
 -- url     : https://prove2.me/theorems/b5ccf0f9-8a6c-5e4f-be18-14a66e1e11c6

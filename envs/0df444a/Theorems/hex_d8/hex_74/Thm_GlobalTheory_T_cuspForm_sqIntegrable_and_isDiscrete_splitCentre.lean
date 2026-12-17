@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_74.Thm_GlobalTheory_T_cuspForm_sqIntegrable_and_isDiscrete_splitCentre
 -- name    : GlobalTheory.T.cuspForm_sqIntegrable_and_isDiscrete_splitCentre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-14T06:04:38.994889+00:00
 -- url     : https://prove2.me/theorems/d874dd27-8b74-548b-9f6b-ebb17e0b9f5e

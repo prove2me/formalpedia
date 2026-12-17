@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_58.Thm_GlobalTheory_GenFrame_tanPull_genB
 -- name    : GlobalTheory.GenFrame.tanPull_genB
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T21:04:21.984646+00:00
 -- url     : https://prove2.me/theorems/e05818a7-7cbd-5457-a442-0e78e33fbdec

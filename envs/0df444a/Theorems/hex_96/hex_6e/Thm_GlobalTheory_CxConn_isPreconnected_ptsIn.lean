@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_6e.Thm_GlobalTheory_CxConn_isPreconnected_ptsIn
 -- name    : GlobalTheory.CxConn.isPreconnected_ptsIn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:13:48.526369+00:00
 -- url     : https://prove2.me/theorems/966e0b21-0486-59b6-9afe-a6e2aec1bf82

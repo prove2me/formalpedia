@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_af.Thm_GlobalTheory_Heat_CoeffWt_valR_prod
 -- name    : GlobalTheory.Heat.CoeffWt.valR_prod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:26:17.161283+00:00
 -- url     : https://prove2.me/theorems/5faf74cc-6589-501a-9873-4729053e099d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_a8.Thm_GlobalTheory_ConnUnit_pbT_pbT
 -- name    : GlobalTheory.ConnUnit.pbT_pbT
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:30:25.807301+00:00
 -- url     : https://prove2.me/theorems/3fa839e4-e354-5e17-ba45-a5c7cb3ba2bb

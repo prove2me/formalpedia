@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_ed.Thm_GlobalTheory_T_exists_local_characters_parabolic_induction
 -- name    : GlobalTheory.T.exists_local_characters_parabolic_induction
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:29:30.105392+00:00
 -- url     : https://prove2.me/theorems/e2ed4bac-867c-5451-a2ab-ee542b14d5c0

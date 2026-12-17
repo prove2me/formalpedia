@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_18.Thm_GlobalTheory_T_bound_statement_holds
 -- name    : GlobalTheory.T.bound_statement_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T21:00:08.617428+00:00
 -- url     : https://prove2.me/theorems/ac18d9f8-8315-502c-bd5b-fe28ff124603

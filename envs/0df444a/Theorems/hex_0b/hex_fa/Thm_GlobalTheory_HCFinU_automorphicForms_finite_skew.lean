@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_fa.Thm_GlobalTheory_HCFinU_automorphicForms_finite_skew
 -- name    : GlobalTheory.HCFinU.automorphicForms_finite_skew
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T11:08:30.216015+00:00
 -- url     : https://prove2.me/theorems/0bfa66dc-746f-5ccd-8dd3-07ac23f30e6c

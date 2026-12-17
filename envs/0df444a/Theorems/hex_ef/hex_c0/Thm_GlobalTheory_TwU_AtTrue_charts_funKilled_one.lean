@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_c0.Thm_GlobalTheory_TwU_AtTrue_charts_funKilled_one
 -- name    : GlobalTheory.TwU.AtTrue.charts_funKilled_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:08:58.660342+00:00
 -- url     : https://prove2.me/theorems/efc07c08-4777-59d7-85b4-a4ec08fee021

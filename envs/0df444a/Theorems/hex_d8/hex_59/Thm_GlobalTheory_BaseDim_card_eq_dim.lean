@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_59.Thm_GlobalTheory_BaseDim_card_eq_dim
 -- name    : GlobalTheory.BaseDim.card_eq_dim
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T21:51:54.276925+00:00
 -- url     : https://prove2.me/theorems/d859926b-0f75-5f64-a326-dbe4e6590724

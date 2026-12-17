@@ -66776,12 +66776,12 @@
 {"parent": "Development_AutomorphicSpectrum_Proofs_GeometryProofs_EigenFramesAnalyticStatement", "child": "Development_AutomorphicSpectrum_Definitions_GlobalGeometry_IsFlatAnIffIsConstMul", "via": ["statement"]}
 {"parent": "Development_AutomorphicSpectrum_Proofs_GeometryProofs_EigenFramesAnalyticStatement", "child": "Development_AutomorphicSpectrum_Definitions_GlobalGeometry_IsGenericFlag", "via": ["statement"]}
 {"parent": "Development_AutomorphicSpectrum_Proofs_GeometryProofs_EigenFramesAnalyticStatement", "child": "Development_AutomorphicSpectrum_Proofs_GeometryProofs_EigenFramesAnalytic", "via": ["statement"]}
-{"parent": "GlobalTheory.T.twist_prime_congruent_maps_frame_readings_bound", "child": "Formalism.FourierDecayAlt.P.LEx1.L2", "via": ["statement"]}
-{"parent": "GlobalTheory.T.twist_prime_congruent_maps_frame_readings_bound", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_CongAt", "via": ["statement"]}
-{"parent": "GlobalTheory.T.twist_prime_congruent_maps_frame_readings_bound", "child": "Formalism.FourierDecayAlt.P.LEx2.L2", "via": ["statement"]}
-{"parent": "GlobalTheory.T.twist_prime_congruent_maps_frame_readings_bound", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_TwistPrimeCongruentMapsFrameReadingsBound", "via": ["statement"]}
-{"parent": "GlobalTheory.T.twist_prime_congruent_maps_frame_readings_bound", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_TwistPrimeCongruentMapsFrameReadingsBoundStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.T.twist_prime_congruent_maps_frame_readings_bound", "child": "Development_AbelianVarietyTheory_Definitions_LatticeFrames_SplitPart", "via": ["statement"]}
+{"parent": "GlobalTheory.T.twist_prime_congruent_maps_frame_readings_bound", "child": "Formalism.FourierDecayAlt.P.LEx1.L2", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.twist_prime_congruent_maps_frame_readings_bound", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_CongAt", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.twist_prime_congruent_maps_frame_readings_bound", "child": "Formalism.FourierDecayAlt.P.LEx2.L2", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.twist_prime_congruent_maps_frame_readings_bound", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_TwistPrimeCongruentMapsFrameReadingsBound", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.twist_prime_congruent_maps_frame_readings_bound", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_TwistPrimeCongruentMapsFrameReadingsBoundStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.twist_prime_congruent_maps_frame_readings_bound", "child": "Development_AbelianVarietyTheory_Definitions_LatticeFrames_SplitPart", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp07_k0887", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp07_k0913", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.RefSum.DivWt.le_PP", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_WeightPointOfSize", "via": ["solution", "statement"]}

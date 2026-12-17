@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_ec.Thm_GlobalTheory_TranslatesDet_trDom
 -- name    : GlobalTheory.TranslatesDet.trDom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:57:47.60636+00:00
 -- url     : https://prove2.me/theorems/7aec7ad3-b772-5b22-bcf5-cdb2a26aa936

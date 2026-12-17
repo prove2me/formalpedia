@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_0e.Thm_GlobalTheory_T_unramified_howe_lift_rows
 -- name    : GlobalTheory.T.unramified_howe_lift_rows
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:55:14.302027+00:00
 -- url     : https://prove2.me/theorems/4d0ed0c9-a3af-57e1-982e-191d48f01abc

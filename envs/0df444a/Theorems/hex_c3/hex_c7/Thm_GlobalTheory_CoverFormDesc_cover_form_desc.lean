@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_c7.Thm_GlobalTheory_CoverFormDesc_cover_form_desc
 -- name    : GlobalTheory.CoverFormDesc.cover_form_desc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:10:26.297643+00:00
 -- url     : https://prove2.me/theorems/c3c7b9e0-2766-547a-a6d2-c3d56ccce85e

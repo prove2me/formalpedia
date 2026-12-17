@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_ad.Thm_Richstein2001_segmented_sieve_block_witnesses_warzone_59_b52065499
 -- name    : Richstein2001.segmented_sieve_block_witnesses_warzone_59_b52065499
--- status  : Open
+-- status  : Proved
 -- author  : @Barry_Wu
 -- created : 2026-12-16T22:25:13.154873+00:00
 -- url     : https://prove2.me/theorems/e7ade61e-527e-582c-abc6-760f9b0a0246

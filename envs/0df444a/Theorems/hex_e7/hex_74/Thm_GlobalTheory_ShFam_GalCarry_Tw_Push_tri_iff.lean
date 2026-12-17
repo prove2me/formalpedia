@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_74.Thm_GlobalTheory_ShFam_GalCarry_Tw_Push_tri_iff
 -- name    : GlobalTheory.ShFam.GalCarry.Tw.Push.tri_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T21:17:09.913617+00:00
 -- url     : https://prove2.me/theorems/e7748855-f5d2-54e9-bd5b-f34a6a07eefb

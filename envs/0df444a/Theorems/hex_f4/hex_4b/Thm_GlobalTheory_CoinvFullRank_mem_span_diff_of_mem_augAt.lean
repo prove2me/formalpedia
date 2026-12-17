@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_4b.Thm_GlobalTheory_CoinvFullRank_mem_span_diff_of_mem_augAt
 -- name    : GlobalTheory.CoinvFullRank.mem_span_diff_of_mem_augAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T11:42:59.885132+00:00
 -- url     : https://prove2.me/theorems/f44b1ab0-aa69-5f85-bd91-92342afd953d

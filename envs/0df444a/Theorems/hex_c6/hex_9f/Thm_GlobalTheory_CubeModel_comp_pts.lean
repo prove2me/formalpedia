@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_9f.Thm_GlobalTheory_CubeModel_comp_pts
 -- name    : GlobalTheory.CubeModel.comp_pts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:26:15.160708+00:00
 -- url     : https://prove2.me/theorems/c69ff6a4-13c9-5f99-a5eb-399450ed84e7

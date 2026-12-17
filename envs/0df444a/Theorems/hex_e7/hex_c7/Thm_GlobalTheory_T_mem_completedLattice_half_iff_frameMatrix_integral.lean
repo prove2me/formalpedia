@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_c7.Thm_GlobalTheory_T_mem_completedLattice_half_iff_frameMatrix_integral
 -- name    : GlobalTheory.T.mem_completedLattice_half_iff_frameMatrix_integral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:46:50.371598+00:00
 -- url     : https://prove2.me/theorems/e7c78518-0091-5613-9e34-410c11e81ca7

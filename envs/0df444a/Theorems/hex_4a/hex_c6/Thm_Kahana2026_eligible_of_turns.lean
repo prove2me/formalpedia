@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_c6.Thm_Kahana2026_eligible_of_turns
 -- name    : Kahana2026.eligible_of_turns
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-16T22:27:50.106752+00:00
 -- url     : https://prove2.me/theorems/4ac6da40-4f09-5357-ab97-ea87eff2c021

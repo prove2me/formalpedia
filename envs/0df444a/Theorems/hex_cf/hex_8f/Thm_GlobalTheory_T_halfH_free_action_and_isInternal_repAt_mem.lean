@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_8f.Thm_GlobalTheory_T_halfH_free_action_and_isInternal_repAt_mem
 -- name    : GlobalTheory.T.halfH_free_action_and_isInternal_repAt_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:15:04.119115+00:00
 -- url     : https://prove2.me/theorems/cf8fafbc-aa4b-51c2-b8bb-2351d1a30a46

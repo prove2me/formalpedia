@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_5d.Thm_GlobalTheory_T_mumfordBundleIso_cancel_values_mul
 -- name    : GlobalTheory.T.mumfordBundleIso_cancel_values_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:31:47.222725+00:00
 -- url     : https://prove2.me/theorems/c35da68f-6310-5a91-a953-c7644bc2e526

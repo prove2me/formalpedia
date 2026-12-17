@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_2b.Thm_GlobalTheory_LowJoin_exists_good
 -- name    : GlobalTheory.LowJoin.exists_good
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:51:54.628986+00:00
 -- url     : https://prove2.me/theorems/c92b0f2b-10dd-5553-8c55-1d4a1cd0f76a

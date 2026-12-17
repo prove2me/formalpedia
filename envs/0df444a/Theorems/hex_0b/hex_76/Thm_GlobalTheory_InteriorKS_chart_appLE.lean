@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_76.Thm_GlobalTheory_InteriorKS_chart_appLE
 -- name    : GlobalTheory.InteriorKS.chart_appLE
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:22:56.538934+00:00
 -- url     : https://prove2.me/theorems/0b763fde-1981-5895-bb83-a04d4f33cf99

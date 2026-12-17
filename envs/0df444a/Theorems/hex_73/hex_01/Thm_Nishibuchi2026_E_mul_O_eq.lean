@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_01.Thm_Nishibuchi2026_E_mul_O_eq
 -- name    : Nishibuchi2026.E_mul_O_eq
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-16T22:29:04.711244+00:00
 -- url     : https://prove2.me/theorems/73012c50-fc64-5086-beda-635b5a6cd21b

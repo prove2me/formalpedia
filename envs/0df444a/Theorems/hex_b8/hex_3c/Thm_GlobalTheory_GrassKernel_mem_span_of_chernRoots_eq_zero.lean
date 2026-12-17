@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_3c.Thm_GlobalTheory_GrassKernel_mem_span_of_chernRoots_eq_zero
 -- name    : GlobalTheory.GrassKernel.mem_span_of_chernRoots_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:43:32.511486+00:00
 -- url     : https://prove2.me/theorems/b83c8c20-4bf8-5393-9052-128407777ab8

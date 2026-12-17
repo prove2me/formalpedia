@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_08.Thm_GlobalTheory_ShFam_Hor_PolyBd_perVal_bound
 -- name    : GlobalTheory.ShFam.Hor.PolyBd.perVal_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:37:05.784735+00:00
 -- url     : https://prove2.me/theorems/0208437c-2ea0-582b-ad8f-0229dd9447aa

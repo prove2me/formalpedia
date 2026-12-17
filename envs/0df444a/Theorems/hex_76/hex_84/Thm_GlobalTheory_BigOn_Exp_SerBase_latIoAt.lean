@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_84.Thm_GlobalTheory_BigOn_Exp_SerBase_latIoAt
 -- name    : GlobalTheory.BigOn.Exp.SerBase.latIoAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:03:01.688371+00:00
 -- url     : https://prove2.me/theorems/7684bc13-3db2-58e4-95f8-5002c2af94c5

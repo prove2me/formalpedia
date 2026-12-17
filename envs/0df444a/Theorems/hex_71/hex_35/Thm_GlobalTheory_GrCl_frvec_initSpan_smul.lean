@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_35.Thm_GlobalTheory_GrCl_frvec_initSpan_smul
 -- name    : GlobalTheory.GrCl.frvec_initSpan_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:45:18.301794+00:00
 -- url     : https://prove2.me/theorems/71353c02-ecc9-5ca1-bbb7-204b6a54e529

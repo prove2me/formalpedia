@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_2b.Thm_GlobalTheory_BalProj_Alg_finrank_retract
 -- name    : GlobalTheory.BalProj.Alg.finrank_retract
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:31:06.317382+00:00
 -- url     : https://prove2.me/theorems/632bd5b1-606c-52f1-af3a-205611151491

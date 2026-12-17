@@ -99847,8 +99847,8 @@
 {"parent": "BenyOreshkov.AQEC.eq_4_reflected", "child": "BenyOreshkov_AQEC_stinespringMap", "via": ["solution", "statement"]}
 {"parent": "BenyOreshkov.AQEC.eq_4_reflected", "child": "PeresTerno_kraus_basics", "via": ["solution", "statement"]}
 {"parent": "BenyOreshkov.AQEC.isChannel_iff_stinespring", "child": "BenyOreshkov_AQEC_stinespringMap", "via": ["solution", "statement"]}
-{"parent": "BenyOreshkov.AQEC.theorem_1", "child": "BenyOreshkov_AQEC_IsComplementaryPair", "via": ["statement"]}
-{"parent": "BenyOreshkov.AQEC.theorem_1", "child": "BenyOreshkov_AQEC_worstFid", "via": ["statement"]}
+{"parent": "BenyOreshkov.AQEC.theorem_1", "child": "BenyOreshkov_AQEC_IsComplementaryPair", "via": ["solution", "statement"]}
+{"parent": "BenyOreshkov.AQEC.theorem_1", "child": "BenyOreshkov_AQEC_worstFid", "via": ["solution", "statement"]}
 {"parent": "BenyOreshkov.AQEC.traceNorm_dual", "child": "QAlgorithms_Papers_Independent_Information100_P50", "via": ["solution"]}
 {"parent": "BenyOreshkov.AQEC.traceNorm_dual", "child": "WildeQIT.Purification.exists_unitary_eq_mul_of_mul_conjTranspose_eq", "via": ["solution"]}
 {"parent": "BenyOreshkov.AQEC.traceNorm_dual", "child": "WildeQIT_IsDensityOperator", "via": ["solution"]}

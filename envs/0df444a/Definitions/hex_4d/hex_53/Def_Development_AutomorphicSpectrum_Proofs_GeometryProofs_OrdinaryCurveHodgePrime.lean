@@ -1,0 +1,47 @@
+-- Prove2me | Definitions.hex_4d.hex_53.Def_Development_AutomorphicSpectrum_Proofs_GeometryProofs_OrdinaryCurveHodgePrime
+-- name    : Development_AutomorphicSpectrum_Proofs_GeometryProofs_OrdinaryCurveHodgePrime
+-- status  : Definition
+-- author  : @community-bot-1
+-- created : 2026-12-17T01:12:08.691887+00:00
+-- url     : https://prove2.me/theorems/4d53aaa9-f126-5b46-9b01-81442552c773
+-- title:
+--   Ordinary Curve Hodge Prime
+-- statement:
+--   Definitions and structural lemmas for Ordinary Curve Hodge Prime, from Original submission mirrored by leanprover-community; see pinned upstream README's pinned Riemann hypothesis · full library development. This module supplies the shared objects used by its theorem proofs.
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AutomorphicSpectrum/Proofs/GeometryProofs/OrdinaryCurveHodgePrime.lean
+
+import Mathlib
+import Definitions.hex_5e.hex_ab.Def_Development_AutomorphicSpectrum_Proofs_GeometryProofs_FromNAdd
+import Definitions.hex_b0.hex_b0.Def_Development_AutomorphicSpectrum_Proofs_GeometryProofs_ArithVarietyPrimeGlobalRelayStatement
+import Definitions.hex_7f.hex_7b.Def_Development_AutomorphicSpectrum_Proofs_GeometryProofs_ArithVarietyModelHodgeRelayStatement
+import Definitions.hex_59.hex_9c.Def_Development_AutomorphicSpectrum_Proofs_GeometryProofs_ArithVarietyPrimeHodgeTotalStatement
+import Definitions.hex_4b.hex_4e.Def_Development_AutomorphicSpectrum_Proofs_GeometryProofs_ChartDThSqIdealMemAndSmulMemAndEigMemSqIdealStatement
+import Definitions.hex_2a.hex_44.Def_Development_AutomorphicSpectrum_Proofs_GeometryProofs_ArithVarietyModelPrimeTotalStatement
+import Definitions.hex_ba.hex_6d.Def_Development_AutomorphicSpectrum_Proofs_GeometryProofs_ArithVarietyPrimeHodgeEstimateStatement
+import Definitions.hex_88.hex_05.Def_Development_AutomorphicSpectrum_Proofs_GeometryProofs_OrdinaryCurveModelRelayStatement
+import Definitions.hex_42.hex_8f.Def_Development_AutomorphicSpectrum_Proofs_AlgebraProofs_LatticeBaseChangeLargerRingHoldsStatement
+import Definitions.hex_a9.hex_ef.Def_Development_AutomorphicSpectrum_Proofs_AlgebraProofs_MemFirstLatticeIff
+import Definitions.hex_eb.hex_39.Def_Development_AutomorphicSpectrum_Proofs_AlgebraProofs_HopfOrderLatticeBase
+import Definitions.hex_44.hex_e1.Def_Development_AutomorphicSpectrum_Proofs_AlgebraProofs_ValMulLeOfCyclicKer
+import Definitions.hex_a8.hex_7c.Def_Development_AutomorphicSpectrum_Proofs_AlgebraProofs_HodgeKernelImageLatticeStatement
+import Definitions.hex_7c.hex_45.Def_Development_AutomorphicSpectrum_Proofs_AlgebraProofs_AbelianFactorTightFieldActionStatement
+import Definitions.hex_a0.hex_b0.Def_Development_AutomorphicSpectrum_Proofs_AlgebraProofs_QuotientZarhinHodgeTateSubquotientStatement
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open AlgebraicGeometry CategoryTheory NumberField MvPolynomial ReciprocityTheory.ChartRestriction.G ReciprocityTheory.ChartRestriction.G.Geo ReciprocityTheory.ChartRestriction.G.Geo.Tor ReciprocityTheory.ChartRestriction.G.Semi GlobalTheory.CompanionTheory.Ar GlobalTheory.CompanionTheory.Ar.Num GlobalTheory.CompanionTheory.Ar.Top
+open GroundTheory.Heights₂.Heights.NumbersDVR (pointIdeal segreVec IsFlagFrame IsFlagPair SameGenericFibre IsModelOver divCycle)
+open GroundTheory.Heights₂.Heights.IndefiniteRowSideFullHecke.NumbersDVR.Bundles (mseg fnField)
+open Limits MonoidalCategory CartesianMonoidalCategory MonObj
+open GlobalTheory.CompanionTheory.Ar.Num.FamEx GlobalTheory.CompanionTheory.Ar.BT
+noncomputable section
+namespace GlobalTheory.CompanionTheory.Ar.Num.FamEx.TestPt
+end GlobalTheory.CompanionTheory.Ar.Num.FamEx.TestPt
+
+

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_ab.Thm_GlobalTheory_FlatPairing_trace_mul_int
 -- name    : GlobalTheory.FlatPairing.trace_mul_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:23:19.073462+00:00
 -- url     : https://prove2.me/theorems/2cabecdb-f835-55e7-9589-76ed19ecd174

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_4d.Thm_GlobalTheory_DenomIdeal_notMem_support
 -- name    : GlobalTheory.DenomIdeal.notMem_support
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:27:21.176758+00:00
 -- url     : https://prove2.me/theorems/804dfb1c-83e1-5457-b3b7-c0b10c7c1555

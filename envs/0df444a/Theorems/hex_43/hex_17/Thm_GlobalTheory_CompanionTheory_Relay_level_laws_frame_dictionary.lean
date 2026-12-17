@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_17.Thm_GlobalTheory_CompanionTheory_Relay_level_laws_frame_dictionary
 -- name    : GlobalTheory.CompanionTheory.Relay.level_laws_frame_dictionary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T17:44:15.756496+00:00
 -- url     : https://prove2.me/theorems/4317a6f7-ba84-5c5e-b602-1f0646682db9

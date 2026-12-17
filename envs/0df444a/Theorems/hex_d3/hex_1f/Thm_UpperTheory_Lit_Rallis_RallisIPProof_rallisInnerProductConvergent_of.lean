@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_1f.Thm_UpperTheory_Lit_Rallis_RallisIPProof_rallisInnerProductConvergent_of
 -- name    : UpperTheory.Lit.Rallis.RallisIPProof.rallisInnerProductConvergent_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T05:44:55.454503+00:00
 -- url     : https://prove2.me/theorems/d31fa84f-3d82-5dba-aa73-bdbf2d8e8145

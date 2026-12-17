@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_5a.Thm_GlobalTheory_T_seesaw_places_statement
 -- name    : GlobalTheory.T.seesaw_places_statement
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T21:33:36.760503+00:00
 -- url     : https://prove2.me/theorems/c05acc2c-ef02-5f64-bfed-01571b1afade

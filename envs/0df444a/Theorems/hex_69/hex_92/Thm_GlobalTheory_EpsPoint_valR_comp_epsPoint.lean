@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_92.Thm_GlobalTheory_EpsPoint_valR_comp_epsPoint
 -- name    : GlobalTheory.EpsPoint.valR_comp_epsPoint
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:31:34.140533+00:00
 -- url     : https://prove2.me/theorems/6992b9be-c653-505f-bd8c-4a7ded438226

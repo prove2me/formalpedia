@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_bf.Thm_GlobalTheory_FibreScalar_appLE_eq_of_eq
 -- name    : GlobalTheory.FibreScalar.appLE_eq_of_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:43:07.231487+00:00
 -- url     : https://prove2.me/theorems/b7bfc3d7-992e-5b0f-9553-7baee0c31f03

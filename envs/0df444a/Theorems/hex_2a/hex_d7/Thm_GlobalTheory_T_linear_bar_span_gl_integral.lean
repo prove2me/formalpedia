@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_d7.Thm_GlobalTheory_T_linear_bar_span_gl_integral
 -- name    : GlobalTheory.T.linear_bar_span_gl_integral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:31:48.578186+00:00
 -- url     : https://prove2.me/theorems/2ad731fc-ce2b-5c47-939c-0a185f5b8e5d

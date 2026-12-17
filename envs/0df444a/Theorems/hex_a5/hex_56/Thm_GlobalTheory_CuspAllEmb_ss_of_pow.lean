@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_56.Thm_GlobalTheory_CuspAllEmb_ss_of_pow
 -- name    : GlobalTheory.CuspAllEmb.ss_of_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T20:06:44.274069+00:00
 -- url     : https://prove2.me/theorems/a5568330-69b1-54ea-8201-063f83cd250a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_60.Thm_GlobalTheory_CuspOrth_le_bddSm
 -- name    : GlobalTheory.CuspOrth.le_bddSm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-14T05:46:33.481689+00:00
 -- url     : https://prove2.me/theorems/9360b307-1045-5afa-b21b-9138e1c78706

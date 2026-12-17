@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_24.Thm_GlobalTheory_FormalAlg_mem_support_baseIdeal
 -- name    : GlobalTheory.FormalAlg.mem_support_baseIdeal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:29:30.939604+00:00
 -- url     : https://prove2.me/theorems/6524e26f-7b3a-5f71-8008-87c4082db4a4

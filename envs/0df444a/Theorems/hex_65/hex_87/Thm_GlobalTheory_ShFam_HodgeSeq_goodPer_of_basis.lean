@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_87.Thm_GlobalTheory_ShFam_HodgeSeq_goodPer_of_basis
 -- name    : GlobalTheory.ShFam.HodgeSeq.goodPer_of_basis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:34:46.580015+00:00
 -- url     : https://prove2.me/theorems/6587d7ab-51d7-51ac-a26c-3648d9d3f3bd

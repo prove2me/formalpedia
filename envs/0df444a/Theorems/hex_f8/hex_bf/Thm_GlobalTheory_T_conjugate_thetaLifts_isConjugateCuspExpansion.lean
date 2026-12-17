@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_bf.Thm_GlobalTheory_T_conjugate_thetaLifts_isConjugateCuspExpansion
 -- name    : GlobalTheory.T.conjugate_thetaLifts_isConjugateCuspExpansion
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T15:51:46.369847+00:00
 -- url     : https://prove2.me/theorems/f8bf0513-4925-5309-82ef-334480e0b2bf

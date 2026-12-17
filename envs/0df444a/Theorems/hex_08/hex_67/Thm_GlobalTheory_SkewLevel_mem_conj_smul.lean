@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_67.Thm_GlobalTheory_SkewLevel_mem_conj_smul
 -- name    : GlobalTheory.SkewLevel.mem_conj_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T20:24:09.846496+00:00
 -- url     : https://prove2.me/theorems/0867982d-72dd-589a-8a84-8aee6abb88c3

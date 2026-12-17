@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_21.Thm_GlobalTheory_ShFam_Hor_LogCh_Core_eq_of_exp_eq
 -- name    : GlobalTheory.ShFam.Hor.LogCh.Core.eq_of_exp_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T21:46:59.375864+00:00
 -- url     : https://prove2.me/theorems/9a219aa6-991a-5f13-a798-000fa3b67d13

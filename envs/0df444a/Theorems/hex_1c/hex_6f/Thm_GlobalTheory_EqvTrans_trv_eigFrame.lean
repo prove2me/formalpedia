@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_6f.Thm_GlobalTheory_EqvTrans_trv_eigFrame
 -- name    : GlobalTheory.EqvTrans.trv_eigFrame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:06:44.055569+00:00
 -- url     : https://prove2.me/theorems/1c6fc9e7-e370-5027-a0a7-89c175c96fb2

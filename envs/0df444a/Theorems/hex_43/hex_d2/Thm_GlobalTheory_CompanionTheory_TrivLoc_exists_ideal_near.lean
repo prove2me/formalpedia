@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_d2.Thm_GlobalTheory_CompanionTheory_TrivLoc_exists_ideal_near
 -- name    : GlobalTheory.CompanionTheory.TrivLoc.exists_ideal_near
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:37:27.725468+00:00
 -- url     : https://prove2.me/theorems/43d20af9-5e98-507b-8ec3-3e87a8223605

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_4a.Thm_GlobalTheory_DetRatio_exists_ratio_affine
 -- name    : GlobalTheory.DetRatio.exists_ratio_affine
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:20:18.158495+00:00
 -- url     : https://prove2.me/theorems/bb4a15cb-82de-5df6-b3e2-31957fe81505

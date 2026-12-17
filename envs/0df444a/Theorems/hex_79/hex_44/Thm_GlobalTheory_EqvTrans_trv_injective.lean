@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_44.Thm_GlobalTheory_EqvTrans_trv_injective
 -- name    : GlobalTheory.EqvTrans.trv_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:07:12.587686+00:00
 -- url     : https://prove2.me/theorems/7944e19e-05b0-5080-860c-c347ef757661

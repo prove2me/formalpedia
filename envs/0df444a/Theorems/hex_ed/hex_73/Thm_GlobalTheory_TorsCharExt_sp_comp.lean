@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_73.Thm_GlobalTheory_TorsCharExt_sp_comp
 -- name    : GlobalTheory.TorsCharExt.sp_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:19:45.635056+00:00
 -- url     : https://prove2.me/theorems/ed73f283-743e-5c33-badc-f198f1f0c431

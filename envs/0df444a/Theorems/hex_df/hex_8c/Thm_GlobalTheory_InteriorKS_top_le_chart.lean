@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_8c.Thm_GlobalTheory_InteriorKS_top_le_chart
 -- name    : GlobalTheory.InteriorKS.top_le_chart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:19:16.095009+00:00
 -- url     : https://prove2.me/theorems/df8c7243-de10-5aa8-8607-ff4b697786bb

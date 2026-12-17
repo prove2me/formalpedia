@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_ca.Thm_GlobalTheory_Poinc_Eq8_Chars8_main
 -- name    : GlobalTheory.Poinc.Eq8.Chars8.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T21:00:31.586519+00:00
 -- url     : https://prove2.me/theorems/21ca4ddc-54a5-5979-9a70-f7dfa59b8734

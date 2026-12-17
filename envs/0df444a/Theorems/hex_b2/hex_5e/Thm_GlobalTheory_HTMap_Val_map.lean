@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_5e.Thm_GlobalTheory_HTMap_Val_map
 -- name    : GlobalTheory.HTMap.Val.map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:42:14.646479+00:00
 -- url     : https://prove2.me/theorems/b25ef4db-8bf3-596d-8f24-b7e2c7209303

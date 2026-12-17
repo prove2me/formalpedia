@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_0f.Thm_GlobalTheory_T_weight_conditions_at_index
 -- name    : GlobalTheory.T.weight_conditions_at_index
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:06:57.53283+00:00
 -- url     : https://prove2.me/theorems/110ff824-2221-5054-a72e-f027161fb56b

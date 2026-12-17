@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_64.Thm_GlobalTheory_Heat_AbConst_exists_app_eq
 -- name    : GlobalTheory.Heat.AbConst.exists_app_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:45:10.950741+00:00
 -- url     : https://prove2.me/theorems/d0649e64-5bc8-512b-a3bb-86763a26eeb9

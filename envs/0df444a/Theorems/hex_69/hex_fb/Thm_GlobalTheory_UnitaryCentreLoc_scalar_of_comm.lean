@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_fb.Thm_GlobalTheory_UnitaryCentreLoc_scalar_of_comm
 -- name    : GlobalTheory.UnitaryCentreLoc.scalar_of_comm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T17:21:01.42138+00:00
 -- url     : https://prove2.me/theorems/69fb4c16-4da5-5f1a-9132-42db53aee8de

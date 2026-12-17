@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_8d.Thm_WhitneyEmbedding_residual_linear_comp_self_transverse_of_le
 -- name    : WhitneyEmbedding.residual_linear_comp_self_transverse_of_le
--- status  : Open
+-- status  : Proved
 -- author  : @wojtek_politarczyk
 -- created : 2026-12-16T22:12:21.899463+00:00
 -- url     : https://prove2.me/theorems/2f8d109f-9573-5d45-a6a6-15aac002b076

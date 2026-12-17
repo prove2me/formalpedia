@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_3f.Thm_GlobalTheory_ShFam_Hor_LogCh_Glob_coord_act
 -- name    : GlobalTheory.ShFam.Hor.LogCh.Glob.coord_act
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:14:09.181212+00:00
 -- url     : https://prove2.me/theorems/d23f1b56-160d-50a2-bb00-4de2515c45a6

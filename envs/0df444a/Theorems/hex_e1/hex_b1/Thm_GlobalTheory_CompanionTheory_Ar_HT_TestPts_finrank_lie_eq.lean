@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_b1.Thm_GlobalTheory_CompanionTheory_Ar_HT_TestPts_finrank_lie_eq
 -- name    : GlobalTheory.CompanionTheory.Ar.HT.TestPts.finrank_lie_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T21:40:40.928801+00:00
 -- url     : https://prove2.me/theorems/e1b1cde9-d68d-5e15-b7a2-fe867db1e527

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_15.Thm_GlobalTheory_T_exists_localSection_of_openImmersion_spec
 -- name    : GlobalTheory.T.exists_localSection_of_openImmersion_spec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:29:06.116482+00:00
 -- url     : https://prove2.me/theorems/c8159437-12ae-5f45-a5b7-13a9cc46ba4f

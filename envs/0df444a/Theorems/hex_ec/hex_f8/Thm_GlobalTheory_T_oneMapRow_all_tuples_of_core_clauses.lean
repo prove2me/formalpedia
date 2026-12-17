@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_f8.Thm_GlobalTheory_T_oneMapRow_all_tuples_of_core_clauses
 -- name    : GlobalTheory.T.oneMapRow_all_tuples_of_core_clauses
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T10:22:24.445756+00:00
 -- url     : https://prove2.me/theorems/ecf8670e-1377-58c4-a2a4-0a8460c82800

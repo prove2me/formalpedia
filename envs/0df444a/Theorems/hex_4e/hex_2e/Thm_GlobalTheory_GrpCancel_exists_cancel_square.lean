@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_2e.Thm_GlobalTheory_GrpCancel_exists_cancel_square
 -- name    : GlobalTheory.GrpCancel.exists_cancel_square
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:44:46.790242+00:00
 -- url     : https://prove2.me/theorems/4e2e4ae4-dda1-5569-a81a-a831ef8d7d47

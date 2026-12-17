@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_d0.Thm_GlobalTheory_HeatV_exists_isValue
 -- name    : GlobalTheory.HeatV.exists_isValue
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:27:22.384377+00:00
 -- url     : https://prove2.me/theorems/0ed06ab9-4521-5375-afcf-ecb6ef43ba18

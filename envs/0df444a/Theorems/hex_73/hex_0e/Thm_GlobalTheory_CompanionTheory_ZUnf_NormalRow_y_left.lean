@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_0e.Thm_GlobalTheory_CompanionTheory_ZUnf_NormalRow_y_left
 -- name    : GlobalTheory.CompanionTheory.ZUnf.NormalRow.y_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T09:29:43.93882+00:00
 -- url     : https://prove2.me/theorems/730e33d2-3e70-55ab-88c1-9dcbf704b29a

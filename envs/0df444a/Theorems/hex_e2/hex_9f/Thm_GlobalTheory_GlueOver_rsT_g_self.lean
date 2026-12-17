@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_9f.Thm_GlobalTheory_GlueOver_rsT_g_self
 -- name    : GlobalTheory.GlueOver.rsT_g_self
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:43:53.72649+00:00
 -- url     : https://prove2.me/theorems/e29f61fc-1b12-5609-8738-5861e73e9c05

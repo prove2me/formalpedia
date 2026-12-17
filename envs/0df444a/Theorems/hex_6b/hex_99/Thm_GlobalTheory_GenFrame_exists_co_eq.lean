@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_99.Thm_GlobalTheory_GenFrame_exists_co_eq
 -- name    : GlobalTheory.GenFrame.exists_co_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:15:53.475411+00:00
 -- url     : https://prove2.me/theorems/6b99a8ba-5060-5bd0-9c41-77eee35a0da1

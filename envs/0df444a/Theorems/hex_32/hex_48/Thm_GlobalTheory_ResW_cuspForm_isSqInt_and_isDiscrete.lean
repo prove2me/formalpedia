@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_48.Thm_GlobalTheory_ResW_cuspForm_isSqInt_and_isDiscrete
 -- name    : GlobalTheory.ResW.cuspForm_isSqInt_and_isDiscrete
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:57:31.214938+00:00
 -- url     : https://prove2.me/theorems/324810eb-4a5e-555f-af6d-b22939ab02ad

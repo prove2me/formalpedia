@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_93.Thm_GlobalTheory_PolArcSpec_chart_specialises
 -- name    : GlobalTheory.PolArcSpec.chart_specialises
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:01:47.735916+00:00
 -- url     : https://prove2.me/theorems/3293c959-27e9-5160-9276-53e04c60efb9

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_1c.Thm_GlobalTheory_ConnUnit_rsT_res_val
 -- name    : GlobalTheory.ConnUnit.rsT_res_val
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:25:33.36313+00:00
 -- url     : https://prove2.me/theorems/f91c73e3-a164-5c70-896e-96bb848d53c0

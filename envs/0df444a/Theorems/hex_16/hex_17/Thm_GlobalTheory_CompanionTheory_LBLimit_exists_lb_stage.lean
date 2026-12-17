@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_17.Thm_GlobalTheory_CompanionTheory_LBLimit_exists_lb_stage
 -- name    : GlobalTheory.CompanionTheory.LBLimit.exists_lb_stage
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:08:17.857487+00:00
 -- url     : https://prove2.me/theorems/1617cb8e-c59c-50bf-9923-b3cf0fe4cc3f

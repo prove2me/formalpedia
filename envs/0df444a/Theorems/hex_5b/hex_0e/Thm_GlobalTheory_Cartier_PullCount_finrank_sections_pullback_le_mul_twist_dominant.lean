@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_0e.Thm_GlobalTheory_Cartier_PullCount_finrank_sections_pullback_le_mul_twist_dominant
 -- name    : GlobalTheory.Cartier.PullCount.finrank_sections_pullback_le_mul_twist_dominant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T21:31:13.074076+00:00
 -- url     : https://prove2.me/theorems/5b0e12e6-85bc-57a1-9daf-4f38e752535b

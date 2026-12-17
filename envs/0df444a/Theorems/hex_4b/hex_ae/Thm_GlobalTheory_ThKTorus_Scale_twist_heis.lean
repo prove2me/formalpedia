@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_ae.Thm_GlobalTheory_ThKTorus_Scale_twist_heis
 -- name    : GlobalTheory.ThKTorus.Scale.twist_heis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:14:06.650699+00:00
 -- url     : https://prove2.me/theorems/4bae190e-48c1-5bbf-b4cc-0ac619663307

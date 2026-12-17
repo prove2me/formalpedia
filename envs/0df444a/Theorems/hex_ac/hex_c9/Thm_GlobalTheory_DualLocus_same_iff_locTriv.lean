@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_c9.Thm_GlobalTheory_DualLocus_same_iff_locTriv
 -- name    : GlobalTheory.DualLocus.same_iff_locTriv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:07:33.159665+00:00
 -- url     : https://prove2.me/theorems/acc906b1-b827-5119-8a76-ff2e653e7192

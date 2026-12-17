@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_9a.Thm_GlobalTheory_TwV_DelA_gmOf_map_eq_actC
 -- name    : GlobalTheory.TwV.DelA.gmOf_map_eq_actC
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:42:52.610046+00:00
 -- url     : https://prove2.me/theorems/5a9ad2a4-257a-535c-9e9a-3a93ed7733af

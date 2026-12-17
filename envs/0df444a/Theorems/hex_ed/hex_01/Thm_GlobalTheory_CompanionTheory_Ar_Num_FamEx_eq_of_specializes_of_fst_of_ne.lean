@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_01.Thm_GlobalTheory_CompanionTheory_Ar_Num_FamEx_eq_of_specializes_of_fst_of_ne
 -- name    : GlobalTheory.CompanionTheory.Ar.Num.FamEx.eq_of_specializes_of_fst_of_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:01:56.129583+00:00
 -- url     : https://prove2.me/theorems/ed01aebc-ba50-5b36-98e1-e7d16d7a5716

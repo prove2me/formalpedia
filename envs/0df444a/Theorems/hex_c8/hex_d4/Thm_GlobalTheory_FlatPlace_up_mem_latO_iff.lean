@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_d4.Thm_GlobalTheory_FlatPlace_up_mem_latO_iff
 -- name    : GlobalTheory.FlatPlace.up_mem_latO_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T20:03:38.896311+00:00
 -- url     : https://prove2.me/theorems/c8d49c5c-e6fc-5f09-a166-6e46275cf3e1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_62.Thm_GlobalTheory_T_existsUnique_linear_lift_of_abelianEndomorphism
 -- name    : GlobalTheory.T.existsUnique_linear_lift_of_abelianEndomorphism
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T21:26:49.134882+00:00
 -- url     : https://prove2.me/theorems/d162caf7-31c6-5fcc-a475-a9f589cacdc2

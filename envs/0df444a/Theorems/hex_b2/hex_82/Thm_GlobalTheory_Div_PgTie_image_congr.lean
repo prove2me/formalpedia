@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_82.Thm_GlobalTheory_Div_PgTie_image_congr
 -- name    : GlobalTheory.Div.PgTie.image_congr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:33:29.628488+00:00
 -- url     : https://prove2.me/theorems/b282ea08-9c7b-538c-a47d-eb8b7a70720d

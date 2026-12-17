@@ -3014,11 +3014,11 @@
 {"parent": "GlobalTheory.PolDeg.NegPrim.lam_inv_inv", "child": "Formalism.MainNotions.WeightFamilies.PacketAlongFamilyInClass.lam", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_3_grp25_k1501", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_3_grp23_k0693", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.PolFan.StarKey.OffCell.off_cell", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_StarDepthToFunNonneg", "via": ["statement"]}
-{"parent": "GlobalTheory.PolFan.StarKey.OffCell.off_cell", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_StarDepthLeOnCentreCellStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.PolFan.StarKey.OffCell.off_cell", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_EllEqOfInRCone", "via": ["statement"]}
-{"parent": "GlobalTheory.PolFan.StarKey.OffCell.off_cell", "child": "ReciprocityTheory.L2DbarEstimates.Y.b", "via": ["statement"]}
-{"parent": "GlobalTheory.PolFan.StarKey.OffCell.off_cell", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_StarSubdivisionEstimateOffCentreCell", "via": ["statement"]}
+{"parent": "GlobalTheory.PolFan.StarKey.OffCell.off_cell", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_StarDepthToFunNonneg", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.PolFan.StarKey.OffCell.off_cell", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_StarDepthLeOnCentreCellStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.PolFan.StarKey.OffCell.off_cell", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_EllEqOfInRCone", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.PolFan.StarKey.OffCell.off_cell", "child": "ReciprocityTheory.L2DbarEstimates.Y.b", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.PolFan.StarKey.OffCell.off_cell", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_StarSubdivisionEstimateOffCentreCell", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_3_grp25_k1736", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "XYSort.RAM.Endpt.main_of_indexed", "child": "XYSortInterfaces", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.PrLevel.diag_props", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_RowGrpEq", "via": ["solution", "statement"]}

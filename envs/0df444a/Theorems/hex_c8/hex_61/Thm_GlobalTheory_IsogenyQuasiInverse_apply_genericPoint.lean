@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_61.Thm_GlobalTheory_IsogenyQuasiInverse_apply_genericPoint
 -- name    : GlobalTheory.IsogenyQuasiInverse.apply_genericPoint
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:21:53.663524+00:00
 -- url     : https://prove2.me/theorems/c861cd71-a353-5a01-8279-fa8f4abe5881

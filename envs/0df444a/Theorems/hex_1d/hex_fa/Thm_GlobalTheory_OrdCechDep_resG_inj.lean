@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_fa.Thm_GlobalTheory_OrdCechDep_resG_inj
 -- name    : GlobalTheory.OrdCechDep.resG_inj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:17:28.710137+00:00
 -- url     : https://prove2.me/theorems/1dfa6955-a9f7-5d3a-bad7-2e3d75a588c8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_39.Thm_GlobalTheory_FormalAlg_appLE_specMap_fromSpec
 -- name    : GlobalTheory.FormalAlg.appLE_specMap_fromSpec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:44:58.28448+00:00
 -- url     : https://prove2.me/theorems/0c394a5b-8b28-5931-b89f-b6adb4260146

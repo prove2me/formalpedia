@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_35.Thm_GlobalTheory_LocM_StepMono_holds_of_isMap
 -- name    : GlobalTheory.LocM.StepMono.holds_of_isMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T20:25:08.218361+00:00
 -- url     : https://prove2.me/theorems/d7359e3f-8f18-5dd4-a761-617aa306e302

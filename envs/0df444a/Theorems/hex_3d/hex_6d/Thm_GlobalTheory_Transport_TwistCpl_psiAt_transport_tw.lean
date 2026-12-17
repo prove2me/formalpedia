@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_6d.Thm_GlobalTheory_Transport_TwistCpl_psiAt_transport_tw
 -- name    : GlobalTheory.Transport.TwistCpl.psiAt_transport_tw
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:00:07.245653+00:00
 -- url     : https://prove2.me/theorems/3d6d801e-41bc-5e97-b214-43b2c9f96463

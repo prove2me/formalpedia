@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_0e.Thm_GlobalTheory_LogKSBal_snd_valR_transl
 -- name    : GlobalTheory.LogKSBal.snd_valR_transl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T21:50:54.160361+00:00
 -- url     : https://prove2.me/theorems/920e0840-c3c7-553b-aba6-2b9a7f9dc505

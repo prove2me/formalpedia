@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_c4.Thm_GlobalTheory_FinDescent_galoisFixed_point_of_finite
 -- name    : GlobalTheory.FinDescent.galoisFixed_point_of_finite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:24:28.316487+00:00
 -- url     : https://prove2.me/theorems/97c4757a-216b-51a7-bc35-233d0d761b6c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_c0.Thm_GlobalTheory_GoodMetric_sum_abs_log_eq_zero_or_ge
 -- name    : GlobalTheory.GoodMetric.sum_abs_log_eq_zero_or_ge
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:17:24.046256+00:00
 -- url     : https://prove2.me/theorems/a3c0a152-1faf-5b70-b1a9-31f666440015

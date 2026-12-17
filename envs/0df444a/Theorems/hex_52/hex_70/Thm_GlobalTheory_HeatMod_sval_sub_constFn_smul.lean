@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_70.Thm_GlobalTheory_HeatMod_sval_sub_constFn_smul
 -- name    : GlobalTheory.HeatMod.sval_sub_constFn_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:09:50.840683+00:00
 -- url     : https://prove2.me/theorems/52707e7b-0f2e-5743-bf39-55567871aafe

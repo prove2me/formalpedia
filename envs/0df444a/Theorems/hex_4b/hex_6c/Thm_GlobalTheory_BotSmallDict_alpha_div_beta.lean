@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_6c.Thm_GlobalTheory_BotSmallDict_alpha_div_beta
 -- name    : GlobalTheory.BotSmallDict.alpha_div_beta
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:29:45.81239+00:00
 -- url     : https://prove2.me/theorems/4b6cf0a4-d532-51cd-a37f-49f2ccb1d771

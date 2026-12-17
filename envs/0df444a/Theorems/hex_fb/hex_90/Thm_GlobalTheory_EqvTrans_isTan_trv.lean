@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_90.Thm_GlobalTheory_EqvTrans_isTan_trv
 -- name    : GlobalTheory.EqvTrans.isTan_trv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:11:04.250577+00:00
 -- url     : https://prove2.me/theorems/fb90dd33-5491-5e03-93be-efe8369c44ba

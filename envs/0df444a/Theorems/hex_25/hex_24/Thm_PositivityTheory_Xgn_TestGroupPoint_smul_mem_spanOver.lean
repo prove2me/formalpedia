@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_24.Thm_PositivityTheory_Xgn_TestGroupPoint_smul_mem_spanOver
 -- name    : PositivityTheory.Xgn.TestGroupPoint.smul_mem_spanOver
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:08:37.048486+00:00
 -- url     : https://prove2.me/theorems/2524f43e-43c9-5934-83bd-51fe98f195ef

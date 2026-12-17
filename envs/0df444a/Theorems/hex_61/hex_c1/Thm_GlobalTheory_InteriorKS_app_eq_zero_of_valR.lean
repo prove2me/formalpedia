@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_c1.Thm_GlobalTheory_InteriorKS_app_eq_zero_of_valR
 -- name    : GlobalTheory.InteriorKS.app_eq_zero_of_valR
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:26:55.29092+00:00
 -- url     : https://prove2.me/theorems/61c11f32-fec1-5f47-bbf1-0f4a3166bc83

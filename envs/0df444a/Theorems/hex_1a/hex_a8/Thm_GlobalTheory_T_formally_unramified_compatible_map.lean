@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_a8.Thm_GlobalTheory_T_formally_unramified_compatible_map
 -- name    : GlobalTheory.T.formally_unramified_compatible_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:48:13.858729+00:00
 -- url     : https://prove2.me/theorems/1aa81f2e-d4bd-5799-9847-7609c094020e

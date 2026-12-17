@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_05.Thm_GlobalTheory_CuspAllEmb_mem_cusp_of_span
 -- name    : GlobalTheory.CuspAllEmb.mem_cusp_of_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T20:18:42.594971+00:00
 -- url     : https://prove2.me/theorems/cb05ad86-6a7b-5843-b343-56423bed3f9e

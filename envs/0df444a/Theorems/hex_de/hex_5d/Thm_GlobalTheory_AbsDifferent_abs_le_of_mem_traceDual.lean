@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_5d.Thm_GlobalTheory_AbsDifferent_abs_le_of_mem_traceDual
 -- name    : GlobalTheory.AbsDifferent.abs_le_of_mem_traceDual
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:32:09.437249+00:00
 -- url     : https://prove2.me/theorems/de5d91ef-21b4-560b-92a7-126153da0823

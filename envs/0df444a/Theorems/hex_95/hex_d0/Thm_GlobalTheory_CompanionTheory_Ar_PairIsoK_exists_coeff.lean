@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_d0.Thm_GlobalTheory_CompanionTheory_Ar_PairIsoK_exists_coeff
 -- name    : GlobalTheory.CompanionTheory.Ar.PairIsoK.exists_coeff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:39:05.982476+00:00
 -- url     : https://prove2.me/theorems/95d0c36a-22fe-50f2-8263-0ed515317a24

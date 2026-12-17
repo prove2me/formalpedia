@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_b6.Thm_GlobalTheory_FlatAnyLevel_princUpTo_of_det
 -- name    : GlobalTheory.FlatAnyLevel.princUpTo_of_det
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:13:03.477478+00:00
 -- url     : https://prove2.me/theorems/11b6e83e-f54d-5031-aead-bbfcaf182899

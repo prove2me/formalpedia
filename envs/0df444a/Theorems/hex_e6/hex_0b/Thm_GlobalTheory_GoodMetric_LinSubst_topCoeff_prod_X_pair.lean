@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_0b.Thm_GlobalTheory_GoodMetric_LinSubst_topCoeff_prod_X_pair
 -- name    : GlobalTheory.GoodMetric.LinSubst.topCoeff_prod_X_pair
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:23:20.102799+00:00
 -- url     : https://prove2.me/theorems/e60b7426-f9ec-554a-bf3a-cc46ad5831da

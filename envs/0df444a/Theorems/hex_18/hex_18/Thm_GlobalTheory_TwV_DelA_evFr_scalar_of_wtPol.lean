@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_18.Thm_GlobalTheory_TwV_DelA_evFr_scalar_of_wtPol
 -- name    : GlobalTheory.TwV.DelA.evFr_scalar_of_wtPol
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:43:55.501704+00:00
 -- url     : https://prove2.me/theorems/18186956-e0c1-5a72-8273-146d39d05940

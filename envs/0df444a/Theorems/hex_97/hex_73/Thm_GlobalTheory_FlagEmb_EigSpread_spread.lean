@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_73.Thm_GlobalTheory_FlagEmb_EigSpread_spread
 -- name    : GlobalTheory.FlagEmb.EigSpread.spread
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T20:10:52.09374+00:00
 -- url     : https://prove2.me/theorems/97734d0f-ac54-5c36-b38c-16cd5081f004

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_ac.Thm_GlobalTheory_T_lenT_zBase_unitE_nCol_bounds
 -- name    : GlobalTheory.T.lenT_zBase_unitE_nCol_bounds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:43:59.70357+00:00
 -- url     : https://prove2.me/theorems/07ac05fc-e4a1-59a3-bbfb-f0680754484d

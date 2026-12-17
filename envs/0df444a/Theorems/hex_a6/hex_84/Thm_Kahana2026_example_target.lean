@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_84.Thm_Kahana2026_example_target
 -- name    : Kahana2026.example_target
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-16T22:28:40.00126+00:00
 -- url     : https://prove2.me/theorems/a684f3dd-d5ce-5797-a1ab-6babafc8a9d3

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_64.Thm_GlobalTheory_T_exponentialKernels_isHolomorphicLatticeFamily
 -- name    : GlobalTheory.T.exponentialKernels_isHolomorphicLatticeFamily
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:42:26.825686+00:00
 -- url     : https://prove2.me/theorems/6d644691-236b-546f-943d-df21a078110f

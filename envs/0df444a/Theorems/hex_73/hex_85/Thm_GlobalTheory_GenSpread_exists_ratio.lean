@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_85.Thm_GlobalTheory_GenSpread_exists_ratio
 -- name    : GlobalTheory.GenSpread.exists_ratio
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:15:25.219479+00:00
 -- url     : https://prove2.me/theorems/73859096-2424-50dd-8cb3-191fcc483b9c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_fd.Thm_GlobalTheory_CompanionTheory_Ar_Num_FamEx_FunPart_lat_eq_span
 -- name    : GlobalTheory.CompanionTheory.Ar.Num.FamEx.FunPart.lat_eq_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:24:10.256405+00:00
 -- url     : https://prove2.me/theorems/9efdb70b-2fd7-5e1a-8a6a-8de90eef19e1

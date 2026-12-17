@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_ad.Thm_GlobalTheory_LineNorm_Add_fromModel_add
 -- name    : GlobalTheory.LineNorm.Add.fromModel_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:28:55.623397+00:00
 -- url     : https://prove2.me/theorems/16ad9f5e-2a00-5299-bc43-9eee8ef9d873

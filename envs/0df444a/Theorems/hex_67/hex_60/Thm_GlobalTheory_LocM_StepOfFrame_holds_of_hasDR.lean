@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_60.Thm_GlobalTheory_LocM_StepOfFrame_holds_of_hasDR
 -- name    : GlobalTheory.LocM.StepOfFrame.holds_of_hasDR
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T20:24:06.526398+00:00
 -- url     : https://prove2.me/theorems/6760fc6c-e236-5167-8ee6-1b896d57cdbb

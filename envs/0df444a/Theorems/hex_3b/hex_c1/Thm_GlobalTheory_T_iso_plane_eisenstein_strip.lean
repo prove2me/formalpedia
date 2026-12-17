@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_c1.Thm_GlobalTheory_T_iso_plane_eisenstein_strip
 -- name    : GlobalTheory.T.iso_plane_eisenstein_strip
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:22:54.676683+00:00
 -- url     : https://prove2.me/theorems/3bc118a9-9a5e-5cd1-a6a7-7125879894fd

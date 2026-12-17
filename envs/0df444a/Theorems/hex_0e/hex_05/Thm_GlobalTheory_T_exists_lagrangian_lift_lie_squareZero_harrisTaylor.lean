@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_05.Thm_GlobalTheory_T_exists_lagrangian_lift_lie_squareZero_harrisTaylor
 -- name    : GlobalTheory.T.exists_lagrangian_lift_lie_squareZero_harrisTaylor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:26:42.240569+00:00
 -- url     : https://prove2.me/theorems/0e05d687-55b3-5744-9787-07b0dfc0656d

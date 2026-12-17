@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_25.Thm_GlobalTheory_CompanionTheory_TrivLoc_Rep_exists_ideal_on_affine
 -- name    : GlobalTheory.CompanionTheory.TrivLoc.Rep.exists_ideal_on_affine
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:28:39.498586+00:00
 -- url     : https://prove2.me/theorems/6425b5ef-4f7b-5f3a-808c-c26ff5118baf

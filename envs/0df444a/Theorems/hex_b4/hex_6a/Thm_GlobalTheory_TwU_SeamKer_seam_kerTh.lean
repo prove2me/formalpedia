@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_6a.Thm_GlobalTheory_TwU_SeamKer_seam_kerTh
 -- name    : GlobalTheory.TwU.SeamKer.seam_kerTh
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:10:00.071647+00:00
 -- url     : https://prove2.me/theorems/b46a2d5c-7cd8-5e18-931c-ea3df1d0758d

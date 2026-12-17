@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_53.Thm_GlobalTheory_CorankOne_exists_modification_subbundle_surface
 -- name    : GlobalTheory.CorankOne.exists_modification_subbundle_surface
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:56:14.433821+00:00
 -- url     : https://prove2.me/theorems/71532177-73a0-5443-b45d-b62524a509b7

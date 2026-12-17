@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_ea.Thm_GlobalTheory_CompanionTheory_Ar_PairIsoK_IsGenericFlag_deg_pos
 -- name    : GlobalTheory.CompanionTheory.Ar.PairIsoK.IsGenericFlag_deg_pos
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:39:05.327+00:00
 -- url     : https://prove2.me/theorems/2bea4251-389a-5dff-ae22-4f209ba00ba2

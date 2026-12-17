@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_9b.Thm_GlobalTheory_T_weight_parameter_size_bounds
 -- name    : GlobalTheory.T.weight_parameter_size_bounds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:14:40.581717+00:00
 -- url     : https://prove2.me/theorems/5d9b0341-e451-55e6-9d80-cdf848e90dad

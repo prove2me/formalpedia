@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_66.Thm_GlobalTheory_T_abelianScheme_differentials_from_globalForms
 -- name    : GlobalTheory.T.abelianScheme_differentials_from_globalForms
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:25:26.302326+00:00
 -- url     : https://prove2.me/theorems/93665d4e-e3b3-52f6-9fd3-68db3d49343c

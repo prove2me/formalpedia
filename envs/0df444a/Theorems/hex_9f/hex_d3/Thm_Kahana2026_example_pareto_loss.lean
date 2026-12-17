@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_d3.Thm_Kahana2026_example_pareto_loss
 -- name    : Kahana2026.example_pareto_loss
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-16T22:30:11.085062+00:00
 -- url     : https://prove2.me/theorems/9fd319b0-fc8e-5a98-a979-e7d0f0b836ea

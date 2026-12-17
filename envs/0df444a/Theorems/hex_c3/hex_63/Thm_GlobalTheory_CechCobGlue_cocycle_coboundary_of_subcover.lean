@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_63.Thm_GlobalTheory_CechCobGlue_cocycle_coboundary_of_subcover
 -- name    : GlobalTheory.CechCobGlue.cocycle_coboundary_of_subcover
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:32:07.510855+00:00
 -- url     : https://prove2.me/theorems/c3631c1b-5307-513a-bc52-1e8c92e2b286

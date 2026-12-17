@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_e0.Thm_GlobalTheory_SkewLevel_kill
 -- name    : GlobalTheory.SkewLevel.kill
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T20:52:19.351217+00:00
 -- url     : https://prove2.me/theorems/cde0c950-affc-5ff1-af86-7675ef0502cd

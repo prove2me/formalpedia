@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_9c.Thm_GlobalTheory_T_jacquetRallis_fourier_matching_of_weil_field
 -- name    : GlobalTheory.T.jacquetRallis_fourier_matching_of_weil_field
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:20:33.508929+00:00
 -- url     : https://prove2.me/theorems/239ca123-b1ce-54b0-aadd-4b930d97c920

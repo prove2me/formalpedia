@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_55.Thm_GlobalTheory_T_exists_arcDatum_recovering_unitaryData_completeDVR
 -- name    : GlobalTheory.T.exists_arcDatum_recovering_unitaryData_completeDVR
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:01:50.353485+00:00
 -- url     : https://prove2.me/theorems/6f55a479-bf68-53d2-ae1c-6dd228522fef

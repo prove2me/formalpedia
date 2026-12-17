@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_83.Thm_GlobalTheory_ConnUnit_rsT_pullU_val
 -- name    : GlobalTheory.ConnUnit.rsT_pullU_val
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:39:13.637173+00:00
 -- url     : https://prove2.me/theorems/9f83e724-b0da-53a6-abd3-02fef5e56899

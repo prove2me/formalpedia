@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_c5.Thm_GlobalTheory_T_mumfordBundleIso_comp_values_mul
 -- name    : GlobalTheory.T.mumfordBundleIso_comp_values_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:28:24.597959+00:00
 -- url     : https://prove2.me/theorems/a2c578b2-0d66-58d7-9750-22ef4b9da19d

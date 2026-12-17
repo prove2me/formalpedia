@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_ec.Thm_GlobalTheory_ShFam_ToroidalCompactificationData_wt_eq_zero
 -- name    : GlobalTheory.ShFam.ToroidalCompactificationData.wt_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T20:48:26.126182+00:00
 -- url     : https://prove2.me/theorems/f4ecd744-0aa7-546e-9a4d-14abb5091f6a

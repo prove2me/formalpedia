@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_65.Thm_GlobalTheory_FlagPlucker_Sep_valF_plkLoc
 -- name    : GlobalTheory.FlagPlucker.Sep.valF_plkLoc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:14:20.705524+00:00
 -- url     : https://prove2.me/theorems/4f65f3b3-e8f9-5285-960f-18a55ce35cee

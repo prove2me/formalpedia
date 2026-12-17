@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_6f.Thm_GlobalTheory_VarFlag_snc_genBdIdeal_of_snc_boundary
 -- name    : GlobalTheory.VarFlag.snc_genBdIdeal_of_snc_boundary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T20:06:41.078485+00:00
 -- url     : https://prove2.me/theorems/ca6f66f8-56a7-5705-84ed-0523ef0ddcd2

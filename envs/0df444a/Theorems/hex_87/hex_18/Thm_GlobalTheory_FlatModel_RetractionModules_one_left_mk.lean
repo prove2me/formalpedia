@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_18.Thm_GlobalTheory_FlatModel_RetractionModules_one_left_mk
 -- name    : GlobalTheory.FlatModel.RetractionModules.one_left_mk
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:42:41.444601+00:00
 -- url     : https://prove2.me/theorems/8718fe52-6094-5fe6-b6d3-72188e685a08

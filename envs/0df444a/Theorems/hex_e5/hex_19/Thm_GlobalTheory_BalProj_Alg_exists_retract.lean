@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_19.Thm_GlobalTheory_BalProj_Alg_exists_retract
 -- name    : GlobalTheory.BalProj.Alg.exists_retract
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:32:11.280812+00:00
 -- url     : https://prove2.me/theorems/e519bae2-f225-593b-bfed-58948dd4c8e4

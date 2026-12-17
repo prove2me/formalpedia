@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_77.Thm_GlobalTheory_BalProjOpen_eigSp_eq_range
 -- name    : GlobalTheory.BalProjOpen.eigSp_eq_range
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:28:09.473456+00:00
 -- url     : https://prove2.me/theorems/eb775a8c-442f-52fc-9183-14f7ff758658

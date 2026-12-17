@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_12.Thm_GlobalTheory_GenFrame_detOm_frame_gen
 -- name    : GlobalTheory.GenFrame.detOm_frame_gen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T21:00:24.637627+00:00
 -- url     : https://prove2.me/theorems/ed126930-3958-5ce5-b4aa-f1fa3c9034c7

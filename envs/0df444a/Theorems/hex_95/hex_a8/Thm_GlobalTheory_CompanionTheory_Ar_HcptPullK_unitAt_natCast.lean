@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_a8.Thm_GlobalTheory_CompanionTheory_Ar_HcptPullK_unitAt_natCast
 -- name    : GlobalTheory.CompanionTheory.Ar.HcptPullK.unitAt_natCast
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:11:39.040184+00:00
 -- url     : https://prove2.me/theorems/95a8e8fe-e6f9-51f1-8288-5ad04c40d63c

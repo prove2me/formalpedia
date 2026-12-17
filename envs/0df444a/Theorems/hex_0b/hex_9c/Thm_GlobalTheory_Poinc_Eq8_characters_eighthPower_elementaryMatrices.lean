@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_9c.Thm_GlobalTheory_Poinc_Eq8_characters_eighthPower_elementaryMatrices
 -- name    : GlobalTheory.Poinc.Eq8.characters_eighthPower_elementaryMatrices
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:14:41.821268+00:00
 -- url     : https://prove2.me/theorems/0b9c28e0-b8ee-5767-ac8a-80da4597f75e

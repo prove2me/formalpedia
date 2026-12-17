@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_a7.Thm_GlobalTheory_BigOn_Exp_realBase_le
 -- name    : GlobalTheory.BigOn.Exp.realBase_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:59:16.929483+00:00
 -- url     : https://prove2.me/theorems/3fa785a4-5416-5056-a5ba-f2c189cedc67

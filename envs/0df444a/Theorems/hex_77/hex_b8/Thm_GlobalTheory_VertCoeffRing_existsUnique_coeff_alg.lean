@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_b8.Thm_GlobalTheory_VertCoeffRing_existsUnique_coeff_alg
 -- name    : GlobalTheory.VertCoeffRing.existsUnique_coeff_alg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:12:03.385748+00:00
 -- url     : https://prove2.me/theorems/77b8c87d-e44d-558b-ac74-38f82a725293

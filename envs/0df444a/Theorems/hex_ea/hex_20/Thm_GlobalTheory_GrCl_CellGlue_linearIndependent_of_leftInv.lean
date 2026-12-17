@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_20.Thm_GlobalTheory_GrCl_CellGlue_linearIndependent_of_leftInv
 -- name    : GlobalTheory.GrCl.CellGlue.linearIndependent_of_leftInv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:18:27.465227+00:00
 -- url     : https://prove2.me/theorems/ea2006f4-3884-53d3-a87b-648a8e85d76f

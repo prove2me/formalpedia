@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_e1.Thm_GlobalTheory_TwistedRatBase_twistedRational_of_rayField
 -- name    : GlobalTheory.TwistedRatBase.twistedRational_of_rayField
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T09:32:07.096855+00:00
 -- url     : https://prove2.me/theorems/0ee1dcd0-b5e2-5431-876e-8843ea5f9492

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_79.Thm_GlobalTheory_T_dvr_lift_etale_stalk
 -- name    : GlobalTheory.T.dvr_lift_etale_stalk
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:52:03.667365+00:00
 -- url     : https://prove2.me/theorems/3c79ac53-01e4-523b-951a-0334f0863fc6

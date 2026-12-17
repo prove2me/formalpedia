@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_f2.Thm_WhitneyEmbedding_exists_generic_linear_self_transverse_immersion
 -- name    : WhitneyEmbedding.exists_generic_linear_self_transverse_immersion
--- status  : Open
+-- status  : Proved
 -- author  : @wojtek_politarczyk
 -- created : 2026-12-16T21:23:51.537966+00:00
 -- url     : https://prove2.me/theorems/46f25c0c-a9fc-5bdc-9f60-0db2c20aa38f

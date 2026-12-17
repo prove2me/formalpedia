@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_22.Thm_GlobalTheory_BalProj_Alg_trace_sand
 -- name    : GlobalTheory.BalProj.Alg.trace_sand
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:30:36.189349+00:00
 -- url     : https://prove2.me/theorems/47221583-e95d-5cbc-b4eb-6e6a035e5d09

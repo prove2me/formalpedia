@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_da.Thm_GlobalTheory_Cartier_PullCount_mem_sections_mul_co
 -- name    : GlobalTheory.Cartier.PullCount.mem_sections_mul_co
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T21:32:39.540014+00:00
 -- url     : https://prove2.me/theorems/dbda5d21-1f25-5770-a104-101b92c09d11

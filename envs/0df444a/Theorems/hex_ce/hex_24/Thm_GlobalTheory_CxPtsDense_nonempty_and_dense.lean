@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_24.Thm_GlobalTheory_CxPtsDense_nonempty_and_dense
 -- name    : GlobalTheory.CxPtsDense.nonempty_and_dense
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:27:44.226544+00:00
 -- url     : https://prove2.me/theorems/ce241dfe-9cad-510f-a278-2853008c0cb3

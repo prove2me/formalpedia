@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_56.Thm_GlobalTheory_EpsThick_existsUnique_add_eps_mul_of_field
 -- name    : GlobalTheory.EpsThick.existsUnique_add_eps_mul_of_field
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:43:42.437891+00:00
 -- url     : https://prove2.me/theorems/a3566052-118f-5c45-b7fb-c904b10889f9

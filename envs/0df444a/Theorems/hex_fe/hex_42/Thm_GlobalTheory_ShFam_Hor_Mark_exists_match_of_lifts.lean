@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_42.Thm_GlobalTheory_ShFam_Hor_Mark_exists_match_of_lifts
 -- name    : GlobalTheory.ShFam.Hor.Mark.exists_match_of_lifts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T20:06:29.487369+00:00
 -- url     : https://prove2.me/theorems/fe424ddd-69c1-580c-bd4f-009f4ba594aa

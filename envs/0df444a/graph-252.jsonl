@@ -94997,31 +94997,31 @@
 {"parent": "GlobalTheory.SplitDec.IntM.inv", "child": "Formalism.MainNotions.GL3Columns.IsRatU.inv", "via": ["statement"]}
 {"parent": "GlobalTheory.SplitDec.IntM.inv", "child": "Development_AbelianVarietyTheory_Proofs_SiegelThetaTransformation_ExistsSplitIdempotentsOfRelTraceOneModTwo", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.SplitDec.IntM.inv", "child": "Formalism.L2.Host.HChar.IsUnitary.inv", "via": ["statement"]}
-{"parent": "GlobalTheory.T.referenceTuple_lifts_equivariant_rootOfUnity", "child": "GlobalTheory.RestrMeas.IsHaarProd.map", "via": ["statement"]}
-{"parent": "GlobalTheory.T.referenceTuple_lifts_equivariant_rootOfUnity", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_GenReads", "via": ["statement"]}
-{"parent": "GlobalTheory.T.referenceTuple_lifts_equivariant_rootOfUnity", "child": "Development_AbelianVarietyTheory_Definitions_NonGaloisDescent_ConjTupRefl", "via": ["statement"]}
-{"parent": "GlobalTheory.T.referenceTuple_lifts_equivariant_rootOfUnity", "child": "GlobalTheory.Serre.IsLinearPullback.id", "via": ["statement"]}
-{"parent": "GlobalTheory.T.referenceTuple_lifts_equivariant_rootOfUnity", "child": "P2M_GlobalTheory_UnipotentInvariant_BiInvariant_what__0c48a7516dd9", "via": ["statement"]}
-{"parent": "GlobalTheory.T.referenceTuple_lifts_equivariant_rootOfUnity", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_ReferenceTupleLiftsEquivariantRootOfUnityStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.T.referenceTuple_lifts_equivariant_rootOfUnity", "child": "P2M_GlobalTheory_SW_RecSum_what__64d88fdf33d4", "via": ["statement"]}
-{"parent": "GlobalTheory.T.referenceTuple_lifts_equivariant_rootOfUnity", "child": "GlobalTheory.ThetaAffineGlue.IsMap.id", "via": ["statement"]}
-{"parent": "GlobalTheory.T.referenceTuple_lifts_equivariant_rootOfUnity", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_OneMapOfOfExtends", "via": ["statement"]}
-{"parent": "GlobalTheory.T.referenceTuple_lifts_equivariant_rootOfUnity", "child": "Formalism.IndefR.FWT.IsChosenExtremalVector.io", "via": ["statement"]}
-{"parent": "GlobalTheory.T.referenceTuple_lifts_equivariant_rootOfUnity", "child": "GlobalTheory.Specialise.Specializes.map", "via": ["statement"]}
-{"parent": "GlobalTheory.T.referenceTuple_lifts_equivariant_rootOfUnity", "child": "GlobalTheory.FormalIsogeny.FiniteReduction.map", "via": ["statement"]}
-{"parent": "GlobalTheory.T.referenceTuple_lifts_equivariant_rootOfUnity", "child": "GlobalTheory.SS.FrobLB.Fix.id", "via": ["statement"]}
-{"parent": "GlobalTheory.T.referenceTuple_lifts_equivariant_rootOfUnity", "child": "Development_AbelianVarietyTheory_Definitions_ThetaValues_ExistsRootNotMem", "via": ["statement"]}
-{"parent": "GlobalTheory.T.referenceTuple_lifts_equivariant_rootOfUnity", "child": "GlobalTheory.SqZero.UnitInChart.map", "via": ["statement"]}
-{"parent": "GlobalTheory.T.referenceTuple_lifts_equivariant_rootOfUnity", "child": "GlobalTheory.Phase.IsMu.ph", "via": ["statement"]}
-{"parent": "GlobalTheory.T.referenceTuple_lifts_equivariant_rootOfUnity", "child": "GlobalTheory.KeyRoot.IsVal.map", "via": ["statement"]}
-{"parent": "GlobalTheory.T.referenceTuple_lifts_equivariant_rootOfUnity", "child": "Formalism.BasicNotions.D7.NuFull.rank", "via": ["statement"]}
-{"parent": "GlobalTheory.T.referenceTuple_lifts_equivariant_rootOfUnity", "child": "Formalism.MainNotions.Lnk.Mod.hf", "via": ["statement"]}
-{"parent": "GlobalTheory.T.referenceTuple_lifts_equivariant_rootOfUnity", "child": "GlobalTheory.IsGradedMap.id", "via": ["statement"]}
-{"parent": "GlobalTheory.T.referenceTuple_lifts_equivariant_rootOfUnity", "child": "Formalism_SharpRestriction_Divisibility_GeneratorPowers_ThExprUniqOfChartIndep2", "via": ["statement"]}
-{"parent": "GlobalTheory.T.referenceTuple_lifts_equivariant_rootOfUnity", "child": "GlobalTheory.KeyRoot.IsValAt.map", "via": ["statement"]}
-{"parent": "GlobalTheory.T.referenceTuple_lifts_equivariant_rootOfUnity", "child": "GlobalTheory.SegreCoord.RankOne.map", "via": ["statement"]}
-{"parent": "GlobalTheory.T.referenceTuple_lifts_equivariant_rootOfUnity", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_ReferenceTupleLiftsEquivariantRootOfUnity", "via": ["statement"]}
-{"parent": "GlobalTheory.T.referenceTuple_lifts_equivariant_rootOfUnity", "child": "ReciprocityTheory.MultiplicativeHeights.Closed.rank", "via": ["statement"]}
+{"parent": "GlobalTheory.T.referenceTuple_lifts_equivariant_rootOfUnity", "child": "GlobalTheory.RestrMeas.IsHaarProd.map", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.referenceTuple_lifts_equivariant_rootOfUnity", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_GenReads", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.referenceTuple_lifts_equivariant_rootOfUnity", "child": "Development_AbelianVarietyTheory_Definitions_NonGaloisDescent_ConjTupRefl", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.referenceTuple_lifts_equivariant_rootOfUnity", "child": "GlobalTheory.Serre.IsLinearPullback.id", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.referenceTuple_lifts_equivariant_rootOfUnity", "child": "P2M_GlobalTheory_UnipotentInvariant_BiInvariant_what__0c48a7516dd9", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.referenceTuple_lifts_equivariant_rootOfUnity", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_ReferenceTupleLiftsEquivariantRootOfUnityStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.referenceTuple_lifts_equivariant_rootOfUnity", "child": "P2M_GlobalTheory_SW_RecSum_what__64d88fdf33d4", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.referenceTuple_lifts_equivariant_rootOfUnity", "child": "GlobalTheory.ThetaAffineGlue.IsMap.id", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.referenceTuple_lifts_equivariant_rootOfUnity", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_OneMapOfOfExtends", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.referenceTuple_lifts_equivariant_rootOfUnity", "child": "Formalism.IndefR.FWT.IsChosenExtremalVector.io", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.referenceTuple_lifts_equivariant_rootOfUnity", "child": "GlobalTheory.Specialise.Specializes.map", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.referenceTuple_lifts_equivariant_rootOfUnity", "child": "GlobalTheory.FormalIsogeny.FiniteReduction.map", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.referenceTuple_lifts_equivariant_rootOfUnity", "child": "GlobalTheory.SS.FrobLB.Fix.id", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.referenceTuple_lifts_equivariant_rootOfUnity", "child": "Development_AbelianVarietyTheory_Definitions_ThetaValues_ExistsRootNotMem", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.referenceTuple_lifts_equivariant_rootOfUnity", "child": "GlobalTheory.SqZero.UnitInChart.map", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.referenceTuple_lifts_equivariant_rootOfUnity", "child": "GlobalTheory.Phase.IsMu.ph", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.referenceTuple_lifts_equivariant_rootOfUnity", "child": "GlobalTheory.KeyRoot.IsVal.map", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.referenceTuple_lifts_equivariant_rootOfUnity", "child": "Formalism.BasicNotions.D7.NuFull.rank", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.referenceTuple_lifts_equivariant_rootOfUnity", "child": "Formalism.MainNotions.Lnk.Mod.hf", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.referenceTuple_lifts_equivariant_rootOfUnity", "child": "GlobalTheory.IsGradedMap.id", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.referenceTuple_lifts_equivariant_rootOfUnity", "child": "Formalism_SharpRestriction_Divisibility_GeneratorPowers_ThExprUniqOfChartIndep2", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.referenceTuple_lifts_equivariant_rootOfUnity", "child": "GlobalTheory.KeyRoot.IsValAt.map", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.referenceTuple_lifts_equivariant_rootOfUnity", "child": "GlobalTheory.SegreCoord.RankOne.map", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.referenceTuple_lifts_equivariant_rootOfUnity", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_ReferenceTupleLiftsEquivariantRootOfUnity", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.referenceTuple_lifts_equivariant_rootOfUnity", "child": "ReciprocityTheory.MultiplicativeHeights.Closed.rank", "via": ["solution", "statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsFormsMapOfDividedPowerDerivationStatement", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsFormsMapOfDividedPowerDerivation", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsFormsMapOfDividedPowerDerivationStatement", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_DivPowerCompatTwoFormDerivativeCompOneForm", "via": ["statement"]}
 {"parent": "Development_AutomorphicArithmetic_ThetaCorrespondence_ThetaPairLifts_ThirdPlaceSeries_ScalarOfReading", "child": "Development_AutomorphicArithmetic_ThetaCorrespondence_ThetaPairLifts_ThirdPlaceSeries_CohomologicalCsdTempered", "via": ["statement"]}

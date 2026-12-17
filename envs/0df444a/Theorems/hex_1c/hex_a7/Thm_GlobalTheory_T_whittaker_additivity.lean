@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_a7.Thm_GlobalTheory_T_whittaker_additivity
 -- name    : GlobalTheory.T.whittaker_additivity
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T05:50:14.834652+00:00
 -- url     : https://prove2.me/theorems/1ca76230-2565-55bb-a8e5-2544bc6c84c6

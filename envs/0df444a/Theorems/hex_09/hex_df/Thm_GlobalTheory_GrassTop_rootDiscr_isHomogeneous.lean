@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_df.Thm_GlobalTheory_GrassTop_rootDiscr_isHomogeneous
 -- name    : GlobalTheory.GrassTop.rootDiscr_isHomogeneous
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:44:11.293312+00:00
 -- url     : https://prove2.me/theorems/09df76a8-f39e-5b14-a9ba-27dae4ff2fc6

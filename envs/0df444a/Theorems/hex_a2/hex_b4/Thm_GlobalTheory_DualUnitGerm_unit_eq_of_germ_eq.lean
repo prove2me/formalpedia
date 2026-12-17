@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_b4.Thm_GlobalTheory_DualUnitGerm_unit_eq_of_germ_eq
 -- name    : GlobalTheory.DualUnitGerm.unit_eq_of_germ_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:05:59.596285+00:00
 -- url     : https://prove2.me/theorems/a2b4178d-7d71-5d6a-bcdc-fef8693327e9

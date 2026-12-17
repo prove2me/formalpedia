@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_a8.Thm_GlobalTheory_BaseChain_linkOnto_of_ontoAll
 -- name    : GlobalTheory.BaseChain.linkOnto_of_ontoAll
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T05:11:25.300483+00:00
 -- url     : https://prove2.me/theorems/35a802df-f30d-5575-a5bf-d874f2a045c8

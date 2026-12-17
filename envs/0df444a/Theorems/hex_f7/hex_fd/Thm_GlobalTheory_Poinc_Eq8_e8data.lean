@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_fd.Thm_GlobalTheory_Poinc_Eq8_e8data
 -- name    : GlobalTheory.Poinc.Eq8.e8data
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T09:47:24.792491+00:00
 -- url     : https://prove2.me/theorems/f7fd461c-c51b-5328-87f3-501383e65888

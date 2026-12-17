@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_6e.Thm_GlobalTheory_CompanionTheory_Ar_PairIsoK_spMap_inj
 -- name    : GlobalTheory.CompanionTheory.Ar.PairIsoK.spMap_inj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:40:25.300478+00:00
 -- url     : https://prove2.me/theorems/fd6e7427-1036-5bf6-8d22-6773ecea5d08

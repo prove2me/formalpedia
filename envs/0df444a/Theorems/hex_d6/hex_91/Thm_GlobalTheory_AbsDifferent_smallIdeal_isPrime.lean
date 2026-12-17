@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_91.Thm_GlobalTheory_AbsDifferent_smallIdeal_isPrime
 -- name    : GlobalTheory.AbsDifferent.smallIdeal_isPrime
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:30:02.11767+00:00
 -- url     : https://prove2.me/theorems/d6912c75-1b09-5e69-a82d-2c415088d6dc

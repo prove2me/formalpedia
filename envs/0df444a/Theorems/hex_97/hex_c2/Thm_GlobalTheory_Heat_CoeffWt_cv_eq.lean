@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_c2.Thm_GlobalTheory_Heat_CoeffWt_cv_eq
 -- name    : GlobalTheory.Heat.CoeffWt.cv_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:26:29.125483+00:00
 -- url     : https://prove2.me/theorems/97c20bf4-1bf4-560a-977d-61414f4a7109

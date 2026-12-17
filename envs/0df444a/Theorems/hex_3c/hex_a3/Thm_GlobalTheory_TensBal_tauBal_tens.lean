@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_a3.Thm_GlobalTheory_TensBal_tauBal_tens
 -- name    : GlobalTheory.TensBal.tauBal_tens
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-14T05:40:09.937157+00:00
 -- url     : https://prove2.me/theorems/3ca359f6-8b39-59f5-81c4-1e393442e6ee

@@ -67005,7 +67005,7 @@
 {"parent": "Moise.manifoldBoundary_chart_invariant", "child": "Moise_Ch0_Ch1_Extra", "via": ["statement"]}
 {"parent": "Moise.polygonal_jordan_curve", "child": "Moise_EuclideanComplex", "via": ["solution", "statement"]}
 {"parent": "Moise.polygonal_schoenflies_2d", "child": "Moise_EuclideanComplex", "via": ["solution", "statement"]}
-{"parent": "Moise.polygonal_schoenflies_2d_disk", "child": "Moise_EuclideanComplex", "via": ["statement"]}
+{"parent": "Moise.polygonal_schoenflies_2d_disk", "child": "Moise_EuclideanComplex", "via": ["solution", "statement"]}
 {"parent": "Moise.simplicialMap_continuous", "child": "Moise_EuclideanComplex", "via": ["solution", "statement"]}
 {"parent": "Moise_Ch0_Ch1_Extra", "child": "Moise_EuclideanComplex", "via": ["statement"]}
 {"parent": "MomentAmbiguitySecretary.Secretary.Supplement.binary_all_moments", "child": "MomentAmbiguitySecretary_Secretary_Supplement_Binary", "via": ["statement"]}

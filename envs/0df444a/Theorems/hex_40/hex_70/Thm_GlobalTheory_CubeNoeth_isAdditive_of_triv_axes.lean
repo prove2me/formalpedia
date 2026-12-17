@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_70.Thm_GlobalTheory_CubeNoeth_isAdditive_of_triv_axes
 -- name    : GlobalTheory.CubeNoeth.isAdditive_of_triv_axes
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T21:46:53.888913+00:00
 -- url     : https://prove2.me/theorems/40702491-82f3-5545-855f-2141c367cb83

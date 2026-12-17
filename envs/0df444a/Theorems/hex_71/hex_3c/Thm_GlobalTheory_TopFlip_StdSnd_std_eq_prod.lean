@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_3c.Thm_GlobalTheory_TopFlip_StdSnd_std_eq_prod
 -- name    : GlobalTheory.TopFlip.StdSnd.std_eq_prod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:39:43.021017+00:00
 -- url     : https://prove2.me/theorems/713ca89d-1ce0-55c0-a47b-8f57154d6745

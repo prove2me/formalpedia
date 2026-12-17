@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_dd.Thm_GlobalTheory_T_componentDegrees_sum_le_total_degree
 -- name    : GlobalTheory.T.componentDegrees_sum_le_total_degree
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:56:17.420502+00:00
 -- url     : https://prove2.me/theorems/51dd51b4-fc61-56d0-8d74-3971614d0ef4

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_8c.Thm_GlobalTheory_T_translatedUniformisationBundle_even_closedFibreTorus
 -- name    : GlobalTheory.T.translatedUniformisationBundle_even_closedFibreTorus
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:56:11.836562+00:00
 -- url     : https://prove2.me/theorems/738c2016-1554-5ce0-b555-292a16f77b5a

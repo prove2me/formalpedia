@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_10.Thm_GlobalTheory_DoublingFrame_contDiffAt_comp
 -- name    : GlobalTheory.DoublingFrame.contDiffAt_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:38:29.762486+00:00
 -- url     : https://prove2.me/theorems/c0106378-bd12-507b-a39e-0f9fd1d98ba4

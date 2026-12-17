@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_11.Thm_GlobalTheory_T_period_transformation_unitary
 -- name    : GlobalTheory.T.period_transformation_unitary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:40:45.608492+00:00
 -- url     : https://prove2.me/theorems/74116a3f-3a49-5325-89ce-2d1cd6011121

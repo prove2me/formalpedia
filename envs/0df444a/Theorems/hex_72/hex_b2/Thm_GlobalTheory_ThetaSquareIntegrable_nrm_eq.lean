@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_b2.Thm_GlobalTheory_ThetaSquareIntegrable_nrm_eq
 -- name    : GlobalTheory.ThetaSquareIntegrable.nrm_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:32:00.216632+00:00
 -- url     : https://prove2.me/theorems/72b20c4c-c125-5b7d-b89e-5f5e2b108d05

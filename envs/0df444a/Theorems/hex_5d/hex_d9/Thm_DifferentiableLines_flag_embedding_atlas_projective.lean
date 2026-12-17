@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_d9.Thm_DifferentiableLines_flag_embedding_atlas_projective
 -- name    : DifferentiableLines.flag_embedding_atlas_projective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T20:51:16.868701+00:00
 -- url     : https://prove2.me/theorems/5dd99e41-c3d9-537b-b709-97c9e4c988f5

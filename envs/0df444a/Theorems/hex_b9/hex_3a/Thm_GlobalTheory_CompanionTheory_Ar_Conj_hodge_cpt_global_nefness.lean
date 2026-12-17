@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_3a.Thm_GlobalTheory_CompanionTheory_Ar_Conj_hodge_cpt_global_nefness
 -- name    : GlobalTheory.CompanionTheory.Ar.Conj.hodge_cpt_global_nefness
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T20:55:27.255555+00:00
 -- url     : https://prove2.me/theorems/b93a428c-8fb9-5179-98d2-6b473466fe5c

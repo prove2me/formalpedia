@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_35.Thm_DifferentiableLines_FlagIso_initSpan_eq_of_tri
 -- name    : DifferentiableLines.FlagIso.initSpan_eq_of_tri
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:33:39.597604+00:00
 -- url     : https://prove2.me/theorems/c0354495-0f6b-511b-a4bc-0739a36b5afb

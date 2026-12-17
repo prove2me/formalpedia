@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_34.Thm_GlobalTheory_ThK_DescB_LevRatInv_inv_alphaSpan
 -- name    : GlobalTheory.ThK.DescB.LevRatInv.inv_alphaSpan
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:41:16.275363+00:00
 -- url     : https://prove2.me/theorems/df343cf3-230d-5a8c-861b-f08e309fa687

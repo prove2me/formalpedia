@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_9f.Thm_GlobalTheory_T_exists_affine_stable_tangent_basis
 -- name    : GlobalTheory.T.exists_affine_stable_tangent_basis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:49:37.409995+00:00
 -- url     : https://prove2.me/theorems/389f610c-5891-528d-8e92-de763d273f0b

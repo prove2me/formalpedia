@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_3f.Thm_GlobalTheory_T_readsAt_of_smallAt
 -- name    : GlobalTheory.T.readsAt_of_smallAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:16:34.014887+00:00
 -- url     : https://prove2.me/theorems/e83fc09e-5ee7-57d4-ab2b-c8b6d790543a

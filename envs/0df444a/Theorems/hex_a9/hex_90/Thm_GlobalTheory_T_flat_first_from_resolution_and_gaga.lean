@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_90.Thm_GlobalTheory_T_flat_first_from_resolution_and_gaga
 -- name    : GlobalTheory.T.flat_first_from_resolution_and_gaga
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:29:54.775212+00:00
 -- url     : https://prove2.me/theorems/a9905c4c-02b3-51b7-ad93-34cec5a5402c

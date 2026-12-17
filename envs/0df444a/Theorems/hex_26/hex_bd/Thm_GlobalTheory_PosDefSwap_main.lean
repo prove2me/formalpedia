@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_bd.Thm_GlobalTheory_PosDefSwap_main
 -- name    : GlobalTheory.PosDefSwap.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:17:27.595561+00:00
 -- url     : https://prove2.me/theorems/26bdc0a3-4edf-5c67-a17d-97d34da39f18

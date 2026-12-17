@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_1f.Thm_GlobalTheory_T_exists_descent_data_chain
 -- name    : GlobalTheory.T.exists_descent_data_chain
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:13:18.653016+00:00
 -- url     : https://prove2.me/theorems/7e1fbe10-291b-546c-bd48-0821033a332d

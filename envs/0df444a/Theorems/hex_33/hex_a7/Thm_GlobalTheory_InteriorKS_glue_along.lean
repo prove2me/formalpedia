@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_a7.Thm_GlobalTheory_InteriorKS_glue_along
 -- name    : GlobalTheory.InteriorKS.glue_along
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:18:34.444481+00:00
 -- url     : https://prove2.me/theorems/33a74386-ea2d-55c8-8270-aaa90ca00adf

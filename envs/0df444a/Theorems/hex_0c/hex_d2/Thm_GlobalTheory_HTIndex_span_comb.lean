@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_d2.Thm_GlobalTheory_HTIndex_span_comb
 -- name    : GlobalTheory.HTIndex.span_comb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:19:55.826499+00:00
 -- url     : https://prove2.me/theorems/0cd205e2-4b82-5d80-a572-fcef94415828

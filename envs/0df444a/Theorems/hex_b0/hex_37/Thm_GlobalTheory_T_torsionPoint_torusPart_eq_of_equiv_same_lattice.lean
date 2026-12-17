@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_37.Thm_GlobalTheory_T_torsionPoint_torusPart_eq_of_equiv_same_lattice
 -- name    : GlobalTheory.T.torsionPoint_torusPart_eq_of_equiv_same_lattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T21:47:22.422254+00:00
 -- url     : https://prove2.me/theorems/b0375a62-8cb3-568c-81a9-bf7a9630ea48

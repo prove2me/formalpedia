@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_c8.Thm_QAlgorithms_Papers_Independent_Gap48_P07_logarithm_domain_rates
 -- name    : QAlgorithms.Papers.Independent.Gap48.P07.logarithm_domain_rates
--- status  : Open
+-- status  : Proved
 -- author  : @Goku
 -- created : 2026-10-21T21:25:28.744035+00:00
 -- url     : https://prove2.me/theorems/90c8d67d-cb95-4f58-a524-bb0aa01ffc08

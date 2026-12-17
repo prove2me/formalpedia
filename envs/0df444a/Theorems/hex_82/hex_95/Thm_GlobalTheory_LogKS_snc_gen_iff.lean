@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_95.Thm_GlobalTheory_LogKS_snc_gen_iff
 -- name    : GlobalTheory.LogKS.snc_gen_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T20:38:58.659693+00:00
 -- url     : https://prove2.me/theorems/8295388f-3bb0-5d73-b935-3e980dfc868c

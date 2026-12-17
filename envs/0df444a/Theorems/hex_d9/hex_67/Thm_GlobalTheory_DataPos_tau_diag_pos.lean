@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_67.Thm_GlobalTheory_DataPos_tau_diag_pos
 -- name    : GlobalTheory.DataPos.tau_diag_pos
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T21:28:03.176471+00:00
 -- url     : https://prove2.me/theorems/d967bd06-1aaa-59f6-8871-7ab0065fd883

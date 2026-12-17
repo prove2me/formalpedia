@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_f9.Thm_GlobalTheory_BalProjOpen_finrank_range_eq_trace
 -- name    : GlobalTheory.BalProjOpen.finrank_range_eq_trace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:29:07.819724+00:00
 -- url     : https://prove2.me/theorems/20f9ca79-5704-5623-b452-df11a18eb876

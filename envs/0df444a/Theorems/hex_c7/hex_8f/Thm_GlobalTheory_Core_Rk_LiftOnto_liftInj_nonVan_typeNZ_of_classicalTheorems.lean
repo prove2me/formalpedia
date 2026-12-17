@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_8f.Thm_GlobalTheory_Core_Rk_LiftOnto_liftInj_nonVan_typeNZ_of_classicalTheorems
 -- name    : GlobalTheory.Core.Rk.LiftOnto.liftInj_nonVan_typeNZ_of_classicalTheorems
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:41:08.012065+00:00
 -- url     : https://prove2.me/theorems/c78f457d-8b35-52d3-9366-b0b0b168571c

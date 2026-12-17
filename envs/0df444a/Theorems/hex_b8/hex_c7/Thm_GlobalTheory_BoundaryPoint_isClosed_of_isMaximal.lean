@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_c7.Thm_GlobalTheory_BoundaryPoint_isClosed_of_isMaximal
 -- name    : GlobalTheory.BoundaryPoint.isClosed_of_isMaximal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:32:27.641385+00:00
 -- url     : https://prove2.me/theorems/b8c71926-e29a-53b2-8255-4a8b5bb98e8f

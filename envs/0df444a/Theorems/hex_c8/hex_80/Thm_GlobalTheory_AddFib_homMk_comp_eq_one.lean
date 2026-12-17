@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_80.Thm_GlobalTheory_AddFib_homMk_comp_eq_one
 -- name    : GlobalTheory.AddFib.homMk_comp_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:39:00.120129+00:00
 -- url     : https://prove2.me/theorems/c8806605-30f6-5eac-9ca2-dee67cbdd3ca

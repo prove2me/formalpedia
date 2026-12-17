@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_1e.Thm_GlobalTheory_T_om_finPlace_mem_socleOver_polData
 -- name    : GlobalTheory.T.om_finPlace_mem_socleOver_polData
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:02:09.78272+00:00
 -- url     : https://prove2.me/theorems/991e04fd-c0e7-5ab4-8602-1cad5d00ff46

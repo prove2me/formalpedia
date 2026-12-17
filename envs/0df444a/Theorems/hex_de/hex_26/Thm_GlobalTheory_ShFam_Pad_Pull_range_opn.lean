@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_26.Thm_GlobalTheory_ShFam_Pad_Pull_range_opn
 -- name    : GlobalTheory.ShFam.Pad.Pull.range_opn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:18:59.26593+00:00
 -- url     : https://prove2.me/theorems/de26ff9c-c4dc-5659-a5f7-628f55a97881

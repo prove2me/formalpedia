@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_c2.Thm_GlobalTheory_Heat_LiePush_isInv_pbT
 -- name    : GlobalTheory.Heat.LiePush.isInv_pbT
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:41:01.931668+00:00
 -- url     : https://prove2.me/theorems/86c21810-0750-5b2e-8bf5-389b4be81d40

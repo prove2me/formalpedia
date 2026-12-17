@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_18.Thm_GlobalTheory_FlagPlucker_Sep_initSpan_min
 -- name    : GlobalTheory.FlagPlucker.Sep.initSpan_min
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:13:22.322694+00:00
 -- url     : https://prove2.me/theorems/1e18ce86-b698-53d5-9c6c-a9b8dd9259d3

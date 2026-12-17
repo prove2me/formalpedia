@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_8a.Thm_GlobalTheory_FlagCptBase_exists_pt_over_base
 -- name    : GlobalTheory.FlagCptBase.exists_pt_over_base
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T21:23:07.550584+00:00
 -- url     : https://prove2.me/theorems/218a7067-9b75-5c38-9789-7d060e1300f9

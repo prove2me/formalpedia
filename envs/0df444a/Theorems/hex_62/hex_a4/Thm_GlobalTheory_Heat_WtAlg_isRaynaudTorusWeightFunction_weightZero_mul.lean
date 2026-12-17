@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_a4.Thm_GlobalTheory_Heat_WtAlg_isRaynaudTorusWeightFunction_weightZero_mul
 -- name    : GlobalTheory.Heat.WtAlg.isRaynaudTorusWeightFunction_weightZero_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T21:45:11.804261+00:00
 -- url     : https://prove2.me/theorems/62a47529-70d4-57dc-be12-2697e37a9232

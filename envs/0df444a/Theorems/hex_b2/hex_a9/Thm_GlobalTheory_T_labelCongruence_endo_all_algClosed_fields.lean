@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_a9.Thm_GlobalTheory_T_labelCongruence_endo_all_algClosed_fields
 -- name    : GlobalTheory.T.labelCongruence_endo_all_algClosed_fields
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:22:52.529484+00:00
 -- url     : https://prove2.me/theorems/b2a98f3d-ed4b-5670-aa14-b90552eac2f2

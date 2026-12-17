@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_9d.Thm_GlobalTheory_ChartOrder_order_eq
 -- name    : GlobalTheory.ChartOrder.order_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T05:46:21.189904+00:00
 -- url     : https://prove2.me/theorems/7f9d2fea-ca90-5aba-91ab-2b1fb36888dd

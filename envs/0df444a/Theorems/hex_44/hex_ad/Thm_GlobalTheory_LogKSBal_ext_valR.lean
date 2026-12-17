@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_ad.Thm_GlobalTheory_LogKSBal_ext_valR
 -- name    : GlobalTheory.LogKSBal.ext_valR
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T21:44:45.033569+00:00
 -- url     : https://prove2.me/theorems/44ad69bc-8af0-5d41-a0fe-d558956af805

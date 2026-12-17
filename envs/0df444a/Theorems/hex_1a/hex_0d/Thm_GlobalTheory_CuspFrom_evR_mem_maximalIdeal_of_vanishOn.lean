@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_0d.Thm_GlobalTheory_CuspFrom_evR_mem_maximalIdeal_of_vanishOn
 -- name    : GlobalTheory.CuspFrom.evR_mem_maximalIdeal_of_vanishOn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:41:59.259142+00:00
 -- url     : https://prove2.me/theorems/1a0d761e-34e7-5649-9605-be96cf1e2758

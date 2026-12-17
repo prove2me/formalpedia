@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_7c.Thm_GlobalTheory_Heat_Adjust_isWt_rsT
 -- name    : GlobalTheory.Heat.Adjust.isWt_rsT
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:17:04.111828+00:00
 -- url     : https://prove2.me/theorems/877c2d71-8306-544d-95fb-2b9634cae50b

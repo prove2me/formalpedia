@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_0b.Thm_GlobalTheory_Heat_WtAlg_isWt_constFn
 -- name    : GlobalTheory.Heat.WtAlg.isWt_constFn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T21:41:59.087562+00:00
 -- url     : https://prove2.me/theorems/a20bc962-1aea-5dab-a16c-aac4b6604f28
